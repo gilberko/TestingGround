@@ -12,7 +12,7 @@ local function col(x) return math.floor(x / T) + 1 end
 function M.new_player(x, y)
 	return { x = x, y = y, vx = 0, vy = 0, grounded = true, climbing = false, moving = false,
 		facing = 1, ducking = false, hidden = false, climb_dir = 0,
-		shielding = false, kick = 0, kick_cd = 0, kicked = false }
+		shielding = false, kick = 0, kick_cd = 0, kicked = false, shoot = 0, fire_cd = 0, fired = false }
 end
 
 -- feet resting on a solid cell or a ladder top at column lc?
@@ -78,9 +78,10 @@ local function update_climb(p, inp, dt, g)
 	end
 end
 
--- inp: { left, right, up, down, shield (held), jump / kick (pressed this frame) }
+-- inp: { left, right, up, down, shield (held), jump / kick / fire (pressed this frame), armed (has ammo) }
 -- desks: list of { f, x }
--- After the call p.kicked is true on the frame a kick lands (game.script resolves what it hit).
+-- After the call p.kicked is true on the frame a kick lands and p.fired on the frame Netta shoots
+-- (game.script resolves what they hit).
 function M.update(p, inp, dt, g, desks)
 	if dt > 1 / 30 then dt = 1 / 30 end
 	p.ducking = false
@@ -88,8 +89,11 @@ function M.update(p, inp, dt, g, desks)
 	p.moving = false
 	p.shielding = false
 	p.kicked = false
+	p.fired = false
 	if p.kick > 0 then p.kick = p.kick - dt end
 	if p.kick_cd > 0 then p.kick_cd = p.kick_cd - dt end
+	if p.shoot > 0 then p.shoot = p.shoot - dt end
+	if p.fire_cd > 0 then p.fire_cd = p.fire_cd - dt end
 
 	if not p.climbing then
 		if inp.up then
@@ -102,6 +106,7 @@ function M.update(p, inp, dt, g, desks)
 	end
 	if p.climbing then
 		p.kick = 0
+		p.shoot = 0
 		update_climb(p, inp, dt, g)
 		return
 	end
@@ -116,6 +121,10 @@ function M.update(p, inp, dt, g, desks)
 		p.kick = C.KICK_TIME
 		p.kick_cd = C.KICK_COOLDOWN
 		p.kicked = true
+	elseif inp.fire and inp.armed and p.fire_cd <= 0 and p.kick <= 0 then
+		p.shoot = C.FIRE_TIME
+		p.fire_cd = C.FIRE_COOLDOWN
+		p.fired = true
 	end
 	if p.kick > 0 then
 		if p.grounded then want = 0 end        -- plant the feet for a kick (keep momentum in the air)
@@ -211,6 +220,74 @@ end
 function M.in_kick_reach(p, x)
 	local d = (x - p.x) * p.facing
 	return d > -10 and d < HALF + C.KICK_REACH
+end
+
+-- ------------------------------------------------------------------ grenades
+-- launch velocity for a grenade thrown from (x, y) that lands at (tx, ty) after `flight` seconds
+function M.grenade_launch(x, y, tx, ty, flight)
+	flight = flight or C.GRENADE_FLIGHT
+	return (tx - x) / flight, (ty - y) / flight + 0.5 * C.GRENADE_GRAVITY * flight
+end
+
+-- gr: { x, y, vx, vy, landed }. Flies with gravity, bounces off walls/ceilings, lands on a slab.
+-- Returns true on the step it lands.
+function M.grenade_step(gr, dt, g)
+	if gr.landed then return false end
+	if dt > 1 / 30 then dt = 1 / 30 end
+	gr.vy = gr.vy - C.GRENADE_GRAVITY * dt
+	local nx = gr.x + gr.vx * dt
+	if g:solid(col(nx), row(gr.y + 4)) then
+		gr.vx = -gr.vx * 0.35
+	else
+		gr.x = nx
+	end
+	local ny = gr.y + gr.vy * dt
+	if gr.vy <= 0 then
+		local r = row(ny)
+		if g:solid(col(gr.x), r) then
+			gr.y = r * T
+			gr.vx, gr.vy = 0, 0
+			gr.landed = true
+			return true
+		end
+	elseif g:solid(col(gr.x), row(ny + 8)) then
+		gr.vy = 0
+		return false
+	end
+	gr.y = ny
+	return false
+end
+
+-- is the player inside the blast of a grenade that exploded at (gx, gy)? The shield does not help.
+function M.in_blast(p, gx, gy, r)
+	r = r or C.BLAST_R
+	if p.y + C.PH < gy - 10 or p.y > gy + r then return false end
+	return math.abs(p.x - gx) < r + HALF
+end
+
+-- ------------------------------------------------------------------ robots
+-- r: { x, y, dir }. Rolls along its floor and turns around at any solid block or the level edge.
+-- Returns true when it turned this step.
+function M.robot_step(r, dt, g)
+	if dt > 1 / 30 then dt = 1 / 30 end
+	local nx = r.x + r.dir * C.ROBOT_SPEED * dt
+	local front = nx + r.dir * C.ROBOT_W / 2
+	if g:box_solid(front, r.y + 4, front, r.y + C.ROBOT_H - 4) then
+		r.dir = -r.dir
+		return true
+	end
+	r.x = nx
+	return false
+end
+
+-- does the robot touch the player? Returns nil, "shield" (hits the raised shield from the front) or "body".
+function M.robot_touch(p, r)
+	if p.y >= r.y + C.ROBOT_H or p.y + C.PH <= r.y then return nil end
+	local d = (r.x - p.x) * p.facing          -- > 0: robot is in front of Netta
+	local reach = C.ROBOT_W / 2 + HALF
+	if p.shielding and d > 0 and d < C.ROBOT_W / 2 + 36 then return "shield" end
+	if math.abs(r.x - p.x) < reach then return "body" end
+	return nil
 end
 
 -- AABB of the player's hit box

@@ -5,7 +5,9 @@
 -- A crate {f, c, h} is a stack of h boxes you can jump over (h = 1 or 2) - also stops bullets.
 -- A desk {f, c} covers columns c and c+1: hold DOWN behind it to hide.
 -- Villains {f, c, rate} shoot every `rate` seconds when you are on their floor and in sight.
--- Boss: jump_chance = chance to leap to another floor (else teleport), chase = seconds on another floor before
+-- Robots {f, c} roll along their floor, turn at any solid block and zap from time to time (levels 7-12).
+-- Boss: sprite = sprite prefix, grenade = seconds between grenade throws (nil = none), talk = dialogue first;
+-- presses (on the level) = buttons to press (default M.PRESSES). jump_chance = chance to leap to another floor (else teleport), chase = seconds on another floor before
 -- the boss leaps after the player, land_shot = delay before the first shot after landing.
 -- Kicking breaks the top crate of a stack, knocks out villains, and DISQUALIFIES you on an innocent bystander.
 -- Bystanders {f, c, turn=true} - turn=true ones are disguised villains; `turncoat_chance`
@@ -96,7 +98,7 @@ M.list = {
 		bullet_speed = 460,
 	},
 	{ -- 8  BOSS 2
-		name = "Final Boss - The Mastermind", width = 26, boss = true, tint = { 0.85, 0.80, 1.00 },
+		name = "Boss - The Mastermind", width = 26, boss = true, tint = { 0.85, 0.80, 1.00 },
 		start = { 1, 2 },
 		ladders = { { 1, 5 }, { 1, 22 }, { 2, 10 }, { 2, 17 } },
 		desks = { { 1, 13 }, { 2, 3 }, { 2, 21 }, { 3, 4 }, { 3, 13 }, { 3, 21 } },
@@ -106,6 +108,117 @@ M.list = {
 		pads = { { 1, 15 }, { 1, 19 }, { 2, 12 }, { 2, 19 }, { 3, 7 }, { 3, 17 } },
 		boss = { stay = 2.0, burst = 3, gap = 0.28, rate = 1.0, spread = true, bullet_speed = 470,
 			jump_chance = 0.85, chase = 0.9, land_shot = 0.25 },
+		villains = {}, bystanders = {},
+	},
+	{ -- 9
+		name = "Level 7 - The Robot Factory", width = 90, tint = { 0.85, 0.90, 0.95 },
+		start = { 1, 2 }, door = { 3, 88 }, turncoat_chance = 0.40,
+		ladders = { { 1, 14 }, { 2, 26 }, { 2, 38 }, { 1, 48 }, { 1, 60 }, { 2, 72 } },
+		walls = { { 1, 17 }, { 2, 29 }, { 3, 41 }, { 1, 63 }, { 2, 75 }, { 3, 10 } },
+		crates = { { 1, 8, 1 }, { 2, 20, 1 }, { 3, 33, 2 }, { 2, 44, 1 }, { 1, 55, 1 }, { 2, 66, 2 }, { 3, 80, 1 } },
+		desks = { { 1, 5 }, { 2, 17 }, { 3, 30 }, { 2, 41 }, { 1, 51 }, { 2, 63 }, { 3, 76 }, { 3, 84 } },
+		villains = { { 1, 11, 1.5 }, { 3, 36, 1.4 }, { 2, 52, 1.4 }, { 1, 58, 1.4 }, { 2, 69, 1.4 }, { 3, 83, 1.4 } },
+		bystanders = { { 1, 4 }, { 2, 22, turn = true }, { 3, 28 }, { 2, 46 }, { 1, 53 }, { 2, 70, turn = true }, { 3, 78 } },
+		robots = { { 1, 40 }, { 2, 50 }, { 3, 66 } },
+		bullet_speed = 470,
+	},
+	{ -- 10
+		name = "Level 8 - Data Center", width = 94, tint = { 0.78, 0.92, 0.92 },
+		start = { 1, 2 }, door = { 2, 92 }, turncoat_chance = 0.42,
+		ladders = { { 1, 12 }, { 2, 22 }, { 2, 33 }, { 1, 44 }, { 1, 57 }, { 2, 67 }, { 2, 79 } },
+		walls = { { 1, 15 }, { 2, 25 }, { 3, 36 }, { 2, 47 }, { 1, 60 }, { 2, 70 }, { 3, 82 }, { 3, 8 } },
+		crates = { { 1, 7, 1 }, { 2, 18, 2 }, { 3, 29, 1 }, { 2, 40, 1 }, { 1, 51, 2 }, { 2, 63, 1 }, { 3, 74, 1 }, { 2, 86, 1 } },
+		desks = { { 1, 4 }, { 2, 14 }, { 3, 26 }, { 3, 31 }, { 2, 36 }, { 1, 48 }, { 1, 54 }, { 2, 60 }, { 3, 70 }, { 3, 76 }, { 2, 83 }, { 2, 88 } },
+		villains = { { 1, 10, 1.4 }, { 3, 24, 1.4 }, { 2, 38, 1.3 }, { 1, 53, 1.3 }, { 2, 65, 1.3 }, { 3, 73, 1.3 }, { 2, 90, 1.3 } },
+		bystanders = { { 1, 5 }, { 2, 20, turn = true }, { 3, 34 }, { 2, 42 }, { 1, 46 }, { 2, 62, turn = true }, { 3, 78 }, { 2, 85 } },
+		robots = { { 1, 30 }, { 2, 52 }, { 3, 58 }, { 2, 80 } },
+		bullet_speed = 480,
+	},
+	{ -- 11
+		name = "Level 9 - Cyber Vault", width = 100, tint = { 0.88, 0.84, 0.98 },
+		start = { 1, 2 }, door = { 3, 98 }, turncoat_chance = 0.45,
+		ladders = { { 1, 13 }, { 2, 24 }, { 2, 37 }, { 1, 48 }, { 1, 61 }, { 2, 72 }, { 2, 83 }, { 2, 90 } },
+		walls = { { 1, 16 }, { 2, 27 }, { 3, 40 }, { 2, 51 }, { 1, 64 }, { 2, 75 }, { 3, 86 }, { 2, 93 }, { 3, 10 } },
+		crates = { { 1, 8, 1 }, { 2, 19, 2 }, { 3, 31, 1 }, { 2, 43, 1 }, { 1, 55, 2 }, { 2, 67, 1 }, { 3, 79, 1 }, { 2, 88, 1 }, { 3, 95, 1 } },
+		desks = { { 1, 5 }, { 2, 15 }, { 3, 27 }, { 3, 34 }, { 2, 40 }, { 1, 51 }, { 1, 58 }, { 2, 63 }, { 3, 74 }, { 3, 81 }, { 2, 85 }, { 3, 92 } },
+		villains = { { 1, 11, 1.3 }, { 3, 29, 1.3 }, { 2, 45, 1.3 }, { 1, 53, 1.2 }, { 2, 69, 1.2 }, { 3, 77, 1.2 }, { 2, 91, 1.2 } },
+		bystanders = { { 1, 4 }, { 2, 21, turn = true }, { 3, 33 }, { 2, 47 }, { 1, 50 }, { 2, 64, turn = true }, { 3, 76 }, { 2, 86 }, { 3, 91 } },
+		robots = { { 1, 30 }, { 2, 56 }, { 3, 60 }, { 2, 79 } },
+		bullet_speed = 490,
+	},
+	{ -- 12  BOSS 3
+		name = "Boss - The Grenadier", width = 26, boss = true, tint = { 1.00, 0.88, 0.75 },
+		start = { 1, 2 },
+		ladders = { { 1, 5 }, { 1, 20 }, { 2, 12 } },
+		desks = { { 1, 14 }, { 2, 3 }, { 2, 18 }, { 3, 5 }, { 3, 19 } },
+		crates = {},
+		walls = {},
+		buttons = { { 1, 10 }, { 1, 24 }, { 2, 2 }, { 2, 22 }, { 3, 2 }, { 3, 15 }, { 3, 24 } },
+		pads = { { 1, 17 }, { 2, 8 }, { 2, 16 }, { 3, 9 }, { 3, 22 } },
+		boss = { sprite = "boss3", stay = 2.4, burst = 2, gap = 0.3, rate = 1.4, spread = false, bullet_speed = 430,
+			jump_chance = 0.75, chase = 1.4, land_shot = 0.45, grenade = 3.2 },
+		villains = {}, bystanders = {},
+	},
+	{ -- 13
+		name = "Level 10 - Weapons Lab", width = 102, tint = { 0.95, 0.85, 0.85 },
+		start = { 1, 2 }, door = { 2, 100 }, turncoat_chance = 0.48,
+		ladders = { { 1, 12 }, { 2, 23 }, { 2, 36 }, { 1, 47 }, { 1, 60 }, { 2, 71 }, { 2, 84 } },
+		walls = { { 1, 15 }, { 2, 26 }, { 3, 39 }, { 2, 50 }, { 1, 63 }, { 2, 74 }, { 3, 87 }, { 3, 9 }, { 1, 92 } },
+		crates = { { 1, 7, 1 }, { 2, 18, 1 }, { 3, 30, 2 }, { 2, 42, 1 }, { 1, 54, 2 }, { 2, 66, 1 }, { 3, 78, 1 }, { 2, 90, 2 }, { 2, 96, 1 } },
+		desks = { { 1, 4 }, { 2, 14 }, { 3, 25 }, { 3, 33 }, { 2, 38 }, { 1, 50 }, { 1, 57 }, { 2, 62 }, { 3, 73 }, { 3, 81 }, { 2, 86 }, { 2, 93 } },
+		villains = { { 1, 10, 1.2 }, { 3, 28, 1.2 }, { 2, 44, 1.2 }, { 1, 52, 1.2 }, { 2, 68, 1.1 }, { 3, 76, 1.1 }, { 2, 88, 1.1 }, { 2, 98, 1.1 } },
+		bystanders = { { 1, 5 }, { 2, 20, turn = true }, { 3, 32 }, { 2, 46 }, { 1, 49 }, { 2, 64, turn = true }, { 3, 75 }, { 2, 85 }, { 2, 95, turn = true } },
+		robots = { { 1, 30 }, { 2, 55 }, { 3, 55 }, { 2, 80 }, { 2, 93 } },
+		bullet_speed = 500,
+	},
+	{ -- 14
+		name = "Level 11 - Control Tower", width = 104, tint = { 0.82, 0.88, 1.00 },
+		start = { 1, 2 }, door = { 3, 102 }, turncoat_chance = 0.50,
+		ladders = { { 1, 11 }, { 2, 21 }, { 2, 34 }, { 1, 45 }, { 1, 58 }, { 2, 69 }, { 2, 82 }, { 2, 92 } },
+		walls = { { 1, 14 }, { 2, 24 }, { 3, 37 }, { 2, 48 }, { 1, 61 }, { 2, 72 }, { 3, 85 }, { 2, 95 }, { 3, 8 } },
+		crates = { { 1, 6, 1 }, { 2, 16, 2 }, { 3, 28, 1 }, { 2, 40, 1 }, { 1, 52, 1 }, { 2, 64, 2 }, { 3, 77, 1 }, { 2, 87, 1 }, { 3, 98, 1 } },
+		desks = { { 1, 3 }, { 2, 13 }, { 3, 23 }, { 3, 31 }, { 2, 36 }, { 1, 48 }, { 1, 55 }, { 2, 60 }, { 3, 71 }, { 3, 79 }, { 2, 84 }, { 3, 94 }, { 3, 99 } },
+		villains = { { 1, 9, 1.2 }, { 3, 26, 1.1 }, { 2, 42, 1.1 }, { 1, 50, 1.1 }, { 2, 66, 1.1 }, { 3, 74, 1.1 }, { 2, 89, 1.0 }, { 3, 97, 1.0 } },
+		bystanders = { { 1, 4 }, { 2, 19, turn = true }, { 3, 30 }, { 2, 44 }, { 1, 47, turn = true }, { 2, 62 }, { 3, 73 }, { 2, 86, turn = true }, { 3, 96 } },
+		robots = { { 1, 28 }, { 2, 53 }, { 3, 50 }, { 2, 77 }, { 3, 90 } },
+		bullet_speed = 510,
+	},
+	{ -- 15
+		name = "Level 12 - Agency Headquarters", width = 108, tint = { 0.92, 0.92, 0.80 },
+		start = { 1, 2 }, door = { 3, 106 }, turncoat_chance = 0.55,
+		ladders = { { 1, 12 }, { 2, 22 }, { 2, 35 }, { 1, 46 }, { 1, 59 }, { 2, 70 }, { 2, 83 }, { 1, 93 }, { 1, 100 }, { 2, 103 } },
+		walls = { { 1, 15 }, { 2, 25 }, { 3, 38 }, { 2, 49 }, { 1, 62 }, { 2, 73 }, { 3, 86 }, { 2, 96 }, { 3, 9 } },
+		crates = { { 1, 7, 1 }, { 2, 17, 2 }, { 3, 29, 1 }, { 2, 41, 1 }, { 1, 53, 2 }, { 2, 65, 1 }, { 3, 78, 1 }, { 2, 89, 1 }, { 1, 97, 1 }, { 3, 105, 1 } },
+		desks = { { 1, 4 }, { 2, 14 }, { 3, 24 }, { 3, 32 }, { 2, 37 }, { 1, 49 }, { 1, 56 }, { 2, 61 }, { 3, 72 }, { 3, 80 }, { 2, 85 }, { 2, 91 }, { 1, 95 }, { 3, 100 } },
+		villains = { { 1, 10, 1.1 }, { 3, 27, 1.0 }, { 2, 43, 1.0 }, { 1, 51, 1.0 }, { 2, 67, 1.0 }, { 3, 75, 1.0 }, { 2, 88, 1.0 }, { 1, 99, 0.95 }, { 2, 101, 0.95 } },
+		bystanders = { { 1, 5 }, { 2, 20, turn = true }, { 3, 31 }, { 2, 45 }, { 1, 48, turn = true }, { 2, 63 }, { 3, 74, turn = true }, { 2, 87 }, { 1, 94 }, { 3, 102 } },
+		robots = { { 1, 30 }, { 2, 55 }, { 3, 55 }, { 2, 78 }, { 1, 80 }, { 3, 92 } },
+		bullet_speed = 520,
+	},
+	{ -- 16  BOSS 4
+		name = "Boss - The Demolisher", width = 28, boss = true, tint = { 0.95, 0.78, 0.70 },
+		start = { 1, 2 },
+		ladders = { { 1, 6 }, { 1, 23 }, { 2, 11 }, { 2, 18 } },
+		desks = { { 1, 14 }, { 2, 3 }, { 2, 24 }, { 3, 4 }, { 3, 14 }, { 3, 23 } },
+		crates = { { 1, 10, 1 } },
+		walls = {},
+		buttons = { { 1, 18 }, { 1, 27 }, { 2, 7 }, { 2, 15 }, { 2, 27 }, { 3, 2 }, { 3, 10 }, { 3, 27 } },
+		pads = { { 1, 16 }, { 1, 20 }, { 2, 13 }, { 2, 21 }, { 3, 7 }, { 3, 20 } },
+		boss = { sprite = "boss4", stay = 2.0, burst = 3, gap = 0.26, rate = 1.1, spread = true, bullet_speed = 480,
+			jump_chance = 0.85, chase = 0.9, land_shot = 0.3, grenade = 2.4 },
+		villains = {}, bystanders = {},
+	},
+	{ -- 17  SUPER BOSS
+		name = "Super Boss - The Chief", width = 30, boss = true, tint = { 0.80, 0.80, 0.88 },
+		start = { 1, 2 }, presses = 7,
+		ladders = { { 1, 5 }, { 1, 25 }, { 2, 10 }, { 2, 20 } },
+		desks = { { 1, 14 }, { 2, 3 }, { 2, 26 }, { 3, 4 }, { 3, 15 }, { 3, 26 } },
+		crates = { { 1, 9, 1 }, { 1, 20, 1 } },
+		walls = {},
+		buttons = { { 1, 12 }, { 1, 18 }, { 1, 29 }, { 2, 7 }, { 2, 15 }, { 2, 23 }, { 2, 29 }, { 3, 2 }, { 3, 11 }, { 3, 21 }, { 3, 29 } },
+		pads = { { 1, 16 }, { 1, 23 }, { 2, 13 }, { 2, 18 }, { 3, 8 }, { 3, 17 }, { 3, 24 } },
+		boss = { sprite = "chief", stay = 1.8, burst = 3, gap = 0.12, rate = 0.95, spread = false, bullet_speed = 500,
+			jump_chance = 0.9, chase = 0.8, land_shot = 0.3, grenade = 2.6, talk = true },
 		villains = {}, bystanders = {},
 	},
 }
@@ -139,7 +252,8 @@ function M.build(i)
 	end
 	local L = { index = i, spec = spec, cols = W, rows = H, grid = g, kind = kind,
 		width = W * C.T, height = H * C.T, boss = spec.boss,
-		desks = {}, villains = {}, bystanders = {}, buttons = {}, pads = {}, decor = {}, ladders = {} }
+		desks = {}, villains = {}, bystanders = {}, buttons = {}, pads = {}, decor = {}, ladders = {}, robots = {},
+		presses = spec.presses or M.PRESSES }
 	local room0 = function(f) return C.slab_row(f) + 1 end
 	for _, w in ipairs(spec.walls or {}) do
 		for r = room0(w[1]), room0(w[1]) + 2 do setk(w[2], r, G.SOLID, "wall") end
@@ -169,6 +283,7 @@ function M.build(i)
 		e.variant = rand(5)
 		L.bystanders[#L.bystanders + 1] = e
 	end
+	for _, r in ipairs(spec.robots or {}) do L.robots[#L.robots + 1] = at(r[1], r[2]) end
 	for _, b in ipairs(spec.buttons or {}) do L.buttons[#L.buttons + 1] = at(b[1], b[2]) end
 	for _, p in ipairs(spec.pads or {}) do L.pads[#L.pads + 1] = at(p[1], p[2]) end
 

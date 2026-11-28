@@ -77,6 +77,50 @@ for i = 1, Lv.COUNT do
 	for _, l in ipairs(L.ladders) do
 		check(free(l.f, l.c) and free(l.f + 1, l.c), name .. ": ladder blocked at " .. l.f .. "," .. l.c)
 	end
+	for _, r in ipairs(L.robots) do check(free(r.f, r.c), name .. ": robot inside something at " .. r.f .. "," .. r.c) end
+	if L.boss then check(L.presses <= #L.buttons, name .. ": more presses than buttons") end
+
+	-- time budget: shortest walking/climbing time (Dijkstra over the same graph) must leave slack in 100 s
+	local function times_from(f0, c0)
+		local dist, done = { [f0 .. ":" .. c0] = 0 }, {}
+		local cells = { { f0, c0 } }
+		while true do
+			local best, bk, bf, bc
+			for _, cell in ipairs(cells) do
+				local key = cell[1] .. ":" .. cell[2]
+				if not done[key] and (not best or dist[key] < best) then best, bk, bf, bc = dist[key], key, cell[1], cell[2] end
+			end
+			if not best then break end
+			done[bk] = true
+			local nexts = { { bf, bc - 1, C.T / C.RUN }, { bf, bc + 1, C.T / C.RUN } }
+			if lad[bf .. ":" .. bc] then nexts[#nexts + 1] = { lad[bf .. ":" .. bc], bc, C.FLOOR_STRIDE * C.T / C.CLIMB } end
+			if lad[bf .. ":" .. bc .. "d"] then nexts[#nexts + 1] = { lad[bf .. ":" .. bc .. "d"], bc, C.FLOOR_STRIDE * C.T / C.CLIMB } end
+			for _, n in ipairs(nexts) do
+				local key = n[1] .. ":" .. n[2]
+				if seen[key] then
+					local d = best + n[3]
+					if not dist[key] or d < dist[key] then
+						if not dist[key] then cells[#cells + 1] = { n[1], n[2] } end
+						dist[key] = d
+					end
+				end
+			end
+		end
+		return dist
+	end
+	if L.door then
+		local t = times_from(L.start.f, L.start.c)[L.door.f .. ":" .. L.door.c] or 999
+		check(t < 60, name .. (": door takes %.1f s of pure movement"):format(t))
+		print(("      door in %.1f s of movement (limit %d s)"):format(t, C.LEVEL_TIME))
+	elseif L.boss then
+		local worst = 0
+		for _, a in ipairs(L.buttons) do
+			local d = times_from(a.f, a.c)
+			for _, b in ipairs(L.buttons) do worst = math.max(worst, d[b.f .. ":" .. b.c] or 999) end
+		end
+		check(worst * L.presses < 75, name .. (": %d presses x %.1f s worst button hop"):format(L.presses, worst))
+		print(("      %d presses, worst button hop %.1f s"):format(L.presses, worst))
+	end
 	print(("%-40s ok-check  reachable cells=%d"):format(name, (function() local n = 0 for _ in pairs(seen) do n = n + 1 end return n end)()))
 end
 
@@ -184,6 +228,69 @@ check(S.kick_crate(p, g, L.kind, L.cols) == nil, "walls cannot be kicked")
 p = S.new_player(C.col_x(10), C.floor_y(1))
 check(S.in_kick_reach(p, p.x + 40) and not S.in_kick_reach(p, p.x + 80) and not S.in_kick_reach(p, p.x - 40),
 	"kick reach is in front only")
+
+-- fire: only with ammo, only once per cooldown, not while ducking
+p = S.new_player(C.col_x(3), C.floor_y(1))
+S.update(p, { fire = true }, 1 / 60, g)
+check(not p.fired, "no ammo: cannot fire")
+S.update(p, { fire = true, armed = true }, 1 / 60, g)
+check(p.fired and p.shoot > 0, "fires with ammo")
+S.update(p, { fire = true, armed = true }, 1 / 60, g)
+check(not p.fired, "fire has a cooldown")
+p = S.new_player(C.col_x(3), C.floor_y(1))
+S.update(p, { fire = true, armed = true, down = true }, 1 / 60, g)
+check(not p.fired, "cannot fire while ducking")
+
+-- grenades: a throw lands on the floor near the target; the blast ignores the shield
+p = S.new_player(C.col_x(10), C.floor_y(1))
+local gx0, gy0 = C.col_x(4), C.floor_y(1) + 50
+local gr = { x = gx0, y = gy0 }
+gr.vx, gr.vy = S.grenade_launch(gx0, gy0, p.x, C.floor_y(1))
+local landed_at
+for i = 1, 180 do
+	if S.grenade_step(gr, 1 / 60, g) then landed_at = i; break end
+end
+check(landed_at and math.abs(gr.y - C.floor_y(1)) < 0.01, "grenade lands on floor 1 (y=" .. gr.y .. ")")
+check(math.abs(gr.x - p.x) < 20, "grenade lands near the target (dx=" .. (gr.x - p.x) .. ")")
+check(S.in_blast(p, gr.x, gr.y), "player in the blast")
+p.shielding = true
+check(S.in_blast(p, gr.x, gr.y), "shield does not protect from the blast")
+check(not S.in_blast(p, gr.x + 3 * C.T, gr.y), "3 tiles away is safe")
+check(not S.in_blast(S.new_player(p.x, C.floor_y(2)), gr.x, gr.y), "other floor is safe")
+-- a grenade thrown at the ceiling does not fly through the slab
+gr = { x = C.col_x(30), y = C.floor_y(1) + 50, vx = 0, vy = 900 }
+for _ = 1, 120 do if S.grenade_step(gr, 1 / 60, g) then break end end
+check(gr.landed and math.abs(gr.y - C.floor_y(1)) < 0.01, "grenade bounces off the ceiling")
+
+-- robots: roll, turn at a wall (level 7, floor 1, wall at column 17), turn at a crate
+local L9 = Lv.build(9)
+local rb = { x = C.col_x(13), y = C.floor_y(1), dir = 1 }
+local turned = false
+for _ = 1, 240 do if S.robot_step(rb, 1 / 60, L9.grid) then turned = true; break end end
+check(turned and rb.dir == -1 and rb.x < 16 * C.T, "robot turns at a wall (x=" .. rb.x .. ")")
+rb = { x = C.col_x(11), y = C.floor_y(1), dir = -1 }
+turned = false
+for _ = 1, 240 do if S.robot_step(rb, 1 / 60, L9.grid) then turned = true; break end end
+check(turned and rb.x > 8 * C.T, "robot turns at a crate (x=" .. rb.x .. ")")
+-- robot contact: front shield / body / jumped over
+p = S.new_player(C.col_x(10), C.floor_y(1))
+rb = { x = p.x + 40, y = C.floor_y(1), dir = -1 }
+check(S.robot_touch(p, rb) == nil, "robot 40 px away does not touch the body")
+p.shielding = true
+check(S.robot_touch(p, rb) == "shield", "robot hits the raised shield first")
+rb.x = p.x + 25
+p.shielding = false
+check(S.robot_touch(p, rb) == "body", "robot touches the body")
+p.shielding = true
+check(S.robot_touch(p, rb) == "shield", "shield in front protects up close")
+p.facing = -1
+check(S.robot_touch(p, rb) == "body", "shield facing away does not protect")
+p.shielding, p.facing = false, 1
+p.y = C.floor_y(1) + C.ROBOT_H + 2
+check(S.robot_touch(p, rb) == nil, "jumping over the robot")
+p.y = C.floor_y(1)
+rb.x = p.x + 120
+check(S.robot_touch(p, rb) == nil, "robot far away")
 
 print(fails == 0 and "ALL CHECKS PASSED" or (fails .. " CHECK(S) FAILED"))
 os.exit(fails == 0 and 0 or 1)

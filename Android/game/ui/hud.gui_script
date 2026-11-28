@@ -1,9 +1,10 @@
--- HUD: hearts, level name, boss counter, pause button and the on-screen touch controls.
+-- HUD: countdown, hearts, level name, boss counter, pause button and the on-screen touch controls.
 -- Also reads the keyboard (desktop testing) and writes everything into modules/state.lua.
 local ST = require "modules.state"
 local U = require "modules.ui"
 
 local GAME = "/game#game"
+local RED = vmath.vector4(1, 0.3, 0.3, 1)
 
 local function control(self, key, x, y, size, icon, xanchor)
 	local c = U.box(self.nodes, x, y, size, size, vmath.vector4(1, 1, 1, 0.22), "ui_circle")
@@ -24,9 +25,12 @@ function init(self)
 		gui.set_xanchor(h, gui.ANCHOR_LEFT); gui.set_yanchor(h, gui.ANCHOR_TOP)
 		self.hearts[i] = h
 	end
-	self.title = U.text(self.nodes, 640, 692, "", 0.42)
+	-- 100 second countdown, big at the top
+	self.clock = U.text(self.nodes, 640, 688, "100", 0.85)
+	gui.set_yanchor(self.clock, gui.ANCHOR_TOP)
+	self.title = U.text(self.nodes, 640, 640, "", 0.36)
 	gui.set_yanchor(self.title, gui.ANCHOR_TOP)
-	self.boss = U.text(self.nodes, 640, 650, "", 0.5, U.GOLD)
+	self.boss = U.text(self.nodes, 640, 606, "", 0.46, U.GOLD)
 	gui.set_yanchor(self.boss, gui.ANCHOR_TOP)
 	local pb = U.box(self.nodes, 1225, 668, 72, 72, vmath.vector4(1, 1, 1, 0.25), "ui_circle")
 	local pi = U.box(self.nodes, 1225, 668, 40, 40, U.WHITE, "ui_pause")
@@ -40,6 +44,12 @@ function init(self)
 	control(self, "jump", 1160, 125, 175, "ui_jump", gui.ANCHOR_RIGHT)
 	control(self, "kick", 840, 225, 125, "ui_kick", gui.ANCHOR_RIGHT)
 	control(self, "shield", 840, 80, 125, "ui_shield", gui.ANCHOR_RIGHT)
+	-- FIRE: only while Netta has bullets from a picked-up gun
+	control(self, "fire", 1160, 300, 125, "ui_fire", gui.ANCHOR_RIGHT)
+	self.ammo_text = U.text(self.nodes, 1200, 340, "", 0.42, U.GOLD)
+	gui.set_xanchor(self.ammo_text, gui.ANCHOR_RIGHT); gui.set_yanchor(self.ammo_text, gui.ANCHOR_BOTTOM)
+	self.fire_nodes = { self.controls.fire.node, self.controls.fire.icon, self.ammo_text }
+	self.fire_shown = true
 	self.visible = false
 	U.set_enabled(self.nodes, false)
 	self.held = {}
@@ -47,11 +57,19 @@ function init(self)
 	self.mouse_down = false
 end
 
+local function show_fire(self, on)
+	if on ~= self.fire_shown then
+		self.fire_shown = on
+		for _, n in ipairs(self.fire_nodes) do gui.set_enabled(n, on) end
+	end
+end
+
 local function set_held(self, held)
 	for key, c in pairs(self.controls) do
 		local on = held[key] and true or false
 		if key == "jump" and on and not ST.touch.jump then ST.jump_pressed = true end
 		if key == "kick" and on and not ST.touch.kick then ST.kick_pressed = true end
+		if key == "fire" and on and not ST.touch.fire then ST.fire_pressed = true end
 		ST.touch[key] = on
 		gui.set_color(c.node, vmath.vector4(1, 1, 1, on and 0.45 or 0.22))
 	end
@@ -59,7 +77,7 @@ end
 
 local function held_at(self, held, x, y)
 	for key, c in pairs(self.controls) do
-		if gui.pick_node(c.node, x, y) then held[key] = true end
+		if (key ~= "fire" or self.fire_shown) and gui.pick_node(c.node, x, y) then held[key] = true end
 	end
 end
 
@@ -72,12 +90,30 @@ function update(self, dt)
 	else
 		gui.set_text(self.boss, "")
 	end
+	-- countdown: red under 20 s, pulsing under 10 s
+	local t = math.max(0, ST.time_left or 0)
+	gui.set_text(self.clock, tostring(math.ceil(t)))
+	gui.set_color(self.clock, t < 20 and RED or U.WHITE)
+	local s = 0.85
+	if t < 10 and t > 0 then s = 0.85 + 0.15 * math.abs(math.sin(t * math.pi)) end
+	gui.set_scale(self.clock, vmath.vector3(s, s, 1))
+	-- fire button + ammo
+	show_fire(self, (ST.ammo or 0) > 0)
+	if self.fire_shown then
+		gui.set_text(self.ammo_text, "x" .. ST.ammo)
+		local f = ST.ammo_flash or 0
+		if f > 0 then ST.ammo_flash = f - dt end
+		local k = 1 + math.max(0, f) * 0.6
+		gui.set_scale(self.controls.fire.icon, vmath.vector3(k, k, 1))
+	end
 end
 
 function on_message(self, message_id, message)
 	if message_id == hash("show") then
 		self.visible = true
 		U.set_enabled(self.nodes, true)
+		self.fire_shown = true
+		show_fire(self, (ST.ammo or 0) > 0)
 		set_held(self, {})
 	elseif message_id == hash("hide") then
 		self.visible = false
@@ -87,7 +123,7 @@ function on_message(self, message_id, message)
 end
 
 local KEYS = { [hash("left")] = "left", [hash("right")] = "right", [hash("up")] = "up", [hash("down")] = "down",
-	[hash("jump")] = "jump", [hash("shield")] = "shield", [hash("kick")] = "kick" }
+	[hash("jump")] = "jump", [hash("shield")] = "shield", [hash("kick")] = "kick", [hash("fire")] = "fire" }
 
 function on_input(self, action_id, action)
 	if not self.visible then return false end
@@ -106,6 +142,7 @@ function on_input(self, action_id, action)
 			ST.keys[k] = true
 			if k == "jump" then ST.jump_pressed = true end
 			if k == "kick" then ST.kick_pressed = true end
+			if k == "fire" then ST.fire_pressed = true end
 		elseif action.released then
 			ST.keys[k] = false
 		end

@@ -51,6 +51,14 @@ key_trigger {
   action: "kick"
 }
 key_trigger {
+  input: KEY_G
+  action: "fire"
+}
+key_trigger {
+  input: KEY_C
+  action: "fire"
+}
+key_trigger {
   input: KEY_ESC
   action: "pause"
 }

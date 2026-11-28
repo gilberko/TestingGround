@@ -91,6 +91,11 @@ def geo(pose):
         g["arms"] = [(5, 12, 6, 20), (16, 14, 20, 16)]
         g["hands"] = [(5, 21, 6, 22), (21, 14, 21, 16)]
         g["gun"] = (20, 12, 23, 14)
+    elif pose == "throw":
+        g["arms"] = [(5, 12, 6, 20), (16, 5, 18, 12)]
+        g["hands"] = [(5, 21, 6, 22), (16, 3, 18, 4)]
+        g["legs"] = [(7, 23, 10, 32), (13, 23, 16, 32)]
+        g["shoes"] = [(6, 33, 10, 35), (13, 33, 17, 35)]
     return g
 
 
@@ -162,6 +167,13 @@ def draw_person(pose, p, layer=None, w=24, h=36):
             x0, y0, x1, y1 = g["gun"]
             rect(d, (x0, y0, x1, y0 + 1), (40, 40, 48, 255))
             rect(d, (x0, y0, x0 + 1, y1 + 1), (40, 40, 48, 255))
+            if p.get("mg"):        # machine gun: long barrel, magazine, stock
+                rect(d, (x0 - 3, y0, x1 + 4, y0 + 1), (35, 35, 42, 255))
+                rect(d, (x1 + 1, y0, x1 + 4, y0), (90, 90, 100, 255))
+                rect(d, (x0 + 2, y0 + 2, x0 + 3, y0 + 5), (35, 35, 42, 255))
+                rect(d, (x0 - 4, y0 + 1, x0 - 3, y0 + 3), (70, 50, 35, 255))
+        if p.get("badge"):
+            rect(d, (t[0] + 1, t[1] + 3, t[0] + 2, t[1] + 4), (240, 200, 60, 255))
     # --- hair
     if on("hair") and p.get("hair_style"):
         hc, hs = col("hair"), col("hair", True)
@@ -222,7 +234,7 @@ def build_people():
     for a in ("shades", "ear", "beret"):
         layers.append(("acc_" + a, dict(base, acc=a), "acc"))
     for name, p, layer in layers:
-        for pose in POSES[:-1]:
+        for pose in POSES:
             save(draw_person(pose, p, layer), "%s_%s" % (name, pose), 2)
         ANIMS.append((name + "_walk", [name + "_walk1", name + "_walk2"], 8, "PLAYBACK_LOOP_FORWARD"))
         ANIMS.append((name + "_climb", [name + "_climb1", name + "_climb2"], 6, "PLAYBACK_LOOP_FORWARD"))
@@ -253,8 +265,18 @@ def build_people():
     boss = dict(base, body="m", skin=(215, 170, 140, 255), hair=(200, 200, 205, 255), hair_style="buzz",
                 jacket=(110, 30, 130, 255), pants=(60, 20, 75, 255), tie=(230, 180, 40, 255),
                 acc="shades", gun=True)
-    for pose in ("stand", "shoot", "jump"):
-        save(draw_person(pose, boss), "boss_" + pose, 3)
+    grenadier = dict(base, body="m", skin=(200, 150, 115, 255), hair=(60, 45, 30, 255), hair_style="short",
+                     jacket=(85, 105, 55, 255), pants=(60, 75, 40, 255), tie=None, shirt=(140, 120, 80, 255),
+                     acc="beret", gun=True)
+    demolisher = dict(base, body="m", skin=(235, 190, 150, 255), hair=(30, 30, 30, 255), hair_style="spiky",
+                      jacket=(210, 100, 30, 255), pants=(40, 40, 45, 255), tie=(20, 20, 20, 255),
+                      acc="shades", gun=True)
+    chief = dict(base, body="m", skin=(225, 185, 155, 255), hair=(235, 235, 240, 255), hair_style="short",
+                 jacket=(95, 98, 112, 255), pants=(70, 72, 84, 255), tie=(30, 60, 150, 255),
+                 acc="ear", gun=True, mg=True, badge=True)
+    for prefix, look, w in (("boss", boss, 24), ("boss3", grenadier, 24), ("boss4", demolisher, 24), ("chief", chief, 28)):
+        for pose in ("stand", "shoot", "jump", "throw"):
+            save(draw_person(pose, look, w=w), prefix + "_" + pose, 3)
 
 
 # ----------------------------------------------------------------- tiles ---
@@ -401,6 +423,55 @@ def build_fx_ui():
     rect(d, (0, 0, 7, 2), (255, 140, 20, 255))
     rect(d, (2, 1, 7, 1), (255, 250, 180, 255))
     save(img, "bullet", 2)
+    img = Image.new("RGBA", (8, 3), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+    rect(d, (0, 0, 7, 2), (60, 170, 255, 255))
+    rect(d, (2, 1, 7, 1), (220, 245, 255, 255))
+    save(img, "pbullet", 2)
+    # pistol: held by Netta (pgun) and lying on the floor (gun_pickup, with a glow)
+    pistol = Image.new("RGBA", (9, 5), (0, 0, 0, 0)); d = ImageDraw.Draw(pistol)
+    rect(d, (0, 0, 8, 1), (45, 45, 55, 255))
+    rect(d, (7, 0, 8, 0), (120, 120, 135, 255))
+    rect(d, (0, 2, 2, 4), (70, 50, 35, 255))
+    rect(d, (3, 2, 3, 2), (45, 45, 55, 255))
+    save(pistol, "pgun", 2)
+    img = Image.new("RGBA", (13, 9), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+    d.ellipse([0, 0, 12, 8], fill=(255, 230, 90, 110))
+    img.alpha_composite(pistol, (2, 2))
+    save(img, "gun_pickup", 2)
+    # grenade (+ lit frame for the fuse blink)
+    for name, body in (("grenade", (60, 110, 50, 255)), ("grenade_lit", (230, 60, 40, 255))):
+        img = Image.new("RGBA", (7, 9), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+        d.ellipse([0, 2, 6, 8], fill=body)
+        rect(d, (2, 4, 4, 4), (30, 50, 25, 255) if name == "grenade" else (255, 200, 120, 255))
+        rect(d, (2, 0, 4, 2), (150, 150, 160, 255))
+        rect(d, (5, 0, 6, 1), (200, 200, 60, 255))
+        save(img, name, 2)
+    ANIMS.append(("grenade_fuse", ["grenade", "grenade_lit"], 8, "PLAYBACK_LOOP_FORWARD"))
+    # rolling robot 18x20 -> 36x40: dome head, red eye, body, one big wheel
+    for i in range(2):
+        img = Image.new("RGBA", (18, 20), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+        d.ellipse([4, 0, 13, 7], fill=(150, 160, 175, 255))
+        rect(d, (8, 0, 9, 0), (90, 95, 110, 255))
+        rect(d, (10, 3, 12, 4), (255, 50, 40, 255))
+        rect(d, (2, 6, 15, 13), (110, 120, 140, 255))
+        rect(d, (3, 7, 14, 8), (160, 170, 190, 255))
+        rect(d, (6, 10, 11, 11), (240, 200, 60, 255))
+        d.ellipse([3, 12, 14, 19], fill=(40, 40, 48, 255))
+        d.ellipse([6, 14, 11, 18], fill=(120, 120, 130, 255))
+        spokes = ((8, 14, 9, 18), (6, 15, 11, 16)) if i == 0 else ((6, 14, 7, 15), (10, 17, 11, 18))
+        for sp in spokes:
+            rect(d, sp, (60, 60, 70, 255))
+        save(img, "robot%d" % (i + 1), 3)
+    ANIMS.append(("robot_roll", ["robot1", "robot2"], 8, "PLAYBACK_LOOP_FORWARD"))
+    # electric arcs around the robot (overlay)
+    for i in range(2):
+        img = Image.new("RGBA", (24, 24), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+        pts = [(2, 4), (6, 8), (3, 12), (7, 17), (4, 22)] if i == 0 else [(4, 2), (2, 9), (6, 13), (2, 18), (5, 23)]
+        d.line(pts, fill=(120, 230, 255, 255), width=1)
+        d.line([(23 - x, y) for x, y in pts], fill=(120, 230, 255, 255), width=1)
+        d.line([(8, 1), (12, 4), (15, 0)] if i == 0 else [(9, 3), (12, 0), (16, 3)], fill=(255, 255, 255, 255), width=1)
+        save(img, "zap%d" % (i + 1), 3)
+    ANIMS.append(("robot_zap", ["zap1", "zap2"], 14, "PLAYBACK_LOOP_FORWARD"))
     # round agent shield: red/white rings, blue centre, white star (16x16 -> 32x32)
     img = Image.new("RGBA", (16, 16), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
     d.ellipse([0, 0, 15, 15], fill=(200, 30, 45, 255))
@@ -481,6 +552,14 @@ def build_fx_ui():
     for y in (4, 7, 10):                            # motion lines
         rect(d, (15, y, 15, y + 1), (255, 255, 255, 255))
     save(img, "ui_kick", 3)
+    img = Image.new("RGBA", (16, 16), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+    rect(d, (2, 5, 13, 8), (255, 255, 255, 255))    # slide + barrel
+    rect(d, (3, 9, 6, 13), (255, 255, 255, 255))    # grip
+    rect(d, (7, 9, 8, 10), (255, 255, 255, 255))    # trigger guard
+    rect(d, (14, 6, 15, 6), (255, 255, 255, 255))   # muzzle spark
+    rect(d, (14, 3, 14, 3), (255, 255, 255, 255))
+    rect(d, (14, 9, 14, 9), (255, 255, 255, 255))
+    save(img, "ui_fire", 3)
     img = Image.new("RGBA", (16, 16), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
     rect(d, (4, 3, 6, 12), (255, 255, 255, 255))
     rect(d, (9, 3, 11, 12), (255, 255, 255, 255))

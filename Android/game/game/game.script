@@ -1,5 +1,6 @@
 -- Netta The Super Agent: game controller.
--- Builds levels from modules/levels.lua, simulates player / villains / bystanders / bullets / boss,
+-- Builds levels from modules/levels.lua, simulates player / villains / bystanders / bullets / boss /
+-- grenades / robots / gun pickups and the 100 second level timer,
 -- drives the camera and switches between menu, designer, playing, paused and result screens.
 local C = require "modules.const"
 local Lv = require "modules.levels"
@@ -40,8 +41,10 @@ local function clear_world(self)
 	self.live = {}
 	self.anims = {}
 	self.villains, self.bystanders, self.bullets, self.buttons, self.fx = {}, {}, {}, {}, {}
+	self.pickups, self.grenades, self.robots = {}, {}, {}
 	self.boss = nil
 	self.shield = nil
+	self.pgun = nil
 	self.crates = {}
 	self.L = nil
 end
@@ -139,6 +142,14 @@ local function build_level(self, n, with_player)
 		e.id = spawn(self, e.prefix .. "_walk", e.x, e.y + 36, Z.npc + 0.01)
 		self.bystanders[#self.bystanders + 1] = e
 	end
+	for _, r in ipairs(L.robots) do
+		local e = { x = r.x, y = r.y, f = r.f, dir = math.random() < 0.5 and -1 or 1, zap = "off",
+			t = C.ZAP_OFF_MIN * 0.5 + math.random() * C.ZAP_OFF_MAX, bump = 0 }
+		e.id = spawn(self, "robot_roll", e.x, e.y + 30, Z.npc + 0.02)
+		e.zap_id = spawn(self, "robot_zap", e.x, e.y + 32, Z.npc + 0.03)
+		msg.post(e.zap_id, "disable")
+		self.robots[#self.robots + 1] = e
+	end
 	if L.boss then
 		for _, p in ipairs(L.pads) do spawn(self, "pad", p.x, p.y + 4, Z.pad) end
 		-- 5 different buttons in random order
@@ -151,12 +162,14 @@ local function build_level(self, n, with_player)
 			self.buttons[i] = e
 		end
 		self.order = {}
-		for i = 1, Lv.PRESSES do self.order[i] = idx[i] end
+		for i = 1, L.presses do self.order[i] = idx[i] end
 		local pad = L.pads[math.random(#L.pads)]
 		local cfg = L.spec.boss
-		self.boss = { x = pad.x, y = pad.y, f = pad.f, pad = pad, state = "appear", t = 0.8, cfg = cfg,
-			facing = -1, burst = 0, gap = 0, shot = 0, low = false, hurt = 0, away = 0 }
-		self.boss.id = spawn(self, "boss_stand", pad.x, pad.y + 54, Z.npc + 0.05)
+		self.boss = { x = pad.x, y = pad.y, f = pad.f, pad = pad, state = cfg.talk and "talk" or "appear", t = 0.8, cfg = cfg,
+			facing = -1, burst = 0, gap = 0, shot = 0, low = false, hurt = 0, away = 0,
+			prefix = cfg.sprite or "boss", gren_t = 1.2, throwing = 0 }
+		self.boss.id = spawn(self, self.boss.prefix .. "_stand", pad.x, pad.y + 54, Z.npc + 0.05)
+		sprite.set_hflip(spr(self.boss.id), true)
 		go.set(spr(self.boss.id), "tint.w", 0)
 		go.animate(spr(self.boss.id), "tint.w", go.PLAYBACK_ONCE_FORWARD, 1, go.EASING_LINEAR, 0.6)
 	end
@@ -172,6 +185,9 @@ local function build_level(self, n, with_player)
 		self.shield = spawn(self, "shield", p.x, p.y, Z.fx - 0.05)
 		msg.post(self.shield, "disable")
 		self.shield_on = false
+		self.pgun = spawn(self, "pgun", p.x, p.y, Z.fx - 0.06)
+		msg.post(self.pgun, "disable")
+		self.pgun_on = false
 	else
 		self.p = nil
 		msg.post(PLAYER, "disable")
@@ -220,8 +236,18 @@ local function set_hud(self)
 	ST.level_name = self.L.spec.name
 	ST.boss = self.L.boss and true or false
 	ST.presses = self.presses or 0
-	ST.presses_needed = Lv.PRESSES
+	ST.presses_needed = self.L.presses
+	ST.time_left = self.time_left or C.LEVEL_TIME
+	ST.ammo = self.ammo or 0
 end
+
+local DIALOG = {
+	{ "CHIEF", "Agent Netta. My best agent... and my biggest problem." },
+	{ "CHIEF", "The Director, the Mastermind, the Grenadier, the Demolisher, the robots... they all worked for me." },
+	{ "CHIEF", "I was coordinating everything, from the very first day!" },
+	{ "NETTA", "You are the Chief of the agency! You sent me on every one of these missions!" },
+	{ "CHIEF", "And this one will be your last. Come and get me, Agent!" },
+}
 
 local function start_level(self, n)
 	self.level = n
@@ -229,6 +255,8 @@ local function start_level(self, n)
 	self.invuln = 0
 	self.presses = 0
 	self.end_timer = nil
+	self.time_left = C.LEVEL_TIME
+	self.ammo = 0
 	build_level(self, n, true)
 	update_camera(self, 0, true)
 	ST.clear_input()
@@ -236,6 +264,11 @@ local function start_level(self, n)
 	ST.mode = "playing"
 	show("menu", "hide"); show("designer", "hide"); show("overlay", "hide")
 	show("hud", "show")
+	if self.boss and self.boss.state == "talk" then
+		-- the Super Boss reveals himself before the fight (the clock waits)
+		ST.mode = "dialog"
+		show("overlay", "show", { kind = "dialog", lines = DIALOG })
+	end
 end
 
 local function to_menu(self)
@@ -285,9 +318,9 @@ local function fail_level(self, kind, delay)
 end
 
 -- ------------------------------------------------------------------ combat
-local function fire(self, x, y, dir, speed)
-	local b = { x = x, y = y, vx = dir * speed, dist = 0 }
-	b.id = spawn(self, "bullet", x, y, Z.bullet)
+local function fire(self, x, y, dir, speed, owner)
+	local b = { x = x, y = y, vx = dir * speed, dist = 0, owner = owner }
+	b.id = spawn(self, owner == "player" and "pbullet" or "bullet", x, y, Z.bullet)
 	if dir < 0 then sprite.set_hflip(spr(b.id), true) end
 	self.bullets[#self.bullets + 1] = b
 	local fl = spawn(self, "flash", x - dir * 6, y, Z.fx)
@@ -303,6 +336,56 @@ local function hurt_player(self)
 	if self.hearts <= 0 then
 		fail_level(self)
 	end
+end
+
+local function spark(self, x, y, scale)
+	local fl = spawn(self, "blast", x, y, Z.fx)
+	go.set_scale(scale or 0.3, fl)
+	go.animate(spr(fl), "tint.w", go.PLAYBACK_ONCE_FORWARD, 0, go.EASING_INQUAD, 0.18, 0, function() remove(self, fl) end)
+end
+
+-- a knocked-out bad guy drops his gun: Netta can pick it up for 3 bullets
+local function drop_gun(self, e, dir)
+	local g = self.L.grid
+	local x = e.x + dir * 52
+	local c = math.floor(x / C.T) + 1
+	if g:solid(c, math.floor((e.y + 4) / C.T) + 1) then x = e.x end
+	local k = { x = x, y = e.y, f = C.floor_of(e.y) }
+	k.id = spawn(self, "gun_pickup", e.x, e.y + 30, Z.desk + 0.05)
+	if dir < 0 then sprite.set_hflip(spr(k.id), true) end
+	go.animate(k.id, "position", go.PLAYBACK_ONCE_FORWARD, vmath.vector3(x, e.y + 10, Z.desk + 0.05), go.EASING_OUTBOUNCE, 0.45)
+	go.animate(k.id, "euler.z", go.PLAYBACK_ONCE_FORWARD, -dir * 360, go.EASING_OUTQUAD, 0.45)
+	self.pickups[#self.pickups + 1] = k
+end
+
+-- a bad guy goes down: falls over, fades and disappears, and drops his gun
+local function knock_out(self, e, dir)
+	e.dead = true
+	remove(self, e.bubble)
+	e.bubble = nil
+	go.cancel_animations(spr(e.id), "tint")
+	go.set(spr(e.id), "tint", WHITE)
+	go.set_position(vmath.vector3(e.x, e.y + 24, Z.npc), e.id)
+	go.animate(e.id, "euler.z", go.PLAYBACK_ONCE_FORWARD, -dir * 90, go.EASING_OUTQUAD, 0.25)
+	go.animate(e.id, "position.x", go.PLAYBACK_ONCE_FORWARD, e.x + dir * 30, go.EASING_OUTQUAD, 0.25)
+	go.animate(spr(e.id), "tint.w", go.PLAYBACK_ONCE_FORWARD, 0, go.EASING_INQUAD, 0.5, 0.35, function() remove(self, e.id) end)
+	drop_gun(self, e, dir)
+end
+
+-- hurting an innocent person (kick or bullet): disqualified
+local function hurt_innocent(self, e, dir)
+	e.dead = true
+	go.animate(e.id, "euler.z", go.PLAYBACK_ONCE_FORWARD, -dir * 90, go.EASING_OUTQUAD, 0.25)
+	go.animate(e.id, "position", go.PLAYBACK_ONCE_FORWARD,
+		vmath.vector3(e.x + dir * 30, e.y + 24, Z.npc + 0.01), go.EASING_OUTQUAD, 0.25)
+	local bub = spawn(self, "exclaim", e.x + dir * 30, e.y + 70, Z.bubble)
+	go.animate(bub, "position.y", go.PLAYBACK_LOOP_PINGPONG, e.y + 76, go.EASING_INOUTSINE, 0.2)
+	fail_level(self, "disqualified", 1.0)
+end
+
+local function is_bad(b)
+	-- disguised villains are bad guys too, revealed or not
+	return b.turn or b.state ~= "walk"
 end
 
 local function same_floor(self, e)
@@ -392,8 +475,41 @@ local function update_bullets(self, dt)
 		local c = math.floor(b.x / C.T) + 1
 		local r = math.floor(b.y / C.T) + 1
 		local gone = g:solid(c, r) or b.dist > 16 * C.T
+		local mine = b.owner == "player"
+		if not gone and mine and ST.mode == "playing" then
+			-- Netta's bullet: same rules as a kick
+			local dir = b.vx > 0 and 1 or -1
+			local reach = 12 + math.abs(step)
+			local function hits(e) return not e.dead and b.y > e.y and b.y < e.y + C.PH and math.abs(b.x - e.x) < reach end
+			for _, v in ipairs(self.villains) do
+				if not gone and hits(v) then
+					gone = true
+					if self.autotest then print("AUTOTEST bullet hit bad") end
+					knock_out(self, v, dir)
+				end
+			end
+			for _, e in ipairs(self.bystanders) do
+				if not gone and hits(e) then
+					gone = true
+					if is_bad(e) then
+						if self.autotest then print("AUTOTEST bullet hit bad") end
+						knock_out(self, e, dir)
+					else
+						if self.autotest then print("AUTOTEST bullet hit innocent") end
+						hurt_innocent(self, e, dir)
+					end
+				end
+			end
+			local B = self.boss
+			if not gone and B and B.f and B.state ~= "dying" and b.y > B.y and b.y < B.y + 100 and math.abs(b.x - B.x) < 22 + math.abs(step) then
+				gone = true
+				B.hurt = math.max(B.hurt, 0.15)        -- the boss shrugs a bullet off
+				if self.autotest then print("AUTOTEST bullet hit boss") end
+			end
+			if gone then spark(self, b.x, b.y, 0.25) end
+		end
 		-- the shield stops bullets that come at Netta's front
-		if not gone and p.shielding and ST.mode == "playing" and b.vx * p.facing < 0 then
+		if not gone and not mine and p.shielding and ST.mode == "playing" and b.vx * p.facing < 0 then
 			local sx = p.x + p.facing * 20
 			if math.abs(b.x - sx) < 14 + math.abs(step) and b.y > p.y - 4 and b.y < p.y + C.PH + 4 then
 				gone = true
@@ -405,7 +521,7 @@ local function update_bullets(self, dt)
 				go.animate(self.shield, "scale", go.PLAYBACK_ONCE_FORWARD, vmath.vector3(1, 1, 1), go.EASING_OUTQUAD, 0.12)
 			end
 		end
-		if not gone and not p.hidden and ST.mode == "playing"
+		if not gone and not mine and not p.hidden and ST.mode == "playing"
 			and b.x + C.BULLET_W / 2 > x0 and b.x - C.BULLET_W / 2 < x1
 			and b.y + C.BULLET_H / 2 > y0 and b.y - C.BULLET_H / 2 < y1 then
 			gone = true
@@ -432,19 +548,6 @@ local function impact(self, x, y)
 	go.set_scale(0.3, fl)
 	go.animate(fl, "scale", go.PLAYBACK_ONCE_FORWARD, vmath.vector3(0.6, 0.6, 1), go.EASING_OUTQUAD, 0.15)
 	go.animate(spr(fl), "tint.w", go.PLAYBACK_ONCE_FORWARD, 0, go.EASING_INQUAD, 0.18, 0, function() remove(self, fl) end)
-end
-
--- a bad guy goes down: falls over, fades and disappears
-local function knock_out(self, e, dir)
-	e.dead = true
-	remove(self, e.bubble)
-	e.bubble = nil
-	go.cancel_animations(spr(e.id), "tint")
-	go.set(spr(e.id), "tint", WHITE)
-	go.set_position(vmath.vector3(e.x, e.y + 24, Z.npc), e.id)
-	go.animate(e.id, "euler.z", go.PLAYBACK_ONCE_FORWARD, -dir * 90, go.EASING_OUTQUAD, 0.25)
-	go.animate(e.id, "position.x", go.PLAYBACK_ONCE_FORWARD, e.x + dir * 30, go.EASING_OUTQUAD, 0.25)
-	go.animate(spr(e.id), "tint.w", go.PLAYBACK_ONCE_FORWARD, 0, go.EASING_INQUAD, 0.5, 0.35, function() remove(self, e.id) end)
 end
 
 local function break_crate(self, c, r)
@@ -478,10 +581,8 @@ local function resolve_kick(self)
 		end
 	end
 	for _, v in ipairs(self.villains) do consider(v, "bad") end
-	for _, b in ipairs(self.bystanders) do
-		-- disguised villains are bad guys too, revealed or not
-		consider(b, (b.turn or b.state ~= "walk") and "bad" or "innocent")
-	end
+	for _, b in ipairs(self.bystanders) do consider(b, is_bad(b) and "bad" or "innocent") end
+	for _, r in ipairs(self.robots) do consider(r, "robot") end
 	local B = self.boss
 	if B and B.state == "fight" and B.f == f and S.in_kick_reach(p, B.x) then
 		local d = math.abs(B.x - p.x)
@@ -494,15 +595,13 @@ local function resolve_kick(self)
 			knock_out(self, best, p.facing)
 		elseif kind == "boss" then
 			B.hurt = math.max(B.hurt, 0.15)      -- the boss shrugs a kick off
+		elseif kind == "robot" then
+			-- robots can't be destroyed: the kick only turns them around (and an electrified one shocks Netta)
+			best.dir = p.facing
+			best.bump = 0.4
+			if best.zap == "on" then hurt_player(self) end
 		else
-			-- hurting an innocent person: disqualified
-			best.dead = true
-			go.animate(best.id, "euler.z", go.PLAYBACK_ONCE_FORWARD, -p.facing * 90, go.EASING_OUTQUAD, 0.25)
-			go.animate(best.id, "position", go.PLAYBACK_ONCE_FORWARD,
-				vmath.vector3(best.x + p.facing * 30, best.y + 24, Z.npc + 0.01), go.EASING_OUTQUAD, 0.25)
-			local bub = spawn(self, "exclaim", best.x + p.facing * 30, best.y + 70, Z.bubble)
-			go.animate(bub, "position.y", go.PLAYBACK_LOOP_PINGPONG, best.y + 76, go.EASING_INOUTSINE, 0.2)
-			fail_level(self, "disqualified", 1.0)
+			hurt_innocent(self, best, p.facing)
 		end
 		return
 	end
@@ -526,6 +625,8 @@ local function explode_boss(self)
 	B.state = "dying"
 	for _, b in ipairs(self.bullets) do remove(self, b.id) end
 	self.bullets = {}
+	for _, gr in ipairs(self.grenades) do remove(self, gr.id) end
+	self.grenades = {}
 	local cx, cy = B.x, B.y + 54
 	go.animate(spr(B.id), "tint", go.PLAYBACK_LOOP_PINGPONG, vmath.vector4(1, 0.3, 0.2, 1), go.EASING_LINEAR, 0.08)
 	for i = 0, 6 do
@@ -567,7 +668,7 @@ local function press_button(self, idx)
 	ST.presses = self.presses
 	local B = self.boss
 	B.hurt = 0.5
-	if self.presses >= Lv.PRESSES then
+	if self.presses >= self.L.presses then
 		explode_boss(self)
 	else
 		if B.state == "fight" then B.t = math.min(B.t, 0.3) end
@@ -575,7 +676,7 @@ local function press_button(self, idx)
 end
 
 local function update_buttons(self)
-	if self.presses >= Lv.PRESSES then return end
+	if self.presses >= self.L.presses then return end
 	local idx = self.order[self.presses + 1]
 	local b = self.buttons[idx]
 	if b.state == "off" then
@@ -627,13 +728,74 @@ local function boss_start_jump(self, pad)
 	B.f = nil                                  -- in the air: not on any floor
 	B.facing = pad.x < B.x and -1 or 1
 	sprite.set_hflip(spr(B.id), B.facing < 0)
-	play(self, spr(B.id), "boss_jump")
+	play(self, spr(B.id), B.prefix .. "_jump")
 	if self.autotest then print("AUTOTEST boss jumps to floor " .. pad.f) end
+end
+
+-- ------------------------------------------------------------------ grenades
+local function throw_grenade(self)
+	local B, p, L = self.boss, self.p, self.L
+	local x0, y0 = B.x + B.facing * 18, B.y + 84
+	local tx = math.max(C.T, math.min(L.width - C.T, p.x + math.random(-24, 24)))
+	local gr = { x = x0, y = y0 }
+	gr.vx, gr.vy = S.grenade_launch(x0, y0, tx, C.floor_y(B.f))
+	gr.id = spawn(self, "grenade", x0, y0, Z.bullet)
+	self.grenades[#self.grenades + 1] = gr
+	B.throwing = 0.35
+	if self.autotest then print("AUTOTEST boss throws a grenade") end
+end
+
+local function explode_grenade(self, gr)
+	local bl = spawn(self, "blast", gr.x, gr.y + 30, Z.fx)
+	go.set_scale(0.4, bl)
+	local s = C.BLAST_R * 2 / 96
+	go.animate(bl, "scale", go.PLAYBACK_ONCE_FORWARD, vmath.vector3(s, s, 1), go.EASING_OUTQUAD, 0.25)
+	go.animate(spr(bl), "tint.w", go.PLAYBACK_ONCE_FORWARD, 0, go.EASING_INQUAD, 0.4, 0.05, function() remove(self, bl) end)
+	for _ = 1, 8 do
+		local d = spawn(self, "debris" .. math.random(4), gr.x, gr.y + 10, Z.fx)
+		local a = math.random() * math.pi
+		local dist = 40 + math.random() * 60
+		go.animate(d, "position", go.PLAYBACK_ONCE_FORWARD,
+			vmath.vector3(gr.x + math.cos(a) * dist, gr.y + 10 + math.sin(a) * dist, Z.fx), go.EASING_OUTCUBIC, 0.5)
+		go.animate(spr(d), "tint.w", go.PLAYBACK_ONCE_FORWARD, 0, go.EASING_INQUAD, 0.55, 0, function() remove(self, d) end)
+	end
+	-- the shield does NOT protect from a grenade, and neither does hiding behind a desk
+	if self.p and ST.mode == "playing" and S.in_blast(self.p, gr.x, gr.y) then
+		if self.autotest then print("AUTOTEST grenade hit Netta") end
+		hurt_player(self)
+	end
+	if self.autotest then print("AUTOTEST grenade exploded") end
+end
+
+local function update_grenades(self, dt)
+	local keep = {}
+	for _, gr in ipairs(self.grenades) do
+		local alive = true
+		if not gr.landed then
+			if S.grenade_step(gr, dt, self.L.grid) then
+				gr.fuse = C.FUSE_MIN + math.random() * (C.FUSE_MAX - C.FUSE_MIN)
+				sprite.play_flipbook(spr(gr.id), hash("grenade_fuse"))
+				go.set(spr(gr.id), "playback_rate", 1)
+			end
+			go.set_position(vmath.vector3(gr.x, gr.y + 9, Z.bullet), gr.id)
+			go.set(gr.id, "euler.z", go.get(gr.id, "euler.z") - gr.vx * dt * 2)
+		else
+			gr.fuse = gr.fuse - dt
+			go.set(spr(gr.id), "playback_rate", gr.fuse < 0.8 and 3 or 1)   -- blinks faster just before it goes off
+			if gr.fuse <= 0 then
+				explode_grenade(self, gr)
+				remove(self, gr.id)
+				alive = false
+			end
+		end
+		if alive then keep[#keep + 1] = gr end
+	end
+	self.grenades = keep
 end
 
 local function update_boss(self, dt)
 	local B = self.boss
-	if not B or B.state == "dying" then return end
+	if not B or B.state == "dying" or B.state == "talk" then return end
 	local cfg = B.cfg
 	local url = spr(B.id)
 	if B.hurt > 0 then
@@ -667,7 +829,18 @@ local function update_boss(self, dt)
 				if B.shot <= 0 then B.burst = cfg.burst; B.gap = 0; B.shot = cfg.rate end
 			end
 		end
-		play(self, url, "boss_" .. ((B.burst > 0 or B.shot < 0.35) and same_floor(self, B) and "shoot" or "stand"))
+		-- grenades (Grenadier, Demolisher, Chief): lobbed at Netta when she is on the boss's floor
+		if cfg.grenade and same_floor(self, B) and B.burst == 0 then
+			B.gren_t = B.gren_t - dt
+			if B.gren_t <= 0 and #self.grenades < 3 then
+				throw_grenade(self)
+				B.gren_t = cfg.grenade * (0.8 + math.random() * 0.4)
+			end
+		end
+		if B.throwing > 0 then B.throwing = B.throwing - dt end
+		local pose = (B.throwing > 0 and "throw")
+			or (((B.burst > 0 or B.shot < 0.35) and same_floor(self, B)) and "shoot" or "stand")
+		play(self, url, B.prefix .. "_" .. pose)
 		-- the boss chases the player between floors
 		if same_floor(self, B) then B.away = 0 else B.away = B.away + dt end
 		local chase = B.away > (cfg.chase or 1.2) and B.burst == 0
@@ -709,19 +882,107 @@ local function update_boss(self, dt)
 	end
 end
 
+-- ------------------------------------------------------------------ robots
+local function update_robots(self, dt)
+	local p = self.p
+	for _, r in ipairs(self.robots) do
+		if S.robot_step(r, dt, self.L.grid) then r.bump = 0 end
+		if r.bump > 0 then r.bump = r.bump - dt end
+		-- electricity cycle: off -> flicker warning -> on
+		r.t = r.t - dt
+		if r.t <= 0 then
+			if r.zap == "off" then
+				r.zap, r.t = "warn", C.ZAP_WARN
+				msg.post(r.zap_id, "enable")
+			elseif r.zap == "warn" then
+				r.zap, r.t = "on", C.ZAP_ON
+				go.set(spr(r.zap_id), "tint.w", 1)
+				go.set(spr(r.id), "tint", vmath.vector4(0.7, 0.95, 1.3, 1))
+			else
+				r.zap, r.t = "off", C.ZAP_OFF_MIN + math.random() * (C.ZAP_OFF_MAX - C.ZAP_OFF_MIN)
+				msg.post(r.zap_id, "disable")
+				go.set(spr(r.id), "tint", WHITE)
+			end
+		end
+		if r.zap == "warn" then
+			go.set(spr(r.zap_id), "tint.w", (math.floor(r.t * 16) % 2 == 0) and 0.8 or 0.1)
+		end
+		-- touching Netta
+		if p and ST.mode == "playing" and r.bump <= 0 then
+			local touch = S.robot_touch(p, r)
+			if touch then
+				local away = r.x < p.x and -1 or 1
+				if touch == "shield" then
+					-- the shield protects, even from an electrified robot, and sends it back
+					r.dir = away
+					r.bump = 0.4
+					spark(self, p.x + p.facing * 24, p.y + 30, r.zap == "on" and 0.45 or 0.25)
+					go.set_scale(1.15, self.shield)
+					go.animate(self.shield, "scale", go.PLAYBACK_ONCE_FORWARD, vmath.vector3(1, 1, 1), go.EASING_OUTQUAD, 0.12)
+					if self.autotest then print("AUTOTEST robot hit the shield (zap=" .. r.zap .. ")") end
+				else
+					if r.zap == "on" then
+						if self.autotest then print("AUTOTEST robot shocked Netta") end
+						spark(self, (p.x + r.x) / 2, p.y + 24, 0.4)
+						hurt_player(self)
+					end
+					r.dir = away
+					r.bump = 0.4
+				end
+			end
+		end
+		sprite.set_hflip(spr(r.id), r.dir < 0)
+		go.set_position(vmath.vector3(r.x, r.y + 30, Z.npc + 0.02), r.id)
+		go.set_position(vmath.vector3(r.x, r.y + 32, Z.npc + 0.03), r.zap_id)
+	end
+end
+
+local function update_pickups(self)
+	local p = self.p
+	if p.climbing then return end
+	local f = C.floor_of(p.y)
+	local keep = {}
+	for _, k in ipairs(self.pickups) do
+		if k.f == f and math.abs(p.x - k.x) < C.PICKUP_RANGE and math.abs(p.y - k.y) < 30 then
+			self.ammo = self.ammo + C.AMMO_PER_GUN
+			ST.ammo = self.ammo
+			ST.ammo_flash = 0.6
+			if self.autotest then print("AUTOTEST picked up a gun, ammo=" .. self.ammo) end
+			go.cancel_animations(k.id, "position")
+			go.animate(k.id, "position.y", go.PLAYBACK_ONCE_FORWARD, k.y + 70, go.EASING_OUTQUAD, 0.3)
+			go.animate(spr(k.id), "tint.w", go.PLAYBACK_ONCE_FORWARD, 0, go.EASING_INQUAD, 0.3, 0, function() remove(self, k.id) end)
+		else
+			keep[#keep + 1] = k
+		end
+	end
+	self.pickups = keep
+end
+
 -- ------------------------------------------------------------------ main update
 local function update_player(self, dt)
 	local p = self.p
 	local inp = ST.input()
 	inp.jump = ST.jump_pressed
 	inp.kick = ST.kick_pressed
+	inp.fire = ST.fire_pressed
+	inp.armed = self.ammo > 0
 	ST.jump_pressed = false
 	ST.kick_pressed = false
+	ST.fire_pressed = false
 	S.update(p, inp, dt, self.L.grid, self.L.desks)
 	if p.kicked then resolve_kick(self) end
+	if p.fired then
+		self.ammo = self.ammo - 1
+		ST.ammo = self.ammo
+		fire(self, p.x + p.facing * 34, p.y + C.BULLET_Y, p.facing, C.PLAYER_BULLET_SPEED, "player")
+		if self.autotest then print("AUTOTEST Netta fired, ammo=" .. self.ammo) end
+	end
+	update_pickups(self)
 	local pose
 	if p.kick > 0 then
 		pose = "kick"
+	elseif p.shoot > 0 then
+		pose = "shoot"
 	elseif p.climbing then
 		pose = p.moving and "climb" or "climb1"
 	elseif not p.grounded then
@@ -744,6 +1005,15 @@ local function update_player(self, dt)
 	if p.shielding then
 		go.set_position(vmath.vector3(p.x + p.facing * 20, p.y + 34, Z.fx - 0.05), self.shield)
 	end
+	local gun_on = p.shoot > 0
+	if gun_on ~= self.pgun_on then
+		self.pgun_on = gun_on
+		msg.post(self.pgun, gun_on and "enable" or "disable")
+	end
+	if gun_on then
+		go.set_position(vmath.vector3(p.x + p.facing * 24, p.y + 44, Z.fx - 0.06), self.pgun)
+		sprite.set_hflip(spr(self.pgun), p.facing < 0)
+	end
 	if self.invuln > 0 then
 		self.invuln = self.invuln - dt
 		set_player_alpha(self, (self.invuln <= 0 or math.floor(self.invuln * 12) % 2 == 0) and 1 or 0.25)
@@ -764,12 +1034,18 @@ function init(self)
 	self.frame = 0
 	self.autotest = sys.get_config_int("netta.autotest", 0) == 1
 	local auto = sys.get_config_int("netta.autostart", 0)
-	if self.autotest then
+	local soak_level = sys.get_config_int("netta.soak", 0)
+	if soak_level > 0 then
+		self.autotest, self.soak = true, true
+		self.at = { t = 0, step = 0 }
+		start_level(self, math.min(soak_level, Lv.COUNT))
+	elseif self.autotest then
 		self.at = { t = 0, step = 0 }
 		start_level(self, 1)
 	elseif auto > 0 then
 		start_level(self, math.min(auto, Lv.COUNT))
-		-- debug screenshots: --config=netta.screen=pause|failed|complete|designer|shield|kick
+		-- debug screenshots: --config=netta.screen=pause|failed|complete|designer|shield|kick|fire|timeout
+		-- (the Super Boss level starts with its dialogue anyway)
 		local screen = sys.get_config_string("netta.screen", "")
 		if screen ~= "" then
 			timer.delay(1.5, false, function()
@@ -778,7 +1054,14 @@ function init(self)
 				elseif screen == "complete" then finish_level(self)
 				elseif screen == "designer" then open_designer(self, "pause")
 				elseif screen == "shield" then ST.keys.shield = true
-				elseif screen == "kick" then ST.kick_pressed = true end
+				elseif screen == "kick" then ST.kick_pressed = true
+				elseif screen == "fire" then self.ammo = 3; ST.ammo = 3; ST.fire_pressed = true
+				elseif screen == "timeout" then self.time_left = 0.5
+				elseif screen == "robot" and self.robots[1] then
+					local r = self.robots[1]
+					self.p.x, self.p.y = r.x - 2.5 * C.T, r.y
+					for _, rb in ipairs(self.robots) do rb.t = 0 end      -- electricity on
+				end
 			end)
 		end
 	else
@@ -787,18 +1070,65 @@ function init(self)
 end
 
 -- autotest: drives every level and screen for a smoke run (`--config=netta.autotest=1`)
-local function autotest(self, dt)
+-- soak test: plays one level for 25 s with random-ish input (`--config=netta.soak=N`), logging every event
+local function soak(self, dt)
 	local at = self.at
 	at.t = at.t + dt
-	if ST.mode == "playing" then
+	if ST.mode == "dialog" then
+		if at.t > 1.0 then msg.post("#", "dialog_done") end
+		return
+	end
+	if ST.mode ~= "playing" then
+		print("AUTOTEST soak level ended early, mode=" .. ST.mode .. ", restarting")
+		start_level(self, self.level)
+		return
+	end
+	if not at.placed and self.robots[1] then
+		-- start right next to the first robot so robot contacts get exercised
+		at.placed = true
+		local r = self.robots[1]
+		self.p.x, self.p.y = r.x - 3 * C.T, r.y
+	end
+	local phase = math.floor(at.t / 3) % 3
+	ST.keys.right = phase ~= 2
+	ST.keys.left = phase == 2
+	ST.keys.up = math.floor(at.t * 0.7) % 4 == 1
+	ST.keys.shield = math.floor(at.t * 2) % 5 == 3
+	if math.floor(at.t * 3) % 4 == 0 then ST.jump_pressed = true end
+	if math.floor(at.t * 4) % 7 == 2 then ST.kick_pressed = true end
+	if math.floor(at.t * 2) % 6 == 1 then ST.fire_pressed = true end
+	self.hearts = 3
+	self.time_left = math.max(self.time_left, 50)
+	if at.t > 25 then
+		print("AUTOTEST SOAK DONE")
+		sys.exit(0)
+	end
+end
+
+local function autotest(self, dt)
+	if self.soak then return soak(self, dt) end
+	local at = self.at
+	at.t = at.t + dt
+	if ST.mode == "dialog" then
+		if at.t > 1.5 then
+			print("AUTOTEST dialog shown, starting the fight")
+			msg.post("#", "dialog_done")
+			at.t = 0
+		end
+	elseif ST.mode == "playing" then
 		ST.keys.right = true
+		if at.t > 1.0 and not at.shot then
+			at.shot = true
+			self.ammo = math.max(self.ammo, 1)
+			ST.fire_pressed = true
+		end
 		if math.floor(at.t * 2) % 3 == 0 then ST.jump_pressed = true end
 		ST.keys.shield = math.floor(at.t * 3) % 4 == 1
 		if math.floor(at.t * 4) % 5 == 2 then ST.kick_pressed = true end
 		self.hearts = 3
 		if at.t > 2.5 then
 			if self.L.boss then
-				if self.presses < Lv.PRESSES and at.t > 2.5 + self.presses * 0.3 then
+				if self.presses < self.L.presses and at.t > 4.0 + self.presses * 0.3 then
 					press_button(self, self.order[self.presses + 1])
 				end
 			else
@@ -807,6 +1137,7 @@ local function autotest(self, dt)
 		end
 	elseif at.t > 6 and ST.mode ~= "playing" then
 		at.t = 0
+		at.shot = false
 		at.step = at.step + 1
 		print("AUTOTEST level " .. self.level .. " done, mode=" .. ST.mode)
 		if ST.mode == "victory" then
@@ -831,16 +1162,30 @@ function update(self, dt)
 	if self.autotest then autotest(self, dt) end
 	local mode = ST.mode
 	if mode == "playing" or mode == "complete" or mode == "failed" or mode == "victory" then
-		if mode == "playing" then update_player(self, dt) end
+		if mode == "playing" then
+			update_player(self, dt)
+			-- the 100 second clock (stops once the boss is going down)
+			if not self.end_timer and ST.mode == "playing" then
+				self.time_left = self.time_left - dt
+				if self.time_left <= 0 then
+					self.time_left = 0
+					if self.autotest then print("AUTOTEST time is up") end
+					fail_level(self, "timeout")
+				end
+				ST.time_left = self.time_left
+			end
+		end
 		local speed = self.L.spec.bullet_speed or 400
 		if mode == "playing" then
 			self.villains = drop_dead(self.villains)
 			for _, v in ipairs(self.villains) do update_shooter(self, v, dt, speed) end
 			self.bystanders = drop_dead(self.bystanders)
 		end
-		if mode == "playing" then
+		if ST.mode == "playing" then
 			for _, b in ipairs(self.bystanders) do update_bystander(self, b, dt, speed) end
 			update_bullets(self, dt)
+			update_robots(self, dt)
+			update_grenades(self, dt)
 			if self.boss then
 				update_boss(self, dt)
 				update_buttons(self)
@@ -853,6 +1198,8 @@ function update(self, dt)
 				finish_level(self)
 			end
 		end
+		update_camera(self, dt)
+	elseif mode == "dialog" then
 		update_camera(self, dt)
 	elseif mode == "menu" or mode == "designer" then
 		if self.L and not self.p then
@@ -897,6 +1244,14 @@ function on_message(self, message_id, message, sender)
 		if ST.mode == "paused" then
 			ST.mode = "playing"
 			show("overlay", "hide")
+		end
+	elseif message_id == hash("dialog_done") then
+		if ST.mode == "dialog" and self.boss then
+			show("overlay", "hide")
+			ST.clear_input()
+			ST.mode = "playing"
+			local B = self.boss
+			B.state = "appear"; B.t = 0.3
 		end
 	elseif message_id == hash("change_look") then
 		open_designer(self, "pause")

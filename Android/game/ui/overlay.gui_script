@@ -1,6 +1,7 @@
 -- Pause menu and result panels (level complete, boss defeated, mission failed, victory).
 local ST = require "modules.state"
 local U = require "modules.ui"
+local A = require "modules.appearance"
 
 local GAME = "/game#game"
 
@@ -10,10 +11,70 @@ function init(self)
 	self.visible = false
 end
 
+-- Super Boss dialogue: one line at a time in a panel at the bottom; tap / SPACE / NEXT moves on
+local function build_dialog(self)
+	U.clear(self.nodes)
+	self.buttons = {}
+	local line = self.lines[self.line]
+	local who, text = line[1], line[2]
+	local chief = who == "CHIEF"
+	U.backdrop(self.nodes, vmath.vector4(0, 0, 0, 0.35))
+	U.box(self.nodes, 640, 150, 1106, 236, vmath.vector4(0, 0, 0, 0.75))
+	U.box(self.nodes, 640, 150, 1100, 230, U.PANEL)
+	-- portrait
+	local px = chief and 190 or 1090
+	U.box(self.nodes, px, 150, 150, 190, vmath.vector4(0.05, 0.06, 0.1, 1))
+	if chief then
+		U.box(self.nodes, px, 150, 120, 180, U.WHITE, "chief_stand")
+	else
+		-- Netta in the look the player designed (same tinted layers as in the game)
+		for _, l in ipairs(A.layers()) do
+			if l.prefix then
+				local n = U.box(self.nodes, px, 150, 120, 180, l.tint, l.prefix .. "_stand")
+				gui.set_scale(n, vmath.vector3(-1, 1, 1))     -- facing the Chief
+			end
+		end
+	end
+	local tx = chief and 700 or 580
+	U.text(self.nodes, tx, 240, who, 0.5, chief and vmath.vector4(1, 0.45, 0.45, 1) or U.GOLD)
+	local t = U.text(self.nodes, tx, 160, text, 0.42)
+	gui.set_line_break(t, true)
+	gui.set_size(t, vmath.vector3(760 / 0.42, 200, 0))
+	local last = self.line >= #self.lines
+	local b = U.button(self.nodes, tx + 260, 70, 220, 54, last and "FIGHT!" or "NEXT", last and U.RED or U.BTN, 0.5)
+	b.msg = "next_line"
+	self.buttons[#self.buttons + 1] = b
+	if self.line == 1 then
+		U.text(self.nodes, 640, 380, "SUPER BOSS", 1.0, vmath.vector4(1, 0.4, 0.4, 1))
+		U.text(self.nodes, 640, 325, "Your own Chief from the Secret Agency!", 0.45)
+	end
+end
+
+local function next_line(self)
+	if self.line >= #self.lines then
+		self.visible = false
+		U.clear(self.nodes)
+		self.buttons = {}
+		msg.post(GAME, "dialog_done")
+	else
+		self.line = self.line + 1
+		build_dialog(self)
+		self.opened = ST.frame
+	end
+end
+
 local function build(self, m)
 	U.clear(self.nodes)
 	self.buttons = {}
 	local kind = m.kind
+	if kind == "dialog" then
+		self.lines = m.lines
+		self.line = 1
+		self.dialog = true
+		build_dialog(self)
+		return
+	end
+	self.dialog = false
 	local title, sub, color
 	local opts
 	if kind == "pause" then
@@ -35,9 +96,13 @@ local function build(self, m)
 		title, color = "DISQUALIFIED!", vmath.vector4(1, 0.4, 0.4, 1)
 		sub = "You hurt an innocent person. Agents protect people!"
 		opts = { { "TRY AGAIN", "restart" }, { "MAIN MENU", "quit" } }
+	elseif kind == "timeout" then
+		title, color = "TIME'S UP!", vmath.vector4(1, 0.4, 0.4, 1)
+		sub = "You had 100 seconds to finish " .. (m.name or "the level") .. "."
+		opts = { { "TRY AGAIN", "restart" }, { "MAIN MENU", "quit" } }
 	else -- victory
 		title, color = "MISSION ACCOMPLISHED!", U.GOLD
-		sub = "Netta saved the day. The Mastermind is no more!"
+		sub = "Netta stopped the Chief. The agency is safe again!"
 		opts = { { "MAIN MENU", "quit" } }
 	end
 	U.backdrop(self.nodes, vmath.vector4(0, 0, 0, 0.55))
@@ -73,6 +138,7 @@ function on_message(self, message_id, message)
 		U.clear(self.nodes)
 		self.buttons = {}
 		self.visible = false
+		self.dialog = false
 	end
 end
 
@@ -81,6 +147,19 @@ function on_input(self, action_id, action)
 	if (action_id == hash("pause") or action_id == hash("back")) and action.pressed and ST.mode == "paused" then
 		msg.post(GAME, "resume")
 		return true
+	end
+	if self.dialog then
+		if self.opened == ST.frame then return false end
+		if (action_id == hash("jump") or action_id == hash("kick")) and action.pressed then
+			next_line(self)
+			return true
+		end
+		local x = U.tap(action_id, action)
+		if x then
+			next_line(self)            -- tap anywhere for the next line
+			return true
+		end
+		return false
 	end
 	local x, y = U.tap(action_id, action)
 	if not x or self.opened == ST.frame then return false end

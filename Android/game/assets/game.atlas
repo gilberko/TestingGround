@@ -26,6 +26,9 @@ images {
   image: "/assets/images/skin_m_shield.png"
 }
 images {
+  image: "/assets/images/skin_m_shoot.png"
+}
+images {
   image: "/assets/images/suit_m_stand.png"
 }
 images {
@@ -51,6 +54,9 @@ images {
 }
 images {
   image: "/assets/images/suit_m_shield.png"
+}
+images {
+  image: "/assets/images/suit_m_shoot.png"
 }
 images {
   image: "/assets/images/det_m_stand.png"
@@ -80,6 +86,9 @@ images {
   image: "/assets/images/det_m_shield.png"
 }
 images {
+  image: "/assets/images/det_m_shoot.png"
+}
+images {
   image: "/assets/images/skin_f_stand.png"
 }
 images {
@@ -105,6 +114,9 @@ images {
 }
 images {
   image: "/assets/images/skin_f_shield.png"
+}
+images {
+  image: "/assets/images/skin_f_shoot.png"
 }
 images {
   image: "/assets/images/suit_f_stand.png"
@@ -134,6 +146,9 @@ images {
   image: "/assets/images/suit_f_shield.png"
 }
 images {
+  image: "/assets/images/suit_f_shoot.png"
+}
+images {
   image: "/assets/images/det_f_stand.png"
 }
 images {
@@ -159,6 +174,9 @@ images {
 }
 images {
   image: "/assets/images/det_f_shield.png"
+}
+images {
+  image: "/assets/images/det_f_shoot.png"
 }
 images {
   image: "/assets/images/hair_short_stand.png"
@@ -188,6 +206,9 @@ images {
   image: "/assets/images/hair_short_shield.png"
 }
 images {
+  image: "/assets/images/hair_short_shoot.png"
+}
+images {
   image: "/assets/images/hair_long_stand.png"
 }
 images {
@@ -213,6 +234,9 @@ images {
 }
 images {
   image: "/assets/images/hair_long_shield.png"
+}
+images {
+  image: "/assets/images/hair_long_shoot.png"
 }
 images {
   image: "/assets/images/hair_pony_stand.png"
@@ -242,6 +266,9 @@ images {
   image: "/assets/images/hair_pony_shield.png"
 }
 images {
+  image: "/assets/images/hair_pony_shoot.png"
+}
+images {
   image: "/assets/images/hair_spiky_stand.png"
 }
 images {
@@ -267,6 +294,9 @@ images {
 }
 images {
   image: "/assets/images/hair_spiky_shield.png"
+}
+images {
+  image: "/assets/images/hair_spiky_shoot.png"
 }
 images {
   image: "/assets/images/hair_buzz_stand.png"
@@ -296,6 +326,9 @@ images {
   image: "/assets/images/hair_buzz_shield.png"
 }
 images {
+  image: "/assets/images/hair_buzz_shoot.png"
+}
+images {
   image: "/assets/images/acc_shades_stand.png"
 }
 images {
@@ -321,6 +354,9 @@ images {
 }
 images {
   image: "/assets/images/acc_shades_shield.png"
+}
+images {
+  image: "/assets/images/acc_shades_shoot.png"
 }
 images {
   image: "/assets/images/acc_ear_stand.png"
@@ -350,6 +386,9 @@ images {
   image: "/assets/images/acc_ear_shield.png"
 }
 images {
+  image: "/assets/images/acc_ear_shoot.png"
+}
+images {
   image: "/assets/images/acc_beret_stand.png"
 }
 images {
@@ -375,6 +414,9 @@ images {
 }
 images {
   image: "/assets/images/acc_beret_shield.png"
+}
+images {
+  image: "/assets/images/acc_beret_shoot.png"
 }
 images {
   image: "/assets/images/villain_stand.png"
@@ -458,6 +500,45 @@ images {
   image: "/assets/images/boss_jump.png"
 }
 images {
+  image: "/assets/images/boss_throw.png"
+}
+images {
+  image: "/assets/images/boss3_stand.png"
+}
+images {
+  image: "/assets/images/boss3_shoot.png"
+}
+images {
+  image: "/assets/images/boss3_jump.png"
+}
+images {
+  image: "/assets/images/boss3_throw.png"
+}
+images {
+  image: "/assets/images/boss4_stand.png"
+}
+images {
+  image: "/assets/images/boss4_shoot.png"
+}
+images {
+  image: "/assets/images/boss4_jump.png"
+}
+images {
+  image: "/assets/images/boss4_throw.png"
+}
+images {
+  image: "/assets/images/chief_stand.png"
+}
+images {
+  image: "/assets/images/chief_shoot.png"
+}
+images {
+  image: "/assets/images/chief_jump.png"
+}
+images {
+  image: "/assets/images/chief_throw.png"
+}
+images {
   image: "/assets/images/floor.png"
 }
 images {
@@ -510,6 +591,33 @@ images {
 }
 images {
   image: "/assets/images/bullet.png"
+}
+images {
+  image: "/assets/images/pbullet.png"
+}
+images {
+  image: "/assets/images/pgun.png"
+}
+images {
+  image: "/assets/images/gun_pickup.png"
+}
+images {
+  image: "/assets/images/grenade.png"
+}
+images {
+  image: "/assets/images/grenade_lit.png"
+}
+images {
+  image: "/assets/images/robot1.png"
+}
+images {
+  image: "/assets/images/robot2.png"
+}
+images {
+  image: "/assets/images/zap1.png"
+}
+images {
+  image: "/assets/images/zap2.png"
 }
 images {
   image: "/assets/images/shield.png"
@@ -570,6 +678,9 @@ images {
 }
 images {
   image: "/assets/images/ui_kick.png"
+}
+images {
+  image: "/assets/images/ui_fire.png"
 }
 images {
   image: "/assets/images/ui_pause.png"
@@ -950,6 +1061,39 @@ animations {
   }
   playback: PLAYBACK_LOOP_FORWARD
   fps: 6
+}
+animations {
+  id: "grenade_fuse"
+  images {
+    image: "/assets/images/grenade.png"
+  }
+  images {
+    image: "/assets/images/grenade_lit.png"
+  }
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 8
+}
+animations {
+  id: "robot_roll"
+  images {
+    image: "/assets/images/robot1.png"
+  }
+  images {
+    image: "/assets/images/robot2.png"
+  }
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 8
+}
+animations {
+  id: "robot_zap"
+  images {
+    image: "/assets/images/zap1.png"
+  }
+  images {
+    image: "/assets/images/zap2.png"
+  }
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 14
 }
 margin: 0
 extrude_borders: 2

@@ -30,6 +30,32 @@ M.SIGHT = 11 * 48        -- villain sight range (same floor)
 M.TURN_RANGE = 7 * 48    -- disguised bystander reveal range
 M.BOSS_JUMP_TIME = 0.85  -- boss leap between floors
 
+-- level timer
+M.LEVEL_TIME = 100       -- seconds to finish every level
+
+-- Netta's gun (picked up from a knocked-out bad guy)
+M.AMMO_PER_GUN = 3
+M.FIRE_COOLDOWN = 0.35
+M.FIRE_TIME = 0.25       -- shoot pose duration
+M.PLAYER_BULLET_SPEED = 620
+M.PICKUP_RANGE = 26
+
+-- grenades
+M.GRENADE_GRAVITY = 1500
+M.GRENADE_FLIGHT = 0.7   -- seconds in the air (low arc: rooms are 3 tiles high)
+M.FUSE_MIN = 1.5         -- explodes 1.5 - 3 s after landing
+M.FUSE_MAX = 3.0
+M.BLAST_R = 82           -- blast radius (the shield does NOT protect)
+
+-- electric robots
+M.ROBOT_SPEED = 90
+M.ROBOT_W = 50
+M.ROBOT_H = 56
+M.ZAP_OFF_MIN = 4.0      -- time between zaps
+M.ZAP_OFF_MAX = 7.0
+M.ZAP_WARN = 0.6         -- flicker before the electricity comes on
+M.ZAP_ON = 2.5
+
 -- floor k (1-based) -> grid row of the slab the floor stands on (1-based rows from the bottom)
 function M.slab_row(k) return 1 + (k - 1) * M.FLOOR_STRIDE end
 -- y of the walking surface of floor k
