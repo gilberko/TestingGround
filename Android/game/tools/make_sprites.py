@@ -438,6 +438,25 @@ def build_fx_ui():
     d.ellipse([0, 0, 12, 8], fill=(255, 230, 90, 110))
     img.alpha_composite(pistol, (2, 2))
     save(img, "gun_pickup", 2)
+    # bonus boxes: G gun (gold), C cloak (cyan), T time (green) - 12x12 box with a 5x7 pixel letter
+    letters = {
+        "g": ["01110", "10001", "10000", "10111", "10001", "10001", "01110"],
+        "c": ["01110", "10001", "10000", "10000", "10000", "10001", "01110"],
+        "t": ["11111", "00100", "00100", "00100", "00100", "00100", "00100"],
+    }
+    colours = {"g": (235, 180, 40, 255), "c": (40, 190, 230, 255), "t": (60, 190, 80, 255)}
+    for key, rows in letters.items():
+        col = colours[key]
+        dark = tuple(int(v * 0.45) for v in col[:3]) + (255,)
+        img = Image.new("RGBA", (12, 12), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+        rect(d, (0, 0, 11, 11), dark)
+        rect(d, (1, 1, 10, 10), col)
+        rect(d, (1, 1, 10, 1), tuple(min(255, v + 60) for v in col[:3]) + (255,))   # top shine
+        for y, row in enumerate(rows):
+            for x, ch in enumerate(row):
+                if ch == "1":
+                    rect(d, (x + 3, y + 3, x + 3, y + 3), (255, 255, 255, 255))
+        save(img, "bonus_" + key, 3)
     # grenade (+ lit frame for the fuse blink)
     for name, body in (("grenade", (60, 110, 50, 255)), ("grenade_lit", (230, 60, 40, 255))):
         img = Image.new("RGBA", (7, 9), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
@@ -560,6 +579,15 @@ def build_fx_ui():
     rect(d, (14, 3, 14, 3), (255, 255, 255, 255))
     rect(d, (14, 9, 14, 9), (255, 255, 255, 255))
     save(img, "ui_fire", 3)
+    # cloak button: a little ghost (white, tinted by GUI)
+    img = Image.new("RGBA", (16, 16), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+    d.ellipse([3, 1, 12, 10], fill=(255, 255, 255, 255))
+    rect(d, (3, 6, 12, 12), (255, 255, 255, 255))
+    for x in (3, 7, 11):                            # wavy hem
+        rect(d, (x, 13, x + 1, 14), (255, 255, 255, 255))
+    rect(d, (5, 5, 6, 7), (0, 0, 0, 0))             # eyes
+    rect(d, (9, 5, 10, 7), (0, 0, 0, 0))
+    save(img, "ui_cloak", 3)
     img = Image.new("RGBA", (16, 16), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
     rect(d, (4, 3, 6, 12), (255, 255, 255, 255))
     rect(d, (9, 3, 11, 12), (255, 255, 255, 255))

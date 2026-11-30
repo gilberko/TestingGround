@@ -602,6 +602,15 @@ images {
   image: "/assets/images/gun_pickup.png"
 }
 images {
+  image: "/assets/images/bonus_g.png"
+}
+images {
+  image: "/assets/images/bonus_c.png"
+}
+images {
+  image: "/assets/images/bonus_t.png"
+}
+images {
   image: "/assets/images/grenade.png"
 }
 images {
@@ -681,6 +690,9 @@ images {
 }
 images {
   image: "/assets/images/ui_fire.png"
+}
+images {
+  image: "/assets/images/ui_cloak.png"
 }
 images {
   image: "/assets/images/ui_pause.png"

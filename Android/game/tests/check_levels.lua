@@ -79,6 +79,21 @@ for i = 1, Lv.COUNT do
 	end
 	for _, r in ipairs(L.robots) do check(free(r.f, r.c), name .. ": robot inside something at " .. r.f .. "," .. r.c) end
 	if L.boss then check(L.presses <= #L.buttons, name .. ": more presses than buttons") end
+	-- bonus boxes: the requested letters, each on a free reachable cell, off ladders and desks
+	local want = L.spec.bonuses or (L.boss and "CT" or "GCT")
+	local got = ""
+	for _, b in ipairs(L.bonuses) do
+		got = got .. b.kind
+		check(free(b.f, b.c), name .. ": bonus " .. b.kind .. " inside something at " .. b.f .. "," .. b.c)
+		check(reach(b), name .. ": bonus " .. b.kind .. " NOT reachable at " .. b.f .. "," .. b.c)
+		check(not g:ladder(b.c, room0(b.f)), name .. ": bonus on a ladder at " .. b.f .. "," .. b.c)
+		for _, d in ipairs(L.desks) do
+			local dc = d.x / C.T
+			check(not (d.f == b.f and (b.c == dc or b.c == dc + 1)), name .. ": bonus under a desk at " .. b.f .. "," .. b.c)
+		end
+	end
+	check(got == want, name .. ": bonuses " .. got .. " instead of " .. want)
+	print(("      bonuses %s"):format(table.concat((function() local t = {} for _, b in ipairs(L.bonuses) do t[#t + 1] = b.kind .. "@" .. b.f .. "," .. b.c end return t end)(), " ")))
 
 	-- time budget: shortest walking/climbing time (Dijkstra over the same graph) must leave slack in 100 s
 	local function times_from(f0, c0)

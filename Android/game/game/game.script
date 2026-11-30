@@ -1,6 +1,6 @@
 -- Netta The Super Agent: game controller.
 -- Builds levels from modules/levels.lua, simulates player / villains / bystanders / bullets / boss /
--- grenades / robots / gun pickups and the 100 second level timer,
+-- grenades / robots / gun pickups / bonus boxes (G gun, C cloak, T time) and the 100 second level timer,
 -- drives the camera and switches between menu, designer, playing, paused and result screens.
 local C = require "modules.const"
 local Lv = require "modules.levels"
@@ -42,6 +42,7 @@ local function clear_world(self)
 	self.anims = {}
 	self.villains, self.bystanders, self.bullets, self.buttons, self.fx = {}, {}, {}, {}, {}
 	self.pickups, self.grenades, self.robots = {}, {}, {}
+	self.bonuses = {}
 	self.boss = nil
 	self.shield = nil
 	self.pgun = nil
@@ -65,6 +66,7 @@ end
 -- ------------------------------------------------------------------ player look
 local function refresh_look(self)
 	self.layers = A.layers()
+	self.alpha = nil          -- the tints are reset below, so the next alpha update must re-apply
 	for _, l in ipairs(self.layers) do
 		local url = msg.url(nil, PLAYER, l.id)
 		if l.prefix then
@@ -91,6 +93,7 @@ local function set_pose(self, pose, flip)
 end
 
 local function set_player_alpha(self, a)
+	self.alpha = a
 	for _, l in ipairs(self.layers) do
 		if l.prefix then go.set(msg.url(nil, PLAYER, l.id), "tint.w", a) end
 	end
@@ -149,6 +152,13 @@ local function build_level(self, n, with_player)
 		e.zap_id = spawn(self, "robot_zap", e.x, e.y + 32, Z.npc + 0.03)
 		msg.post(e.zap_id, "disable")
 		self.robots[#self.robots + 1] = e
+	end
+	-- bonus boxes bob gently above the floor
+	for _, b in ipairs(L.bonuses or {}) do
+		local e = { x = b.x, y = b.y, f = b.f, kind = b.kind }
+		e.id = spawn(self, "bonus_" .. b.kind:lower(), b.x, b.y + 22, Z.desk + 0.05)
+		go.animate(e.id, "position.y", go.PLAYBACK_LOOP_PINGPONG, b.y + 32, go.EASING_INOUTSINE, 0.8)
+		self.bonuses[#self.bonuses + 1] = e
 	end
 	if L.boss then
 		for _, p in ipairs(L.pads) do spawn(self, "pad", p.x, p.y + 4, Z.pad) end
@@ -239,6 +249,8 @@ local function set_hud(self)
 	ST.presses_needed = self.L.presses
 	ST.time_left = self.time_left or C.LEVEL_TIME
 	ST.ammo = self.ammo or 0
+	ST.cloaks = self.cloaks or 0
+	ST.cloak_t = self.cloak_t or 0
 end
 
 local DIALOG = {
@@ -249,10 +261,22 @@ local DIALOG = {
 	{ "CHIEF", "And this one will be your last. Come and get me, Agent!" },
 }
 
-local function start_level(self, n)
+-- mission briefing, shown when a new game starts
+local INTRO = {
+	{ "CHIEF", "Agent Netta, we have a new mission for you." },
+	{ "CHIEF", "This building is the headquarters of SHADOW CORP, an evil corporation with dangerous secret plans." },
+	{ "CHIEF", "Get inside, get past their guards and reach the exit. Careful: some of the people in there are bad guys in disguise!" },
+	{ "CHIEF", "Look for bonus boxes: G is a gun, C is a cloaking device that makes you invisible, T gives you 10 more seconds." },
+	{ "NETTA", "Understood, Chief. Netta is on her way!" },
+}
+
+local function start_level(self, n, intro)
 	self.level = n
 	self.hearts = C.HEARTS
 	self.invuln = 0
+	self.cloaks = 0
+	self.cloak_t = 0
+	ST.time_flash = 0
 	self.presses = 0
 	self.end_timer = nil
 	self.time_left = C.LEVEL_TIME
@@ -264,10 +288,16 @@ local function start_level(self, n)
 	ST.mode = "playing"
 	show("menu", "hide"); show("designer", "hide"); show("overlay", "hide")
 	show("hud", "show")
-	if self.boss and self.boss.state == "talk" then
+	if intro then
+		-- new game: the Chief sends Netta to Shadow Corp (the clock waits)
+		ST.mode = "dialog"
+		show("overlay", "show", { kind = "dialog", lines = INTRO, title = "MISSION BRIEFING",
+			subtitle = "Target: Shadow Corp Headquarters", last_label = "START MISSION", gold = true })
+	elseif self.boss and self.boss.state == "talk" then
 		-- the Super Boss reveals himself before the fight (the clock waits)
 		ST.mode = "dialog"
-		show("overlay", "show", { kind = "dialog", lines = DIALOG })
+		show("overlay", "show", { kind = "dialog", lines = DIALOG, title = "SUPER BOSS",
+			subtitle = "Your own Chief from the Secret Agency!" })
 	end
 end
 
@@ -289,6 +319,7 @@ end
 local function finish_level(self)
 	ST.mode = "complete"
 	ST.clear_input()
+	set_player_alpha(self, 1)
 	if self.level >= Lv.COUNT then
 		ST.unlocked = 1
 		ST.save()
@@ -315,6 +346,12 @@ local function fail_level(self, kind, delay)
 	else
 		show("overlay", "show", data)
 	end
+end
+
+-- ------------------------------------------------------------------ cloak
+-- while the cloak is on nobody shoots at Netta or throws at her (robots still zap her)
+local function cloaked(self)
+	return (self.cloak_t or 0) > 0
 end
 
 -- ------------------------------------------------------------------ combat
@@ -397,7 +434,7 @@ end
 local function update_shooter(self, e, dt, speed)
 	local p = self.p
 	local dx = p.x - e.x
-	local sees = same_floor(self, e) and math.abs(dx) < C.SIGHT
+	local sees = same_floor(self, e) and math.abs(dx) < C.SIGHT and not cloaked(self)
 	if e.recoil > 0 then e.recoil = e.recoil - dt end
 	if sees then
 		local face = dx < 0 and -1 or 1
@@ -437,7 +474,7 @@ local function update_bystander(self, e, dt, speed)
 			sprite.set_hflip(spr(e.id), e.dir < 0)
 			play(self, spr(e.id), e.prefix .. "_walk")
 		end
-		if e.turn and p and same_floor(self, e) and math.abs(p.x - e.x) < C.TURN_RANGE then
+		if e.turn and p and same_floor(self, e) and math.abs(p.x - e.x) < C.TURN_RANGE and not cloaked(self) then
 			e.state = "alert"
 			e.t = 0.75
 			e.facing = p.x < e.x and -1 or 1
@@ -811,7 +848,8 @@ local function update_boss(self, dt)
 		local p = self.p
 		local face = p.x < B.x and -1 or 1
 		if face ~= B.facing then B.facing = face; sprite.set_hflip(url, face < 0) end
-		if same_floor(self, B) then
+		local sees = same_floor(self, B) and not cloaked(self)
+		if sees then
 			if B.burst > 0 then
 				B.gap = B.gap - dt
 				if B.gap <= 0 then
@@ -830,7 +868,7 @@ local function update_boss(self, dt)
 			end
 		end
 		-- grenades (Grenadier, Demolisher, Chief): lobbed at Netta when she is on the boss's floor
-		if cfg.grenade and same_floor(self, B) and B.burst == 0 then
+		if cfg.grenade and sees and B.burst == 0 then
 			B.gren_t = B.gren_t - dt
 			if B.gren_t <= 0 and #self.grenades < 3 then
 				throw_grenade(self)
@@ -839,10 +877,10 @@ local function update_boss(self, dt)
 		end
 		if B.throwing > 0 then B.throwing = B.throwing - dt end
 		local pose = (B.throwing > 0 and "throw")
-			or (((B.burst > 0 or B.shot < 0.35) and same_floor(self, B)) and "shoot" or "stand")
+			or (((B.burst > 0 or B.shot < 0.35) and sees) and "shoot" or "stand")
 		play(self, url, B.prefix .. "_" .. pose)
 		-- the boss chases the player between floors
-		if same_floor(self, B) then B.away = 0 else B.away = B.away + dt end
+		if sees or cloaked(self) then B.away = 0 else B.away = B.away + dt end
 		local chase = B.away > (cfg.chase or 1.2) and B.burst == 0
 		if B.t <= 0 or chase then
 			local pad = math.random() < (cfg.jump_chance or 0.75) and boss_jump_pad(self)
@@ -956,6 +994,53 @@ local function update_pickups(self)
 		end
 	end
 	self.pickups = keep
+	-- bonus boxes
+	local left = {}
+	for _, b in ipairs(self.bonuses) do
+		if b.f == f and math.abs(p.x - b.x) < C.BONUS_RANGE and math.abs(p.y - b.y) < 30 then
+			if b.kind == "G" then
+				self.ammo = self.ammo + C.AMMO_PER_GUN
+				ST.ammo = self.ammo
+				ST.ammo_flash = 0.6
+			elseif b.kind == "C" then
+				self.cloaks = self.cloaks + 1
+				ST.cloaks = self.cloaks
+			else
+				self.time_left = self.time_left + C.BONUS_TIME
+				ST.time_left = self.time_left
+				ST.time_flash = 1.2
+			end
+			if self.autotest then print("AUTOTEST picked up bonus " .. b.kind) end
+			spark(self, b.x, b.y + 26, 0.35)
+			go.cancel_animations(b.id, "position.y")
+			go.animate(b.id, "position.y", go.PLAYBACK_ONCE_FORWARD, b.y + 90, go.EASING_OUTQUAD, 0.35)
+			go.animate(spr(b.id), "tint.w", go.PLAYBACK_ONCE_FORWARD, 0, go.EASING_INQUAD, 0.35, 0, function() remove(self, b.id) end)
+		else
+			left[#left + 1] = b
+		end
+	end
+	self.bonuses = left
+end
+
+local function update_cloak(self, dt)
+	local p = self.p
+	local pressed = ST.cloak_pressed
+	ST.cloak_pressed = false
+	if pressed and self.cloaks > 0 and self.cloak_t <= 0 then
+		self.cloaks = self.cloaks - 1
+		self.cloak_t = C.CLOAK_TIME
+		ST.cloaks = self.cloaks
+		spark(self, p.x, p.y + 34, 0.6)
+		if self.autotest then print("AUTOTEST cloak on") end
+	elseif self.cloak_t > 0 then
+		self.cloak_t = self.cloak_t - dt
+		if self.cloak_t <= 0 then
+			self.cloak_t = 0
+			spark(self, p.x, p.y + 34, 0.6)
+			if self.autotest then print("AUTOTEST cloak off") end
+		end
+	end
+	ST.cloak_t = self.cloak_t
 end
 
 -- ------------------------------------------------------------------ main update
@@ -970,6 +1055,7 @@ local function update_player(self, dt)
 	ST.kick_pressed = false
 	ST.fire_pressed = false
 	S.update(p, inp, dt, self.L.grid, self.L.desks)
+	update_cloak(self, dt)
 	if p.kicked then resolve_kick(self) end
 	if p.fired then
 		self.ammo = self.ammo - 1
@@ -1014,9 +1100,17 @@ local function update_player(self, dt)
 		go.set_position(vmath.vector3(p.x + p.facing * 24, p.y + 44, Z.fx - 0.06), self.pgun)
 		sprite.set_hflip(spr(self.pgun), p.facing < 0)
 	end
-	if self.invuln > 0 then
-		self.invuln = self.invuln - dt
-		set_player_alpha(self, (self.invuln <= 0 or math.floor(self.invuln * 12) % 2 == 0) and 1 or 0.25)
+	-- after a hit: 3 s of safety, Netta blinks on and off; cloaked: almost invisible, shimmering
+	if self.invuln > 0 then self.invuln = self.invuln - dt end
+	local a = 1
+	if self.cloak_t > 0 then
+		a = 0.28 + 0.08 * math.sin(self.cloak_t * 9)
+		if self.cloak_t < 1 and math.floor(self.cloak_t * 8) % 2 == 0 then a = 0.6 end   -- about to wear off
+	end
+	if self.invuln > 0 and math.floor(self.invuln * 16) % 2 == 1 then a = a * 0.15 end
+	if a ~= self.alpha then
+		self.alpha = a
+		set_player_alpha(self, a)
 	end
 	-- reached the exit?
 	local d = self.L.door
@@ -1041,10 +1135,11 @@ function init(self)
 		start_level(self, math.min(soak_level, Lv.COUNT))
 	elseif self.autotest then
 		self.at = { t = 0, step = 0 }
-		start_level(self, 1)
+		start_level(self, 1, true)
 	elseif auto > 0 then
 		start_level(self, math.min(auto, Lv.COUNT))
-		-- debug screenshots: --config=netta.screen=pause|failed|complete|designer|shield|kick|fire|timeout
+		-- debug screenshots: --config=netta.screen=pause|failed|complete|designer|shield|kick|fire|timeout|robot
+		-- |intro|credits|cloak|bonus
 		-- (the Super Boss level starts with its dialogue anyway)
 		local screen = sys.get_config_string("netta.screen", "")
 		if screen ~= "" then
@@ -1057,6 +1152,12 @@ function init(self)
 				elseif screen == "kick" then ST.kick_pressed = true
 				elseif screen == "fire" then self.ammo = 3; ST.ammo = 3; ST.fire_pressed = true
 				elseif screen == "timeout" then self.time_left = 0.5
+				elseif screen == "intro" then start_level(self, self.level, true)
+				elseif screen == "credits" then msg.post("#", "credits")
+				elseif screen == "cloak" then self.cloaks = 1; ST.cloaks = 1; ST.cloak_pressed = true
+				elseif screen == "bonus" and self.bonuses[1] then
+					local b = self.bonuses[1]
+					self.p.x, self.p.y = b.x - 2 * C.T, b.y
 				elseif screen == "robot" and self.robots[1] then
 					local r = self.robots[1]
 					self.p.x, self.p.y = r.x - 2.5 * C.T, r.y
@@ -1111,12 +1212,23 @@ local function autotest(self, dt)
 	at.t = at.t + dt
 	if ST.mode == "dialog" then
 		if at.t > 1.5 then
-			print("AUTOTEST dialog shown, starting the fight")
+			print("AUTOTEST dialog shown (" .. (self.boss and "boss" or "briefing") .. "), starting")
 			msg.post("#", "dialog_done")
 			at.t = 0
 		end
 	elseif ST.mode == "playing" then
 		ST.keys.right = true
+		-- after the test shot (fired from the start), hop onto every bonus box, then try the cloak
+		local nb = self.bonuses[1]
+		if nb and at.shot and at.t > 1.2 and at.t - (at.bonus_t or 0) > 0.3 then
+			at.bonus_t = at.t
+			self.p.x, self.p.y, self.p.vy = nb.x, nb.y, 0
+		end
+		if at.t > 1.5 and not at.cloak then
+			at.cloak = true
+			self.cloaks = math.max(self.cloaks, 1)
+			ST.cloak_pressed = true
+		end
 		if at.t > 1.0 and not at.shot then
 			at.shot = true
 			self.ammo = math.max(self.ammo, 1)
@@ -1138,9 +1250,15 @@ local function autotest(self, dt)
 	elseif at.t > 6 and ST.mode ~= "playing" then
 		at.t = 0
 		at.shot = false
+		at.cloak = false
+		at.bonus_t = nil
 		at.step = at.step + 1
 		print("AUTOTEST level " .. self.level .. " done, mode=" .. ST.mode)
 		if ST.mode == "victory" then
+			print("AUTOTEST rolling the credits")
+			msg.post("#", "credits")
+			at.t = 2
+		elseif ST.mode == "credits" then
 			open_designer(self, "menu")
 			A.cycle("body", 1); A.cycle("hair", 1); A.cycle("acc", 1)
 			refresh_look(self)
@@ -1213,7 +1331,7 @@ end
 
 function on_message(self, message_id, message, sender)
 	if message_id == hash("menu_new") then
-		if A.saved then start_level(self, 1) else open_designer(self, "start") end
+		if A.saved then start_level(self, 1, true) else open_designer(self, "start") end
 		self.pending_level = 1
 	elseif message_id == hash("menu_continue") then
 		start_level(self, math.min(ST.unlocked, Lv.COUNT))
@@ -1226,7 +1344,7 @@ function on_message(self, message_id, message, sender)
 		show("designer", "hide")
 		local after = self.designer_after
 		if after == "start" then
-			start_level(self, self.pending_level or 1)
+			start_level(self, self.pending_level or 1, true)
 		elseif after == "pause" then
 			refresh_look(self)
 			ST.mode = "paused"
@@ -1246,13 +1364,18 @@ function on_message(self, message_id, message, sender)
 			show("overlay", "hide")
 		end
 	elseif message_id == hash("dialog_done") then
-		if ST.mode == "dialog" and self.boss then
+		if ST.mode == "dialog" then
 			show("overlay", "hide")
 			ST.clear_input()
 			ST.mode = "playing"
 			local B = self.boss
-			B.state = "appear"; B.t = 0.3
+			if B and B.state == "talk" then B.state = "appear"; B.t = 0.3 end
 		end
+	elseif message_id == hash("credits") then
+		ST.mode = "credits"
+		ST.clear_input()
+		show("hud", "hide")
+		show("overlay", "show", { kind = "credits" })
 	elseif message_id == hash("change_look") then
 		open_designer(self, "pause")
 	elseif message_id == hash("restart") then

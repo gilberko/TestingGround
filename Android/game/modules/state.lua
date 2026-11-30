@@ -1,7 +1,7 @@
 -- Shared game state between game.script and the GUI scripts (one Lua state per app).
 local M = {}
 
-M.mode = "menu"          -- menu | designer | playing | paused | dialog | complete | failed | victory
+M.mode = "menu"          -- menu | designer | playing | paused | dialog | complete | failed | victory | credits
 M.level = 1
 M.unlocked = 1
 M.hearts = 3
@@ -11,13 +11,17 @@ M.presses = 0
 M.presses_needed = 5
 M.time_left = 100
 M.ammo = 0
+M.cloaks = 0            -- cloaking devices picked up (C boxes)
+M.cloak_t = 0           -- seconds of invisibility left
+M.time_flash = 0        -- HUD clock flash after a T box
 
--- held controls written by the HUD (touch) and keyboard; jump, kick and fire are also edge flags
-M.touch = { left = false, right = false, up = false, down = false, jump = false, shield = false, kick = false, fire = false }
-M.keys = { left = false, right = false, up = false, down = false, jump = false, shield = false, kick = false, fire = false }
+-- held controls written by the HUD (touch) and keyboard; jump, kick, fire and cloak are also edge flags
+M.touch = { left = false, right = false, up = false, down = false, jump = false, shield = false, kick = false, fire = false, cloak = false }
+M.keys = { left = false, right = false, up = false, down = false, jump = false, shield = false, kick = false, fire = false, cloak = false }
 M.jump_pressed = false
 M.kick_pressed = false
 M.fire_pressed = false
+M.cloak_pressed = false
 
 function M.input()
 	local t, k = M.touch, M.keys
@@ -34,6 +38,7 @@ function M.clear_input()
 	M.jump_pressed = false
 	M.kick_pressed = false
 	M.fire_pressed = false
+	M.cloak_pressed = false
 end
 
 local function path() return sys.get_save_file("NettaSuperAgent", "progress") end

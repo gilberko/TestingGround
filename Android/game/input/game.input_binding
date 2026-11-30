@@ -59,6 +59,14 @@ key_trigger {
   action: "fire"
 }
 key_trigger {
+  input: KEY_Q
+  action: "cloak"
+}
+key_trigger {
+  input: KEY_V
+  action: "cloak"
+}
+key_trigger {
   input: KEY_ESC
   action: "pause"
 }

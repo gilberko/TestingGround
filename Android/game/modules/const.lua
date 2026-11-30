@@ -15,7 +15,7 @@ M.MAX_FALL = 1100
 M.PW = 26                -- player box width
 M.PH = 64                -- player box height (standing)
 M.HEARTS = 3
-M.INVULN = 1.6
+M.INVULN = 3.0              -- after a hit Netta cannot be hurt again for 3 s (she blinks)
 M.SHIELD_SPEED = 0.4     -- walking speed while holding the shield (fraction of RUN)
 M.KICK_TIME = 0.3        -- kick pose duration
 M.KICK_COOLDOWN = 0.45
@@ -39,6 +39,11 @@ M.FIRE_COOLDOWN = 0.35
 M.FIRE_TIME = 0.25       -- shoot pose duration
 M.PLAYER_BULLET_SPEED = 620
 M.PICKUP_RANGE = 26
+
+-- bonus boxes: G = gun (3 bullets), C = cloaking device, T = +10 seconds
+M.BONUS_TIME = 10
+M.BONUS_RANGE = 30
+M.CLOAK_TIME = 5         -- seconds of invisibility (robots still hurt)
 
 -- grenades
 M.GRENADE_GRAVITY = 1500

@@ -10,6 +10,8 @@
 -- presses (on the level) = buttons to press (default M.PRESSES). jump_chance = chance to leap to another floor (else teleport), chase = seconds on another floor before
 -- the boss leaps after the player, land_shot = delay before the first shot after landing.
 -- Kicking breaks the top crate of a stack, knocks out villains, and DISQUALIFIES you on an innocent bystander.
+-- Bonus boxes: `bonuses` = letters to scatter (default "GCT", boss fights "CT"): G gun (+3 bullets),
+-- C cloaking device (5 s invisible), T +10 seconds. Placed automatically on free reachable cells.
 -- Bystanders {f, c, turn=true} - turn=true ones are disguised villains; `turncoat_chance`
 -- additionally turns random bystanders (decided when the level starts).
 local C = require "modules.const"
@@ -19,7 +21,7 @@ local M = {}
 
 M.list = {
 	{ -- 1
-		name = "Level 1 - The Lobby", width = 44, tint = { 0.80, 0.88, 1.00 },
+		name = "Level 1 - Shadow Corp Lobby", width = 44, tint = { 0.80, 0.88, 1.00 },
 		start = { 1, 2 }, door = { 3, 42 },
 		ladders = { { 1, 22 }, { 2, 34 } },
 		walls = { { 1, 26 }, { 2, 38 } },
@@ -308,10 +310,76 @@ function M.build(i)
 			local r0 = room0(f)
 			if not busy[f .. ":" .. c] and not g:solid(c, r0) and c > 1 and rand(100) <= 9 then
 				L.decor[#L.decor + 1] = { name = rand(2) == 1 and "plant" or "cooler", x = C.col_x(c), y = C.floor_y(f) }
+				busy[f .. ":" .. c] = true
 			end
 		end
 	end
+
+	-- bonus boxes (G gun, C cloak, T +time): one per equal section of the level, on a free reachable cell
+	for _, e in ipairs(L.villains) do busy[e.f .. ":" .. e.c] = true end
+	for _, e in ipairs(L.bystanders) do busy[e.f .. ":" .. e.c] = true end
+	for _, e in ipairs(L.robots) do busy[e.f .. ":" .. e.c] = true end
+	for _, p in ipairs(L.pads) do busy[p.f .. ":" .. (p.c - 1)] = true; busy[p.f .. ":" .. (p.c + 1)] = true end
+	busy[L.start.f .. ":" .. L.start.c] = true
+	local reach = M.reachable(L)
+	local kinds = spec.bonuses or (spec.boss and "CT" or "GCT")
+	local brand = rng(i + 100)
+	local n = #kinds
+	local lo, hi = 3, W - 2
+	L.bonuses = {}
+	for k = 1, n do
+		local c0 = lo + math.floor((hi - lo + 1) * (k - 1) / n)
+		local c1 = lo + math.floor((hi - lo + 1) * k / n) - 1
+		local cands = {}
+		for pass = 1, 2 do          -- pass 2 (crowded rooms): neighbours may be busy
+			for f = 1, C.FLOORS do
+				for c = c0, c1 do
+					if reach[f .. ":" .. c] and not busy[f .. ":" .. c]
+						and (pass == 2 or (not busy[f .. ":" .. (c - 1)] and not busy[f .. ":" .. (c + 1)]))
+						and not g:solid(c, room0(f)) and not g:ladder(c, room0(f)) then
+						cands[#cands + 1] = { f, c }
+					end
+				end
+			end
+			if #cands > 0 then break end
+		end
+		if #cands > 0 then
+			local pick = cands[brand(#cands)]
+			local e = at(pick[1], pick[2])
+			e.kind = kinds:sub(k, k)
+			busy[e.f .. ":" .. e.c] = true
+			L.bonuses[#L.bonuses + 1] = e
+		end
+	end
 	return L
+end
+
+-- cells ("floor:col") Netta can walk to from the start (walls block, crates up to 2 high can be jumped)
+function M.reachable(L)
+	local g = L.grid
+	local function room0(f) return C.slab_row(f) + 1 end
+	local function k(c, r) return L.kind[(r - 1) * L.cols + c] end
+	local lad = {}
+	for _, l in ipairs(L.ladders) do lad[l.f .. ":" .. l.c] = l.f + 1; lad[(l.f + 1) .. ":" .. l.c .. "d"] = l.f end
+	local seen, q = { [L.start.f .. ":" .. L.start.c] = true }, { { L.start.f, L.start.c } }
+	local head = 1
+	while q[head] do
+		local f, c = q[head][1], q[head][2]
+		head = head + 1
+		local nexts = { { f, c - 1 }, { f, c + 1 } }
+		if lad[f .. ":" .. c] then nexts[#nexts + 1] = { lad[f .. ":" .. c], c } end
+		if lad[f .. ":" .. c .. "d"] then nexts[#nexts + 1] = { lad[f .. ":" .. c .. "d"], c } end
+		for _, nx in ipairs(nexts) do
+			local key = nx[1] .. ":" .. nx[2]
+			local nf, nc = nx[1], nx[2]
+			if not seen[key] and nc >= 1 and nc <= L.cols and k(nc, room0(nf)) ~= "wall"
+				and (k(nc, room0(nf)) ~= "crate" or not g:solid(nc, room0(nf) + 2)) then
+				seen[key] = true
+				q[#q + 1] = nx
+			end
+		end
+	end
+	return seen
 end
 
 return M
