@@ -16,7 +16,8 @@ fun MainScreen(
     onOpenMilan: () -> Unit,
     onOpenRideApps: () -> Unit,
     onOpenRestaurantRules: () -> Unit,
-    onOpenMedical: () -> Unit
+    onOpenMedical: () -> Unit,
+    onOpenCheeses: () -> Unit
 ) {
     AppBackground {
         Scaffold(modifier = Modifier.fillMaxSize(), containerColor = Color.Transparent) { innerPadding ->
@@ -27,7 +28,8 @@ fun MainScreen(
                         "Milan" to onOpenMilan,
                         "Public Transportation Apps" to onOpenRideApps,
                         "Coffee and Restaurants Rules" to onOpenRestaurantRules,
-                        "Medical" to onOpenMedical
+                        "Medical" to onOpenMedical,
+                        "Italian Cheeses" to onOpenCheeses
                     ),
                     header = {
                         OverlayText("Italy Family Adventure", style = MaterialTheme.typography.headlineMedium, bold = true)
