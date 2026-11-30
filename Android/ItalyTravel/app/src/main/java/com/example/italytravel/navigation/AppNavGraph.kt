@@ -25,6 +25,10 @@ import com.example.italytravel.screens.RomeKoreanFoodScreen
 import com.example.italytravel.screens.RomeDayTripDetailScreen
 import com.example.italytravel.screens.RomeDayTripsScreen
 import com.example.italytravel.screens.RomeScreen
+import com.example.italytravel.screens.RomeFoodRelatedScreen
+import com.example.italytravel.screens.RestaurantRulesScreen
+import com.example.italytravel.screens.MedicalScreen
+import com.example.italytravel.screens.RomeOpticStoresScreen
 import com.example.italytravel.screens.RomeShoppingCentersScreen
 import com.example.italytravel.screens.RomeShoppingScreen
 import com.example.italytravel.screens.SplashScreen
@@ -38,6 +42,10 @@ sealed class Screen(val route: String) {
     data object RideApps : Screen("ride_apps")
     data object RomeSupermarkets : Screen("rome_supermarkets")
     data object Rome : Screen("rome")
+    data object RomeFoodRelated : Screen("rome_food_related")
+    data object RestaurantRules : Screen("restaurant_rules")
+    data object Medical : Screen("medical")
+    data object RomeOpticStores : Screen("rome_optic_stores")
     data object RomeNature : Screen("rome_nature_day_trips")
     data object RomeCoffee : Screen("rome_coffee")
     data object RomeFood : Screen("rome_food")
@@ -83,7 +91,9 @@ fun AppNavGraph(navController: NavHostController) {
             MainScreen(
                 onOpenRome = go(Screen.Rome),
                 onOpenMilan = go(Screen.Milan),
-                onOpenRideApps = go(Screen.RideApps)
+                onOpenRideApps = go(Screen.RideApps),
+                onOpenRestaurantRules = go(Screen.RestaurantRules),
+                onOpenMedical = go(Screen.Medical)
             )
         }
         composable(Screen.Milan.route) {
@@ -112,21 +122,31 @@ fun AppNavGraph(navController: NavHostController) {
             RomeScreen(
                 onBack = back,
                 onOpenNature = go(Screen.RomeNature),
+                onOpenFoodRelated = go(Screen.RomeFoodRelated),
+                onOpenShopping = go(Screen.RomeShopping),
+                onOpenShoppingCenters = go(Screen.RomeShoppingCenters),
+                onOpenSupermarkets = go(Screen.RomeSupermarkets),
+                onOpenOpticStores = go(Screen.RomeOpticStores),
+                onOpenAttractions = go(Screen.RomeAttractions),
+                onOpenGeneralInfo = go(Screen.RomeGeneralInfo),
+                onOpenTransport = go(Screen.RomeTransport)
+            )
+        }
+        composable(Screen.RomeFoodRelated.route) {
+            RomeFoodRelatedScreen(
+                onBack = back,
                 onOpenCoffee = go(Screen.RomeCoffee),
                 onOpenFood = go(Screen.RomeFood),
                 onOpenFornoPizza = go(Screen.RomeFornoPizza),
                 onOpenKoreanFood = go(Screen.RomeKoreanFood),
                 onOpenIceCream = go(Screen.RomeIceCream),
                 onOpenGlutenFree = go(Screen.RomeGlutenFree),
-                onOpenFastFood = go(Screen.RomeFastFood),
-                onOpenShopping = go(Screen.RomeShopping),
-                onOpenShoppingCenters = go(Screen.RomeShoppingCenters),
-                onOpenSupermarkets = go(Screen.RomeSupermarkets),
-                onOpenAttractions = go(Screen.RomeAttractions),
-                onOpenGeneralInfo = go(Screen.RomeGeneralInfo),
-                onOpenTransport = go(Screen.RomeTransport)
+                onOpenFastFood = go(Screen.RomeFastFood)
             )
         }
+        composable(Screen.RestaurantRules.route) { RestaurantRulesScreen(onBack = back) }
+        composable(Screen.Medical.route) { MedicalScreen(onBack = back) }
+        composable(Screen.RomeOpticStores.route) { RomeOpticStoresScreen(onBack = back) }
         composable(Screen.RomeNature.route) {
             RomeDayTripsScreen(
                 onBack = back,

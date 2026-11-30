@@ -8,7 +8,7 @@ private const val GF = "Gluten free"
 
 @Composable
 fun RomeFoodScreen(onBack: () -> Unit) {
-    InfoScreen(title = "Rome - Food", onBack = onBack) {
+    InfoScreen(title = "Rome - Local Food", onBack = onBack) {
         SectionHeader("Roman Food")
         BodyText(
             "Roman cooking is simple and strong: pasta with pecorino and guanciale (cured pork cheek), artichokes, fried starters, and pizza both round and by the slice. " +
@@ -28,25 +28,32 @@ fun RomeFoodScreen(onBack: () -> Unit) {
             WHERE to "See Rome -> Forno and Rome Pizza. Also Pizzarium by Gabriele Bonci (near the Vatican, Metro A Cipro) and the Alice Pizza chain.",
             GF to "New Food Gluten Free at Ponte Sisto (dedicated bakery with pizza slices) and Mama Eat."
         )
+        PlaceEntry(
+            "Calzone",
+            WHAT to "A pizza folded in half like a half-moon and baked, so the filling stays inside - classically ricotta, mozzarella, tomato and salami or ham. It comes from Naples. " +
+                "There is also a fried version (calzone fritto / pizza fritta), close to the panzerotto of Puglia. Careful: the filling is very hot when you cut it open.",
+            WHERE to "Dar Poeta (Trastevere, Vicolo del Bologna 45) - known for its calzone, also a sweet ricotta and Nutella one to share; Neapolitan pizzerias such as Sorbillo, 50 Kalò and L'Antica Pizzeria da Michele usually have one on the menu (check). Mostly in the evening. Fried ones at friggitorie.",
+            GF to "Not usually made gluten free - ask at the dedicated gluten-free pizzerias (e.g. Mama Eat), which can sometimes fold a gluten-free pizza; do not assume it is on the menu."
+        )
         GroupHeader("Pastries and Breakfast")
         PlaceEntry(
             "Cornetto",
             WHAT to "The Italian breakfast pastry - softer and sweeter than a French croissant. Plain (vuoto) or filled with custard (crema), jam (marmellata) or Nutella. " +
                 "Romans eat it standing at the bar counter with a cappuccino.",
-            WHERE to "Any bar or pastry shop in the morning - e.g. the cafés on the Coffee screen.",
+            WHERE to "Roscioli Caffè Pasticceria (Piazza Benedetto Cairoli 16, near Campo de' Fiori - some of the best cornetti in Rome), Sant'Eustachio Il Caffè and Sciascia Caffè 1919 (see Coffee), Pasticceria Regoli (Via dello Statuto 60, Esquilino). Any bar has them in the morning.",
             GF to "New Food Gluten Free at Ponte Sisto and La Pasticciera (Via Varese 43, near Termini) - both dedicated gluten-free bakeries."
         )
         PlaceEntry(
             "Bombolone",
             WHAT to "An Italian doughnut: fried, rolled in sugar and filled with custard (crema), Nutella or jam - eaten for breakfast or as a snack. " +
                 "Rome's own cousin is the maritozzo: a soft sweet bun split and filled with whipped cream.",
-            WHERE to "Most pastry shops (pasticcerie) and bars, best in the morning when fresh.",
+            WHERE to "Maritozzo: Pasticceria Regoli (Via dello Statuto 60, Esquilino, since 1916 - the benchmark maritozzo, counter only, no tables), Il Maritozzo Rosso (creative flavors), Il Maritozzaro (Trastevere), Roscioli Caffè. Bomboloni: most pastry shops and bars, best in the morning when fresh.",
             GF to "La Pasticciera near Termini - a 100% gluten-free bakery run by a celiac owner, with filled bomboloni (go in the morning before they sell out). Also Celiachiamo gluten-free shops."
         )
         PlaceEntry(
             "Sfogliatella",
             WHAT to "A Neapolitan shell-shaped pastry filled with ricotta, semolina and candied citrus. Two kinds: riccia (crisp, many thin crackly layers) and frolla (soft shortcrust).",
-            WHERE to "Neapolitan-style bars and pastry shops. Toraldo at Plebiscito (Neapolitan coffee roaster, see Coffee) is a good place to ask - not confirmed that it sells them.",
+            WHERE to "Pasticceria Regoli (Esquilino) and Pasticceria Barberini (Testaccio) are the names most often recommended; Roscioli Caffè also has them. Often sold out by the afternoon. Toraldo at Plebiscito (Neapolitan coffee roaster, see Coffee) is a good place to ask - not confirmed that it sells them.",
             GF to "Rarely made gluten free - ask at dedicated gluten-free bakeries (New Food, La Pasticciera)."
         )
         PlaceEntry(
@@ -112,7 +119,7 @@ fun RomeFoodScreen(onBack: () -> Unit) {
         PlaceEntry(
             "Lasagna",
             WHAT to "Baked layers of fresh egg pasta with ragù (meat sauce), béchamel and parmigiano. Originally from Emilia-Romagna, but common in Rome - a classic Sunday dish.",
-            WHERE to "Traditional trattorias; ready-made portions at Forno Ceralli near the Pantheon (see Forno and Rome Pizza).",
+            WHERE to "Ready-made portions at Forno Ceralli near the Pantheon (see Forno and Rome Pizza); in restaurants it is more often a Sunday or special dish - look for 'lasagna al forno' on the menu of trattorias.",
             GF to "Mama Eat (lasagna listed on its menus, e.g. Borgo Pio near the Vatican)."
         )
         PlaceEntry(
@@ -126,7 +133,7 @@ fun RomeFoodScreen(onBack: () -> Unit) {
         PlaceEntry(
             "Rigatoni con la pajata",
             WHAT to "Rigatoni in tomato sauce with pajata - the intestines of a milk-fed calf, cooked so the milk inside thickens like cheese. A dish of Testaccio's old slaughterhouse 'quinto quarto' (offal) tradition - for adventurous eaters.",
-            WHERE to "Old-style trattorias in Testaccio - not on every menu.",
+            WHERE to "Checchino dal 1887 (Testaccio, Via di Monte Testaccio 30 - five generations of the same family; small, book ahead), Da Cesare al Casaletto (Monteverde - not every day), Armando al Pantheon (only in season).",
             GF to "Ask - only with gluten-free pasta at places that make it."
         )
         PlaceEntry(
@@ -136,31 +143,47 @@ fun RomeFoodScreen(onBack: () -> Unit) {
             GF to "Ask for gluten-free pasta at Mama Eat or Pasta in Corso; the sauce itself is gluten free."
         )
         PlaceEntry(
+            "Gnocchi",
+            WHAT to "Soft little dumplings made of potato and flour, served with tomato sauce, ragù, butter and sage or cacio e pepe. " +
+                "Romans say 'giovedì gnocchi' (Thursday is gnocchi day): traditional trattorias make them on Thursdays, as part of the old Roman weekly menu (Friday fish or pasta e ceci, Saturday tripe). " +
+                "Different dish: gnocchi alla romana - baked discs of semolina with butter and parmesan, no potato.",
+            WHERE to "On Thursdays: Armando al Pantheon (Salita dei Crescenzi 31 - book weeks ahead), Felice a Testaccio (Via Mastro Giorgio 29), Sora Lella (Isola Tiberina), Da Cesare al Casaletto (Monteverde) and Da Enzo al 29 (Trastevere, no reservations). Call or check the day's menu - not guaranteed every week.",
+            GF to "Normal gnocchi contain wheat flour - not gluten free. Mama Eat (all gluten free) is the place to ask for them; gnocchi alla romana are made from semolina (wheat), also not gluten free."
+        )
+        PlaceEntry(
             "Pasta e ceci",
             WHAT to "A thick, home-style soup of small pasta and chickpeas with rosemary and garlic - traditionally eaten in Rome on Fridays.",
-            WHERE to "Traditional trattorias, especially on Fridays.",
+            WHERE to "Traditional trattorias, especially on Fridays (e.g. Armando al Pantheon); Da Corrado at the Testaccio Market (a market food stall, reported by a food blog). Ask whether it is made with meat stock if you need it vegetarian.",
             GF to "Chickpeas are gluten free - only with gluten-free pasta at places that make it."
         )
 
         GroupHeader("Other Roman Dishes")
         PlaceEntry(
+            "Salsiccia (Italian sausage)",
+            WHAT to "Fresh pork sausage - salsiccia is one sausage, salsicce is the plural. Coarsely ground, seasoned with salt and pepper (sometimes fennel seeds or chili), grilled or pan-cooked. " +
+                "Roman classics: salsicce e broccoletti or salsicce con la cicoria (with sautéed greens), sausage in pasta sauces, and pizza salsiccia e patate (sausage and potato) at pizza al taglio shops. " +
+                "Related: coppiette - thin strips of dried, spicy pork from the Castelli Romani, a snack with wine.",
+            WHERE to "Antica Norcineria Viola (Campo de' Fiori 43 - an old pork butcher; sausages, salami and coppiette), the Testaccio Market (Mercato di Testaccio) butchers, trattorias (look for 'salsicce alla griglia' or 'salsicce e broccoletti'), and pizza al taglio shops for the salsiccia e patate pizza.",
+            GF to "Plain fresh sausage is usually gluten free, but some contain fillers - in supermarkets look for 'senza glutine' on the pack; in restaurants ask. Pizza versions are not gluten free except at dedicated places."
+        )
+        PlaceEntry(
             "Polpette",
             WHAT to "Meatballs Roman-style, slow-cooked in tomato sauce (polpette al sugo) - a home-style trattoria main course, usually served without pasta. " +
                 "Note: 'polpetti' (with an i) means baby octopus (polpetti in umido) - a different dish.",
-            WHERE to "Traditional trattorias.",
+            WHERE to "Da Cesare al Casaletto (Monteverde - famous fried polpette di bollito, made from boiled meat), Flavio al Velavevodetto (Testaccio - polpette al sugo), and many home-style trattorias.",
             GF to "Polpette usually contain breadcrumbs, so they are NOT gluten free unless the place makes a special version - ask at gluten-free places such as Mama Eat."
         )
         PlaceEntry(
             "Carciofi alla romana (Roman artichokes)",
             WHAT to "Whole artichokes braised slowly with garlic, wild mint (mentuccia), parsley and olive oil - soft and tender. In season about November to April. " +
                 "Their Jewish cousin, carciofi alla giudia, is the whole artichoke deep-fried until crisp like a flower.",
-            WHERE to "Roman trattorias in season; for carciofi alla giudia, the Jewish Ghetto (e.g. Nonna Betta, Ba'Ghetto, Giggetto).",
+            WHERE to "In season at Armando al Pantheon, Felice a Testaccio and most Roman trattorias; for carciofi alla giudia, the Jewish Ghetto (e.g. Nonna Betta, Ba'Ghetto, Giggetto).",
             GF to "Naturally gluten free (no flour). For the fried giudia version ask whether the fryer is shared."
         )
         PlaceEntry(
             "Insalata caprese (Caprese salad)",
             WHAT to "Slices of tomato and fresh mozzarella (best is mozzarella di bufala) with basil and olive oil - the colors of the Italian flag. From the island of Capri, eaten all over Italy as a light lunch or starter.",
-            WHERE to "Almost every trattoria and café.",
+            WHERE to "Obicà Mozzarella Bar (a mozzarella-bar chain with central branches, e.g. near the Pantheon and Campo de' Fiori) for top buffalo mozzarella; otherwise almost every trattoria and café.",
             GF to "Naturally gluten free (just keep the bread on the side)."
         )
         PlaceEntry(

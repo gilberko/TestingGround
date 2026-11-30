@@ -14,7 +14,9 @@ import androidx.compose.ui.graphics.Color
 fun MainScreen(
     onOpenRome: () -> Unit,
     onOpenMilan: () -> Unit,
-    onOpenRideApps: () -> Unit
+    onOpenRideApps: () -> Unit,
+    onOpenRestaurantRules: () -> Unit,
+    onOpenMedical: () -> Unit
 ) {
     AppBackground {
         Scaffold(modifier = Modifier.fillMaxSize(), containerColor = Color.Transparent) { innerPadding ->
@@ -23,7 +25,9 @@ fun MainScreen(
                     items = listOf(
                         "Rome" to onOpenRome,
                         "Milan" to onOpenMilan,
-                        "Public Transportation Apps" to onOpenRideApps
+                        "Public Transportation Apps" to onOpenRideApps,
+                        "Coffee and Restaurants Rules" to onOpenRestaurantRules,
+                        "Medical" to onOpenMedical
                     ),
                     header = {
                         OverlayText("Italy Family Adventure", style = MaterialTheme.typography.headlineMedium, bold = true)
