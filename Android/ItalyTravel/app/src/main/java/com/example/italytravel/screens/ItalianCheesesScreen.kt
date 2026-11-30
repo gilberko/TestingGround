@@ -94,6 +94,16 @@ fun ItalianCheesesScreen(onBack: () -> Unit) {
             HEATED to "Asiago fresco melts well and stretches a bit; the aged one only softens.",
             DISHES to "Toasted sandwiches, polenta with melted cheese, pasta and potato gratins."
         )
+        PlaceEntry(
+            "Asiago Fresco (Asiago Pressato)",
+            MILK to "Whole cow's milk.",
+            REGION to "The Asiago plateau and nearby areas of Veneto and Trentino (Asiago DOP).",
+            TEXTURE to "Young (aged about 20-40 days), soft and springy, with many small irregular holes; thin elastic rind.",
+            TASTE to "Mild, sweet and milky with a light sour note - one of the gentlest Italian cheeses, liked by children.",
+            BEST to "Sandwiches and toast, salads, snacks; melting.",
+            HEATED to "Melts well and stretches a little.",
+            DISHES to "Toast (grilled ham-and-cheese sandwiches), polenta with melted Asiago, frico-style crisps, potato gratins."
+        )
 
         GroupHeader("Stretched-Curd Cheeses (Pasta Filata)")
         BodyText(
@@ -153,6 +163,16 @@ fun ItalianCheesesScreen(onBack: () -> Unit) {
             DISHES to "Provolone alla piastra (grilled), baked pasta, panini, provola/provolone in Neapolitan cooking."
         )
         PlaceEntry(
+            "Provolone Dolce",
+            MILK to "Cow's milk.",
+            REGION to "Mostly the Po Valley (as Provolone Valpadana DOP) and southern Italy.",
+            TEXTURE to "Semi-hard stretched curd, smooth and slightly elastic; aged from about 10 days to 2-3 months; waxed rind.",
+            TASTE to "Mild, buttery and delicate - made with calf rennet (the sharp 'piccante' uses kid or lamb rennet and ages longer).",
+            BEST to "Sandwiches, cheese plates for children, cooking.",
+            HEATED to "Melts and strings very well.",
+            DISHES to "Panini with salami or ham, provolone alla piastra (grilled), baked pasta, stuffed peppers."
+        )
+        PlaceEntry(
             "Provolone Valpadana DOP",
             MILK to "Whole cow's milk (raw, thermized or pasteurized).",
             REGION to "The Po Valley (Pianura Padana): Lombardy, Veneto, Emilia-Romagna and the province of Trento.",
@@ -195,6 +215,36 @@ fun ItalianCheesesScreen(onBack: () -> Unit) {
             DISHES to "Crostata di ricotta e visciole (Roman-Jewish tart, see Local Food), cornetti and fried pastries filled with ricotta, pasta with ricotta and pecorino, carciofi with ricotta."
         )
         PlaceEntry(
+            "Ricotta Salata",
+            MILK to "Sheep's-milk ricotta (whey), pressed, salted and dried.",
+            REGION to "Southern Italy and the islands - Sicily, Sardinia, Apulia, Calabria.",
+            TEXTURE to "Firm, dry and crumbly; aged about 1-3 months. Very different from fresh ricotta.",
+            TASTE to "Salty, milky and mildly tangy.",
+            BEST to "Grating or crumbling over pasta and salads.",
+            HEATED to "Doesn't melt - it keeps its shape and just softens.",
+            DISHES to "Pasta alla Norma (Sicilian pasta with fried eggplant, tomato and grated ricotta salata), salads with tomatoes and olives."
+        )
+        PlaceEntry(
+            "Primo Sale",
+            MILK to "Usually sheep's milk (especially in Sicily and Sardinia); also cow's or mixed milk elsewhere.",
+            REGION to "Southern Italy and the islands, especially Sicily; made all over Italy.",
+            TEXTURE to "A very young cheese - 'primo sale' means 'first salting': sold just days old, soft, moist and springy, no rind.",
+            TASTE to "Fresh, delicate and milky, lightly salty. Often flavored with black peppercorns, chili, walnuts, basil or pistachio.",
+            BEST to "Antipasto, salads, sandwiches; a gentle cheese for children.",
+            HEATED to "Softens and can be grilled or fried in slices; doesn't stretch.",
+            DISHES to "Antipasto plates, grilled primo sale, salads with tomatoes; if left to age it becomes a pecorino (e.g. Sicilian Pecorino)."
+        )
+        PlaceEntry(
+            "Pecorino Fresco",
+            MILK to "Sheep's milk.",
+            REGION to "All over central and southern Italy - e.g. Pecorino Toscano fresco (Tuscany), and young pecorino from Lazio, Sardinia and Sicily.",
+            TEXTURE to "Young pecorino (from about 3 weeks to 2 months): soft-to-semi-firm, smooth, with a thin rind.",
+            TASTE to "Mild, sweet and milky with a light sheep's-milk aroma - far gentler and less salty than aged Pecorino Romano.",
+            BEST to "Eating as a table cheese - with fresh fava beans, pears, honey or bread.",
+            HEATED to "Softens and melts gently, a little stringy; not used much for cooking.",
+            DISHES to "Fave e pecorino (raw fava beans with pecorino - the Roman picnic on 1 May), pecorino with pears and honey."
+        )
+        PlaceEntry(
             "Mascarpone",
             MILK to "Cow's cream, thickened with an acid (usually citric acid) - technically a 'cream cheese' more than a cheese.",
             REGION to "Lombardy (around Lodi and Milan).",
@@ -226,6 +276,16 @@ fun ItalianCheesesScreen(onBack: () -> Unit) {
         )
 
         GroupHeader("Soft, Washed-Rind and Blue Cheeses (Lombardy)")
+        PlaceEntry(
+            "Bel Paese",
+            MILK to "Cow's milk.",
+            REGION to "Lombardy - created in 1906 by Egidio Galbani (Melzo, near Milan); it is a brand name, made by Galbani.",
+            TEXTURE to "Soft, smooth and creamy-elastic; aged only a few weeks.",
+            TASTE to "Very mild, buttery and milky - a popular family cheese.",
+            BEST to "Sandwiches, children's snacks, melting.",
+            HEATED to "Melts very well, slightly stringy - sometimes used instead of mozzarella.",
+            DISHES to "Toast and panini, pizza, gratins. The name ('the beautiful country') comes from a 19th-century book by Antonio Stoppani shown on the old labels."
+        )
         PlaceEntry(
             "Gorgonzola DOP",
             MILK to "Cow's milk.",
@@ -289,7 +349,17 @@ fun ItalianCheesesScreen(onBack: () -> Unit) {
             DISHES to "Eaten with local bread and wine; grated aged marzolina on pasta. Hard to find - look in Lazio farmers' markets and cheese shops."
         )
 
-        GroupHeader("Alpine Cheeses (Lombardy and Veneto)")
+        GroupHeader("Alpine Cheeses (Valle d'Aosta, Lombardy and Veneto)")
+        PlaceEntry(
+            "Fontina DOP",
+            MILK to "Whole raw cow's milk from a single milking (mostly Valdostana cows).",
+            REGION to "Valle d'Aosta - the small alpine region in north-west Italy, by Mont Blanc.",
+            TEXTURE to "Semi-soft, smooth and elastic with a few small holes; thin brown rind; aged at least about 3 months.",
+            TASTE to "Sweet, buttery and nutty, more intense when aged.",
+            BEST to "Melting - one of Italy's best melting cheeses; also a table cheese.",
+            HEATED to "Melts smoothly into a creamy, slightly stringy cheese sauce.",
+            DISHES to "Fonduta valdostana (Italian cheese fondue with egg yolk), polenta concia (polenta with melted fontina and butter), crespelle alla valdostana, risotto."
+        )
         PlaceEntry(
             "Valtellina Casera DOP",
             MILK to "Cow's milk, partly skimmed.",

@@ -249,4 +249,10 @@ val placePhotos: Map<String, Photo> = mapOf(
     "Bagòss" to Photo(R.drawable.cheese_bagoss, "A wheel of Bagòss. Photo: Sistoiv, CC BY-SA 3.0, via Wikimedia Commons"),
     "Formaggella di Tremosine" to Photo(R.drawable.cheese_tremosine, "Tremosine sul Garda on its cliff above Lake Garda, home of the Formaggella. Photo: Ximonic (Simo Räsänen), CC BY-SA 4.0, via Wikimedia Commons"),
     "Monte Veronese DOP" to Photo(R.drawable.cheese_monte_veronese, "Monte Veronese DOP. Photo: La Casara Caseificio from ronca', Verona, CC BY 2.0, via Wikimedia Commons"),
+    "Asiago Fresco (Asiago Pressato)" to Photo(R.drawable.cheese_asiago_fresco, "A wedge of young Asiago. Photo: Vonvon, CC BY-SA 3.0, via Wikimedia Commons"),
+    "Fontina DOP" to Photo(R.drawable.cheese_fontina, "Fontina DOP wheels. Photo: Luigi Chiesa, CC BY 3.0, via Wikimedia Commons"),
+    "Provolone Dolce" to Photo(R.drawable.cheese_prov_dolce, "Provolone dolce, close up. Photo: Wikimedia Commons user, CC BY-SA 3.0, via Wikimedia Commons"),
+    "Ricotta Salata" to Photo(R.drawable.cheese_ricotta_salata, "Ricotta salata at the Syracuse market, Sicily. Photo: Joy, CC BY 2.0, via Wikimedia Commons"),
+    "Primo Sale" to Photo(R.drawable.cheese_primosale, "Primo sale with chili. Photo: 8w9d, CC0, via Wikimedia Commons"),
+    "Pecorino Fresco" to Photo(R.drawable.cheese_pec_fresco, "Pecorino fresco. Photo: See-ming Lee from Hong Kong SAR, China, CC BY-SA 2.0, via Wikimedia Commons"),
 )
