@@ -255,4 +255,13 @@ val placePhotos: Map<String, Photo> = mapOf(
     "Ricotta Salata" to Photo(R.drawable.cheese_ricotta_salata, "Ricotta salata at the Syracuse market, Sicily. Photo: Joy, CC BY 2.0, via Wikimedia Commons"),
     "Primo Sale" to Photo(R.drawable.cheese_primosale, "Primo sale with chili. Photo: 8w9d, CC0, via Wikimedia Commons"),
     "Pecorino Fresco" to Photo(R.drawable.cheese_pec_fresco, "Pecorino fresco. Photo: See-ming Lee from Hong Kong SAR, China, CC BY-SA 2.0, via Wikimedia Commons"),
+    "Maritozzo" to Photo(R.drawable.food_maritozzo, "Maritozzo con panna. Photo: Giacomo Alessandroni, CC BY-SA 4.0, via Wikimedia Commons"),
+    "Vitello tonnato" to Photo(R.drawable.food_vitello_tonnato, "Vitello tonnato with caper berries. Photo: cyclonebill, CC BY-SA 2.0, via Wikimedia Commons"),
+    "Romaest" to Photo(R.drawable.mall_romaest, "Romaest shopping center and its parking. Photo: Nicholas Frisardi, CC BY-SA 3.0, via Wikimedia Commons"),
+    "Basilica di Santa Maria in Aracoeli" to Photo(R.drawable.attr_aracoeli, "The 124 Aracoeli steps (left) and Michelangelo's gentler Cordonata ramp (right). Photo: Falk2, CC BY-SA 4.0, via Wikimedia Commons"),
+    "Villa Borghese" to Photo(R.drawable.park_borghese, "The lake and the Temple of Aesculapius in Villa Borghese. Photo: Krzysztof Golik, CC BY-SA 4.0, via Wikimedia Commons"),
+    "Villa Doria Pamphilj" to Photo(R.drawable.park_pamphilj, "A playground in Villa Doria Pamphilj. Photo: Notafly, public domain, via Wikimedia Commons"),
+    "Villa Ada Savoia" to Photo(R.drawable.park_ada, "The lake in Villa Ada. Photo: Archeologo, public domain, via Wikimedia Commons"),
+    "Luneur Park" to Photo(R.drawable.park_luneur, "The Ferris wheel at Luneur Park. Photo: CAPTAIN RAJU, CC BY-SA 4.0, via Wikimedia Commons"),
+    "Parco \"Tutti Insieme\" (Parco della Mistica)" to Photo(R.drawable.park_tutti_insieme, "A drinking fountain in Parco Tutti Insieme (no free photo of the playground found). Photo: Dieterdreist, CC BY-SA 4.0, via Wikimedia Commons"),
 )

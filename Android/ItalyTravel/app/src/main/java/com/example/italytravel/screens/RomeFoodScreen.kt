@@ -46,9 +46,17 @@ fun RomeFoodScreen(onBack: () -> Unit) {
         PlaceEntry(
             "Bombolone",
             WHAT to "An Italian doughnut: fried, rolled in sugar and filled with custard (crema), Nutella or jam - eaten for breakfast or as a snack. " +
-                "Rome's own cousin is the maritozzo: a soft sweet bun split and filled with whipped cream.",
-            WHERE to "Maritozzo: Pasticceria Regoli (Via dello Statuto 60, Esquilino, since 1916 - the benchmark maritozzo, counter only, no tables), Il Maritozzo Rosso (creative flavors), Il Maritozzaro (Trastevere), Roscioli Caffè. Bomboloni: most pastry shops and bars, best in the morning when fresh.",
+                "Rome's own cream-filled bun is the maritozzo - see below.",
+            WHERE to "Most pastry shops and bars, best in the morning when fresh.",
             GF to "La Pasticciera near Termini - a 100% gluten-free bakery run by a celiac owner, with filled bomboloni (go in the morning before they sell out). Also Celiachiamo gluten-free shops."
+        )
+        PlaceEntry(
+            "Maritozzo",
+            WHAT to "Rome's signature breakfast pastry: a soft, slightly sweet brioche-like bun, split open and stuffed with a big layer of whipped cream (panna), dusted with powdered sugar. " +
+                "Eaten in the morning with a cappuccino. Sweet buns like it go back to ancient Rome; a popular story (a legend, not proven) says young men once hid an engagement ring inside one for their fiancée - the name is said to come from 'marito' (husband). " +
+                "Today there are also savory maritozzi (filled with e.g. mortadella or cacio e pepe cream) and Lent versions with raisins and pine nuts.",
+            WHERE to "Pasticceria Regoli (Via dello Statuto 60, Esquilino, since 1916 - the benchmark maritozzo, counter only, no tables), Il Maritozzo Rosso (creative and savory flavors), Il Maritozzaro (Trastevere), Roscioli Caffè (Piazza Benedetto Cairoli 16). Most Roman bars have them in the morning; they sell out by late morning.",
+            GF to "Not usually gluten free. Ask at the dedicated gluten-free bakeries (La Pasticciera near Termini, New Food at Ponte Sisto) - they sometimes make one, but do not assume it is available."
         )
         PlaceEntry(
             "Sfogliatella",
@@ -185,6 +193,13 @@ fun RomeFoodScreen(onBack: () -> Unit) {
             WHAT to "Slices of tomato and fresh mozzarella (best is mozzarella di bufala) with basil and olive oil - the colors of the Italian flag. From the island of Capri, eaten all over Italy as a light lunch or starter.",
             WHERE to "Obicà Mozzarella Bar (a mozzarella-bar chain with central branches, e.g. near the Pantheon and Campo de' Fiori) for top buffalo mozzarella; otherwise almost every trattoria and café.",
             GF to "Naturally gluten free (just keep the bread on the side)."
+        )
+        PlaceEntry(
+            "Vitello tonnato",
+            WHAT to "Not a Roman dish - it comes from Piedmont (Turin, north Italy), but it is on many Roman menus, especially in summer. " +
+                "Cold, thinly sliced veal (vitello), slow-cooked and covered with a creamy sauce made of tuna (tonno), anchovies, capers and mayonnaise or egg yolk, served as a starter (antipasto), often with caper berries on top.",
+            WHERE to "Wine bars (enoteche) and trattorias, mostly from late spring to September - look for it among the antipasti and check the current menu. Also sold by weight at good delis (gastronomie) and in supermarket deli counters.",
+            GF to "The classic recipe is naturally gluten free (no flour or bread), but some cooks thicken the sauce or use ready-made mayonnaise - ask."
         )
         PlaceEntry(
             "Pecorino Romano",

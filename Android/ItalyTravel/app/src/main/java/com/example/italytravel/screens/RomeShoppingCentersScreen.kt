@@ -64,13 +64,69 @@ fun RomeShoppingCentersScreen(onBack: () -> Unit) {
         StoreCheck("OVS", false, "not in the store lists")
         StoreCheck("Legami", true, "official Legami store list, 10:00-21:00")
         StoreCheck("Deichmann", true, "listed in a store directory (older source) - check")
-        StoreCheck("Normal", false, "Normal's Rome stores are at RomaEst and Porta di Roma")
+        StoreCheck("Normal", false, "Normal's Rome stores are at Romaest and Porta di Roma")
         StoreCheck("Zara", true, "official Zara store list, 10:00-21:00")
         StoreCheck("Media Markt (MediaWorld)", false, "the big electronics store here is Unieuro")
         HorizontalDivider()
 
+        GroupHeader("Romaest")
+        placePhotos["Romaest"]?.let { PlacePhoto(it, "Romaest") }
+        LabeledText("Region in Rome", "Lunghezza / Ponte di Nona, far east Rome, just outside the GRA ring road near the A24 motorway.")
+        LabeledText("Address", "Via Collatina 858.")
+        LabeledText(
+            "Getting there",
+            "No metro. Train FL2 (from Roma Tiburtina towards Tivoli) to Ponte di Nona, the nearest station (check the walking route on a map); or buses 055, 314 or 075 (check Moovit or Google Maps). " +
+                "By car (the easiest way): A24 or A1 motorway, exit Ponte di Nona; large free parking."
+        )
+        LabeledText(
+            "How big",
+            "One of the biggest malls in Rome: about 210-250 shops, bars and restaurants (the number varies by source) plus a hypermarket and a large multiplex cinema."
+        )
+        LabeledText("Food court", "Yes - many bars and restaurants.")
+        LabeledText(
+            "Hours",
+            "Every day, about 10:00-21:00 for shops, hypermarket about 8:00-22:00 (official FAQ); another page of the official site says 10:00-22:00 - check romaest.klepierre.it before going."
+        )
+        LabeledText("Weekends and holidays", "Open Saturday and Sunday, and on most public holidays.")
+        LabeledText("New or old", "Modern (opened around 2007); run by Klépierre, the same company as Porta di Roma.")
+        SectionHeader("Stores at Romaest")
+        StoreCheck("OVS", true, "official store directory (also OVS Kids)")
+        StoreCheck("Legami", true, "official store directory")
+        StoreCheck("Deichmann", null, "not found in the store directory - check")
+        StoreCheck("Normal", true, "official store directory")
+        StoreCheck("Zara", true, "official store directory")
+        StoreCheck("Media Markt (MediaWorld)", true, "official store directory")
+        HorizontalDivider()
+
+        GroupHeader("Maximo Shopping Center")
+        placePhotos["Maximo Shopping Center"]?.let { PlacePhoto(it, "Maximo Shopping Center") }
+        LabeledText("Region in Rome", "Laurentino, south Rome, near the GRA ring road (Via Laurentina).")
+        LabeledText("Address", "Via Laurentina 865.")
+        LabeledText(
+            "Getting there",
+            "Metro B to Laurentina (end of the line), then bus 72 or 74 for about 6 stops to Laurentina/Silone, then about 5 minutes on foot. By car: GRA exit Laurentina, large parking."
+        )
+        LabeledText(
+            "How big",
+            "Big and modern: about 160-180 shops (sources differ) and 30-40 bars and restaurants, plus a multiplex cinema and a gym. " +
+                "Its biggest store is Rome's first Primark (about 6,700 m2). Also H&M, Decathlon, Euronics (electronics), La Feltrinelli, R-Store (Apple reseller), JD Sports, Foot Locker, Mango, Pandora, Maisons du Monde."
+        )
+        LabeledText("Food court", "Yes - a large food area with Italian and international restaurants.")
+        LabeledText("Hours", "Open every day; current hours are on maximoshopping.it (no reliable current hours found - check before going).")
+        LabeledText("Weekends and holidays", "Open Saturday and Sunday; check the site for Christmas / New Year.")
+        LabeledText("New or old", "The newest of the big Rome malls - opened in November 2020.")
+        SectionHeader("Stores at Maximo")
+        StoreCheck("Primark", true, "Rome's first Primark, the mall's anchor store")
+        StoreCheck("OVS", true, "in the store lists")
+        StoreCheck("Legami", true, "listed on the official Maximo site")
+        StoreCheck("Deichmann", null, "not found in the store lists - check")
+        StoreCheck("Normal", null, "not found in the store lists - check")
+        StoreCheck("Zara", null, "not confirmed - check")
+        StoreCheck("Media Markt (MediaWorld)", null, "not found; the electronics store here is Euronics")
+        HorizontalDivider()
+
         BodyText(
-            "Shops open and close - before a special trip, check the mall's own store directory (euroma2.it/negozi, porta-di-roma.klepierre.it)."
+            "Shops open and close - before a special trip, check the mall's own store directory (euroma2.it/negozi, porta-di-roma.klepierre.it, romaest.klepierre.it/negozi, maximoshopping.it)."
         )
     }
 }

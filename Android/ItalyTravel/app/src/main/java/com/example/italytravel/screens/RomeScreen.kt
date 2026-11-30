@@ -6,6 +6,7 @@ import androidx.compose.runtime.Composable
 fun RomeScreen(
     onBack: () -> Unit,
     onOpenNature: () -> Unit,
+    onOpenParks: () -> Unit,
     onOpenFoodRelated: () -> Unit,
     onOpenShopping: () -> Unit,
     onOpenShoppingCenters: () -> Unit,
@@ -20,6 +21,7 @@ fun RomeScreen(
         onBack = onBack,
         items = listOf(
             "Nature And Day Trips" to onOpenNature,
+            "Parks and Playgrounds" to onOpenParks,
             "Food Related" to onOpenFoodRelated,
             "Shopping" to onOpenShopping,
             "Shopping Centers" to onOpenShoppingCenters,

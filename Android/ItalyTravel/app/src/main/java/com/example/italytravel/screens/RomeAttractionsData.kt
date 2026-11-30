@@ -427,6 +427,21 @@ val romeAttractions: List<Attraction> = listOf(
                 BOOK to "No for the square and terraces; the panoramic lift can be booked online.",
                 PRICES to "Square and terraces free; the panoramic lift is paid (check the official Vittoriano / VIVE site for the current price).",
                 HOW_TO_BOOK to "Lift tickets on the official Vittoriano (VIVE) site or at the monument."
+            ),
+            place(
+                "Basilica di Santa Maria in Aracoeli",
+                WHERE to "On top of the Capitoline Hill, right next to the Vittoriano (on its left side when you face it from Piazza Venezia). Address: Scala dell'Arce Capitolina 12.",
+                GETTING_THERE to "From Piazza Venezia walk 3-5 minutes to Piazza d'Aracoeli at the foot of the hill. " +
+                    "THE MANY STEPS: the church sits at the top of a long, steep marble staircase of 124 steps (the Scalinata dell'Aracoeli), built in 1348 as a vow to the Virgin Mary to end the Black Death plague; the marble probably came from an ancient Roman temple (the Temple of Serapis on the Quirinal). " +
+                    "Right next to it is a different, much gentler stair-ramp - Michelangelo's Cordonata, with its wide, shallow steps - which leads up to the Campidoglio square (Capitoline Museums). " +
+                    "Easier way for kids and strollers: go up the Cordonata, then enter the church from its side door on the Campidoglio side (a much shorter flight of stairs on the left, behind the Palazzo Nuovo of the Capitoline Museums) - far easier than the 124 steps.",
+                WHAT_TO_DO to "A 13th-century Franciscan church on the highest point of the Capitoline Hill. Legend says the Sibyl showed Emperor Augustus a vision of the Virgin and Child here - 'Ara Coeli' means 'altar of heaven'. " +
+                    "Inside: a beautiful medieval Cosmatesque marble floor, a golden coffered ceiling, ancient Roman columns, and Pinturicchio's frescoes of San Bernardino (first chapel on the right). " +
+                    "It is famous for the Santo Bambino, a statue of the Christ Child - the original was stolen in 1994 and a copy is shown today - and at Christmas for its nativity scene, where children recite little poems. " +
+                    "From the top of the steps there is a great view over Piazza Venezia.",
+                HOURS to "Open daily. Hours vary by source: about 7:00-19:00 (Turismo Roma) or 9:00-12:30 and 15:00-18:30 (other guides) - check before going; avoid Mass times.",
+                BOOK to "No.",
+                PRICES to CHURCH_RULES
             )
         )
     ),

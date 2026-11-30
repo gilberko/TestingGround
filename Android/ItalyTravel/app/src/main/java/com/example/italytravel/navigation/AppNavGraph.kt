@@ -30,6 +30,7 @@ import com.example.italytravel.screens.RestaurantRulesScreen
 import com.example.italytravel.screens.MedicalScreen
 import com.example.italytravel.screens.ItalianCheesesScreen
 import com.example.italytravel.screens.RomeOpticStoresScreen
+import com.example.italytravel.screens.RomeParksScreen
 import com.example.italytravel.screens.RomeShoppingCentersScreen
 import com.example.italytravel.screens.RomeShoppingScreen
 import com.example.italytravel.screens.SplashScreen
@@ -48,6 +49,7 @@ sealed class Screen(val route: String) {
     data object Medical : Screen("medical")
     data object Cheeses : Screen("italian_cheeses")
     data object RomeOpticStores : Screen("rome_optic_stores")
+    data object RomeParks : Screen("rome_parks")
     data object RomeNature : Screen("rome_nature_day_trips")
     data object RomeCoffee : Screen("rome_coffee")
     data object RomeFood : Screen("rome_food")
@@ -125,6 +127,7 @@ fun AppNavGraph(navController: NavHostController) {
             RomeScreen(
                 onBack = back,
                 onOpenNature = go(Screen.RomeNature),
+                onOpenParks = go(Screen.RomeParks),
                 onOpenFoodRelated = go(Screen.RomeFoodRelated),
                 onOpenShopping = go(Screen.RomeShopping),
                 onOpenShoppingCenters = go(Screen.RomeShoppingCenters),
@@ -151,6 +154,7 @@ fun AppNavGraph(navController: NavHostController) {
         composable(Screen.Medical.route) { MedicalScreen(onBack = back) }
         composable(Screen.Cheeses.route) { ItalianCheesesScreen(onBack = back) }
         composable(Screen.RomeOpticStores.route) { RomeOpticStoresScreen(onBack = back) }
+        composable(Screen.RomeParks.route) { RomeParksScreen(onBack = back) }
         composable(Screen.RomeNature.route) {
             RomeDayTripsScreen(
                 onBack = back,
