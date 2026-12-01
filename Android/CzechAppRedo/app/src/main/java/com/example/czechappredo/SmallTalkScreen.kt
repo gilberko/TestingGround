@@ -148,6 +148,53 @@ fun SmallTalkScreen(navController: NavController) {
             STKRow("Je mi 25 let.", "I am 25 years old.")
             STKRow("Je vám 50 let?", "Are you 50 years old?", "formal")
 
+            // ── Opinions, Feelings and Wishes ─────────────────────────────
+            STKSection("Opinions, Feelings and Wishes")
+            STKRow("Zdá se mi, že ...", "It seems to me that ...", "zdát se = to seem; mi = to me (dative). Example: Zdá se mi, že bude pršet. = It seems to me it's going to rain.")
+            STKRow("Přijde mi, že ...", "It seems to me that ... / I feel like ...", "colloquial, very common in speech; lit. 'it comes to me that'")
+            STKRow("Mám dojem, že ...", "I have the impression that ...", "dojem = impression")
+            STKRow("Podařilo se mi ...", "I managed to ...", "+ infinitive; lit. 'it succeeded for me'. Example: Podařilo se mi najít byt. = I managed to find a flat.")
+            STKRow("Zvládl jsem to. / Zvládla jsem to.", "I managed it. / I made it.", "man / woman; zvládnout = to cope with, to manage")
+            STKRow("Co byste chtěl? / Co byste chtěla?", "What would you like?", "formal, to a man / to a woman")
+            STKRow("Co bys chtěl? / Co bys chtěla?", "What would you like?", "informal; in a restaurant the usual question is Co si dáte? (see At a Restaurant)")
+            STKRow("Chtěl bych ... / Chtěla bych ...", "I would like ...", "man / woman; + accusative or infinitive. Chtěl bych kávu. = I'd like a coffee.")
+            STKRow("Prosil bych ... / Prosila bych ...", "I would like ... (please)", "extra polite, typical when ordering or asking for something")
+            STKRow("Je mi dobře. / Cítím se dobře.", "I feel ok. / I feel fine.", "je mi = it is to me (dative); cítit se = to feel")
+            STKRow("Jde to.", "It's ok. / Not bad.", "casual answer to 'How are you?' — lit. 'it goes'")
+            STKRow("Není mi moc dobře.", "I don't feel so good.", "lit. 'it isn't very well to me'")
+            STKRow("Necítím se moc dobře.", "I don't feel very well.")
+            STKRow("Nejsem si jistý. / Nejsem si jistá.", "I'm not sure.", "man / woman; jistý = sure, certain")
+            STKRow("Jsi si jistý? / Jsi si jistá?", "Are you sure?", "informal, to a man / to a woman")
+            STKRow("Jste si jistý? / Jste si jistá?", "Are you sure?", "formal; to a group: Jste si jistí?")
+
+            // ── Reactions ─────────────────────────────────────────────────
+            STKSection("Reactions: Agreeing and Disagreeing")
+            STKRow("určitě / rozhodně", "definitely", "rozhodně is stronger, 'decidedly'")
+            STKRow("Opravdu? / Fakt?", "Really?", "fakt = colloquial")
+            STKRow("Vážně? / To myslíš vážně?", "Seriously? / Are you serious?", "vážně = seriously; formal: To myslíte vážně?")
+            STKRow("samozřejmě / jasně", "of course", "jasně = colloquial, lit. 'clearly'")
+            STKRow("jistě / určitě", "for sure", "also stoprocentně = a hundred percent (colloquial)")
+            STKRow("vůbec ne", "not at all", "vůbec = at all")
+            STKRow("Není zač. / Rádo se stalo. / Prosím.", "You're welcome.", "není zač = don't mention it; rádo se stalo = my pleasure (lit. 'it happened gladly'); prosím = the shortest reply to Děkuji")
+            STKRow("naprosto / absolutně", "absolutely", "Naprosto souhlasím. = I absolutely agree.")
+            STKRow("přirozeně", "naturally", "as in 'of course': Přirozeně. = Naturally.")
+            STKRow("překvapivě", "surprisingly", "Bylo to překvapivě levné. = It was surprisingly cheap.")
+            STKRow("To je špatně. / To není pravda.", "That's wrong. / That's not true.", "špatně = wrong, badly")
+            STKRow("To je správně. / Správně.", "That's correct. / Correct.")
+            STKRow("Přesně. / Přesně tak.", "Exactly. / Exactly so.")
+
+            // ── How Often ─────────────────────────────────────────────────
+            STKSection("How Often")
+            STKRow("obvykle / většinou / zpravidla", "usually", "většinou = mostly; zpravidla = as a rule (more formal)")
+            STKRow("zřídka / málokdy", "rarely", "málokdy is more common in speech")
+
+            // ── Goodbye For Now ───────────────────────────────────────────
+            STKSection("Saying Goodbye For Now")
+            STKRow("Brzy na viděnou. / Uvidíme se brzy.", "See you soon.", "brzy = soon")
+            STKRow("Ozvu se později.", "I'll get in touch later. / I'll talk to you later.", "ozvat se = to get in touch, to call or write back")
+            STKRow("Promluvíme si později.", "We'll talk later.")
+            STKRow("Zavolám ti později.", "I'll call you later.", "formal: Zavolám vám později.")
+
             // ── Common Phrases ────────────────────────────────────────────
             STKSection("Common Phrases")
             STKRow("mám rád", "I like (said by a man)", "literally 'I have gladly'; rád is the masculine form")

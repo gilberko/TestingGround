@@ -15,8 +15,8 @@ android {
         applicationId = "com.example.czechappredo"
         minSdk = 34
         targetSdk = 36
-        versionCode = 43
-        versionName = "1.42"
+        versionCode = 44
+        versionName = "1.43"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
