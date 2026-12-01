@@ -241,6 +241,13 @@ fun GreetingsScreen() {
         GrBodyText("آسفة — asife — Sorry (f)")
         GrBodyText("مش مشكلة — mish mushkile — No worries / No problem")
 
+        GrSectionHeader("When Someone Sneezes")
+        GrBodyText("صحّة — Sa77a — Bless you!  (lit. health; the everyday, non-religious reply)")
+        GrBodyText("يرحمكم الله — yar7amkom Allah — Bless you  (lit. may God have mercy on you; Pal. yir7amkum Allah, Leb. yer7amkon Alla)")
+        GrBodyText("  To one man also: يرحمك الله — yar7amak Allah;  to a woman: yar7amik Allah. The plural -kom is polite and is used for one person too.")
+        GrBodyText("  The full exchange: the sneezer says الحمد لله — el-7amdilla;  the other person says yar7amkom Allah;  the sneezer replies يهديكم الله — yahdiikum Allah (may God guide you) or yar7amna w yar7amkom (may He have mercy on us and you).")
+        GrBodyText("  Don't confuse with صحتين — Sa7tein — bon appétit (said about eating and drinking).")
+
         Spacer(modifier = Modifier.height(24.dp))
     }
 }

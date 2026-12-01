@@ -95,6 +95,8 @@ import com.example.arabicapp.screens.DirectionsExamplesScreen
 import com.example.arabicapp.screens.PrepositionsExamplesScreen
 import com.example.arabicapp.screens.WorkOfficeScreen
 import com.example.arabicapp.screens.ThisThatHereThereScreen
+import com.example.arabicapp.screens.QuickPrepositionsScreen
+import com.example.arabicapp.screens.OtherPronounsScreen
 import com.example.arabicapp.screens.AdjectivesAdverbsOverviewScreen
 import com.example.arabicapp.screens.WeatherScreen
 import com.example.arabicapp.screens.VerbFormsScreen
@@ -341,7 +343,7 @@ fun AppNavigation() {
             }
         }
         composable("prepositions") {
-            ScreenWithBackButton(title = "Prepositions and Conjunctions", onBack = { navController.popBackStack() }) {
+            ScreenWithBackButton(title = "Prepositions - Expanded", onBack = { navController.popBackStack() }) {
                 PrepositionsScreen()
             }
         }
@@ -542,6 +544,16 @@ fun AppNavigation() {
         composable("il_article") {
             ScreenWithBackButton(title = "il — The Definite Article", onBack = { navController.popBackStack() }) {
                 IlArticleScreen()
+            }
+        }
+        composable("quick_prepositions") {
+            ScreenWithBackButton(title = "Quick Introduction to Prepositions", onBack = { navController.popBackStack() }) {
+                QuickPrepositionsScreen()
+            }
+        }
+        composable("other_pronouns") {
+            ScreenWithBackButton(title = "Other Pronouns", onBack = { navController.popBackStack() }) {
+                OtherPronounsScreen()
             }
         }
         composable("this_that_here_there") {

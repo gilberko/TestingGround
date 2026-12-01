@@ -45,6 +45,10 @@ fun NegationScreen() {
         Spacer(modifier = Modifier.height(8.dp))
         NegBodyText("مش (mish) can also appear at the end for emphasis:")
         NegBodyText("• هاد صح مش — had sa7 mish — this is correct, isn't it? (tag question)")
+        Spacer(modifier = Modifier.height(8.dp))
+        NegBodyText("**Variations of mish:**")
+        NegBodyText("• **mesh** — the same word مش, just spelled with e. Common in Lebanese arabizi (and Egyptian). Your teacher's spelling: ana mesh ta3baane (I'm not tired, f).")
+        NegBodyText("• **مو — mu / muu** — Syrian (Damascus), also Iraqi and Gulf; some Lebanese use it too. Works exactly like mish (before nouns, adjectives, places): ana mu ta3baan — I'm not tired · hayda mu ktaabi — this isn't my book · mu hon — not here.")
 
         NegSectionHeader("Negating Verbs — the ما...ش (ma...sh) Circumfix")
         NegBodyText("In Palestinian Arabic, verbs are negated using a two-part circumfix: ما (ma) before the verb and ش (-sh) attached at the end.")
@@ -64,7 +68,36 @@ fun NegationScreen() {
         NegBodyText("• شفت (shift, I saw) → ما شفتش (ma shiftish) — I didn't see")
         NegBodyText("• جيت (jiit, you came) → ما جيتش (ma jiitish) — you didn't come")
         Spacer(modifier = Modifier.height(8.dp))
-        NegBodyText("Note: ما alone (without ش) is also heard, especially in more formal or older speech, but the ما...ش circumfix is the standard colloquial form in Palestinian Arabic.")
+        NegBodyText("Note: the ما...ش circumfix is the standard colloquial form in Palestinian (and Jordanian) Arabic. ما alone is normal in Lebanese and Syrian — see the next section.")
+
+        NegSectionHeader("Lebanese and Syrian: ma Without -sh")
+        NegBodyText("Yes — what your teacher does is the norm in Lebanese (Beirut and most of Lebanon) and Syrian: just **ما ma** + the regular verb, no ش at the end. The -sh ending is Palestinian/Jordanian (also heard in some southern and rural Lebanese areas).")
+        Spacer(modifier = Modifier.height(4.dp))
+        NegBodyText("Pattern (Lebanese/Syrian): ما (ma) + verb")
+        Spacer(modifier = Modifier.height(8.dp))
+        NegBodyText("Palestinian → Lebanese:")
+        NegBodyText("• ma ba3refsh → **ما بعرف — ma ba3ref** — I don't know")
+        NegBodyText("• ma baddish → **ما بدّي — ma baddi** — I don't want")
+        NegBodyText("• ma fhimtish → **ما فهمت — ma fhemet** — I didn't understand")
+        NegBodyText("• ma akalsh → **ما أكل — ma 2akal** — he didn't eat")
+        NegBodyText("• ma shuftish → **ما شفت — ma shefet** — I didn't see")
+        NegBodyText("• ma 3indish → **ما عندي — ma 3endi** — I don't have")
+        Spacer(modifier = Modifier.height(8.dp))
+        NegBodyText("In Lebanese, mish/mesh (not ma) is used with the future and with participles: mesh ra7 rou7 — I'm not going to go · mesh faahem — I don't get it (m).")
+
+        NegSectionHeader("Still / Still Not — ba3dni, lissa")
+        NegBodyText("**بعدني — ba3dni** (Lebanese often **ba3dne**) — I'm still. It's بعد ba3d + a pronoun ending, like Hebrew עוד/עודני:")
+        NegBodyText("ba3dni (I) · ba3dak (you m) · ba3dik (you f) · ba3do (he) · ba3da (she) · ba3dna (we) · ba3dkon (you pl) · ba3don (they)")
+        Spacer(modifier = Modifier.height(4.dp))
+        NegBodyText("• بعدني هون — ba3dni hon — I'm still here")
+        NegBodyText("• بعدو نايم — ba3do naayem — he's still asleep")
+        Spacer(modifier = Modifier.height(8.dp))
+        NegBodyText("Still + negation = not yet / still haven't:")
+        NegBodyText("• **بعدني ما شفت هالفيلم — ba3dni ma shefet hal-film** — I still haven't seen this film (Lebanese)")
+        NegBodyText("• **لسّه ما شفتش هالفيلم — lissa ma shuftish hal-film** — same, Palestinian (لسّه lissa = still / not yet)")
+        NegBodyText("• Palestinian also: ba3dni ma shuftish hal-film")
+        Spacer(modifier = Modifier.height(4.dp))
+        NegBodyText("Careful: بعد ما ba3d ma + verb can also mean \"after (doing)\": ba3d ma 2akalna = after we ate. Context tells them apart.")
 
         NegSectionHeader("Nothing, No One, Never")
         NegBodyText("NOTHING")
@@ -90,8 +123,9 @@ fun NegationScreen() {
 
         NegSectionHeader("Quick Reference")
         NegBodyText("لا (la) — No")
-        NegBodyText("مش (mish) — Not (before nouns/adjectives)")
-        NegBodyText("ما...ش (ma...sh) — Verb negation circumfix")
+        NegBodyText("مش (mish / mesh) — Not (before nouns/adjectives); Syrian: مو (mu)")
+        NegBodyText("ما...ش (ma...sh) — Verb negation circumfix (Palestinian); Lebanese/Syrian: ما (ma) alone")
+        NegBodyText("بعدني ما... (ba3dni ma...) / لسّه ما... (lissa ma...) — Still haven't / not yet")
         NegBodyText("ولا شي (wala shi) — Nothing")
         NegBodyText("محدّ (ma7ad) — No one")
         NegBodyText("أبداً (abadan) — Never")
@@ -117,7 +151,7 @@ private fun NegSectionHeader(text: String) {
 @Composable
 private fun NegBodyText(text: String) {
     Text(
-        text = fixArabizi(text),
+        text = richText(text),
         style = MaterialTheme.typography.bodyMedium,
         modifier = Modifier.padding(vertical = 2.dp)
     )

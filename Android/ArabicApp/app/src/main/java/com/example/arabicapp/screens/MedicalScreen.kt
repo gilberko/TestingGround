@@ -96,6 +96,10 @@ fun MedicalScreen() {
         MDInfo("m · pl: فيروسات fayruusaat")
         MDWord("bacteria — بكتيريا — bakteerya;  germs: جراثيم — jaraatiim")
         MDWord("sick — مريض — mariid (f: مريضة — mariida);  feeling unwell: تعبان — ta3baan")
+        MDSmall("Lebanese spelling: mareed / mareda (mareeD / mareeDa) — same words.")
+        MDExample("kenet 7esse 7aali mareeDa — كنت حاسّة حالي مريضة — I was feeling sick (f; lit. I was feeling myself sick). Male: kenet 7éses 7aali mareeD. Pal: kunt 7aasse 7aali mariiDa.")
+        MDExample("kenet 7esse 7aali shway mareeDa — كنت حاسّة حالي شوي مريضة — I was feeling a bit sick (f).")
+        MDExample("hala2 afdal — هلّق أفضل — Now I'm better.  Also: hala2 a7san (أحسن);  Pal: hassa a7san.")
         MDWord("it hurts me — بيوجعني — biyooja3ni  (f subject: bitooja3ni)")
         MDExample("raasi biyooja3ni w 3indi 7araara — راسي بيوجعني وعندي حرارة — My head hurts and I have a fever.")
 
