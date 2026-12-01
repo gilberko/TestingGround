@@ -127,7 +127,7 @@ fun FourteenPatternsScreen(navController: NavController) {
             FPSub("2. Meaning and suffixes")
             FPNote("• **-ost / -est** → kost: radost (joy), bolest (pain), also věc (thing), řeč (speech), noc (night).")
             FPNote("• **Young animals / beings in -e/-ě** → kuře.")
-            FPNote("• **-í** (nouns made from verbs: stavení, nádraží, náměstí, cvičení) → stavení.")
+            FPNote("• **-í** (many made from verbs: stavení, cvičení, psaní; also nádraží, náměstí) → stavení.")
             FPNote("• **Masculine nouns in -a / -e are people**: předseda, kolega, turista → předseda; soudce, průvodce (guide), správce → soudce.")
             FPNote("• **Animate masculine** shows in the accusative: Vidím pána. (= genitive form) but Vidím hrad. (= nominative form).")
             FPSub("3. Mixing and variants")
@@ -141,9 +141,9 @@ fun FourteenPatternsScreen(navController: NavController) {
             FPRow("žena, předseda", "old a-stems")
             FPRow("růže, soudce", "old ja-stems — the soft partner of the a-stems")
             FPRow("kost", "old i-stems")
-            FPRow("píseň", "old soft -ja-type feminines that lost their ending and now end in a consonant")
-            FPNote("**Why kuře grows:** kuře comes from an old **nt-stem** (roughly *kurę, gen. *kuręte). Slavic dropped consonants at the end of words, so the nominative lost its -t-, but in every other case an ending followed and the -t- survived: kuř**et**e. The old nasal vowel ę became -e- in the singular and -a- in the plural (kuř**at**a). moře never had a hidden consonant, so its stem never grows.")
-            FPNote("Other fossils of old consonant stems: kámen (stone) → gen. **kamene** (n-stem), nebe (sky) → pl. **nebesa** (s-stem), slovo → old slovesa (still in sloveso = verb).")
+            FPRow("píseň", "a newer, mixed type: in Old Czech some i-stem feminines (píseň itself, from *pěsnь) and some soft ja-stems that lost their final vowel came together and took soft růže-like endings (písně). That is why píseň and kost look alike and still waver (stati / statě).")
+            FPNote("**Why kuře grows:** kuře comes from an old **nt-stem** (roughly *kurę, gen. *kuręte). Slavic dropped consonants at the end of words, so the nominative lost its -t-, but in every other case an ending followed and the -t- survived: kuř**et**e. The old nasal vowel ę developed differently depending on the next vowel: -e- in the singular (kuř**et**e) and -a- in the plural (kuř**at**a). moře never had a hidden consonant, so its stem never grows.")
+            FPNote("Other fossils of old consonant stems: kámen (stone) → gen. **kamene** (n-stem; literary — colloquially kamenu), nebe (sky) → pl. **nebesa** (s-stem), slovo → old slovesa (still in sloveso = verb).")
             FPNote("(Historical background is from standard historical grammar; the modern patterns above are what you need for speaking.)")
 
             // ── Tables ─────────────────────────────────────────────
