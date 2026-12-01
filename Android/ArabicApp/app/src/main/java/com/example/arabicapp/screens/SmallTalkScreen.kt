@@ -74,7 +74,7 @@ fun SmallTalkScreen() {
         STBodyText("  Male: kenet 7éses 7aali mareeD  ·  Palestinian: kunt 7aasse 7aali mariiDa (f) / kunt 7aases 7aali mariiD (m)")
         STBodyText("  Lit. \"I was feeling myself sick\". For \"a bit sick\" add شوي shway: 7aali shway mareeDa.")
         STBodyText("Now I'm better — هلّق أفضل — hala2 afdal")
-        STBodyText("  Also: هلّق أحسن — hala2 a7san  ·  Palestinian: هسّا أحسن — hassa a7san")
+        STBodyText("  Also: هلّق أحسن — hala2 a7san  ·  Jordanian / some Palestinian: هسّا أحسن — hassa a7san")
 
         STSectionHeader("At the Shop and the Café")
         STBodyText("بكم هاد — bi-kam had — How much is this?")

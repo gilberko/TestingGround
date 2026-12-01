@@ -48,7 +48,7 @@ fun NegationScreen() {
         Spacer(modifier = Modifier.height(8.dp))
         NegBodyText("**Variations of mish:**")
         NegBodyText("• **mesh** — the same word مش, just spelled with e. Common in Lebanese arabizi (and Egyptian). Your teacher's spelling: ana mesh ta3baane (I'm not tired, f).")
-        NegBodyText("• **مو — mu / muu** — Syrian (Damascus), also Iraqi and Gulf; some Lebanese use it too. Works exactly like mish (before nouns, adjectives, places): ana mu ta3baan — I'm not tired · hayda mu ktaabi — this isn't my book · mu hon — not here.")
+        NegBodyText("• **مو — mu / muu** — Syrian (Damascus), also Iraqi and Gulf; some Lebanese use it too. Works exactly like mish (before nouns, adjectives, places): ana mu ta3baan — I'm not tired · haada mu ktaabi — this isn't my book · mu hon — not here.")
 
         NegSectionHeader("Negating Verbs — the ما...ش (ma...sh) Circumfix")
         NegBodyText("In Palestinian Arabic, verbs are negated using a two-part circumfix: ما (ma) before the verb and ش (-sh) attached at the end.")
@@ -83,7 +83,7 @@ fun NegationScreen() {
         NegBodyText("• ma shuftish → **ما شفت — ma shefet** — I didn't see")
         NegBodyText("• ma 3indish → **ما عندي — ma 3endi** — I don't have")
         Spacer(modifier = Modifier.height(8.dp))
-        NegBodyText("In Lebanese, mish/mesh (not ma) is used with the future and with participles: mesh ra7 rou7 — I'm not going to go · mesh faahem — I don't get it (m).")
+        NegBodyText("With participles Lebanese use mish/mesh: mesh faahem — I don't get it (m). With the future both are heard: mesh ra7 rou7 / ma ra7 rou7 — I'm not going to go.")
 
         NegSectionHeader("Still / Still Not — ba3dni, lissa")
         NegBodyText("**بعدني — ba3dni** (Lebanese often **ba3dne**) — I'm still. It's بعد ba3d + a pronoun ending, like Hebrew עוד/עודני:")
