@@ -282,7 +282,16 @@ fun NumbersLearningScreen() {
         NLBody("11. November — **تشرين التاني — tishriin et-taani** · **نوفمبر — nuuvambar**")
         NLBody("12. December — **كانون الأوّل — kaanuun el-awwal** · **ديسمبر — diisambar**")
         NLBody("month — **شهر — shahar** (pl **شهور — shhuur**)  ·  in April: **b-niisaan / fi niisaan**")
-        NLNote("Hebrew speakers: niisaan = ניסן, ayyaar = אייר, tammuuz = תמוז, aab = אב, eiluul = אלול, shbaaT = שבט, aadaar = אדר, tishriin = תשרי — the same old names, but here they're simply the months of the Western calendar. Many people also just say the month's number: shahar arba3a = April (commonly heard).")
+        NLNote("Hebrew speakers: niisaan = ניסן, ayyaar = אייר, tammuuz = תמוז, aab = אב, eiluul = אלול, shbaaT = שבט, aadaar = אדר, tishriin = תשרי — the same old names, but here they're simply the months of the Western calendar. Many people also just say the month's number — see the next part.")
+
+        NLSubHeader("Saying the Month by Number — shahar tna3sh")
+        NLBody("Yes — **شهر تنعش — shahar tna3sh** (\"month twelve\") = December, and it's very common. In everyday speech many people skip the names and say **shahar** (month) + the plain number:")
+        NLBody("1 **shahar waa7ad** · 2 **shahar tnein** · 3 **shahar tlaate** · 4 **shahar arba3a** · 5 **shahar khamse** · 6 **shahar sitte** · 7 **shahar sab3a** · 8 **shahar tamaanye** · 9 **shahar tis3a** · 10 **shahar 3ashara** · 11 **shahar 7da3sh** · 12 **shahar tna3sh**")
+        NLExample("بسافر بشهر تنعش — bsaafer b-shahar tna3sh — I'm travelling in December")
+        NLExample("عيد ميلادي بشهر خمسة — 3iid miilaadi b-shahar khamse — My birthday is in May")
+        NLExample("Dates: khamse w-3ishriin, shahar tna3sh — the 25th of December (just like writing 25/12)")
+        NLNote("Why it works: the number here is a label (\"month number 12\"), so it comes AFTER shahar and keeps its full form (tlaate, not tlat). Careful with 1: shahar waa7ad can also mean \"one month\" (a duration) — context decides. The pattern is described in Levantine learning sources (e.g. shahr tniin = February); tna3sh is the everyday 12 (see 11 – 19 above).\n" +
+            "Can you use January, February…? The Western names (yanaayir, fibraayir…) are the norm in Egypt and the Gulf and everyone understands them, but in Palestine and Lebanon the usual names are kaanuun et-taani, shbaaT… — or the number. Lebanese also often just say the English or French name in the middle of Arabic (\"b-January\", \"fi Février\") — commonly heard.")
 
         NLSubHeader("The Seasons")
         NLBody("season — **فصل — faSl** (m · pl **فصول — fuSuul**)")
@@ -320,6 +329,23 @@ fun NumbersLearningScreen() {
         NLExample("خمسة وعشرين نيسان ألفين وستة وعشرين — khamse w-3ishriin niisaan alfein w-sitte w-3ishriin — 25 April 2026")
         NLNote("Ordinal dates like et-taani min niisaan (\"the second of April\") are formal Arabic — fine in writing and the news, but in conversation use the plain number.")
 
+        NLSectionHeader("Still, After, Afterwards — ba3dni vs ba3dein")
+        NLSubHeader("still — بعدني — ba3dni · Leb ba3dne")
+        NLBody("Yes — **ba3dne** (Lebanese) / **ba3dni** = \"I'm still\". It's **بعد ba3d** + a pronoun ending, so it changes with the person:")
+        NLBody("**ba3dni** (I) · **ba3dak** (you m) · **ba3dik** (you f) · **ba3do** (he) · **ba3da** (she) · **ba3dna** (we) · **ba3dkon** (you pl) · **ba3don** (they)")
+        NLExample("بعدني بالشغل — ba3dni bish-shughl — I'm still at work")
+        NLExample("بعدها صغيرة — ba3da zghiire — she's still little")
+        NLExample("Palestinian also: **لسّا — lissa** — still / not yet: lissa bish-shughl — still at work · lissa ma akalt — I haven't eaten yet  (see Negation)")
+        NLSubHeader("later / afterwards / then — بعدين — ba3dein")
+        NLBody("Yes — **ba3dein** (Leb **ba3dén**) is a different word: \"later, afterwards, then\". It has no person endings.")
+        NLExample("بحكيلك بعدين — ba7kiilak ba3dein — I'll tell you (m) later")
+        NLExample("أكلنا وبعدين رحنا — akalna w-ba3dein ru7na — we ate and then we went")
+        NLExample("Annoyed: **w-ba3dein?!** — \"and then?!\" = so what now? / come on!")
+        NLSubHeader("after — بعد — ba3d  ·  after …ing — بعد ما — ba3d ma")
+        NLExample("ba3d esh-shughl — after work  ·  ba3d saa3a — in an hour  ·  ba3d bukra — the day after tomorrow")
+        NLExample("بعد ما خلّصت، رحت عالبيت — ba3d ma khallaSt, ru7t 3al-beit — after I finished, I went home")
+        NLNote("One root, b-3-d: ba3d = after, ba3d ma = after (+ verb), ba3dein = later / then, ba3dni = I'm still. Don't mix up ba3dne (still, I) and ba3dén (later) — in Lebanese they sound close; the -ne / -ni ending is \"me\".")
+
         NLSectionHeader("Quick Summary")
         NLBody("1. 35 = khamse w-tlaatiin — ones first, then tens")
         NLBody("2. one bird = 3asfuur (waa7ad) · two birds = 3asfuurein · 3 birds = tlat 3asafiir · 11 birds = 7da3shar 3asfuur")
@@ -331,6 +357,8 @@ fun NumbersLearningScreen() {
         NLBody("8. Date = number + month: awwal / tnein / khamse w-3ishriin niisaan")
         NLBody("9. Seasons: shita, rabii3, Seif, khariif · raas es-sane = New Year · awwal / aakhir esh-shahar = start / end of the month")
         NLBody("10. yoom / leile · el-yoom / el-leile (tonight) · bukra / mbaari7 · next = ej-jaay(e) · ago = 2abl + time (2abl yoomein) · in = ba3d + time · about = shi / 7awaali / ta2riiban · give or take = zaayid naa2iS")
+        NLBody("11. Month by number: shahar + number — shahar tna3sh = December, b-shahar khamse = in May")
+        NLBody("12. ba3dni / ba3dne = I'm still (takes endings) · ba3dein = later, then · ba3d = after · ba3d ma + verb = after …ing")
 
         Spacer(modifier = Modifier.height(24.dp))
     }

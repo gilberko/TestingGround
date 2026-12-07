@@ -93,6 +93,7 @@ import com.example.arabicapp.screens.EverySomeScreen
 import com.example.arabicapp.screens.ExamplesScreen
 import com.example.arabicapp.screens.DirectionsExamplesScreen
 import com.example.arabicapp.screens.PrepositionsExamplesScreen
+import com.example.arabicapp.screens.VerbTensesExamplesScreen
 import com.example.arabicapp.screens.WorkOfficeScreen
 import com.example.arabicapp.screens.ThisThatHereThereScreen
 import com.example.arabicapp.screens.QuickPrepositionsScreen
@@ -168,6 +169,11 @@ fun AppNavigation() {
         composable("examples_prepositions") {
             ScreenWithBackButton(title = "Examples — Prepositions", onBack = { navController.popBackStack() }) {
                 PrepositionsExamplesScreen()
+            }
+        }
+        composable("examples_verb_tenses") {
+            ScreenWithBackButton(title = "Examples — Verb Conjugation In Different Tenses", onBack = { navController.popBackStack() }) {
+                VerbTensesExamplesScreen()
             }
         }
         composable("reading_examples") {
@@ -547,7 +553,7 @@ fun AppNavigation() {
             }
         }
         composable("quick_prepositions") {
-            ScreenWithBackButton(title = "Quick Introduction to Prepositions", onBack = { navController.popBackStack() }) {
+            ScreenWithBackButton(title = "Quick Introduction to Prepositions and Conjunctions", onBack = { navController.popBackStack() }) {
                 QuickPrepositionsScreen()
             }
         }

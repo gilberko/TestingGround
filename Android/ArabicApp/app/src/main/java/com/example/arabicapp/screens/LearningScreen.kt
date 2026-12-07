@@ -73,7 +73,7 @@ fun LearningScreen(navController: NavController) {
         }
         Row(modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Button(onClick = { navController.navigate("this_that_here_there") }, modifier = Modifier.weight(1f)) { Text("This and That, Here and There") }
-            Button(onClick = { navController.navigate("quick_prepositions") }, modifier = Modifier.weight(1f)) { Text("Quick Introduction to Prepositions") }
+            Button(onClick = { navController.navigate("quick_prepositions") }, modifier = Modifier.weight(1f)) { Text("Quick Introduction to Prepositions and Conjunctions") }
         }
         Row(modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Button(onClick = { navController.navigate("other_pronouns") }, modifier = Modifier.weight(1f)) { Text("Other Pronouns") }

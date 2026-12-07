@@ -143,7 +143,13 @@ fun TimeScreen() {
         TmBodyText("November — نوفمبر — nofambar  /  تشرين الثاني — tishrin et-tani")
         TmBodyText("December — ديسمبر — disambar  /  كانون الأول — kanun el-awwal")
         Spacer(modifier = Modifier.height(8.dp))
-        TmBodyText("What month is it? — شو الشهر؟ — shu el-shahar?")
+        TmBodyText("**Saying the month by number — شهر تنعش — shahar tna3sh**")
+        TmBodyText("    Very common in speech: shahar (month) + the plain number. shahar tna3sh = \"month 12\" = December.")
+        TmBodyText("    1 shahar waa7ad · 2 shahar tnein · 3 shahar tlaate · 4 shahar arba3a · 5 shahar khamse · 6 shahar sitte · 7 shahar sab3a · 8 shahar tamaanye · 9 shahar tis3a · 10 shahar 3ashara · 11 shahar 7da3sh · 12 shahar tna3sh")
+        TmBodyText("    in December — بشهر تنعش — b-shahar tna3sh  ·  the 25th of December — khamse w-3ishriin, shahar tna3sh")
+        TmBodyText("    The number keeps its full form (tlaate, not tlat) because it's a label after shahar. More in Learning → Numbers and Time.")
+        Spacer(modifier = Modifier.height(8.dp))
+        TmBodyText("What month is it? — شو الشهر؟ — shu esh-shahar?  ·  e.g. hala2 shahar tna3sh — it's December now")
 
         Spacer(modifier = Modifier.height(24.dp))
     }

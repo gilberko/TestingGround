@@ -36,7 +36,7 @@ fun ExamplesScreen(navController: NavController) {
             horizontalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             Button(onClick = { navController.navigate("examples_prepositions") }, modifier = Modifier.weight(1f)) { Text("Prepositions") }
-            Spacer(modifier = Modifier.weight(1f))
+            Button(onClick = { navController.navigate("examples_verb_tenses") }, modifier = Modifier.weight(1f)) { Text("Verb Conjugation In Different Tenses") }
         }
     }
 }
