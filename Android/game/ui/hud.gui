@@ -3,6 +3,10 @@ fonts {
   name: "main"
   font: "/assets/fonts/main.font"
 }
+fonts {
+  name: "hebrew"
+  font: "/assets/fonts/hebrew.font"
+}
 textures {
   name: "game"
   texture: "/assets/game.atlas"

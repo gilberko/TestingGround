@@ -1,4 +1,5 @@
 -- Shared game state between game.script and the GUI scripts (one Lua state per app).
+local I = require "modules.i18n"
 local M = {}
 
 M.mode = "menu"          -- menu | designer | playing | paused | dialog | complete | failed | victory | credits
@@ -41,15 +42,38 @@ function M.clear_input()
 	M.cloak_pressed = false
 end
 
+-- store upgrades (bought after each boss; saved with the progress, reset by NEW GAME)
+M.max_hearts = 3        -- life capacity
+M.gun_bonus = 0         -- extra bullets every time Netta picks up a gun
+M.start_gun = false     -- the next level starts with a gun ...
+M.start_cloak = false   -- ... and / or a cloaking device
+M.perk_level = 0        -- the level those two apply to (also when it is restarted)
+
+function M.reset_upgrades()
+	M.max_hearts, M.gun_bonus = 3, 0
+	M.start_gun, M.start_cloak, M.perk_level = false, false, 0
+end
+
 local function path() return sys.get_save_file("NettaSuperAgent", "progress") end
 
 function M.load()
 	local t = sys.load(path())
-	if t and t.unlocked then M.unlocked = t.unlocked end
+	if not t then return end
+	if t.unlocked then M.unlocked = t.unlocked end
+	if t.lang then I.set(t.lang) end
+	M.max_hearts = t.max_hearts or 3
+	M.gun_bonus = t.gun_bonus or 0
+	M.start_gun = t.start_gun or false
+	M.start_cloak = t.start_cloak or false
+	M.perk_level = t.perk_level or 0
 end
 
+M.nosave = false        -- autotest / soak runs never touch the real save
+
 function M.save()
-	sys.save(path(), { unlocked = M.unlocked })
+	if M.nosave then return end
+	sys.save(path(), { unlocked = M.unlocked, lang = I.lang, max_hearts = M.max_hearts, gun_bonus = M.gun_bonus,
+		start_gun = M.start_gun, start_cloak = M.start_cloak, perk_level = M.perk_level })
 end
 
 return M

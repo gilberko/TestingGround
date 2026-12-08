@@ -55,6 +55,7 @@ for n in GUIS:
     w("ui/%s.gui" % n,
       'script: "/ui/%s.gui_script"\n'
       'fonts {\n  name: "main"\n  font: "/assets/fonts/main.font"\n}\n'
+      'fonts {\n  name: "hebrew"\n  font: "/assets/fonts/hebrew.font"\n}\n'
       'textures {\n  name: "game"\n  texture: "/assets/game.atlas"\n}\n'
       'background_color {\n  x: 0.0\n  y: 0.0\n  z: 0.0\n  w: 0.0\n}\n'
       'adjust_reference: ADJUST_REFERENCE_PARENT\nmax_nodes: 512\n' % n)

@@ -7,6 +7,7 @@ local Lv = require "modules.levels"
 local S = require "modules.sim"
 local A = require "modules.appearance"
 local ST = require "modules.state"
+local I = require "modules.i18n"
 
 local FACTORY = "#sprite_factory"
 local PLAYER = "/player"
@@ -270,9 +271,14 @@ local INTRO = {
 	{ "NETTA", "Understood, Chief. Netta is on her way!" },
 }
 
+-- bullets in every picked-up gun (3 + the store upgrades)
+local function gun_ammo()
+	return C.AMMO_PER_GUN + (ST.gun_bonus or 0)
+end
+
 local function start_level(self, n, intro)
 	self.level = n
-	self.hearts = C.HEARTS
+	self.hearts = ST.max_hearts
 	self.invuln = 0
 	self.cloaks = 0
 	self.cloak_t = 0
@@ -281,6 +287,18 @@ local function start_level(self, n, intro)
 	self.end_timer = nil
 	self.time_left = C.LEVEL_TIME
 	self.ammo = 0
+	-- store perks ("start the next level with a gun / cloak") belong to one level, restarts included
+	if ST.perk_level ~= 0 and ST.perk_level ~= n then
+		ST.start_gun, ST.start_cloak, ST.perk_level = false, false, 0
+		ST.save()
+	end
+	if ST.perk_level == n then
+		if ST.start_gun then self.ammo = gun_ammo() end
+		if ST.start_cloak then self.cloaks = 1 end
+	end
+	if self.autotest then
+		print(("AUTOTEST level %d start: hearts=%d ammo=%d cloaks=%d gun=%d"):format(n, self.hearts, self.ammo, self.cloaks, gun_ammo()))
+	end
 	build_level(self, n, true)
 	update_camera(self, 0, true)
 	ST.clear_input()
@@ -329,8 +347,30 @@ local function finish_level(self)
 	end
 	ST.unlocked = math.max(ST.unlocked, self.level + 1)
 	ST.save()
-	show("overlay", "show", { kind = self.L.boss and "boss" or "complete", name = self.L.spec.name,
+	if self.L.boss then
+		-- every boss but the last opens the store
+		ST.mode = "store"
+		show("overlay", "show", { kind = "store", hearts = ST.max_hearts, gun_ammo = gun_ammo() })
+		return
+	end
+	show("overlay", "show", { kind = "complete", name = self.L.spec.name,
 		next_name = Lv.list[self.level + 1].name })
+end
+
+local function store_pick(self, choice)
+	if choice == "life" then
+		ST.max_hearts = ST.max_hearts + 1
+	elseif choice == "ammo" then
+		ST.gun_bonus = ST.gun_bonus + 1
+	elseif choice == "cloak" then
+		ST.start_cloak, ST.start_gun = true, false
+	elseif choice == "gun" then
+		ST.start_gun, ST.start_cloak = true, false
+	end
+	if choice == "cloak" or choice == "gun" then ST.perk_level = self.level + 1 end
+	ST.save()
+	if self.autotest then print("AUTOTEST store pick " .. tostring(choice)) end
+	start_level(self, math.min(self.level + 1, Lv.COUNT))
 end
 
 local function fail_level(self, kind, delay)
@@ -982,7 +1022,7 @@ local function update_pickups(self)
 	local keep = {}
 	for _, k in ipairs(self.pickups) do
 		if k.f == f and math.abs(p.x - k.x) < C.PICKUP_RANGE and math.abs(p.y - k.y) < 30 then
-			self.ammo = self.ammo + C.AMMO_PER_GUN
+			self.ammo = self.ammo + gun_ammo()
 			ST.ammo = self.ammo
 			ST.ammo_flash = 0.6
 			if self.autotest then print("AUTOTEST picked up a gun, ammo=" .. self.ammo) end
@@ -999,7 +1039,7 @@ local function update_pickups(self)
 	for _, b in ipairs(self.bonuses) do
 		if b.f == f and math.abs(p.x - b.x) < C.BONUS_RANGE and math.abs(p.y - b.y) < 30 then
 			if b.kind == "G" then
-				self.ammo = self.ammo + C.AMMO_PER_GUN
+				self.ammo = self.ammo + gun_ammo()
 				ST.ammo = self.ammo
 				ST.ammo_flash = 0.6
 			elseif b.kind == "C" then
@@ -1125,8 +1165,15 @@ function init(self)
 	self.layers = {}
 	A.load()
 	ST.load()
+	-- debug: --config=netta.lang=en|he|it|es forces a language (screenshots)
+	local lang = sys.get_config_string("netta.lang", "")
+	if lang ~= "" then I.set(lang) end
 	self.frame = 0
 	self.autotest = sys.get_config_int("netta.autotest", 0) == 1
+	if self.autotest or sys.get_config_int("netta.soak", 0) > 0 then
+		ST.reset_upgrades()
+		ST.nosave = true
+	end
 	local auto = sys.get_config_int("netta.autostart", 0)
 	local soak_level = sys.get_config_int("netta.soak", 0)
 	if soak_level > 0 then
@@ -1139,7 +1186,7 @@ function init(self)
 	elseif auto > 0 then
 		start_level(self, math.min(auto, Lv.COUNT))
 		-- debug screenshots: --config=netta.screen=pause|failed|complete|designer|shield|kick|fire|timeout|robot
-		-- |intro|credits|cloak|bonus
+		-- |intro|credits|cloak|bonus|store
 		-- (the Super Boss level starts with its dialogue anyway)
 		local screen = sys.get_config_string("netta.screen", "")
 		if screen ~= "" then
@@ -1153,7 +1200,14 @@ function init(self)
 				elseif screen == "fire" then self.ammo = 3; ST.ammo = 3; ST.fire_pressed = true
 				elseif screen == "timeout" then self.time_left = 0.5
 				elseif screen == "intro" then start_level(self, self.level, true)
+				elseif screen == "intro3" then
+					-- the briefing at its longest line
+					start_level(self, self.level, true)
+					timer.delay(0.2, false, function() msg.post("/ui#overlay", "skip_lines", { n = 2 }) end)
 				elseif screen == "credits" then msg.post("#", "credits")
+				elseif screen == "store" then
+					ST.mode = "store"
+					show("overlay", "show", { kind = "store", hearts = ST.max_hearts, gun_ammo = gun_ammo() })
 				elseif screen == "cloak" then self.cloaks = 1; ST.cloaks = 1; ST.cloak_pressed = true
 				elseif screen == "bonus" and self.bonuses[1] then
 					local b = self.bonuses[1]
@@ -1198,7 +1252,7 @@ local function soak(self, dt)
 	if math.floor(at.t * 3) % 4 == 0 then ST.jump_pressed = true end
 	if math.floor(at.t * 4) % 7 == 2 then ST.kick_pressed = true end
 	if math.floor(at.t * 2) % 6 == 1 then ST.fire_pressed = true end
-	self.hearts = 3
+	self.hearts = ST.max_hearts
 	self.time_left = math.max(self.time_left, 50)
 	if at.t > 25 then
 		print("AUTOTEST SOAK DONE")
@@ -1237,7 +1291,7 @@ local function autotest(self, dt)
 		if math.floor(at.t * 2) % 3 == 0 then ST.jump_pressed = true end
 		ST.keys.shield = math.floor(at.t * 3) % 4 == 1
 		if math.floor(at.t * 4) % 5 == 2 then ST.kick_pressed = true end
-		self.hearts = 3
+		self.hearts = ST.max_hearts
 		if at.t > 2.5 then
 			if self.L.boss then
 				if self.presses < self.L.presses and at.t > 4.0 + self.presses * 0.3 then
@@ -1258,6 +1312,11 @@ local function autotest(self, dt)
 			print("AUTOTEST rolling the credits")
 			msg.post("#", "credits")
 			at.t = 2
+		elseif ST.mode == "store" then
+			-- try every upgrade in turn
+			local picks = { "life", "ammo", "cloak", "gun" }
+			at.store = (at.store or 0) + 1
+			store_pick(self, picks[(at.store - 1) % #picks + 1])
 		elseif ST.mode == "credits" then
 			open_designer(self, "menu")
 			A.cycle("body", 1); A.cycle("hair", 1); A.cycle("acc", 1)
@@ -1279,7 +1338,7 @@ function update(self, dt)
 	ST.frame = self.frame
 	if self.autotest then autotest(self, dt) end
 	local mode = ST.mode
-	if mode == "playing" or mode == "complete" or mode == "failed" or mode == "victory" then
+	if mode == "playing" or mode == "complete" or mode == "failed" or mode == "victory" or mode == "store" then
 		if mode == "playing" then
 			update_player(self, dt)
 			-- the 100 second clock (stops once the boss is going down)
@@ -1331,6 +1390,8 @@ end
 
 function on_message(self, message_id, message, sender)
 	if message_id == hash("menu_new") then
+		ST.reset_upgrades()
+		ST.save()
 		if A.saved then start_level(self, 1, true) else open_designer(self, "start") end
 		self.pending_level = 1
 	elseif message_id == hash("menu_continue") then
@@ -1382,6 +1443,8 @@ function on_message(self, message_id, message, sender)
 		start_level(self, self.level)
 	elseif message_id == hash("next") then
 		start_level(self, math.min(self.level + 1, Lv.COUNT))
+	elseif message_id == hash("store_pick") then
+		if ST.mode == "store" then store_pick(self, message.choice) end
 	elseif message_id == hash("quit") then
 		to_menu(self)
 	end

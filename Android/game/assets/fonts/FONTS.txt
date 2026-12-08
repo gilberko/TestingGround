@@ -1,0 +1,4 @@
+main.font   - Bitstream Vera Sans Mono Bold (ships with Defold builtins). English, Italian, Spanish.
+hebrew.font - Rubik Bold (Rubik-Bold.ttf), Copyright (c) 2015 by Hubert & Fischer, Hebrew characters (c) 2016 by Meir Sadan.
+              Licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org);
+              the license notice is also embedded in the font file. Used for Hebrew.

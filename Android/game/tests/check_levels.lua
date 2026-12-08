@@ -307,5 +307,61 @@ p.y = C.floor_y(1)
 rb.x = p.x + 120
 check(S.robot_touch(p, rb) == nil, "robot far away")
 
+-- ---------------------------------------------------------------- translations
+local I = require "modules.i18n"
+local keys = {}
+for _, row in ipairs(I.ROWS) do
+	check(#row == 4, "translation row has 4 languages: " .. tostring(row[1]))
+	for li = 2, 4 do
+		check(type(row[li]) == "string" and row[li] ~= "", ("%s: empty %s"):format(row[1], I.LANGS[li]))
+		local function count(s, pat) local _, n = s:gsub(pat, "") return n end
+		if type(row[li]) == "string" then
+			check(count(row[1], "%%[ds]") == count(row[li], "%%[ds]"), ("%s: %s has different %%d/%%s"):format(row[1], I.LANGS[li]))
+		end
+	end
+	check(not keys[row[1]], "duplicate translation key " .. row[1])
+	keys[row[1]] = true
+end
+for i = 1, Lv.COUNT do check(keys[Lv.list[i].name], "level name not translated: " .. Lv.list[i].name) end
+-- every literal key the scripts translate
+local function read(rel)
+	local f = io.open(root .. "/" .. rel, "rb"); local s = f:read("*a"); f:close(); return s
+end
+local A = { names = {}, labels = {} }
+do
+	local src = read("modules/appearance.lua")
+	for list in src:gmatch("names = (%b{})") do
+		for name in list:gmatch('"([^"]+)"') do if not name:match("^%d$") then A.names[#A.names + 1] = name end end
+	end
+	for label in src:gmatch('label = "([^"]+)"') do A.labels[#A.labels + 1] = label end
+end
+for _, k in ipairs(A.names) do check(keys[k], "designer value not translated: " .. k) end
+for _, k in ipairs(A.labels) do check(keys[k], "designer label not translated: " .. k) end
+for _, rel in ipairs({ "game/game.script", "ui/menu.gui_script", "ui/overlay.gui_script", "ui/hud.gui_script", "ui/designer.gui_script" }) do
+	local src = read(rel)
+	for k in src:gmatch('I%.t%("([^"]+)"') do check(keys[k], rel .. ": not translated: " .. k) end
+	for k in src:gmatch('{ "CHIEF", "([^"]+)" }') do check(keys[k], rel .. ": dialogue not translated: " .. k) end
+	for k in src:gmatch('{ "NETTA", "([^"]+)" }') do check(keys[k], rel .. ": dialogue not translated: " .. k) end
+	for k in src:gmatch('{ "([A-Z][A-Z\' !]+)", "[%l_]+" }') do check(keys[k], rel .. ": button not translated: " .. k) end
+	for k in src:gmatch('{ "([^"]+)", [%d.]+') do check(keys[k], rel .. ": credits line not translated: " .. k) end
+	for k in src:gmatch('title = "([^"]+)"') do check(keys[k], rel .. ": title not translated: " .. k) end
+	for k in src:gmatch('subtitle = "([^"]+)"') do check(keys[k], rel .. ": subtitle not translated: " .. k) end
+end
+-- right-to-left display order
+I.set("en")
+check(I.t("NEW GAME") == "NEW GAME" and I.visual("שלב 3") == "שלב 3", "English is left alone")
+I.set("it")
+check(I.t("CONTINUE  (LEVEL %d/%d)", 4, 17) == "CONTINUA  (LIVELLO 4/17)", "Italian with numbers")
+I.set("he")
+check(I.visual("שלב 3/17") == "3/17 בלש", "Hebrew word + number: " .. I.visual("שלב 3/17"))
+check(I.visual("(בסך הכול 4)") == "(4 לוכה ךסב)", "Hebrew brackets mirrored: " .. I.visual("(בסך הכול 4)"))
+check(I.visual("ABC") == "ABC", "pure Latin stays")
+check(I.visual("מקש E מגן") == "ןגמ E שקמ", "Latin letter inside Hebrew: " .. I.visual("מקש E מגן"))
+check(I.visual("כפתורים  2 / 5") == "2 / 5  םירותפכ", "counter: " .. I.visual("כפתורים  2 / 5"))
+check(I.visual("אב\nגד") == "בא\nדג", "each line on its own")
+check(I.wrap("aaa bbb ccc", 7) == "aaa bbb\nccc", "wrap")
+check(I.len("שלום") == 4, "utf-8 length")
+I.set("en")
+
 print(fails == 0 and "ALL CHECKS PASSED" or (fails .. " CHECK(S) FAILED"))
 os.exit(fails == 0 and 0 or 1)

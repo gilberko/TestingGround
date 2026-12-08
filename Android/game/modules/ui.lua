@@ -1,5 +1,6 @@
 -- Small helpers for GUI scripts that build their nodes in code.
 local ST = require "modules.state"
+local I = require "modules.i18n"
 
 local M = {}
 
@@ -29,13 +30,42 @@ function M.backdrop(list, color)
 	return n
 end
 
-function M.text(list, x, y, str, scale, color)
-	local n = gui.new_text_node(vmath.vector3(x, y, 0), str)
-	gui.set_font(n, "main")
+-- Sets a text node's string in the current language's display form (Hebrew font + right-to-left order).
+-- Text is passed already translated (I.t). With maxw the node shrinks so the text fits that many pixels.
+function M.set_text(n, str, maxw)
+	str = str or ""
+	gui.set_font(n, I.font())
+	gui.set_text(n, I.visual(str))
+	local base = M.base_scale[n]
+	if base then
+		local s = base
+		if maxw and str ~= "" then
+			local w
+			local ok, m = pcall(gui.get_text_metrics_from_node, n)
+			if ok and m and m.width and m.width > 0 then
+				w = m.width * base
+			else
+				-- estimate: about 0.6 em per character
+				local longest = 0
+				for line in (str .. "\n"):gmatch("(.-)\n") do longest = math.max(longest, I.len(line)) end
+				w = longest * 24 * base
+			end
+			if w > maxw then s = base * maxw / w end
+		end
+		gui.set_scale(n, vmath.vector3(s, s, 1))
+	end
+end
+
+M.base_scale = {}
+
+function M.text(list, x, y, str, scale, color, maxw)
+	local n = gui.new_text_node(vmath.vector3(x, y, 0), "")
 	scale = scale or 0.6
+	M.base_scale[n] = scale
 	gui.set_scale(n, vmath.vector3(scale, scale, 1))
 	gui.set_color(n, color or M.WHITE)
 	gui.set_outline(n, vmath.vector4(0, 0, 0, 1))
+	M.set_text(n, str, maxw)
 	if list then list[#list + 1] = n end
 	return n
 end
@@ -44,8 +74,8 @@ end
 function M.button(list, x, y, w, h, label, color, scale)
 	local border = M.box(list, x, y, w + 6, h + 6, vmath.vector4(0, 0, 0, 0.6))
 	local n = M.box(list, x, y, w, h, color or M.BTN)
-	local t = M.text(list, x, y, label, scale or 0.55)
-	return { node = n, label = t, border = border }
+	local t = M.text(list, x, y, label, scale or 0.55, nil, w - 24)
+	return { node = n, label = t, border = border, w = w }
 end
 
 function M.hit(btn, x, y)
@@ -57,7 +87,7 @@ function M.set_enabled(list, on)
 end
 
 function M.clear(list)
-	for _, n in ipairs(list) do gui.delete_node(n) end
+	for _, n in ipairs(list) do M.base_scale[n] = nil; gui.delete_node(n) end
 	for i = #list, 1, -1 do list[i] = nil end
 end
 

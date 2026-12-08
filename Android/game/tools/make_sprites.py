@@ -596,6 +596,46 @@ def build_fx_ui():
     save(img, "ui_white", 1)
 
 
+def build_flags():
+    """Language buttons for the main menu: United States, Israel, Italy, Spain (45x30, shown at 90x60)."""
+    W, H = 45, 30
+    white = (250, 250, 250, 255)
+    # United States: 13 stripes (alternating rows of 2 and 3 px to fill 30 px), blue canton with star dots
+    img = Image.new("RGBA", (W, H), white); d = ImageDraw.Draw(img)
+    red, blue = (190, 30, 45, 255), (40, 50, 110, 255)
+    for i in range(0, 13, 2):
+        rect(d, (0, round(i * H / 13), W - 1, round((i + 1) * H / 13) - 1), red)
+    rect(d, (0, 0, 19, round(7 * H / 13) - 1), blue)
+    for row in range(5):
+        for col in range(6 if row % 2 == 0 else 5):
+            x = 2 + col * 3 + (0 if row % 2 == 0 else 1)
+            d.point((x, 2 + row * 3), fill=white)
+    save(img, "flag_us", 2)
+    # Israel: white, two blue stripes, Star of David
+    img = Image.new("RGBA", (W, H), white); d = ImageDraw.Draw(img)
+    b = (0, 56, 184, 255)
+    rect(d, (0, 3, W - 1, 6), b)
+    rect(d, (0, 23, W - 1, 26), b)
+    cx, cy, r = 22, 14.5, 6.5
+    up = [(cx, cy - r), (cx + r * 0.866, cy + r / 2), (cx - r * 0.866, cy + r / 2)]
+    dn = [(cx, cy + r), (cx + r * 0.866, cy - r / 2), (cx - r * 0.866, cy - r / 2)]
+    d.polygon(up, outline=b)
+    d.polygon(dn, outline=b)
+    save(img, "flag_il", 2)
+    # Italy: green, white, red
+    img = Image.new("RGBA", (W, H), white); d = ImageDraw.Draw(img)
+    rect(d, (0, 0, 14, H - 1), (0, 140, 70, 255))
+    rect(d, (30, 0, W - 1, H - 1), (205, 33, 42, 255))
+    save(img, "flag_it", 2)
+    # Spain: red, yellow (double height), red; small simplified emblem
+    img = Image.new("RGBA", (W, H), (255, 196, 0, 255)); d = ImageDraw.Draw(img)
+    rect(d, (0, 0, W - 1, 7), (198, 11, 30, 255))
+    rect(d, (0, 22, W - 1, H - 1), (198, 11, 30, 255))
+    rect(d, (10, 11, 14, 18), (170, 21, 27, 255))
+    rect(d, (11, 9, 13, 10), (200, 160, 0, 255))
+    save(img, "flag_es", 2)
+
+
 def write_atlas():
     lines = []
     in_anim = set(i for _, imgs, _, _ in ANIMS for i in imgs)
@@ -639,6 +679,7 @@ if __name__ == "__main__":
     build_people()
     build_tiles()
     build_fx_ui()
+    build_flags()
     write_atlas()
     build_icons()
     print("images:", len(IMAGES), "animations:", len(ANIMS))

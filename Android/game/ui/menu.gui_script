@@ -3,17 +3,20 @@ local A = require "modules.appearance"
 local ST = require "modules.state"
 local Lv = require "modules.levels"
 local U = require "modules.ui"
+local I = require "modules.i18n"
 
 local GAME = "/game#game"
+local FLAGS = { { lang = "en", anim = "flag_us" }, { lang = "he", anim = "flag_il" },
+	{ lang = "it", anim = "flag_it" }, { lang = "es", anim = "flag_es" } }
 
 local function build(self)
 	U.clear(self.nodes)
 	self.buttons = {}
 	U.backdrop(self.nodes, vmath.vector4(0.03, 0.04, 0.09, 0.62))
-	local t1 = U.text(self.nodes, 640, 600, "NETTA", 2.1, U.GOLD)
+	local t1 = U.text(self.nodes, 640, 600, I.t("NETTA"), 2.1, U.GOLD)
 	gui.animate(t1, "scale", vmath.vector3(2.2, 2.2, 1), gui.EASING_INOUTSINE, 1.2, 0, nil, gui.PLAYBACK_LOOP_PINGPONG)
-	U.text(self.nodes, 640, 500, "THE SUPER AGENT", 0.95)
-	U.text(self.nodes, 640, 452, "Top secret. Reach the exit. Dodge the bullets.", 0.38, vmath.vector4(0.8, 0.85, 1, 1))
+	U.text(self.nodes, 640, 500, I.t("THE SUPER AGENT"), 0.95, nil, 1100)
+	U.text(self.nodes, 640, 452, I.t("Top secret. Reach the exit. Dodge the bullets."), 0.38, vmath.vector4(0.8, 0.85, 1, 1), 1200)
 	local y = 360
 	local function add(label, m, color)
 		local b = U.button(self.nodes, 640, y, 460, 74, label, color, 0.6)
@@ -21,13 +24,22 @@ local function build(self)
 		self.buttons[#self.buttons + 1] = b
 		y = y - 95
 	end
-	add("NEW GAME", "menu_new", U.BTN)
+	add(I.t("NEW GAME"), "menu_new", U.BTN)
 	if ST.unlocked > 1 and ST.unlocked <= Lv.COUNT then
-		add("CONTINUE  (LEVEL " .. ST.unlocked .. "/" .. Lv.COUNT .. ")", "menu_continue", vmath.vector4(0.2, 0.6, 0.4, 1))
+		add(I.t("CONTINUE  (LEVEL %d/%d)", ST.unlocked, Lv.COUNT), "menu_continue", vmath.vector4(0.2, 0.6, 0.4, 1))
 	end
-	add(A.saved and "CHANGE AGENT LOOK" or "DESIGN YOUR AGENT", "menu_design", U.BTN2)
-	U.text(self.nodes, 640, 40, "Keys: arrows/WASD move & climb, DOWN hides at desks, SPACE jumps, E shield, F kick, G fire, Q cloak, ESC pauses", 0.3,
-		vmath.vector4(0.7, 0.72, 0.8, 1))
+	add(I.t(A.saved and "CHANGE AGENT LOOK" or "DESIGN YOUR AGENT"), "menu_design", U.BTN2)
+	U.text(self.nodes, 640, 40, I.t("Keys: arrows/WASD move & climb, DOWN hides at desks, SPACE jumps, E shield, F kick, G fire, Q cloak, ESC pauses"),
+		0.3, vmath.vector4(0.7, 0.72, 0.8, 1), 1240)
+	-- language flags (top right): United States, Israel, Italy, Spain
+	self.flags = {}
+	for i, f in ipairs(FLAGS) do
+		local x = 1225 - (#FLAGS - i) * 104
+		local on = I.lang == f.lang
+		U.box(self.nodes, x, 670, 100, 70, on and U.GOLD or vmath.vector4(0, 0, 0, 0.6))
+		local n = U.box(self.nodes, x, 670, 90, 60, on and U.WHITE or vmath.vector4(0.75, 0.75, 0.75, 1), f.anim)
+		self.flags[#self.flags + 1] = { node = n, lang = f.lang }
+	end
 end
 
 function init(self)
@@ -51,6 +63,16 @@ function on_input(self, action_id, action)
 	if not self.visible then return false end
 	local x, y = U.tap(action_id, action)
 	if not x or self.opened == ST.frame then return false end
+	for _, f in ipairs(self.flags or {}) do
+		if gui.pick_node(f.node, x, y) then
+			if I.lang ~= f.lang then
+				I.set(f.lang)
+				ST.save()
+				build(self)
+			end
+			return true
+		end
+	end
 	for _, b in ipairs(self.buttons) do
 		if U.hit(b, x, y) then
 			U.flash(b)

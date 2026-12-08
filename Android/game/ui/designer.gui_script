@@ -2,6 +2,7 @@
 local A = require "modules.appearance"
 local ST = require "modules.state"
 local U = require "modules.ui"
+local I = require "modules.i18n"
 
 local GAME = "/game#game"
 local LAYER_IDS = { "skin", "suit", "det", "hair", "acc" }
@@ -20,8 +21,19 @@ local function refresh(self)
 		end
 	end
 	for _, r in ipairs(self.rows) do
-		gui.set_text(r.value, A.value_name(r.key))
+		U.set_text(r.value, I.t(A.value_name(r.key)), 250)
 	end
+end
+
+-- (re)write every label in the current language
+local function relabel(self, after)
+	U.set_text(self.title, I.t("DESIGN YOUR AGENT"), 1200)
+	U.set_text(self.name, I.t("AGENT NETTA"), 320)
+	for _, b in ipairs(self.buttons) do
+		if b.pose then U.set_text(b.label, I.t(b.pose_label), 66) end
+	end
+	for _, c in ipairs(self.cat_labels) do U.set_text(c.node, I.t(c.label), 230) end
+	U.set_text(self.done.label, I.t(after == "start" and "START MISSION" or "DONE"), 330)
 end
 
 function init(self)
@@ -29,7 +41,8 @@ function init(self)
 	self.preview = {}
 	self.pose = "walk"
 	U.backdrop(self.nodes, vmath.vector4(0.05, 0.06, 0.11, 0.94))
-	U.text(self.nodes, 640, 665, "DESIGN YOUR AGENT", 0.9, U.GOLD)
+	self.cat_labels = {}
+	self.title = U.text(self.nodes, 640, 665, "DESIGN YOUR AGENT", 0.9, U.GOLD)
 	-- preview stage
 	U.box(self.nodes, 300, 360, 330, 420, vmath.vector4(0.12, 0.14, 0.24, 1))
 	U.box(self.nodes, 300, 190, 260, 26, vmath.vector4(0.25, 0.27, 0.4, 1))
@@ -41,13 +54,14 @@ function init(self)
 	local poses = { { "WALK", "walk" }, { "STAND", "stand" }, { "DUCK", "duck" }, { "CLIMB", "climb" } }
 	for i, p in ipairs(poses) do
 		local b = U.button(self.nodes, 300 + (i - 2.5) * 82, 120, 76, 44, p[1], U.BTN2, 0.3)
-		b.pose = p[2]
+		b.pose, b.pose_label = p[2], p[1]
 		self.buttons[#self.buttons + 1] = b
 	end
 	-- category rows
 	local y = 560
 	for _, c in ipairs(A.cats) do
-		U.text(self.nodes, 680, y, c.label, 0.45, vmath.vector4(0.75, 0.8, 1, 1))
+		local lbl = U.text(self.nodes, 680, y, c.label, 0.45, vmath.vector4(0.75, 0.8, 1, 1))
+		self.cat_labels[#self.cat_labels + 1] = { node = lbl, label = c.label }
 		local l = U.button(self.nodes, 830, y, 70, 58, "<", U.BTN, 0.7)
 		l.key, l.dir = c.key, -1
 		local r = U.button(self.nodes, 1170, y, 70, 58, ">", U.BTN, 0.7)
@@ -68,7 +82,7 @@ function on_message(self, message_id, message)
 		self.visible = true
 		self.opened = ST.frame
 		U.set_enabled(self.nodes, true)
-		gui.set_text(self.done.label, message.after == "start" and "START MISSION" or "DONE")
+		relabel(self, message.after)
 		refresh(self)
 	elseif message_id == hash("hide") then
 		self.visible = false

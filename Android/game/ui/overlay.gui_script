@@ -3,6 +3,7 @@
 local ST = require "modules.state"
 local U = require "modules.ui"
 local A = require "modules.appearance"
+local I = require "modules.i18n"
 
 local GAME = "/game#game"
 local build_credits, show_credits_button
@@ -38,18 +39,21 @@ local function build_dialog(self)
 		end
 	end
 	local tx = chief and 700 or 580
-	U.text(self.nodes, tx, 240, who, 0.5, chief and vmath.vector4(1, 0.45, 0.45, 1) or U.GOLD)
-	local t = U.text(self.nodes, tx, 160, text, 0.42)
+	U.text(self.nodes, tx, 240, I.t(who), 0.5, chief and vmath.vector4(1, 0.45, 0.45, 1) or U.GOLD)
+	-- Hebrew is wrapped by hand (Defold would wrap the reversed text in the wrong line order)
+	local str = I.t(text)
+	if I.rtl() then str = I.wrap(str, 62) end
+	local t = U.text(self.nodes, tx, 160, str, 0.42)
 	gui.set_line_break(t, true)
 	gui.set_size(t, vmath.vector3(760 / 0.42, 200, 0))
 	local last = self.line >= #self.lines
 	local label = last and (self.last_label or "FIGHT!") or "NEXT"
-	local b = U.button(self.nodes, tx + 230, 70, 280, 54, label, last and (self.last_color or U.RED) or U.BTN, 0.5)
+	local b = U.button(self.nodes, tx + 230, 70, 280, 54, I.t(label), last and (self.last_color or U.RED) or U.BTN, 0.5)
 	b.msg = "next_line"
 	self.buttons[#self.buttons + 1] = b
 	if self.line == 1 and self.title then
-		U.text(self.nodes, 640, 380, self.title, 1.0, self.title_color or vmath.vector4(1, 0.4, 0.4, 1))
-		if self.subtitle then U.text(self.nodes, 640, 325, self.subtitle, 0.45) end
+		U.text(self.nodes, 640, 380, I.t(self.title), 1.0, self.title_color or vmath.vector4(1, 0.4, 0.4, 1), 1200)
+		if self.subtitle then U.text(self.nodes, 640, 325, I.t(self.subtitle), 0.45, nil, 1200) end
 	end
 end
 
@@ -89,7 +93,7 @@ build_credits = function(self)
 	local roll = {}
 	for _, l in ipairs(CREDITS) do
 		local col = (l[3] == "gold" and U.GOLD) or (l[3] == "cyan" and vmath.vector4(0.45, 0.9, 1, 1)) or U.WHITE
-		local n = U.text(self.nodes, 640, y, l[1], l[2], col)
+		local n = U.text(self.nodes, 640, y, I.t(l[1]), l[2], col, 1200)
 		roll[#roll + 1] = { n = n, y = y }
 		y = y - (l[1] == "" and 22 or math.max(40, 58 * l[2]))
 	end
@@ -114,7 +118,7 @@ end
 
 show_credits_button = function(self)
 	self.credits_done = true
-	local b = U.button(self.nodes, 640, 60, 360, 64, "MAIN MENU", U.BTN, 0.55)
+	local b = U.button(self.nodes, 640, 60, 360, 64, I.t("MAIN MENU"), U.BTN, 0.55)
 	b.msg = "quit"
 	self.buttons[#self.buttons + 1] = b
 end
@@ -126,6 +130,37 @@ local function skip_credits(self)
 		gui.set_position(r.n, vmath.vector3(640, self.credits_stop + r.y, 0))
 	end
 	show_credits_button(self)
+end
+
+-- Store, after every boss but the last: four upgrades, the player picks one
+local function build_store(self, m)
+	U.backdrop(self.nodes, vmath.vector4(0, 0, 0, 0.6))
+	U.box(self.nodes, 640, 360, 966, 626, vmath.vector4(0, 0, 0, 0.7))
+	U.box(self.nodes, 640, 360, 960, 620, U.PANEL)
+	U.text(self.nodes, 640, 615, I.t("STORE"), 1.0, U.GOLD, 900)
+	U.text(self.nodes, 640, 555, I.t("Boss defeated! Choose one upgrade:"), 0.45, nil, 900)
+	local gun = m.gun_ammo or 3
+	local opts = {
+		{ "life", I.t("+1 HEART  (TOTAL %d)", (m.hearts or 3) + 1), "heart", vmath.vector3(40, 36, 0), U.WHITE },
+		{ "ammo", I.t("+1 BULLET PER GUN  (%d BULLETS)", gun + 1), "ui_fire", vmath.vector3(44, 44, 0), U.GOLD },
+		{ "cloak", I.t("START THE NEXT LEVEL WITH A CLOAK"), "ui_cloak", vmath.vector3(44, 44, 0), vmath.vector4(0.45, 0.9, 1, 1) },
+		{ "gun", I.t("START THE NEXT LEVEL WITH A GUN  (%d BULLETS)", gun), "gun_pickup", vmath.vector3(52, 36, 0), U.WHITE },
+	}
+	local y = 460
+	for _, o in ipairs(opts) do
+		U.box(self.nodes, 640, y, 866, 82, vmath.vector4(0, 0, 0, 0.6))
+		local n = U.box(self.nodes, 640, y, 860, 76, U.BTN)
+		U.box(self.nodes, 255, y, 62, 62, vmath.vector4(0.05, 0.06, 0.12, 0.85))
+		U.box(self.nodes, 255, y, o[4].x, o[4].y, o[5], o[3])
+		local t = U.text(self.nodes, 670, y, o[2], 0.46, nil, 740)
+		self.buttons[#self.buttons + 1] = { node = n, label = t, msg = "store_pick", data = { choice = o[1] } }
+		y = y - 100
+	end
+	for _, n in ipairs(self.nodes) do
+		local p = gui.get_position(n)
+		gui.set_position(n, vmath.vector3(p.x, p.y + 40, 0))
+		gui.animate(n, "position.y", p.y, gui.EASING_OUTBACK, 0.35)
+	end
 end
 
 local function build(self, m)
@@ -148,6 +183,10 @@ local function build(self, m)
 		build_credits(self)
 		return
 	end
+	if kind == "store" then
+		build_store(self, m)
+		return
+	end
 	local title, sub, color
 	local opts
 	if kind == "pause" then
@@ -155,27 +194,27 @@ local function build(self, m)
 		opts = { { "RESUME", "resume" }, { "CHANGE LOOK", "change_look" }, { "RESTART LEVEL", "restart" }, { "MAIN MENU", "quit" } }
 	elseif kind == "complete" then
 		title, color = "LEVEL COMPLETE!", U.GOLD
-		sub = "Next: " .. (m.next_name or "")
+		sub = I.t("Next: %s", I.t(m.next_name))
 		opts = { { "NEXT LEVEL", "next" }, { "MAIN MENU", "quit" } }
 	elseif kind == "boss" then
 		title, color = "BOSS DEFEATED!", U.GOLD
-		sub = "Next: " .. (m.next_name or "")
+		sub = I.t("Next: %s", I.t(m.next_name))
 		opts = { { "NEXT LEVEL", "next" }, { "MAIN MENU", "quit" } }
 	elseif kind == "failed" then
 		title, color = "MISSION FAILED", vmath.vector4(1, 0.4, 0.4, 1)
-		sub = m.name
+		sub = I.t(m.name)
 		opts = { { "TRY AGAIN", "restart" }, { "MAIN MENU", "quit" } }
 	elseif kind == "disqualified" then
 		title, color = "DISQUALIFIED!", vmath.vector4(1, 0.4, 0.4, 1)
-		sub = "You hurt an innocent person. Agents protect people!"
+		sub = I.t("You hurt an innocent person. Agents protect people!")
 		opts = { { "TRY AGAIN", "restart" }, { "MAIN MENU", "quit" } }
 	elseif kind == "timeout" then
 		title, color = "TIME'S UP!", vmath.vector4(1, 0.4, 0.4, 1)
-		sub = "You had 100 seconds to finish " .. (m.name or "the level") .. "."
+		sub = I.t("You had 100 seconds to finish %s.", I.t(m.name or "the level"))
 		opts = { { "TRY AGAIN", "restart" }, { "MAIN MENU", "quit" } }
 	else -- victory
 		title, color = "MISSION ACCOMPLISHED!", U.GOLD
-		sub = "Netta stopped the Chief and Shadow Corp!"
+		sub = I.t("Netta stopped the Chief and Shadow Corp!")
 		opts = { { "CREDITS", "credits" }, { "MAIN MENU", "quit" } }
 	end
 	U.backdrop(self.nodes, vmath.vector4(0, 0, 0, 0.55))
@@ -183,11 +222,11 @@ local function build(self, m)
 	U.box(self.nodes, 640, 360, 700, h + 6, vmath.vector4(0, 0, 0, 0.7))
 	U.box(self.nodes, 640, 360, 694, h, U.PANEL)
 	local top = 360 + h / 2
-	U.text(self.nodes, 640, top - 60, title, 0.95, color)
-	if sub then U.text(self.nodes, 640, top - 115, sub, 0.42) end
+	U.text(self.nodes, 640, top - 60, I.t(title), 0.95, color, 660)
+	if sub then U.text(self.nodes, 640, top - 115, sub, 0.42, nil, 660) end
 	local y = top - 190
 	for i, o in ipairs(opts) do
-		local b = U.button(self.nodes, 640, y, 420, 70, o[1], i == 1 and U.BTN or U.BTN2, 0.6)
+		local b = U.button(self.nodes, 640, y, 420, 70, I.t(o[1]), i == 1 and U.BTN or U.BTN2, 0.6)
 		b.msg = o[2]
 		self.buttons[#self.buttons + 1] = b
 		y = y - 90
@@ -208,6 +247,9 @@ function on_message(self, message_id, message)
 		build(self, message)
 		self.visible = true
 		self.opened = ST.frame
+	elseif message_id == hash("skip_lines") and self.dialog then
+		-- debug screenshots: jump ahead in a dialogue
+		for _ = 1, message.n or 1 do next_line(self) end
 	elseif message_id == hash("hide") then
 		U.clear(self.nodes)
 		self.buttons = {}
@@ -249,7 +291,7 @@ function on_input(self, action_id, action)
 	for _, b in ipairs(self.buttons) do
 		if U.hit(b, x, y) then
 			U.flash(b)
-			msg.post(GAME, b.msg)
+			msg.post(GAME, b.msg, b.data or {})
 			return true
 		end
 	end

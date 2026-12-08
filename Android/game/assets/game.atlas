@@ -700,6 +700,18 @@ images {
 images {
   image: "/assets/images/ui_white.png"
 }
+images {
+  image: "/assets/images/flag_us.png"
+}
+images {
+  image: "/assets/images/flag_il.png"
+}
+images {
+  image: "/assets/images/flag_it.png"
+}
+images {
+  image: "/assets/images/flag_es.png"
+}
 animations {
   id: "skin_m_walk"
   images {

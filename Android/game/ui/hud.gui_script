@@ -2,6 +2,8 @@
 -- Also reads the keyboard (desktop testing) and writes everything into modules/state.lua.
 local ST = require "modules.state"
 local U = require "modules.ui"
+local I = require "modules.i18n"
+local MAX_HEARTS = 7
 
 local GAME = "/game#game"
 local RED = vmath.vector4(1, 0.3, 0.3, 1)
@@ -21,7 +23,7 @@ end
 function init(self)
 	msg.post(".", "acquire_input_focus")
 	self.nodes, self.controls, self.hearts = {}, {}, {}
-	for i = 1, 3 do
+	for i = 1, MAX_HEARTS do
 		local h = U.box(self.nodes, 40 + (i - 1) * 46, 680, 30, 27, U.WHITE, "heart")
 		gui.set_scale(h, vmath.vector3(1.3, 1.3, 1))
 		gui.set_xanchor(h, gui.ANCHOR_LEFT); gui.set_yanchor(h, gui.ANCHOR_TOP)
@@ -106,12 +108,19 @@ end
 
 function update(self, dt)
 	if not self.visible then return end
-	for i = 1, 3 do gui.play_flipbook(self.hearts[i], i <= ST.hearts and "heart" or "heart_empty") end
-	gui.set_text(self.title, ST.level_name)
-	if ST.boss then
-		gui.set_text(self.boss, ("BUTTONS  %d / %d"):format(ST.presses, ST.presses_needed))
-	else
-		gui.set_text(self.boss, "")
+	local max = ST.max_hearts or 3
+	for i = 1, MAX_HEARTS do
+		gui.set_enabled(self.hearts[i], i <= max)
+		if i <= max then gui.play_flipbook(self.hearts[i], i <= ST.hearts and "heart" or "heart_empty") end
+	end
+	if self.shown_title ~= ST.level_name or self.shown_lang ~= I.lang then
+		self.shown_title, self.shown_lang = ST.level_name, I.lang
+		U.set_text(self.title, I.t(ST.level_name), 700)
+	end
+	local boss = ST.boss and I.t("BUTTONS  %d / %d", ST.presses, ST.presses_needed) or ""
+	if self.shown_boss ~= boss then
+		self.shown_boss = boss
+		U.set_text(self.boss, boss)
 	end
 	-- countdown: red under 20 s, pulsing under 10 s
 	local t = math.max(0, ST.time_left or 0)
