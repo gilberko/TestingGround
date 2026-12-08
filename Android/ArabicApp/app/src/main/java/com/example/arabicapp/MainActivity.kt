@@ -98,6 +98,7 @@ import com.example.arabicapp.screens.WorkOfficeScreen
 import com.example.arabicapp.screens.ThisThatHereThereScreen
 import com.example.arabicapp.screens.QuickPrepositionsScreen
 import com.example.arabicapp.screens.OtherPronounsScreen
+import com.example.arabicapp.screens.ParticiplesScreen
 import com.example.arabicapp.screens.AdjectivesAdverbsOverviewScreen
 import com.example.arabicapp.screens.WeatherScreen
 import com.example.arabicapp.screens.VerbFormsScreen
@@ -555,6 +556,11 @@ fun AppNavigation() {
         composable("quick_prepositions") {
             ScreenWithBackButton(title = "Quick Introduction to Prepositions and Conjunctions", onBack = { navController.popBackStack() }) {
                 QuickPrepositionsScreen()
+            }
+        }
+        composable("participles") {
+            ScreenWithBackButton(title = "Active and Passive Participles", onBack = { navController.popBackStack() }) {
+                ParticiplesScreen()
             }
         }
         composable("other_pronouns") {

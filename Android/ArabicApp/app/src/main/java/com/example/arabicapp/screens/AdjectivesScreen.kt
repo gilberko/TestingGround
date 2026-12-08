@@ -101,6 +101,26 @@ fun AdjectivesScreen() {
         Spacer(modifier = Modifier.height(4.dp))
         ADJBodyText("For inanimate objects (things), Arabic typically uses a feminine singular adjective form for plurals — but this is complex and varies. In everyday Palestinian speech, this rule is often relaxed.")
 
+        ADJSectionHeader("Singular, Dual and Plural — Men, Women, Mixed, Things")
+        ADJBodyText("The adjective matches the noun in number too. The full picture:")
+        Spacer(modifier = Modifier.height(4.dp))
+        ADJBodyText("**One man / one woman** — m / f singular:")
+        ADJBodyText("• الزلمة تعبان — ez-zalame **ta3baan** — the man is tired  ·  المرا تعبانة — el-mara **ta3baane** — the woman is tired")
+        ADJBodyText("**Men, or a mixed group** — plural -iin, or a broken plural:")
+        ADJBodyText("• الشباب تعبانين — esh-shabaab **ta3baaniin** — the guys are tired  ·  الولاد زغار — el-wlaad **zghaar** — the kids are small")
+        ADJBodyText("**Only women** — in everyday Levantine speech the SAME -iin form is the usual one:")
+        ADJBodyText("• البنات تعبانين — el-banaat **ta3baaniin** — the girls are tired")
+        ADJBodyText("• A feminine plural in -aat (البنات تعبانات — el-banaat **ta3baanaat**) also exists — it's the MSA form and is heard in some areas, but it varies by region and speaker.")
+        ADJBodyText("• Broken plurals don't change for gender at all: البنات طوال — el-banaat **Twaal** — the girls are tall;  كبار / زغار — **kbaar / zghaar**.")
+        ADJBodyText("This fits the rest of Levantine Arabic: in the plural, pronouns (humme, intu) and verbs (byiktbu) don't mark gender either. MSA does: mu3allimuun (m) vs mu3allimaat (f).")
+        Spacer(modifier = Modifier.height(4.dp))
+        ADJBodyText("**Two (dual)** — the noun has a dual form, but the adjective is PLURAL (there is no dual adjective in speech):")
+        ADJBodyText("• بيتين كبار — beitein **kbaar** — two big houses  ·  بنتين حلوين — bintein **7ilwiin** — two pretty girls")
+        ADJBodyText("**Things (non-human plurals)** — the default is the FEMININE SINGULAR; a plural adjective is also heard:")
+        ADJBodyText("• البيوت كبيرة — el-byuut **kbiire** — the houses are big  (also: el-byuut kbaar)")
+        ADJBodyText("• السيارات غالية — es-sayyaaraat **ghaalye** — the cars are expensive")
+        ADJBodyText("• المحلات مسكّرة — el-ma7allaat **msakkara** — the shops are closed")
+
         ADJSectionHeader("Very, A Bit, Really — Where Do They Go?")
         ADJBodyText("Words like very (מאוד), a bit (קצת) and really (ממש) don't change form — no gender, no plural. What matters is where they stand:")
         Spacer(modifier = Modifier.height(8.dp))
@@ -132,6 +152,29 @@ fun AdjectivesScreen() {
         ADJBodyText("• الكتاب هاد زيادة كتير — el-ktaab haad zyaade ktiir — this book is way too much  (everyday way to say מוגזם)")
         ADJBodyText("  Word order: el-ktaab haad = הספר הזה (noun first, then \"this\" — like Hebrew). Short form: هالكتاب — hal-ktaab — this book (ha- + el-, a bit like Hebrew ה-).")
 
+        ADJSectionHeader("Types of Adjectives")
+        ADJBodyText("Your split is a real one: **state** adjectives (tired, happy, hungry — true right now) vs **property** adjectives (tall, smart — true about someone in general). That's a difference of MEANING. Arabic grammar also sorts adjectives by FORM (the pattern they're built on) — and the two often line up:")
+        Spacer(modifier = Modifier.height(8.dp))
+        ADJBodyText("**1) Basic adjectives** (الصفة المشبّهة — es-sifa el-mushabbaha) — built on a few patterns:")
+        ADJBodyText("• **CaCiiC / CCiiC** — mostly lasting PROPERTIES: كبير kbiir (big), طويل Tawiil (tall), صغير zghiir (small), جديد jdiid (new), ذكي zaki (smart), حزين 7aziin (sad)")
+        ADJBodyText("   m / f / pl: Tawiil / Tawiile / Twaal")
+        ADJBodyText("• **CaCCaan** — mostly temporary STATES of the body or mood: تعبان ta3baan (tired), جوعان joo3aan (hungry), عطشان 3aTshaan (thirsty), زعلان za3laan (upset), نعسان na3saan (sleepy), بردان bardaan (cold), شبعان shab3aan (full)")
+        ADJBodyText("   m / f / pl: ta3baan / ta3baane / ta3baaniin")
+        ADJBodyText("• **aCCaC / CaCCa** — colors and physical traits: أحمر a7mar / حمرا 7amra / حمر 7umr (red), أطرش aTrash / طرشا Tarsha (deaf), أعمى a3ma (blind)")
+        Spacer(modifier = Modifier.height(6.dp))
+        ADJBodyText("**2) Active participles** — the one DOING the action, used as an adjective: نايم naayim (sleeping), راقص raa2iS (dancing), قاعد 2aa3id (sitting), عارف 3aarif (knowing)")
+        ADJBodyText("   m / f / pl: naayim / naayme / naaymiin")
+        ADJBodyText("**3) Passive participles** — the RESULT of an action done to something: مسكّر msakkar (closed), مفتوح maftuu7 (open), مكسور maksuur (broken), مشغول mashghuul (busy). Note: مبسوط mabsuuT (happy) is a passive participle in form, but a state in meaning.")
+        ADJBodyText("   m / f / pl: maksuur / maksuura / maksuuriin")
+        ADJBodyText("   → Both participles have their own screen: Learning The Language → Active and Passive Participles.")
+        Spacer(modifier = Modifier.height(6.dp))
+        ADJBodyText("**4) Nisba adjectives (-i)** — \"related to\": add -i to a noun: فلسطيني falasTiini (Palestinian), لبناني lubnaani (Lebanese), عربي 3arabi (Arab/Arabic), يومي yoomi (daily), طبيعي Tabii3i (natural)")
+        ADJBodyText("   m / f / pl: lubnaani / lubnaaniyye / lubnaaniyyiin  — like Hebrew -י: ישראלי, יומי")
+        ADJBodyText("**5) Comparative (af3al)** — أكبر akbar (bigger), أطول aTwal (taller), أحسن a7san (better) — it doesn't change for gender or number. See Learning The Language → Comparisons.")
+        ADJBodyText("**6) Intensive (fa33aal)** — someone who does something A LOT: كذّاب kazzaab (liar), أكّال akkaal (big eater), حكّاي 7akkaay (chatterbox). The same pattern gives trades: khabbaaz (baker), najjaar (carpenter).")
+        Spacer(modifier = Modifier.height(6.dp))
+        ADJBodyText("So: state / property are kinds of MEANING; participles, nisba, comparative and intensive are kinds of FORM. The rules for agreement (gender, number, il-) are the same for all of them — except the comparative, which never changes.")
+
         ADJSectionHeader("Quick Summary")
         ADJBodyText("1. Adjective follows noun: بيت كبير (not كبير بيت)")
         ADJBodyText("2. Adjective agrees in gender: add -a/-e for feminine nouns")
@@ -139,6 +182,8 @@ fun AdjectivesScreen() {
         ADJBodyText("4. Article on both = definite phrase: البيت الكبير = the big house")
         ADJBodyText("5. Article only on noun = \"IS\" statement: البيت كبير = the house IS big")
         ADJBodyText("6. Very / a bit: حلو كتير (7ilu ktiir) or كتير حلو · شوي تعبان (shwayy ta3baan)")
+        ADJBodyText("7. Plural people → -iin (also for women in speech) or broken plural; two → plural adjective; things → feminine singular")
+        ADJBodyText("8. Types: basic (property / state), active participle, passive participle, nisba -i, comparative af3al, intensive fa33aal")
 
         Spacer(modifier = Modifier.height(24.dp))
     }
@@ -161,7 +206,7 @@ private fun ADJSectionHeader(text: String) {
 @Composable
 private fun ADJBodyText(text: String) {
     Text(
-        text = fixArabizi(text),
+        text = richText(text),
         style = MaterialTheme.typography.bodyMedium,
         modifier = Modifier.padding(vertical = 2.dp)
     )

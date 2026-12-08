@@ -157,6 +157,7 @@ fun VerbFormsScreen() {
         VFInfo("mista3mil (user) vs mista3mal (used, second-hand)")
         VFInfo("mrattib (one who arranges) vs mrattab (arranged, tidy)")
         VFSmall("In fast speech the i/a difference can be hard to hear; the meaning usually makes it clear.")
+        VFSmall("Much more — many examples, how to build them, dancer vs dancing — in Learning The Language → Active and Passive Participles.")
         VFSubHeader("5) The MSA passive (kutiba, \"it was written\")")
         VFBody("MSA makes a passive by changing the inside vowels (kataba → kutiba, \"it was written\"). You'll see it in news and signs, but it isn't used in everyday speech. In speech use Form VII or \"they\" instead.")
 

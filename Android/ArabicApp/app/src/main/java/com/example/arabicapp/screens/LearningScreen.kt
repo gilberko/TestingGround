@@ -77,7 +77,7 @@ fun LearningScreen(navController: NavController) {
         }
         Row(modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Button(onClick = { navController.navigate("other_pronouns") }, modifier = Modifier.weight(1f)) { Text("Other Pronouns") }
-            Spacer(modifier = Modifier.weight(1f))
+            Button(onClick = { navController.navigate("participles") }, modifier = Modifier.weight(1f)) { Text("Active and Passive Participles") }
         }
     }
 }

@@ -98,6 +98,16 @@ fun JobsAndOccupationsScreen() {
         JoBodyText("gardener — جنيناتي — jneinaati (m) / جنيناتية — jneinaatiyye (f);  formal: بستاني — bustaani")
         JoBodyText("    m: 2 جنيناتيين jneinaatiyyein · pl جنيناتية jneinaatiyye  |  f: pl جنيناتيات jneinaatiyyaat")
 
+        JoSectionHeader("Food Trades — Baker, Butcher, Greengrocer")
+        JoBodyText("baker — خبّاز — khabbaaz (m) / خبّازة — khabbaaze (f);  also: فرّان — farraan  (runs the فرن furn = oven / bakery; common in Lebanon and Syria)")
+        JoBodyText("    m: 2 خبّازين khabbaazein · pl خبّازين khabbaaziin  |  farraan pl فرّانين farraaniin")
+        JoBodyText("butcher — لحّام — la77aam (m) / لحّامة — la77aame (f, rare);  formal: جزّار — jazzaar")
+        JoBodyText("    m: 2 لحّامين la77aamein · pl لحّامين la77aamiin  |  jazzaar pl جزّارين jazzaariin")
+        JoBodyText("greengrocer — خضرجي — khuDarji (Pal) / khoDarje (Leb);  also: بيّاع خضرة — bayyaa3 khuDra")
+        JoBodyText("    m: pl خضرجية khuDarjiyye  |  f: خضرجية khuDarjiyye (rare)")
+        JoBodyText("    The profession comes from the thing it deals with: **خبز khubz** (bread) → **خبّاز khabbaaz** · **لحمة la7me** (meat) → **لحّام la77aam** · **فرن furn** (oven) → **فرّان farraan** · **خضرة khuDra** (vegetables) → **خضرجي khuDarji**.")
+        JoBodyText("    Two ways to make a trade word:  1) the فعّال fa33aal pattern on the same root — **najjaar** (carpenter), **7allaa2** (barber), **khayyaaT** (tailor), **Tabbaakh** (cook) — like Hebrew נגר, טבח, חייט;  2) Turkish **-ji / -je** added to a noun — **khuDarji**, **banshirji** (tire repairman), **2ahwaji** (coffee-shop man), **kundarji** (shoemaker).")
+
         JoSectionHeader("Education")
         JoBodyText("teacher — معلم — mu3allim (m) / معلمة — mu3allme (f)")
         JoBodyText("    m: 2 معلمين mu3allmein · pl معلمين mu3allmiin  |  f: 2 معلمتين mu3allimtein · pl معلمات mu3allmaat")
@@ -152,7 +162,7 @@ private fun JoSectionHeader(text: String) {
 @Composable
 private fun JoBodyText(text: String) {
     Text(
-        text = richText(boldHeadwordLine(text)),
+        text = richText(boldEnglishHead(boldHeadwordLine(text))),
         style = MaterialTheme.typography.bodyMedium,
         modifier = Modifier.padding(vertical = 2.dp)
     )

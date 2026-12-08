@@ -126,6 +126,15 @@ fun PassiveVoiceScreen() {
         Spacer(modifier = Modifier.height(8.dp))
         PasBodyText("This form avoids the need for passive conjugation entirely and sounds very natural in speech.")
 
+        PasSectionHeader("Passive Participle — The Result State")
+        PasBodyText("The passive verb tells you about the ACTION (something got done). The passive participle tells you about the STATE that is left afterwards — it works like an adjective:")
+        PasBodyText("• **انكسر الكاس** — **inkasar el-kaas** — the glass got broken (action)  →  **الكاس مكسور** — **el-kaas maksuur** — the glass is broken (state)")
+        PasBodyText("• **انباع البيت** — **inbaa3 el-beit** — the house was sold (action)  →  **البيت مبيوع** — **el-beit mabyuu3** (also mbaa3) — the house is sold (state)")
+        PasBodyText("• **سكّروا المكتبة** — **sakkaru el-maktabe** — they closed the library  →  **المكتبة مسكّرة** — **el-maktabe msakkara** — the library is closed")
+        PasBodyText("• **انكتبت الرسالة** — **inkatabat er-risaale** — the letter was written  →  **الرسالة مكتوبة** — **er-risaale maktuube** — the letter is written")
+        PasBodyText("Hebrew works the same way: הכוס נשברה (action) vs הכוס שבורה (state); הדלת נסגרה vs הדלת סגורה.")
+        PasBodyText("→ More in Learning The Language → **Active and Passive Participles**.")
+
         PasSectionHeader("Examples in Context")
         PasBodyText("PAST — things that happened:")
         PasBodyText("• الشباك انكسر إمبارح — ish-shubbak inkasar imbari7 — the window was broken yesterday")
@@ -164,7 +173,7 @@ private fun PasSectionHeader(text: String) {
 @Composable
 private fun PasBodyText(text: String) {
     Text(
-        text = fixArabizi(text),
+        text = richText(text),
         style = MaterialTheme.typography.bodyMedium,
         modifier = Modifier.padding(vertical = 2.dp)
     )

@@ -146,3 +146,14 @@ internal fun boldHeadwordLine(s: String): String {
         } else boldPairs(seg)
     })
 }
+
+// Bolds the English headword of a dictionary line "English — عربي — arabizi …": the text before
+// the first " — " when it has no Arabic and no markup. Indented lines are left alone.
+internal fun boldEnglishHead(s: String): String {
+    if (s.startsWith(" ")) return s
+    val idx = s.indexOf(" — ")
+    if (idx <= 0) return s
+    val head = s.substring(0, idx)
+    if (ARABIC_CHAR.containsMatchIn(head) || head.contains("**") || head.contains("__")) return s
+    return "**$head**" + s.substring(idx)
+}
