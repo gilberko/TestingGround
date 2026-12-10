@@ -228,7 +228,7 @@ fun TellingTheTimeScreen(navController: NavController) {
             TTRow("Sejdeme se za týden.", "We'll meet in a week.")
 
             TTSection("Before / After / While — In Practice")
-            TTNote("The grammar for než (before), poté co (after), and zatímco (while) is fully covered in Connecting Words / Connecting Sentences. Here are practical example sentences using those same words.")
+            TTNote("The grammar for než (before), poté co (after), and zatímco (while) is fully covered in Connecting Words / Conjunctions - Connecting Sentences. Here are practical example sentences using those same words.")
             TTRow("Objednal jsem si kávu, než jsem si našel místo k sezení.", "I ordered the coffee before finding a place to sit.", "než + past tense clause")
             TTRow("Zavolal jsem ti, poté co jsem uklidil dům.", "I called you after I cleaned the house.", "poté, co + past tense clause")
             TTRow("Zatímco jsi byl(a) ve sprše, někdo volal.", "While you were in the shower, someone called.", "zatímco = simultaneous actions")

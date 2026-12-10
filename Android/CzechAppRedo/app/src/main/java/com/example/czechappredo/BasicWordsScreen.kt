@@ -82,7 +82,7 @@ fun BasicWordsScreen(navController: NavController) {
             BWRow("abyste", "so that you…", "2nd person plural / formal: Pospěšte si, abyste nepřišli pozdě. = Hurry up so you won't be late.")
             BWRow("aby", "so that they…", "3rd person plural — same form as 3rd person singular: Zavřeli okno, aby jim nebyla zima. = They closed the window so they wouldn't be cold.")
             BWNote("More examples: Zavřel okno, aby mu nebyla zima. = He closed the window so he wouldn't be cold (mu = dative 'to him', nebyla agrees with the neuter-feeling 'zima' as feminine). Chci, abys byl šťastný. = I want you to be happy (lit. 'I want, so-that-you were happy' — Czech often uses aby where English uses an infinitive after verbs like chtít).")
-            BWNote("See also: Connecting Words → Connecting Sentences (Learning hub) for the full conjugation table and more sentence patterns.")
+            BWNote("See also: Learning hub → Conjunctions - Connecting Sentences for the full conjugation table and more sentence patterns.")
 
             // ── There Is / There Was ─────────────────────────────────────
             BWSection("There Is / There Was")
@@ -126,7 +126,7 @@ fun BasicWordsScreen(navController: NavController) {
             // ── Before, After, Previously & In The Future ────────────────
             BWSection("Before, After, Previously & In The Future")
             BWRow("dříve", "before / previously / earlier", "Dříve jsem bydlel v Brně. = I used to live in Brno before / I lived in Brno earlier.")
-            BWRow("předtím", "before that / beforehand", "Předtím jsem o tom nevěděl. = Before that, I didn't know about it. See also Connecting Sentences for než / dříve než / předtím než (\"before\" + a full clause).")
+            BWRow("předtím", "before that / beforehand", "Předtím jsem o tom nevěděl. = Before that, I didn't know about it. See also Conjunctions - Connecting Sentences for než / dříve než / předtím než (\"before\" + a full clause).")
             BWRow("před + instr.", "before (preposition — time or place)", "před obědem = before lunch; před domem = in front of the house. před takes the Instrumental case.")
             BWRow("po + loc.", "after (preposition)", "po obědě = after lunch. po takes the Locative case. The adverb 'then / afterwards' is already covered by pak / potom above.")
             BWRow("v budoucnu / v budoucnosti", "in the future", "V budoucnu se to změní. = In the future, this will change.")

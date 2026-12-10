@@ -137,6 +137,7 @@ class MainActivity : ComponentActivity() {
                 composable("passive_voice") { PassiveVoiceScreen(navController) }
                 composable("one_time_vs_habit") { OneTimeVsHabitScreen(navController) }
                 composable("verb_word_families") { VerbWordFamiliesScreen(navController) }
+                composable("participles") { ParticiplesScreen(navController) }
                 composable("fourteen_patterns") { FourteenPatternsScreen(navController) }
                 composable("traveling") { TravelingScreen(navController) }
                 composable("super_powers_magic") { SuperPowersAndMagicScreen(navController) }
@@ -289,6 +290,7 @@ fun LearningHubScreen(navController: NavController) {
             "14 Patterns Of Conjugation" to "fourteen_patterns",
             "Verbs and Tenses" to "verbs_tenses",
             "Verbs and Related Nouns, Adjectives, Adverbs" to "verb_word_families",
+            "Participles" to "participles",
             "Prepositions" to "prepositions",
             "Questions and Answers" to "questions",
             "Adjectives" to "adjectives",
@@ -299,7 +301,7 @@ fun LearningHubScreen(navController: NavController) {
             "Reflexive Verbs + SE + SI + ..." to "reflexive_verbs",
             "Someone, Somewhere, Everyone, Everywhere..." to "someone_somewhere",
             "Many and Few" to "many_and_few",
-            "Connecting Sentences" to "connecting_sentences",
+            "Conjunctions - Connecting Sentences" to "connecting_sentences",
             "Comparisons" to "comparisons",
             "Word Order In A Sentence" to "word_order"
         )

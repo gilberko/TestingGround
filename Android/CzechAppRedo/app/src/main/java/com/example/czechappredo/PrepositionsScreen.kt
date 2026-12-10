@@ -384,7 +384,7 @@ fun PrepositionsScreen(navController: NavController) {
             PPRow("nebo / ani … ani", NO_CASE, "or / neither … nor",
                 "Chceš čaj, nebo kávu?" to "Do you want tea or coffee?",
                 "Nechci ani čaj, ani kávu." to "I want neither tea nor coffee.")
-            PPNote("See also: Connecting Sentences (Learning hub) for more conjunctions and full sentence patterns.")
+            PPNote("See also: Conjunctions - Connecting Sentences (Learning hub) for more conjunctions and full sentence patterns.")
 
             // ══ 4. Other everyday prepositions ══════════════════════════
             PPSection("4. Other Everyday Prepositions")

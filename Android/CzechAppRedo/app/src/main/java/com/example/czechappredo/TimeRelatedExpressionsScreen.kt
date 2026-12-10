@@ -122,7 +122,7 @@ fun TimeRelatedExpressionsScreen(navController: NavController) {
             TMXRow("mezi + instrumental", "between", "mezi pátou a šestou = between five and six.")
             TMXRow("ne dříve než / nejdříve", "not before / at the earliest", "nejdříve v pondělí = not before Monday.")
             TMXRow("pět pracovních dnů / dní", "5 working days", "both genitive plurals (dnů and dní) are correct.")
-            TMXNote("For the full grammar of joining sentences with než, poté co, zatímco, and dokud, see Learning The Language → Connecting Sentences.")
+            TMXNote("For the full grammar of joining sentences with než, poté co, zatímco, and dokud, see Learning The Language → Conjunctions - Connecting Sentences.")
 
             TMXSection("Calendar")
             TMXRow("víkend", "the weekend", "o víkendu = on/at the weekend.")

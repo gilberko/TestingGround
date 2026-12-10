@@ -21,7 +21,7 @@ fun ConnectingSentencesScreen(navController: NavController) {
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("Connecting Sentences", fontSize = 18.sp, fontWeight = FontWeight.Bold) },
+                title = { Text("Conjunctions - Connecting Sentences", fontSize = 18.sp, fontWeight = FontWeight.Bold) },
                 navigationIcon = {
                     IconButton(onClick = { navController.popBackStack() }) {
                         Icon(
