@@ -267,6 +267,15 @@ fun FirstWordsScreen() {
         FWWord("The price is 300 dollars per night — السعر تلت مية دولار بالليلة — es-si3r tlat miit dollaar bil-leile")
         FWSmall("tlat miyye (300) becomes tlat miit before a noun. \"per night / per month\" = bi- + el-: bil-leile, bish-shahr.")
 
+        FWWord("money — مصاري — maSaari  (the everyday word everywhere in the Levant;  formal: فلوس — fluus / مال — maal)")
+        FWInfo("pl. in form, used as plural: el-maSaari mish ma3i — the money isn't on me")
+        FWExample("ma3ak maSaari? — معك مصاري؟ — Do you have money on you? (to m)  ·  ma 3indi maSaari — ما عندي مصاري — I don't have money.")
+        FWWord("small change / coins — فراطة — fraaTa")
+        FWInfo("f · uncountable")
+        FWExample("ma3ak fraaTa? — معك فراطة؟ — Do you have small change? (to m)  ·  ma ma3i fraaTa — ما معي فراطة — I don't have change.")
+        FWExample("fiik tfikkli miit dollaar? — فيك تفكّلي مية دولار؟ — Can you break a hundred dollars for me? (fakk = to break a note into change)")
+        FWSmall("fraaTa is small, loose change (coins, small notes). The change you get back after paying is el-baa2i: khalli el-baa2i — keep the change. More in Simple Dictionary → Money.")
+
         FWSectionHeader("Greetings")
         FWWord("hi / hello — مرحبا — marhaba;  أهلا — ahlan;  هلا — hala  (Lebanese also hai)")
         FWExample("reply to marhaba: marhabtein — مرحبتين (lit. 'two hellos');  reply to ahlan: ahlein — أهلين")

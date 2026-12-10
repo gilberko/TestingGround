@@ -31,7 +31,7 @@ fun QuickPrepositionsScreen() {
 
         QPSection("What Is a Preposition? What Is a Conjunction?")
         QPBody("A **preposition** links a noun (or pronoun) to the rest of the sentence. It tells you where, when, with whom, how: **in** the house, **on** the table, **with** you, **like** him. In Arabic, prepositions take pronoun endings: **ma3ak** (with you), **fiiha** (in it / her), **mitlo** (like him).")
-        QPBody("A **conjunction** joins words or whole sentences: tea **and** coffee, tea **or** coffee, I want to come **but** I'm busy. Conjunctions never take pronoun endings.")
+        QPBody("A **conjunction** joins words or whole sentences: tea **and** coffee, tea **or** coffee, I want to come **but** I'm busy, I stayed home **because** I was tired. Conjunctions (w, aw, willa, bass, maadaam) never take pronoun endings — 3ashaan is a borderline case: as \"because\" it's a conjunction, but 3ashaanak (for you) works like a preposition.")
         QPExample("Easy test: if you can glue -ak (you) onto it, it's a preposition: ma3ak, fiik, mitlak. There is no \"w-ak\" or \"bass-ak\" — those are conjunctions.")
 
         QPSection("Place")
@@ -94,7 +94,7 @@ fun QuickPrepositionsScreen() {
         QPExample("3. **can** (ability / permission): **fiyyi** saa3dak? — can I help you (m)?  ·  **ma fiyyi** — I can't  ·  hiyye **ma fiiha** tiiji — she can't come")
         QPNote("Where it's used: fii (there is) and fiiha (in it) are the same all over the Levant. The \"can\" meaning (fiyyi, fiik, fiiha…) is everyday Lebanese and Syrian, and is also heard in Palestinian, where **ba2dar / bti2dar** (I can / you can) is very common too. Source for the \"can\" use: Wikivoyage Lebanese phrasebook — fiyyé esta3mil telephonak? (can I use your phone?).")
 
-        QPSection("Conjunctions — and, or, but")
+        QPSection("Conjunctions — and, or, but, because, as long as")
         QPSub("and — و — w- / wa")
         QPBody("**و — w** is written joined to the next word; before two consonants it's said **wi-** or **u-**.")
         QPExample("shaay **w** 2ahwe — شاي وقهوة — tea and coffee  ·  ana **w-**inti — me and you (f)")
@@ -112,6 +112,19 @@ fun QuickPrepositionsScreen() {
         QPBody("**بس — bass** is the everyday \"but\" (it also means \"only\" and \"enough!\"). **لكن — laakin** is more formal.")
         QPExample("biddi aaji **bass** mashghuul — بدّي آجي بس مشغول — I want to come but I'm busy")
         QPExample("**bass** hek — only this  ·  **bass!** — enough!")
+        QPSub("because / so that / for — عشان — 3ashaan · Leb 3ashen")
+        QPBody("**عشان — 3ashaan** (often written **3ashan**) is the everyday Palestinian word for \"because\" and \"so that / in order to\". Lebanese stretch the vowel toward e, so you hear **3ashen**. Lebanese/Syrian also say **منشان — minshaan / mishaan** (Leb **minshen**), and everyone says **لأنّه — la2anno** for \"because\" (Leb **la2enno**).")
+        QPExample("ma jiit **3ashaan** kunt ta3baan — ما جيت عشان كنت تعبان — I didn't come because I was tired (m)")
+        QPExample("Leb: ma jiit **la2enno** kenet ta3baan — same meaning")
+        QPExample("bat3allam 3arabi **3ashaan** a7ki ma3 el-m3allme — بتعلّم عربي عشان أحكي مع المعلّمة — I'm learning Arabic so (that) I can talk with the teacher")
+        QPExample("haada **3ashaanak** — هاد عشانك — this is for you / for your sake (m)  ·  Leb: hayda **minshaanak**")
+        QPBody("With a pronoun ending (**3ashaani, 3ashaanak, 3ashaanik…**) it means \"for (the sake of) me / you\" — so it can act like a preposition too.")
+        QPSub("as long as / since (given that) — مادام — maadaam · Leb madem")
+        QPBody("**مادام — maadaam** (Leb **madem**) = \"as long as\" or \"since / seeing that\". It joins a whole sentence; the second part often tells someone what to do. Also **طالما — Taalama** (more formal).")
+        QPExample("**madem** inta hon, saa3edni — مادام إنت هون، ساعدني — since you're here, help me (to m)")
+        QPExample("**maadaam** ma fi wa2t, khalliina nruu7 bukra — مادام ما في وقت، خلّينا نروح بكرا — since there's no time, let's go tomorrow")
+        QPExample("**madem** 3am tshatte, ma fi ba7er — مادام عم تشتّي، ما في بحر — as long as it's raining, no beach (Leb)")
+        QPBody("Sources online were thin for both words; they are standard everyday Levantine, but check the exact Lebanese sound with your teacher.")
 
         QPNote("**The letter q (ق)**\n" +
             "You're right: in Lebanese — and in city Palestinian (Jerusalem, Jaffa, Haifa, Nablus) and Damascus Syrian — ق is said as a glottal stop, written **2** in arabizi: 2uddaam/2eddeem, foo2, 2abl/2abel, 2baal.\n" +
