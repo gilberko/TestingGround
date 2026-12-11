@@ -209,25 +209,36 @@ fun HomeScreen(navController: NavController) {
                 color = Color.DarkGray
             )
             Spacer(modifier = Modifier.height(48.dp))
-            NavButton(label = "Learning The Language") { navController.navigate("learning") }
-            Spacer(modifier = Modifier.height(20.dp))
-            NavButton(label = "Simple Dictionary") { navController.navigate("dictionary") }
-            Spacer(modifier = Modifier.height(20.dp))
-            NavButton(label = "Quiz — English to Czech") { navController.navigate("quiz_eng_czech") }
-            Spacer(modifier = Modifier.height(20.dp))
-            NavButton(label = "Quiz — Czech to English") { navController.navigate("quiz_czech_eng") }
-            Spacer(modifier = Modifier.height(20.dp))
-            NavButton(label = "Dictionary Quiz") { navController.navigate("dictionary_quiz") }
-            Spacer(modifier = Modifier.height(20.dp))
-            NavButton(label = "Verb Conjugation Quiz") { navController.navigate("quiz_verb_conjugation") }
-            Spacer(modifier = Modifier.height(20.dp))
-            NavButton(label = "Case Conjugation Quiz") { navController.navigate("quiz_case_conjugation") }
-            Spacer(modifier = Modifier.height(20.dp))
-            NavButton(label = "Personal & Possessive Pronouns Cases Quiz") { navController.navigate("quiz_pronoun_cases") }
-            Spacer(modifier = Modifier.height(20.dp))
-            NavButton(label = "Sample Dialogues") { navController.navigate("dialogues") }
-            Spacer(modifier = Modifier.height(20.dp))
-            NavButton(label = "Conjugation Examples") { navController.navigate("conjugation_examples") }
+            val homeItems = listOf(
+                "Learning The Language" to "learning",
+                "Simple Dictionary" to "dictionary",
+                "Quiz — English to Czech" to "quiz_eng_czech",
+                "Quiz — Czech to English" to "quiz_czech_eng",
+                "Dictionary Quiz" to "dictionary_quiz",
+                "Verb Conjugation Quiz" to "quiz_verb_conjugation",
+                "Case Conjugation Quiz" to "quiz_case_conjugation",
+                "Personal & Possessive Pronouns Cases Quiz" to "quiz_pronoun_cases",
+                "Sample Dialogues" to "dialogues",
+                "Conjugation Examples" to "conjugation_examples"
+            )
+            Column(
+                modifier = Modifier.padding(horizontal = 16.dp),
+                verticalArrangement = Arrangement.spacedBy(16.dp)
+            ) {
+                homeItems.chunked(2).forEach { pair ->
+                    Row(
+                        horizontalArrangement = Arrangement.spacedBy(12.dp),
+                        modifier = Modifier.fillMaxWidth().height(IntrinsicSize.Min)
+                    ) {
+                        pair.forEach { (label, route) ->
+                            DictNavButton(label = label, modifier = Modifier.weight(1f).fillMaxHeight()) {
+                                navController.navigate(route)
+                            }
+                        }
+                        if (pair.size == 1) Spacer(modifier = Modifier.weight(1f))
+                    }
+                }
+            }
             Spacer(modifier = Modifier.height(48.dp))
         }
     }

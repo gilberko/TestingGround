@@ -19,6 +19,14 @@ import androidx.navigation.NavController
 
 data class DialogueLine(val speaker: String, val text: String)
 
+// One color per speaker, assigned by order of first appearance (Czech and English map the same way).
+private val SpeakerColors = listOf(
+    Color(0xFFC62828), // red
+    Color(0xFF2E7D32), // green
+    Color(0xFF6A1B9A), // purple
+    Color(0xFFE65100)  // orange
+)
+
 @Composable
 private fun DialogueSection(header: String, lines: List<DialogueLine>) {
     Text(
@@ -28,13 +36,15 @@ private fun DialogueSection(header: String, lines: List<DialogueLine>) {
         color = ButtonBlue,
         modifier = Modifier.padding(top = 24.dp, bottom = 8.dp)
     )
+    val speakers = lines.map { it.speaker }.distinct()
     lines.forEach { line ->
+        val speakerColor = SpeakerColors[speakers.indexOf(line.speaker) % SpeakerColors.size]
         Text(
             text = buildAnnotatedString {
-                withStyle(SpanStyle(fontWeight = FontWeight.Bold, fontSize = 15.sp, color = Color.Black)) {
+                withStyle(SpanStyle(fontWeight = FontWeight.Bold, fontSize = 15.sp, color = speakerColor)) {
                     append("${line.speaker}: ")
                 }
-                withStyle(SpanStyle(fontSize = 15.sp, color = Color.DarkGray)) {
+                withStyle(SpanStyle(fontSize = 15.sp, color = speakerColor)) {
                     append(line.text)
                 }
             },
@@ -115,7 +125,7 @@ fun RestaurantDialogueScreen(navController: NavController) {
         DialogueLine("Přítel 1", "Výborně. A jaká jsou dnešní hlavní jídla?"),
         DialogueLine("Číšník", "Máme pečenou kachnu s červeným zelím a knedlíky za čtyři sta padesát korun, grilovaného lososa s bramborovým salátem za tři sta osmdesát korun a svíčkovou na smetaně s knedlíky za tři sta dvacet korun."),
         DialogueLine("Přítel 2", "Co je to svíčková?"),
-        DialogueLine("Číšník", "Svíčková na smetaně je tradiční české jídlo. Je to hovězí svíčková vařená v omáčce ze zeleniny a smetany, podávaná s houskými knedlíky a brusinkami."),
+        DialogueLine("Číšník", "Svíčková na smetaně je tradiční české jídlo. Je to hovězí svíčková vařená v omáčce ze zeleniny a smetany, podávaná s houskovými knedlíky a brusinkami."),
         DialogueLine("Přítel 1", "To zní skvěle. Dám si svíčkovou."),
         DialogueLine("Přítel 2", "A já si dám pečenou kachnu. Je v ceně jídla i polévka?"),
         DialogueLine("Číšník", "Ano, polévka je zahrnuta v ceně. Co si dáte k pití?"),
@@ -159,6 +169,7 @@ fun RestaurantDialogueScreen(navController: NavController) {
         ) {
             DialogueSection(header = "Czech", lines = czechLines)
             DialogueSection(header = "English", lines = englishLines)
+            DialogueVocabSection(restaurantVocab)
             Spacer(modifier = Modifier.height(24.dp))
         }
     }
@@ -211,6 +222,7 @@ fun DirectionsDialogueScreen(navController: NavController) {
         ) {
             DialogueSection(header = "Czech", lines = czechLines)
             DialogueSection(header = "English", lines = englishLines)
+            DialogueVocabSection(directionsVocab)
             Spacer(modifier = Modifier.height(24.dp))
         }
     }
@@ -277,6 +289,7 @@ fun DoctorAppointmentDialogueScreen(navController: NavController) {
         ) {
             DialogueSection(header = "Czech", lines = czechLines)
             DialogueSection(header = "English", lines = englishLines)
+            DialogueVocabSection(doctorVocab)
             Spacer(modifier = Modifier.height(24.dp))
         }
     }
@@ -335,6 +348,7 @@ fun IntroducingYourselfDialogueScreen(navController: NavController) {
         ) {
             DialogueSection(header = "Czech", lines = czechLines)
             DialogueSection(header = "English", lines = englishLines)
+            DialogueVocabSection(introVocab)
             Spacer(modifier = Modifier.height(24.dp))
         }
     }
@@ -393,6 +407,7 @@ fun SupermarketDialogueScreen(navController: NavController) {
         ) {
             DialogueSection(header = "Czech", lines = czechLines)
             DialogueSection(header = "English", lines = englishLines)
+            DialogueVocabSection(supermarketVocab)
             Spacer(modifier = Modifier.height(24.dp))
         }
     }
@@ -451,6 +466,7 @@ fun TrainStationDialogueScreen(navController: NavController) {
         ) {
             DialogueSection(header = "Czech", lines = czechLines)
             DialogueSection(header = "English", lines = englishLines)
+            DialogueVocabSection(trainStationVocab)
             Spacer(modifier = Modifier.height(24.dp))
         }
     }
@@ -509,6 +525,7 @@ fun AtTheParkDialogueScreen(navController: NavController) {
         ) {
             DialogueSection(header = "Czech", lines = czechLines)
             DialogueSection(header = "English", lines = englishLines)
+            DialogueVocabSection(parkVocab)
             Spacer(modifier = Modifier.height(24.dp))
         }
     }
@@ -571,6 +588,7 @@ fun WatchingSoccerDialogueScreen(navController: NavController) {
         ) {
             DialogueSection(header = "Czech", lines = czechLines)
             DialogueSection(header = "English", lines = englishLines)
+            DialogueVocabSection(soccerVocab)
             Spacer(modifier = Modifier.height(24.dp))
         }
     }
@@ -629,6 +647,7 @@ fun HowWasSchoolDialogueScreen(navController: NavController) {
         ) {
             DialogueSection(header = "Czech", lines = czechLines)
             DialogueSection(header = "English", lines = englishLines)
+            DialogueVocabSection(schoolVocab)
             Spacer(modifier = Modifier.height(24.dp))
         }
     }
@@ -691,6 +710,7 @@ fun FamilyTripDialogueScreen(navController: NavController) {
         ) {
             DialogueSection(header = "Czech", lines = czechLines)
             DialogueSection(header = "English", lines = englishLines)
+            DialogueVocabSection(familyTripVocab)
             Spacer(modifier = Modifier.height(24.dp))
         }
     }
@@ -765,6 +785,7 @@ fun SoftwareEngineeringBugsDialogueScreen(navController: NavController) {
         ) {
             DialogueSection(header = "Czech", lines = czechLines)
             DialogueSection(header = "English", lines = englishLines)
+            DialogueVocabSection(sweBugsVocab)
             Spacer(modifier = Modifier.height(24.dp))
         }
     }
@@ -843,6 +864,7 @@ fun CarTroubleDialogueScreen(navController: NavController) {
         ) {
             DialogueSection(header = "Czech", lines = czechLines)
             DialogueSection(header = "English", lines = englishLines)
+            DialogueVocabSection(carTroubleVocab)
             Spacer(modifier = Modifier.height(24.dp))
         }
     }

@@ -48,7 +48,7 @@ fun AdjectiveConjugationStrongScreen(navController: NavController) {
             CCNote("silný (strong) is a regular hard adjective (-ý / -á / -é). The same four nouns — muž (man), žena (woman), auto (car), muži (men) — are used across all four cases below so you can compare the adjective endings directly.")
 
             // ── silný muž ─────────────────────────────────────────────────
-            CCPhrase("silný muž", "a strong man", "masculine animate · hard adjective · singular")
+            CCPhrase("silný muž", "a strong man", "masculine animate · hard adjective · singular", "muž / muži — man / men · ten · masculine animate")
             CCCase("1. Nominativ", "Silný muž zvedl tu skříň.", "A strong man lifted the wardrobe.", "Silný muž")
             CCCase("2. Genitiv", "Bál jsem se silného muže.", "I was afraid of the strong man.", "silného muže")
             CCCase("3. Dativ", "Dal jsem tu bednu silnému muži.", "I gave the crate to the strong man.", "silnému muži")
@@ -58,7 +58,7 @@ fun AdjectiveConjugationStrongScreen(navController: NavController) {
             CCCase("7. Instrumentál", "Pracuji se silným mužem.", "I work with a strong man.", "silným mužem")
 
             // ── silná žena ────────────────────────────────────────────────
-            CCPhrase("silná žena", "a strong woman", "feminine · hard adjective · singular")
+            CCPhrase("silná žena", "a strong woman", "feminine · hard adjective · singular", "žena / ženy — woman / women · ta · feminine")
             CCCase("1. Nominativ", "Silná žena zvládla celé stěhování sama.", "A strong woman handled the whole move by herself.", "Silná žena")
             CCCase("2. Genitiv", "Bez silné ženy bychom ten gauč neuzvedli.", "Without a strong woman we wouldn't lift that couch.", "silné ženy")
             CCCase("3. Dativ", "Dal jsem tu tašku silné ženě.", "I gave the bag to the strong woman.", "silné ženě")
@@ -68,7 +68,7 @@ fun AdjectiveConjugationStrongScreen(navController: NavController) {
             CCCase("7. Instrumentál", "Pracuji se silnou ženou.", "I work with a strong woman.", "silnou ženou")
 
             // ── silné auto ────────────────────────────────────────────────
-            CCPhrase("silné auto", "a powerful car", "neuter · hard adjective · singular — accusative equals the nominative because the noun is inanimate")
+            CCPhrase("silné auto", "a powerful car", "neuter · hard adjective · singular — accusative equals the nominative because the noun is inanimate", "auto / auta — car / cars · to · neuter")
             CCCase("1. Nominativ", "Silné auto zvládne i horský terén.", "A powerful car can handle mountain terrain too.", "Silné auto")
             CCCase("2. Genitiv", "Cena silného auta je vysoká.", "The price of a powerful car is high.", "silného auta")
             CCCase("3. Dativ", "Mechanik dal silnému autu nový motor.", "The mechanic gave the powerful car a new engine.", "silnému autu")
@@ -78,7 +78,7 @@ fun AdjectiveConjugationStrongScreen(navController: NavController) {
             CCCase("7. Instrumentál", "Jel jsem silným autem.", "I drove there in a powerful car.", "silným autem")
 
             // ── silní muži ────────────────────────────────────────────────
-            CCPhrase("silní muži", "strong men", "masculine animate · plural — no consonant softening needed here (siln- + í = silní)")
+            CCPhrase("silní muži", "strong men", "masculine animate · plural — no consonant softening needed here (siln- + í = silní)", "muž / muži — man / men · ten · masculine animate")
             CCCase("1. Nominativ", "Silní muži přenesli klavír po schodech.", "Strong men carried the piano up the stairs.", "Silní muži")
             CCCase("2. Genitiv", "Bez silných mužů bychom to stěhování nezvládli.", "Without strong men we wouldn't manage the move.", "silných mužů")
             CCCase("3. Dativ", "Věřím silným mužům.", "I trust strong men.", "silným mužům")
@@ -103,7 +103,7 @@ private fun CCNote(text: String) {
 }
 
 @Composable
-private fun CCPhrase(phrase: String, english: String, info: String) {
+private fun CCPhrase(phrase: String, english: String, info: String, noun: String) {
     Spacer(modifier = Modifier.height(20.dp))
     Text(
         text = buildAnnotatedString {
@@ -114,6 +114,17 @@ private fun CCPhrase(phrase: String, english: String, info: String) {
                 append("  —  $english")
             }
         }
+    )
+    Text(
+        text = buildAnnotatedString {
+            withStyle(SpanStyle(fontWeight = FontWeight.Bold, fontSize = 14.sp, color = Color.Black)) {
+                append("Noun (Nominativ sg / pl): ")
+            }
+            withStyle(SpanStyle(fontSize = 14.sp, color = Color.Black)) {
+                append(noun)
+            }
+        },
+        modifier = Modifier.padding(top = 2.dp)
     )
     Text(
         text = info,

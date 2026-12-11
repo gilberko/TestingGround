@@ -48,7 +48,7 @@ fun AdjectiveConjugationInterestingScreen(navController: NavController) {
             CCNote("zajímavý (interesting) is a regular hard adjective (-ý / -á / -é). The same four nouns — muž (man), žena (woman), auto (car), muži (men) — are used across all four cases below so you can compare the adjective endings directly.")
 
             // ── zajímavý muž ──────────────────────────────────────────────
-            CCPhrase("zajímavý muž", "an interesting man", "masculine animate · hard adjective · singular")
+            CCPhrase("zajímavý muž", "an interesting man", "masculine animate · hard adjective · singular", "muž / muži — man / men · ten · masculine animate")
             CCCase("1. Nominativ", "Zajímavý muž seděl u baru.", "An interesting man was sitting at the bar.", "Zajímavý muž")
             CCCase("2. Genitiv", "Všiml jsem si zajímavého muže.", "I noticed an interesting man.", "zajímavého muže")
             CCCase("3. Dativ", "Naslouchal jsem zajímavému muži.", "I listened to an interesting man.", "zajímavému muži")
@@ -58,7 +58,7 @@ fun AdjectiveConjugationInterestingScreen(navController: NavController) {
             CCCase("7. Instrumentál", "Bavil jsem se se zajímavým mužem.", "I chatted with an interesting man.", "se zajímavým mužem")
 
             // ── zajímavá žena ─────────────────────────────────────────────
-            CCPhrase("zajímavá žena", "an interesting woman", "feminine · hard adjective · singular")
+            CCPhrase("zajímavá žena", "an interesting woman", "feminine · hard adjective · singular", "žena / ženy — woman / women · ta · feminine")
             CCCase("1. Nominativ", "Zajímavá žena vyprávěla svůj příběh.", "An interesting woman told her story.", "Zajímavá žena")
             CCCase("2. Genitiv", "Všiml jsem si zajímavé ženy.", "I noticed an interesting woman.", "zajímavé ženy")
             CCCase("3. Dativ", "Naslouchal jsem zajímavé ženě.", "I listened to an interesting woman.", "zajímavé ženě")
@@ -68,7 +68,7 @@ fun AdjectiveConjugationInterestingScreen(navController: NavController) {
             CCCase("7. Instrumentál", "Bavil jsem se se zajímavou ženou.", "I chatted with an interesting woman.", "se zajímavou ženou")
 
             // ── zajímavé auto ─────────────────────────────────────────────
-            CCPhrase("zajímavé auto", "an interesting car", "neuter · hard adjective · singular — accusative equals the nominative because the noun is inanimate")
+            CCPhrase("zajímavé auto", "an interesting car", "neuter · hard adjective · singular — accusative equals the nominative because the noun is inanimate", "auto / auta — car / cars · to · neuter")
             CCCase("1. Nominativ", "Zajímavé auto stálo na výstavě.", "An interesting car stood at the exhibition.", "Zajímavé auto")
             CCCase("2. Genitiv", "Design zajímavého auta mě překvapil.", "The design of the interesting car surprised me.", "zajímavého auta")
             CCCase("3. Dativ", "Věnovali jsme tomu zajímavému autu celý článek.", "We dedicated a whole article to the interesting car.", "zajímavému autu")
@@ -78,7 +78,7 @@ fun AdjectiveConjugationInterestingScreen(navController: NavController) {
             CCCase("7. Instrumentál", "Byl jsem fascinován tím zajímavým autem.", "I was fascinated by that interesting car.", "zajímavým autem")
 
             // ── zajímaví muži ─────────────────────────────────────────────
-            CCPhrase("zajímaví muži", "interesting men", "masculine animate · plural — no consonant softening needed here (zajímav- + í = zajímaví)")
+            CCPhrase("zajímaví muži", "interesting men", "masculine animate · plural — no consonant softening needed here (zajímav- + í = zajímaví)", "muž / muži — man / men · ten · masculine animate")
             CCCase("1. Nominativ", "Zajímaví muži přednášeli na konferenci.", "Interesting men gave lectures at the conference.", "Zajímaví muži")
             CCCase("2. Genitiv", "Bez zajímavých mužů by ta debata byla nudná.", "Without interesting men the debate would be boring.", "zajímavých mužů")
             CCCase("3. Dativ", "Kladl jsem otázky zajímavým mužům.", "I asked questions to interesting men.", "zajímavým mužům")
@@ -103,7 +103,7 @@ private fun CCNote(text: String) {
 }
 
 @Composable
-private fun CCPhrase(phrase: String, english: String, info: String) {
+private fun CCPhrase(phrase: String, english: String, info: String, noun: String) {
     Spacer(modifier = Modifier.height(20.dp))
     Text(
         text = buildAnnotatedString {
@@ -114,6 +114,17 @@ private fun CCPhrase(phrase: String, english: String, info: String) {
                 append("  —  $english")
             }
         }
+    )
+    Text(
+        text = buildAnnotatedString {
+            withStyle(SpanStyle(fontWeight = FontWeight.Bold, fontSize = 14.sp, color = Color.Black)) {
+                append("Noun (Nominativ sg / pl): ")
+            }
+            withStyle(SpanStyle(fontSize = 14.sp, color = Color.Black)) {
+                append(noun)
+            }
+        },
+        modifier = Modifier.padding(top = 2.dp)
     )
     Text(
         text = info,

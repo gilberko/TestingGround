@@ -49,7 +49,7 @@ fun AdjectiveConjugationSmartScreen(navController: NavController) {
             CCNote("Note the r → ř softening in the masculine plural: chytrý → chytří (nominative/vocative), unlike silný → silní or zajímavý → zajímaví, which don't soften.")
 
             // ── chytrý muž ────────────────────────────────────────────────
-            CCPhrase("chytrý muž", "a smart man", "masculine animate · hard adjective · singular")
+            CCPhrase("chytrý muž", "a smart man", "masculine animate · hard adjective · singular", "muž / muži — man / men · ten · masculine animate")
             CCCase("1. Nominativ", "Chytrý muž přišel pozdě.", "A smart man arrived late.", "Chytrý muž")
             CCCase("2. Genitiv", "Bál jsem se chytrého muže.", "I was afraid of a smart man.", "chytrého muže")
             CCCase("3. Dativ", "Dal jsem radu chytrému muži.", "I gave advice to a smart man.", "chytrému muži")
@@ -59,7 +59,7 @@ fun AdjectiveConjugationSmartScreen(navController: NavController) {
             CCCase("7. Instrumentál", "Pracuji s chytrým mužem.", "I work with a smart man.", "chytrým mužem")
 
             // ── chytrá žena ───────────────────────────────────────────────
-            CCPhrase("chytrá žena", "a smart woman", "feminine · hard adjective · singular")
+            CCPhrase("chytrá žena", "a smart woman", "feminine · hard adjective · singular", "žena / ženy — woman / women · ta · feminine")
             CCCase("1. Nominativ", "Chytrá žena vyřešila ten problém.", "A smart woman solved the problem.", "Chytrá žena")
             CCCase("2. Genitiv", "Bez chytré ženy bychom to nezvládli.", "Without a smart woman we wouldn't manage it.", "chytré ženy")
             CCCase("3. Dativ", "Dal jsem radu chytré ženě.", "I gave advice to a smart woman.", "chytré ženě")
@@ -69,7 +69,7 @@ fun AdjectiveConjugationSmartScreen(navController: NavController) {
             CCCase("7. Instrumentál", "Pracuji s chytrou ženou.", "I work with a smart woman.", "chytrou ženou")
 
             // ── chytré auto ───────────────────────────────────────────────
-            CCPhrase("chytré auto", "a smart car", "neuter · hard adjective · singular — accusative equals the nominative because the noun is inanimate")
+            CCPhrase("chytré auto", "a smart car", "neuter · hard adjective · singular — accusative equals the nominative because the noun is inanimate", "auto / auta — car / cars · to · neuter")
             CCCase("1. Nominativ", "Chytré auto samo zaparkuje.", "A smart car parks itself.", "Chytré auto")
             CCCase("2. Genitiv", "Cena chytrého auta je vysoká.", "The price of a smart car is high.", "chytrého auta")
             CCCase("3. Dativ", "Nainstalovali novou aplikaci chytrému autu.", "They installed a new app for the smart car.", "chytrému autu")
@@ -79,7 +79,7 @@ fun AdjectiveConjugationSmartScreen(navController: NavController) {
             CCCase("7. Instrumentál", "Jel jsem chytrým autem.", "I drove there in a smart car.", "chytrým autem")
 
             // ── chytří muži ───────────────────────────────────────────────
-            CCPhrase("chytří muži", "smart men", "masculine animate · plural — note the r → ř softening before í (chytrý → chytří), and that the accusative plural (chytré) differs from the nominative (chytří)")
+            CCPhrase("chytří muži", "smart men", "masculine animate · plural — note the r → ř softening before í (chytrý → chytří), and that the accusative plural (chytré) differs from the nominative (chytří)", "muž / muži — man / men · ten · masculine animate")
             CCCase("1. Nominativ", "Chytří muži vždycky najdou řešení.", "Smart men always find a solution.", "Chytří muži")
             CCCase("2. Genitiv", "Bez chytrých mužů by firma zkrachovala.", "Without smart men the company would go bankrupt.", "chytrých mužů")
             CCCase("3. Dativ", "Věřím chytrým mužům.", "I trust smart men.", "chytrým mužům")
@@ -104,7 +104,7 @@ private fun CCNote(text: String) {
 }
 
 @Composable
-private fun CCPhrase(phrase: String, english: String, info: String) {
+private fun CCPhrase(phrase: String, english: String, info: String, noun: String) {
     Spacer(modifier = Modifier.height(20.dp))
     Text(
         text = buildAnnotatedString {
@@ -115,6 +115,17 @@ private fun CCPhrase(phrase: String, english: String, info: String) {
                 append("  —  $english")
             }
         }
+    )
+    Text(
+        text = buildAnnotatedString {
+            withStyle(SpanStyle(fontWeight = FontWeight.Bold, fontSize = 14.sp, color = Color.Black)) {
+                append("Noun (Nominativ sg / pl): ")
+            }
+            withStyle(SpanStyle(fontSize = 14.sp, color = Color.Black)) {
+                append(noun)
+            }
+        },
+        modifier = Modifier.padding(top = 2.dp)
     )
     Text(
         text = info,
