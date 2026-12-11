@@ -44,6 +44,33 @@ private val restaurantDDialogue = listOf(
     RestaurantDLine("W", "تمام! بيجي عالطول.", "Tamam! Byeji 3at-tool.", "Alright! Coming right away.")
 )
 
+private val restaurantWords = listOf(
+    dNoun("منيو", "minyu", "menu", "m", null, null, "loanword; formal: قائمة الطعام 2aa2imet eT-Ta3aam (f)"),
+    dNoun("منسف", "mansaf", "mansaf (lamb, rice and jameed dish)", "m", "منسفين mansafein", "مناسف manaasif"),
+    dNoun("مقلوبة", "ma2luube", "maqluba (upside-down rice dish)", "f", "مقلوبتين ma2luubtein", "مقلوبات ma2luubaat"),
+    dNoun("فرّوج", "farruuj", "chicken (a whole bird, for cooking)", "m", "فرّوجين farruujein", "فراريج faraariij"),
+    dNoun("جاج", "jaaj / djaaj", "chicken (meat), chickens", "m", null, null, "collective. One chicken: **جاجة jaaje** (f) · two: **جاجتين jaajtein** · plural: **جاجات jaajaat**"),
+    dNoun("لحمة", "la7me", "meat", "f", null, "لحوم l7uum", "uncountable; plural = kinds of meat"),
+    dNoun("غنم", "ghanam", "sheep (lamb meat: la7met ghanam)", "m", null, null, "collective — one sheep: **نعجة na3je** (f, ewe) / **خاروف khaaruuf** (m, ram / lamb)"),
+    dNoun("رز", "ruzz / rizz", "rice", "m", null, null, "uncountable"),
+    dNoun("خضرة", "khuDra", "vegetables", "f", null, "خضار khuDaar", "collective; khuDaar is also used for 'vegetables'"),
+    dNoun("طبخة", "Tabkha", "dish, cooked meal", "f", "طبختين Tabkhtein", "طبخات Tabkhaat"),
+    dNoun("شيكل", "shekel", "shekel", "m", "شيكلين shekelein", "شواقل shawaa2il"),
+    dNoun("قهوة", "2ahwe", "coffee", "f", "قهوتين 2ahwtein (= two coffees)", "قهوات 2ahwaat"),
+    dNoun("شاي", "shaay", "tea", "m", null, null, "uncountable — two teas: kaasein shaay (two glasses of tea)"),
+    dNoun("عصير", "3aSiir", "juice", "m", "عصيرين 3aSiirein", "عصاير 3aSaayir"),
+    dNoun("مي", "mayy", "water", "f", null, null, "uncountable and feminine: el-mayy baarde = the water is cold"),
+    dVerb("شاف", "shaaf", "بيشوف bishuuf", "to see"),
+    dVerb("حبّ", "7abb", "بيحبّ bi7ibb", "to love, to like"),
+    dVerb("إجا", "ija", "بيجي biiji", "to come", "byiji 3aT-Tuul = it's coming right away"),
+    dVerb("تفضّل", "tfaDDal", "بيتفضّل bitfaDDal", "to be so kind; tfaDDal / tfaDDalu = here you go, please"),
+    dAdj("مشوي", "mashwi", "مشوية mashwiyye", "grilled"),
+    dAdj("لذيذ", "laziiz", "لذيذة laziize", "tasty, delicious"),
+    dAdj("وطني", "waTani", "وطنية waTaniyye", "national"),
+    dAdj("كويّس", "kwayyes", "كويّسة kwayyse", "good"),
+    dConj("و", "w- / wa-", "and")
+)
+
 @Composable
 private fun RestaurantDSection(title: String) {
     Spacer(modifier = Modifier.height(16.dp))
@@ -55,16 +82,14 @@ private fun RestaurantDSection(title: String) {
 
 @Composable
 private fun RestaurantDCard(line: RestaurantDLine, showArabic: Boolean) {
-    val containerColor = when (line.speaker) {
-        "A" -> MaterialTheme.colorScheme.secondaryContainer
-        "B" -> MaterialTheme.colorScheme.surfaceVariant
-        else -> MaterialTheme.colorScheme.tertiaryContainer
-    }
-    val labelColor = when (line.speaker) {
-        "A" -> MaterialTheme.colorScheme.onSecondaryContainer
-        "B" -> MaterialTheme.colorScheme.onSurfaceVariant
-        else -> MaterialTheme.colorScheme.onTertiaryContainer
-    }
+    val (containerColor, contentColor) = dialogueSpeakerColors(
+        when (line.speaker) {
+            "A" -> 0
+            "B" -> 2
+            else -> 1
+        }
+    )
+    val labelColor = contentColor
     val speakerLabel = when (line.speaker) {
         "A" -> "A (friend)"
         "B" -> "B (friend)"
@@ -72,7 +97,7 @@ private fun RestaurantDCard(line: RestaurantDLine, showArabic: Boolean) {
     }
     Card(
         modifier = Modifier.fillMaxWidth(),
-        colors = CardDefaults.cardColors(containerColor = containerColor)
+        colors = CardDefaults.cardColors(containerColor = containerColor, contentColor = contentColor)
     ) {
         Column(modifier = Modifier.padding(12.dp)) {
             Text(
@@ -94,14 +119,14 @@ private fun RestaurantDCard(line: RestaurantDLine, showArabic: Boolean) {
                     text = line.translit,
                     style = MaterialTheme.typography.bodyMedium,
                     fontStyle = FontStyle.Italic,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                    color = contentColor.copy(alpha = 0.8f)
                 )
             } else {
                 Text(
                     text = line.en,
                     style = MaterialTheme.typography.bodyMedium,
                     fontStyle = FontStyle.Italic,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                    color = contentColor.copy(alpha = 0.8f)
                 )
             }
         }
@@ -124,6 +149,7 @@ fun RestaurantDialogueScreen() {
             RestaurantDCard(line = line, showArabic = false)
             Spacer(modifier = Modifier.height(6.dp))
         }
+        dialogueWordsSection(restaurantWords)
         item { Spacer(modifier = Modifier.height(16.dp)) }
     }
 }

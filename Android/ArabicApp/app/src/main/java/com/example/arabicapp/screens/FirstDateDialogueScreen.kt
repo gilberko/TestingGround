@@ -76,14 +76,12 @@ private fun FirstDateSection(title: String) {
 
 @Composable
 private fun FirstDateCard(line: FirstDateDLine, showArabic: Boolean) {
-    val containerColor = if (line.speaker == "K") MaterialTheme.colorScheme.secondaryContainer
-    else MaterialTheme.colorScheme.tertiaryContainer
-    val labelColor = if (line.speaker == "K") MaterialTheme.colorScheme.onSecondaryContainer
-    else MaterialTheme.colorScheme.onTertiaryContainer
+    val (containerColor, contentColor) = dialogueSpeakerColors(if (line.speaker == "K") 0 else 1)
+    val labelColor = contentColor
     val speakerLabel = if (line.speaker == "K") "Kevin" else "Jill"
     Card(
         modifier = Modifier.fillMaxWidth(),
-        colors = CardDefaults.cardColors(containerColor = containerColor)
+        colors = CardDefaults.cardColors(containerColor = containerColor, contentColor = contentColor)
     ) {
         Column(modifier = Modifier.padding(12.dp)) {
             Text(
@@ -105,14 +103,14 @@ private fun FirstDateCard(line: FirstDateDLine, showArabic: Boolean) {
                     text = fixArabizi(line.translit),
                     style = MaterialTheme.typography.bodyMedium,
                     fontStyle = FontStyle.Italic,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                    color = contentColor.copy(alpha = 0.8f)
                 )
             } else {
                 Text(
                     text = line.en,
                     style = MaterialTheme.typography.bodyMedium,
                     fontStyle = FontStyle.Italic,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                    color = contentColor.copy(alpha = 0.8f)
                 )
             }
         }
@@ -150,6 +148,51 @@ fun FirstDateDialogueScreen() {
                 modifier = Modifier.padding(vertical = 3.dp)
             )
         }
+        dialogueWordsSection(firstDateWords)
         item { Spacer(modifier = Modifier.height(16.dp)) }
     }
 }
+
+private val firstDateWords = listOf(
+    dNoun("مرّة", "marra", "time (one time)", "f", "مرّتين marrtein (= twice)", "مرّات marraat"),
+    dNoun("عمر", "3umr", "age (also: life)", "m", null, "أعمار a3maar", "3umri = my age; 2addeish 3umrak? = how old are you?"),
+    dNoun("سنة", "sane", "year", "f", "سنتين sintein", "سنين sniin", "after 3–10: sniin (khams sniin); after 11+: sane (tneen w talaatiin sane)"),
+    dNoun("شغل", "shughl", "work, job", "m", null, "أشغال ashghaal", "usually uncountable"),
+    dNoun("مهندس", "muhandis", "engineer", "m", "مهندسين muhandsein", "مهندسين muhandsiin", "woman: **مهندسة muhandse** (f) · pl **مهندسات muhandsaat**"),
+    dNoun("شركة", "sharike", "company", "f", "شركتين shariktein", "شركات sharikaat"),
+    dNoun("ممرّضة", "mumarriDa", "nurse (woman)", "f", "ممرّضتين mumarriDtein", "ممرّضات mumarriDaat", "man: **ممرّض mumarriD** (m) · pl **ممرّضين mumarriDiin**"),
+    dNoun("مستشفى", "mustashfa", "hospital", "m", "مستشفيين mustashfayein", "مستشفيات mustashfayaat"),
+    dNoun("وقت", "wa2t", "time", "m", "وقتين wa2tein", "أوقات aw2aat", "wa2t el-faraagh = free time"),
+    dNoun("كتاب", "ktaab", "book", "m", "كتابين ktaabein", "كتب kutub"),
+    dNoun("هواية", "hiwaaye", "hobby", "f", "هوايتين hiwaaytein", "هوايات hiwaayaat"),
+    dNoun("نوع", "noo3", "kind, type", "m", "نوعين noo3ein", "أنواع anwaa3"),
+    dNoun("موسيقى", "musii2a", "music", "f", null, null, "uncountable"),
+    dNoun("أكل", "akl", "food", "m", null, null, "uncountable"),
+    dNoun("مطعم", "maT3am", "restaurant", "m", "مطعمين maT3amein", "مطاعم maTaa3im"),
+    dVerb("حكى", "7aka", "بيحكي bi7ki", "to tell, to speak", "7akatli = she told me"),
+    dVerb("طلع", "Tili3", "بيطلع byiTla3", "to go out; Tili3 ma3 = to go out with"),
+    dVerb("قعد", "2a3ad", "بيقعد bi23od", "to sit"),
+    dVerb("سكن", "sikin", "بيسكن byiskun", "to live (reside)", "saakne = living (f), saaken = living (m)"),
+    dVerb("اشتغل", "ishtaghal", "بيشتغل byishtghil", "to work"),
+    dVerb("حبّ", "7abb", "بيحبّ bi7ibb", "to love, to like"),
+    dVerb("عمل", "3imil", "بيعمل bi3mal", "to do, to make"),
+    dVerb("ركض", "rakaD", "بيركض byurkoD", "to run"),
+    dVerb("قرا", "2ara", "بيقرا bi2ra", "to read"),
+    dVerb("طبخ", "Tabakh", "بيطبخ byuTbukh", "to cook"),
+    dVerb("لعب", "li3ib", "بيلعب byil3ab", "to play"),
+    dVerb("صوّر", "Sawwar", "بيصوّر biSawwir", "to take photos"),
+    dVerb("سمع", "simi3", "بيسمع byisma3", "to hear, to listen to"),
+    dVerb("مات", "maat", "بيموت bimuut", "to die", "bmuut 3ala … = I'm crazy about …"),
+    dVerb("شكر", "shakar", "بيشكر byushkur", "to thank"),
+    dAdj("متوتّر", "mitwattir", "متوتّرة mitwattra", "nervous, tense"),
+    dAdj("صعب", "Sa3b", "صعبة Sa3be", "hard, difficult"),
+    dAdj("قديم", "2adiim", "قديمة 2adiime", "old (things)"),
+    dAdj("حارّ", "7aarr", "حارّة 7aarra", "hot, spicy"),
+    dAdj("عربي", "3arabi", "عربية 3arabiyye", "Arabic, Arab"),
+    dAdj("إيطالي", "iTaali", "إيطالية iTaaliyye", "Italian"),
+    dAdj("هندي", "hindi", "هندية hindiyye", "Indian"),
+    dConj("و", "w- / wa-", "and"),
+    dConj("بس", "bass", "but"),
+    dConj("اللي", "elli / illi", "that, which, who", "el-musii2a elli bt7ibbha = the music that you like"),
+    dConj("كلّ ما", "kull ma", "the more … / every time that", "kull ma kaan 7aarr aktar, a7san = the spicier, the better")
+)

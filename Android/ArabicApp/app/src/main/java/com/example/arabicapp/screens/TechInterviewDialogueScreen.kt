@@ -1,6 +1,8 @@
 package com.example.arabicapp.screens
 
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -89,6 +91,8 @@ fun TechInterviewDialogueScreen() {
         items(techInterviewDialogue) { line ->
             TechInterviewCard(line = line, showArabic = false)
         }
+        dialogueWordsSection(techInterviewWords)
+        item { Spacer(modifier = Modifier.height(16.dp)) }
     }
 }
 
@@ -104,15 +108,17 @@ private fun TechInterviewSection(title: String) {
 
 @Composable
 private fun TechInterviewCard(line: TechInterviewDLine, showArabic: Boolean) {
-    val containerColor = when (line.speaker) {
-        SAMER -> MaterialTheme.colorScheme.secondaryContainer
-        RAMI -> MaterialTheme.colorScheme.tertiaryContainer
-        else -> MaterialTheme.colorScheme.primaryContainer
-    }
+    val (containerColor, contentColor) = dialogueSpeakerColors(
+        when (line.speaker) {
+            RAMI -> 0
+            SAMER -> 1
+            else -> 2
+        }
+    )
 
     Card(
         modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp),
-        colors = CardDefaults.cardColors(containerColor = containerColor)
+        colors = CardDefaults.cardColors(containerColor = containerColor, contentColor = contentColor)
     ) {
         Text(
             text = line.speaker,
@@ -142,3 +148,51 @@ private fun TechInterviewCard(line: TechInterviewDLine, showArabic: Boolean) {
         }
     }
 }
+
+private val techInterviewWords = listOf(
+    dNoun("فريق", "farii2", "team", "m", "فريقين farii2ein", "فرق fira2"),
+    dNoun("خبرة", "khibra", "experience", "f", "خبرتين khibrtein", "خبرات khibraat"),
+    dNoun("مجال", "majaal", "field, area (of work)", "m", "مجالين majaalein", "مجالات majaalaat"),
+    dNoun("شركة", "sharike", "company", "f", "شركتين shariktein", "شركات sharikaat"),
+    dNoun("سنة", "sane", "year", "f", "سنتين sintein", "سنين sniin", "after 3–10: sniin (tlat sniin); after 11+: sane (tna3shar sane)"),
+    dNoun("سؤال", "su2aal", "question", "m", "سؤالين su2aalein", "أسئلة as2ile"),
+    dNoun("فرق", "far2", "difference", "m", "فرقين far2ein", "فروق fruu2"),
+    dNoun("حاوية", "7aawye", "container", "f", "حاويتين 7aawyetein", "حاويات 7aawyaat"),
+    dNoun("ذاكرة", "zaakra", "memory (also computer memory)", "f", null, null, "usually uncountable; formal pl ذاكرات zaakiraat"),
+    dNoun("نظام", "nizaam", "system", "m", "نظامين nizaamein", "أنظمة anzime"),
+    dNoun("كود", "kood", "code", "m", null, null, "loanword, uncountable"),
+    dNoun("غلط", "ghalaT", "mistake", "m", "غلطين ghalaTein", "أغلاط aghlaaT", "one mistake is also غلطة ghalTa (f), pl ghalTaat"),
+    dNoun("جواب", "jawaab", "answer", "m", "جوابين jawaabein", "أجوبة ajwibe"),
+    dNoun("تحدّي", "ta7addi", "challenge", "m", "تحدّيين ta7addiyein", "تحدّيات ta7addiyaat"),
+    dNoun("مقابلة", "mu2aabale", "interview, meeting", "f", "مقابلتين mu2aabaltein", "مقابلات mu2aabalaat"),
+    dNoun("أسبوع", "usbuu3", "week", "m", "أسبوعين usbuu3ein", "أسابيع asaabii3", "Palestinian also جمعة jum3a"),
+    dNoun("وقت", "wa2t", "time", "m", "وقتين wa2tein", "أوقات aw2aat"),
+    dVerb("اشتغل", "ishtaghal", "بيشتغل byishtghil", "to work"),
+    dVerb("بلّش", "ballash", "بيبلّش biballish", "to start, to begin"),
+    dVerb("كتب", "katab", "بيكتب byiktob", "to write"),
+    dVerb("انتقل", "inta2al", "بينتقل byinti2il", "to move (to another place / job)"),
+    dVerb("ترك", "tarak", "بيترك byitrok", "to leave (a job, a place)"),
+    dVerb("نفّذ", "naffaz", "بينفّذ binaffiz", "to execute, to carry out"),
+    dVerb("تشارك", "tshaarak", "بيتشارك byitshaarak", "to share (with each other)"),
+    dVerb("استنّى", "istanna", "بيستنّى byistanna", "to wait"),
+    dVerb("استعمل", "ista3mal", "بيستعمل byista3mil", "to use"),
+    dVerb("مسك", "misik", "بيمسك byimsik", "to hold, to grab"),
+    dVerb("وقع", "wi2i3", "بيوقع byoo2a3", "to fall; of a computer = to crash"),
+    dAdj("ممتاز", "mumtaaz", "ممتازة mumtaaze", "excellent"),
+    dAdj("جديد", "jdiid", "جديدة jdiide", "new"),
+    dAdj("أساسي", "asaasi", "أساسية asaasiyye", "basic"),
+    dAdj("غالي", "ghaali", "غالية ghaalye", "expensive", "aghla = more expensive"),
+    dAdj("سريع", "sarii3", "سريعة sarii3a", "fast", "asra3 = faster"),
+    dAdj("خطير", "khaTiir", "خطيرة khaTiira", "dangerous", "akhtar = more / most dangerous"),
+    dAdj("قصير", "2aSiir", "قصيرة 2aSiire", "short", "a2Sar = shorter / shortest"),
+    dAdj("ممتع", "mumti3", "ممتعة mumti3a", "enjoyable, fun"),
+    dConj("و", "w- / wa-", "and"),
+    dConj("بس", "bass", "but (also: only)"),
+    dConj("أو", "aw", "or (in statements)"),
+    dConj("ولّا", "willa", "or (in questions: process willa thread?)"),
+    dConj("لأنّه", "la2inno", "because"),
+    dConj("عشان هيك", "3ashaan hek", "that's why, so"),
+    dConj("وإلّا", "w-illa", "otherwise, or else"),
+    dConj("لمّا", "lamma", "when"),
+    dConj("إذا", "iza", "if")
+)

@@ -1,6 +1,8 @@
 package com.example.arabicapp.screens
 
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -34,7 +36,7 @@ private val directionsDialogue = listOf(
     DirectionsDLine("T (tourist — Marco)", "كيف بوصل على المحطة؟", "kif buwsal 3ala el-ma7atta?", "How do I get to the bus stop?"),
     DirectionsDLine("L (local — Ahmad)", "روح دغري بهالشارع، بعدين خد شمال عند الإشارة الأولى، المحطة على إيدك اليمين", "ru7 dughri b-hal-share3, ba3dein khod shimaal 3and el-ishara el-oola, el-ma7atta 3ala idak el-yameen", "Go straight down this street, then turn left at the first traffic light — the stop is on your right."),
     DirectionsDLine("T (tourist — Marco)", "وين بشتري التذكرة؟", "wein bashtri el-tazkara?", "Where do I buy the ticket?"),
-    DirectionsDLine("L (local — Ahmad)", "بتشتريها من السوفر لمّا تطلع على الباص", "btishtriiha min el-sofar lamma ttla3 3ala el-bas", "You buy it from the driver when you get on the bus."),
+    DirectionsDLine("L (local — Ahmad)", "بتشتريها من الشوفير لمّا تطلع على الباص", "btishtriiha min esh-shofeer lamma ttla3 3ala el-bas", "You buy it from the driver when you get on the bus."),
     DirectionsDLine("T (tourist — Marco)", "بكم التذكرة؟", "bikam el-tazkara?", "How much is the ticket?"),
     DirectionsDLine("L (local — Ahmad)", "سبع شواقل", "sab3 shawa2el", "Seven shekels."),
     DirectionsDLine("T (tourist — Marco)", "شكراً كتير! مع السلامة!", "shukran ktir! ma3 es-salame!", "Thank you very much! Goodbye!"),
@@ -52,8 +54,42 @@ fun DirectionsDialogueScreen() {
         items(directionsDialogue) { line ->
             DirectionsCard(line = line, showArabic = false)
         }
+        dialogueWordsSection(directionsWords)
+        item { Spacer(modifier = Modifier.height(16.dp)) }
     }
 }
+
+private val directionsWords = listOf(
+    dNoun("ملعب", "mal3ab", "stadium, playing field", "m", "ملعبين mal3abein", "ملاعب malaa3ib"),
+    dNoun("دقيقة", "da2ii2a", "minute", "f", "دقيقتين da2ii2tein", "دقايق da2aayi2"),
+    dNoun("طريق", "Tarii2", "way, road", "m", "طريقين Tarii2ein", "طرق Turu2", "masculine in everyday speech (MSA allows both)"),
+    dNoun("جامع", "jaami3", "mosque (big, Friday mosque)", "m", "جامعين jaam3ein", "جوامع jawaami3"),
+    dNoun("باص", "baaS", "bus", "m", "باصين baaSein", "باصات baaSaat"),
+    dNoun("محطّة", "ma7aTTa", "station, stop", "f", "محطّتين ma7aTTtein", "محطّات ma7aTTaat"),
+    dNoun("خطّ", "khaTT", "line (bus line)", "m", "خطّين khaTTein", "خطوط khTuuT"),
+    dNoun("شارع", "shaari3", "street", "m", "شارعين shaar3ein", "شوارع shawaari3"),
+    dNoun("إشارة", "ishaara", "traffic light (also: sign)", "f", "إشارتين ishaartein", "إشارات ishaaraat"),
+    dNoun("إيد", "iid", "hand", "f", "إيدين iidein", "أيادي ayaadi", "3ala iidak el-yamiin = on your right (lit. on your right hand)"),
+    dNoun("تذكرة", "tazkara", "ticket", "f", "تذكرتين tazkartein", "تذاكر tazaakir"),
+    dNoun("شوفير", "shofeer", "driver", "m", "شوفيرين shofeerein", "شوفيرية shofeeriyye", "from French chauffeur (plural form unverified); also سوّاق sawwaa2 (pl سوّاقين sawwaa2iin)"),
+    dNoun("شيكل", "shekel", "shekel", "m", "شيكلين shekelein", "شواقل shawaa2il"),
+    dVerb("مشي", "mishi", "بيمشي byimshi", "to walk"),
+    dVerb("راح", "raa7", "بيروح biruu7", "to go", "imperative: ruu7 = go!"),
+    dVerb("أخد", "akhad", "بياخد byaakhod", "to take", "imperative: khood = take! (khood yamiin = turn right)"),
+    dVerb("وصل", "wiSil", "بيوصل byuuSal", "to arrive, to get to"),
+    dVerb("وقّف", "wa22af", "بيوقّف biwa22if", "to stop"),
+    dVerb("لاقى", "laa2a", "بيلاقي bilaa2i", "to find"),
+    dVerb("اشترى", "ishtara", "بيشتري biyishtiri", "to buy"),
+    dVerb("طلع", "Tili3", "بيطلع byiTla3", "to go up; Tili3 3al-baaS = to get on the bus"),
+    dAdj("بعيد", "b3iid", "بعيدة b3iide", "far"),
+    dAdj("قصير", "2aSiir", "قصيرة 2aSiire", "short", "a2Sar = shorter (same for m and f)"),
+    dAdj("كبير", "kbiir", "كبيرة kbiire", "big"),
+    dAdj("أوّل", "awwal", "أولى uula", "first", "after a noun it agrees: el-ishaara el-uula = the first traffic light"),
+    dConj("و", "w- / wa-", "and"),
+    dConj("إذا", "iza", "if"),
+    dConj("بعدين", "ba3dein", "then, afterwards"),
+    dConj("لمّا", "lamma", "when (in a statement)", "question 'when?' = emta / imta")
+)
 
 @Composable
 private fun DirectionsSection(title: String) {
@@ -67,14 +103,11 @@ private fun DirectionsSection(title: String) {
 
 @Composable
 private fun DirectionsCard(line: DirectionsDLine, showArabic: Boolean) {
-    val containerColor = if (line.speaker.startsWith("T"))
-        MaterialTheme.colorScheme.secondaryContainer
-    else
-        MaterialTheme.colorScheme.tertiaryContainer
+    val (containerColor, contentColor) = dialogueSpeakerColors(if (line.speaker.startsWith("T")) 0 else 1)
 
     Card(
         modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp),
-        colors = CardDefaults.cardColors(containerColor = containerColor)
+        colors = CardDefaults.cardColors(containerColor = containerColor, contentColor = contentColor)
     ) {
         Text(
             text = line.speaker,

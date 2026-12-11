@@ -64,14 +64,12 @@ private fun TrainStationSection(title: String) {
 
 @Composable
 private fun TrainStationCard(line: TrainStationDLine, showArabic: Boolean) {
-    val containerColor = if (line.speaker == "M") MaterialTheme.colorScheme.secondaryContainer
-    else MaterialTheme.colorScheme.tertiaryContainer
-    val labelColor = if (line.speaker == "M") MaterialTheme.colorScheme.onSecondaryContainer
-    else MaterialTheme.colorScheme.onTertiaryContainer
+    val (containerColor, contentColor) = dialogueSpeakerColors(if (line.speaker == "M") 0 else 1)
+    val labelColor = contentColor
     val speakerLabel = if (line.speaker == "M") "Matt (traveller)" else "Nabil (station worker)"
     Card(
         modifier = Modifier.fillMaxWidth(),
-        colors = CardDefaults.cardColors(containerColor = containerColor)
+        colors = CardDefaults.cardColors(containerColor = containerColor, contentColor = contentColor)
     ) {
         Column(modifier = Modifier.padding(12.dp)) {
             Text(
@@ -93,14 +91,14 @@ private fun TrainStationCard(line: TrainStationDLine, showArabic: Boolean) {
                     text = fixArabizi(line.translit),
                     style = MaterialTheme.typography.bodyMedium,
                     fontStyle = FontStyle.Italic,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                    color = contentColor.copy(alpha = 0.8f)
                 )
             } else {
                 Text(
                     text = line.en,
                     style = MaterialTheme.typography.bodyMedium,
                     fontStyle = FontStyle.Italic,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                    color = contentColor.copy(alpha = 0.8f)
                 )
             }
         }
@@ -138,6 +136,40 @@ fun TrainStationDialogueScreen() {
                 modifier = Modifier.padding(vertical = 3.dp)
             )
         }
+        dialogueWordsSection(trainStationWords)
         item { Spacer(modifier = Modifier.height(16.dp)) }
     }
 }
+
+private val trainStationWords = listOf(
+    dNoun("محطّة", "ma7aTTa", "station", "f", "محطّتين ma7aTTtein", "محطّات ma7aTTaat"),
+    dNoun("قطار", "2iTaar", "train", "m", "قطارين 2iTaarein", "قطارات 2iTaaraat", "Lebanese also تران treen"),
+    dNoun("دقيقة", "da2ii2a", "minute", "f", "دقيقتين da2ii2tein", "دقايق da2aayi2", "after 11+: da2ii2a (itna3sh da2ii2a)"),
+    dNoun("تذكرة", "tazkara", "ticket", "f", "تذكرتين tazkartein", "تذاكر tazaakir"),
+    dNoun("رصيف", "raSiif", "platform (also: sidewalk)", "m", "رصيفين raSiifein", "أرصفة arSife"),
+    dNoun("رقم", "ra2am", "number", "m", "رقمين ra2mein", "أرقام ar2aam"),
+    dNoun("درج", "daraj", "stairs", "m", null, null, "collective. One step: **درجة daraje** (f) · two: **درجتين darajtein** · plural: **درجات darajaat**"),
+    dNoun("ممرّ", "mamarr", "corridor, passage", "m", "ممرّين mamarrein", "ممرّات mamarraat"),
+    dNoun("إيد", "iid", "hand", "f", "إيدين iidein", "أيادي ayaadi"),
+    dNoun("ساعة", "saa3a", "hour (also: watch, clock)", "f", "ساعتين saa3tein", "ساعات saa3aat", "rub3 saa3a = a quarter of an hour"),
+    dNoun("قهوة", "2ahwe", "coffee", "f", "قهوتين 2ahwtein (= two coffees)", "قهوات 2ahwaat"),
+    dNoun("وقت", "wa2t", "time", "m", "وقتين wa2tein", "أوقات aw2aat"),
+    dNoun("رحلة", "ri7le", "trip, journey", "f", "رحلتين ri7ltein", "رحلات ri7laat"),
+    dVerb("اشتغل", "ishtaghal", "بيشتغل byishtghil", "to work"),
+    dVerb("طلع", "Tili3", "بيطلع byiTla3", "to leave, to go up; Tili3 bil-2iTaar = to get on the train"),
+    dVerb("لاقى", "laa2a", "بيلاقي bilaa2i", "to find"),
+    dVerb("فرجى", "farja", "بيفرجي bifarji", "to show", "farjiini = show me"),
+    dVerb("دوّر", "dawwar", "بيدوّر bidawwir", "to search, to look for"),
+    dVerb("نزل", "nizil", "بينزل byinzal", "to go down; nizil min = to get off"),
+    dVerb("لفّ", "laff", "بيلفّ biliff", "to turn", "Lebanese / Syrian also baram"),
+    dVerb("كمّل", "kammal", "بيكمّل bikammil", "to continue, to keep going"),
+    dVerb("ركض", "rakaD", "بيركض byurkoD", "to run"),
+    dVerb("لحق", "li7i2", "بيلحق byil7a2", "to catch up, to make it in time"),
+    dVerb("ريّح", "rayya7", "بيريّح birayyi7", "to rest; rayyi7 7aalak = relax"),
+    dVerb("تأخّر", "t2akhkhar", "بيتأخّر byit2akhkhar", "to be late"),
+    dVerb("اشترى", "ishtara", "بيشتري biyishtiri", "to buy"),
+    dAdj("سعيد", "sa3iid", "سعيدة sa3iide", "happy", "ri7le sa3iide = have a good trip"),
+    dAdj("رايح", "raayi7", "رايحة raay7a", "going (to)", "participle of raa7: el-2iTaar elli raayi7 3a-sh-Shaam = the train going to Damascus"),
+    dConj("و", "w- / wa-", "and"),
+    dConj("اللي", "elli / illi", "that, which, who", "el-2iTaar elli raayi7 … = the train that is going …")
+)

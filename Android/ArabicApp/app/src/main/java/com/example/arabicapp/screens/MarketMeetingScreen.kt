@@ -44,6 +44,33 @@ private val marketMeetingDialogue = listOf(
     MarketMeetingLine("L", "أهلاً فيك! تشرّفنا.", "Ahlan fik! Tsharrafna.", "You're welcome! Nice meeting you.")
 )
 
+private val marketMeetingWords = listOf(
+    dNoun("اسم", "ism", "name", "m", "اسمين ismein", "أسامي asaami"),
+    dNoun("سوق", "suu2", "market", "m", "سوقين suu2ein", "أسواق aswaa2", "in MSA it can also be feminine"),
+    dNoun("مرّة", "marra", "time (one time), occasion", "f", "مرّتين marrtein (= twice)", "مرّات marraat (= times)"),
+    dNoun("زعتر", "za3tar", "za'atar, thyme", "m", null, null, "uncountable — a bag of za'atar: kiis za3tar"),
+    dNoun("زيتون", "zeituun", "olives", "m", null, null, "collective (olives in general). One olive: **زيتونة zeituune** (f) · two: **زيتونتين zeituuntein** · plural: **زيتونات zeituunaat**"),
+    dNoun("زيت", "zeit", "oil, olive oil", "m", null, "زيوت zyuut", "usually uncountable; plural = kinds of oil"),
+    dNoun("كنافة", "knaafe", "knafeh (sweet)", "f", null, null, "uncountable — a piece: 2iT3et knaafe"),
+    dNoun("محلّ", "ma7all", "shop, place", "m", "محلّين ma7allein", "محلّات ma7allaat"),
+    dNoun("بوّابة", "bawwaabe", "gate", "f", "بوّابتين bawwaabtein", "بوّابات bawwaabaat"),
+    dNoun("منطقة", "manTi2a / manTa2a", "area, region", "f", "منطقتين manTi2tein", "مناطق manaaTi2"),
+    dNoun("بلد", "balad", "town / the old city (also: country)", "m", "بلدين baladein", "بلاد blaad / بلدان buldaan", "gender varies: often feminine in speech (el-balad 7ilwe)"),
+    dVerb("اشترى", "ishtara", "بيشتري biyishtiri", "to buy"),
+    dVerb("عرف", "3irif", "بيعرف bya3rif", "to know"),
+    dVerb("بدأ", "bada2 / bada", "بيبدا byibda", "to start"),
+    dVerb("جرّب", "jarrab", "بيجرّب bijarrib", "to try"),
+    dVerb("راح", "raa7", "بيروح biruu7", "to go"),
+    dVerb("إجا", "ija", "بيجي biiji", "to come"),
+    dAdj("حلو", "7ilu", "حلوة 7ilwe", "nice, beautiful, sweet"),
+    dAdj("لطيف", "laTiif", "لطيفة laTiife", "kind, pleasant"),
+    dAdj("أوّل", "awwal", "أولى uula", "first", "before a noun it doesn't change: awwal marra = the first time"),
+    dAdj("أحسن", "a7san", "أحسن a7san", "better, the best", "comparative of mnii7 / kwayyes — same form for m and f"),
+    dConj("و", "w- / wa-", "and"),
+    dConj("بس", "bass", "but (also: only)"),
+    dConj("اللي", "illi / elli", "that, which, who", "relative word: el-ma7all illi 2uddaam el-bawwaabe = the shop that is in front of the gate")
+)
+
 @Composable
 private fun MarketMeetingSection(title: String) {
     Spacer(modifier = Modifier.height(16.dp))
@@ -55,21 +82,15 @@ private fun MarketMeetingSection(title: String) {
 
 @Composable
 private fun MarketMeetingCard(line: MarketMeetingLine, showArabic: Boolean) {
-    val containerColor = when (line.speaker) {
-        "T" -> MaterialTheme.colorScheme.secondaryContainer
-        else -> MaterialTheme.colorScheme.tertiaryContainer
-    }
-    val labelColor = when (line.speaker) {
-        "T" -> MaterialTheme.colorScheme.onSecondaryContainer
-        else -> MaterialTheme.colorScheme.onTertiaryContainer
-    }
+    val (containerColor, contentColor) = dialogueSpeakerColors(if (line.speaker == "T") 0 else 1)
+    val labelColor = contentColor
     val speakerLabel = when (line.speaker) {
         "T" -> "T (tourist — Marco)"
         else -> "L (local — Ahmad)"
     }
     Card(
         modifier = Modifier.fillMaxWidth(),
-        colors = CardDefaults.cardColors(containerColor = containerColor)
+        colors = CardDefaults.cardColors(containerColor = containerColor, contentColor = contentColor)
     ) {
         Column(modifier = Modifier.padding(12.dp)) {
             Text(
@@ -91,14 +112,14 @@ private fun MarketMeetingCard(line: MarketMeetingLine, showArabic: Boolean) {
                     text = line.translit,
                     style = MaterialTheme.typography.bodyMedium,
                     fontStyle = FontStyle.Italic,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                    color = contentColor.copy(alpha = 0.8f)
                 )
             } else {
                 Text(
                     text = line.en,
                     style = MaterialTheme.typography.bodyMedium,
                     fontStyle = FontStyle.Italic,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                    color = contentColor.copy(alpha = 0.8f)
                 )
             }
         }
@@ -121,6 +142,7 @@ fun MarketMeetingScreen() {
             MarketMeetingCard(line = line, showArabic = false)
             Spacer(modifier = Modifier.height(6.dp))
         }
+        dialogueWordsSection(marketMeetingWords)
         item { Spacer(modifier = Modifier.height(16.dp)) }
     }
 }
