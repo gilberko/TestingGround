@@ -63,11 +63,11 @@ fun EverySomeScreen() {
 
         ESSectionHeader("3. Things — something, everything, nothing")
         ESWord("something — إشي — ishi (Palestinian)  /  شي — shi (Lebanese/Syrian)")
-        ESExample("biddi a7kiilak ishi — بدّي أحكيلك إشي — I want to tell you something.  ·  Lebanese: baddi 2ellak shi")
+        ESExample("biddi a7kiilak ishi — بدّي أحكيلك إشي — I want to tell you something.  ·  Lebanese: **baddi 2ellak shi**")
         ESWord("everything — كل إشي — kull ishi (Palestinian)  /  كل شي — kull shi (Lebanese/Syrian)")
         ESExample("kull ishi tamaam — كل إشي تمام — Everything is fine.")
         ESWord("nothing — ولا إشي — wala ishi  /  ولا شي — wala shi;  also ما في إشي — ma fi ishi (there's nothing)")
-        ESExample("ma fhimt wala shi — ما فهمت ولا شي — I didn't understand anything.  ·  shu fi? — ma fi ishi — What's up? — Nothing.")
+        ESExample("ma fhimt wala shi — ما فهمت ولا شي — I didn't understand anything.  ·  **shu fi?** — **ma fi ishi** — What's up? — Nothing.")
         ESWord("some ___ / a ___ (any) — شي + noun — shi + noun")
         ESExample("shi ktaab — شي كتاب — some book  ·  shi marra — شي مرّة — some time / once  ·  shi yoom — شي يوم — some day")
         ESSmall("Before a noun everyone says shi (also in Palestinian). ishi is used on its own for 'something / a thing'.")
@@ -104,7 +104,7 @@ fun EverySomeScreen() {
         ESSmall("Short one-word answers can drop the verb: 'Who came?' — wala 7ada (no one). 'What do you want?' — wala ishi (nothing).")
 
         ESSectionHeader("7. Every and Some in Sentences")
-        ESBody("Three words for 'some': بعض ba3D = some of (a part of a group: חלק מ-) · شي shi = some / a / any (one unknown thing: איזשהו) · كم kam = a few (כמה).")
+        ESBody("Three words for 'some': **بعض ba3D** = some of (a part of a group: חלק מ-) · **شي shi** = some / a / any (one unknown thing: איזשהו) · **كم kam** = a few (כמה).  Plus **كذا kaza** = several (below).")
         ESWord("לכל שאלה תשובה — every question has an answer")
         ESExample("kull su2aal ilo jawaab — كل سؤال إله جواب — Every question has an answer.  (lit. 'every question — to it an answer'; ilo = la- + -o, 'it has')")
         ESExample("la-kull su2aal jawaab — لكل سؤال جواب — the word-for-word version of the Hebrew; sounds like a saying / more formal.")
@@ -121,6 +121,11 @@ fun EverySomeScreen() {
         ESExample("ru7na kam marra — رحنا كم مرّة — We went a few times.  ·  ba3d kam yoom — بعد كم يوم — after a few days")
         ESExample("kull ma bshuufo bi2uul nafs el-ishi — كل ما بشوفه بيقول نفس الإشي — Every time (whenever) I see him he says the same thing.")
         ESExample("kull el-wlaad bil-madrase, bass ba3Dhum mardaaniin — كل الولاد بالمدرسة، بس بعضهم مرضانين — All the kids are at school, but some of them are sick.")
+        ESWord("several / a number of — كذا — kaza  (+ a singular noun)")
+        ESExample("3indi kaza ijtimaa3 bukra — عندي كذا اجتماع بكرا — I have several meetings tomorrow.")
+        ESExample("2ultillak kaza marra! — قلتلّك كذا مرّة! — I told you several times!")
+        ESExample("ija kaza wa7ad sa2al 3annak — إجا كذا واحد سأل عنّك — Several people came asking about you.")
+        ESSmall("kaza is followed by a SINGULAR noun, with no el-: kaza ijtimaa3 (not kaza ijtimaa3aat), kaza marra, kaza yoom. It means \"several / quite a few\", not exactly \"a couple\". For \"a couple (of)\" say tnein / shi tnein (m) or tintein (f): shi yoomein = a couple of days. Compare kam + singular (a few): kam yoom. (Source: Wiktionary كذا — kaza marra = multiple times.)")
         ESSmall("ba3D is followed by el- + plural (ba3D el-as2ile) or a pronoun (ba3Dhum, ba3Dna). Careful: ba3D (بعض, some, with D) is a different word from ba3d (بعد, after).")
 
         ESSectionHeader("8. Neither … Nor, None of These")
@@ -140,13 +145,13 @@ fun EverySomeScreen() {
         ESExample("never — abadan / 3umri ma: 3umri ma shuft hek ishi — عمري ما شفت هيك إشي — I've never seen anything like it.")
 
         ESSectionHeader("Quick Reference")
-        ESBody("• Person: someone 7ada · everyone kull en-naas / el-kull · no one ma 7ada / wala 7ada")
-        ESBody("• Thing: something ishi / shi · everything kull ishi / kull shi · nothing wala ishi / wala shi")
-        ESBody("• Place: somewhere shi makaan · everywhere b-kull makaan · nowhere wala makaan (+ ma)")
-        ESBody("• Time: sometimes a7yaanan / marraat · some day shi yoom · always daayman · every time kull marra · never abadan / 3umri ma")
-        ESBody("• Every: kull + noun (kull yoom)  ·  All / whole: kull + el-noun (kull el-yoom)")
-        ESBody("• Some: ba3D el- + plural (some of) · shi + noun (some / any one) · kam + noun (a few)")
-        ESBody("• Neither … nor: la … wala  ·  None of them: wala wa7ad / wala wa7de minhum")
+        ESBody("• Person: someone **7ada** · everyone **kull en-naas / el-kull** · no one **ma 7ada / wala 7ada**")
+        ESBody("• Thing: something **ishi / shi** · everything **kull ishi / kull shi** · nothing **wala ishi / wala shi**")
+        ESBody("• Place: somewhere **shi makaan** · everywhere **b-kull makaan** · nowhere **wala makaan** (+ ma)")
+        ESBody("• Time: sometimes **a7yaanan / marraat** · some day **shi yoom** · always **daayman** · every time **kull marra** · never **abadan / 3umri ma**")
+        ESBody("• Every: **kull** + noun (**kull yoom**)  ·  All / whole: **kull** + el-noun (**kull el-yoom**)")
+        ESBody("• Some: **ba3D el-** + plural (some of) · **shi** + noun (some / any one) · **kam** + noun (a few) · **kaza** + singular (several)")
+        ESBody("• Neither … nor: **la … wala**  ·  None of them: **wala wa7ad / wala wa7de minhum**")
 
         Spacer(modifier = Modifier.height(24.dp))
     }
@@ -169,9 +174,9 @@ private fun ESSectionHeader(text: String) {
 @Composable
 private fun ESWord(text: String) {
     Text(
-        text = fixArabizi(text),
+        // Word lines: Arabic + arabizi bold. Lines with no Arabic (Hebrew headings, "More examples") stay bold whole.
+        text = richText(if (Regex("[\\u0600-\\u06FF]").containsMatchIn(text)) boldHeadwordLine(text) else "**$text**"),
         style = MaterialTheme.typography.bodyMedium,
-        fontWeight = FontWeight.SemiBold,
         modifier = Modifier.padding(top = 6.dp, bottom = 2.dp)
     )
 }
@@ -179,7 +184,7 @@ private fun ESWord(text: String) {
 @Composable
 private fun ESBody(text: String) {
     Text(
-        text = fixArabizi(text),
+        text = richText(text),
         style = MaterialTheme.typography.bodyMedium,
         modifier = Modifier.padding(vertical = 2.dp)
     )
@@ -188,7 +193,7 @@ private fun ESBody(text: String) {
 @Composable
 private fun ESExample(text: String) {
     Text(
-        text = fixArabizi("    e.g. $text"),
+        text = richText("    e.g. " + boldExampleLine(text)),
         style = MaterialTheme.typography.bodyMedium,
         fontStyle = FontStyle.Italic,
         modifier = Modifier.padding(vertical = 1.dp)

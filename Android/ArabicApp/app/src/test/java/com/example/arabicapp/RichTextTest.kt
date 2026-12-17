@@ -2,7 +2,9 @@ package com.example.arabicapp
 
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDecoration
+import com.example.arabicapp.screens.boldExampleLine
 import com.example.arabicapp.screens.boldHeadwordLine
+import com.example.arabicapp.screens.boldInfoLine
 import com.example.arabicapp.screens.boldTermLine
 import com.example.arabicapp.screens.richText
 import org.junit.Assert.assertEquals
@@ -61,4 +63,44 @@ class RichTextTest {
         val s = "Most of these are call-and-response — a fixed reply."
         assertEquals(s, boldTermLine(s))
     }
+
+    @Test fun infoLineBoldsDualAndPlural() = assertEquals(
+        "    f · 2: **بنايتين** **binaytein** · pl: **بنايات** **binayaat**",
+        boldInfoLine("    f · 2: بنايتين binaytein · pl: بنايات binayaat")
+    )
+
+    @Test fun infoLineMultiWordAndParens() = assertEquals(
+        "    m · 2: **يومين** **yomein** · pl: **أيام** **ayyaam** (after 3–10: tlatt iyyaam)",
+        boldInfoLine("    m · 2: يومين yomein · pl: أيام ayyaam (after 3–10: tlatt iyyaam)")
+    )
+
+    @Test fun infoLinePairAndEquals() = assertEquals(
+        "    my husband: **جوزي** — **joozi** · pl **أزواج** **azwaaj** (formal)",
+        boldInfoLine("    my husband: جوزي — joozi · pl أزواج azwaaj (formal)")
+    )
+
+    @Test fun infoLineForms() = assertEquals(
+        "    forms: **صاحبي** **saa7bi** = my friend · **صاحبك** **saa7bak** = your (m) friend",
+        boldInfoLine("    forms: صاحبي saa7bi = my friend · صاحبك saa7bak = your (m) friend")
+    )
+
+    @Test fun exampleLineArabiziFirst() = assertEquals(
+        "**kull yoom bashrab 2ahwe** — **كل يوم بشرب قهوة** — Every day I drink coffee.",
+        boldExampleLine("kull yoom bashrab 2ahwe — كل يوم بشرب قهوة — Every day I drink coffee.")
+    )
+
+    @Test fun exampleLineKeepsUnderlineAndBullet() = assertEquals(
+        "• __leish__ **ma jiit?** — __ليش__ **ما جيت؟** — Why didn't you come?",
+        boldExampleLine("• __leish__ ma jiit? — __ليش__ ما جيت؟ — Why didn't you come?")
+    )
+
+    @Test fun exampleLineStripsPartialBold() = assertEquals(
+        "**ez-zalame illi 3emel hek** — **الزلمة اللي عمل هيك** — the man who did this",
+        boldExampleLine("ez-zalame **illi** 3emel hek — الزلمة اللي عمل هيك — the man who did this")
+    )
+
+    @Test fun exampleLineLabelAndJoined() = assertEquals(
+        "nothing — wala ishi: **ma akalt wala ishi** — **ما أكلت ولا إشي** — I ate nothing.  ·  **el-kull ija** — **الكل إجا** — Everyone came.",
+        boldExampleLine("nothing — wala ishi: ma akalt wala ishi — ما أكلت ولا إشي — I ate nothing.  ·  el-kull ija — الكل إجا — Everyone came.")
+    )
 }

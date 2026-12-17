@@ -226,6 +226,19 @@ fun QuestionsScreen() {
         QAnswer("3ashaan banaati ma bi7ibbu el-maTaa3im — عشان بناتي ما بحبّوا المطاعم — Because my daughters don't like restaurants.  (Leb: 3ashen banaate ma bi7ebbo l-maTaa3im)")
         QAnswer("la2inno banaati ma bi7ibbu el-maTaa3im — لأنّه بناتي ما بحبّوا المطاعم — the same with la2inno — both are correct.")
         QNote("Your sentence \"3ashen banete ma be7ebo ilmata3em\" is correct: banaat = daughters/girls, banaati = my daughters; ma bi7ibbu = they don't like (they-form ends in -u / Leb -o); maTaa3im = restaurants (pl of maT3am).")
+        QSubHeader("la2inno vs 3ashaan — Which One Takes the Person?")
+        QBodyText("Yes, both mean because. la2inno (لأنّه) is really la2inn- + -o (\"because he / it\"), and in everyday speech that -o form is used as the general \"because\" for everybody. But la2inn- can also take the person ending, like MSA li2anni / li2annahu:")
+        QBodyText("• la2inni ta3baan — لأنّي تعبان — because I'm tired")
+        QBodyText("• la2innak (m) / la2innik (f) mish hoon — لأنّك مش هون — because you're not here")
+        QBodyText("• la2inno ta3baan — لأنّه تعبان — because he's tired  (also the general \"because\")")
+        QBodyText("• la2inha ta3baane — لأنّها تعبانة — because she's tired")
+        QBodyText("• la2inna ta3baaniin — لأنّنا تعبانين — because we're tired")
+        QBodyText("• la2innkon ta3baaniin — لأنّكم تعبانين — because you (pl) are tired")
+        QBodyText("• la2innhon ta3baaniin — لأنّهم تعبانين — because they're tired")
+        QBodyText("3ashaan (عشان; Leb 3ashen, Syr minshaan / mishaan) does NOT need a person ending to mean because: 3ashaan ana ta3baan / 3ashaan ta3baan. With an ending it means \"for (someone's) sake / for you\":")
+        QBodyText("• 3amalt hek 3ashaanak — عملت هيك عشانك — I did it for you (m)  (to f: 3ashaanik)")
+        QBodyText("• 3ashaani — عشاني — for me / for my sake  ·  3ashaano — عشانه — for him")
+        QNote("Summary: la2inno = because (a reason), can take -i / -ak / -ik / -o / -ha / -na / -kon / -hon. 3ashaan = because, because of + noun, so that + verb (no b-: 3ashaan ashuuf), and with an ending \"for the sake of\". In the \"because\" meaning they are usually interchangeable.")
 
         QSectionHeader("How Much / How Many — قديش / كم (2addeish / kam)")
         QBodyText("**قديش — 2addeish** — How much / How many (Palestinian and Levantine colloquial)")
@@ -246,20 +259,20 @@ fun QuestionsScreen() {
         QNote("Numbers 3–10 take a plural noun (tlat wlaad), 11 and up take a singular noun (3ishriin sane). For age always use 3umri (lit. 'my age') + number + sane.")
 
         QSectionHeader("Answering: Key Words and Phrases")
-        QBodyText("question — سؤال — su2aal  (pl. as2ile — أسئلة)")
-        QBodyText("answer — جواب — jawaab  (pl. ajwibe — أجوبة);  also: ردّ — radd (reply)")
+        QWord("question — سؤال — su2aal  (pl. as2ile — أسئلة)")
+        QWord("answer — جواب — jawaab  (pl. ajwibe — أجوبة);  also: ردّ — radd (reply)")
         QExample("3indi su2aal — عندي سؤال — I have a question.")
         QExample("__shu__ el-jawaab? — __شو__ الجواب؟ — What's the answer?")
 
         QSubHeader("Yes, Correct, Sure")
-        QBodyText("yes — آه — ah;  أيوه — aywa;  نعم — na3am (formal / polite)")
-        QBodyText("correct — صحّ — sa77;  مزبوط — mazbuut (Lebanese/Syrian also very common)")
+        QWord("yes — آه — ah;  أيوه — aywa;  نعم — na3am (formal / polite)")
+        QWord("correct — صحّ — sa77;  مزبوط — mazbuut (Lebanese/Syrian also very common)")
         QExample("sa77, hada el-jawaab — صحّ، هاد الجواب — Correct, that's the answer.")
-        QBodyText("sure / of course — أكيد — akiid;  طبعاً — tab3an")
+        QWord("sure / of course — أكيد — akiid;  طبعاً — tab3an")
         QExample("ah, akiid! — آه، أكيد! — Yes, sure!")
 
         QSubHeader("No + Negating the Sentence")
-        QBodyText("no — لا — la2  (Lebanese/Syrian also la)")
+        QWord("no — لا — la2  (Lebanese/Syrian also la)")
         QExample("la2, ana mish juu3aan — لا، أنا مش جوعان — No, I'm not hungry. (m)")
         QExample("la2, ana mish juu3aane — لا، أنا مش جوعانة — No, I'm not hungry. (f)")
         QExample("la2, ma bashrab 2ahwe — لا، ما بشرب قهوة — No, I don't drink coffee.")
@@ -267,25 +280,25 @@ fun QuestionsScreen() {
         QNote("After la2 repeat the sentence in the negative:\n• mish (Lebanese also mush) — before adjectives, nouns, places and 'ra7' future: mish ta3baan, mish hoon, mish ra7 aruu7.\n• ma — before verbs (present and past): ma bashrab, ma ruu7t. In Palestinian speech -sh is often added to the verb: ma bashrabish, ma ruu7tish.")
 
         QSubHeader("Maybe, Probably")
-        QBodyText("maybe — يمكن — yimkin;  ممكن — mumkin")
+        QWord("maybe — يمكن — yimkin;  ممكن — mumkin")
         QExample("yimkin aaji bukra — يمكن آجي بكرا — Maybe I'll come tomorrow.")
-        QBodyText("probably — عالأغلب — 3al-aghlab;  غالباً — ghaaliban")
+        QWord("probably — عالأغلب — 3al-aghlab;  غالباً — ghaaliban")
         QExample("3al-aghlab ah — عالأغلب آه — Probably (yes).")
-        QBodyText("probably not — عالأغلب لا — 3al-aghlab la2;  ما بظنّ — ma bzunn (I don't think so)")
+        QWord("probably not — عالأغلب لا — 3al-aghlab la2;  ما بظنّ — ma bzunn (I don't think so)")
         QExample("3al-aghlab la2, 3indi shughl — عالأغلب لا، عندي شغل — Probably not, I have work.")
 
         QSubHeader("Not Knowing, Not Understanding, Not Sure")
-        QBodyText("I don't know — ما بعرف — ma ba3rif;  مش عارف / مش عارفة — mish 3aarif / mish 3aarfe (m / f)")
-        QBodyText("I don't understand — مش فاهم / مش فاهمة — mish faahim / mish faahme (m / f);  ما فهمت — ma fhimt (I didn't understand)")
-        QBodyText("I'm not sure — مش متأكّد / مش متأكّدة — mish mit2akkid / mish mit2akkde (m / f)")
+        QWord("I don't know — ما بعرف — ma ba3rif;  مش عارف / مش عارفة — mish 3aarif / mish 3aarfe (m / f)")
+        QWord("I don't understand — مش فاهم / مش فاهمة — mish faahim / mish faahme (m / f);  ما فهمت — ma fhimt (I didn't understand)")
+        QWord("I'm not sure — مش متأكّد / مش متأكّدة — mish mit2akkid / mish mit2akkde (m / f)")
         QExample("ma ba3rif, mish mit2akkid — ما بعرف، مش متأكّد — I don't know, I'm not sure.")
         QExample("3eid, min fadlak, ma fhimt — عيد، من فضلك، ما فهمت — Repeat, please, I didn't understand.")
 
         QSubHeader("Not Wanting to Answer")
-        QBodyText("I'd rather not answer — بفضّل ما جاوب — bfaddel ma jaawib")
-        QBodyText("I don't want to tell you — ما بدّي أقولّك — ma biddi 2ullak (to m)  /  ما بدّي أقولّك — ma biddi 2ullik (to f)")
-        QBodyText("I don't want to answer this — ما بدّي جاوب على هالسؤال — ma biddi jaawib 3ala has-su2aal")
-        QBodyText("You should ask someone else — أحسن تسأل حدا تاني — a7san tis2al 7ada taani (to m)  /  أحسن تسألي حدا تاني — a7san tis2ali 7ada taani (to f)")
+        QWord("I'd rather not answer — بفضّل ما جاوب — bfaddel ma jaawib")
+        QWord("I don't want to tell you — ما بدّي أقولّك — ma biddi 2ullak (to m)  /  ما بدّي أقولّك — ma biddi 2ullik (to f)")
+        QWord("I don't want to answer this — ما بدّي جاوب على هالسؤال — ma biddi jaawib 3ala has-su2aal")
+        QWord("You should ask someone else — أحسن تسأل حدا تاني — a7san tis2al 7ada taani (to m)  /  أحسن تسألي حدا تاني — a7san tis2ali 7ada taani (to f)")
         QExample("is2al 7ada taani — اسأل حدا تاني — Ask someone else. (direct, imperative)")
         QNote("a7san (lit. 'better') + present verb = 'you'd better / you should'. It's softer than the imperative is2al (ask!).")
 
@@ -304,7 +317,7 @@ fun QuestionsScreen() {
         QBodyText("**ليش (leish)** — Why")
         QBodyText("**قديش / قدّيه / كم (2addeish / 2addeh (Leb) / kam)** — How much / How many")
         Spacer(modifier = Modifier.height(4.dp))
-        QBodyText("Answers: ah / aywa (yes) · la2 (no) · sa77 / mazbuut (correct) · akiid / tab3an (sure) · yimkin (maybe) · 3al-aghlab (probably) · 3al-aghlab la2 (probably not) · ma ba3rif (I don't know) · mish faahim/faahme (I don't understand) · mish mit2akkid/mit2akkde (I'm not sure)")
+        QBodyText("Answers: **ah / aywa** (yes) · **la2** (no) · **sa77 / mazbuut** (correct) · **akiid / tab3an** (sure) · **yimkin** (maybe) · **3al-aghlab** (probably) · **3al-aghlab la2** (probably not) · **ma ba3rif** (I don't know) · **mish faahim/faahme** (I don't understand) · **mish mit2akkid/mit2akkde** (I'm not sure) · **la2inno / 3ashaan** (because)")
 
         Spacer(modifier = Modifier.height(24.dp))
     }
@@ -339,7 +352,16 @@ private fun QSubHeader(text: String) {
 @Composable
 private fun QBodyText(text: String) {
     Text(
-        text = richText(text),
+        text = richText(boldExampleLine(text)),
+        style = MaterialTheme.typography.bodyMedium,
+        modifier = Modifier.padding(vertical = 2.dp)
+    )
+}
+
+@Composable
+private fun QWord(text: String) {
+    Text(
+        text = richText(boldHeadwordLine(text)),
         style = MaterialTheme.typography.bodyMedium,
         modifier = Modifier.padding(vertical = 2.dp)
     )
@@ -348,7 +370,7 @@ private fun QBodyText(text: String) {
 @Composable
 private fun QAnswer(text: String) {
     Text(
-        text = richText("    → $text"),
+        text = richText("    → " + boldExampleLine(text)),
         style = MaterialTheme.typography.bodyMedium,
         fontStyle = FontStyle.Italic,
         modifier = Modifier.padding(vertical = 1.dp)
@@ -358,7 +380,7 @@ private fun QAnswer(text: String) {
 @Composable
 private fun QExample(text: String) {
     Text(
-        text = richText("    e.g. $text"),
+        text = richText("    e.g. " + boldExampleLine(text)),
         style = MaterialTheme.typography.bodyMedium,
         fontStyle = FontStyle.Italic,
         modifier = Modifier.padding(vertical = 1.dp)

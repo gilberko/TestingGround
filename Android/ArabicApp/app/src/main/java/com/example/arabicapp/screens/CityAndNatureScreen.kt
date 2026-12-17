@@ -53,7 +53,7 @@ fun CityAndNatureScreen() {
         CnBodyText("    m · uncountable (رمال rimaal = sands, poetic)")
         CnBodyText("mud — طين — tiin  (wet earth / clay);  also وحل — wa7l (muddy slush, e.g. on a road after rain)")
         CnBodyText("    m · uncountable")
-        CnBodyText("land — أرض — ard  (also: منطقة — min2ata = area / territory)")
+        CnBodyText("land — أرض — ard  (also: منطقة — min2ata, area / territory)")
         CnBodyText("    f · 2: أرضين ardein · pl: أراضي araadi (plots of land)")
 
         CnSectionHeader("Plants and Vegetation")
@@ -101,7 +101,7 @@ fun CityAndNatureScreen() {
         CnBodyText("    f · uncountable (there is one sun)")
         CnBodyText("moon — قمر — 2amar  (qaf → glottal stop)")
         CnBodyText("    m · 2: قمرين 2amarein · pl: أقمار a2maar (moons / satellites)")
-        CnBodyText("rain — مطر — matar; it is raining: عم تمطر — 3am tumtur")
+        CnBodyText("rain — مطر — matar  (yes, matar is rain — the standard word, understood everywhere;  formal \"it is raining\": عم تمطر — 3am tumtur)")
         CnBodyText("    m · uncountable (أمطار amtaar = rains, rainfall)")
         CnBodyText("clouds — غيوم — ghyum (pl) / غيمة — gheime (sg, f)")
         CnBodyText("    f (gheime) · 2: غيمتين gheimtein · pl: غيوم ghyuum")
@@ -109,7 +109,7 @@ fun CityAndNatureScreen() {
         CnBodyText("    m · uncountable")
         CnBodyText("snowflake — ندفة تلج — nudfet talj")
         CnBodyText("    f · pl: ندف تلج nudaf talj")
-        CnBodyText("rain (everyday) — شتا — shita  (also = winter);  it's raining: عم تشتي — 3am bitshatti")
+        CnBodyText("rain (everyday) — شتا — shita  (also = winter);  it's raining: عم بتشتي — 3am btishti (Pal) / عم تشتّي — 3am tshatte (Leb)")
         CnBodyText("    matar is understood everywhere, but in Levantine speech rain is usually shita")
         CnBodyText("raindrop — نقطة شتا — nu2Tet shita  (formal: قطرة مطر — 2aTret maTar)")
         CnBodyText("    f · pl: نقط شتا nu2aT shita")
@@ -129,7 +129,7 @@ fun CityAndNatureScreen() {
         CnBodyText("umbrella — شمسية — shamsiyye  (Levantine: used for both a rain umbrella and a sun parasol);  formal: مظلة — maDalle")
         CnBodyText("    f · 2: شمسيتين shamsiytein · pl: شماسي shamaasi")
         CnBodyText("raincoat — كبوت شتا — kabbuut shita  (lit. rain coat);  formal: معطف مطر — mi3Taf maTar")
-        CnBodyText("    e.g. khud esh-shamsiyye, 3am bitshatti — خود الشمسية، عم تشتي — Take the umbrella, it's raining.")
+        CnBodyText("    e.g. khud esh-shamsiyye, 3am btishti — خود الشمسية، عم بتشتي — Take the umbrella, it's raining.")
 
         Spacer(modifier = Modifier.height(24.dp))
     }
@@ -152,7 +152,7 @@ private fun CnSectionHeader(text: String) {
 @Composable
 private fun CnBodyText(text: String) {
     Text(
-        text = richText(boldHeadwordLine(text)),
+        text = richText(boldInfoLine(text)),
         style = MaterialTheme.typography.bodyMedium,
         modifier = Modifier.padding(vertical = 2.dp)
     )

@@ -95,6 +95,7 @@ import com.example.arabicapp.screens.DirectionsExamplesScreen
 import com.example.arabicapp.screens.PrepositionsExamplesScreen
 import com.example.arabicapp.screens.VerbTensesExamplesScreen
 import com.example.arabicapp.screens.WorkOfficeScreen
+import com.example.arabicapp.screens.PsychologyScreen
 import com.example.arabicapp.screens.ThisThatHereThereScreen
 import com.example.arabicapp.screens.QuickPrepositionsScreen
 import com.example.arabicapp.screens.OtherPronounsScreen
@@ -514,6 +515,11 @@ fun AppNavigation() {
         composable("dict_work_office") {
             ScreenWithBackButton(title = "Work and Office", onBack = { navController.popBackStack() }) {
                 WorkOfficeScreen()
+            }
+        }
+        composable("dict_psychology") {
+            ScreenWithBackButton(title = "Psychology", onBack = { navController.popBackStack() }) {
+                PsychologyScreen()
             }
         }
         composable("comparisons") {

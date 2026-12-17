@@ -147,6 +147,103 @@ internal fun boldHeadwordLine(s: String): String {
     })
 }
 
+// Applies f only to the parts of s that are outside existing **…** / __…__ markup.
+private val MARKUP_SPAN = Regex("\\*\\*.+?\\*\\*|(?<!_)__(?!_).+?(?<!_)__(?!_)")
+
+private fun outsideMarkup(s: String, f: (String) -> String): String {
+    val sb = StringBuilder()
+    var last = 0
+    for (m in MARKUP_SPAN.findAll(s)) {
+        sb.append(f(s.substring(last, m.range.first)))
+        sb.append(m.value)
+        last = m.range.last + 1
+    }
+    sb.append(f(s.substring(last)))
+    return sb.toString()
+}
+
+// "عربي arabizi" inside an info line: an Arabic run, then (optionally) the arabizi after one space,
+// up to " · ", "(", ")", ";", "|", ",", "→", "=", " — ", " / " or end of line.
+private val INFO_RUN = Regex(
+    "([\\u0600-\\u06FF](?:[\\u0600-\\u06FF\\s]*[\\u0600-\\u06FF])?)" +
+        "(?: (?:— )?([^\\s\\u0600-\\u06FF·()/;|,→=—*][^\\u0600-\\u06FF·()/;|,→=—*]*?)(?=\\s*(?:·|\\(|\\)|;|\\||,|→|=|—|/|$)|\\s\\s))?"
+)
+
+// For indented dictionary info lines ("    f · 2: بنايتين binaytein · pl: بنايات binayaat"):
+// bolds every "عربي — arabizi" pair and every "عربي arabizi" run. "e.g. …" lines stay plain.
+internal fun boldInfoLine(s: String): String {
+    if (!s.startsWith(" ")) return boldHeadwordLine(s)
+    if (s.trimStart().startsWith("e.g.")) return s
+    return outsideMarkup(s) { part ->
+        INFO_RUN.replace(part) { m ->
+            val ar = m.groupValues[1]
+            val az = m.groupValues[2]
+            if (az.isBlank()) "**$ar**"
+            else "**$ar**" + m.value.substring(ar.length, m.value.length - az.length) + "**$az**"
+        }
+    }
+}
+
+// Bolds one segment whole, keeping any __underlined__ runs inside it as they are.
+private fun boldSegment(seg: String): String {
+    val clean = seg.replace("**", "")
+    val lead = clean.takeWhile { it == ' ' }
+    val trail = clean.takeLastWhile { it == ' ' }
+    val core = clean.trim()
+    if (core.isEmpty()) return seg
+    val under = Regex("(?<!_)__(?!_).+?(?<!_)__(?!_)")
+    val sb = StringBuilder()
+    var last = 0
+    for (m in under.findAll(core)) {
+        val piece = core.substring(last, m.range.first)
+        if (piece.isNotBlank()) sb.append(wrapBold(piece)) else sb.append(piece)
+        sb.append(m.value)
+        last = m.range.last + 1
+    }
+    val rest = core.substring(last)
+    if (rest.isNotBlank()) sb.append(wrapBold(rest)) else sb.append(rest)
+    return lead + sb.toString() + trail
+}
+
+private fun wrapBold(piece: String): String {
+    val l = piece.takeWhile { it == ' ' }
+    val t = piece.takeLastWhile { it == ' ' }
+    return "$l**${piece.trim()}**$t"
+}
+
+private val EXAMPLE_PREFIX = Regex("^(\\s*(?:•|→|e\\.g\\.|✔|✘)?\\s*)")
+
+// For example lines "arabizi — عربي — English" (also "عربي — arabizi — English"): bolds the arabizi
+// and the Arabic. A "label: arabizi" segment gets only the part after the last ": " bolded.
+// Several examples joined with "  ·  " are handled one by one. A leading "• ", "→ ", "e.g. " stays plain.
+internal fun boldExampleLine(s: String): String =
+    s.split("  ·  ").joinToString("  ·  ") { seg -> seg.split("  /  ").joinToString("  /  ") { boldOneExample(it) } }
+
+private fun boldOneExample(s: String): String {
+    // Already bolded by hand across " — " (e.g. "**شي — shi**"): leave as is.
+    if (MARKUP_SPAN.findAll(s).any { it.value.contains(" — ") }) return s
+    val prefix = EXAMPLE_PREFIX.find(s)!!.value
+    val body = s.substring(prefix.length)
+    val parts = body.split(" — ").toMutableList()
+    val i = parts.indexOfFirst { ARABIC_CHAR.containsMatchIn(it) }
+    if (i < 0) return s
+    // The Arabic segment must be pure Arabic (a prose sentence that merely starts with an Arabic word is left alone).
+    if (parts[i].replace("**", "").length > 120 || LATIN_CHAR.containsMatchIn(parts[i])) return s
+    if (i == 0) {
+        parts[0] = boldSegment(parts[0])
+        if (parts.size >= 3 && !ARABIC_CHAR.containsMatchIn(parts[1])) parts[1] = boldSegment(parts[1])
+    } else {
+        parts[i] = boldSegment(parts[i])
+        val before = parts[i - 1]
+        if (!ARABIC_CHAR.containsMatchIn(before)) {
+            val colon = before.lastIndexOf(": ")
+            parts[i - 1] = if (colon >= 0) before.substring(0, colon + 2) + boldSegment(before.substring(colon + 2))
+            else boldSegment(before)
+        }
+    }
+    return prefix + parts.joinToString(" — ")
+}
+
 // Bolds the English headword of a dictionary line "English — عربي — arabizi …": the text before
 // the first " — " when it has no Arabic and no markup. Indented lines are left alone.
 internal fun boldEnglishHead(s: String): String {

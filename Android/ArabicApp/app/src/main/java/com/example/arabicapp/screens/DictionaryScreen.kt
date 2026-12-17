@@ -223,5 +223,15 @@ fun DictionaryScreen(navController: NavController) {
                 modifier = Modifier.weight(1f)
             ) { Text("Work and Office") }
         }
+        Row(
+            modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            Button(
+                onClick = { navController.navigate("dict_psychology") },
+                modifier = Modifier.weight(1f)
+            ) { Text("Psychology") }
+            Spacer(modifier = Modifier.weight(1f))
+        }
     }
 }

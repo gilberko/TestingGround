@@ -65,6 +65,14 @@ fun CommonWordsScreen() {
         CWBodyText("    my husband: جوزي — joozi · pl أزواج azwaaj (formal)")
         CWBodyText("wife — مرة — mara  (my wife: مرتي — marti);  formal: زوجة — zawje / zooje")
         CWBodyText("    the polite way to refer to someone else's wife: el-madaam / zawjtak (your wife)")
+        CWBodyText("my husband — زوجي — zooji  (formal / polite;  everyday: جوزي — joozi)")
+        CWBodyText("    your husband (to f): زوجك zoojik / جوزك joozik · her husband: زوجها zoojha / جوزها joozha")
+        CWBodyText("    Hebrew parallel: זוג (pair, couple) — zooj / zawj (pair; spouse) and זוג are both usually traced to Greek zeugos (a yoke, a pair)")
+        CWBodyText("my wife — زوجتي — zoojti  (also said zawijti / zawjti;  everyday: مرتي — marti)")
+        CWBodyText("    your wife (to m): زوجتك zoojtak / مرتك martak · his wife: زوجته zoojto / مرته marto")
+        CWBodyText("married — متجوّز / متجوّزة — mitjawwiz (m) / mitjawwze (f)  (Leb: mjawwaz / mjawwaze;  formal: متزوّج — mitzawwij)")
+        CWBodyText("    pl: متجوّزين mitjawwziin · are you married? — inta mitjawwiz? (m) / inti mitjawwze? (f) · to get married: تجوّز tjawwaz / بيتجوّز byitjawwaz")
+        CWBodyText("single (not married) — أعزب / عزبة — a3zab (m) / 3azbe (f)  (formal f: عزباء — 3azbaa2)")
         CWBodyText("widower — أرمل — armal;  widow — أرملة — armale")
         CWBodyText("    pl: أرامل araamil · compare Hebrew אלמן / אלמנה — they look related, but the exact link between the two roots is debated")
         CWBodyText("young woman — صبيّة — Sabiyye")
@@ -390,7 +398,7 @@ private fun CWSectionHeader(text: String) {
 @Composable
 private fun CWBodyText(text: String) {
     Text(
-        text = richText(boldHeadwordLine(text)),
+        text = richText(boldInfoLine(text)),
         style = MaterialTheme.typography.bodyMedium,
         modifier = Modifier.padding(vertical = 2.dp)
     )

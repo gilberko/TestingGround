@@ -83,6 +83,36 @@ fun OtherPronounsScreen() {
         OPExample("2elli **lamma** tooSal — قلّي لمّا توصل — tell me when you arrive")
 
         OPNote("Summary: after a noun → **illi / yalli** (+ a returning pronoun). Inside a sentence with no noun before it → the question word (miin, shu, wein, emta, kiif, leish). \"-ever\" → question word + **ma**. Non-question \"when\" → **lamma**.")
+
+        OPSection("6. Myself, Yourself, By Myself — 7aal-, la-7aal-, nafs-")
+        OPBody("Arabic builds \"myself / yourself\" from a noun plus the possessive ending (-i, -ak, -ik, -o, -ha, -na, -kon, -hon), like Hebrew בעצמי / בעצמך. Spoken Levantine mostly uses **حال 7aal** (state, self); **نفس nafs** (soul, self, Hebrew נפש) is more formal.")
+        OPSub("a. la-7aal- — by myself / alone")
+        OPBody("Yes: **لحالك — la-7aalak** = by yourself / on your own / alone (to a man). Like Hebrew לבד / לבדך.")
+        OPExample("la-7aali — لحالي — by myself (I)")
+        OPExample("la-7aalak — لحالك — by yourself (m)")
+        OPExample("la-7aalik — لحالك — by yourself (f)")
+        OPExample("la-7aalo — لحاله — by himself  (Leb la-7aalu)")
+        OPExample("la-7aalha — لحالها — by herself  (Leb la-7aala)")
+        OPExample("la-7aalna — لحالنا — by ourselves")
+        OPExample("la-7aalkon — لحالكم — by yourselves  (Pal also la-7aalkum)")
+        OPExample("la-7aalhon — لحالهم — by themselves  (Pal also la-7aalhum)")
+        OPExample("ba3ish la-7aali — بعيش لحالي — I live alone.")
+        OPExample("3melta la-7aalak? — عملتها لحالك؟ — Did you do it by yourself? (to m)")
+        OPExample("btiTla3 la-7aalha bil-leil — بتطلع لحالها بالليل — She goes out alone at night.")
+        OPNote("Also heard: wa7di / wa7dak / wa7do (وحدي, alone), closer to MSA. la-7aal- is the everyday Levantine form.")
+        OPSub("b. 7aal- — myself / yourself as the object")
+        OPBody("When you do something to yourself, the object is **7aal-** + ending (literally \"my state\"):")
+        OPExample("7aali — حالي — myself  ·  7aalak / 7aalik — حالك — yourself (m / f)  ·  7aalo — حاله — himself  ·  7aalha — حالها — herself")
+        OPExample("7aalna — حالنا — ourselves  ·  7aalkon — حالكم — yourselves  ·  7aalhon — حالهم — themselves")
+        OPExample("shuft 7aali bil-mraaye — شفت حالي بالمراية — I saw myself in the mirror.")
+        OPExample("diir baalak 3a 7aalak — دير بالك عحالك — Take care of yourself (to m;  to f: diiri baalik 3a 7aalik).")
+        OPExample("3arrif 3an 7aalak — عرّف عن حالك — Introduce yourself (to m).")
+        OPExample("bi7ki ma3 7aalo — بيحكي مع حاله — He talks to himself.")
+        OPSub("c. nafs- — myself (emphasis, more formal)")
+        OPExample("ana nafsi — أنا نفسي — I myself  ·  inta nafsak — إنت نفسك — you yourself  ·  huwwe nafso — هو نفسه — he himself")
+        OPExample("bi-nafsi — بنفسي — (by) myself, personally  ·  3amalto bi-nafsi — عملته بنفسي — I did it myself.")
+        OPExample("si2a bin-nafs — ثقة بالنفس — self-confidence (see Simple Dictionary → Psychology)")
+        OPNote("Watch out: nafs before a noun means \"the same\": nafs el-ishi (نفس الإشي) = the same thing. And nafsi + verb can mean \"I'd love to\": nafsi aruu7 = I really feel like going.")
         Spacer(modifier = Modifier.height(24.dp))
     }
 }
@@ -126,7 +156,7 @@ private fun OPBody(text: String) {
 @Composable
 private fun OPExample(text: String) {
     Text(
-        text = richText("• $text"),
+        text = richText("• " + boldExampleLine(text)),
         style = MaterialTheme.typography.bodyMedium,
         modifier = Modifier.padding(start = 8.dp, top = 2.dp, bottom = 2.dp)
     )
