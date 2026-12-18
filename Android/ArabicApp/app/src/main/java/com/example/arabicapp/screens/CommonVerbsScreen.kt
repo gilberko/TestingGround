@@ -1,6 +1,13 @@
 package com.example.arabicapp.screens
 
 import androidx.compose.foundation.layout.Column
+import androidx.navigation.NavController
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.Alignment
+import androidx.compose.material3.Button
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -242,6 +249,31 @@ private val communicationVerbs = listOf(
         example = "بدّي اتّصل بإمّي بكرا الصبح — biddi attasel b-immi bukra es-sub7 — I want to call my mother tomorrow morning\n" +
             "رنّ عليّ لمّا توصل — rinn 3alayy lamma tuusal — Call me when you arrive (to a man)\n" +
             "اتّصلت فيك مبارح بس ما رديت — ittasalt fiik mbaari7 bass ma raddeet — I called you yesterday but you didn't answer"),
+    CommonVerbEntry("to meet", "قابل", "2aabal",
+        note = "Meet someone (by arrangement, an interview, an official). Meet each other = التقى iltaa2a: minitlaa2a bukra? = shall we meet tomorrow? Meet = get to know = تعرّف على t3arraf 3ala (tsharrafna = nice to meet you). Casually you also just say shaaf: shufto mbaari7 = I met (saw) him yesterday",
+        iPres = "بقابل ba2aabel", iPast = "قابلت 2aabalt", iFut = "رح اقابل ra7 a2aabel",
+        mPres = "بتقابل bit2aabel", mPast = "قابلت 2aabalt", mImp = "قابل 2aabel",
+        fPres = "بتقابلي bit2aabli", fPast = "قابلتِ 2aabalti", fImp = "قابلي 2aabli",
+        example = "قابلت المدير اليوم — 2aabalt el-mudiir el-yoom — I met the manager today\n" +
+            "وين منلتقى؟ — wein minitlaa2a? — Where shall we meet?"),
+    CommonVerbEntry("to detail / to explain in detail (לפרט)", "فصّل", "fassal",
+        note = "Give the details: fassilli = give me the details (to a man). بالتفصيل bit-tafsiil = in detail. The same verb also means to tailor (clothes)",
+        iPres = "بفصّل bafassel", iPast = "فصّلت fassalt", iFut = "رح افصّل ra7 afassel",
+        mPres = "بتفصّل btfassel", mPast = "فصّلت fassalt", mImp = "فصّل fassel",
+        fPres = "بتفصّلي btfassli", fPast = "فصّلتِ fassalti", fImp = "فصّلي fassli",
+        example = "احكيلي بالتفصيل — i7kiili bit-tafsiil — Tell me in detail (to a man)"),
+    CommonVerbEntry("to report (לדווח)", "بلّغ", "ballagh",
+        note = "Report / inform: ballagh esh-shurta = report to the police, ballagh 3an = report (on) something. A written report = تقرير ta2riir: katab ta2riir = he wrote a report",
+        iPres = "ببلّغ baballegh", iPast = "بلّغت ballaght", iFut = "رح ابلّغ ra7 aballegh",
+        mPres = "بتبلّغ btballegh", mPast = "بلّغت ballaght", mImp = "بلّغ ballegh",
+        fPres = "بتبلّغي btballghi", fPast = "بلّغتِ ballaghti", fImp = "بلّغي ballghi",
+        example = "لازم نبلّغ الشرطة — laazim nballegh esh-shurta — We have to report it to the police"),
+    CommonVerbEntry("to be silent / to keep quiet (לשתוק)", "سكت", "sikit",
+        note = "uskut! = be quiet! / shut up! (blunt). سكّت sakkat = to make someone be quiet. Silence = سكوت skuut",
+        iPres = "بسكت baskut", iPast = "سكتت sikitt", iFut = "رح اسكت ra7 askut",
+        mPres = "بتسكت btiskut", mPast = "سكتت sikitt", mImp = "اسكت uskut",
+        fPres = "بتسكتي btiskuti", fPast = "سكتّي sikitti", fImp = "اسكتي uskuti",
+        example = "ليش ساكت؟ — leish saaket? — Why are you (m) so quiet?"),
 )
 
 private val sensesVerbs = listOf(
@@ -302,6 +334,27 @@ private val mindVerbs = listOf(
         iPres = "بتذكّر batzakkar", iPast = "تذكّرت tzakkart", iFut = "رح اتذكّر ra7 atzakkar",
         mPres = "بتتذكّر btitzakkar", mPast = "تذكّرت tzakkart", mImp = "تذكّر tzakkar",
         fPres = "بتتذكّري btitzakkari", fPast = "تذكّرتِ tzakkarti", fImp = "تذكّري tzakkari"),
+    CommonVerbEntry("to trust", "وثق ب", "wisi2 b-",
+        note = "Trust in someone / something = وثق ب or وثق في (wisi2 b- / fi-). The ث is said s or t depending on the speaker, so forms vary; check with your teacher. Very common instead of the verb: the participle واثق waasi2 (ana mish waasi2 fii = I don't trust him) or the noun ثقة si2a (3indi si2a fiik = I trust you). To entrust someone with something = أمّن ammana 3ala",
+        iPres = "بثق basi2", iPast = "وثقت wsi2t", iFut = "رح اثق ra7 asi2",
+        mPres = "بتثق btisi2", mPast = "وثقت wsi2t", mImp = "ثق si2 (rare)",
+        fPres = "بتثقي btis2i", fPast = "وثقتِ wsi2ti", fImp = "ثقي si2i (rare)",
+        example = "عندي ثقة فيك — 3indi si2a fiik — I trust you (m)\n" +
+            "أنا مش واثق فيه — ana mish waasi2 fii — I don't trust him"),
+    CommonVerbEntry("to mean", "قصد", "2asad",
+        note = "About what a person means: shu 2asdak? = what do you mean? (to a woman: 2asdik). ma 2asadt = I didn't mean it. About what a word means use يعني ya3ni: shu ya3ni \"shabaab\"? = what does \"shabaab\" mean?",
+        iPres = "بقصد ba2sod", iPast = "قصدت 2asadt", iFut = "رح اقصد ra7 a2sod",
+        mPres = "بتقصد bti2sod", mPast = "قصدت 2asadt", mImp = "— (no imperative)",
+        fPres = "بتقصدي bti2sodi", fPast = "قصدتِ 2asadti", fImp = "— (no imperative)",
+        example = "شو قصدك؟ — shu 2asdak? — What do you (m) mean?\n" +
+            "آسف، ما قصدت — aasef, ma 2asadt — Sorry, I didn't mean it"),
+    CommonVerbEntry("to question / to doubt", "شكّ ب", "shakk b-",
+        note = "Question (doubt) something: bashukk fiiha = I doubt it. Question (interrogate) a person, police-style = حقّق مع 7a22a2 ma3. Just ask a question = sa2al (in Communication)",
+        iPres = "بشكّ bashukk", iPast = "شكّيت shakkeet", iFut = "رح اشكّ ra7 ashukk",
+        mPres = "بتشكّ bitshukk", mPast = "شكّيت shakkeet", mImp = "— (rare)",
+        fPres = "بتشكّي bitshukki", fPast = "شكّيتِ shakkeeti", fImp = "— (rare)",
+        example = "بشكّ إنّه رح ييجي — bashukk inno ra7 yiiji — I doubt he'll come\n" +
+            "الشرطة حقّقت معه — esh-shurta 7a22a2at ma3o — The police questioned him"),
 )
 
 private val dailyLifeVerbs = listOf(
@@ -351,6 +404,90 @@ private val shoppingVerbs = listOf(
         iPres = "ببيع babii3", iPast = "بعت bi3t", iFut = "رح ابيع ra7 abii3",
         mPres = "بتبيع bitbii3", mPast = "بعت bi3t", mImp = "بيع bii3",
         fPres = "بتبيعي bitbii3i", fPast = "بعتِ bi3ti", fImp = "بيعي bii3i"),
+    CommonVerbEntry("to pay (לשלם)", "دفع", "dafa3",
+        note = "Also = to push (the sign on a door). ana badfa3! = I'll pay! / it's on me (also 3alayy). كاش kaash = cash, بالبطاقة bil-bitaa2a = by card",
+        iPres = "بدفع badfa3", iPast = "دفعت dafa3t", iFut = "رح ادفع ra7 adfa3",
+        mPres = "بتدفع btidfa3", mPast = "دفعت dafa3t", mImp = "ادفع idfa3",
+        fPres = "بتدفعي btidfa3i", fPast = "دفعتِ dafa3ti", fImp = "ادفعي idfa3i",
+        example = "قدّيش دفعت؟ — 2addeish dafa3t? — How much did you pay?\n" +
+            "خلّيني ادفع — khalliini adfa3 — Let me pay\n" +
+            "بدّي ادفع بالبطاقة — biddi adfa3 bil-bitaa2a — I want to pay by card"),
+    CommonVerbEntry("to rent (לשכור — as the tenant)", "استأجر", "ista2jar",
+        note = "The tenant rents from someone. Same root as أجّر ajjar (to rent out) and إجار ijaar (the rent money). In everyday speech you'll also hear اخد بالإجار akhad bil-ijaar = took (it) on rent",
+        iPres = "بستأجر basta2jer", iPast = "استأجرت ista2jart", iFut = "رح استأجر ra7 asta2jer",
+        mPres = "بتستأجر btista2jer", mPast = "استأجرت ista2jart", mImp = "استأجر ista2jer",
+        fPres = "بتستأجري btista2jri", fPast = "استأجرتِ ista2jarti", fImp = "استأجري ista2jri",
+        example = "استأجرنا شقّة بالقدس — ista2jarna sha22a bil-2uds — We rented an apartment in Jerusalem\n" +
+            "قدّيش الإجار بالشهر؟ — 2addeish el-ijaar bish-shahr? — How much is the rent per month?"),
+    CommonVerbEntry("to rent out (להשכיר — as the owner)", "أجّر", "ajjar",
+        note = "The owner rents something out to someone (ajjar la-). Same root as استأجر ista2jar (to rent, as the tenant). \"For rent\" sign = للإيجار lil-iijaar",
+        iPres = "بأجّر ba2ajjer", iPast = "أجّرت ajjart", iFut = "رح أجّر ra7 ajjer",
+        mPres = "بتأجّر bit2ajjer", mPast = "أجّرت ajjart", mImp = "أجّر ajjer",
+        fPres = "بتأجّري bit2ajjri", fPast = "أجّرتِ ajjarti", fImp = "أجّري ajjri",
+        example = "أجّر شقّته لطالب — ajjar sha22to la-taalib — He rented his apartment out to a student"),
+)
+
+private val canDecideVerbs = listOf(
+    CommonVerbEntry("to be able / can", "قدر", "2idir",
+        note = "Yes, there is a regular verb for \"can\": قدر 2idir (qaf → glottal stop). ma ba2dar = I can't. Lebanese past: 2dert. " +
+            "Lebanese/Syrian also say \"can\" with في fii + the object ending + a verb without b-: فيني fiini (also fiyyi) = I can, fiik / fiiki = you can, fii = he can, فيها fiiha = she can (that's the \"feha\" you hear), fiina, fiikon, fiihon. ma fiini = I can't. " +
+            "مُمكن mumkin = maybe / is it possible? (mumkin tsaa3idni? = could you help me?). More in Learning → Verbs And Tenses → Special Verbs Worth Mentioning",
+        iPres = "بقدر ba2dar", iPast = "قدرت 2dirt", iFut = "رح اقدر ra7 a2dar",
+        mPres = "بتقدر bti2dar", mPast = "قدرت 2dirt", mImp = "— (no imperative)",
+        fPres = "بتقدري bti2dari", fPast = "قدرتِ 2dirti", fImp = "— (no imperative)",
+        example = "بتقدر تساعدني؟ — bti2dar tsaa3idni? — Can you (m) help me?\n" +
+            "ما قدرت اجي مبارح — ma 2dirt aaji mbaari7 — I couldn't come yesterday\n" +
+            "فيني ساعدك — fiini saa3dak — I can help you (Leb/Syr)\n" +
+            "ما فيها تيجي اليوم — ma fiiha tiiji el-yoom — She can't come today (Leb/Syr)"),
+    CommonVerbEntry("to decide", "قرّر", "2arrar",
+        note = "qaf → glottal stop. Decision = قرار 2araar",
+        iPres = "بقرّر ba2arrer", iPast = "قرّرت 2arrart", iFut = "رح اقرّر ra7 a2arrer",
+        mPres = "بتقرّر bt2arrer", mPast = "قرّرت 2arrart", mImp = "قرّر 2arrer",
+        fPres = "بتقرّري bt2arri", fPast = "قرّرتِ 2arrarti", fImp = "قرّري 2arri",
+        example = "لسّا ما قرّرت — lissa ma 2arrart — I haven't decided yet\n" +
+            "قرّرت اسافر عَ لبنان — 2arrart asaafer 3a-libnaan — I decided to travel to Lebanon"),
+    CommonVerbEntry("to guess", "حزّر", "7azzar",
+        note = "7azzer shu! = guess what! The formal/MSA word is خمّن khamman",
+        iPres = "بحزّر ba7azzer", iPast = "حزّرت 7azzart", iFut = "رح احزّر ra7 a7azzer",
+        mPres = "بتحزّر bt7azzer", mPast = "حزّرت 7azzart", mImp = "حزّر 7azzer",
+        fPres = "بتحزّري bt7azzri", fPast = "حزّرتِ 7azzarti", fImp = "حزّري 7azzri",
+        example = "حزّر مين شفت اليوم! — 7azzer miin shuft el-yoom! — Guess who I saw today!"),
+    CommonVerbEntry("to agree (להסכים)", "وافق", "waafa2",
+        note = "Agree to / approve something: waafa2 3ala. Agree with someone / come to an agreement = اتّفق مع ittafa2 ma3: ittafa2na = we agreed / deal! In conversation: ma3ak 7a2 = you're right",
+        iPres = "بوافق bawaafe2", iPast = "وافقت waafa2t", iFut = "رح اوافق ra7 awaafe2",
+        mPres = "بتوافق bitwaafe2", mPast = "وافقت waafa2t", mImp = "وافق waafe2",
+        fPres = "بتوافقي bitwaaf2i", fPast = "وافقتِ waafa2ti", fImp = "وافقي waaf2i",
+        example = "أبوه ما وافق — abuu ma waafa2 — His father didn't agree\n" +
+            "اتّفقنا — ittafa2na — We agreed / Deal!"),
+    CommonVerbEntry("to accept (לקבל)", "قبل", "2ibil",
+        note = "Accept an offer, an apology, a job. ma ba2bal! = I won't accept (that)! Got accepted (to university, a job) = انقبل in2abal. To receive (a package, a salary) is a different verb: استلم istalam (in Actions & Tasks)",
+        iPres = "بقبل ba2bal", iPast = "قبلت 2bilt", iFut = "رح اقبل ra7 a2bal",
+        mPres = "بتقبل bti2bal", mPast = "قبلت 2bilt", mImp = "اقبل i2bal",
+        fPres = "بتقبلي bti2bali", fPast = "قبلتِ 2bilti", fImp = "اقبلي i2bali",
+        example = "قبلت الشغل — 2bilt esh-shughl — I accepted the job\n" +
+            "انقبلت بالجامعة — in2abalt bil-jaam3a — I got accepted to university"),
+)
+
+private val travelVerbs = listOf(
+    CommonVerbEntry("to travel (לנסוע)", "سافر", "saafar",
+        note = "Travel abroad / out of town: saafar 3a-libnaan = traveled to Lebanon. مسافر msaafer = travelling / away. Going somewhere in town (by bus, by car) is just raa7: baruu7 bil-baas = I go by bus. Driving = saa2 (Movement)",
+        iPres = "بسافر basaafer", iPast = "سافرت saafart", iFut = "رح اسافر ra7 asaafer",
+        mPres = "بتسافر bitsaafer", mPast = "سافرت saafart", mImp = "سافر saafer",
+        fPres = "بتسافري bitsaafri", fPast = "سافرتِ saafarti", fImp = "سافري saafri",
+        example = "إيمتى مسافر؟ — eemta msaafer? — When are you (m) travelling?\n" +
+            "سافرنا عَ تركيا بالصيف — saafarna 3a-turkiyya bis-seif — We travelled to Turkey in the summer"),
+    CommonVerbEntry("to fly (לטוס)", "طار", "Taar",
+        note = "Birds and planes fly: et-tayyaara Taarat = the plane took off. A person flying somewhere usually says سافرت بالطيّارة saafart bit-tayyaara = I flew (travelled by plane). Taar also = to vanish: Taaru el-masaari = the money is gone",
+        iPres = "بطير baTiir", iPast = "طرت Tirt", iFut = "رح اطير ra7 aTiir",
+        mPres = "بتطير bitTiir", mPast = "طرت Tirt", mImp = "طير Tiir",
+        fPres = "بتطيري bitTiiri", fPast = "طرتِ Tirti", fImp = "طيري Tiiri",
+        example = "الطيّارة رح تطير الساعة خمسة — et-tayyaara ra7 tTiir es-saa3a khamse — The plane will take off at five"),
+    CommonVerbEntry("to sail (לשוט)", "أبحر", "ab7ar",
+        note = "Formal / written word (from بحر ba7r = sea). In everyday speech people just say راح بالباخرة raa7 bil-baakhra (went by ship) or طلع بالشختورة Tili3 bish-shakhtuura (went out on a small boat, Leb/Syr). Spoken forms below are less common; check with your teacher",
+        iPres = "ببحر bab7er", iPast = "أبحرت ab7art", iFut = "رح ابحر ra7 ab7er",
+        mPres = "بتبحر btib7er", mPast = "أبحرت ab7art", mImp = "ابحر ab7er",
+        fPres = "بتبحري btib7ri", fPast = "أبحرتِ ab7arti", fImp = "ابحري ab7ri",
+        example = "طلعنا بالشختورة عالبحر — Tli3na bish-shakhtuura 3al-ba7r — We went out to sea on a boat"),
 )
 
 private val actionVerbs = listOf(
@@ -481,11 +618,18 @@ private val workStudyPlayVerbs = listOf(
         iPres = "بتمرّن batmarran", iPast = "تمرّنت tmarrant", iFut = "رح اتمرّن ra7 atmarran",
         mPres = "بتتمرّن btitmarran", mPast = "تمرّنت tmarrant", mImp = "تمرّن tmarran",
         fPres = "بتتمرّني btitmarrani", fPast = "تمرّنتِ tmarranti", fImp = "تمرّني tmarrani"),
-    CommonVerbEntry("to play", "لعب", "li3ib",
-        note = "Play a game or sport: li3ib football. Play an instrument = عزف على 3azaf 3ala",
+    CommonVerbEntry("to play (a game / sport)", "لعب", "li3ib",
+        note = "Play a game or sport: li3ib football. Play an instrument is a different verb: عزف على 3azaf 3ala (next entry)",
         iPres = "بلعب bal3ab", iPast = "لعبت li3ibt", iFut = "رح العب ra7 al3ab",
         mPres = "بتلعب btil3ab", mPast = "لعبت li3ibt", mImp = "العب il3ab",
         fPres = "بتلعبي btil3abi", fPast = "لعبتِ li3ibti", fImp = "العبي il3abi"),
+    CommonVerbEntry("to play (an instrument)", "عزف على", "3azaf 3ala",
+        note = "3azaf 3al-3uud / 3al-piano = play the oud / the piano. In everyday Lebanese/Syrian speech you'll also hear دقّ على da22 3ala (lit. to strike / knock): bdi22 3al-piano = I play the piano",
+        iPres = "بعزف ba3zif", iPast = "عزفت 3azaft", iFut = "رح اعزف ra7 a3zif",
+        mPres = "بتعزف bti3zif", mPast = "عزفت 3azaft", mImp = "اعزف i3zif",
+        fPres = "بتعزفي bti3zifi", fPast = "عزفتِ 3azafti", fImp = "اعزفي i3zifi",
+        example = "بتعزف على شي آلة؟ — bti3zif 3ala shi aale? — Do you (m) play an instrument?\n" +
+            "بعزف عالعود من صغري — ba3zif 3al-3uud min sughri — I've played the oud since I was little"),
     CommonVerbEntry("to study", "درس", "daras",
         iPres = "بدرس badrus", iPast = "درست darast", iFut = "رح ادرس ra7 adrus",
         mPres = "بتدرس btudrus", mPast = "درست darast", mImp = "ادرس udrus",
@@ -500,59 +644,85 @@ private val workStudyPlayVerbs = listOf(
         fPres = "بتعلّمي bt3allmi", fPast = "علّمتِ 3allamti", fImp = "علّمي 3allmi"),
 )
 
+private class CVSection(
+    val key: String,
+    val title: String,
+    val intro: List<String> = emptyList(),
+    val verbs: List<CommonVerbEntry> = emptyList(),
+)
+
+private val cvSections = listOf(
+    CVSection("how", "How The Verbs Are Listed", intro = listOf(
+        "Each verb is listed in the past tense, 3rd person masculine singular (\"he did\"), the standard Arabic dictionary form. Below it are the forms for I, you (m) and you (f).",
+        "• \"I\" has the same form for a man and a woman in Arabic, so it gets a single line: present, past and future.",
+        "• Future = رح ra7 + the present without b-.",
+        "• Forms shown are Palestinian. Syrian/Lebanese often say bi- for \"I\" (ana bishrab instead of bashrab); bigger differences are given in the note.",
+        "• Past tense in Lebanon: a short helping e often breaks the consonants at the end, so akalt sounds like akal(e)t and shribt like shrebet. The spelling doesn't change.",
+        "• For to be, to have, to want, can and to go explained in depth, see Learning → Verbs And Tenses → Special Verbs Worth Mentioning.",
+    )),
+    CVSection("to_be", "To Be", verbs = toBeVerbs),
+    CVSection("have_want", "Have and Want", intro = listOf(
+        "\"To have\" and \"to want\" are not real verbs in spoken Arabic. They are pseudo-verbs: a little word plus the possessive ending you already know from 3indi / beiti (-i me, -ak you m, -ik you f).",
+        "• No b- in the present, no past endings, no imperative.",
+        "• Past = كان kaan + the form (kaan 3indi = I had). Future = رح يكون ra7 ykuun + the form.",
+        "• Negation with ما ma: ma 3indi = I don't have, ma biddi = I don't want.",
+    ), verbs = haveWantVerbs),
+    CVSection("can_decide", "Can, Decide and Agree", verbs = canDecideVerbs),
+    CVSection("movement", "Movement", verbs = movementVerbs),
+    CVSection("travel", "Travel", verbs = travelVerbs),
+    CVSection("communication", "Communication", verbs = communicationVerbs),
+    CVSection("senses", "Senses", verbs = sensesVerbs),
+    CVSection("mind", "Mind", verbs = mindVerbs),
+    CVSection("feelings", "Feelings", verbs = feelingsVerbs),
+    CVSection("daily_life", "Daily Life", verbs = dailyLifeVerbs),
+    CVSection("shopping", "Shopping, Money and Renting", verbs = shoppingVerbs),
+    CVSection("actions", "Actions & Tasks", verbs = actionVerbs),
+    CVSection("tech", "Tech & Checking", verbs = techCheckingVerbs),
+    CVSection("work_study_play", "Work, Study & Play", verbs = workStudyPlayVerbs),
+)
+
+/** (route suffix, screen title) for every Common Verbs section; MainActivity builds the routes from this. */
+val commonVerbSections: List<Pair<String, String>> = cvSections.map { it.key to it.title }
+
 @Composable
-fun CommonVerbsScreen() {
+fun CommonVerbsScreen(navController: NavController) {
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .verticalScroll(rememberScrollState())
+            .padding(horizontal = 32.dp, vertical = 24.dp),
+        verticalArrangement = Arrangement.Center,
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        cvSections.chunked(2).forEach { row ->
+            Row(
+                modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                row.forEach { s ->
+                    Button(
+                        onClick = { navController.navigate("common_verbs_${s.key}") },
+                        modifier = Modifier.weight(1f)
+                    ) { Text(s.title, textAlign = TextAlign.Center) }
+                }
+                if (row.size == 1) Spacer(modifier = Modifier.weight(1f))
+            }
+        }
+    }
+}
+
+@Composable
+fun CommonVerbsSectionScreen(key: String) {
+    val section = cvSections.firstOrNull { it.key == key } ?: return
     Column(
         modifier = Modifier
             .verticalScroll(rememberScrollState())
             .padding(horizontal = 16.dp, vertical = 8.dp)
     ) {
-        CVBodyText("Each verb is listed in the past tense, 3rd person masculine singular (\"he did\"), the standard Arabic dictionary form. Below it are the forms for I, you (m) and you (f).")
-        CVBodyText("• \"I\" has the same form for a man and a woman in Arabic, so it gets a single line: present, past and future.")
-        CVBodyText("• Future = رح ra7 + the present without b-.")
-        CVBodyText("• Forms shown are Palestinian. Syrian/Lebanese often say bi- for \"I\" (ana bishrab instead of bashrab); bigger differences are given in the note.")
-        CVBodyText("• Past tense in Lebanon: a short helping e often breaks the consonants at the end, so akalt sounds like akal(e)t and shribt like shrebet. The spelling doesn't change.")
-
-        CVSectionHeader("To Be")
-        toBeVerbs.forEach { CVVerbCard(it) }
-
-        CVSectionHeader("Have and Want (not regular verbs)")
-        CVBodyText("\"To have\" and \"to want\" are not real verbs in spoken Arabic. They are pseudo-verbs: a little word plus the possessive ending you already know from 3indi / beiti (-i me, -ak you m, -ik you f).")
-        CVBodyText("• No b- in the present, no past endings, no imperative.")
-        CVBodyText("• Past = كان kaan + the form (kaan 3indi = I had). Future = رح يكون ra7 ykuun + the form.")
-        CVBodyText("• Negation with ما ma: ma 3indi = I don't have, ma biddi = I don't want.")
-        haveWantVerbs.forEach { CVVerbCard(it) }
-
-        CVSectionHeader("Movement")
-        movementVerbs.forEach { CVVerbCard(it) }
-
-        CVSectionHeader("Communication")
-        communicationVerbs.forEach { CVVerbCard(it) }
-
-        CVSectionHeader("Senses")
-        sensesVerbs.forEach { CVVerbCard(it) }
-
-        CVSectionHeader("Mind")
-        mindVerbs.forEach { CVVerbCard(it) }
-
-        CVSectionHeader("Feelings")
-        feelingsVerbs.forEach { CVVerbCard(it) }
-
-        CVSectionHeader("Daily Life")
-        dailyLifeVerbs.forEach { CVVerbCard(it) }
-
-        CVSectionHeader("Shopping")
-        shoppingVerbs.forEach { CVVerbCard(it) }
-
-        CVSectionHeader("Actions & Tasks")
-        actionVerbs.forEach { CVVerbCard(it) }
-
-        CVSectionHeader("Tech & Checking")
-        techCheckingVerbs.forEach { CVVerbCard(it) }
-
-        CVSectionHeader("Work, Study & Play")
-        workStudyPlayVerbs.forEach { CVVerbCard(it) }
-
+        CVSectionHeader(section.title)
+        section.intro.forEach { CVBodyText(it) }
+        if (section.intro.isNotEmpty() && section.verbs.isNotEmpty()) Spacer(modifier = Modifier.height(8.dp))
+        section.verbs.forEach { CVVerbCard(it) }
         Spacer(modifier = Modifier.height(24.dp))
     }
 }

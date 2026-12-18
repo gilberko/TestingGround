@@ -39,6 +39,9 @@ import com.example.arabicapp.screens.VerbConjugationOverviewScreen
 import com.example.arabicapp.screens.CommonAdjectivesScreen
 import com.example.arabicapp.screens.CommonAdverbsScreen
 import com.example.arabicapp.screens.CommonVerbsScreen
+import com.example.arabicapp.screens.CommonVerbsSectionScreen
+import com.example.arabicapp.screens.commonVerbSections
+import com.example.arabicapp.screens.SpecialVerbsScreen
 import com.example.arabicapp.screens.CommonWordsScreen
 import com.example.arabicapp.screens.ConditionsScreen
 import com.example.arabicapp.screens.ContinuousScreen
@@ -237,7 +240,16 @@ fun AppNavigation() {
         }
         composable("common_verbs") {
             ScreenWithBackButton(title = "Common Verbs", onBack = { navController.popBackStack() }) {
-                CommonVerbsScreen()
+                HubBackground {
+                    CommonVerbsScreen(navController)
+                }
+            }
+        }
+        commonVerbSections.forEach { (key, title) ->
+            composable("common_verbs_$key") {
+                ScreenWithBackButton(title = title, onBack = { navController.popBackStack() }) {
+                    CommonVerbsSectionScreen(key)
+                }
             }
         }
         composable("possessives") {
@@ -552,6 +564,11 @@ fun AppNavigation() {
         composable("exists_have_want") {
             ScreenWithBackButton(title = "Exists, Have, Want", onBack = { navController.popBackStack() }) {
                 ExistsHaveWantScreen()
+            }
+        }
+        composable("special_verbs") {
+            ScreenWithBackButton(title = "Special Verbs Worth Mentioning", onBack = { navController.popBackStack() }) {
+                SpecialVerbsScreen()
             }
         }
         composable("il_article") {
