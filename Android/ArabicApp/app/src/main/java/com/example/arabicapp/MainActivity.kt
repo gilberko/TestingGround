@@ -42,6 +42,7 @@ import com.example.arabicapp.screens.CommonVerbsScreen
 import com.example.arabicapp.screens.CommonVerbsSectionScreen
 import com.example.arabicapp.screens.commonVerbSections
 import com.example.arabicapp.screens.SpecialVerbsScreen
+import com.example.arabicapp.screens.LettersHubScreen
 import com.example.arabicapp.screens.CommonWordsScreen
 import com.example.arabicapp.screens.ConditionsScreen
 import com.example.arabicapp.screens.ContinuousScreen
@@ -201,6 +202,13 @@ fun AppNavigation() {
         composable("practice_letters") {
             ScreenWithBackButton(title = "Practice Letters", onBack = { navController.popBackStack() }) {
                 PracticeLettersScreen()
+            }
+        }
+        composable("letters_hub") {
+            ScreenWithBackButton(title = "The Letters In Arabic", onBack = { navController.popBackStack() }) {
+                HubBackground {
+                    LettersHubScreen(navController)
+                }
             }
         }
         composable("the_letters") {
@@ -415,7 +423,7 @@ fun AppNavigation() {
             }
         }
         composable("letters_transliteration") {
-            ScreenWithBackButton(title = "Letters Transliteration", onBack = { navController.popBackStack() }) {
+            ScreenWithBackButton(title = "Arabizi", onBack = { navController.popBackStack() }) {
                 LettersTransliterationScreen()
             }
         }

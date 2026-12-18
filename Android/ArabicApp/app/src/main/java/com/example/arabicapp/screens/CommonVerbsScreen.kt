@@ -205,6 +205,13 @@ private val techCheckingVerbs = listOf(
         iPres = "بتأكّد bat2akkad", iPast = "تأكّدت t2akkadt", iFut = "رح اتأكّد ra7 at2akkad",
         mPres = "بتتأكّد btit2akkad", mPast = "تأكّدت t2akkadt", mImp = "تأكّد t2akkad",
         fPres = "بتتأكّدي btit2akkadi", fPast = "تأكّدتِ t2akkadti", fImp = "تأكّدي t2akkadi"),
+    CommonVerbEntry("to test", "اختبر", "ikhtabar",
+        note = "Formal / technical: test a product, a theory, a student (اختبار ikhtibaar = a test / exam). In everyday speech people mostly say جرّب jarrab (try it out) or فحص fa7as (check / medical test: fa7S damm = a blood test)",
+        iPres = "بختبر bakhtiber", iPast = "اختبرت ikhtabart", iFut = "رح اختبر ra7 akhtiber",
+        mPres = "بتختبر btikhtiber", mPast = "اختبرت ikhtabart", mImp = "اختبر ikhtiber",
+        fPres = "بتختبري btikhtibri", fPast = "اختبرتِ ikhtabarti", fImp = "اختبري ikhtibri",
+        example = "لازم نختبر البرنامج قبل ما نطلقه — laazim nikhtiber el-barnaamaj 2abel ma nTal2o — We have to test the program before we release it\n" +
+            "جرّب السيّارة قبل ما تشتريها — jarreb es-sayyaara 2abel ma tishtriiha — Test-drive the car before you buy it"),
 )
 
 private val communicationVerbs = listOf(
@@ -274,6 +281,34 @@ private val communicationVerbs = listOf(
         mPres = "بتسكت btiskut", mPast = "سكتت sikitt", mImp = "اسكت uskut",
         fPres = "بتسكتي btiskuti", fPast = "سكتّي sikitti", fImp = "اسكتي uskuti",
         example = "ليش ساكت؟ — leish saaket? — Why are you (m) so quiet?"),
+    CommonVerbEntry("to promise", "وعد", "wa3ad",
+        note = "A promise = وعد wa3d. \"I promise (you)!\" = بوعدك! baw3dak (to a woman baw3dik). The present forms vary by region (baw3id / bo3id), so check with your teacher",
+        iPres = "بوعد baw3id", iPast = "وعدت wa3adt", iFut = "رح اوعد ra7 aw3id",
+        mPres = "بتوعد btaw3id", mPast = "وعدت wa3adt", mImp = "اوعد ow3id (rare)",
+        fPres = "بتوعدي btaw3di", fPast = "وعدتِ wa3adti", fImp = "اوعدي ow3di (rare)",
+        example = "وعدتني إنّك تيجي — wa3adtni innak tiiji — You (m) promised me you'd come\n" +
+            "بوعدك ما رح أتأخّر — baw3dak ma ra7 at2akhkhar — I promise you I won't be late"),
+    CommonVerbEntry("to lie", "كذب", "kizib",
+        note = "A lie = كذبة kizbe; liar = كذّاب kazzaab. Lie to someone = kizib 3ala: kizib 3alayy = he lied to me. Lebanese past: kezeb",
+        iPres = "بكذب bakzib", iPast = "كذبت kzibt", iFut = "رح اكذب ra7 akzib",
+        mPres = "بتكذب btikzib", mPast = "كذبت kzibt", mImp = "— (rare)",
+        fPres = "بتكذبي btikzibi", fPast = "كذبتِ kzibti", fImp = "— (rare)",
+        example = "ما تكذب عليّ! — ma tikzib 3alayy! — Don't lie to me! (to a man)\n" +
+            "هاد كذّاب — haad kazzaab — He's a liar"),
+    CommonVerbEntry("to deceive / to cheat", "غشّ", "ghashsh",
+        note = "Cheat on an exam, cheat a customer, adulterate goods (ghashsh fil-imti7aan = cheated on the exam). Deceive / trick = خدع khada3 (more formal). Fool someone = ضحك على Di7ik 3ala (lit. \"laughed at\"): Di7ik 3alayy = he fooled me",
+        iPres = "بغشّ baghushsh", iPast = "غشّيت ghashsheet", iFut = "رح اغشّ ra7 aghushsh",
+        mPres = "بتغشّ btighushsh", mPast = "غشّيت ghashsheet", mImp = "— (no imperative)",
+        fPres = "بتغشّي btighushshi", fPast = "غشّيتِ ghashsheeti", fImp = "— (no imperative)",
+        example = "البيّاع غشّني — el-bayyaa3 ghashshni — The seller cheated me\n" +
+            "ضحكوا علينا — Di7ku 3aleina — They fooled us"),
+    CommonVerbEntry("to negotiate", "فاوض", "faawaD",
+        note = "Formal: negotiate a deal, a contract, a salary (مفاوضات mufaawaDaat = negotiations). Haggling over a price in the market = فاصل faaSal: bifaaSel 3as-si3r = he haggles over the price",
+        iPres = "بفاوض bafaawiD", iPast = "فاوضت faawaDt", iFut = "رح افاوض ra7 afaawiD",
+        mPres = "بتفاوض bitfaawiD", mPast = "فاوضت faawaDt", mImp = "فاوض faawiD",
+        fPres = "بتفاوضي bitfaawDi", fPast = "فاوضتِ faawaDti", fImp = "فاوضي faawDi",
+        example = "فاوضت على المعاش — faawaDt 3al-ma3aash — I negotiated my salary\n" +
+            "فاصِل، الأسعار هون غالية — faaSil, el-as3aar hon ghaalye — Haggle, the prices here are high (to a man)"),
 )
 
 private val sensesVerbs = listOf(
@@ -425,6 +460,13 @@ private val shoppingVerbs = listOf(
         mPres = "بتأجّر bit2ajjer", mPast = "أجّرت ajjart", mImp = "أجّر ajjer",
         fPres = "بتأجّري bit2ajjri", fPast = "أجّرتِ ajjarti", fImp = "أجّري ajjri",
         example = "أجّر شقّته لطالب — ajjar sha22to la-taalib — He rented his apartment out to a student"),
+    CommonVerbEntry("to spend (money / time)", "صرف", "Saraf",
+        note = "Spend money on something (להוציא כסף על) = Saraf masaari 3ala. Waste money (לבזבז) = ضيّع مصاري Dayya3 masaari, or صرف عالفاضي Saraf 3al-faaDi (spent on nothing). Formal: بذّر bazzar (wastefulness = tabziir). Spend time = 2aDDa (2aDDeit el-yoom bil-beit = I spent the day at home)",
+        iPres = "بصرف baSrif", iPast = "صرفت Saraft", iFut = "رح اصرف ra7 aSrif",
+        mPres = "بتصرف btiSrif", mPast = "صرفت Saraft", mImp = "اصرف iSrif",
+        fPres = "بتصرفي btiSrifi", fPast = "صرفتِ Sarafti", fImp = "اصرفي iSrifi",
+        example = "قدّيش صرفت عالعرس؟ — 2addeish Saraft 3al-3irs? — How much did you spend on the wedding?\n" +
+            "ضيّعت مصاري عالفاضي — Dayya3t masaari 3al-faaDi — I wasted money for nothing"),
 )
 
 private val canDecideVerbs = listOf(
@@ -606,6 +648,31 @@ private val actionVerbs = listOf(
         iPres = "بغيّر baghayyer", iPast = "غيّرت ghayyart", iFut = "رح اغيّر ra7 aghayyer",
         mPres = "بتغيّر btghayyer", mPast = "غيّرت ghayyart", mImp = "غيّر ghayyer",
         fPres = "بتغيّري btghayyri", fPast = "غيّرتِ ghayyarti", fImp = "غيّري ghayyri"),
+    CommonVerbEntry("to build", "بنى", "bana",
+        note = "Building (n.) = بناية binaaye (an apartment building) or مبنى mabna",
+        iPres = "ببني babni", iPast = "بنيت baneet", iFut = "رح ابني ra7 abni",
+        mPres = "بتبني btibni", mPast = "بنيت baneet", mImp = "ابني ibni",
+        fPres = "بتبني btibni (same as m)", fPast = "بنيتِ baneeti", fImp = "ابني ibni (same as m)",
+        example = "بنوا بيت جديد — banu beit jdiid — They built a new house"),
+    CommonVerbEntry("to destroy", "دمّر", "dammar",
+        note = "Destroy completely (war, an earthquake, a life). For everyday \"ruin / break\" use kharrab (next entry)",
+        iPres = "بدمّر badammer", iPast = "دمّرت dammart", iFut = "رح ادمّر ra7 adammer",
+        mPres = "بتدمّر btdammer", mPast = "دمّرت dammart", mImp = "دمّر dammer",
+        fPres = "بتدمّري btdammri", fPast = "دمّرتِ dammarti", fImp = "دمّري dammri",
+        example = "الزلزال دمّر المدينة — ez-zilzaal dammar el-madiine — The earthquake destroyed the city"),
+    CommonVerbEntry("to ruin / to break / to mess up", "خرّب", "kharrab",
+        note = "The everyday word: break a device, ruin a plan, spoil the mood. Broken / out of order = خربان kharbaan (f kharbaane). Opposite: salla7 (fix)",
+        iPres = "بخرّب bakharreb", iPast = "خرّبت kharrabt", iFut = "رح اخرّب ra7 akharreb",
+        mPres = "بتخرّب btkharreb", mPast = "خرّبت kharrabt", mImp = "خرّب kharreb",
+        fPres = "بتخرّبي btkharrbi", fPast = "خرّبتِ kharrabti", fImp = "خرّبي kharrbi",
+        example = "خرّبت كل شي! — kharrabt kull shi! — I ruined everything!\n" +
+            "التلفون خربان — et-talafoon kharbaan — The phone is broken"),
+    CommonVerbEntry("to create", "خلق", "khala2",
+        note = "Create from nothing (God created the world: alla khala2 ed-dinya); also \"create a problem\" (khala2 mushkile). Everyday \"make / create something\" is just 3imil; found / set up (a company) = أسّس assas",
+        iPres = "بخلق bakhlo2", iPast = "خلقت khala2t", iFut = "رح اخلق ra7 akhlo2",
+        mPres = "بتخلق btikhlo2", mPast = "خلقت khala2t", mImp = "— (rare)",
+        fPres = "بتخلقي btikhlo2i", fPast = "خلقتِ khala2ti", fImp = "— (rare)",
+        example = "أسّس شركة سنة ألفين — assas sharike sanet alfein — He founded a company in 2000"),
 )
 
 private val workStudyPlayVerbs = listOf(

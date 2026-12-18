@@ -38,7 +38,7 @@ private val ltLetters = listOf(
     LTRow("س", "sin", "s", "Like English s."),
     LTRow("ش", "shin", "sh / ch", "Like \"sh\" in \"shoe\". French-influenced writers sometimes use ch: chou = shu (what)."),
     LTRow("ص", "sad", "s / 9", "A heavy, emphatic s — tongue low, mouth \"full\", nearby vowels sound darker. 9 is mostly Gulf usage."),
-    LTRow("ض", "dad", "d / 9'", "A heavy, emphatic d. Usually just written d."),
+    LTRow("ض", "dad", "d / D / dd / 9'", "A heavy, emphatic d. Usually just written d; this app writes D, some teachers write dd. See \"d, D and dd\" below."),
     LTRow("ط", "ta (emphatic)", "t / 6", "A heavy, emphatic t. 6 is mostly Gulf usage; Palestinians usually just write t."),
     LTRow("ظ", "za (emphatic)", "z / 6' / dh", "A heavy, emphatic z (classically a heavy \"th\"). Palestinians say a heavy z or d: zarif (nice), duhr (noon)."),
     LTRow("ع", "3ein", "3", "No English equivalent — a squeeze of the throat muscles, like the start of a gag, with voice. 3arabi, ma3, 3am."),
@@ -128,11 +128,26 @@ fun LettersTransliterationScreen() {
         LTBodyText("• 3 = ع")
         LTBodyText("• 7 = ح")
         LTBodyText("• kh = خ, gh = غ, sh = ش")
-        LTBodyText("• The heavy letters ص ض ط ظ are written as plain s, d, t, z")
+        LTBodyText("• The heavy letters ص ض ط ظ are written as plain s, d, t, z in older screens; newer screens use a capital letter for them: S, D, T, Z (eD-Duhr = at noon, maSaari = money)")
         LTBodyText("• ث is written t or s, and ذ is written d or z — as Palestinians say them")
         LTBodyText("• The article ال is written il- / el-")
+        LTBodyText("• A doubled letter means shadda (a doubled sound): biddi, 7ammaam")
         Spacer(modifier = Modifier.height(8.dp))
         LTBodyText("When you see a number inside a word, it is never a digit — it is a sound.")
+
+        LTSectionHeader("d, D and dd — Two Different d Sounds")
+        LTBodyText("Arabic has two d letters, and they are different sounds:")
+        LTBodyText("• **د — d** — a plain d, exactly like Hebrew ד: **daar** (house), **dars** (lesson)")
+        LTBodyText("• **ض — D** — a heavy, emphatic d: tongue pressed wide, mouth \"full\", and the vowels around it sound darker. There's no Hebrew letter for it.")
+        LTBodyText("Arabizi has no standard way to show the difference, so many people just write d for both. Teachers often mark the heavy one somehow: this app uses a capital **D**, and your teacher writes **dd**. Both make sense.")
+        LTBodyText("Your teacher's example:")
+        LTBodyText("• **بعد — ba3d** — after (plain د)")
+        LTBodyText("• **بعض — ba3dd** (app: **ba3D**) — some (heavy ض)")
+        LTBodyText("More pairs and words with the heavy d:")
+        LTBodyText("• **ضو — Daw** (light)  vs  **دار — daar** (house)")
+        LTBodyText("• **أبيض — abyaD** (white) · **مريض — mariiD** (sick) · **أرض — arD** (ground) · **ضيف — Deif** (guest)")
+        LTBodyText("• **ضهر — Duhr** (noon): written ظهر in Standard Arabic, but in Palestinian and Lebanese speech ظ is often said as a heavy d too. So her dd may show up in ظ words as well.")
+        LTBodyText("One catch: everywhere else a doubled letter means shadda, a doubled sound. In **بدّي biddi** (I want) the dd is a long plain د, not ض. Context usually tells you which one is meant. If you aren't sure, ask her whether it's the heavy d or a double d.")
 
         Spacer(modifier = Modifier.height(24.dp))
     }
@@ -187,7 +202,7 @@ private fun LTSectionHeader(text: String) {
 @Composable
 private fun LTBodyText(text: String) {
     Text(
-        text = fixArabizi(text),
+        text = richText(text),
         style = MaterialTheme.typography.bodyMedium,
         modifier = Modifier.padding(vertical = 2.dp)
     )
