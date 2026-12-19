@@ -86,7 +86,8 @@ fun DialoguesHubScreen(navController: NavController) {
             "Watching a Soccer Game" to "dialogue_soccer",
             "Family Trip" to "dialogue_family_trip",
             "Software Engineering Bugs" to "dialogue_swe_bugs",
-            "Car Trouble" to "dialogue_car_trouble"
+            "Car Trouble" to "dialogue_car_trouble",
+            "Going To Therapy" to "dialogue_therapy"
         )
         Column(
             modifier = Modifier
@@ -865,6 +866,93 @@ fun CarTroubleDialogueScreen(navController: NavController) {
             DialogueSection(header = "Czech", lines = czechLines)
             DialogueSection(header = "English", lines = englishLines)
             DialogueVocabSection(carTroubleVocab)
+            Spacer(modifier = Modifier.height(24.dp))
+        }
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun GoingToTherapyDialogueScreen(navController: NavController) {
+    val czechLines = listOf(
+        DialogueLine("Psycholog", "Dobrý den, jmenuji se Jan Svoboda, jsem psycholog. Posaďte se, prosím."),
+        DialogueLine("Pacient", "Dobrý den, já jsem Tomáš Novák. Jsem u psychologa poprvé, tak jsem trochu nervózní."),
+        DialogueLine("Psycholog", "To je úplně normální. Nemusíte nikam spěchat. Co vás ke mně přivádí?"),
+        DialogueLine("Pacient", "Mám určité zvyky… spíš obsese. Mám neustálou potřebu kontrolovat, jestli jsou dveře zamčené."),
+        DialogueLine("Psycholog", "Jak to vypadá, když odcházíte z domu?"),
+        DialogueLine("Pacient", "Zamknu, odejdu a pak se musím vrátit a zkontrolovat to znovu. Někdy třikrát nebo čtyřikrát."),
+        DialogueLine("Psycholog", "Rozumím. Je ještě něco, co se opakuje?"),
+        DialogueLine("Pacient", "Ano. Někdy mám pocit, že nemám čisté ruce. Cítím nutkání si je umýt, a pak znovu a znovu."),
+        DialogueLine("Psycholog", "Děkuji, že mi to říkáte. Odkdy to trvá?"),
+        DialogueLine("Pacient", "Asi dva roky. Ale poslední dobou je to horší."),
+        DialogueLine("Psycholog", "Jak to ovlivňuje váš život? Můžete normálně fungovat — chodit do práce, spát?"),
+        DialogueLine("Pacient", "Do práce chodím, ale často přijdu pozdě, protože se vracím ke dveřím. Ruce mám suché a bolí mě. A kvůli tomu mám probdělé noci."),
+        DialogueLine("Psycholog", "Takže fungovat můžete, ale stojí vás to hodně energie."),
+        DialogueLine("Pacient", "Přesně tak. Je to vyčerpávající. Jsem blázen?"),
+        DialogueLine("Psycholog", "Ne, nejste blázen. To, co popisujete, je častější, než si myslíte, a dá se s tím pracovat."),
+        DialogueLine("Pacient", "To rád slyším. Co se teď bude dít?"),
+        DialogueLine("Psycholog", "Budeme se scházet jednou týdně a mluvit spolu. Postupně se ponoříme do toho, co se za tím skrývá."),
+        DialogueLine("Pacient", "O čem budeme mluvit?"),
+        DialogueLine("Psycholog", "Někdy o vzpomínkách, třeba z dětství, někdy o pocitech a emocích. Chce to čas a nikdo vás tu nebude soudit."),
+        DialogueLine("Pacient", "Dobře. A můžu dělat něco už teď, když to nutkání přijde?"),
+        DialogueLine("Psycholog", "Ano. Naučím vás jednoduché dechové cvičení, které pomáhá snížit úzkost. Nadechněte se nosem a počítejte do čtyř."),
+        DialogueLine("Pacient", "Jedna, dva, tři, čtyři…"),
+        DialogueLine("Psycholog", "Teď zadržte dech na dvě vteřiny a pomalu vydechujte ústy, šest vteřin. Zopakujeme to pětkrát."),
+        DialogueLine("Pacient", "Hm, už se cítím trochu klidnější."),
+        DialogueLine("Psycholog", "Výborně. Zkoušejte to každý den, a hlavně ve chvíli, kdy ucítíte nutkání. Uvidíme se příští týden."),
+        DialogueLine("Pacient", "Moc děkuji. Na shledanou.")
+    )
+    val englishLines = listOf(
+        DialogueLine("Psychologist", "Hello, my name is Jan Svoboda, I'm a psychologist. Please, have a seat."),
+        DialogueLine("Patient", "Hello, I'm Tomáš Novák. It's my first time seeing a psychologist, so I'm a little nervous."),
+        DialogueLine("Psychologist", "That's completely normal. There's no need to rush. What brings you to me?"),
+        DialogueLine("Patient", "I have certain habits… obsessions, really. I have a constant need to check whether the door is locked."),
+        DialogueLine("Psychologist", "What does it look like when you leave the house?"),
+        DialogueLine("Patient", "I lock it, I leave, and then I have to go back and check it again. Sometimes three or four times."),
+        DialogueLine("Psychologist", "I understand. Is there anything else that repeats?"),
+        DialogueLine("Patient", "Yes. Sometimes I feel that my hands aren't clean. I feel an urge to wash them, and then again and again."),
+        DialogueLine("Psychologist", "Thank you for telling me. How long has this been going on?"),
+        DialogueLine("Patient", "About two years. But lately it's been getting worse."),
+        DialogueLine("Psychologist", "How does it affect your life? Can you function normally — go to work, sleep?"),
+        DialogueLine("Patient", "I go to work, but I'm often late because I go back to the door. My hands are dry and they hurt. And because of it I have sleepless nights."),
+        DialogueLine("Psychologist", "So you can function, but it costs you a lot of energy."),
+        DialogueLine("Patient", "Exactly. It's exhausting. Am I crazy?"),
+        DialogueLine("Psychologist", "No, you're not crazy. What you're describing is more common than you think, and it's something we can work with."),
+        DialogueLine("Patient", "I'm glad to hear that. What happens now?"),
+        DialogueLine("Psychologist", "We'll meet once a week and talk. Step by step we'll delve into what's behind it."),
+        DialogueLine("Patient", "What will we talk about?"),
+        DialogueLine("Psychologist", "Sometimes about memories, for example from childhood, sometimes about feelings and emotions. It takes time, and nobody will judge you here."),
+        DialogueLine("Patient", "Okay. And is there something I can do right now, when the urge comes?"),
+        DialogueLine("Psychologist", "Yes. I'll teach you a simple breathing exercise that helps reduce anxiety. Breathe in through your nose and count to four."),
+        DialogueLine("Patient", "One, two, three, four…"),
+        DialogueLine("Psychologist", "Now hold your breath for two seconds and slowly breathe out through your mouth, for six seconds. We'll repeat it five times."),
+        DialogueLine("Patient", "Hm, I already feel a bit calmer."),
+        DialogueLine("Psychologist", "Excellent. Try it every day, and especially at the moment you feel the urge. See you next week."),
+        DialogueLine("Patient", "Thank you very much. Goodbye.")
+    )
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text("Going To Therapy", fontSize = 18.sp, fontWeight = FontWeight.Bold) },
+                navigationIcon = {
+                    IconButton(onClick = { navController.popBackStack() }) {
+                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back")
+                    }
+                },
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = Color.White)
+            )
+        },
+        containerColor = Color.White
+    ) { innerPadding ->
+        Column(
+            modifier = Modifier
+                .padding(innerPadding)
+                .verticalScroll(rememberScrollState())
+                .padding(horizontal = 16.dp, vertical = 8.dp)
+        ) {
+            DialogueSection(header = "Czech", lines = czechLines)
+            DialogueSection(header = "English", lines = englishLines)
+            DialogueVocabSection(goingToTherapyVocab)
             Spacer(modifier = Modifier.height(24.dp))
         }
     }

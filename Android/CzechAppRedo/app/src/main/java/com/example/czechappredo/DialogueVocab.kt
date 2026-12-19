@@ -720,6 +720,91 @@ val carTroubleVocab = DialogueVocab(
 
 // ── UI ──────────────────────────────────────────────────────────────────────
 
+// ── Going To Therapy ────────────────────────────────────────────────────────
+val goingToTherapyVocab = DialogueVocab(
+    nouns = listOf(
+        n("psycholog", "psychologové", MA, "psychologist / psychologists"),
+        n("pacient", "pacienti", MA, "patient / patients"),
+        n("zvyk", "zvyky", MI, "habit / habits"),
+        n("obsese", "obsese", F, "obsession / obsessions"),
+        n("potřeba", "potřeby", F, "need / needs"),
+        n("dveře", null, F, "door (plural only: ty dveře)"),
+        n("dům", "domy", MI, "house / houses (z domu = from home)"),
+        n("pocit", "pocity", MI, "feeling / feelings"),
+        n("ruka", "ruce", F, "hand / hands (irregular plural)"),
+        n("nutkání", "nutkání", N, "urge / urges"),
+        n("rok", "roky", MI, "year / years (dva roky)"),
+        n("život", "životy", MI, "life / lives"),
+        n("práce", "práce", F, "work, job / jobs"),
+        n("noc", "noci", F, "night / nights (probdělé noci = sleepless nights)"),
+        n("energie", null, F, "energy"),
+        n("blázen", "blázni", MA, "crazy person, madman"),
+        n("týden", "týdny", MI, "week / weeks"),
+        n("vzpomínka", "vzpomínky", F, "memory / memories"),
+        n("dětství", null, N, "childhood"),
+        n("emoce", "emoce", F, "emotion / emotions"),
+        n("čas", "časy", MI, "time / times"),
+        n("cvičení", "cvičení", N, "exercise / exercises (dechové cvičení = breathing exercise)"),
+        n("úzkost", "úzkosti", F, "anxiety / anxieties"),
+        n("nos", "nosy", MI, "nose / noses"),
+        n("dech", null, MI, "breath"),
+        n("vteřina", "vteřiny", F, "second / seconds"),
+        n("ústa", null, N, "mouth (plural only: ta ústa)"),
+        n("chvíle", "chvíle", F, "moment / moments")
+    ),
+    verbs = listOf(
+        w("jmenovat se", "to be called"),
+        w("posadit se", "to sit down (Posaďte se.)"),
+        w("spěchat", "to hurry, to rush"),
+        w("přivádět / přivést", "to bring (someone somewhere)"),
+        w("kontrolovat / zkontrolovat", "to check"),
+        w("zamykat / zamknout", "to lock (zamčený = locked)"),
+        w("odcházet / odejít", "to leave"),
+        w("vracet se / vrátit se", "to go back, to return"),
+        w("opakovat (se)", "to repeat"),
+        w("cítit (se)", "to feel"),
+        w("mýt / umýt (si)", "to wash (si = one's own hands)"),
+        w("trvat", "to last, to go on"),
+        w("ovlivňovat / ovlivnit", "to affect"),
+        w("fungovat", "to function"),
+        w("bolet", "to hurt (Bolí mě ruce.)"),
+        w("stát (koho co)", "to cost (stojí vás to energii)"),
+        w("popisovat / popsat", "to describe"),
+        w("pracovat (s + Instrumentál)", "to work (with)"),
+        w("scházet se / sejít se", "to meet (regularly / once)"),
+        w("ponořit se (do + Genitiv)", "to delve into, to dive into"),
+        w("skrývat se", "to hide, to be behind"),
+        w("soudit", "to judge"),
+        w("učit / naučit", "to teach"),
+        w("nadechnout se / vydechovat", "to breathe in / to breathe out"),
+        w("zadržet", "to hold (zadržte dech = hold your breath)"),
+        w("počítat", "to count"),
+        w("zkoušet / zkusit", "to try"),
+        w("ucítit", "to (start to) feel, to sense")
+    ),
+    prepositions = listOf(
+        w("u (+ Genitiv)", "at (someone's place): u psychologa"),
+        w("k / ke (+ Dativ)", "to, toward: ke mně, ke dveřím"),
+        w("z (+ Genitiv)", "out of, from: z domu, z dětství"),
+        w("do (+ Genitiv)", "to, into: do práce, do toho; up to: do čtyř"),
+        w("kvůli (+ Dativ)", "because of: kvůli tomu"),
+        w("o (+ Lokál)", "about: o vzpomínkách, o pocitech"),
+        w("za (+ Instrumentál)", "behind: co se za tím skrývá"),
+        w("na (+ Akuzativ)", "for (a time): na dvě vteřiny"),
+        w("ve / v (+ Lokál)", "at, in: ve chvíli")
+    ),
+    conjunctions = listOf(
+        A, ALE, NEBO,
+        w("tak", "so (tak jsem nervózní)"),
+        w("jestli", "whether, if (jestli jsou dveře zamčené)"),
+        w("když", "when (když odcházíte)"),
+        w("že", "that (mám pocit, že…)"),
+        w("protože", "because"),
+        w("než", "than (častější, než si myslíte)"),
+        w("kdy", "when (relative: ve chvíli, kdy…)")
+    )
+)
+
 @Composable
 fun DialogueVocabSection(vocab: DialogueVocab) {
     Text(

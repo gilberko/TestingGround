@@ -64,6 +64,20 @@ fun ManyAndFewScreen(navController: NavController) {
             MFRow("a lot of time", "hodně času", "gen. sg. of čas (mass)")
             MFRow("many problems", "mnoho problémů", "gen. pl. of problém")
 
+            MFSection("Velmi / Hodně / Moc — Very vs. A Lot Of")
+            MFNote("Yes, these words are related. hodně and moc have TWO jobs: (1) quantity, 'a lot of' + a noun in the genitive, and (2) degree, 'very / a lot' + an adjective, adverb or verb. velmi only has the second job, and mnoho only has the first.")
+            MFNote("velmi = very. Neutral to formal; goes only before adjectives and adverbs, never before a noun (✘ velmi lidí). velice = the same, slightly more emphatic.")
+            MFNote("hodně = a lot of / very. Neutral, spoken; works with nouns, adjectives and verbs.")
+            MFNote("moc = a lot of / very. Casual and the most frequent in speech. Also 'too (much)' depending on context: Je to moc drahé. = It's too expensive. As a noun, moc = power.")
+            MFNote("mnoho = many / much. Formal, quantity only (✘ mnoho dobrý).")
+            MFRow("very good", "velmi dobrý / moc dobrý / hodně dobrý", "degree — adjective agrees as usual")
+            MFRow("very nicely", "velmi hezky / moc hezky", "degree — adverb")
+            MFRow("he works a lot", "hodně pracuje / moc pracuje", "degree — with a verb; velmi can't do this")
+            MFRow("she smiles a lot", "hodně se usmívá", "")
+            MFRow("a lot of work", "hodně práce / moc práce / mnoho práce", "quantity — gen. sg.; velmi can't do this")
+            MFRow("I'm very tired", "Jsem velmi / moc / hodně unavený.", "unavená for a woman")
+            MFNote("Quick rule: before a noun → hodně / moc / mnoho + genitive. Before an adjective or adverb → velmi / moc / hodně. With a verb → hodně / moc. See also Simple Dictionary → Basic Words → Very — Velmi / Hodně / Moc.")
+
             MFSection("Málo — Few / Little")
             MFNote("málo = few (countable) / little (uncountable). Also takes genitive.")
             MFRow("few people", "málo lidí", "gen. pl.")
@@ -169,6 +183,29 @@ fun ManyAndFewScreen(navController: NavController) {
             MFNote("Seděla tam celou noc.  (She sat there all night.)")
             MFNote("Key contrast: hodně/mnoho/málo/několik → followed by genitive. celý → agrees with its noun; the noun's case depends on its role in the sentence.")
 
+            MFSection("Some, Any, Each, Almost All")
+            MFNote("Unlike hodně / několik, these words are adjective-like: they AGREE with the noun in gender, number and case, and don't force the genitive (except pár and trochu).")
+            MFNote("Some")
+            MFRow("some (unspecified) book", "nějaká kniha", "nějaký / nějaká / nějaké — 'some, a certain', when you don't know or care which")
+            MFRow("some people (not all)", "někteří lidé", "některý = 'some of a group'; masc. anim. pl. někteří, other plurals některé")
+            MFRow("some days are hard", "některé dny jsou těžké", "některý picks out part of a known group")
+            MFRow("a couple of / some minutes", "pár minut", "pár + gen. pl. = a couple, a few (colloquial)")
+            MFRow("some water / some bread", "trochu vody / trochu chleba", "trochu + gen. sg. = some, a little (mass nouns)")
+            MFNote("Any")
+            MFRow("any (at all) book", "jakákoli kniha", "jakýkoli / jakýkoliv = any, no matter which: Vezmi si jakoukoli knihu. = Take any book.")
+            MFRow("Do you have any questions?", "Máte nějaké otázky?", "in questions, 'any' = nějaký")
+            MFRow("I don't have any money", "Nemám žádné peníze.", "in negatives, 'any' = žádný + negated verb (double negation is required)")
+            MFNote("Each / Every")
+            MFRow("each / every day", "každý den", "každý / každá / každé — agrees with the noun, takes a SINGULAR verb: Každý student má knihu.")
+            MFRow("every woman", "každá žena", "")
+            MFNote("každý looks at the members one by one; všichni looks at the group as a whole. Full declension: Learning → Someone, Somewhere, Everyone, Everywhere.")
+            MFNote("Almost All / Almost Every")
+            MFRow("almost all (people)", "skoro všichni / téměř všichni", "skoro = colloquial, téměř = neutral / written; verb in plural: Skoro všichni přišli.")
+            MFRow("almost all women / things", "skoro všechny ženy / skoro všechny věci", "všechny for feminine and masc. inanimate plurals")
+            MFRow("almost everything", "skoro všechno / téměř vše", "verb in neuter singular: Skoro všechno je hotové.")
+            MFRow("almost every day", "skoro každý den / téměř každý den", "singular, like každý")
+            MFRow("almost nobody / nothing", "skoro nikdo / skoro nic", "with a negated verb: Skoro nikdo nepřišel.")
+
             MFSection("Summary — Useful Quantity Phrases")
             Spacer(modifier = Modifier.height(6.dp))
             Box(
@@ -194,7 +231,12 @@ fun ManyAndFewScreen(navController: NavController) {
                         Triple("a few tasks", "několik úkolů", "gen. pl."),
                         Triple("the whole day", "celý den", "acc., agrees"),
                         Triple("the whole year", "celý rok", "acc., agrees"),
-                        Triple("all day long", "celý den", "acc. (duration)")
+                        Triple("all day long", "celý den", "acc. (duration)"),
+                        Triple("some people (of a group)", "někteří lidé", "nom., agrees"),
+                        Triple("a couple of minutes", "pár minut", "gen. pl."),
+                        Triple("every day", "každý den", "acc., agrees"),
+                        Triple("almost all", "skoro všichni", "nom., agrees"),
+                        Triple("very good", "velmi dobrý", "no case — degree")
                     ).forEach { (phrase, czech, caseNote) ->
                         Row(
                             modifier = Modifier

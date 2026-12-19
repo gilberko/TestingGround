@@ -148,6 +148,8 @@ class MainActivity : ComponentActivity() {
                 composable("dialogue_swe_bugs") { SoftwareEngineeringBugsDialogueScreen(navController) }
                 composable("dialogue_car_trouble") { CarTroubleDialogueScreen(navController) }
                 composable("everyday") { EverydayScreen(navController) }
+                composable("psychology") { PsychologyScreen(navController) }
+                composable("dialogue_therapy") { GoingToTherapyDialogueScreen(navController) }
             }
         }
     }
@@ -461,6 +463,7 @@ fun DictionaryHubScreen(navController: NavController) {
             "Government and Army" to "government_army",
             "Clothes" to "clothes",
             "Hobbies" to "hobbies",
+            "Psychology" to "psychology",
             "Everyday" to "everyday"
         )
         Column(

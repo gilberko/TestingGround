@@ -88,6 +88,20 @@ fun GreetingsScreen(navController: NavController) {
             GRRow("Není zač.", "Don't mention it.", "lit. 'There is nothing to thank for.' Very common in everyday Czech.")
             GRRow("Rádo se stalo.", "My pleasure.", "lit. 'It happened gladly.' Slightly warmer / more formal.")
 
+            // ── Reactions and Encouragement ───────────────────────────────
+            GRSection("Reactions and Encouragement")
+            GRNote("Short reactions to good news, bad news, and friends. Most use \"To je ___\" (That is ___) with the neuter form of an adjective, because to (that) is neuter.")
+            GRRow("To je skvělé! / To je super!", "That's great!", "skvělý = great; super is a loanword that never changes its ending")
+            GRRow("To je úžasné! / To je paráda!", "That's awesome! / That's amazing!", "paráda is colloquial and very common in speech; To je bomba! is slangier still")
+            GRRow("To je bezva! / To je cool!", "That's cool!", "bezva = colloquial 'cool / great', never changes its ending; cool is used mostly by younger people")
+            GRRow("To mě mrzí. / To je mi líto.", "I'm sorry to hear that.", "lit. 'That upsets me.' / 'That is a pity to me.' Both are the standard reaction to bad news. Stronger: To mě moc mrzí.")
+            GRRow("Upřímnou soustrast.", "My condolences. / I'm sorry for your loss.", "lit. 'sincere sympathy' — accusative, because the verb (vyjadřuji = I express) is left out. Formal: Přijměte mou upřímnou soustrast.")
+            GRRow("To rád slyším. / To ráda slyším.", "I'm glad to hear that.", "rád (a man speaking) / ráda (a woman speaking). Also: To jsem rád. / To jsem ráda. = I'm glad.")
+            GRRow("Jsi nejlepší! / Jste nejlepší!", "You're the best!", "informal (ty) / formal or plural (vy)")
+            GRRow("Jsi úžasný! / Jsi úžasná!", "You're amazing!", "the adjective agrees with the person you're talking to: úžasný (to a man) / úžasná (to a woman). Plural or formal: Jste úžasní!")
+            GRRow("Pojďme! / Jdeme!", "Let's go!", "pojďme = 'let's go' (imperative of jít for my); Jdeme! = 'We're going!' is just as common. Jdeme na to! = Let's do it! / Let's get to it!")
+            GRRow("Jdeme na párty! / Pojďme slavit!", "Let's party! / Let's celebrate!", "slavit = to celebrate. Slang: Jdeme pařit! (pařit = to party hard)")
+
             // ── Welcome ───────────────────────────────────────────────────
             GRSection("Welcome")
             GRRow("Vítejte!", "Welcome!", "formal or addressing a group")
