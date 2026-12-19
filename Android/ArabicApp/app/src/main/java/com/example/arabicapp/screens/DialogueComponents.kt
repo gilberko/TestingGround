@@ -39,7 +39,7 @@ internal fun dialogueSpeakerColors(index: Int): Pair<Color, Color> {
 // ── Words From The Dialogue ────────────────────────────────────────────────────
 
 internal enum class WordKind(val title: String) {
-    NOUN("Nouns"), VERB("Verbs"), ADJECTIVE("Adjectives"), CONJUNCTION("Conjunctions")
+    NOUN("Nouns"), VERB("Verbs"), ADJECTIVE("Adjectives"), PREPOSITION("Prepositions"), CONJUNCTION("Conjunctions")
 }
 
 /**
@@ -70,6 +70,9 @@ internal fun dVerb(ar: String, arabizi: String, present: String, en: String, not
 
 internal fun dAdj(ar: String, arabizi: String, feminine: String, en: String, note: String? = null) =
     DialogueWord(WordKind.ADJECTIVE, ar, arabizi, en, feminine = feminine, note = note)
+
+internal fun dPrep(ar: String, arabizi: String, en: String, note: String? = null) =
+    DialogueWord(WordKind.PREPOSITION, ar, arabizi, en, note = note)
 
 internal fun dConj(ar: String, arabizi: String, en: String, note: String? = null) =
     DialogueWord(WordKind.CONJUNCTION, ar, arabizi, en, note = note)
@@ -148,6 +151,7 @@ internal fun LazyListScope.dialogueWordsSection(words: List<DialogueWord>) {
                 WordKind.NOUN -> "Each noun: gender, then singular · two (dual) · plural."
                 WordKind.VERB -> "Arabic verbs are listed in the 'he did' (past) form — the basic dictionary form — with the 'he does' present next to it."
                 WordKind.ADJECTIVE -> "Masculine singular first, feminine (f) in brackets."
+                WordKind.PREPOSITION -> "Little words for place, time and relation. Many take pronoun endings: ma3i (with me), 3aleik (on you), minno (from him). The note shows how the dialogue uses each one."
                 WordKind.CONJUNCTION -> "Words that join words and sentences."
             }
             Text(

@@ -3,6 +3,7 @@ package com.example.arabicapp.screens
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -45,6 +46,10 @@ fun VerbsTensesScreen(navController: NavController) {
         Row(modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Button(onClick = { navController.navigate("conditions") }, modifier = Modifier.weight(1f)) { Text("Conditions") }
             Button(onClick = { navController.navigate("special_verbs") }, modifier = Modifier.weight(1f)) { Text("Special Verbs Worth Mentioning") }
+        }
+        Row(modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Button(onClick = { navController.navigate("present_verbs_states") }, modifier = Modifier.weight(1f)) { Text("Present Tense Verbs and States") }
+            Spacer(modifier = Modifier.weight(1f))
         }
     }
 }

@@ -101,6 +101,8 @@ import com.example.arabicapp.screens.ComparisonsExamplesScreen
 import com.example.arabicapp.screens.VerbTensesExamplesScreen
 import com.example.arabicapp.screens.WorkOfficeScreen
 import com.example.arabicapp.screens.PsychologyScreen
+import com.example.arabicapp.screens.NeedMustAskHaveScreen
+import com.example.arabicapp.screens.PresentVerbsStatesScreen
 import com.example.arabicapp.screens.ThisThatHereThereScreen
 import com.example.arabicapp.screens.QuickPrepositionsScreen
 import com.example.arabicapp.screens.OtherPronounsScreen
@@ -584,6 +586,16 @@ fun AppNavigation() {
         composable("exists_have_want") {
             ScreenWithBackButton(title = "Exists, Have, Want", onBack = { navController.popBackStack() }) {
                 ExistsHaveWantScreen()
+            }
+        }
+        composable("present_verbs_states") {
+            ScreenWithBackButton(title = "Present Tense Verbs and States", onBack = { navController.popBackStack() }) {
+                PresentVerbsStatesScreen()
+            }
+        }
+        composable("dict_need_must") {
+            ScreenWithBackButton(title = "Need, Must, Ask, Have…", onBack = { navController.popBackStack() }) {
+                NeedMustAskHaveScreen()
             }
         }
         composable("special_verbs") {

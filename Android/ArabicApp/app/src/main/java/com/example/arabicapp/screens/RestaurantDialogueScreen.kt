@@ -68,6 +68,11 @@ private val restaurantWords = listOf(
     dAdj("لذيذ", "laziiz", "لذيذة laziize", "tasty, delicious"),
     dAdj("وطني", "waTani", "وطنية waTaniyye", "national"),
     dAdj("كويّس", "kwayyes", "كويّسة kwayyse", "good"),
+    dPrep("مع", "ma3", "with", "la7me ghanam **ma3** ruzz = lamb with rice · with me: ma3i"),
+    dPrep("بـ", "b- / bi-", "for (a price); in, at", "**bi**kam? = for how much? · **bi** tmaniyye w 3ishriin shekel = for 28 shekels"),
+    dPrep("لـ", "la- / li- (lil- = li + il)", "for, to", "shu fi **lil**-mashrab? = what is there for drinking?"),
+    dPrep("على", "3ala / 3a-", "on, onto; to", "byiji **3aT**-Tuul = it comes right away (3ala + iT-Tuul, lit. on the length)"),
+    dPrep("من", "min", "from; of", "**min** faDlak = please (lit. from your kindness)"),
     dConj("و", "w- / wa-", "and")
 )
 

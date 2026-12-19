@@ -170,6 +170,13 @@ private val trainStationWords = listOf(
     dVerb("اشترى", "ishtara", "بيشتري biyishtiri", "to buy"),
     dAdj("سعيد", "sa3iid", "سعيدة sa3iide", "happy", "ri7le sa3iide = have a good trip"),
     dAdj("رايح", "raayi7", "رايحة raay7a", "going (to)", "participle of raa7: el-2iTaar elli raayi7 3a-sh-Shaam = the train going to Damascus"),
+    dPrep("بـ", "b- / bi- (bil- = bi + il)", "in, at", "bishtghil **bil**-ma7aTTa = I work at the station · dawwart **b**-kull el-ma7aTTa = I searched the whole station"),
+    dPrep("على", "3ala / 3a-", "to; on; at", "raayi7 **3a**-sh-Shaam = going to Damascus · **3ala** raSiif talaate = on platform three · inzal **3ad**-daraj = go down the stairs · **3al**-wa2t = on time · **3al**-a2all = at least"),
+    dPrep("من", "min", "from", "biyiTla3 **min** raSiif sab3a = it leaves from platform seven"),
+    dPrep("بعد", "ba3d", "after; in (time from now)", "biddo yiTla3 **ba3d** itna3sh da2ii2a = it leaves in twelve minutes (lit. after 12 minutes)"),
+    dPrep("لـ", "la- / li-", "to, until", "kammil dughri **la**-aakhir el-mamarr = keep going straight to the end of the corridor"),
+    dPrep("مع", "ma3", "with; have (on you)", "**ma3**ak wa2t = you have time (lit. with you is time)"),
+    dPrep("عن", "3an", "about; from", "**3an** jadd? = seriously? (lit. from seriousness)"),
     dConj("و", "w- / wa-", "and"),
     dConj("اللي", "elli / illi", "that, which, who", "el-2iTaar elli raayi7 … = the train that is going …")
 )

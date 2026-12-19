@@ -231,7 +231,10 @@ fun DictionaryScreen(navController: NavController) {
                 onClick = { navController.navigate("dict_psychology") },
                 modifier = Modifier.weight(1f)
             ) { Text("Psychology") }
-            Spacer(modifier = Modifier.weight(1f))
+            Button(
+                onClick = { navController.navigate("dict_need_must") },
+                modifier = Modifier.weight(1f)
+            ) { Text("Need, Must, Ask, Have…") }
         }
     }
 }
