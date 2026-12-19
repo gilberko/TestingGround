@@ -97,6 +97,7 @@ import com.example.arabicapp.screens.EverySomeScreen
 import com.example.arabicapp.screens.ExamplesScreen
 import com.example.arabicapp.screens.DirectionsExamplesScreen
 import com.example.arabicapp.screens.PrepositionsExamplesScreen
+import com.example.arabicapp.screens.ComparisonsExamplesScreen
 import com.example.arabicapp.screens.VerbTensesExamplesScreen
 import com.example.arabicapp.screens.WorkOfficeScreen
 import com.example.arabicapp.screens.PsychologyScreen
@@ -175,6 +176,11 @@ fun AppNavigation() {
         composable("examples_prepositions") {
             ScreenWithBackButton(title = "Examples — Prepositions", onBack = { navController.popBackStack() }) {
                 PrepositionsExamplesScreen()
+            }
+        }
+        composable("examples_comparisons") {
+            ScreenWithBackButton(title = "Examples — Comparisons", onBack = { navController.popBackStack() }) {
+                ComparisonsExamplesScreen()
             }
         }
         composable("examples_verb_tenses") {

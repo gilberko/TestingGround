@@ -246,8 +246,57 @@ fun PrepositionsExamplesScreen() {
             note = "The af3al form doesn't change for gender: hiyye atwal minnak — she is taller than you. More in Learning → Comparisons."
         )
 
+        ExSection("More Places — Like, By, Behind, Under, Near, Far, After, Before")
+        ExItem(
+            "There's no one like him.",
+            "ما في حدا __متله__ — ma fi 7ada __mitlo__  (Leb __metlo__)",
+            "also: ما في حدا __زيّه__ — ma fi 7ada __zayyo__  (Pal)",
+            note = "Yes — \"like\" = متل mitl (Pal) / metl (Leb), the spoken form of formal مثل mithl. It takes pronoun endings: mitli (like me), mitlak / mitlik (like you m/f), mitlo (like him), mitlha (like her). zayy works the same way (zayyi, zayyak, zayyo). Compare Hebrew כמוהו."
+        )
+        ExItem(
+            "He is standing by the door.",
+            "واقف __جنب__ الباب — waa2if __janb__ el-baab",
+            "also: واقف __عند__ الباب — waa2if __3ind__ el-baab  ·  Leb: واقف __حدّ__ الباب — waa2ef __7add__ el-baab",
+            note = "janb = next to, beside (like Hebrew ליד); 3ind = at (like אצל / at the door); 7add = next to, very common in Lebanese."
+        )
+        ExItem(
+            "The wallet is behind the wall.",
+            "الجزدان __ورا__ الحيط — ej-juzdaan __wara__ el-7eiT",
+            note = "wara = behind (opposite of 2uddaam, in front of). 7eiT = wall in everyday speech; formal حائط 7aa2iT / جدار jidaar."
+        )
+        ExItem(
+            "There is water under the sink.",
+            "في ميّ __تحت__ المجلى — fi mayy __ta7t__ el-majla",
+            note = "Careful: the first في fi here is NOT \"in\" — it means \"there is\" (like Hebrew יש). The preposition is ta7t = under. majla = kitchen sink (Wiktionary, South Levantine); a bathroom sink is مغسلة maghsale. Water: mayy (Pal also mayye)."
+        )
+        ExItem(
+            "The school is far from here.",
+            "المدرسة __بعيدة عن__ هون — el-madrase __b3iide 3an__ hoon",
+            "also: … __بعيدة من__ هون — … __b3iide min__ hoon",
+            note = "b3iid takes 3an (or min). The adjective agrees with madrase, which is feminine: b3iid → b3iide."
+        )
+        ExItem(
+            "The school is near the mall.",
+            "المدرسة __قريبة من__ المول — el-madrase __2ariibe min__ el-mool",
+            "or, right next to it: المدرسة __جنب__ المول — el-madrase __janb__ el-mool",
+            note = "2ariib MIN = near (like Hebrew קרוב ל), feminine 2ariibe for madrase."
+        )
+        ExItem(
+            "The hospital is after the police station.",
+            "المستشفى __بعد__ مركز الشرطة — el-mustashfa __ba3d__ markaz esh-shurTa",
+            "Leb: المستشفى __بعد__ المخفر — el-mustashfa __ba3d__ el-makhfar",
+            note = "ba3d is the same word as \"after\" in time — here it's about place: further along the road. Its opposite is 2abl (before). Police station: markaz esh-shurTa; Lebanese/Syrian mostly say المخفر el-makhfar."
+        )
+        ExItem(
+            "He is parking just before your car.",
+            "عم يصفّ __قبل__ سيّارتك __بشوي__ — 3am yiSuff __2abl__ sayyaartak __b-shwayy__  (a little before)",
+            "already parked: صافف __قبل__ سيّارتك __مباشرة__ — Saafif __2abl__ sayyaartak __mbaashara__  (right before)",
+            note = "2abl = before (in place, as in time). \"Just before\" = 2abl … mbaashara (directly) or 2abl … b-shwayy (a bit). Saff / yiSuff = to park (lit. \"line up\"); Saafif = parked. Your car = sayyaartak (to m) / sayyaartik (to f). Commonly heard; the exact verb forms are not confirmed by a source."
+        )
+
         ExSection("Quick Reference")
         ExBody("**على / عـ — 3ala / 3a-** — on; to (a place)  ·  **تحت — ta7t** — under  ·  **بـ / في — b- / fi** — in")
+        ExBody("**متل / زيّ — mitl / zayy** — like  ·  **عند — 3ind** — at  ·  **حدّ — 7add** (Leb) — next to  ·  **بعد / قبل — ba3d / 2abl** — after / before (in place, too)")
         ExBody("**جوّا — juwwa** — inside, in  ·  **برّا — barra** — outside, out (of)")
         ExBody("**بين — bein** — between  ·  **ورا — wara** — behind  ·  **قدّام — 2uddaam** — in front of  ·  **جنب — janb** — next to")
         ExBody("**قريب من — 2ariib min** — near  ·  **بعيد عن — b3iid 3an** — far from  ·  **من — min** — from, out of")
