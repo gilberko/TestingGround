@@ -57,6 +57,8 @@ fun VerbConjugationOverviewScreen() {
         VCOBodyText("• Watch out: \"you (m)\" and \"she\" are the same word (btaakol). Only the pronoun or the context tells them apart.")
         VCOBodyText("• I, we, you (pl) and they have no gender difference.")
         Spacer(modifier = Modifier.height(8.dp))
+        VCONote("Unlike Hebrew: \"I\" has ONE form for a man and a woman. אני אוכל and אני אוכלת are both ana baakol; אני זוכר and אני זוכרת are both ana batzakkar (Leb ana bitzakkar) — I remember. Why: the Hebrew present is a participle (בינוני), which agrees in gender like an adjective; the Arabic b- present is a real conjugated verb, marked only for the person. But Arabic participles DO change, just like Hebrew: ana mitzakkir / mitzakkra (I remember, m/f), ana 3aarif / 3aarfe (I know), ana raayi7 / raay7a (I'm going). In the past both languages are gender-free for \"I\": tzakkart = זכרתי.")
+        Spacer(modifier = Modifier.height(8.dp))
         VCONote("Variation: you'll also hear bokel / btokel / btokli / byokel and, for \"we\", mnaakol (b- becomes m- before n). All are normal Palestinian.")
 
         VCOSectionHeader("2. Wanting — I want to eat")

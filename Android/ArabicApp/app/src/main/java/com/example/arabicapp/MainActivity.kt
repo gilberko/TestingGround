@@ -116,6 +116,7 @@ import com.example.arabicapp.screens.ReadingSentencesScreen
 import com.example.arabicapp.screens.ReadingWordsScreen
 import com.example.arabicapp.screens.FirstDateDialogueScreen
 import com.example.arabicapp.screens.TrainStationDialogueScreen
+import com.example.arabicapp.screens.NewsReporterDialogueScreen
 import com.example.arabicapp.screens.VerbsTensesScreen
 import com.example.arabicapp.screens.ExistsHaveWantScreen
 import com.example.arabicapp.screens.IlArticleScreen
@@ -566,6 +567,11 @@ fun AppNavigation() {
         composable("train_station_dialogue") {
             ScreenWithBackButton(title = "Train Station", onBack = { navController.popBackStack() }) {
                 TrainStationDialogueScreen()
+            }
+        }
+        composable("news_reporter_dialogue") {
+            ScreenWithBackButton(title = "News Reporter", onBack = { navController.popBackStack() }) {
+                NewsReporterDialogueScreen()
             }
         }
         composable("verbs_tenses") {

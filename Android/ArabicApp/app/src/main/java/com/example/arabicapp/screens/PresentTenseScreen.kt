@@ -41,6 +41,8 @@ fun PresentTenseScreen() {
         PrTBodyText("• bt-...-u → you (pl, إنتو intu)")
         PrTBodyText("• by-...-u → they (هم/هنّ humme/hinne)")
         Spacer(modifier = Modifier.height(8.dp))
+        PrTBodyText("Unlike Hebrew, \"I\" is the same for a man and a woman: ana bishtaghil = אני עובד AND אני עובדת; ana batzakkar (Leb bitzakkar) = אני זוכר / אני זוכרת. The Hebrew present is a participle, so it shows gender; the Arabic b- present is a real verb marked only for person. Only Arabic participles change — mitzakkir / mitzakkra, 3aarif / 3aarfe (I know) — just like Hebrew.")
+        Spacer(modifier = Modifier.height(8.dp))
         PrTBodyText("Note: In Palestinian Arabic, هنّ (they f.) uses the same form as هم (they m.) in everyday speech.")
 
         PrTSectionHeader("Conjugation — اشتغل (to work) — model verb")

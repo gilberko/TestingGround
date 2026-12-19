@@ -65,5 +65,14 @@ fun DialoguesScreen(navController: NavController) {
                 modifier = Modifier.weight(1f)
             ) { Text("Train Station") }
         }
+        Row(
+            modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            Button(
+                onClick = { navController.navigate("news_reporter_dialogue") },
+                modifier = Modifier.weight(1f)
+            ) { Text("News Reporter") }
+        }
     }
 }
