@@ -1209,7 +1209,8 @@
         "vos": "ganheis",
         "eles": "ganhem"
       }
-    }
+    },
+    "pastParticipleOverride": "ganho"
   },
   {
     "infinitive": "gastar",
@@ -1310,7 +1311,8 @@
         "vos": "gasteis",
         "eles": "gastem"
       }
-    }
+    },
+    "pastParticipleOverride": "gasto"
   },
   {
     "infinitive": "levar",
@@ -4845,7 +4847,8 @@
         "vos": "limpeis",
         "eles": "limpem"
       }
-    }
+    },
+    "pastParticipleOverride": "limpo"
   },
   {
     "infinitive": "mandar",
@@ -6360,7 +6363,8 @@
         "vos": "salveis",
         "eles": "salvem"
       }
-    }
+    },
+    "pastParticipleOverride": "salvo"
   },
   {
     "infinitive": "separar",
@@ -7875,7 +7879,8 @@
         "vos": "aceiteis",
         "eles": "aceitem"
       }
-    }
+    },
+    "pastParticipleOverride": "aceite"
   },
   {
     "infinitive": "admirar",
@@ -10908,6 +10913,511 @@
     }
   },
   {
+    "infinitive": "apanhar",
+    "english": "to pick up/catch",
+    "conjugationType": "ar_regular",
+    "conjugations": {
+      "indicativoPresente": {
+        "eu": "apanho",
+        "tu": "apanhas",
+        "ele": "apanha",
+        "nos": "apanhamos",
+        "vos": "apanhais",
+        "eles": "apanham"
+      },
+      "indicativoPreteritoPerfeito": {
+        "eu": "apanhei",
+        "tu": "apanhaste",
+        "ele": "apanhou",
+        "nos": "apanhámos",
+        "vos": "apanhastes",
+        "eles": "apanharam"
+      },
+      "indicativoPreteritoImperfeito": {
+        "eu": "apanhava",
+        "tu": "apanhavas",
+        "ele": "apanhava",
+        "nos": "apanhávamos",
+        "vos": "apanháveis",
+        "eles": "apanhavam"
+      },
+      "indicativoPreteritoMaisQuePerfeito": {
+        "eu": "apanhara",
+        "tu": "apanharas",
+        "ele": "apanhara",
+        "nos": "apanháramos",
+        "vos": "apanháreis",
+        "eles": "apanharam"
+      },
+      "indicativoFuturo": {
+        "eu": "apanharei",
+        "tu": "apanharás",
+        "ele": "apanhará",
+        "nos": "apanharemos",
+        "vos": "apanhareis",
+        "eles": "apanharão"
+      },
+      "indicativoCondicional": {
+        "eu": "apanharia",
+        "tu": "apanharias",
+        "ele": "apanharia",
+        "nos": "apanharíamos",
+        "vos": "apanharíeis",
+        "eles": "apanhariam"
+      },
+      "conjuntivoPresente": {
+        "eu": "apanhe",
+        "tu": "apanhes",
+        "ele": "apanhe",
+        "nos": "apanhemos",
+        "vos": "apanheis",
+        "eles": "apanhem"
+      },
+      "conjuntivoPreteritoImperfeito": {
+        "eu": "apanhasse",
+        "tu": "apanhasses",
+        "ele": "apanhasse",
+        "nos": "apanhássemos",
+        "vos": "apanhásseis",
+        "eles": "apanhassem"
+      },
+      "conjuntivoFuturo": {
+        "eu": "apanhar",
+        "tu": "apanhares",
+        "ele": "apanhar",
+        "nos": "apanharmos",
+        "vos": "apanhardes",
+        "eles": "apanharem"
+      },
+      "infinitivoPessoal": {
+        "eu": "apanhar",
+        "tu": "apanhares",
+        "ele": "apanhar",
+        "nos": "apanharmos",
+        "vos": "apanhardes",
+        "eles": "apanharem"
+      },
+      "imperativoAfirmativo": {
+        "tu": "apanha",
+        "ele": "apanhe",
+        "nos": "apanhemos",
+        "vos": "apanhai",
+        "eles": "apanhem"
+      },
+      "imperativoNegativo": {
+        "tu": "apanhes",
+        "ele": "apanhe",
+        "nos": "apanhemos",
+        "vos": "apanheis",
+        "eles": "apanhem"
+      }
+    }
+  },
+  {
+    "infinitive": "enviar",
+    "english": "to send",
+    "conjugationType": "ar_regular",
+    "conjugations": {
+      "indicativoPresente": {
+        "eu": "envio",
+        "tu": "envias",
+        "ele": "envia",
+        "nos": "enviamos",
+        "vos": "enviais",
+        "eles": "enviam"
+      },
+      "indicativoPreteritoPerfeito": {
+        "eu": "enviei",
+        "tu": "enviaste",
+        "ele": "enviou",
+        "nos": "enviámos",
+        "vos": "enviastes",
+        "eles": "enviaram"
+      },
+      "indicativoPreteritoImperfeito": {
+        "eu": "enviava",
+        "tu": "enviavas",
+        "ele": "enviava",
+        "nos": "enviávamos",
+        "vos": "enviáveis",
+        "eles": "enviavam"
+      },
+      "indicativoPreteritoMaisQuePerfeito": {
+        "eu": "enviara",
+        "tu": "enviaras",
+        "ele": "enviara",
+        "nos": "enviáramos",
+        "vos": "enviáreis",
+        "eles": "enviaram"
+      },
+      "indicativoFuturo": {
+        "eu": "enviarei",
+        "tu": "enviarás",
+        "ele": "enviará",
+        "nos": "enviaremos",
+        "vos": "enviareis",
+        "eles": "enviarão"
+      },
+      "indicativoCondicional": {
+        "eu": "enviaria",
+        "tu": "enviarias",
+        "ele": "enviaria",
+        "nos": "enviaríamos",
+        "vos": "enviaríeis",
+        "eles": "enviariam"
+      },
+      "conjuntivoPresente": {
+        "eu": "envie",
+        "tu": "envies",
+        "ele": "envie",
+        "nos": "enviemos",
+        "vos": "envieis",
+        "eles": "enviem"
+      },
+      "conjuntivoPreteritoImperfeito": {
+        "eu": "enviasse",
+        "tu": "enviasses",
+        "ele": "enviasse",
+        "nos": "enviássemos",
+        "vos": "enviásseis",
+        "eles": "enviassem"
+      },
+      "conjuntivoFuturo": {
+        "eu": "enviar",
+        "tu": "enviares",
+        "ele": "enviar",
+        "nos": "enviarmos",
+        "vos": "enviardes",
+        "eles": "enviarem"
+      },
+      "infinitivoPessoal": {
+        "eu": "enviar",
+        "tu": "enviares",
+        "ele": "enviar",
+        "nos": "enviarmos",
+        "vos": "enviardes",
+        "eles": "enviarem"
+      },
+      "imperativoAfirmativo": {
+        "tu": "envia",
+        "ele": "envie",
+        "nos": "enviemos",
+        "vos": "enviai",
+        "eles": "enviem"
+      },
+      "imperativoNegativo": {
+        "tu": "envies",
+        "ele": "envie",
+        "nos": "enviemos",
+        "vos": "envieis",
+        "eles": "enviem"
+      }
+    }
+  },
+  {
+    "infinitive": "sentar",
+    "english": "to sit/seat",
+    "conjugationType": "ar_regular",
+    "conjugations": {
+      "indicativoPresente": {
+        "eu": "sento",
+        "tu": "sentas",
+        "ele": "senta",
+        "nos": "sentamos",
+        "vos": "sentais",
+        "eles": "sentam"
+      },
+      "indicativoPreteritoPerfeito": {
+        "eu": "sentei",
+        "tu": "sentaste",
+        "ele": "sentou",
+        "nos": "sentámos",
+        "vos": "sentastes",
+        "eles": "sentaram"
+      },
+      "indicativoPreteritoImperfeito": {
+        "eu": "sentava",
+        "tu": "sentavas",
+        "ele": "sentava",
+        "nos": "sentávamos",
+        "vos": "sentáveis",
+        "eles": "sentavam"
+      },
+      "indicativoPreteritoMaisQuePerfeito": {
+        "eu": "sentara",
+        "tu": "sentaras",
+        "ele": "sentara",
+        "nos": "sentáramos",
+        "vos": "sentáreis",
+        "eles": "sentaram"
+      },
+      "indicativoFuturo": {
+        "eu": "sentarei",
+        "tu": "sentarás",
+        "ele": "sentará",
+        "nos": "sentaremos",
+        "vos": "sentareis",
+        "eles": "sentarão"
+      },
+      "indicativoCondicional": {
+        "eu": "sentaria",
+        "tu": "sentarias",
+        "ele": "sentaria",
+        "nos": "sentaríamos",
+        "vos": "sentaríeis",
+        "eles": "sentariam"
+      },
+      "conjuntivoPresente": {
+        "eu": "sente",
+        "tu": "sentes",
+        "ele": "sente",
+        "nos": "sentemos",
+        "vos": "senteis",
+        "eles": "sentem"
+      },
+      "conjuntivoPreteritoImperfeito": {
+        "eu": "sentasse",
+        "tu": "sentasses",
+        "ele": "sentasse",
+        "nos": "sentássemos",
+        "vos": "sentásseis",
+        "eles": "sentassem"
+      },
+      "conjuntivoFuturo": {
+        "eu": "sentar",
+        "tu": "sentares",
+        "ele": "sentar",
+        "nos": "sentarmos",
+        "vos": "sentardes",
+        "eles": "sentarem"
+      },
+      "infinitivoPessoal": {
+        "eu": "sentar",
+        "tu": "sentares",
+        "ele": "sentar",
+        "nos": "sentarmos",
+        "vos": "sentardes",
+        "eles": "sentarem"
+      },
+      "imperativoAfirmativo": {
+        "tu": "senta",
+        "ele": "sente",
+        "nos": "sentemos",
+        "vos": "sentai",
+        "eles": "sentem"
+      },
+      "imperativoNegativo": {
+        "tu": "sentes",
+        "ele": "sente",
+        "nos": "sentemos",
+        "vos": "senteis",
+        "eles": "sentem"
+      }
+    }
+  },
+  {
+    "infinitive": "atirar",
+    "english": "to throw",
+    "conjugationType": "ar_regular",
+    "conjugations": {
+      "indicativoPresente": {
+        "eu": "atiro",
+        "tu": "atiras",
+        "ele": "atira",
+        "nos": "atiramos",
+        "vos": "atirais",
+        "eles": "atiram"
+      },
+      "indicativoPreteritoPerfeito": {
+        "eu": "atirei",
+        "tu": "atiraste",
+        "ele": "atirou",
+        "nos": "atirámos",
+        "vos": "atirastes",
+        "eles": "atiraram"
+      },
+      "indicativoPreteritoImperfeito": {
+        "eu": "atirava",
+        "tu": "atiravas",
+        "ele": "atirava",
+        "nos": "atirávamos",
+        "vos": "atiráveis",
+        "eles": "atiravam"
+      },
+      "indicativoPreteritoMaisQuePerfeito": {
+        "eu": "atirara",
+        "tu": "atiraras",
+        "ele": "atirara",
+        "nos": "atiráramos",
+        "vos": "atiráreis",
+        "eles": "atiraram"
+      },
+      "indicativoFuturo": {
+        "eu": "atirarei",
+        "tu": "atirarás",
+        "ele": "atirará",
+        "nos": "atiraremos",
+        "vos": "atirareis",
+        "eles": "atirarão"
+      },
+      "indicativoCondicional": {
+        "eu": "atiraria",
+        "tu": "atirarias",
+        "ele": "atiraria",
+        "nos": "atiraríamos",
+        "vos": "atiraríeis",
+        "eles": "atirariam"
+      },
+      "conjuntivoPresente": {
+        "eu": "atire",
+        "tu": "atires",
+        "ele": "atire",
+        "nos": "atiremos",
+        "vos": "atireis",
+        "eles": "atirem"
+      },
+      "conjuntivoPreteritoImperfeito": {
+        "eu": "atirasse",
+        "tu": "atirasses",
+        "ele": "atirasse",
+        "nos": "atirássemos",
+        "vos": "atirásseis",
+        "eles": "atirassem"
+      },
+      "conjuntivoFuturo": {
+        "eu": "atirar",
+        "tu": "atirares",
+        "ele": "atirar",
+        "nos": "atirarmos",
+        "vos": "atirardes",
+        "eles": "atirarem"
+      },
+      "infinitivoPessoal": {
+        "eu": "atirar",
+        "tu": "atirares",
+        "ele": "atirar",
+        "nos": "atirarmos",
+        "vos": "atirardes",
+        "eles": "atirarem"
+      },
+      "imperativoAfirmativo": {
+        "tu": "atira",
+        "ele": "atire",
+        "nos": "atiremos",
+        "vos": "atirai",
+        "eles": "atirem"
+      },
+      "imperativoNegativo": {
+        "tu": "atires",
+        "ele": "atire",
+        "nos": "atiremos",
+        "vos": "atireis",
+        "eles": "atirem"
+      }
+    }
+  },
+  {
+    "infinitive": "achar",
+    "english": "to find/think (opinion)",
+    "conjugationType": "ar_regular",
+    "conjugations": {
+      "indicativoPresente": {
+        "eu": "acho",
+        "tu": "achas",
+        "ele": "acha",
+        "nos": "achamos",
+        "vos": "achais",
+        "eles": "acham"
+      },
+      "indicativoPreteritoPerfeito": {
+        "eu": "achei",
+        "tu": "achaste",
+        "ele": "achou",
+        "nos": "achámos",
+        "vos": "achastes",
+        "eles": "acharam"
+      },
+      "indicativoPreteritoImperfeito": {
+        "eu": "achava",
+        "tu": "achavas",
+        "ele": "achava",
+        "nos": "achávamos",
+        "vos": "acháveis",
+        "eles": "achavam"
+      },
+      "indicativoPreteritoMaisQuePerfeito": {
+        "eu": "achara",
+        "tu": "acharas",
+        "ele": "achara",
+        "nos": "acháramos",
+        "vos": "acháreis",
+        "eles": "acharam"
+      },
+      "indicativoFuturo": {
+        "eu": "acharei",
+        "tu": "acharás",
+        "ele": "achará",
+        "nos": "acharemos",
+        "vos": "achareis",
+        "eles": "acharão"
+      },
+      "indicativoCondicional": {
+        "eu": "acharia",
+        "tu": "acharias",
+        "ele": "acharia",
+        "nos": "acharíamos",
+        "vos": "acharíeis",
+        "eles": "achariam"
+      },
+      "conjuntivoPresente": {
+        "eu": "ache",
+        "tu": "aches",
+        "ele": "ache",
+        "nos": "achemos",
+        "vos": "acheis",
+        "eles": "achem"
+      },
+      "conjuntivoPreteritoImperfeito": {
+        "eu": "achasse",
+        "tu": "achasses",
+        "ele": "achasse",
+        "nos": "achássemos",
+        "vos": "achásseis",
+        "eles": "achassem"
+      },
+      "conjuntivoFuturo": {
+        "eu": "achar",
+        "tu": "achares",
+        "ele": "achar",
+        "nos": "acharmos",
+        "vos": "achardes",
+        "eles": "acharem"
+      },
+      "infinitivoPessoal": {
+        "eu": "achar",
+        "tu": "achares",
+        "ele": "achar",
+        "nos": "acharmos",
+        "vos": "achardes",
+        "eles": "acharem"
+      },
+      "imperativoAfirmativo": {
+        "tu": "acha",
+        "ele": "ache",
+        "nos": "achemos",
+        "vos": "achai",
+        "eles": "achem"
+      },
+      "imperativoNegativo": {
+        "tu": "aches",
+        "ele": "ache",
+        "nos": "achemos",
+        "vos": "acheis",
+        "eles": "achem"
+      }
+    }
+  },
+  {
     "infinitive": "explicar",
     "english": "to explain",
     "conjugationType": "ar_car",
@@ -12218,7 +12728,8 @@
         "vos": "pagueis",
         "eles": "paguem"
       }
-    }
+    },
+    "pastParticipleOverride": "pago"
   },
   {
     "infinitive": "chegar",
@@ -14643,7 +15154,8 @@
         "vos": "descrevais",
         "eles": "descrevam"
       }
-    }
+    },
+    "pastParticipleOverride": "descrito"
   },
   {
     "infinitive": "depender",
@@ -15249,7 +15761,8 @@
         "vos": "suspendais",
         "eles": "suspendam"
       }
-    }
+    },
+    "pastParticipleOverride": "suspenso"
   },
   {
     "infinitive": "resolver",
@@ -17080,7 +17593,7 @@
         "ele": "lê",
         "nos": "lemos",
         "vos": "ledes",
-        "eles": "lêem"
+        "eles": "leem"
       },
       "indicativoPreteritoPerfeito": {
         "eu": "li",
@@ -17181,7 +17694,7 @@
         "ele": "vê",
         "nos": "vemos",
         "vos": "vedes",
-        "eles": "vêem"
+        "eles": "veem"
       },
       "indicativoPreteritoPerfeito": {
         "eu": "vi",
@@ -18690,10 +19203,10 @@
   {
     "infinitive": "transferir",
     "english": "to transfer",
-    "conjugationType": "ir_regular",
+    "conjugationType": "ir_irregular",
     "conjugations": {
       "indicativoPresente": {
-        "eu": "transfero",
+        "eu": "transfiro",
         "tu": "transferes",
         "ele": "transfere",
         "nos": "transferimos",
@@ -18741,12 +19254,12 @@
         "eles": "transfeririam"
       },
       "conjuntivoPresente": {
-        "eu": "transfera",
-        "tu": "transferas",
-        "ele": "transfera",
-        "nos": "transferamos",
-        "vos": "transferais",
-        "eles": "transferam"
+        "eu": "transfira",
+        "tu": "transfiras",
+        "ele": "transfira",
+        "nos": "transfiramos",
+        "vos": "transfirais",
+        "eles": "transfiram"
       },
       "conjuntivoPreteritoImperfeito": {
         "eu": "transferisse",
@@ -18774,32 +19287,32 @@
       },
       "imperativoAfirmativo": {
         "tu": "transfere",
-        "ele": "transfera",
-        "nos": "transferamos",
+        "ele": "transfira",
+        "nos": "transfiramos",
         "vos": "transferi",
-        "eles": "transferam"
+        "eles": "transfiram"
       },
       "imperativoNegativo": {
-        "tu": "transferas",
-        "ele": "transfera",
-        "nos": "transferamos",
-        "vos": "transferais",
-        "eles": "transferam"
+        "tu": "transfiras",
+        "ele": "transfira",
+        "nos": "transfiramos",
+        "vos": "transfirais",
+        "eles": "transfiram"
       }
     }
   },
   {
     "infinitive": "progredir",
     "english": "to progress",
-    "conjugationType": "ir_regular",
+    "conjugationType": "ir_irregular",
     "conjugations": {
       "indicativoPresente": {
-        "eu": "progredo",
-        "tu": "progredes",
-        "ele": "progrede",
+        "eu": "progrido",
+        "tu": "progrides",
+        "ele": "progride",
         "nos": "progredimos",
         "vos": "progredis",
-        "eles": "progredem"
+        "eles": "progridem"
       },
       "indicativoPreteritoPerfeito": {
         "eu": "progredi",
@@ -18842,12 +19355,12 @@
         "eles": "progrediriam"
       },
       "conjuntivoPresente": {
-        "eu": "progreda",
-        "tu": "progredas",
-        "ele": "progreda",
-        "nos": "progredamos",
-        "vos": "progredais",
-        "eles": "progredam"
+        "eu": "progrida",
+        "tu": "progridas",
+        "ele": "progrida",
+        "nos": "progridamos",
+        "vos": "progridais",
+        "eles": "progridam"
       },
       "conjuntivoPreteritoImperfeito": {
         "eu": "progredisse",
@@ -18874,18 +19387,18 @@
         "eles": "progredirem"
       },
       "imperativoAfirmativo": {
-        "tu": "progrede",
-        "ele": "progreda",
-        "nos": "progredamos",
+        "tu": "progride",
+        "ele": "progrida",
+        "nos": "progridamos",
         "vos": "progredi",
-        "eles": "progredam"
+        "eles": "progridam"
       },
       "imperativoNegativo": {
-        "tu": "progredas",
-        "ele": "progreda",
-        "nos": "progredamos",
-        "vos": "progredais",
-        "eles": "progredam"
+        "tu": "progridas",
+        "ele": "progrida",
+        "nos": "progridamos",
+        "vos": "progridais",
+        "eles": "progridam"
       }
     }
   },
@@ -20409,7 +20922,7 @@
   {
     "infinitive": "agir",
     "english": "to act",
-    "conjugationType": "ir_irregular",
+    "conjugationType": "ir_gir",
     "conjugations": {
       "indicativoPresente": {
         "eu": "ajo",
@@ -20510,7 +21023,7 @@
   {
     "infinitive": "corrigir",
     "english": "to correct",
-    "conjugationType": "ir_irregular",
+    "conjugationType": "ir_gir",
     "conjugations": {
       "indicativoPresente": {
         "eu": "corrijo",
@@ -20611,7 +21124,7 @@
   {
     "infinitive": "dirigir",
     "english": "to direct/drive",
-    "conjugationType": "ir_irregular",
+    "conjugationType": "ir_gir",
     "conjugations": {
       "indicativoPresente": {
         "eu": "dirijo",
@@ -20712,7 +21225,7 @@
   {
     "infinitive": "exigir",
     "english": "to demand",
-    "conjugationType": "ir_irregular",
+    "conjugationType": "ir_gir",
     "conjugations": {
       "indicativoPresente": {
         "eu": "exijo",
@@ -20813,7 +21326,7 @@
   {
     "infinitive": "atingir",
     "english": "to reach/attain",
-    "conjugationType": "ir_irregular",
+    "conjugationType": "ir_gir",
     "conjugations": {
       "indicativoPresente": {
         "eu": "atinjo",
@@ -20914,7 +21427,7 @@
   {
     "infinitive": "fingir",
     "english": "to pretend",
-    "conjugationType": "ir_irregular",
+    "conjugationType": "ir_gir",
     "conjugations": {
       "indicativoPresente": {
         "eu": "finjo",
@@ -21019,11 +21532,11 @@
     "conjugations": {
       "indicativoPresente": {
         "eu": "fujo",
-        "tu": "fuges",
-        "ele": "fuge",
+        "tu": "foges",
+        "ele": "foge",
         "nos": "fugimos",
         "vos": "fugis",
-        "eles": "fugem"
+        "eles": "fogem"
       },
       "indicativoPreteritoPerfeito": {
         "eu": "fugi",
@@ -21098,7 +21611,7 @@
         "eles": "fugirem"
       },
       "imperativoAfirmativo": {
-        "tu": "fuge",
+        "tu": "foge",
         "ele": "fuja",
         "nos": "fujamos",
         "vos": "fugi",
@@ -21116,7 +21629,7 @@
   {
     "infinitive": "surgir",
     "english": "to emerge",
-    "conjugationType": "ir_irregular",
+    "conjugationType": "ir_gir",
     "conjugations": {
       "indicativoPresente": {
         "eu": "surjo",
@@ -21222,7 +21735,7 @@
       "indicativoPresente": {
         "eu": "conduzo",
         "tu": "conduzes",
-        "ele": "condu",
+        "ele": "conduz",
         "nos": "conduzimos",
         "vos": "conduzis",
         "eles": "conduzem"
@@ -21300,7 +21813,7 @@
         "eles": "conduzirem"
       },
       "imperativoAfirmativo": {
-        "tu": "condu",
+        "tu": "conduz",
         "ele": "conduza",
         "nos": "conduzamos",
         "vos": "conduzi",
@@ -21323,7 +21836,7 @@
       "indicativoPresente": {
         "eu": "produzo",
         "tu": "produzes",
-        "ele": "produ",
+        "ele": "produz",
         "nos": "produzimos",
         "vos": "produzis",
         "eles": "produzem"
@@ -21401,7 +21914,7 @@
         "eles": "produzirem"
       },
       "imperativoAfirmativo": {
-        "tu": "produ",
+        "tu": "produz",
         "ele": "produza",
         "nos": "produzamos",
         "vos": "produzi",
@@ -21424,7 +21937,7 @@
       "indicativoPresente": {
         "eu": "traduzo",
         "tu": "traduzes",
-        "ele": "tradu",
+        "ele": "traduz",
         "nos": "traduzimos",
         "vos": "traduzis",
         "eles": "traduzem"
@@ -21502,7 +22015,7 @@
         "eles": "traduzirem"
       },
       "imperativoAfirmativo": {
-        "tu": "tradu",
+        "tu": "traduz",
         "ele": "traduza",
         "nos": "traduzamos",
         "vos": "traduzi",
@@ -21525,7 +22038,7 @@
       "indicativoPresente": {
         "eu": "introduzo",
         "tu": "introduzes",
-        "ele": "introdu",
+        "ele": "introduz",
         "nos": "introduzimos",
         "vos": "introduzis",
         "eles": "introduzem"
@@ -21603,7 +22116,7 @@
         "eles": "introduzirem"
       },
       "imperativoAfirmativo": {
-        "tu": "introdu",
+        "tu": "introduz",
         "ele": "introduza",
         "nos": "introduzamos",
         "vos": "introduzi",
@@ -21626,7 +22139,7 @@
       "indicativoPresente": {
         "eu": "reduzo",
         "tu": "reduzes",
-        "ele": "redu",
+        "ele": "reduz",
         "nos": "reduzimos",
         "vos": "reduzis",
         "eles": "reduzem"
@@ -21704,7 +22217,7 @@
         "eles": "reduzirem"
       },
       "imperativoAfirmativo": {
-        "tu": "redu",
+        "tu": "reduz",
         "ele": "reduza",
         "nos": "reduzamos",
         "vos": "reduzi",
@@ -21871,7 +22384,7 @@
         "ele": "sorriria",
         "nos": "sorriríamos",
         "vos": "sorriríeis",
-        "eles": "sorrirjam"
+        "eles": "sorririam"
       },
       "conjuntivoPresente": {
         "eu": "sorria",
@@ -21928,11 +22441,11 @@
     "conjugations": {
       "indicativoPresente": {
         "eu": "construo",
-        "tu": "construís",
-        "ele": "construi",
+        "tu": "constróis",
+        "ele": "constrói",
         "nos": "construímos",
         "vos": "construís",
-        "eles": "construem"
+        "eles": "constroem"
       },
       "indicativoPreteritoPerfeito": {
         "eu": "construí",
@@ -21992,22 +22505,22 @@
       },
       "conjuntivoFuturo": {
         "eu": "construir",
-        "tu": "construires",
+        "tu": "construíres",
         "ele": "construir",
         "nos": "construirmos",
         "vos": "construirdes",
-        "eles": "construirem"
+        "eles": "construírem"
       },
       "infinitivoPessoal": {
         "eu": "construir",
-        "tu": "construires",
+        "tu": "construíres",
         "ele": "construir",
         "nos": "construirmos",
         "vos": "construirdes",
-        "eles": "construirem"
+        "eles": "construírem"
       },
       "imperativoAfirmativo": {
-        "tu": "construi",
+        "tu": "constrói",
         "ele": "construa",
         "nos": "construamos",
         "vos": "construí",
@@ -22020,7 +22533,8 @@
         "vos": "construais",
         "eles": "construam"
       }
-    }
+    },
+    "pastParticipleOverride": "construído"
   },
   {
     "infinitive": "destruir",
@@ -22029,11 +22543,11 @@
     "conjugations": {
       "indicativoPresente": {
         "eu": "destruo",
-        "tu": "destruís",
-        "ele": "destrui",
+        "tu": "destróis",
+        "ele": "destrói",
         "nos": "destruímos",
         "vos": "destruís",
-        "eles": "destruem"
+        "eles": "destroem"
       },
       "indicativoPreteritoPerfeito": {
         "eu": "destruí",
@@ -22093,22 +22607,22 @@
       },
       "conjuntivoFuturo": {
         "eu": "destruir",
-        "tu": "destruires",
+        "tu": "destruíres",
         "ele": "destruir",
         "nos": "destruirmos",
         "vos": "destruirdes",
-        "eles": "destruirem"
+        "eles": "destruírem"
       },
       "infinitivoPessoal": {
         "eu": "destruir",
-        "tu": "destruires",
+        "tu": "destruíres",
         "ele": "destruir",
         "nos": "destruirmos",
         "vos": "destruirdes",
-        "eles": "destruirem"
+        "eles": "destruírem"
       },
       "imperativoAfirmativo": {
-        "tu": "destrui",
+        "tu": "destrói",
         "ele": "destrua",
         "nos": "destruamos",
         "vos": "destruí",
@@ -22121,7 +22635,8 @@
         "vos": "destruais",
         "eles": "destruam"
       }
-    }
+    },
+    "pastParticipleOverride": "destruído"
   },
   {
     "infinitive": "incluir",
@@ -22130,7 +22645,7 @@
     "conjugations": {
       "indicativoPresente": {
         "eu": "incluo",
-        "tu": "incluís",
+        "tu": "incluis",
         "ele": "inclui",
         "nos": "incluímos",
         "vos": "incluís",
@@ -22194,19 +22709,19 @@
       },
       "conjuntivoFuturo": {
         "eu": "incluir",
-        "tu": "incluires",
+        "tu": "incluíres",
         "ele": "incluir",
         "nos": "incluirmos",
         "vos": "incluirdes",
-        "eles": "incluirem"
+        "eles": "incluírem"
       },
       "infinitivoPessoal": {
         "eu": "incluir",
-        "tu": "incluires",
+        "tu": "incluíres",
         "ele": "incluir",
         "nos": "incluirmos",
         "vos": "incluirdes",
-        "eles": "incluirem"
+        "eles": "incluírem"
       },
       "imperativoAfirmativo": {
         "tu": "inclui",
@@ -22222,7 +22737,8 @@
         "vos": "incluais",
         "eles": "incluam"
       }
-    }
+    },
+    "pastParticipleOverride": "incluído"
   },
   {
     "infinitive": "excluir",
@@ -22231,7 +22747,7 @@
     "conjugations": {
       "indicativoPresente": {
         "eu": "excluo",
-        "tu": "excluís",
+        "tu": "excluis",
         "ele": "exclui",
         "nos": "excluímos",
         "vos": "excluís",
@@ -22295,19 +22811,19 @@
       },
       "conjuntivoFuturo": {
         "eu": "excluir",
-        "tu": "excluires",
+        "tu": "excluíres",
         "ele": "excluir",
         "nos": "excluirmos",
         "vos": "excluirdes",
-        "eles": "excluirem"
+        "eles": "excluírem"
       },
       "infinitivoPessoal": {
         "eu": "excluir",
-        "tu": "excluires",
+        "tu": "excluíres",
         "ele": "excluir",
         "nos": "excluirmos",
         "vos": "excluirdes",
-        "eles": "excluirem"
+        "eles": "excluírem"
       },
       "imperativoAfirmativo": {
         "tu": "exclui",
@@ -22323,7 +22839,8 @@
         "vos": "excluais",
         "eles": "excluam"
       }
-    }
+    },
+    "pastParticipleOverride": "excluído"
   },
   {
     "infinitive": "contribuir",
@@ -22332,7 +22849,7 @@
     "conjugations": {
       "indicativoPresente": {
         "eu": "contribuo",
-        "tu": "contribuís",
+        "tu": "contribuis",
         "ele": "contribui",
         "nos": "contribuímos",
         "vos": "contribuís",
@@ -22396,19 +22913,19 @@
       },
       "conjuntivoFuturo": {
         "eu": "contribuir",
-        "tu": "contribuires",
+        "tu": "contribuíres",
         "ele": "contribuir",
         "nos": "contribuirmos",
         "vos": "contribuirdes",
-        "eles": "contribuirem"
+        "eles": "contribuírem"
       },
       "infinitivoPessoal": {
         "eu": "contribuir",
-        "tu": "contribuires",
+        "tu": "contribuíres",
         "ele": "contribuir",
         "nos": "contribuirmos",
         "vos": "contribuirdes",
-        "eles": "contribuirem"
+        "eles": "contribuírem"
       },
       "imperativoAfirmativo": {
         "tu": "contribui",
@@ -22424,7 +22941,8 @@
         "vos": "contribuais",
         "eles": "contribuam"
       }
-    }
+    },
+    "pastParticipleOverride": "contribuído"
   },
   {
     "infinitive": "distribuir",
@@ -22433,7 +22951,7 @@
     "conjugations": {
       "indicativoPresente": {
         "eu": "distribuo",
-        "tu": "distribuís",
+        "tu": "distribuis",
         "ele": "distribui",
         "nos": "distribuímos",
         "vos": "distribuís",
@@ -22497,19 +23015,19 @@
       },
       "conjuntivoFuturo": {
         "eu": "distribuir",
-        "tu": "distribuires",
+        "tu": "distribuíres",
         "ele": "distribuir",
         "nos": "distribuirmos",
         "vos": "distribuirdes",
-        "eles": "distribuirem"
+        "eles": "distribuírem"
       },
       "infinitivoPessoal": {
         "eu": "distribuir",
-        "tu": "distribuires",
+        "tu": "distribuíres",
         "ele": "distribuir",
         "nos": "distribuirmos",
         "vos": "distribuirdes",
-        "eles": "distribuirem"
+        "eles": "distribuírem"
       },
       "imperativoAfirmativo": {
         "tu": "distribui",
@@ -22525,7 +23043,8 @@
         "vos": "distribuais",
         "eles": "distribuam"
       }
-    }
+    },
+    "pastParticipleOverride": "distribuído"
   },
   {
     "infinitive": "ser",
@@ -22661,8 +23180,8 @@
         "eu": "estivera",
         "tu": "estiveras",
         "ele": "estivera",
-        "nos": "estivêramos",
-        "vos": "estivêreis",
+        "nos": "estivéramos",
+        "vos": "estivéreis",
         "eles": "estiveram"
       },
       "indicativoFuturo": {
@@ -22693,8 +23212,8 @@
         "eu": "estivesse",
         "tu": "estivesses",
         "ele": "estivesse",
-        "nos": "estivêssemos",
-        "vos": "estivêsseis",
+        "nos": "estivéssemos",
+        "vos": "estivésseis",
         "eles": "estivessem"
       },
       "conjuntivoFuturo": {
@@ -22762,8 +23281,8 @@
         "eu": "tivera",
         "tu": "tiveras",
         "ele": "tivera",
-        "nos": "tivêramos",
-        "vos": "tivêreis",
+        "nos": "tivéramos",
+        "vos": "tivéreis",
         "eles": "tiveram"
       },
       "indicativoFuturo": {
@@ -22794,8 +23313,8 @@
         "eu": "tivesse",
         "tu": "tivesses",
         "ele": "tivesse",
-        "nos": "tivêssemos",
-        "vos": "tivêsseis",
+        "nos": "tivéssemos",
+        "vos": "tivésseis",
         "eles": "tivessem"
       },
       "conjuntivoFuturo": {
@@ -22863,8 +23382,8 @@
         "eu": "houvera",
         "tu": "houveras",
         "ele": "houvera",
-        "nos": "houvêramos",
-        "vos": "houvêreis",
+        "nos": "houvéramos",
+        "vos": "houvéreis",
         "eles": "houveram"
       },
       "indicativoFuturo": {
@@ -22895,8 +23414,8 @@
         "eu": "houvesse",
         "tu": "houvesses",
         "ele": "houvesse",
-        "nos": "houvêssemos",
-        "vos": "houvêsseis",
+        "nos": "houvéssemos",
+        "vos": "houvésseis",
         "eles": "houvessem"
       },
       "conjuntivoFuturo": {
@@ -23065,8 +23584,8 @@
         "eu": "viera",
         "tu": "vieras",
         "ele": "viera",
-        "nos": "viêramos",
-        "vos": "viêreis",
+        "nos": "viéramos",
+        "vos": "viéreis",
         "eles": "vieram"
       },
       "indicativoFuturo": {
@@ -23097,8 +23616,8 @@
         "eu": "viesse",
         "tu": "viesses",
         "ele": "viesse",
-        "nos": "viêssemos",
-        "vos": "viêsseis",
+        "nos": "viéssemos",
+        "vos": "viésseis",
         "eles": "viessem"
       },
       "conjuntivoFuturo": {
@@ -23131,7 +23650,8 @@
         "vos": "venhais",
         "eles": "venham"
       }
-    }
+    },
+    "pastParticipleOverride": "vindo"
   },
   {
     "infinitive": "fazer",
@@ -23166,8 +23686,8 @@
         "eu": "fizera",
         "tu": "fizeras",
         "ele": "fizera",
-        "nos": "fizêramos",
-        "vos": "fizêreis",
+        "nos": "fizéramos",
+        "vos": "fizéreis",
         "eles": "fizeram"
       },
       "indicativoFuturo": {
@@ -23198,8 +23718,8 @@
         "eu": "fizesse",
         "tu": "fizesses",
         "ele": "fizesse",
-        "nos": "fizêssemos",
-        "vos": "fizêsseis",
+        "nos": "fizéssemos",
+        "vos": "fizésseis",
         "eles": "fizessem"
       },
       "conjuntivoFuturo": {
@@ -23268,8 +23788,8 @@
         "eu": "pudera",
         "tu": "puderas",
         "ele": "pudera",
-        "nos": "pudêramos",
-        "vos": "pudêreis",
+        "nos": "pudéramos",
+        "vos": "pudéreis",
         "eles": "puderam"
       },
       "indicativoFuturo": {
@@ -23300,8 +23820,8 @@
         "eu": "pudesse",
         "tu": "pudesses",
         "ele": "pudesse",
-        "nos": "pudêssemos",
-        "vos": "pudêsseis",
+        "nos": "pudéssemos",
+        "vos": "pudésseis",
         "eles": "pudessem"
       },
       "conjuntivoFuturo": {
@@ -23369,8 +23889,8 @@
         "eu": "quisera",
         "tu": "quiseras",
         "ele": "quisera",
-        "nos": "quisêramos",
-        "vos": "quisêreis",
+        "nos": "quiséramos",
+        "vos": "quiséreis",
         "eles": "quiseram"
       },
       "indicativoFuturo": {
@@ -23401,8 +23921,8 @@
         "eu": "quisesse",
         "tu": "quisesses",
         "ele": "quisesse",
-        "nos": "quisêssemos",
-        "vos": "quisêsseis",
+        "nos": "quiséssemos",
+        "vos": "quisésseis",
         "eles": "quisessem"
       },
       "conjuntivoFuturo": {
@@ -23470,8 +23990,8 @@
         "eu": "soubera",
         "tu": "souberas",
         "ele": "soubera",
-        "nos": "soubêramos",
-        "vos": "soubêreis",
+        "nos": "soubéramos",
+        "vos": "soubéreis",
         "eles": "souberam"
       },
       "indicativoFuturo": {
@@ -23502,8 +24022,8 @@
         "eu": "soubesse",
         "tu": "soubesses",
         "ele": "soubesse",
-        "nos": "soubêssemos",
-        "vos": "soubêsseis",
+        "nos": "soubéssemos",
+        "vos": "soubésseis",
         "eles": "soubessem"
       },
       "conjuntivoFuturo": {
@@ -23571,8 +24091,8 @@
         "eu": "dera",
         "tu": "deras",
         "ele": "dera",
-        "nos": "dêramos",
-        "vos": "dêreis",
+        "nos": "déramos",
+        "vos": "déreis",
         "eles": "deram"
       },
       "indicativoFuturo": {
@@ -23603,8 +24123,8 @@
         "eu": "desse",
         "tu": "desses",
         "ele": "desse",
-        "nos": "dêssemos",
-        "vos": "dêsseis",
+        "nos": "déssemos",
+        "vos": "désseis",
         "eles": "dessem"
       },
       "conjuntivoFuturo": {
@@ -23672,8 +24192,8 @@
         "eu": "trouxera",
         "tu": "trouxeras",
         "ele": "trouxera",
-        "nos": "trouxêramos",
-        "vos": "trouxêreis",
+        "nos": "trouxéramos",
+        "vos": "trouxéreis",
         "eles": "trouxeram"
       },
       "indicativoFuturo": {
@@ -23704,8 +24224,8 @@
         "eu": "trouxesse",
         "tu": "trouxesses",
         "ele": "trouxesse",
-        "nos": "trouxêssemos",
-        "vos": "trouxêsseis",
+        "nos": "trouxéssemos",
+        "vos": "trouxésseis",
         "eles": "trouxessem"
       },
       "conjuntivoFuturo": {
@@ -23773,8 +24293,8 @@
         "eu": "dissera",
         "tu": "disseras",
         "ele": "dissera",
-        "nos": "dissêramos",
-        "vos": "dissêreis",
+        "nos": "disséramos",
+        "vos": "disséreis",
         "eles": "disseram"
       },
       "indicativoFuturo": {
@@ -23805,8 +24325,8 @@
         "eu": "dissesse",
         "tu": "dissesses",
         "ele": "dissesse",
-        "nos": "dissêssemos",
-        "vos": "dissêsseis",
+        "nos": "disséssemos",
+        "vos": "dissésseis",
         "eles": "dissessem"
       },
       "conjuntivoFuturo": {
@@ -23875,8 +24395,8 @@
         "eu": "pusera",
         "tu": "puseras",
         "ele": "pusera",
-        "nos": "pusêramos",
-        "vos": "pusêreis",
+        "nos": "puséramos",
+        "vos": "puséreis",
         "eles": "puseram"
       },
       "indicativoFuturo": {
@@ -23907,8 +24427,8 @@
         "eu": "pusesse",
         "tu": "pusesses",
         "ele": "pusesse",
-        "nos": "pusêssemos",
-        "vos": "pusêsseis",
+        "nos": "puséssemos",
+        "vos": "pusésseis",
         "eles": "pusessem"
       },
       "conjuntivoFuturo": {
@@ -23921,11 +24441,11 @@
       },
       "infinitivoPessoal": {
         "eu": "pôr",
-        "tu": "pôres",
+        "tu": "pores",
         "ele": "pôr",
-        "nos": "pôrmos",
-        "vos": "pôrdes",
-        "eles": "pôrem"
+        "nos": "pormos",
+        "vos": "pordes",
+        "eles": "porem"
       },
       "imperativoAfirmativo": {
         "tu": "põe",
@@ -23978,8 +24498,8 @@
         "eu": "coubera",
         "tu": "couberas",
         "ele": "coubera",
-        "nos": "coubêramos",
-        "vos": "coubêreis",
+        "nos": "coubéramos",
+        "vos": "coubéreis",
         "eles": "couberam"
       },
       "indicativoFuturo": {
@@ -24010,8 +24530,8 @@
         "eu": "coubesse",
         "tu": "coubesses",
         "ele": "coubesse",
-        "nos": "coubêssemos",
-        "vos": "coubêsseis",
+        "nos": "coubéssemos",
+        "vos": "coubésseis",
         "eles": "coubessem"
       },
       "conjuntivoFuturo": {
@@ -24125,11 +24645,11 @@
       },
       "infinitivoPessoal": {
         "eu": "cair",
-        "tu": "caires",
+        "tu": "caíres",
         "ele": "cair",
         "nos": "cairmos",
         "vos": "cairdes",
-        "eles": "cairem"
+        "eles": "caírem"
       },
       "imperativoAfirmativo": {
         "tu": "cai",
@@ -24145,7 +24665,8 @@
         "vos": "caiais",
         "eles": "caiam"
       }
-    }
+    },
+    "pastParticipleOverride": "caído"
   },
   {
     "infinitive": "sair",
@@ -24226,11 +24747,11 @@
       },
       "infinitivoPessoal": {
         "eu": "sair",
-        "tu": "saires",
+        "tu": "saíres",
         "ele": "sair",
         "nos": "sairmos",
         "vos": "sairdes",
-        "eles": "sairem"
+        "eles": "saírem"
       },
       "imperativoAfirmativo": {
         "tu": "sai",
@@ -24246,7 +24767,8 @@
         "vos": "saiais",
         "eles": "saiam"
       }
-    }
+    },
+    "pastParticipleOverride": "saído"
   },
   {
     "infinitive": "manter",
@@ -24281,8 +24803,8 @@
         "eu": "mantivera",
         "tu": "mantiveras",
         "ele": "mantivera",
-        "nos": "mantivêramos",
-        "vos": "mantivêreis",
+        "nos": "mantivéramos",
+        "vos": "mantivéreis",
         "eles": "mantiveram"
       },
       "indicativoFuturo": {
@@ -24313,8 +24835,8 @@
         "eu": "mantivesse",
         "tu": "mantivesses",
         "ele": "mantivesse",
-        "nos": "mantivêssemos",
-        "vos": "mantivêsseis",
+        "nos": "mantivéssemos",
+        "vos": "mantivésseis",
         "eles": "mantivessem"
       },
       "conjuntivoFuturo": {
@@ -24382,8 +24904,8 @@
         "eu": "obtivera",
         "tu": "obtiveras",
         "ele": "obtivera",
-        "nos": "obtivêramos",
-        "vos": "obtivêreis",
+        "nos": "obtivéramos",
+        "vos": "obtivéreis",
         "eles": "obtiveram"
       },
       "indicativoFuturo": {
@@ -24414,8 +24936,8 @@
         "eu": "obtivesse",
         "tu": "obtivesses",
         "ele": "obtivesse",
-        "nos": "obtivêssemos",
-        "vos": "obtivêsseis",
+        "nos": "obtivéssemos",
+        "vos": "obtivésseis",
         "eles": "obtivessem"
       },
       "conjuntivoFuturo": {
@@ -24483,8 +25005,8 @@
         "eu": "contivera",
         "tu": "contiveras",
         "ele": "contivera",
-        "nos": "contivêramos",
-        "vos": "contivêreis",
+        "nos": "contivéramos",
+        "vos": "contivéreis",
         "eles": "contiveram"
       },
       "indicativoFuturo": {
@@ -24515,8 +25037,8 @@
         "eu": "contivesse",
         "tu": "contivesses",
         "ele": "contivesse",
-        "nos": "contivêssemos",
-        "vos": "contivêsseis",
+        "nos": "contivéssemos",
+        "vos": "contivésseis",
         "eles": "contivessem"
       },
       "conjuntivoFuturo": {
@@ -24584,8 +25106,8 @@
         "eu": "interviera",
         "tu": "intervieras",
         "ele": "interviera",
-        "nos": "interviêramos",
-        "vos": "interviêreis",
+        "nos": "interviéramos",
+        "vos": "interviéreis",
         "eles": "intervieram"
       },
       "indicativoFuturo": {
@@ -24616,14 +25138,14 @@
         "eu": "interviesse",
         "tu": "interviesses",
         "ele": "interviesse",
-        "nos": "interviêssemos",
-        "vos": "interviêsseis",
+        "nos": "interviéssemos",
+        "vos": "interviésseis",
         "eles": "interviessem"
       },
       "conjuntivoFuturo": {
-        "eu": "interviér",
-        "tu": "interviéres",
-        "ele": "interviér",
+        "eu": "intervier",
+        "tu": "intervieres",
+        "ele": "intervier",
         "nos": "interviermos",
         "vos": "intervierdes",
         "eles": "intervierem"
@@ -24650,7 +25172,8 @@
         "vos": "intervenhais",
         "eles": "intervenham"
       }
-    }
+    },
+    "pastParticipleOverride": "intervindo"
   },
   {
     "infinitive": "prevenir",
@@ -24658,12 +25181,12 @@
     "conjugationType": "irregular",
     "conjugations": {
       "indicativoPresente": {
-        "eu": "prevenho",
-        "tu": "prevéns",
-        "ele": "prevém",
+        "eu": "previno",
+        "tu": "prevines",
+        "ele": "previne",
         "nos": "prevenimos",
-        "vos": "prevenides",
-        "eles": "prevêm"
+        "vos": "prevenis",
+        "eles": "previnem"
       },
       "indicativoPreteritoPerfeito": {
         "eu": "preveni",
@@ -24677,8 +25200,8 @@
         "eu": "prevenia",
         "tu": "prevenias",
         "ele": "prevenia",
-        "nos": "prevníamos",
-        "vos": "prevníeis",
+        "nos": "preveníamos",
+        "vos": "preveníeis",
         "eles": "preveniam"
       },
       "indicativoPreteritoMaisQuePerfeito": {
@@ -24706,12 +25229,12 @@
         "eles": "preveniriam"
       },
       "conjuntivoPresente": {
-        "eu": "prevenha",
-        "tu": "prevenhas",
-        "ele": "prevenha",
-        "nos": "prevenhamos",
-        "vos": "prevenhais",
-        "eles": "prevenham"
+        "eu": "previna",
+        "tu": "previnas",
+        "ele": "previna",
+        "nos": "previnamos",
+        "vos": "previnais",
+        "eles": "previnam"
       },
       "conjuntivoPreteritoImperfeito": {
         "eu": "prevenisse",
@@ -24738,18 +25261,18 @@
         "eles": "prevenirem"
       },
       "imperativoAfirmativo": {
-        "tu": "prevém",
-        "ele": "prevenha",
-        "nos": "prevenhamos",
+        "tu": "previne",
+        "ele": "previna",
+        "nos": "previnamos",
         "vos": "preveni",
-        "eles": "prevenham"
+        "eles": "previnam"
       },
       "imperativoNegativo": {
-        "tu": "prevenhas",
-        "ele": "prevenha",
-        "nos": "prevenhamos",
-        "vos": "prevenhais",
-        "eles": "prevenham"
+        "tu": "previnas",
+        "ele": "previna",
+        "nos": "previnamos",
+        "vos": "previnais",
+        "eles": "previnam"
       }
     }
   },
@@ -24764,7 +25287,7 @@
         "ele": "prevê",
         "nos": "prevemos",
         "vos": "prevedes",
-        "eles": "prevêem"
+        "eles": "preveem"
       },
       "indicativoPreteritoPerfeito": {
         "eu": "previ",
@@ -24852,7 +25375,8 @@
         "vos": "prevejais",
         "eles": "prevejam"
       }
-    }
+    },
+    "pastParticipleOverride": "previsto"
   },
   {
     "infinitive": "conseguir",

@@ -1,5 +1,6 @@
 package com.example.app2.navigation
 
+import android.net.Uri
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -79,7 +80,12 @@ import com.example.app2.screens.LotteryConversationScreen
 import com.example.app2.screens.AdjectivesAdverbsScreen
 import com.example.app2.screens.MoreTensesScreen
 import com.example.app2.screens.BodyAndHealthScreen
+import com.example.app2.screens.AdjectiveConjugationScreen
+import com.example.app2.screens.AdjectiveDetailScreen
+import com.example.app2.screens.ConjugationExamplesScreen
 import com.example.app2.screens.ConjugationTablesScreen
+import com.example.app2.screens.VerbConjugationByVerbScreen
+import com.example.app2.screens.VerbConjugationDetailScreen
 import com.example.app2.screens.VerbConjugationTableScreen
 import com.example.app2.screens.RegularSampleVerbs
 import com.example.app2.screens.IrregularSampleVerbs
@@ -168,6 +174,16 @@ sealed class Screen(val route: String) {
     object ConjTableConjunctive : Screen("conj_table_conjunctive")
     object ConjTableConditional : Screen("conj_table_conditional")
     object ConjTableImperative : Screen("conj_table_imperative")
+    object ConjTableNegativeImperative : Screen("conj_table_negative_imperative")
+    object ConjugationExamples : Screen("conjugation_examples")
+    object AdjectiveConjugation : Screen("adjective_conjugation")
+    object AdjectiveDetail : Screen("adjective_conjugation/{key}") {
+        fun of(key: String) = "adjective_conjugation/${Uri.encode(key)}"
+    }
+    object VerbConjugationByVerb : Screen("verb_conjugation")
+    object VerbConjugationDetail : Screen("verb_conjugation/{key}") {
+        fun of(key: String) = "verb_conjugation/${Uri.encode(key)}"
+    }
     object ConjTableMaisQuePerfeito : Screen("conj_table_mais_que_perfeito")
     object ConjTablePersonalInfinitive : Screen("conj_table_personal_infinitive")
     object ConjTableIrregularVerbs : Screen("conj_table_irregular_verbs")
@@ -192,7 +208,8 @@ fun AppNavGraph(navController: NavHostController) {
                 onStartMemorizePtToEn = { navController.navigate(Screen.MemorizeVocabPtToEn.route) },
                 onOpenEPvsBP = { navController.navigate(Screen.EPvsBP.route) },
                 onOpenConversations = { navController.navigate(Screen.Conversations.route) },
-                onOpenConjugationTables = { navController.navigate(Screen.ConjugationTables.route) }
+                onOpenConjugationTables = { navController.navigate(Screen.ConjugationTables.route) },
+                onOpenConjugationExamples = { navController.navigate(Screen.ConjugationExamples.route) }
             )
         }
         composable(Screen.Config.route) {
@@ -549,6 +566,7 @@ fun AppNavGraph(navController: NavHostController) {
                 onConjunctive = { navController.navigate(Screen.ConjTableConjunctive.route) },
                 onConditional = { navController.navigate(Screen.ConjTableConditional.route) },
                 onImperative = { navController.navigate(Screen.ConjTableImperative.route) },
+                onNegativeImperative = { navController.navigate(Screen.ConjTableNegativeImperative.route) },
                 onMaisQuePerfeito = { navController.navigate(Screen.ConjTableMaisQuePerfeito.route) },
                 onPersonalInfinitive = { navController.navigate(Screen.ConjTablePersonalInfinitive.route) },
                 onIrregularVerbs = { navController.navigate(Screen.ConjTableIrregularVerbs.route) }
@@ -606,6 +624,45 @@ fun AppNavGraph(navController: NavHostController) {
                 title = "Imperative",
                 verbInfinitives = RegularSampleVerbs,
                 tenses = listOf(Tense.IMPERATIVO_AFIRMATIVO, Tense.IMPERATIVO_NEGATIVO),
+                onBack = { navController.popBackStack() }
+            )
+        }
+        composable(Screen.ConjTableNegativeImperative.route) {
+            VerbConjugationTableScreen(
+                title = "Negative Imperative",
+                verbInfinitives = RegularSampleVerbs,
+                tenses = listOf(Tense.IMPERATIVO_NEGATIVO),
+                onBack = { navController.popBackStack() }
+            )
+        }
+        composable(Screen.ConjugationExamples.route) {
+            ConjugationExamplesScreen(
+                onBack = { navController.popBackStack() },
+                onAdjectives = { navController.navigate(Screen.AdjectiveConjugation.route) },
+                onVerbs = { navController.navigate(Screen.VerbConjugationByVerb.route) }
+            )
+        }
+        composable(Screen.AdjectiveConjugation.route) {
+            AdjectiveConjugationScreen(
+                onBack = { navController.popBackStack() },
+                onAdjective = { navController.navigate(Screen.AdjectiveDetail.of(it)) }
+            )
+        }
+        composable(Screen.AdjectiveDetail.route) { entry ->
+            AdjectiveDetailScreen(
+                adjectiveKey = entry.arguments?.getString("key").orEmpty(),
+                onBack = { navController.popBackStack() }
+            )
+        }
+        composable(Screen.VerbConjugationByVerb.route) {
+            VerbConjugationByVerbScreen(
+                onBack = { navController.popBackStack() },
+                onVerb = { navController.navigate(Screen.VerbConjugationDetail.of(it)) }
+            )
+        }
+        composable(Screen.VerbConjugationDetail.route) { entry ->
+            VerbConjugationDetailScreen(
+                infinitive = entry.arguments?.getString("key").orEmpty(),
                 onBack = { navController.popBackStack() }
             )
         }

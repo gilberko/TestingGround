@@ -10,6 +10,8 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material3.Button
@@ -32,7 +34,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.example.app2.R
 
-private const val APP_VERSION = "0.1"
+private const val APP_VERSION = "1.13"
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -48,7 +50,8 @@ fun HomeScreen(
     onStartMemorizePtToEn: () -> Unit,
     onOpenEPvsBP: () -> Unit,
     onOpenConversations: () -> Unit,
-    onOpenConjugationTables: () -> Unit
+    onOpenConjugationTables: () -> Unit,
+    onOpenConjugationExamples: () -> Unit
 ) {
     Box(modifier = Modifier.fillMaxSize()) {
         Image(
@@ -86,6 +89,8 @@ fun HomeScreen(
                 Column(
                     modifier = Modifier
                         .align(Alignment.Center)
+                        .padding(bottom = 40.dp)
+                        .verticalScroll(rememberScrollState())
                         .padding(horizontal = 32.dp),
                     horizontalAlignment = Alignment.CenterHorizontally
                 ) {
@@ -220,6 +225,17 @@ fun HomeScreen(
                         )
                     ) {
                         Text("Conjugation Tables")
+                    }
+                    Spacer(modifier = Modifier.height(12.dp))
+                    Button(
+                        onClick = onOpenConjugationExamples,
+                        modifier = Modifier.fillMaxWidth(),
+                        colors = ButtonDefaults.buttonColors(
+                            containerColor = Color.Black,
+                            contentColor = Color.White
+                        )
+                    ) {
+                        Text("Conjugation Examples")
                     }
                 }
                 Text(

@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
@@ -42,6 +43,7 @@ fun ConjugationTablesScreen(
     onConjunctive: () -> Unit,
     onConditional: () -> Unit,
     onImperative: () -> Unit,
+    onNegativeImperative: () -> Unit,
     onMaisQuePerfeito: () -> Unit,
     onPersonalInfinitive: () -> Unit,
     onIrregularVerbs: () -> Unit
@@ -53,6 +55,7 @@ fun ConjugationTablesScreen(
         "Conjunctive" to onConjunctive,
         "Conditional" to onConditional,
         "Imperative" to onImperative,
+        "Negative Imperative" to onNegativeImperative,
         "Mais Que Perfeito" to onMaisQuePerfeito,
         "Personal Infinitive" to onPersonalInfinitive,
         "Irregular Verbs" to onIrregularVerbs
@@ -95,14 +98,15 @@ fun ConjugationTablesScreen(
                 verticalArrangement = Arrangement.Top
             ) {
                 Spacer(modifier = Modifier.height(20.dp))
-                ConjugationTablesButtonGrid(buttons)
+                BlackButtonGrid(buttons)
             }
         }
     }
 }
 
+/** Two-column grid of the black menu buttons; a button grows when its label needs more lines. */
 @Composable
-private fun ConjugationTablesButtonGrid(buttons: List<Pair<String, () -> Unit>>) {
+internal fun BlackButtonGrid(buttons: List<Pair<String, () -> Unit>>) {
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         buttons.chunked(2).forEach { row ->
             Row(
@@ -114,7 +118,7 @@ private fun ConjugationTablesButtonGrid(buttons: List<Pair<String, () -> Unit>>)
                         onClick = onClick,
                         modifier = Modifier
                             .weight(1f)
-                            .height(52.dp),
+                            .heightIn(min = 52.dp),
                         colors = ButtonDefaults.buttonColors(
                             containerColor = Color.Black,
                             contentColor = Color.White
@@ -123,7 +127,6 @@ private fun ConjugationTablesButtonGrid(buttons: List<Pair<String, () -> Unit>>)
                         Text(
                             text = label,
                             textAlign = TextAlign.Center,
-                            maxLines = 2,
                             style = MaterialTheme.typography.labelMedium
                         )
                     }

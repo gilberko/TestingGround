@@ -65,7 +65,7 @@ private fun ImperativoNegativoConjugation.toSubjectMap(): Map<Subject, String> =
     Subject.TU to tu, Subject.ELE to ele, Subject.NOS to nos, Subject.VOS to vos, Subject.ELES to eles
 )
 
-private fun formsForTense(c: VerbConjugations, tense: Tense): Map<Subject, String>? = when (tense) {
+internal fun formsForTense(c: VerbConjugations, tense: Tense): Map<Subject, String>? = when (tense) {
     Tense.INDICATIVO_PRESENTE -> c.indicativoPresente.toSubjectMap()
     Tense.INDICATIVO_PRETERITO_PERFEITO -> c.indicativoPreteritoPerfeito.toSubjectMap()
     Tense.INDICATIVO_PRETERITO_IMPERFEITO -> c.indicativoPreteritoImperfeito.toSubjectMap()
@@ -77,7 +77,7 @@ private fun formsForTense(c: VerbConjugations, tense: Tense): Map<Subject, Strin
     Tense.CONJUNTIVO_FUTURO -> c.conjuntivoFuturo.toSubjectMap()
     Tense.INFINITIVO_PESSOAL -> c.infinitivoPessoal?.toSubjectMap()
     Tense.IMPERATIVO_AFIRMATIVO -> c.imperativoAfirmativo.toSubjectMap()
-    Tense.IMPERATIVO_NEGATIVO -> c.imperativoNegativo.toSubjectMap()
+    Tense.IMPERATIVO_NEGATIVO -> c.imperativoNegativo.toSubjectMap().mapValues { "não ${it.value}" }
     else -> null
 }
 

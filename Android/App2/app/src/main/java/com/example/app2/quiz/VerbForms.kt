@@ -28,8 +28,13 @@ object VerbForms {
 
     fun passiveForm(verb: Verb, tense: Tense, subject: Subject): String? {
         val ser = SER[tense]?.get(subject) ?: return null
-        return "$ser ${pastParticiple(verb)}"
+        // After ser the participle agrees with the subject: é feito, but somos feitos
+        val participle = pastParticiple(verb)
+        val agreed = if (subject in PLURAL_SUBJECTS) participle + "s" else participle
+        return "$ser $agreed"
     }
+
+    private val PLURAL_SUBJECTS = setOf(Subject.NOS, Subject.VOS, Subject.ELES)
 
     val SER: Map<Tense, Map<Subject, String>> = mapOf(
         Tense.PASSIVA_PRESENTE to mapOf(

@@ -63,7 +63,8 @@ private val cookingVerbs = listOf(
     DictWord("retirar", "to remove"),
     DictWord("espremer", "to squeeze"),
     DictWord("deixar repousar", "let it rest"),
-    DictWord("a massa cresce / levedar", "the dough rises")
+    DictWord("a massa cresce / levedar", "the dough rises"),
+    DictWord("saltear / fritar no wok", "to stir-fry")
 )
 
 private val kitchenEquipment = listOf(
@@ -81,7 +82,14 @@ private val kitchenEquipment = listOf(
     DictWord("colher", "spoon"),
     DictWord("colher de sopa", "table spoon"),
     DictWord("colher de chá", "tea spoon"),
-    DictWord("copo medidor", "measurement cup")
+    DictWord("copo medidor", "measurement cup"),
+    DictWord("pinça de cozinha", "tongs", gender = "(f)"),
+    DictWord("espumador de leite", "milk frother", gender = "(m)"),
+    DictWord("esmagador de batatas", "potato masher", gender = "(m)"),
+    DictWord("martelo de carne", "meat mallet / meat tenderizer", gender = "(m)"),
+    DictWord("tabuleiro", "tray", "also a baking tray; bandeja (f) is another word for a serving tray", gender = "(m)"),
+    DictWord("faca de bife / faca de carne", "steak knife", gender = "(f)"),
+    DictWord("wok", "wok", gender = "(m)")
 )
 
 private val pantryAndSpices = listOf(
@@ -138,7 +146,7 @@ private val produceAndFruits = listOf(
 )
 
 private val dairyAndFats = listOf(
-    DictWord("natas", "cream"),
+    DictWord("natas", "cream", "dairy cream for cooking or whipping"),
     DictWord("queijo", "cheese"),
     DictWord("queijo cheddar", "cheddar"),
     DictWord("mozzarella", "mozzarella"),
@@ -159,8 +167,20 @@ private val meatAndProteins = listOf(
 private val breadAndPastry = listOf(
     DictWord("pão", "bread"),
     DictWord("pastelaria / massa", "pastry"),
-    DictWord("massa folhada", "puff pastry"),
-    DictWord("sobremesa", "dessert")
+    DictWord("massa folhada", "puff pastry")
+)
+
+private val coursesAndSweets = listOf(
+    DictWord("entrada", "appetizer / starter", "aperitivo = a drink or nibble before the meal", gender = "(f)"),
+    DictWord("prato principal", "main course", gender = "(m)"),
+    DictWord("prato", "dish", "also the plate itself", gender = "(m)"),
+    DictWord("sobremesa", "dessert", gender = "(f)"),
+    DictWord("tarte", "pie / tart", "empada (f) = small savoury pie", gender = "(f)"),
+    DictWord("doces", "sweets", gender = "(m pl)"),
+    DictWord("rebuçado", "candy (hard sweet)", "Brazil: bala", gender = "(m)"),
+    DictWord("gelado", "ice cream", "Brazil: sorvete", gender = "(m)"),
+    DictWord("batido", "milk shake", gender = "(m)"),
+    DictWord("creme", "cream (custard-style, or cream soup)", "for dairy cream say natas", gender = "(m)")
 )
 
 private val stateAdjectives = listOf(
@@ -176,11 +196,15 @@ private val tasteAndTexture = listOf(
     DictWord("azedo/a", "sour"),
     DictWord("picante", "spicy"),
     DictWord("salgado/a", "savory"),
-    DictWord("salgado/a", "salty")
+    DictWord("salgado/a", "salty"),
+    DictWord("saboroso/a", "tasty", "muito bom / muito boa is what people say most"),
+    DictWord("tenro/a", "tender"),
+    DictWord("duro/a de mastigar", "chewy (tough)", "said of meat")
 )
 
 private val general = listOf(
     DictWord("guisado", "stew"),
+    DictWord("salteado", "stir fry (the dish)", gender = "(m)"),
     DictWord("ingredientes", "ingredients")
 )
 
@@ -197,6 +221,7 @@ fun CookingScreen(onBack: () -> Unit) {
         item { DictCategoryCard("Dairy & Sweets", dairyAndFats) }
         item { DictCategoryCard("Meat & Proteins", meatAndProteins) }
         item { DictCategoryCard("Bread & Pastry", breadAndPastry) }
+        item { DictCategoryCard("Courses & Sweets", coursesAndSweets) }
         item { DictCategoryCard("State (Adjectives)", stateAdjectives) }
         item { DictCategoryCard("Taste & Texture", tasteAndTexture) }
         item { DictCategoryCard("General", general) }
