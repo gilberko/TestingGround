@@ -150,6 +150,8 @@ class MainActivity : ComponentActivity() {
                 composable("everyday") { EverydayScreen(navController) }
                 composable("psychology") { PsychologyScreen(navController) }
                 composable("dialogue_therapy") { GoingToTherapyDialogueScreen(navController) }
+                composable("using_prepositions") { UsingPrepositionsHubScreen(navController) }
+                composable("using_prepositions/{id}") { back -> UsingPrepositionScreen(navController, back.arguments?.getString("id") ?: "pro_acc") }
             }
         }
     }
