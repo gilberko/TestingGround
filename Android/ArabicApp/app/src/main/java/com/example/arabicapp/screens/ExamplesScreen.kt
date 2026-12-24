@@ -43,6 +43,13 @@ fun ExamplesScreen(navController: NavController) {
             horizontalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             Button(onClick = { navController.navigate("examples_comparisons") }, modifier = Modifier.weight(1f)) { Text("Comparisons") }
+            Button(onClick = { navController.navigate("examples_elaborate_verbs") }, modifier = Modifier.weight(1f)) { Text("More Elaborate Verb Examples") }
+        }
+        Row(
+            modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            Button(onClick = { navController.navigate("examples_sing_dual_pl") }, modifier = Modifier.weight(1f)) { Text("Singular, Dual and Plural") }
         }
     }
 }

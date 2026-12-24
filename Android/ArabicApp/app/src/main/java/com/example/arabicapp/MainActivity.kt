@@ -99,6 +99,10 @@ import com.example.arabicapp.screens.DirectionsExamplesScreen
 import com.example.arabicapp.screens.PrepositionsExamplesScreen
 import com.example.arabicapp.screens.ComparisonsExamplesScreen
 import com.example.arabicapp.screens.VerbTensesExamplesScreen
+import com.example.arabicapp.screens.ElaborateVerbsMenuScreen
+import com.example.arabicapp.screens.ElaborateVerbScreen
+import com.example.arabicapp.screens.elaborateVerbTitle
+import com.example.arabicapp.screens.SingularDualPluralScreen
 import com.example.arabicapp.screens.WorkOfficeScreen
 import com.example.arabicapp.screens.PsychologyScreen
 import com.example.arabicapp.screens.NeedMustAskHaveScreen
@@ -189,6 +193,22 @@ fun AppNavigation() {
         composable("examples_verb_tenses") {
             ScreenWithBackButton(title = "Examples — Verb Conjugation In Different Tenses", onBack = { navController.popBackStack() }) {
                 VerbTensesExamplesScreen()
+            }
+        }
+        composable("examples_elaborate_verbs") {
+            ScreenWithBackButton(title = "Examples — More Elaborate Verb Examples", onBack = { navController.popBackStack() }) {
+                ElaborateVerbsMenuScreen(navController)
+            }
+        }
+        composable("examples_elaborate_verb/{key}") { backStackEntry ->
+            val key = backStackEntry.arguments?.getString("key")
+            ScreenWithBackButton(title = "Examples — " + elaborateVerbTitle(key), onBack = { navController.popBackStack() }) {
+                ElaborateVerbScreen(key)
+            }
+        }
+        composable("examples_sing_dual_pl") {
+            ScreenWithBackButton(title = "Examples — Singular, Dual and Plural", onBack = { navController.popBackStack() }) {
+                SingularDualPluralScreen()
             }
         }
         composable("reading_examples") {

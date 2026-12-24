@@ -246,11 +246,15 @@ private fun boldOneExample(s: String): String {
 
 // Bolds the English headword of a dictionary line "English — عربي — arabizi …": the text before
 // the first " — " when it has no Arabic and no markup. Indented lines are left alone.
-internal fun boldEnglishHead(s: String): String {
+internal fun boldEnglishHead(s: String, stopAtParen: Boolean = false): String {
     if (s.startsWith(" ")) return s
+    if (stopAtParen && (s.startsWith("e.g.") || s.startsWith("**e.g."))) return s
     val idx = s.indexOf(" — ")
     if (idx <= 0) return s
     val head = s.substring(0, idx)
     if (ARABIC_CHAR.containsMatchIn(head) || head.contains("**") || head.contains("__")) return s
+    // stopAtParen: "turkey (the bird)" → bold only "turkey"; the note stays regular.
+    val paren = if (stopAtParen) head.indexOf(" (") else -1
+    if (paren > 0) return "**${head.substring(0, paren)}**" + s.substring(paren)
     return "**$head**" + s.substring(idx)
 }
