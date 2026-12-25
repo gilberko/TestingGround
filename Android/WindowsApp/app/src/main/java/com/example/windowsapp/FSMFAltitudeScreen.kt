@@ -52,7 +52,7 @@ fun FSMFAltitudeScreen(navController: NavController) {
 
         SectionHeader("WHAT IS ALTITUDE")
         Spacer(modifier = Modifier.height(8.dp))
-        BodyText("Altitude is a numeric string stored in the registry that determines a minifilter's position in the filter stack.\n\nHigher altitude = closer to the I/O Manager:\n• Pre-op callbacks: called first (highest altitude sees I/O earliest)\n• Post-op callbacks: called last (highest altitude processes results last, on the way back up)\n\nThe altitude is stored as a REG_SZ under:\nHKLM\\SYSTEM\\CurrentControlSet\\Services\\\n  <DriverName>\\Instances\\<InstanceName>\n    Altitude = \"328000\"")
+        BodyText("Altitude is a numeric string stored in the registry that determines a minifilter's position in the filter stack.\n\nHigher altitude = closer to the I/O Manager:\n• Pre-op callbacks: called first (highest altitude sees I/O earliest)\n• Post-op callbacks: called last (highest altitude processes results last, on the way back up)\n\nThe altitude is stored as a REG_SZ under:\nHKLM\\SYSTEM\\CurrentControlSet\\Services\\\n  <DriverName>\\Instances\\<InstanceName>\n    Altitude = \"328000\"\n\nFrom Windows 11 24H2 the INF should place these values under <DriverName>\\Parameters\\Instances.")
 
         Spacer(modifier = Modifier.height(16.dp))
 
@@ -61,19 +61,20 @@ fun FSMFAltitudeScreen(navController: NavController) {
         BodyText("Microsoft defines ranges by product category. A product must stay within its assigned range:")
         Spacer(modifier = Modifier.height(8.dp))
         CodeBlock(
-            "420000-429999  FSFilter Top\n" +
-            "400000-409999  FSFilter Activity Monitor\n" +
-            "360000-389999  FSFilter Undelete\n" +
-            "340000-349999  FSFilter Anti-Virus\n" +
-            "320000-329999  FSFilter Replication\n" +
-            "300000-309999  FSFilter Continuous Backup\n" +
-            "280000-289999  FSFilter Content Screener\n" +
-            "260000-269999  FSFilter Quota Management\n" +
-            "240000-249999  FSFilter System Recovery\n" +
-            "220000-229999  FSFilter Cluster File System\n" +
-            "200000-209999  FSFilter HSM\n" +
-            "180000-189999  FSFilter Imaging\n" +
-            "170000-174999  FSFilter Compression\n" +
+            "420000-429999  Filter\n" +
+            "400000-409999  FSFilter Top\n" +
+            "360000-389999  FSFilter Activity Monitor\n" +
+            "340000-349999  FSFilter Undelete\n" +
+            "320000-329999  FSFilter Anti-Virus\n" +
+            "300000-309999  FSFilter Replication\n" +
+            "280000-289999  FSFilter Continuous Backup\n" +
+            "260000-269999  FSFilter Content Screener\n" +
+            "240000-249999  FSFilter Quota Management\n" +
+            "220000-229999  FSFilter System Recovery\n" +
+            "200000-209999  FSFilter Cluster File System\n" +
+            "180000-189999  FSFilter HSM\n" +
+            "170000-175000  FSFilter Imaging\n" +
+            "160000-169999  FSFilter Compression\n" +
             "140000-149999  FSFilter Encryption\n" +
             "130000-139999  FSFilter Virtualization\n" +
             "120000-129999  FSFilter Physical Quota Mgmt\n" +
@@ -88,7 +89,7 @@ fun FSMFAltitudeScreen(navController: NavController) {
 
         SectionHeader("REGISTERING WITH MICROSOFT")
         Spacer(modifier = Modifier.height(8.dp))
-        BodyText("Companies must submit a request to Microsoft (via the Windows Hardware Dev Center) to receive an assigned altitude within the appropriate range for their product type.\n\nThis prevents altitude collisions between products from different vendors.\n\nDuring development: use any value within the appropriate range as a test altitude (e.g. 325000 for an anti-virus prototype). Do not use test altitudes in shipping products.")
+        BodyText("Companies must send a request to Microsoft (by e-mail to fsfcomm@microsoft.com, subject \"Filter altitude request\") to receive an assigned altitude within the appropriate range for their product type.\n\nThis prevents altitude collisions between products from different vendors.\n\nDuring development: use any value within the appropriate range as a test altitude (e.g. 325000 for an anti-virus prototype). Do not use test altitudes in shipping products.")
 
         Spacer(modifier = Modifier.height(16.dp))
 

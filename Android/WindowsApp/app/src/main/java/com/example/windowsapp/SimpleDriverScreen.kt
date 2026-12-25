@@ -98,7 +98,8 @@ fun SimpleDriverScreen(navController: NavController) {
             "where callback signatures are fixed by the OS.\n\n" +
             "DbgPrint(...)\n" +
             "Kernel-mode printf. Output is captured by DebugView or a kernel debugger. " +
-            "Not filtered by default — use DbgPrintEx with levels in production.\n\n" +
+            "Filtered out by default — in DebugView enable Verbose Kernel Output, or set the " +
+            "Debug Print Filter registry value. Use DbgPrintEx with levels in production.\n\n" +
             "NTSTATUS DriverEntry(PDRIVER_OBJECT, PUNICODE_STRING)\n" +
             "The mandatory driver entry point. Called when the driver loads (sc start). " +
             "Equivalent to main() but runs in ring 0.\n\n" +

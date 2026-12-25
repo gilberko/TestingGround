@@ -146,6 +146,13 @@ class MainActivity : ComponentActivity() {
                     composable("kernel_wdf_kmdf") { WdfKmdfScreen(navController) }
                     composable("user_wdf_umdf") { UmdfScreen(navController) }
                     composable("kernel_drivers_objects") { DriversAndObjectsScreen(navController) }
+                    composable("kernel_code_examples") { KernelCodeExamplesScreen(navController) }
+                    composable("kernel_ex_loader") { KernelExLoaderScreen(navController) }
+                    composable("kernel_ex_signing") { KernelExSigningScreen(navController) }
+                    composable("kernel_ex_wdm_device") { KernelExWdmDeviceScreen(navController) }
+                    composable("kernel_ex_minifilter") { KernelExMinifilterScreen(navController) }
+                    composable("kernel_ex_wfp") { KernelExWfpScreen(navController) }
+                    composable("kernel_ex_monitor") { KernelExMonitorScreen(navController) }
                 }
             }
         }

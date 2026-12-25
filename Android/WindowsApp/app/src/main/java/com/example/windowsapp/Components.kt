@@ -2,9 +2,11 @@ package com.example.windowsapp
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -53,6 +55,25 @@ fun CodeBlock(code: String) {
             .fillMaxWidth()
             .background(Color(0xFF0A0A0A))
             .border(1.dp, HackerGreenDim)
+            .padding(8.dp)
+    )
+}
+
+// Full source listings: lines are not wrapped, the block scrolls sideways
+@Composable
+fun SourceBlock(code: String) {
+    Text(
+        text = code,
+        color = Color(0xFFFFFFFF),
+        fontFamily = FontFamily.Monospace,
+        fontSize = 12.sp,
+        lineHeight = 18.sp,
+        softWrap = false,
+        modifier = Modifier
+            .fillMaxWidth()
+            .background(Color(0xFF0A0A0A))
+            .border(1.dp, HackerGreenDim)
+            .horizontalScroll(rememberScrollState())
             .padding(8.dp)
     )
 }

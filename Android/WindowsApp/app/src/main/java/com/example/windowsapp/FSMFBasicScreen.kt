@@ -52,7 +52,7 @@ fun FSMFBasicScreen(navController: NavController) {
 
         SectionHeader("INF FILE AND SERVICE REGISTRATION")
         Spacer(modifier = Modifier.height(8.dp))
-        BodyText("A minifilter is installed as a kernel-mode driver service. The INF file sets required registry values under:\n\nHKLM\\SYSTEM\\CurrentControlSet\\Services\\\n  MyFilter\\\n    Type = 2       (SERVICE_FILE_SYSTEM_DRIVER)\n    Start = 3      (SERVICE_DEMAND_START)\n    Instances\\\n      MyInstance\\\n        Altitude = \"328000\"\n        Flags    = 0\n\nFlags = 0 means the minifilter attaches automatically to matching volumes. Flags = 1 disables automatic attachment (manual only).")
+        BodyText("A minifilter is installed as a kernel-mode driver service. The INF file sets required registry values under:\n\nHKLM\\SYSTEM\\CurrentControlSet\\Services\\\n  MyFilter\\\n    Type = 2       (SERVICE_FILE_SYSTEM_DRIVER)\n    Start = 3      (SERVICE_DEMAND_START)\n    Instances\\\n      MyInstance\\\n        Altitude = \"328000\"\n        Flags    = 0\n\nFlags = 0 means the minifilter attaches automatically to matching volumes. Flags = 1 disables automatic attachment (manual only).\n\nFrom Windows 11 24H2 the INF should place the Instances key under Parameters (MyFilter\\Parameters\\Instances).")
 
         Spacer(modifier = Modifier.height(16.dp))
 

@@ -112,6 +112,8 @@ fun KernelProgrammingScreen(navController: NavController) {
         }
         Spacer(modifier = Modifier.height(8.dp))
         HackerButton("WORKING WITH DRIVERS AND OBJECTS", fontSize = 12.sp) { navController.navigate("kernel_drivers_objects") }
+        Spacer(modifier = Modifier.height(8.dp))
+        HackerButton("CODE EXAMPLES", fontSize = 12.sp) { navController.navigate("kernel_code_examples") }
 
         Spacer(modifier = Modifier.height(32.dp))
 
