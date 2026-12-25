@@ -34,48 +34,89 @@ private data class ExampleVerb(
 
 private const val G_TO_GU = "Regular, with a spelling change: g becomes gu before e (liguei, ligue) to keep the hard g sound."
 
-private val exampleVerbs = listOf(
-    ExampleVerb("ir", "to go", "Ir and ser share the same forms in the perfeito, mais-que-perfeito and the past and future conjunctive: fui, fora, fosse, for.", participleAgrees = false),
-    ExampleVerb("ser", "to be (permanent)", "Ser and ir share the same forms in the perfeito, mais-que-perfeito and the past and future conjunctive: fui, fora, fosse, for.", participleAgrees = false),
-    ExampleVerb("estar", "to be (temporary)", "In speech, estou, está and estava are usually shortened to 'tou, 'tá and 'tava.", participleAgrees = false),
-    ExampleVerb("ver", "to see", "Careful: the future conjunctive of ver is vir (quando eu vir = when I see)."),
-    ExampleVerb("vir", "to come", "Vimos = we come; viemos = we came. The gerund and the participle are both vindo."),
-    ExampleVerb("sair", "to go out / leave", participleAgrees = false),
-    ExampleVerb("andar", "to walk", "Andar a + infinitive = to have been doing something lately: ando a estudar português.", participleAgrees = false),
-    ExampleVerb("apanhar", "to pick up / catch", "Apanhar = pick up off the floor, or catch a bus. To go and fetch someone is ir buscar; to pick up the phone is atender."),
-    ExampleVerb("obter", "to get / obtain", "Obter is formal and follows ter. In everyday speech use arranjar (get hold of), conseguir (manage to get) or receber (receive)."),
-    ExampleVerb("enviar", "to send", "Mandar is the common informal alternative: manda-me uma mensagem."),
-    ExampleVerb("dar", "to give"),
-    ExampleVerb("receber", "to receive"),
-    ExampleVerb("perguntar", "to ask (a question)", "Perguntar = ask for information. To ask for something, use pedir."),
-    ExampleVerb("pedir", "to ask for / order", "Pedir = request something. To ask a question, use perguntar."),
-    ExampleVerb("responder", "to answer"),
-    ExampleVerb("comer", "to eat"),
-    ExampleVerb("dormir", "to sleep", participleAgrees = false),
-    ExampleVerb("sentar-se", "to sit down", "To be sitting is estar sentado / sentada."),
-    ExampleVerb("levantar-se", "to stand up / get up", "To be standing is estar de pé."),
-    ExampleVerb("trazer", "to bring"),
-    ExampleVerb("atirar", "to throw", "To throw away is deitar fora: deita isso fora."),
-    ExampleVerb("falar", "to speak"),
-    ExampleVerb("correr", "to run"),
-    ExampleVerb("beber", "to drink"),
-    ExampleVerb("perder", "to lose", "Irregular only in perco and the forms built on it (perca, percas...)."),
-    ExampleVerb("ganhar", "to win / earn", "The participle is ganho, used with both ter and ser."),
-    ExampleVerb("brincar", "to play / joke", "Regular, with a spelling change: c becomes qu before e (brinquei, brinque). For sports use jogar; for instruments use tocar.", participleAgrees = false),
-    ExampleVerb("começar", "to start", "Regular, with a spelling change: ç becomes c before e (comecei, comece)."),
-    ExampleVerb("parar", "to stop"),
-    ExampleVerb("trabalhar", "to work"),
-    ExampleVerb("acabar", "to finish", "Terminar is a synonym. Acabar de + infinitive = to have just done: acabei de comer."),
-    ExampleVerb("achar", "to think / find", "Achar gives an opinion: acho que sim (I think so)."),
-    ExampleVerb("pensar", "to think", "Pensar em = think about. For opinions, achar is more common."),
-    ExampleVerb("abrir", "to open", "Regular except for the participle: aberto."),
-    ExampleVerb("fechar", "to close"),
-    ExampleVerb("conduzir", "to drive", "Irregular only in ele conduz and tu conduz! (imperative), with no final -e. In Brazil: dirigir."),
-    ExampleVerb("aprender", "to learn"),
-    ExampleVerb("ensinar", "to teach"),
-    ExampleVerb("ligar", "to turn on / call", G_TO_GU),
-    ExampleVerb("desligar", "to turn off / hang up", G_TO_GU)
+private class VerbCategory(val title: String, val verbs: List<ExampleVerb>)
+
+private val verbCategories = listOf(
+    VerbCategory("Being & Becoming", listOf(
+        ExampleVerb("ser", "to be (permanent)", "Ser and ir share the same forms in the perfeito, mais-que-perfeito and the past and future conjunctive: fui, fora, fosse, for.", participleAgrees = false),
+        ExampleVerb("estar", "to be (temporary)", "In speech, estou, está and estava are usually shortened to 'tou, 'tá and 'tava.", participleAgrees = false),
+        ExampleVerb("ficar", "to stay / become", "Stay: fico em casa. Become: ficou triste. Be located: o banco fica ali. Spelling change: c becomes qu before e (fiquei, fique).", participleAgrees = false),
+        ExampleVerb("tornar-se", "to become", "For a lasting change: tornou-se médico. For moods and reactions use ficar: ficou zangado. Tornar a + infinitive = to do again.", participleAgrees = false),
+        ExampleVerb("comportar-se", "to behave", "Portar-se is just as common: porta-te bem! Well behaved is bem comportado / comportada.")
+    )),
+    VerbCategory("Movement", listOf(
+        ExampleVerb("ir", "to go", "Ir and ser share the same forms in the perfeito, mais-que-perfeito and the past and future conjunctive: fui, fora, fosse, for.", participleAgrees = false),
+        ExampleVerb("vir", "to come", "Vimos = we come; viemos = we came. The gerund and the participle are both vindo."),
+        ExampleVerb("sair", "to go out / leave", participleAgrees = false),
+        ExampleVerb("andar", "to walk", "Andar a + infinitive = to have been doing something lately: ando a estudar português.", participleAgrees = false),
+        ExampleVerb("correr", "to run"),
+        ExampleVerb("parar", "to stop"),
+        ExampleVerb("conduzir", "to drive", "Irregular only in ele conduz and tu conduz! (imperative), with no final -e. In Brazil: dirigir."),
+        ExampleVerb("sentar-se", "to sit down", "To be sitting is estar sentado / sentada."),
+        ExampleVerb("levantar-se", "to stand up / get up", "To be standing is estar de pé.")
+    )),
+    VerbCategory("Giving, Getting & Taking", listOf(
+        ExampleVerb("dar", "to give"),
+        ExampleVerb("receber", "to receive"),
+        ExampleVerb("enviar", "to send", "Mandar is the common informal alternative: manda-me uma mensagem."),
+        ExampleVerb("mandar", "to send / order", "The everyday word for send: manda-me uma mensagem. Also to give orders: quem manda aqui?"),
+        ExampleVerb("trazer", "to bring"),
+        ExampleVerb("levar", "to take (along)", "Levar = take something or someone away from here; trazer = bring here. Also for time: leva uma hora."),
+        ExampleVerb("tomar", "to take / have", "Tomar banho, tomar um medicamento, tomar o pequeno-almoço, tomar uma decisão."),
+        ExampleVerb("tirar", "to take off / out", "Tirar o casaco (take off your coat), tirar uma fotografia (take a photo)."),
+        ExampleVerb("apanhar", "to pick up / catch", "Apanhar = pick up off the floor, or catch a bus. To go and fetch someone is ir buscar; to pick up the phone is atender."),
+        ExampleVerb("atirar", "to throw", "To throw away is deitar fora: deita isso fora."),
+        ExampleVerb("obter", "to get / obtain", "Obter is formal and follows ter. In everyday speech use arranjar (get hold of), conseguir (manage to get) or receber (receive)."),
+        ExampleVerb("arranjar", "to get / fix", "Arranjar um emprego (get a job), arranjar o carro (fix the car), arranjar-se (get ready).")
+    )),
+    VerbCategory("Thinking & Learning", listOf(
+        ExampleVerb("saber", "to know (facts, skills)", "Facts: sei a resposta. Skills: sei nadar. In the perfeito, soube usually means found out. For people and places use conhecer."),
+        ExampleVerb("conhecer", "to know (people, places)", "Conheço a Ana; conheço Lisboa. In the perfeito, conheci usually means met. Spelling change: c becomes ç before o and a (conheço, conheça)."),
+        ExampleVerb("pensar", "to think", "Pensar em = think about. For opinions, achar is more common."),
+        ExampleVerb("achar", "to think / find", "Achar gives an opinion: acho que sim (I think so)."),
+        ExampleVerb("ver", "to see", "Careful: the future conjunctive of ver is vir (quando eu vir = when I see)."),
+        ExampleVerb("escolher", "to choose"),
+        ExampleVerb("decidir", "to decide", "Decidir + infinitive, with no preposition: decidi ficar. Decidir-se por = settle on."),
+        ExampleVerb("aprender", "to learn"),
+        ExampleVerb("ensinar", "to teach")
+    )),
+    VerbCategory("Speaking", listOf(
+        ExampleVerb("falar", "to speak"),
+        ExampleVerb("perguntar", "to ask (a question)", "Perguntar = ask for information. To ask for something, use pedir."),
+        ExampleVerb("pedir", "to ask for / order", "Pedir = request something. To ask a question, use perguntar."),
+        ExampleVerb("responder", "to answer")
+    )),
+    VerbCategory("Daily Life", listOf(
+        ExampleVerb("comer", "to eat"),
+        ExampleVerb("beber", "to drink"),
+        ExampleVerb("dormir", "to sleep", participleAgrees = false),
+        ExampleVerb("abrir", "to open", "Regular except for the participle: aberto."),
+        ExampleVerb("fechar", "to close"),
+        ExampleVerb("ligar", "to turn on / call", G_TO_GU),
+        ExampleVerb("desligar", "to turn off / hang up", G_TO_GU)
+    )),
+    VerbCategory("Doing & Arranging", listOf(
+        ExampleVerb("fazer", "to do / make", "Also for elapsed time and weather: faz dois anos, faz frio. Farei and faria drop the -ze-."),
+        ExampleVerb("trabalhar", "to work"),
+        ExampleVerb("começar", "to start", "Regular, with a spelling change: ç becomes c before e (comecei, comece)."),
+        ExampleVerb("acabar", "to finish", "Terminar is a synonym. Acabar de + infinitive = to have just done: acabei de comer."),
+        ExampleVerb("organizar", "to organise / arrange", "Arrange an event or put things in order: organizar uma festa."),
+        ExampleVerb("arrumar", "to tidy / put away", "Arrumar o quarto (tidy the bedroom)."),
+        ExampleVerb("marcar", "to book / schedule", "Arrange an appointment: marcar uma consulta. Also to score: marcar um golo. Spelling change: c becomes qu before e (marquei, marque)."),
+        ExampleVerb("combinar", "to arrange (with someone)", "Agree on a plan: combinámos às oito. Está combinado! = It's a deal!")
+    )),
+    VerbCategory("Winning & Playing", listOf(
+        ExampleVerb("ganhar", "to win / earn", "The participle is ganho, used with both ter and ser."),
+        ExampleVerb("vencer", "to defeat / win", "More formal than ganhar, and it can take the opponent as object: vencemos o Porto. Spelling change: c becomes ç before o and a (venço, vença)."),
+        ExampleVerb("perder", "to lose", "Irregular only in perco and the forms built on it (perca, percas...)."),
+        ExampleVerb("brincar", "to play / joke", "Regular, with a spelling change: c becomes qu before e (brinquei, brinque). For sports use jogar; for instruments use tocar.", participleAgrees = false)
+    ))
 )
+
+private val exampleVerbs = verbCategories.flatMap { it.verbs }
+
+/** "ele está a saber" and the like are not natural models, so these get a neutral example instead. */
+private val noProgressiveExample = setOf("estar", "ir", "saber")
 
 private data class TenseSection(val title: String, val note: String, val tense: Tense)
 
@@ -122,8 +163,9 @@ private fun exampleForms(entry: ExampleVerb, verb: Verb, tense: Tense): Map<Subj
             // Pronoun inside the verb: sentar-me-ei
             Tense.INDICATIVO_FUTURO, Tense.INDICATIVO_CONDICIONAL ->
                 "${verb.infinitive}-$pronoun-${form.removePrefix(verb.infinitive)}"
-            // que, se, quando pull the pronoun in front
-            Tense.CONJUNTIVO_PRESENTE, Tense.CONJUNTIVO_PRETERITO_IMPERFEITO, Tense.CONJUNTIVO_FUTURO ->
+            // que, se, quando and most prepositions pull the pronoun in front
+            Tense.CONJUNTIVO_PRESENTE, Tense.CONJUNTIVO_PRETERITO_IMPERFEITO, Tense.CONJUNTIVO_FUTURO,
+            Tense.INFINITIVO_PESSOAL ->
                 "$pronoun $form"
             // so does não
             Tense.IMPERATIVO_NEGATIVO -> "não $pronoun ${form.removePrefix("não ")}"
@@ -149,13 +191,20 @@ private fun rememberVerbs(): List<Verb>? {
 @Composable
 fun VerbConjugationByVerbScreen(onBack: () -> Unit, onVerb: (String) -> Unit) {
     val verbs = rememberVerbs()
-    DictScreenScaffold(title = "Verb Conjugation by Verb", onBack = onBack) {
-        if (verbs == null) {
-            item { CircularProgressIndicator() }
-        } else {
-            item {
+    val title = "Verb Conjugation by Verb"
+    // The tabbed page is only composed once loaded, so its scroll position survives coming back from a verb
+    if (verbs == null) {
+        DictScreenScaffold(title = title, onBack = onBack) { item { CircularProgressIndicator() } }
+        return
+    }
+    TabbedDictScaffold(
+        title = title,
+        onBack = onBack,
+        tabs = verbCategories.map { category ->
+            DictTab(category.title) {
+                Text(category.title, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
                 BlackButtonGrid(
-                    exampleVerbs.map { entry ->
+                    category.verbs.map { entry ->
                         val irregular = verbs.first { it.infinitive == entry.base }.isIrregular
                         val type = if (irregular) "irregular" else "regular"
                         "${entry.infinitive}\n${entry.en}\n($type)" to { onVerb(entry.infinitive) }
@@ -163,7 +212,7 @@ fun VerbConjugationByVerbScreen(onBack: () -> Unit, onVerb: (String) -> Unit) {
                 )
             }
         }
-    }
+    )
 }
 
 @Composable
@@ -182,7 +231,7 @@ fun VerbConjugationDetailScreen(infinitive: String, onBack: () -> Unit) {
             DictCardShell(if (verb.isIrregular) "Irregular Verb" else "Regular Verb") {
                 if (entry.note.isNotEmpty()) LessonText(entry.note)
                 if (entry.reflexive) {
-                    LessonText("Reflexive: the pronoun (me, te, se, nos, vos, se) follows the verb with a hyphen. It moves in front after não, que, se and quando, and goes inside the verb in the future and conditional.")
+                    LessonText("Reflexive: the pronoun (me, te, se, nos, vos, se) follows the verb with a hyphen. It moves in front after não, que, se, quando and most prepositions, and goes inside the verb in the future and conditional.")
                 }
                 LessonText("Você and vocês take the ele / eles forms. Vós is rarely used today outside the north of Portugal and religious or formal texts; use vocês.")
             }
@@ -201,6 +250,7 @@ fun VerbConjugationDetailScreen(infinitive: String, onBack: () -> Unit) {
         }
         futureSections.forEach { section -> item { TenseCard(section, entry, verb) } }
         conjunctiveSections.forEach { section -> item { TenseCard(section, entry, verb) } }
+        item { PersonalInfinitiveCard(entry, verb) }
         item {
             DictCardShell("Imperative", headerNote = "Imperativo — commands. There is no eu form.") {
                 PairRows(
@@ -219,6 +269,25 @@ private fun TenseCard(section: TenseSection, entry: ExampleVerb, verb: Verb) {
     DictCardShell(section.title, headerNote = section.note) {
         exampleForms(entry, verb, section.tense).forEach { (subject, form) ->
             FormRow(subject.displayLabel, form)
+        }
+    }
+}
+
+@Composable
+private fun PersonalInfinitiveCard(entry: ExampleVerb, verb: Verb) {
+    val forms = exampleForms(entry, verb, Tense.INFINITIVO_PESSOAL)
+    val sameAsFuture = forms == exampleForms(entry, verb, Tense.CONJUNTIVO_FUTURO)
+    DictCardShell(
+        "Personal Infinitive",
+        headerNote = "Infinitivo Pessoal — after para, sem, antes de, depois de, até, ao: for me to do, for you to do..."
+    ) {
+        forms.forEach { (subject, form) -> FormRow(subject.displayLabel, form) }
+        LessonText(
+            if (sameAsFuture) "For this verb the forms look the same as the conjunctive future. The word before tells you which it is: para, sem, antes de = personal infinitive; se, quando = conjunctive future."
+            else "Not the same as the conjunctive future of this verb: compare para tu ${forms[Subject.TU]} with quando tu ${exampleForms(entry, verb, Tense.CONJUNTIVO_FUTURO)[Subject.TU]}."
+        )
+        if (entry.reflexive) {
+            LessonText("The pronoun goes in front after most prepositions (para nos ${verb.conjugations.infinitivoPessoal?.nos}), but follows the verb after ao: ao ${enclitic(verb.conjugations.infinitivoPessoal?.nos.orEmpty(), Subject.NOS)}.")
         }
     }
 }
@@ -280,8 +349,7 @@ private fun GerundCard(entry: ExampleVerb, gerund: String) {
         if (entry.reflexive) {
             LessonText("Only the pronoun changes: $gerund-me, $gerund-te, $gerund-se, $gerund-nos, $gerund-vos.")
         }
-        // estar a estar / estar a ir are not natural models, so those two get no example
-        if (entry.base != "estar" && entry.base != "ir") {
+        if (entry.base !in noProgressiveExample) {
             LessonText("For an action in progress, European Portuguese normally uses estar a + infinitive: ele está a ${entry.infinitive}. The gerund (está $shown) is Brazilian and also heard in the south of Portugal.")
         } else {
             LessonText("For an action in progress, European Portuguese normally uses estar a + infinitive: ele está a falar, rather than the Brazilian está falando.")

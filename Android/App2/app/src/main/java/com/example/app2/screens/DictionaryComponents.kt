@@ -1,5 +1,6 @@
 package com.example.app2.screens
 
+import androidx.compose.foundation.interaction.collectIsDraggedAsState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -9,6 +10,8 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListScope
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.ElevatedCard
@@ -17,14 +20,25 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.PrimaryScrollableTabRow
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Tab
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.derivedStateOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.launch
 
 /**
  * Shared Simple Dictionary look (the Clothes / Sports design):
@@ -72,6 +86,71 @@ fun DictScreenScaffold(
             verticalArrangement = Arrangement.spacedBy(12.dp),
             content = content
         )
+    }
+}
+
+/** One tab of [TabbedDictScaffold]; [content] is laid out as a single spaced section. */
+class DictTab(val label: String, val content: @Composable () -> Unit)
+
+/** One long scrolling page with a pinned tab row: tapping a tab jumps to its section, scrolling updates the tab. */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun TabbedDictScaffold(title: String, onBack: () -> Unit, tabs: List<DictTab>) {
+    val listState = rememberLazyListState()
+    val scope = rememberCoroutineScope()
+    val dragged by listState.interactionSource.collectIsDraggedAsState()
+    // A short section near the end cannot reach the top, so a tapped tab stays selected until the next drag
+    var tapped by rememberSaveable { mutableStateOf<Int?>(null) }
+    LaunchedEffect(dragged) { if (dragged) tapped = null }
+    val scrolledTo by remember(tabs.size) {
+        derivedStateOf {
+            val atEnd = listState.canScrollBackward && !listState.canScrollForward
+            if (atEnd) tabs.lastIndex else listState.firstVisibleItemIndex
+        }
+    }
+    val selected = tapped ?: scrolledTo
+
+    Scaffold(
+        topBar = {
+            Column {
+                TopAppBar(
+                    title = { Text(title) },
+                    navigationIcon = {
+                        IconButton(onClick = onBack) {
+                            Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back")
+                        }
+                    }
+                )
+                PrimaryScrollableTabRow(selectedTabIndex = selected, edgePadding = 8.dp) {
+                    tabs.forEachIndexed { index, tab ->
+                        Tab(
+                            selected = index == selected,
+                            onClick = {
+                                tapped = index
+                                scope.launch { listState.animateScrollToItem(index) }
+                            },
+                            text = { Text(tab.label) }
+                        )
+                    }
+                }
+            }
+        }
+    ) { innerPadding ->
+        LazyColumn(
+            state = listState,
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(innerPadding),
+            contentPadding = PaddingValues(16.dp),
+            verticalArrangement = Arrangement.spacedBy(24.dp)
+        ) {
+            itemsIndexed(tabs) { _, tab ->
+                Column(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalArrangement = Arrangement.spacedBy(12.dp)
+                ) { tab.content() }
+            }
+        }
     }
 }
 

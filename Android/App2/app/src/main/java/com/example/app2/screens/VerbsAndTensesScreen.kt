@@ -41,6 +41,7 @@ import com.example.app2.R
 @Composable
 fun VerbsAndTensesScreen(
     onBack: () -> Unit,
+    onTenseOverview: () -> Unit,
     onConjugationBasic: () -> Unit,
     onConjugationAdvanced: () -> Unit,
     onReflexiveVerbs: () -> Unit,
@@ -102,6 +103,9 @@ fun VerbsAndTensesScreen(
                 verticalArrangement = Arrangement.Top
             ) {
                 Spacer(modifier = Modifier.height(20.dp))
+                // On its own row, so the 9 buttons below keep their layout
+                VerbsTensesButtonGrid(listOf("Overview - When To Use Each Tense" to onTenseOverview))
+                Spacer(modifier = Modifier.height(8.dp))
                 VerbsTensesButtonGrid(buttons)
             }
         }

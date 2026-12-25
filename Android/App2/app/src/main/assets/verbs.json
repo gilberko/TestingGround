@@ -25781,5 +25781,611 @@
         "eles": "repitam"
       }
     }
+  },
+  {
+    "infinitive": "comportar",
+    "english": "to hold / accommodate",
+    "conjugationType": "ar_regular",
+    "conjugations": {
+      "indicativoPresente": {
+        "eu": "comporto",
+        "tu": "comportas",
+        "ele": "comporta",
+        "nos": "comportamos",
+        "vos": "comportais",
+        "eles": "comportam"
+      },
+      "indicativoPreteritoPerfeito": {
+        "eu": "comportei",
+        "tu": "comportaste",
+        "ele": "comportou",
+        "nos": "comportámos",
+        "vos": "comportastes",
+        "eles": "comportaram"
+      },
+      "indicativoPreteritoImperfeito": {
+        "eu": "comportava",
+        "tu": "comportavas",
+        "ele": "comportava",
+        "nos": "comportávamos",
+        "vos": "comportáveis",
+        "eles": "comportavam"
+      },
+      "indicativoPreteritoMaisQuePerfeito": {
+        "eu": "comportara",
+        "tu": "comportaras",
+        "ele": "comportara",
+        "nos": "comportáramos",
+        "vos": "comportáreis",
+        "eles": "comportaram"
+      },
+      "indicativoFuturo": {
+        "eu": "comportarei",
+        "tu": "comportarás",
+        "ele": "comportará",
+        "nos": "comportaremos",
+        "vos": "comportareis",
+        "eles": "comportarão"
+      },
+      "indicativoCondicional": {
+        "eu": "comportaria",
+        "tu": "comportarias",
+        "ele": "comportaria",
+        "nos": "comportaríamos",
+        "vos": "comportaríeis",
+        "eles": "comportariam"
+      },
+      "conjuntivoPresente": {
+        "eu": "comporte",
+        "tu": "comportes",
+        "ele": "comporte",
+        "nos": "comportemos",
+        "vos": "comporteis",
+        "eles": "comportem"
+      },
+      "conjuntivoPreteritoImperfeito": {
+        "eu": "comportasse",
+        "tu": "comportasses",
+        "ele": "comportasse",
+        "nos": "comportássemos",
+        "vos": "comportásseis",
+        "eles": "comportassem"
+      },
+      "conjuntivoFuturo": {
+        "eu": "comportar",
+        "tu": "comportares",
+        "ele": "comportar",
+        "nos": "comportarmos",
+        "vos": "comportardes",
+        "eles": "comportarem"
+      },
+      "infinitivoPessoal": {
+        "eu": "comportar",
+        "tu": "comportares",
+        "ele": "comportar",
+        "nos": "comportarmos",
+        "vos": "comportardes",
+        "eles": "comportarem"
+      },
+      "imperativoAfirmativo": {
+        "tu": "comporta",
+        "ele": "comporte",
+        "nos": "comportemos",
+        "vos": "comportai",
+        "eles": "comportem"
+      },
+      "imperativoNegativo": {
+        "tu": "comportes",
+        "ele": "comporte",
+        "nos": "comportemos",
+        "vos": "comporteis",
+        "eles": "comportem"
+      }
+    }
+  },
+  {
+    "infinitive": "tornar",
+    "english": "to make / render",
+    "conjugationType": "ar_regular",
+    "conjugations": {
+      "indicativoPresente": {
+        "eu": "torno",
+        "tu": "tornas",
+        "ele": "torna",
+        "nos": "tornamos",
+        "vos": "tornais",
+        "eles": "tornam"
+      },
+      "indicativoPreteritoPerfeito": {
+        "eu": "tornei",
+        "tu": "tornaste",
+        "ele": "tornou",
+        "nos": "tornámos",
+        "vos": "tornastes",
+        "eles": "tornaram"
+      },
+      "indicativoPreteritoImperfeito": {
+        "eu": "tornava",
+        "tu": "tornavas",
+        "ele": "tornava",
+        "nos": "tornávamos",
+        "vos": "tornáveis",
+        "eles": "tornavam"
+      },
+      "indicativoPreteritoMaisQuePerfeito": {
+        "eu": "tornara",
+        "tu": "tornaras",
+        "ele": "tornara",
+        "nos": "tornáramos",
+        "vos": "tornáreis",
+        "eles": "tornaram"
+      },
+      "indicativoFuturo": {
+        "eu": "tornarei",
+        "tu": "tornarás",
+        "ele": "tornará",
+        "nos": "tornaremos",
+        "vos": "tornareis",
+        "eles": "tornarão"
+      },
+      "indicativoCondicional": {
+        "eu": "tornaria",
+        "tu": "tornarias",
+        "ele": "tornaria",
+        "nos": "tornaríamos",
+        "vos": "tornaríeis",
+        "eles": "tornariam"
+      },
+      "conjuntivoPresente": {
+        "eu": "torne",
+        "tu": "tornes",
+        "ele": "torne",
+        "nos": "tornemos",
+        "vos": "torneis",
+        "eles": "tornem"
+      },
+      "conjuntivoPreteritoImperfeito": {
+        "eu": "tornasse",
+        "tu": "tornasses",
+        "ele": "tornasse",
+        "nos": "tornássemos",
+        "vos": "tornásseis",
+        "eles": "tornassem"
+      },
+      "conjuntivoFuturo": {
+        "eu": "tornar",
+        "tu": "tornares",
+        "ele": "tornar",
+        "nos": "tornarmos",
+        "vos": "tornardes",
+        "eles": "tornarem"
+      },
+      "infinitivoPessoal": {
+        "eu": "tornar",
+        "tu": "tornares",
+        "ele": "tornar",
+        "nos": "tornarmos",
+        "vos": "tornardes",
+        "eles": "tornarem"
+      },
+      "imperativoAfirmativo": {
+        "tu": "torna",
+        "ele": "torne",
+        "nos": "tornemos",
+        "vos": "tornai",
+        "eles": "tornem"
+      },
+      "imperativoNegativo": {
+        "tu": "tornes",
+        "ele": "torne",
+        "nos": "tornemos",
+        "vos": "torneis",
+        "eles": "tornem"
+      }
+    }
+  },
+  {
+    "infinitive": "arranjar",
+    "english": "to get / fix",
+    "conjugationType": "ar_regular",
+    "conjugations": {
+      "indicativoPresente": {
+        "eu": "arranjo",
+        "tu": "arranjas",
+        "ele": "arranja",
+        "nos": "arranjamos",
+        "vos": "arranjais",
+        "eles": "arranjam"
+      },
+      "indicativoPreteritoPerfeito": {
+        "eu": "arranjei",
+        "tu": "arranjaste",
+        "ele": "arranjou",
+        "nos": "arranjámos",
+        "vos": "arranjastes",
+        "eles": "arranjaram"
+      },
+      "indicativoPreteritoImperfeito": {
+        "eu": "arranjava",
+        "tu": "arranjavas",
+        "ele": "arranjava",
+        "nos": "arranjávamos",
+        "vos": "arranjáveis",
+        "eles": "arranjavam"
+      },
+      "indicativoPreteritoMaisQuePerfeito": {
+        "eu": "arranjara",
+        "tu": "arranjaras",
+        "ele": "arranjara",
+        "nos": "arranjáramos",
+        "vos": "arranjáreis",
+        "eles": "arranjaram"
+      },
+      "indicativoFuturo": {
+        "eu": "arranjarei",
+        "tu": "arranjarás",
+        "ele": "arranjará",
+        "nos": "arranjaremos",
+        "vos": "arranjareis",
+        "eles": "arranjarão"
+      },
+      "indicativoCondicional": {
+        "eu": "arranjaria",
+        "tu": "arranjarias",
+        "ele": "arranjaria",
+        "nos": "arranjaríamos",
+        "vos": "arranjaríeis",
+        "eles": "arranjariam"
+      },
+      "conjuntivoPresente": {
+        "eu": "arranje",
+        "tu": "arranjes",
+        "ele": "arranje",
+        "nos": "arranjemos",
+        "vos": "arranjeis",
+        "eles": "arranjem"
+      },
+      "conjuntivoPreteritoImperfeito": {
+        "eu": "arranjasse",
+        "tu": "arranjasses",
+        "ele": "arranjasse",
+        "nos": "arranjássemos",
+        "vos": "arranjásseis",
+        "eles": "arranjassem"
+      },
+      "conjuntivoFuturo": {
+        "eu": "arranjar",
+        "tu": "arranjares",
+        "ele": "arranjar",
+        "nos": "arranjarmos",
+        "vos": "arranjardes",
+        "eles": "arranjarem"
+      },
+      "infinitivoPessoal": {
+        "eu": "arranjar",
+        "tu": "arranjares",
+        "ele": "arranjar",
+        "nos": "arranjarmos",
+        "vos": "arranjardes",
+        "eles": "arranjarem"
+      },
+      "imperativoAfirmativo": {
+        "tu": "arranja",
+        "ele": "arranje",
+        "nos": "arranjemos",
+        "vos": "arranjai",
+        "eles": "arranjem"
+      },
+      "imperativoNegativo": {
+        "tu": "arranjes",
+        "ele": "arranje",
+        "nos": "arranjemos",
+        "vos": "arranjeis",
+        "eles": "arranjem"
+      }
+    }
+  },
+  {
+    "infinitive": "vencer",
+    "english": "to defeat / win",
+    "conjugationType": "er_cer",
+    "conjugations": {
+      "indicativoPresente": {
+        "eu": "venço",
+        "tu": "vences",
+        "ele": "vence",
+        "nos": "vencemos",
+        "vos": "venceis",
+        "eles": "vencem"
+      },
+      "indicativoPreteritoPerfeito": {
+        "eu": "venci",
+        "tu": "venceste",
+        "ele": "venceu",
+        "nos": "vencemos",
+        "vos": "vencestes",
+        "eles": "venceram"
+      },
+      "indicativoPreteritoImperfeito": {
+        "eu": "vencia",
+        "tu": "vencias",
+        "ele": "vencia",
+        "nos": "vencíamos",
+        "vos": "vencíeis",
+        "eles": "venciam"
+      },
+      "indicativoPreteritoMaisQuePerfeito": {
+        "eu": "vencera",
+        "tu": "venceras",
+        "ele": "vencera",
+        "nos": "vencêramos",
+        "vos": "vencêreis",
+        "eles": "venceram"
+      },
+      "indicativoFuturo": {
+        "eu": "vencerei",
+        "tu": "vencerás",
+        "ele": "vencerá",
+        "nos": "venceremos",
+        "vos": "vencereis",
+        "eles": "vencerão"
+      },
+      "indicativoCondicional": {
+        "eu": "venceria",
+        "tu": "vencerias",
+        "ele": "venceria",
+        "nos": "venceríamos",
+        "vos": "venceríeis",
+        "eles": "venceriam"
+      },
+      "conjuntivoPresente": {
+        "eu": "vença",
+        "tu": "venças",
+        "ele": "vença",
+        "nos": "vençamos",
+        "vos": "vençais",
+        "eles": "vençam"
+      },
+      "conjuntivoPreteritoImperfeito": {
+        "eu": "vencesse",
+        "tu": "vencesses",
+        "ele": "vencesse",
+        "nos": "vencêssemos",
+        "vos": "vencêsseis",
+        "eles": "vencessem"
+      },
+      "conjuntivoFuturo": {
+        "eu": "vencer",
+        "tu": "venceres",
+        "ele": "vencer",
+        "nos": "vencermos",
+        "vos": "vencerdes",
+        "eles": "vencerem"
+      },
+      "infinitivoPessoal": {
+        "eu": "vencer",
+        "tu": "venceres",
+        "ele": "vencer",
+        "nos": "vencermos",
+        "vos": "vencerdes",
+        "eles": "vencerem"
+      },
+      "imperativoAfirmativo": {
+        "tu": "vence",
+        "ele": "vença",
+        "nos": "vençamos",
+        "vos": "vencei",
+        "eles": "vençam"
+      },
+      "imperativoNegativo": {
+        "tu": "venças",
+        "ele": "vença",
+        "nos": "vençamos",
+        "vos": "vençais",
+        "eles": "vençam"
+      }
+    }
+  },
+  {
+    "infinitive": "escolher",
+    "english": "to choose",
+    "conjugationType": "er_regular",
+    "conjugations": {
+      "indicativoPresente": {
+        "eu": "escolho",
+        "tu": "escolhes",
+        "ele": "escolhe",
+        "nos": "escolhemos",
+        "vos": "escolheis",
+        "eles": "escolhem"
+      },
+      "indicativoPreteritoPerfeito": {
+        "eu": "escolhi",
+        "tu": "escolheste",
+        "ele": "escolheu",
+        "nos": "escolhemos",
+        "vos": "escolhestes",
+        "eles": "escolheram"
+      },
+      "indicativoPreteritoImperfeito": {
+        "eu": "escolhia",
+        "tu": "escolhias",
+        "ele": "escolhia",
+        "nos": "escolhíamos",
+        "vos": "escolhíeis",
+        "eles": "escolhiam"
+      },
+      "indicativoPreteritoMaisQuePerfeito": {
+        "eu": "escolhera",
+        "tu": "escolheras",
+        "ele": "escolhera",
+        "nos": "escolhêramos",
+        "vos": "escolhêreis",
+        "eles": "escolheram"
+      },
+      "indicativoFuturo": {
+        "eu": "escolherei",
+        "tu": "escolherás",
+        "ele": "escolherá",
+        "nos": "escolheremos",
+        "vos": "escolhereis",
+        "eles": "escolherão"
+      },
+      "indicativoCondicional": {
+        "eu": "escolheria",
+        "tu": "escolherias",
+        "ele": "escolheria",
+        "nos": "escolheríamos",
+        "vos": "escolheríeis",
+        "eles": "escolheriam"
+      },
+      "conjuntivoPresente": {
+        "eu": "escolha",
+        "tu": "escolhas",
+        "ele": "escolha",
+        "nos": "escolhamos",
+        "vos": "escolhais",
+        "eles": "escolham"
+      },
+      "conjuntivoPreteritoImperfeito": {
+        "eu": "escolhesse",
+        "tu": "escolhesses",
+        "ele": "escolhesse",
+        "nos": "escolhêssemos",
+        "vos": "escolhêsseis",
+        "eles": "escolhessem"
+      },
+      "conjuntivoFuturo": {
+        "eu": "escolher",
+        "tu": "escolheres",
+        "ele": "escolher",
+        "nos": "escolhermos",
+        "vos": "escolherdes",
+        "eles": "escolherem"
+      },
+      "infinitivoPessoal": {
+        "eu": "escolher",
+        "tu": "escolheres",
+        "ele": "escolher",
+        "nos": "escolhermos",
+        "vos": "escolherdes",
+        "eles": "escolherem"
+      },
+      "imperativoAfirmativo": {
+        "tu": "escolhe",
+        "ele": "escolha",
+        "nos": "escolhamos",
+        "vos": "escolhei",
+        "eles": "escolham"
+      },
+      "imperativoNegativo": {
+        "tu": "escolhas",
+        "ele": "escolha",
+        "nos": "escolhamos",
+        "vos": "escolhais",
+        "eles": "escolham"
+      }
+    }
+  },
+  {
+    "infinitive": "decidir",
+    "english": "to decide",
+    "conjugationType": "ir_regular",
+    "conjugations": {
+      "indicativoPresente": {
+        "eu": "decido",
+        "tu": "decides",
+        "ele": "decide",
+        "nos": "decidimos",
+        "vos": "decidis",
+        "eles": "decidem"
+      },
+      "indicativoPreteritoPerfeito": {
+        "eu": "decidi",
+        "tu": "decidiste",
+        "ele": "decidiu",
+        "nos": "decidimos",
+        "vos": "decidistes",
+        "eles": "decidiram"
+      },
+      "indicativoPreteritoImperfeito": {
+        "eu": "decidia",
+        "tu": "decidias",
+        "ele": "decidia",
+        "nos": "decidíamos",
+        "vos": "decidíeis",
+        "eles": "decidiam"
+      },
+      "indicativoPreteritoMaisQuePerfeito": {
+        "eu": "decidira",
+        "tu": "decidiras",
+        "ele": "decidira",
+        "nos": "decidíramos",
+        "vos": "decidíreis",
+        "eles": "decidiram"
+      },
+      "indicativoFuturo": {
+        "eu": "decidirei",
+        "tu": "decidirás",
+        "ele": "decidirá",
+        "nos": "decidiremos",
+        "vos": "decidireis",
+        "eles": "decidirão"
+      },
+      "indicativoCondicional": {
+        "eu": "decidiria",
+        "tu": "decidirias",
+        "ele": "decidiria",
+        "nos": "decidiríamos",
+        "vos": "decidiríeis",
+        "eles": "decidiriam"
+      },
+      "conjuntivoPresente": {
+        "eu": "decida",
+        "tu": "decidas",
+        "ele": "decida",
+        "nos": "decidamos",
+        "vos": "decidais",
+        "eles": "decidam"
+      },
+      "conjuntivoPreteritoImperfeito": {
+        "eu": "decidisse",
+        "tu": "decidisses",
+        "ele": "decidisse",
+        "nos": "decidíssemos",
+        "vos": "decidísseis",
+        "eles": "decidissem"
+      },
+      "conjuntivoFuturo": {
+        "eu": "decidir",
+        "tu": "decidires",
+        "ele": "decidir",
+        "nos": "decidirmos",
+        "vos": "decidirdes",
+        "eles": "decidirem"
+      },
+      "infinitivoPessoal": {
+        "eu": "decidir",
+        "tu": "decidires",
+        "ele": "decidir",
+        "nos": "decidirmos",
+        "vos": "decidirdes",
+        "eles": "decidirem"
+      },
+      "imperativoAfirmativo": {
+        "tu": "decide",
+        "ele": "decida",
+        "nos": "decidamos",
+        "vos": "decidi",
+        "eles": "decidam"
+      },
+      "imperativoNegativo": {
+        "tu": "decidas",
+        "ele": "decida",
+        "nos": "decidamos",
+        "vos": "decidais",
+        "eles": "decidam"
+      }
+    }
   }
 ]

@@ -41,10 +41,10 @@ private val moreTenseTopics = listOf(
             "Formed with: ter (presente do indicativo) + past participle",
             "Actions or states that started in the past and continue, or repeat, up to the present",
             "NOT used for a single completed action — that's Pretérito Perfeito Simples",
-            "Common with time markers like \"últimamente\", \"este ano\", \"sempre\""
+            "Common with time markers like \"ultimamente\", \"este ano\", \"sempre\""
         ),
         examples = listOf(
-            "Tenho estudado muito últimamente." to "I have been studying a lot lately.",
+            "Tenho estudado muito ultimamente." to "I have been studying a lot lately.",
             "O que é que tens feito?" to "What have you been up to?",
             "Tem sido difícil encontrar trabalho." to "It has been difficult to find work.",
             "Temos viajado bastante este ano." to "We have traveled quite a bit this year."

@@ -35,6 +35,7 @@ import com.example.app2.screens.ReflexiveVerbsScreen
 import com.example.app2.screens.MorePrepositionsScreen
 import com.example.app2.screens.CliticPronounsScreen
 import com.example.app2.screens.IrregularVerbsScreen
+import com.example.app2.screens.TenseOverviewScreen
 import com.example.app2.screens.TensesScreen
 import com.example.app2.screens.ComparisonsScreen
 import com.example.app2.screens.QuestionsScreen
@@ -163,6 +164,7 @@ sealed class Screen(val route: String) {
     object TutorialAdjectivesAdverbs : Screen("tutorial_adjectives_adverbs")
     object TutorialMoreTenses : Screen("tutorial_more_tenses")
     object TutorialVerbsAndTenses : Screen("tutorial_verbs_and_tenses")
+    object TutorialTenseOverview : Screen("tutorial_tense_overview")
     object TutorialParaPorA : Screen("tutorial_para_por_a")
     object TutorialPossessives : Screen("tutorial_possessives")
     object TutorialRulesOfContractions : Screen("tutorial_rules_of_contractions")
@@ -268,6 +270,7 @@ fun AppNavGraph(navController: NavHostController) {
         composable(Screen.TutorialVerbsAndTenses.route) {
             VerbsAndTensesScreen(
                 onBack = { navController.popBackStack() },
+                onTenseOverview = { navController.navigate(Screen.TutorialTenseOverview.route) },
                 onConjugationBasic = { navController.navigate(Screen.ConjugationBasic.route) },
                 onConjugationAdvanced = { navController.navigate(Screen.ConjugationAdvanced.route) },
                 onReflexiveVerbs = { navController.navigate(Screen.TutorialReflexiveVerbs.route) },
@@ -278,6 +281,9 @@ fun AppNavGraph(navController: NavHostController) {
                 onClarifications = { navController.navigate(Screen.TutorialClarifications.route) },
                 onAuthorsThoughts = { navController.navigate(Screen.TutorialAuthorsThoughts.route) }
             )
+        }
+        composable(Screen.TutorialTenseOverview.route) {
+            TenseOverviewScreen(onBack = { navController.popBackStack() })
         }
         composable(Screen.TutorialAdjectivesAdverbs.route) {
             AdjectivesAdverbsScreen(onBack = { navController.popBackStack() })

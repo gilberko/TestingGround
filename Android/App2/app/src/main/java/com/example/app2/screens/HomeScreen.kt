@@ -34,7 +34,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.example.app2.R
 
-private const val APP_VERSION = "1.13"
+private const val APP_VERSION = "1.14"
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
