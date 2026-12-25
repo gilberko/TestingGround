@@ -34,7 +34,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.example.app2.R
 
-private const val APP_VERSION = "1.14"
+private const val APP_VERSION = "1.15"
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -51,7 +51,8 @@ fun HomeScreen(
     onOpenEPvsBP: () -> Unit,
     onOpenConversations: () -> Unit,
     onOpenConjugationTables: () -> Unit,
-    onOpenConjugationExamples: () -> Unit
+    onOpenConjugationExamples: () -> Unit,
+    onOpenRandomSentences: () -> Unit
 ) {
     Box(modifier = Modifier.fillMaxSize()) {
         Image(
@@ -236,6 +237,17 @@ fun HomeScreen(
                         )
                     ) {
                         Text("Conjugation Examples")
+                    }
+                    Spacer(modifier = Modifier.height(12.dp))
+                    Button(
+                        onClick = onOpenRandomSentences,
+                        modifier = Modifier.fillMaxWidth(),
+                        colors = ButtonDefaults.buttonColors(
+                            containerColor = Color.Black,
+                            contentColor = Color.White
+                        )
+                    ) {
+                        Text("Random Sentences With Explanations", textAlign = TextAlign.Center)
                     }
                 }
                 Text(

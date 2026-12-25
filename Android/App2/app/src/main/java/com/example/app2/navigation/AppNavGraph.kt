@@ -14,6 +14,7 @@ import com.example.app2.screens.HomeScreen
 import com.example.app2.screens.PrepQuizScreen
 import com.example.app2.screens.PrepResultsScreen
 import com.example.app2.screens.QuizScreen
+import com.example.app2.screens.RandomSentencesScreen
 import com.example.app2.screens.ResultsScreen
 import com.example.app2.screens.ConjugationAdvancedScreen
 import com.example.app2.screens.ConjugationBasicScreen
@@ -178,6 +179,7 @@ sealed class Screen(val route: String) {
     object ConjTableImperative : Screen("conj_table_imperative")
     object ConjTableNegativeImperative : Screen("conj_table_negative_imperative")
     object ConjugationExamples : Screen("conjugation_examples")
+    object RandomSentences : Screen("random_sentences")
     object AdjectiveConjugation : Screen("adjective_conjugation")
     object AdjectiveDetail : Screen("adjective_conjugation/{key}") {
         fun of(key: String) = "adjective_conjugation/${Uri.encode(key)}"
@@ -211,8 +213,12 @@ fun AppNavGraph(navController: NavHostController) {
                 onOpenEPvsBP = { navController.navigate(Screen.EPvsBP.route) },
                 onOpenConversations = { navController.navigate(Screen.Conversations.route) },
                 onOpenConjugationTables = { navController.navigate(Screen.ConjugationTables.route) },
-                onOpenConjugationExamples = { navController.navigate(Screen.ConjugationExamples.route) }
+                onOpenConjugationExamples = { navController.navigate(Screen.ConjugationExamples.route) },
+                onOpenRandomSentences = { navController.navigate(Screen.RandomSentences.route) }
             )
+        }
+        composable(Screen.RandomSentences.route) {
+            RandomSentencesScreen(onBack = { navController.popBackStack() })
         }
         composable(Screen.Config.route) {
             ConfigScreen(
