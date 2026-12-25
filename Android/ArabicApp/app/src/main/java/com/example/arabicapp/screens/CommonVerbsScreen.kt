@@ -323,7 +323,7 @@ private val sensesVerbs = listOf(
         mPres = "بتطّلّع btittalla3", mPast = "اطّلّعت ittalla3t", mImp = "اطّلّع ittalla3",
         fPres = "بتطّلّعي btittal3i", fPast = "اطّلّعتِ ittalla3ti", fImp = "اطّلّعي ittal3i"),
     CommonVerbEntry("to watch", "تفرّج", "tfarraj",
-        note = "tfarraj 3ala = watch (TV, a game, a show). Palestinian also حضر 7idir: 7idirt film = I watched a movie",
+        note = "tfarraj 3ala = watch (TV, a game, a show). Palestinian also حضر 7iDir: 7Dirt film = I watched a movie",
         iPres = "بتفرّج batfarraj", iPast = "تفرّجت tfarrajt", iFut = "رح اتفرّج ra7 atfarraj",
         mPres = "بتتفرّج btitfarraj", mPast = "تفرّجت tfarrajt", mImp = "تفرّج tfarraj",
         fPres = "بتتفرّجي btitfarraji", fPast = "تفرّجتِ tfarrajti", fImp = "تفرّجي tfarraji"),

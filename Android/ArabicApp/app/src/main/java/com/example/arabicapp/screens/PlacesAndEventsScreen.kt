@@ -99,7 +99,7 @@ fun PlacesAndEventsScreen() {
         PEInfo("f · 2: عطلتين 3utultein · pl: عطل 3utal")
         PEWord("weekend — عطلة نهاية الأسبوع — 3utlet nihaayet el-usbuu3;  everyday: الويكند — el-wiikend")
         PEExample("shu ra7 ta3mil bil-3utle? — شو رح تعمل بالعطلة؟ — What are you going to do on the holiday?")
-        PEExample("ra7 a7dar 7afle muusii2iyye bukra — رح أحضر حفلة موسيقية بكرا — I'm going to a concert tomorrow.")
+        PEExample("ra7 a7Dar 7afle muusii2iyye bukra — رح أحضر حفلة موسيقية بكرا — I'm going to a concert tomorrow.")
 
         PESectionHeader("Travel and Transport")
         PEWord("airport — مطار — mataar")

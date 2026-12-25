@@ -1,6 +1,9 @@
 package com.example.arabicapp.screens
 
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -8,9 +11,14 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.style.TextAlign
@@ -374,7 +382,7 @@ private val EV_VERBS: List<EV> = listOf(
     // ───────────── to watch ─────────────
     verb(
         key = "watch", tr = "tfarraj", ar = "تفرّج", en = "to watch",
-        intro = "Dictionary form **تفرّج — tfarraj** = he watched, used with **3ala / 3a** (on): tfarraj 3al-film. Palestinians also simply say **shaaf** (saw) a movie. Same in Lebanon: **tfarraj 3a…**.",
+        intro = "Dictionary form **تفرّج — tfarraj** = he watched, used with **3ala / 3a** (on): tfarraj 3al-film. Palestinians also simply say **shaaf** (saw) a movie. Same in Lebanon: **tfarraj 3a…**. Another verb, **حضر — 7iDir**, also means watch and takes no preposition: ba7Dar telfizyoon (see its own button).",
         e = EnV("watch", "watches", "watched", "watching"),
         presAr = "بتفرّج|بتتفرّج|بتتفرّجي|بتتفرّجو|بيتفرّج|بتتفرّج|منتفرّج|بيتفرّجو",
         presPal = "batfarraj|btitfarraj|btitfarraji|btitfarraju|bitfarraj|btitfarraj|bnitfarraj|bitfarraju",
@@ -827,29 +835,497 @@ private val EV_VERBS: List<EV> = listOf(
         cPast = C("تكسي مبارح", "taksi mbaari7", "a taxi yesterday", leb = "taxi mbeere7"),
         cFut = C("عطلة بكرا", "3uTle bukra", "a day off tomorrow", leb = "3oTle bukra"),
         cCont = C("دوا هلّق", "dawa halla2", "medicine now", leb = "dawa hala2")
+    ),
+
+    // ───────────── to know ─────────────
+    verb(
+        key = "know", tr = "3irif · Leb 3eref", ar = "عرف", en = "to know",
+        intro = "Dictionary form **عرف — 3irif** (Leb **3eref**) = he knew / found out. **I don't know** = ما بعرف — ma ba3raf. The participle also means know: ana **3aarif** (m) / **3aarfe** (f). Knowing a person uses the same verb: ba3rafo = I know him (Hebrew has two verbs, יודע / מכיר).",
+        e = EnV("know", "knows", "knew", "knowing"),
+        presAr = "بعرف|بتعرف|بتعرفي|بتعرفو|بيعرف|بتعرف|منعرف|بيعرفو",
+        presPal = "ba3raf|bti3raf|bti3rafi|bti3rafu|bi3raf|bti3raf|bni3raf|bi3rafu",
+        presLeb = "ba3ref|bta3ref|bta3rfe|bta3rfo|bya3ref|bta3ref|mna3ref|bya3rfo",
+        subjAr = "اعرف|تعرف|تعرفي|تعرفو|يعرف|تعرف|نعرف|يعرفو",
+        subjPal = "a3raf|ti3raf|ti3rafi|ti3rafu|yi3raf|ti3raf|ni3raf|yi3rafu",
+        subjLeb = "a3ref|ta3ref|ta3rfe|ta3rfo|ya3ref|ta3ref|na3ref|ya3rfo",
+        pastAr = "عرفت|عرفت|عرفتي|عرفتو|عرف|عرفت|عرفنا|عرفو",
+        pastPal = "3rift|3rift|3rifti|3riftu|3irif|3irfat|3rifna|3irfu",
+        pastLeb = "3ref(e)t|3ref(e)t|3refte|3refto|3eref|3erfet|3refna|3erfo",
+        cPres = C("الجواب", "el-jawaab", "the answer", leb = "el-jaweeb"),
+        cPast = C("الحقيقة مبارح", "el-7a2ii2a mbaari7", "the truth yesterday", leb = "el-7a2ii2a mbeere7"),
+        cFut = C("النتيجة بكرا", "en-natiije bukra", "the result tomorrow"),
+        cCont = null,
+        presentNote = "Palestinian also says ba3rif, bti3rif… with i.",
+        pastNote = "The past often means \"found out\". For \"I knew all along\" use kunt ba3raf (Leb kenet ba3ref).",
+        futureNote = "ra7 a3raf = I'll know / I'll find out.",
+        contNote = "Knowing is a state, so there is no 3am here, just as English has no \"I am knowing\". Use the plain present (ba3raf) or the participle 3aarif / 3aarfe / 3aarfiin."
+    ),
+
+    // ───────────── to feel ─────────────
+    verb(
+        key = "feel", tr = "7ass", ar = "حسّ", en = "to feel",
+        intro = "Dictionary form **حسّ — 7ass** = he felt. A doubled verb like 7aTT, so the past adds -eit (7asseit). Feel a thing = **7ass bi-**: ba7iss **bil**-bard (I feel the cold). Feel that… = 7ass **inno**: ba7iss inno zi3il = I feel that he got upset.",
+        e = EnV("feel", "feels", "felt", "feeling"),
+        presAr = "بحسّ|بتحسّ|بتحسّي|بتحسّو|بيحسّ|بتحسّ|منحسّ|بيحسّو",
+        presPal = "ba7iss|bt7iss|bt7issi|bt7issu|bi7iss|bt7iss|bn7iss|bi7issu",
+        presLeb = "b7ess|bt7ess|bt7esse|bt7esso|bi7ess|bt7ess|mn7ess|bi7esso",
+        subjAr = "احسّ|تحسّ|تحسّي|تحسّو|يحسّ|تحسّ|نحسّ|يحسّو",
+        subjPal = "a7iss|t7iss|t7issi|t7issu|y7iss|t7iss|n7iss|y7issu",
+        subjLeb = "7ess|t7ess|t7esse|t7esso|y7ess|t7ess|n7ess|y7esso",
+        pastAr = "حسّيت|حسّيت|حسّيتي|حسّيتو|حسّ|حسّت|حسّينا|حسّو",
+        pastPal = "7asseit|7asseit|7asseiti|7asseitu|7ass|7assat|7asseina|7assu",
+        pastLeb = "7asseit|7asseit|7asseite|7asseito|7ass|7asset|7asseina|7asso",
+        cPres = C("بالبرد بالليل", "bil-bard bil-leil", "the cold at night", leb = "bel-bared bel-leil"),
+        cPast = C("بالتعب مبارح", "bit-ta3ab mbaari7", "tired yesterday", leb = "bet-ta3ab mbeere7"),
+        cFut = C("بالفرق بكرا", "bil-far2 bukra", "the difference tomorrow", leb = "bel-fare2 bukra"),
+        cCont = C("بالوجع هلّق", "bil-waja3 halla2", "the pain now", leb = "bel-waja3 hala2"),
+        contNote = "For \"right now\" the participle is also very common: ana 7aases (m) / 7aasse (f) = I'm feeling. The table shows the 3am form."
+    ),
+
+    // ───────────── to say ─────────────
+    verb(
+        key = "say", tr = "2aal", ar = "قال", en = "to say",
+        intro = "Dictionary form **قال — 2aal** = he said (q → 2). With a person add **la-**: 2aal**li** = he said to me = he told me; 2ult**illo** = I told him. So 2aal la- also covers \"to tell\". Imperative: **2uul!** (m) / **2uuli!** (f).",
+        e = EnV("say", "says", "said", "saying"),
+        presAr = "بقول|بتقول|بتقولي|بتقولو|بيقول|بتقول|منقول|بيقولو",
+        presPal = "ba2uul|bt2uul|bt2uuli|bt2uulu|bi2uul|bt2uul|bn2uul|bi2uulu",
+        presLeb = "b2uul|bt2uul|bt2uule|bt2uulo|bi2uul|bt2uul|mn2uul|bi2uulo",
+        subjAr = "أقول|تقول|تقولي|تقولو|يقول|تقول|نقول|يقولو",
+        subjPal = "a2uul|t2uul|t2uuli|t2uulu|y2uul|t2uul|n2uul|y2uulu",
+        subjLeb = "2uul|t2uul|t2uule|t2uulo|y2uul|t2uul|n2uul|y2uulo",
+        pastAr = "قلت|قلت|قلتي|قلتو|قال|قالت|قلنا|قالو",
+        pastPal = "2ult|2ult|2ulti|2ultu|2aal|2aalat|2ulna|2aalu",
+        pastLeb = "2elt|2elt|2elte|2elto|2aal|2aalet|2elna|2aalo",
+        cPres = C("مرحبا للجيران", "mar7aba lal-jiiraan", "hello to the neighbours", leb = "mar7aba lal-jiraan"),
+        cPast = C("الحقيقة مبارح", "el-7a2ii2a mbaari7", "the truth yesterday", leb = "el-7a2ii2a mbeere7"),
+        cFut = C("لأ بكرا", "la2 bukra", "no tomorrow"),
+        cCont = C("شي مهم هلّق", "ishi muhimm halla2", "something important now", leb = "shi mhemm hala2")
+    ),
+
+    // ───────────── to tell / inform ─────────────
+    verb(
+        key = "tell", tr = "khabbar", ar = "خبّر", en = "to tell / inform",
+        intro = "Dictionary form **خبّر — khabbar** = he told / informed / let know. The person is a direct object, **no preposition**: khabbar**ni** = he told me; khabbirni! = tell me! The thing told takes **3an** (about): khabbirni **3an** esh-shughl. The other everyday way is **2aal la-** (said to). Noun: khabar (news item), pl. akhbaar.",
+        e = EnV("tell", "tells", "told", "telling"),
+        presAr = "بخبّر|بتخبّر|بتخبّري|بتخبّرو|بيخبّر|بتخبّر|منخبّر|بيخبّرو",
+        presPal = "bakhabbir|btkhabbir|btkhabbri|btkhabbru|bikhabbir|btkhabbir|bnkhabbir|bikhabbru",
+        presLeb = "bkhabber|btkhabber|btkhabbre|btkhabbro|bikhabber|btkhabber|mnkhabber|bikhabbro",
+        subjAr = "اخبّر|تخبّر|تخبّري|تخبّرو|يخبّر|تخبّر|نخبّر|يخبّرو",
+        subjPal = "akhabbir|tkhabbir|tkhabbri|tkhabbru|ykhabbir|tkhabbir|nkhabbir|ykhabbru",
+        subjLeb = "khabber|tkhabber|tkhabbre|tkhabbro|ykhabber|tkhabber|nkhabber|ykhabbro",
+        pastAr = "خبّرت|خبّرت|خبّرتي|خبّرتو|خبّر|خبّرت|خبّرنا|خبّرو",
+        pastPal = "khabbart|khabbart|khabbarti|khabbartu|khabbar|khabbarat|khabbarna|khabbaru",
+        pastLeb = "khabbar(e)t|khabbar(e)t|khabbarte|khabbarto|khabbar|khabbaret|khabbarna|khabbaro",
+        cPres = C("الجيران كل شي", "ej-jiiraan kull ishi", "the neighbours everything", leb = "ej-jiraan kell shi"),
+        cPast = C("المعلّم عن المشكلة مبارح", "el-m3allim 3an el-mushkile mbaari7", "the teacher about the problem yesterday", leb = "el-m3allem 3an el-meshkle mbeere7"),
+        cFut = C("إمّي بكرا", "immi bukra", "my mother tomorrow", leb = "emme bukra"),
+        cCont = C("الولاد قصّة هلّق", "el-wlaad 2iSSa halla2", "the kids a story now", leb = "el-wleed 2oSSa hala2")
+    ),
+
+    // ───────────── to argue ─────────────
+    verb(
+        key = "argue", tr = "tkhaana2", ar = "تخانق", en = "to argue",
+        intro = "Dictionary form **تخانق — tkhaana2** = he argued / quarrelled, with **ma3** (with) and **3ala** (about). It can also mean a real fight: tkhaana2na = we had a fight. It takes two sides; one person going at another is **خانق — khaana2** (no preposition). A calmer, more formal argument is **جادل — jaadal 3ala** = he argued / debated about.",
+        e = EnV("argue", "argues", "argued", "arguing"),
+        presAr = "بتخانق|بتتخانق|بتتخانقي|بتتخانقو|بيتخانق|بتتخانق|منتخانق|بيتخانقو",
+        presPal = "batkhaana2|btitkhaana2|btitkhaana2i|btitkhaana2u|bitkhaana2|btitkhaana2|bnitkhaana2|bitkhaana2u",
+        presLeb = "betkhaana2|btetkhaana2|btetkhaana2e|btetkhaana2o|byetkhaana2|btetkhaana2|mnetkhaana2|byetkhaana2o",
+        subjAr = "اتخانق|تتخانق|تتخانقي|تتخانقو|يتخانق|تتخانق|نتخانق|يتخانقو",
+        subjPal = "atkhaana2|titkhaana2|titkhaana2i|titkhaana2u|yitkhaana2|titkhaana2|nitkhaana2|yitkhaana2u",
+        subjLeb = "etkhaana2|tetkhaana2|tetkhaana2e|tetkhaana2o|yetkhaana2|tetkhaana2|netkhaana2|yetkhaana2o",
+        pastAr = "تخانقت|تخانقت|تخانقتي|تخانقتو|تخانق|تخانقت|تخانقنا|تخانقو",
+        pastPal = "tkhaana2t|tkhaana2t|tkhaana2ti|tkhaana2tu|tkhaana2|tkhaana2at|tkhaana2na|tkhaana2u",
+        pastLeb = "tkhaana2(e)t|tkhaana2(e)t|tkhaana2te|tkhaana2to|tkhaana2|tkhaana2et|tkhaana2na|tkhaana2o",
+        cPres = C("مع المدير كل يوم", "ma3 el-mudiir kull yoom", "with the manager every day", leb = "ma3 el-mudiir kell yom"),
+        cPast = C("مع الجار مبارح", "ma3 ej-jaar mbaari7", "with the neighbour yesterday", leb = "ma3 ej-jaar mbeere7"),
+        cFut = C("مع الشوفير بكرا", "ma3 esh-shofeer bukra", "with the driver tomorrow"),
+        cCont = C("عالسياسة هلّق", "3as-siyaase halla2", "about politics now", leb = "3as-siyeese hala2")
+    ),
+
+    // ───────────── to convince / persuade ─────────────
+    verb(
+        key = "convince", tr = "a2na3 · Leb 2ana3", ar = "أقنع", en = "to convince / persuade",
+        intro = "Dictionary form **أقنع — a2na3** (Leb **قنع — 2ana3**, present ye2na3) = he convinced / persuaded. **One Arabic verb covers both English verbs**, like Hebrew שכנע. The person is a direct object: a2na3**ni** (Leb 2ana3**ne**) = he convinced me. Convince someone OF something = **bi-**: a2na3ni **bil**-fikra. In Palestinian the q is often kept in careful speech: aqna3. I'm convinced = ana mi2tini3 (m) / mi2tin3a (f).",
+        e = EnV("convince", "convinces", "convinced", "convincing"),
+        presAr = "بقنع|بتقنع|بتقنعي|بتقنعو|بيقنع|بتقنع|منقنع|بيقنعو",
+        presPal = "ba2ni3|bti2ni3|bti2ni3i|bti2ni3u|bi2ni3|bti2ni3|bni2ni3|bi2ni3u",
+        presLeb = "be2na3|bte2na3|bte2na3e|bte2na3o|bye2na3|bte2na3|mne2na3|bye2na3o",
+        subjAr = "اقنع|تقنع|تقنعي|تقنعو|يقنع|تقنع|نقنع|يقنعو",
+        subjPal = "a2ni3|ti2ni3|ti2ni3i|ti2ni3u|yi2ni3|ti2ni3|ni2ni3|yi2ni3u",
+        subjLeb = "e2na3|te2na3|te2na3e|te2na3o|ye2na3|te2na3|ne2na3|ye2na3o",
+        pastAr = "أقنعت|أقنعت|أقنعتي|أقنعتو|أقنع|أقنعت|أقنعنا|أقنعو",
+        pastPal = "a2na3t|a2na3t|a2na3ti|a2na3tu|a2na3|a2na3at|a2na3na|a2na3u",
+        pastLeb = "2ana3(e)t|2ana3(e)t|2ana3te|2ana3to|2ana3|2an3et|2ana3na|2ana3o",
+        cPres = C("الزباين بسهولة", "ez-zabaayin bi-suhuule", "the customers easily", leb = "ez-zabeeyen bi-shuule"),
+        cPast = C("أهلي مبارح", "ahli mbaari7", "my parents yesterday", leb = "ahle mbeere7"),
+        cFut = C("المدير بكرا", "el-mudiir bukra", "the manager tomorrow"),
+        cCont = C("الولاد هلّق", "el-wlaad halla2", "the kids now", leb = "el-wleed hala2"),
+        lebAr = Triple("بقنع|بتقنع|بتقنعي|بتقنعو|بيقنع|بتقنع|منقنع|بيقنعو", "اقنع|تقنع|تقنعي|تقنعو|يقنع|تقنع|نقنع|يقنعو", "قنعت|قنعت|قنعتي|قنعتو|قنع|قنعت|قنعنا|قنعو")
+    ),
+
+    // ───────────── to watch / attend ─────────────
+    verb(
+        key = "watch2", tr = "7iDir · Leb 7eDer", ar = "حضر", en = "to watch / attend",
+        intro = "Dictionary form **حضر — 7iDir** = he watched (TV, a film, a match) or attended (a lesson, a party, a meeting). It takes **no preposition**: ba7Dar telfizyoon — but tfarraj needs 3ala: batfarraj **3a**t-telfizyoon. Both mean \"I watch TV\". Both senses are in the South Levantine dictionary and in a Lebanese verb list. Don't mix it up with **حضّر — 7aDDar** = to prepare (doubled D).",
+        e = EnV("watch", "watches", "watched", "watching"),
+        presAr = "بحضر|بتحضر|بتحضري|بتحضرو|بيحضر|بتحضر|منحضر|بيحضرو",
+        presPal = "ba7Dar|bti7Dar|bti7Dari|bti7Daru|bi7Dar|bti7Dar|bni7Dar|bi7Daru",
+        presLeb = "be7Dar|bte7Dar|bte7Dare|bte7Daro|bye7Dar|bte7Dar|mne7Dar|bye7Daro",
+        subjAr = "احضر|تحضر|تحضري|تحضرو|يحضر|تحضر|نحضر|يحضرو",
+        subjPal = "a7Dar|ti7Dar|ti7Dari|ti7Daru|yi7Dar|ti7Dar|ni7Dar|yi7Daru",
+        subjLeb = "e7Dar|te7Dar|te7Dare|te7Daro|ye7Dar|te7Dar|ne7Dar|ye7Daro",
+        pastAr = "حضرت|حضرت|حضرتي|حضرتو|حضر|حضرت|حضرنا|حضرو",
+        pastPal = "7Dirt|7Dirt|7Dirti|7Dirtu|7iDir|7iDrat|7Dirna|7iDru",
+        pastLeb = "7Der(e)t|7Der(e)t|7Derte|7Derto|7eDer|7eDret|7Derna|7eDro",
+        cPres = C("تلفزيون كل ليلة", "telfizyoon kull leile", "TV every night", leb = "televizyon kell leile"),
+        cPast = C("فيلم مبارح", "film mbaari7", "a movie yesterday", leb = "film mbeere7"),
+        cFut = C("المباراة بكرا", "el-mabaraa bukra", "the match tomorrow", leb = "el-match bukra"),
+        cCont = C("مسلسل هلّق", "musalsal halla2", "a series now", leb = "mosalsal hala2")
+    ),
+
+    // ───────────── to depend / rely on ─────────────
+    verb(
+        key = "depend", tr = "i3tamad · Leb 3tamad", ar = "اعتمد", en = "to depend / rely on",
+        intro = "Dictionary form **اعتمد — i3tamad** (Leb **3tamad**) = he depended / relied, always with **3ala / 3a** (on): ba3timid **3aleik** = I depend on you. The form you may hear, **ne3temed 3ala**, is **we** depend. Different from **حسب — 7asab** = \"it depends\" (on circumstances): that is not a verb.",
+        e = EnV("depend", "depends", "depended", "depending"),
+        presAr = "بعتمد|بتعتمد|بتعتمدي|بتعتمدو|بيعتمد|بتعتمد|منعتمد|بيعتمدو",
+        presPal = "ba3timid|bti3timid|bti3timdi|bti3timdu|bi3timid|bti3timid|bni3timid|bi3timdu",
+        presLeb = "be3temed|bte3temed|bte3temde|bte3temdo|bye3temed|bte3temed|mne3temed|bye3temdo",
+        subjAr = "اعتمد|تعتمد|تعتمدي|تعتمدو|يعتمد|تعتمد|نعتمد|يعتمدو",
+        subjPal = "a3timid|ti3timid|ti3timdi|ti3timdu|yi3timid|ti3timid|ni3timid|yi3timdu",
+        subjLeb = "e3temed|te3temed|te3temde|te3temdo|ye3temed|te3temed|ne3temed|ye3temdo",
+        pastAr = "اعتمدت|اعتمدت|اعتمدتي|اعتمدتو|اعتمد|اعتمدت|اعتمدنا|اعتمدو",
+        pastPal = "i3tamadt|i3tamadt|i3tamadti|i3tamadtu|i3tamad|i3tamdat|i3tamadna|i3tamadu",
+        pastLeb = "3tamad(e)t|3tamad(e)t|3tamadte|3tamadto|3tamad|3tamadet|3tamadna|3tamado",
+        cPres = C("عالباص كل يوم", "3al-baaS kull yoom", "on the bus every day", leb = "3al-baaS kell yom"),
+        cPast = C("عالخريطة مبارح", "3al-khariiTa mbaari7", "on the map yesterday", leb = "3al-khariiTa mbeere7"),
+        cFut = C("عهالخطّة بكرا", "3a-hal-khuTTa bukra", "on this plan tomorrow", leb = "3a-hal-kheTTa bukra"),
+        cCont = C("عهالشغل هلّق", "3a-hash-shughl halla2", "on this job now", leb = "3a-hash-shoghel hala2")
+    ),
+
+    // ───────────── to try (out) ─────────────
+    verb(
+        key = "try", tr = "jarrab", ar = "جرّب", en = "to try (out)",
+        intro = "Dictionary form **جرّب — jarrab** = he tried: tried out, tasted, tried on. **jarrib!** (Leb **jarreb!**) = try it! Trying hard to do something is usually the other verb, **حاول — 7aawal** (see its own button). The dictionary gives both as \"to try\", so they overlap.",
+        e = EnV("try", "tries", "tried", "trying"),
+        presAr = "بجرّب|بتجرّب|بتجرّبي|بتجرّبو|بيجرّب|بتجرّب|منجرّب|بيجرّبو",
+        presPal = "bajarrib|btjarrib|btjarrbi|btjarrbu|bijarrib|btjarrib|bnjarrib|bijarrbu",
+        presLeb = "bjarreb|btjarreb|btjarrbe|btjarrbo|bijarreb|btjarreb|mnjarreb|bijarrbo",
+        subjAr = "اجرّب|تجرّب|تجرّبي|تجرّبو|يجرّب|تجرّب|نجرّب|يجرّبو",
+        subjPal = "ajarrib|tjarrib|tjarrbi|tjarrbu|yjarrib|tjarrib|njarrib|yjarrbu",
+        subjLeb = "jarreb|tjarreb|tjarrbe|tjarrbo|yjarreb|tjarreb|njarreb|yjarrbo",
+        pastAr = "جرّبت|جرّبت|جرّبتي|جرّبتو|جرّب|جرّبت|جرّبنا|جرّبو",
+        pastPal = "jarrabt|jarrabt|jarrabti|jarrabtu|jarrab|jarrabat|jarrabna|jarrabu",
+        pastLeb = "jarrab(e)t|jarrab(e)t|jarrabte|jarrabto|jarrab|jarrabet|jarrabna|jarrabo",
+        cPres = C("أكل جديد كل جمعة", "akl jdiid kull jum3a", "new food every week", leb = "akel jdiid kell jem3a"),
+        cPast = C("المطعم الجديد مبارح", "el-maT3am ej-jdiid mbaari7", "the new restaurant yesterday", leb = "el-maT3am ej-jdiid mbeere7"),
+        cFut = C("السيارة بكرا", "es-sayyaara bukra", "the car tomorrow"),
+        cCont = C("القميص هلّق", "el-2amiiS halla2", "the shirt on now", leb = "el-2amiiS hala2")
+    ),
+
+    // ───────────── to try / attempt ─────────────
+    verb(
+        key = "attempt", tr = "7aawal", ar = "حاول", en = "to try / attempt",
+        intro = "Dictionary form **حاول — 7aawal** = he tried / made an effort. The next verb comes **without b-** and agrees with the same person: ba7aawil **a**7ki = I try to speak, bi7aawil **yi**7ki = he tries to speak. The tables use a noun instead of a second verb (try again, try with someone). Noun: mu7aawale = an attempt.",
+        e = EnV("try", "tries", "tried", "trying"),
+        presAr = "بحاول|بتحاول|بتحاولي|بتحاولو|بيحاول|بتحاول|منحاول|بيحاولو",
+        presPal = "ba7aawil|bt7aawil|bt7aawli|bt7aawlu|bi7aawil|bt7aawil|bn7aawil|bi7aawlu",
+        presLeb = "b7aawel|bt7aawel|bt7aawle|bt7aawlo|bi7aawel|bt7aawel|mn7aawel|bi7aawlo",
+        subjAr = "احاول|تحاول|تحاولي|تحاولو|يحاول|تحاول|نحاول|يحاولو",
+        subjPal = "a7aawil|t7aawil|t7aawli|t7aawlu|y7aawil|t7aawil|n7aawil|y7aawlu",
+        subjLeb = "7aawel|t7aawel|t7aawle|t7aawlo|y7aawel|t7aawel|n7aawel|y7aawlo",
+        pastAr = "حاولت|حاولت|حاولتي|حاولتو|حاول|حاولت|حاولنا|حاولو",
+        pastPal = "7aawalt|7aawalt|7aawalti|7aawaltu|7aawal|7aawalat|7aawalna|7aawalu",
+        pastLeb = "7aawal(e)t|7aawal(e)t|7aawalte|7aawalto|7aawal|7aawalet|7aawalna|7aawalo",
+        cPres = C("كل يوم", "kull yoom", "every day", leb = "kell yom"),
+        cPast = C("مرّتين مبارح", "marrtein mbaari7", "twice yesterday", leb = "marrtein mbeere7"),
+        cFut = C("كمان مرّة بكرا", "kamaan marra bukra", "again tomorrow", leb = "kameen marra bukra"),
+        cCont = C("هلّق", "halla2", "now", leb = "hala2")
+    ),
+
+    // ───────────── to check / examine ─────────────
+    verb(
+        key = "check", tr = "fa7aS", ar = "فحص", en = "to check / examine",
+        intro = "Dictionary form **فحص — fa7aS** = he checked / examined / tested (a doctor, a mechanic). Everyday, from English: **شيّك — shayyak 3ala**: shayyik 3al-imeil = check the email. To check that something is true = **t2akkad** (see to verify). Noun: fa7S = a check-up, a test.",
+        e = EnV("check", "checks", "checked", "checking"),
+        presAr = "بفحص|بتفحص|بتفحصي|بتفحصو|بيفحص|بتفحص|منفحص|بيفحصو",
+        presPal = "baf7aS|btif7aS|btif7aSi|btif7aSu|bif7aS|btif7aS|bnif7aS|bif7aSu",
+        presLeb = "bef7aS|btef7aS|btef7aSe|btef7aSo|byef7aS|btef7aS|mnef7aS|byef7aSo",
+        subjAr = "افحص|تفحص|تفحصي|تفحصو|يفحص|تفحص|نفحص|يفحصو",
+        subjPal = "af7aS|tif7aS|tif7aSi|tif7aSu|yif7aS|tif7aS|nif7aS|yif7aSu",
+        subjLeb = "ef7aS|tef7aS|tef7aSe|tef7aSo|yef7aS|tef7aS|nef7aS|yef7aSo",
+        pastAr = "فحصت|فحصت|فحصتي|فحصتو|فحص|فحصت|فحصنا|فحصو",
+        pastPal = "fa7aSt|fa7aSt|fa7aSti|fa7aStu|fa7aS|fa7Sat|fa7aSna|fa7aSu",
+        pastLeb = "fa7aS(e)t|fa7aS(e)t|fa7aSte|fa7aSto|fa7aS|fa7Set|fa7aSna|fa7aSo",
+        cPres = C("السيارة كل شهر", "es-sayyaara kull shaher", "the car every month", leb = "es-sayyaara kell shaher"),
+        cPast = C("الكمبيوتر مبارح", "el-kompyuuter mbaari7", "the computer yesterday", leb = "el-kompyuuter mbeere7"),
+        cFut = C("الفرامل بكرا", "el-faraamil bukra", "the brakes tomorrow", leb = "el-fraamel bukra"),
+        cCont = C("الماتور هلّق", "el-motoor halla2", "the engine now", leb = "el-motoor hala2")
+    ),
+
+    // ───────────── to verify / make sure ─────────────
+    verb(
+        key = "verify", tr = "t2akkad", ar = "تأكّد", en = "to verify / make sure",
+        intro = "Dictionary form **تأكّد — t2akkad** = he verified / made sure, with **min** (of): t2akkad **min** el-3unwaan = verify the address. That something is so = **inno**. The participle means \"sure\": mit2akkid (m) / mit2akkde (f). Same root as akiid = sure, of course.",
+        e = EnV("make sure", "makes sure", "made sure", "making sure"),
+        presAr = "بتأكّد|بتتأكّد|بتتأكّدي|بتتأكّدو|بيتأكّد|بتتأكّد|منتأكّد|بيتأكّدو",
+        presPal = "bat2akkad|btit2akkad|btit2akkadi|btit2akkadu|bit2akkad|btit2akkad|bnit2akkad|bit2akkadu",
+        presLeb = "bet2akkad|btet2akkad|btet2akkade|btet2akkado|byet2akkad|btet2akkad|mnet2akkad|byet2akkado",
+        subjAr = "اتأكّد|تتأكّد|تتأكّدي|تتأكّدو|يتأكّد|تتأكّد|نتأكّد|يتأكّدو",
+        subjPal = "at2akkad|tit2akkad|tit2akkadi|tit2akkadu|yit2akkad|tit2akkad|nit2akkad|yit2akkadu",
+        subjLeb = "et2akkad|tet2akkad|tet2akkade|tet2akkado|yet2akkad|tet2akkad|net2akkad|yet2akkado",
+        pastAr = "تأكّدت|تأكّدت|تأكّدتي|تأكّدتو|تأكّد|تأكّدت|تأكّدنا|تأكّدو",
+        pastPal = "t2akkadt|t2akkadt|t2akkadti|t2akkadtu|t2akkad|t2akkadat|t2akkadna|t2akkadu",
+        pastLeb = "t2akkad(e)t|t2akkad(e)t|t2akkadte|t2akkadto|t2akkad|t2akkadet|t2akkadna|t2akkado",
+        cPres = C("من العنوان قبل كل مشوار", "min el-3unwaan 2abl kull mishwaar", "of the address before every trip", leb = "men el-3enween 2abel kell meshwaar"),
+        cPast = C("من السعر مبارح", "min es-si3r mbaari7", "of the price yesterday", leb = "men es-se3er mbeere7"),
+        cFut = C("من الموعد بكرا", "min el-maw3ed bukra", "of the appointment tomorrow", leb = "men el-maw3ed bukra"),
+        cCont = C("من الاسم هلّق", "min el-isim halla2", "of the name now", leb = "men el-esem hala2")
+    ),
+
+    // ───────────── to distinguish / tell apart ─────────────
+    verb(
+        key = "distinguish", tr = "mayyaz", ar = "ميّز", en = "to distinguish / tell apart",
+        intro = "Dictionary form **ميّز — mayyaz** = he distinguished, with **bein … w …** (between … and …): bamayyiz **bein** eS-Sa77 **w** el-ghalaT. Another verb with the same meaning: **فرّق — farra2 bein** = tell apart (the noun far2 = difference, Hebrew הפרש / הבדל).",
+        e = EnV("distinguish", "distinguishes", "distinguished", "distinguishing"),
+        presAr = "بميّز|بتميّز|بتميّزي|بتميّزو|بيميّز|بتميّز|منميّز|بيميّزو",
+        presPal = "bamayyiz|btmayyiz|btmayyzi|btmayyzu|bimayyiz|btmayyiz|bnmayyiz|bimayyzu",
+        presLeb = "bmayyez|btmayyez|btmayyze|btmayyzo|bimayyez|btmayyez|mnmayyez|bimayyzo",
+        subjAr = "اميّز|تميّز|تميّزي|تميّزو|يميّز|تميّز|نميّز|يميّزو",
+        subjPal = "amayyiz|tmayyiz|tmayyzi|tmayyzu|ymayyiz|tmayyiz|nmayyiz|ymayyzu",
+        subjLeb = "mayyez|tmayyez|tmayyze|tmayyzo|ymayyez|tmayyez|nmayyez|ymayyzo",
+        pastAr = "ميّزت|ميّزت|ميّزتي|ميّزتو|ميّز|ميّزت|ميّزنا|ميّزو",
+        pastPal = "mayyazt|mayyazt|mayyazti|mayyaztu|mayyaz|mayyazat|mayyazna|mayyazu",
+        pastLeb = "mayyaz(e)t|mayyaz(e)t|mayyazte|mayyazto|mayyaz|mayyazet|mayyazna|mayyazo",
+        cPres = C("بين الصحّ والغلط", "bein eS-Sa77 w el-ghalaT", "between right and wrong"),
+        cPast = C("بين الصوتين مبارح", "bein eS-Sootein mbaari7", "between the two voices yesterday", leb = "bein eS-Sawtein mbeere7"),
+        cFut = C("بين اللهجات بعد سنة", "bein el-lahjaat ba3d sane", "between the dialects after a year", leb = "bein el-lahjeet ba3d sene"),
+        cCont = C("بين اللونين هلّق", "bein el-loonein halla2", "between the two colours now", leb = "bein el-lawnein hala2")
+    ),
+
+    // ───────────── to arrive ─────────────
+    verb(
+        key = "arrive", tr = "wiSil · Leb weSel", ar = "وصل", en = "to arrive",
+        intro = "Dictionary form **وصل — wiSil** (Leb **weSel**, also said wuSel) = he arrived. Arrive at a place = **3ala / 3a** or **la-**: wSilt **3al**-beit. Arrive with someone = **ma3**: wSilt ma3o. The w melts into a long uu in the present: btuuSal. Doubled S changes the meaning: **waSSal** = to take / drive someone somewhere.",
+        e = EnV("arrive", "arrives", "arrived", "arriving"),
+        presAr = "بوصل|بتوصل|بتوصلي|بتوصلو|بيوصل|بتوصل|منوصل|بيوصلو",
+        presPal = "bawSal|btuuSal|btuuSali|btuuSalu|buuSal|btuuSal|bnuuSal|buuSalu",
+        presLeb = "buuSal|btuuSal|btuuSale|btuuSalo|byuuSal|btuuSal|mnuuSal|byuuSalo",
+        subjAr = "اوصل|توصل|توصلي|توصلو|يوصل|توصل|نوصل|يوصلو",
+        subjPal = "awSal|tuuSal|tuuSali|tuuSalu|yuuSal|tuuSal|nuuSal|yuuSalu",
+        subjLeb = "uuSal|tuuSal|tuuSale|tuuSalo|yuuSal|tuuSal|nuuSal|yuuSalo",
+        pastAr = "وصلت|وصلت|وصلتي|وصلتو|وصل|وصلت|وصلنا|وصلو",
+        pastPal = "wSilt|wSilt|wSilti|wSiltu|wiSil|wiSlat|wSilna|wiSlu",
+        pastLeb = "wSel(e)t|wSel(e)t|wSelte|wSelto|weSel|weSlet|wSelna|weSlo",
+        cPres = C("عالشغل بكّير", "3ash-shughl bakkiir", "at work early", leb = "3ash-shoghel bakkiir"),
+        cPast = C("عالبيت متأخّر مبارح", "3al-beit mit2akhkhir mbaari7", "home late yesterday", leb = "3al-beit met2akhkher mbeere7"),
+        cFut = C("على حيفا بكرا", "3a-7eifa bukra", "in Haifa tomorrow"),
+        cCont = null,
+        presentNote = "Palestinian I-form: bawSal or buuSal, both heard.",
+        contOverride = participle("واصل|واصلة|واصلين", "waaSil|waaSle|waaSliin", "waaSel|waaSle|waaSliin", "arriving", C("بعد خمس دقايق", "ba3d khams da2aayi2", "in five minutes", leb = "ba3d khams d2eeye2")),
+        contNote = "Like go, this uses the participle, not 3am — so I (m) and I (f) differ. On its own waaSil can also mean \"has arrived / is here\"."
+    ),
+
+    // ───────────── to prepare ─────────────
+    verb(
+        key = "prepare", tr = "7aDDar", ar = "حضّر", en = "to prepare",
+        intro = "Dictionary form **حضّر — 7aDDar** = he prepared / got ready (food, a lesson, documents). For someone = **la-**: 7aDDart**illak** = I prepared for you. Also **جهّز — jahhaz**. Same root as **حضر — 7iDir** (watch / attend), but here the D is doubled.",
+        e = EnV("prepare", "prepares", "prepared", "preparing"),
+        presAr = "بحضّر|بتحضّر|بتحضّري|بتحضّرو|بيحضّر|بتحضّر|منحضّر|بيحضّرو",
+        presPal = "ba7aDDir|bt7aDDir|bt7aDDri|bt7aDDru|bi7aDDir|bt7aDDir|bn7aDDir|bi7aDDru",
+        presLeb = "b7aDDer|bt7aDDer|bt7aDDre|bt7aDDro|bi7aDDer|bt7aDDer|mn7aDDer|bi7aDDro",
+        subjAr = "احضّر|تحضّر|تحضّري|تحضّرو|يحضّر|تحضّر|نحضّر|يحضّرو",
+        subjPal = "a7aDDir|t7aDDir|t7aDDri|t7aDDru|y7aDDir|t7aDDir|n7aDDir|y7aDDru",
+        subjLeb = "7aDDer|t7aDDer|t7aDDre|t7aDDro|y7aDDer|t7aDDer|n7aDDer|y7aDDro",
+        pastAr = "حضّرت|حضّرت|حضّرتي|حضّرتو|حضّر|حضّرت|حضّرنا|حضّرو",
+        pastPal = "7aDDart|7aDDart|7aDDarti|7aDDartu|7aDDar|7aDDarat|7aDDarna|7aDDaru",
+        pastLeb = "7aDDar(e)t|7aDDar(e)t|7aDDarte|7aDDarto|7aDDar|7aDDaret|7aDDarna|7aDDaro",
+        cPres = C("الأكل كل يوم", "el-akl kull yoom", "the food every day", leb = "el-akel kell yom"),
+        cPast = C("العشا مبارح", "el-3asha mbaari7", "dinner yesterday", leb = "el-3asha mbeere7"),
+        cFut = C("الشنط بكرا", "esh-shunaT bukra", "the bags tomorrow", leb = "esh-shenaT bukra"),
+        cCont = C("القهوة هلّق", "el-2ahwe halla2", "the coffee now", leb = "el-2ahwe hala2")
+    ),
+
+    // ───────────── to fix / repair ─────────────
+    verb(
+        key = "fix", tr = "Salla7", ar = "صلّح", en = "to fix / repair",
+        intro = "Dictionary form **صلّح — Salla7** = he fixed / repaired / corrected. Also **زبّط — zabbaT** = he fixed / adjusted / got it to work, very common in speech. For someone = **la-**: Salla7**li** es-sayyaara = he fixed the car for me.",
+        e = EnV("fix", "fixes", "fixed", "fixing"),
+        presAr = "بصلّح|بتصلّح|بتصلّحي|بتصلّحو|بيصلّح|بتصلّح|منصلّح|بيصلّحو",
+        presPal = "baSalli7|btSalli7|btSall7i|btSall7u|biSalli7|btSalli7|bnSalli7|biSall7u",
+        presLeb = "bSalle7|btSalle7|btSall7e|btSall7o|biSalle7|btSalle7|mnSalle7|biSall7o",
+        subjAr = "اصلّح|تصلّح|تصلّحي|تصلّحو|يصلّح|تصلّح|نصلّح|يصلّحو",
+        subjPal = "aSalli7|tSalli7|tSall7i|tSall7u|ySalli7|tSalli7|nSalli7|ySall7u",
+        subjLeb = "Salle7|tSalle7|tSall7e|tSall7o|ySalle7|tSalle7|nSalle7|ySall7o",
+        pastAr = "صلّحت|صلّحت|صلّحتي|صلّحتو|صلّح|صلّحت|صلّحنا|صلّحو",
+        pastPal = "Salla7t|Salla7t|Salla7ti|Salla7tu|Salla7|Salla7at|Salla7na|Salla7u",
+        pastLeb = "Salla7(e)t|Salla7(e)t|Salla7te|Salla7to|Salla7|Salla7et|Salla7na|Salla7o",
+        cPres = C("سيارات بالكراج", "sayyaaraat bil-karaaj", "cars in the garage", leb = "sayyaaraat bel-garaaj"),
+        cPast = C("الباب مبارح", "el-baab mbaari7", "the door yesterday", leb = "el-beeb mbeere7"),
+        cFut = C("التلفون بكرا", "et-talifoon bukra", "the phone tomorrow", leb = "et-telefon bukra"),
+        cCont = C("الحنفية هلّق", "el-7anafiyye halla2", "the tap now", leb = "el-7anafiyye hala2")
+    ),
+
+    // ───────────── to break ─────────────
+    verb(
+        key = "break", tr = "kasar", ar = "كسر", en = "to break",
+        intro = "Dictionary form **كسر — kasar** = he broke (something). When a thing breaks by itself use **انكسر — inkasar** = it broke / got broken: el-kaase inkasrat = the glass broke. A machine that stopped working is not \"broken\" with this verb: it is **خربان — kharbaan**. Doubled: kassar = smashed to pieces.",
+        e = EnV("break", "breaks", "broke", "breaking"),
+        presAr = "بكسر|بتكسر|بتكسري|بتكسرو|بيكسر|بتكسر|منكسر|بيكسرو",
+        presPal = "baksir|btiksir|btiksiri|btiksiru|biksir|btiksir|bniksir|biksiru",
+        presLeb = "beksor|bteksor|bteksre|bteksro|byeksor|bteksor|mneksor|byeksro",
+        subjAr = "اكسر|تكسر|تكسري|تكسرو|يكسر|تكسر|نكسر|يكسرو",
+        subjPal = "aksir|tiksir|tiksiri|tiksiru|yiksir|tiksir|niksir|yiksiru",
+        subjLeb = "eksor|teksor|teksre|teksro|yeksor|teksor|neksor|yeksro",
+        pastAr = "كسرت|كسرت|كسرتي|كسرتو|كسر|كسرت|كسرنا|كسرو",
+        pastPal = "kasart|kasart|kasarti|kasartu|kasar|kasrat|kasarna|kasaru",
+        pastLeb = "kasar(e)t|kasar(e)t|kasarte|kasarto|kasar|kasret|kasarna|kasaro",
+        cPres = C("صحون كل مرّة", "S7uun kull marra", "plates every time", leb = "S7uun kell marra"),
+        cPast = C("الشبّاك مبارح", "esh-shubbaak mbaari7", "the window yesterday", leb = "esh-shebbeek mbeere7"),
+        cFut = C("الرقم القياسي بكرا", "er-raqam el-qiyaasi bukra", "the record tomorrow"),
+        cCont = C("البيض هلّق", "el-beiD halla2", "the eggs now", leb = "el-beiD hala2")
+    ),
+
+    // ───────────── to pay ─────────────
+    verb(
+        key = "pay", tr = "dafa3", ar = "دفع", en = "to pay",
+        intro = "Dictionary form **دفع — dafa3** = he paid (also: he pushed). Pay a person = **la-**: dafa3t **lal**-jarsoon. Pay for a thing = **3ala** or 7a22 (the price of): dafa3t 7a22 el-akl. By card = bil-biTaa2a, in cash = kaash.",
+        e = EnV("pay", "pays", "paid", "paying"),
+        presAr = "بدفع|بتدفع|بتدفعي|بتدفعو|بيدفع|بتدفع|مندفع|بيدفعو",
+        presPal = "badfa3|btidfa3|btidfa3i|btidfa3u|bidfa3|btidfa3|bnidfa3|bidfa3u",
+        presLeb = "bedfa3|btedfa3|btedfa3e|btedfa3o|byedfa3|btedfa3|mnedfa3|byedfa3o",
+        subjAr = "ادفع|تدفع|تدفعي|تدفعو|يدفع|تدفع|ندفع|يدفعو",
+        subjPal = "adfa3|tidfa3|tidfa3i|tidfa3u|yidfa3|tidfa3|nidfa3|yidfa3u",
+        subjLeb = "edfa3|tedfa3|tedfa3e|tedfa3o|yedfa3|tedfa3|nedfa3|yedfa3o",
+        pastAr = "دفعت|دفعت|دفعتي|دفعتو|دفع|دفعت|دفعنا|دفعو",
+        pastPal = "dafa3t|dafa3t|dafa3ti|dafa3tu|dafa3|daf3at|dafa3na|dafa3u",
+        pastLeb = "dafa3(e)t|dafa3(e)t|dafa3te|dafa3to|dafa3|daf3et|dafa3na|dafa3o",
+        cPres = C("الإيجار كل شهر", "el-iijaar kull shaher", "the rent every month", leb = "el-iijaar kell shaher"),
+        cPast = C("الحساب مبارح", "el-7isaab mbaari7", "the bill yesterday", leb = "el-7seeb mbeere7"),
+        cFut = C("الفاتورة بكرا", "el-faatuura bukra", "the invoice tomorrow"),
+        cCont = C("كاش هلّق", "kaash halla2", "in cash now", leb = "kaash hala2")
+    ),
+
+    // ───────────── to earn / gain ─────────────
+    verb(
+        key = "earn", tr = "kisib · Leb kasab", ar = "كسب", en = "to earn / gain",
+        intro = "Dictionary form **كسب — kisib** (Leb **kasab**) = he earned / gained / won. For earning a salary, the Lebanese verb is **قبض — 2abaD** = he got paid (present ye2baD): 2abaDt mbeere7 = I got paid yesterday. Winning a game or making a profit is also **ربح — ribi7**. Making money = **Talla3 maSaari**.",
+        e = EnV("earn", "earns", "earned", "earning"),
+        presAr = "بكسب|بتكسب|بتكسبي|بتكسبو|بيكسب|بتكسب|منكسب|بيكسبو",
+        presPal = "baksab|btiksab|btiksabi|btiksabu|biksab|btiksab|bniksab|biksabu",
+        presLeb = "beksab|bteksab|bteksabe|bteksabo|byeksab|bteksab|mneksab|byeksabo",
+        subjAr = "اكسب|تكسب|تكسبي|تكسبو|يكسب|تكسب|نكسب|يكسبو",
+        subjPal = "aksab|tiksab|tiksabi|tiksabu|yiksab|tiksab|niksab|yiksabu",
+        subjLeb = "eksab|teksab|teksabe|teksabo|yeksab|teksab|neksab|yeksabo",
+        pastAr = "كسبت|كسبت|كسبتي|كسبتو|كسب|كسبت|كسبنا|كسبو",
+        pastPal = "ksibt|ksibt|ksibti|ksibtu|kisib|kisbat|ksibna|kisbu",
+        pastLeb = "kasab(e)t|kasab(e)t|kasabte|kasabto|kasab|kasabet|kasabna|kasabo",
+        cPres = C("مصاري منيحة", "maSaari mnii7a", "good money"),
+        cPast = C("ألف دولار مبارح", "alf dolaar mbaari7", "a thousand dollars yesterday", leb = "alf dolaar mbeere7"),
+        cFut = C("أكتر السنة الجاي", "aktar es-sane ej-jaaye", "more next year", leb = "aktar es-sene ej-jeeye"),
+        cCont = C("كتير هلّق", "ktiir halla2", "a lot now", leb = "ktiir hala2")
+    ),
+
+    // ───────────── to exchange (with each other) ─────────────
+    verb(
+        key = "exchange", tr = "tbaadal", ar = "تبادل", en = "to exchange (with each other)",
+        intro = "Dictionary form **تبادل — tbaadal** = he exchanged, a swap between two sides: phone numbers, ideas, gifts. With someone = **ma3**. Exchanging one thing for another in a shop is **baddal** (see to replace). Changing money is **صرّف — Sarraf**: biddi aSarrif dolaar = I want to change dollars.",
+        e = EnV("exchange", "exchanges", "exchanged", "exchanging"),
+        presAr = "بتبادل|بتتبادل|بتتبادلي|بتتبادلو|بيتبادل|بتتبادل|منتبادل|بيتبادلو",
+        presPal = "batbaadal|btitbaadal|btitbaadali|btitbaadalu|bitbaadal|btitbaadal|bnitbaadal|bitbaadalu",
+        presLeb = "betbaadal|btetbaadal|btetbaadale|btetbaadalo|byetbaadal|btetbaadal|mnetbaadal|byetbaadalo",
+        subjAr = "اتبادل|تتبادل|تتبادلي|تتبادلو|يتبادل|تتبادل|نتبادل|يتبادلو",
+        subjPal = "atbaadal|titbaadal|titbaadali|titbaadalu|yitbaadal|titbaadal|nitbaadal|yitbaadalu",
+        subjLeb = "etbaadal|tetbaadal|tetbaadale|tetbaadalo|yetbaadal|tetbaadal|netbaadal|yetbaadalo",
+        pastAr = "تبادلت|تبادلت|تبادلتي|تبادلتو|تبادل|تبادلت|تبادلنا|تبادلو",
+        pastPal = "tbaadalt|tbaadalt|tbaadalti|tbaadaltu|tbaadal|tbaadalat|tbaadalna|tbaadalu",
+        pastLeb = "tbaadal(e)t|tbaadal(e)t|tbaadalte|tbaadalto|tbaadal|tbaadalet|tbaadalna|tbaadalo",
+        cPres = C("الأفكار مع الفريق", "el-afkaar ma3 el-farii2", "ideas with the team"),
+        cPast = C("الأرقام مع الجار مبارح", "el-ar2aam ma3 ej-jaar mbaari7", "numbers with the neighbour yesterday", leb = "el-ar2aam ma3 ej-jaar mbeere7"),
+        cFut = C("الهدايا معهم بكرا", "el-hadaaya ma3hum bukra", "gifts with them tomorrow", leb = "el-hadeeya ma3on bukra"),
+        cCont = C("الرسايل معها هلّق", "er-rasaayil ma3ha halla2", "messages with her now", leb = "er-raseeyel ma3a hala2")
+    ),
+
+    // ───────────── to replace / swap ─────────────
+    verb(
+        key = "replace", tr = "baddal", ar = "بدّل", en = "to replace / swap",
+        intro = "Dictionary form **بدّل — baddal** = he replaced / exchanged. Replace X **with** Y = baddal X **bi-** Y: biddi abaddil hal-2amiiS **bi**-nimra azghar = I want to exchange this shirt for a smaller size. Also **غيّر — ghayyar** = to change. Related: **بدل — badal** = instead of.",
+        e = EnV("replace", "replaces", "replaced", "replacing"),
+        presAr = "ببدّل|بتبدّل|بتبدّلي|بتبدّلو|بيبدّل|بتبدّل|منبدّل|بيبدّلو",
+        presPal = "babaddil|btbaddil|btbaddli|btbaddlu|bibaddil|btbaddil|bnbaddil|bibaddlu",
+        presLeb = "bbaddel|btbaddel|btbaddle|btbaddlo|bibaddel|btbaddel|mnbaddel|bibaddlo",
+        subjAr = "ابدّل|تبدّل|تبدّلي|تبدّلو|يبدّل|تبدّل|نبدّل|يبدّلو",
+        subjPal = "abaddil|tbaddil|tbaddli|tbaddlu|ybaddil|tbaddil|nbaddil|ybaddlu",
+        subjLeb = "baddel|tbaddel|tbaddle|tbaddlo|ybaddel|tbaddel|nbaddel|ybaddlo",
+        pastAr = "بدّلت|بدّلت|بدّلتي|بدّلتو|بدّل|بدّلت|بدّلنا|بدّلو",
+        pastPal = "baddalt|baddalt|baddalti|baddaltu|baddal|baddalat|baddalna|baddalu",
+        pastLeb = "baddal(e)t|baddal(e)t|baddalte|baddalto|baddal|baddalet|baddalna|baddalo",
+        cPres = C("الفلتر كل شهر", "el-filter kull shaher", "the filter every month", leb = "el-filter kell shaher"),
+        cPast = C("البطّارية مبارح", "el-baTTaariyye mbaari7", "the battery yesterday", leb = "el-baTTaariyye mbeere7"),
+        cFut = C("القميص بكرا", "el-2amiiS bukra", "the shirt tomorrow"),
+        cCont = C("اللمبة هلّق", "el-lamba halla2", "the light bulb now", leb = "el-lamba hala2")
     )
 )
 
+// Menu tabs. A verb missing from every category still shows up under "Other".
+private val EV_CATEGORIES: List<Pair<String, List<EV>>> = listOf(
+    "Be, Have, Want, Can" to "be have want able",
+    "Mind and Feelings" to "think decide know feel depend",
+    "Trying and Checking" to "try attempt check verify distinguish",
+    "Seeing and Hearing" to "see listen watch watch2",
+    "Talking" to "talk say tell argue convince shout",
+    "Moving and Position" to "go arrive visit sit stand",
+    "Eating and Sleeping" to "eat drink sleep",
+    "Work and Doing" to "work make prepare fix break start finish",
+    "Hands and Things" to "give take get put pickup throw open",
+    "Money and Exchange" to "buy sell pay earn exchange replace"
+).map { (name, keys) -> name to keys.split(" ").mapNotNull { k -> EV_VERBS.firstOrNull { it.key == k } } }
+    .let { cats ->
+        val placed = cats.flatMap { it.second }.toSet()
+        val rest = EV_VERBS.filter { it !in placed }
+        if (rest.isEmpty()) cats else cats + ("Other" to rest)
+    }
+
 // ───────────────────────── Screens ─────────────────────────
 
+private const val ALL_VERBS = "All"
+
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun ElaborateVerbsMenuScreen(navController: NavController) {
+    var selected by rememberSaveable { mutableStateOf(ALL_VERBS) }
     Column(
         modifier = Modifier
             .verticalScroll(rememberScrollState())
             .padding(horizontal = 16.dp, vertical = 8.dp)
     ) {
         ExNote(
-            "Arabic has no infinitive (\"to go\"). Each button shows the **dictionary form** = \"he did\" (past, he): **raa7** = he went. " +
+            "Tap a category to see only its verbs. Arabic has no infinitive (\"to go\"). Each button shows the **dictionary form** = \"he did\" (past, he): **raa7** = he went. " +
                 "Each verb screen has a full sentence for every person in the **present**, **past**, **future (ra7)** and **present continuous (3am)**. " +
                 "Palestinian first, then **Leb** (Lebanese) whenever it is different."
         )
-        EV_VERBS.forEach { v ->
-            Button(
-                onClick = { navController.navigate("examples_elaborate_verb/${v.key}") },
-                modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp)
-            ) {
-                Text(fixArabizi(v.label), textAlign = TextAlign.Center)
+        FlowRow(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            FilterChip(
+                selected = selected == ALL_VERBS,
+                onClick = { selected = ALL_VERBS },
+                label = { Text("All (${EV_VERBS.size})") }
+            )
+            EV_CATEGORIES.forEach { (name, _) ->
+                FilterChip(selected = selected == name, onClick = { selected = name }, label = { Text(name) })
+            }
+        }
+        EV_CATEGORIES.filter { selected == ALL_VERBS || it.first == selected }.forEach { (name, verbs) ->
+            ExSection(name)
+            verbs.forEach { v ->
+                Button(
+                    onClick = { navController.navigate("examples_elaborate_verb/${v.key}") },
+                    modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp)
+                ) {
+                    Text(fixArabizi(v.label), textAlign = TextAlign.Center)
+                }
             }
         }
         Spacer(modifier = Modifier.height(24.dp))

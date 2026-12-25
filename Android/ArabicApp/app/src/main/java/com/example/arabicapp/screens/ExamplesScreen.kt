@@ -50,6 +50,7 @@ fun ExamplesScreen(navController: NavController) {
             horizontalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             Button(onClick = { navController.navigate("examples_sing_dual_pl") }, modifier = Modifier.weight(1f)) { Text("Singular, Dual and Plural") }
+            Button(onClick = { navController.navigate("examples_verbs_prepositions") }, modifier = Modifier.weight(1f)) { Text("Verbs and Prepositions") }
         }
     }
 }

@@ -103,6 +103,7 @@ import com.example.arabicapp.screens.ElaborateVerbsMenuScreen
 import com.example.arabicapp.screens.ElaborateVerbScreen
 import com.example.arabicapp.screens.elaborateVerbTitle
 import com.example.arabicapp.screens.SingularDualPluralScreen
+import com.example.arabicapp.screens.VerbsPrepositionsExamplesScreen
 import com.example.arabicapp.screens.WorkOfficeScreen
 import com.example.arabicapp.screens.PsychologyScreen
 import com.example.arabicapp.screens.NeedMustAskHaveScreen
@@ -209,6 +210,11 @@ fun AppNavigation() {
         composable("examples_sing_dual_pl") {
             ScreenWithBackButton(title = "Examples — Singular, Dual and Plural", onBack = { navController.popBackStack() }) {
                 SingularDualPluralScreen()
+            }
+        }
+        composable("examples_verbs_prepositions") {
+            ScreenWithBackButton(title = "Examples — Verbs and Prepositions", onBack = { navController.popBackStack() }) {
+                VerbsPrepositionsExamplesScreen()
             }
         }
         composable("reading_examples") {
