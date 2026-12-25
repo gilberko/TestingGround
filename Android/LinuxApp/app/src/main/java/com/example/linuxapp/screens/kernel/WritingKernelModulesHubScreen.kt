@@ -55,7 +55,8 @@ fun WritingKernelModulesHubScreen(
     onAltModuleComm: () -> Unit,
     onNotifierChains: () -> Unit,
     onErrorInjection: () -> Unit,
-    onKprobes: () -> Unit
+    onKprobes: () -> Unit,
+    onModuleExamples: () -> Unit
 ) {
     Scaffold(
         topBar = {
@@ -148,7 +149,7 @@ fun WritingKernelModulesHubScreen(
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     WritingKernelModulesButton(label = "kprobes", modifier = Modifier.weight(1f), onClick = onKprobes)
-                    Spacer(modifier = Modifier.weight(1f))
+                    WritingKernelModulesButton(label = "Linux Kernel Mode\nModules Examples", modifier = Modifier.weight(1f), onClick = onModuleExamples)
                 }
                 Spacer(modifier = Modifier.height(16.dp))
             }

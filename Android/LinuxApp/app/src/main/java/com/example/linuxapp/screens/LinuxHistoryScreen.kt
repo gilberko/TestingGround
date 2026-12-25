@@ -22,6 +22,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.linuxapp.screens.kernel.BodyText
+import com.example.linuxapp.screens.kernel.CodeBlock
 import com.example.linuxapp.screens.kernel.SectionCard
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -121,12 +122,114 @@ fun LinuxHistoryScreen(onBack: () -> Unit) {
                 Spacer(Modifier.height(8.dp))
             }
             item {
+                SectionCard(title = "Linux Versions: How The Numbers Work") {
+                    CodeBlock(
+                        """7.3.11
+│ │ └─ stable update: bug fixes only
+│ └─── release: new features
+└───── major version"""
+                    )
+                    BodyText("A new release (7.2, 7.3, 7.4…) arrives every 9–10 weeks. First comes a 2-week merge window, when new features are accepted. Then come about 7 weeks of weekly test versions called release candidates (7.4-rc1, 7.4-rc2…), when only fixes are accepted.")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("The major number has no technical meaning. Linus Torvalds raises it when the second number starts to look too big: 6.19 was followed by 7.0, just as 5.19 was followed by 6.0. Going from 6.19 to 7.0 is no bigger a step than going from 7.0 to 7.1.")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("It used to be different. Before 2.6, an even second number (2.2, 2.4) meant a stable series, and an odd one (2.3, 2.5) meant a development series.")
+                }
+                Spacer(Modifier.height(8.dp))
+            }
+            item {
+                SectionCard(title = "What Are LTS Versions?") {
+                    BodyText("LTS means Long-Term Support. kernel.org calls these kernels longterm.")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("• Mainline — Linus Torvalds' tree, where new features go.\n• Stable — a finished release that receives bug fixes, usually only until shortly after the next release comes out.\n• Longterm (LTS) — a chosen release that keeps receiving important bug and security fixes for years, but no new features.")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("In recent years one release per year has become LTS, usually the last one of the year (7.3 is an exception: 7.4 also came out in 2026). An LTS kernel normally starts with a promise of about 2 years, which can be extended if enough companies help to maintain it. Greg Kroah-Hartman and Sasha Levin maintain them.")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("LTS kernels suit phones, servers, routers, cars and other products that must stay secure without changing much. If you want support for the newest hardware, use the latest stable release instead.")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("Do not confuse this with a distribution's LTS. Ubuntu LTS and Red Hat Enterprise Linux maintain their own kernels for many years, and those may be based on versions that are not LTS on kernel.org.")
+                }
+                Spacer(Modifier.height(8.dp))
+            }
+            item {
+                SectionCard(title = "Supported LTS Kernels") {
+                    BodyText("From kernel.org, as of 25 December 2026:")
+                    CodeBlock(
+                        """Version  Released      Support until
+7.3      18 Oct 2026   Oct 2028
+6.18     30 Nov 2025   Dec 2028
+6.12     17 Nov 2024   Dec 2028
+6.6      29 Oct 2023   Dec 2027
+6.1      11 Dec 2022   Dec 2027"""
+                    )
+                    BodyText("The end dates are projections and may be extended. 5.15 (2021) and 5.10 (2020) have just reached end of life: their last updates came out on 1 December 2026, so systems using them should move to a newer kernel.")
+                }
+                Spacer(Modifier.height(8.dp))
+            }
+            item {
+                SectionCard(title = "Major Versions Timeline") {
+                    BodyText("0.01 — September 1991\nThe first code Torvalds published.")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("1.0 — March 1994\nThe first version considered ready for real use.")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("2.0 — June 1996\nSupport for computers with more than one processor (SMP).")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("2.2 — January 1999\nMuch better multiprocessor performance.")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("2.4 — January 2001\nUSB support and the netfilter/iptables firewall.")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("2.6 — December 2003\nA preemptible kernel, better threading and sysfs. The 2.6 series lasted more than seven years, up to 2.6.39.")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("3.0 — July 2011\nMainly a new numbering scheme, around Linux's 20th birthday.")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("4.0 — April 2015\nThe basis for live patching: fixing a running kernel without a restart.")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("5.0 — March 2019\nEnergy-aware scheduling for phones and AMD FreeSync support.")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("6.0 — October 2022\nScheduler and io_uring improvements. The next release, 6.1, brought the first Rust support.")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("7.0 — April 2026\nThe current major series, described next.")
+                }
+                Spacer(Modifier.height(8.dp))
+            }
+            item {
+                SectionCard(title = "The 7.x Series (2026)") {
+                    BodyText("7.0 — 12 April 2026\nA standard way to report file system errors to programs, faster swapping, and simpler preemption choices (full or lazy).")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("7.1 — 14 June 2026\nA new NTFS driver, Intel FRED on by default, and io_uring controlled by BPF.")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("7.2 — 16 August 2026\nCache-aware task scheduling, a fairer GPU scheduler and better memory reclaim.")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("7.3 — 18 October 2026 (LTS)\nBetter video memory handling on low-end GPUs, a separate BPF scheduler per cgroup, and faster Btrfs and ext4.")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("7.4 — 20 December 2026 (newest)\nHDMI 2.1 on by default for AMD GPUs, and faster eBPF verification. Android's binder driver now exists only in Rust: the C version was removed.")
+                    Spacer(Modifier.height(8.dp))
+                    BodyText("7.5 is the next release. Its merge window is open now, and at the usual pace it should arrive around late February 2027.")
+                }
+                Spacer(Modifier.height(8.dp))
+            }
+            item {
+                SectionCard(title = "Check It Yourself") {
+                    CodeBlock(
+                        """# The kernel you are running
+uname -r
+# 7.3.11             plain kernel.org version
+# 6.12.x-something   distribution kernel
+
+# The latest versions
+curl -s https://www.kernel.org/finger_banner"""
+                    )
+                    BodyText("Anything after a dash usually means that your distribution built and patched the kernel itself. Get its updates from the distribution.\n\nThis information is correct as of 25 December 2026. See kernel.org for the current list.")
+                }
+                Spacer(Modifier.height(8.dp))
+            }
+            item {
                 SectionCard(title = "Linux Today") {
                     BodyText("Linux grew from a student hobby project into the most widely deployed operating system kernel in the world. Today it runs:")
                     Spacer(Modifier.height(8.dp))
                     BodyText("• Over 96% of the world's top web servers\n• All of the world's top 500 supercomputers\n• The Android mobile OS (billions of devices)\n• Most cloud infrastructure (AWS, GCP, Azure all run Linux VMs)\n• Embedded systems: routers, TVs, cars, medical devices\n• The International Space Station")
                     Spacer(Modifier.height(8.dp))
-                    BodyText("The Linux kernel today has over 30 million lines of code and thousands of contributors from companies including Google, Meta, Microsoft, Intel, Red Hat, and Samsung. Linus Torvalds still maintains it.")
+                    BodyText("The Linux kernel today has nearly 42 million lines in its source tree and thousands of contributors from companies including Google, Meta, Microsoft, Intel, Red Hat, and Samsung. Linus Torvalds still maintains it.")
                 }
                 Spacer(Modifier.height(8.dp))
             }

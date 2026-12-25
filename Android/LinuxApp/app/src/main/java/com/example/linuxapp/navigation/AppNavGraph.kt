@@ -121,6 +121,10 @@ import com.example.linuxapp.screens.kernel.AlternativeModuleCommScreen
 import com.example.linuxapp.screens.kernel.NotifierChainsScreen
 import com.example.linuxapp.screens.kernel.ErrorInjectionScreen
 import com.example.linuxapp.screens.kernel.KprobesScreen
+import com.example.linuxapp.screens.kernel.KernelModuleExamplesHubScreen
+import com.example.linuxapp.screens.kernel.ExampleCharDeviceRustScreen
+import com.example.linuxapp.screens.kernel.ExampleCharDeviceCScreen
+import com.example.linuxapp.screens.kernel.ExampleRamDriveScreen
 import com.example.linuxapp.screens.kernel.TracepointsScreen
 import com.example.linuxapp.screens.kernel.SymbolsTracingDebuggingHubScreen
 import com.example.linuxapp.screens.kernel.RcuGracePeriodScreen
@@ -258,6 +262,10 @@ sealed class Screen(val route: String) {
     object NotifierChains              : Screen("notifier_chains")
     object KernelErrorInjection        : Screen("kernel_error_injection")
     object KernelKprobes               : Screen("kernel_kprobes")
+    object KernelModuleExamplesHub     : Screen("kernel_module_examples_hub")
+    object ExampleCharDeviceRust       : Screen("example_char_device_rust")
+    object ExampleCharDeviceC          : Screen("example_char_device_c")
+    object ExampleRamDrive             : Screen("example_ram_drive")
     object KernelTracepoints           : Screen("kernel_tracepoints")
     object EbpfModifyReturn            : Screen("ebpf_modify_return")
     object AdvancedElfFileFormat       : Screen("advanced_elf_file_format")
@@ -814,7 +822,8 @@ fun AppNavGraph(navController: NavHostController) {
                 onAltModuleComm      = { navController.navigate(Screen.AlternativeModuleComm.route) },
                 onNotifierChains     = { navController.navigate(Screen.NotifierChains.route) },
                 onErrorInjection     = { navController.navigate(Screen.KernelErrorInjection.route) },
-                onKprobes            = { navController.navigate(Screen.KernelKprobes.route) }
+                onKprobes            = { navController.navigate(Screen.KernelKprobes.route) },
+                onModuleExamples     = { navController.navigate(Screen.KernelModuleExamplesHub.route) }
             )
         }
         composable(Screen.SysCalls.route) {
@@ -858,6 +867,23 @@ fun AppNavGraph(navController: NavHostController) {
         }
         composable(Screen.KernelKprobes.route) {
             KprobesScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.KernelModuleExamplesHub.route) {
+            KernelModuleExamplesHubScreen(
+                onBack           = { navController.popBackStack() },
+                onCharDeviceRust = { navController.navigate(Screen.ExampleCharDeviceRust.route) },
+                onCharDeviceC    = { navController.navigate(Screen.ExampleCharDeviceC.route) },
+                onRamDrive       = { navController.navigate(Screen.ExampleRamDrive.route) }
+            )
+        }
+        composable(Screen.ExampleCharDeviceRust.route) {
+            ExampleCharDeviceRustScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.ExampleCharDeviceC.route) {
+            ExampleCharDeviceCScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.ExampleRamDrive.route) {
+            ExampleRamDriveScreen(onBack = { navController.popBackStack() })
         }
         composable(Screen.KernelTracepoints.route) {
             TracepointsScreen(onBack = { navController.popBackStack() })
