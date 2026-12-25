@@ -1,0 +1,75 @@
+package com.example.czechappredo
+
+import kotlin.random.Random
+
+// Data and logic for "Random Sentences With Explanations". No Android classes here,
+// so everything can be unit-tested on the JVM.
+
+internal data class RandomSentence(
+    val level: String,
+    val czech: String,
+    val english: String,
+    val verbs: List<String>,
+    val prepositions: List<String>,
+    val conjunctions: List<String>,
+    val notes: List<String>
+)
+
+/**
+ * Parses assets/random_sentences.txt: one block per sentence, blocks separated by blank lines.
+ * Tags: L (level), CZ, EN — exactly once; V (verbs), P (prepositions), C (conjunctions),
+ * N (notes) — any number of times. Malformed input throws IllegalArgumentException.
+ */
+internal fun parseRandomSentences(text: String): List<RandomSentence> {
+    val result = mutableListOf<RandomSentence>()
+    var block = mutableListOf<Pair<String, String>>()
+
+    fun flush() {
+        if (block.isEmpty()) return
+        val fields = block
+        block = mutableListOf()
+        fun all(tag: String) = fields.filter { it.first == tag }.map { it.second }
+        fun one(tag: String): String {
+            val values = all(tag)
+            require(values.size == 1) { "Expected one $tag in block $fields" }
+            return values.single()
+        }
+        result += RandomSentence(one("L"), one("CZ"), one("EN"), all("V"), all("P"), all("C"), all("N"))
+    }
+
+    text.lineSequence().forEach { raw ->
+        val line = raw.trim()
+        if (line.isEmpty()) {
+            flush()
+        } else {
+            val tag = line.substringBefore(':', "")
+            val value = line.substringAfter(':', "").trim()
+            require(tag in RS_TAGS && value.isNotEmpty()) { "Bad line: $line" }
+            block += tag to value
+        }
+    }
+    flush()
+    return result
+}
+
+private val RS_TAGS = setOf("L", "CZ", "EN", "V", "P", "C", "N")
+
+/** A shuffled deck of indices: every sentence is shown once before any is shown again. */
+internal class SentenceDeck(val order: List<Int>, val position: Int) {
+    val current: Int get() = order[position]
+
+    fun next(random: Random = Random.Default): SentenceDeck {
+        if (position + 1 < order.size) return SentenceDeck(order, position + 1)
+        val reshuffled = order.shuffled(random).toMutableList()
+        // Do not show the same sentence twice in a row across a reshuffle.
+        if (reshuffled.size > 1 && reshuffled.first() == current) {
+            reshuffled.add(reshuffled.removeAt(0))
+        }
+        return SentenceDeck(reshuffled, 0)
+    }
+
+    companion object {
+        fun create(size: Int, random: Random = Random.Default) =
+            SentenceDeck((0 until size).shuffled(random), 0)
+    }
+}

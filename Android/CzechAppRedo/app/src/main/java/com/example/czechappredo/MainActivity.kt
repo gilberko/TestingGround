@@ -151,6 +151,7 @@ class MainActivity : ComponentActivity() {
                 composable("psychology") { PsychologyScreen(navController) }
                 composable("dialogue_therapy") { GoingToTherapyDialogueScreen(navController) }
                 composable("using_prepositions") { UsingPrepositionsHubScreen(navController) }
+                composable("random_sentences") { RandomSentencesScreen(navController) }
                 composable("using_prepositions/{id}") { back -> UsingPrepositionScreen(navController, back.arguments?.getString("id") ?: "pro_acc") }
             }
         }
@@ -223,7 +224,8 @@ fun HomeScreen(navController: NavController) {
                 "Case Conjugation Quiz" to "quiz_case_conjugation",
                 "Personal & Possessive Pronouns Cases Quiz" to "quiz_pronoun_cases",
                 "Sample Dialogues" to "dialogues",
-                "Conjugation Examples" to "conjugation_examples"
+                "Conjugation Examples" to "conjugation_examples",
+                "Random Sentences With Explanations" to "random_sentences"
             )
             Column(
                 modifier = Modifier.padding(horizontal = 16.dp),
