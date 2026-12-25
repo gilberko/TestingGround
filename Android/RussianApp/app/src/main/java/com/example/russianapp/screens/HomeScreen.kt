@@ -9,6 +9,8 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material3.ButtonDefaults
@@ -30,7 +32,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import com.example.russianapp.R
 
-private const val APP_VERSION = "1.1"
+private const val APP_VERSION = "1.9"
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -43,7 +45,8 @@ fun HomeScreen(
     onOpenVerbQuiz: () -> Unit,
     onOpenVocabEngToRus: () -> Unit,
     onOpenVocabRusToEng: () -> Unit,
-    onOpenConversations: () -> Unit
+    onOpenConversations: () -> Unit,
+    onOpenRandomSentences: () -> Unit
 ) {
     Box(modifier = Modifier.fillMaxSize()) {
         Image(
@@ -81,7 +84,8 @@ fun HomeScreen(
                 Column(
                     modifier = Modifier
                         .align(Alignment.BottomCenter)
-                        .padding(start = 32.dp, end = 32.dp, bottom = 48.dp),
+                        .padding(start = 32.dp, end = 32.dp, bottom = 48.dp)
+                        .verticalScroll(rememberScrollState()),
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(0.dp)
                 ) {
@@ -171,6 +175,17 @@ fun HomeScreen(
                         )
                     ) {
                         Text("Conversation Examples")
+                    }
+                    Spacer(modifier = Modifier.height(12.dp))
+                    OutlinedButton(
+                        onClick = onOpenRandomSentences,
+                        modifier = Modifier.fillMaxWidth(),
+                        colors = ButtonDefaults.outlinedButtonColors(
+                            containerColor = Color.Black,
+                            contentColor = Color.White
+                        )
+                    ) {
+                        Text("Random Sentences With Explanations")
                     }
                 }
                 Text(

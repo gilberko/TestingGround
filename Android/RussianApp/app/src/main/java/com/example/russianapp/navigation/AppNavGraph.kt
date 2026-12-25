@@ -7,6 +7,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import com.example.russianapp.screens.AboutAPersonScreen
 import com.example.russianapp.screens.QuestionsScreen
+import com.example.russianapp.screens.RandomSentencesScreen
 import com.example.russianapp.screens.BasicWordsScreen
 import com.example.russianapp.screens.ThisAndThatScreen
 import com.example.russianapp.screens.AirportConversationScreen
@@ -120,6 +121,7 @@ sealed class Screen(val route: String) {
     object ConversationAirport        : Screen("conversation_airport")
     object VerbPrefixes               : Screen("verb_prefixes")
     object AndAboutI                  : Screen("and_about_i")
+    object RandomSentences            : Screen("random_sentences")
 }
 
 @Composable
@@ -137,8 +139,12 @@ fun AppNavGraph(navController: NavHostController) {
                 onOpenVerbQuiz          = { navController.navigate(Screen.QuizVerb.route) },
                 onOpenVocabEngToRus     = { navController.navigate(Screen.QuizVocabEngToRus.route) },
                 onOpenVocabRusToEng     = { navController.navigate(Screen.QuizVocabRusToEng.route) },
-                onOpenConversations     = { navController.navigate(Screen.Conversations.route) }
+                onOpenConversations     = { navController.navigate(Screen.Conversations.route) },
+                onOpenRandomSentences   = { navController.navigate(Screen.RandomSentences.route) }
             )
+        }
+        composable(Screen.RandomSentences.route) {
+            RandomSentencesScreen(onBack = { navController.popBackStack() })
         }
         composable(Screen.Tutorial.route) {
             TutorialScreen(
