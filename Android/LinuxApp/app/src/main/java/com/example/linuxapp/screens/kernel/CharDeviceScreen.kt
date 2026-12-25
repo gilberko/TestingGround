@@ -124,8 +124,8 @@ unregister_chrdev(major, "mydevice");"""
                     Spacer(modifier = Modifier.height(8.dp))
                     BodyText("What register_chrdev does internally:")
                     CodeBlock(
-                        """register_chrdev() calls alloc_chrdev_region() + cdev_alloc()
-+ cdev_add() for you internally.
+                        """register_chrdev() reserves the numbers, then calls
+cdev_alloc() + cdev_add() for you internally.
 
 → You do NOT call cdev_init / cdev_add separately.
 → It allocates all 256 minor numbers for that major.
@@ -239,6 +239,214 @@ if (IS_ERR(my_device)) { /* handle error */ }
 device_destroy(my_class, dev);
 class_destroy(my_class);"""
                     )
+                }
+            }
+            item {
+                SectionCard(title = "miscdevice — The Short Way") {
+                    BodyText("Most drivers need just one /dev node. For them the kernel offers miscdevice (\"miscellaneous device\"), a thin layer on top of char devices.")
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText("All misc devices share major number 10, and each one gets its own minor. A single call replaces all of these:")
+                    CodeBlock(
+                        """alloc_chrdev_region()  \
+cdev_init()             |
+cdev_add()              |->  misc_register()
+class_create()          |
+device_create()        /"""
+                    )
+                    Spacer(modifier = Modifier.height(4.dp))
+                    BodyText("The /dev entry appears automatically through udev. When a program opens it, the misc layer finds your device by its minor number and switches the file to your file_operations. After that, calls go straight to your driver, with no extra cost.")
+                }
+            }
+            item {
+                SectionCard(title = "miscdevice — History And Popularity") {
+                    BodyText("When was it added? In Linux 1.3.81, released on 30 March 1996, so the first stable series with it was 2.0. It grew out of the interface for bus mouse drivers: mouse_register() was renamed misc_register() because other drivers were already using it. The source credits Alan Cox for the rename and Alessandro Rubini for dynamic minors.\n\nRust drivers can use it since Linux 6.13, and it is the only char device type with a safe Rust wrapper (as of 7.4).")
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText("Is it common? Very. It is the usual choice for a driver or subsystem with a single control device. Well-known users:")
+                    CodeBlock(
+                        """/dev/kvm            virtual machines
+/dev/fuse           user-space filesystems
+/dev/net/tun        TUN/TAP (VPNs)
+/dev/loop-control   loop devices
+/dev/uinput         virtual input devices
+/dev/vhost-net      fast VM networking
+/dev/hwrng          hardware random numbers
+/dev/btrfs-control  Btrfs"""
+                    )
+                    BodyText("See what your system has with: cat /proc/misc")
+                }
+            }
+            item {
+                SectionCard(title = "miscdevice — The API") {
+                    CodeBlock(
+                        """#include <linux/miscdevice.h>
+
+int  misc_register(struct miscdevice *misc);
+void misc_deregister(struct miscdevice *misc);
+
+struct miscdevice {
+    /* Required */
+    int minor;          /* MISC_DYNAMIC_MINOR */
+    const char *name;   /* the /dev name */
+    const struct file_operations *fops;
+
+    /* Optional */
+    struct device *parent;   /* e.g. a PCI device */
+    const struct attribute_group **groups; /* sysfs */
+    const char *nodename;    /* e.g. "net/tun" */
+    umode_t mode;            /* e.g. 0666 */
+
+    /* Filled in by misc_register() */
+    struct device *this_device;  /* for dev_info() */
+    struct list_head list;       /* internal */
+};"""
+                    )
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText("misc_register — returns 0 or a negative error, such as -EBUSY when a fixed minor is already taken.")
+                    BodyText("MISC_DYNAMIC_MINOR — asks the kernel for a free minor. Use it for your own drivers. Fixed minors, such as 232 for KVM, are assigned centrally in miscdevice.h.")
+                    BodyText("module_misc_device(dev) — generates the init and exit functions for a module that only registers one misc device. builtin_misc_device(dev) does the same for code that is always built in.")
+                    BodyText("MODULE_ALIAS_MISCDEV(minor) — lets the kernel load the module when someone opens its node. It only works with a fixed minor.")
+                }
+            }
+            item {
+                SectionCard(title = "miscdevice — A Complete Module") {
+                    BodyText("Reading /dev/hello_misc returns a short text:")
+                    CodeBlock(
+                        """#include <linux/fs.h>
+#include <linux/miscdevice.h>
+#include <linux/module.h>
+
+static ssize_t hello_read(struct file *file,
+                          char __user *buf,
+                          size_t count, loff_t *ppos)
+{
+    static const char msg[] = "Hello from misc!\n";
+
+    return simple_read_from_buffer(buf, count, ppos,
+                                   msg, sizeof(msg) - 1);
+}
+
+static const struct file_operations hello_fops = {
+    .owner = THIS_MODULE,
+    .read  = hello_read,
+};
+
+static struct miscdevice hello_misc = {
+    .minor = MISC_DYNAMIC_MINOR,
+    .name  = "hello_misc",
+    .fops  = &hello_fops,
+    .mode  = 0444,      /* everyone may read */
+};
+
+static int __init hello_init(void)
+{
+    return misc_register(&hello_misc);
+}
+
+static void __exit hello_exit(void)
+{
+    misc_deregister(&hello_misc);
+}
+
+module_init(hello_init);
+module_exit(hello_exit);
+MODULE_LICENSE("GPL");
+MODULE_DESCRIPTION("Minimal misc device");"""
+                    )
+                    Spacer(modifier = Modifier.height(4.dp))
+                    BodyText("As init and exit do nothing else here, one line can replace both functions and the module_init / module_exit lines:")
+                    CodeBlock("module_misc_device(hello_misc);")
+                    Spacer(modifier = Modifier.height(4.dp))
+                    BodyText("Try it:")
+                    CodeBlock(
+                        """cat /dev/hello_misc
+# Hello from misc!
+
+ls -l /dev/hello_misc
+# cr--r--r-- 1 root root 10, 259 ...
+#                        ^ major 10 = misc
+
+grep hello /proc/misc
+ls /sys/class/misc/hello_misc"""
+                    )
+                }
+            }
+            item {
+                SectionCard(title = "miscdevice — Finding Your Own Data") {
+                    BodyText("A driver usually keeps its state in a structure. Put the miscdevice inside it. On open, the misc layer stores a pointer to the miscdevice in file->private_data, and container_of gets you from there to your structure:")
+                    CodeBlock(
+                        """struct sensor {
+    struct mutex lock;
+    int last_value;
+    struct miscdevice misc;
+};
+
+static ssize_t sensor_read(struct file *file,
+                           char __user *buf,
+                           size_t count, loff_t *ppos)
+{
+    struct sensor *s = container_of(file->private_data,
+                                    struct sensor, misc);
+    char text[16];
+    int len;
+
+    mutex_lock(&s->lock);
+    len = scnprintf(text, sizeof(text), "%d\n",
+                    s->last_value);
+    mutex_unlock(&s->lock);
+    return simple_read_from_buffer(buf, count, ppos,
+                                   text, len);
+}"""
+                    )
+                    Spacer(modifier = Modifier.height(4.dp))
+                    BodyText("No open function is needed for this. If your own open replaces private_data, read the miscdevice pointer from it first.")
+                }
+            }
+            item {
+                SectionCard(title = "miscdevice — In Rust") {
+                    BodyText("In Rust you implement the MiscDevice trait, and MiscDeviceRegistration registers the device when created and removes it when dropped (Linux 7.3 syntax):")
+                    CodeBlock(
+                        """#[vtable]
+impl MiscDevice for MyDevice {
+    type Ptr = ();
+
+    fn open(
+        _file: &File,
+        _misc: &MiscDeviceRegistration<Self>,
+    ) -> Result<Self::Ptr> {
+        Ok(())
+    }
+    // plus read_iter, write_iter, ioctl, ...
+}
+
+// In the module's init:
+let options = MiscDeviceOptions { name: c"mydevice" };
+try_pin_init!(Self {
+    _misc <- MiscDeviceRegistration::register(options),
+})"""
+                    )
+                    Spacer(modifier = Modifier.height(4.dp))
+                    BodyText("Complete modules in both languages, with and without miscdevice, are under Linux Kernel Module Examples.")
+                }
+            }
+            item {
+                SectionCard(title = "miscdevice Or cdev?") {
+                    CodeBlock(
+                        """Use miscdevice when
+  - you need one node, or a few unrelated ones
+  - any major/minor number is fine
+  - this is most new drivers
+
+Use alloc_chrdev_region + cdev when
+  - you have many instances (mydev0, mydev1, ...)
+  - you need your own major number
+  - you want your own class in /sys/class"""
+                    )
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText("Common mistakes with miscdevice:")
+                    BodyText("• Registering too early. The device can be opened before misc_register() even returns, so call it last in init and misc_deregister() first in exit.")
+                    BodyText("• Forgetting .owner = THIS_MODULE. The module could then be unloaded while the device is open.")
+                    BodyText("• Calling misc_register() or misc_deregister() from your open function. The misc layer holds its lock during open, so this deadlocks.")
+                    BodyText("• Freeing the structure while files are open. misc_deregister() stops new opens, but files that are already open keep working.")
                 }
             }
             item {

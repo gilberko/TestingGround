@@ -43,7 +43,9 @@ import com.example.linuxapp.R
 fun KernelModuleExamplesHubScreen(
     onBack: () -> Unit,
     onCharDeviceRust: () -> Unit,
+    onCharDeviceRustAlt: () -> Unit,
     onCharDeviceC: () -> Unit,
+    onCharDeviceCAlt: () -> Unit,
     onRamDrive: () -> Unit
 ) {
     Scaffold(
@@ -77,7 +79,9 @@ fun KernelModuleExamplesHubScreen(
                 verticalArrangement = Arrangement.spacedBy(12.dp, Alignment.CenterVertically)
             ) {
                 ModuleExampleButton("Example Char Device In Rust", onCharDeviceRust)
+                ModuleExampleButton("Example Char Device In Rust (Alternative)", onCharDeviceRustAlt)
                 ModuleExampleButton("Example Char Device In C", onCharDeviceC)
+                ModuleExampleButton("Example Char Device In C (Alternative)", onCharDeviceCAlt)
                 ModuleExampleButton("Example RAM Drive Block Device", onRamDrive)
             }
         }

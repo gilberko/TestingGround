@@ -284,7 +284,7 @@ fun ExampleCharDeviceRustScreen(onBack: () -> Unit) {
                 BodyText("\nglobal_lock! — creates a static lock that owns its data. The Ring can only be reached through lock(), so forgetting to lock is a compile error. In C it is a silent bug.")
                 BodyText("\nwith_ring() — the only place that knows which lock is in use. The guard returned by lock() unlocks automatically when it goes out of scope.")
                 BodyText("\nMiscDevice — a trait whose methods become the C file_operations. #[vtable] fills in only the methods you implemented.")
-                BodyText("\nMiscDeviceRegistration — registers the device when created and removes it when dropped. That is why there is no explicit cleanup function.")
+                BodyText("\nMiscDeviceRegistration — registers the device when created and removes it when dropped. That is why there is no explicit cleanup function. Example Char Device In Rust (Alternative) shows the same module without miscdevice.")
             }
         }
         item {

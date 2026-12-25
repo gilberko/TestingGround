@@ -123,7 +123,9 @@ import com.example.linuxapp.screens.kernel.ErrorInjectionScreen
 import com.example.linuxapp.screens.kernel.KprobesScreen
 import com.example.linuxapp.screens.kernel.KernelModuleExamplesHubScreen
 import com.example.linuxapp.screens.kernel.ExampleCharDeviceRustScreen
+import com.example.linuxapp.screens.kernel.ExampleCharDeviceRustAltScreen
 import com.example.linuxapp.screens.kernel.ExampleCharDeviceCScreen
+import com.example.linuxapp.screens.kernel.ExampleCharDeviceCAltScreen
 import com.example.linuxapp.screens.kernel.ExampleRamDriveScreen
 import com.example.linuxapp.screens.kernel.TracepointsScreen
 import com.example.linuxapp.screens.kernel.SymbolsTracingDebuggingHubScreen
@@ -264,7 +266,9 @@ sealed class Screen(val route: String) {
     object KernelKprobes               : Screen("kernel_kprobes")
     object KernelModuleExamplesHub     : Screen("kernel_module_examples_hub")
     object ExampleCharDeviceRust       : Screen("example_char_device_rust")
+    object ExampleCharDeviceRustAlt   : Screen("example_char_device_rust_alt")
     object ExampleCharDeviceC          : Screen("example_char_device_c")
+    object ExampleCharDeviceCAlt      : Screen("example_char_device_c_alt")
     object ExampleRamDrive             : Screen("example_ram_drive")
     object KernelTracepoints           : Screen("kernel_tracepoints")
     object EbpfModifyReturn            : Screen("ebpf_modify_return")
@@ -872,15 +876,23 @@ fun AppNavGraph(navController: NavHostController) {
             KernelModuleExamplesHubScreen(
                 onBack           = { navController.popBackStack() },
                 onCharDeviceRust = { navController.navigate(Screen.ExampleCharDeviceRust.route) },
+                onCharDeviceRustAlt = { navController.navigate(Screen.ExampleCharDeviceRustAlt.route) },
                 onCharDeviceC    = { navController.navigate(Screen.ExampleCharDeviceC.route) },
+                onCharDeviceCAlt = { navController.navigate(Screen.ExampleCharDeviceCAlt.route) },
                 onRamDrive       = { navController.navigate(Screen.ExampleRamDrive.route) }
             )
         }
         composable(Screen.ExampleCharDeviceRust.route) {
             ExampleCharDeviceRustScreen(onBack = { navController.popBackStack() })
         }
+        composable(Screen.ExampleCharDeviceRustAlt.route) {
+            ExampleCharDeviceRustAltScreen(onBack = { navController.popBackStack() })
+        }
         composable(Screen.ExampleCharDeviceC.route) {
             ExampleCharDeviceCScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.ExampleCharDeviceCAlt.route) {
+            ExampleCharDeviceCAltScreen(onBack = { navController.popBackStack() })
         }
         composable(Screen.ExampleRamDrive.route) {
             ExampleRamDriveScreen(onBack = { navController.popBackStack() })

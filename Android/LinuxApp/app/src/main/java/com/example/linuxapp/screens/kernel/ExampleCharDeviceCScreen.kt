@@ -204,7 +204,7 @@ fun ExampleCharDeviceCScreen(onBack: () -> Unit) {
         item {
             SectionCard(title = "How It Works") {
                 BodyText("module_param — creates the load parameter. Mode 0444 makes it readable, but not writable, in /sys/module/cyclic_c/parameters/use_spinlock. It must stay read-only: changing it while the lock is held would unlock the wrong lock.")
-                BodyText("\nmiscdevice — the shortest way to make a char device. The kernel picks a minor number, and udev creates the /dev node. No alloc_chrdev_region, cdev or class is needed.")
+                BodyText("\nmiscdevice — the shortest way to make a char device. The kernel picks a minor number, and udev creates the /dev node. No alloc_chrdev_region, cdev or class is needed. Example Char Device In C (Alternative) shows the same module with them.")
                 BodyText("\n.owner = THIS_MODULE — keeps the module loaded while the device is open. rmmod then reports that the module is in use.")
                 BodyText("\nring_lock / ring_unlock — the only code that knows which lock is in use.")
                 BodyText("\nchunk — copy_to_user and copy_from_user may sleep, which is forbidden while holding a spinlock. Data therefore passes through a small buffer on the stack, and the lock is held only while touching the ring.")
