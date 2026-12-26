@@ -22,7 +22,7 @@ import androidx.compose.ui.unit.dp
 
 // Tomás (student) = isFirst true (secondaryContainer)
 // Professora and Colega = isFirst false (surfaceVariant)
-private val schoolLines = listOf(
+internal val schoolLines = listOf(
     DialogueLine(
         speaker = "Professora",
         pt = "Bom dia a todos! Hoje é dia de 'Mostra e Conta'. O Tomás vai partilhar com a turma o seu passatempo favorito. Tomás, podes vir à frente?",
@@ -75,7 +75,7 @@ private val schoolLines = listOf(
     ),
     DialogueLine(
         speaker = "Professora",
-        pt = "Muito bem, Tomás! Aprendemos todos muito hoje. Obrigado por partilhares este passatempo connosco. Quem sabe, talvez alguns de vós fiquem com vontade de experimentar!",
+        pt = "Muito bem, Tomás! Aprendemos todos muito hoje. Obrigada por partilhares este passatempo connosco. Quem sabe, talvez alguns de vós fiquem com vontade de experimentar!",
         en = "Well done, Tomás! We all learned a lot today. Thank you for sharing this hobby with us. Who knows, maybe some of you will feel like giving it a try!"
     ),
     DialogueLine(
@@ -121,6 +121,8 @@ fun SchoolConversationScreen(onBack: () -> Unit) {
                     DialogueCard(line = line, isFirst = line.speaker == "Tomás")
                 }
             }
+
+            conversationVocabulary(schoolVocab)
 
             item { Spacer(modifier = Modifier.height(16.dp)) }
         }

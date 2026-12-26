@@ -65,6 +65,7 @@ import com.example.app2.screens.DictUsefulVerbsScreen
 import com.example.app2.screens.AuthorsThoughtsScreen
 import com.example.app2.screens.HomeImprovementScreen
 import com.example.app2.screens.VerbsAndTensesScreen
+import com.example.app2.screens.MindPsychologyScreen
 import com.example.app2.screens.SportsScreen
 import com.example.app2.screens.CountriesScreen
 import com.example.app2.screens.MemorizeVocabScreen
@@ -170,6 +171,7 @@ sealed class Screen(val route: String) {
     object TutorialPossessives : Screen("tutorial_possessives")
     object TutorialRulesOfContractions : Screen("tutorial_rules_of_contractions")
     object DictUsefulVerbs : Screen("dict_useful_verbs")
+    object DictMindPsychology : Screen("dict_mind_psychology")
     object ConjugationTables : Screen("conjugation_tables")
     object ConjTablePresentIndicative : Screen("conj_table_present_indicative")
     object ConjTablePastIndicative : Screen("conj_table_past_indicative")
@@ -306,6 +308,9 @@ fun AppNavGraph(navController: NavHostController) {
         composable(Screen.TutorialPossessives.route) {
             PossessivesScreen(onBack = { navController.popBackStack() })
         }
+        composable(Screen.DictMindPsychology.route) {
+            MindPsychologyScreen(onBack = { navController.popBackStack() })
+        }
         composable(Screen.DictUsefulVerbs.route) {
             DictUsefulVerbsScreen(onBack = { navController.popBackStack() })
         }
@@ -340,7 +345,8 @@ fun AppNavGraph(navController: NavHostController) {
                 onCountries = { navController.navigate(Screen.DictCountries.route) },
                 onCasualExpressions = { navController.navigate(Screen.DictCasualExpressions.route) },
                 onBodyAndHealth = { navController.navigate(Screen.DictBodyAndHealth.route) },
-                onUsefulVerbs = { navController.navigate(Screen.DictUsefulVerbs.route) }
+                onUsefulVerbs = { navController.navigate(Screen.DictUsefulVerbs.route) },
+                onMindPsychology = { navController.navigate(Screen.DictMindPsychology.route) }
             )
         }
         composable(Screen.DictColors.route) {

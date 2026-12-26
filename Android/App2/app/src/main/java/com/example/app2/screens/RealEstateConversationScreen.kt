@@ -25,7 +25,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 
-private val realEstateSections = listOf(
+internal val realEstateSections = listOf(
     ConversationSection(
         heading = null,
         lines = listOf(
@@ -222,6 +222,8 @@ fun RealEstateConversationScreen(onBack: () -> Unit) {
                     }
                 }
             }
+
+            conversationVocabulary(realEstateVocab)
 
             item { Spacer(modifier = Modifier.height(16.dp)) }
         }

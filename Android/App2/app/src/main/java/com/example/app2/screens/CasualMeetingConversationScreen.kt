@@ -25,7 +25,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 
-private val casualMeetingSections = listOf(
+internal val casualMeetingSections = listOf(
     ConversationSection(
         heading = null,
         lines = listOf(
@@ -96,7 +96,7 @@ private val casualMeetingSections = listOf(
             ),
             DialogueLine(
                 speaker = "Carlos",
-                pt = "Sim! Tenho uma entrevista de emprego hoje à tarde numa empresa em Parque das Nações.",
+                pt = "Sim! Tenho uma entrevista de emprego hoje à tarde numa empresa no Parque das Nações.",
                 en = "Yes! I have a job interview this afternoon at a company in Parque das Nações."
             ),
             DialogueLine(
@@ -227,6 +227,8 @@ fun CasualMeetingConversationScreen(onBack: () -> Unit) {
                     }
                 }
             }
+
+            conversationVocabulary(casualMeetingVocab)
 
             item { Spacer(modifier = Modifier.height(16.dp)) }
         }

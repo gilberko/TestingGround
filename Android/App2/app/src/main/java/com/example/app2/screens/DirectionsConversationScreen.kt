@@ -25,7 +25,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 
-private val conversationSections = listOf(
+internal val conversationSections = listOf(
     ConversationSection(
         heading = null,
         lines = listOf(
@@ -46,7 +46,7 @@ private val conversationSections = listOf(
         lines = listOf(
             DialogueLine(
                 speaker = "B",
-                pt = "A primeira opção é de autocarro. Ali mesmo ao fundo da rua há uma paragem. Apanhe o autocarro número cinquenta e três em direção a Colégio Militar. Viaja durante cerca de doze paragens até à paragem \"Estádio da Luz.\" Quando sair, o estádio fica a uns cinco minutos a pé, mesmo em frente.",
+                pt = "A primeira opção é de autocarro. Ali mesmo ao fundo da rua há uma paragem. Apanhe o autocarro número cinquenta e três em direção a Colégio Militar. Viaje durante cerca de doze paragens até à paragem \"Estádio da Luz.\" Quando sair, o estádio fica a uns cinco minutos a pé, mesmo em frente.",
                 en = "The first option is by bus. At the end of the street there's a bus stop. Take bus number 53 in the direction of Colégio Militar. Travel for about twelve stops until the \"Estádio da Luz\" stop. When you get off, the stadium is about five minutes on foot, straight ahead."
             ),
             DialogueLine(
@@ -76,7 +76,7 @@ private val conversationSections = listOf(
         lines = listOf(
             DialogueLine(
                 speaker = "B",
-                pt = "A terceira opção é de táxi. Se não quer andar muito, pode apanhar um táxi mesmo aqui na rua. Diga simplesmente \"Estádio da Luz\" ao motorista — toda a gente conhece. Não é muito longe daqui, por isso não deve custar muito, talvez entre seis a dez euros, dependendo do trânsito. É a opção mais cómoda, especialmente se tiver bagagem.",
+                pt = "A terceira opção é de táxi. Se não quer andar muito, pode apanhar um táxi mesmo aqui na rua. Diga simplesmente \"Estádio da Luz\" ao motorista — toda a gente conhece. Não é muito longe daqui, por isso não deve custar muito, talvez entre seis e dez euros, dependendo do trânsito. É a opção mais cómoda, especialmente se tiver bagagem.",
                 en = "The third option is by taxi. If you don't want to walk much, you can catch a taxi right here on the street. Just say \"Estádio da Luz\" to the driver — everyone knows it. It's not very far from here, so it shouldn't cost much, maybe between six and ten euros, depending on traffic. It's the most comfortable option, especially if you have luggage."
             ),
             DialogueLine(
@@ -86,7 +86,7 @@ private val conversationSections = listOf(
             ),
             DialogueLine(
                 speaker = "B",
-                pt = "Boa escolha! É rápido e barato. Boa sorte e diverta-se no jogo!",
+                pt = "Boa escolha! É rápido e barato. Boa sorte e divirta-se no jogo!",
                 en = "Good choice! It's fast and cheap. Good luck and enjoy the game!"
             )
         )
@@ -152,6 +152,8 @@ fun DirectionsConversationScreen(onBack: () -> Unit) {
                     }
                 }
             }
+
+            conversationVocabulary(directionsVocab)
 
             item { Spacer(modifier = Modifier.height(16.dp)) }
         }

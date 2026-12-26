@@ -28,7 +28,7 @@ import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 
-private val lotterySections = listOf(
+internal val lotterySections = listOf(
     ConversationSection(
         heading = null,
         lines = listOf(
@@ -69,8 +69,8 @@ private val lotteryRemarks = listOf(
         "The se-clause describes a hypothetical past that did not happen (he didn't fill out those numbers), so Portuguese requires the compound past subjunctive, not the indicative."
     ),
     RemarkEntry(
-        "\"tinha sido\" — Imperfeito do Indicativo used as the result clause",
-        "Colloquial European Portuguese frequently substitutes the Imperfeito do Indicativo for the more formal Condicional Composto (\"teria sido milionário\") in the result clause of a past-unreal conditional. Both are correct; \"tinha sido\" is what you'll actually hear in speech."
+        "\"tinha sido\" — Pretérito Mais-que-Perfeito Composto do Indicativo used as the result clause",
+        "Colloquial European Portuguese frequently substitutes this tense (ter in the Imperfeito + past participle) for the more formal Condicional Composto (\"teria sido milionário\") in the result clause of a past-unreal conditional. Both are correct; \"tinha sido\" is what you'll actually hear in speech."
     ),
     RemarkEntry(
         "\"Oxalá ganhes\" — Presente do Conjuntivo",
@@ -192,6 +192,8 @@ fun LotteryConversationScreen(onBack: () -> Unit) {
                     }
                 }
             }
+
+            conversationVocabulary(lotteryVocab)
 
             item { Spacer(modifier = Modifier.height(16.dp)) }
         }

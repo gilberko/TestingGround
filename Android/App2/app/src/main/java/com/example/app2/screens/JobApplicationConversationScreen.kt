@@ -27,7 +27,7 @@ import androidx.compose.ui.unit.dp
 
 // Ricardo (applicant) = isFirst true (secondaryContainer)
 // Gerente (manager) = isFirst false (surfaceVariant)
-private val jobApplicationSections = listOf(
+internal val jobApplicationSections = listOf(
     ConversationSection(
         heading = null,
         lines = listOf(
@@ -113,7 +113,7 @@ private val jobApplicationSections = listOf(
             ),
             DialogueLine(
                 speaker = "Gerente",
-                pt = "Precisamos de alguém a partir da próxima semana. Entraremos em contacto em dois dias. Muito obrigado pela sua candidatura, Ricardo.",
+                pt = "Precisamos de alguém a partir da próxima semana. Entraremos em contacto em dois dias. Muito obrigada pela sua candidatura, Ricardo.",
                 en = "We need someone starting next week. We'll be in touch within two days. Thank you very much for your application, Ricardo."
             ),
             DialogueLine(
@@ -184,6 +184,8 @@ fun JobApplicationConversationScreen(onBack: () -> Unit) {
                     }
                 }
             }
+
+            conversationVocabulary(jobApplicationVocab)
 
             item { Spacer(modifier = Modifier.height(16.dp)) }
         }

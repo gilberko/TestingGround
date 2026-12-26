@@ -27,7 +27,7 @@ import androidx.compose.ui.unit.dp
 
 // Empregado (waiter) = isFirst false (surfaceVariant)
 // Miguel and Carlos (friends) = isFirst true (secondaryContainer)
-private val restaurantSections = listOf(
+internal val restaurantSections = listOf(
     ConversationSection(
         heading = null,
         lines = listOf(
@@ -83,7 +83,7 @@ private val restaurantSections = listOf(
         lines = listOf(
             DialogueLine(
                 speaker = "Empregado",
-                pt = "Óptima escolha! E para o senhor?",
+                pt = "Ótima escolha! E para o senhor?",
                 en = "Excellent choice! And for you, sir?"
             ),
             DialogueLine(
@@ -169,6 +169,8 @@ fun RestaurantConversationScreen(onBack: () -> Unit) {
                     }
                 }
             }
+
+            conversationVocabulary(restaurantVocab)
 
             item { Spacer(modifier = Modifier.height(16.dp)) }
         }

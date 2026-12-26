@@ -60,7 +60,8 @@ fun DictionaryScreen(
     onCountries: () -> Unit,
     onCasualExpressions: () -> Unit,
     onBodyAndHealth: () -> Unit,
-    onUsefulVerbs: () -> Unit
+    onUsefulVerbs: () -> Unit,
+    onMindPsychology: () -> Unit
 ) {
     val buttons = listOf(
         "Common Verbs" to onCommonVerbs,
@@ -85,7 +86,8 @@ fun DictionaryScreen(
         "Countries, Nationalities & Languages" to onCountries,
         "Casual Expressions" to onCasualExpressions,
         "Body and Health" to onBodyAndHealth,
-        "Useful Verbs" to onUsefulVerbs
+        "Useful Verbs" to onUsefulVerbs,
+        "Mind & Psychology" to onMindPsychology
     )
 
     Box(modifier = Modifier.fillMaxSize()) {

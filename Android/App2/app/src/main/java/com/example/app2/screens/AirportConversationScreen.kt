@@ -27,7 +27,7 @@ import androidx.compose.ui.unit.dp
 
 // Pedro (traveller) = isFirst true (secondaryContainer)
 // Funcionário (airport worker) = isFirst false (surfaceVariant)
-private val airportSections = listOf(
+internal val airportSections = listOf(
     ConversationSection(
         heading = null,
         lines = listOf(
@@ -73,8 +73,8 @@ private val airportSections = listOf(
             ),
             DialogueLine(
                 speaker = "Pedro",
-                pt = "Perfeito! Acho que vou a uma sandes e um café para me animar. Tem alguma recomendação?",
-                en = "Perfect! I think I'll go for a sandwich and a coffee to perk me up. Do you have any recommendations?"
+                pt = "Perfeito! Acho que vou comer uma sandes e beber um café para me animar. Tem alguma recomendação?",
+                en = "Perfect! I think I'll have a sandwich and a coffee to perk me up. Do you have any recommendations?"
             ),
             DialogueLine(
                 speaker = "Funcionário",
@@ -154,6 +154,8 @@ fun AirportConversationScreen(onBack: () -> Unit) {
                     }
                 }
             }
+
+            conversationVocabulary(airportVocab)
 
             item { Spacer(modifier = Modifier.height(16.dp)) }
         }

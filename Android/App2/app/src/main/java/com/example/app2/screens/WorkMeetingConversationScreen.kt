@@ -27,7 +27,7 @@ import androidx.compose.ui.unit.dp
 
 // Ana (Team Leader 1, back-end) = isFirst true (secondaryContainer)
 // Bruno (Team Leader 2, front-end) = isFirst false (surfaceVariant)
-private val workMeetingSections = listOf(
+internal val workMeetingSections = listOf(
     ConversationSection(
         heading = null,
         lines = listOf(
@@ -194,6 +194,8 @@ fun WorkMeetingConversationScreen(onBack: () -> Unit) {
                     }
                 }
             }
+
+            conversationVocabulary(workMeetingVocab)
 
             item { Spacer(modifier = Modifier.height(16.dp)) }
         }
