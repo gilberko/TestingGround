@@ -254,7 +254,9 @@ private fun RSSentenceCard(sentence: RandomSentence) {
 private fun RSExplanation(sentence: RandomSentence) {
     RSSection("Meaning", listOf(sentence.english), Color(0xFF2E7D32))
     RSSection("Verbs and tenses", sentence.verbs, ButtonBlue)
-    RSSection("Nouns", sentence.nouns, Color(0xFFE65100))
+    RSSection("Nouns", sentence.nouns.map(::nounLine), Color(0xFFE65100))
+    RSSection("Adjectives", sentence.adjectives.map(::adjectiveLine), Color(0xFF5D4037))
+    RSSection("Adverbs", sentence.adverbs.map(::adverbLine), Color(0xFF283593))
     RSSection("Prepositions", sentence.prepositions, Color(0xFFC2185B))
     RSSection("Conjunctions", sentence.conjunctions, Color(0xFF00838F))
     if (sentence.notes.isNotEmpty()) RSSection("Notes", sentence.notes, Color(0xFF6A1B9A))

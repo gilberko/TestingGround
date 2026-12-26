@@ -50,6 +50,8 @@ CZ: Dnes je hezké počasí.
 EN: The weather is nice today.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: počasí: weather; neuter, singular
+AJ: hezký: nice, pretty; neuter singular, nominative; here: hezké
+AV: dnes: today
 N: počasí is neuter, so the adjective is hezké.
 
 L: A1
@@ -69,6 +71,7 @@ L: A1
 CZ: Nerozumím česky.
 EN: I don't understand Czech.
 V: Nerozumím: infinitive rozumět (to understand), present tense, 1st person singular, imperfective; negated with ne-
+AV: česky: in Czech; from český
 N: česky is an adverb: literally "in a Czech way".
 
 L: A1
@@ -76,6 +79,7 @@ CZ: Bydlíme v malém bytě.
 EN: We live in a small flat.
 V: Bydlíme: infinitive bydlet (to live, to reside), present tense, 1st person plural, imperfective
 NN: byt: flat; masculine inanimate, singular; here: bytě
+AJ: malý: small; masculine inanimate singular, locative; here: malém
 P: v malém bytě: v + locative; location, answers kde? (where?)
 
 L: A1
@@ -83,6 +87,7 @@ CZ: Můj pes je černý.
 EN: My dog is black.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: pes: dog; masculine animate, singular
+AJ: černý: black; masculine animate singular, nominative; here: černý
 N: pes is masculine, so můj and černý are masculine too.
 
 L: A1
@@ -100,6 +105,7 @@ CZ: Piju jenom vodu.
 EN: I only drink water.
 V: Piju: infinitive pít (to drink), present tense, 1st person singular, imperfective
 NN: voda: water; feminine, singular; here: vodu
+AV: jenom: only
 N: piju is the everyday form
 N: piji is formal.
 N: vodu is accusative.
@@ -108,6 +114,7 @@ L: A1
 CZ: Mluvíte anglicky?
 EN: Do you speak English?
 V: Mluvíte: infinitive mluvit (to speak, to talk), present tense, 2nd person plural or polite (vy), imperfective
+AV: anglicky: in English; from anglický
 N: A yes-no question has no helper word like "do"
 N: only the intonation changes.
 
@@ -123,6 +130,7 @@ CZ: Ta kniha je zajímavá.
 EN: That book is interesting.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: kniha: book; feminine, singular
+AJ: zajímavý: interesting; feminine singular, nominative; here: zajímavá
 N: kniha is feminine, so ta and zajímavá agree with it.
 
 L: A1
@@ -159,6 +167,7 @@ L: A1
 CZ: Jsem unavená.
 EN: I am tired. (a woman speaking)
 V: Jsem: infinitive být (to be), present tense, 1st person singular, imperfective
+AJ: unavený: tired; feminine singular, nominative; here: unavená
 N: A man would say unavený.
 
 L: A1
@@ -170,6 +179,7 @@ L: A1
 CZ: Učím se česky.
 EN: I am learning Czech.
 V: Učím se: infinitive učit se (to learn, to study), present tense, 1st person singular, imperfective
+AV: česky: in Czech; from český
 N: učit without se means "to teach".
 
 L: A1
@@ -178,6 +188,7 @@ EN: My sister has blue eyes.
 V: má: infinitive mít (to have), present tense, 3rd person singular, imperfective
 NN: sestra: sister; feminine, singular
 NN: oko: eye; neuter, plural (oči, feminine in the plural); here: oči
+AJ: modrý: blue; feminine plural, accusative; here: modré
 N: oči is an irregular plural of oko.
 
 L: A1
@@ -201,12 +212,14 @@ CZ: Nemám rád ryby.
 EN: I don't like fish. (a man speaking)
 V: Nemám rád: infinitive mít rád (to like), present tense, 1st person singular, imperfective; rád agrees with the speaker: a woman says ráda
 NN: ryba: fish; feminine, plural; here: ryby
+AJ: rád: glad; masculine animate singular, nominative; short form only; with a verb it means to like doing something; here: rád
 
 L: A1
 CZ: Ráda čtu knihy.
 EN: I like reading books. (a woman speaking)
 V: čtu: infinitive číst (to read), present tense, 1st person singular, imperfective
 NN: kniha: book; feminine, plural; here: knihy
+AJ: rád: glad; feminine singular, nominative; short form only; with a verb it means to like doing something; here: ráda
 N: ráda + verb = like doing something
 N: a man says rád.
 
@@ -222,6 +235,7 @@ L: A1
 CZ: Jsme doma.
 EN: We are at home.
 V: Jsme: infinitive být (to be), present tense, 1st person plural, imperfective
+AV: doma: at home; location, answers kde? (where?)
 N: doma = at home (location)
 N: domů = home (direction).
 
@@ -229,6 +243,7 @@ L: A1
 CZ: Jdeme domů.
 EN: We are going home.
 V: Jdeme: infinitive jít (to go), present tense, 1st person plural, imperfective
+AV: domů: home; direction, answers kam? (where to?)
 N: domů answers where to
 N: no preposition is needed.
 
@@ -236,6 +251,7 @@ L: A1
 CZ: Venku prší.
 EN: It is raining outside.
 V: prší: infinitive pršet (to rain), present tense, 3rd person singular, imperfective; impersonal: there is no subject
+AV: venku: outside; location, answers kde? (where?)
 
 L: A1
 CZ: Je mi zima.
@@ -269,6 +285,8 @@ CZ: Ten dům je velký a starý.
 EN: That house is big and old.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: dům: house; masculine inanimate, singular
+AJ: velký: big; masculine inanimate singular, nominative; here: velký
+AJ: starý: old; masculine inanimate singular, nominative; here: starý
 C: a: and; joins equal words or clauses, normally without a comma
 
 L: A1
@@ -276,6 +294,7 @@ CZ: Mám nové auto.
 EN: I have a new car.
 V: Mám: infinitive mít (to have), present tense, 1st person singular, imperfective
 NN: auto: car; neuter, singular
+AJ: nový: new; neuter singular, accusative; here: nové
 N: auto is neuter: nové auto.
 
 L: A1
@@ -328,6 +347,7 @@ CZ: Večer se dívám na televizi.
 EN: In the evening I watch television.
 V: se dívám: infinitive dívat se (to watch, to look), present tense, 1st person singular, imperfective
 NN: televize: television; feminine, singular; here: televizi
+AV: večer: in the evening
 P: na televizi: na + accusative; dívat se always takes na + accusative
 N: se stands in second position, right after večer.
 
@@ -336,12 +356,15 @@ CZ: Zítra jdu k doktorovi.
 EN: I'm going to the doctor tomorrow.
 V: jdu: infinitive jít (to go), present tense, 1st person singular, imperfective; present used for a plan
 NN: doktor: doctor; masculine animate, singular; here: doktorovi
+AV: zítra: tomorrow
 P: k doktorovi: k + dative; movement towards a person
 
 L: A1
 CZ: Mluvím trochu česky.
 EN: I speak a little Czech.
 V: Mluvím: infinitive mluvit (to speak, to talk), present tense, 1st person singular, imperfective
+AV: trochu: a little
+AV: česky: in Czech; from český
 
 L: A1
 CZ: Odkud jste?
@@ -352,6 +375,8 @@ L: A1
 CZ: Je tady volno?
 EN: Is this seat free?
 V: Je: infinitive být (to be), present tense, 3rd person singular, imperfective
+AV: tady: here
+AV: volno: free, vacant; used with být, related to volný
 
 L: A1
 CZ: Zaplatím kartou.
@@ -404,6 +429,7 @@ L: A1
 CZ: Je půl třetí.
 EN: It is half past two.
 V: Je: infinitive být (to be), present tense, 3rd person singular, imperfective
+AJ: třetí: third; feminine singular, genitive; ordinal number, the noun hodina (hour) is understood; here: třetí
 N: Literally "half of the third": Czech counts towards the next hour.
 
 L: A1
@@ -412,6 +438,8 @@ EN: I wish you good night and sweet dreams.
 V: Přeju: infinitive přát (to wish), present tense, 1st person singular, imperfective
 NN: noc: night; feminine, singular
 NN: sen: dream; masculine inanimate, plural; here: sny
+AJ: dobrý: good; feminine singular, accusative; here: dobrou
+AJ: hezký: nice, pretty; masculine inanimate plural, accusative; here: hezké
 C: a: and; joins equal words or clauses, normally without a comma
 N: přát takes the dative of the person (ti) and the accusative of the wish.
 
@@ -426,12 +454,14 @@ CZ: Voda je studená.
 EN: The water is cold.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: voda: water; feminine, singular
+AJ: studený: cold; feminine singular, nominative; here: studená
 
 L: A1
 CZ: Potřebuju nový telefon.
 EN: I need a new phone.
 V: Potřebuju: infinitive potřebovat (to need), present tense, 1st person singular, imperfective
 NN: telefon: telephone; masculine inanimate, singular
+AJ: nový: new; masculine inanimate singular, accusative; here: nový
 
 L: A1
 CZ: Nevím.
@@ -457,6 +487,8 @@ CZ: Metro je tam vlevo.
 EN: The metro is over there on the left.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: metro: metro; neuter, singular
+AV: tam: there
+AV: vlevo: on the left
 
 L: A1
 CZ: Můžu si sednout?
@@ -493,6 +525,7 @@ EN: Grandpa has a white beard.
 V: má: infinitive mít (to have), present tense, 3rd person singular, imperfective
 NN: dědeček: grandpa; masculine animate, singular
 NN: vous: whisker, plural: beard; masculine inanimate, plural; here: vousy
+AJ: bílý: white; masculine inanimate plural, accusative; here: bílé
 N: vousy (beard) is plural in Czech.
 
 L: A1
@@ -506,12 +539,15 @@ L: A1
 CZ: Včera jsem byl doma.
 EN: I was at home yesterday. (a man speaking)
 V: jsem byl: infinitive být (to be), past tense, 1st person singular, masculine, imperfective
+AV: včera: yesterday
+AV: doma: at home; location, answers kde? (where?)
 N: jsem takes second position, after včera.
 
 L: A1
 CZ: Včera pršelo.
 EN: It rained yesterday.
 V: pršelo: infinitive pršet (to rain), past tense, 3rd person singular, neuter, imperfective; impersonal verbs use the neuter form
+AV: včera: yesterday
 
 L: A1
 CZ: Koupila jsem chleba.
@@ -555,6 +591,7 @@ CZ: Ten film je nudný.
 EN: That film is boring.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: film: film; masculine inanimate, singular
+AJ: nudný: boring; masculine inanimate singular, nominative; here: nudný
 
 L: A1
 CZ: Těší mě.
@@ -587,6 +624,8 @@ CZ: Polévka je moc slaná.
 EN: The soup is too salty.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: polévka: soup; feminine, singular
+AJ: slaný: salty; feminine singular, nominative; here: slaná
+AV: moc: too, very
 N: moc before an adjective can mean "very" or "too".
 
 L: A1
@@ -642,6 +681,8 @@ EN: There is a lot of snow here in winter.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: zima: winter; feminine, singular; here: zimě
 NN: sníh: snow; masculine inanimate, singular; here: sněhu
+AV: tady: here
+AV: hodně: a lot of, much; followed by the genitive
 P: V zimě: v + locative; time, answers kdy? (when?)
 N: hodně is followed by the genitive: sněhu.
 
@@ -652,6 +693,7 @@ V: Mám rád: infinitive mít rád (to like), present tense, 1st person singular
 V: nemám rád: infinitive mít rád (to like), present tense, 1st person singular, imperfective; negated
 NN: jaro: spring; neuter, singular
 NN: zima: winter; feminine, singular; here: zimu
+AJ: rád: glad; masculine animate singular, nominative; short form only; with a verb it means to like doing something; here: rád
 C: ale: but; shows contrast, comma before it
 
 L: A1
@@ -698,6 +740,7 @@ EN: My office is on the first floor.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: kancelář: office; feminine, singular
 NN: patro: floor, storey; neuter, singular; here: patře
+AJ: první: first; neuter singular, locative; ordinal number; here: prvním
 P: v prvním patře: v + locative; location, answers kde? (where?)
 N: The Czech first floor is one level above the ground floor (přízemí).
 
@@ -706,6 +749,8 @@ CZ: Nemluvte tak rychle, prosím.
 EN: Please don't speak so fast.
 V: Nemluvte: infinitive mluvit (to speak, to talk), imperative, 2nd person plural or polite (vy), imperfective; negative commands normally use the imperfective
 V: prosím: infinitive prosit (to ask, prosím: please), present tense, 1st person singular, imperfective; used as "please"
+AV: tak: so
+AV: rychle: fast, quickly; from rychlý
 
 L: A1
 CZ: Dej mi to.
@@ -717,6 +762,7 @@ L: A1
 CZ: Pojď sem!
 EN: Come here!
 V: Pojď: infinitive jít (to go, pojď: come), imperative, 2nd person singular (ty); an irregular imperative meaning "come"
+AV: sem: here, to this place; direction, answers kam? (where to?)
 
 L: A1
 CZ: Píšu dopis kamarádce.
@@ -739,11 +785,13 @@ L: A1
 CZ: Je tu někdo?
 EN: Is anybody here?
 V: Je: infinitive být (to be), present tense, 3rd person singular, imperfective
+AV: tu: here
 
 L: A1
 CZ: Nikdo není doma.
 EN: Nobody is home.
 V: není: infinitive být (to be), present tense, 3rd person singular, imperfective; negative of je
+AV: doma: at home; location, answers kde? (where?)
 N: Double negation is required: nikdo + a negated verb.
 
 L: A1
@@ -757,6 +805,7 @@ CZ: Nikdy nepiju pivo.
 EN: I never drink beer.
 V: nepiju: infinitive pít (to drink), present tense, 1st person singular, imperfective; negated
 NN: pivo: beer; neuter, singular
+AV: nikdy: never; the verb is negated too
 N: nikdy needs a negated verb.
 
 L: A1
@@ -766,6 +815,8 @@ V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: Praha: Prague; feminine, singular
 NN: město: town, city; neuter, singular
 NN: republika: republic; feminine, singular; here: republiky
+AJ: hlavní: main (hlavní město: capital); neuter singular, nominative; here: hlavní
+AJ: český: Czech; feminine singular, genitive; here: české
 N: České republiky is genitive: "of the Czech Republic".
 
 L: A1
@@ -783,6 +834,7 @@ EN: In the morning I drink tea with lemon.
 V: piju: infinitive pít (to drink), present tense, 1st person singular, imperfective
 NN: čaj: tea; masculine inanimate, singular
 NN: citron: lemon; masculine inanimate, singular; here: citronem
+AV: ráno: in the morning
 P: s citronem: s + instrumental; accompaniment
 
 L: A1
@@ -790,6 +842,7 @@ CZ: Chodím do práce pěšky.
 EN: I walk to work.
 V: Chodím: infinitive chodit (to go regularly, to walk), present tense, 1st person singular, imperfective; a repeated trip on foot
 NN: práce: work; feminine, singular
+AV: pěšky: on foot
 P: do práce: do + genitive; direction, answers kam? (where to?)
 
 L: A1
@@ -804,6 +857,7 @@ CZ: Dneska nejdu do školy.
 EN: I'm not going to school today.
 V: nejdu: infinitive jít (to go), present tense, 1st person singular, imperfective; negated
 NN: škola: school; feminine, singular; here: školy
+AV: dneska: today; colloquial for dnes
 P: do školy: do + genitive; direction, answers kam? (where to?)
 N: dneska is a colloquial form of dnes.
 
@@ -817,17 +871,21 @@ L: A1
 CZ: Zavolám ti zítra.
 EN: I'll call you tomorrow.
 V: Zavolám: infinitive zavolat (to call, to phone), future (present form of a perfective verb), 1st person singular, perfective
+AV: zítra: tomorrow
 N: ti is dative: zavolat někomu.
 
 L: A1
 CZ: Budu doma večer.
 EN: I'll be at home in the evening.
 V: Budu: infinitive být (to be), future tense, 1st person singular, imperfective
+AV: doma: at home; location, answers kde? (where?)
+AV: večer: in the evening
 
 L: A1
 CZ: Zítra bude pršet.
 EN: It will rain tomorrow.
 V: bude pršet: infinitive pršet (to rain), compound future (budu + imperfective infinitive), 3rd person singular, imperfective; impersonal
+AV: zítra: tomorrow
 
 L: A1
 CZ: Co budeš dělat o víkendu?
@@ -848,6 +906,8 @@ CZ: Ten kabát je příliš drahý.
 EN: That coat is too expensive.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: kabát: coat; masculine inanimate, singular
+AJ: drahý: expensive; masculine inanimate singular, nominative; here: drahý
+AV: příliš: too, excessively
 N: příliš = too.
 
 L: A1
@@ -855,6 +915,7 @@ CZ: Máte volný pokoj?
 EN: Do you have a free room?
 V: Máte: infinitive mít (to have), present tense, 2nd person plural or polite (vy), imperfective
 NN: pokoj: room; masculine inanimate, singular
+AJ: volný: free, vacant; masculine inanimate singular, accusative; here: volný
 
 L: A1
 CZ: Chtěl bych mluvit s ředitelem.
@@ -877,6 +938,7 @@ CZ: Dveře jsou zavřené.
 EN: The door is closed.
 V: jsou: infinitive být (to be), present tense, 3rd person plural, imperfective
 NN: dveře: door; feminine, plural only
+AJ: zavřený: closed; feminine plural, nominative; participle of zavřít used as an adjective; here: zavřené
 N: dveře exists only in the plural, so the verb is plural.
 
 L: A1
@@ -884,6 +946,7 @@ CZ: Tvoje čeština je dobrá.
 EN: Your Czech is good.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: čeština: Czech language; feminine, singular
+AJ: dobrý: good; feminine singular, nominative; here: dobrá
 N: čeština is the noun
 N: česky is the adverb used with mluvit.
 
@@ -908,6 +971,7 @@ EN: My son is in first grade.
 V: chodí: infinitive chodit (to go regularly, to walk), present tense, 3rd person singular, imperfective; regular attendance
 NN: syn: son; masculine animate, singular
 NN: třída: class, grade; feminine, singular; here: třídy
+AJ: první: first; feminine singular, genitive; ordinal number; here: první
 P: do první třídy: do + genitive; direction, answers kam? (where to?)
 
 L: A1
@@ -915,6 +979,7 @@ CZ: Mají krásnou zahradu.
 EN: They have a beautiful garden.
 V: Mají: infinitive mít (to have), present tense, 3rd person plural, imperfective
 NN: zahrada: garden; feminine, singular; here: zahradu
+AJ: krásný: beautiful; feminine singular, accusative; here: krásnou
 
 L: A1
 CZ: Naše dcera se jmenuje Klára.
@@ -929,6 +994,8 @@ EN: Summer is warm, winter is cold.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: léto: summer; neuter, singular
 NN: zima: winter; feminine, singular
+AJ: teplý: warm; neuter singular, nominative; here: teplé
+AJ: studený: cold; feminine singular, nominative; here: studená
 N: teplé is neuter (léto), studená is feminine (zima).
 
 L: A1
@@ -961,17 +1028,22 @@ CZ: V neděli spím dlouho.
 EN: I sleep in on Sundays.
 V: spím: infinitive spát (to sleep), present tense, 1st person singular, imperfective
 NN: neděle: Sunday; feminine, singular; here: neděli
+AV: dlouho: for a long time; from dlouhý
 P: V neděli: v + accusative; time, answers kdy? (when?)
 
 L: A1
 CZ: Je to daleko?
 EN: Is it far?
 V: Je: infinitive být (to be), present tense, 3rd person singular, imperfective
+AV: daleko: far; from daleký
 
 L: A1
 CZ: Jeď rovně a potom doprava.
 EN: Go straight on and then right.
 V: Jeď: infinitive jet (to go, by vehicle), imperative, 2nd person singular (ty), imperfective
+AV: rovně: straight on; from rovný
+AV: potom: then, afterwards
+AV: doprava: to the right
 C: a: and; joins equal words or clauses, normally without a comma
 N: Used to someone driving
 N: on foot you would say jdi.
@@ -987,6 +1059,7 @@ CZ: Přejeme ti všechno nejlepší k narozeninám!
 EN: We wish you a happy birthday!
 V: Přejeme: infinitive přát (to wish), present tense, 1st person plural, imperfective
 NN: narozeniny: birthday; feminine, plural only; here: narozeninám
+AJ: nejlepší: best; neuter singular, accusative; superlative of dobrý; here: nejlepší
 P: k narozeninám: k + dative; the occasion
 N: Everyday Czech also says just: Všechno nejlepší!
 
@@ -995,12 +1068,16 @@ CZ: Jaká je tvoje oblíbená barva?
 EN: What is your favourite colour?
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: barva: colour; feminine, singular
+AJ: oblíbený: favourite; feminine singular, nominative; here: oblíbená
 N: jaká agrees with the feminine barva.
 
 L: A1
 CZ: Mám rád červenou a modrou.
 EN: I like red and blue. (a man speaking)
 V: Mám rád: infinitive mít rád (to like), present tense, 1st person singular, imperfective
+AJ: rád: glad; masculine animate singular, nominative; short form only; with a verb it means to like doing something; here: rád
+AJ: červený: red; feminine singular, accusative; here: červenou
+AJ: modrý: blue; feminine singular, accusative; here: modrou
 C: a: and; joins equal words or clauses, normally without a comma
 N: The adjectives are feminine accusative because barvu is understood.
 
@@ -1039,6 +1116,7 @@ CZ: Můj bratr je vyšší než já.
 EN: My brother is taller than me.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: bratr: brother; masculine animate, singular
+AJ: vyšší: taller; masculine animate singular, nominative; comparative of vysoký; here: vyšší
 C: než: than, after a comparative (no comma before a simple phrase)
 N: vyšší is the irregular comparative of vysoký.
 
@@ -1046,6 +1124,7 @@ L: A1
 CZ: Tady se nekouří.
 EN: There is no smoking here.
 V: se nekouří: infinitive kouřit (to smoke), se-passive, present tense, 3rd person singular, imperfective; negated, a general rule with no named person
+AV: tady: here
 
 L: A1
 CZ: Jak se máš?
@@ -1058,6 +1137,7 @@ CZ: Mám se dobře, děkuju.
 EN: I'm fine, thank you.
 V: Mám se: infinitive mít se (to be, to feel), present tense, 1st person singular, imperfective
 V: děkuju: infinitive děkovat (to thank), present tense, 1st person singular, imperfective
+AV: dobře: well; from dobrý
 
 L: A1
 CZ: Moji rodiče žijí na vesnici.
@@ -1072,11 +1152,14 @@ L: A1
 CZ: Jsi připravený?
 EN: Are you ready? (to a man)
 V: Jsi: infinitive být (to be), present tense, 2nd person singular (ty), imperfective
+AJ: připravený: ready, prepared; masculine animate singular, nominative; participle of připravit used as an adjective; here: připravený
 
 L: A1
 CZ: Ještě nejsme hotovi.
 EN: We aren't finished yet.
 V: nejsme: infinitive být (to be), present tense, 1st person plural, imperfective; negated
+AJ: hotov: finished, ready; masculine animate plural, nominative; short form, the long form is hotový; here: hotovi
+AV: ještě: yet (with a negated verb)
 N: ještě ne = not yet.
 N: hotovi is a short adjective form for a group including men.
 
@@ -1098,6 +1181,7 @@ CZ: Tomáš má velkou rodinu.
 EN: Tomáš has a big family.
 V: má: infinitive mít (to have), present tense, 3rd person singular, imperfective
 NN: rodina: family; feminine, singular; here: rodinu
+AJ: velký: big; feminine singular, accusative; here: velkou
 
 L: A1
 CZ: Kup mléko a rohlíky.
@@ -1121,6 +1205,7 @@ CZ: Jablka jsou levná.
 EN: Apples are cheap.
 V: jsou: infinitive být (to be), present tense, 3rd person plural, imperfective
 NN: jablko: apple; neuter, plural; here: jablka
+AJ: levný: cheap; neuter plural, nominative; here: levná
 N: Neuter plural nouns take adjectives in -á: levná.
 
 L: A1
@@ -1137,6 +1222,7 @@ EN: I have a new sweater from Grandma.
 V: Mám: infinitive mít (to have), present tense, 1st person singular, imperfective
 NN: svetr: sweater; masculine inanimate, singular
 NN: babička: grandma; feminine, singular; here: babičky
+AJ: nový: new; masculine inanimate singular, accusative; here: nový
 P: od babičky: od + genitive; from a person (not z)
 
 L: A2
@@ -1144,6 +1230,8 @@ CZ: Včera večer jsme šli do divadla.
 EN: Last night we went to the theatre.
 V: jsme šli: infinitive jít (to go), past tense, 1st person plural, masculine animate, imperfective
 NN: divadlo: theatre; neuter, singular; here: divadla
+AV: včera: yesterday
+AV: večer: in the evening
 P: do divadla: do + genitive; direction, answers kam? (where to?)
 N: jsme stands second, after the whole phrase včera večer.
 
@@ -1154,6 +1242,7 @@ V: jsem byl: infinitive být (to be), past tense, 1st person singular, masculine
 V: chtěl jsem: infinitive chtít (to want), past tense, 1st person singular, masculine, imperfective
 V: být: infinitive (to be), imperfective
 NN: hasič: firefighter; masculine animate, singular; here: hasičem
+AJ: malý: little, small; masculine animate singular, nominative; here: malý
 C: když: when; starts a time clause, set off by a comma
 N: After být a profession is often in the instrumental: hasičem.
 
@@ -1173,6 +1262,7 @@ V: pojedeme: infinitive jet (to go, by vehicle), future tense, 1st person plural
 NN: týden: week; masculine inanimate, singular
 NN: dovolená: holiday; feminine, singular; here: dovolenou
 NN: Chorvatsko: Croatia; neuter, singular; here: Chorvatska
+AJ: příští: next; masculine inanimate singular, accusative; here: příští
 P: na dovolenou: na + accusative; direction, answers kam? (where to?)
 P: do Chorvatska: do + genitive; direction, answers kam? (where to?)
 N: příští týden is accusative of time.
@@ -1182,6 +1272,7 @@ CZ: Zapomněla jsem si doma deštník.
 EN: I left my umbrella at home. (a woman speaking)
 V: Zapomněla jsem si: infinitive zapomenout si (to leave behind, to forget), past tense, 1st person singular, feminine, perfective
 NN: deštník: umbrella; masculine inanimate, singular
+AV: doma: at home; location, answers kde? (where?)
 N: si shows that the forgotten thing belongs to the subject.
 
 L: A2
@@ -1215,12 +1306,14 @@ L: A2
 CZ: Kolikrát týdně cvičíš?
 EN: How many times a week do you exercise?
 V: cvičíš: infinitive cvičit (to exercise), present tense, 2nd person singular (ty), imperfective
+AV: týdně: weekly, per week; from týdenní
 
 L: A2
 CZ: Každý den vstávám v půl sedmé.
 EN: Every day I get up at half past six.
 V: vstávám: infinitive vstávat (to get up), present tense, 1st person singular, imperfective; a habit
 NN: den: day; masculine inanimate, singular
+AJ: sedmý: seventh; feminine singular, genitive; ordinal number, the noun hodina (hour) is understood; here: sedmé
 P: v půl sedmé: v + accusative; clock time
 N: půl sedmé literally means "half of the seventh".
 
@@ -1231,6 +1324,7 @@ V: studuje: infinitive studovat (to study), present tense, 3rd person singular, 
 NN: sestra: sister; feminine, singular
 NN: medicína: medicine, field of study; feminine, singular; here: medicínu
 NN: Olomouc: Olomouc, a city in Moravia; feminine, singular; here: Olomouci
+AJ: starší: older; feminine singular, nominative; comparative of starý; here: starší
 P: v Olomouci: v + locative; location, answers kde? (where?)
 N: starší is the comparative of starý.
 
@@ -1257,6 +1351,7 @@ EN: There were a lot of people in the shop.
 V: bylo: infinitive být (to be), past tense, 3rd person singular, neuter, imperfective; neuter singular because of hodně
 NN: obchod: shop; masculine inanimate, singular; here: obchodě
 NN: člověk: person; masculine animate, plural (irregular: lidé); here: lidí
+AV: hodně: a lot of, much; followed by the genitive
 P: V obchodě: v + locative; location, answers kde? (where?)
 N: hodně is followed by the genitive plural: lidí.
 
@@ -1266,6 +1361,9 @@ EN: This morning I overslept and came late to work. (a man speaking)
 V: jsem zaspal: infinitive zaspat (to oversleep), past tense, 1st person singular, masculine, perfective
 V: přišel: infinitive přijít (to come), past tense, 1st person singular, masculine, perfective; jsem is shared with the first verb
 NN: práce: work; feminine, singular
+AV: dnes: today
+AV: ráno: in the morning
+AV: pozdě: late; from pozdní
 P: do práce: do + genitive; direction, answers kam? (where to?)
 C: a: and; joins equal words or clauses, normally without a comma
 
@@ -1275,6 +1373,7 @@ EN: We are open every day except Sunday.
 V: máme: infinitive mít (to have), present tense, 1st person plural, imperfective
 NN: neděle: Sunday; feminine, singular
 NN: den: day; masculine inanimate, singular
+AJ: otevřen: open; neuter singular, accusative; short form, the long form is otevřený; here: otevřeno
 P: Kromě neděle: kromě + genitive; exception
 N: mít otevřeno = to be open (a shop speaking about itself).
 
@@ -1293,6 +1392,7 @@ V: Musíš: infinitive muset (to have to, must), present tense, 2nd person singu
 V: být: infinitive (to be), imperfective
 V: spí: infinitive spát (to sleep), present tense, 3rd person plural, imperfective
 NN: dítě: child; neuter, plural (děti, feminine in the plural); here: děti
+AV: zticha: quiet, quietly
 
 L: A2
 CZ: Neznám nikoho v tomhle městě.
@@ -1316,6 +1416,8 @@ CZ: Naši sousedé jsou velmi milí.
 EN: Our neighbours are very nice.
 V: jsou: infinitive být (to be), present tense, 3rd person plural, imperfective
 NN: soused: neighbour; masculine animate, plural; here: sousedé
+AJ: milý: nice, kind; masculine animate plural, nominative; here: milí
+AV: velmi: very
 N: naši and milí are the masculine animate plural forms.
 
 L: A2
@@ -1324,6 +1426,7 @@ EN: I was cleaning the flat all day. (a woman speaking)
 V: jsem uklízela: infinitive uklízet (to clean, to tidy up), past tense, 1st person singular, feminine, imperfective; imperfective because the activity is described as going on
 NN: den: day; masculine inanimate, singular
 NN: byt: flat; masculine inanimate, singular
+AJ: celý: whole, all; masculine inanimate singular, accusative; here: celý
 N: celý den is accusative of time.
 
 L: A2
@@ -1331,6 +1434,8 @@ CZ: Už jsem uklidila celý byt.
 EN: I have already cleaned the whole flat. (a woman speaking)
 V: jsem uklidila: infinitive uklidit (to clean, to tidy up), past tense, 1st person singular, feminine, perfective; perfective because the job is finished
 NN: byt: flat; masculine inanimate, singular
+AJ: celý: whole, all; masculine inanimate singular, accusative; here: celý
+AV: už: already
 N: Compare uklízet (process) and uklidit (result).
 
 L: A2
@@ -1339,6 +1444,7 @@ EN: Grandpa told us an interesting story.
 V: vyprávěl: infinitive vyprávět (to tell, to narrate), past tense, 3rd person singular, masculine, imperfective
 NN: děda: grandpa; masculine animate, singular
 NN: příběh: story; masculine inanimate, singular
+AJ: zajímavý: interesting; masculine inanimate singular, accusative; here: zajímavý
 N: The third person has no helper verb in the past.
 
 L: A2
@@ -1348,6 +1454,7 @@ V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: Praha: Prague; feminine, singular; here: Praze
 NN: turista: tourist; masculine animate, plural; here: turistů
 NN: Ostrava: Ostrava, a city in Moravian Silesia; feminine, singular; here: Ostravě
+AV: víc: more; comparative of hodně, also více
 P: V Praze: v + locative; location, answers kde? (where?)
 P: v Ostravě: v + locative; location, answers kde? (where?)
 C: než: than, after a comparative
@@ -1360,6 +1467,7 @@ V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: Sněžka: Sněžka, the highest Czech mountain; feminine, singular
 NN: hora: mountain; feminine, singular
 NN: Česko: Czechia; neuter, singular; here: Česku
+AJ: nejvyšší: highest; feminine singular, nominative; superlative of vysoký; here: nejvyšší
 P: v Česku: v + locative; location, answers kde? (where?)
 N: nejvyšší is the superlative: nej- + vyšší.
 
@@ -1369,6 +1477,7 @@ EN: I would like to rent a car for three days. (a man speaking)
 V: bych si pronajal: infinitive pronajmout si (to rent), present conditional, 1st person singular, masculine, perfective
 NN: auto: car; neuter, singular
 NN: den: day; masculine inanimate, plural; here: dny
+AJ: rád: glad; masculine animate singular, nominative; short form only; with a verb it means to like doing something; here: rád
 P: na tři dny: na + accusative; planned length of time
 N: rád bych + l-form is a polite wish.
 
@@ -1391,6 +1500,7 @@ CZ: Vzpomínáš si na naši první schůzku?
 EN: Do you remember our first date?
 V: Vzpomínáš si: infinitive vzpomínat si (to remember), present tense, 2nd person singular (ty), imperfective
 NN: schůzka: date, meeting; feminine, singular; here: schůzku
+AJ: první: first; feminine singular, accusative; ordinal number; here: první
 P: na naši první schůzku: na + accusative; vzpomínat si takes na + accusative
 
 L: A2
@@ -1414,6 +1524,7 @@ CZ: Přišel jsem domů o půlnoci.
 EN: I came home at midnight. (a man speaking)
 V: Přišel jsem: infinitive přijít (to come), past tense, 1st person singular, masculine, perfective
 NN: půlnoc: midnight; feminine, singular; here: půlnoci
+AV: domů: home; direction, answers kam? (where to?)
 P: o půlnoci: o + locative; time, answers kdy? (when?)
 
 L: A2
@@ -1421,6 +1532,9 @@ CZ: Zítra ráno budu mít důležitou schůzku.
 EN: Tomorrow morning I will have an important meeting.
 V: budu mít: infinitive mít (to have), compound future (budu + imperfective infinitive), 1st person singular, imperfective
 NN: schůzka: meeting; feminine, singular; here: schůzku
+AJ: důležitý: important; feminine singular, accusative; here: důležitou
+AV: zítra: tomorrow
+AV: ráno: in the morning
 
 L: A2
 CZ: Nezapomeň zamknout dveře!
@@ -1441,6 +1555,7 @@ CZ: Když prší, zůstávám doma.
 EN: When it rains, I stay at home.
 V: prší: infinitive pršet (to rain), present tense, 3rd person singular, imperfective; impersonal
 V: zůstávám: infinitive zůstávat (to stay), present tense, 1st person singular, imperfective; a habit
+AV: doma: at home; location, answers kde? (where?)
 C: když: when; starts a time clause, set off by a comma
 
 L: A2
@@ -1448,6 +1563,7 @@ CZ: Ten svetr mi je malý.
 EN: That sweater is too small for me.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: svetr: sweater; masculine inanimate, singular
+AJ: malý: small, too small (with a dative person); masculine inanimate singular, nominative; here: malý
 N: mi is dative: small "to me".
 
 L: A2
@@ -1456,6 +1572,8 @@ EN: Do you have the same T-shirt in a bigger size?
 V: Máte: infinitive mít (to have), present tense, 2nd person plural or polite (vy), imperfective
 NN: tričko: T-shirt; neuter, singular
 NN: velikost: size; feminine, singular; here: velikosti
+AJ: samý: same (with ten: ten samý); neuter singular, accusative; here: samé
+AJ: větší: bigger; feminine singular, locative; comparative of velký; here: větší
 P: ve větší velikosti: ve + locative; form or size
 N: větší is the irregular comparative of velký.
 
@@ -1464,6 +1582,8 @@ CZ: Jak dlouho už žijete v Česku?
 EN: How long have you been living in Czechia?
 V: žijete: infinitive žít (to live), present tense, 2nd person plural or polite (vy), imperfective; Czech uses the present for something that still continues
 NN: Česko: Czechia; neuter, singular; here: Česku
+AV: dlouho: for a long time; from dlouhý
+AV: už: already
 P: v Česku: v + locative; location, answers kde? (where?)
 
 L: A2
@@ -1471,6 +1591,8 @@ CZ: Bydlím tady už pět let.
 EN: I have been living here for five years.
 V: Bydlím: infinitive bydlet (to live, to reside), present tense, 1st person singular, imperfective; Czech uses the present for something that still continues
 NN: rok: year; masculine inanimate, plural; here: let
+AV: tady: here
+AV: už: already
 N: už stresses how long it has lasted.
 
 L: A2
@@ -1478,6 +1600,7 @@ CZ: Včera jsem si zlomil ruku.
 EN: I broke my arm yesterday. (a man speaking)
 V: jsem si zlomil: infinitive zlomit si (to break, a part of one's body), past tense, 1st person singular, masculine, perfective
 NN: ruka: hand, arm; feminine, singular; here: ruku
+AV: včera: yesterday
 N: With body parts Czech uses si instead of a possessive word.
 N: The helper jsem comes before si.
 
@@ -1495,6 +1618,8 @@ EN: Take the medicine three times a day after food.
 V: berte: infinitive brát (to take), imperative, 2nd person plural or polite (vy), imperfective; imperfective because it is repeated
 NN: lék: medicine; masculine inanimate, plural; here: léky
 NN: jídlo: food, meal; neuter, singular; here: jídle
+AV: třikrát: three times
+AV: denně: daily, per day; from denní
 P: po jídle: po + locative; time, answers kdy? (when?)
 
 L: A2
@@ -1513,6 +1638,7 @@ EN: The plane arrived an hour later.
 V: přiletělo: infinitive přiletět (to arrive, by air), past tense, 3rd person singular, neuter, perfective
 NN: letadlo: plane; neuter, singular
 NN: hodina: hour; feminine, singular; here: hodinu
+AV: později: later; comparative of pozdě
 P: o hodinu: o + accusative; the amount of difference
 
 L: A2
@@ -1520,6 +1646,7 @@ CZ: Vystupte na příští zastávce.
 EN: Get off at the next stop.
 V: Vystupte: infinitive vystoupit (to get off), imperative, 2nd person plural or polite (vy), perfective
 NN: zastávka: stop; feminine, singular; here: zastávce
+AJ: příští: next; feminine singular, locative; here: příští
 P: na příští zastávce: na + locative; location, answers kde? (where?)
 
 L: A2
@@ -1528,6 +1655,7 @@ EN: There is an old fountain in the square.
 V: stojí: infinitive stát (to stand), present tense, 3rd person singular, imperfective
 NN: náměstí: square; neuter, singular
 NN: kašna: fountain; feminine, singular
+AJ: starý: old; feminine singular, nominative; here: stará
 P: Na náměstí: na + locative; location, answers kde? (where?)
 N: New information comes last: the fountain is what we learn about.
 
@@ -1538,6 +1666,7 @@ V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: pošta: post office; feminine, singular; here: poštou
 NN: banka: bank; feminine, singular; here: bankou
 NN: pekárna: bakery; feminine, singular
+AJ: malý: small; feminine singular, nominative; here: malá
 P: Mezi poštou: mezi + instrumental; location, answers kde? (where?)
 C: a: and; joins equal words or clauses, normally without a comma
 
@@ -1562,6 +1691,7 @@ CZ: Petr mluví o své nové práci.
 EN: Petr is talking about his new job.
 V: mluví: infinitive mluvit (to speak, to talk), present tense, 3rd person singular, imperfective
 NN: práce: work; feminine, singular; here: práci
+AJ: nový: new; feminine singular, locative; here: nové
 P: o své nové práci: o + locative; topic
 N: své (from svůj) means the subject's own job.
 
@@ -1570,6 +1700,7 @@ CZ: Dárek od tebe se mi moc líbil.
 EN: I really liked the present from you.
 V: se líbil: infinitive líbit se (to please, to be liked), past tense, 3rd person singular, masculine, imperfective
 NN: dárek: present; masculine inanimate, singular
+AV: moc: very much
 P: od tebe: od + genitive; from a person
 N: se comes before the dative mi.
 
@@ -1605,6 +1736,7 @@ EN: The shop assistant was unpleasant, so we left.
 V: byla: infinitive být (to be), past tense, 3rd person singular, feminine, imperfective
 V: jsme odešli: infinitive odejít (to leave), past tense, 1st person plural, masculine animate, perfective
 NN: prodavačka: female shop assistant; feminine, singular
+AJ: nepříjemný: unpleasant; feminine singular, nominative; here: nepříjemná
 C: takže: so; introduces a result, comma before it
 
 L: A2
@@ -1612,6 +1744,8 @@ CZ: Je pozdě, proto už půjdu.
 EN: It's late, so I'll be going.
 V: Je: infinitive být (to be), present tense, 3rd person singular, imperfective
 V: půjdu: infinitive jít (to go), future tense, 1st person singular, imperfective; irregular future of jít
+AV: pozdě: late; from pozdní
+AV: už: already
 C: proto: therefore, that is why; introduces a result, comma before it
 
 L: A2
@@ -1628,6 +1762,7 @@ CZ: Doufám, že se brzy uzdravíš.
 EN: I hope you get well soon.
 V: Doufám: infinitive doufat (to hope), present tense, 1st person singular, imperfective
 V: se uzdravíš: infinitive uzdravit se (to get well), future (present form of a perfective verb), 2nd person singular (ty), perfective
+AV: brzy: soon
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 N: se comes right after že.
 
@@ -1645,6 +1780,7 @@ CZ: Volal jsem ti třikrát, ale nebral jsi to.
 EN: I called you three times, but you didn't pick up. (man to man)
 V: Volal jsem: infinitive volat (to call), past tense, 1st person singular, masculine, imperfective
 V: nebral jsi: infinitive brát (to take, here: to pick up the phone), past tense, 2nd person singular (ty), masculine, imperfective; negated
+AV: třikrát: three times
 C: ale: but; shows contrast, comma before it
 N: brát telefon, or just brát to, means to pick up the phone.
 
@@ -1670,6 +1806,8 @@ CZ: Tahle polévka je lepší než ta včerejší.
 EN: This soup is better than yesterday's.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: polévka: soup; feminine, singular
+AJ: lepší: better; feminine singular, nominative; comparative of dobrý; here: lepší
+AJ: včerejší: yesterday's; feminine singular, nominative; here: včerejší
 C: než: than, after a comparative
 N: lepší is the irregular comparative of dobrý.
 
@@ -1677,6 +1815,8 @@ L: A2
 CZ: Čím dříve přijdeš, tím lépe.
 EN: The sooner you come, the better.
 V: přijdeš: infinitive přijít (to come), future (present form of a perfective verb), 2nd person singular (ty), perfective
+AV: dříve: sooner, earlier; comparative of brzy, also dřív
+AV: lépe: better; comparative of dobře
 C: Čím: čím ... tím means the ... the and is used with two comparatives
 
 L: A2
@@ -1685,6 +1825,7 @@ EN: I had to wait for almost an hour. (a woman speaking)
 V: Musela jsem: infinitive muset (to have to, must), past tense, 1st person singular, feminine, imperfective
 V: čekat: infinitive (to wait), imperfective
 NN: hodina: hour; feminine, singular; here: hodinu
+AV: skoro: almost
 N: hodinu is accusative of time.
 
 L: A2
@@ -1692,6 +1833,7 @@ CZ: Tvoji přátelé jsou zábavní.
 EN: Your friends are fun.
 V: jsou: infinitive být (to be), present tense, 3rd person plural, imperfective
 NN: přítel: friend; masculine animate, plural; here: přátelé
+AJ: zábavný: fun, entertaining; masculine animate plural, nominative; here: zábavní
 N: přátelé is the irregular plural of přítel.
 
 L: A2
@@ -1728,6 +1870,7 @@ CZ: Nemluv s plnou pusou!
 EN: Don't talk with your mouth full!
 V: Nemluv: infinitive mluvit (to speak, to talk), imperative, 2nd person singular (ty), imperfective; negated
 NN: pusa: mouth, informal; feminine, singular; here: pusou
+AJ: plný: full; feminine singular, instrumental; here: plnou
 P: s plnou pusou: s + instrumental; manner
 
 L: A2
@@ -1737,6 +1880,7 @@ V: odjíždí: infinitive odjíždět (to depart), present tense, 3rd person sin
 NN: vlak: train; masculine inanimate, singular
 NN: Vídeň: Vienna; feminine, singular; here: Vídně
 NN: nástupiště: platform; neuter, singular
+AJ: třetí: third; neuter singular, genitive; ordinal number; here: třetího
 P: do Vídně: do + genitive; direction, answers kam? (where to?)
 P: ze třetího nástupiště: ze + genitive; origin, answers odkud? (from where?)
 
@@ -1746,11 +1890,15 @@ EN: Where can you buy a ticket here?
 V: se dá: infinitive dát se (to be possible), present tense, 3rd person singular; dá se + infinitive means "it is possible to"
 V: koupit: infinitive (to buy), perfective
 NN: jízdenka: ticket; feminine, singular
+AV: tady: here
 
 L: A2
 CZ: Tady se mluví česky i německy.
 EN: Czech and German are spoken here.
 V: se mluví: infinitive mluvit (to speak, to talk), se-passive, present tense, 3rd person singular, imperfective; no particular person is named
+AV: tady: here
+AV: česky: in Czech; from český
+AV: německy: in German; from německý
 C: i: and also / even; adds emphasis
 
 L: A2
@@ -1774,6 +1922,8 @@ L: A2
 CZ: Včera mi bylo špatně.
 EN: I felt sick yesterday.
 V: bylo: infinitive být (to be), past tense, 3rd person singular, neuter, imperfective; impersonal
+AV: včera: yesterday
+AV: špatně: badly, unwell; from špatný
 N: The person is in the dative: mi.
 
 L: A2
@@ -1788,6 +1938,7 @@ EN: I'm sorry that you can't come.
 V: Je: infinitive být (to be), present tense, 3rd person singular, imperfective
 V: nemůžeš: infinitive moct (to be able to, can), present tense, 2nd person singular (ty), imperfective; negated
 V: přijít: infinitive (to come), perfective
+AV: líto: sorry; used in je mi líto (I am sorry)
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 
 L: A2
@@ -1797,6 +1948,7 @@ V: bych měl: infinitive mít (to have), present conditional, 1st person singula
 V: koupil bych si: infinitive koupit si (to buy oneself), present conditional, 1st person singular, masculine, perfective
 NN: peníze: money; masculine inanimate, plural only
 NN: kolo: bike; neuter, singular
+AJ: nový: new; neuter singular, accusative; here: nové
 C: Kdybych: if I, an unreal condition (kdyby + the ending for já)
 
 L: A2
@@ -1811,6 +1963,7 @@ CZ: Měl bys víc odpočívat.
 EN: You should rest more. (to a man)
 V: Měl bys: infinitive mít (should, in the conditional), present conditional, 2nd person singular (ty), masculine, imperfective; mít in the conditional + infinitive means "should"
 V: odpočívat: infinitive (to rest), imperfective
+AV: víc: more; comparative of hodně, also více
 
 L: A2
 CZ: Smím se vás na něco zeptat?
@@ -1825,6 +1978,7 @@ CZ: Tady nesmíte parkovat.
 EN: You must not park here.
 V: nesmíte: infinitive smět (to be allowed to, may), present tense, 2nd person plural or polite (vy), imperfective; nesmět = must not
 V: parkovat: infinitive (to park), imperfective
+AV: tady: here
 
 L: A2
 CZ: Nemusíš spěchat, máme dost času.
@@ -1833,6 +1987,7 @@ V: Nemusíš: infinitive muset (to have to, must), present tense, 2nd person sin
 V: spěchat: infinitive (to hurry), imperfective
 V: máme: infinitive mít (to have), present tense, 1st person plural, imperfective
 NN: čas: time; masculine inanimate, singular; here: času
+AV: dost: enough, quite
 N: dost takes the genitive: času.
 
 L: A2
@@ -1927,6 +2082,7 @@ EN: I got a new computer a week ago. (a man speaking)
 V: jsem dostal: infinitive dostat (to get, to receive), past tense, 1st person singular, masculine, perfective
 NN: týden: week; masculine inanimate, singular; here: týdnem
 NN: počítač: computer; masculine inanimate, singular
+AJ: nový: new; masculine inanimate singular, accusative; here: nový
 P: Před týdnem: před + instrumental; time ago
 
 L: A2
@@ -1945,6 +2101,7 @@ V: platíme: infinitive platit (to pay), present tense, 1st person plural, imper
 NN: nájem: rent; masculine inanimate, singular
 NN: začátek: beginning; masculine inanimate, singular; here: začátku
 NN: měsíc: month; masculine inanimate, singular; here: měsíce
+AV: vždycky: always
 P: na začátku: na + locative; time, answers kdy? (when?)
 N: měsíce is genitive: "of the month".
 
@@ -1979,6 +2136,7 @@ CZ: Viděl jsem ji včera v knihovně.
 EN: I saw her in the library yesterday. (a man speaking)
 V: Viděl jsem: infinitive vidět (to see), past tense, 1st person singular, masculine, imperfective
 NN: knihovna: library; feminine, singular; here: knihovně
+AV: včera: yesterday
 P: v knihovně: v + locative; location, answers kde? (where?)
 N: ji (short i) is accusative, jí (long í) is genitive, dative or instrumental.
 
@@ -2011,6 +2169,7 @@ EN: Please bring us the menu.
 V: Přineste: infinitive přinést (to bring), imperative, 2nd person plural or polite (vy), perfective
 V: prosím: infinitive prosit (to ask, prosím: please), present tense, 1st person singular, imperfective; used as "please"
 NN: lístek: menu, jídelní lístek; masculine inanimate, singular
+AJ: jídelní: dining (jídelní lístek: menu); masculine inanimate singular, accusative; here: jídelní
 
 L: A2
 CZ: Co byste nám doporučil?
@@ -2031,6 +2190,7 @@ CZ: Oběd byl vynikající.
 EN: Lunch was excellent.
 V: byl: infinitive být (to be), past tense, 3rd person singular, masculine, imperfective
 NN: oběd: lunch; masculine inanimate, singular
+AJ: vynikající: excellent; masculine inanimate singular, nominative; here: vynikající
 N: vynikající is a soft adjective and has one form for all genders here.
 
 L: A2
@@ -2039,6 +2199,7 @@ EN: I took your key by mistake. (a man speaking)
 V: jsem si vzal: infinitive vzít si (to take), past tense, 1st person singular, masculine, perfective
 NN: omyl: mistake; masculine inanimate, singular; here: omylem
 NN: klíč: key; masculine inanimate, singular
+AV: omylem: by mistake; originally the instrumental of omyl
 N: omylem is the instrumental of omyl, used as an adverb.
 
 L: A2
@@ -2064,6 +2225,7 @@ EN: How much is a return ticket to Plzeň?
 V: stojí: infinitive stát (to cost), present tense, 3rd person singular, imperfective
 NN: jízdenka: ticket; feminine, singular
 NN: Plzeň: Plzeň, Pilsen; feminine, singular; here: Plzně
+AJ: zpáteční: return; feminine singular, nominative; here: zpáteční
 P: do Plzně: do + genitive; direction, answers kam? (where to?)
 
 L: A2
@@ -2080,6 +2242,7 @@ CZ: Cestou domů jsem potkala Lucii.
 EN: On the way home I met Lucie. (a woman speaking)
 V: jsem potkala: infinitive potkat (to meet), past tense, 1st person singular, feminine, perfective
 NN: cesta: way, journey; feminine, singular; here: cestou
+AV: domů: home; direction, answers kam? (where to?)
 N: cestou is instrumental, used without a preposition.
 
 L: A2
@@ -2088,6 +2251,7 @@ EN: He likes listening to music when he drives.
 V: poslouchá: infinitive poslouchat (to listen), present tense, 3rd person singular, imperfective
 V: řídí: infinitive řídit (to drive), present tense, 3rd person singular, imperfective
 NN: hudba: music; feminine, singular; here: hudbu
+AJ: rád: glad; masculine animate singular, nominative; short form only; with a verb it means to like doing something; here: rád
 C: když: when; starts a time clause, set off by a comma
 
 L: A2
@@ -2106,6 +2270,7 @@ EN: Ten centimetres of snow fell yesterday.
 V: napadlo: infinitive napadnout (to fall, of snow), past tense, 3rd person singular, neuter, perfective; neuter singular after deset
 NN: centimetr: centimetre; masculine inanimate, plural; here: centimetrů
 NN: sníh: snow; masculine inanimate, singular; here: sněhu
+AV: včera: yesterday
 N: sněhu is genitive: "of snow".
 
 L: A2
@@ -2113,6 +2278,8 @@ CZ: Zítra má být hezky.
 EN: It's supposed to be nice tomorrow.
 V: má: infinitive mít (to be supposed to), present tense, 3rd person singular, imperfective; mít + infinitive means "be supposed to"
 V: být: infinitive (to be), imperfective
+AV: zítra: tomorrow
+AV: hezky: nicely, nice; from hezký
 N: hezky is an adverb, as usual when talking about the weather.
 
 L: A2
@@ -2122,6 +2289,7 @@ V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 V: vezmi si: infinitive vzít si (to take), imperative, 2nd person singular (ty), perfective
 NN: tma: darkness; feminine, singular
 NN: baterka: torch; feminine, singular; here: baterku
+AV: venku: outside; location, answers kde? (where?)
 
 L: A2
 CZ: Na podzim padá listí.
@@ -2138,6 +2306,7 @@ EN: The spring holidays begin in February.
 V: začínají: infinitive začínat (to begin, to start), present tense, 3rd person plural, imperfective
 NN: prázdniny: school holidays; feminine, plural only
 NN: únor: February; masculine inanimate, singular; here: únoru
+AJ: jarní: spring; feminine plural, nominative; here: jarní
 P: v únoru: v + locative; time, answers kdy? (when?)
 N: prázdniny exists only in the plural.
 
@@ -2156,6 +2325,7 @@ EN: From Monday to Friday I work at home.
 V: pracuju: infinitive pracovat (to work), present tense, 1st person singular, imperfective
 NN: pondělí: Monday; neuter, singular
 NN: pátek: Friday; masculine inanimate, singular; here: pátku
+AV: doma: at home; location, answers kde? (where?)
 P: Od pondělí: od + genitive; starting point in time
 P: do pátku: do + genitive; end point in time
 
@@ -2165,6 +2335,7 @@ EN: The director is in a meeting right now.
 V: má: infinitive mít (to have), present tense, 3rd person singular, imperfective
 NN: ředitelka: female director; feminine, singular
 NN: porada: meeting; feminine, singular; here: poradu
+AV: právě: right now, just
 N: právě = right now.
 
 L: A2
@@ -2179,6 +2350,7 @@ CZ: Můj počítač je pomalejší než tvůj.
 EN: My computer is slower than yours.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: počítač: computer; masculine inanimate, singular
+AJ: pomalejší: slower; masculine inanimate singular, nominative; comparative of pomalý; here: pomalejší
 C: než: than, after a comparative
 N: pomalejší is the comparative of pomalý.
 
@@ -2218,6 +2390,8 @@ CZ: Nádobí ještě není umyté.
 EN: The dishes are not washed yet.
 V: není: infinitive být (to be), present tense, 3rd person singular, imperfective; negated, with the participial adjective umyté describing a state
 NN: nádobí: dishes; neuter, singular
+AJ: umytý: washed; neuter singular, nominative; participle of umýt used as an adjective; here: umyté
+AV: ještě: yet (with a negated verb)
 
 L: A2
 CZ: Nikomu to neříkej.
@@ -2295,6 +2469,7 @@ CZ: Chodíte často do posilovny?
 EN: Do you often go to the gym?
 V: Chodíte: infinitive chodit (to go regularly, to walk), present tense, 2nd person plural or polite (vy), imperfective; repeated
 NN: posilovna: gym; feminine, singular; here: posilovny
+AV: často: often; from častý
 P: do posilovny: do + genitive; direction, answers kam? (where to?)
 
 L: A2
@@ -2329,6 +2504,9 @@ L: A2
 CZ: Pojďme dneska někam ven.
 EN: Let's go out somewhere today.
 V: Pojďme: infinitive jít (to go), imperative, 1st person plural; "let's go"
+AV: dneska: today; colloquial for dnes
+AV: někam: somewhere; direction, answers kam? (where to?)
+AV: ven: out; direction, answers kam? (where to?)
 N: někam = to somewhere
 N: někde = somewhere (location).
 
@@ -2337,6 +2515,7 @@ CZ: Kam jste jeli loni v létě?
 EN: Where did you go last summer?
 V: jste jeli: infinitive jet (to go, by vehicle), past tense, 2nd person plural or polite (vy), masculine animate, imperfective
 NN: léto: summer; neuter, singular; here: létě
+AV: loni: last year
 P: v létě: v + locative; time, answers kdy? (when?)
 N: kam asks where to.
 
@@ -2345,12 +2524,14 @@ CZ: Byli jste někdy v Tatrách?
 EN: Have you ever been to the Tatras?
 V: Byli jste: infinitive být (to be), past tense, 2nd person plural or polite (vy), masculine animate, imperfective; Czech has one past tense where English uses "have been"
 NN: Tatry: the Tatras, a mountain range; feminine, plural only; here: Tatrách
+AV: někdy: ever
 P: v Tatrách: v + locative; location, answers kde? (where?)
 
 L: A2
 CZ: Líbilo se nám tam.
 EN: We liked it there.
 V: Líbilo se: infinitive líbit se (to please, to be liked), past tense, 3rd person singular, neuter, imperfective; impersonal
+AV: tam: there
 N: nám is dative: it pleased us.
 
 L: A2
@@ -2365,6 +2546,7 @@ CZ: Je alergická na ořechy.
 EN: She is allergic to nuts.
 V: Je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: ořech: nut; masculine inanimate, plural; here: ořechy
+AJ: alergický: allergic; feminine singular, nominative; here: alergická
 P: na ořechy: na + accusative; alergický takes na + accusative
 
 L: A2
@@ -2379,6 +2561,8 @@ L: A2
 CZ: Cítím se mnohem lépe.
 EN: I feel much better.
 V: Cítím se: infinitive cítit se (to feel), present tense, 1st person singular, imperfective
+AV: mnohem: much, by far; used before a comparative
+AV: lépe: better; comparative of dobře
 N: lépe is the comparative of dobře.
 
 L: A2
@@ -2409,6 +2593,7 @@ CZ: Vzali se minulý rok.
 EN: They got married last year.
 V: Vzali se: infinitive vzít se (to get married), past tense, 3rd person plural, masculine animate, perfective
 NN: rok: year; masculine inanimate, singular
+AJ: minulý: last, past; masculine inanimate singular, accusative; here: minulý
 N: minulý rok is accusative of time.
 
 L: A2
@@ -2426,6 +2611,7 @@ EN: Her husband is five years older.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: manžel: husband; masculine animate, singular
 NN: rok: year; masculine inanimate, plural; here: let
+AJ: starší: older; masculine animate singular, nominative; comparative of starý; here: starší
 P: o pět let: o + accusative; the amount of difference
 
 L: A2
@@ -2433,11 +2619,14 @@ CZ: Dvojčata vypadají úplně stejně.
 EN: The twins look exactly the same.
 V: vypadají: infinitive vypadat (to look, to appear), present tense, 3rd person plural, imperfective
 NN: dvojče: twin; neuter, plural; here: dvojčata
+AV: úplně: completely, exactly; from úplný
+AV: stejně: the same, equally; from stejný
 
 L: A2
 CZ: Vypadáš unaveně.
 EN: You look tired.
 V: Vypadáš: infinitive vypadat (to look, to appear), present tense, 2nd person singular (ty), imperfective
+AV: unaveně: tired, in a tired way; from unavený
 N: vypadat is followed by an adverb: unaveně.
 
 L: A2
@@ -2487,12 +2676,16 @@ L: A2
 CZ: Nerad vstávám brzy.
 EN: I don't like getting up early. (a man speaking)
 V: vstávám: infinitive vstávat (to get up), present tense, 1st person singular, imperfective
+AJ: nerad: unwilling; masculine animate singular, nominative; short form only; with a verb it means to dislike doing something; here: nerad
+AV: brzy: early
 N: nerad + verb = dislike doing something.
 
 L: A2
 CZ: Radši zůstanu doma.
 EN: I'd rather stay at home.
 V: zůstanu: infinitive zůstat (to stay, to remain), future (present form of a perfective verb), 1st person singular, perfective
+AV: radši: rather; comparative of rád, also raději
+AV: doma: at home; location, answers kde? (where?)
 N: radši is the comparative of rád.
 
 L: A2
@@ -2500,6 +2693,8 @@ CZ: Nejraději mám čokoládovou zmrzlinu.
 EN: I like chocolate ice cream best.
 V: mám: infinitive mít (to have, mít nejraději: to like best), present tense, 1st person singular, imperfective
 NN: zmrzlina: ice cream; feminine, singular; here: zmrzlinu
+AJ: čokoládový: chocolate; feminine singular, accusative; here: čokoládovou
+AV: nejraději: best, most gladly; superlative of rád
 N: nejraději is the superlative of rád: rád, raději, nejraději.
 
 L: A2
@@ -2528,6 +2723,7 @@ EN: Shops are closed on public holidays.
 V: jsou: infinitive být (to be), present tense, 3rd person plural, imperfective
 NN: obchod: shop; masculine inanimate, plural; here: obchody
 NN: svátek: public holiday; masculine inanimate, plural; here: svátcích
+AJ: zavřený: closed; masculine inanimate plural, nominative; participle of zavřít used as an adjective; here: zavřené
 P: o svátcích: o + locative; time, answers kdy? (when?)
 
 L: A2
@@ -2553,6 +2749,7 @@ EN: The street was full of cars.
 V: byla: infinitive být (to be), past tense, 3rd person singular, feminine, imperfective
 NN: ulice: street; feminine, singular
 NN: auto: car; neuter, plural; here: aut
+AJ: plný: full; feminine singular, nominative; here: plná
 N: plný takes the genitive: aut.
 
 L: A2
@@ -2561,6 +2758,7 @@ EN: The policeman stopped a blue car.
 V: zastavil: infinitive zastavit (to stop), past tense, 3rd person singular, masculine, perfective
 NN: policista: policeman; masculine animate, singular
 NN: auto: car; neuter, singular
+AJ: modrý: blue; neuter singular, accusative; here: modré
 
 L: A2
 CZ: Ukradli mi kolo.
@@ -2575,6 +2773,7 @@ EN: Careful, the floor is wet.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: pozor: attention, caution; masculine inanimate, singular
 NN: podlaha: floor; feminine, singular
+AJ: mokrý: wet; feminine singular, nominative; here: mokrá
 
 L: A2
 CZ: Slyšíš ten hluk?
@@ -2619,6 +2818,7 @@ EN: We celebrate Christmas with the whole family.
 V: slavíme: infinitive slavit (to celebrate), present tense, 1st person plural, imperfective
 NN: Vánoce: Christmas; feminine, plural only
 NN: rodina: family; feminine, singular; here: rodinou
+AJ: celý: whole, all; feminine singular, instrumental; here: celou
 P: s celou rodinou: s + instrumental; company
 
 L: A2
@@ -2651,6 +2851,7 @@ CZ: Celé odpoledne jsem četl.
 EN: I was reading all afternoon. (a man speaking)
 V: jsem četl: infinitive číst (to read), past tense, 1st person singular, masculine, imperfective; an activity in progress
 NN: odpoledne: afternoon; neuter, singular
+AJ: celý: whole, all; neuter singular, accusative; here: celé
 N: celé odpoledne is accusative of time.
 
 L: A2
@@ -2678,6 +2879,7 @@ EN: The restaurant you recommended was great. (to a man)
 V: jsi doporučil: infinitive doporučit (to recommend), past tense, 2nd person singular (ty), masculine, perfective
 V: byla: infinitive být (to be), past tense, 3rd person singular, feminine, imperfective
 NN: restaurace: restaurant; feminine, singular
+AJ: skvělý: great; feminine singular, nominative; here: skvělá
 C: kterou: relative word linking the clause to the noun or idea before it (a pronoun or adverb, not a true conjunction)
 N: kterou is accusative: it is the object of doporučil.
 N: Czech cannot leave out the relative word.
@@ -2694,6 +2896,8 @@ CZ: Nejsem si jistá, jestli je otevřeno.
 EN: I'm not sure whether it's open. (a woman speaking)
 V: Nejsem: infinitive být (to be), present tense, 1st person singular, imperfective; negated
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
+AJ: jistý: sure, certain; feminine singular, nominative; here: jistá
+AJ: otevřen: open; neuter singular, nominative; short form, the long form is otevřený; here: otevřeno
 C: jestli: if / whether; starts an indirect yes-no question, set off by a comma
 N: být si jistý = to be sure.
 
@@ -2702,6 +2906,7 @@ CZ: Chci, abys byl šťastný.
 EN: I want you to be happy. (to a man)
 V: Chci: infinitive chtít (to want), present tense, 1st person singular, imperfective
 V: abys byl: infinitive být (to be), present conditional, 2nd person singular (ty), masculine, imperfective; after aby
+AJ: šťastný: happy; masculine animate singular, nominative; here: šťastný
 C: abys: so that you, used after chtít when the two subjects differ
 N: Czech cannot say "I want you to be".
 
@@ -2718,12 +2923,15 @@ L: A2
 CZ: Nakonec jsme se dohodli.
 EN: In the end we came to an agreement.
 V: jsme se dohodli: infinitive dohodnout se (to agree), past tense, 1st person plural, masculine animate, perfective
+AV: nakonec: in the end, finally
 
 L: B1
 CZ: Kdybych to věděl dřív, zařídil bych se jinak.
 EN: If I had known it earlier, I would have acted differently. (a man speaking)
 V: bych věděl: infinitive vědět (to know), present conditional, 1st person singular, masculine, imperfective; here it refers to the past
 V: zařídil bych se: infinitive zařídit se (to act accordingly, to arrange things), present conditional, 1st person singular, masculine, perfective
+AV: dřív: earlier, sooner; comparative of brzy, also dříve
+AV: jinak: differently, otherwise; from jiný
 C: Kdybych: if I, an unreal condition
 N: Modern Czech usually uses the present conditional even for the past
 N: the past conditional (byl bych to věděl) sounds bookish.
@@ -2765,6 +2973,8 @@ EN: Even though she was tired, she still went for a run.
 V: byla: infinitive být (to be), past tense, 3rd person singular, feminine, imperfective
 V: šla: infinitive jít (to go), past tense, 3rd person singular, feminine, imperfective
 V: běhat: infinitive (to run), imperfective
+AJ: unavený: tired; feminine singular, nominative; here: unavená
+AV: ještě: still, on top of that
 C: i když: although / even though; starts a concessive clause, set off by a comma
 N: jít + infinitive = go to do something.
 
@@ -2774,6 +2984,7 @@ EN: The house he grew up in is no longer standing.
 V: vyrostl: infinitive vyrůst (to grow up), past tense, 3rd person singular, masculine, perfective
 V: nestojí: infinitive stát (to stand), present tense, 3rd person singular, imperfective; negated
 NN: dům: house; masculine inanimate, singular
+AV: už: any more, no longer (with a negated verb)
 P: ve kterém: ve + locative; location, answers kde? (where?)
 C: kterém: relative word linking the clause to the noun or idea before it (a pronoun or adverb, not a true conjunction)
 N: The preposition must stand before the relative word, never at the end.
@@ -2784,6 +2995,7 @@ EN: Although he studied a lot, he didn't pass the exam.
 V: se učil: infinitive učit se (to learn, to study), past tense, 3rd person singular, masculine, imperfective
 V: neudělal: infinitive udělat (to do, here: to pass an exam), past tense, 3rd person singular, masculine, perfective; negated
 NN: zkouška: exam; feminine, singular; here: zkoušku
+AV: hodně: a lot
 C: přestože: although; a concessive clause, set off by a comma
 N: se comes straight after the conjunction.
 
@@ -2792,6 +3004,8 @@ CZ: Čím víc o tom přemýšlím, tím méně tomu rozumím.
 EN: The more I think about it, the less I understand it.
 V: přemýšlím: infinitive přemýšlet (to think, to reflect), present tense, 1st person singular, imperfective
 V: rozumím: infinitive rozumět (to understand), present tense, 1st person singular, imperfective
+AV: víc: more; comparative of hodně, also více
+AV: méně: less; comparative of málo
 P: o tom: o + locative; topic
 C: Čím: čím ... tím means the ... the and is used with two comparatives
 N: rozumět takes the dative: tomu.
@@ -2809,6 +3023,7 @@ CZ: Řekla, že přijde později.
 EN: She said that she would come later.
 V: Řekla: infinitive říct (to say, to tell), past tense, 3rd person singular, feminine, perfective
 V: přijde: infinitive přijít (to come), future (present form of a perfective verb), 3rd person singular, perfective
+AV: později: later; comparative of pozdě
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 N: Czech has no tense shift in reported speech: the original future přijdu simply becomes přijde.
 
@@ -2817,6 +3032,7 @@ CZ: Zeptal se mě, jestli mluvím francouzsky.
 EN: He asked me if I spoke French.
 V: Zeptal se: infinitive zeptat se (to ask), past tense, 3rd person singular, masculine, perfective
 V: mluvím: infinitive mluvit (to speak, to talk), present tense, 1st person singular, imperfective; the tense of the original question is kept
+AV: francouzsky: in French; from francouzský
 C: jestli: if / whether; starts an indirect yes-no question, set off by a comma
 N: mě is genitive after zeptat se.
 
@@ -2825,6 +3041,8 @@ CZ: Byla bych radši, kdybys přišel sám.
 EN: I would prefer it if you came alone. (woman to man)
 V: Byla bych: infinitive být (to be), present conditional, 1st person singular, feminine, imperfective
 V: kdybys přišel: infinitive přijít (to come), present conditional, 2nd person singular (ty), masculine, perfective; bys is part of kdybys
+AJ: sám: alone, by oneself; masculine animate singular, nominative; here: sám
+AV: radši: rather; comparative of rád, also raději
 C: kdybys: if you, an unreal or wished-for condition
 N: být radši, kdyby is a polite way to state a preference.
 
@@ -2834,6 +3052,7 @@ EN: If you don't pay on time, you will get a fine.
 V: nezaplatíte: infinitive zaplatit (to pay), future (present form of a perfective verb), 2nd person plural or polite (vy), perfective; negated
 V: dostanete: infinitive dostat (to get, to receive), future (present form of a perfective verb), 2nd person plural or polite (vy), perfective
 NN: pokuta: fine; feminine, singular; here: pokutu
+AV: včas: in time, on time
 C: pokud: if; starts a real condition, set off by a comma
 N: Czech uses the future in both halves.
 
@@ -2866,6 +3085,7 @@ EN: You're not going out until you finish your homework.
 V: nedoděláš: infinitive dodělat (to finish), future (present form of a perfective verb), 2nd person singular (ty), perfective; negated
 V: nepůjdeš: infinitive jít (to go), future tense, 2nd person singular (ty), imperfective; negated
 NN: úkol: task, homework; masculine inanimate, plural; here: úkoly
+AV: ven: out; direction, answers kam? (where to?)
 C: Dokud: dokud with a negated verb means until
 N: English "until you finish" has no negative, but Czech needs one.
 
@@ -2903,6 +3123,7 @@ V: sdílím: infinitive sdílet (to share), present tense, 1st person singular, 
 V: telefonuje: infinitive telefonovat (to be on the phone, to telephone), present tense, 3rd person singular, imperfective
 NN: kolega: colleague; masculine animate, singular
 NN: kancelář: office; feminine, singular
+AV: neustále: constantly; from neustálý
 P: se kterým: se + instrumental; company
 C: kterým: relative word linking the clause to the noun or idea before it (a pronoun or adverb, not a true conjunction)
 N: s becomes se before kt-.
@@ -2923,6 +3144,9 @@ EN: The new school has been under construction for three years now.
 V: se staví: infinitive stavět (to build), se-passive, present tense, 3rd person singular, imperfective; Czech uses the present for something that still continues
 NN: škola: school; feminine, singular
 NN: rok: year; masculine inanimate, singular
+AJ: nový: new; feminine singular, nominative; here: nová
+AJ: třetí: third; masculine inanimate singular, accusative; ordinal number; here: třetí
+AV: už: already
 
 L: B1
 CZ: Hlavní roli hraje herec, jehož jméno jsem zapomněl.
@@ -2932,6 +3156,7 @@ V: jsem zapomněl: infinitive zapomenout (to forget), past tense, 1st person sin
 NN: role: role; feminine, singular; here: roli
 NN: herec: actor; masculine animate, singular
 NN: jméno: name; neuter, singular
+AJ: hlavní: main; feminine singular, accusative; here: hlavní
 C: jehož: whose, a rather formal relative word for a masculine or neuter owner
 N: The fronted object hlavní roli is translated with an English passive.
 
@@ -2958,6 +3183,8 @@ CZ: Dneska se mi vůbec nechce do práce.
 EN: I really don't feel like going to work today.
 V: se nechce: infinitive chtít se (to feel like), present tense, 3rd person singular, imperfective; impersonal, negated
 NN: práce: work; feminine, singular
+AV: dneska: today; colloquial for dnes
+AV: vůbec: at all
 P: do práce: do + genitive; direction, answers kam? (where to?)
 N: The person is dative (mi).
 
@@ -2967,6 +3194,7 @@ EN: We missed the train by a second. (literally: it left right in front of our n
 V: ujel: infinitive ujet (to leave without someone), past tense, 3rd person singular, masculine, perfective
 NN: vlak: train; masculine inanimate, singular
 NN: nos: nose; masculine inanimate, singular; here: nosem
+AV: přímo: directly, right; from přímý
 P: před nosem: před + instrumental; location, answers kde? (where?)
 N: nám is dative: the people affected.
 
@@ -2984,6 +3212,7 @@ EN: She managed to find a cheap flight ticket.
 V: Podařilo se: infinitive podařit se (to succeed, to turn out well), past tense, 3rd person singular, neuter, perfective; impersonal
 V: najít: infinitive (to find), perfective
 NN: letenka: flight ticket; feminine, singular; here: letenku
+AJ: levný: cheap; feminine singular, accusative; here: levnou
 N: The person who succeeds is dative: jí.
 
 L: B1
@@ -2998,6 +3227,7 @@ CZ: Měla jsem ti to říct hned.
 EN: I should have told you straight away. (a woman speaking)
 V: Měla jsem: infinitive mít (to be supposed to, here: should have), past tense, 1st person singular, feminine, imperfective; mít in the past + infinitive means "should have"
 V: říct: infinitive (to say, to tell), perfective
+AV: hned: immediately, straight away
 N: Order of short words: jsem, ti, to.
 
 L: B1
@@ -3018,6 +3248,7 @@ V: musely: infinitive muset (to have to, must), past tense, 3rd person plural, f
 V: slíbit: infinitive (to promise), perfective
 V: budou: infinitive být (to be), future tense, 3rd person plural, imperfective
 NN: dítě: child; neuter, plural (děti, feminine in the plural); here: děti
+AJ: hodný: good, well-behaved; feminine plural, nominative; here: hodné
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 N: děti is grammatically feminine plural, so the ending is -ly.
 
@@ -3037,6 +3268,9 @@ V: štěkal: infinitive štěkat (to bark), past tense, 3rd person singular, mas
 V: probudil: infinitive probudit (to wake up), past tense, 3rd person singular, masculine, perfective
 NN: pes: dog; masculine animate, singular
 NN: ulice: street; feminine, singular; here: ulici
+AJ: celý: whole, all; feminine singular, accusative; here: celou
+AV: tak: so
+AV: hlasitě: loudly; from hlasitý
 C: že: that, after tak it introduces a result
 
 L: B1
@@ -3045,6 +3279,7 @@ EN: They have opened a new café not far from us.
 V: otevřeli: infinitive otevřít (to open), past tense, 3rd person plural, masculine animate, perfective; "they" is unnamed
 NN: kousek: short distance, bit; masculine inanimate, singular
 NN: kavárna: café; feminine, singular; here: kavárnu
+AJ: nový: new; feminine singular, accusative; here: novou
 P: od nás: od + genitive; distance from
 
 L: B1
@@ -3072,6 +3307,7 @@ CZ: Zvykla jsem si na zdejší počasí.
 EN: I have got used to the weather here. (a woman speaking)
 V: Zvykla jsem si: infinitive zvyknout si (to get used to), past tense, 1st person singular, feminine, perfective
 NN: počasí: weather; neuter, singular
+AJ: zdejší: local, of this place; neuter singular, accusative; here: zdejší
 P: na zdejší počasí: na + accusative; zvyknout si takes na + accusative
 
 L: B1
@@ -3108,6 +3344,7 @@ EN: Every time I see him, I remember school.
 V: vidím: infinitive vidět (to see), present tense, 1st person singular, imperfective
 V: si vzpomenu: infinitive vzpomenout si (to remember, to recall), future (present form of a perfective verb), 1st person singular, perfective; here a repeated single event rather than the future
 NN: škola: school; feminine, singular; here: školu
+AV: pokaždé: every time
 P: na školu: na + accusative; vzpomenout si takes na + accusative
 C: když: when; starts a time clause, set off by a comma
 
@@ -3116,6 +3353,7 @@ CZ: Dopis byl napsán ručně.
 EN: The letter was written by hand.
 V: byl napsán: infinitive napsat (to write), passive (být + passive participle), 3rd person singular, masculine, perfective; in the past
 NN: dopis: letter; masculine inanimate, singular
+AV: ručně: by hand; from ruční
 
 L: B1
 CZ: Večeře bude podávána v zahradě.
@@ -3148,6 +3386,7 @@ EN: We set off early to avoid the traffic jam.
 V: Vyrazili jsme: infinitive vyrazit (to set off), past tense, 1st person plural, masculine animate, perfective
 V: abychom se vyhnuli: infinitive vyhnout se (to avoid), present conditional, 1st person plural, masculine animate, perfective; after aby
 NN: zácpa: traffic jam; feminine, singular; here: zácpě
+AV: brzy: early
 C: abychom: so that we, expresses purpose
 N: vyhnout se takes the dative: zácpě.
 
@@ -3191,6 +3430,7 @@ V: Měl jsem: infinitive mít (to be supposed to, here: to be about to), past te
 V: odejít: infinitive (to leave), perfective
 V: přišla: infinitive přijít (to come), past tense, 3rd person singular, feminine, perfective
 NN: návštěva: visit, visitors; feminine, singular
+AV: zrovna: just, just then
 C: když: when; starts a time clause, set off by a comma
 N: návštěva is singular even when it means several visitors.
 
@@ -3226,6 +3466,7 @@ CZ: Bylo nás osm, ale židlí jen šest.
 EN: There were eight of us but only six chairs.
 V: Bylo: infinitive být (to be), past tense, 3rd person singular, neuter, imperfective; neuter singular with numbers from five up
 NN: židle: chair; feminine, plural; here: židlí
+AV: jen: only
 C: ale: but; shows contrast, comma before it
 N: nás and židlí are genitive because of the numbers.
 
@@ -3252,6 +3493,7 @@ CZ: Potkali jsme se úplnou náhodou.
 EN: We met purely by chance.
 V: Potkali jsme se: infinitive potkat se (to meet each other), past tense, 1st person plural, masculine animate, perfective
 NN: náhoda: chance, coincidence; feminine, singular; here: náhodou
+AJ: úplný: complete, pure; feminine singular, instrumental; here: úplnou
 N: úplnou náhodou is instrumental of manner.
 
 L: B1
@@ -3266,6 +3508,8 @@ CZ: Neměl bys tolik kritizovat ostatní.
 EN: You shouldn't criticise others so much. (to a man)
 V: Neměl bys: infinitive mít (should, in the conditional), present conditional, 2nd person singular (ty), masculine, imperfective; negated, "should not"
 V: kritizovat: infinitive (to criticise), imperfective
+AJ: ostatní: other, remaining; masculine animate plural, accusative; used here as a noun: the others; here: ostatní
+AV: tolik: so much, so many
 
 L: B1
 CZ: Omluvte mě, musím si vyřídit telefonát.
@@ -3280,6 +3524,7 @@ CZ: Stěžovali si na špatnou obsluhu.
 EN: They complained about the poor service.
 V: Stěžovali si: infinitive stěžovat si (to complain), past tense, 3rd person plural, masculine animate, imperfective
 NN: obsluha: service; feminine, singular; here: obsluhu
+AJ: špatný: bad; feminine singular, accusative; here: špatnou
 P: na špatnou obsluhu: na + accusative; stěžovat si takes na + accusative
 
 L: B1
@@ -3287,6 +3532,7 @@ CZ: Účastnila se závodu poprvé.
 EN: She took part in the race for the first time.
 V: Účastnila se: infinitive účastnit se (to take part), past tense, 3rd person singular, feminine, both aspects (biaspectual)
 NN: závod: race; masculine inanimate, singular; here: závodu
+AV: poprvé: for the first time
 N: účastnit se takes the genitive: závodu.
 
 L: B1
@@ -3314,6 +3560,7 @@ EN: Despite the bad weather we set off on a hike.
 V: jsme vyrazili: infinitive vyrazit (to set off), past tense, 1st person plural, masculine animate, perfective
 NN: počasí: weather; neuter, singular
 NN: túra: hike; feminine, singular; here: túru
+AJ: špatný: bad; neuter singular, dative; here: špatnému
 P: Navzdory špatnému počasí: navzdory + dative; concession
 P: na túru: na + accusative; purpose of going
 
@@ -3332,6 +3579,7 @@ EN: Compared with last year, prices have risen significantly.
 V: vzrostly: infinitive vzrůst (to rise, to grow), past tense, 3rd person plural, feminine, perfective
 NN: loňsko: last year; neuter, singular; here: loňsku
 NN: cena: price; feminine, plural; here: ceny
+AV: výrazně: significantly, markedly; from výrazný
 P: Oproti loňsku: oproti + dative; comparison
 
 L: B1
@@ -3339,6 +3587,7 @@ CZ: Kolem poledne se udělalo hezky.
 EN: Around noon the weather turned nice.
 V: se udělalo: infinitive udělat se (to become, to turn, of weather), past tense, 3rd person singular, neuter, perfective; impersonal
 NN: poledne: noon; neuter, singular
+AV: hezky: nicely, nice; from hezký
 P: Kolem poledne: kolem + genitive; approximate time
 
 L: B1
@@ -3375,6 +3624,7 @@ EN: He was fired for coming in late.
 V: Vyhodili: infinitive vyhodit (to throw out, to fire), past tense, 3rd person plural, masculine animate, perfective; "they" is unnamed
 NN: práce: work, job; feminine, singular
 NN: příchod: arrival; masculine inanimate, plural; here: příchody
+AJ: pozdní: late; masculine inanimate plural, accusative; here: pozdní
 P: z práce: z + genitive; origin, answers odkud? (from where?)
 P: za pozdní příchody: za + accusative; reason for a punishment
 
@@ -3402,6 +3652,7 @@ CZ: Vsadím se, že zase zapomněl.
 EN: I bet he forgot again.
 V: Vsadím se: infinitive vsadit se (to bet), future (present form of a perfective verb), 1st person singular, perfective
 V: zapomněl: infinitive zapomenout (to forget), past tense, 3rd person singular, masculine, perfective
+AV: zase: again
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 
 L: B1
@@ -3409,6 +3660,7 @@ CZ: Přišlo mi, že byl nervózní.
 EN: It seemed to me that he was nervous.
 V: Přišlo: infinitive přijít (to seem), past tense, 3rd person singular, neuter, perfective; přijde mi is an informal way to say "it seems to me"
 V: byl: infinitive být (to be), past tense, 3rd person singular, masculine, imperfective
+AJ: nervózní: nervous; masculine animate singular, nominative; here: nervózní
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 
 L: B1
@@ -3418,6 +3670,7 @@ V: nechala: infinitive nechat (to let, to make someone do), past tense, 3rd pers
 V: psát: infinitive (to write), imperfective
 NN: učitelka: female teacher; feminine, singular
 NN: hodina: lesson, hour; feminine, singular; here: hodinu
+AJ: celý: whole, all; feminine singular, accusative; here: celou
 N: nás is accusative.
 
 L: B1
@@ -3432,6 +3685,7 @@ CZ: Dej na mě a neutrácej tolik.
 EN: Take my advice and don't spend so much.
 V: Dej: infinitive dát (to give, dát na někoho: to take someone's advice), imperative, 2nd person singular (ty), perfective; dát na někoho means to follow someone's advice
 V: neutrácej: infinitive utrácet (to spend), imperative, 2nd person singular (ty), imperfective; negated
+AV: tolik: so much, so many
 P: na mě: na + accusative; the person whose advice is followed
 C: a: and; joins equal words or clauses, normally without a comma
 
@@ -3467,12 +3721,15 @@ CZ: Vrátila se dřív, než jsme čekali.
 EN: She came back earlier than we expected.
 V: Vrátila se: infinitive vrátit se (to come back), past tense, 3rd person singular, feminine, perfective
 V: jsme čekali: infinitive čekat (to expect), past tense, 1st person plural, masculine animate, imperfective
+AV: dřív: earlier, sooner; comparative of brzy, also dříve
 C: než: than, with a comma because a whole clause follows
 
 L: B1
 CZ: Tentokrát jsi to fakt přehnal.
 EN: This time you've really gone too far. (to a man)
 V: jsi přehnal: infinitive přehnat (to overdo, to go too far), past tense, 2nd person singular (ty), masculine, perfective
+AV: tentokrát: this time
+AV: fakt: really; colloquial, originally a noun
 N: fakt is colloquial for opravdu (really).
 
 L: B1
@@ -3490,6 +3747,7 @@ CZ: Pustila by sis tu písničku ještě jednou?
 EN: Would you play that song once more? (to a woman)
 V: Pustila by sis: infinitive pustit si (to play, to put on, of music), present conditional, 2nd person singular (ty), feminine, perfective
 NN: písnička: song; feminine, singular; here: písničku
+AV: ještě jednou: once more, one more time
 N: bys + si becomes by sis.
 
 L: B1
@@ -3506,6 +3764,7 @@ CZ: Nejspíš zůstaneme přes noc.
 EN: We'll most likely stay overnight.
 V: zůstaneme: infinitive zůstat (to stay, to remain), future (present form of a perfective verb), 1st person plural, perfective
 NN: noc: night; feminine, singular
+AV: nejspíš: most likely, probably; superlative of spíš
 P: přes noc: přes + accusative; duration across a period
 
 L: B1
@@ -3521,6 +3780,8 @@ CZ: Uvědomil jsem si svou chybu příliš pozdě.
 EN: I realised my mistake too late. (a man speaking)
 V: Uvědomil jsem si: infinitive uvědomit si (to realise), past tense, 1st person singular, masculine, perfective
 NN: chyba: mistake; feminine, singular; here: chybu
+AV: příliš: too, excessively
+AV: pozdě: late; from pozdní
 N: svou refers back to the subject of the sentence.
 
 L: B1
@@ -3530,6 +3791,7 @@ V: Chodila: infinitive chodit (to go regularly, to walk), past tense, 3rd person
 V: žila: infinitive žít (to live), past tense, 3rd person singular, feminine, imperfective
 NN: léto: summer; neuter, singular
 NN: teta: aunt; feminine, singular
+AV: sem: here, to this place; direction, answers kam? (where to?)
 C: dokud: as long as, with a positive verb
 
 L: B1
@@ -3558,6 +3820,8 @@ L: B1
 CZ: Schválně, kdo to uhodne první.
 EN: Let's see who guesses it first.
 V: uhodne: infinitive uhodnout (to guess), future (present form of a perfective verb), 3rd person singular, perfective
+AJ: první: first; masculine animate singular, nominative; ordinal number; here: první
+AV: schválně: on purpose; here it introduces a challenge: let's see
 C: kdo: who, a question word that starts an indirect question after a comma
 N: schválně usually means "on purpose"
 N: here it is a playful challenge.
@@ -3568,6 +3832,7 @@ EN: You hit my mum's taste exactly.
 V: Trefili jste se: infinitive trefit se (to hit the target), past tense, 2nd person plural or polite (vy), masculine animate, perfective
 NN: vkus: taste; masculine inanimate, singular; here: vkusu
 NN: máma: mum; feminine, singular; here: mámy
+AV: přesně: exactly; from přesný
 P: do vkusu: do + genitive; the target
 N: mé mámy is genitive and shows possession.
 
@@ -3584,6 +3849,7 @@ CZ: Kdo chce kam, pomozme mu tam.
 EN: If someone insists on their mistake, let them have it. (proverb)
 V: chce: infinitive chtít (to want), present tense, 3rd person singular, imperfective
 V: pomozme: infinitive pomoct (to help), imperative, 1st person plural, perfective
+AV: tam: there
 C: Kdo: whoever, a relative word referring to mu in the second half
 N: Literally "whoever wants to go somewhere, let's help him there".
 
@@ -3594,6 +3860,7 @@ V: Rozbil se: infinitive rozbít se (to break, to break down), past tense, 3rd p
 V: nemáme: infinitive mít (to have), present tense, 1st person plural, imperfective; negated
 NN: kotel: boiler; masculine inanimate, singular
 NN: voda: water; feminine, singular; here: vodu
+AJ: teplý: warm; feminine singular, accusative; here: teplou
 C: takže: so; introduces a result, comma before it
 N: nám is dative: the people affected.
 
@@ -3603,6 +3870,8 @@ EN: The repairman promised to stop by tomorrow morning.
 V: slíbil: infinitive slíbit (to promise), past tense, 3rd person singular, masculine, perfective
 V: se zastaví: infinitive zastavit se (to stop by), future (present form of a perfective verb), 3rd person singular, perfective
 NN: opravář: repairman; masculine animate, singular
+AV: zítra: tomorrow
+AV: dopoledne: in the morning, before noon
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 N: After slíbit Czech uses a že clause where English uses "to".
 
@@ -3611,6 +3880,8 @@ CZ: Kdyby nepršelo, seděli bychom teď venku.
 EN: If it weren't raining, we would be sitting outside now.
 V: nepršelo: infinitive pršet (to rain), present conditional, 3rd person singular, neuter, imperfective; negated
 V: seděli bychom: infinitive sedět (to sit), present conditional, 1st person plural, masculine animate, imperfective
+AV: teď: now
+AV: venku: outside; location, answers kde? (where?)
 C: Kdyby: if, for an unreal condition; contains the conditional by, so the verb is an l-form
 
 L: B1
@@ -3634,6 +3905,7 @@ CZ: Chodí tam, kam ho nikdo nezval.
 EN: He goes where nobody has invited him.
 V: Chodí: infinitive chodit (to go regularly, to walk), present tense, 3rd person singular, imperfective
 V: nezval: infinitive zvát (to invite), past tense, 3rd person singular, masculine, imperfective; negated
+AV: tam: there
 C: kam: relative word linking the clause to the noun or idea before it (a pronoun or adverb, not a true conjunction)
 
 L: B1
@@ -3654,6 +3926,7 @@ V: si myslí: infinitive myslet si (to think, to believe), present tense, 3rd pe
 NN: cukr: sugar; masculine inanimate, singular
 NN: kalorie: calorie; feminine, plural; here: kalorií
 NN: člověk: person; masculine animate, plural (irregular: lidé); here: lidé
+AV: víc: more; comparative of hodně, also více
 C: než: than, with a comma because a whole clause follows
 
 L: B1
@@ -3661,6 +3934,9 @@ CZ: Tahle trasa je dvakrát delší než ta původní.
 EN: This route is twice as long as the original one.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: trasa: route; feminine, singular
+AJ: delší: longer; feminine singular, nominative; comparative of dlouhý; here: delší
+AJ: původní: original; feminine singular, nominative; here: původní
+AV: dvakrát: twice
 C: než: than, after a comparative
 N: Czech says "twice longer than".
 
@@ -3669,6 +3945,8 @@ CZ: Není tak hloupý, jak vypadá.
 EN: He is not as stupid as he looks.
 V: Není: infinitive být (to be), present tense, 3rd person singular, imperfective; negative of je
 V: vypadá: infinitive vypadat (to look, to appear), present tense, 3rd person singular, imperfective
+AJ: hloupý: stupid; masculine animate singular, nominative; here: hloupý
+AV: tak: so
 C: jak: as, paired with tak, with a comma because a clause follows
 
 L: B1
@@ -3676,6 +3954,8 @@ CZ: Je stejně vysoká jako její matka.
 EN: She is as tall as her mother.
 V: Je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: matka: mother; feminine, singular
+AJ: vysoký: tall, high; feminine singular, nominative; here: vysoká
+AV: stejně: equally (stejně ... jako: as ... as); from stejný
 C: jako: as, paired with stejně, without a comma before a simple phrase
 
 L: B1
@@ -3683,6 +3963,7 @@ CZ: Čeká nás těžký týden.
 EN: We have a hard week ahead of us.
 V: Čeká: infinitive čekat (to await, to be ahead of), present tense, 3rd person singular, imperfective
 NN: týden: week; masculine inanimate, singular
+AJ: těžký: hard, difficult; masculine inanimate singular, nominative; here: těžký
 N: Literally "a hard week awaits us": týden is the subject.
 
 L: B1
@@ -3710,6 +3991,7 @@ NN: účet: bill; masculine inanimate, plural; here: účty
 NN: začátek: beginning; masculine inanimate, singular; here: začátku
 NN: měsíc: month; masculine inanimate, singular; here: měsíce
 NN: den: day; masculine inanimate, plural; here: dnů
+AJ: splatný: due, payable; masculine inanimate plural, nominative; here: splatné
 P: na začátku: na + locative; time, answers kdy? (when?)
 P: do čtrnácti dnů: do + genitive; deadline
 C: a: and; joins equal words or clauses, normally without a comma
@@ -3719,6 +4001,7 @@ CZ: Dohodli jsme se na společném postupu.
 EN: We agreed on a joint approach.
 V: Dohodli jsme se: infinitive dohodnout se (to agree), past tense, 1st person plural, masculine animate, perfective
 NN: postup: procedure, approach; masculine inanimate, singular; here: postupu
+AJ: společný: joint, common; masculine inanimate singular, locative; here: společném
 P: na společném postupu: na + locative; dohodnout se takes na + locative
 
 L: B1
@@ -3735,6 +4018,7 @@ CZ: Trvalo mi dlouho, než jsem to pochopila.
 EN: It took me a long time to understand it. (a woman speaking)
 V: Trvalo: infinitive trvat (to last, to take time), past tense, 3rd person singular, neuter, imperfective; impersonal
 V: jsem pochopila: infinitive pochopit (to understand, to grasp), past tense, 1st person singular, feminine, perfective
+AV: dlouho: for a long time; from dlouhý
 C: než: before / until, starts a time clause set off by a comma
 N: mi is dative.
 
@@ -3786,6 +4070,7 @@ CZ: Pečuje o nemocnou matku.
 EN: She takes care of her sick mother.
 V: Pečuje: infinitive pečovat (to take care of), present tense, 3rd person singular, imperfective
 NN: matka: mother; feminine, singular; here: matku
+AJ: nemocný: sick, ill; feminine singular, accusative; here: nemocnou
 P: o nemocnou matku: o + accusative; pečovat takes o + accusative
 
 L: B1
@@ -3793,6 +4078,7 @@ CZ: Zajímám se o moderní umění.
 EN: I'm interested in modern art.
 V: Zajímám se: infinitive zajímat se (to be interested), present tense, 1st person singular, imperfective
 NN: umění: art; neuter, singular
+AJ: moderní: modern; neuter singular, accusative; here: moderní
 P: o moderní umění: o + accusative; zajímat se takes o + accusative
 
 L: B1
@@ -3808,6 +4094,7 @@ EN: Rescuers are searching for a missing tourist.
 V: pátrají: infinitive pátrat (to search), present tense, 3rd person plural, imperfective
 NN: záchranář: rescuer; masculine animate, plural; here: záchranáři
 NN: turista: tourist; masculine animate, singular; here: turistovi
+AJ: pohřešovaný: missing; masculine animate singular, locative; participle of pohřešovat used as an adjective; here: pohřešovaném
 P: po pohřešovaném turistovi: po + locative; pátrat takes po + locative
 
 L: B1
@@ -3823,6 +4110,7 @@ CZ: Voní to tu po skořici.
 EN: It smells of cinnamon in here.
 V: Voní: infinitive vonět (to smell nice), present tense, 3rd person singular, imperfective
 NN: skořice: cinnamon; feminine, singular; here: skořici
+AV: tu: here
 P: po skořici: po + locative; the source of a smell
 
 L: B1
@@ -3831,6 +4119,7 @@ EN: The son takes after his dad completely.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: syn: son; masculine animate, singular
 NN: táta: dad; masculine animate, singular; here: tátovi
+AJ: celý: whole, all; masculine animate singular, nominative; here: celý
 P: po tátovi: po + locative; likeness inherited from somebody
 
 L: B1
@@ -3856,6 +4145,7 @@ V: nebylo: infinitive být (to be), past tense, 3rd person singular, neuter, imp
 V: slyšet: infinitive (to hear), imperfective
 NN: hluk: noise; masculine inanimate, singular; here: hluku
 NN: slovo: word; neuter, singular; here: slova
+AJ: vlastní: own; neuter singular, genitive; here: vlastního
 P: Kvůli hluku: kvůli + dative; cause
 N: vlastního slova is the old genitive of negation, kept in this phrase.
 
@@ -3866,6 +4156,7 @@ V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 V: vidět: infinitive (to see), imperfective
 NN: okno: window; neuter, singular; here: okna
 NN: údolí: valley; neuter, singular
+AJ: celý: whole, all; neuter singular, accusative; here: celé
 P: Z okna: z + genitive; origin, answers odkud? (from where?)
 
 L: B1
@@ -3878,6 +4169,7 @@ CZ: Bývala to klidná čtvrť.
 EN: It used to be a quiet neighbourhood.
 V: Bývala: infinitive bývat (to be, habitually), past tense, 3rd person singular, feminine, imperfective; the habitual form of být, for "used to be"
 NN: čtvrť: neighbourhood, district; feminine, singular
+AJ: klidný: quiet, calm; feminine singular, nominative; here: klidná
 
 L: B1
 CZ: Dědeček říkával, že práce šlechtí.
@@ -3894,6 +4186,9 @@ EN: I usually have lunch in the canteen, but today I cooked for myself. (a woman
 V: obědvám: infinitive obědvat (to have lunch), present tense, 1st person singular, imperfective
 V: jsem si vařila: infinitive vařit si (to cook for oneself), past tense, 1st person singular, feminine, imperfective
 NN: menza: student canteen; feminine, singular; here: menze
+AJ: sám: oneself, on one's own; feminine singular, nominative; here: sama
+AV: většinou: mostly, usually; originally the instrumental of většina
+AV: dneska: today; colloquial for dnes
 P: v menze: v + locative; location, answers kde? (where?)
 C: ale: but; shows contrast, comma before it
 
@@ -3903,6 +4198,7 @@ EN: I'm not used to getting up in the dark. (a man speaking)
 V: Nejsem: infinitive být (to be), present tense, 1st person singular, imperfective; negated
 V: vstávat: infinitive (to get up), imperfective
 NN: tma: darkness; feminine, singular; here: tmy
+AJ: zvyklý: used to, accustomed; masculine animate singular, nominative; here: zvyklý
 P: za tmy: za + genitive; circumstances of time
 
 L: B1
@@ -3932,6 +4228,7 @@ CZ: Škoda, že jsi tam nebyla.
 EN: It's a pity you weren't there. (to a woman)
 V: jsi nebyla: infinitive být (to be), past tense, 2nd person singular (ty), feminine, imperfective; negated
 NN: škoda: pity; feminine, singular
+AV: tam: there
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 
 L: B1
@@ -3939,6 +4236,7 @@ CZ: Je možné, že se spletli.
 EN: It's possible that they made a mistake.
 V: Je: infinitive být (to be), present tense, 3rd person singular, imperfective
 V: se spletli: infinitive splést se (to make a mistake), past tense, 3rd person plural, masculine animate, perfective
+AJ: možný: possible; neuter singular, nominative; here: možné
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 
 L: B1
@@ -3955,6 +4253,7 @@ EN: I had a strange dream last night.
 V: se zdál: infinitive zdát se (to appear in a dream), past tense, 3rd person singular, masculine, imperfective
 NN: noc: night; feminine, singular; here: noci
 NN: sen: dream; masculine inanimate, singular
+AJ: divný: strange; masculine inanimate singular, nominative; here: divný
 P: V noci: v + locative; time, answers kdy? (when?)
 N: Literally "a strange dream appeared to me": mi is dative.
 
@@ -3974,6 +4273,7 @@ V: letěli: infinitive letět (to fly), past tense, 3rd person plural, masculine
 V: plánovali: infinitive plánovat (to plan), past tense, 3rd person plural, masculine animate, imperfective
 NN: stávka: strike; feminine, singular; here: stávce
 NN: den: day; masculine inanimate, singular
+AV: později: later; comparative of pozdě
 P: Kvůli stávce: kvůli + dative; cause
 P: o den: o + accusative; the amount of difference
 C: než: than, with a comma because a whole clause follows
@@ -3983,6 +4283,8 @@ CZ: Ten vtip jsem slyšel už stokrát.
 EN: I've heard that joke a hundred times. (a man speaking)
 V: jsem slyšel: infinitive slyšet (to hear), past tense, 1st person singular, masculine, imperfective
 NN: vtip: joke; masculine inanimate, singular
+AV: už: already
+AV: stokrát: a hundred times
 
 L: B1
 CZ: Obě sestry vystudovaly stejnou školu.
@@ -3990,6 +4292,7 @@ EN: Both sisters graduated from the same school.
 V: vystudovaly: infinitive vystudovat (to graduate in, to complete studies), past tense, 3rd person plural, feminine, perfective
 NN: sestra: sister; feminine, plural; here: sestry
 NN: škola: school; feminine, singular; here: školu
+AJ: stejný: same; feminine singular, accusative; here: stejnou
 
 L: B1
 CZ: Kolega onemocněl, a proto musíme schůzku odložit.
@@ -4006,6 +4309,7 @@ CZ: Vešel dovnitř a rozsvítil.
 EN: He went in and turned on the light.
 V: Vešel: infinitive vejít (to enter), past tense, 3rd person singular, masculine, perfective
 V: rozsvítil: infinitive rozsvítit (to turn on the light), past tense, 3rd person singular, masculine, perfective
+AV: dovnitř: inside; direction, answers kam? (where to?)
 C: a: and; joins equal words or clauses, normally without a comma
 N: Two perfectives show one completed action after another.
 
@@ -4015,6 +4319,7 @@ EN: They extended our lease by a year.
 V: Prodloužili: infinitive prodloužit (to extend), past tense, 3rd person plural, masculine animate, perfective
 NN: smlouva: contract; feminine, singular; here: smlouvu
 NN: rok: year; masculine inanimate, singular
+AJ: nájemní: rental (nájemní smlouva: lease); feminine singular, accusative; here: nájemní
 P: o rok: o + accusative; the amount of change
 
 L: B1
@@ -4032,6 +4337,7 @@ CZ: Než se rozhodneš, dobře si to rozmysli.
 EN: Before you decide, think it over carefully.
 V: se rozhodneš: infinitive rozhodnout se (to decide, to make up one's mind), future (present form of a perfective verb), 2nd person singular (ty), perfective
 V: si rozmysli: infinitive rozmyslet si (to think over), imperative, 2nd person singular (ty), perfective
+AV: dobře: well, carefully; from dobrý
 C: Než: before, starts a time clause set off by a comma
 
 L: B1
@@ -4039,6 +4345,7 @@ CZ: Chtělo by to víc soli.
 EN: It could do with more salt.
 V: Chtělo by: infinitive chtít (to want, to need), present conditional, 3rd person singular, neuter, imperfective
 NN: sůl: salt; feminine, singular; here: soli
+AV: víc: more; comparative of hodně, also více
 N: víc takes the genitive: soli.
 
 L: B1
@@ -4047,6 +4354,7 @@ EN: Better ask than make a mistake. (to a man)
 V: se zeptej: infinitive zeptat se (to ask), imperative, 2nd person singular (ty), perfective
 V: abys udělal: infinitive udělat (to make), present conditional, 2nd person singular (ty), masculine, perfective
 NN: chyba: mistake; feminine, singular; here: chybu
+AV: radši: rather; comparative of rád, also raději
 C: než abys: rather than you, followed by the l-form
 
 L: B1
@@ -4055,6 +4363,7 @@ EN: It's enough if you call me a day in advance.
 V: Stačí: infinitive stačit (to be enough), present tense, 3rd person singular, imperfective
 V: zavoláš: infinitive zavolat (to call, to phone), future (present form of a perfective verb), 2nd person singular (ty), perfective
 NN: den: day; masculine inanimate, singular
+AV: předem: in advance
 C: když: if, here a condition rather than a time
 
 L: B1
@@ -4087,6 +4396,7 @@ EN: Lessons were interrupted because of a fire alarm.
 V: bylo přerušeno: infinitive přerušit (to interrupt), passive (být + passive participle), 3rd person singular, neuter, perfective; in the past
 NN: vyučování: lessons, teaching; neuter, singular
 NN: poplach: alarm; masculine inanimate, singular; here: poplachu
+AJ: požární: fire; masculine inanimate singular, dative; here: požárnímu
 P: kvůli požárnímu poplachu: kvůli + dative; cause
 
 L: B1
@@ -4095,6 +4405,7 @@ EN: The results will be published next Friday.
 V: budou zveřejněny: infinitive zveřejnit (to publish), passive (být + passive participle), 3rd person plural, masculine inanimate, perfective; in the future
 NN: výsledek: result; masculine inanimate, plural; here: výsledky
 NN: pátek: Friday; masculine inanimate, singular
+AJ: příští: next; masculine inanimate singular, accusative; here: příští
 
 L: B1
 CZ: Psi musí být v parku na vodítku.
@@ -4147,6 +4458,9 @@ EN: The wardrobe is too heavy for me to carry alone. (a woman speaking)
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 V: abych unesla: infinitive unést (to be able to carry), present conditional, 1st person singular, feminine, perfective
 NN: skříň: wardrobe; feminine, singular
+AJ: těžký: heavy; feminine singular, nominative; here: těžká
+AJ: sám: alone, by oneself; feminine singular, nominative; here: sama
+AV: příliš: too, excessively
 P: na to: na + accusative; points forward to the aby clause
 C: abych: so that I, příliš ... na to, aby means "too ... to"
 
@@ -4155,6 +4469,7 @@ CZ: Není nad domácí jídlo.
 EN: There's nothing like home cooking.
 V: Není: infinitive být (to be), present tense, 3rd person singular, imperfective; negated
 NN: jídlo: food, meal; neuter, singular
+AJ: domácí: home, home-made; neuter singular, accusative; here: domácí
 P: nad domácí jídlo: nad + accusative; comparison in the phrase není nad
 
 L: B1
@@ -4177,6 +4492,7 @@ V: Vydělává: infinitive vydělávat (to earn), present tense, 3rd person sing
 V: mohl: infinitive moct (to be able to, can), present conditional, 3rd person singular, masculine, imperfective; after aby
 V: si koupit: infinitive koupit si (to buy oneself), perfective
 NN: dům: house; masculine inanimate, singular
+AV: dost: enough, quite
 P: na to: na + accusative; points forward to the aby clause
 C: aby: so that / to; contains the conditional by, so the verb is an l-form
 
@@ -4194,6 +4510,7 @@ EN: They closed the shop before we came.
 V: zavřeli: infinitive zavřít (to close), past tense, 3rd person plural, masculine animate, perfective
 V: jsme přišli: infinitive přijít (to come), past tense, 1st person plural, masculine animate, perfective
 NN: obchod: shop; masculine inanimate, singular
+AV: dřív: earlier, sooner; comparative of brzy, also dříve
 C: než: than / before, with a comma because a clause follows
 
 L: B1
@@ -4203,6 +4520,7 @@ V: zalévá: infinitive zalévat (to water), present tense, 3rd person singular,
 V: jsme: infinitive být (to be), present tense, 1st person plural, imperfective
 NN: sousedka: female neighbour; feminine, singular
 NN: kytka: plant, flower; feminine, plural; here: kytky
+AV: pryč: away
 C: když: when; starts a time clause, set off by a comma
 
 L: B1
@@ -4247,6 +4565,7 @@ EN: At the interview they asked me about my previous experience.
 V: se ptali: infinitive ptát se (to ask), past tense, 3rd person plural, masculine animate, imperfective
 NN: pohovor: interview; masculine inanimate, singular; here: pohovoru
 NN: zkušenost: experience; feminine, plural; here: zkušenosti
+AJ: předchozí: previous; feminine plural, accusative; here: předchozí
 P: Na pohovoru: na + locative; location, answers kde? (where?)
 P: na předchozí zkušenosti: na + accusative; the thing asked about
 
@@ -4257,6 +4576,9 @@ V: bych podal: infinitive podat (to hand in, to submit), present conditional, 1s
 V: nemám: infinitive mít (to have), present tense, 1st person singular, imperfective; negated
 NN: výpověď: notice, termination; feminine, singular
 NN: práce: job, work; feminine, singular; here: práci
+AJ: rád: glad; masculine animate singular, nominative; short form only; with a verb it means to like doing something; here: rád
+AJ: jiný: other, different; feminine singular, accusative; here: jinou
+AV: zatím: so far, for now
 C: ale: but; shows contrast, comma before it
 
 L: B1
@@ -4273,6 +4595,7 @@ CZ: Vůbec se nezměnil, co ho znám.
 EN: He hasn't changed at all since I've known him.
 V: se nezměnil: infinitive změnit se (to change), past tense, 3rd person singular, masculine, perfective; negated
 V: znám: infinitive znát (to know, to be familiar with), present tense, 1st person singular, imperfective; present because it still continues
+AV: vůbec: at all
 C: co: since, an informal time conjunction
 
 L: B1
@@ -4291,6 +4614,7 @@ V: se ubytujeme: infinitive ubytovat se (to check in, to find accommodation), fu
 V: půjdeme: infinitive jít (to go), future tense, 1st person plural, imperfective
 V: projít: infinitive projít se (to go for a walk), perfective
 NN: příjezd: arrival; masculine inanimate, singular; here: příjezdu
+AV: pak: then, afterwards
 P: Po příjezdu: po + locative; time, answers kdy? (when?)
 C: a: and; joins equal words or clauses, normally without a comma
 
@@ -4308,6 +4632,7 @@ EN: They have cut the price of winter jackets by half.
 V: Zlevnili: infinitive zlevnit (to reduce the price of), past tense, 3rd person plural, masculine animate, perfective
 NN: bunda: jacket; feminine, plural; here: bundy
 NN: polovina: half; feminine, singular; here: polovinu
+AJ: zimní: winter; feminine plural, accusative; here: zimní
 P: o polovinu: o + accusative; the amount of change
 
 L: B1
@@ -4316,6 +4641,7 @@ EN: Regardless of the result, I'm proud of you. (a woman speaking)
 V: jsem: infinitive být (to be), present tense, 1st person singular, imperfective
 NN: ohled: regard, consideration; masculine inanimate, singular; here: ohledu
 NN: výsledek: result; masculine inanimate, singular
+AJ: pyšný: proud; feminine singular, nominative; here: pyšná
 P: Bez ohledu na výsledek: bez ohledu na + accusative; disregard
 P: na tebe: na + accusative; pyšný takes na + accusative
 
@@ -4343,6 +4669,7 @@ EN: The doctor recommended that I sleep more. (a woman speaking)
 V: doporučil: infinitive doporučit (to recommend), past tense, 3rd person singular, masculine, perfective
 V: abych spala: infinitive spát (to sleep), present conditional, 1st person singular, feminine, imperfective
 NN: lékař: doctor; masculine animate, singular
+AV: víc: more; comparative of hodně, also více
 C: abych: that I should, used after recommending or asking
 
 L: B1
@@ -4357,6 +4684,7 @@ CZ: Takového člověka jsem ještě nepotkal.
 EN: I've never met a person like that before. (a man speaking)
 V: jsem nepotkal: infinitive potkat (to meet), past tense, 1st person singular, masculine, perfective; negated
 NN: člověk: person; masculine animate, singular; here: člověka
+AV: ještě: yet (with a negated verb)
 N: The object stands first for emphasis.
 
 L: B1
@@ -4366,6 +4694,9 @@ V: stával: infinitive stávat (to stand, habitually), past tense, 3rd person si
 V: zbyly: infinitive zbýt (to be left, to remain), past tense, 3rd person plural, feminine, perfective
 NN: mlýn: mill; masculine inanimate, singular
 NN: ruina: ruin; feminine, plural; here: ruiny
+AV: kdysi: once, long ago
+AV: tu: here
+AV: jen: only
 P: z něhož: z + genitive; origin
 C: něhož: relative word linking the clause to the noun or idea before it (a pronoun or adverb, not a true conjunction)
 N: něhož is a formal alternative to kterého.
@@ -4376,6 +4707,8 @@ EN: The guests started to arrive shortly after seven.
 V: začali: infinitive začít (to begin, to start), past tense, 3rd person plural, masculine animate, perfective
 V: se scházet: infinitive scházet se (to gather, to meet up), imperfective
 NN: host: guest; masculine animate, plural; here: hosté
+AJ: sedmý: seventh; feminine singular, locative; ordinal number, the noun hodina (hour) is understood; here: sedmé
+AV: krátce: shortly, briefly; from krátký
 P: po sedmé: po + locative; time, answers kdy? (when?)
 
 L: B1
@@ -4394,6 +4727,8 @@ EN: We only found the way back thanks to the sat nav.
 V: jsme našli: infinitive najít (to find), past tense, 1st person plural, masculine animate, perfective
 NN: cesta: way, journey; feminine, singular; here: cestu
 NN: navigace: sat nav, navigation; feminine, singular; here: navigaci
+AV: zpátky: back
+AV: jen: only
 P: díky navigaci: díky + dative; a positive cause
 
 L: B2
@@ -4402,6 +4737,7 @@ EN: If he had warned me in time, I wouldn't have made that mistake. (a man speak
 V: byl varoval: infinitive varovat (to warn), past conditional, 3rd person singular, masculine, both aspects (biaspectual); the by is part of kdyby
 V: nebyl bych udělal: infinitive udělat (to make), past conditional, 1st person singular, masculine, perfective; negated
 NN: chyba: mistake; feminine, singular; here: chybu
+AV: včas: in time, on time
 C: Kdyby: if, for an unreal condition; contains the conditional by, so the verb is an l-form
 N: The past conditional adds byl to the present conditional. In speech people often use the simpler kdyby mě varoval, neudělal bych.
 
@@ -4412,6 +4748,7 @@ V: byl odložen: infinitive odložit (to postpone), passive (být + passive part
 NN: předpověď: forecast; feminine, singular; here: předpovědi
 NN: výstup: climb, ascent; masculine inanimate, singular
 NN: vrchol: summit, top; masculine inanimate, singular
+AJ: nepříznivý: unfavourable; feminine singular, dative; here: nepříznivé
 P: Vzhledem k nepříznivé předpovědi: vzhledem k + dative; reason in formal style
 P: na vrchol: na + accusative; direction, answers kam? (where to?)
 
@@ -4430,6 +4767,7 @@ CZ: Jeho tvrzení se ukázalo jako nepravdivé.
 EN: His claim turned out to be untrue.
 V: se ukázalo: infinitive ukázat se (to turn out), past tense, 3rd person singular, neuter, perfective
 NN: tvrzení: claim; neuter, singular
+AJ: nepravdivý: untrue; neuter singular, nominative; here: nepravdivé
 C: jako: as; names a role or comparison, no comma before a simple phrase
 
 L: B2
@@ -4437,6 +4775,7 @@ CZ: Nedalo mi to a zavolala jsem jí ještě jednou.
 EN: I couldn't let it go, and I called her once more. (a woman speaking)
 V: Nedalo: infinitive dát (to give, nedalo mi to: I couldn't let it go), past tense, 3rd person singular, neuter, perfective; negated, nedalo mi to is an idiom
 V: zavolala jsem: infinitive zavolat (to call, to phone), past tense, 1st person singular, feminine, perfective
+AV: ještě jednou: once more, one more time
 C: a: and; joins equal words or clauses, normally without a comma
 
 L: B2
@@ -4445,6 +4784,8 @@ EN: Although she speaks fluently, she sometimes mixes up genders.
 V: mluví: infinitive mluvit (to speak, to talk), present tense, 3rd person singular, imperfective
 V: si plete: infinitive plést si (to mix up), present tense, 3rd person singular, imperfective
 NN: rod: gender, grammatical; masculine inanimate, plural; here: rody
+AV: plynně: fluently; from plynný
+AV: občas: now and then, sometimes
 C: Ačkoli: although; rather formal, set off by a comma
 
 L: B2
@@ -4453,6 +4794,7 @@ EN: Since nobody applied, the selection procedure was cancelled.
 V: se nepřihlásil: infinitive přihlásit se (to sign up, to apply), past tense, 3rd person singular, masculine, perfective; negated
 V: bylo zrušeno: infinitive zrušit (to cancel), passive (být + passive participle), 3rd person singular, neuter, perfective; in the past
 NN: řízení: procedure, proceedings; neuter, singular
+AJ: výběrový: selection (výběrové řízení: selection procedure); neuter singular, nominative; here: výběrové
 C: Jelikož: since, because; rather formal, set off by a comma
 
 L: B2
@@ -4473,6 +4815,8 @@ CZ: Nejenže přišel pozdě, ale ještě se ani neomluvil.
 EN: Not only did he come late, he didn't even apologise.
 V: přišel: infinitive přijít (to come), past tense, 3rd person singular, masculine, perfective
 V: se neomluvil: infinitive omluvit se (to apologise), past tense, 3rd person singular, masculine, perfective; negated
+AV: pozdě: late; from pozdní
+AV: ještě: on top of that
 C: Nejenže: not only, paired with ale (ještě / i)
 C: ale: but, the second half of nejenže ... ale
 C: ani: not even
@@ -4482,6 +4826,8 @@ CZ: Čím déle to budeš odkládat, tím hůř se ti bude začínat.
 EN: The longer you put it off, the harder it will be for you to start.
 V: budeš odkládat: infinitive odkládat (to put off), compound future (budu + imperfective infinitive), 2nd person singular (ty), imperfective
 V: se bude začínat: infinitive začínat (to begin, to start), compound future (budu + imperfective infinitive), 3rd person singular, imperfective; impersonal with se
+AV: déle: longer; comparative of dlouho
+AV: hůř: worse; comparative of špatně, also hůře
 C: Čím: čím ... tím means the ... the and is used with two comparatives
 N: The dative ti names the person who experiences the action.
 
@@ -4498,6 +4844,7 @@ CZ: Na jeho místě by se tak zachoval málokdo.
 EN: Few people would have behaved like that in his place.
 V: by se zachoval: infinitive zachovat se (to behave, to act), present conditional, 3rd person singular, masculine, perfective
 NN: místo: place; neuter, singular; here: místě
+AV: tak: so, in that way
 P: Na jeho místě: na + locative; a fixed phrase for "in his place"
 N: málokdo = few people
 N: unlike nikdo it takes a positive verb.
@@ -4507,6 +4854,8 @@ CZ: Ať se snažím sebevíc, nikdy se mu nezavděčím.
 EN: No matter how hard I try, I can never please him.
 V: se snažím: infinitive snažit se (to try), present tense, 1st person singular, imperfective
 V: se nezavděčím: infinitive zavděčit se (to please, to satisfy), future (present form of a perfective verb), 1st person singular, perfective; negated
+AV: sebevíc: however much, no matter how much
+AV: nikdy: never; the verb is negated too
 C: Ať: ať + sebe- means "no matter how"
 N: zavděčit se takes the dative: mu.
 
@@ -4527,6 +4876,8 @@ EN: It would be naive to think that it will sort itself out.
 V: Bylo by: infinitive být (to be), present conditional, 3rd person singular, neuter, imperfective
 V: si myslet: infinitive myslet si (to think, to believe), imperfective
 V: se vyřeší: infinitive vyřešit se (to sort itself out), future (present form of a perfective verb), 3rd person singular, perfective
+AJ: naivní: naive; neuter singular, nominative; here: naivní
+AJ: sám: by itself; neuter singular, nominative; here: samo
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 
 L: B2
@@ -4536,6 +4887,8 @@ V: se rozhodli: infinitive rozhodnout se (to decide, to make up one's mind), pas
 V: prodat: infinitive (to sell), perfective
 NN: váhání: hesitation; neuter, singular
 NN: dům: house; masculine inanimate, singular
+AJ: dlouhý: long; neuter singular, locative; here: dlouhém
+AV: nakonec: in the end, finally
 P: Po dlouhém váhání: po + locative; time, answers kdy? (when?)
 N: The object dům stands before prodat because the decision to sell is the new information.
 
@@ -4546,6 +4899,7 @@ V: byly ubytovány: infinitive ubytovat (to accommodate), passive (být + passiv
 NN: oběť: victim; feminine, plural; here: oběti
 NN: povodeň: flood; feminine, plural; here: povodní
 NN: tělocvična: gym, sports hall; feminine, singular; here: tělocvičně
+AJ: místní: local; feminine singular, locative; here: místní
 P: v místní tělocvičně: v + locative; location, answers kde? (where?)
 N: oběť is feminine even when it refers to men.
 
@@ -4557,6 +4911,7 @@ V: zůstalo: infinitive zůstat (to stay, to remain), past tense, 3rd person sin
 NN: pachatel: perpetrator; masculine animate, singular
 NN: dům: house; masculine inanimate, singular; here: domu
 NN: okno: window; neuter, singular; here: oknem
+AJ: pootevřený: ajar, half-open; neuter singular, nominative; participle of pootevřít used as an adjective; here: pootevřené
 P: do domu: do + genitive; direction, answers kam? (where to?)
 C: které: relative word linking the clause to the noun or idea before it (a pronoun or adverb, not a true conjunction)
 N: oknem is instrumental without a preposition: the way through.
@@ -4568,6 +4923,8 @@ V: uvedl: infinitive uvést (to state), past tense, 3rd person singular, masculi
 V: neviděl: infinitive vidět (to see), past tense, 3rd person singular, masculine, imperfective; negated
 NN: svědek: witness; masculine animate, singular
 NN: podezřelý: suspect; masculine animate, singular; here: podezřelého
+AV: nikdy: never; the verb is negated too
+AV: předtím: before that, previously
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 N: podezřelý is an adjective used as a noun.
 
@@ -4599,6 +4956,7 @@ EN: The probability that it will happen again is negligible.
 V: se bude opakovat: infinitive opakovat se (to happen again, to be repeated), compound future (budu + imperfective infinitive), 3rd person singular, imperfective
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: pravděpodobnost: probability; feminine, singular
+AJ: mizivý: negligible; feminine singular, nominative; here: mizivá
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 N: The že clause is set off by commas on both sides.
 
@@ -4616,6 +4974,8 @@ CZ: Kdyby nic jiného, aspoň jsme si zlepšili kondici.
 EN: If nothing else, at least we improved our fitness.
 V: jsme si zlepšili: infinitive zlepšit si (to improve, for oneself), past tense, 1st person plural, masculine animate, perfective
 NN: kondice: fitness; feminine, singular; here: kondici
+AJ: jiný: other, different; neuter singular, genitive; genitive after nic (nothing); here: jiného
+AV: aspoň: at least; also alespoň
 C: Kdyby: if, here in a fixed phrase without its own verb
 
 L: B2
@@ -4635,6 +4995,9 @@ V: dopadlo: infinitive dopadnout (to fall on, to hit), past tense, 3rd person si
 NN: zvýšení: increase; neuter, singular
 NN: sazba: rate; feminine, plural; here: sazeb
 NN: rodina: family; feminine, plural; here: rodiny
+AJ: úrokový: interest (úroková sazba: interest rate); feminine plural, genitive; here: úrokových
+AJ: mladý: young; feminine plural, accusative; here: mladé
+AV: především: above all, mainly
 P: na mladé rodiny: na + accusative; the group affected
 N: zvýšení is a noun made from the verb zvýšit.
 
@@ -4645,6 +5008,7 @@ V: se vyplatily: infinitive vyplatit se (to pay off), past tense, 3rd person plu
 NN: sázka: bet; feminine, plural; here: sázky
 NN: vítězství: victory; neuter, singular
 NN: outsider: outsider, underdog; masculine animate, singular; here: outsidera
+AV: nakonec: in the end, finally
 P: na vítězství: na + accusative; sázka takes na + accusative
 
 L: B2
@@ -4654,6 +5018,7 @@ V: vychází: infinitive vycházet (to come out of, vycházet z: to be based on)
 NN: autorka: female author; feminine, singular
 NN: román: novel; masculine inanimate, singular; here: románu
 NN: zkušenost: experience; feminine, plural; here: zkušeností
+AJ: vlastní: own; feminine plural, genitive; here: vlastních
 P: v románu: v + locative; location, answers kde? (where?)
 P: z vlastních zkušeností: z + genitive; vycházet z means to be based on
 
@@ -4665,6 +5030,7 @@ V: vyšla: infinitive vyjít (to come out, to be published), past tense, 3rd per
 NN: kniha: book; feminine, singular
 NN: film: film; masculine inanimate, singular
 NN: rok: year; masculine inanimate, plural; here: lety
+AV: už: already, as long ago as
 P: z níž: z + genitive; source
 P: před sto lety: před + instrumental; time ago
 C: níž: relative word linking the clause to the noun or idea before it (a pronoun or adverb, not a true conjunction)
@@ -4679,6 +5045,7 @@ NN: režisér: film director; masculine animate, singular
 NN: film: film; masculine inanimate, plural; here: filmy
 NN: cena: award, prize; feminine, singular; here: cenu
 NN: dílo: work; neuter, singular
+AJ: celoživotní: lifetime, lifelong; neuter singular, accusative; here: celoživotní
 P: za celoživotní dílo: za + accusative; the reason for an award
 C: jehož: whose, a relative word for a masculine or neuter owner
 
@@ -4708,6 +5075,9 @@ CZ: Je lepší přijít pozdě než vůbec.
 EN: Better late than never.
 V: Je: infinitive být (to be), present tense, 3rd person singular, imperfective
 V: přijít: infinitive (to come), perfective
+AJ: lepší: better; neuter singular, nominative; comparative of dobrý; here: lepší
+AV: pozdě: late; from pozdní
+AV: vůbec: at all
 C: než: than, after a comparative
 N: vůbec here is short for vůbec nepřijít (not to come at all).
 
@@ -4717,6 +5087,7 @@ EN: I almost fainted when they showed me the bill. (a man speaking)
 V: jsem omdlel: infinitive omdlít (to faint), past tense, 1st person singular, masculine, perfective; málem with the past tense means it nearly happened
 V: ukázali: infinitive ukázat (to show), past tense, 3rd person plural, masculine animate, perfective
 NN: účet: bill; masculine inanimate, singular
+AV: málem: almost, nearly
 C: když: when; starts a time clause, set off by a comma
 
 L: B2
@@ -4724,6 +5095,7 @@ CZ: Div se nerozplakala, jak byla dojatá.
 EN: She was so moved that she almost burst into tears.
 V: se nerozplakala: infinitive rozplakat se (to burst into tears), past tense, 3rd person singular, feminine, perfective; negated in form because of div
 V: byla: infinitive být (to be), past tense, 3rd person singular, feminine, imperfective
+AJ: dojatý: moved, touched; feminine singular, nominative; participle of dojmout used as an adjective; here: dojatá
 C: jak: since / so much, here gives the reason
 N: div + negated verb means "almost".
 
@@ -4769,6 +5141,7 @@ CZ: Mám toho plné zuby.
 EN: I'm fed up with it.
 V: Mám: infinitive mít (to have), present tense, 1st person singular, imperfective
 NN: zub: tooth; masculine inanimate, plural; here: zuby
+AJ: plný: full; masculine inanimate plural, accusative; here: plné
 N: Literally "I have full teeth of it": plný takes the genitive (toho).
 
 L: B2
@@ -4778,6 +5151,7 @@ V: Chodí: infinitive chodit (to walk around), present tense, 3rd person singula
 V: neřekne: infinitive říct (to say, to tell), future (present form of a perfective verb), 3rd person singular, perfective; negated
 V: chce: infinitive chtít (to want), present tense, 3rd person singular, imperfective
 NN: kaše: porridge, mash; feminine, singular
+AJ: horký: hot; feminine singular, genitive; here: horké
 P: kolem horké kaše: kolem + genitive; movement around
 C: a: and; joins equal words or clauses, normally without a comma
 C: co: what, a question word that starts an indirect question after a comma
@@ -4800,6 +5174,7 @@ EN: He was accommodating and moved the deadline.
 V: Vyšel: infinitive vyjít (to go out, vyjít vstříc: to be accommodating), past tense, 3rd person singular, masculine, perfective; vyjít vstříc means to accommodate someone
 V: posunul: infinitive posunout (to move, to postpone), past tense, 3rd person singular, masculine, perfective
 NN: termín: date, deadline; masculine inanimate, singular
+AV: vstříc: towards; vyjít vstříc means to be accommodating
 C: a: and; joins equal words or clauses, normally without a comma
 N: vyjít vstříc takes the dative: nám.
 
@@ -4827,6 +5202,8 @@ EN: Whoever digs a pit for others falls into it himself. (proverb)
 V: kopá: infinitive kopat (to dig), present tense, 3rd person singular, imperfective
 V: padá: infinitive padat (to fall), present tense, 3rd person singular, imperfective
 NN: jáma: pit, hole; feminine, singular; here: jámu
+AJ: jiný: other, different; masculine animate singular, dative; here: jinému
+AJ: sám: oneself; masculine animate singular, nominative; here: sám
 P: do ní: do + genitive; direction, answers kam? (where to?)
 C: Kdo: whoever, a relative word used without an antecedent
 
@@ -4836,6 +5213,7 @@ EN: You get back what you give. (proverb)
 V: se volá: infinitive volat (to shout, to call), se-passive, present tense, 3rd person singular, imperfective
 V: se ozývá: infinitive ozývat se (to sound, to echo back), present tense, 3rd person singular, imperfective
 NN: les: forest; masculine inanimate, singular; here: lesa
+AV: tak: so, in that way
 P: do lesa: do + genitive; direction, answers kam? (where to?)
 P: z lesa: z + genitive; origin, answers odkud? (from where?)
 C: Jak: as, paired with tak
@@ -4845,6 +5223,7 @@ CZ: Co se škádlívá, to se rádo mívá.
 EN: Those who tease each other love each other. (proverb)
 V: se škádlívá: infinitive škádlívat se (to tease each other, habitually), present tense, 3rd person singular, imperfective; the habitual form of škádlit
 V: se mívá: infinitive mívat se (to have each other, mívat se rád: to love each other), present tense, 3rd person singular, imperfective; the habitual form of mít
+AJ: rád: glad; neuter singular, nominative; short form only; with a verb it means to like doing something; here: rádo
 C: Co: what / whoever, a relative word paired with to
 
 L: B2
@@ -4860,6 +5239,7 @@ L: B2
 CZ: Tím bych se teď nezabýval.
 EN: I wouldn't bother with that now. (a man speaking)
 V: bych se nezabýval: infinitive zabývat se (to deal with, to concern oneself with), present conditional, 1st person singular, masculine, imperfective; negated
+AV: teď: now
 N: zabývat se takes the instrumental: tím.
 
 L: B2
@@ -4881,6 +5261,7 @@ V: Stal se: infinitive stát se (to become), past tense, 3rd person singular, ma
 NN: terč: target, butt; masculine inanimate, singular; here: terčem
 NN: posměch: ridicule; masculine inanimate, singular; here: posměchu
 NN: třída: class; feminine, singular; here: třídy
+AJ: celý: whole, all; feminine singular, genitive; here: celé
 N: stát se takes the instrumental: terčem.
 
 L: B2
@@ -4889,6 +5270,8 @@ EN: She was elected president in the very first round.
 V: byla zvolena: infinitive zvolit (to elect), passive (být + passive participle), 3rd person singular, feminine, perfective; in the past
 NN: prezidentka: female president; feminine, singular; here: prezidentkou
 NN: kolo: round; neuter, singular; here: kole
+AJ: první: first; neuter singular, locative; ordinal number; here: prvním
+AV: hned: right, straight away
 P: v prvním kole: v + locative; time, answers kdy? (when?)
 N: prezidentkou is instrumental: the role she was elected to.
 
@@ -4952,6 +5335,7 @@ EN: From a safety point of view it is unacceptable.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: hledisko: point of view; neuter, singular; here: hlediska
 NN: bezpečnost: safety, security; feminine, singular; here: bezpečnosti
+AJ: nepřijatelný: unacceptable; neuter singular, nominative; here: nepřijatelné
 P: Z hlediska: z + genitive; point of view
 N: bezpečnosti is a second genitive: "of safety".
 
@@ -4982,6 +5366,7 @@ V: vyhraje: infinitive vyhrát (to win), future (present form of a perfective ve
 V: bude: infinitive být (to be), future tense, 3rd person singular, imperfective
 NN: ohled: regard, consideration; masculine inanimate, singular; here: ohledu
 NN: jednání: negotiation, meeting; neuter, singular
+AJ: těžký: hard, difficult; neuter singular, nominative; here: těžké
 P: Bez ohledu na to: bez ohledu na + accusative; disregard
 C: kdo: who, starts an indirect question after a comma
 N: jednání is a noun made from the verb jednat.
@@ -4993,6 +5378,8 @@ V: máme: infinitive mít (to have), present tense, 1st person plural, imperfect
 NN: srovnání: comparison; neuter, singular
 NN: země: country; feminine, plural; here: zeměmi
 NN: nezaměstnanost: unemployment; feminine, singular
+AJ: okolní: surrounding, neighbouring; feminine plural, instrumental; here: okolními
+AJ: nízký: low; feminine singular, accusative; here: nízkou
 P: Ve srovnání: ve + locative; comparison
 P: s okolními zeměmi: s + instrumental; the thing compared with
 
@@ -5030,6 +5417,7 @@ CZ: Šla bych s vámi, jenže mi není dobře.
 EN: I would go with you, only I'm not feeling well. (a woman speaking)
 V: Šla bych: infinitive jít (to go), present conditional, 1st person singular, feminine, imperfective
 V: není: infinitive být (to be), present tense, 3rd person singular, imperfective; negated
+AV: dobře: well; from dobrý
 P: s vámi: s + instrumental; company
 C: jenže: but, only that, introduces an obstacle after a comma
 N: není mi dobře = I don't feel well, with a dative person.
@@ -5061,6 +5449,7 @@ V: se vylila: infinitive vylít se (to overflow, to spill out), past tense, 3rd 
 NN: řeka: river; feminine, singular
 NN: déšť: rain; masculine inanimate, plural; here: deštích
 NN: břeh: bank, shore; masculine inanimate, plural; here: břehů
+AJ: vydatný: heavy, abundant; masculine inanimate plural, locative; here: vydatných
 P: po vydatných deštích: po + locative; time, answers kdy? (when?)
 P: z břehů: z + genitive; origin, answers odkud? (from where?)
 
@@ -5082,6 +5471,8 @@ V: byl naměřen: infinitive naměřit (to measure), passive (být + passive par
 NN: řidič: driver; masculine animate, singular; here: řidiči
 NN: dvojnásobek: double, twice the amount; masculine inanimate, singular
 NN: rychlost: speed; feminine, singular; here: rychlosti
+AJ: povolený: permitted, allowed; feminine singular, genitive; participle of povolit used as an adjective; here: povolené
+AV: více: more; comparative of hodně, also víc
 C: než: than, after a comparative
 N: řidiči is dative singular: measured "to" the driver.
 
@@ -5093,6 +5484,7 @@ V: předpokládali: infinitive předpokládat (to assume, to expect), past tense
 NN: pacient: patient; masculine animate, singular
 NN: nemoc: illness; feminine, singular; here: nemoci
 NN: lékař: doctor; masculine animate, plural; here: lékaři
+AV: rychleji: faster; comparative of rychle
 P: z nemoci: z + genitive; origin, answers odkud? (from where?)
 C: než: than, with a comma because a whole clause follows
 
@@ -5102,6 +5494,8 @@ EN: Vaccination is not compulsory; nevertheless, it is strongly recommended.
 V: není: infinitive být (to be), present tense, 3rd person singular, imperfective; negated
 V: se doporučuje: infinitive doporučovat (to recommend), se-passive, present tense, 3rd person singular, imperfective
 NN: očkování: vaccination; neuter, singular
+AJ: povinný: compulsory; neuter singular, nominative; here: povinné
+AV: důrazně: strongly, emphatically; from důrazný
 C: nicméně: nevertheless, a formal contrast word after a comma
 
 L: B2
@@ -5111,6 +5505,7 @@ V: se nesmí: infinitive smět (to be allowed to, may), present tense, 3rd perso
 V: užívat: infinitive (to take, of medicine), imperfective
 NN: lék: medicine; masculine inanimate, singular
 NN: alkohol: alcohol; masculine inanimate, singular; here: alkoholem
+AV: současně: at the same time; from současný
 P: s alkoholem: s + instrumental; accompaniment
 
 L: B2
@@ -5142,6 +5537,7 @@ V: byl zaveden: infinitive zavést (to introduce, to establish), passive (být +
 NN: čas: time; masculine inanimate, singular
 NN: úspora: saving; feminine, singular; here: úspoře
 NN: energie: energy; feminine, singular
+AJ: letní: summer; masculine inanimate singular, nominative; here: letní
 P: kvůli úspoře: kvůli + dative; cause or purpose
 
 L: B2
@@ -5160,6 +5556,7 @@ V: prosadila: infinitive prosadit (to push through), past tense, 3rd person sing
 NN: opozice: opposition; feminine, singular
 NN: návrh: proposal; masculine inanimate, singular
 NN: koalice: coalition; feminine, singular
+AV: ostře: sharply; from ostrý
 C: však: however; formal, stands in second position, not first
 
 L: B2
@@ -5189,6 +5586,7 @@ CZ: Údajně o všem věděl, ale mlčel.
 EN: He allegedly knew about everything but kept silent.
 V: věděl: infinitive vědět (to know), past tense, 3rd person singular, masculine, imperfective
 V: mlčel: infinitive mlčet (to be silent), past tense, 3rd person singular, masculine, imperfective
+AV: údajně: allegedly; from údajný
 P: o všem: o + locative; topic
 C: ale: but; shows contrast, comma before it
 
@@ -5235,6 +5633,7 @@ L: B2
 CZ: To snad nemyslíš vážně!
 EN: You can't be serious!
 V: nemyslíš: infinitive myslet (to think, to mean), present tense, 2nd person singular (ty), imperfective; negated
+AV: vážně: seriously; from vážný
 N: snad means "perhaps" but here it expresses disbelief.
 
 L: B2
@@ -5254,6 +5653,7 @@ L: B2
 CZ: Kdepak, to by si nikdy nedovolila.
 EN: No way, she would never dare.
 V: by si nedovolila: infinitive dovolit si (to dare), present conditional, 3rd person singular, feminine, perfective; negated
+AV: nikdy: never; the verb is negated too
 N: kdepak is an emphatic "not at all".
 
 L: B2
@@ -5261,6 +5661,7 @@ CZ: Zkrátka a dobře, nemáme na to peníze.
 EN: In short, we don't have the money for it.
 V: nemáme: infinitive mít (to have), present tense, 1st person plural, imperfective; negated
 NN: peníze: money; masculine inanimate, plural only
+AV: zkrátka a dobře: in short; a fixed phrase
 P: na to: na + accusative; purpose
 C: a: and; joins equal words or clauses, normally without a comma
 N: zkrátka a dobře is a fixed phrase.
@@ -5269,6 +5670,8 @@ L: B2
 CZ: Upřímně řečeno, čekala jsem víc.
 EN: To be honest, I expected more. (a woman speaking)
 V: čekala jsem: infinitive čekat (to expect), past tense, 1st person singular, feminine, imperfective
+AV: upřímně: honestly, sincerely; from upřímný
+AV: víc: more; comparative of hodně, also více
 N: upřímně řečeno is a fixed phrase with a passive participle: "frankly said".
 
 L: B2
@@ -5297,6 +5700,7 @@ EN: As for the date, we will get back to you.
 V: se týče: infinitive týkat se (to concern), present tense, 3rd person singular, imperfective; only in the phrase co se týče
 V: se ozveme: infinitive ozvat se (to get in touch), future (present form of a perfective verb), 1st person plural, perfective
 NN: termín: date, deadline; masculine inanimate, singular; here: termínu
+AV: ještě: still, yet
 C: Co: as for, in the fixed phrase co se týče
 N: co se týče takes the genitive: termínu.
 
@@ -5306,6 +5710,8 @@ EN: The contract can only be terminated in writing.
 V: lze: present tense, 3rd person singular; an invariable word meaning "it is possible"
 V: vypovědět: infinitive (to terminate), perfective
 NN: smlouva: contract; feminine, singular; here: smlouvu
+AV: pouze: only
+AV: písemně: in writing; from písemný
 N: In speech: dá se vypovědět.
 
 L: B2
@@ -5314,6 +5720,7 @@ EN: Applications submitted after the deadline will not be considered.
 V: nebudou posuzovány: infinitive posuzovat (to assess, to consider), passive (být + passive participle), 3rd person plural, feminine, imperfective; in the future, negated
 NN: žádost: application, request; feminine, plural; here: žádosti
 NN: termín: date, deadline; masculine inanimate, singular; here: termínu
+AJ: podaný: submitted; feminine plural, nominative; participle of podat used as an adjective; here: podané
 P: po termínu: po + locative; time, answers kdy? (when?)
 N: podané is a participle used as an adjective: "submitted".
 
@@ -5324,6 +5731,8 @@ V: jsou: infinitive být (to be), present tense, 3rd person plural, imperfective
 V: předložit: infinitive (to present, to submit), perfective
 NN: cestující: passenger; masculine animate, plural
 NN: jízdenka: ticket; feminine, singular; here: jízdenku
+AJ: povinen: obliged; masculine animate plural, nominative; short form, the long form is povinný; here: povinni
+AJ: platný: valid; feminine singular, accusative; here: platnou
 N: povinni is a short adjective, typical of official language.
 
 L: B2
@@ -5333,6 +5742,7 @@ V: se schovali: infinitive schovat se (to hide, to take shelter), past tense, 3r
 NN: člověk: person; masculine animate, plural (irregular: lidé); here: lidé
 NN: autobus: bus; masculine inanimate, singular
 NN: střecha: roof; feminine, singular; here: střechu
+AJ: čekající: waiting; masculine animate plural, nominative; made from čekat; here: čekající
 P: na autobus: na + accusative; čekat takes na + accusative
 P: pod střechu: pod + accusative; direction, answers kam? (where to?)
 N: čekající is an active participle: it replaces kteří čekali.
@@ -5344,6 +5754,7 @@ V: nutí: infinitive nutit (to force), present tense, 3rd person plural, imperfe
 V: šetřit: infinitive (to save), imperfective
 NN: cena: price; feminine, plural; here: ceny
 NN: domácnost: household; feminine, plural; here: domácnosti
+AJ: rostoucí: rising, growing; feminine plural, nominative; made from růst; here: rostoucí
 N: rostoucí is an active participle made from rostou.
 
 L: B2
@@ -5353,6 +5764,7 @@ V: se otevře: infinitive otevřít se (to open), future (present form of a perf
 NN: zámek: château; masculine inanimate, singular
 NN: veřejnost: public; feminine, singular; here: veřejnosti
 NN: jaro: spring; neuter, singular; here: jaře
+AJ: obnovený: restored; masculine inanimate singular, nominative; participle of obnovit used as an adjective; here: obnovený
 P: na jaře: na + locative; time, answers kdy? (when?)
 N: veřejnosti is dative.
 N: obnovený is a passive participle used as an adjective.
@@ -5363,6 +5775,9 @@ EN: At the exhibition you will see works never shown before.
 V: uvidíte: infinitive uvidět (to see), future (present form of a perfective verb), 2nd person plural or polite (vy), perfective
 NN: výstava: exhibition; feminine, singular; here: výstavě
 NN: dílo: work, of art; neuter, plural; here: díla
+AJ: nevystavený: not exhibited; neuter plural, accusative; negated participle of vystavit used as an adjective; here: nevystavená
+AV: dosud: so far, until now
+AV: nikdy: never; the verb is negated too
 P: Na výstavě: na + locative; location, answers kde? (where?)
 N: nevystavená is a negated passive participle placed after its noun.
 
@@ -5373,6 +5788,7 @@ V: Propadl: infinitive propadnout (to become addicted, to succumb), past tense, 
 V: zadlužil: infinitive zadlužit (to put into debt), past tense, 3rd person singular, masculine, perfective
 NN: hazard: gambling; masculine inanimate, singular; here: hazardu
 NN: rodina: family; feminine, singular; here: rodinu
+AJ: celý: whole, all; feminine singular, accusative; here: celou
 C: a: and; joins equal words or clauses, normally without a comma
 N: propadnout something you become addicted to takes the dative: hazardu.
 
@@ -5382,6 +5798,7 @@ EN: He avoided his predecessor's biggest mistakes.
 V: Vyvaroval se: infinitive vyvarovat se (to avoid), past tense, 3rd person singular, masculine, perfective
 NN: chyba: mistake; feminine, plural; here: chyb
 NN: předchůdce: predecessor; masculine animate, singular
+AJ: největší: biggest; feminine plural, genitive; superlative of velký; here: největších
 N: vyvarovat se takes the genitive: chyb.
 
 L: B2
@@ -5406,6 +5823,7 @@ EN: They got rid of the old furniture through an ad.
 V: Zbavili se: infinitive zbavit se (to get rid of), past tense, 3rd person plural, masculine animate, perfective
 NN: nábytek: furniture; masculine inanimate, singular; here: nábytku
 NN: inzerát: advertisement; masculine inanimate, singular
+AJ: starý: old; masculine inanimate singular, genitive; here: starého
 P: přes inzerát: přes + accusative; means
 N: zbavit se takes the genitive: starého nábytku.
 
@@ -5415,6 +5833,7 @@ EN: The latest finds contradict that interpretation.
 V: odporují: infinitive odporovat (to contradict), present tense, 3rd person plural, imperfective
 NN: výklad: interpretation; masculine inanimate, singular; here: výkladu
 NN: nález: find, finding; masculine inanimate, plural; here: nálezy
+AJ: nejnovější: newest, latest; masculine inanimate plural, nominative; superlative of nový; here: nejnovější
 N: odporovat takes the dative (tomu výkladu), which stands first here
 N: nálezy is the subject.
 
@@ -5458,6 +5877,7 @@ CZ: Připadám si jako v zoologické zahradě.
 EN: I feel as if I were in a zoo.
 V: Připadám si: infinitive připadat si (to feel, to seem to oneself), present tense, 1st person singular, imperfective
 NN: zahrada: garden, with zoologická: zoo; feminine, singular; here: zahradě
+AJ: zoologický: zoological (zoologická zahrada: zoo); feminine singular, locative; here: zoologické
 P: v zoologické zahradě: v + locative; location, answers kde? (where?)
 C: jako: as; names a role or comparison, no comma before a simple phrase
 
@@ -5473,6 +5893,7 @@ CZ: Choval se, jako kdyby mu to tam patřilo.
 EN: He behaved as if he owned the place.
 V: Choval se: infinitive chovat se (to behave), past tense, 3rd person singular, masculine, imperfective
 V: kdyby patřilo: infinitive patřit (to belong), present conditional, 3rd person singular, neuter, imperfective
+AV: tam: there
 C: jako kdyby: as if, a slightly stronger variant of jako by
 N: mu is dative: patřit někomu.
 
@@ -5482,6 +5903,8 @@ EN: I've never in my life seen so much money in one place. (a man speaking)
 V: jsem neviděl: infinitive vidět (to see), past tense, 1st person singular, masculine, imperfective; negated
 NN: peníze: money; masculine inanimate, plural only; here: peněz
 NN: život: life; masculine inanimate, singular; here: životě
+AV: tolik: so much, so many
+AV: pohromadě: together, in one place
 P: v životě: v + locative; a phrase for "never in my life"
 N: tolik takes the genitive plural: peněz.
 
@@ -5492,6 +5915,7 @@ V: si dovede: infinitive dovést (to be able to, to know how to), present tense,
 V: představit: infinitive představit si (to imagine), perfective
 NN: život: life; masculine inanimate, singular
 NN: internet: internet; masculine inanimate, singular; here: internetu
+AV: dnes: today
 P: bez internetu: bez + genitive; absence
 N: sotvakdo takes a positive verb, unlike nikdo.
 
@@ -5500,6 +5924,7 @@ CZ: Ani nevíš, jak rád tě vidím.
 EN: You have no idea how glad I am to see you. (a man speaking)
 V: nevíš: infinitive vědět (to know), present tense, 2nd person singular (ty), imperfective; negated
 V: vidím: infinitive vidět (to see), present tense, 1st person singular, imperfective
+AJ: rád: glad; masculine animate singular, nominative; short form only; with a verb it means to like doing something; here: rád
 C: Ani: not even, emphasises the negation
 C: jak: how, starts an indirect question after a comma
 
@@ -5508,6 +5933,8 @@ CZ: Než bych ho prosil, raději to udělám sám.
 EN: I'd sooner do it myself than beg him. (a man speaking)
 V: bych prosil: infinitive prosit (to beg, to ask), present conditional, 1st person singular, masculine, imperfective
 V: udělám: infinitive udělat (to do), future (present form of a perfective verb), 1st person singular, perfective
+AJ: sám: oneself, on one's own; masculine animate singular, nominative; here: sám
+AV: raději: rather; comparative of rád, also radši
 C: Než: rather than, with the conditional, paired with raději
 
 L: B2
@@ -5515,6 +5942,7 @@ CZ: Ne že bych ti nevěřil, ale radši si to ověřím.
 EN: Not that I don't believe you, but I'd rather check. (a man speaking)
 V: bych nevěřil: infinitive věřit (to believe), present conditional, 1st person singular, masculine, imperfective; negated
 V: si ověřím: infinitive ověřit si (to check, to verify), future (present form of a perfective verb), 1st person singular, perfective
+AV: radši: rather; comparative of rád, also raději
 C: Ne že: not that, followed by the conditional
 C: ale: but; shows contrast, comma before it
 
@@ -5523,6 +5951,7 @@ CZ: Aby bylo jasno, nikoho z ničeho neobviňuji.
 EN: Just to be clear, I'm not accusing anyone of anything.
 V: Aby bylo: infinitive být (to be), present conditional, 3rd person singular, neuter, imperfective
 V: neobviňuji: infinitive obviňovat (to accuse), present tense, 1st person singular, imperfective; negated
+AV: jasno: clear; used with být, related to jasný
 P: z ničeho: z + genitive; obviňovat takes z + genitive
 C: Aby: so that / to; contains the conditional by, so the verb is an l-form
 N: Negative words pile up: nikoho, z ničeho and the negated verb.
@@ -5541,6 +5970,7 @@ EN: As I get older, I need less sleep.
 V: stárnu: infinitive stárnout (to get older), present tense, 1st person singular, imperfective
 V: potřebuji: infinitive potřebovat (to need), present tense, 1st person singular, imperfective
 NN: spánek: sleep; masculine inanimate, singular; here: spánku
+AV: méně: less; comparative of málo
 C: Jak: as, shows two things developing together
 N: méně takes the genitive: spánku.
 
@@ -5550,6 +5980,7 @@ EN: For one thing I don't have time, for another I don't feel like going.
 V: nemám: infinitive mít (to have), present tense, 1st person singular, imperfective; negated
 V: se nechce: infinitive chtít se (to feel like), present tense, 3rd person singular, imperfective; impersonal, negated
 NN: čas: time; masculine inanimate, singular
+AV: tam: there
 C: Jednak: jednak ... jednak lists two reasons, with a comma before the second
 
 L: B2
@@ -5560,6 +5991,7 @@ NN: zemědělec: farmer; masculine animate, plural; here: zemědělci
 NN: náhrada: compensation; feminine, singular; here: náhradu
 NN: škoda: damage; feminine, plural; here: škod
 NN: sucho: drought; neuter, singular; here: suchem
+AJ: způsobený: caused; feminine plural, genitive; participle of způsobit used as an adjective; here: způsobených
 P: o náhradu: o + accusative; žádat takes o + accusative
 N: způsobených is a passive participle agreeing with škod
 N: suchem is instrumental and names the cause.
@@ -5571,6 +6003,7 @@ V: postavil: infinitive postavit (to build), past tense, 3rd person singular, ma
 NN: zeď: wall; feminine, singular
 NN: pozemek: plot of land; masculine inanimate, plural; here: pozemky
 NN: pradědeček: great-grandfather; masculine animate, singular
+AV: ještě: still, as far back as
 P: mezi pozemky: mezi + instrumental; location, answers kde? (where?)
 N: The subject stands last because it is the new information
 N: English uses a passive.
@@ -5596,6 +6029,7 @@ EN: We will never learn the reason why she left.
 V: odešla: infinitive odejít (to leave), past tense, 3rd person singular, feminine, perfective
 V: se nedozvíme: infinitive dozvědět se (to learn, to find out), future (present form of a perfective verb), 1st person plural, perfective; negated
 NN: důvod: reason; masculine inanimate, singular
+AV: nikdy: never; the verb is negated too
 C: proč: relative word linking the clause to the noun or idea before it (a pronoun or adverb, not a true conjunction)
 
 L: B2
@@ -5605,6 +6039,8 @@ V: se prodává: infinitive prodávat (to sell), se-passive, present tense, 3rd 
 V: se chystá: infinitive chystat (to prepare), se-passive, present tense, 3rd person singular, imperfective
 NN: kniha: book; feminine, singular
 NN: dotisk: reprint; masculine inanimate, singular
+AV: tak: so
+AV: dobře: well; from dobrý
 C: že: that, after tak it introduces a result
 
 L: B2
@@ -5612,6 +6048,7 @@ CZ: Dostalo se mu nečekané pocty.
 EN: He received an unexpected honour.
 V: Dostalo se: infinitive dostat se (to be given to, to be received), past tense, 3rd person singular, neuter, perfective; impersonal and formal
 NN: pocta: honour; feminine, singular; here: pocty
+AJ: nečekaný: unexpected; feminine singular, genitive; here: nečekané
 N: The receiver is dative (mu) and the thing received genitive (pocty).
 
 L: B2
@@ -5620,6 +6057,8 @@ EN: I personally don't mind, but the others might protest.
 V: nevadí: infinitive vadit (to bother, to mind), present tense, 3rd person singular, imperfective; negated
 V: by mohli: infinitive moct (to be able to, can), present conditional, 3rd person plural, masculine animate, imperfective
 V: protestovat: infinitive (to protest), imperfective
+AJ: ostatní: other, remaining; masculine animate plural, nominative; used here as a noun: the others; here: ostatní
+AV: osobně: personally; from osobní
 C: ale: but; shows contrast, comma before it
 N: mně is the long stressed form of the dative mi.
 
@@ -5637,6 +6076,7 @@ V: trvalo: infinitive trvat (to last, to take time), past tense, 3rd person sing
 NN: dítě: child; neuter, plural (děti, feminine in the plural); here: děti
 NN: rodič: parent; masculine animate, plural; here: rodičům
 NN: rok: year; masculine inanimate, plural; here: roky
+AV: rychle: fast, quickly; from rychlý
 C: kdežto: whereas, contrasts two facts after a comma
 N: rodičům is dative.
 
@@ -5645,6 +6085,8 @@ CZ: Kdo ví, jestli se ještě někdy uvidíme.
 EN: Who knows whether we'll ever see each other again.
 V: ví: infinitive vědět (to know), present tense, 3rd person singular, imperfective
 V: se uvidíme: infinitive uvidět se (to see each other), future (present form of a perfective verb), 1st person plural, perfective; reciprocal se means "each other"
+AV: ještě: still, again
+AV: někdy: ever, sometime
 C: jestli: if / whether; starts an indirect yes-no question, set off by a comma
 
 L: B2
@@ -5653,6 +6095,8 @@ EN: Customers give each other advice on internet forums.
 V: si radí: infinitive radit si (to advise each other), present tense, 3rd person plural, imperfective; reciprocal si means "to each other"
 NN: zákazník: customer; masculine animate, plural; here: zákazníci
 NN: fórum: forum; neuter, plural; here: fórech
+AJ: internetový: internet; neuter plural, locative; here: internetových
+AV: navzájem: each other, mutually
 P: na internetových fórech: na + locative; location, answers kde? (where?)
 
 L: B2
@@ -5662,6 +6106,7 @@ V: jsme koupili: infinitive koupit (to buy), past tense, 1st person plural, masc
 V: zrekonstruujeme: infinitive zrekonstruovat (to renovate), future (present form of a perfective verb), 1st person plural, perfective
 NN: byt: flat; masculine inanimate, singular
 NN: čas: time; masculine inanimate, singular; here: časem
+AV: časem: in time, eventually; originally the instrumental of čas
 P: s tím: s + instrumental; the understanding behind an action
 C: že: that, s tím že means "on the understanding that"
 
@@ -5671,6 +6116,7 @@ EN: As soon as it gets light, we'll go mushroom picking.
 V: se rozední: infinitive rozednít se (to get light, to dawn), future (present form of a perfective verb), 3rd person singular, perfective; impersonal
 V: vyrazíme: infinitive vyrazit (to set off), future (present form of a perfective verb), 1st person plural, perfective
 NN: houba: mushroom; feminine, plural; here: houby
+AV: hned: right away (hned jak: as soon as)
 P: na houby: na + accusative; purpose of going
 C: jak: as soon as, together with hned
 
@@ -5692,6 +6138,7 @@ EN: We will send a thank-you letter to everyone who contributes.
 V: přispěje: infinitive přispět (to contribute), future (present form of a perfective verb), 3rd person singular, perfective
 V: pošleme: infinitive poslat (to send), future (present form of a perfective verb), 1st person plural, perfective
 NN: dopis: letter; masculine inanimate, singular
+AJ: děkovný: thank-you; masculine inanimate singular, accusative; here: děkovný
 C: kdo: relative word linking the clause to the noun or idea before it (a pronoun or adverb, not a true conjunction)
 N: každému is dative, while kdo is nominative because it is the subject of its own clause.
 
@@ -5751,6 +6198,7 @@ V: se zastavily: infinitive zastavit se (to stop), past tense, 3rd person plural
 NN: hodiny: clock; feminine, plural only
 NN: baterie: battery; feminine, singular; here: baterii
 NN: čtvrt: quarter; feminine, singular
+AJ: vybitý: flat, discharged; feminine singular, dative; participle of vybít used as an adjective; here: vybité
 P: kvůli vybité baterii: kvůli + dative; cause
 P: ve čtvrt: ve + accusative; clock time
 P: na dvě: na + accusative; part of the clock time
@@ -5787,6 +6235,7 @@ EN: They rented the shop for an indefinite period.
 V: si pronajali: infinitive pronajmout si (to rent), past tense, 3rd person plural, masculine animate, perfective
 NN: obchod: shop; masculine inanimate, singular
 NN: doba: time, period; feminine, singular; here: dobu
+AJ: neurčitý: indefinite; feminine singular, accusative; here: neurčitou
 P: na dobu neurčitou: na + accusative; planned length of time
 N: The adjective follows the noun because doba neurčitá is a fixed legal term.
 
@@ -5796,6 +6245,8 @@ EN: They fought for every metre, and in the end they lost all the same.
 V: Bojovali: infinitive bojovat (to fight), past tense, 3rd person plural, masculine animate, imperfective
 V: prohráli: infinitive prohrát (to lose), past tense, 3rd person plural, masculine animate, perfective
 NN: metr: metre; masculine inanimate, singular
+AV: nakonec: in the end, finally
+AV: přece jen: all the same, after all
 P: o každý metr: o + accusative; the thing fought for
 C: a: and, with a comma because it carries the sense of "and yet"
 
@@ -5805,6 +6256,10 @@ EN: The number of tourists has grown this year, mainly thanks to new air routes.
 V: přibylo: infinitive přibýt (to increase in number), past tense, 3rd person singular, neuter, perfective; impersonal, "there are more of them"
 NN: turista: tourist; masculine animate, plural; here: turistů
 NN: linka: line, route; feminine, plural; here: linkám
+AJ: nový: new; feminine plural, dative; here: novým
+AJ: letecký: air, aviation; feminine plural, dative; here: leteckým
+AV: letos: this year
+AV: hlavně: mainly; from hlavní
 P: díky novým leteckým linkám: díky + dative; a positive cause
 N: turistů is genitive with přibylo.
 
@@ -5814,6 +6269,8 @@ EN: The apology he finally brought himself to make came too late.
 V: se odhodlal: infinitive odhodlat se (to bring oneself to, to resolve), past tense, 3rd person singular, masculine, perfective
 V: přišla: infinitive přijít (to come), past tense, 3rd person singular, feminine, perfective
 NN: omluva: apology; feminine, singular
+AV: nakonec: in the end, finally
+AV: pozdě: late; from pozdní
 P: ke které: ke + dative; odhodlat se takes k + dative
 C: které: relative word linking the clause to the noun or idea before it (a pronoun or adverb, not a true conjunction)
 
@@ -5822,6 +6279,8 @@ CZ: Na svůj věk je překvapivě vyspělá.
 EN: She is surprisingly mature for her age.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: věk: age; masculine inanimate, singular
+AJ: vyspělý: mature; feminine singular, nominative; here: vyspělá
+AV: překvapivě: surprisingly; from překvapivý
 P: Na svůj věk: na + accusative; considering a standard
 
 L: B2
@@ -5839,6 +6298,7 @@ EN: They delivered furniture we hadn't ordered at all.
 V: Přivezli: infinitive přivézt (to bring, by vehicle), past tense, 3rd person plural, masculine animate, perfective
 V: jsme si neobjednali: infinitive objednat si (to order), past tense, 1st person plural, masculine animate, perfective; negated
 NN: nábytek: furniture; masculine inanimate, singular
+AV: vůbec: at all
 C: který: relative word linking the clause to the noun or idea before it (a pronoun or adverb, not a true conjunction)
 N: který is accusative here: the object of objednat.
 
@@ -5848,6 +6308,7 @@ EN: He admitted that he was wrong and apologised publicly.
 V: Uznal: infinitive uznat (to admit, to acknowledge), past tense, 3rd person singular, masculine, perfective
 V: se mýlil: infinitive mýlit se (to be wrong), past tense, 3rd person singular, masculine, imperfective
 V: se omluvil: infinitive omluvit se (to apologise), past tense, 3rd person singular, masculine, perfective
+AV: veřejně: publicly; from veřejný
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 C: a: and, the comma before it only closes the inserted že clause
 
@@ -5867,6 +6328,7 @@ EN: If it weren't for you, I'd still be wandering around the city. (a man speaki
 V: Nebýt: infinitive být (to be), imperfective; nebýt + genitive means "if it weren't for"
 V: bych bloudil: infinitive bloudit (to wander, to be lost), present conditional, 1st person singular, masculine, imperfective
 NN: město: town, city; neuter, singular; here: městě
+AV: dodnes: to this day
 P: po městě: po + locative; movement around an area
 N: tebe is genitive after nebýt.
 
@@ -5909,6 +6371,7 @@ V: Nebýt: infinitive být (to be), imperfective; nebýt + genitive means "had i
 V: mohlo: infinitive moct (to be able to, can), past tense, 3rd person singular, neuter, imperfective
 V: skončit: infinitive (to end), perfective
 NN: duchapřítomnost: presence of mind; feminine, singular; here: duchapřítomnosti
+AV: tragicky: tragically; from tragický
 N: její duchapřítomnosti is genitive after nebýt.
 
 L: C1
@@ -5937,6 +6400,7 @@ EN: He became a celebrity overnight, so to speak.
 V: se stala: infinitive stát se (to become), past tense, 3rd person singular, feminine, perfective; feminine because it agrees with celebrita
 NN: noc: night; feminine, singular
 NN: celebrita: celebrity; feminine, singular
+AV: takříkajíc: so to speak
 P: přes noc: přes + accusative; a phrase for "overnight"
 P: z něj: z + genitive; the starting state in stát se z
 N: takříkajíc is an old transgressive form used as an adverb.
@@ -5959,6 +6423,7 @@ V: dalo: infinitive dát (to give, dát najevo: to make clear), past tense, 3rd 
 V: neuvažuje: infinitive uvažovat (to consider), present tense, 3rd person singular, imperfective; negated
 NN: ministerstvo: ministry; neuter, singular
 NN: změna: change; feminine, singular; here: změně
+AV: najevo: into the open; dát najevo means to make clear
 P: o změně: o + locative; uvažovat takes o + locative
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 C: ani: not even, emphasises the negation
@@ -5970,6 +6435,7 @@ V: vytýkají: infinitive vytýkat (to reproach), present tense, 3rd person plur
 V: sklouzává: infinitive sklouzávat (to slip, to slide), present tense, 3rd person singular, imperfective
 NN: kritik: critic; masculine animate, plural; here: kritici
 NN: sentimentalita: sentimentality; feminine, singular; here: sentimentalitě
+AJ: laciný: cheap; feminine singular, dative; here: laciné
 P: k laciné sentimentalitě: k + dative; direction or tendency
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 N: vytýkat takes the dative of the person: mu.
@@ -6016,6 +6482,7 @@ EN: Albeit with reservations, he supported the proposal in the end.
 V: podpořil: infinitive podpořit (to support), past tense, 3rd person singular, masculine, perfective
 NN: výhrada: reservation, objection; feminine, plural; here: výhradami
 NN: návrh: proposal; masculine inanimate, singular
+AV: nakonec: in the end, finally
 P: s výhradami: s + instrumental; manner
 C: Byť: albeit, although, bookish, and it can stand without a verb
 
@@ -6024,6 +6491,7 @@ CZ: Nechť si každý učiní vlastní úsudek.
 EN: Let everyone form their own judgement.
 V: si učiní: infinitive učinit si (to make, to form, of a judgement), future (present form of a perfective verb), 3rd person singular, perfective
 NN: úsudek: judgement; masculine inanimate, singular
+AJ: vlastní: own; masculine inanimate singular, accusative; here: vlastní
 C: Nechť: let, a formal and bookish equivalent of ať
 N: učinit is a formal synonym of udělat.
 
@@ -6032,6 +6500,10 @@ CZ: Jakkoli to zní paradoxně, méně je někdy více.
 EN: Paradoxical as it may sound, less is sometimes more.
 V: zní: infinitive znít (to sound), present tense, 3rd person singular, imperfective
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
+AV: paradoxně: paradoxically; from paradoxní
+AV: méně: less; comparative of málo
+AV: někdy: sometimes
+AV: více: more; comparative of hodně, also víc
 C: Jakkoli: however much, although, starts a concessive clause
 
 L: C1
@@ -6060,6 +6532,7 @@ V: Nemá: infinitive mít (to have), present tense, 3rd person singular, imperfe
 V: plakat: infinitive (to cry), imperfective
 NN: cena: price, value; feminine, singular; here: cenu
 NN: mléko: milk; neuter, singular; here: mlékem
+AJ: rozlitý: spilt; neuter singular, instrumental; participle of rozlít used as an adjective; here: rozlitým
 P: nad rozlitým mlékem: nad + instrumental; the cause of an emotion
 N: rozlitým is a passive participle used as an adjective.
 
@@ -6070,6 +6543,7 @@ V: Hodil: infinitive hodit (to throw), past tense, 3rd person singular, masculin
 NN: flinta: shotgun; feminine, singular; here: flintu
 NN: žito: rye; neuter, singular; here: žita
 NN: neúspěch: failure; masculine inanimate, singular; here: neúspěchu
+AJ: první: first; masculine inanimate singular, locative; ordinal number; here: prvním
 P: do žita: do + genitive; direction, answers kam? (where to?)
 P: při prvním neúspěchu: při + locative; circumstances
 N: Literally "he threw the rifle into the rye".
@@ -6080,6 +6554,7 @@ EN: He is trying to have it both ways.
 V: Snaží se: infinitive snažit se (to try), present tense, 3rd person singular, imperfective
 V: sedět: infinitive (to sit), imperfective
 NN: židle: chair; feminine, plural; here: židlích
+AV: zároveň: at the same time
 P: na dvou židlích: na + locative; location, answers kde? (where?)
 N: Literally "to sit on two chairs at once".
 
@@ -6090,6 +6565,7 @@ V: Koupil: infinitive koupit (to buy), past tense, 3rd person singular, masculin
 V: lituje: infinitive litovat (to regret), present tense, 3rd person singular, imperfective
 NN: zajíc: hare; masculine animate, singular; here: zajíce
 NN: pytel: sack; masculine inanimate, singular; here: pytli
+AV: teď: now
 P: v pytli: v + locative; location, answers kde? (where?)
 C: a: and; joins equal words or clauses, normally without a comma
 N: Literally "a hare in a sack".
@@ -6111,6 +6587,9 @@ V: Přilévat: infinitive přilévat (to pour more in), imperfective
 V: by bylo: infinitive být (to be), present conditional, 3rd person singular, neuter, imperfective
 NN: olej: oil; masculine inanimate, singular
 NN: oheň: fire; masculine inanimate, singular; here: ohně
+AJ: nerozumný: unwise, unreasonable; neuter singular, nominative; here: nerozumné
+AV: teď: now
+AV: krajně: extremely; from krajní
 P: do ohně: do + genitive; direction, answers kam? (where to?)
 N: The infinitive phrase is the subject, so the verb is neuter singular.
 
@@ -6120,6 +6599,7 @@ EN: They swept the whole affair under the carpet.
 V: Zametli: infinitive zamést (to sweep), past tense, 3rd person plural, masculine animate, perfective
 NN: záležitost: matter, affair; feminine, singular
 NN: koberec: carpet; masculine inanimate, singular
+AJ: celý: whole, all; feminine singular, accusative; here: celou
 P: pod koberec: pod + accusative; direction, answers kam? (where to?)
 
 L: C1
@@ -6128,6 +6608,7 @@ EN: It has been weighing on my mind since yesterday.
 V: Leží: infinitive ležet (to lie), present tense, 3rd person singular, imperfective
 NN: žaludek: stomach; masculine inanimate, singular; here: žaludku
 NN: včerejšek: yesterday; masculine inanimate, singular; here: včerejška
+AV: už: already
 P: v žaludku: v + locative; location, answers kde? (where?)
 P: od včerejška: od + genitive; starting point in time
 N: Literally "it lies in my stomach".
@@ -6138,6 +6619,8 @@ EN: Everyone was agreed that action was needed.
 V: byli: infinitive být (to be), past tense, 3rd person plural, masculine animate, imperfective
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective; je třeba + infinitive means "it is necessary"
 V: jednat: infinitive (to act, to take action), imperfective
+AV: zajedno: in agreement; used in být zajedno
+AV: třeba: necessary; used in je třeba (it is necessary)
 P: v tom: v + locative; points forward to the že clause
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 
@@ -6149,6 +6632,7 @@ V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: soud: court; masculine inanimate, singular
 NN: žaloba: legal action, lawsuit; feminine, singular; here: žalobu
 NN: odůvodnění: justification, grounds; neuter, singular; here: odůvodněním
+AJ: promlčený: time-barred; feminine singular, nominative; participle of promlčet used as an adjective; here: promlčená
 P: s odůvodněním: s + instrumental; manner
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 
@@ -6180,6 +6664,8 @@ V: Nestanoví: infinitive stanovit (to set, to provide, of a law), future (prese
 V: platí: infinitive platit (to apply, to be valid), present tense, 3rd person plural, imperfective
 NN: zákon: law; masculine inanimate, singular
 NN: ustanovení: provision, of a law; neuter, plural
+AJ: obecný: general; neuter plural, nominative; here: obecná
+AV: jinak: differently, otherwise; from jiný
 C: li: if, attached to the verb with a hyphen, with a negated verb it means "unless"
 
 L: C1
@@ -6189,6 +6675,7 @@ V: stvrzuje: infinitive stvrzovat (to confirm), present tense, 3rd person singul
 V: byl poučen: infinitive poučit (to instruct, to inform), passive (být + passive participle), 3rd person singular, masculine, perfective; in the past
 NN: podepsaný: undersigned; masculine animate, singular
 NN: riziko: risk; neuter, plural; here: rizicích
+AV: řádně: duly, properly; from řádný
 P: o rizicích: o + locative; topic
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 N: podepsaný is a passive participle used as a noun.
@@ -6200,6 +6687,7 @@ V: Dovoluji si: infinitive dovolovat si (to take the liberty), present tense, 1s
 V: upozornit: infinitive (to draw attention to, to point out), perfective
 NN: termín: date, deadline; masculine inanimate, singular
 NN: splatnost: due date, maturity; feminine, singular; here: splatnosti
+AJ: blížící se: approaching; masculine inanimate singular, accusative; made from blížit se; here: blížící se
 P: na blížící se termín: na + accusative; upozornit takes na + accusative
 N: blížící se is an active participle that keeps its reflexive se.
 
@@ -6209,6 +6697,7 @@ EN: Please find the requested documents attached.
 V: zasílám: infinitive zasílat (to send), present tense, 1st person singular, imperfective
 NN: příloha: attachment; feminine, singular; here: příloze
 NN: podklad: supporting document; masculine inanimate, plural; here: podklady
+AJ: požadovaný: requested, required; masculine inanimate plural, accusative; participle of požadovat used as an adjective; here: požadované
 P: V příloze: v + locative; location, answers kde? (where?)
 N: A standard sentence in formal emails
 N: požadované is a passive participle.
@@ -6219,6 +6708,8 @@ EN: As if that weren't enough, we also got an extra bill for gas.
 V: přišel: infinitive přijít (to come), past tense, 3rd person singular, masculine, perfective
 NN: doplatek: additional payment; masculine inanimate, singular
 NN: plyn: gas; masculine inanimate, singular
+AV: nedosti: not enough; bookish, nedosti na tom means as if that weren't enough
+AV: ještě: on top of that
 P: na tom: na + locative; part of the phrase nedosti na tom
 P: za plyn: za + accusative; the thing paid for
 N: nedosti na tom is a slightly bookish "that is not all".
@@ -6229,6 +6720,7 @@ EN: The author toys with the reader's expectations.
 V: si pohrává: infinitive pohrávat si (to toy with), present tense, 3rd person singular, imperfective
 NN: autor: author; masculine animate, singular
 NN: očekávání: expectation; neuter, singular; here: očekáváním
+AJ: čtenářův: the reader's; neuter singular, instrumental; possessive adjective made from čtenář; here: čtenářovým
 P: se čtenářovým očekáváním: se + instrumental; the thing toyed with
 N: čtenářovým is a possessive adjective made from čtenář.
 
@@ -6240,6 +6732,7 @@ NN: děj: plot; masculine inanimate, singular
 NN: román: novel; masculine inanimate, singular; here: románu
 NN: Praha: Prague; feminine, singular; here: Prahy
 NN: rok: year; masculine inanimate, plural; here: let
+AJ: šedesátý: sixtieth; neuter plural, genitive; ordinal number; šedesátá léta means the sixties; here: šedesátých
 P: do Prahy: do + genitive; direction, answers kam? (where to?)
 N: šedesátých let is genitive: "of the sixties".
 
@@ -6264,6 +6757,8 @@ NN: rytmus: rhythm; masculine inanimate, singular
 NN: předloha: original, model; feminine, singular; here: předlohy
 NN: úkor: detriment, expense; masculine inanimate, singular
 NN: srozumitelnost: clarity, intelligibility; feminine, singular; here: srozumitelnosti
+AV: věrně: faithfully; from věrný
+AV: místy: in places, at times; originally the instrumental plural of místo
 P: na úkor: na + accusative; part of the phrase na úkor + genitive
 C: byť: albeit, although, bookish, and it can stand without a verb
 
@@ -6275,6 +6770,7 @@ V: obětovali: infinitive obětovat (to sacrifice), past tense, 3rd person plura
 NN: odstup: distance; masculine inanimate, singular; here: odstupem
 NN: rok: year; masculine inanimate, plural; here: let
 NN: rodič: parent; masculine animate, plural; here: rodiče
+AV: teprve: only, not until
 P: s odstupem: s + instrumental; distance in time
 P: pro mě: pro + accusative; the person who benefits
 C: co: what, a question word that starts an indirect question after a comma
@@ -6287,6 +6783,8 @@ V: nevysvětlila: infinitive vysvětlit (to explain), past tense, 3rd person sin
 V: zanikla: infinitive zaniknout (to perish, to cease to exist), past tense, 3rd person singular, feminine, perfective
 NN: teorie: theory; feminine, plural; here: teorií
 NN: civilizace: civilisation; feminine, singular
+AV: dosud: so far, until now
+AV: uspokojivě: satisfactorily; from uspokojivý
 P: z teorií: z + genitive; out of a group
 C: proč: why, a question word that starts an indirect question after a comma
 
@@ -6297,6 +6795,8 @@ V: vychází: infinitive vycházet (to come out of, vycházet z: to be based on)
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: předpoklad: assumption, condition; masculine inanimate, singular
 NN: studie: study; feminine, singular
+AJ: sporný: questionable, disputed; masculine inanimate singular, nominative; here: sporný
+AV: přinejmenším: at least, to say the least
 P: z něhož: z + genitive; vycházet z means to be based on
 C: něhož: relative word linking the clause to the noun or idea before it (a pronoun or adverb, not a true conjunction)
 N: něhož is a formal alternative to kterého.
@@ -6308,6 +6808,8 @@ V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 V: brát: infinitive (to take), imperfective
 NN: údaj: piece of data; masculine inanimate, plural; here: údaje
 NN: rezerva: reserve, caution; feminine, singular; here: rezervou
+AJ: zjištěný: established, found out; masculine inanimate plural, accusative; participle of zjistit used as an adjective; here: zjištěné
+AJ: nutný: necessary; neuter singular, nominative; short neuter form, used in je nutno (it is necessary); here: nutno
 P: s rezervou: s + instrumental; manner
 N: nutno is a short neuter form, more formal than nutné.
 
@@ -6327,6 +6829,7 @@ V: by chyběl: infinitive chybět (to be missing, to be lacking), present condit
 V: schází: infinitive scházet (to be missing, to be lacking), present tense, 3rd person singular, imperfective
 NN: talent: talent; masculine inanimate, singular
 NN: vytrvalost: perseverance; feminine, singular
+AV: spíš: rather; comparative form, also spíše
 C: že: that, ne snad že by means "not that", followed by the conditional
 N: The person lacking something is dative: jí.
 
@@ -6354,6 +6857,7 @@ EN: It was clear to me what he was really after.
 V: Bylo: infinitive být (to be), past tense, 3rd person singular, neuter, imperfective
 V: jde: infinitive jít (to go, jde mu o: he is after), present tense, 3rd person singular, imperfective; jít o means "to be about, to be after"
 NN: skutečnost: reality, fact; feminine, singular; here: skutečnosti
+AJ: jasný: clear; neuter singular, nominative; here: jasné
 P: ve skutečnosti: ve + locative; a phrase for "in reality"
 C: oč: what about, starts an indirect question
 N: oč is a bookish contraction of o co.
@@ -6383,6 +6887,7 @@ V: Sešlo se: infinitive sejít se (to gather, to turn up), past tense, 3rd pers
 V: praskal: infinitive praskat (to crack, to burst), past tense, 3rd person singular, masculine, imperfective
 NN: sál: hall; masculine inanimate, singular
 NN: šev: seam; masculine inanimate, plural; here: švech
+AV: tolik: so much, so many
 P: ve švech: ve + locative; location, answers kde? (where?)
 C: že: that, after tolik it introduces a result
 N: jich is genitive after tolik.
@@ -6394,6 +6899,8 @@ V: Ztratil: infinitive ztratit (to lose), past tense, 3rd person singular, mascu
 V: stál: infinitive stát (to stand), past tense, 3rd person singular, masculine, imperfective
 NN: nit: thread; feminine, singular
 NN: chvíle: moment, while; feminine, singular; here: chvíli
+AV: jen tak: just like that, simply
+AV: mlčky: silently; made from mlčet
 C: a: and; joins equal words or clauses, normally without a comma
 N: mlčky is an adverb made from mlčet: "silently".
 
@@ -6405,6 +6912,7 @@ V: bylo rozhodnuto: infinitive rozhodnout (to decide), passive (být + passive p
 NN: rozhovor: conversation; masculine inanimate, singular; here: rozhovoru
 NN: prodej: sale; masculine inanimate, singular; here: prodeji
 NN: firma: company; feminine, singular; here: firmy
+AV: už: already
 P: Z rozhovoru: z + genitive; source
 P: o prodeji: o + locative; topic
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
@@ -6415,6 +6923,7 @@ CZ: Pokládám za samozřejmé, že mě o všem budete informovat.
 EN: I take it for granted that you will keep me informed of everything.
 V: Pokládám: infinitive pokládat (to consider, to regard as), present tense, 1st person singular, imperfective
 V: budete informovat: infinitive informovat (to inform), compound future (budu + imperfective infinitive), 2nd person plural or polite (vy), both aspects (biaspectual)
+AJ: samozřejmý: obvious, self-evident; neuter singular, accusative; here: samozřejmé
 P: za samozřejmé: za + accusative; pokládat za = to consider as
 P: o všem: o + locative; topic
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
@@ -6425,6 +6934,7 @@ EN: I would consider it a mistake to give up now. (a man speaking)
 V: Považoval bych: infinitive považovat (to consider, to regard as), present conditional, 1st person singular, masculine, imperfective
 V: vzdát: infinitive (to give up), perfective
 NN: chyba: mistake; feminine, singular; here: chybu
+AV: teď: now
 P: za chybu: za + accusative; považovat za = to consider as
 N: The infinitive phrase to teď vzdát is the object of považoval bych.
 
@@ -6435,6 +6945,8 @@ V: tvrdí: infinitive tvrdit (to claim), present tense, 3rd person plural, imper
 V: nezažili: infinitive zažít (to experience), past tense, 3rd person plural, masculine animate, perfective; negated
 NN: pamětník: person who remembers past events, witness; masculine animate, plural; here: pamětníci
 NN: zima: winter; feminine, singular; here: zimu
+AJ: krutý: harsh, cruel; feminine singular, accusative; here: krutou
+AV: tak: so
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 
 L: C1
@@ -6445,6 +6957,7 @@ V: dědil: infinitive dědit (to inherit), past tense, 3rd person singular, masc
 NN: zvyk: custom, habit; masculine inanimate, singular; here: zvykem
 NN: syn: son; masculine animate, singular
 NN: statek: farm; masculine inanimate, singular
+AJ: nejstarší: oldest; masculine animate singular, nominative; superlative of starý; here: nejstarší
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 N: zvykem is instrumental after bývat.
 
@@ -6463,6 +6976,7 @@ CZ: Co je šeptem, to je s čertem.
 EN: What is whispered is up to no good. (proverb)
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: čert: devil; masculine animate, singular; here: čertem
+AV: šeptem: in a whisper; originally the instrumental of šept
 P: s čertem: s + instrumental; company
 C: Co: what, a relative word paired with to
 N: šeptem is instrumental: "in a whisper". The proverb is used when people whisper in company.
@@ -6484,6 +6998,8 @@ V: se utrhne: infinitive utrhnout se (to break off), future (present form of a p
 NN: džbán: jug; masculine inanimate, singular; here: džbánem
 NN: voda: water; feminine, singular; here: vodu
 NN: ucho: ear, handle; neuter, singular
+AV: tak: so
+AV: dlouho: for a long time; from dlouhý
 P: se džbánem: se + instrumental; accompaniment
 P: pro vodu: pro + accusative; the thing you go to fetch
 C: až: until, tak dlouho ... až means "so long ... until"
@@ -6515,6 +7031,8 @@ EN: The gallery is open daily except Mondays.
 V: je: infinitive být (to be), present tense, 3rd person singular, imperfective
 NN: pondělí: Monday; neuter, singular
 NN: galerie: gallery; feminine, singular
+AJ: přístupný: accessible, open; feminine singular, nominative; here: přístupná
+AV: denně: daily, per day; from denní
 P: Vyjma pondělí: vyjma + accusative; exception, in formal style
 N: vyjma is an old transgressive used as a preposition, less often it takes the genitive.
 
@@ -6524,6 +7042,7 @@ EN: He voted against it, although he had promised the opposite before.
 V: Hlasoval: infinitive hlasovat (to vote), past tense, 3rd person singular, masculine, imperfective
 V: sliboval: infinitive slibovat (to promise), past tense, 3rd person singular, masculine, imperfective
 NN: opak: opposite; masculine inanimate, singular
+AV: předtím: before that, previously
 P: proti: proti + dative; used here without its noun
 C: ačkoli: although; rather formal, set off by a comma
 
@@ -6534,6 +7053,8 @@ V: se odvíjí: infinitive odvíjet se (to unfold), present tense, 3rd person si
 V: se protnou: infinitive protnout se (to intersect), future (present form of a perfective verb), 3rd person plural, perfective
 NN: příběh: story; masculine inanimate, singular
 NN: rovina: plane, level; feminine, plural; here: rovinách
+AJ: časový: time; feminine plural, locative; here: časových
+AV: posléze: eventually, afterwards; bookish
 P: ve dvou časových rovinách: ve + locative; location, answers kde? (where?)
 C: které: relative word linking the clause to the noun or idea before it (a pronoun or adverb, not a true conjunction)
 N: posléze is a bookish word for "eventually".
@@ -6545,6 +7066,8 @@ V: by si byl pomyslel: infinitive pomyslet si (to think, to imagine), past condi
 V: vyroste: infinitive vyrůst (to grow up), future (present form of a perfective verb), 3rd person singular, perfective
 NN: kluk: boy; masculine animate, singular; here: kluka
 NN: politik: politician; masculine animate, singular
+AJ: nesmělý: shy; masculine animate singular, genitive; here: nesmělého
+AJ: vrcholový: top-level; masculine animate singular, nominative; here: vrcholový
 P: z toho nesmělého kluka: z + genitive; the starting state
 C: že: that; starts a content clause, set off by a comma (Czech cannot drop it as English does)
 N: The future vyroste keeps the point of view of that time, because Czech has no tense shift.
@@ -6555,6 +7078,7 @@ EN: Without wishing to suspect anybody, something isn't right here. (a man speak
 V: bych chtěl: infinitive chtít (to want), present conditional, 1st person singular, masculine, imperfective
 V: podezírat: infinitive (to suspect), imperfective
 V: nehraje: infinitive hrát (to play, něco nehraje: something isn't right), present tense, 3rd person singular, imperfective; negated, něco tu nehraje is an idiom
+AV: tu: here
 C: Aniž: without doing something, usually followed by the conditional
 
 L: C1
@@ -6563,6 +7087,7 @@ EN: His line of argument rests on shaky foundations.
 V: stojí: infinitive stát (to stand), present tense, 3rd person singular, imperfective
 NN: argumentace: line of argument; feminine, singular
 NN: základ: foundation; masculine inanimate, plural; here: základech
+AJ: vratký: shaky; masculine inanimate plural, locative; here: vratkých
 P: na vratkých základech: na + locative; location, answers kde? (where?)
 
 L: C1
@@ -6571,6 +7096,8 @@ EN: It wouldn't hurt if you asked for other people's opinions now and then. (to 
 V: Neuškodilo by: infinitive uškodit (to harm), present conditional, 3rd person singular, neuter, perfective; negated
 V: kdyby ses zeptal: infinitive zeptat se (to ask), present conditional, 2nd person singular (ty), masculine, perfective; kdybys + se is written kdyby ses
 NN: názor: opinion; masculine inanimate, singular
+AJ: druhý: other, second; masculine animate plural, genitive; ordinal number, used here as a noun: other people; here: druhých
+AV: občas: now and then, sometimes
 P: na názor: na + accusative; the thing asked about
 C: kdyby: if, for an unreal condition; contains the conditional by, so the verb is an l-form
 C: i: and also / even; adds emphasis
@@ -6580,6 +7107,8 @@ CZ: Mít tak o deset let méně!
 EN: If only I were ten years younger!
 V: Mít: infinitive mít (to have), imperfective; an infinitive with tak expresses an unreal wish
 NN: rok: year; masculine inanimate, plural; here: let
+AV: tak: about, roughly
+AV: méně: less; comparative of málo
 P: o deset let: o + accusative; the amount of difference
 
 L: C1
@@ -6598,6 +7127,7 @@ V: spěchal: infinitive spěchat (to hurry), past tense, 3rd person singular, ma
 V: nečetl: infinitive číst (to read), past tense, 3rd person singular, masculine, imperfective; negated
 NN: lenost: laziness; feminine, singular; here: lenosti
 NN: smlouva: contract; feminine, singular; here: smlouvu
+AV: zčásti: partly
 P: z lenosti: z + genitive; inner cause
 C: proto že: because, split into two words when the reason is stressed
 C: a: and, the comma before it only closes the že clause
@@ -6611,6 +7141,7 @@ NN: vydání: release, publication; neuter, singular
 NN: deska: record, album; feminine, singular; here: desky
 NN: čtvrt: quarter; feminine, singular
 NN: století: century; neuter, singular
+AJ: první: first; feminine singular, genitive; ordinal number; here: první
 P: Od vydání: od + genitive; starting point in time
 C: a přesto: and yet, takes a comma because it introduces a contrast
 
@@ -6632,6 +7163,9 @@ V: nejde: infinitive jít (to go, to go on), present tense, 3rd person singular,
 NN: zastánce: supporter; masculine animate, plural; here: zastánci
 NN: odpůrce: opponent; masculine animate, plural; here: odpůrci
 NN: stavba: construction, building project; feminine, singular; here: stavby
+AJ: jediný: only, single; neuter singular, locative; used here without a noun: one thing; here: jediném
+AV: takhle: like this
+AV: dál: further, on; comparative of daleko, also dále
 P: v jediném: v + locative; the point of agreement
 C: i: and also, joins two groups on equal terms
 N: The colon introduces what they agree on.
@@ -6656,6 +7190,7 @@ NN: muž: man; masculine animate, singular
 NN: souvislost: connection; feminine, singular; here: souvislosti
 NN: krádež: theft; feminine, singular; here: krádeží
 NN: obraz: picture; masculine inanimate, singular; here: obrazu
+AJ: zadržený: detained; masculine animate singular, nominative; participle of zadržet used as an adjective; here: zadržený
 P: v souvislosti: v + locative; connection
 P: s krádeží: s + instrumental; completes v souvislosti s
 N: zadržený is a passive participle with its own long phrase after the noun.
@@ -6666,6 +7201,7 @@ EN: That remark evidently hit home.
 V: se neminula: infinitive minout se (to miss, minout se účinkem: to have no effect), past tense, 3rd person singular, feminine, perfective; negated
 NN: poznámka: remark; feminine, singular
 NN: účinek: effect; masculine inanimate, singular; here: účinkem
+AV: zjevně: evidently; from zjevný
 N: minout se účinkem means "to have no effect"
 N: účinkem is instrumental.
 
@@ -6676,6 +7212,8 @@ V: se nořila: infinitive nořit se (to immerse oneself), past tense, 3rd person
 V: zbývalo: infinitive zbývat (to be left, to remain), past tense, 3rd person singular, neuter, imperfective; neuter singular because of méně
 NN: téma: subject, topic; neuter, singular; here: tématu
 NN: jistota: certainty; feminine, plural; here: jistot
+AV: hlouběji: deeper; comparative of hluboko
+AV: méně: less; comparative of málo
 P: do tématu: do + genitive; movement into
 C: Čím: čím ... tím means the ... the and is used with two comparatives
 N: jistot is genitive after méně, and jí is dative.

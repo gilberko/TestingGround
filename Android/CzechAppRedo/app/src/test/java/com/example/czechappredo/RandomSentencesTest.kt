@@ -65,6 +65,63 @@ class RandomSentencesTest {
     }
 
     @Test
+    fun adjectivesAndAdverbsAreWellFormedAndOccurInTheSentence() {
+        val adjective = Regex(
+            """[^:;]+: [^;]+; (?:masculine animate|masculine inanimate|feminine|neuter) (?:singular|plural), """ +
+                """(?:nominative|genitive|dative|accusative|vocative|locative|instrumental)(?:; .+)?; here: ([^:;]+)"""
+        )
+        val adverb = Regex("""([^:;]+): [^;]+(?:; .+)?""")
+        val bad = sentences.flatMap { s ->
+            val words = Regex("""[\p{L}\d-]+""").findAll(s.czech.lowercase()).joinToString(" ", " ", " ") { it.value }
+            fun wrong(lines: List<String>, pattern: Regex) = lines.filterNot { line ->
+                val match = pattern.matchEntire(line)
+                match != null && " ${match.groupValues[1]} " in words
+            }
+            wrong(s.adjectives, adjective) + wrong(s.adverbs, adverb)
+        }
+        assertEquals(emptyList<String>(), bad)
+        assertEquals(emptyList<String>(), sentences.filter { s ->
+            (s.adjectives + s.adverbs).let { it.size != it.toSet().size }
+        }.map { it.czech })
+        assertTrue(sentences.count { it.adjectives.isNotEmpty() } > 200)
+        assertTrue(sentences.count { it.adverbs.isNotEmpty() } > 200)
+    }
+
+    @Test
+    fun linesAreShownWithTheSingularAndGender() {
+        assertEquals(
+            "bratry → singular: bratr (masculine animate) – brother; plural in this sentence",
+            nounLine("bratr: brother; masculine animate, plural; here: bratry")
+        )
+        assertEquals(
+            "čas → singular: čas (masculine inanimate) – time; singular in this sentence",
+            nounLine("čas: time; masculine inanimate, singular")
+        )
+        assertEquals(
+            "dveře (feminine) – door; plural only, no singular",
+            nounLine("dveře: door; feminine, plural only")
+        )
+        assertEquals(
+            "brýlí → basic form: brýle (feminine) – glasses; plural only, no singular",
+            nounLine("brýle: glasses; feminine, plural only; here: brýlí")
+        )
+        assertEquals(
+            "děti → singular: dítě (neuter) – child; plural in this sentence (děti, feminine in the plural)",
+            nounLine("dítě: child; neuter, plural (děti, feminine in the plural); here: děti")
+        )
+        assertEquals(
+            "hezké → masculine singular: hezký – nice; here neuter singular, nominative",
+            adjectiveLine("hezký: nice; neuter singular, nominative; here: hezké")
+        )
+        assertEquals(
+            "lepší → masculine singular: lepší – better; here feminine singular, accusative; comparative of dobrý",
+            adjectiveLine("lepší: better; feminine singular, accusative; comparative of dobrý; here: lepší")
+        )
+        assertEquals("česky – in Czech; from český", adverbLine("česky: in Czech; from český"))
+        assertEquals("dnes – today", adverbLine("dnes: today"))
+    }
+
+    @Test
     fun levelFilterAndDeckUseOnlyTheChosenLevels() {
         val indices = indicesForLevels(sentences, setOf("A1", "B2"))
         assertEquals(320, indices.size)
