@@ -235,13 +235,23 @@ private fun MindRow(entry: MindEntry, isEven: Boolean) {
 
 // ── Screen ────────────────────────────────────────────────────────────────────
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun MindPsychologyScreen(onBack: () -> Unit) {
+    TypedWordListScreen("Mind and Psychology", mindSections, onBack)
+}
+
+/** Word list with a type legend and category headers; shared by Mind and Psychology and Body and Health. */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+internal fun TypedWordListScreen(
+    title: String,
+    sections: List<Pair<String, List<MindEntry>>>,
+    onBack: () -> Unit
+) {
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("Mind and Psychology") },
+                title = { Text(title) },
                 navigationIcon = {
                     IconButton(onClick = onBack) {
                         Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back")
@@ -255,9 +265,9 @@ fun MindPsychologyScreen(onBack: () -> Unit) {
             contentPadding = PaddingValues(bottom = 24.dp)
         ) {
             item { MindLegendCard() }
-            mindSections.forEach { (title, entries) ->
-                item(key = "header_$title") { MindSectionHeader(title) }
-                items(entries.size, key = { "$title-$it" }) { index ->
+            sections.forEach { (header, entries) ->
+                item(key = "header_$header") { MindSectionHeader(header) }
+                items(entries.size, key = { "$header-$it" }) { index ->
                     MindRow(entries[index], isEven = index % 2 == 0)
                 }
             }

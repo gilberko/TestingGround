@@ -1,5 +1,6 @@
 package com.example.russianapp
 
+import com.example.russianapp.screens.bodyHealthSections
 import com.example.russianapp.screens.confusingConjunctionPairs
 import com.example.russianapp.screens.conjunctionSections
 import com.example.russianapp.screens.houseNounLists
@@ -61,6 +62,41 @@ class WordListsTest {
     }
 
     @Test
+    fun bodyHealth_requestedTermsArePresent() {
+        val english = bodyHealthSections.flatMap { it.second }.map { it.english.lowercase() }
+        listOf(
+            "doctor", "dentist", "nurse (female)", "nurse (male)", "optometrist", "pharmacist", "hospital",
+            "clinic", "thermometer", "flu", "cold", "body", "head", "eyes", "nose", "ears", "mouth", "teeth",
+            "mustache", "hair", "nostrils", "throat", "chest", "back", "arms", "elbows", "knuckles", "fingers",
+            "hands", "nails", "toes", "legs", "feet", "knees", "stomach", "pelvis", "thighs", "toenails",
+            "eye glasses", "pharmacy", "pills", "medications", "prescription", "to prescribe",
+            "to take a pill", "injection", "flu shot", "vaccine", "fever", "measles", "rash", "ache",
+            "infection", "viral infection", "virus", "bacteria", "bacterial infection", "antibiotics",
+            "cancer", "cells", "chemotherapy", "immunotherapy", "radiation therapy", "radiotherapy", "x-ray",
+            "ct", "pet ct", "mri", "scan", "diagnosis", "to diagnose", "pathology report", "pathology",
+            "how do you feel?", "bless you!", "sneeze", "to sneeze", "cough", "to cough", "lungs",
+            "blood test", "syringe", "needle", "iv", "to be dehydrated", "to not feel well", "to feel better",
+            "to feel well", "muscles", "cramps", "pregnant", "to give birth", "bandage", "bones",
+            "to break a bone", "to put on a cast", "crutches", "wheelchair", "handicapped", "swollen",
+            "lymph nodes", "nodes", "to scratch", "wound", "mucus", "to sterilize", "to clean", "venom",
+            "bite", "immune system", "to be immune", "poison", "treatment", "emergency room", "blood pressure",
+            "diet", "to fast", "vitamins", "steroids", "ointment", "cream", "to put on ointment",
+            "to put on cream", "eyelids", "neck", "chin", "scalp", "bald", "diarrhea", "constipation", "urine",
+            "to bleed", "tongue", "to spit", "root canal", "cavity", "to pull out a tooth", "tooth implant",
+            "tooth crown", "stitches", "to stitch", "a cut", "sweat", "to be pale", "to blush", "ankle",
+            "heart", "heart attack", "brain", "stroke", "liver", "kidneys", "appendix", "glands",
+            "blood vessels", "veins", "artery", "capillary", "jaw", "beard", "what is your temperature?",
+            "do you have a fever?", "do you feel better?", "dental filling", "to check", "to fix", "gums",
+            "thyroid gland", "blood count", "blood chemistry", "symptoms", "twice a day", "once a day",
+            "reflux", "acidity", "acid", "base", "nausea", "chills", "to be nauseous",
+            "illness", "chronic illness", "celiac disease", "gluten", "allergy", "diabetic", "diabetes"
+        ).forEach { term ->
+            val found = english.any { e -> e.split(" / ").any { it == term || it.startsWith("$term (") } }
+            assertTrue("missing: $term", found)
+        }
+    }
+
+    @Test
     fun house_requestedTermsArePresent() {
         val english = (houseNounLists.flatten() + houseActionLists).map { it.english }
         listOf(
@@ -89,17 +125,19 @@ class WordListsTest {
     }
 
     @Test
-    fun mind_isWellFormed() {
-        mindSections.forEach { (title, entries) ->
+    fun mindAndBodyHealth_areWellFormed() {
+        val sections = mindSections + bodyHealthSections
+        sections.forEach { (title, entries) ->
             assertEquals(title, entries.size, entries.map { it.english }.toSet().size)
             assertEquals(title, entries.size, entries.map { it.russian }.toSet().size)
         }
-        mindEntries.forEach { e ->
+        sections.flatMap { it.second }.forEach { e ->
             assertTrue(e.toString(), e.english.isNotBlank() && e.russian.isNotBlank())
             assertTrue(e.toString(), e.type in mindTypes)
             assertFalse(e.toString(), latin.containsMatchIn(e.russian))
             assertFalse(e.toString(), mixedAlphabets.containsMatchIn(e.toString()))
-            if (e.type == "adj") assertTrue(e.toString(), " / " in e.russian)
+            // "pregnant" has only a feminine form here
+            if (e.type == "adj" && e.english != "pregnant") assertTrue(e.toString(), " / " in e.russian)
         }
     }
 }

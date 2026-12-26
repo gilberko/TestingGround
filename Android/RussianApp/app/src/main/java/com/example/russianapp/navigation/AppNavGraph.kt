@@ -49,6 +49,7 @@ import com.example.russianapp.screens.NumbersScreen
 import com.example.russianapp.screens.TutorialScreen
 import com.example.russianapp.screens.VerbConjugationScreen
 import com.example.russianapp.screens.AdjectiveQuizScreen
+import com.example.russianapp.screens.BodyHealthScreen
 import com.example.russianapp.screens.HouseScreen
 import com.example.russianapp.screens.MindPsychologyScreen
 import com.example.russianapp.screens.MiscScreen
@@ -102,6 +103,7 @@ sealed class Screen(val route: String) {
     object DictWeekdaysMonths     : Screen("dict_weekdays_months")
     object DictTimeExpressions    : Screen("dict_time_expressions")
     object DictMindPsychology     : Screen("dict_mind_psychology")
+    object DictBodyHealth         : Screen("dict_body_health")
     object ThisAndThat            : Screen("this_and_that")
     object Questions              : Screen("questions")
     object NiVsNe                 : Screen("ni_vs_ne")
@@ -196,7 +198,8 @@ fun AppNavGraph(navController: NavHostController) {
                 onBasicWords    = { navController.navigate(Screen.DictBasicWords.route) },
                 onWeekdaysMonths  = { navController.navigate(Screen.DictWeekdaysMonths.route) },
                 onTimeExpressions = { navController.navigate(Screen.DictTimeExpressions.route) },
-                onMindPsychology  = { navController.navigate(Screen.DictMindPsychology.route) }
+                onMindPsychology  = { navController.navigate(Screen.DictMindPsychology.route) },
+                onBodyHealth      = { navController.navigate(Screen.DictBodyHealth.route) }
             )
         }
         composable(Screen.Config.route) {
@@ -297,6 +300,9 @@ fun AppNavGraph(navController: NavHostController) {
         }
         composable(Screen.DictTimeExpressions.route) {
             TimeExpressionsScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.DictBodyHealth.route) {
+            BodyHealthScreen(onBack = { navController.popBackStack() })
         }
         composable(Screen.DictMindPsychology.route) {
             MindPsychologyScreen(onBack = { navController.popBackStack() })

@@ -54,7 +54,8 @@ fun DictionaryScreen(
     onBasicWords: () -> Unit,
     onWeekdaysMonths: () -> Unit,
     onTimeExpressions: () -> Unit,
-    onMindPsychology: () -> Unit
+    onMindPsychology: () -> Unit,
+    onBodyHealth: () -> Unit
 ) {
     Box(modifier = Modifier.fillMaxSize()) {
         Image(
@@ -106,7 +107,8 @@ fun DictionaryScreen(
                     "Basic Words, Expressions\n& Greetings" to onBasicWords,
                     "Weekdays and Months" to onWeekdaysMonths,
                     "Time Related Expressions" to onTimeExpressions,
-                    "Mind and Psychology" to onMindPsychology
+                    "Mind and Psychology" to onMindPsychology,
+                    "Body and Health"  to onBodyHealth
                 )
                 itemsIndexed(buttons.chunked(2)) { rowIndex, pair ->
                     if (rowIndex > 0) Spacer(modifier = Modifier.height(12.dp))
