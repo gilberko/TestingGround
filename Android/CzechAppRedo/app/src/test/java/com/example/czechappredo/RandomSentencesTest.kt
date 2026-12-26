@@ -41,6 +41,46 @@ class RandomSentencesTest {
     }
 
     @Test
+    fun everyVerbHasAMeaning() {
+        // lze / nelze has no infinitive; its line already explains the meaning.
+        val pattern = Regex("""[^:]+: infinitive( [^(),;]+)? \([^()]+\)([,;].*)?|(?:lze|Nelze): .*meaning.*""")
+        assertEquals(emptyList<String>(), sentences.flatMap { it.verbs }.filterNot { pattern.matches(it) })
+    }
+
+    @Test
+    fun nounsAreWellFormedAndOccurInTheSentence() {
+        val pattern = Regex(
+            """([^:;]+): [^;]+; (?:masculine animate|masculine inanimate|feminine|neuter), """ +
+                """(?:singular|plural only|plural(?: \([^()]+\))?)(?:; here: (.+))?"""
+        )
+        val bad = sentences.flatMap { s ->
+            val words = Regex("""[\p{L}\d-]+""").findAll(s.czech.lowercase()).map { it.value }.toSet()
+            s.nouns.filterNot { noun ->
+                val match = pattern.matchEntire(noun)
+                match != null && match.groupValues[2].ifEmpty { match.groupValues[1] }.lowercase() in words
+            }
+        }
+        assertEquals(emptyList<String>(), bad)
+        assertTrue(sentences.count { it.nouns.isNotEmpty() } > 600)
+    }
+
+    @Test
+    fun levelFilterAndDeckUseOnlyTheChosenLevels() {
+        val indices = indicesForLevels(sentences, setOf("A1", "B2"))
+        assertEquals(320, indices.size)
+        assertEquals(setOf("A1", "B2"), indices.map { sentences[it].level }.toSet())
+        assertEquals(emptyList<Int>(), indicesForLevels(sentences, emptySet()))
+
+        val random = Random(1)
+        var deck = SentenceDeck.create(indices, random)
+        repeat(2) {
+            val seen = mutableSetOf<Int>()
+            repeat(indices.size) { seen += deck.current; deck = deck.next(random) }
+            assertEquals(indices.toSet(), seen)
+        }
+    }
+
+    @Test
     fun noReplacementCharacters() = assertTrue('\uFFFD' !in text)
 
     @Test
@@ -53,7 +93,7 @@ class RandomSentencesTest {
     fun deckShowsEverythingBeforeRepeatingAndNeverRepeatsBackToBack() {
         repeat(200) { seed ->
             val random = Random(seed)
-            var deck = SentenceDeck.create(5, random)
+            var deck = SentenceDeck.create(listOf(0, 1, 2, 3, 4), random)
             repeat(4) {
                 val seen = mutableListOf(deck.current)
                 repeat(4) { deck = deck.next(random); seen += deck.current }

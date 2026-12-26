@@ -2,9 +2,11 @@ package com.example.czechappredo
 
 import android.content.Context
 import android.util.Log
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
@@ -17,6 +19,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -51,18 +54,28 @@ private val rsDeckSaver = listSaver<SentenceDeck, Int>(
     restore = { SentenceDeck(it.drop(1), it.first()) }
 )
 
+private val rsLevelsSaver = listSaver<Set<String>, String>(
+    save = { it.toList() },
+    restore = { it.toSet() }
+)
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun RandomSentencesScreen(navController: NavController) {
     val context = LocalContext.current.applicationContext
     val load by produceState<RSLoad>(RSLoad.Loading) { value = rsLoad(context) }
+    var levels by rememberSaveable(stateSaver = rsLevelsSaver) { mutableStateOf(emptySet<String>()) }
+    var started by rememberSaveable { mutableStateOf(false) }
+    // From a sentence, Back returns to the level selection; from there it leaves the screen.
+    val goBack: () -> Unit = { if (started) started = false else navController.popBackStack() }
+    BackHandler(enabled = started) { started = false }
 
     Scaffold(
         topBar = {
             TopAppBar(
                 title = { Text("Random Sentences With Explanations", fontSize = 16.sp, fontWeight = FontWeight.Bold) },
                 navigationIcon = {
-                    IconButton(onClick = { navController.popBackStack() }) {
+                    IconButton(onClick = goBack) {
                         Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back")
                     }
                 },
@@ -83,17 +96,100 @@ fun RandomSentencesScreen(navController: NavController) {
                     color = Color.Black,
                     modifier = Modifier.align(Alignment.Center)
                 )
-                is RSLoad.Ready -> RSContent(state.sentences) { navController.popBackStack() }
+                is RSLoad.Ready -> if (started) {
+                    RSContent(state.sentences, levels, goBack)
+                } else {
+                    RSLevelSelection(
+                        sentences = state.sentences,
+                        selected = levels,
+                        onToggle = { level -> levels = if (level in levels) levels - level else levels + level },
+                        onContinue = { started = true },
+                        onBack = goBack
+                    )
+                }
             }
         }
     }
 }
 
 @Composable
-private fun RSContent(sentences: List<RandomSentence>, onBack: () -> Unit) {
-    // Keyed on the size so a saved deck from an older sentence list is never reused.
-    var deck by rememberSaveable(sentences.size, stateSaver = rsDeckSaver) {
-        mutableStateOf(SentenceDeck.create(sentences.size))
+private fun RSLevelSelection(
+    sentences: List<RandomSentence>,
+    selected: Set<String>,
+    onToggle: (String) -> Unit,
+    onContinue: () -> Unit,
+    onBack: () -> Unit
+) {
+    val counts = remember(sentences) { sentences.groupingBy { it.level }.eachCount().toSortedMap() }
+
+    Column(modifier = Modifier.fillMaxSize().padding(horizontal = 16.dp)) {
+        Column(
+            modifier = Modifier
+                .weight(1f)
+                .fillMaxWidth()
+                .verticalScroll(rememberScrollState())
+                .padding(vertical = 12.dp)
+        ) {
+            Text("Choose your levels", fontSize = 22.sp, fontWeight = FontWeight.Bold, color = Color.Black)
+            Text(
+                "Select at least one level.",
+                fontSize = 15.sp,
+                color = Color.DarkGray,
+                modifier = Modifier.padding(top = 4.dp)
+            )
+            counts.forEach { (level, count) ->
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(top = 10.dp)
+                        .background(Color(0xFFE3F2FD), RoundedCornerShape(12.dp))
+                        .toggleable(
+                            value = level in selected,
+                            role = Role.Checkbox,
+                            onValueChange = { onToggle(level) }
+                        )
+                        .padding(12.dp)
+                ) {
+                    Checkbox(
+                        checked = level in selected,
+                        onCheckedChange = null, // the whole row is the click target
+                        colors = CheckboxDefaults.colors(checkedColor = ButtonBlue)
+                    )
+                    Text(
+                        level,
+                        fontSize = 18.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = Color.Black,
+                        modifier = Modifier.padding(start = 12.dp).weight(1f)
+                    )
+                    Text("$count sentences", fontSize = 14.sp, color = Color.DarkGray)
+                }
+            }
+        }
+        Button(
+            onClick = onContinue,
+            enabled = selected.isNotEmpty(),
+            shape = RoundedCornerShape(12.dp),
+            colors = ButtonDefaults.buttonColors(containerColor = ButtonBlue, contentColor = Color.White),
+            modifier = Modifier.fillMaxWidth().padding(top = 8.dp)
+        ) {
+            Text("Continue", fontSize = 16.sp)
+        }
+        OutlinedButton(
+            onClick = onBack,
+            shape = RoundedCornerShape(12.dp),
+            modifier = Modifier.fillMaxWidth().padding(vertical = 8.dp)
+        ) {
+            Text("Back", fontSize = 16.sp, color = ButtonBlue)
+        }
+    }
+}
+
+@Composable
+private fun RSContent(sentences: List<RandomSentence>, levels: Set<String>, onBack: () -> Unit) {
+    var deck by rememberSaveable(sentences.size, levels, stateSaver = rsDeckSaver) {
+        mutableStateOf(SentenceDeck.create(indicesForLevels(sentences, levels)))
     }
     var showExplanation by rememberSaveable { mutableStateOf(false) }
     val sentence = sentences[deck.current]
@@ -158,6 +254,7 @@ private fun RSSentenceCard(sentence: RandomSentence) {
 private fun RSExplanation(sentence: RandomSentence) {
     RSSection("Meaning", listOf(sentence.english), Color(0xFF2E7D32))
     RSSection("Verbs and tenses", sentence.verbs, ButtonBlue)
+    RSSection("Nouns", sentence.nouns, Color(0xFFE65100))
     RSSection("Prepositions", sentence.prepositions, Color(0xFFC2185B))
     RSSection("Conjunctions", sentence.conjunctions, Color(0xFF00838F))
     if (sentence.notes.isNotEmpty()) RSSection("Notes", sentence.notes, Color(0xFF6A1B9A))

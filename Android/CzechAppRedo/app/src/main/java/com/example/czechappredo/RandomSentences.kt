@@ -10,6 +10,7 @@ internal data class RandomSentence(
     val czech: String,
     val english: String,
     val verbs: List<String>,
+    val nouns: List<String>,
     val prepositions: List<String>,
     val conjunctions: List<String>,
     val notes: List<String>
@@ -17,7 +18,7 @@ internal data class RandomSentence(
 
 /**
  * Parses assets/random_sentences.txt: one block per sentence, blocks separated by blank lines.
- * Tags: L (level), CZ, EN — exactly once; V (verbs), P (prepositions), C (conjunctions),
+ * Tags: L (level), CZ, EN — exactly once; V (verbs), NN (nouns), P (prepositions), C (conjunctions),
  * N (notes) — any number of times. Malformed input throws IllegalArgumentException.
  */
 internal fun parseRandomSentences(text: String): List<RandomSentence> {
@@ -34,7 +35,7 @@ internal fun parseRandomSentences(text: String): List<RandomSentence> {
             require(values.size == 1) { "Expected one $tag in block $fields" }
             return values.single()
         }
-        result += RandomSentence(one("L"), one("CZ"), one("EN"), all("V"), all("P"), all("C"), all("N"))
+        result += RandomSentence(one("L"), one("CZ"), one("EN"), all("V"), all("NN"), all("P"), all("C"), all("N"))
     }
 
     text.lineSequence().forEach { raw ->
@@ -52,7 +53,11 @@ internal fun parseRandomSentences(text: String): List<RandomSentence> {
     return result
 }
 
-private val RS_TAGS = setOf("L", "CZ", "EN", "V", "P", "C", "N")
+private val RS_TAGS = setOf("L", "CZ", "EN", "V", "NN", "P", "C", "N")
+
+/** Positions of the sentences whose level is one of [levels]. */
+internal fun indicesForLevels(sentences: List<RandomSentence>, levels: Set<String>): List<Int> =
+    sentences.indices.filter { sentences[it].level in levels }
 
 /** A shuffled deck of indices: every sentence is shown once before any is shown again. */
 internal class SentenceDeck(val order: List<Int>, val position: Int) {
@@ -69,7 +74,7 @@ internal class SentenceDeck(val order: List<Int>, val position: Int) {
     }
 
     companion object {
-        fun create(size: Int, random: Random = Random.Default) =
-            SentenceDeck((0 until size).shuffled(random), 0)
+        fun create(indices: List<Int>, random: Random = Random.Default) =
+            SentenceDeck(indices.shuffled(random), 0)
     }
 }
