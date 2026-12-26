@@ -49,6 +49,8 @@ private val bugLines = listOf(
     BugLine("Ingénieur Noyau", "Bonne idée. Comme ça le cache reste borné et tu gardes les performances.", "Good idea. That way the cache stays bounded and you keep the performance gains.")
 )
 
+internal val bugFrench: List<String> get() = bugLines.map { it.fr }
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SoftwareEngineeringBugsScreen(onBack: () -> Unit) {
@@ -81,6 +83,7 @@ fun SoftwareEngineeringBugsScreen(onBack: () -> Unit) {
             items(bugLines.size) { i ->
                 BugCard(line = bugLines[i], showFrench = false)
             }
+            dialogueVocabulary(bugsVocabulary)
             item { Spacer(modifier = Modifier.height(24.dp)) }
         }
     }

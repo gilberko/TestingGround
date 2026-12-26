@@ -48,6 +48,8 @@ private val garageLines = listOf(
     GarageLine("Mécanicien", "Parfait, ce sera prêt cet après-midi.", "Perfect, it will be ready this afternoon.")
 )
 
+internal val garageFrench: List<String> get() = garageLines.map { it.fr }
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun AtTheGarageScreen(onBack: () -> Unit) {
@@ -80,6 +82,7 @@ fun AtTheGarageScreen(onBack: () -> Unit) {
             items(garageLines.size) { i ->
                 GarageCard(line = garageLines[i], showFrench = false)
             }
+            dialogueVocabulary(garageVocabulary)
             item { Spacer(modifier = Modifier.height(24.dp)) }
         }
     }

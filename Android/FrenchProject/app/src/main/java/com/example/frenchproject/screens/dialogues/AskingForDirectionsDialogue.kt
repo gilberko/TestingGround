@@ -49,6 +49,8 @@ private val directionsLines = listOf(
     DirectionsDLine("Passant", "De rien ! Bonne chance et profitez bien du match !", "You're welcome! Good luck and enjoy the match!")
 )
 
+internal val directionsFrench: List<String> get() = directionsLines.map { it.fr }
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun AskingForDirectionsScreen(onBack: () -> Unit) {
@@ -81,6 +83,7 @@ fun AskingForDirectionsScreen(onBack: () -> Unit) {
             items(directionsLines.size) { i ->
                 DirectionsCard(line = directionsLines[i], showFrench = false)
             }
+            dialogueVocabulary(directionsVocabulary)
             item { Spacer(modifier = Modifier.height(24.dp)) }
         }
     }

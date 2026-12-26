@@ -49,6 +49,8 @@ private val vacationLines = listOf(
     VacationLine("Maman", "Exactement. On garde le train pour le reste du voyage et la voiture juste pour ces deux jours-là.", "Exactly. We'll keep the train for the rest of the trip and the car just for those two days.")
 )
 
+internal val vacationFrench: List<String> get() = vacationLines.map { it.fr }
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun PlanningAVacationScreen(onBack: () -> Unit) {
@@ -81,6 +83,7 @@ fun PlanningAVacationScreen(onBack: () -> Unit) {
             items(vacationLines.size) { i ->
                 VacationCard(line = vacationLines[i], showFrench = false)
             }
+            dialogueVocabulary(vacationVocabulary)
             item { Spacer(modifier = Modifier.height(24.dp)) }
         }
     }

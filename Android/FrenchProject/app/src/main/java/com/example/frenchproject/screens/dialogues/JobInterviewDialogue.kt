@@ -48,6 +48,8 @@ private val jobLines = listOf(
     JobLine("RH", "Merci à vous, Monsieur Martin. Nous vous contacterons dans les prochains jours.", "Thank you, Mr. Martin. We will be in touch in the coming days.")
 )
 
+internal val jobFrench: List<String> get() = jobLines.map { it.fr }
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun JobInterviewScreen(onBack: () -> Unit) {
@@ -80,6 +82,7 @@ fun JobInterviewScreen(onBack: () -> Unit) {
             items(jobLines.size) { i ->
                 JobCard(line = jobLines[i], showFrench = false)
             }
+            dialogueVocabulary(jobVocabulary)
             item { Spacer(modifier = Modifier.height(24.dp)) }
         }
     }

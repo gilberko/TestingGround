@@ -1,206 +1,123 @@
 package com.example.frenchproject.screens.dictionary
 
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.PaddingValues
-import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.HorizontalDivider
-import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.material3.TopAppBar
-import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
-import com.example.frenchproject.ui.theme.FrenchBlue
-import com.example.frenchproject.ui.theme.FrenchNavy
+import com.example.frenchproject.screens.learning.PhraseEntry
+import com.example.frenchproject.screens.learning.PhraseListScreen
+import com.example.frenchproject.screens.learning.PhraseSection
 
-private data class Animal(val french: String, val english: String)
-
-private data class AnimalSection(val title: String, val animals: List<Animal>)
-
-private val animalSections = listOf(
-    AnimalSection("Pets — Animaux domestiques", listOf(
-        Animal("le chien", "dog"),
-        Animal("la chienne", "female dog / bitch"),
-        Animal("le chat", "cat (male)"),
-        Animal("la chatte", "cat (female)"),
-        Animal("le lapin", "rabbit"),
-        Animal("le hamster", "hamster"),
-        Animal("le perroquet", "parrot"),
-        Animal("le poisson rouge", "goldfish"),
-        Animal("la tortue", "turtle / tortoise"),
-        Animal("le cochon d'Inde", "guinea pig")
-    )),
-    AnimalSection("Farm Animals — Animaux de la ferme", listOf(
-        Animal("la vache", "cow"),
-        Animal("le taureau", "bull"),
-        Animal("le cheval", "horse"),
-        Animal("la jument", "mare"),
-        Animal("le mouton", "sheep"),
-        Animal("la brebis", "ewe (female sheep)"),
-        Animal("le cochon / le porc", "pig"),
-        Animal("la poule", "hen"),
-        Animal("le coq", "rooster"),
-        Animal("le poulet", "chicken (meat)"),
-        Animal("le canard", "duck"),
-        Animal("l'oie (f)", "goose"),
-        Animal("la dinde", "turkey (female)"),
-        Animal("la chèvre", "goat"),
-        Animal("l'âne (m)", "donkey"),
-        Animal("le bœuf", "ox / beef")
-    )),
-    AnimalSection("Wild Animals — Animaux sauvages", listOf(
-        Animal("le lion", "lion"),
-        Animal("la lionne", "lioness"),
-        Animal("le tigre", "tiger"),
-        Animal("l'éléphant (m)", "elephant"),
-        Animal("la girafe", "giraffe"),
-        Animal("le zèbre", "zebra"),
-        Animal("le singe", "monkey / ape"),
-        Animal("l'ours (m)", "bear"),
-        Animal("le loup", "wolf"),
-        Animal("le renard", "fox"),
-        Animal("le cerf", "deer / stag"),
-        Animal("l'écureuil (m)", "squirrel"),
-        Animal("le sanglier", "wild boar"),
-        Animal("le lapin sauvage", "wild rabbit"),
-        Animal("le rhinocéros", "rhinoceros"),
-        Animal("l'hippopotame (m)", "hippopotamus"),
-        Animal("le léopard", "leopard"),
-        Animal("la hyène", "hyena")
-    )),
-    AnimalSection("Sea Life — Vie marine", listOf(
-        Animal("le poisson", "fish"),
-        Animal("le requin", "shark"),
-        Animal("le dauphin", "dolphin"),
-        Animal("la baleine", "whale"),
-        Animal("le crabe", "crab"),
-        Animal("le homard", "lobster"),
-        Animal("la pieuvre", "octopus"),
-        Animal("la méduse", "jellyfish"),
-        Animal("le phoque", "seal"),
-        Animal("la crevette", "shrimp / prawn"),
-        Animal("la raie", "ray (fish)")
-    )),
-    AnimalSection("Birds — Oiseaux", listOf(
-        Animal("l'oiseau (m)", "bird"),
-        Animal("l'aigle (m)", "eagle"),
-        Animal("le hibou", "owl"),
-        Animal("le perroquet", "parrot"),
-        Animal("le pingouin", "penguin"),
-        Animal("le flamant rose", "flamingo"),
-        Animal("le moineau", "sparrow"),
-        Animal("le corbeau", "crow / raven"),
-        Animal("la colombe", "dove"),
-        Animal("le pigeon", "pigeon"),
-        Animal("le canari", "canary"),
-        Animal("la cigogne", "stork")
-    )),
-    AnimalSection("Reptiles & Amphibians", listOf(
-        Animal("le serpent", "snake"),
-        Animal("la grenouille", "frog"),
-        Animal("le lézard", "lizard"),
-        Animal("le crocodile", "crocodile"),
-        Animal("la tortue", "turtle / tortoise"),
-        Animal("le caméléon", "chameleon"),
-        Animal("le crapaud", "toad")
-    ))
+private val animalsSections = listOf(
+    PhraseSection(
+        "Pets — Animaux domestiques",
+        listOf(
+            PhraseEntry("le chien", "dog"),
+            PhraseEntry("la chienne", "female dog / bitch"),
+            PhraseEntry("le chat", "cat (male)"),
+            PhraseEntry("la chatte", "cat (female)"),
+            PhraseEntry("le lapin", "rabbit"),
+            PhraseEntry("le hamster", "hamster"),
+            PhraseEntry("le perroquet", "parrot"),
+            PhraseEntry("le poisson rouge", "goldfish"),
+            PhraseEntry("la tortue", "turtle / tortoise"),
+            PhraseEntry("le cochon d'Inde", "guinea pig")
+        )
+    ),
+    PhraseSection(
+        "Farm Animals — Animaux de la ferme",
+        listOf(
+            PhraseEntry("la vache", "cow"),
+            PhraseEntry("le taureau", "bull"),
+            PhraseEntry("le cheval", "horse"),
+            PhraseEntry("la jument", "mare"),
+            PhraseEntry("le mouton", "sheep"),
+            PhraseEntry("la brebis", "ewe (female sheep)"),
+            PhraseEntry("le cochon / le porc", "pig"),
+            PhraseEntry("la poule", "hen"),
+            PhraseEntry("le coq", "rooster"),
+            PhraseEntry("le poulet", "chicken (meat)"),
+            PhraseEntry("le canard", "duck"),
+            PhraseEntry("l'oie (f)", "goose"),
+            PhraseEntry("la dinde", "turkey (female)"),
+            PhraseEntry("la chèvre", "goat"),
+            PhraseEntry("l'âne (m)", "donkey"),
+            PhraseEntry("le bœuf", "ox / beef")
+        )
+    ),
+    PhraseSection(
+        "Wild Animals — Animaux sauvages",
+        listOf(
+            PhraseEntry("le lion", "lion"),
+            PhraseEntry("la lionne", "lioness"),
+            PhraseEntry("le tigre", "tiger"),
+            PhraseEntry("l'éléphant (m)", "elephant"),
+            PhraseEntry("la girafe", "giraffe"),
+            PhraseEntry("le zèbre", "zebra"),
+            PhraseEntry("le singe", "monkey / ape"),
+            PhraseEntry("l'ours (m)", "bear"),
+            PhraseEntry("le loup", "wolf"),
+            PhraseEntry("le renard", "fox"),
+            PhraseEntry("le cerf", "deer / stag"),
+            PhraseEntry("l'écureuil (m)", "squirrel"),
+            PhraseEntry("le sanglier", "wild boar"),
+            PhraseEntry("le lapin sauvage", "wild rabbit"),
+            PhraseEntry("le rhinocéros", "rhinoceros"),
+            PhraseEntry("l'hippopotame (m)", "hippopotamus"),
+            PhraseEntry("le léopard", "leopard"),
+            PhraseEntry("la hyène", "hyena")
+        )
+    ),
+    PhraseSection(
+        "Sea Life — Vie marine",
+        listOf(
+            PhraseEntry("le poisson", "fish"),
+            PhraseEntry("le requin", "shark"),
+            PhraseEntry("le dauphin", "dolphin"),
+            PhraseEntry("la baleine", "whale"),
+            PhraseEntry("le crabe", "crab"),
+            PhraseEntry("le homard", "lobster"),
+            PhraseEntry("la pieuvre", "octopus"),
+            PhraseEntry("la méduse", "jellyfish"),
+            PhraseEntry("le phoque", "seal"),
+            PhraseEntry("la crevette", "shrimp / prawn"),
+            PhraseEntry("la raie", "ray (fish)")
+        )
+    ),
+    PhraseSection(
+        "Birds — Oiseaux",
+        listOf(
+            PhraseEntry("l'oiseau (m)", "bird"),
+            PhraseEntry("l'aigle (m)", "eagle"),
+            PhraseEntry("le hibou", "owl"),
+            PhraseEntry("le perroquet", "parrot"),
+            PhraseEntry("le manchot", "penguin", note = "In everyday French often called le pingouin, which is strictly the auk"),
+            PhraseEntry("le flamant rose", "flamingo"),
+            PhraseEntry("le moineau", "sparrow"),
+            PhraseEntry("le corbeau", "crow / raven"),
+            PhraseEntry("la colombe", "dove"),
+            PhraseEntry("le pigeon", "pigeon"),
+            PhraseEntry("le canari", "canary"),
+            PhraseEntry("la cigogne", "stork")
+        )
+    ),
+    PhraseSection(
+        "Reptiles & Amphibians",
+        listOf(
+            PhraseEntry("le serpent", "snake"),
+            PhraseEntry("la grenouille", "frog"),
+            PhraseEntry("le lézard", "lizard"),
+            PhraseEntry("le crocodile", "crocodile"),
+            PhraseEntry("la tortue", "turtle / tortoise"),
+            PhraseEntry("le caméléon", "chameleon"),
+            PhraseEntry("le crapaud", "toad")
+        )
+    )
 )
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun AnimalsScreen(onBack: () -> Unit) {
-    Scaffold(
-        topBar = {
-            TopAppBar(
-                title = { Text("Animals", color = Color.White) },
-                navigationIcon = {
-                    IconButton(onClick = onBack) {
-                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back", tint = Color.White)
-                    }
-                },
-                colors = TopAppBarDefaults.topAppBarColors(containerColor = FrenchBlue)
-            )
-        }
-    ) { innerPadding ->
-        LazyColumn(
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(innerPadding)
-                .padding(horizontal = 16.dp),
-            contentPadding = PaddingValues(vertical = 8.dp)
-        ) {
-            item {
-                Text(
-                    text = "French animal nouns have grammatical gender. Each entry shows the article (le / la / l') which indicates the gender. Many animals have distinct masculine and feminine forms.",
-                    style = MaterialTheme.typography.bodyMedium,
-                    modifier = Modifier.padding(vertical = 8.dp)
-                )
-            }
-            animalSections.forEach { section ->
-                item {
-                    Spacer(modifier = Modifier.height(8.dp))
-                    Text(
-                        text = section.title,
-                        style = MaterialTheme.typography.titleSmall,
-                        fontWeight = FontWeight.Bold,
-                        color = FrenchBlue,
-                        modifier = Modifier.padding(bottom = 4.dp)
-                    )
-                    HorizontalDivider(color = FrenchBlue.copy(alpha = 0.35f))
-                    Spacer(modifier = Modifier.height(4.dp))
-                }
-                items(section.animals.size) { i -> AnimalCard(section.animals[i]) }
-            }
-            item { Spacer(modifier = Modifier.height(24.dp)) }
-        }
-    }
-}
-
-@Composable
-private fun AnimalCard(animal: Animal) {
-    Card(
-        modifier = Modifier
-            .fillMaxWidth()
-            .padding(vertical = 3.dp),
-        colors = CardDefaults.cardColors(containerColor = Color.White),
-        elevation = CardDefaults.cardElevation(2.dp)
-    ) {
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(horizontal = 16.dp, vertical = 9.dp)
-        ) {
-            Text(
-                text = animal.french,
-                fontWeight = FontWeight.Bold,
-                color = FrenchBlue,
-                fontSize = 14.sp,
-                modifier = Modifier.width(180.dp)
-            )
-            Text(
-                text = animal.english,
-                style = MaterialTheme.typography.bodyMedium,
-                color = FrenchNavy
-            )
-        }
-    }
+    PhraseListScreen(
+        title = "Animals",
+        intro = "French animal nouns have grammatical gender. Each entry shows the article (le / la / l') which indicates the gender. Many animals have distinct masculine and feminine forms.",
+        sections = animalsSections,
+        onBack = onBack
+    )
 }

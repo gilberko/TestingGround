@@ -44,6 +44,8 @@ private val airportLines = listOf(
     AirportLine("Voyageur", "Merci beaucoup !", "Thank you very much!")
 )
 
+internal val airportFrench: List<String> get() = airportLines.map { it.fr }
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun AtTheAirportScreen(onBack: () -> Unit) {
@@ -76,6 +78,7 @@ fun AtTheAirportScreen(onBack: () -> Unit) {
             items(airportLines.size) { i ->
                 AirportCard(line = airportLines[i], showFrench = false)
             }
+            dialogueVocabulary(airportVocabulary)
             item { Spacer(modifier = Modifier.height(24.dp)) }
         }
     }

@@ -49,6 +49,8 @@ private val restaurantLines = listOf(
     RestaurantLine("Serveur", "Excellent choix. Je reviens dans un moment. Bon appétit !", "Excellent choice. I'll be back in a moment. Enjoy your meal!")
 )
 
+internal val restaurantFrench: List<String> get() = restaurantLines.map { it.fr }
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun AtTheRestaurantScreen(onBack: () -> Unit) {
@@ -81,6 +83,7 @@ fun AtTheRestaurantScreen(onBack: () -> Unit) {
             items(restaurantLines.size) { i ->
                 RestaurantCard(line = restaurantLines[i], showFrench = false)
             }
+            dialogueVocabulary(restaurantVocabulary)
             item { Spacer(modifier = Modifier.height(24.dp)) }
         }
     }

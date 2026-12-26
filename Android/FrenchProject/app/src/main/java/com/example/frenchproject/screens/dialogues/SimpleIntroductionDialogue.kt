@@ -48,6 +48,8 @@ private val introLines = listOf(
     IntroLine("Claire", "À vous aussi, Thomas ! Au revoir !", "You too, Thomas! Goodbye!")
 )
 
+internal val introFrench: List<String> get() = introLines.map { it.fr }
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SimpleIntroductionScreen(onBack: () -> Unit) {
@@ -80,6 +82,7 @@ fun SimpleIntroductionScreen(onBack: () -> Unit) {
             items(introLines.size) { i ->
                 IntroCard(line = introLines[i], showFrench = false)
             }
+            dialogueVocabulary(introVocabulary)
             item { Spacer(modifier = Modifier.height(24.dp)) }
         }
     }

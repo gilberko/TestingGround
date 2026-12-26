@@ -6,6 +6,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
@@ -37,7 +38,13 @@ internal data class PhraseEntry(
     val note: String = ""
 )
 
-internal data class PhraseSection(val title: String, val entries: List<PhraseEntry>, val intro: String = "")
+/** [intro] is shown above the entries and [outro] below them; a section may also have text only. */
+internal data class PhraseSection(
+    val title: String,
+    val entries: List<PhraseEntry>,
+    val intro: String = "",
+    val outro: String = ""
+)
 
 /** A plain, continuous list: the French and its meaning in bold, examples in normal weight. */
 @OptIn(ExperimentalMaterial3Api::class)
@@ -60,29 +67,42 @@ internal fun PhraseListScreen(title: String, intro: String, sections: List<Phras
             modifier = Modifier.fillMaxSize().padding(innerPadding).padding(horizontal = 16.dp),
             contentPadding = PaddingValues(top = 8.dp, bottom = 24.dp)
         ) {
-            item {
-                Text(intro, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(vertical = 8.dp))
-            }
-            sections.forEach { section ->
+            if (intro.isNotEmpty()) {
                 item {
-                    Column(Modifier.fillMaxWidth().padding(top = 16.dp)) {
-                        Text(section.title, fontSize = 19.sp, fontWeight = FontWeight.Bold, color = FrenchBlue)
-                        HorizontalDivider(thickness = 2.dp, color = FrenchBlue, modifier = Modifier.padding(top = 4.dp))
-                        if (section.intro.isNotEmpty()) {
-                            Text(
-                                section.intro,
-                                fontSize = 14.sp,
-                                lineHeight = 20.sp,
-                                color = FrenchNavy,
-                                modifier = Modifier.padding(top = 8.dp, bottom = 4.dp)
-                            )
-                        }
-                    }
+                    Text(intro, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(vertical = 8.dp))
                 }
-                items(section.entries) { PhraseRow(it) }
             }
+            phraseSections(sections)
         }
     }
+}
+
+/** The sections of a [PhraseListScreen], for use inside any list. */
+internal fun LazyListScope.phraseSections(sections: List<PhraseSection>) {
+    sections.forEach { section ->
+        item {
+            Column(Modifier.fillMaxWidth().padding(top = 16.dp)) {
+                Text(section.title, fontSize = 19.sp, fontWeight = FontWeight.Bold, color = FrenchBlue)
+                HorizontalDivider(thickness = 2.dp, color = FrenchBlue, modifier = Modifier.padding(top = 4.dp))
+                if (section.intro.isNotEmpty()) SectionText(section.intro)
+            }
+        }
+        items(section.entries) { PhraseRow(it) }
+        if (section.outro.isNotEmpty()) {
+            item { SectionText(section.outro) }
+        }
+    }
+}
+
+@Composable
+private fun SectionText(text: String) {
+    Text(
+        text,
+        fontSize = 14.sp,
+        lineHeight = 20.sp,
+        color = FrenchNavy,
+        modifier = Modifier.padding(top = 8.dp, bottom = 4.dp)
+    )
 }
 
 @Composable

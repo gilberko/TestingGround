@@ -47,6 +47,8 @@ private val coffeeLines = listOf(
     CoffeeLine("Barista", "Bien sûr, pas de souci ! Ce sera prêt dans deux minutes.", "Of course, no problem! It'll be ready in two minutes.")
 )
 
+internal val coffeeFrench: List<String> get() = coffeeLines.map { it.fr }
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun CoffeeScreen(onBack: () -> Unit) {
@@ -79,6 +81,7 @@ fun CoffeeScreen(onBack: () -> Unit) {
             items(coffeeLines.size) { i ->
                 CoffeeCard(line = coffeeLines[i], showFrench = false)
             }
+            dialogueVocabulary(coffeeVocabulary)
             item { Spacer(modifier = Modifier.height(24.dp)) }
         }
     }

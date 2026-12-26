@@ -53,6 +53,8 @@ private val schoolLines = listOf(
     SchoolLine("Chloé", "Oh oui, trop contente ! Léa dit que c'est trop bien comme musée. Allez, on mange ?", "Oh yes, so excited! Léa says it's such a great museum. Come on, can we eat?")
 )
 
+internal val schoolFrench: List<String> get() = schoolLines.map { it.fr }
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HowWasSchoolScreen(onBack: () -> Unit) {
@@ -85,6 +87,7 @@ fun HowWasSchoolScreen(onBack: () -> Unit) {
             items(schoolLines.size) { i ->
                 SchoolCard(line = schoolLines[i], showFrench = false)
             }
+            dialogueVocabulary(schoolVocabulary)
             item { Spacer(modifier = Modifier.height(24.dp)) }
         }
     }
