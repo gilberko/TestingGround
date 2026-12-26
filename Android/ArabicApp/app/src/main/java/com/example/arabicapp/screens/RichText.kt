@@ -258,3 +258,16 @@ internal fun boldEnglishHead(s: String, stopAtParen: Boolean = false): String {
     if (paren > 0) return "**${head.substring(0, paren)}**" + s.substring(paren)
     return "**$head**" + s.substring(idx)
 }
+
+// Like boldEnglishHead, but for every ";  "-separated word of an already bolded line
+// ("boyfriend — **…** — **…**;  girlfriend — **…** — **…**"). Only words directly followed by bold
+// Arabic count, so prose and "formal: …" / "also: …" labels stay regular; "(…)" notes do too.
+private val BOLD_ARABIC_START = Regex("^\\*\\*[\\u0600-\\u06FF]")
+
+internal fun boldEnglishHeads(s: String): String {
+    if (s.startsWith(" ")) return s
+    return s.split(";  ").joinToString(";  ") { seg ->
+        if (BOLD_ARABIC_START.containsMatchIn(seg.substringAfter(" — ", ""))) boldEnglishHead(seg, stopAtParen = true)
+        else seg
+    }
+}

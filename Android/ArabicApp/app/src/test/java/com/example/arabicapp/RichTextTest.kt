@@ -2,6 +2,7 @@ package com.example.arabicapp
 
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDecoration
+import com.example.arabicapp.screens.boldEnglishHeads
 import com.example.arabicapp.screens.boldExampleLine
 import com.example.arabicapp.screens.boldHeadwordLine
 import com.example.arabicapp.screens.boldInfoLine
@@ -103,4 +104,30 @@ class RichTextTest {
         "nothing — wala ishi: **ma akalt wala ishi** — **ما أكلت ولا إشي** — I ate nothing.  ·  **el-kull ija** — **الكل إجا** — Everyone came.",
         boldExampleLine("nothing — wala ishi: ma akalt wala ishi — ما أكلت ولا إشي — I ate nothing.  ·  el-kull ija — الكل إجا — Everyone came.")
     )
+
+    private fun commonWord(s: String) = boldEnglishHeads(boldInfoLine(s))
+
+    @Test fun commonWordBoldsEnglish() = assertEquals(
+        "**man** — **رجّال** — **rajjal**", commonWord("man — رجّال — rajjal")
+    )
+
+    @Test fun commonWordBoldsEveryEnglishWordInLine() = assertEquals(
+        "**widower** — **أرمل** — **armal**;  **widow** — **أرملة** — **armale**",
+        commonWord("widower — أرمل — armal;  widow — أرملة — armale")
+    )
+
+    @Test fun commonWordKeepsBracketNoteRegular() = assertEquals(
+        "**pepper** (spice) — **فلفل** — **filfil**", commonWord("pepper (spice) — فلفل — filfil")
+    )
+
+    @Test fun commonWordKeepsLabelRegular() = assertEquals(
+        "**husband** — **جوز** — **jooz**;  formal: **زوج** — **zooj**",
+        commonWord("husband — جوز — jooz;  formal: زوج — zooj")
+    )
+
+    @Test fun commonWordLeavesProseAndInfoEnglishRegular() {
+        val prose = "Lebanese spelling first (as in class) — that's called imaale"
+        assertEquals(prose, commonWord(prose))
+        assertEquals("    f · pl: **بنات** **banaat**", commonWord("    f · pl: بنات banaat"))
+    }
 }
