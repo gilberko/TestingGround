@@ -168,6 +168,30 @@ for l in rd("conj.txt"):
     if f[0] not in CONJ: CONJ[f[0]] = (f[1], f[0], None)
 PHR = sorted([k for k in CONJ if " " in k], key=lambda x: -len(x.split()))
 
+# ---------- adverbs ----------
+# adverbs.txt: phrase|meaning|type|dialects|mode|contexts
+# mode "=": explained only as an adverb; "+": its nouns and prepositions are still explained too.
+# The words are written without a leading w- (and). contexts: "in:a b;c d" = only inside these words, "not:a b;c d" = never inside them.
+ADVTYPE = {"time": "of time", "duration": "of time (how long)", "frequency": "of frequency (how often)", "place": "of place", "manner": "of manner (how)",
+           "degree": "of degree (how much)", "certainty": "of certainty (how sure)", "focus": "that points at one part of the sentence", "sentence": "about the whole sentence"}
+ADV = []
+for l in rd("adverbs.txt"):
+    f = (l.split("|") + [""])[:6]
+    if D in f[3]:
+        how, _, cx = f[5].partition(":")
+        if f[2] not in ADVTYPE or f[4] not in ("=", "+") or how not in ("", "in", "not"): raise SystemExit("bad adverb line: " + l)
+        ADV.append(dict(k=f[0].split(), gl=f[1], type=f[2], own=f[4] == "=", how=how, cx=[c.split() for c in cx.split(";") if c], n=0))
+ADV.sort(key=lambda a: -len(a["k"]))
+
+def find_adverb(L0, i):
+    """The longest adverb that starts at word i, or None. L0: the words without w- / fa-."""
+    def inside(c, k):
+        return any(c[j:j + len(k)] == k and i >= j and L0[i - j:i - j + len(c)] == c for j in range(len(c)))
+    for a in ADV:
+        if L0[i:i + len(a["k"])] == a["k"] and (not a["how"] or any(inside(c, a["k"]) for c in a["cx"]) == (a["how"] == "in")):
+            a["n"] += 1
+            return a
+
 ARTS = "l|t|T|d|D|s|S|sh|n|r|z|Z|j|kh"
 V = "i" if D == "P" else "e"
 RART = re.compile(r"^(%s)(%s)$" % (V, ARTS))
@@ -420,7 +444,8 @@ def explain(line, where):
     force = {k: v[-2:] for k, v in pg.items() if v[-3:-2] == "@"}
     pg = {k: v[:-3] if k in force else v for k, v in pg.items()}
     used = set(); pused = set()
-    vb, nn, pp, cc, other = [], [], [], [], []
+    vb, nn, av, pp, cc, other = [], [], [], [], [], []
+    L0 = [re.sub("^(w|fa)-", "", t) for t in L]; covered = -1    # last word of the adverb phrase being read
     you = set()
     n = len(L); skip = set(); S = []
     for t in L: S.append(split(t))
@@ -455,6 +480,15 @@ def explain(line, where):
                 if seq0 == k or norm == k: hit = (ph, k, seq); break
         if pre[:1] == ["w"]: put(cc, "**و** — **w-** — and / while. Attached to the next word; doesn't change.")
         if pre[:1] == ["fa"]: put(cc, "**فـ** — **fa-** — so / and so. Attached to the next word; doesn't change.")
+        adv = find_adverb(L0, i) if i > covered else None
+        if adv:
+            m = len(adv["k"])
+            ars = [re.sub("^[وف]", "", A[i]) if L0[i] != tok else A[i]] + A[i + 1:i + m]
+            put(av, "**%s** — **%s** — %s. %s %s." % (" ".join(ars), " ".join([L0[i]] + L[i + 1:i + m]), adv["gl"], "Adverb" if m == 1 and "-" not in L0[i] else "Used as an adverb", ADVTYPE[adv["type"]]))
+            covered = i + m - 1
+            if adv["own"]:
+                for x in range(i, i + m): used.update((L[x], S[x][1])); pused.update([L[x], L0[x], S[x][1]] + S[x][0])
+                i += m; continue
         if hit:
             ph, k, seq = hit
             put(cc, "**%s** — **%s** — %s." % (" ".join(A[i:i + len(k)]), " ".join(seq), CONJ[ph][0]))
@@ -497,7 +531,9 @@ def explain(line, where):
             else: prep(k, arw, w, p)
             if p and p[0] == "2": you.add(p)
             i += 1; continue
-        if stripped in ("il-yoom", "el-yoom"): put(other, stripped + " = today (literally \"the day\")"); i += 1; continue
+        if stripped in ("il-yoom", "el-yoom"):
+            if i > covered: put(other, stripped + " = " + ("the day" if L[i - 1] == "b-nafs" else "today (literally \"the day\")"))
+            i += 1; continue
         c = IDX.get(w)
         if not c:
             TODO[w + "  [" + arw + "]"] += 1
@@ -529,7 +565,7 @@ def explain(line, where):
             if a.get("o", "x")[0] == "2": you.add(a["o"])
         elif a["kind"] == "a": put(vb if a["v"] else nn, adj_item(a, arw, stripped, rest))
         elif a["pos"] == "v": put(vb, "**%s** — **%s** — %s." % (arw, w, a["gl"]))
-        elif a["pos"] != "name": put(other, "%s = %s" % (w, a["gl"]))
+        elif a["pos"] != "name" and i > covered: put(other, "%s = %s" % (w, a["gl"]))
         i += 1
     for k in pg:
         if k not in pused: raise Err("preposition gloss not used: " + k)
@@ -542,7 +578,7 @@ def explain(line, where):
         if t: notes.append(t)
     if other: notes.append("Other words: " + " · ".join(other) + ".")
     j = " ;; ".join
-    return [ar, az, en, j(vb), j(nn), j(pp), j(cc), j(notes)]
+    return [ar, az, en, j(vb), j(nn), j(av), j(pp), j(cc), j(notes)]
 
 def conj_end(cc, arw, w):
     g, k, p = CONJ[w]
@@ -564,6 +600,8 @@ if __name__ == "__main__":
     print(len(out), "ok", len(ERR), "errors", len(TODO), "unknown words")
     if "--todo" in sys.argv: print("   ".join(k for k, _ in sorted(TODO.items())))
     print("\n".join(ERR))
+    unused = [" ".join(a["k"]) for a in ADV if not a["n"]]
+    if unused: print("adverbs never found:", ", ".join(unused))
     if not ERR and not TODO:
         with open(os.path.join(HERE, "../../app/src/main/assets/random_sentences_%s.txt" % NAME), "w", encoding="utf-8", newline="\n") as fh:
             fh.write("\n".join("|".join(o) for o in out) + "\n")

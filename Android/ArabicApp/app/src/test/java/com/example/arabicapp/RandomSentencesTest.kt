@@ -3,8 +3,11 @@ package com.example.arabicapp
 import com.example.arabicapp.screens.RandomSentence
 import com.example.arabicapp.screens.SENTENCE_LEVELS
 import com.example.arabicapp.screens.SentenceDeck
+import com.example.arabicapp.screens.atLevels
+import com.example.arabicapp.screens.hasLevel
 import com.example.arabicapp.screens.parseRandomSentences
 import com.example.arabicapp.screens.richText
+import com.example.arabicapp.screens.toggleLevel
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertThrows
@@ -20,7 +23,7 @@ class RandomSentencesTest {
     private val lebanese by lazy { load("lebanese") }
     private val both by lazy { palestinian + lebanese }
 
-    private fun RandomSentence.items() = verbs + nouns + prepositions + conjunctions + notes
+    private fun RandomSentence.items() = verbs + nouns + adverbs + prepositions + conjunctions + notes
     private fun words(s: String) = Regex("[A-Za-z0-9]+").findAll(s).map { it.value }
 
     @Test fun eachDialectHas800SentencesInAllLevels() {
@@ -70,10 +73,46 @@ class RandomSentencesTest {
         for (s in palestinian) assertTrue(s.arabizi, words(s.arabizi).none { it in lebaneseOnly })
     }
 
+    private fun List<RandomSentence>.adverbsOf(arabizi: String) = single { it.arabizi == arabizi }.adverbs.map { it.text }
+
+    @Test fun adverbsAreExplained() {
+        for (list in listOf(palestinian, lebanese)) {
+            assertTrue(list.count { it.adverbs.isNotEmpty() } > 200)
+            for (level in SENTENCE_LEVELS) assertTrue(level, list.any { it.level == level && it.adverbs.isNotEmpty() })
+        }
+        for (s in both) for (a in s.adverbs) {
+            assertTrue(a.text, "dverb" in a.text)
+            val arabizi = a.text.split("**")[3]
+            assertTrue("$arabizi: ${s.arabizi}", arabizi in s.arabizi.replace(Regex("[?,.!:;\"]"), ""))
+            assertTrue(a.text, a.text.split("**")[1].all { it in '\u0600'..'\u06FF' || it == ' ' })
+        }
+    }
+
+    @Test fun sameWordIsAnAdverbOnlyWhereItActsAsOne() {
+        assertTrue(palestinian.adverbsOf("nimti mnii7?").single().contains("mnii7"))
+        assertTrue(palestinian.adverbsOf("ana mnii7, shukran").isEmpty())
+        assertTrue(palestinian.adverbsOf("jaarna saakin foo2").single().contains("foo2"))
+        assertTrue(palestinian.adverbsOf("il-ktaab juwwa ish-shanTa").isEmpty())
+        assertTrue(lebanese.adverbsOf("fetet 3al-ma7all ta es2al 3an es-se3er bass").single().contains("only"))
+        assertTrue(lebanese.adverbsOf("el-uuDa zghiire bass mrattabe").isEmpty())
+    }
+
+    @Test fun onlyChosenLevelsAreShown() {
+        assertTrue(palestinian.atLevels(0).isEmpty())
+        val levels = toggleLevel(toggleLevel(0, "A1"), "B2")
+        assertEquals(listOf("A1", "B2"), SENTENCE_LEVELS.filter { hasLevel(levels, it) })
+        for (list in listOf(palestinian, lebanese)) {
+            assertEquals(320, list.atLevels(levels).size)
+            assertEquals(setOf("A1", "B2"), list.atLevels(levels).map { it.level }.toSet())
+            assertEquals(list, list.atLevels(SENTENCE_LEVELS.fold(0, ::toggleLevel)))
+        }
+        assertEquals(0, toggleLevel(toggleLevel(0, "C1"), "C1"))
+    }
+
     @Test fun badLineIsReportedWithItsNumber() {
-        val good = "A1|ا|a|a|||||"
+        val good = "A1|ا|a|a||||||"
         assertEquals(1, parseRandomSentences(good).size)
-        for (bad in listOf("A1|ا|a|a", "A9|ا|a|a|||||", "A1|ا||a|||||")) {
+        for (bad in listOf("A1|ا|a|a", "A1|ا|a|a|||||", "A9|ا|a|a||||||", "A1|ا||a||||||")) {
             val e = assertThrows(IllegalArgumentException::class.java) { parseRandomSentences("$good\n$bad") }
             assertTrue(e.message!!, e.message!!.startsWith("Line 2:"))
         }

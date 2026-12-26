@@ -2,6 +2,7 @@ package com.example.arabicapp
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
+import androidx.activity.compose.LocalOnBackPressedDispatcherOwner
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.Arrangement
@@ -174,7 +175,9 @@ fun AppNavigation() {
             }
         }
         composable("random_sentences_palestinian") {
-            ScreenWithBackButton("Random Sentences (Palestinian)", onBack = { navController.popBackStack() }) {
+            // The arrow acts like the system Back: from a sentence it returns to the level selection.
+            val backDispatcher = LocalOnBackPressedDispatcherOwner.current?.onBackPressedDispatcher
+            ScreenWithBackButton("Random Sentences (Palestinian)", onBack = { backDispatcher?.onBackPressed() }) {
                 RandomSentencesScreen(
                     assetName = "random_sentences_palestinian.txt",
                     intro = "Palestinian Arabic, in random order. Try to understand the sentence before opening the explanation.",
@@ -183,7 +186,9 @@ fun AppNavigation() {
             }
         }
         composable("random_sentences_lebanese") {
-            ScreenWithBackButton("Random Sentences (Lebanese)", onBack = { navController.popBackStack() }) {
+            // The arrow acts like the system Back: from a sentence it returns to the level selection.
+            val backDispatcher = LocalOnBackPressedDispatcherOwner.current?.onBackPressedDispatcher
+            ScreenWithBackButton("Random Sentences (Lebanese)", onBack = { backDispatcher?.onBackPressed() }) {
                 RandomSentencesScreen(
                     assetName = "random_sentences_lebanese.txt",
                     intro = "Lebanese Arabic, in random order. The long **aa** is often said closer to **ee** in Lebanon: baab (door) sounds like beeb.",

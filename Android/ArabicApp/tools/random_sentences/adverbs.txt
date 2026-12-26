@@ -1,0 +1,221 @@
+bakkiir|early|time|PL|=
+bukra|tomorrow|time|PL|=|not:la2anno bukra taba3ak
+la-bukra|for tomorrow, until tomorrow: la- + bukra|time|PL|+
+il-yoom|today (literally "the day")|time|P|=|not:min il-yoom;jiil il-yoom;b-nafs il-yoom
+el-yoom|today (literally "the day")|time|L|=|not:men el-yoom;jiil el-yoom
+l-yoom|today (literally "the day")|time|L|=|in:ttafa2to l-yoom
+mbaari7|yesterday|time|P|=|not:min mbaari7
+mbeere7|yesterday|time|L|=|not:men mbeere7
+halla2|now, just now|time|P|=
+la-halla2|until now, so far: la- + halla2|time|P|=
+la-7add halla2|until now, so far|time|P|=
+hala2|now, just now|time|L|=
+la-hala2|until now, so far: la- + hala2|time|L|=
+ba3dein|later, then, afterwards|time|PL|=
+la-ba3dein|till later: la- + ba3dein|time|PL|+
+lissa|still; with ma or mish: not yet|time|P|=
+ba3ed|still, yet|time|L|=|in:ba3ed baddi bahhra
+ba3ed|still, another (still needed)|time|L|=|in:badda ba3ed 3asher
+ba3ed ma|not yet: ba3ed (still) + ma (not)|time|L|=|in:ba3ed ma rakkabo
+akhiiran|finally, at last|time|PL|=
+faj2a|suddenly|manner|PL|=
+zamaan|in the old days, long ago|time|P|=|in:y3iishu zamaan
+ili zamaan|for a long time: ili (to me) + zamaan (long time)|duration|P|+
+min zamaan|for a long time, since long ago|duration|P|+
+men zamaan|for a long time, since long ago|duration|L|+
+min 2abl|earlier, beforehand: min (from) + 2abl|time|P|=
+men 2abel|earlier, beforehand: men (from) + 2abel|time|L|=
+2abl|before, earlier|time|P|=|in:ma3ha 2abl;shaayifha 2abl
+2abel|before, earlier|time|L|=|in:ma3a 2abel;shaayfa 2abel;metel 2abel
+2abl shwayy|a moment ago: 2abl (before) + shwayy (a little)|time|P|=
+2abel shway|a moment ago: 2abel (before) + shway (a little)|time|L|=
+2abl yoomein|two days ago|time|P|+
+men yoomein|two days ago|time|L|+
+min santein|two years ago|time|P|+
+min saa3a|an hour ago|time|P|+|in:wiSlu min saa3a
+men saa3a|an hour ago|time|L|+
+men jem3a|a week ago|time|L|+
+min iS-Subu7|since the morning|duration|P|+
+men eS-Sobe7|since the morning|duration|L|+
+min il-leil|from the night before, overnight|time|P|+
+men el-leil|from the night before, overnight|time|L|+
+min il-awwal|from the start|time|P|+
+abkar|earlier|time|PL|=
+bil-leil|at night|time|P|+
+bel-leil|at night|time|L|+
+bin-nhaar|during the day|time|P|+
+ben-nhaar|during the day|time|L|+|not:marrtein ben-nhaar
+leil nhaar|day and night|time|L|+
+iS-Subu7|in the morning|time|P|+|in:raww7i iS-Subu7
+S-Sobe7|in the morning|time|L|+
+eS-Sobe7|in the morning|time|L|+|not:men eS-Sobe7
+laS-Sobe7|until morning|time|L|+
+has-sane|this year|time|P|+
+has-sene|this year|time|L|+
+is-sane il-maaDye|last year|time|P|+
+es-sene l-maaDye|last year|time|L|+
+is-sane illi faatat|last year (the year that passed)|time|P|+
+is-sane|this year|time|P|+|in:is-sane bidna
+iS-Seif ij-jaay|next summer|time|P|+
+eS-Seif ej-jaaye|next summer|time|L|+
+S-Seifiyye l-maaDye|last summer|time|L|+
+il-usbuu3 il-maaDi|last week|time|P|+
+ej-jem3a j-jaaye|next week|time|L|+
+hal-iyyaam|these days|time|L|+
+b-hadiik il-ayyaam|in those days|time|P|+
+bil-fatra il-akhiire|lately|time|P|+
+bel-fatra l-akhiire|lately|time|L|+
+aakhir il-usbuu3|at the weekend (the end of the week)|time|P|+
+b-nafs il-leile|the same night|time|P|+
+b-nafs el-leile|the same night|time|L|+
+b-nafs il-yoom|the same day|time|P|+
+b-nafs en-nhaar|the same day|time|L|+
+b-aakhir la7Za|at the last moment|time|P|+
+b-aakher la7Za|at the last moment|time|L|+
+wa2ta|then, at that time|time|PL|=|in:niTla3 wa2ta;nfell wa2ta
+men wa2ta|since then|time|L|+
+b-wa2ta|in time, at the right time|time|P|+
+bil-awwal|first, at first|time|P|+
+bel-awwal|first, at first|time|L|+
+bil-aakhir|in the end|time|P|+
+bel-aakher|in the end|time|L|+
+lal-aakhir|to the end|time|P|+
+lal-aakher|to the end|time|L|+
+bil-bidaaye|at the beginning|time|P|+
+daayman|always|frequency|P|=
+dayman|always|frequency|L|=
+a7yaanan|sometimes|frequency|P|=
+marraat|sometimes (literally "times")|frequency|L|=|in:marraat bej-jesem;marraat bel-kalaam
+kull yoom|every day|frequency|P|+|not:mish kull yoom
+mish kull yoom|not every day|frequency|P|+
+kell yoom|every day|frequency|L|+|not:mesh kell yoom
+mesh kell yoom|not every day|frequency|L|+
+kull Subu7|every morning|frequency|P|+
+kull leile|every night|frequency|P|+
+kell leile|every night|frequency|L|+
+kull masa|every evening|frequency|P|+
+kell masa|every evening|frequency|L|+
+kull usbuu3|every week|frequency|P|+
+kell marra|every time|frequency|L|+
+kull nuSS saa3a|every half hour|frequency|P|+
+kell neSS saa3a|every half hour|frequency|L|+
+marrtein bil-yoom|twice a day|frequency|P|+
+marrtein ben-nhaar|twice a day|frequency|L|+
+marrtein|twice|frequency|PL|+|in:id-dars marrtein;d-dares marrtein;yfakker marrtein
+tlat marraat|three times|frequency|PL|+
+sabe3 marraat|seven times|frequency|L|+
+marra taanye|again, another time|frequency|PL|+
+hal-marra|this time|time|PL|+
+wala marra|never, not once|frequency|L|+
+aktar min marra|more than once|frequency|P|+
+aktar men marra|more than once|frequency|L|+
+min jdiid|again, anew|frequency|P|+
+men awwal jdiid|all over again|frequency|L|+
+min awwal marra|from the first time, straight away|time|P|+
+kull in-nhaar|all day|duration|P|+
+kell en-nhaar|all day|duration|L|+
+Tuul in-nhaar|all day long|duration|P|+
+Tuul 3umro|all his life|duration|P|+
+Tuul 3omro|all his life|duration|L|+
+kell 3omri|all my life|duration|L|+
+kull iS-Seif|all summer|duration|P|+
+hoon|here|place|PL|=
+hunaak|there|place|P|=
+hunik|there|place|L|=
+barra|outside|place|PL|=|not:barra il-barraad;barra l-berraad
+juwwa|inside|place|P|=|not:juwwa ish-shanTa
+foo2|upstairs, above|place|PL|=|in:saakin foo2;saaken foo2;elle foo2
+min foo2|from above: min (from) + foo2|place|P|=
+ta7t|downstairs, below|place|P|=|in:illi ta7t
+ta7et|downstairs, below|place|L|=|in:saakne ta7et
+min ta7t|at the bottom, from below: min (from) + ta7t|place|P|=
+men ta7et|at the bottom, from below: men (from) + ta7et|place|L|=
+min wara|from behind, round the back: min (from) + wara|place|P|=
+men wara|from behind, round the back: men (from) + wara|place|L|=
+dughri|straight ahead|place|P|=
+deghre|straight ahead|place|L|=|in:Dallak deghre
+deghre|straight away|time|L|=|in:ma3o deghre
+deghre|directly|manner|L|=|in:l-mzaar3iin deghre;el-mzaar3iin deghre
+3al-yamiin|to the right|place|PL|+
+yamiin shmaal|right and left|place|P|+
+b-kull makaan|everywhere|place|P|+
+b-kell ma7all|everywhere|place|L|+
+b-ma7all taane|somewhere else|place|L|+
+mnii7|well: the adjective "good" used as an adverb, so it stays masculine|manner|PL|=|in:nimti mnii7;nemet mnii7;ba7ki mnii7;be7ke mnii7;fiiha mnii7;yi2raa mnii7
+3aadi|normally: the adjective "normal" used as an adverb, so it stays masculine|manner|P|=|in:bni7ki 3aadi
+3aade|normally: the adjective "normal" used as an adverb, so it stays masculine|manner|L|=|in:ne7ke 3aade
+makhSuuS|especially, on purpose|manner|PL|=
+jadd|seriously|manner|PL|=
+3anjadd|really, for real|manner|L|=
+asra3|faster: the comparative used as an adverb|manner|PL|=
+a7san|better: the comparative used as an adverb|manner|PL|=|in:btirsum a7san;yiTbukh a7san;yeTbokh a7san
+heik|like this, like that, so|manner|PL|=|in:ti7ki heik;te7ke heik;ySiir heik;il-waDi3 heik;Dalleit heik
+sawa|together|manner|PL|=
+ma3 ba3D|together, with each other|manner|P|+
+shwayy shwayy|slowly, little by little|manner|P|=
+shway shway|slowly, little by little|manner|L|=
+mashi|on foot|manner|P|=
+mashe|on foot|manner|L|=
+kaash|in cash|manner|L|=
+mubaasharatan|directly|manner|P|=
+3an gheib|by heart|manner|P|+
+gheib|by heart|manner|L|+|in:7afaZto gheib
+la-7aalha|by herself / by itself, alone|manner|P|+
+la-7aala|by herself / by itself, alone|manner|L|+
+la-7aalhum|by themselves, alone|manner|P|+
+la-7aalon|by themselves, alone|manner|L|+
+b-sur3a|quickly, fast: b- (with) + sur3a (speed)|manner|P|+
+b-ser3a|quickly, fast: b- (with) + ser3a (speed)|manner|L|+
+b-has-sur3a|this quickly: b- (with) + has-sur3a (this speed)|manner|P|+
+b-has-ser3a|this quickly: b- (with) + has-ser3a (this speed)|manner|L|+
+b-huduu2|calmly: b- (with) + huduu2 (calm)|manner|P|+
+b-rawaa2|calmly: b- (with) + rawaa2 (calm)|manner|L|+
+b-shuule|easily|manner|L|+
+bis-suhuule|easily, with the ease|manner|P|+
+bi-basaaTa wuDuu7|simply and clearly|manner|P|+
+b-basaaTa|simply|manner|L|+
+b-si2a|confidently: b- (with) + si2a (confidence)|manner|P|+
+b-has-si2a|this confidently|manner|P|+
+b-Saraa7a|honestly: b- (with) + Saraa7a (honesty)|manner|PL|+
+biS-Sudfe|by chance|manner|P|+
+beS-Sedfe|by chance|manner|L|+
+bit-tafSiil|in detail|manner|P|+
+bet-tafSiil|in detail|manner|L|+
+bil-7arf il-waa7ad|word for word|manner|P|+
+bel-7aref el-waa7ad|word for word|manner|L|+
+bil-msharma7i|plainly, bluntly|manner|P|+
+i7tiyaaT|as a precaution|manner|P|=
+3al-faaDi|for nothing, in vain|manner|P|+
+beZ-ZabeT|exactly|degree|L|+
+bet-tamaam|exactly, a full (hour)|degree|L|+
+ktiir|very, a lot|degree|PL|=
+b-ktiir|by far, much (with a comparative)|degree|PL|+
+shwayy|a little|degree|P|=
+shway|a little|degree|L|=
+aktar|more: the comparative used as an adverb|degree|P|=|in:mirtaa7iin aktar;anaam aktar;immik aktar;abuu aktar;ma3hum aktar
+aktar|more: the comparative used as an adverb|degree|L|=|in:mertaa7iin aktar;emshe aktar;emmik aktar;bayya aktar;3anna aktar;el-wa3ed aktar
+kfaaye|enough|degree|PL|=|in:baarid kfaaye;baared kfaaye
+tamaaman|completely|degree|P|=
+kulliyyan|entirely, completely|degree|P|=
+3ala il-a2all|at least|degree|P|+
+3al-2aliile|at least|degree|L|+
+bass|only, just (here not "but")|focus|P|=|in:bass ta3aali;mish bass
+bass|only, just (here not "but")|focus|L|=|in:bass ta3e;es-se3er bass;2eltellon bass
+kamaan|also, too; more, another|focus|PL|=
+yimkin|maybe|certainty|P|=
+bijuuz|maybe|certainty|P|=
+yemken|maybe|certainty|L|=
+barke|maybe, hopefully|certainty|L|=
+3ala il-aghlab|most likely, mostly|certainty|P|+
+aSlan|in the first place, anyway|sentence|PL|=
+bil-waa2i3|in reality|sentence|P|+
+la-hoon|to here: la- (to) + hoon|place|PL|+
+la-wara|backwards: la- (to) + wara (behind)|place|P|+
+min sane|for a year (and still going on)|duration|P|+|in:3arabi min sane
+men sene|for a year (and still going on)|duration|L|+|in:3arabe men sene
+min shhuur|for months (and still going on)|duration|P|+
+men sentein|two years ago|time|L|+
+2abl miit sane|a hundred years ago|time|P|+
+men miit sene|a hundred years ago|time|L|+
+men mbeere7|since yesterday|duration|L|+|in:ma2Tuu3a men mbeere7
+mitil awwal|like before|manner|P|+
