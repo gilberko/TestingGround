@@ -8,12 +8,21 @@ data class RandomSentence(
     val russian: String,
     val english: String,
     val verbs: List<String>,
+    val nouns: List<String>,
+    val adjectives: List<String>,
+    val adverbs: List<String>,
     val prepositions: List<String>,
     val conjunctions: List<String>,
     val note: String
 )
 
 data class RandomSentencesFile(val sentences: List<RandomSentence>)
+
+val SENTENCE_LEVELS = listOf("A1", "A2", "B1", "B2", "C1")
+
+/** The sentences whose level is one of [levels], in their original order. */
+fun List<RandomSentence>.withLevels(levels: Collection<String>): List<RandomSentence> =
+    filter { it.level in levels }
 
 /**
  * A position in an endless shuffled deck: every sentence is shown once before any repeats.

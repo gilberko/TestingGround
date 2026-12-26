@@ -32,7 +32,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import com.example.russianapp.R
 
-private const val APP_VERSION = "1.9"
+private const val APP_VERSION = "1.10"
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
