@@ -1,0 +1,1499 @@
+@p
+afin de|in order to
+après|after
+au|to the / at the / in the (à + le)
+au bord de|by, on the edge of
+au large des|off (the coast of)
+au lieu de|instead of
+au prix de|at the cost of
+au terme de|at the end of, after
+autour du|around the
+aux|to the / at the / with (à + les)
+avant|before
+avant de|before (+ infinitive)
+avec|with
+chez|at the home / place of
+comme|as, like
+compte tenu des|given, considering the
+contrairement à|unlike, contrary to
+contre|against
+d'|of, from (de before a vowel)
+dans|in, into
+de|of, from
+depuis|since, for
+derrière|behind
+des|of the / from the (de + les)
+devant|in front of
+du|of the / from the (de + le)
+en|in, to, by
+en cas de|in case of
+en face de|opposite
+en marge de|on the margins of
+en raison des|because of the
+en train de|in the process of
+entre|between
+face à|faced with
+faute d'|for lack of
+faute de|for lack of
+grâce au|thanks to the
+grâce à|thanks to
+jusqu'à|until, up to
+le long de|along
+loin d'|far from
+loin de|far from
+lors de|during, at the time of
+malgré|despite
+par|by, through
+par rapport à|in relation to
+pendant|during, for
+pour|for, in order to
+près de|near
+sans|without
+selon|according to
+sous|under
+sous couvert de|under the guise of
+sur|on, about
+vers|towards, around
+à|to, at, in
+à cause de|because of
+à cause du|because of the
+à côté de|next to
+à défaut de|for lack of, failing
+à force de|through sheer, by dint of
+à l'aune de|in the light of, measured by
+à l'instar de|like, following the example of
+à l'insu de|without the knowledge of
+à l'écart de|away from
+à la merci du|at the mercy of the
+voici|here is
+@c
+afin que|so that (+ subjunctive)
+alors|so, then
+alors que|whereas, while
+au cas où|in case (+ conditional)
+au point que|to the point that
+avant qu'|before (+ subjunctive)
+bien qu'|although (+ subjunctive)
+bien que|although (+ subjunctive)
+chaque fois que|every time
+comme si|as if
+dans la mesure où|insofar as
+de crainte qu'|for fear that (+ subjunctive)
+de peur que|for fear that (+ subjunctive)
+depuis qu'|since
+depuis que|since
+donc|so, therefore
+dès que|as soon as
+et|and
+mais|but
+même si|even if
+ni|neither, nor
+ou|or
+parce qu'|because
+parce que|because
+pendant que|while
+pour autant que|as far as (+ subjunctive)
+pour peu que|if only, provided that (+ subjunctive)
+pour que|so that (+ subjunctive)
+pourvu qu'|let's hope that, provided that (+ subjunctive)
+qu'|that
+quand|when
+quand bien même|even if (+ conditional)
+que|that
+quoi qu'|whatever (+ subjunctive)
+quoique|although
+s'|if
+sans que|without (+ subjunctive)
+si|if
+si tant est que|if indeed (+ subjunctive)
+sinon|otherwise, or else
+sous prétexte qu'|on the pretext that
+tandis que|while, whereas
+tant que|as long as
+une fois que|once
+à ce que|that (links the verb to a subjunctive)
+à condition que|on condition that (+ subjunctive)
+à mesure que|as (gradually)
+à moins que|unless (+ subjunctive)
+à supposer que|supposing that (+ subjunctive)
+@d
+assez|enough
+alors|so, then
+au point mort|at a standstill
+aujourd'hui|today
+autant|as much
+autrefois|in the past, formerly
+autrement|differently
+avant|before
+beaucoup|a lot
+bien|well
+ce matin|this morning
+ce soir|this evening, tonight
+combien|how much
+comment|how
+considérablement|considerably
+court|short (couper court à: to put an end to)
+d'accord|in agreement
+d'aujourd'hui|today's
+d'autre part|on the other hand
+d'une part|on the one hand
+davantage|more
+de bonne humeur|in a good mood
+de jour en jour|day by day
+de loin|from a distance; by far
+de mise|appropriate, called for
+de moins en moins|less and less
+de plus en plus|more and more
+debout|standing up
+dehors|outside
+demain|tomorrow
+deux fois par semaine|twice a week
+doucement|softly, gently
+dur|hard
+déjà|already
+en amont|upstream; beforehand
+en avance|early
+en compte|into account
+en panne|broken down
+en partie|partly
+en plus|in addition
+en retard|late
+encore|still, again, yet
+ensemble|together
+fort|loudly, strongly; very
+guère|hardly
+hier|yesterday
+ici|here
+immédiatement|immediately
+jamais|never, ever
+jusqu'alors|until then
+juste|right, just
+l'an dernier|last year
+le matin|in the morning
+le mois prochain|next month
+lentement|slowly
+lettre morte|unheeded, without effect
+long|a lot (en dire long: to say a lot)
+longtemps|for a long time
+maintenant|now
+mal|badly
+marre|fed up (en avoir marre)
+mieux|better
+moins|less
+nettement|markedly, clearly
+non seulement|not only
+ou non|or not
+où|where
+peu|little, not very
+plus|more; most (with le / la / les)
+plus tard|later
+plutôt|rather
+pour cent|per cent
+pourquoi|why
+prudemment|carefully
+quelque part|somewhere, anywhere
+rapidement|quickly
+seulement|only
+simplement|simply
+souvent|often
+surtout|especially, mainly
+tantôt|sometimes (tantôt ... tantôt: now ... now)
+tard|late
+tellement|so, so much
+toujours|always, still
+tous les deux jours|every other day
+tous les jours|every day
+tous les samedis|every Saturday
+tout de suite|immediately
+toute la journée|all day
+trop|too, too much
+très|very
+tôt|early
+tôt ou tard|sooner or later
+un jour|one day
+un peu|a little
+vite|quickly, fast
+vrai|true (dire vrai: to tell the truth)
+à droite|on / to the right
+à gauche|on / to the left
+à huis clos|behind closed doors
+à l'avance|in advance
+à l'étranger|abroad
+à la baisse|downwards
+à peine|barely, hardly
+à temps|in time
+à vue d'œil|visibly, before one's eyes
+s'il vous plaît|please (polite or plural)
+s'il te plaît|please (informal)
+au moins|at least
+@a
+accablant,accablante|damning, overwhelming
+accueillant,accueillante|welcoming
+achevé,achevée|finished, completed
+administratif,administrative|administrative
+adulte,adulte|adult
+agricole,agricole|agricultural
+aimable,aimable|kind, friendly
+aisé,aisée|easy
+alarmant,alarmante|alarming
+amer,amère|bitter
+amoureux,amoureuse|in love
+ancien,ancienne|former; old
+animé,animée|lively
+assis,assise|sitting, seated
+attentif,attentive|attentive
+autre,autre|other
+avouable,avouable|respectable, that can be admitted
+beau,belle|beautiful, nice
+blanc,blanche|white
+bleu,bleue|blue
+boiteux,boiteuse|shaky; lame
+bon,bonne|good
+breton,bretonne|Breton
+bruyant,bruyante|noisy
+calme,calme|calm, quiet
+chaud,chaude|hot, warm
+cher,chère|expensive; dear
+civil,civile|civil
+commercial,commerciale|commercial, trade
+confortable,confortable|comfortable
+connu,connue|known
+content,contente|happy, pleased
+corrigé,corrigée|corrected
+court,courte|short
+cousu,cousue|sewn
+coûteux,coûteuse|costly
+criminel,criminelle|criminal
+demi,demie|half
+dernier,dernière|last, latest
+difficile,difficile|difficult
+digne,digne|worthy
+discret,discrète|discreet
+drôle,drôle|funny
+dur,dure|hard
+délicieux,délicieuse|delicious
+dépensier,dépensière|spendthrift
+dépouillé,dépouillée|spare, bare
+désabusé,désabusée|disillusioned
+désolé,désolée|sorry
+déterminant,déterminante|decisive
+embarrassant,embarrassante|awkward, embarrassing
+entier,entière|whole
+espagnol,espagnole|Spanish
+facile,facile|easy
+fatigant,fatigante|tiring
+fatigué,fatiguée|tired
+faux,fausse|false, forged
+fermé,fermée|closed
+fier,fière|proud
+fort,forte|strong
+fortuit,fortuite|coincidental
+français,française|French
+froid,froide|cold
+gelé,gelée|frozen
+gentil,gentille|kind, nice
+grand,grande|big, tall
+gratuit,gratuite|free (no charge)
+grave,grave|serious
+général,générale|general
+idyllique,idyllique|idyllic
+impartial,impartiale|impartial
+important,importante|important
+inconnu,inconnue|unknown
+indifférent,indifférente|indifferent
+injuste,injuste|unfair
+insoupçonné,insoupçonnée|unsuspected
+intelligent,intelligente|intelligent
+interdit,interdite|forbidden
+intéressant,intéressante|interesting
+italien,italienne|Italian
+jaune,jaune|yellow
+jeune,jeune|young
+juste,juste|fair, right
+large,large|broad, wide
+latent,latente|latent
+lent,lente|slow
+libre,libre|free, available
+long,longue|long
+lourd,lourde|heavy
+lumineux,lumineuse|bright
+lyrique,lyrique|lyrical
+léger,légère|light
+magnifique,magnifique|magnificent
+majeur,majeure|major
+malade,malade|ill
+meilleur,meilleure|better; best
+moindre,moindre|slightest, lesser
+mondial,mondiale|worldwide
+mutuel,mutuelle|mutual
+mythologique,mythologique|mythological
+neuf,neuve|new (brand new)
+noir,noire|black
+nouveau,nouvelle|new
+nul,nulle|no, not any
+original,originale|original
+ouvert,ouverte|open
+paisible,paisible|peaceful
+participatif,participative|participatory
+passionnant,passionnante|fascinating
+payé,payée|paid
+perdu,perdue|lost
+petit,petite|small
+pire,pire|worse; worst
+plein,pleine|full
+populaire,populaire|popular
+possible,possible|possible
+premier,première|first
+privé,privée|private
+prié,priée|requested, asked
+probable,probable|likely
+prochain,prochaine|next
+professionnel,professionnelle|professional
+profond,profonde|deep
+prudent,prudente|careful
+préféré,préférée|favourite
+présent,présente|present
+public,publique|public
+qualifié,qualifiée|qualified
+raffiné,raffinée|refined
+rare,rare|rare
+recueilli,recueillie|collected
+rendu,rendue|done, delivered (justice)
+responsable,responsable|responsible
+reçu,reçue|received (idée reçue: received idea)
+riche,riche|rich
+risqué,risquée|risky
+romanesque,romanesque|of the novel, fictional
+rouge,rouge|red
+réel,réelle|real
+réticent,réticente|reluctant
+sale,sale|dirty
+salé,salée|salty
+seul,seule|alone
+simple,simple|simple
+social,sociale|social
+solidaire,solidaire|united, showing solidarity
+sombre,sombre|dark
+surchargé,surchargée|overcrowded, overloaded
+sympa,sympa|nice (informal)
+sympathique,sympathique|nice, likeable
+symptomatique,symptomatique|symptomatic
+séduisant,séduisante|attractive
+sûr,sûre|sure
+technologique,technologique|technological
+timide,timide|shy
+titanesque,titanesque|colossal
+traduit,traduite|translated
+tranquille,tranquille|quiet, peaceful
+triste,triste|sad
+ténu,ténue|thin, tenuous
+têtu,têtue|stubborn
+vaste,vaste|vast
+vert,verte|green
+vieux,vieille|old
+vif,vive|strong, lively
+vivant,vivante|living
+vrai,vraie|true
+âgé,âgée|old, elderly
+économe,économe|thrifty
+égal,égale|equal, all the same
+électoral,électorale|electoral
+épuisé,épuisée|exhausted; sold out
+étrange,étrange|strange
+@v
+aboutir|to succeed, lead to a result
+accepter|to accept
+accompagner|to accompany, go with
+accueillir|to welcome
+acheter|to buy
+admettre|to admit
+agir|to act
+aider|to help
+aimer|to like, love
+aller|to go
+annoncer|to announce
+annuler|to cancel
+apercevoir|to catch sight of
+appartenir|to belong
+appeler|to call
+apporter|to bring
+apprendre|to learn
+appuyer|to press
+arriver|to arrive, come
+arrêter|to stop
+attendre|to wait (for), await
+attirer|to attract
+attiser|to fuel, stir up
+augmenter|to increase
+avoir|to have
+avoir lieu|to take place
+baisser|to lower
+battre en brèche|to demolish, undermine (an idea)
+boire|to drink
+bouleverser|to transform, shake up
+briller|to shine
+camper|to camp; to stand firm
+capoter|to fall through, fail
+captiver|to captivate
+casser|to break
+cesser|to stop, cease
+changer|to change
+chanter|to sing
+chercher|to look for
+choisir|to choose
+chuter|to fall, drop
+citer|to cite, quote
+commencer|to start, begin
+comprendre|to understand
+conclure|to conclude
+condamner|to sentence, condemn
+conduire|to drive
+connaître|to know, be familiar with
+conseiller|to advise
+constater|to note, observe
+construire|to build
+consulter|to consult
+contacter|to contact
+contester|to contest, dispute
+continuer|to continue
+contraindre|to force
+convaincre|to convince
+couper|to cut
+courir|to run
+coûter|to cost
+craindre|to fear
+croire|to believe, think
+croiser|to come across, pass
+créer|to create
+cuisiner|to cook
+céder|to give in
+danser|to dance
+demander|to ask
+demeurer|to remain
+devenir|to become
+devoir|to have to, must
+diminuer|to decrease
+dire|to say, tell
+disparaître|to disappear
+distribuer|to hand out
+donner|to give
+dormir|to sleep
+doubler|to double
+douter|to doubt
+durer|to last
+décider|to decide
+déconseiller|to advise against
+décourager|to discourage
+découvrir|to discover
+défiler|to march
+démanteler|to dismantle
+démissionner|to resign
+démontrer|to prove, demonstrate
+déménager|to move house
+dénigrer|to disparage
+dénoncer|to denounce, speak out against
+dépasser|to exceed, go beyond
+dépeindre|to depict
+déplorer|to deplore, regret
+dérouter|to disconcert
+détester|to hate
+dîner|to have dinner
+embaucher|to hire
+enfler|to swell, grow
+enfreindre|to break (a rule)
+engager|to bind, commit
+entendre|to hear
+entreprendre|to undertake
+entrer en vigueur|to come into force
+envier|to envy
+envoyer|to send
+espérer|to hope
+essayer|to try
+exacerber|to exacerbate
+exceller|to excel
+exclure|to exclude, expel
+exiger|to demand
+expirer|to expire
+expliquer|to explain
+explorer|to explore
+exprimer|to express
+fabriquer|to make, manufacture
+faillir|to nearly do (+ infinitive)
+faire|to do, make
+faire construire|to have built
+falloir|to be necessary (impersonal)
+fermer|to close
+financer|to fund
+finir|to finish, end
+fonctionner|to work, function
+former|to form
+fourmiller|to teem, swarm
+fumer|to smoke
+fêter|to celebrate
+gagner|to win
+garantir|to guarantee
+garer|to park
+grandir|to grow (up)
+gravir|to climb
+guérir|to cure, heal
+habiter|to live (somewhere)
+hériter|to inherit
+hésiter|to hesitate
+identifier|to identify
+importer|to matter, be important
+incomber|to be the duty (of)
+informer|to inform
+inquiéter|to worry
+joindre|to join (joindre les deux bouts: to make ends meet)
+jouer|to play
+laisser|to leave, let
+lasser|to weary, bore
+laver|to wash
+licencier|to dismiss, lay off
+lire|to read
+lutter|to fight
+manger|to eat
+manier|to handle, wield
+marcher|to walk
+marquer|to mark
+masquer|to hide, mask
+menacer|to threaten
+mener|to lead
+mentir|to lie
+mettre|to put
+mettre au jour|to bring to light
+mettre en évidence|to highlight, demonstrate
+monter|to go up, climb
+mâcher|to chew
+mériter|to deserve
+nager|to swim
+naître|to be born
+neiger|to snow
+nettoyer|to clean
+nier|to deny
+nuancer|to qualify, add nuance to
+nécessiter|to require
+négliger|to neglect
+obtenir|to obtain
+occulter|to hide, obscure
+offrir|to give (as a present), offer
+opter|to opt
+oser|to dare
+oublier|to forget
+ouvrir|to open
+paralyser|to paralyse
+paraître|to seem, appear
+pardonner|to forgive
+parier|to bet
+parler|to speak, talk
+partager|to share
+participer|to take part
+partir|to leave
+passer sous silence|to leave unmentioned
+payer|to pay
+peindre|to paint
+peiner|to struggle
+penser|to think
+percevoir|to perceive
+perdre|to lose
+permettre|to allow, make possible
+plaire|to please
+pleurer|to cry
+pleuvoir|to rain
+porter|to carry
+postuler|to apply (for a job)
+pouvoir|to be able to, can
+pratiquer|to practise
+prendre|to take
+progresser|to make progress
+promettre|to promise
+proposer|to suggest, offer
+préférer|to prefer
+préparer|to prepare
+présager|to foreshadow, predict
+préserver|to preserve
+prévenir|to warn, let know
+prévoir|to plan
+prêter|to lend
+punir|to punish
+quitter|to leave (a place or person)
+raconter|to tell (a story)
+rater|to miss, fail
+rebattre|to reshuffle (cards)
+recevoir|to receive
+rechercher|to search for
+reconnaître|to recognise; to acknowledge
+refuser|to refuse
+regarder|to watch, look at
+regretter|to regret
+relayer|to pass on, relay
+rembourser|to refund
+remettre en question|to call into question
+remplir|to fill in
+rencontrer|to meet
+rendre|to give back
+renoncer|to give up
+rentrer|to go home, come back
+repartir|to leave again
+repenser|to rethink
+reprendre|to resume, take up again
+reprocher|to reproach, blame
+respecter|to respect
+ressembler|to look like, resemble
+rester|to stay, remain
+retarder|to delay
+revoir|to see again; to revise
+risquer|to risk; may well
+réagir|to react
+réclamer|to demand
+réduire|to reduce
+réfléchir|to think, reflect
+réparer|to repair
+répondre|to answer
+répéter|to repeat
+réserver|to book
+réussir|to succeed, pass
+révéler|to reveal
+rêver|to dream
+s'acheter|to buy oneself
+s'aggraver|to get worse
+s'agir|to be about, be a matter of
+s'amuser|to have fun
+s'améliorer|to improve
+s'apaiser|to calm down, die down
+s'apercevoir|to notice, realise
+s'appauvrir|to grow poorer, decline
+s'appeler|to be called
+s'arrêter|to stop
+s'asseoir|to sit down
+s'attarder|to linger, dwell (on)
+s'atteler|to get down to (a task)
+s'attendre|to expect
+s'attirer|to bring upon oneself
+s'avérer|to turn out, prove
+s'efforcer|to strive, try hard
+s'en remettre|to leave it to, rely on
+s'engager|to commit oneself
+s'enliser|to get bogged down
+s'enrichir|to grow rich
+s'entendre|to get on (with someone)
+s'estomper|to fade, blur
+s'excuser|to apologise
+s'expliquer|to be explained
+s'exprimer|to express oneself
+s'habituer|to get used (to)
+s'inquiéter|to worry
+s'inscrire|to sign up
+s'inscrire en faux|to deny firmly
+s'insinuer|to creep in
+s'inspirer|to draw inspiration
+s'intéresser|to be interested (in)
+s'occuper|to take care (of)
+s'opposer|to oppose
+s'échapper|to escape
+s'émouvoir|to be moved
+s'étendre|to spread, expand
+satisfaire|to satisfy
+sauver|to save
+savoir|to know (a fact), know how to
+se bercer|to rock oneself; to delude oneself (with)
+se blesser|to hurt oneself
+se brosser|to brush (one's teeth, hair)
+se casser|to break (a part of one's body)
+se connaître|to know each other
+se construire|to be built
+se contredire|to contradict each other
+se coucher|to go to bed
+se creuser|to widen, deepen
+se demander|to wonder
+se disputer|to argue
+se décréter|to be decreed
+se départir|to abandon, lose
+se dépêcher|to hurry
+se faire|to become, make oneself
+se faire couper|to have (one's hair) cut
+se laisser|to let oneself
+se lancer|to launch (into)
+se laver|to wash (oneself)
+se lever|to get up
+se marier|to get married
+se mettre d'accord|to agree, reach an agreement
+se montrer|to prove, show oneself to be
+se passer|to happen, go
+se perdre|to get lost
+se plaindre|to complain
+se poser|to arise (question)
+se pouvoir|to be possible (il se peut que)
+se rappeler|to remember
+se relever|to recover, get up again
+se remettre|to recover
+se rencontrer|to meet (each other)
+se rendre compte|to realise
+se renvoyer|to throw back to each other
+se reposer|to rest
+se retrancher|to take refuge, hide (behind)
+se retrouver|to meet up
+se réconcilier|to make up
+se réjouir|to be delighted, welcome
+se répandre|to spread
+se sentir|to feel
+se souvenir|to remember
+se taire|to keep quiet
+se tromper|to be wrong, make a mistake
+se voir|to see each other; to find oneself
+sembler|to seem
+sentir|to feel, smell
+servir|to serve
+signer|to sign
+sonner|to ring
+sortir|to go out
+souder|to unite, weld
+souhaiter|to wish
+sous-estimer|to underestimate
+subir|to suffer, undergo
+suffire|to be enough
+suivre|to follow
+surmonter|to overcome
+susciter|to provoke, arouse
+tarder|to be slow (to do)
+tenir|to hold, keep
+terminer|to finish
+tirer|to pull, draw
+tomber|to fall
+toucher|to touch
+tourner|to turn
+traiter|to process, treat
+travailler|to work
+traverser|to cross
+trier|to sort
+trouver|to find
+téléphoner|to phone
+témoigner|to bear witness, testify
+valoir|to be worth
+vendre|to sell
+venir|to come
+vider|to empty
+vieillir|to grow old, age
+viser|to aim
+visiter|to visit (a place)
+vivre|to live
+voir|to see
+voter|to vote
+vouloir|to want
+voyager|to travel
+vérifier|to check
+y avoir|there to be (il y a: there is / there are)
+échouer|to fail
+économiser|to save (money)
+écouter|to listen (to)
+écrire|to write
+élever|to raise, bring up
+élire|to elect
+éluder|to dodge, evade
+éteindre|to turn off, put out
+étudier|to study
+éviter|to avoid
+évoluer|to change, evolve
+être|to be
+@n
+accent|m|accent, emphasis
+accident|m|accident
+accord|m|agreement
+accusation|f|accusation
+accès|m|access
+achat|m|purchase
+acte|m|act
+addition|f|bill (in a restaurant)
+administration|f|administration
+adresse|f|address
+adversité|f|adversity
+affaire|f|case, affair
+agriculteur|m|farmer
+aide|f|help
+air|m|air
+aisance|f|ease
+Allemagne|f|Germany
+aller-retour|m|return trip (billet aller-retour: return ticket)
+allusion|f|allusion
+ambition|f|ambition
+amende|f|fine
+ami|m|friend (male)
+amie|f|friend (female)
+anglais|m|English (language)
+animal|m|animal
+anniversaire|m|birthday
+année|f|year
+an|m|year
+août|m|August
+appartement|m|flat, apartment
+applaudissement|m|applause
+araignée|f|spider
+arbre|m|tree
+archive|f|archive
+argent|m|money
+argument|m|argument
+argumentation|f|argument, reasoning
+art|m|art
+artiste|mf|artist
+association|f|association
+associé|m|partner, associate
+attention|f|attention (faire attention: to be careful)
+audace|f|boldness
+auditoire|m|audience
+austérité|f|austerity
+auteur|m|author
+automne|m|autumn
+autorité|f|authority
+autoroute|f|motorway
+avancée|f|advance
+aveu|m|admission, confession
+avion|m|plane
+avis|m|opinion
+avocat|m|lawyer
+aéroport|m|airport
+bagage|m|luggage
+bail|m|lease
+balle|f|ball
+banque|f|bank
+bateau|m|boat
+Belgique|f|Belgium
+besoin|m|need
+bibliothèque|f|library
+billet|m|ticket
+biodiversité|f|biodiversity
+biscuit|m|biscuit
+bleu|m|blue (the colour)
+bois|m|wood
+bombe|f|bomb
+botte|f|boot
+boulangerie|f|bakery
+bouquet|m|bunch (of flowers)
+bourgeoisie|f|bourgeoisie
+bouton|m|button
+bout|m|end
+brouillard|m|fog
+bruit|m|noise
+bureau|m|desk; office
+bus|m|bus
+bébé|m|baby
+bénéfice|m|profit
+bénévole|mf|volunteer
+bêtise|f|mischief, silly thing
+cabane|f|hut
+cadeau|m|present, gift
+cadre|m|manager, executive; framework
+café|m|coffee; café
+calme|m|calm
+campagne|f|countryside
+camp|m|side, camp
+Canada|m|Canada
+canapé|m|sofa
+candidat|m|candidate
+candidature|f|application
+capitale|f|capital
+carrière|f|career
+carte|f|card
+cesse|f|rest, pause (only in set phrases)
+chaise|f|chair
+chaleur|f|heat
+chambre|f|bedroom, room
+chance|f|luck; chance
+chanson|f|song
+chantier|m|building site, construction work
+chat|m|cat
+chauffage|m|heating
+chaussure|f|shoe
+chemin|m|way, path
+chemise|f|shirt
+chercheur|m|researcher
+cheveu|m|hair (one strand; usually plural)
+chien|m|dog
+chocolat|m|chocolate
+choix|m|choice
+chose|f|thing
+château|m|castle
+chômage|m|unemployment
+ciel|m|sky
+cinéma|m|cinema
+circonstance|f|circumstance
+citoyen|m|citizen
+civilisation|f|civilisation
+classe|f|class; classroom
+client|m|customer
+climat|m|climate
+club|m|club
+clé|f|key
+coffre|m|boot (of a car)
+collègue|mf|colleague
+colère|f|anger
+commande|f|order
+complaisance|f|indulgence
+complexité|f|complexity
+compromis|m|compromise
+concert|m|concert
+confiance|f|trust
+conflit|m|conflict
+conférencier|m|speaker, lecturer
+connaissance|f|acquaintance; knowledge
+consensus|m|consensus
+consommateur|m|consumer
+consommation|f|consumption
+constat|m|finding, observation
+construction|f|construction
+conséquence|f|consequence
+contemplation|f|contemplation
+contemporain|m|contemporary
+contexte|m|context
+contrat|m|contract
+contre-pied|m|opposite view
+contretemps|m|setback
+corruption|f|corruption
+coupable|mf|culprit
+couple|m|couple
+cours|m|class, lesson
+course|f|race
+cousin|m|cousin (male)
+coutume|f|custom
+crise|f|crisis
+critique|f|criticism
+cuisine|f|kitchen
+célébrité|f|fame
+côte|f|coast
+danse|f|dance
+date|f|date
+demande|f|request, application
+demi-heure|f|half an hour
+dentiste|mf|dentist
+dent|f|tooth
+dessert|m|dessert
+devoir|m|homework (usually plural)
+dialogue|m|dialogue
+diatribe|f|diatribe
+dimanche|m|Sunday
+directeur|m|director
+direction|f|management
+discours|m|speech, words
+divergence|f|difference (of opinion)
+document|m|document
+donnée|f|piece of data
+dos|m|back
+dossier|m|file, application
+doute|m|doubt
+droit|m|right
+débat|m|debate
+déchet|m|waste, rubbish
+décision|f|decision
+découverte|f|discovery
+délai|m|deadline; delay
+démocratie|f|democracy
+dénouement|m|outcome
+désastre|m|disaster
+désaveu|m|rebuff, repudiation
+détail|m|detail
+détracteur|m|critic, detractor
+dîner|m|dinner
+eau|f|water
+effet|m|effect
+effort|m|effort
+embarras|m|embarrassment
+embouteillage|m|traffic jam
+emploi|m|job
+encre|f|ink
+enfance|f|childhood
+enfant|mf|child
+enjeu|m|issue, what is at stake
+enquête|f|investigation
+enseignant|m|teacher
+entreprise|f|company
+entrée|f|entry
+envie|f|desire
+erreur|f|mistake
+escalier|m|stairs
+escargot|m|snail
+escroquerie|f|scam
+espagnol|m|Spanish (language)
+esprit|m|mind
+espèce|f|species
+espèces|fp|cash
+essor|m|rise, rapid growth
+euro|m|euro
+examen|m|exam
+excès|m|excess
+exposition|f|exhibition
+expérience|f|experience
+facteur|m|postman
+facture|f|bill, invoice
+faiblesse|f|weakness
+faim|f|hunger
+fait|m|fact
+fait divers|m|short news story
+famille|f|family
+femme|f|woman; wife
+fenêtre|f|window
+fermeté|f|firmness
+feu|m|fire
+feuille|f|leaf
+fil|m|thread
+fille|f|girl; daughter
+film|m|film
+fils|m|son
+fin|f|end
+financement|m|funding
+finesse|f|subtlety
+fleur|f|flower
+fois|f|time (occasion)
+football|m|football
+force|f|strength; necessity (force est de)
+formulaire|m|form
+fortune|f|fortune
+forêt|f|forest
+foudres|fp|wrath
+foule|f|crowd
+four|m|oven
+frais|mp|costs, fees
+français|m|French (language)
+Française|f|French woman
+frigo|m|fridge
+froid|m|cold (avoir froid: to be cold)
+fromage|m|cheese
+frontière|f|border, boundary
+fruit|m|fruit
+frère|m|brother
+fête|f|party
+gain de cause|m|favourable ruling (avoir gain de cause: to win one's case)
+gare|f|station
+garçon|m|boy
+gens|mp|people
+glace|f|ice cream; ice
+gouvernement|m|government
+grand-mère|f|grandmother
+grand-père|m|grandfather
+grands-parents|mp|grandparents
+gratitude|f|gratitude
+grotte|f|cave
+Grèce|f|Greece
+grève|f|strike
+gré|m|gratitude (savoir gré)
+guerre|f|war
+guide|mf|guide
+guitare|f|guitar
+gâchis|m|waste, mess
+gâteau|m|cake
+habitant|m|resident, inhabitant
+habitude|f|habit
+hausse|f|rise, increase
+herbe|f|grass
+heure|f|hour, o'clock
+histoire|f|story; history
+hiver|m|winter
+hiérarchie|f|hierarchy, superiors
+horaire|m|timetable
+hypothèse|f|hypothesis
+hâte|f|haste, eagerness
+hôpital|m|hospital
+hôtel|m|hotel
+idée|f|idea
+illusion|f|illusion
+immobilier|m|property, real estate
+impression|f|impression
+impôt|m|tax
+incendie|m|fire
+incident|m|incident
+inconscience|f|recklessness
+indifférence|f|indifference
+infirmière|f|nurse (female)
+influence|f|influence
+information|f|information
+inondation|f|flood
+intempéries|fp|bad weather
+intention|f|intention
+intrigue|f|plot
+inégalité|f|inequality
+ironie|f|irony
+Italie|f|Italy
+Italien|m|Italian man
+jambe|f|leg
+jambon|m|ham
+janvier|m|January
+Japon|m|Japan
+japonais|m|Japanese (language)
+jardin|m|garden
+jeudi|m|Thursday
+jeune|mf|young person
+jour|m|day
+journal|m|newspaper
+juge|mf|judge
+jugement|m|judgement
+juin|m|June
+jupe|f|skirt
+justice|f|justice
+lac|m|lake
+lait|m|milk
+langue|f|language; tongue
+lecteur|m|reader
+lenteur|f|slowness
+lettre|f|letter
+lien|m|link
+ligne|f|line (en ligne: online)
+limite|f|limit
+lit|m|bed
+livre|m|book
+logement|m|housing, accommodation
+logiciel|m|software
+loi|f|law
+loyer|m|rent
+lumière|f|light
+lundi|m|Monday
+lunettes|fp|glasses
+lycée|m|secondary school
+légume|m|vegetable
+machine|f|machine
+magasin|m|shop
+mai|m|May
+main|f|hand
+maire|mf|mayor
+maison|f|house, home
+mal|m|pain, ache (avoir mal: to hurt)
+malaise|m|unease
+malentendu|m|misunderstanding
+manifestant|m|demonstrator
+manifestation|f|demonstration
+manque|m|lack
+manquement|m|failing, breach
+manteau|m|coat
+marché|m|market
+mari|m|husband
+Maroc|m|Morocco
+mars|m|March
+match|m|match
+matin|m|morning
+maîtresse|f|primary school teacher (female)
+mentalité|f|mentality, attitude
+mer|f|sea
+message|m|message
+mesure|f|measure
+meuble|m|piece of furniture
+midi|m|noon
+millier|m|thousand (about)
+million|m|million
+mine|f|look, appearance
+ministre|mf|minister
+minuit|m|midnight
+minute|f|minute
+modernisation|f|modernisation
+mois|m|month
+moitié|f|half
+monde|m|world; people
+mondialisation|f|globalisation
+montagne|f|mountain
+morceau|m|piece
+motivation|f|motivation
+moto|f|motorbike
+mot|m|word
+moyens|mp|funds, means
+Moyen Âge|m|Middle Ages
+mur|m|wall
+musique|f|music
+musée|m|museum
+mythe|m|myth
+mère|f|mother
+médecin|m|doctor
+médecine|f|medicine (the field)
+média|m|media
+médicament|m|medicine (a drug)
+mémoire|f|memory
+ménage|m|household
+métier|m|profession, job
+métro|m|metro
+météo|f|weather forecast
+navire|m|ship
+neige|f|snow
+niveau|m|level
+nom|m|name
+nombre|m|number
+nomination|f|appointment
+nouvelle|f|piece of news
+Noël|m|Christmas
+nuit|f|night
+numérique|m|digital technology
+numéro|m|number
+négociateur|m|negotiator
+négociation|f|negotiation
+ode|f|ode
+offre|f|offer
+oiseau|m|bird
+oncle|m|uncle
+opinion|f|opinion
+optimisme|m|optimism
+orage|m|thunderstorm
+orateur|m|speaker
+ordinateur|m|computer
+organisme|m|organism
+origine|f|origin
+pain|m|bread
+pair|m|peer
+pandémie|f|pandemic
+parapluie|m|umbrella
+parent|m|parent
+parole|f|word, promise
+partage|m|sharing, division
+parti|m|advantage (tirer parti de); party
+partie|f|game; part
+passeport|m|passport
+patience|f|patience
+patrimoine|m|heritage
+patron|m|boss
+pauvreté|f|poverty
+pays|m|country
+peine|f|trouble, bother
+permis|m|licence, permit
+personnel|m|staff
+personne|f|person
+perspective|f|prospect
+peur|f|fear
+pharmacie|f|pharmacy
+photo|f|photo
+phénomène|m|phenomenon
+piano|m|piano
+pied|m|foot
+pilote|mf|pilot
+pique-nique|m|picnic
+pis-aller|m|stopgap
+piscine|f|swimming pool
+pièce|f|room; play; coin
+place|f|place; seat; square
+plage|f|beach
+plat|m|dish
+pluie|f|rain
+poignet|m|wrist
+point d'honneur|m|point of honour
+police|f|police
+polémique|f|controversy
+pomme|f|apple
+pompier|m|firefighter
+pont|m|bridge
+population|f|population
+portail|m|gate
+porte|f|door
+portefeuille|m|wallet
+portrait|m|portrait
+Portugal|m|Portugal
+position|f|position
+poste|f|post office
+poudre|f|powder, gunpowder
+poulet|m|chicken
+pourparlers|mp|talks, negotiations
+pouvoir|m|power
+poète|m|poet
+presse|f|press
+preuve|f|proof, evidence
+printemps|m|spring
+prix|m|price
+problème|m|problem
+procès|m|trial
+procédure|f|proceedings
+produit|m|product
+prof|mf|teacher (informal)
+professeur|m|teacher
+projet|m|project, plan
+promenade|f|walk
+promesse|f|promise
+propos|m|remark, comment
+prudence|f|caution
+précédent|m|precedent
+prédécesseur|m|predecessor
+préjugé|m|prejudice
+public|m|audience, public
+publicité|f|advertising
+pull|m|sweater
+père|m|father
+période|f|period
+qualité|f|quality
+quantité|f|quantity
+quartier|m|neighbourhood
+querelle|f|quarrel
+question|f|question
+quotidien|m|daily life
+radio|f|radio
+raison|f|reason (avoir raison: to be right)
+rapport|m|report
+recette|f|recipe
+recrudescence|f|fresh upsurge
+recul|m|distance, perspective
+regard|m|look, gaze
+relation|f|relationship
+remarque|f|comment, remark
+rendez-vous|m|appointment
+repas|m|meal
+responsabilité|f|responsibility
+ressemblance|f|resemblance
+restaurant|m|restaurant
+retard|m|delay, lateness
+rigueur|f|rigour
+risque|m|risk
+rival|m|rival
+rivière|f|river
+robe|f|dress
+roman|m|novel
+romancier|m|novelist
+rose|f|rose
+route|f|road
+rue|f|street
+rumeur|f|rumour
+rythme|m|rate, rhythm
+règlement|m|rules, regulations
+règle|f|rule
+réaction|f|reaction
+réalisateur|m|film director
+réalité|f|reality
+réception|f|reception
+récolte|f|harvest
+réforme|f|reform
+régime|m|regime; diet
+région|f|region
+réponse|f|answer
+réseau|m|network
+résultat|m|result
+réunion|f|meeting
+sac|m|bag
+sacrifice|m|sacrifice
+salade|f|salad
+salle|f|room, hall
+samedi|m|Saturday
+sanction|f|sanction
+sandwich|m|sandwich
+scrutin|m|vote, ballot
+secret|m|secret; secrecy
+semaine|f|week
+semblant|m|pretence (faire semblant)
+serveur|m|waiter
+service|m|service; department
+silence|m|silence
+sirène|f|siren
+situation|f|situation
+ski|m|ski, skiing
+société|f|society
+soif|f|thirst
+soir|m|evening
+soleil|m|sun
+solution|f|solution
+sommeil|m|sleep
+sort|m|fate
+soupe|f|soup
+source|f|source
+sourd|m|deaf person
+soutien|m|support
+spectacle|m|show
+sport|m|sport
+stage|m|internship
+station|f|station (metro, bus)
+stratégie|f|strategy
+style|m|style
+stylo|m|pen
+substance|f|substance
+succès|m|success
+sucre|m|sugar
+sud|m|south
+supermarché|m|supermarket
+sécheresse|f|drought
+séquelle|f|after-effect
+sœur|f|sister
+table|f|table
+tableau|m|painting, picture
+tante|f|aunt
+temps|m|time; weather
+tempête|f|storm
+tendance|f|tendency
+tennis|m|tennis
+tension|f|tension
+terre|f|land, earth
+texte|m|text
+thé|m|tea
+théorie|f|theory
+tissu|m|fabric
+toilettes|fp|toilet(s)
+toit|m|roof
+ton|m|tone
+tort|m|wrong, fault (avoir tort: to be wrong)
+touriste|mf|tourist
+trace|f|trace, mark
+tractation|f|negotiation, bargaining
+tradition|f|tradition
+train|m|train
+traité|m|treaty
+tramway|m|tram
+transport|m|transport
+travail|m|work
+travaux|mp|works, building work
+travers|m|failing, fault
+traînée|f|trail
+tribunal|m|court
+tâche|f|task
+téléphone|m|telephone
+télétravail|m|remote working
+télévision|f|television
+témoignage|m|testimony
+témoin|m|witness
+tête|f|head
+université|f|university
+usine|f|factory
+vacances|fp|holiday(s)
+vaccin|m|vaccine
+vaisselle|f|dishes, washing-up
+valise|f|suitcase
+vandalisme|m|vandalism
+vanille|f|vanilla
+vendredi|m|Friday
+vent|m|wind
+vente|f|sale
+verdict|m|verdict
+verre|m|glass
+veste|f|jacket
+vestige|m|remains, vestige
+viande|f|meat
+victime|f|victim
+vie|f|life
+vieillissement|m|ageing
+village|m|village
+ville|f|town, city
+vin|m|wine
+visiteur|m|visitor
+voie|f|way, path
+voisin|m|neighbour (male)
+voiture|f|car
+vol|m|flight; theft
+vote|m|vote
+voyage|m|journey, trip
+voyageur|m|traveller, passenger
+vue|f|view
+vélo|m|bicycle
+vérité|f|truth
+vêtement|m|item of clothing
+week-end|m|weekend
+âge|m|age
+écharpe|f|scarf
+échec|m|failure
+échelon|m|rung, grade
+écho|m|echo
+école|f|school
+égalité|f|equality
+église|f|church
+élection|f|election
+élu|m|elected representative
+élève|mf|pupil
+élégance|f|elegance
+émission|f|emission; programme
+époque|f|era, time
+épreuve|f|ordeal, test
+étage|m|floor, storey
+étagère|f|shelf
+État|m|state (government)
+étranger|m|foreign countries; foreigner
+études|fp|studies
+étudiant|m|student (male)
+été|m|summer
+éviction|f|removal, ousting
+événement|m|event
+œil|m|eye (plural: yeux)
+œuf|m|egg
+œuvre|f|work (of art)

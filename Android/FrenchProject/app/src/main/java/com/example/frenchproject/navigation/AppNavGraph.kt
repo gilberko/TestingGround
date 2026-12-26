@@ -8,8 +8,10 @@ import com.example.frenchproject.screens.DictionaryHubScreen
 import com.example.frenchproject.screens.DictionaryQuizScreen
 import com.example.frenchproject.screens.HomeScreen
 import com.example.frenchproject.screens.LearningHubScreen
+import com.example.frenchproject.screens.RandomSentencesScreen
 import com.example.frenchproject.screens.SimpleDialoguesHubScreen
 import com.example.frenchproject.screens.SplashScreen
+import com.example.frenchproject.screens.VerbsTensesHubScreen
 import com.example.frenchproject.screens.dialogues.AskingForDirectionsScreen
 import com.example.frenchproject.screens.dialogues.AtTheAirportScreen
 import com.example.frenchproject.screens.dialogues.AtTheGarageScreen
@@ -51,6 +53,7 @@ import com.example.frenchproject.screens.learning.PrepositionsScreen
 import com.example.frenchproject.screens.learning.EtreAvoirScreen
 import com.example.frenchproject.screens.learning.ReflexiveVerbsScreen
 import com.example.frenchproject.screens.learning.SubjectPronounsScreen
+import com.example.frenchproject.screens.learning.TalkingAboutTimeScreen
 import com.example.frenchproject.screens.learning.Tenses2Screen
 import com.example.frenchproject.screens.learning.TensesScreen
 
@@ -104,6 +107,9 @@ sealed class Screen(val route: String) {
     object SoftwareBugs      : Screen("software_bugs_dialogue")
     object PlanningVacation  : Screen("planning_vacation_dialogue")
     object DictionaryQuiz    : Screen("dictionary_quiz")
+    object VerbsTenses       : Screen("verbs_tenses")
+    object TalkingAboutTime  : Screen("talking_about_time")
+    object RandomSentences   : Screen("random_sentences")
 }
 
 @Composable
@@ -123,7 +129,8 @@ fun AppNavGraph(navController: NavHostController) {
                 onLearning   = { navController.navigate(Screen.LearningHub.route) },
                 onDictionary = { navController.navigate(Screen.DictionaryHub.route) },
                 onDialogues  = { navController.navigate(Screen.SimpleDialogues.route) },
-                onDictionaryQuiz = { navController.navigate(Screen.DictionaryQuiz.route) }
+                onDictionaryQuiz = { navController.navigate(Screen.DictionaryQuiz.route) },
+                onRandomSentences = { navController.navigate(Screen.RandomSentences.route) }
             )
         }
         composable(Screen.LearningHub.route) {
@@ -131,22 +138,35 @@ fun AppNavGraph(navController: NavHostController) {
                 onBack             = { navController.popBackStack() },
                 onSubjectPronouns  = { navController.navigate(Screen.SubjectPronouns.route) },
                 onArticles         = { navController.navigate(Screen.Articles.route) },
-                onEtreAvoir        = { navController.navigate(Screen.EtreAvoir.route) },
-                onTenses           = { navController.navigate(Screen.Tenses.route) },
-                onReflexiveVerbs   = { navController.navigate(Screen.ReflexiveVerbs.route) },
+                onVerbsTenses      = { navController.navigate(Screen.VerbsTenses.route) },
+                onTalkingAboutTime = { navController.navigate(Screen.TalkingAboutTime.route) },
                 onAskingQuestions  = { navController.navigate(Screen.AskingQuestions.route) },
                 onDemonstratives   = { navController.navigate(Screen.Demonstratives.route) },
                 onNegation         = { navController.navigate(Screen.Negation.route) },
                 onPrepositions     = { navController.navigate(Screen.Prepositions.route) },
-                onPassive          = { navController.navigate(Screen.Passive.route) },
-                onConditionals     = { navController.navigate(Screen.Conditionals.route) },
                 onObjectPronouns   = { navController.navigate(Screen.ObjectPronouns.route) },
                 onPossessive       = { navController.navigate(Screen.Possessive.route) },
                 onComparisons      = { navController.navigate(Screen.Comparisons.route) },
                 onEveryoneNoone    = { navController.navigate(Screen.EveryoneNoone.route) },
-                onALotOrALittle    = { navController.navigate(Screen.ALotOrALittle.route) },
-                onTenses2          = { navController.navigate(Screen.Tenses2.route) }
+                onALotOrALittle    = { navController.navigate(Screen.ALotOrALittle.route) }
             )
+        }
+        composable(Screen.VerbsTenses.route) {
+            VerbsTensesHubScreen(
+                onBack           = { navController.popBackStack() },
+                onEtreAvoir      = { navController.navigate(Screen.EtreAvoir.route) },
+                onTenses         = { navController.navigate(Screen.Tenses.route) },
+                onTenses2        = { navController.navigate(Screen.Tenses2.route) },
+                onReflexiveVerbs = { navController.navigate(Screen.ReflexiveVerbs.route) },
+                onPassive        = { navController.navigate(Screen.Passive.route) },
+                onConditionals   = { navController.navigate(Screen.Conditionals.route) }
+            )
+        }
+        composable(Screen.TalkingAboutTime.route) {
+            TalkingAboutTimeScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.RandomSentences.route) {
+            RandomSentencesScreen(onBack = { navController.popBackStack() })
         }
         composable(Screen.DictionaryHub.route) {
             DictionaryHubScreen(

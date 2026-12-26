@@ -117,7 +117,7 @@ fun TimesScreen(onBack: () -> Unit) {
             item {
                 TimeRuleCard(
                     title = "Using days",
-                    body = "No article for habitual days:\n" +
+                    body = "le + day = every week (habit):\n" +
                         "Le lundi, je travaille. — On Mondays, I work.\n\n" +
                         "No article for a specific upcoming day:\n" +
                         "Je pars lundi. — I'm leaving on Monday.\n\n" +

@@ -41,21 +41,17 @@ fun LearningHubScreen(
     onBack: () -> Unit,
     onSubjectPronouns: () -> Unit,
     onArticles: () -> Unit,
-    onEtreAvoir: () -> Unit,
-    onTenses: () -> Unit,
-    onReflexiveVerbs: () -> Unit,
+    onVerbsTenses: () -> Unit,
+    onTalkingAboutTime: () -> Unit,
     onAskingQuestions: () -> Unit,
     onDemonstratives: () -> Unit,
     onNegation: () -> Unit,
     onPrepositions: () -> Unit,
-    onPassive: () -> Unit,
-    onConditionals: () -> Unit,
     onObjectPronouns: () -> Unit,
     onPossessive: () -> Unit,
     onComparisons: () -> Unit,
     onEveryoneNoone: () -> Unit,
-    onALotOrALittle: () -> Unit,
-    onTenses2: () -> Unit
+    onALotOrALittle: () -> Unit
 ) {
     Box(modifier = Modifier.fillMaxSize()) {
         Image(
@@ -81,21 +77,17 @@ fun LearningHubScreen(
             val buttons = listOf(
                 "Subject Pronouns" to onSubjectPronouns,
                 "Articles" to onArticles,
-                "Être et Avoir" to onEtreAvoir,
-                "Tenses" to onTenses,
-                "Reflexive Verbs" to onReflexiveVerbs,
+                "Verbs and Tenses" to onVerbsTenses,
+                "Talking about Time" to onTalkingAboutTime,
                 "Asking Questions" to onAskingQuestions,
                 "This and That,\nHere and There" to onDemonstratives,
                 "Negation" to onNegation,
-                "Prepositions" to onPrepositions,
-                "Passive Voice" to onPassive,
-                "Conditionals" to onConditionals,
+                "Prepositions and\nConjunctions" to onPrepositions,
                 "Object Pronouns" to onObjectPronouns,
                 "Possessive" to onPossessive,
                 "Comparisons" to onComparisons,
                 "Everybody and\nNo One" to onEveryoneNoone,
-                "A Lot Or\nA Little" to onALotOrALittle,
-                "Tenses - 2" to onTenses2
+                "A Lot Or\nA Little" to onALotOrALittle
             )
             val pairs = buttons.chunked(2)
             Column(

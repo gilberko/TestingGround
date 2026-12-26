@@ -20,6 +20,9 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.ui.text.style.TextAlign
 import com.example.frenchproject.R
 
 @Composable
@@ -27,7 +30,8 @@ fun HomeScreen(
     onLearning: () -> Unit,
     onDictionary: () -> Unit,
     onDialogues: () -> Unit,
-    onDictionaryQuiz: () -> Unit
+    onDictionaryQuiz: () -> Unit,
+    onRandomSentences: () -> Unit
 ) {
     Box(modifier = Modifier.fillMaxSize()) {
         Image(
@@ -39,7 +43,8 @@ fun HomeScreen(
         Column(
             modifier = Modifier
                 .align(Alignment.Center)
-                .padding(horizontal = 40.dp),
+                .verticalScroll(rememberScrollState())
+                .padding(horizontal = 40.dp, vertical = 24.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             OutlinedButton(
@@ -98,6 +103,22 @@ fun HomeScreen(
                 Text(
                     text = "Dictionary Quiz",
                     fontSize = 16.sp,
+                    modifier = Modifier.padding(vertical = 6.dp)
+                )
+            }
+            Spacer(modifier = Modifier.height(16.dp))
+            OutlinedButton(
+                onClick = onRandomSentences,
+                modifier = Modifier.fillMaxWidth(),
+                colors = ButtonDefaults.outlinedButtonColors(
+                    containerColor = Color.Black.copy(alpha = 0.35f),
+                    contentColor = Color.White
+                )
+            ) {
+                Text(
+                    text = "Random Sentences\nWith Explanations",
+                    fontSize = 16.sp,
+                    textAlign = TextAlign.Center,
                     modifier = Modifier.padding(vertical = 6.dp)
                 )
             }
