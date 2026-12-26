@@ -1,0 +1,79 @@
+mesh|not (before nouns, adjectives, prepositions)|x
+laazem|must, have to (doesn't change)|v
+yemken|maybe (doesn't change)|x
+barke|maybe, hopefully (doesn't change)|x
+enta|you (m)|x
+enti|you (f)|x
+ento|you (plural)|x
+ne7na|we|x
+hinne|they|x
+hayda|this (m)|x
+hayde|this (f)|x
+haydiik|that (f)|x
+hunik|there|x
+hala2|now|x
+mbeere7|yesterday|x
+dayman|always|x
+shway|a little|x
+shi|something, anything, a thing|x
+kell|every, all|x
+we7de|one (f)|x
+arba3|four|x
+khamse|five|x
+sette|six|x
+sabe3|seven|x
+tmaane|eight|x
+3asher|ten|x
+3ashra|ten|x
+7da3esh|eleven|x
+saba3ta3esh|seventeen|x
+3eshriin|twenty|x
+tlaatiin|thirty|x
+arb3iin|forty|x
+tmaaniin|eighty|x
+alf|thousand|x
+aakher|last, end|x
+ba2a|(ma ba2a = no longer, not any more)|x
+3anjadd|really, for real|x
+deghre|straight away, straight ahead|x
+barraat|outside of|x
+dakhiilak|please, I beg you (to a man)|x
+7amdella|(el-7amdella = thank God)|x
+pliiz|please (from English)|x
+mersii|thanks (from French)|x
+mashe|on foot|x
+kaash|cash|x
+kiifik|how are you (to a woman): kiif (how) + the ending -ik|x
+kiifon|how are they: kiif (how) + the ending -on|x
+weinak|where are you (to a man): wein (where) + the ending -ak|x
+yaa|it, him (carries a second object)|x
+yaaha|it, her (carries a second object)|x
+yaak|you, m (carries an object)|x
+taba3ak|yours, belonging to you (m)|x
+taba3ik|yours, belonging to you (f)|x
+3ando|his place, at his place: 3end (at) + -o (him)|x
+ya3ne|it means, I mean|x
+byeswa|it is right, it is worth it|v
+laabe2lik|suits you: laabe2 (suiting) + -l- + -ik (you, f)|v
+diiro|turn!, command to a group (diiro baalkon 3ala = watch out for)|v
+baalkon|your attention (pl): baal (mind) + the ending -kon|x
+ayluul|September|x
+khamiis|Thursday|x
+jaad|x|name
+rana|x|name
+lebneen|x|name
+beirut|x|name
+jbeil|x|name
+batruun|x|name
+Traablos|x|name
+be2aa3|x|name
+3akkaar|x|name
+kanada|x|name
+faransa|x|name
+feiruuz|x|name
+ZabeT|(beZ-ZabeT = exactly)|x
+jadd|(3am ye7ke jadd = speaking seriously)|x
+Dallak|keep, stay!: Dall (stay) + -ak (you, m); used like a command|v
+kariim|Karim (a man's name)|x
+7amra|Hamra (an area of Beirut)|x
+dawra|Dora (an area near Beirut)|x

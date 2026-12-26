@@ -1,0 +1,491 @@
+# Pal past(,short stem) | Pal present | arabic | base/past(/3s) | Leb past | Leb present | Pal imperative | Leb imperative | extra id
+kaan,kun|C.kuun|كان|be/was|keen,ken||kuun|kuun
+raa7,ru7|C.ruu7|راح|go/went|raa7,re7||ruu7|ruu7
+ija,ijii|ija.ji|إجا|come/came|eja,ejii|e.je|ta3aal,ta3aali,ta3aalu|ta3a,ta3e,ta3o
+shaaf,shuf|C.shuuf|شاف|see/saw|shaaf,shef||shuuf|shuuf
+2aal,2ul|C.2uul|قال|say/said|2aal,2el||2uul|2uul
+zaar,zur|C.zuur|زار|visit/visited|zaar,zer
+baa3,bi3|C.bii3|باع|sell/sold|baa3,be3
+jaab,jib|C.jiib|جاب|bring/brought|jaab,jeb||jiib|jiib
+shaal,shil|C.shiil|شال|remove, lift/removed, lifted|shaal,shel||shiil|shiil
+naam,nim|C.naam|نام|sleep/slept|naam,nem||naam|naam
+khaaf,khuf|C.khaaf|خاف|be afraid/was afraid|khaaf,khef||khaaf|khaaf
+3aash,3ish|C.3iish|عاش|live/lived|3aash,3esh||3iish|3iish
+Saar,Sir|C.Siir|صار|become, happen/became, happened|Saar,Ser
+Taar,Tir|C.Tiir|طار|fly/flew|Taar,Ter
+faat,fut|C.fuut|فات|enter/entered|faat,fet||fuut|fuut
+maat,mut|C.muut|مات|die/died|maat,met
+2aam,2um|C.2uum|قام|get up/got up|2aam,2em||2uum|2uum
+daa2,du2|C.duu2|داق|taste/tasted|daa2,de2||duu2|duu2
+saa2,su2|C.suu2|ساق|drive/drove|saa2,se2||suu2|suu2
+Dall,Dallei|C.Dall|ضلّ|stay, keep/stayed, kept|Dall|C.Dall|Dall|Dall
+Daa3,Di3|C.Dii3|ضاع|get lost/got lost|Daa3,De3
+zaad,zid|C.ziid|زاد|increase, add/increased, added|zaad,zed||ziid|ziid
+2aas,2is|C.2iis|قاس|measure, try on/measured, tried on|2aas,2es||2iis|2iis
+Daaf,Dif|C.Diif|ضاف|add/added|Daaf,Def||Diif|Diif
+raaD,riD|C.raaD|راض|please/pleased
+7aTT|C.7uTT|حطّ|put/put|7aTT|C.7eTT|7uTT|7eTT
+7abb|C.7ibb|حبّ|love, like/loved, liked|||7ibb|7ebb
+7ass|C.7iss|حسّ|feel/felt|||7iss|7ess
+radd|C.rudd|ردّ|answer, give back/answered, gave back||C.redd|rudd|redd
+sadd|C.sidd|سدّ|block/blocked
+3add|C.3idd|عدّ|count/counted|||3idd|3edd
+lamm|C.limm|لمّ|gather/gathered|||limm|lemm
+laff|C.liff|لفّ|turn, wrap, roll/turned, wrapped, rolled|||liff|leff
+da22|C.du22|دقّ|knock, ring, play (an instrument)/knocked, rang, played (an instrument)||C.de22|du22|de22
+Zann|C.Zinn|ظنّ|think/thought
+shakk|C.shikk|شكّ|doubt/doubted
+khaff|C.khiff|خفّ|lessen/lessened
+tamm|C.timm|تمّ|remain, be completed/remained, was completed
+marr|C.murr|مرّ|pass/passed||C.merr|murr|merr
+7all|C.7ill|حلّ|solve/solved|||7ill|7ell
+hamm|C.himm|همّ|matter to/mattered to
+katab|i.ktib|كتب|write/wrote||e.ktob|iktib|ktoob,ktebe,ktebo
+daras|i.drus|درس|study/studied||e.dros|udrus|droos,drese,dreso
+Talab|i.Tlub|طلب|ask for, order/asked for, ordered||e.Tlob|uTlub|Tloob,Tlebe,Tlebo
+Tabakh|i.Tbukh|طبخ|cook/cooked||e.Tbokh|uTbukh|Tbookh,Tbekhe,Tbekho
+tarak|i.trik|ترك|leave/left||e.trok|itrik|trook,treke,treko
+2atal|i.2til|قتل|kill/killed||e.2tol
+sakan|i.skun|سكن|live, reside/lived, resided||e.skon
+rasam|i.rsum|رسم|draw/drew||e.rsom|ursum|rsoom,rseme,rsemo
+2asam|i.2sim|قسم|divide/divided||e.2som
+sharad|i.shrud|شرد|drift off/drifted off||e.shrod
+da3am|i.d3am|دعم|support/supported||e.d3am
+shakar|i.shkur|شكر|thank/thanked||e.shkor
+nashar|i.nshur|نشر|publish, hang out (laundry)/published, hung out||e.nshor
+Tarad|i.Trud|طرد|fire, kick out/fired, kicked out||e.Trod
+khabaT|i.khbuT|خبط|hit, bump/hit, bumped||e.khboT
+nafakh|i.nfukh|نفخ|blow/blew||e.nfokh
+kasar|i.ksir|كسر|break/broke||e.ksor
+2a3ad,,2a3d|i.23ud:23d|قعد|sit, stay/sat, stayed||o.23od|u23ud|23ood,23ede,23edo
+fata7,,fat7|i.fta7|فتح|open/opened||e.fta7|ifta7|ftaa7,fta7e,fta7o
+dafa3,,daf3|i.dfa3|دفع|pay/paid||e.dfa3|idfa3|dfaa3,dfa3e,dfa3o
+fa7aS,,fa7S|i.f7aS|فحص|check, examine/checked, examined
+sa2al|i.s2al|سأل|ask/asked||e.s2al|is2al|s2aal,s2ale,s2alo
+baHath|i.b7ath|بحث|search/searched
+zara3,,zar3|i.zra3|زرع|plant/planted
+2ara|i.2ra|قرا|read/read|||i2ra|2raa,2re,2ro
+baka|i.bki|بكى|cry/cried|bike,bki,beky|e.bke
+7aka|i.7ki|حكى|talk, speak, tell/talked, spoke, told||e.7ke|i7ki|7ki,7ki,7ko
+masha,mshii,mash|i.mshi|مشى|walk/walked|meshe,mshii,meshy|e.mshe|imshi|mshi,mshi,msho
+rama|i.rmi|رمى|throw/threw||e.rme|irmi|rmi,rmi,rmo
+2aDa|i.2Di|قضى|spend (time)/spent||e.2De
+shawa|i.shwi|شوى|grill/grilled||e.shwe
+2ala|i.2li|قلى|fry/fried||e.2le
+Tafa|i.Tfi|طفى|turn off/turned off|Taffa|C.Taffe|iTfi|Taffe,Taffe,Taffo
+bana|i.bni|بنى|build/built||e.bne
+nisi,nsii,nisy|i.nsa|نسي|forget/forgot|nese,nsii,nesy|e.nsa|insa|nsaa,nse,nso
+bi2i,b2ii,bi2y|i.b2a|بقي|stay, remain/stayed, remained|be2e,b2ii,be2y|e.b2a
+Si7i,S7ii,Si7y|i.S7a|صحي|wake up/woke up|we3e,w3ii,we3y|uu.3a|iS7a|w3aa,w3e,w3o
+la2a,la2ei|C.laa2i|لقى|find/found|la2a|C.lee2e
+rikib|i.rkab|ركب|ride, get on/rode, got on|||irkab|rkaab,rkabe,rkabo
+shirib|i.shrab|شرب|drink/drank|||ishrab|shraab,shrabe,shrabo
+simi3|i.sma3|سمع|hear, listen/heard, listened|||isma3|smaa3,sma3e,sma3o
+fihim|i.fham|فهم|understand/understood|||ifham|fhaam,fhame,fhamo
+libis|i.lbas|لبس|wear, put on/wore, put on|||ilbas|lbees,lbese,lbeso
+khisir|i.khsar|خسر|lose/lost
+ribi7|i.rba7|ربح|win/won
+2ibil|i.2bal|قبل|accept/accepted
+2idir|i.2dar|قدر|be able to/was able to||e.2der
+kibir|i.kbar|كبر|grow up/grew up
+ti3ib|i.t3ab|تعب|get tired/got tired
+zihi2|i.zha2|زهق|get bored/got bored
+za3il,z3il,zi3l|i.z3al|زعل|get upset/got upset|ze3el||iz3al|z3aal,z3ale,z3alo
+Tili3|i.Tla3|طلع|go up, go out/went up, went out|||iTla3|Tlaa3,Tla3e,Tla3o
+nizil|i.nzil|نزل|go down, get off/went down, got off||e.nzal|inzil|nzeel,nzele,nzelo
+khiliS|i.khlaS|خلص|end, run out/ended, ran out
+ghiliT|i.ghlaT|غلط|make a mistake/made a mistake
+Di7ik|i.D7ak|ضحك|laugh/laughed
+7ilim|i.7lam|حلم|dream/dreamed
+3irif|i.3raf|عرف|know, find out/knew, found out||a.3ref:3rf
+3imil|i.3mal|عمل|do, make/did, made||a.3mel:3ml|i3mal|3mool,3mele,3melo
+kisib|i.ksab|كسب|earn, gain/earned, gained|kasab
+7iDir|i.7Dar|حضر|attend, watch/attended, watched
+kirih|i.krah|كره|hate/hated
+injarah|i.njiri7:njir7|انجرح|get hurt/got hurt||e.njere7:njer7
+niji7|i.nja7|نجح|succeed, pass/succeeded, passed
+wi2if|u.2af|وقف|stand, stop/stood, stopped||o.2af|wa22if|w2aaf,w2afe,w2afo
+wi2i3|uu.2a3|وقع|fall/fell
+wiSil|uu.Sal|وصل|arrive/arrived
+wa3ad|uu.3id|وعد|promise/promised|wa3ad|uu.3od
+libi2|i.lba2|لبق|suit/suited
+3iTish|i.3Tash|عطش|get thirsty/got thirsty
+riji3|i.rja3|رجع|come back, return/came back, returned|||irja3|rjaa3,rja3e,rja3o
+Tawwal|C.Tawwil|طوّل|take long/took long
+akal|aa.kul|أكل|eat/ate||aa.kol|kul,kuli,kulu|kool,kele,kelo
+akhad,,akhd|aa.khud|أخد|take/took|akhad|aa.khod|khud,khudi,khudu|khood,khede,khedo
+a3Ta|a.3Ti|أعطى|give/gave||a.3Te|a3Ti|3aTi,3aTi,3aTo
+a2na3|i.2ni3|أقنع|convince/convinced|2ana3|e.2na3
+fakkar|C.fakkir|فكّر|think/thought
+3allam|C.3allim|علّم|teach/taught
+kallam|C.kallim|كلّم|speak to/spoke to
+naDDaf|C.naDDif|نضّف|clean/cleaned
+rattab|C.rattib|رتّب|tidy, arrange/tidied, arranged
+khallaS|C.khalliS|خلّص|finish/finished
+ballash|C.ballish|بلّش|start/started
+jarrab|C.jarrib|جرّب|try/tried
+Salla7|C.Salli7|صلّح|fix/fixed
+7aDDar|C.7aDDir|حضّر|prepare/prepared
+2arrar|C.2arrir|قرّر|decide/decided
+ghayyar|C.ghayyir|غيّر|change/changed
+Sawwar|C.Sawwir|صوّر|photograph/photographed
+khabbar|C.khabbir|خبّر|tell/told
+dawwar|C.dawwir|دوّر|look for/looked for
+sakkar|C.sakkir|سكّر|close/closed
+baddal|C.baddil|بدّل|swap, replace/swapped, replaced
+7awwal|C.7awwil|حوّل|transfer/transferred
+wa22af|C.wa22if|وقّف|stop/stopped
+waSSal|C.waSSil|وصّل|deliver, take (someone somewhere)/delivered, took
+wa22a3|C.wa22i3|وقّع|sign, make fall/signed, made fall
+Talla3|C.Talli3|طلّع|take out/took out|Talla3
+nazzal|C.nazzil|نزّل|take down, lower, download/took down, lowered, downloaded
+rajja3|C.rajji3|رجّع|give back, return/gave back, returned
+fahham|C.fahhim|فهّم|explain to/explained to
+zakkar|C.zakkir|ذكّر|remind/reminded
+Sadda2|C.Saddi2|صدّق|believe/believed
+faDDal|C.faDDil|فضّل|prefer/preferred
+2addam|C.2addim|قدّم|apply, present/applied, presented
+ajjal|C.2ajjil|أجّل|postpone/postponed
+akkad|C.2akkid|أكّد|confirm/confirmed
+assas|C.2assis|أسّس|found/founded
+assar|C.2assir|أثّر|affect/affected|assar
+waffar|C.waffir|وفّر|save/saved
+sajjal|C.sajjil|سجّل|register, record/registered, recorded
+kammal|C.kammil|كمّل|continue/continued
+Sammam|C.Sammim|صمّم|insist, design/insisted, designed
+Dawwa|C.Dawwi|ضوّى|turn on (a light)/turned on|Dawwa
+Dayya3|C.Dayyi3|ضيّع|lose/lost
+ghassal|C.ghassil|غسّل|wash/washed
+lawwan|C.lawwin|لوّن|colour/coloured
+nabbah|C.nabbih|نبّه|warn/warned
+rakkaz|C.rakkiz|ركّز|focus/focused
+rawwa7|C.rawwi7|روّح|go home/went home
+kharrab|C.kharrib|خرّب|ruin/ruined
+khaffaf|C.khaffif|خفّف|reduce/reduced
+3abba|C.3abbi|عبّى|fill/filled
+khalla|C.khalli|خلّى|let, make, keep/let, made, kept
+ghanna|C.ghanni|غنّى|sing/sang
+Salla|C.Salli|صلّى|pray/prayed
+rabba|C.rabbi|ربّى|raise/raised
+khabba|C.khabbi|خبّى|hide/hid
+farja|C.farji|فرجى|show/showed
+warja|C.warji|ورجى|show/showed
+wadda|C.waddi|ودّى|take, send/took, sent
+saawa|C.saawi|ساوى|do, make/did, made
+saafar|C.saafir|سافر|travel/travelled
+saa3ad|C.saa3id|ساعد|help/helped
+7aawal|C.7aawil|حاول|try/tried
+naa2ash|C.naa2ish|ناقش|discuss/discussed
+waafa2|C.waafi2|وافق|agree/agreed
+fayya2|C.fayyi2|فيّق|wake/woke
+3aamal|C.3aamil|عامل|treat/treated
+saama7|C.saami7|سامح|forgive/forgave
+taaba3|C.taabi3|تابع|follow/followed
+shaarak|C.shaarik|شارك|take part, share/took part, shared
+2aabal|C.2aabil|قابل|meet/met
+3aalaj|C.3aalij|عالج|treat/treated
+3aayan|C.3aayin|عاين|examine/examined
+daawam|C.daawim|داوم|be at work, attend/was at work, attended
+naada|C.naadi|نادى|call/called
+7aafaZ|C.7aafiZ|حافظ|preserve/preserved
+Tarjam|C.tarjim|ترجم|translate/translated|tarjam
+talfan|C.talfin|تلفن|phone/phoned
+t3allam|i.t3allam|تعلّم|learn/learned
+tfarraj|i.tfarraj|تفرّج|watch/watched
+tzakkar|i.tzakkar|تذكّر|remember/remembered
+t2akkad|i.t2akkad|تأكّد|make sure/made sure
+t2akhkhar|i.t2akhkhar|تأخّر|be late/was late
+tghayyar|i.tghayyar|تغيّر|change/changed
+tzawwaj|i.tzawwaj|تزوّج|get married/got married
+t3arraf|i.t3arraf|تعرّف|get to know/got to know
+t7assan|i.t7assan|تحسّن|improve/improved
+tmanna|i.tmanna|تمنّى|wish/wished
+tghadda|i.tghadda|تغدّى|have lunch/had lunch
+t3ashsha|i.t3ashsha|تعشّى|have dinner/had dinner
+tkhayyal|i.tkhayyal|تخيّل|imagine/imagined
+twa22a3|i.twa22a3|توقّع|expect/expected
+t2assaf|i.t2assaf|تأسّف|apologise/apologised
+t3awwad|i.t3awwad|تعوّد|get used/got used
+tkallam|i.tkallam|تكلّم|speak/spoke
+t2ammal|i.t2ammal|تأمّل|hope/hoped
+trayya2|i.trayya2|تريّق|have breakfast/had breakfast|trawwa2|e.trawwa2
+faTar|i.fTar|فطر|have breakfast/had breakfast
+tkhaana2|i.tkhaana2|تخانق|argue/argued
+tSaala7|i.tSaala7|تصالح|make up/made up
+tfaaham|i.tfaaham|تفاهم|reach an understanding/reached an understanding
+tfaaja2|i.tfaaja2|تفاجأ|be surprised/was surprised
+t3aawan|i.t3aawan|تعاون|cooperate/cooperated
+tbaadal|i.tbaadal|تبادل|exchange/exchanged
+t2aabal|i.t2aabal|تقابل|meet up/met up
+tdaaya2|i.tdaaya2|تضايق|get annoyed/got annoyed
+tSarraf|i.tSarraf|تصرّف|behave/behaved
+inbasaT|i.nbisiT:nbisT|انبسط|enjoy oneself, be happy/enjoyed, was happy||e.nbeseT:nbesT
+inkasar|i.nkisir:nkisr|انكسر|get broken/got broken||e.nkeser:nkesr
+insara2|i.nsiri2:nsir2|انسرق|get stolen/got stolen||e.nsere2:nser2
+inlagha|i.nlghi|انلغى|be cancelled/was cancelled
+inwalad|i.nwilid:nwild|انولد|be born/was born|khele2,khle2,khel2|e.khla2
+inTalab|i.nTilib:nTilb|انطلب|be ordered/was ordered||e.nTeleb:nTelb
+inbaa3,nba3|i.nbaa3|انباع|be sold/was sold
+in2aal,n2al|i.n2aal|انقال|be said/was said
+in3azam|i.n3izim:n3izm|انعزم|be invited/was invited||e.n3ezem:n3ezm
+infata7|i.nfiti7:nfit7|انفتح|be opened/was opened||e.nfete7:nfet7
+inmasak|i.nmisik:nmisk|انمسك|get caught/got caught||e.nmesek:nmesk
+in7all|i.n7all|انحلّ|be solved/was solved
+inTafa|i.nTfi|انطفى|go out (light, fire)/went out|nTafa
+inbana|i.nbini|انبنى|be built/was built
+iktashaf|i.ktishif:ktishf|اكتشف|discover/discovered|ktashaf|e.kteshef
+ishtaghal|i.shtghil|اشتغل|work/worked|shtaghal|e.shteghel
+ishtara|i.shtri|اشترى|buy/bought|shtara|e.shtere|ishtri|shtere,shtere,shtero
+ishtaa2,ishta2|i.shtaa2|اشتاق|miss/missed
+i3tamad|i.3timid:3timd|اعتمد|depend/depended|3tamad|e.3temed
+i3tazar|i.3tzir|اعتذر|apologise/apologised|3tazar|e.3tezer
+i3ta2ad|i.3ti2id:3ti2d|اعتقد|believe, think/believed, thought|3ta2ad|e.3te2ed
+i3taraf|i.3tirif:3tirf|اعترف|admit/admitted|3taraf|e.3teref
+i7taaj,i7taj|i.7taaj|احتاج|need/needed|7taaj,7tej|e.7taaj
+i7taram|i.7tirim:7tirm|احترم|respect/respected|7taram|e.7terem
+i7tafal|i.7tifil:7tifl|احتفل|celebrate/celebrated|7tafal|e.7tefel
+ijtama3|i.jtimi3:jtim3|اجتمع|meet, gather/met, gathered|jtama3|e.jteme3
+ikhtaar,ikhtar|i.khtaar|اختار|choose/chose|khtaar,khter|e.khtaar|ikhtaar|khtaar
+ikhtalaf|i.khtilif:khtilf|اختلف|differ, disagree/differed, disagreed|khtalaf|e.khtelef
+irtaa7,irta7|i.rtaa7|ارتاح|rest/rested|rtaa7,rte7|e.rtaa7|irtaa7|rtaa7
+intabah|i.ntibih:ntibh|انتبه|pay attention, notice/paid attention, noticed|ntabah|e.ntebeh|intibih,intibhi,intibhu|ntebeh,ntebhe,ntebho
+intaZar|i.ntZir|انتظر|wait for/waited for|nTar|e.nTor|intaZir|nToor,nTere,nTero
+istanna|i.stanna|استنّى|wait for/waited for|stanna|e.stanna|istanna|stanna,stanne,stanno
+ista3mal|i.sta3mil:sta3ml|استعمل|use/used|sta3mal|e.sta3mel
+ista2jar|i.sta2jir:sta2jr|استأجر|rent/rented|sta2jar|e.sta2jer
+istafaad,istafad|i.stafiid|استفاد|benefit/benefited|stafaad,stafad|e.stafiid
+istaahal|i.staahil:staahl|استاهل|deserve/deserved|staahal|e.staahal
+istaghrab|i.staghrib:staghrb|استغرب|be surprised/was surprised|staghrab|e.staghreb
+ista2zan|i.sta2zin|استأذن|ask permission/asked permission|sta2zan|e.sta2zen
+istamarr|i.stamirr|استمرّ|continue/continued|stamarr|e.stamerr
+istaslam|i.staslim:staslm|استسلم|give up/gave up|staslam|e.staslem
+istaw3ab|i.staw3ib:staw3b|استوعب|take in, grasp/took in, grasped|staw3ab|e.staw3eb
+7ajaz|i.7jiz|حجز|book/booked||e.7joz
+3azam|i.3zim|عزم|invite/invited||e.3zom
+7amal|i.7mil|حمل|carry/carried||e.7mol
+7asab|i.7sib|حسب|count, calculate/counted, calculated||e.7sob
+7aram|i.7rim|حرم|deprive/deprived
+Darab|i.Drub|ضرب|hit/hit||e.Drob
+fashal|i.fshal|فشل|fail/failed|feshel
+2afal|i.2fil|قفل|lock/locked||e.2fol
+sara2|i.sri2|سرق|steal/stole||e.sro2
+kazab|i.kzib|كذب|lie/lied||e.kzob
+rafaD|i.rfuD|رفض|refuse/refused||e.rfoD
+sama7|i.sma7|سمح|allow/allowed
+naSa7|i.nSa7|نصح|advise/advised
+nafa3|i.nfa3|نفع|be useful, work/was useful, worked
+fara2|i.fri2|فرق|make a difference/made a difference||e.fro2
+2aTa3|i.2Ta3|قطع|cut, cross/cut, crossed
+mana3|i.mna3|منع|prevent, forbid/prevented, forbade
+lagha|i.lghi|لغى|cancel/cancelled||e.lghe
+maDa|i.mDi|مضى|sign/signed||e.mDe
+rabaT|i.rbuT|ربط|tie, link/tied, linked||e.rboT
+la7a2|i.l7a2|لحق|catch up, have time/caught up, had time|le7e2
+Tabba2|C.Tabbi2|طبّق|apply/applied
+shajja3|C.shajji3|شجّع|encourage/encouraged
+ittafa2|i.ttifi2:ttif2|اتّفق|agree/agreed|ttafa2|e.ttefe2
+ittaSal|i.ttiSil:ttiSl|اتّصل|call, phone/called, phoned|ttaSal|e.tteSel
+shatta|C.shatti|شتّى|rain/rained
+wija3|uu.ja3|وجع|hurt/hurt|waja3
+wasa|i.wsa|وسع|hold, fit/held, fitted
+balla|C.balla|بلّا|let/let
+TTalla3|i.TTalla3|تطلّع|look/looked|Ttalla3|e.Ttalla3
+3ajab|i.3jib|عجب|please/pleased||e.3job
+wisi2|uu.sa2|وثق|trust/trusted|wese2
+mla|i.mla|ملى|fill/filled
+kafa|C.kaffi|كفّى|be enough/was enough|kaffa
+sakat|i.skut|سكت|be quiet/was quiet|seket|e.skot|uskut|skoot,skete,sketo
+ghalab|i.ghlib|غلب|beat/beat||e.ghlob
+zabaT|i.zbuT|زبط|work out/worked out||e.zboT
+hadda|C.haddi|هدّى|calm/calmed
+hidi|i.hda|هدي|calm down/calmed down|rewe2|uu.rwa2|ihda|roo2
+lzam|i.lzam|لزم|be needed/was needed
+fall|C.fill|فلّ|leave, head off/left|fall|C.fell|fill|fell
+zatt|C.zitt|زتّ|throw/threw|||zitt|zett
+natt|C.nitt|نطّ|jump/jumped|||nitt|nett
+Sarrakh|C.Sarrikh|صرّخ|shout/shouted|3ayyaT|C.3ayyeT
+sta7a|i.sti7i|استحى|be shy/was shy|sta7a|e.ste7e
+sta3add|i.sta3idd|استعدّ|get ready/got ready|sta3add|e.sta3edd
+Da77a|C.Da77i|ضحّى|sacrifice/sacrificed|Da77a
+rikiD|i.rkuD|ركض|run/ran|rakaD|e.rkoD
+saba7|i.sba7|سبح|swim/swam|saba7
+la3ib,l3ib,li3b|i.l3ab|لعب|play/played|le3eb||il3ab|l3aab,l3abe,l3abo
+Zahar|i.Zhar|ظهر|appear/appeared|Zahar
+2aSS|C.2uSS|قصّ|cut/cut||C.2eSS
+mawwal|C.mawwil|موّل|fund/funded
+7ammal|C.7ammil|حمّل|load, hold responsible/loaded, held responsible
+ba3at|i.b3at|بعت|send/sent||e.b3at|ib3at|b3aat,b3ate,b3ato
+masak|i.msik|مسك|hold, catch/held, caught||e.msok|imsik|msook,mseke,mseko
+7ifiZ|i.7faZ|حفظ|memorise, keep/memorised, kept|7afaZ
+raaja3|C.raaji3|راجع|review/reviewed|raaja3
+wassa3|C.wassi3|وسّع|widen, make room/widened, made room|wassa3
+2awwa|C.2awwi|قوّى|strengthen/strengthened
+2allal|C.2allil|قلّل|reduce/reduced
+kattar|C.kattir|كتّر|increase/increased
+farra2|C.farri2|فرّق|distinguish/distinguished
+farra7|C.farri7|فرّح|make happy/made happy
+za33al|C.za33il|زعّل|upset/upset
+khawwaf|C.khawwif|خوّف|scare/scared
+khaTTaT|C.khaTTiT|خطّط|plan/planned
+naZZam|C.naZZim|نظّم|organise/organised
+shara7|i.shra7|شرح|explain/explained|shara7
+
+2aDDa|C.2aDDi|قضّى|spend (time)/spent
+2assam|C.2assim|قسّم|divide/divided
+2all|C.2ill|قلّ|become less/became less
+2arrab|C.2arrib|قرّب|get close/got close
+3aSSab|C.3aSSib|عصّب|get angry/got angry
+3arraf|C.3arrif:3arrf|عرّف|introduce/introduced
+3abbar|C.3abbir|عبّر|express/expressed
+7alaf|i.7lif|حلف|swear/swore||e.7lof
+7azzar|C.7azzir|حذّر|warn/warned
+7imi,7mii,7imy|i.7ma|حمي|heat up/heated up|7eme,7mii,7emy|
+Taalab|C.Taalib:Taalb|طالب|demand/demanded
+baTTal|C.baTTil|بطّل|quit, stop/quit, stopped
+ba77|C.bi77|بحّ|go hoarse/went hoarse
+bayyan|C.bayyin|بيّن|show, appear/showed, appeared
+3aDD|C.3aDD|عضّ|bite/bit
+3ana|i.3ni|عنى|mean/meant
+Tall|C.Tull|طلّ|look out, peek/looked out||C.Tell
+bi3id|i.b3id|بعد|be far/was far|be3ed|e.b3ed
+fawwat|C.fawwit|فوّت|let in/let in
+iftakhar|i.ftikhir:ftikhr|افتخر|be proud/was proud|ftakhar|e.ftekher
+jannan|C.jannin|جنّن|drive crazy, be gorgeous/drove crazy, was gorgeous
+khaSS|C.khuSS|خصّ|concern/concerned||C.khoSS
+laa7aZ|C.laa7iZ|لاحظ|notice/noticed
+lahha|C.lahhi|لهّى|distract/distracted
+in2aTaf|i.n2iTif:n2iTf|انقطف|be picked/was picked||e.n2eTef:n2eTf
+in7aka|i.n7aka|انحكى|be said, be spoken/was said, was spoken
+inwaSaf|i.nwaSif:nwaSf|انوصف|be described/was described||e.nwaSaf
+inta2ad|i.nti2id:nti2d|انتقد|criticise/criticised|nta2ad|e.nte2ed
+rajaf|i.rjif|رجف|tremble/trembled||e.rjof
+rann|C.rinn|رنّ|ring/rang
+raagh,rugh|C.ruugh|راغ|dodge, slip away/dodged, slipped away|raagh,regh
+shabah|i.shbah|شبه|look like/looked like
+istaghall|i.staghill|استغلّ|exploit/exploited|staghall|e.staghell
+tamman|C.tammin|تمّن|value/valued
+dall|C.dill|دلّ|indicate/indicated
+tharrab|i.tharrab|تهرّب|dodge, evade/dodged, evaded
+thayya2|i.thayya2|تهيّأ|seem/seemed
+maana3|C.maani3:maan3|مانع|mind, object/minded, objected
+narfaz|C.narfiz:narfz|نرفز|irritate/irritated
+shaghghal|C.shaghghil|شغّل|turn on, employ/turned on, employed
+shaka|i.shki|شكى|complain/complained|shaka|e.shke
+ttaakhad|i.ttaakhad|اتّاخد|be taken/was taken
+wajja3|C.wajji3|وجّع|hurt/hurt
+wadda3|C.waddi3|ودّع|say goodbye to/said goodbye to
+wazza3|C.wazzi3|وزّع|hand out, distribute/handed out, distributed
+az3aj|i.z3ij|أزعج|bother/bothered|za3aj|e.z3ej
+ghala|i.ghli|غلى|boil/boiled|ghala|e.ghle
+hadam|i.hdim|هدم|destroy/destroyed||e.hdom
+khalaT|i.khliT|خلط|mix, confuse/mixed, confused||e.khloT
+ikhtafa|i.khtifi|اختفى|disappear/disappeared|khtafa|e.khtefe
+kitir|i.ktar|كتر|become more/became more
+t7ammal|i.t7ammal|تحمّل|bear, stand, accept/bore, stood, accepted
+waSaf|uu.Sif:Sf|وصف|describe/described||uu.Sof
+dakhal|i.dkhul|دخل|enter/entered||e.dkhol
+damma3|C.dammi3|دمّع|tear up/teared up
+faDDa|C.faDDi|فضّى|empty/emptied
+faaja2|C.faaji2:faaj2|فاجأ|surprise/surprised
+fattash|C.fattish|فتّش|search/searched
+ghashsh|C.ghishsh|غشّ|cheat/cheated
+ghili,ghlii,ghily|i.ghla|غلي|become expensive/became expensive
+haajar|C.haajir:haajr|هاجر|emigrate/emigrated
+hajar|i.hjur|هجر|abandon, leave/abandoned, left||e.hjor
+i2tana3|i.2tini3:2tin3|اقتنع|become convinced/became convinced|2tana3|e.2tene3
+i3taraD|i.3tiriD:3tirD|اعترض|object/objected|3taraD|e.3tereD
+ilta2a|i.lti2i|التقى|meet/met|lta2a|e.lte2e
+na2a3|i.n2a3|نقع|soak/soaked
+in2aTa3|i.n2iTi3:n2iT3|انقطع|be cut off/was cut off||e.n2eTe3:n2eT3
+in2abal|i.n2ibil:n2ibl|انقبل|be accepted/was accepted||e.n2ebel:n2ebl
+in2akhad|i.n2ikhid:n2ikhd|انأخد|be taken/was taken||e.n2ekhed:n2ekhd
+in7aTT|i.n7aTT|انحطّ|be put/was put
+inSadam|i.nSidim:nSidm|انصدم|be shocked/was shocked||e.nSedem:nSedm
+inkashaf|i.nkishif:nkishf|انكشف|be exposed/was exposed||e.nkeshef:nkeshf
+inkatab|i.nkitib:nkitb|انكتب|be written/was written||e.nketeb:nketb
+inta2al|i.nti2il:nti2l|انتقل|move, pass/moved, passed|nta2al|e.nte2el
+intashar|i.ntishir:ntishr|انتشر|spread/spread|ntashar|e.ntesher
+inttakhaz|i.nttikhiz:nttikhz|انتّخذ|be made (a decision)/was made|ttakhaz|e.ttekhez
+istalaf|i.stlif|استلف|borrow/borrowed|stalaf|e.stelef
+istalam|i.stilim:stilm|استلم|receive, take over/received, took over|stalam|e.stelem
+istashaar,istashar|i.stashiir|استشار|consult/consulted|stashaar,stashar|e.stashiir
+istasmar|i.stasmir:stasmr|استثمر|invest/invested|stasmar|e.stasmer
+jama3|i.jma3|جمع|gather, collect/gathered, collected
+kallaf|C.kallif|كلّف|cost, bother/cost, bothered
+kashaf|i.kshif|كشف|uncover/uncovered||e.kshof
+khaTab|i.khTub|خطب|get engaged to/got engaged to||e.khTob
+khirib|i.khrab|خرب|go bad/went bad
+la77a2|C.la77i2|لحّق|manage in time/managed in time
+Saff|C.Suff|صفّ|park, line up/parked, lined up||C.Soff
+Taffa|C.Taffi|طفّى|turn off/turned off
+in3aTa|i.n3iTi|انعطى|be given/was given
+naawal|C.naawil:naawl|ناول|pass, hand/passed, handed
+naza3|i.nza3|نزع|take off/took off|shala7|e.shla7
+nidim|i.ndam|ندم|regret/regretted
+daar,dur|C.duur|دار|turn/turned|daar,der
+2aTaf|i.2Tuf|قطف|pick (fruit)/picked||e.2Tof
+7akam|i.7kum|حكم|judge/judged||e.7kom
+na2al|i.n2ul|نقل|move, transfer, convey/moved, transferred, conveyed||e.n2ol
+sihir|i.shar|سهر|stay up/stayed up
+istakhaff|i.stakhiff|استخفّ|underestimate/underestimated|stakhaff|e.stakheff
+tmashsha|i.tmashsha|تمشّى|take a walk/took a walk
+rammam|C.rammim|رمّم|renovate/renovated
+rakkab|C.rakkib|ركّب|install/installed
+riDi,rDii,riDy|i.rDa|رضي|agree, be willing/agreed, was willing|reDe,rDii,reDy|
+rafa3|i.rfa3|رفع|raise/raised
+sakhkhan|C.sakhkhin|سخّن|heat/heated
+sallaf|C.sallif|سلّف|lend/lent
+sallam|C.sallim|سلّم|greet, say hi/greeted, said hi
+t3assar|i.t3assar|تعثّر|stumble/stumbled
+3attam|C.3attim|عتّم|get dark/got dark
+3awwaD|C.3awwiD|عوّض|compensate/compensated
+3aad,3id|C.3iid|عاد|repeat, do again/repeated, did again|3aad,3ed
+t7ammam|i.t7ammam|تحمّم|bathe, shower/bathed, showered
+tfaada|i.tfaada|تفادى|avoid/avoided
+aSba7|i.Sba7|أصبح|become, wake up/became, woke up
+firi7|i.fra7|فرح|be happy/was happy
+jihiz|i.jhaz|جهز|get ready/got ready
+nakar|i.nkur|نكر|deny/denied||e.nkor
+at3ab|i.t3ib|أتعب|tire/tired
+tjawwaz|i.tjawwaz|تجوّز|get married/got married
+tkabbar|i.tkabbar|تكبّر|be arrogant/was arrogant
+kabbar|C.kabbir|كبّر|make bigger/made bigger
+laam,lum|C.luum|لام|blame/blamed|laam,lem
+massal|C.massil|مثّل|act/acted
+tnaawab|i.tnaawab|تناوب|take turns/took turns
+namma|C.nammi|نمّى|develop/developed
+traaja3|i.traaja3|تراجع|back down/backed down
+trabba|i.trabba|تربّى|grow up, be raised/grew up, was raised
+shamm|C.shimm|شمّ|smell/smelled
+tza7la2|i.tza7la2|تزحلق|slip/slipped|tza7la2
+za7la2|C.za7li2|زحلق|slip/slipped
+waTTa|C.waTTi|وطّى|lower/lowered
+3a22ad|C.3a22id|عقّد|complicate/complicated
+dakhkhan|C.dakhkhin|دخّن|smoke/smoked
+Tamas|i.Tmus|طمس|erase/erased||e.Tmos
+ghaSab|i.ghSib|غصب|force/forced||e.ghSob
+jara|i.jri|جرى|run/ran||e.jre
+maza7|i.mza7|مزح|joke/joked
+inhadam|i.nhidim:nhidm|انهدم|be demolished/was demolished||e.nhedem:nhedm
+insa7ab|i.nsi7ib:nsi7b|انسحب|withdraw/withdrew|nsa7ab|e.nse7eb
+istawa|i.stwi|استوى|be cooked, ripen/was cooked, ripened|stawa|e.stwe
+t2assar|i.t2assar|تأثّر|be affected/was affected
+tSalla7|i.tSalla7|تصلّح|be repaired/was repaired
+tdakhkhal|i.tdakhkhal|تدخّل|interfere/interfered
+tdayyan|i.tdayyan|تديّن|borrow/borrowed
+tfahham|i.tfahham|تفهّم|understand, sympathise with/understood, sympathised with
+khazzan|C.khazzin|خزّن|store/stored
+3azaf|i.3zif|عزف|play (music)/played||e.3zof
+barrar|C.barrir|برّر|justify/justified
+ikhtaSar|i.khtSir|اختصر|cut short/cut short|khtaSar|e.khteSer
+sha7an|i.sh7an|شحن|charge/charged
+istaba2|i.stabi2|استبق|get ahead of/got ahead of|staba2|e.stebe2
+arDa|i.rDi|أرضى|satisfy/satisfied
+2aSad|i.2Sud|قصد|mean, intend/meant, intended||e.2Sod
+3ajjal|C.3ajjil|عجّل|hurry/hurried
+7aasab|C.7aasib|حاسب|be careful/was careful
+
+wirit|uu.rat|ورت|inherit/inherited
+miriD|i.mraD|مرض|get sick/got sick
+injara7|i.njiri7:njir7|انجرح|get hurt/got hurt||e.njere7:njer7
+dakhkhal|C.dakhkhil:dakhkhl|دخّل|let in, bring in/let in, brought in

@@ -9,6 +9,8 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.Button
@@ -22,6 +24,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
 import androidx.navigation.compose.NavHost
@@ -58,6 +61,7 @@ import com.example.arabicapp.screens.PassiveVoiceScreen
 import com.example.arabicapp.screens.PastTenseScreen
 import com.example.arabicapp.screens.PossessivesScreen
 import com.example.arabicapp.screens.PrepositionsScreen
+import com.example.arabicapp.screens.RandomSentencesScreen
 import com.example.arabicapp.screens.QuestionsScreen
 import com.example.arabicapp.screens.SpokenVsMSAScreen
 import com.example.arabicapp.screens.SplashScreen
@@ -167,6 +171,24 @@ fun AppNavigation() {
                 HubBackground {
                     DictionaryScreen(navController)
                 }
+            }
+        }
+        composable("random_sentences_palestinian") {
+            ScreenWithBackButton("Random Sentences (Palestinian)", onBack = { navController.popBackStack() }) {
+                RandomSentencesScreen(
+                    assetName = "random_sentences_palestinian.txt",
+                    intro = "Palestinian Arabic, in random order. Try to understand the sentence before opening the explanation.",
+                    onBack = { navController.popBackStack() }
+                )
+            }
+        }
+        composable("random_sentences_lebanese") {
+            ScreenWithBackButton("Random Sentences (Lebanese)", onBack = { navController.popBackStack() }) {
+                RandomSentencesScreen(
+                    assetName = "random_sentences_lebanese.txt",
+                    intro = "Lebanese Arabic, in random order. The long **aa** is often said closer to **ee** in Lebanon: baab (door) sounds like beeb.",
+                    onBack = { navController.popBackStack() }
+                )
             }
         }
         composable("examples") {
@@ -686,6 +708,7 @@ fun HomeScreen(navController: NavController) {
                 modifier = Modifier
                     .padding(innerPadding)
                     .fillMaxSize()
+                    .verticalScroll(rememberScrollState())
                     .padding(32.dp),
                 verticalArrangement = Arrangement.Center,
                 horizontalAlignment = Alignment.CenterHorizontally
@@ -707,6 +730,18 @@ fun HomeScreen(navController: NavController) {
                     modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp)
                 ) {
                     Text("Examples")
+                }
+                Button(
+                    onClick = { navController.navigate("random_sentences_palestinian") },
+                    modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp)
+                ) {
+                    Text("Random Sentences With Explanations (Palestinian Arabic)", textAlign = TextAlign.Center)
+                }
+                Button(
+                    onClick = { navController.navigate("random_sentences_lebanese") },
+                    modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp)
+                ) {
+                    Text("Random Sentences With Explanations (Lebanese Arabic)", textAlign = TextAlign.Center)
                 }
                 Button(
                     onClick = { navController.navigate("practice_letters") },

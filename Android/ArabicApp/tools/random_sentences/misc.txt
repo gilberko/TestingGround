@@ -1,0 +1,139 @@
+ma|not|name
+mish|not (before nouns, adjectives, prepositions)|x
+la|no, not|x
+ra7|marks the future|name
+3am|marks an action happening now|name
+laazim|must, have to (doesn't change)|v
+mumkin|can, may, possible (doesn't change)|v
+yimkin|maybe (doesn't change)|x
+bijuuz|maybe (doesn't change)|x
+mafruuD|supposed to (doesn't change)|v
+ana|I|x
+inta|you (m)|x
+inti|you (f)|x
+intu|you (plural)|x
+huwwe|he|x
+hiyye|she|x
+i7na|we|x
+humme|they|x
+haad|this (m)|x
+haay|this (f)|x
+hadiik|that (f)|x
+hoon|here|x
+hunaak|there|x
+shu|what|x
+eish|what|x
+wein|where|x
+miin|who|x
+kiif|how|x
+leish|why|x
+eimta|when|x
+2addeish|how much, how long|x
+kam|how many, a few|x
+halla2|now|x
+bukra|tomorrow|x
+mbaari7|yesterday|x
+ba3dein|later, then|x
+bakkiir|early|x
+daayman|always|x
+a7yaanan|sometimes|x
+lissa|still, not yet|x
+ktiir|very, a lot|x
+shwayy|a little|x
+kamaan|also, more|x
+bass|only|x
+sawa|together|x
+barra|outside|x
+juwwa|inside|x
+foo2|upstairs, above|x
+heik|like this, so|x
+2add|as much as|x
+kull|every, all|x
+ba3D|each other|x
+nafs|the same|x
+waa7ad|one, someone (m)|x
+wa7ade|one (f)|x
+tnein|two|x
+tlat|three|x
+tlaate|three|x
+khams|five|x
+sitte|six|x
+sab3a|seven|x
+tamanye|eight|x
+tis3a|nine|x
+3ashar|ten|x
+3ashara|ten|x
+sabi3ta3sh|seventeen|x
+3ishriin|twenty|x
+khamsiin|fifty|x
+miitein|two hundred|x
+awwal|first, beginning|x
+aakhir|last, end|x
+7ada|someone, anyone|x
+ayy|any|x
+zamaan|long ago, a long time|x
+shukran|thanks|x
+3afwan|sorry, excuse me|x
+yalla|come on|x
+ya|oh (used to call someone)|x
+law|if|x
+ahla|welcome|x
+sahla|(part of ahla w-sahla)|x
+7amdu|praise|x
+lillaah|to God|x
+allah|God|x
+billa|by God|x
+tamaam|fine, exactly|x
+tamaaman|completely|x
+Sa77|right, correct|x
+Sa7ii7|true, correct|x
+khalaS|enough, that's it|x
+akhiiran|finally|x
+aSlan|originally, anyway|x
+dughri|straight ahead|x
+mashi|on foot|x
+faj2a|suddenly|x
+kfaaye|enough|x
+zyaade|extra|x
+mubaasharatan|directly|x
+kulliyyan|entirely|x
+Taaza|fresh|x
+7araam|a shame, wrong|x
+reit|(ya reit = I wish)|x
+reitni|(ya reitni = I wish I …)|x
+aghlab|most|x
+yaama|so many|x
+heyna|here we are|x
+3aad|(ma 3aad = no longer)|x
+msharma7i|in plain words|x
+yhimmak|may it matter to you|x
+ghaDD|(bi-ghaDD in-naZar = regardless)|x
+3arabi|Arabic|x
+ingliizi|English|x
+balle|wetness (in the idiom)|x
+Tuul|all through, the length of|x
+iyyaa|it, him (carries a second object)|x
+iyyaaha|it, her (carries a second object)|x
+iyyaahum|them (carries a second object)|x
+yyaaki|you, f (carries an object)|x
+mitil|like|x
+raam|x|name
+ameerka|x|name
+almaanya|x|name
+lubnaan|x|name
+naablus|x|name
+7eifa|x|name
+yaafa|x|name
+3akka|x|name
+Safad|x|name
+jaliil|x|name
+quds|x|name
+saami|x|name
+muna|x|name
+leila|x|name
+a7mad|x|name
+abu|x|name
+wa2t|when, at the time of|x
+wara|back, behind|x
+kurat|ball of (kurat 2adam = football)|x
+2adam|foot|x

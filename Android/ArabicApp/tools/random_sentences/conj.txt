@@ -1,0 +1,65 @@
+w|and
+bass|but
+aw|or
+willa|or (in questions)|P
+wala|and not, nor / not even
+iza|if (possible condition)|P
+eza|if (possible condition)|L
+law|if (imaginary condition)
+lamma|when
+illi|who / which / that|P
+elle|who / which / that|L
+3ashaan|because / in order to|P
+kermaal|in order to, for|L
+ta|so that, in order to|L
+la2enno|because|L
+2abl ma|before (+ verb without b-)|P
+2abel ma|before (+ verb without b-)|L
+2abl ma|before (+ verb without b-)|L
+ba3d ma|after (+ verb)|P
+ba3ed ma|after (+ verb)|L
+kull ma|whenever, every time / the more
+kel ma|whenever, every time / the more|L
+badal ma|instead of (+ verb)
+min yoom ma|ever since
+men yoom ma|ever since|L
+min kutur ma|from so much, because … so much|P
+Tuul ma|as long as
+awwal ma|as soon as
+2add ma|as much as
+wa2t ma|when, at the time that
+wa2et ma|when, at the time that|L
+la-7add ma|until (+ verb)
+la-7add halla2|until now
+min ma|than what (after a comparative)
+men ma|than what (after a comparative)|L
+biduun ma|without (+ verb)|P
+bala ma|without (+ verb)
+shu ma|whatever, no matter what
+miin ma|whoever
+mahma|whatever, however much
+2addeish ma|however much
+7atta law|even if
+7atta|even / so that
+walaw|even if
+ma3 inno|although|P
+ma3 enno|although|L
+ma3 heik|even so, in spite of that
+ma3 hek|even so, in spite of that|L
+bir-raghm min inno|although|P
+min lamma|ever since
+men wa2et ma|ever since|L
+3ashaan heik|that's why
+kermaal heik|that's why|L
+la-daraje inno|to the point that|P
+la-daraje enno|to the point that|L
+lawla inno|if it weren't that|P
+lawla enno|if it weren't that|L
+lawla|if it weren't for
+law inno|if (it were that)|P
+law enno|if (it were that)|L
+wein ma|wherever
+kiif ma|however
+ya|either … or (repeated)|-
+men duun ma|without (+ verb)|L
+men keter ma|from so much, because … so much|L

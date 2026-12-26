@@ -1,0 +1,529 @@
+# singular | meaning | m/f/pl | plural(s) | stem before endings | plural stem before endings
+beit|house, home|m|byuut
+2aDiyye|case, issue|f|2aDaaya
+2aSd|intention|m||2aSd
+2aa3a|hall|f|2aa3aat
+2aanuun|law|m|2awaaniin
+2ahwe|coffee; a café|f|2ahaawi|2ahiwt
+2ala2|worry|m
+2alam|pen|m|2laam
+2amiiS|shirt|m|2umSaan
+2arD|loan|m|2uruuD
+2araar|decision|m|2araaraat
+2araayib|relatives|pl||2araayib
+2arye|village|f|2ura
+2iSSa|story|f|2iSaS
+2iTaar|train|m|2iTaaraat
+2iime|value|f|2iyam
+2isT|fee, instalment|m|2saaT
+2uTTa|cat|f|2uTaT
+2zaaz|glass (material)|m
+3a2id|contract|m|3u2uud|3a2d
+3aSfuur|bird|m|3aSafiir
+3aSiir|juice|m|3aSaayir
+3aSir|late afternoon|m
+3aalam|world|m
+3adad|number|m|a3daad
+3afsh|furniture|m
+3alaa2a|relationship|f|3alaa2aat
+3alaame|mark, sign|f|3alaamaat
+3amaara|apartment building|f|3amaaraat
+3amm|uncle (father's brother)|m|3maam
+3amme|aunt (father's sister)|f|3ammaat
+3eib|shame, disgrace|m
+3eile|family|f|3iyal
+3iid|holiday, festival; birthday|m|a3yaad
+3itme|darkness|f
+3naad|stubbornness|m
+3uTle|holiday, day off|f|3uTal
+3aamil|worker|m|3ummaal
+3umur|age, life|m|a3maar|3umr
+3unwaan|address|m|3anawiin
+3urs|wedding|m|a3raas
+3uud|oud (instrument)|m|3waad
+3ein|eye|f|3yuun
+7a22|right, truth|m|7u2uu2
+7a2ii2a|truth|f|7a2aayi2|7a2ii2it
+7aades|accident, event|m|7awaades/a7daas
+7aaje|need, thing|f|7aajaat
+7aal|self; state, condition|m
+7aale|condition, case|f|7aalaat
+7aara|neighbourhood|f|7aaraat
+7add|limit|m|7duud
+7adii2a|garden, park|f|7adaayi2
+7afle|party, concert|f|7aflaat
+7aki|talk, speech|m||7aky
+7alaawe|sweetness, sweets|f
+7aliib|milk|m
+7allaa2|barber|m|7allaa2iin
+7all|solution|m|7luul
+7ammaam|bathroom|m|7ammaamaat
+7aniin|nostalgia, longing|m
+7araami|thief|m|7araamiyye
+7arb|war|f|7uruub
+7arf|letter (of the alphabet)|m|7ruuf
+7arr|heat|m
+7aajib|eyebrow|m|7awaajib
+7ayaa|life|f||7ayaat
+7ayy|neighbourhood|m|a7yaa2
+7ikaaye|tale|f|7ikaayaat
+7ikme|wisdom|f|7ikam
+7ajar|stone|m|7jaar
+7saab|calculation; bill, account|m|7saabaat
+7ukuume|government|f|7ukuumaat
+7ummuS|hummus, chickpeas|m
+7urriyye|freedom|f|7urriyyaat
+Dajje|noise|f
+Daww|light|m|Dwaaw
+Di7ke|laugh, smile|f|Di7kaat|Di7kit
+Dii2|hardship, tightness|m
+Duhur|noon|m
+Deif|guest|m|Dyuuf
+Sa7in|plate|m|S7uun|Sa7n
+Sa77a|health|f
+Sa7afi|journalist|m|Sa7afiyyiin
+Saa7ib|friend; owner|m|aS7aab/S7aab|Saa7b
+Saaloon|living room|m|Saaloonaat
+Sabaa7|morning|m
+Sabir|patience|m
+Saff|class, classroom|m|Sfuuf
+Saffe|parking space|f
+Saraa7a|honesty|f
+Seif|summer|m
+Soot|voice, sound|m|aSwaat
+Subbaat|shoes, a pair of shoes|m|SababiiT
+Subu7|morning|m
+Sudfe|coincidence|f|Sudaf
+Suura|picture, photo|f|Suwar
+Su3uube|difficulty|f|Su3uubaat
+Taabi2|floor, storey|m|Tawaabi2
+Taawle|table|f|Taawlaat
+Tabikh|cooking|m
+Tabkha|cooked dish|f|Tabkhaat
+Taraf|side, end|m|aTraaf
+Tarii2|road, way|f|Turu2|-
+Tarii2a|way, method|f|Turu2
+Tayyaara|plane|f|Tayyaaraat
+Tayyaar|pilot|m|Tayyaariin
+Tibb|medicine (the subject)|m
+Tiin|mud|m
+Tufuule|childhood|f
+Taalib|student|m|Tullaab
+Zill|shade, shadow|m
+Zuruuf|circumstances|pl
+a3raaD|side effects, symptoms|pl
+7afiid|grandson|m|a7faad
+abb|father|m|abbahaat
+ab|father|m||abuu
+adille|evidence|pl
+dawa|medicine|m|adwiye
+fikra|idea, thought|f|afkaar
+ahl|family, parents|pl|ahaali
+ahammiyye|importance|f
+ajaar|pay, wages|m
+akh|brother|m|ikhwe|akhuu|ikhwt
+khaTa2|error|m|akhTaa2
+akhbaar|news|pl
+akil|food|m||akl
+noo3|kind, type|m|anwaa3
+ra2am|number|m|ar2aam
+arD|ground, land|f|araaDi|-
+si3ir|price|m|as3aar|si3r
+sabab|reason, cause|m|asbaab
+awaa3i|clothes|pl
+awaan|proper time|m
+azme|crisis; traffic jam|f|azmaat
+ba2duunis|parsley|m
+ba7ir|sea|m|b7aar|ba7r
+baTTaariyye|battery|f|baTTaariyyaat
+baTTiikh|watermelon|m
+baTal|hero|m|abTaal
+baaS|bus|m|baaSaat
+baab|door|m|bwaab
+baal|mind, attention|m
+balad|country, town|f|blaad|-
+baladiyye|municipality|f|baladiyyaat
+balda|town|f|baldaat
+balkoon|balcony|m|balkoonaat
+band|clause|m|bnuud
+bandoora|tomatoes|f
+bank|bank|m|bnuuk
+banziin|petrol|m
+bard|cold|m
+barraad|fridge|m|barraadaat
+basaaTa|simplicity|f
+bayyaa3|seller|m|bayyaa3iin
+beiD|eggs|m
+beibi|baby|m
+biTaa2a|card|f|biTaa2aat
+bidaaye|beginning|f|bidaayaat
+biitza|pizza|f
+binaaye|building|f|binaayaat
+binit|girl|f|banaat|-
+bint|daughter|f||bint
+bisse|cat|f|bsas
+bluuze|shirt, blouse|f|blaayiz|bluuzt
+byaano|piano|m
+da2ii2a|minute|f|da2aayi2
+daa3i|need, reason|m
+daftar|notebook|m|dafaatir
+daraabziin|railing|m
+daraj|stairs|m
+durj|drawer|m|draaj
+dars|lesson|m|druus
+dawra|course|f|dawraat
+dawwaar|roundabout|m|dawwaaraat
+dinya|world; the weather|f
+diraase|study, studies|f|diraasaat
+djaaj|chicken|m
+doktoor|doctor (m)|m|dakaatra
+doktoora|doctor (f)|f|doktooraat
+dukkaan|shop|m|dakaakiin
+durraa2|peaches|m
+faDl|kindness, favour|m
+faatuura|bill|f|fawatiir
+fajir|dawn|m
+fakhkh|trap|m|fkhaakh
+fann|art|m|fnuun
+far2|difference|m|fruu2
+farii2|team|m|fira2
+fasaad|corruption|m
+fatra|period, time|f|fatraat
+fawDa|chaos|f||-
+film|film|m|aflaam
+finjaan|cup|m|fanajiin
+fir2a|band, group|f|fira2
+fa7S|test, check-up|m|fu7uuSaat
+fuTuur|breakfast|m
+funduk|hotel|m|fanaadi2
+furSa|opportunity|f|furaS
+furun|oven, bakery|m|fraan
+fusTaan|dress|m|fasatiin
+garaaj|garage|m|garaajaat
+ghaDab|anger|m
+ghada|lunch|m
+ghalaT|mistake|m|aghlaaT
+gheib|absence|m
+gheibe|absence|f
+ghurbe|living away from home|f
+ghurfe|room|f|ghuraf
+ghassaale|washing machine|f|ghassaalaat
+hadaf|goal|m|ahdaaf
+hawiyye|identity card|f|hawiyyaat
+hdiyye|present, gift|f|hadaaya
+huduu2|calm, quiet|m
+i3laan|advertisement|m|i3laanaat
+i7saas|feeling|m
+i7tijaaj|protest|m|i7tijaajaat
+i7tiyaaT|precaution|m
+iDraab|strike|m|iDraabaat
+ibn|son|m|abnaa2|ibn
+iid|hand|f|iidein|iid|iidei
+iijaar|rent|m|iijaaraat
+iimeil|email|m|iimeilaat
+ijtimaa3|meeting|m|ijtimaa3aat
+imkaan|ability, possibility|m
+imti7aan|exam|m|imti7aanaat
+internet|internet|m
+intikhaabaat|elections|pl
+ishaara|traffic light, sign|f|ishaaraat
+ishi|thing, something|m|ashyaa2
+isim|name|m|asaami|ism
+istintaaj|conclusion|m|istintaajaat
+ittifaa2|agreement|m|ittifaa2aat
+jaam3a|university|f|jaam3aat
+jaar|neighbour (m)|m|jiiraan
+jaara|neighbour (f)|f|jaaraat
+jabal|mountain|m|jbaal
+jadd|seriousness|m
+jakeit|jacket|m|jakeitaat
+jalse|session|f|jalsaat
+janb|side|m
+jawaab|answer|m|ajwibe
+jaww|weather, air|m
+jeibe|pocket|f|jyaab
+jibne|cheese|f
+jidd|grandfather|m|jduud
+jihaaz|device|m|ajhize
+jiha|side, direction|f|jihaat
+jiil|generation|m|ajyaal
+jisir|bridge|m|jsuur
+jneine|garden|f|janaayin
+jum3a|Friday|f
+jumle|sentence|f|jumal
+juz2|part|m|ajzaa2
+ka3ik|cookies|m
+kaase|glass, cup|f|kaasaat
+kaatib|writer (m)|m|kuttaab|kaatb
+kaatbe|writer (f)|f|kaatbaat
+kafiil|guarantor|m|kufala
+kahraba|electricity|f||-
+kalaam|words, speech|m
+kalb|dog|m|klaab
+kammaame|mask|f|kammaamaat
+kanabaaye|sofa|f|kanabaayaat
+karaame|dignity|f
+keik|cake|m
+keike|a cake|f|keikaat
+khaTar|danger; dangerous|m
+khaal|uncle (mother's brother)|m|khwaal
+khaale|aunt (mother's sister)|f|khaalaat
+khaatim|ring|m|khawaatim
+khabar|piece of news|m|
+kharruub|carob|m
+khsaara|loss|f|khasaayir
+khazaane|cupboard|f|khazaayin
+kheir|good, goodness|m
+khiTTa|plan|f|khuTaT
+khibra|experience|f|khibraat|khibirt
+khilaaf|disagreement|m|khilaafaat
+khityaar|old man|m|khityaariyye
+khoof|fear|m
+khuDra|vegetables|f||khuDirt
+khuSuuSiyye|privacy|f
+khubiz|bread|m||khubz
+khyaar|cucumbers|m
+kilme|word|f|kalimaat|kilimt
+kiilo|kilo|m
+knaafe|knafeh (cheese pastry)|f
+ktaab|book|m|kutub
+kura|ball|f|kuraat
+kursi|chair|m|karaasi
+lamuun|lemons|m
+la7Za|moment|f|la7Zaat
+leil|night (night-time)|m
+leile|night, evening|f|layaali
+li3be|game|f|al3aab
+loon|colour|m|alwaan
+lsaan|tongue|m
+lugha|language|f|lughaat
+m3allim|teacher (m)|m|m3allmiin|m3allm
+m3allme|teacher (f)|f|m3allmaat|m3allimt
+ma23ad|seat, bench|m|ma2aa3id
+ma2luube|maqluba (rice dish)|f
+ma3luume|piece of information|f|ma3luumaat
+ma3na|meaning|m|ma3aani|ma3naat
+ma3ruuf|favour|m
+ma7aTTa|station|f|ma7aTTaat
+ma7all|place; shop|m|ma7allaat
+ma7faZa|wallet|f|ma7aafiZ|ma7faZt
+ma7kame|court|f|ma7aakim
+maSaari|money|pl
+maSla7a|interest, benefit|f|maSaali7|maSla7t
+maSna3|factory|m|maSaani3
+maT3am|restaurant|m|maTaa3im
+maTaar|airport|m|maTaaraat
+maTar|rain|m
+maTbakh|kitchen|m|maTaabikh
+maani3|objection|m|mawaani3
+madiine|city|f|mudun
+madrase|school|f|madaaris
+maf3uul|effect|m
+mufta7|key|m|mafatii7
+majaal|field; room, chance|m|majaalaat
+makaan|place|m|amaakin
+maktab|office, desk|m|makaatib
+maktabe|library, bookshop|f|maktabaat
+malaff|file|m|malaffaat
+manSib|post, position|m|manaaSib
+manTi2a|area|f|manaaTi2
+mar7ale|stage, phase|f|maraa7il
+marra|time (once, twice)|f|marraat
+mara|wife, woman|f||mart
+mas2uuliyye|responsibility|f|mas2uuliyyaat
+mas2uul|person responsible|m|mas2uuliin
+masa|evening|m
+mashruu3|project, business|m|mashaarii3
+masra7|theatre|m|masaari7
+masra7iyye|play|f|masra7iyyaat
+maw2i3|location, site|m|mawaa2i3
+maw2if|stop, position|m|mawaa2if
+maw3id|appointment, date|m|mawa3iid
+mawDuu3|subject, matter|m|mawaDii3
+mawhibe|talent|f|mawaahib
+mayy|water|f||-
+miilaad|birth|m
+miit|a hundred|f|miyyaat|-
+miizaaniyye|budget|f|miizaaniyyaat
+mili7|salt|m
+mnabbih|alarm clock|m|mnabbihaat
+mobaail|mobile phone|m|mobaailaat
+mu2ashshir|sign, indicator|m|mu2ashshiraat
+mu3aamale|paperwork, transaction|f|mu3aamalaat
+mu7a22i2|investigator|m|mu7a22i2iin
+mu7aami|lawyer (m)|m|mu7aamiyyiin
+mu7aamye|lawyer (f)|f|mu7aamyaat
+muSiibe|disaster|f|maSaayib
+mubaalagha|exaggeration|f
+mubaaraa|match, game|f|mubaarayaat|mubaaraat
+mudiir|boss, manager (m)|m|mudaraa2
+mudiira|boss, manager (f)|f|mudiiraat
+mufaawaDaat|negotiations|pl
+mughanni|singer|m|mughanniyyiin
+mughrub|sunset|m
+muhandis|engineer|m|muhandisiin
+mukayyif|air conditioner|m|mukayyifaat
+mukhrij|director (of a film)|m|mukhrijiin
+mumarriD|nurse (m)|m|mumarriDiin
+mumarriDa|nurse (f)|f|mumarriDaat
+musaa3ade|help|f|musaa3adaat
+musalsal|TV series|m|musalsalaat
+mushkile|problem|f|mashaakil|mushkilt
+mustashfa|hospital|m|mustashfayaat
+muune|stored provisions|f
+muusii2a|music|f
+muwaZZaf|clerk, employee (m)|m|muwaZZafiin
+muwaZZafe|clerk, employee (f)|f|muwaZZafaat
+muzaari3|farmer|m|muzaari3iin
+na3na3|mint|m
+naDDaaraat|glasses (to see with)|pl
+naSS|text|m|nuSuuS
+naZar|sight, regard|m
+naadil|waiter|m
+naar|fire|f|niiraan|-
+naas|people|pl
+nafas|breath|m|anfaas
+nafs|self; same|f
+natiije|result|f|nataayij
+nazaaha|integrity|f
+nhaar|day, daytime|m
+ni2aash|discussion|m|ni2aashaat
+nuSS|half|m|nSaaS
+nukte|joke|f|nukat
+raas|head|m|ruus
+raatib|salary|m|rawaatib
+rabii3|spring (season)|m
+raff|shelf|m|rfuuf
+rafii2|friend|m|rif2aat
+ra2y|opinion|m|aaraa2|ra2y
+ra3d|thunder|m
+ri7le|trip|f|ri7laat
+riDa|consent|m
+rii7a|smell|f|rawaayi7
+risaale|message, letter|f|rasaayil
+riwaaye|account; novel|f|riwaayaat
+rubu3|quarter|m|rbaa3
+ruu7|spirit, soul|f|arwaa7|-
+ruzz|rice|m
+saTi7|roof|m|sTuu7
+saa3a|hour; clock, watch|f|saa3aat
+safar|travel|m
+safra|trip|f|safraat
+salaTa|salad|f|salaTaat
+salaam|peace|m
+salaame|safety|f
+sama|sky|f||-
+samak|fish|m
+sandwiishe|sandwich|f|sandwiishaat
+sane|year|f|sniin|sint
+sariir|bed|m|asirra
+sawaad|blackness|m
+sayyaara|car|f|sayyaaraat
+sbaa7a|swimming|f
+sinn|tooth|m|snaan
+sha22a|apartment|f|shu2a2
+sha3ib|people, nation|m|shu3uub
+sha3ir|hair|m||sha3r
+shaTT|beach|m
+shaTaara|cleverness|f
+shaaTi2|beach|m|shawaaTi2
+shaabb|young man|m|shabaab
+shaari3|street|m|shawaari3
+shaay|tea|m
+shubbaak|window|m|shababiik
+shaher|month|m|shhuur/ashhur|shahr
+shajar|trees|m
+shajara|tree|f|ashjaar
+shakil|shape, look|m|ashkaal|shakl
+shami3|candles|m
+shams|sun|f||-
+shamsiyye|umbrella|f|shamsiyyaat
+shanTa|bag|f|shanaTi|shanTit
+sharT|condition, term|m|shuruuT
+sharike|company|f|sharikaat
+sheikel|shekel|m|shawaa2il
+shita|winter, rain|m
+shokolaaTa|chocolate|f
+shoob|heat, hot weather|m
+shughul|work, job|m|ashghaal|shughl
+shurTa|police|f
+si2a|trust, confidence|f
+siid|grandfather|m
+siinama|cinema|f
+siire|subject, topic; life story|f|siyar
+sitt|grandmother; lady|f|sittaat|sitt
+sijjaade|carpet|f|sijjaadaat
+skuut|silence|m
+slaa7|weapon|m|asli7a
+su2aal|question|m|as2ile
+saTir|line|m|suTuur|saTr
+suhuule|ease|f
+sukkar|sugar|m
+sur3a|speed|f
+suu2|market|m|swaa2|-
+ta2Siir|shortening|m
+ta2riir|report|m|ta2ariir
+ta2siir|effect, influence|m|ta2siiraat
+ta3ab|tiredness, effort|m
+ta3lab|fox|m|ta3aalib
+ta3lii2|comment|m|ta3lii2aat
+ta3liim|education|m
+ta72ii2|investigation|m|ta72ii2aat
+taSlii7|repair|m|taSlii7aat
+taTbii2|application; app|m|taTbii2aat
+tafSiil|detail|m|tafaSiil
+taghyiir|change|m|taghyiiraat
+tajribe|experience|f|tajaarib
+takht|bed|m|tkhuut
+taksi|taxi|m|taksiyyaat
+talafizyoon|television|m|talafizyoonaat
+talafoon|phone|m|talafoonaat
+taman|price, cost|m|atmaan
+tamyiiz|discrimination|m
+tanaazul|concession|m|tanaazulaat
+tar2ii3|patching|m
+tarjame|translation|f|tarjamaat
+taskiir|closing|m
+tawattur|tension|m
+tazkara|ticket|f|tazaakir|tazkart
+tuffaa7a|an apple|f|tuffaa7aat
+ughniye|song|f|aghaani
+ukht|sister|f|khawaat|ukht
+umm|mother|f|ummahaat|imm
+amr|matter|m|umuur
+usbuu3|week|m|asabii3
+ustaaz|teacher, Mr|m|asatze
+wa2it|time|m|aw2aat|wa2t
+waDi3|situation|m|awDaa3|waD3
+waZiife|job, position|f|waZaayif
+waa2i3|reality|m
+waajib|homework, duty|m|waajibaat|waajb
+waatsaab|WhatsApp|m
+waja3|pain|m|awjaa3
+walad|boy, child|m|wlaad/awlaad
+wara2a|piece of paper|f|wraa2
+waziir|minister|m|wuzara
+wazn|weight|m|awzaan
+wa3d|promise|m|wu3uud
+wijih|face|m|wjuuh|wijh
+wuDuu7|clarity|m
+yamiin|right (side)|m
+shmaal|left (side)|m
+yoom|day|m|ayyaam
+zaakira|memory|f
+za7me|crowd, traffic|f
+zaawye|corner|f|zawaaya
+zalame|man|m|zlaam|zalamt
+zaman|time, era|m
+zbaale|rubbish|f
+zeit|oil|m|zyuut
+zeituun|olives, olive trees|m
+zeituune|olive tree|f|zeituunaat
+ziraa3a|planting, agriculture|f
+zooj|husband|m|azwaaj
+zyaade|increase, extra|f|zyaadaat
+daar|house|f|duur|-
+sabt|Saturday|m
+a7ad|Sunday|m
+
+kull|all, every|m
