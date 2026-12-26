@@ -1,0 +1,73 @@
+# form|type[|sentence ids]   A line with ids wins over the general one. Meanings and explanations are in sentences.json.
+e|addition
+nem ... nem|addition
+não só ... como também|addition
+não só ... mas também|addition
+tanto ... como|addition
+ou|alternative
+ou ... ou|alternative
+quer ... quer|alternative
+que ... como que|alternative
+senão|alternative
+mas|contrast
+no entanto|contrast
+porém|contrast
+ao passo que|contrast
+não que|contrast
+não é que|contrast
+por isso|result
+portanto|result
+pelo que|result
+porque|reason
+porquanto|reason
+visto que|reason
+dado que|reason
+quando|time
+enquanto|time
+enquanto não|time
+assim que|time
+logo que|time
+mal|time
+antes que|time
+sempre que|time
+desde que|time
+desde que|condition|396
+se|condition
+se|question|279,383,488,543
+se|fixed|200,569,686
+caso|condition
+contanto que|condition
+a não ser que|condition
+embora|concession
+ainda que|concession
+conquanto|concession
+mesmo que|concession
+nem que|concession
+se bem que|concession
+por mais que|concession
+por mais ... que|concession
+por muito que|concession
+o que quer que|concession
+quem quer que|concession
+para que|purpose
+sem que|manner
+como|comparison|296,338,586,773
+como|manner|486,535
+como|reason|499
+como|question|618
+como|concession|635,713
+como se|comparison
+tal como|comparison
+consoante|proportion
+à medida que|proportion
+quanto mais ... mais|proportion
+quanto menos|proportion
+que|content
+que|comparison|34,337,517,548
+que|result|455,501,538,656
+que|time|372,378,545
+que|emphasis|394,415,673,705,751
+que|fixed|520,568,674,745,759,766,768,795
+que|order|624
+quanto mais não seja|fixed
+nem|negative

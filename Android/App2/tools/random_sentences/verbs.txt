@@ -1,0 +1,442 @@
+# infinitive|meaning[|sentence ids]   A line with ids wins over the general one.
+abrir|to open
+absolver|to acquit
+acabar|to finish, to end
+acabar|to have just done something (acabar de + infinitive)|194,434
+acabar|to end up doing something (acabar por + infinitive)|399,608,735
+acabar-se|to run out
+acampar|to camp
+aceitar|to accept
+acender|to turn on, to light
+achar|to think, to find
+acontecer|to happen
+acordar|to wake up
+acreditar|to believe
+adiar|to postpone
+admirar|to surprise, to amaze
+adormecer|to fall asleep
+afigurar-se|to seem, to appear
+agir|to act
+agradecer|to thank, to be grateful
+agravar-se|to get worse
+ajudar|to help
+alargar|to extend, to widen
+alegar|to claim, to allege
+almoçar|to have lunch
+analisar|to analyse
+andar|to walk, to go
+andar|to travel by (andar de + vehicle)|372
+andar|to go around|335
+andar|to have been doing or feeling something lately|287,463
+andar|to be busy doing something|433
+andar|to attend, to go to (a school or class)|533
+anunciar|to announce
+apagar|to blow out, to put out|356
+apagar|to delete, to erase|544
+apanhar|to catch, to get
+aparecer|to turn up, to appear
+aperceber-se|to notice, to realise
+apetecer|to feel like (literally: to appeal to someone)
+apoiar|to support
+aprender|to learn
+apresentar|to present; apresentar queixa: to file a complaint
+aprovar|to approve
+aproveitar|to take advantage of, to make the most of
+apurar|to find out, to establish
+arder|to burn
+arranjar|to prepare, to get ready|371
+arranjar|to fix, to repair|696
+arredar|to move away; não arredar pé: not to budge
+arrepender-se|to regret
+arrumar|to tidy up
+aspirar|to vacuum
+assinar|to sign
+assustar-se|to get frightened
+atar|to tie
+atear|to set (a fire)
+atender|to answer (the phone)|403
+atender|to see, to attend to (a patient or customer)|578
+atrasar-se|to be late, to be delayed
+avaliar|to judge, to assess
+avançar|to go ahead
+avariar|to break down
+avisar|to warn, to let someone know
+baixar|to lower, to go down
+bastar|to be enough
+bater|to knock, to hit
+beber|to drink
+brincar|to play (children, not sports or instruments)
+buscar|to fetch; ir buscar: to go and pick up
+caber|to be up to, to fall to someone
+cair|to fall
+cancelar|to cancel
+cantar|to sing
+carregar|to charge (a device)
+casar-se|to get married
+chamar|to call
+chegar|to arrive, to reach
+chegar|to reach; fazer chegar: to send, to get something to someone|722
+chegar|to go as far as (chegar a + infinitive)|732
+cheirar|to smell
+chorar|to cry
+chover|to rain
+combinar|to arrange, to agree on
+começar|to start, to begin
+comer|to eat
+comparecer|to attend, to appear
+comprar|to buy
+concordar|to agree
+conduzir|to drive
+confundir|to confuse
+congelar|to freeze
+conhecer|to know (a person or place)
+conhecer|to meet, to get to know|228,426,490
+conseguir|to manage to, to be able to
+considerar|to consider
+constar|to be said, to be rumoured
+constar|to be known; que me conste: as far as I'm aware|674
+constatar|to state, to note
+constipar-se|to catch a cold
+construir|to build
+contar|to tell
+contar|to expect, to count on|689
+continuar|to continue, to keep on
+contratar|to hire
+contribuir|to contribute
+convencer|to convince
+convidar|to invite
+convir|to be advisable, to be a good idea
+correr|to run
+correr|to go, to turn out|535,553,618
+cortar-se|to cut oneself
+costumar|to usually do something
+cozinhar|to cook
+crer|to believe
+crescer|to grow, to grow up
+cumprimentar|to greet
+cumprir|to meet (a deadline), to fulfil|668
+cumprir|to obey (a law)|781
+custar|to cost
+custar|to be hard or painful for someone|563,582
+dançar|to dance
+dar|to give
+dar|to look onto (dar para)|136
+dar|to be on (television)|358
+dar|to take; dar um passeio: to go for a walk|373
+dar|to give; quem me dera: I wish|422,657
+dar|to notice (dar por)|445,664
+dar|to become aware; quando deres por ti: before you know it|629
+dar|to give; dar os parabéns: to congratulate|474
+dar|to give; dar vontade de: to make someone want to|484
+dar|to give; dar jeito: to be handy, to suit someone|552
+dar|to give; dar à luz: to give birth|554
+dar|to give; dar razão a alguém: to admit that someone is right|563,675
+dar|to give; dar a volta ao mundo: to travel around the world|616
+dar|to give; dar voltas: to turn something over in one's mind|711
+dar|to matter; tanto se me dá: it's all the same to me|758
+dar|to give; dar notícias: to get in touch|762
+dar|to give; dar ouvidos a: to listen to, to heed|777
+dar|to declare, to consider (dar por)|794
+dar-se|to happen; dá-se o caso de: it so happens that
+decidir|to decide
+deitar-se|to go to bed, to lie down
+deixar|to leave (something or someone somewhere)
+deixar|to stop doing something (deixar de + infinitive)|223,511
+deixar|to leave, to let|397,691
+demitir-se|to resign
+demorar|to take (time)
+depender|to depend
+derramar|to spill
+desaparecer|to disappear
+descansar|to rest
+descer|to go down
+desconhecer|not to know, to be unaware of
+desculpar|to excuse, to forgive
+desistir|to give up
+desligar|to turn off
+despachar-se|to hurry up
+despedir|to dismiss, to lay off
+despedir-se|to say goodbye
+dever|should, must, to be supposed to
+devolver|to return, to give back
+diminuir|to decrease
+discordar|to disagree
+discutir|to argue
+disparar|to shoot up, to soar
+dissipar|to dispel, to clear up
+dizer|to say, to tell
+doer|to hurt
+dormir|to sleep
+durar|to last
+duvidar|to doubt
+emagrecer|to lose weight
+emprestar|to lend
+encerrar|to close
+encontrar|to find
+encontrar-se|to meet (each other)
+enganar-se|to make a mistake, to get something wrong
+entender|to see fit, to understand
+entrar|to enter, to come in
+entregar|to hand in, to deliver
+envelhecer|to grow old
+enviar|to send
+escassear|to be scarce, to run short
+esclarecer|to clarify
+escolher|to choose
+escrever|to write
+esforçar-se|to make an effort
+esgotar-se|to sell out, to run out
+esperar|to wait
+esperar|to hope|361,510
+esperar|to expect|694
+esperar|to await, to be in store for|741
+esquecer|to forget
+esquecer-se|to forget
+estacionar|to park
+estar|to be (temporary state or position)
+estragar|to ruin, to spoil
+estranhar|to find strange
+estudar|to study
+evitar|to avoid
+exceder|to exceed
+exigir|to demand, to insist on
+existir|to exist
+experimentar|to try, to try on
+explicar|to explain
+falar|to speak, to talk
+faltar|to be missing, to be left
+faltar|to be lacking|761
+fazer|to do, to make
+fazer|to do; fazer anos: to have one's birthday|99
+fazer|to turn (an age)|539
+fazer|to be (weather)|116,261,406,607
+fazer|to do; fazer bem: to be good for someone|265
+fazer|to make; fazer as pazes: to make up after an argument|306,648
+fazer|to make; fazer de conta: to pretend|387
+fazer|to make; fazer questão de: to make a point of|619
+fazer|to make; fazer ideia: to have an idea, to know|672
+fazer|to make (someone do something)|697,704
+fazer|to make; fazer chegar: to send, to get something to someone|722
+fazer|to make; fazer ouvidos de mercador: to turn a deaf ear|726
+fazer-se|to make oneself; fazer-se rogado: to need to be asked twice
+fechar|to close, to shut
+ficar|to stay
+ficar|to be, to be located|11,41,62,80,93,106,146,308,527
+ficar|to become, to get, to feel|187,409,538
+ficar|to be left; ficar sem: to run out of|208,473
+ficar|to turn out|231
+ficar|to be (as a result)|775
+ficar|to be left, to remain|677
+ficar|to be left; ficar aquém: to fall short|725
+ficar-se|to go no further than (ficar-se por)
+findar|to end
+fumar|to smoke
+ganhar|to win
+garantir|to guarantee
+gerar|to generate, to lead to
+gostar|to like (always with de)
+habituar-se|to get used to
+haver|there to be, to exist
+haver|to have passed (time); há: ago, for|66,213,223,283,321,378,389,530
+haver|shall, to be bound to (haver de + infinitive)|439,600,680,762
+haver|should, ought to (haver de + infinitive)|659
+haver|to be necessary (haver que + infinitive)|759,766,795
+haver|to have, there to be; bem haja: thank you, bless you|743
+impor-se|to be called for, to be necessary
+importar|to matter
+incluir|to include
+incomodar|to bother
+informar|to inform
+inscrever-se|to register, to sign up
+insistir|to insist
+internar|to admit to hospital
+ir|to go
+ir-se|to leave, to go away
+irritar|to annoy
+jantar|to have dinner
+jogar|to play (sports and games)
+lamentar|to regret, to be sorry
+lavar|to wash
+lembrar-se|to remember
+ler|to read
+levantar|to lift
+levantar-se|to get up
+levar|to take
+levar|to contain, to have in it (recipes)|64
+levar|to bring, to take along|547
+levar|to take (time)|559
+levar|to take away|664
+levar|to lead|771
+levar|to take; levar a melhor: to come out on top|797
+ligar|to call, to phone
+ligar|to turn on|229,353,434,460
+ligar|to pay attention; não ligar nenhuma: to take no notice|431
+limitar-se|to confine oneself to
+limpar|to clean, to wipe
+luzir|to shine, to glitter
+mandar|to send
+mandar|to have something done, to order|696
+manter|to keep, to maintain
+marcar|to book, to schedule
+mentir|to lie, to tell a lie
+meter|to put in
+meter-se|to get involved
+morar|to live, to reside
+morrer|to die
+mostrar|to show
+mudar|to change, to move
+mudar-se|to move (house)
+nadar|to swim
+nascer|to be born
+negar|to deny
+nevar|to snow
+obrigar|to force, to oblige
+ofender|to offend
+oferecer|to offer, to give (a present)
+operar|to operate on
+organizar|to organise
+ouvir|to hear, to listen to
+pagar|to pay
+parar|to stop
+parecer|to seem, to look
+parecer-se|to look like, to resemble
+participar|to take part
+partilhar|to share
+partir|to leave, to depart|15,362
+partir|to break|205,394
+passar|to pass, to go by
+passar|to go past (passar por)|148
+passar|to spend (time)|242
+passar|to pass, to hand|358
+passar|to go through to, to advance|485
+passar|to pass (an exam)|501,561
+passar|to go through (an experience)|605
+passar|to pass; passar pela cabeça: to cross one's mind|737
+passar|to become, to come to (passar a + infinitive)|744
+passar|to move on to (passar a)|800
+pedir|to ask for, to request
+pedir|to order (in a restaurant)|254
+pensar|to think
+perceber|to understand
+perceber|to realise|562,667
+perder|to lose
+perder|to miss (transport)|170,519,702
+perguntar|to ask (a question)
+pesar|to weigh; em que pese, pese embora: in spite of
+pintar|to paint
+planear|to plan
+poder|can, may, to be able to
+pôr|to put
+pôr|to put; pôr a mesa: to set the table|117,233,604
+pôr|to put on (clothes)|248
+pôr|to put; pôr em causa: to call into question|737
+pôr-se|to put oneself; pôr-se a caminho: to set off
+portar-se|to behave
+pousar|to put down
+precisar|to need (with de)
+preferir|to prefer
+preocupar|to worry (someone)
+preocupar-se|to worry, to be worried
+prevenir|to prevent
+procurar|to look for
+prometer|to promise
+proteger|to protect
+provar|to taste, to try (food)
+punir|to punish
+queixar-se|to complain
+querer|to want
+receber|to receive
+receitar|to prescribe
+reclamar|to complain
+reconhecer|to recognise
+recorrer|to resort to, to turn to
+recuar|to back down, to go back
+recusar|to refuse, to turn down
+redigir|to draft, to write
+reformar-se|to retire
+regar|to water
+regressar|to return
+rejeitar|to reject
+remediar|to remedy, to fix
+reparar|to notice (reparar em)|271
+reparar|to repair|525
+repensar|to rethink
+reservar|to book, to reserve
+resolver|to decide|779
+resolver-se|to be solved, to sort itself out
+respeitar|to respect
+responder|to answer, to reply
+resultar|to work out, to be successful
+retratar-se|to retract one's words
+rir|to laugh
+rir-se|to laugh
+roer|to gnaw; roer as unhas: to bite one's nails
+romper|to break; romper o dia: day breaks
+saber|to know
+saber|to know how to, can (saber + infinitive)|90,269
+saber|to find out, to learn|270,370,579,718,796
+saber|to become known, to come out (with se)|608,680
+sair|to go out, to leave
+seguir|to go on, to continue
+sentar-se|to sit down
+sentir|to feel; sentir falta de: to miss
+sentir-se|to feel
+ser|to be (identity, lasting quality)
+servir|to serve
+servir|to be of use; de nada serve: it's no use|690
+significar|to mean
+soar|to sound
+subir|to go up, to climb
+suprimir|to cancel, to remove (a train or service)
+tecer|to weave
+telefonar|to phone
+tentar|to try
+ter|to have
+ter|to be (an age)|17,569
+ter|to have; ter fome, ter sede: to be hungry, to be thirsty|71
+ter|to have; ter medo: to be afraid|96
+ter|to have to, must (ter de + infinitive)|89,245,281,540,563,566,679,713
+ter|to have; ter a certeza: to be sure|144
+ter|to have; ter saudades de: to miss|160
+ter|to have; ter cuidado: to be careful|243,311
+ter|to meet, to go to see (ir ter com, vir ter com)|290,715
+ter|to have (a baby), to give birth to|359
+ter|to have; ter paciência: to be patient|439
+ter|to have; ter pena: to be sorry|457
+ter|to have; ter razão: to be right|524,705
+ter|to have; ter para mim que: to believe that|708
+ter|to have; ter em conta: to take into account|719
+terminar|to finish, to end
+tirar|to take off, to remove
+tirar|to get (marks)|342
+tocar|to play (an instrument)
+tocar|to ring|379
+tomar|to take
+tomar|to have (breakfast)|142,220
+tomar|to take; tomar nota: to note down|391
+tomar|to take; tomar uma decisão: to make a decision|713
+trabalhar|to work
+tratar|to take care of (tratar de)
+tratar-se|to be a matter of (tratar-se de)
+trazer|to bring, to carry with you
+trocar|to swap, to exchange
+trocar|to change (money); trocado por miúdos: put simply|756
+trovejar|to thunder
+usar|to wear, to use
+valer|to be worth
+valer|to be worth; mais vale: it is better to|548
+vender|to sell
+ver|to see, to watch
+ver-se|to find oneself (in a situation)
+vestir|to wear|149
+vestir|to put on (clothes)|214
+viajar|to travel
+vir|to come
+vir|to have gradually been doing (vir a + infinitive)|676
+vir|to end up doing, to happen to (vir a + infinitive)|710,796
+virar|to turn
+visitar|to visit
+viver|to live
+voltar|to come back, to return
+voltar|to do something again (voltar a + infinitive)|460
+voltar|to go back; voltar atrás: to back down|708

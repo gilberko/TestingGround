@@ -1,0 +1,137 @@
+# form|type|meaning[|sentence ids][|+]   A form of several words is a set phrase and needs ids; + also keeps its nouns.
+agora|time|now
+ainda|time|still, yet
+ainda não|time|not yet, still not|190,442,627
+ainda bem|attitude|it's a good thing, luckily|392
+já|time|already
+já|time|yet, already|165,460
+já|time|right away, now|340,693
+já|time|by now, already|593,603,629,640,648
+já não|time|no longer, not any more|189,291,318
+já quase não|time|hardly any more|720
+não|negation|not
+muito|degree|very
+muito|degree|a lot|8,77,134,557
+muito|degree|much (before a comparative)|469
+muito bem|emphasis|just as he likes (adds emphasis: when he sees fit)|762
+quando muito|degree|at most|688
+mais|degree|more
+mais|degree|most|226
+a mais|degree|too much|288
+cada vez|degree|more and more (cada vez mais)|441
+mais vale|attitude|it is better|548
+nunca mais|time|never (expresses impatience)|626
+mais dia, menos dia|time|sooner or later|680
+menos|degree|less
+mal|manner|badly
+mal|degree|hardly, barely|482,642,741
+bem|manner|well
+bem|manner|good (fazer bem: to do someone good)|265
+bem|manner|properly|424
+bem|degree|really, nicely|531
+bem|emphasis|indeed, certainly (I did warn you)|707
+bem hajam|attitude|thank you, bless you (to several people)|743
+melhor|manner|better|390,685
+aqui|place|here
+cá|place|here
+cá|emphasis|for my part (stresses eu)|450
+lá|place|there
+lá fora|place|outside|248,376
+aí|place|there; vem aí: is on its way
+fora|place|out|147,184
+fora|place|outside|678
+dentro|place|inside
+longe|place|far away
+cedo|time|early
+tarde|time|late
+sempre|frequency|always
+sempre|attitude|after all, as planned|663
+nem sempre|frequency|not always|471
+nem sequer|negation|not even|521
+nunca|frequency|never
+só|focus|only
+também|focus|also, too
+mesmo|focus|even|641
+quase|degree|almost
+tão|degree|so
+tão|degree|as (tão ... como: as ... as)|338
+tanto|degree|so much|501
+tanto|degree|just as much (it's all the same)|758
+se tanto|degree|if that, at most|569
+demasiado|degree|too
+pouco|degree|little, not much
+um pouco|degree|a little|360,432
+há pouco|time|a little while ago|530
+por pouco|degree|nearly, almost|622
+talvez|doubt|maybe, perhaps
+se calhar|doubt|maybe, perhaps|686
+pelos vistos|doubt|apparently|684
+assim|manner|in that way, accordingly|785
+assim sendo|linking|that being so|794
+hoje|time|today
+hoje|time|tonight (hoje à noite)|184
+à noite|time|at night, in the evening|81,184,494|+
+ontem à noite|time|last night|359|+
+hoje em dia|time|nowadays|720
+amanhã|time|tomorrow
+ontem|time|yesterday
+de manhã|time|in the morning|53,150|+
+todos os dias|frequency|every day|21,168,607|+
+às vezes|frequency|sometimes|147|+
+outra vez|frequency|again|302|+
+antigamente|time|in the past, formerly
+dantes|time|in the past, before
+ultimamente|time|lately
+entretanto|time|in the meantime
+depois|time|then, afterwards
+logo|time|at once, straight away
+primeiro|order|first
+de repente|manner|suddenly|222,761
+à pressa|manner|in a hurry|220|+
+depressa|manner|fast, quickly
+a pé|manner|on foot|82,238,556|+
+a horas|time|on time|104,369|+
+a tempo|time|in time|724|+
+em devido tempo|time|in due course|722|+
+por ora|time|for now|754
+atrás|place|behind|335
+atrás|place|back (voltar atrás: to back down)|708
+em frente|place|straight ahead|176
+em frente|place|forward, ahead|723
+em lado nenhum|place|nowhere, not anywhere|230|+
+de baixo|place|at the bottom, lower|277
+ao de cima|place|to the surface (vir ao de cima: to come out)|588
+com calma|manner|calmly|349,651|+
+com antecedência|time|in advance|400|+
+por acaso|manner|by chance, by any chance|549,610,700
+de propósito|manner|on purpose, especially|631
+sem querer|manner|by accident, unintentionally|544
+à vontade|manner|freely, without hesitation|453|+
+de uma assentada|manner|in one go|776
+alto|manner|loudly|528,705
+pessoalmente|manner|in person, personally
+postumamente|time|posthumously, after death
+de tal modo|degree|so much, to such an extent|656
+embora|place|away (ir embora: to leave)|178,298,445,698
+pese embora|linking|despite|772
+uma vez|time|once, as soon as|744
+em contrário|manner|to the contrary|789
+quanto a|linking|as for|601
+eis|focus|here is
+oxalá|wish|I hope, if only
+tomara|wish|I hope, if only
+por favor|politeness|please|58,166,219
+se faz favor|politeness|please|200
+sim|affirmation|yes
+onde|question|where
+onde|linking|where (refers back to a cidade)|527
+onde|linking|wherever|668
+quando|question|when
+porque é que|question|why|507
+quanto|question|how much|40
+# Type "-": in these sentences the word is a determiner or pronoun, so it is left out
+muito|-|-|261,293
+mais|-|-|363,367,380,441,500,540,586,719
+menos|-|-|660
+quanto|-|-|283,292
+tanto|-|-|413,455

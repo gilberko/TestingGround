@@ -1,0 +1,156 @@
+# id|form|masculine singular|gender+number (ms fs mp fp)|meaning|what it describes
+3|pequena|pequeno|fs|small|a casa
+3|bonita|bonito|fs|pretty, beautiful|a casa
+4|cansado|cansado|ms|tired|eu (a man is speaking)
+16|frio|frio|ms|cold|the weather
+19|quente|quente|fs|hot|a sopa
+31|atrasado|atrasado|ms|late, delayed|o autocarro
+34|alta|alto|fs|tall|a Ana
+35|azul|azul|ms|blue|o carro
+46|fechadas|fechado|fp|closed|as lojas
+47|português|português|ms|Portuguese|eu (a man is speaking)
+49|grandes|grande|fp|big, large|as janelas
+52|verdes|verde|mp|green|os olhos
+57|grande|grande|ms|big, large|o quarto
+59|bons|bom|mp|good|os bolos
+65|doente|doente|fs|ill, sick|a Joana
+68|aberta|aberto|fs|open|a porta
+69|esquerda|esquerdo|fs|left|a mão
+70|cheio|cheio|ms|full|o restaurante
+81|calma|calmo|fs|quiet, calm|a rua
+97|fresco|fresco|ms|cold, cool|o sumo
+98|segundo|segundo|ms|second|o andar
+100|pronto|pronto|ms|ready|o almoço
+105|sentada|sentado|fs|sitting, seated|a Marta
+112|largo|largo|ms|wide|o rio
+113|casado|casado|ms|married|o Carlos
+115|mesma|mesmo|fs|same|a coisa
+134|difícil|difícil|ms|difficult, hard|o teste
+137|melhor|melhor|fs|best (superlative of bom)|a amiga
+141|simpático|simpático|ms|nice, friendly|o Nuno
+141|educado|educado|ms|polite|o Nuno
+145|gelada|gelado|fs|freezing, ice-cold|a água
+149|preta|preto|fs|black|a saia
+151|fechado|fechado|ms|closed|o museu
+153|antigo|antigo|ms|old, ancient|o castelo
+158|caros|caro|mp|expensive|os bilhetes
+158|ótimo|ótimo|ms|great, excellent|o concerto
+162|pequeno|pequeno|ms|small, little|eu (a man is speaking)
+169|cansada|cansado|fs|tired|ela
+187|contente|contente|fs|happy, pleased|a Teresa
+197|longa|longo|fs|long|a reunião
+202|verde|verde|ms|green (vinho verde: a light, young wine from the north)|o vinho
+206|cheio|cheio|ms|full|o jardim
+210|juntos|junto|mp|together|nós
+225|largo|largo|ms|loose, wide|o casaco
+226|paciente|paciente|fs|patient|a pessoa
+231|ótimo|ótimo|ms|great, excellent|o bolo
+248|frio|frio|ms|cold|the weather
+249|doente|doente|ms|ill, sick|ele
+262|quente|quente|ms|warm|o casaco
+275|mesmo|mesmo|ms|same|o gabinete
+281|meia|meio|fs|half|a hora
+282|triste|triste|ms|sad|ele
+284|alta|alto|fs|tall|a irmã
+294|passada|passado|fs|last, past|a semana
+295|apertadas|apertado|fp|tight|as calças
+305|sozinhos|sozinho|mp|alone, by oneself|nós
+307|preferido|preferido|ms|favourite|o prato
+311|molhado|molhado|ms|wet|o chão
+319|farto|farto|ms|fed up|eu (a man is speaking)
+320|atrasado|atrasado|ms|late|eu (a man is speaking)
+325|passado|passado|ms|last, past|o ano
+327|vazios|vazio|mp|empty|os lugares
+329|nova|novo|fs|young, new|ela
+331|idoso|idoso|ms|elderly|o casal
+337|confortável|confortável|ms|comfortable|o sofá
+338|bonito|bonito|ms|beautiful, pretty|Portugal
+342|boas|bom|fp|good|as notas
+347|assadas|assado|fp|roast, roasted|as castanhas
+348|perigoso|perigoso|ms|dangerous|isso
+350|só|só|ms|single, only|o dia
+361|boa|bom|fs|good|a viagem
+365|cansada|cansado|fs|tired|eu (a woman is speaking)
+369|importante|importante|ms|important|the whole idea that everyone arrives on time
+372|primeira|primeiro|fs|first|a vez
+385|arrumado|arrumado|ms|tidy|o apartamento
+389|meia|meio|fs|half|a hora
+402|boa|bom|fs|good|a ideia
+404|esgotado|esgotado|ms|sold out|o livro
+405|melhor|melhor|ms|better (comparative of bom)|the whole idea of leaving
+409|surpreendido|surpreendido|ms|surprised|eu (a man is speaking)
+410|acesa|aceso|fs|on, lit|a luz
+429|imenso|imenso|ms|a great deal of, immense|o tempo
+432|capaz|capaz|fs|capable (ser capaz de: may well do)|eu (a woman is speaking)
+432|atrasada|atrasado|fs|late|eu (a woman is speaking)
+438|aberto|aberto|ms|open|o banco
+447|prestes|prestes|ms|about to, on the point of|eu
+452|mau|mau|ms|bad|o tempo
+461|melhores|melhor|mp|best (superlative of bom)|os cozinheiros
+463|ocupados|ocupado|mp|busy|eles
+467|melhor|melhor|ms|better (comparative of bom)|the whole idea of taking the metro
+469|melhor|melhor|ms|better (comparative of bom)|o restaurante
+472|provável|provável|ms|likely, probable|the whole idea that the flight is late
+477|caro|caro|ms|expensive|the thing I want to buy
+501|melhor|melhor|fs|best (superlative of bom)|a nota
+514|trancada|trancado|fs|locked|a porta
+515|passado|passado|ms|last, past|o mês
+531|fresco|fresco|ms|chilled, cool|o vinho
+537|proibido|proibido|ms|forbidden|the action of parking there
+538|nervosa|nervoso|fs|nervous|ela
+541|difícil|difícil|ms|difficult, hard|the thing being talked about
+545|última|último|fs|last|a vez
+551|sozinho|sozinho|ms|alone, by oneself|o filho
+559|preciso|preciso|ms|necessary, needed|o tempo
+574|assombrada|assombrado|fs|haunted|a casa
+578|preciso|preciso|ms|necessary|the action of waiting
+588|precisos|preciso|mp|necessary, needed|os anos
+589|convencido|convencido|ms|convinced|eu (a man is speaking)
+590|caro|caro|ms|expensive|o hotel
+590|excelente|excelente|ms|excellent|o serviço
+591|delicado|delicado|ms|delicate|o assunto
+592|válido|válido|ms|valid|o acordo
+593|suposto|suposto|ms|supposed, expected|the whole idea that they are here
+596|novo|novo|ms|young, new|eu (a man is speaking)
+598|previsto|previsto|ms|planned, expected|the whole idea that the works finish
+605|sozinha|sozinho|fs|alone|tu (a woman is addressed)
+609|independente|independente|fs|independent|a equipa
+621|teimoso|teimoso|ms|stubborn|ele
+652|melhor|melhor|ms|better (comparative of bom)|something not named: anything better
+653|desejoso|desejoso|ms|eager, longing|eu (a man is speaking)
+658|escusado|escusado|ms|pointless, needless|the action of insisting
+659|cuidadoso|cuidadoso|ms|careful|eu (a man is speaking)
+669|prestáveis|prestável|fp|helpful|as pessoas
+671|pronto|pronto|ms|ready|the thing I will have ready (o)
+686|melhor|melhor|ms|better (comparative of bom)|the whole idea of calling a taxi
+687|seco|seco|ms|dry|o campo
+688|atrasados|atrasado|mp|late|nós
+692|cegos|cego|mp|blind|os morcegos
+695|próxima|próximo|fs|next|a semana
+698|resolvido|resolvido|ms|solved, sorted out|tudo
+719|impossível|impossível|ms|impossible|the action of hiring more people
+727|obrigado|obrigado|ms|forced, obliged|o Governo
+728|feito|feito|ms|done|o mal
+730|impopular|impopular|fs|unpopular|a medida
+730|inevitável|inevitável|fs|inevitable|a medida
+731|escusado|escusado|ms|needless, pointless|the action of saying it
+733|roubada|roubado|fs|stolen|a mercadoria
+736|dada|dado|fs|given|a escassez
+736|rigorosa|rigoroso|fs|strict, rigorous|a gestão
+745|fracos|fraco|mp|poor, weak|os resultados
+752|contrária|contrário|fs|contrary, opposing|a opinião
+752|nulo|nulo|ms|void, null|o contrato
+760|obrigatório|obrigatório|ms|compulsory|o uso
+772|invejável|invejável|fs|enviable|a genica
+773|meias|meio|fp|half|as palavras
+782|conversados|conversado|mp|talked out, with nothing more to say|nós
+783|falso|falso|ms|false|used on its own after soar a: to ring false
+788|rogado|rogado|ms|begged, entreated|ele
+792|erguida|erguido|fs|raised, held high|a cabeça
+796|entornado|entornado|ms|spilt|o caldo
+797|melhor|melhor|fs|better, best; levar a melhor: to come out on top|used on its own as part of the expression
+428|passada|passado|fs|last, past|a semana
+581|aberta|aberto|fs|open|a porta
+585|doentes|doente|mp|ill, sick|os alunos
+651|bom|bom|ms|good|the whole idea of being able to talk
+682|atrasada|atrasado|fs|late|ela

@@ -1,0 +1,584 @@
+# forms|singular|gender|meaning[|sentence ids]
+# gender: m, f, c (one form for a man or a woman), mp / fp (used in the plural)
+abril|abril|m|April
+acidente|acidente|m|accident
+acordo|acordo|m|agreement
+adro|adro|m|churchyard
+aeroporto|aeroporto|m|airport
+agricultor|agricultor|m|farmer
+ajuda|ajuda|f|help
+alarme|alarme|m|alarm
+aldeia|aldeia|f|village
+alemão|alemão|m|German (language)
+alho|alho|m|garlic
+almoço|almoço|m|lunch
+altura|altura|f|time, moment (also: height)
+alunos|aluno|m|student, pupil
+amarelo|amarelo|m|yellow (the colour)
+amiga|amiga|f|friend (female)
+andar|andar|m|floor, storey|98
+andar|andar|m|pace; por este andar: at this rate|626
+aniversário|aniversário|m|birthday
+ano,anos|ano|m|year
+anoitecer|anoitecer|m|nightfall
+antecedência|antecedência|f|advance notice
+apartamento|apartamento|m|flat, apartment
+aquecimento|aquecimento|m|heating
+arguido|arguido|m|defendant, accused
+armas|arma|f|weapon
+armário|armário|m|cupboard, wardrobe
+artifício|artifício|m|artifice; fogo de artifício: fireworks
+assunto|assunto|m|matter, subject
+aula,aulas|aula|f|class, lesson
+autocarro,autocarros|autocarro|m|bus
+autoestrada|autoestrada|f|motorway
+autor|autor|m|author
+avião|avião|m|plane
+avó|avó|f|grandmother
+avô|avô|m|grandfather
+avós|avô|m|grandfather; os avós: grandparents
+azeite|azeite|m|olive oil
+açúcar|açúcar|m|sugar
+bacalhau|bacalhau|m|cod
+bagagens|bagagem|f|luggage
+baile|baile|m|dance, ball
+bairro|bairro|m|neighbourhood
+balcão|balcão|m|counter
+banco|banco|m|bank
+banho|banho|m|bath; casa de banho: bathroom, toilet
+barco|barco|m|boat
+barulho|barulho|m|noise
+bateria|bateria|f|battery
+bebé|bebé|c|baby
+bela|bela|f|beauty, beautiful woman
+bengaleiro|bengaleiro|m|coat rack
+biblioteca|biblioteca|f|library
+bicicleta|bicicleta|f|bicycle
+bilhete,bilhetes|bilhete|m|ticket
+boleia|boleia|f|lift, ride
+bolo,bolos|bolo|m|cake
+bomba|bomba|f|pump; bomba de gasolina: petrol station
+bombeiro,bombeiros|bombeiro|m|firefighter
+braço|braço|m|arm
+cabelo|cabelo|m|hair
+cabeça|cabeça|f|head
+café|café|m|coffee
+café|café|m|café|106,308,602
+caixa|caixa|f|box
+caldo|caldo|m|broth
+calendário|calendário|m|calendar
+calma|calma|f|calm
+calor|calor|m|heat
+calças|calças|fp|trousers
+caminho|caminho|m|way, path
+camisola|camisola|f|jumper, sweater
+campo|campo|m|pitch, field
+candidatura|candidatura|f|application
+canela|canela|f|cinnamon
+caneta|caneta|f|pen
+capacete|capacete|m|helmet
+capital|capital|f|capital (city)
+cara|cara|f|face
+cargo|cargo|m|post, position
+carne|carne|f|meat
+carro|carro|m|car
+carta,cartas|carta|f|letter
+carteira|carteira|f|wallet
+carteiro|carteiro|m|postman
+cartão|cartão|m|card
+casa|casa|f|house, home
+casa|casa|f|house; casa de banho: bathroom, toilet|152
+casaco|casaco|m|coat, jacket
+casal|casal|m|couple
+casamento|casamento|m|wedding, marriage
+caso|caso|m|case
+castanhas|castanha|f|chestnut
+castelo|castelo|m|castle
+causa|causa|f|cause; pôr em causa: to call into question
+centro|centro|m|centre
+certeza|certeza|f|certainty
+chave,chaves|chave|f|key
+chefe|chefe|c|boss
+chocolate|chocolate|m|chocolate
+chuva|chuva|f|rain
+chá|chá|m|tea
+chão|chão|m|floor, ground
+cidade|cidade|f|city
+cinema|cinema|m|cinema
+circunstâncias|circunstância|f|circumstance
+coelho|coelho|m|rabbit
+coisa,coisas|coisa|f|thing
+colega,colegas|colega|c|colleague, classmate
+comando|comando|m|remote control
+comboio|comboio|m|train
+compras|compra|f|purchase; as compras: the shopping
+comprimido|comprimido|m|pill, tablet
+computador|computador|m|computer
+concerto,concertos|concerto|m|concert
+condições|condição|f|condition
+conselhos|conselho|m|piece of advice
+consulta|consulta|f|appointment (with a doctor)
+conta|conta|f|bill
+conta|conta|f|account; fazer de conta: to pretend|387
+conta|conta|f|account; ter em conta: to take into account|719
+contingência|contingência|f|contingency, position (of having to do something)
+contrato|contrato|m|contract
+convidados|convidado|m|guest
+convite|convite|m|invitation
+copo|copo|m|glass
+copo|copo|m|glass; beber um copo: to go for a drink|504
+cor|cor|f|colour
+coragem|coragem|f|courage
+coração|coração|m|heart
+corda|corda|f|rope
+correio|correio|m|post office, post
+costas|costas|fp|back (of the body)
+cozinha|cozinha|f|kitchen
+cozinheiros|cozinheiro|m|cook
+crianças|criança|f|child (always feminine, also for a boy)
+crime|crime|m|crime
+crise|crise|f|crisis
+críticas|crítica|f|criticism
+cuidado|cuidado|m|care
+culpa|culpa|f|fault, blame
+culpados|culpado|m|guilty person
+cumprimentos|cumprimento|m|greeting; cumprimentos: regards
+curiosidade|curiosidade|f|curiosity
+curso|curso|m|degree, course
+cântaros|cântaro|m|pitcher, jug; chover a cântaros: to pour with rain
+cão,cães|cão|m|dog
+cópia|cópia|f|copy
+dados|dado|m|piece of data
+debate|debate|m|debate
+decisão|decisão|f|decision
+degrau|degrau|m|step
+dentista|dentista|c|dentist
+desculpa|desculpa|f|apology, excuse
+desenho|desenho|m|drawing
+dezembro|dezembro|m|December
+dia,dias|dia|m|day
+diabo|diabo|m|devil
+dinheiro|dinheiro|m|money
+diretor|diretor|m|director, head
+discurso|discurso|m|speech
+doces|doce|m|sweet
+documentação|documentação|f|documents, paperwork
+documentos|documento|m|document
+domicílio|domicílio|m|home, residence
+domingo,domingos|domingo|m|Sunday
+dono|dono|m|owner
+dores|dor|f|pain
+dúvidas|dúvida|f|doubt, question
+editora|editora|f|publishing house
+elevador|elevador|m|lift
+elétrico|elétrico|m|tram
+ementa|ementa|f|menu
+empregado|empregado|m|waiter, employee
+emprego|emprego|m|job
+empresa|empresa|f|company
+empréstimo|empréstimo|m|loan
+encomenda|encomenda|f|parcel, order
+enfermeira|enfermeira|f|nurse (female)
+engano|engano|m|mistake
+entradas|entrada|f|starter (also: entrance)
+entrevista|entrevista|f|interview
+equilíbrio|equilíbrio|m|balance
+equipa|equipa|f|team
+escadas|escada|f|staircase; as escadas: the stairs
+escassez|escassez|f|shortage
+escola|escola|f|school
+escritura|escritura|f|deed
+escritório|escritório|m|office
+esforço|esforço|m|effort
+espera|espera|f|wait; à espera de: waiting for
+esquerda|esquerda|f|left|175
+esquina|esquina|f|corner (of a street)
+estação|estação|f|station
+estudante|estudante|c|student
+estádio|estádio|m|stadium
+euros|euro|m|euro
+exame|exame|m|exam
+exercício|exercício|m|exercise
+expectativas|expectativa|f|expectation
+exposição|exposição|f|exhibition
+faca|faca|f|knife
+facto,factos|facto|m|fact
+falta|falta|f|lack
+farda|farda|f|uniform
+farmácia|farmácia|f|pharmacy
+feriados|feriado|m|public holiday
+festa|festa|f|party
+fila|fila|f|queue, line
+filha|filha|f|daughter
+filho,filhos|filho|m|son; os filhos: children
+filme|filme|m|film
+fim|fim|m|end
+fim|fim|m|end; fim de semana: weekend|172,653
+final|final|f|final (match)|485
+final|final|m|end|646
+financiamento|financiamento|m|funding
+flor,flores|flor|f|flower
+fogo|fogo|m|fire; fogo de artifício: fireworks
+foguetes|foguete|m|firework, rocket
+folhas|folha|f|sheet of paper (also: leaf)
+fome|fome|f|hunger
+forma|forma|f|way; por forma a: so as to
+fortuna|fortuna|f|fortune
+fotografias|fotografia|f|photo
+francesinha|francesinha|f|francesinha (a Porto sandwich with meat, cheese and sauce)
+francês|francês|m|French (language)
+frigorífico|frigorífico|m|fridge
+frio|frio|m|cold|442,455
+fruta|fruta|f|fruit
+futebol|futebol|m|football
+fábrica|fábrica|f|factory
+férias|férias|fp|holiday, holidays
+gabinete|gabinete|m|office
+galo|galo|m|cockerel, rooster
+gasolina|gasolina|f|petrol
+gata|gata|f|cat (female)
+gatinhos|gatinho|m|kitten
+gato,gatos|gato|m|cat
+gaveta|gaveta|f|drawer
+gelado|gelado|m|ice cream
+genica|genica|f|energy, vigour
+gente|gente|f|people (singular in Portuguese)
+gerente|gerente|c|manager
+gestão|gestão|f|management
+ginástica|ginástica|f|gymnastics
+governo|governo|m|government
+greve|greve|f|strike
+gripe|gripe|f|flu
+guarda-chuva|guarda-chuva|m|umbrella
+guerra|guerra|f|war
+guitarra|guitarra|f|guitar
+herança|herança|f|inheritance
+histórias|história|f|story
+história|história|f|history
+homem|homem|m|man
+hora,horas|hora|f|hour, time
+hospital|hospital|m|hospital
+hotel|hotel|m|hotel
+humidade|humidade|f|damp, humidity
+hábito|hábito|m|habit
+idade|idade|f|age
+ideia,ideias|ideia|f|idea
+igreja|igreja|f|church
+ilha|ilha|f|island
+impostos|imposto|m|tax
+impressão|impressão|f|impression, feeling
+imprevisto|imprevisto|m|unexpected event
+incêndio|incêndio|m|fire
+indicação|indicação|f|indication, instruction
+inglês|inglês|m|English (language)
+inglês|inglês|m|Englishman; para inglês ver: just for show|781
+instruções|instrução|f|instruction
+interior|interior|m|interior, inland
+internet|Internet|f|Internet
+irmã|irmã|f|sister
+irmão,irmãos|irmão|m|brother; os irmãos: siblings
+italiana|italiana|f|Italian woman
+janeiro|janeiro|m|January
+janela,janelas|janela|f|window
+jantar|jantar|m|dinner
+jardim|jardim|m|garden
+jeito|jeito|m|knack, way; dar jeito: to be handy
+joelho|joelho|m|knee
+jogo|jogo|m|match, game
+jornal|jornal|m|newspaper
+junho|junho|m|June
+lado|lado|m|side
+ladrão|ladrão|m|thief
+lago|lago|m|lake
+laranja|laranja|f|orange
+lei|lei|f|law
+leite|leite|m|milk
+livro,livros|livro|m|book
+lixo|lixo|m|rubbish
+local|local|m|place, scene
+loiça|loiça|f|dishes, crockery
+loja,lojas|loja|f|shop
+lotaria|lotaria|f|lottery
+lugar,lugares|lugar|m|seat, place
+luz|luz|f|light
+lápis|lápis|m|pencil (same form in the plural)
+madeira|madeira|f|wood
+maio|maio|m|May
+mal|mal|m|harm, damage|728
+mala,malas|mala|f|suitcase
+manhã|manhã|f|morning
+mar|mar|m|sea
+marido|marido|m|husband
+março|março|m|March
+matéria|matéria|f|material, subject matter
+medicina|medicina|f|medicine (the field)
+medida|medida|f|measure
+medo|medo|m|fear
+meia-noite|meia-noite|f|midnight
+meio|meio|m|way, means
+meio-dia|meio-dia|m|noon
+meios|meio|m|means, resource
+menina|menina|f|girl
+mensagem|mensagem|f|message
+mercado|mercado|m|market
+mercador|mercador|m|merchant
+mercadoria|mercadoria|f|goods
+mesa|mesa|f|table
+mês,meses|mês|m|month
+metade|metade|f|half
+metro|metro|m|metro, underground
+ministro|ministro|m|minister
+minutos|minuto|m|minute
+miséria|miséria|f|poverty, misery
+miúda|miúda|f|girl, kid
+miúdos|miúdo|m|kid, child
+miúdos|miúdo|m|small change (usually plural); trocado por miúdos: put simply|756
+mochila|mochila|f|backpack
+modelo|modelo|m|model
+morada|morada|f|address
+moradores|morador|m|resident
+morango|morango|m|strawberry
+morcegos|morcego|m|bat (animal)
+mota|mota|f|motorbike
+motivo|motivo|m|reason
+mudança|mudança|f|move, change
+mulher|mulher|f|wife, woman
+multa|multa|f|fine
+mundo|mundo|m|world
+museu|museu|m|museum
+mãe|mãe|f|mother
+mão,mãos|mão|f|hand
+médica|médica|f|doctor (female)
+médico,médicos|médico|m|doctor
+mérito|mérito|m|merit
+método|método|m|method
+música|música|f|music
+músico|músico|m|musician
+namorado|namorado|m|boyfriend
+nascimento|nascimento|m|birth
+nata|nata|f|cream; pastel de nata: custard tart
+natal|Natal|m|Christmas
+noite|noite|f|night, evening
+nome|nome|m|name
+nota,notas|nota|f|mark, grade
+nota|nota|f|note|391
+notícia|notícia|f|piece of news
+notícias|notícia|f|piece of news; as notícias: news
+novembro|novembro|m|November
+nuvens|nuvem|f|cloud
+número|número|m|number
+obra|obra|f|building work
+obra|obra|f|work (of an author)|740
+obras|obra|f|building work
+oferta|oferta|f|supply, offer
+oficina|oficina|f|garage, workshop
+olhos|olho|m|eye
+opinião|opinião|f|opinion
+ordem|ordem|f|order
+orçamento|orçamento|m|budget
+ouro|ouro|m|gold
+outono|outono|m|autumn
+ouvidos|ouvido|m|ear (inner), hearing
+ovos|ovo|m|egg
+paciência|paciência|f|patience
+padaria|padaria|f|bakery
+pagamento|pagamento|m|payment
+pai|pai|m|father
+pais|pai|m|father; os pais: parents
+palavras|palavra|f|word
+parabéns|parabéns|mp|congratulations
+paragem|paragem|f|stop (bus stop)
+parecer|parecer|m|expert opinion, report
+parque|parque|m|park
+partes|parte|f|party, side
+passeio|passeio|m|walk, outing
+pastéis|pastel|m|pastry; pastel de nata: custard tart
+paz|paz|f|peace
+pazes|paz|f|peace; fazer as pazes: to make up
+pedidos|pedido|m|order, request
+peixe|peixe|m|fish
+pena|pena|f|pity, sorrow
+pena|pena|f|trouble; valer a pena: to be worth it|401,414,635
+pena|pena|f|penalty; sob pena de: on pain of|760
+perguntas|pergunta|f|question
+período|período|m|term, period
+pescador|pescador|m|fisherman
+pescoço|pescoço|m|neck
+peso|peso|m|weight
+pessoa,pessoas|pessoa|f|person (always feminine, also for a man)
+pessoal|pessoal|m|staff
+piada|piada|f|joke
+piano|piano|m|piano
+pilhas|pilha|f|battery
+piloto|piloto|c|pilot
+plano,planos|plano|m|plan
+plantas|planta|f|plant
+polvo|polvo|m|octopus
+polícia|polícia|f|police
+ponte|ponte|f|bridge
+porta|porta|f|door
+português|português|m|Portuguese (language)|66,536
+portão|portão|m|gate
+posses|posse|f|possession; posses: means, wealth
+praia|praia|f|beach
+prato|prato|m|dish, plate
+prazo|prazo|m|deadline
+precauções|precaução|f|precaution
+preferência|preferência|f|preference
+presente|presente|m|present, gift
+presidente|presidente|c|president
+pressa|pressa|f|hurry
+previsões|previsão|f|prediction, forecast
+preço,preços|preço|m|price
+prima|prima|f|cousin (female)
+primo|primo|m|cousin (male)
+princesa|princesa|f|princess
+princípio|princípio|m|beginning
+problema|problema|m|problem (masculine, although it ends in -a)
+procissão|procissão|f|procession
+procura|procura|f|demand
+professor|professor|m|teacher
+professora|professora|f|teacher (female)
+projeto|projeto|m|project
+proposta|proposta|f|offer, proposal
+propósito|propósito|m|purpose; a que propósito?: why on earth?
+protestos|protesto|m|protest
+provas|prova|f|proof, evidence
+prédio|prédio|m|building
+prémio|prémio|m|prize
+página|página|f|page
+pão|pão|m|bread
+pé,pés|pé|m|foot
+pequeno-almoço|pequeno-almoço|m|breakfast
+pó|pó|m|dust
+quadro|quadro|m|painting
+quantidade|quantidade|f|amount, quantity
+quarto|quarto|m|bedroom, room
+quarto|quarto|m|quarter|30
+queijo|queijo|m|cheese
+queixa,queixas|queixa|f|complaint
+questão|questão|f|matter, question; fazer questão de: to make a point of
+quilos|quilo|m|kilo
+quinta|quinta|f|farm
+quinta-feira,quintas-feiras|quinta-feira|f|Thursday
+rapaz,rapazes|rapaz|m|boy
+razão|razão|f|reason; ter razão: to be right
+receita|receita|f|recipe
+refeições|refeição|f|meal
+região|região|f|region
+relatório|relatório|m|report
+relógio|relógio|m|watch, clock
+respeito|respeito|m|respect
+responsabilidade|responsabilidade|f|responsibility
+resposta|resposta|f|answer
+restaurante|restaurante|m|restaurant
+resultado,resultados|resultado|m|result
+reunião|reunião|f|meeting
+rio|rio|m|river
+risco|risco|m|risk
+romanos|romano|m|Roman
+rosas|rosa|f|rose
+roupa|roupa|f|clothes
+rua,ruas|rua|f|street
+russo|russo|m|Russian (language)
+rádio|rádio|m|radio (set)
+râguebi|râguebi|m|rugby
+réu|réu|m|defendant
+sacos|saco|m|bag
+saia|saia|f|skirt
+sal|sal|m|salt
+sala|sala|f|living room, room
+saldos|saldo|m|balance; os saldos: the sales
+salários|salário|m|wage, salary
+sandes|sandes|f|sandwich (same form in the plural)
+sapatos|sapato|m|shoe
+saudades|saudade|f|longing; ter saudades de: to miss
+saúde|saúde|f|health
+sede|sede|f|thirst
+segunda-feira|segunda-feira|f|Monday
+selos|selo|m|stamp
+semana,semanas|semana|f|week
+semáforo|semáforo|m|traffic light
+senhor|senhor|m|gentleman; o senhor: you (polite, to a man)
+senhora|senhora|f|lady; a senhora: you (polite, to a woman)|91
+senhora|senhora|f|lady
+senão|senão|m|flaw, drawback|769
+serra|serra|f|mountains, mountain range
+serviço|serviço|m|service
+sessão|sessão|f|session
+setembro|setembro|m|September
+sexta,sexta-feira|sexta-feira|f|Friday
+silêncio|silêncio|m|silence
+sintomas|sintoma|m|symptom (masculine, although it ends in -a)
+sobremesa|sobremesa|f|dessert
+sofá|sofá|m|sofa
+sogros|sogro|m|father-in-law; os sogros: parents-in-law
+sol|sol|m|sun
+solução|solução|f|solution
+sombra|sombra|f|shade, shadow
+sono|sono|m|sleepiness, sleep
+sopa|sopa|f|soup
+sumo|sumo|m|juice
+supermercado|supermercado|m|supermarket
+surpresa|surpresa|f|surprise (festa surpresa: surprise party)
+suspeito|suspeito|m|suspect
+sábado|sábado|m|Saturday
+série|série|f|series
+sítio|sítio|m|place
+tapete|tapete|m|rug
+tarde|tarde|f|afternoon|242
+teatro|teatro|m|theatre
+teimosia|teimosia|f|stubbornness
+telefone|telefone|m|phone
+telejornal|telejornal|m|television news
+telemóvel|telemóvel|m|mobile phone
+televisão|televisão|f|television
+telhado|telhado|m|roof
+tempo|tempo|m|time
+tempo|tempo|m|weather|452,678
+terra|terra|f|land, home town
+terça-feira|terça-feira|f|Tuesday
+teste|teste|m|test
+testemunha|testemunha|f|witness (always feminine, also for a man)
+teto|teto|m|ceiling, roof; sem teto: homeless
+tia|tia|f|aunt
+tio|tio|m|uncle
+torre|torre|f|tower
+totalidade|totalidade|f|whole, full amount
+trabalhadores|trabalhador|m|worker
+trabalho|trabalho|m|work, job
+trabalhos|trabalho|m|work; trabalhos de casa: homework
+tradutora|tradutora|f|translator (female)
+tranças|trança|f|braid, plait
+travões|travão|m|brake
+tribunal|tribunal|m|court
+trânsito|trânsito|m|traffic
+turistas|turista|c|tourist
+turma|turma|f|class (group of students)
+táxi|táxi|m|taxi
+ténis|ténis|m|tennis
+unhas|unha|f|nail (finger or toe)
+universidade|universidade|f|university
+uso|uso|m|use, wearing
+valor|valor|m|value, worth
+varanda|varanda|f|balcony
+velas|vela|f|candle
+vento|vento|m|wind
+verdade|verdade|f|truth
+verão,verões|verão|m|summer
+vez,vezes|vez|f|time, occasion
+viagem|viagem|f|trip, journey
+vigor|vigor|m|force; entrar em vigor: to come into force
+vinho|vinho|m|wine
+vista|vista|f|view
+vizinha|vizinha|f|neighbour (female)
+vizinho,vizinhos|vizinho|m|neighbour
+volta|volta|f|tour, turn; dar a volta a: to go around
+voltas|volta|f|turn; dar voltas: to turn something over in one's mind
+vontade|vontade|f|will, desire
+voo|voo|m|flight
+votação|votação|f|vote, voting
+xarope|xarope|m|syrup
+zona|zona|f|area
+água|água|f|water
+óculos|óculos|mp|glasses
