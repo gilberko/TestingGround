@@ -30,7 +30,7 @@ import androidx.compose.ui.unit.dp
 
 // ── Data ──────────────────────────────────────────────────────────────────────
 
-private data class HouseEntry(
+internal data class HouseEntry(
     val english: String,
     val russian: String,
     val gender: String,
@@ -46,6 +46,9 @@ private val rooms = listOf(
     HouseEntry("living room",               "гостиная",                 "f",  "adj used as noun"),
     HouseEntry("bathroom",                  "ванная",                   "f",  "adj used as noun; ванная комната"),
     HouseEntry("toilet",                    "туалет",                   "m"),
+    HouseEntry("corridor / hallway",          "коридор",                  "m"),
+    HouseEntry("attic",                       "чердак",                   "m"),
+    HouseEntry("basement",                    "подвал",                   "m"),
 )
 
 private val homeItems = listOf(
@@ -58,10 +61,16 @@ private val homeItems = listOf(
     HouseEntry("lightbulb",                 "лампочка",                 "f"),
     HouseEntry("bathtub",                   "ванна",                    "f"),
     HouseEntry("shower",                    "душ",                      "m"),
-    HouseEntry("pillow",                    "подушка",                  "f"),
-    HouseEntry("blanket",                   "одеяло",                   "n"),
+    HouseEntry("pillow",                    "подушка",                  "f",  "pl: подушки"),
+    HouseEntry("blanket",                   "одеяло",                   "n",  "pl: одеяла"),
+    HouseEntry("duvet",                       "одеяло",                   "n", "same word as blanket; duvet cover: пододеяльник (m)"),
     HouseEntry("bedding / bed linen",       "постельное бельё",         "n"),
     HouseEntry("sheets",                    "простыни",                 "pl", "sg: простыня (f)"),
+    HouseEntry("wardrobe",                    "шкаф",                     "m", "specifically for clothes: платяной шкаф"),
+    HouseEntry("cabinet",                     "шкафчик",                  "m", "not кабинет, which means a study or office"),
+    HouseEntry("cupboard (kitchen)",          "кухонный шкаф",            "m"),
+    HouseEntry("lamp",                        "лампа",                    "f"),
+    HouseEntry("rug / carpet",                "ковёр",                    "m", "pl: ковры; small rug or mat: коврик"),
 )
 
 private val appliances = listOf(
@@ -88,6 +97,43 @@ private val actions = listOf(
     HouseEntry("to turn off the lights",    "выключать свет",           "verb", "pf: выключить свет"),
     HouseEntry("to replace a lightbulb",    "менять лампочку",          "verb", "pf: поменять лампочку"),
 )
+
+private val building = listOf(
+    HouseEntry("floor (surface)",             "пол",                      "m", "what you stand on: на полу — on the floor"),
+    HouseEntry("floor / storey",              "этаж",                     "m", "a level of a building"),
+    HouseEntry("ceiling",                     "потолок",                  "m"),
+    HouseEntry("wall",                        "стена",                    "f", "pl: стены"),
+    HouseEntry("roof",                        "крыша",                    "f"),
+    HouseEntry("chimney",                     "труба",                    "f", "full form: дымовая труба; труба also means pipe"),
+)
+
+private val floors = listOf(
+    HouseEntry("first floor (US) / ground floor (UK)", "первый этаж",              "m", "на первом этаже — on the first / ground floor"),
+    HouseEntry("second floor (US) / first floor (UK)", "второй этаж",              "m", "на втором этаже"),
+    HouseEntry("third floor (US) / second floor (UK)", "третий этаж",              "m", "на третьем этаже"),
+)
+
+private val realEstate = listOf(
+    HouseEntry("real estate",                 "недвижимость",             "f"),
+    HouseEntry("real estate agent",           "риелтор",                  "m", "used for men and women; also: агент по недвижимости"),
+    HouseEntry("mortgage",                    "ипотека",                  "f", "взять ипотеку — to take out a mortgage"),
+    HouseEntry("rent (payment)",              "арендная плата",           "f"),
+    HouseEntry("landlord",                    "хозяин квартиры",          "m", "lit. owner of the flat"),
+    HouseEntry("landlady",                    "хозяйка квартиры",         "f"),
+    HouseEntry("tenant",                      "арендатор",                "m", "formal"),
+    HouseEntry("contract",                    "договор",                  "m", "pl: договоры"),
+)
+
+private val realEstateActions = listOf(
+    HouseEntry("to buy",                      "покупать",                 "verb", "pf: купить"),
+    HouseEntry("to sell",                     "продавать",                "verb", "pf: продать"),
+    HouseEntry("to rent (as a tenant)",       "снимать",                  "verb", "pf: снять; Я снимаю квартиру — I rent a flat"),
+    HouseEntry("to rent out (as the owner)",  "сдавать",                  "verb", "pf: сдать; Он сдаёт квартиру — He rents out his flat"),
+    HouseEntry("to rent / lease (formal)",    "арендовать",               "verb", "pf: арендовать; the same form serves both aspects"),
+)
+
+internal val houseNounLists = listOf(rooms, building, floors, homeItems, appliances, realEstate)
+internal val houseActionLists = actions + realEstateActions
 
 // ── UI helpers ────────────────────────────────────────────────────────────────
 
@@ -138,11 +184,11 @@ private fun HouseTableHeader() {
 private fun HouseActionTableHeader() {
     Row(modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
         Text("English", style = MaterialTheme.typography.labelSmall,
-            fontWeight = FontWeight.Bold, modifier = Modifier.weight(1.8f))
+            fontWeight = FontWeight.Bold, modifier = Modifier.weight(1.6f))
         Text("Russian (impf)", style = MaterialTheme.typography.labelSmall,
-            fontWeight = FontWeight.Bold, modifier = Modifier.weight(1.8f))
+            fontWeight = FontWeight.Bold, modifier = Modifier.weight(1.6f))
         Text("Pf.", style = MaterialTheme.typography.labelSmall,
-            fontWeight = FontWeight.Bold, modifier = Modifier.weight(0.7f))
+            fontWeight = FontWeight.Bold, modifier = Modifier.weight(1.3f))
     }
     HorizontalDivider()
 }
@@ -197,13 +243,13 @@ private fun HouseActionRow(entry: HouseEntry, index: Int) {
         Column(modifier = Modifier.padding(horizontal = 2.dp, vertical = 2.dp)) {
             Row(modifier = Modifier.fillMaxWidth()) {
                 Text(entry.english, style = MaterialTheme.typography.bodySmall,
-                    modifier = Modifier.weight(1.8f))
+                    modifier = Modifier.weight(1.6f))
                 Text(entry.russian, style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold,
-                    modifier = Modifier.weight(1.8f))
+                    modifier = Modifier.weight(1.6f))
                 Text(pfForm, style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.secondary,
-                    modifier = Modifier.weight(0.7f))
+                    modifier = Modifier.weight(1.3f))
             }
             // Show any extra note after ";"
             val extra = entry.note.substringAfter(";", "").trim()
@@ -217,6 +263,17 @@ private fun HouseActionRow(entry: HouseEntry, index: Int) {
     }
 }
 
+@Composable
+private fun HouseInfoCard(text: String) {
+    Card(
+        modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+        elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)
+    ) {
+        Text(text = text, style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(12.dp))
+    }
+}
+
 // ── Screen ────────────────────────────────────────────────────────────────────
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -225,7 +282,7 @@ fun HouseScreen(onBack: () -> Unit) {
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("House & Home") },
+                title = { Text("House, Home and Real Estate") },
                 navigationIcon = {
                     IconButton(onClick = onBack) {
                         Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back")
@@ -248,6 +305,22 @@ fun HouseScreen(onBack: () -> Unit) {
             itemsIndexed(rooms) { i, entry -> HouseRow(entry, i) }
 
             item { Spacer(modifier = Modifier.height(8.dp)) }
+            item { HouseSectionHeader("Building & Structure  (Здание)") }
+            item { HouseTableHeader() }
+            itemsIndexed(building) { i, entry -> HouseRow(entry, i) }
+
+            item { Spacer(modifier = Modifier.height(8.dp)) }
+            item { HouseSectionHeader("Floors of a Building  (Этажи)") }
+            item {
+                HouseInfoCard(
+                    "Russia counts floors from the ground up, as in the US: первый этаж is at street level. " +
+                            "So a British 'first floor' is второй этаж."
+                )
+            }
+            item { HouseTableHeader() }
+            itemsIndexed(floors) { i, entry -> HouseRow(entry, i) }
+
+            item { Spacer(modifier = Modifier.height(8.dp)) }
             item { HouseSectionHeader("Furniture & Home Items  (Мебель и предметы быта)") }
             item { HouseTableHeader() }
             itemsIndexed(homeItems) { i, entry -> HouseRow(entry, i) }
@@ -258,22 +331,24 @@ fun HouseScreen(onBack: () -> Unit) {
             itemsIndexed(appliances) { i, entry -> HouseRow(entry, i) }
 
             item { Spacer(modifier = Modifier.height(8.dp)) }
-            item { HouseSectionHeader("Actions  (Действия)") }
+            item { HouseSectionHeader("Real Estate  (Недвижимость)") }
+            item { HouseTableHeader() }
+            itemsIndexed(realEstate) { i, entry -> HouseRow(entry, i) }
+
+            item { Spacer(modifier = Modifier.height(8.dp)) }
+            item { HouseSectionHeader("Buying, Selling & Renting  (Купля, продажа и аренда)") }
             item {
-                Card(
-                    modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp),
-                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
-                    elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)
-                ) {
-                    Text(
-                        text = "The Russian (impf) column shows the imperfective form. " +
-                                "The Pf. column shows the perfective. Use imperfective for ongoing/habitual actions, " +
-                                "perfective for completed single events.",
-                        style = MaterialTheme.typography.bodySmall,
-                        modifier = Modifier.padding(12.dp)
-                    )
-                }
+                HouseInfoCard(
+                    "The Russian (impf) column shows the imperfective form. " +
+                            "The Pf. column shows the perfective. Use imperfective for ongoing/habitual actions, " +
+                            "perfective for completed single events."
+                )
             }
+            item { HouseActionTableHeader() }
+            itemsIndexed(realEstateActions) { i, entry -> HouseActionRow(entry, i) }
+
+            item { Spacer(modifier = Modifier.height(8.dp)) }
+            item { HouseSectionHeader("Actions  (Действия)") }
             item { HouseActionTableHeader() }
             itemsIndexed(actions) { i, entry -> HouseActionRow(entry, i) }
         }

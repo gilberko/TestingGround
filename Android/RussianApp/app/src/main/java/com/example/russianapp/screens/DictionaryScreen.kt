@@ -53,7 +53,8 @@ fun DictionaryScreen(
     onCountries: () -> Unit,
     onBasicWords: () -> Unit,
     onWeekdaysMonths: () -> Unit,
-    onTimeExpressions: () -> Unit
+    onTimeExpressions: () -> Unit,
+    onMindPsychology: () -> Unit
 ) {
     Box(modifier = Modifier.fillMaxSize()) {
         Image(
@@ -95,7 +96,7 @@ fun DictionaryScreen(
                     "Places"           to onPlaces,
                     "People & Animals" to onPeopleAnimals,
                     "Work & Jobs"      to onWork,
-                    "House"            to onHouse,
+                    "House, Home and Real Estate" to onHouse,
                     "Many, Few, A Lot, All, Whole" to onQuantifiers,
                     "Clothes"          to onClothes,
                     "Vacation"         to onVacation,
@@ -104,7 +105,8 @@ fun DictionaryScreen(
                     "Countries, Nationalities & Languages" to onCountries,
                     "Basic Words, Expressions\n& Greetings" to onBasicWords,
                     "Weekdays and Months" to onWeekdaysMonths,
-                    "Time Related Expressions" to onTimeExpressions
+                    "Time Related Expressions" to onTimeExpressions,
+                    "Mind and Psychology" to onMindPsychology
                 )
                 itemsIndexed(buttons.chunked(2)) { rowIndex, pair ->
                     if (rowIndex > 0) Spacer(modifier = Modifier.height(12.dp))
@@ -124,6 +126,7 @@ fun DictionaryScreen(
                                 Text(label)
                             }
                         }
+                        if (pair.size < 2) Spacer(modifier = Modifier.weight(1f))
                     }
                 }
             }

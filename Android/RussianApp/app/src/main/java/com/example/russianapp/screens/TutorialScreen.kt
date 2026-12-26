@@ -83,7 +83,7 @@ fun TutorialScreen(
                 "Adjectives and Adverbs"    to onAdjectivesAndAdverbs,
                 "Noun Declension"           to onNounDeclension,
                 "Date & Time"               to onDateTime,
-                "Prepositions"              to onPrepositions,
+                "Prepositions and Conjunctions" to onPrepositions,
                 "Negation"                  to onNegation,
                 "Conditionals"              to onConditionals,
                 "Participles"               to onParticiples,
