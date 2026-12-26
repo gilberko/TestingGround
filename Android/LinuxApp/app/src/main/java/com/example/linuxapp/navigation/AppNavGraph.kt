@@ -127,6 +127,8 @@ import com.example.linuxapp.screens.kernel.ExampleCharDeviceRustAltScreen
 import com.example.linuxapp.screens.kernel.ExampleCharDeviceCScreen
 import com.example.linuxapp.screens.kernel.ExampleCharDeviceCAltScreen
 import com.example.linuxapp.screens.kernel.ExampleRamDriveScreen
+import com.example.linuxapp.screens.kernel.ExampleNetfilterMonitorScreen
+import com.example.linuxapp.screens.kernel.ExampleKthreadIoctlScreen
 import com.example.linuxapp.screens.kernel.TracepointsScreen
 import com.example.linuxapp.screens.kernel.SymbolsTracingDebuggingHubScreen
 import com.example.linuxapp.screens.kernel.RcuGracePeriodScreen
@@ -156,6 +158,11 @@ import com.example.linuxapp.screens.LicensingScreen
 import com.example.linuxapp.screens.usermode.UserModeMemAllocScreen
 import com.example.linuxapp.screens.usermode.UserModeMemAlloc2Screen
 import com.example.linuxapp.screens.usermode.UserModeGlibcScreen
+import com.example.linuxapp.screens.usermode.UserModeCodeExamplesHubScreen
+import com.example.linuxapp.screens.usermode.ExampleHttpServerScreen
+import com.example.linuxapp.screens.usermode.ExampleHttpClientScreen
+import com.example.linuxapp.screens.usermode.ExampleFanotifyMonitorScreen
+import com.example.linuxapp.screens.usermode.ExampleSignalHandlerScreen
 import com.example.linuxapp.screens.LinuxIdesScreen
 import com.example.linuxapp.screens.LinuxPackageManagersScreen
 import com.example.linuxapp.screens.LinuxDistributionsScreen
@@ -270,6 +277,8 @@ sealed class Screen(val route: String) {
     object ExampleCharDeviceC          : Screen("example_char_device_c")
     object ExampleCharDeviceCAlt      : Screen("example_char_device_c_alt")
     object ExampleRamDrive             : Screen("example_ram_drive")
+    object ExampleNetfilterMonitor : Screen("example_netfilter_monitor")
+    object ExampleKthreadIoctl : Screen("example_kthread_ioctl")
     object KernelTracepoints           : Screen("kernel_tracepoints")
     object EbpfModifyReturn            : Screen("ebpf_modify_return")
     object AdvancedElfFileFormat       : Screen("advanced_elf_file_format")
@@ -293,6 +302,11 @@ sealed class Screen(val route: String) {
     object UserModeMemAlloc            : Screen("user_mode_mem_alloc")
     object UserModeMemAlloc2           : Screen("user_mode_mem_alloc_2")
     object UserModeGlibc               : Screen("user_mode_glibc")
+    object UserModeCodeExamplesHub : Screen("user_mode_code_examples_hub")
+    object ExampleHttpServer : Screen("example_http_server")
+    object ExampleHttpClient : Screen("example_http_client")
+    object ExampleFanotifyMonitor : Screen("example_fanotify_monitor")
+    object ExampleSignalHandler : Screen("example_signal_handler")
     object LinuxIdes                   : Screen("linux_ides")
     object LinuxPackageManagers        : Screen("linux_package_managers")
     object LinuxDistributions          : Screen("linux_distributions")
@@ -466,7 +480,8 @@ fun AppNavGraph(navController: NavHostController) {
                 onCommunicatingWithKernel = { navController.navigate(Screen.UsermodeCommunicatingWithKernel.route) },
                 onMemAlloc = { navController.navigate(Screen.UserModeMemAlloc.route) },
                 onMemAlloc2 = { navController.navigate(Screen.UserModeMemAlloc2.route) },
-                onGlibc = { navController.navigate(Screen.UserModeGlibc.route) }
+                onGlibc = { navController.navigate(Screen.UserModeGlibc.route) },
+                onCodeExamples = { navController.navigate(Screen.UserModeCodeExamplesHub.route) }
             )
         }
         composable(Screen.UserModeSync.route) {
@@ -708,6 +723,27 @@ fun AppNavGraph(navController: NavHostController) {
         composable(Screen.UserModeMemAlloc2.route) {
             UserModeMemAlloc2Screen(onBack = { navController.popBackStack() })
         }
+        composable(Screen.UserModeCodeExamplesHub.route) {
+            UserModeCodeExamplesHubScreen(
+                onBack = { navController.popBackStack() },
+                onHttpServer = { navController.navigate(Screen.ExampleHttpServer.route) },
+                onHttpClient = { navController.navigate(Screen.ExampleHttpClient.route) },
+                onFanotifyMonitor = { navController.navigate(Screen.ExampleFanotifyMonitor.route) },
+                onSignalHandler = { navController.navigate(Screen.ExampleSignalHandler.route) }
+            )
+        }
+        composable(Screen.ExampleHttpServer.route) {
+            ExampleHttpServerScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.ExampleHttpClient.route) {
+            ExampleHttpClientScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.ExampleFanotifyMonitor.route) {
+            ExampleFanotifyMonitorScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.ExampleSignalHandler.route) {
+            ExampleSignalHandlerScreen(onBack = { navController.popBackStack() })
+        }
         composable(Screen.UserModeGlibc.route) {
             UserModeGlibcScreen(onBack = { navController.popBackStack() })
         }
@@ -879,7 +915,9 @@ fun AppNavGraph(navController: NavHostController) {
                 onCharDeviceRustAlt = { navController.navigate(Screen.ExampleCharDeviceRustAlt.route) },
                 onCharDeviceC    = { navController.navigate(Screen.ExampleCharDeviceC.route) },
                 onCharDeviceCAlt = { navController.navigate(Screen.ExampleCharDeviceCAlt.route) },
-                onRamDrive       = { navController.navigate(Screen.ExampleRamDrive.route) }
+                onRamDrive       = { navController.navigate(Screen.ExampleRamDrive.route) },
+                onNetfilterMonitor = { navController.navigate(Screen.ExampleNetfilterMonitor.route) },
+                onKthreadIoctl = { navController.navigate(Screen.ExampleKthreadIoctl.route) }
             )
         }
         composable(Screen.ExampleCharDeviceRust.route) {
@@ -893,6 +931,12 @@ fun AppNavGraph(navController: NavHostController) {
         }
         composable(Screen.ExampleCharDeviceCAlt.route) {
             ExampleCharDeviceCAltScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.ExampleNetfilterMonitor.route) {
+            ExampleNetfilterMonitorScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.ExampleKthreadIoctl.route) {
+            ExampleKthreadIoctlScreen(onBack = { navController.popBackStack() })
         }
         composable(Screen.ExampleRamDrive.route) {
             ExampleRamDriveScreen(onBack = { navController.popBackStack() })

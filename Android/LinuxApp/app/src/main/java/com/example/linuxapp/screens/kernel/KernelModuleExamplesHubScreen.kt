@@ -46,7 +46,9 @@ fun KernelModuleExamplesHubScreen(
     onCharDeviceRustAlt: () -> Unit,
     onCharDeviceC: () -> Unit,
     onCharDeviceCAlt: () -> Unit,
-    onRamDrive: () -> Unit
+    onRamDrive: () -> Unit,
+    onNetfilterMonitor: () -> Unit,
+    onKthreadIoctl: () -> Unit
 ) {
     Scaffold(
         topBar = {
@@ -83,13 +85,15 @@ fun KernelModuleExamplesHubScreen(
                 ModuleExampleButton("Example Char Device In C", onCharDeviceC)
                 ModuleExampleButton("Example Char Device In C (Alternative)", onCharDeviceCAlt)
                 ModuleExampleButton("Example RAM Drive Block Device", onRamDrive)
+                ModuleExampleButton("Simple Netfilter Network Monitoring", onNetfilterMonitor)
+                ModuleExampleButton("Simple KThread and IOCTL Module", onKthreadIoctl)
             }
         }
     }
 }
 
 @Composable
-private fun ModuleExampleButton(label: String, onClick: () -> Unit) {
+internal fun ModuleExampleButton(label: String, onClick: () -> Unit) {
     OutlinedButton(
         onClick = onClick,
         modifier = Modifier

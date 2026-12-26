@@ -58,7 +58,8 @@ fun UserModeHubScreen(
     onCommunicatingWithKernel: () -> Unit,
     onMemAlloc: () -> Unit,
     onMemAlloc2: () -> Unit,
-    onGlibc: () -> Unit
+    onGlibc: () -> Unit,
+    onCodeExamples: () -> Unit
 ) {
     Scaffold(
         topBar = {
@@ -154,8 +155,12 @@ fun UserModeHubScreen(
                 UserModeButton(label = "Memory\nAllocation 2", modifier = Modifier.weight(1f), onClick = onMemAlloc2)
             }
             Spacer(modifier = Modifier.height(12.dp))
-            Row(modifier = Modifier.fillMaxWidth()) {
-                UserModeButton(label = "glibc", modifier = Modifier.fillMaxWidth(), onClick = onGlibc)
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                UserModeButton(label = "glibc", modifier = Modifier.weight(1f), onClick = onGlibc)
+                UserModeButton(label = "Code\nExamples", modifier = Modifier.weight(1f), onClick = onCodeExamples)
             }
             Spacer(modifier = Modifier.height(16.dp))
         }
