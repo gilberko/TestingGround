@@ -24,7 +24,7 @@ fun ConditionsScreen(navController: NavController) {
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("Conditions", fontSize = 18.sp, fontWeight = FontWeight.Bold) },
+                title = { Text("Conditions, Would, Could", fontSize = 18.sp, fontWeight = FontWeight.Bold) },
                 navigationIcon = {
                     IconButton(onClick = { navController.popBackStack() }) {
                         Icon(
@@ -84,7 +84,7 @@ fun ConditionsScreen(navController: NavController) {
                 ),
                 weights = listOf(1.0f, 0.65f, 1.0f)
             )
-            ConNote("'by' is both the 3rd person form and the base form of the particle. The endings -ch / -s / -chom / -ste are the same person-marking endings as in jsem / jsi / jsme / jste — the same system as the past tense helper.")
+            ConNote("'by' is both the 3rd person form and the base form of the particle. The endings -ch / -s / -chom / -ste mark the person, doing the same job as jsem / jsi / jsme / jste in the past tense. Only -s and -ste resemble jsi / jste; -ch and -chom are special to by. So never build them from jsem / jsme: 'by jsem' and 'by jsme' are mistakes.")
             ConNote("Formation: [l-form of main verb] + [by-form]. The l-form agrees with the grammatical subject in gender and number — exactly as in the past tense.")
             ConRow("koupil bych / koupila bych", "I would buy (man speaking / woman speaking)")
             ConRow("koupil bys / koupila bys", "you would buy (man / woman)")
@@ -93,6 +93,25 @@ fun ConditionsScreen(navController: NavController) {
             ConRow("koupili byste", "you would buy (plural or formal)")
             ConRow("koupili by", "they would buy")
             ConNote("Word order: the by-form sits in the second position of the clause — the same clitic rule as jsem/jsi in the past tense. 'Koupil bych auto.' is correct. Never start a sentence with the by-form: 'Bych koupil auto.' is wrong.")
+
+            // ── The person is already inside ──────────────────────────────
+            ConSection("The Person Is Already Inside — No jsem / jsi")
+            ConNote("bych, bys, bychom, byste already tell you WHO: bych = would + I, bys = would + you. The same goes for abych, abys... (so that I, so that you) and kdybych, kdybys... (if I, if you). So the by-form takes the place of jsem / jsi / jsme / jste. With the l-form you use one or the other, never both.")
+            ConTable(
+                headers = listOf("Person", "Past", "Would", "So that"),
+                rows = listOf(
+                    listOf("já", "koupil jsem", "koupil bych", "abych koupil"),
+                    listOf("ty", "koupil jsi", "koupil bys", "abys koupil"),
+                    listOf("on", "koupil", "koupil by", "aby koupil"),
+                    listOf("my", "koupili jsme", "koupili bychom", "abychom koupili"),
+                    listOf("vy", "koupili jste", "koupili byste", "abyste koupili"),
+                    listOf("oni", "koupili", "koupili by", "aby koupili")
+                ),
+                weights = listOf(0.6f, 1.0f, 1.15f, 1.25f)
+            )
+            ConRow("Koupil bych to. ✔\nKoupil bych jsem to. ✘", "I would buy it. — bych already says 'I', so no jsem.")
+            ConRow("Já bych to nekoupil.", "I wouldn't buy it. — The pronoun já is optional; add it only for emphasis or contrast.")
+            ConNote("One limit: by / aby / kdyby is the same for he, she, it and they. There the l-form ending helps (koupil by = he, koupila by = she, koupili by = they), or you add a noun or pronoun.")
 
             // ── Section 3: Mohl Bych ──────────────────────────────────────
             ConSection("Mohl Bych — A Common Conditional")
@@ -133,6 +152,21 @@ fun ConditionsScreen(navController: NavController) {
             ConRow("Mohli bychom to udělat zítra.", "We could do it tomorrow. (possibility)")
             ConRow("Mohl jsem to udělat sám.", "I was able to do it myself. (actual past ability — contrast with conditional)")
 
+            // ── Could: which one? ─────────────────────────────────────────
+            ConSection("Could — Which One?")
+            ConNote("English 'could' covers different meanings. Czech makes you choose:")
+            ConTable(
+                headers = listOf("English could", "Czech", "Use"),
+                rows = listOf(
+                    listOf("I could = I was able to", "mohl jsem", "real past"),
+                    listOf("I could = I would be able to", "mohl bych", "hypothetical, suggestion"),
+                    listOf("Could I...?", "Mohl bych...?", "polite request"),
+                    listOf("Could you...?", "Mohl bys...?\nMohl byste...?", "polite request, informal / formal")
+                ),
+                weights = listOf(1.2f, 1.0f, 1.1f)
+            )
+            ConNote("A woman says mohla jsem / mohla bych. In 'Could you...?' the ending follows the person you are speaking TO: Mohl bys...? to a man, Mohla bys...? to a woman.")
+
             // ── Section 5: Hypothetical Conditions ────────────────────────
             ConSection("Hypothetical Conditions — Kdybych, Kdybys, Kdyby...")
             ConNote("For hypothetical conditions ('If I won the lottery...', 'If I were you...'), Czech uses kdybych/kdybys/kdyby... in the if-clause. This is the direct equivalent of Russian 'если бы'. The difference: Russian keeps 'если' and 'бы' as two separate words; Czech fuses them into one word.")
@@ -162,6 +196,67 @@ fun ConditionsScreen(navController: NavController) {
             ConRow("Kdyby přišli včas, stihli by vlak.", "If they came on time, they would catch the train.")
             ConNote("'If I were you' — Czech uses 'kdybych byl/a na tvém místě' (lit. if I were in your place). Czech has no subjunctive 'were' — it uses the same l-form as the past tense: byl (man) / byla (woman). The hypothetical meaning comes from kdybych, not from a special verb form.")
             ConNote("Confirmed: Yes, Czech combines если бы into kdybych/kdybys/kdyby... Just as you observed. And the standalone bych/bys/by... forms appear in the result clause — those are the same system just used separately.")
+
+            // ── Aby ───────────────────────────────────────────────────────
+            ConSection("Aby — So That / Want Someone To")
+            ConNote("aby = a + by. It means 'so that / in order to', and it also follows verbs of wanting, asking and telling. Like Russian чтобы, it is followed by the l-form (the past-tense form). Unlike чтобы, it changes for person: abych is simply aby for 'I'.")
+            ConTable(
+                headers = listOf("Person", "by", "aby", "Meaning"),
+                rows = listOf(
+                    listOf("já", "bych", "abych", "so that I"),
+                    listOf("ty", "bys", "abys", "so that you (sg.)"),
+                    listOf("on / ona / ono", "by", "aby", "so that he / she / it"),
+                    listOf("my", "bychom", "abychom", "so that we"),
+                    listOf("vy", "byste", "abyste", "so that you (pl./formal)"),
+                    listOf("oni / ony", "by", "aby", "so that they")
+                ),
+                weights = listOf(0.95f, 0.75f, 0.85f, 1.3f)
+            )
+            ConRow("Přišel jsem, abych ti pomohl.", "I came to help you. (jsem belongs to přišel; the aby-clause has no jsem)")
+            ConRow("Chci, abys přišel.", "I want you to come. (Russian: Я хочу, чтобы ты пришёл.)")
+            ConRow("Mluvte pomaleji, abychom rozuměli.", "Speak more slowly so that we understand.")
+            ConNote("More examples: Learning → Conjunctions - Connecting Sentences.")
+
+            // ── Reflexive verbs with ty ───────────────────────────────────
+            ConSection("Reflexive Verbs with Ty — by ses, by sis")
+            ConNote("Remember the past tense: jsi + se → ses, and jsi + si → sis (Ty ses díval. Všiml sis toho?). The same ses / sis appears with would, so that, and if.")
+            ConNote("A trick for building it, with se:")
+            ConNote("  1. Start with bys + se.")
+            ConNote("  2. Break bys into by + jsi.")
+            ConNote("  3. Combine jsi + se → ses.")
+            ConNote("  4. Result: by ses. With si, the same steps give by sis.")
+            ConTable(
+                headers = listOf("Ty form", "+ se", "+ si"),
+                rows = listOf(
+                    listOf("bys", "by ses", "by sis"),
+                    listOf("abys", "aby ses", "aby sis"),
+                    listOf("kdybys", "kdyby ses", "kdyby sis")
+                ),
+                weights = listOf(1f, 1f, 1f)
+            )
+            ConNote("Step 2 is only a memory trick. Never actually write by jsi, aby jsi or kdyby jsi: these are mistakes. Also avoid bys se, bys si, abys se, abys si. The standard forms are the ones in the table.")
+            ConNote("Only ty does this. For everyone else se / si simply follows the by-form. Example: umýt se (to wash oneself).")
+            ConTable(
+                headers = listOf("Person", "Would", "So that"),
+                rows = listOf(
+                    listOf("já", "umyl bych se", "abych se umyl"),
+                    listOf("ty  ←", "umyl by ses", "aby ses umyl"),
+                    listOf("on", "umyl by se", "aby se umyl"),
+                    listOf("my", "umyli bychom se", "abychom se umyli"),
+                    listOf("vy", "umyli byste se", "abyste se umyli"),
+                    listOf("oni", "umyli by se", "aby se umyli")
+                ),
+                weights = listOf(0.6f, 1.2f, 1.3f)
+            )
+            ConNote("Listen for the final -s: umyl by se = HE would wash, umyl by ses = YOU would wash. The -s that says 'you' has moved from bys to ses.")
+            ConRow("Dal by sis kávu?", "Would you have a coffee? (dát si)")
+            ConRow("Měl by ses víc učit.", "You should study more. (učit se)")
+            ConRow("Mohl by sis to zapsat.", "You could write it down. (zapsat si)")
+            ConRow("Vezmi si kabát, aby ses nenachladil.", "Take a coat so you don't catch a cold. (nachladit se)")
+            ConRow("Zůstaň doma, aby sis odpočinul.", "Stay home so that you can rest. (odpočinout si)")
+            ConRow("Kdyby ses víc učil, složil bys zkoušku.", "If you studied more, you would pass the exam. (složil bys has no se, so bys stays whole)")
+            ConRow("Kdyby sis vzal deštník, nezmokl bys.", "If you took an umbrella, you wouldn't get wet. (vzít si)")
+            ConNote("These examples speak to a man. To a woman: Dala by sis kávu? Měla by ses víc učit.")
 
             // ── Section 6: Past / Counterfactual Conditions ───────────────
             ConSection("Past / Counterfactual Conditions")

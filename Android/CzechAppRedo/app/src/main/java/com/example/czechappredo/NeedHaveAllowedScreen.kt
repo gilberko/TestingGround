@@ -77,7 +77,7 @@ fun NeedHaveAllowedScreen(navController: NavController) {
             NHARow("Měl bys víc odpočívat.", "You should rest more.", "ty-form: měl bys / měla bys")
 
             NHASection("Would — Bych")
-            NHANote("'Would' in English maps to the same conditional particle bych/bys/by... taught in full (all six persons) in the Conditions screen. It is NOT limited to if-clauses — Czech uses it standalone for hypotheticals, wishes, and polite statements too, exactly like the examples below.")
+            NHANote("'Would' in English maps to the same conditional particle bych/bys/by... taught in full (all six persons) in the Conditions, Would, Could screen. It is NOT limited to if-clauses — Czech uses it standalone for hypotheticals, wishes, and polite statements too, exactly like the examples below.")
             NHARow("Udělal bych to.", "I would do this.", "man speaking; woman: Udělala bych to.")
             NHARow("Asi bych to udělal.", "I would probably do this.", "asi = probably")
             NHARow("Určitě bych to udělal.", "I would definitely do this.", "určitě = definitely")

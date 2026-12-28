@@ -373,7 +373,7 @@ fun VerbsAndTensesHubScreen(navController: NavController) {
             "Present Tense Verb Conjugation" to "present_tense",
             "Past Tense" to "past_tense",
             "Future Tense" to "future_tense",
-            "Conditions" to "conditions",
+            "Conditions, Would, Could" to "conditions",
             "Imperative" to "imperative",
             "Negation" to "negation",
             "Prefixes and Perfective Verbs" to "prefixes_perfective",

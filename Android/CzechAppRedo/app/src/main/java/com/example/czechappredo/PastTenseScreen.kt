@@ -132,7 +132,7 @@ fun PastTenseScreen(navController: NavController) {
             PASNote("Ty jsi se díval.  →  Ty ses díval.  (You were looking.)")
             PASNote("Všiml jsi si toho?  →  Všiml sis toho?  (Did you notice that?)")
             PASNote("Exception: this only fuses with the reflexive particle se, not the preposition se (a variant of s, meaning 'with'). Jsi se mnou. (You are with me.) never contracts — it stays jsi se mnou.")
-            PASNote("The same fusion happens in the conditional mood, fully lexicalized: by + jsi → bys, aby + jsi → abys, kdyby + jsi → kdybys. Jsi is the one person that always fuses with what follows it — jsem / jsme / jste never do.")
+            PASNote("The same ses / sis appears in the conditional: bys + se → by ses, abys + si → aby sis, kdybys + se → kdyby ses. To remember it, think of bys as by + jsi, then jsi + se → ses. This is only a memory trick: never write by jsi or aby jsi. Only ty does this; jsem / jsme / jste never fuse with se / si. See Conditions, Would, Could.")
             PASNote("See Reflexive Verbs for the full se/si system.")
 
             Spacer(modifier = Modifier.height(24.dp))
