@@ -44,7 +44,11 @@ fun StlHubScreen(
     onFilesystem: () -> Unit,
     onMemoryStrings: () -> Unit,
     onAlgorithms: () -> Unit,
-    onOptional: () -> Unit
+    onOptional: () -> Unit,
+    onBinding: () -> Unit,
+    onConcepts: () -> Unit,
+    onAsserts: () -> Unit,
+    onAceBoost: () -> Unit
 ) {
     HubBackground {
     Scaffold(
@@ -89,7 +93,11 @@ fun StlHubScreen(
             Spacer(Modifier.height(12.dp))
             StlButtonRow("Memory and Strings", onMemoryStrings, "Algorithms", onAlgorithms)
             Spacer(Modifier.height(12.dp))
-            StlSingleButton("STL Optional", onOptional)
+            StlButtonRow("STL Optional", onOptional, "Binding", onBinding)
+            Spacer(Modifier.height(12.dp))
+            StlButtonRow("Concepts", onConcepts, "Asserts and Static Asserts", onAsserts)
+            Spacer(Modifier.height(12.dp))
+            StlSingleButton("ACE and Boost", onAceBoost)
             Spacer(Modifier.height(24.dp))
         }
     }

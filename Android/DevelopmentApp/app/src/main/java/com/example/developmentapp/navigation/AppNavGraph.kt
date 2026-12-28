@@ -116,6 +116,15 @@ import com.example.developmentapp.screens.go.GoStandardLibraryScreen
 import com.example.developmentapp.screens.stl.StlAtomicMemoryBarriersScreen
 import com.example.developmentapp.screens.stl.StlChronoScreen
 import com.example.developmentapp.screens.stl.StlOptionalScreen
+import com.example.developmentapp.screens.stl.StlBindingScreen
+import com.example.developmentapp.screens.stl.StlConceptsScreen
+import com.example.developmentapp.screens.stl.StlAssertsScreen
+import com.example.developmentapp.screens.stl.StlAceBoostScreen
+import com.example.developmentapp.screens.RustCodeExamplesHubScreen
+import com.example.developmentapp.screens.rust.RustExampleHttpClientScreen
+import com.example.developmentapp.screens.rust.RustExampleHttpServerScreen
+import com.example.developmentapp.screens.rust.RustExampleReadersWriterScreen
+import com.example.developmentapp.screens.rust.RustExampleCrcScreen
 import com.example.developmentapp.screens.stl.StlFilesystemScreen
 import com.example.developmentapp.screens.stl.StlMemoryStringsScreen
 import com.example.developmentapp.screens.stl.StlAlgorithmsScreen
@@ -127,6 +136,8 @@ import com.example.developmentapp.screens.ai.TrainingBackwardPropScreen
 import com.example.developmentapp.screens.ai.GanScreen
 import com.example.developmentapp.screens.ai.AttentionTransformersScreen
 import com.example.developmentapp.screens.ai.AnomalyDetectionScreen
+import com.example.developmentapp.screens.ai.AiModelsAgentsScreen
+import com.example.developmentapp.screens.ai.CodingAgentsScreen
 import com.example.developmentapp.screens.python.PythonGeneratorsScreen
 import com.example.developmentapp.screens.python.PythonBuiltInVariablesScreen
 import com.example.developmentapp.screens.python.PythonUsefulPackagesScreen
@@ -316,6 +327,10 @@ sealed class Screen(val route: String) {
     object StlMemoryStrings              : Screen("stl_memory_strings")
     object StlAlgorithms                 : Screen("stl_algorithms")
     object StlOptional                   : Screen("stl_optional")
+    object StlBinding : Screen("stl_binding")
+    object StlConcepts : Screen("stl_concepts")
+    object StlAsserts : Screen("stl_asserts")
+    object StlAceBoost : Screen("stl_ace_boost")
     // Algorithms
     object AlgorithmsHub        : Screen("algorithms_hub")
     object BasicGraphAlgorithms : Screen("basic_graph_algorithms")
@@ -387,6 +402,11 @@ sealed class Screen(val route: String) {
     object RustCommentsDocs      : Screen("rust_comments_docs")
     object RustThreads           : Screen("rust_threads")
     object RustUnsafe            : Screen("rust_unsafe")
+    object RustCodeExamples : Screen("rust_code_examples")
+    object RustExampleHttpClient : Screen("rust_example_http_client")
+    object RustExampleHttpServer : Screen("rust_example_http_server")
+    object RustExampleReadersWriter : Screen("rust_example_readers_writer")
+    object RustExampleCrc : Screen("rust_example_crc")
     // Kotlin
     object KotlinHub           : Screen("kotlin_hub")
     object KotlinAbout         : Screen("kotlin_about")
@@ -442,6 +462,8 @@ sealed class Screen(val route: String) {
     object GAN                   : Screen("gan")
     object AttentionTransformers : Screen("attention_transformers")
     object AnomalyDetection      : Screen("anomaly_detection")
+    object AiModelsAgents        : Screen("ai_models_agents")
+    object CodingAgents          : Screen("ai_coding_agents")
     // Databases
     object DatabasesHub     : Screen("databases_hub")
     object DbHistory        : Screen("db_history")
@@ -705,9 +727,23 @@ fun AppNavGraph(navController: NavHostController) {
                 onStdLib              = { navController.navigate(Screen.RustStdLib.route) },
                 onCommentsDocs        = { navController.navigate(Screen.RustCommentsDocs.route) },
                 onThreads             = { navController.navigate(Screen.RustThreads.route) },
-                onUnsafe              = { navController.navigate(Screen.RustUnsafe.route) }
+                onUnsafe              = { navController.navigate(Screen.RustUnsafe.route) },
+                onCodeExamples        = { navController.navigate(Screen.RustCodeExamples.route) }
             )
         }
+        composable(Screen.RustCodeExamples.route) {
+            RustCodeExamplesHubScreen(
+                onBack          = { navController.popBackStack() },
+                onHttpClient    = { navController.navigate(Screen.RustExampleHttpClient.route) },
+                onHttpServer    = { navController.navigate(Screen.RustExampleHttpServer.route) },
+                onReadersWriter = { navController.navigate(Screen.RustExampleReadersWriter.route) },
+                onCrc           = { navController.navigate(Screen.RustExampleCrc.route) }
+            )
+        }
+        composable(Screen.RustExampleHttpClient.route) { RustExampleHttpClientScreen(onBack = { navController.popBackStack() }) }
+        composable(Screen.RustExampleHttpServer.route) { RustExampleHttpServerScreen(onBack = { navController.popBackStack() }) }
+        composable(Screen.RustExampleReadersWriter.route) { RustExampleReadersWriterScreen(onBack = { navController.popBackStack() }) }
+        composable(Screen.RustExampleCrc.route) { RustExampleCrcScreen(onBack = { navController.popBackStack() }) }
         composable(Screen.RustAbout.route)             { RustAboutScreen(onBack = { navController.popBackStack() }) }
         composable(Screen.RustHelloWorld.route)        { RustHelloWorldScreen(onBack = { navController.popBackStack() }) }
         composable(Screen.RustVariables.route)         { RustVariablesScreen(onBack = { navController.popBackStack() }) }
@@ -784,7 +820,11 @@ fun AppNavGraph(navController: NavHostController) {
                 onFilesystem           = { navController.navigate(Screen.StlFilesystem.route) },
                 onMemoryStrings        = { navController.navigate(Screen.StlMemoryStrings.route) },
                 onAlgorithms           = { navController.navigate(Screen.StlAlgorithms.route) },
-                onOptional             = { navController.navigate(Screen.StlOptional.route) }
+                onOptional             = { navController.navigate(Screen.StlOptional.route) },
+                onBinding              = { navController.navigate(Screen.StlBinding.route) },
+                onConcepts             = { navController.navigate(Screen.StlConcepts.route) },
+                onAsserts              = { navController.navigate(Screen.StlAsserts.route) },
+                onAceBoost             = { navController.navigate(Screen.StlAceBoost.route) }
             )
         }
         composable(Screen.StlAsyncPromiseFuture.route)     { StlAsyncPromiseFutureScreen(onBack = { navController.popBackStack() }) }
@@ -794,6 +834,10 @@ fun AppNavGraph(navController: NavHostController) {
         composable(Screen.StlMemoryStrings.route)          { StlMemoryStringsScreen(onBack = { navController.popBackStack() }) }
         composable(Screen.StlAlgorithms.route)             { StlAlgorithmsScreen(onBack = { navController.popBackStack() }) }
         composable(Screen.StlOptional.route)               { StlOptionalScreen(onBack = { navController.popBackStack() }) }
+        composable(Screen.StlBinding.route) { StlBindingScreen(onBack = { navController.popBackStack() }) }
+        composable(Screen.StlConcepts.route) { StlConceptsScreen(onBack = { navController.popBackStack() }) }
+        composable(Screen.StlAsserts.route) { StlAssertsScreen(onBack = { navController.popBackStack() }) }
+        composable(Screen.StlAceBoost.route) { StlAceBoostScreen(onBack = { navController.popBackStack() }) }
 
         // ── Assembly ──────────────────────────────────────────────────────
         composable(Screen.AssemblyHub.route) {
@@ -956,7 +1000,9 @@ fun AppNavGraph(navController: NavHostController) {
                 onTrainingBackwardProp = { navController.navigate(Screen.TrainingBackwardProp.route) },
                 onGAN                  = { navController.navigate(Screen.GAN.route) },
                 onAttentionTransformers = { navController.navigate(Screen.AttentionTransformers.route) },
-                onAnomalyDetection      = { navController.navigate(Screen.AnomalyDetection.route) }
+                onAnomalyDetection      = { navController.navigate(Screen.AnomalyDetection.route) },
+                onAiModelsAgents        = { navController.navigate(Screen.AiModelsAgents.route) },
+                onCodingAgents          = { navController.navigate(Screen.CodingAgents.route) }
             )
         }
         composable(Screen.Perceptron.route)            { PerceptronScreen(onBack = { navController.popBackStack() }) }
@@ -966,6 +1012,8 @@ fun AppNavGraph(navController: NavHostController) {
         composable(Screen.GAN.route)                   { GanScreen(onBack = { navController.popBackStack() }) }
         composable(Screen.AttentionTransformers.route) { AttentionTransformersScreen(onBack = { navController.popBackStack() }) }
         composable(Screen.AnomalyDetection.route)      { AnomalyDetectionScreen(onBack = { navController.popBackStack() }) }
+        composable(Screen.AiModelsAgents.route)        { AiModelsAgentsScreen(onBack = { navController.popBackStack() }) }
+        composable(Screen.CodingAgents.route)          { CodingAgentsScreen(onBack = { navController.popBackStack() }) }
 
         // ── Databases ─────────────────────────────────────────────────────
         composable(Screen.DatabasesHub.route) {

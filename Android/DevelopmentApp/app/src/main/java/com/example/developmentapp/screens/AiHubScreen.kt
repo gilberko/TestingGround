@@ -43,7 +43,9 @@ fun AiHubScreen(
     onTrainingBackwardProp: () -> Unit,
     onGAN: () -> Unit,
     onAttentionTransformers: () -> Unit,
-    onAnomalyDetection: () -> Unit
+    onAnomalyDetection: () -> Unit,
+    onAiModelsAgents: () -> Unit,
+    onCodingAgents: () -> Unit
 ) {
     HubBackground {
     Scaffold(
@@ -91,6 +93,10 @@ fun AiHubScreen(
             AiHubButton("Attention and Transformers", onAttentionTransformers, Modifier.fillMaxWidth())
             Spacer(Modifier.height(12.dp))
             AiHubButton("Anomaly Detection", onAnomalyDetection, Modifier.fillMaxWidth())
+            Spacer(Modifier.height(12.dp))
+            AiHubButton("AI Models and Agents", onAiModelsAgents, Modifier.fillMaxWidth())
+            Spacer(Modifier.height(12.dp))
+            AiHubButton("Introduction To Coding Agents", onCodingAgents, Modifier.fillMaxWidth())
             Spacer(Modifier.height(24.dp))
         }
     }

@@ -53,7 +53,8 @@ fun RustHubScreen(
     onStdLib: () -> Unit,
     onCommentsDocs: () -> Unit,
     onThreads: () -> Unit,
-    onUnsafe: () -> Unit
+    onUnsafe: () -> Unit,
+    onCodeExamples: () -> Unit
 ) {
     HubBackground {
     Scaffold(
@@ -114,11 +115,8 @@ fun RustHubScreen(
             RustButtonRow("Comments and Documentation",          onCommentsDocs,
                           "Threads",                             onThreads)
             Spacer(Modifier.height(8.dp))
-            RustHubButton(
-                label    = "Unsafe",
-                onClick  = onUnsafe,
-                modifier = Modifier.fillMaxWidth()
-            )
+            RustButtonRow("Unsafe",                              onUnsafe,
+                          "Code Examples",                       onCodeExamples)
             Spacer(Modifier.height(16.dp))
         }
     }
