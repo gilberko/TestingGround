@@ -215,7 +215,7 @@ private val techCheckingVerbs = listOf(
 )
 
 private val communicationVerbs = listOf(
-    CommonVerbEntry("to speak / to talk", "حكى", "7aka", note = "Same word for both",
+    CommonVerbEntry("to speak / to talk", "حكى", "7aka", note = "Same word for both. احكي i7ki / e7ki is the command \"speak!\", and in Lebanese also \"I speak\" without b-: baddi e7ki = I want to speak (Pal biddi a7ki)",
         iPres = "بحكي ba7ki", iPast = "حكيت 7akeet", iFut = "رح احكي ra7 a7ki",
         mPres = "بتحكي bti7ki", mPast = "حكيت 7akeet", mImp = "احكي i7ki",
         fPres = "بتحكي bti7ki (same as m)", fPast = "حكيتِ 7akeeti", fImp = "احكي i7ki (same as m)"),
@@ -406,6 +406,14 @@ private val dailyLifeVerbs = listOf(
         iPres = "بنام banaam", iPast = "نمت nimt", iFut = "رح انام ra7 anaam",
         mPres = "بتنام bitnaam", mPast = "نمت nimt", mImp = "نام naam",
         fPres = "بتنامي bitnaami", fPast = "نمتِ nimti", fImp = "نامي naami"),
+    CommonVerbEntry("to wear / to put on (ללבוש)", "لبس", "libis",
+        note = "Same root as Hebrew לבש. Also = to get dressed. \"Wearing right now\" uses the participle: لابس laabis (m) / لابسة laabse (f). Vowels vary by region (labas is also heard). Opposite: شلح shala7 = to take off",
+        iPres = "بلبس balbas", iPast = "لبست lbist", iFut = "رح البس ra7 albas",
+        mPres = "بتلبس btilbas", mPast = "لبست lbist", mImp = "البس ilbas",
+        fPres = "بتلبسي btilbasi", fPast = "لبستِ lbisti", fImp = "البسي ilbasi",
+        example = "شو رح تلبس اليوم؟ — shu ra7 tilbas el-yoom? — What are you (m) going to wear today?\n" +
+            "لابسة فستان أحمر — laabse fustaan a7mar — She's wearing a red dress\n" +
+            "البس جاكيت، برد برّا — ilbas jakeet, bard barra — Put on a jacket, it's cold outside (to a man)"),
     CommonVerbEntry("to sit", "قعد", "2a3ad", note = "qaf → glottal stop. جلس jalas is the more formal word",
         iPres = "بقعد ba23od", iPast = "قعدت 2a3adt", iFut = "رح اقعد ra7 a23od",
         mPres = "بتقعد bti23od", mPast = "قعدت 2a3adt", mImp = "اقعد u23od",
@@ -440,7 +448,7 @@ private val shoppingVerbs = listOf(
         mPres = "بتبيع bitbii3", mPast = "بعت bi3t", mImp = "بيع bii3",
         fPres = "بتبيعي bitbii3i", fPast = "بعتِ bi3ti", fImp = "بيعي bii3i"),
     CommonVerbEntry("to pay (לשלם)", "دفع", "dafa3",
-        note = "Also = to push (the sign on a door). ana badfa3! = I'll pay! / it's on me (also 3alayy). كاش kaash = cash, بالبطاقة bil-bitaa2a = by card",
+        note = "Not \"to book\": that is حجز 7ajaz (see Travel). ادفع edfa3 / adfa3 without b- = (that) I pay. Also = to push (the sign on a door). ana badfa3! = I'll pay! / it's on me (also 3alayy). كاش kaash = cash, بالبطاقة bil-bitaa2a = by card",
         iPres = "بدفع badfa3", iPast = "دفعت dafa3t", iFut = "رح ادفع ra7 adfa3",
         mPres = "بتدفع btidfa3", mPast = "دفعت dafa3t", mImp = "ادفع idfa3",
         fPres = "بتدفعي btidfa3i", fPast = "دفعتِ dafa3ti", fImp = "ادفعي idfa3i",
@@ -448,7 +456,7 @@ private val shoppingVerbs = listOf(
             "خلّيني ادفع — khalliini adfa3 — Let me pay\n" +
             "بدّي ادفع بالبطاقة — biddi adfa3 bil-bitaa2a — I want to pay by card"),
     CommonVerbEntry("to rent (לשכור — as the tenant)", "استأجر", "ista2jar",
-        note = "The tenant rents from someone. Same root as أجّر ajjar (to rent out) and إجار ijaar (the rent money). In everyday speech you'll also hear اخد بالإجار akhad bil-ijaar = took (it) on rent",
+        note = "The tenant rents from someone. Lebanese baddi esta2jer = I want to rent (Pal biddi asta2jer). Same root as أجّر ajjar (to rent out) and إجار ijaar (the rent money). In everyday speech you'll also hear اخد بالإجار akhad bil-ijaar = took (it) on rent",
         iPres = "بستأجر basta2jer", iPast = "استأجرت ista2jart", iFut = "رح استأجر ra7 asta2jer",
         mPres = "بتستأجر btista2jer", mPast = "استأجرت ista2jart", mImp = "استأجر ista2jer",
         fPres = "بتستأجري btista2jri", fPast = "استأجرتِ ista2jarti", fImp = "استأجري ista2jri",
@@ -518,6 +526,14 @@ private val travelVerbs = listOf(
         fPres = "بتسافري bitsaafri", fPast = "سافرتِ saafarti", fImp = "سافري saafri",
         example = "إيمتى مسافر؟ — eemta msaafer? — When are you (m) travelling?\n" +
             "سافرنا عَ تركيا بالصيف — saafarna 3a-turkiyya bis-seif — We travelled to Turkey in the summer"),
+    CommonVerbEntry("to book / to reserve (להזמין מקום)", "حجز", "7ajaz",
+        note = "For a hotel room, a table, a ticket. A reservation = حجز 7ajz; booked = محجوز ma7juuz. Don't mix it up with دفع dafa3 = to pay",
+        iPres = "بحجز ba7jiz", iPast = "حجزت 7ajazt", iFut = "رح احجز ra7 a7jiz",
+        mPres = "بتحجز bti7jiz", mPast = "حجزت 7ajazt", mImp = "احجز i7jiz",
+        fPres = "بتحجزي bti7jizi", fPast = "حجزتِ 7ajazti", fImp = "احجزي i7jizi",
+        example = "بدّي احجز غرفة لليلتين — biddi a7jiz ghurfe la-leilten — I want to book a room for two nights\n" +
+            "حجزنا طاولة بالمطعم — 7ajazna Taawle bil-mat3am — We booked a table at the restaurant\n" +
+            "حجزت الغرفة ودفعت بالبطاقة — 7ajazt el-ghurfe w-dafa3t bil-bitaa2a — I booked the room and paid by card"),
     CommonVerbEntry("to fly (לטוס)", "طار", "Taar",
         note = "Birds and planes fly: et-tayyaara Taarat = the plane took off. A person flying somewhere usually says سافرت بالطيّارة saafart bit-tayyaara = I flew (travelled by plane). Taar also = to vanish: Taaru el-masaari = the money is gone",
         iPres = "بطير baTiir", iPast = "طرت Tirt", iFut = "رح اطير ra7 aTiir",
@@ -577,6 +593,14 @@ private val actionVerbs = listOf(
         iPres = "بساعد basaa3ed", iPast = "ساعدت saa3adt", iFut = "رح اساعد ra7 asaa3ed",
         mPres = "بتساعد btsaa3ed", mPast = "ساعدت saa3adt", mImp = "ساعد saa3ed",
         fPres = "بتساعدي btsaa3di", fPast = "ساعدتِ saa3adti", fImp = "ساعدي saa3di"),
+    CommonVerbEntry("to look for / to search for (לחפש)", "دوّر على", "dawwar 3ala",
+        note = "Always with على 3ala: dawwar 3aleih = he looked for him / it. In fast speech 3ala shortens to عَ 3a. MSA: بحث عن ba7ath 3an. Just \"to look\" is a different verb (see Senses)",
+        iPres = "بدوّر badawwer", iPast = "دوّرت dawwart", iFut = "رح ادوّر ra7 adawwer",
+        mPres = "بتدوّر bitdawwer", mPast = "دوّرت dawwart", mImp = "دوّر dawwer",
+        fPres = "بتدوّري bitdawwri", fPast = "دوّرتِ dawwarti", fImp = "دوّري dawwri",
+        example = "على شو بتدوّر؟ — 3ala shu bitdawwer? — What are you (m) looking for?\n" +
+            "بدوّر على شقّة — badawwer 3ala sha22a — I'm looking for an apartment\n" +
+            "دوّرت عليه بس ما لقيته — dawwart 3aleih bas ma la2eito — I looked for him but didn't find him"),
     CommonVerbEntry("to take", "أخد", "akhad",
         note = "Syrian/Lebanese imperative: khood / khédi",
         iPres = "باخد baakhod", iPast = "أخدت akhadt", iFut = "رح آخد ra7 aakhod",
@@ -630,7 +654,7 @@ private val actionVerbs = listOf(
         mPres = "بتحطّ bit7ott", mPast = "حطّيت 7atteet", mImp = "حطّ 7ott",
         fPres = "بتحطّي bit7otti", fPast = "حطّيتِ 7atteeti", fImp = "حطّي 7otti"),
     CommonVerbEntry("to send", "بعت", "ba3at",
-        note = "MSA: أرسل arsal",
+        note = "Lebanese \"I sent\" often sounds like b3atet. ba3atlo = he sent him. Don't mix it up with بعت bi3t = I sold: in Arabic letters they look alike. MSA: أرسل arsal",
         iPres = "ببعت bab3at", iPast = "بعتت ba3att", iFut = "رح ابعت ra7 ab3at",
         mPres = "بتبعت btib3at", mPast = "بعتت ba3att", mImp = "ابعت ib3at",
         fPres = "بتبعتي btib3ati", fPast = "بعتتِ ba3atti", fImp = "ابعتي ib3ati"),

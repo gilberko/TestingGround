@@ -87,6 +87,10 @@ fun ColorsScreen() {
         ColBodyText("masculine: بنفسجي — banafsaji  (from بنفسج = violet flower)")
         ColBodyText("feminine: بنفسجية — banafsajiyye")
         ColBodyText("Example: عنب بنفسجي (3inab banafsaji = purple grapes)")
+        ColBodyText("Lebanese: **موف** — **moov**  (from French \"mauve\"; banafsaji is understood and used too)")
+        ColBodyText("moov never changes: the same word for masculine, feminine and plural.")
+        ColBodyText("Example: فستان موف (fustaan moov = purple dress), سيارة موف (sayyara moov = purple car)")
+        ColBodyText("lilac / light purple: **ليلكي** — **leelaki** (m) / **ليلكية** — **leelakiyye** (f)")
 
         ColSectionHeader("Turquoise")
         ColBodyText("**تركواز** — **turkwaz**")

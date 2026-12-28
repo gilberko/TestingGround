@@ -116,6 +116,7 @@ import com.example.arabicapp.screens.PresentVerbsStatesScreen
 import com.example.arabicapp.screens.ThisThatHereThereScreen
 import com.example.arabicapp.screens.QuickPrepositionsScreen
 import com.example.arabicapp.screens.OtherPronounsScreen
+import com.example.arabicapp.screens.AsMuchAsPossibleScreen
 import com.example.arabicapp.screens.ParticiplesScreen
 import com.example.arabicapp.screens.AdjectivesAdverbsOverviewScreen
 import com.example.arabicapp.screens.WeatherScreen
@@ -664,6 +665,11 @@ fun AppNavigation() {
         composable("quick_prepositions") {
             ScreenWithBackButton(title = "Quick Introduction to Prepositions and Conjunctions", onBack = { navController.popBackStack() }) {
                 QuickPrepositionsScreen()
+            }
+        }
+        composable("as_much_as_possible") {
+            ScreenWithBackButton(title = "As Much As Possible", onBack = { navController.popBackStack() }) {
+                AsMuchAsPossibleScreen()
             }
         }
         composable("participles") {

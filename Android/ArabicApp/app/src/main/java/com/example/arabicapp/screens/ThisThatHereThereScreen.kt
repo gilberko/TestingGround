@@ -100,11 +100,30 @@ fun ThisThatHereThereScreen() {
         DEMExample("**min hoon la-hunaak** — من هون لهناك — from here to there")
 
         // 7
-        DEMSection("7. Quick Reference")
+        DEMSection("7. yalli: \"That Is / Which Is\"")
+        DEMBody("English uses \"that\" for two different jobs. Pointing (\"**that** house\") is hadaak / haydaak, above. Joining a description to a noun (\"the house **that** is big\") is a different word: **يللي — yalli** (also said **yalle**) in Lebanese and Syrian, **اللي — illi** in Palestinian.")
+        DEMBody("It's the same split as in Hebrew: **ההוא** points, **ש** joins. So yalli = **ש**.")
+        DEMSub("Where is the \"is\"?")
+        DEMBody("yalli by itself means \"that / which / who\". Arabic has no word for \"is\" in the present, so yalli + a description already gives you \"that is…\", like Hebrew הספר שעל השולחן.")
+        DEMExample("el-ktaab **yalli** 3aT-Taawle — الكتاب يللي عالطاولة — the book that is on the table  ·  Pal: el-ktaab **illi** 3aT-Taawle")
+        DEMExample("el-bint **yalli** hon — البنت يللي هون — the girl who is here")
+        DEMExample("es-sayyaara **yalli** barra — السيارة يللي برّا — the car that is outside")
+        DEMExample("en-naas **yalli** bil-beit — الناس يللي بالبيت — the people who are at home (yalli never changes: m, f and plural are the same)")
+        DEMSub("With a verb")
+        DEMExample("el-bint **yalli** btishtighil ma3i — البنت يللي بتشتغل معي — the girl who works with me")
+        DEMExample("el-film **yalli** shift**o** — الفيلم يللي شفته — the film that I saw (lit. \"that I saw it\")")
+        DEMSub("Both kinds of \"that\" in one sentence")
+        DEMExample("**hayda** huwwe el-beit **yalli** shift**o** — هيدا هو البيت يللي شفته — this is the house that I saw  ·  Pal: **haada** huwwe el-beit **illi** shuft**o**")
+        DEMExample("miin **hadaak** ez-zalame **illi** hunaak? — مين هداك الزلمة اللي هناك؟ — who's that man who is over there?")
+        DEMNote("\"The best price that is possible\" normally has no yalli: a7san si3r mumken. See Learning → As Much As Possible. More on illi / yalli: Learning → Other Pronouns.")
+
+        // 8
+        DEMSection("8. Quick Reference")
         DEMBody("this: **haada** (m) · **haadi / haay** (f) · **hadool** (pl)  —  Leb **hayda · haydi · hawdi**")
         DEMBody("that: **hadaak** (m) · **hadiik** (f) · **hadoolaak** (pl)  —  Leb **haydaak · haydiik · hawdiik**")
         DEMBody("here: **hoon**  ·  there: **hunaak / hnaak** (Leb **honiik**)")
         DEMBody("this + the: **hal-** (hal-beit, has-sayyaara)")
+        DEMBody("that is / which is / who is (joining, Hebrew ש): **yalli** (Leb/Syr) · **illi** (Pal)")
         DEMBody("-k = farther away: real, it comes from Classical Arabic — but only for these words, and the vowels change too.")
 
         Spacer(modifier = Modifier.height(24.dp))
