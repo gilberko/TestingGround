@@ -187,12 +187,52 @@ if (event->mask & FAN_OPEN_PERM) {
 if (event->mask & FAN_OPEN_PERM)
     printf("OPEN_PERM ");"""
 
+private const val FANOTIFY_EXEC = """/* 1. Add the execution event */
+#define WATCHED (FAN_OPEN | FAN_OPEN_EXEC | FAN_MODIFY | \
+                 FAN_CLOSE_WRITE | FAN_CLOSE_NOWRITE)
+
+/* 2. In print_event() */
+if (event->mask & FAN_OPEN_EXEC)
+    printf("OPEN_EXEC ");"""
+
+private const val FANOTIFY_EXEC_BLOCKING = """/* 2. Instead of FAN_OPEN_PERM */
+#define WATCHED (FAN_OPEN_EXEC_PERM | FAN_MODIFY | \
+                 FAN_CLOSE_WRITE | FAN_CLOSE_NOWRITE)
+
+/* 3. The rule: refuse to run files ending in .blocked */
+static int is_allowed(int fd)
+{
+    char path[PATH_MAX];
+    size_t len;
+
+    file_path(fd, path, sizeof(path));
+    len = strlen(path);
+    return len < 8 ||
+           strcmp(path + len - 8, ".blocked") != 0;
+}
+
+/* 4. In handle_events(), just before close(event->fd) */
+if (event->mask & FAN_OPEN_EXEC_PERM) {
+    struct fanotify_response answer = {
+        .fd = event->fd,
+        .response = is_allowed(event->fd) ? FAN_ALLOW
+                                          : FAN_DENY,
+    };
+
+    if (write(fan, &answer, sizeof(answer)) < 0)
+        perror("write");
+}
+
+/* 5. In print_event() */
+if (event->mask & FAN_OPEN_EXEC_PERM)
+    printf("OPEN_EXEC_PERM ");"""
+
 @Composable
 fun ExampleFanotifyMonitorScreen(onBack: () -> Unit) {
     ModuleExampleScaffold(title = "File Monitoring With fanotify", onBack = onBack) {
         item {
             SectionCard(title = "What This Program Does") {
-                BodyText("It monitors the directory that you give as a parameter. When a program opens, changes or closes a file there, it prints the event, the process ID, the process name and the full path.\n\nIt only observes and never blocks access to a file. A later card shows how to change it so that it can.\n\nThe code was checked against the documentation, but it has not been compiled or run.")
+                BodyText("It monitors the directory that you give as a parameter. When a program opens, changes or closes a file there, it prints the event, the process ID, the process name and the full path.\n\nIt only observes and never blocks access to a file. A later card shows how to change it so that it can.\n\nThe program, and each of the changes below, compile without warnings for Linux, but they have not been run.")
             }
         }
         item {
@@ -233,6 +273,29 @@ cat /tmp/watched/a.txt
             }
         }
         item {
+            SectionCard(title = "Monitoring Files Opened For Execution") {
+                BodyText("Can we see that a file is being opened in order to run it? Yes. Since Linux 5.0 there is a separate event for this, FAN_OPEN_EXEC. Two small changes are enough:")
+                CodeBlock(FANOTIFY_EXEC)
+                CodeBlock(
+                    """cp /bin/ls /tmp/watched/myls
+
+/tmp/watched/myls            # run it
+# OPEN OPEN_EXEC pid=4210 (bash) /tmp/watched/myls
+
+cat /tmp/watched/myls > /dev/null    # only read it
+# OPEN pid=4215 (cat) /tmp/watched/myls"""
+                )
+                BodyText("Running a file is also a normal open, so OPEN and OPEN_EXEC appear together. To see only executions, set WATCHED to FAN_OPEN_EXEC alone.")
+                BodyText("\nThe rest of the program stays the same. FAN_CLASS_NOTIF is still enough, because we only observe.")
+                BodyText("\nWhat is reported:")
+                BodyText("• Files that are run directly, with execve() or execveat().")
+                BodyText("• ./script.sh is reported. bash script.sh is not: there bash is the program that runs, and it opens the script only to read it. The same is true for python script.py.")
+                BodyText("• Shared libraries (.so) are opened in the normal way, so they appear only as OPEN.")
+                BodyText("\nThe event is created before the new program replaces the old one. The name can therefore still be that of the program that started it, such as bash, or already the new one. The process ID is correct in both cases.")
+                BodyText("\nOn kernels older than 5.0, fanotify_mark fails with EINVAL.")
+            }
+        }
+        item {
             SectionCard(title = "Changing It To Block Access") {
                 BodyText("Permission events make the kernel stop the other program inside open() until we answer. Make these changes:")
                 CodeBlock(FANOTIFY_BLOCKING)
@@ -240,7 +303,23 @@ cat /tmp/watched/a.txt
                     """echo x | sudo tee /tmp/watched/b.secret
 # tee: /tmp/watched/b.secret: Operation not permitted"""
                 )
-                BodyText("FAN_ALLOW lets the program continue. FAN_DENY makes its open() fail with EPERM, even for root.\n\nUse FAN_ACCESS_PERM to decide on reads, or FAN_OPEN_EXEC_PERM (Linux 5.0) to decide only when a file is executed.")
+                BodyText("FAN_ALLOW lets the program continue. FAN_DENY makes its open() fail with EPERM, even for root.\n\nUse FAN_ACCESS_PERM to decide on reads, or FAN_OPEN_EXEC_PERM to decide only when a file is executed (next card).")
+            }
+        }
+        item {
+            SectionCard(title = "Blocking Only Execution") {
+                BodyText("FAN_OPEN_EXEC_PERM (Linux 5.0) asks us only when a file is opened to be run. Start from the previous card. Step 1, FAN_CLASS_CONTENT, stays the same, and these steps replace the others:")
+                CodeBlock(FANOTIFY_EXEC_BLOCKING)
+                CodeBlock(
+                    """cp /bin/ls /tmp/watched/myls.blocked
+
+/tmp/watched/myls.blocked
+# bash: /tmp/watched/myls.blocked: Operation not permitted
+
+# Reading it still works:
+cat /tmp/watched/myls.blocked > /dev/null"""
+                )
+                BodyText("This is not complete protection. A copy outside the directory still runs, and bash script.sh still works, because bash only reads the script. To control execution on a real system, use a security module such as AppArmor or SELinux, or fapolicyd, which is built on fanotify.")
             }
         }
         item {

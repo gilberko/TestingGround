@@ -241,82 +241,8 @@ modinfo mymodule.ko
                 }
             }
             item {
-                SectionCard(title = "Writing a Makefile") {
-                    BodyText("The kernel uses its own build system (kbuild). Your Makefile delegates to it:")
-                    CodeBlock(
-                        """obj-m += hello.o
-
-KDIR := /lib/modules/$(shell uname -r)/build
-PWD  := $(shell pwd)
-
-all:
-\t$(MAKE) -C $(KDIR) M=$(PWD) modules
-
-clean:
-\t$(MAKE) -C $(KDIR) M=$(PWD) clean"""
-                    )
-                    Spacer(modifier = Modifier.height(8.dp))
-                    BodyText("obj-m tells kbuild to build hello.o as an out-of-tree module.")
-                    BodyText("-C \$(KDIR) changes to the kernel source directory which contains the build rules.")
-                    BodyText("M=\$(PWD) tells kbuild where your module source lives.")
-                    Spacer(modifier = Modifier.height(4.dp))
-                    BodyText("For a module from multiple source files:")
-                    CodeBlock(
-                        """obj-m += mymodule.o
-mymodule-objs := main.o utils.o ops.o"""
-                    )
-                }
-            }
-            item {
-                SectionCard(title = "Compiling") {
-                    BodyText("Install kernel headers for your running kernel:")
-                    CodeBlock("sudo apt install linux-headers-\$(uname -r)")
-                    Spacer(modifier = Modifier.height(8.dp))
-                    BodyText("Build the module:")
-                    CodeBlock("make")
-                    Spacer(modifier = Modifier.height(8.dp))
-                    BodyText("Output files created:")
-                    CodeBlock(
-                        """hello.ko        ← the module itself
-hello.o         ← intermediate object
-hello.mod.c     ← generated glue code
-hello.mod.o
-Module.symvers  ← exported symbol versions
-modules.order"""
-                    )
-                    Spacer(modifier = Modifier.height(8.dp))
-                    CodeBlock("make clean")
-                }
-            }
-            item {
-                SectionCard(title = "Loading & Unloading") {
-                    BodyText("Load directly from a .ko file:")
-                    CodeBlock("sudo insmod hello.ko")
-                    Spacer(modifier = Modifier.height(8.dp))
-                    BodyText("Load with parameters:")
-                    CodeBlock("sudo insmod hello.ko my_count=5 my_name=\"test\"")
-                    Spacer(modifier = Modifier.height(8.dp))
-                    BodyText("Unload (by name, no .ko extension):")
-                    CodeBlock("sudo rmmod hello")
-                    Spacer(modifier = Modifier.height(8.dp))
-                    BodyText("List all loaded modules:")
-                    CodeBlock("lsmod")
-                    Spacer(modifier = Modifier.height(8.dp))
-                    BodyText("Show module metadata (license, author, params, dependencies):")
-                    CodeBlock("modinfo hello.ko")
-                    Spacer(modifier = Modifier.height(8.dp))
-                    BodyText("Load via modprobe (resolves dependencies, reads /etc/modprobe.d/):")
-                    CodeBlock(
-                        """sudo cp hello.ko /lib/modules/\$(uname -r)/extra/
-sudo depmod
-sudo modprobe hello"""
-                    )
-                    Spacer(modifier = Modifier.height(8.dp))
-                    BodyText("View kernel messages from printk:")
-                    CodeBlock(
-                        """dmesg | tail -20
-dmesg -w        # follow in real time"""
-                    )
+                SectionCard(title = "Building, Loading, Tracing") {
+                    BodyText("The Makefile, compiling, loading and unloading, and reading the module's messages are on their own screen: Writing Linux Kernel Modules → Building, Loading, Tracing.")
                 }
             }
             item { Spacer(modifier = Modifier.height(24.dp)) }

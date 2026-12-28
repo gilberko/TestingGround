@@ -50,7 +50,6 @@ fun KernelHubScreen(
     onDataStructures: () -> Unit,
     onVfs: () -> Unit,
     onMemoryManagement: () -> Unit,
-    onForkClone: () -> Unit,
     onDkms: () -> Unit,
     onSysCalls: () -> Unit,
     onAddingFiles: () -> Unit,
@@ -123,23 +122,22 @@ fun KernelHubScreen(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
-                KernelButton(label = "fork() and\nclone()", modifier = Modifier.weight(1f), onClick = onForkClone)
                 KernelButton(label = "DKMS", modifier = Modifier.weight(1f), onClick = onDkms)
-            }
-            Spacer(modifier = Modifier.height(12.dp))
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
                 KernelButton(label = "Sys Calls", modifier = Modifier.weight(1f), onClick = onSysCalls)
-                KernelButton(label = "Adding Files\nto the Kernel", modifier = Modifier.weight(1f), onClick = onAddingFiles)
             }
             Spacer(modifier = Modifier.height(12.dp))
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
+                KernelButton(label = "Adding Files\nto the Kernel", modifier = Modifier.weight(1f), onClick = onAddingFiles)
                 KernelButton(label = "Security Features", modifier = Modifier.weight(1f), onClick = onSecurityFeatures)
+            }
+            Spacer(modifier = Modifier.height(12.dp))
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
                 KernelButton(label = "Patching The\nKernel", modifier = Modifier.weight(1f), onClick = onPatching)
             }
             Spacer(modifier = Modifier.height(16.dp))

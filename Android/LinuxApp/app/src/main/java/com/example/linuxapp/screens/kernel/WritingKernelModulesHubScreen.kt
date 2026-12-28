@@ -42,6 +42,7 @@ import com.example.linuxapp.R
 fun WritingKernelModulesHubScreen(
     onBack: () -> Unit,
     onLkm: () -> Unit,
+    onBuildingLoadingTracing: () -> Unit,
     onDeviceTypes: () -> Unit,
     onKernelMemoryAccess: () -> Unit,
     onKernelThreading: () -> Unit,
@@ -93,62 +94,69 @@ fun WritingKernelModulesHubScreen(
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     WritingKernelModulesButton(label = "Loadable Kernel\nModule", modifier = Modifier.weight(1f), onClick = onLkm)
+                    WritingKernelModulesButton(label = "Building, Loading,\nTracing", modifier = Modifier.weight(1f), onClick = onBuildingLoadingTracing)
+                }
+                Spacer(modifier = Modifier.height(12.dp))
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
                     WritingKernelModulesButton(label = "Device Types", modifier = Modifier.weight(1f), onClick = onDeviceTypes)
-                }
-                Spacer(modifier = Modifier.height(12.dp))
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
                     WritingKernelModulesButton(label = "Kernel Memory\nAccess", modifier = Modifier.weight(1f), onClick = onKernelMemoryAccess)
+                }
+                Spacer(modifier = Modifier.height(12.dp))
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
                     WritingKernelModulesButton(label = "Threading\nAnd Sync", modifier = Modifier.weight(1f), onClick = onKernelThreading)
-                }
-                Spacer(modifier = Modifier.height(12.dp))
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
                     WritingKernelModulesButton(label = "How To Pend\nOperations", modifier = Modifier.weight(1f), onClick = onPendOperations)
+                }
+                Spacer(modifier = Modifier.height(12.dp))
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
                     WritingKernelModulesButton(label = "Interrupt Handling\n& Deferred Work", modifier = Modifier.weight(1f), onClick = onDeferredWork)
-                }
-                Spacer(modifier = Modifier.height(12.dp))
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
                     WritingKernelModulesButton(label = "Netlink", modifier = Modifier.weight(1f), onClick = onNetlink)
+                }
+                Spacer(modifier = Modifier.height(12.dp))
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
                     WritingKernelModulesButton(label = "Networking", modifier = Modifier.weight(1f), onClick = onNetworking)
-                }
-                Spacer(modifier = Modifier.height(12.dp))
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
                     WritingKernelModulesButton(label = "File Access", modifier = Modifier.weight(1f), onClick = onFileAccess)
+                }
+                Spacer(modifier = Modifier.height(12.dp))
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
                     WritingKernelModulesButton(label = "Linux Device\nModel", modifier = Modifier.weight(1f), onClick = onLinuxDeviceModel)
-                }
-                Spacer(modifier = Modifier.height(12.dp))
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
                     WritingKernelModulesButton(label = "Exporting Kernel\nModule API", modifier = Modifier.weight(1f), onClick = onExportingApi)
+                }
+                Spacer(modifier = Modifier.height(12.dp))
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
                     WritingKernelModulesButton(label = "Alt. Module-to-\nModule Comm.", modifier = Modifier.weight(1f), onClick = onAltModuleComm)
-                }
-                Spacer(modifier = Modifier.height(12.dp))
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
                     WritingKernelModulesButton(label = "Notifier Chains", modifier = Modifier.weight(1f), onClick = onNotifierChains)
-                    WritingKernelModulesButton(label = "Error Injection", modifier = Modifier.weight(1f), onClick = onErrorInjection)
                 }
                 Spacer(modifier = Modifier.height(12.dp))
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
+                    WritingKernelModulesButton(label = "Error Injection", modifier = Modifier.weight(1f), onClick = onErrorInjection)
                     WritingKernelModulesButton(label = "kprobes", modifier = Modifier.weight(1f), onClick = onKprobes)
+                }
+                Spacer(modifier = Modifier.height(12.dp))
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
                     WritingKernelModulesButton(label = "Linux Kernel Mode\nModules Examples", modifier = Modifier.weight(1f), onClick = onModuleExamples)
                 }
                 Spacer(modifier = Modifier.height(16.dp))

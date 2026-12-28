@@ -33,7 +33,8 @@ fun UserModeCodeExamplesHubScreen(
     onHttpServer: () -> Unit,
     onHttpClient: () -> Unit,
     onFanotifyMonitor: () -> Unit,
-    onSignalHandler: () -> Unit
+    onSignalHandler: () -> Unit,
+    onMinimalVpn: () -> Unit
 ) {
     Scaffold(
         topBar = {
@@ -69,6 +70,7 @@ fun UserModeCodeExamplesHubScreen(
                 ModuleExampleButton("Simple HTTP Client", onHttpClient)
                 ModuleExampleButton("File Monitoring with fanotify", onFanotifyMonitor)
                 ModuleExampleButton("Signal Handler", onSignalHandler)
+                ModuleExampleButton("Minimal TUN VPN", onMinimalVpn)
             }
         }
     }

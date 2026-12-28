@@ -43,6 +43,7 @@ import androidx.compose.ui.unit.sp
 fun UserModeHubScreen(
     onBack: () -> Unit,
     onProcesses: () -> Unit,
+    onForkClone: () -> Unit,
     onSync: () -> Unit,
     onNetworking: () -> Unit,
     onThreads: () -> Unit,
@@ -103,63 +104,70 @@ fun UserModeHubScreen(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
+                UserModeButton(label = "fork() and\nclone()", modifier = Modifier.weight(1f), onClick = onForkClone)
                 UserModeButton(label = "Files", modifier = Modifier.weight(1f), onClick = onFiles)
+            }
+            Spacer(modifier = Modifier.height(12.dp))
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
                 UserModeButton(label = "Synchronization", modifier = Modifier.weight(1f), onClick = onSync)
-            }
-            Spacer(modifier = Modifier.height(12.dp))
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
                 UserModeButton(label = "Networking", modifier = Modifier.weight(1f), onClick = onNetworking)
+            }
+            Spacer(modifier = Modifier.height(12.dp))
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
                 UserModeButton(label = "Signal Handlers", modifier = Modifier.weight(1f), onClick = onSignals)
-            }
-            Spacer(modifier = Modifier.height(12.dp))
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
                 UserModeButton(label = "IPC", modifier = Modifier.weight(1f), onClick = onIpc)
+            }
+            Spacer(modifier = Modifier.height(12.dp))
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
                 UserModeButton(label = "Debugging", modifier = Modifier.weight(1f), onClick = onDebugging)
-            }
-            Spacer(modifier = Modifier.height(12.dp))
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
                 UserModeButton(label = "Shared Objects", modifier = Modifier.weight(1f), onClick = onSharedObjects)
+            }
+            Spacer(modifier = Modifier.height(12.dp))
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
                 UserModeButton(label = "Async Operations", modifier = Modifier.weight(1f), onClick = onAsyncOperations)
-            }
-            Spacer(modifier = Modifier.height(12.dp))
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
                 UserModeButton(label = "Graphical\nInterface", modifier = Modifier.weight(1f), onClick = onGraphicalInterface)
+            }
+            Spacer(modifier = Modifier.height(12.dp))
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
                 UserModeButton(label = "Inline\nAssembly", modifier = Modifier.weight(1f), onClick = onInlineAssembly)
-            }
-            Spacer(modifier = Modifier.height(12.dp))
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
                 UserModeButton(label = "fanotify /\ninotify", modifier = Modifier.weight(1f), onClick = onFanotify)
+            }
+            Spacer(modifier = Modifier.height(12.dp))
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
                 UserModeButton(label = "Communicating\nWith Kernel", modifier = Modifier.weight(1f), onClick = onCommunicatingWithKernel)
-            }
-            Spacer(modifier = Modifier.height(12.dp))
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
                 UserModeButton(label = "Memory\nAllocation", modifier = Modifier.weight(1f), onClick = onMemAlloc)
-                UserModeButton(label = "Memory\nAllocation 2", modifier = Modifier.weight(1f), onClick = onMemAlloc2)
             }
             Spacer(modifier = Modifier.height(12.dp))
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
+                UserModeButton(label = "Memory\nAllocation 2", modifier = Modifier.weight(1f), onClick = onMemAlloc2)
                 UserModeButton(label = "glibc", modifier = Modifier.weight(1f), onClick = onGlibc)
+            }
+            Spacer(modifier = Modifier.height(12.dp))
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
                 UserModeButton(label = "Code\nExamples", modifier = Modifier.weight(1f), onClick = onCodeExamples)
             }
             Spacer(modifier = Modifier.height(16.dp))

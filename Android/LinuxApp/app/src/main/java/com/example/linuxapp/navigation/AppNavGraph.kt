@@ -159,6 +159,10 @@ import com.example.linuxapp.screens.usermode.UserModeMemAllocScreen
 import com.example.linuxapp.screens.usermode.UserModeMemAlloc2Screen
 import com.example.linuxapp.screens.usermode.UserModeGlibcScreen
 import com.example.linuxapp.screens.usermode.UserModeCodeExamplesHubScreen
+import com.example.linuxapp.screens.usermode.MinimalVpnHubScreen
+import com.example.linuxapp.screens.usermode.ExampleVpnClientScreen
+import com.example.linuxapp.screens.usermode.ExampleVpnServerScreen
+import com.example.linuxapp.screens.kernel.BuildingLoadingTracingScreen
 import com.example.linuxapp.screens.usermode.ExampleHttpServerScreen
 import com.example.linuxapp.screens.usermode.ExampleHttpClientScreen
 import com.example.linuxapp.screens.usermode.ExampleFanotifyMonitorScreen
@@ -240,7 +244,7 @@ sealed class Screen(val route: String) {
     object KernelThreading           : Screen("kernel_threading")
     object LinuxUsage2               : Screen("linux_usage_2")
     object LinuxUsage3               : Screen("linux_usage_3")
-    object KernelForkClone                 : Screen("kernel_fork_clone")
+    object UserModeForkClone               : Screen("user_mode_fork_clone")
     object KernelDkms                      : Screen("kernel_dkms")
     object KernelProcessSchedulingWhole    : Screen("kernel_process_scheduling_whole")
     object EbpfSleepable                  : Screen("ebpf_sleepable")
@@ -307,6 +311,10 @@ sealed class Screen(val route: String) {
     object ExampleHttpClient : Screen("example_http_client")
     object ExampleFanotifyMonitor : Screen("example_fanotify_monitor")
     object ExampleSignalHandler : Screen("example_signal_handler")
+    object MinimalVpnHub : Screen("minimal_vpn_hub")
+    object ExampleVpnClient : Screen("example_vpn_client")
+    object ExampleVpnServer : Screen("example_vpn_server")
+    object BuildingLoadingTracing : Screen("building_loading_tracing")
     object LinuxIdes                   : Screen("linux_ides")
     object LinuxPackageManagers        : Screen("linux_package_managers")
     object LinuxDistributions          : Screen("linux_distributions")
@@ -391,7 +399,6 @@ fun AppNavGraph(navController: NavHostController) {
                 onDataStructures = { navController.navigate(Screen.KernelDataStructures.route) },
                 onVfs = { navController.navigate(Screen.KernelVfs.route) },
                 onMemoryManagement = { navController.navigate(Screen.KernelMemoryManagement.route) },
-                onForkClone = { navController.navigate(Screen.KernelForkClone.route) },
                 onDkms = { navController.navigate(Screen.KernelDkms.route) },
                 onSysCalls = { navController.navigate(Screen.SysCalls.route) },
                 onAddingFiles = { navController.navigate(Screen.KernelAddingFiles.route) },
@@ -465,6 +472,7 @@ fun AppNavGraph(navController: NavHostController) {
             UserModeHubScreen(
                 onBack = { navController.popBackStack() },
                 onProcesses = { navController.navigate(Screen.UserModeProcesses.route) },
+                onForkClone = { navController.navigate(Screen.UserModeForkClone.route) },
                 onSync = { navController.navigate(Screen.UserModeSync.route) },
                 onNetworking = { navController.navigate(Screen.UserModeNetworking.route) },
                 onThreads = { navController.navigate(Screen.UserModeThreads.route) },
@@ -729,8 +737,25 @@ fun AppNavGraph(navController: NavHostController) {
                 onHttpServer = { navController.navigate(Screen.ExampleHttpServer.route) },
                 onHttpClient = { navController.navigate(Screen.ExampleHttpClient.route) },
                 onFanotifyMonitor = { navController.navigate(Screen.ExampleFanotifyMonitor.route) },
-                onSignalHandler = { navController.navigate(Screen.ExampleSignalHandler.route) }
+                onSignalHandler = { navController.navigate(Screen.ExampleSignalHandler.route) },
+                onMinimalVpn = { navController.navigate(Screen.MinimalVpnHub.route) }
             )
+        }
+        composable(Screen.MinimalVpnHub.route) {
+            MinimalVpnHubScreen(
+                onBack = { navController.popBackStack() },
+                onVpnClient = { navController.navigate(Screen.ExampleVpnClient.route) },
+                onVpnServer = { navController.navigate(Screen.ExampleVpnServer.route) }
+            )
+        }
+        composable(Screen.ExampleVpnClient.route) {
+            ExampleVpnClientScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.ExampleVpnServer.route) {
+            ExampleVpnServerScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.BuildingLoadingTracing.route) {
+            BuildingLoadingTracingScreen(onBack = { navController.popBackStack() })
         }
         composable(Screen.ExampleHttpServer.route) {
             ExampleHttpServerScreen(onBack = { navController.popBackStack() })
@@ -839,7 +864,7 @@ fun AppNavGraph(navController: NavHostController) {
         composable(Screen.LinuxUsage3.route) {
             LinuxUsage3Screen(onBack = { navController.popBackStack() })
         }
-        composable(Screen.KernelForkClone.route) {
+        composable(Screen.UserModeForkClone.route) {
             ForkCloneScreen(onBack = { navController.popBackStack() })
         }
         composable(Screen.KernelDkms.route) {
@@ -849,6 +874,7 @@ fun AppNavGraph(navController: NavHostController) {
             WritingKernelModulesHubScreen(
                 onBack               = { navController.popBackStack() },
                 onLkm                = { navController.navigate(Screen.KernelLkm.route) },
+                onBuildingLoadingTracing = { navController.navigate(Screen.BuildingLoadingTracing.route) },
                 onDeviceTypes        = { navController.navigate(Screen.DeviceTypesHub.route) },
                 onKernelMemoryAccess = { navController.navigate(Screen.KernelMemoryAccess.route) },
                 onKernelThreading    = { navController.navigate(Screen.KernelThreading.route) },
