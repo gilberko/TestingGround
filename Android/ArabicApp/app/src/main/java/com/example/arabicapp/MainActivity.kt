@@ -95,6 +95,7 @@ import com.example.arabicapp.screens.BodyScreen
 import com.example.arabicapp.screens.MedicalScreen
 import com.example.arabicapp.screens.MoneyScreen
 import com.example.arabicapp.screens.HobbiesScreen
+import com.example.arabicapp.screens.AnimalsScreen
 import com.example.arabicapp.screens.GovernmentArmyScreen
 import com.example.arabicapp.screens.ArtsMediaScreen
 import com.example.arabicapp.screens.ConstructStateScreen
@@ -516,7 +517,7 @@ fun AppNavigation() {
             }
         }
         composable("numbers_learning") {
-            ScreenWithBackButton(title = "Numbers and Time", onBack = { navController.popBackStack() }) {
+            ScreenWithBackButton(title = "Numbers, Ordinals, and Time", onBack = { navController.popBackStack() }) {
                 NumbersLearningScreen()
             }
         }
@@ -570,8 +571,13 @@ fun AppNavigation() {
                 MoneyScreen()
             }
         }
+        composable("dict_animals") {
+            ScreenWithBackButton(title = "Animals", onBack = { navController.popBackStack() }) {
+                AnimalsScreen()
+            }
+        }
         composable("dict_hobbies") {
-            ScreenWithBackButton(title = "Hobbies", onBack = { navController.popBackStack() }) {
+            ScreenWithBackButton(title = "Sport and Hobbies", onBack = { navController.popBackStack() }) {
                 HobbiesScreen()
             }
         }

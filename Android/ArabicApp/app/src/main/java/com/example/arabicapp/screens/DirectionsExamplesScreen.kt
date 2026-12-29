@@ -62,7 +62,7 @@ fun DirectionsExamplesScreen() {
             "Continue driving for 10 kilometers.",
             "كمّل دغري عشر كيلومترات — __kammil__ dughri __3ashar kiilomitraat__",
             "everyday: كمّل عشرة كيلو — __kammil 3ashra kiilo__",
-            note = "kiilo is used for both kilometers and kilograms. With the full word, 3–10 takes the short number + plural (3ashar kiilomitraat); kiilo is a measure word, so it keeps 3ashra (see Numbers and Time)."
+            note = "kiilo is used for both kilometers and kilograms. With the full word, 3–10 takes the short number + plural (3ashar kiilomitraat); kiilo is a measure word, so it keeps 3ashra (see Numbers, Ordinals, and Time)."
         )
         ExItem(
             "Continue driving for 10 minutes.",
@@ -165,7 +165,7 @@ fun DirectionsExamplesScreen() {
             "Go down to the 2nd floor.",
             "(m) انزل عالطابق التاني — __inzil__ 3a-T-Taabi2 et-taani",
             "(f) انزلي عالطابق التاني — __inzili__ 3a-T-Taabi2 et-taani",
-            note = "iTla3 / inzil = go up / go down — also get on / get off a bus (inzil hoon = get off here). Floors: Learning → Numbers and Time."
+            note = "iTla3 / inzil = go up / go down — also get on / get off a bus (inzil hoon = get off here). Floors: Learning → Numbers, Ordinals, and Time."
         )
 
         ExSection("Quick Word List")

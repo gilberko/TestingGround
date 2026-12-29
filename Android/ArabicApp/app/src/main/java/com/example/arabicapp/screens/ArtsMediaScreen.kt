@@ -72,7 +72,7 @@ fun ArtsMediaScreen() {
         AMSmall("A classic Arab singer is often called مطرب mutrib (f: مطربة mutribe).")
         AMWord("musician — موسيقي — musii2i  (f: موسيقية — musii2iyye)")
         AMWord("player (of an instrument) — عازف — 3aazif  (f: عازفة — 3aazfe)")
-        AMSmall("guitar player: عازف جيتار 3aazif gitaar (f: 3aazfet gitaar); drummer: عازف درامز 3aazif draamz. \"To play\" an instrument is 3azaf 3ala, not li3ib (see Hobbies).")
+        AMSmall("guitar player: عازف جيتار 3aazif gitaar (f: 3aazfet gitaar); drummer: عازف درامز 3aazif draamz. \"To play\" an instrument is 3azaf 3ala, not li3ib (see Sport and Hobbies).")
         AMWord("band — فرقة — fir2a")
         AMInfo("f · pl: فرق fira2  — a rock band: فرقة روك fir2it rok")
         AMWord("concert / party — حفلة — 7afle")

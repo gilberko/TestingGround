@@ -133,6 +133,19 @@ fun NumbersLearningScreen() {
         Spacer(modifier = Modifier.height(8.dp))
         NLBody("Careful: أوّل مرّة — awwal marra (double r) = the first TIME;  أوّل مرا — awwal mara (single r) = the first WIFE.")
 
+        NLSubHeader("How to Say \"Last\" — aakhir, el-akhiir, el-maaDi")
+        NLBody("English \"last\" is really two ideas, and Arabic keeps them apart: **final** (the last one in a row) and **previous** (last week, last year).")
+        NLBody("A) FINAL, before the noun: **آخر — aakhir** + noun. No el-, never changes, just like awwal. The most common way in speech:")
+        NLExample("آخر سؤال — aakhir su2aal — the last question  ·  آخر مرّة — aakhir marra — the last time (marra is feminine, still aakhir)")
+        NLBody("B) FINAL, after the noun: **الأخير / الأخيرة — el-akhiir / el-akhiire**. It's an adjective: el- on both words, and it matches the gender:")
+        NLExample("السؤال الأخير — es-su2aal el-akhiir — the last question  (m)")
+        NLExample("المرّة الأخيرة — el-marra el-akhiire — the last time  (f)")
+        NLBody("C) PREVIOUS, the one just before now: **الماضي / الماضية — el-maaDi / el-maaDye** (lit. the past one), after the noun. Also very common: **اللي فات / اللي فاتت — illi faat / illi faatat** (that passed):")
+        NLExample("السنة الماضية — es-sane el-maaDye — last year  ·  السنة اللي فاتت — es-sane illi faatat — last year")
+        NLExample("الشهر الماضي — esh-shahar el-maaDi — last month  (m)")
+        NLNote("Your two lesson examples:\n• su2al akheer — سؤال أخير — correct, but without el- it means \"a last question / one last question\" (what you say before asking it). \"THE last question\" is es-su2aal el-akhiir or aakhir su2aal.\n• ilsene ilmadye — السنة الماضية — correct: \"last year\". The l of il- is swallowed by the s, so it sounds es-sene el-maaDye. sene is the Lebanese sound, sane the Palestinian. sane is feminine, so maaDye and not maaDi.\nThey differ because the first is \"final\" and the second is \"previous\".")
+        NLBody("Careful: **es-sane el-maaDye** = last year (the one before this), but **aakhir sane** = the final year (آخر سنة بالجامعة — aakhir sane bil-jaam3a — the last year at university). And aakhir **es-sane**, with el-, = the END of the year.")
+
         NLSubHeader("Above 10th — use the normal number AFTER the noun")
         NLExample("الطابق الحدعش — et-taabi2 el-7da3sh — the 11th floor")
         NLExample("المرة العشرين — el-marra el-3ishriin — the 20th time")
@@ -404,6 +417,7 @@ fun NumbersLearningScreen() {
         NLBody("11. Month by number: shahar + number — shahar tna3sh = December, b-shahar khamse = in May")
         NLBody("12. ba3dni / ba3dne = I'm still (takes endings) · ba3dein = later, then · ba3d = after · ba3d ma + verb = after …ing")
 
+        NLBody("13. last = final: aakhir su2aal / es-su2aal el-akhiir · last = previous: es-sane el-maaDye / es-sane illi faatat")
         Spacer(modifier = Modifier.height(24.dp))
     }
 }

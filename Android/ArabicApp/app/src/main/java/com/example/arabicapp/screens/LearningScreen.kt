@@ -60,7 +60,7 @@ fun LearningScreen(navController: NavController) {
             Button(onClick = { navController.navigate("every_some") }, modifier = Modifier.weight(1f)) { Text("Every, Some, . . .") }
         }
         Row(modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Button(onClick = { navController.navigate("numbers_learning") }, modifier = Modifier.weight(1f)) { Text("Numbers and Time") }
+            Button(onClick = { navController.navigate("numbers_learning") }, modifier = Modifier.weight(1f)) { Text("Numbers, Ordinals, and Time") }
             Button(onClick = { navController.navigate("adjectives_adverbs_overview") }, modifier = Modifier.weight(1f)) { Text("Overview of Adjectives and Adverbs") }
         }
         Row(modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {

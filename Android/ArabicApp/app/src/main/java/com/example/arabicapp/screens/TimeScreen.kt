@@ -69,7 +69,7 @@ fun TimeScreen() {
         Spacer(modifier = Modifier.height(8.dp))
         TmBodyText("**Sabaa7 or eS-Sub7?** There are two words for morning. **صبح Sub7** (Leb **Sib7**) is the everyday spoken word; **صباح Sabaa7** is the fuller, more formal one, used in greetings and set phrases (**Sabaa7 el-kheir**, **kull Sabaa7** = every morning). \"In the morning\" takes no preposition, just el- + the word: **eS-Sub7** (ص is a sun letter, so el- → eS-).")
         TmBodyText("    The same goes for the rest of the day: **masa** → **el-masa** (in the evening) · **Duhr** → **eD-Duhr** (at noon; Standard ظهر Zuhr) · **ba3d eD-Duhr** (in the afternoon) · **fajr** → **el-fajr** (at dawn). Night is the exception: **bil-leil** = at night (with b-), and **el-leile** = tonight.")
-        TmBodyText("    On signs and timetables: صباحاً Sabaa7an = a.m., مساءً masaa2an = p.m. (written, not said). More in Learning → Numbers and Time.")
+        TmBodyText("    On signs and timetables: صباحاً Sabaa7an = a.m., مساءً masaa2an = p.m. (written, not said). More in Learning → Numbers, Ordinals, and Time.")
 
         TmSectionHeader("Relative Days")
         TmBodyText("today — اليوم — el-yom")
@@ -176,7 +176,7 @@ fun TimeScreen() {
         TmBodyText("    Very common in speech: shahar (month) + the plain number. shahar tna3sh = \"month 12\" = December.")
         TmBodyText("    1 shahar waa7ad · 2 shahar tnein · 3 shahar tlaate · 4 shahar arba3a · 5 shahar khamse · 6 shahar sitte · 7 shahar sab3a · 8 shahar tamaanye · 9 shahar tis3a · 10 shahar 3ashara · 11 shahar 7da3sh · 12 shahar tna3sh")
         TmBodyText("    in December — بشهر تنعش — b-shahar tna3sh  ·  the 25th of December — khamse w-3ishriin, shahar tna3sh")
-        TmBodyText("    The number keeps its full form (tlaate, not tlat) because it's a label after shahar. More in Learning → Numbers and Time.")
+        TmBodyText("    The number keeps its full form (tlaate, not tlat) because it's a label after shahar. More in Learning → Numbers, Ordinals, and Time.")
         Spacer(modifier = Modifier.height(8.dp))
         TmBodyText("What month is it? — شو الشهر؟ — shu esh-shahar?  ·  e.g. hala2 shahar tna3sh — it's December now")
 

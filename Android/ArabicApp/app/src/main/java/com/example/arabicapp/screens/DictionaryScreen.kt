@@ -178,7 +178,7 @@ fun DictionaryScreen(navController: NavController) {
             Button(
                 onClick = { navController.navigate("dict_hobbies") },
                 modifier = Modifier.weight(1f)
-            ) { Text("Hobbies") }
+            ) { Text("Sport and Hobbies") }
             Button(
                 onClick = { navController.navigate("dict_government_army") },
                 modifier = Modifier.weight(1f)
@@ -236,5 +236,9 @@ fun DictionaryScreen(navController: NavController) {
                 modifier = Modifier.weight(1f)
             ) { Text("Need, Must, Ask, Have…") }
         }
+        Button(
+            onClick = { navController.navigate("dict_animals") },
+            modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp)
+        ) { Text("Animals") }
     }
 }

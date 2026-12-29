@@ -280,8 +280,20 @@ fun QuestionsScreen() {
         QWord("yes — آه — ah;  أيوه — aywa;  نعم — na3am (formal / polite)")
         QWord("correct — صحّ — sa77;  مزبوط — mazbuut (Lebanese/Syrian also very common)")
         QExample("sa77, hada el-jawaab — صحّ، هاد الجواب — Correct, that's the answer.")
+        QWord("correct / true — صحيح — Sa7ii7 (m) / صحيحة — Sa7ii7a (f)")
+        QExample("Sa7ii7, ma3ak 7a22 — صحيح، معك حق — True, you're right. (to m)")
+        QExample("el-jawaab Sa7ii7 — الجواب صحيح — The answer is correct.")
+        QNote("Sa77 (sa77 above, with the emphatic S) and Sa7ii7 share one root. Sa77 is short, everyday and never changes, and it also works as a question: Sa77? = right? Sa7ii7 is a full adjective, a little more formal, and changes for gender.")
         QWord("sure / of course — أكيد — akiid;  طبعاً — tab3an")
         QExample("ah, akiid! — آه، أكيد! — Yes, sure!")
+
+        QSubHeader("Reacting: Excellent, Nice, Good")
+        QWord("excellent! — ممتاز — mumtaaz (m) / ممتازة — mumtaaze (f)")
+        QWord("nice! / lovely! — حلو — 7ilu (Leb 7elo) (m) / حلوة — 7ilwe (Leb 7elwe) (f)")
+        QWord("good — منيح — mnii7 (m) / منيحة — mnii7a (f)")
+        QExample("mumtaaz! jawaabak Sa7ii7 — ممتاز! جوابك صحيح — Excellent! Your answer is correct. (to m)")
+        QExample("khallaSt? 7ilu! — خلّصت؟ حلو! — You finished? Nice! (to m)")
+        QNote("These don't mean \"yes\"; they are how you react to an answer or to news. Alone, use the masculine form (mumtaaz! 7ilu!). About a feminine thing they change: fikra mumtaaze (an excellent idea), fikra 7ilwe (a nice idea). 7ilu literally means \"sweet\".")
 
         QSubHeader("No + Negating the Sentence")
         QWord("no — لا — la2  (Lebanese/Syrian also la)")
@@ -334,7 +346,7 @@ fun QuestionsScreen() {
         QBodyText("**ليش (leish)** — Why")
         QBodyText("**قديش / قدّيه / كم (2addeish / 2addeh (Leb) / kam)** — How much / How many")
         Spacer(modifier = Modifier.height(4.dp))
-        QBodyText("Answers: **ah / aywa** (yes) · **la2** (no) · **sa77 / mazbuut** (correct) · **akiid / tab3an** (sure) · **yimkin** (maybe) · **3al-aghlab** (probably) · **3al-aghlab la2** (probably not) · **ma ba3rif** (I don't know) · **mish faahim/faahme** (I don't understand) · **mish mit2akkid/mit2akkde** (I'm not sure) · **la2inno / 3ashaan** (because)")
+        QBodyText("Answers: **ah / aywa** (yes) · **la2** (no) · **sa77 / Sa7ii7 / mazbuut** (correct) · **mumtaaz** (excellent!) · **7ilu** (nice!) · **akiid / tab3an** (sure) · **yimkin** (maybe) · **3al-aghlab** (probably) · **3al-aghlab la2** (probably not) · **ma ba3rif** (I don't know) · **mish faahim/faahme** (I don't understand) · **mish mit2akkid/mit2akkde** (I'm not sure) · **la2inno / 3ashaan** (because)")
 
         Spacer(modifier = Modifier.height(24.dp))
     }

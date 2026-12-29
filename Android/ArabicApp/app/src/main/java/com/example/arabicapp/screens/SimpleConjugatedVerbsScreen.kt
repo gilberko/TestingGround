@@ -1,28 +1,80 @@
 package com.example.arabicapp.screens
 
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 
+private class VerbTab(val label: String, val content: @Composable () -> Unit)
+
+private val VERB_TABS = listOf(
+    VerbTab("go — ra7") { VerbGo() },
+    VerbTab("come — ja") { VerbCome() },
+    VerbTab("work — shtaghal") { VerbWork() },
+    VerbTab("know — 3araf") { VerbKnow() },
+    VerbTab("eat — akal") { VerbEat() },
+    VerbTab("drink — shirib") { VerbDrink() },
+    VerbTab("pay — dafa3") { VerbPay() },
+    VerbTab("see — shaaf") { VerbSee() },
+    VerbTab("speak — 7aka") { VerbSpeak() },
+    VerbTab("watch — tfarraj") { VerbWatch() },
+    VerbTab("hear — simi3") { VerbHear() },
+    VerbTab("read — 2ara") { VerbRead() },
+    VerbTab("write — katab") { VerbWrite() },
+    VerbTab("return — raja3") { VerbReturn() },
+    VerbTab("be — kaan") { VerbBe() },
+)
+
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun SimpleConjugatedVerbsScreen() {
+    var selected by rememberSaveable { mutableIntStateOf(0) }
+    // The chips scroll with the content, so a tap on one always happens at the top of the page.
     Column(
         modifier = Modifier
             .verticalScroll(rememberScrollState())
             .padding(horizontal = 16.dp, vertical = 8.dp)
     ) {
+        CVBodyText("Tap a verb to see its past, present, future and imperative.")
+        FlowRow(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            VERB_TABS.forEachIndexed { i, tab ->
+                FilterChip(
+                    selected = selected == i,
+                    onClick = { selected = i },
+                    label = { Text(fixArabizi(tab.label)) }
+                )
+            }
+        }
+        VERB_TABS[selected].content()
+        Spacer(modifier = Modifier.height(24.dp))
+    }
+}
+
+@Composable
+private fun VerbGo() {
+    Column {
         CVSectionHeader("راح — ra7 — to go")
         CVBodyText("Hollow verb (root r-w-7). Note: راح is ALSO used as the future particle — context distinguishes the two uses.")
         Spacer(modifier = Modifier.height(6.dp))
@@ -62,7 +114,12 @@ fun SimpleConjugatedVerbsScreen() {
         CVBodyText("إحنا راح نروح — ra7 nru7 — we will go")
         CVBodyText("إنتو راح تروحو — ra7 tru7u — you (pl) will go")
         CVBodyText("هم راح يروحو — ra7 yiru7u — they will go")
+    }
+}
 
+@Composable
+private fun VerbCome() {
+    Column {
         CVSectionHeader("جا — ja — to come")
         CVBodyText("Irregular verb. Present stem: yiji.")
         Spacer(modifier = Modifier.height(6.dp))
@@ -102,7 +159,12 @@ fun SimpleConjugatedVerbsScreen() {
         CVBodyText("إحنا راح نجي — ra7 nji — we will come")
         CVBodyText("إنتو راح تجو — ra7 tiju — you (pl) will come")
         CVBodyText("هم راح يجو — ra7 yiju — they will come")
+    }
+}
 
+@Composable
+private fun VerbWork() {
+    Column {
         CVSectionHeader("اشتغل — shtaghal — to work")
         Spacer(modifier = Modifier.height(6.dp))
         CVSubHeader("Past")
@@ -141,7 +203,12 @@ fun SimpleConjugatedVerbsScreen() {
         CVBodyText("إحنا راح نشتغل — ra7 nishtaghil — we will work")
         CVBodyText("إنتو راح تشتغلو — ra7 tishtaghlu — you (pl) will work")
         CVBodyText("هم راح يشتغلو — ra7 yishtaghlu — they will work")
+    }
+}
 
+@Composable
+private fun VerbKnow() {
+    Column {
         CVSectionHeader("عرف — 3araf — to know / to find out")
         CVBodyText("In Arabic, عرف (3irif) covers both \"to know\" and \"to find out / learn\" — they are the same verb.")
         Spacer(modifier = Modifier.height(6.dp))
@@ -181,7 +248,12 @@ fun SimpleConjugatedVerbsScreen() {
         CVBodyText("إحنا راح نعرف — ra7 na3rif — we will know")
         CVBodyText("إنتو راح تعرفو — ra7 ta3rifu — you (pl) will know")
         CVBodyText("هم راح يعرفو — ra7 yi3rifu — they will know")
+    }
+}
 
+@Composable
+private fun VerbEat() {
+    Column {
         CVSectionHeader("أكل — akal — to eat")
         Spacer(modifier = Modifier.height(6.dp))
         CVSubHeader("Past")
@@ -220,7 +292,12 @@ fun SimpleConjugatedVerbsScreen() {
         CVBodyText("إحنا راح ناكل — ra7 naakol — we will eat")
         CVBodyText("إنتو راح تاكلو — ra7 taaklu — you (pl) will eat")
         CVBodyText("هم راح ياكلو — ra7 yaaklu — they will eat")
+    }
+}
 
+@Composable
+private fun VerbDrink() {
+    Column {
         CVSectionHeader("شرب — shirib — to drink")
         Spacer(modifier = Modifier.height(6.dp))
         CVSubHeader("Past")
@@ -259,7 +336,12 @@ fun SimpleConjugatedVerbsScreen() {
         CVBodyText("إحنا راح نشرب — ra7 nishrab — we will drink")
         CVBodyText("إنتو راح تشربو — ra7 tishrabu — you (pl) will drink")
         CVBodyText("هم راح يشربو — ra7 yishrabu — they will drink")
+    }
+}
 
+@Composable
+private fun VerbPay() {
+    Column {
         CVSectionHeader("دفع — dafa3 — to pay")
         Spacer(modifier = Modifier.height(6.dp))
         CVSubHeader("Past")
@@ -298,7 +380,12 @@ fun SimpleConjugatedVerbsScreen() {
         CVBodyText("إحنا راح ندفع — ra7 nidfa3 — we will pay")
         CVBodyText("إنتو راح تدفعو — ra7 tidfa3u — you (pl) will pay")
         CVBodyText("هم راح يدفعو — ra7 yidfa3u — they will pay")
+    }
+}
 
+@Composable
+private fun VerbSee() {
+    Column {
         CVSectionHeader("شاف — shaaf — to look / to see")
         CVBodyText("Hollow verb (root sh-y-f). Covers both \"to see\" and \"to look at\" in everyday Palestinian speech.")
         Spacer(modifier = Modifier.height(6.dp))
@@ -338,7 +425,12 @@ fun SimpleConjugatedVerbsScreen() {
         CVBodyText("إحنا راح نشوف — ra7 nshuuf — we will see")
         CVBodyText("إنتو راح تشوفو — ra7 tshuufu — you (pl) will see")
         CVBodyText("هم راح يشوفو — ra7 yishuufu — they will see")
+    }
+}
 
+@Composable
+private fun VerbSpeak() {
+    Column {
         CVSectionHeader("حكى — 7aka — to speak / to talk")
         CVBodyText("Final-y verb: you (f) present form is the same as you (m) — no extra -i added.")
         Spacer(modifier = Modifier.height(6.dp))
@@ -378,7 +470,12 @@ fun SimpleConjugatedVerbsScreen() {
         CVBodyText("إحنا راح نحكي — ra7 na7ki — we will speak")
         CVBodyText("إنتو راح تحكو — ra7 ta7ku — you (pl) will speak")
         CVBodyText("هم راح يحكو — ra7 ya7ku — they will speak")
+    }
+}
 
+@Composable
+private fun VerbWatch() {
+    Column {
         CVSectionHeader("تفرّج — tfarraj — to watch")
         CVBodyText("Form V verb. Used specifically for watching something (TV, a game, a show). Use with على: تفرّج على = to watch.")
         Spacer(modifier = Modifier.height(6.dp))
@@ -418,7 +515,12 @@ fun SimpleConjugatedVerbsScreen() {
         CVBodyText("إحنا راح نتفرّج — ra7 nitfarraj — we will watch")
         CVBodyText("إنتو راح تتفرّجو — ra7 titfarraju — you (pl) will watch")
         CVBodyText("هم راح يتفرّجو — ra7 yitfarraju — they will watch")
+    }
+}
 
+@Composable
+private fun VerbHear() {
+    Column {
         CVSectionHeader("سمع — simi3 — to listen / to hear")
         Spacer(modifier = Modifier.height(6.dp))
         CVSubHeader("Past")
@@ -457,7 +559,12 @@ fun SimpleConjugatedVerbsScreen() {
         CVBodyText("إحنا راح نسمع — ra7 nisma3 — we will listen")
         CVBodyText("إنتو راح تسمعو — ra7 tisma3u — you (pl) will listen")
         CVBodyText("هم راح يسمعو — ra7 yisma3u — they will listen")
+    }
+}
 
+@Composable
+private fun VerbRead() {
+    Column {
         CVSectionHeader("قرأ — 2ara — to read")
         CVBodyText("The letter ق (qaf) → glottal stop in Palestinian Arabic, so قرأ sounds like 2ara (not qara). This is the standard urban Palestinian pronunciation.")
         Spacer(modifier = Modifier.height(6.dp))
@@ -497,7 +604,12 @@ fun SimpleConjugatedVerbsScreen() {
         CVBodyText("إحنا راح نقرأ — ra7 ni2ra — we will read")
         CVBodyText("إنتو راح تقرأو — ra7 ti2rau — you (pl) will read")
         CVBodyText("هم راح يقرأو — ra7 yi2rau — they will read")
+    }
+}
 
+@Composable
+private fun VerbWrite() {
+    Column {
         CVSectionHeader("كتب — katab — to write")
         Spacer(modifier = Modifier.height(6.dp))
         CVSubHeader("Past")
@@ -536,7 +648,12 @@ fun SimpleConjugatedVerbsScreen() {
         CVBodyText("إحنا راح نكتب — ra7 niktib — we will write")
         CVBodyText("إنتو راح تكتبو — ra7 tiktibu — you (pl) will write")
         CVBodyText("هم راح يكتبو — ra7 yiktibu — they will write")
+    }
+}
 
+@Composable
+private fun VerbReturn() {
+    Column {
         CVSectionHeader("رجع — raja3 — to return")
         Spacer(modifier = Modifier.height(6.dp))
         CVSubHeader("Past")
@@ -575,7 +692,12 @@ fun SimpleConjugatedVerbsScreen() {
         CVBodyText("إحنا راح نرجع — ra7 nirja3 — we will return")
         CVBodyText("إنتو راح ترجعو — ra7 tirja3u — you (pl) will return")
         CVBodyText("هم راح يرجعو — ra7 yirja3u — they will return")
+    }
+}
 
+@Composable
+private fun VerbBe() {
+    Column {
         CVSectionHeader("كان — kaan — to be")
         CVBodyText("Special verb. In the present tense, Arabic has NO verb for \"am / is / are\" — the present copula is zero. You simply say: أنا تعبان (ana ta3ban) = I am tired, هو طالب (huwwe Talib) = he is a student.")
         Spacer(modifier = Modifier.height(4.dp))
@@ -618,8 +740,6 @@ fun SimpleConjugatedVerbsScreen() {
         CVBodyText("كوني — kuuni — be! (to a woman)")
         CVBodyText("كونو — kuunu — be! (to a group)")
         CVBodyText("e.g. كون منيح — kuun mnii7 — Be good  ·  كوني هادية — kuuni haadye — Be calm (to a woman)")
-
-        Spacer(modifier = Modifier.height(24.dp))
     }
 }
 

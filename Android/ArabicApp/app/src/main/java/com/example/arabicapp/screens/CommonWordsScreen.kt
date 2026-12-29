@@ -301,6 +301,7 @@ fun CommonWordsScreen() {
         CWBodyText("    m · uncountable")
 
         CWSectionHeader("Animals")
+        CWBodyText("The common ones. Many more, by category: Simple Dictionary → Animals.")
         CWBodyText("dog — كلب — kalb")
         CWBodyText("    m · 2: كلبين kalbein · pl: كلاب klaab")
         CWBodyText("cat — قطة — 2atta (qaf → glottal stop)")
