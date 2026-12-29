@@ -138,6 +138,7 @@ import com.example.developmentapp.screens.ai.AttentionTransformersScreen
 import com.example.developmentapp.screens.ai.AnomalyDetectionScreen
 import com.example.developmentapp.screens.ai.AiModelsAgentsScreen
 import com.example.developmentapp.screens.ai.CodingAgentsScreen
+import com.example.developmentapp.screens.ai.McpHooksScreen
 import com.example.developmentapp.screens.python.PythonGeneratorsScreen
 import com.example.developmentapp.screens.python.PythonBuiltInVariablesScreen
 import com.example.developmentapp.screens.python.PythonUsefulPackagesScreen
@@ -464,6 +465,7 @@ sealed class Screen(val route: String) {
     object AnomalyDetection      : Screen("anomaly_detection")
     object AiModelsAgents        : Screen("ai_models_agents")
     object CodingAgents          : Screen("ai_coding_agents")
+    object McpHooks              : Screen("ai_mcp_hooks")
     // Databases
     object DatabasesHub     : Screen("databases_hub")
     object DbHistory        : Screen("db_history")
@@ -1002,7 +1004,8 @@ fun AppNavGraph(navController: NavHostController) {
                 onAttentionTransformers = { navController.navigate(Screen.AttentionTransformers.route) },
                 onAnomalyDetection      = { navController.navigate(Screen.AnomalyDetection.route) },
                 onAiModelsAgents        = { navController.navigate(Screen.AiModelsAgents.route) },
-                onCodingAgents          = { navController.navigate(Screen.CodingAgents.route) }
+                onCodingAgents          = { navController.navigate(Screen.CodingAgents.route) },
+                onMcpHooks              = { navController.navigate(Screen.McpHooks.route) }
             )
         }
         composable(Screen.Perceptron.route)            { PerceptronScreen(onBack = { navController.popBackStack() }) }
@@ -1014,6 +1017,7 @@ fun AppNavGraph(navController: NavHostController) {
         composable(Screen.AnomalyDetection.route)      { AnomalyDetectionScreen(onBack = { navController.popBackStack() }) }
         composable(Screen.AiModelsAgents.route)        { AiModelsAgentsScreen(onBack = { navController.popBackStack() }) }
         composable(Screen.CodingAgents.route)          { CodingAgentsScreen(onBack = { navController.popBackStack() }) }
+        composable(Screen.McpHooks.route)              { McpHooksScreen(onBack = { navController.popBackStack() }) }
 
         // ── Databases ─────────────────────────────────────────────────────
         composable(Screen.DatabasesHub.route) {

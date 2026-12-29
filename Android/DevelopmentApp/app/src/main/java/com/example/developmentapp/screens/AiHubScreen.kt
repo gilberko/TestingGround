@@ -45,7 +45,8 @@ fun AiHubScreen(
     onAttentionTransformers: () -> Unit,
     onAnomalyDetection: () -> Unit,
     onAiModelsAgents: () -> Unit,
-    onCodingAgents: () -> Unit
+    onCodingAgents: () -> Unit,
+    onMcpHooks: () -> Unit
 ) {
     HubBackground {
     Scaffold(
@@ -97,6 +98,8 @@ fun AiHubScreen(
             AiHubButton("AI Models and Agents", onAiModelsAgents, Modifier.fillMaxWidth())
             Spacer(Modifier.height(12.dp))
             AiHubButton("Introduction To Coding Agents", onCodingAgents, Modifier.fillMaxWidth())
+            Spacer(Modifier.height(12.dp))
+            AiHubButton("MCP and Hooks", onMcpHooks, Modifier.fillMaxWidth())
             Spacer(Modifier.height(24.dp))
         }
     }

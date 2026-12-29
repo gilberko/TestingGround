@@ -231,7 +231,7 @@ private fun LazyListScope.termsItems() {
                 "                    MCP server  <-->  calendar"
             )
             BodyText("Anthropic published it in November 2024. Today it belongs to the Agentic AI Foundation, a part of the Linux Foundation, and many companies support it.")
-            BodyText("An MCP server runs with real access to your data. Install only those you trust.")
+            BodyText("An MCP server runs with real access to your data. Install only those you trust. More in \"MCP and Hooks\" in this section.")
         }
     }
     item {
@@ -245,7 +245,7 @@ private fun LazyListScope.termsItems() {
         SectionCard(title = "Permissions, Plan Mode and Hooks") {
             BodyText("Permissions: which actions the agent may do alone, and for which it must ask. For example, reading is allowed, but running commands needs your approval.")
             BodyText("Plan mode: the agent may look at everything, but does not change your files. It writes a plan, you correct or approve it, and only then the work starts. Very useful for larger tasks.")
-            BodyText("Hooks: your own commands that the harness runs at fixed moments, for example the code formatter after every edit. An instruction in a file is a request that the model may forget. A hook always runs.")
+            BodyText("Hooks: your own commands that the harness runs at fixed moments, for example the code formatter after every edit. An instruction in a file is a request that the model may forget. A hook always runs. More in \"MCP and Hooks\" in this section.")
         }
     }
     item {
