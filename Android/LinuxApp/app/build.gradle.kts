@@ -15,8 +15,8 @@ android {
         applicationId = "com.example.linuxapp"
         minSdk = 34
         targetSdk = 36
-        versionCode = 18
-        versionName = "3.0"
+        versionCode = 19
+        versionName = "3.1"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

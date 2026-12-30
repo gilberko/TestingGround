@@ -129,7 +129,7 @@ DECLARE_WORK(my_work, my_work_fn);
 struct work_struct my_work;
 INIT_WORK(&my_work, my_work_fn);
 
-schedule_work(&my_work);        /* queue on system_wq */
+schedule_work(&my_work);        /* shared queue */
 flush_work(&my_work);           /* wait for completion */
 cancel_work_sync(&my_work);     /* cancel and wait */
 

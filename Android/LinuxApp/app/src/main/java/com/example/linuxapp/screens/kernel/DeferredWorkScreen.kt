@@ -102,13 +102,23 @@ fun DeferredWorkScreen(onBack: () -> Unit) {
             item {
                 SectionCard(title = "What To Do In The IRQ Handler") {
                     BodyText(
+                        "Handling an interrupt is usually split into two parts:\n" +
+                        "  • Top half: runs immediately when the interrupt arrives. Short and urgent.\n" +
+                        "  • Bottom half: runs a little later and does the rest of the work."
+                    )
+                    BodyText(
+                        "Is the IRQ handler the top half? Yes. The function you give to request_irq() is the top half. " +
+                        "Whatever it schedules for later is the bottom half."
+                    )
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText(
                         "The handler runs in interrupt context. This means: no sleeping, no blocking, " +
                         "no mutexes, no memory allocation with GFP_KERNEL. It must finish in microseconds. " +
                         "The handler must return IRQ_HANDLED if it serviced the interrupt, or IRQ_NONE if " +
                         "the interrupt was not from this device (important for shared IRQ lines)."
                     )
                     Spacer(modifier = Modifier.height(8.dp))
-                    BodyText("Do in the handler:")
+                    BodyText("Do in the handler (top half):")
                     CodeBlock(
                         "• Acknowledge the interrupt to the hardware — write to a status register\n" +
                         "  to clear the IRQ line, otherwise the interrupt fires again immediately\n" +
@@ -119,34 +129,191 @@ fun DeferredWorkScreen(onBack: () -> Unit) {
                         "• Return IRQ_HANDLED"
                     )
                     Spacer(modifier = Modifier.height(8.dp))
-                    BodyText("Defer to a workqueue or tasklet:")
+                    BodyText("Leave for the bottom half:")
                     CodeBlock(
                         "• Anything taking more than a few microseconds\n" +
                         "• I2C / SPI register reads (they can sleep)\n" +
                         "• Memory allocation with GFP_KERNEL\n" +
-                        "• Copying data to user space (copy_to_user)\n" +
+                        "• Taking a mutex\n" +
                         "• Processing a full packet or data buffer"
                     )
+                    BodyText(
+                        "I2C, GFP_KERNEL and mutexes can sleep, so they need a bottom half that is allowed to: a threaded IRQ or a workqueue."
+                    )
                     Spacer(modifier = Modifier.height(8.dp))
-                    BodyText("Pattern — split IRQ handler and deferred processing:")
+                    BodyText("Pattern — top half and bottom half:")
                     CodeBlock(
-                        "struct work_struct process_work;\n" +
-                        "u8 saved_status;\n" +
+                        "struct my_dev {\n" +
+                        "    void __iomem      *base;\n" +
+                        "    atomic_t           events;  /* not handled yet */\n" +
+                        "    struct work_struct work;\n" +
+                        "};\n" +
                         "\n" +
+                        "/* ---- top half ---- */\n" +
                         "irqreturn_t my_handler(int irq, void *dev_id) {\n" +
-                        "    /* 1. Acknowledge + read minimal data */\n" +
-                        "    saved_status = readb(dev->base + STATUS_REG);\n" +
-                        "    writeb(ACK, dev->base + STATUS_REG);\n" +
+                        "    struct my_dev *dev = dev_id;\n" +
+                        "    u32 status = readl(dev->base + STATUS_REG);\n" +
                         "\n" +
-                        "    /* 2. Schedule slow processing */\n" +
-                        "    schedule_work(&process_work);\n" +
+                        "    if (!(status & MY_EVENTS))\n" +
+                        "        return IRQ_NONE;      /* not our device */\n" +
+                        "\n" +
+                        "    /* 1. Acknowledge, and remember what happened */\n" +
+                        "    writel(status, dev->base + STATUS_REG);\n" +
+                        "    atomic_or(status, &dev->events);\n" +
+                        "\n" +
+                        "    /* 2. Schedule the bottom half */\n" +
+                        "    schedule_work(&dev->work);\n" +
                         "    return IRQ_HANDLED;\n" +
                         "}\n" +
                         "\n" +
-                        "void process_work_fn(struct work_struct *w) {\n" +
-                        "    /* process context: can sleep, allocate, etc. */\n" +
-                        "    handle_status(saved_status);\n" +
+                        "/* ---- bottom half ---- */\n" +
+                        "void my_work_fn(struct work_struct *w) {\n" +
+                        "    struct my_dev *dev =\n" +
+                        "        container_of(w, struct my_dev, work);\n" +
+                        "    u32 events = atomic_xchg(&dev->events, 0);\n" +
+                        "\n" +
+                        "    /* process context: can sleep, allocate ... */\n" +
+                        "    handle_events(dev, events);\n" +
                         "}"
+                    )
+                }
+            }
+
+            item {
+                SectionCard(title = "Bottom Halves: The Options") {
+                    CodeBlock(
+                        "Option         Runs in          Sleep?  Choose it when\n" +
+                        "──────────────────────────────────────────────────────\n" +
+                        "Threaded IRQ   its own thread   Yes     the work belongs\n" +
+                        "                                        to one interrupt\n" +
+                        "Workqueue      worker thread    Yes     general work, or\n" +
+                        "                                        needs a delay\n" +
+                        "BH workqueue   softirq context  No      short and urgent\n" +
+                        "(WQ_BH, 6.9+)\n" +
+                        "Tasklet        softirq context  No      old code only\n" +
+                        "Softirq        softirq context  No      not for drivers"
+                    )
+                    BodyText(
+                        "For a new driver, start with a threaded IRQ or a workqueue. Both may sleep, which makes the code " +
+                        "simpler. New softirqs can't be added by a module. Tasklets still exist in 7.4, but the kernel " +
+                        "marks them as deprecated."
+                    )
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText("Threaded IRQ — the kernel creates the thread for you:")
+                    CodeBlock(
+                        "/* top half: returns IRQ_WAKE_THREAD */\n" +
+                        "irqreturn_t my_top(int irq, void *dev_id) {\n" +
+                        "    struct my_dev *dev = dev_id;\n" +
+                        "    u32 status = readl(dev->base + STATUS_REG);\n" +
+                        "\n" +
+                        "    if (!(status & MY_EVENTS))\n" +
+                        "        return IRQ_NONE;\n" +
+                        "    writel(status, dev->base + STATUS_REG);\n" +
+                        "    atomic_or(status, &dev->events);\n" +
+                        "    return IRQ_WAKE_THREAD;\n" +
+                        "}\n" +
+                        "\n" +
+                        "/* bottom half: a kernel thread, may sleep */\n" +
+                        "irqreturn_t my_thread(int irq, void *dev_id) {\n" +
+                        "    struct my_dev *dev = dev_id;\n" +
+                        "\n" +
+                        "    handle_events(dev, atomic_xchg(&dev->events, 0));\n" +
+                        "    return IRQ_HANDLED;\n" +
+                        "}\n" +
+                        "\n" +
+                        "err = request_threaded_irq(irq, my_top, my_thread,\n" +
+                        "                           0, \"my_device\", dev);"
+                    )
+                    BodyText(
+                        "A word about names: in functions such as spin_lock_bh() and local_bh_disable(), BH means bottom " +
+                        "half, but only the softirq kind (softirqs, tasklets, timers, BH workqueues). They don't stop " +
+                        "ordinary workqueues or IRQ threads."
+                    )
+                }
+            }
+
+            item {
+                SectionCard(title = "When Is the Interrupt Unmasked?") {
+                    BodyText(
+                        "Is it only at the end of the bottom half? Usually not. Normally new interrupts can arrive while the " +
+                        "bottom half is still running. The word \"masked\" can mean three different things:"
+                    )
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText("1. All interrupts on this CPU")
+                    BodyText(
+                        "The CPU turns them off when the top half starts, and they are on again after it returns. The " +
+                        "bottom half runs with interrupts on. You don't do anything."
+                    )
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText("2. This interrupt line, in the interrupt controller")
+                    BodyText(
+                        "The kernel handles this too. A level interrupt is typically masked before the top half and unmasked " +
+                        "right after it. An edge interrupt normally isn't masked at all, only acknowledged."
+                    )
+                    BodyText(
+                        "The exception is IRQF_ONESHOT with a threaded IRQ. Then the line stays masked until the thread, " +
+                        "the bottom half, has finished. The kernel unmasks it for you."
+                    )
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText("3. The interrupt switch inside the device")
+                    BodyText(
+                        "Many devices have a register that turns their interrupts on and off. If YOUR top half turned it off, " +
+                        "YOU must turn it on again, usually at the end of the bottom half. Network drivers work this way (NAPI)."
+                    )
+                    CodeBlock(
+                        "               top half    bottom half\n" +
+                        "               |-------|   |------------------|\n" +
+                        "1. CPU          off         on\n" +
+                        "2. Line, level  masked      open\n" +
+                        "   with ONESHOT masked      masked            ^ open\n" +
+                        "3. Device       you: off    off               ^ you: on"
+                    )
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText("Why IRQF_ONESHOT exists:")
+                    BodyText(
+                        "A level interrupt stays active until the device is told to stop. If the device is on an I2C bus, the top " +
+                        "half can't do that, because I2C sleeps. Only the thread can. If the line were opened after the top half, " +
+                        "the same interrupt would fire again at once, forever, and the thread would never get to run. This is " +
+                        "called an interrupt storm."
+                    )
+                    CodeBlock(
+                        "/* no top half of our own: everything in the thread */\n" +
+                        "err = request_threaded_irq(client->irq, NULL, my_thread,\n" +
+                        "                           IRQF_ONESHOT, \"my_i2c\", dev);"
+                    )
+                    BodyText("With NULL as the top half, IRQF_ONESHOT is normally required. Without it the request fails.")
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText("Turning the device's interrupt off yourself:")
+                    CodeBlock(
+                        "/* top half */\n" +
+                        "writel(0, dev->base + IRQ_ENABLE);\n" +
+                        "schedule_work(&dev->work);\n" +
+                        "return IRQ_HANDLED;\n" +
+                        "\n" +
+                        "/* bottom half */\n" +
+                        "again:\n" +
+                        "process_everything(dev);\n" +
+                        "writel(MY_EVENTS, dev->base + IRQ_ENABLE);\n" +
+                        "/* did something arrive just before we enabled? */\n" +
+                        "if (more_work(dev)) {\n" +
+                        "    writel(0, dev->base + IRQ_ENABLE);\n" +
+                        "    goto again;\n" +
+                        "}"
+                    )
+                    BodyText(
+                        "The last check matters. On some devices, an event that arrives while the interrupt is off doesn't raise " +
+                        "an interrupt later, and it would wait until the next one."
+                    )
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText(
+                        "Another way is disable_irq_nosync(irq) in the top half and enable_irq(irq) at the end of the bottom half. " +
+                        "The calls are counted, so each disable needs exactly one enable. On a shared line this also blocks the " +
+                        "other devices, so avoid it there."
+                    )
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText(
+                        "The consequence: when nothing is masked during the bottom half, the top half can run again in the " +
+                        "middle of it. Protect the data they share. The examples above use atomic_or() and atomic_xchg() for this."
                     )
                 }
             }
@@ -353,7 +520,7 @@ fun DeferredWorkScreen(onBack: () -> Unit) {
                         "Context: process context (kernel thread).\n" +
                         "  • CAN sleep — msleep(), wait_event(), mutex_lock() all valid\n" +
                         "  • Not in interrupt context — no atomic constraints\n" +
-                        "  • Use the shared system_wq for most cases; create a custom queue only when you need " +
+                        "  • Use the shared system_percpu_wq (schedule_work) for most cases; create a custom queue only when you need " +
                         "    ordering guarantees or a dedicated thread"
                     )
                     CodeBlock(
@@ -366,9 +533,13 @@ fun DeferredWorkScreen(onBack: () -> Unit) {
                         "}\n" +
                         "\n" +
                         "INIT_WORK(&my_work, my_work_fn);\n" +
-                        "schedule_work(&my_work);       /* queue on system_wq */\n" +
+                        "schedule_work(&my_work);       /* shared queue */\n" +
                         "flush_work(&my_work);          /* wait for completion */\n" +
                         "cancel_work_sync(&my_work);    /* cancel + wait */"
+                    )
+                    BodyText(
+                        "Older code and books call the shared queue system_wq. The name still exists in 7.4, but it is marked " +
+                        "for removal, and system_percpu_wq is the new name. schedule_work() uses the right one."
                     )
                     BodyText("Delayed workqueue — run after a timer expires:")
                     CodeBlock(
@@ -427,7 +598,9 @@ fun DeferredWorkScreen(onBack: () -> Unit) {
                         "──────────────────────────────────────────────────────\n" +
                         "softirq     interrupt   No      Yes      Fixed set; concurrent on SMP\n" +
                         "tasklet     interrupt   No      Yes      Deprecated; serialized per tasklet\n" +
-                        "workqueue   process     Yes     No       Preferred for new drivers\n" +
+                        "BH workq.   interrupt   No      Yes      WQ_BH, 6.9+; replaces tasklets\n" +
+                        "thread IRQ  process     Yes     No       Good default for a device IRQ\n" +
+                        "workqueue   process     Yes     No       Preferred for general work\n" +
                         "kthread     process     Yes     No       For continuous background tasks"
                     )
                 }

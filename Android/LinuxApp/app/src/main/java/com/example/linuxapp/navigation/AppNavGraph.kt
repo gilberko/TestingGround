@@ -129,6 +129,10 @@ import com.example.linuxapp.screens.kernel.ExampleCharDeviceCAltScreen
 import com.example.linuxapp.screens.kernel.ExampleRamDriveScreen
 import com.example.linuxapp.screens.kernel.ExampleNetfilterMonitorScreen
 import com.example.linuxapp.screens.kernel.ExampleKthreadIoctlScreen
+import com.example.linuxapp.screens.kernel.ExampleTracepointScreen
+import com.example.linuxapp.screens.kernel.ExampleKiocbScreen
+import com.example.linuxapp.screens.kernel.ArchitecturesScreen
+import com.example.linuxapp.screens.kernel.SourceTreeScreen
 import com.example.linuxapp.screens.kernel.TracepointsScreen
 import com.example.linuxapp.screens.kernel.SymbolsTracingDebuggingHubScreen
 import com.example.linuxapp.screens.kernel.RcuGracePeriodScreen
@@ -171,6 +175,7 @@ import com.example.linuxapp.screens.usermode.ExampleHttpServerScreen
 import com.example.linuxapp.screens.usermode.ExampleHttpClientScreen
 import com.example.linuxapp.screens.usermode.ExampleFanotifyMonitorScreen
 import com.example.linuxapp.screens.usermode.ExampleSignalHandlerScreen
+import com.example.linuxapp.screens.usermode.ExampleForkExecveScreen
 import com.example.linuxapp.screens.LinuxIdesScreen
 import com.example.linuxapp.screens.LinuxPackageManagersScreen
 import com.example.linuxapp.screens.LinuxDistributionsScreen
@@ -287,6 +292,10 @@ sealed class Screen(val route: String) {
     object ExampleRamDrive             : Screen("example_ram_drive")
     object ExampleNetfilterMonitor : Screen("example_netfilter_monitor")
     object ExampleKthreadIoctl : Screen("example_kthread_ioctl")
+    object ExampleTracepoint : Screen("example_tracepoint")
+    object ExampleKiocb : Screen("example_kiocb")
+    object KernelArchitectures : Screen("kernel_architectures")
+    object KernelSourceTree : Screen("kernel_source_tree")
     object KernelTracepoints           : Screen("kernel_tracepoints")
     object EbpfModifyReturn            : Screen("ebpf_modify_return")
     object AdvancedElfFileFormat       : Screen("advanced_elf_file_format")
@@ -319,6 +328,7 @@ sealed class Screen(val route: String) {
     object ExampleHttpClient : Screen("example_http_client")
     object ExampleFanotifyMonitor : Screen("example_fanotify_monitor")
     object ExampleSignalHandler : Screen("example_signal_handler")
+    object ExampleForkExecve : Screen("example_fork_execve")
     object MinimalVpnHub : Screen("minimal_vpn_hub")
     object ExampleVpnClient : Screen("example_vpn_client")
     object ExampleVpnServer : Screen("example_vpn_server")
@@ -413,7 +423,9 @@ fun AppNavGraph(navController: NavHostController) {
                 onSecurityFeatures = { navController.navigate(Screen.KernelSecurityFeatures.route) },
                 onPatching = { navController.navigate(Screen.KernelPatching.route) },
                 onExecutionContext = { navController.navigate(Screen.ExecutionContext.route) },
-                onExecutionContextUserMemory = { navController.navigate(Screen.ExecutionContextUserMemory.route) }
+                onExecutionContextUserMemory = { navController.navigate(Screen.ExecutionContextUserMemory.route) },
+                onArchitectures = { navController.navigate(Screen.KernelArchitectures.route) },
+                onSourceTree = { navController.navigate(Screen.KernelSourceTree.route) }
             )
         }
 
@@ -750,6 +762,7 @@ fun AppNavGraph(navController: NavHostController) {
                 onHttpClient = { navController.navigate(Screen.ExampleHttpClient.route) },
                 onFanotifyMonitor = { navController.navigate(Screen.ExampleFanotifyMonitor.route) },
                 onSignalHandler = { navController.navigate(Screen.ExampleSignalHandler.route) },
+                onForkExecve = { navController.navigate(Screen.ExampleForkExecve.route) },
                 onMinimalVpn = { navController.navigate(Screen.MinimalVpnHub.route) }
             )
         }
@@ -968,7 +981,9 @@ fun AppNavGraph(navController: NavHostController) {
                 onCharDeviceCAlt = { navController.navigate(Screen.ExampleCharDeviceCAlt.route) },
                 onRamDrive       = { navController.navigate(Screen.ExampleRamDrive.route) },
                 onNetfilterMonitor = { navController.navigate(Screen.ExampleNetfilterMonitor.route) },
-                onKthreadIoctl = { navController.navigate(Screen.ExampleKthreadIoctl.route) }
+                onKthreadIoctl = { navController.navigate(Screen.ExampleKthreadIoctl.route) },
+                onTracepoint = { navController.navigate(Screen.ExampleTracepoint.route) },
+                onKiocb = { navController.navigate(Screen.ExampleKiocb.route) }
             )
         }
         composable(Screen.ExampleCharDeviceRust.route) {
@@ -985,6 +1000,21 @@ fun AppNavGraph(navController: NavHostController) {
         }
         composable(Screen.ExampleNetfilterMonitor.route) {
             ExampleNetfilterMonitorScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.ExampleTracepoint.route) {
+            ExampleTracepointScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.ExampleKiocb.route) {
+            ExampleKiocbScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.KernelArchitectures.route) {
+            ArchitecturesScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.KernelSourceTree.route) {
+            SourceTreeScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.ExampleForkExecve.route) {
+            ExampleForkExecveScreen(onBack = { navController.popBackStack() })
         }
         composable(Screen.ExampleKthreadIoctl.route) {
             ExampleKthreadIoctlScreen(onBack = { navController.popBackStack() })

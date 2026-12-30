@@ -54,14 +54,88 @@ fun LowLevelPrinciplesScreen(onBack: () -> Unit) {
             contentPadding = PaddingValues(vertical = 8.dp)
         ) {
             item {
+                SectionCard(title = "What Is an Interrupt?") {
+                    BodyText("An interrupt is a signal that makes the CPU stop what it is doing, run a special function, and then continue from the same place. That function is the interrupt handler.")
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText("Why do we need it? A device is slow compared to the CPU. Without interrupts, the CPU would have to ask again and again \"is there a packet? is there a packet?\" This is called polling. With interrupts, the CPU does other work and the device calls when it has something.")
+                    CodeBlock(
+                        """network card: "a packet arrived"
+     |
+     v
+interrupt controller         (APIC on x86, GIC on ARM)
+     |  chooses a CPU
+     v
+CPU  1. finishes the current instruction
+     2. saves where it was
+     3. finds the handler in a table
+     4. runs the handler, in kernel mode
+     5. restores what it saved and continues""")
+                    BodyText("The table is prepared by the kernel during boot. On x86 it is called the IDT (Interrupt Descriptor Table), and on ARM the vector table. The program that was interrupted doesn't notice anything, except that it lost a little time.")
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText("What can make the CPU jump to a handler?")
+                    BodyText("• Device interrupts: a network card, disk, keyboard or timer. They can come at any moment.")
+                    BodyText("• Interrupts between CPUs (IPI): one CPU asks another one to do something.")
+                    BodyText("• NMI: an interrupt that can't be turned off, used for serious errors and for finding a stuck CPU.")
+                    BodyText("• Exceptions: caused by the program's own instruction, such as a page fault or a division by zero. They use the same table, but they aren't device interrupts. The page fault handler, for example, may sleep.")
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText("See how many interrupts each CPU has received:")
+                    CodeBlock("cat /proc/interrupts")
+                    BodyText("Every step in detail: The Whole Picture → Interrupt Triggering.")
+                }
+            }
+            item {
+                SectionCard(title = "Are Timers Interrupts Too?") {
+                    BodyText("The hardware timer is. Your timer function usually isn't called directly by it.")
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText("Each CPU has a timer chip. The kernel tells it \"wake me at this time\", and when the time comes it raises a real interrupt, like any device. On x86 this is usually the local APIC timer, and on ARM the generic timer. In /proc/interrupts on x86 it is the line LOC.")
+                    CodeBlock(
+                        """timer chip raises an interrupt
+     |
+     v
+the kernel's timer interrupt handler    (hard IRQ)
+     |-- updates the time, checks the scheduler
+     |-- runs urgent hrtimers
+     |-- notes that other timers have expired
+     v
+softirq, right afterwards
+     '-- runs the callbacks of timer_list timers""")
+                    BodyText("Where does your function run?")
+                    CodeBlock(
+                        """Kind            Precision     Runs in          Sleep?
+timer_list      a few ms      softirq          no
+hrtimer         microseconds  hard IRQ, or     no
+                or better     softirq (*)
+delayed_work    a few ms      worker thread    yes
+
+(*) softirq if started with a HRTIMER_MODE_..._SOFT mode""")
+                    BodyText("So a timer callback follows the rules of interrupt context: it must be short and must not sleep. If the work needs to sleep, use delayed_work.")
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText("The regular timer interrupt is called the tick. It comes 100 to 1000 times per second, depending on the kernel's configuration (CONFIG_HZ). This is one of the ways in which the kernel takes the CPU back from a program that never stops. When a CPU has nothing to do, the kernel usually turns its tick off to save power.")
+                }
+            }
+            item {
+                SectionCard(title = "Top Halves and Bottom Halves") {
+                    BodyText("While an interrupt handler runs, other interrupts on that CPU have to wait. So the work is split:")
+                    BodyText("• Top half: the interrupt handler itself. It only does what can't wait, such as telling the device that the interrupt was received.")
+                    BodyText("• Bottom half: the rest of the work. It runs a little later, with interrupts on.")
+                    CodeBlock(
+                        """packet arrives
+  top half      acknowledge, schedule the rest   (very short)
+  bottom half   process the packet               (longer)""")
+                    BodyText("A bottom half can be a softirq, a tasklet, a workqueue or a threaded IRQ. The first two still can't sleep. The last two run in a thread and can.")
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText("How to write both halves, and when the interrupt is unmasked: Writing Linux Kernel Modules → Interrupt Handling & Deferred Work.")
+                }
+            }
+            item {
                 SectionCard(title = "Interrupt Context") {
-                    BodyText("When a hardware or software interrupt fires, the CPU jumps to the kernel's interrupt handler. You are now in interrupt context — a fundamentally different execution environment:")
+                    BodyText("While the kernel runs an interrupt handler (hardirq) or a softirq, the code is in interrupt context. The rules there are very different from those of ordinary kernel code:")
                     Spacer(modifier = Modifier.height(8.dp))
                     BodyText("Rules in interrupt context:")
                     CodeBlock(
                         """- No sleeping or blocking (no mutex_lock, msleep, wait_event)
 - No access to user-space memory (no copy_from_user)
-- Very limited stack size (~4 KB on x86_64)
+- Limited stack size (16 KB per CPU on x86-64)
 - No process context — current may point to any task
 - Must complete quickly (latency-sensitive)
 - Can use spin_lock / spin_lock_irqsave
@@ -72,11 +146,11 @@ fun LowLevelPrinciplesScreen(onBack: () -> Unit) {
                         """if (in_interrupt()) {
     /* in interrupt context (hardirq or softirq) */
 }
-if (in_irq()) {
+if (in_hardirq()) {      /* in_irq() in old kernels */
     /* specifically in a hardirq handler */
 }""")
                     Spacer(modifier = Modifier.height(4.dp))
-                    BodyText("If you need to do heavy work from an interrupt handler, defer it to a workqueue (process context) or tasklet (softirq context).")
+                    BodyText("If you need to do heavy work from an interrupt handler, leave it for a bottom half: a workqueue or a threaded IRQ (process context).")
                 }
             }
             item {
@@ -124,7 +198,7 @@ Safe sleepy operations:
 Must use non-sleeping alternatives:
   spin_lock(&my_lock)          /* never sleeps */
   kmalloc(size, GFP_ATOMIC)    /* never sleeps, may fail */
-  /* No blocking wait — use flags + tasklets instead */""")
+  /* No blocking wait — use flags + a workqueue instead */""")
                     Spacer(modifier = Modifier.height(4.dp))
                     BodyText("The fundamental rule: if there is any code path that could call your function from interrupt context, you must use spinlocks and GFP_ATOMIC throughout.")
                 }

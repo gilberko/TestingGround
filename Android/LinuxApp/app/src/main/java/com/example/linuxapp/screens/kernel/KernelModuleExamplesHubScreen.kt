@@ -48,7 +48,9 @@ fun KernelModuleExamplesHubScreen(
     onCharDeviceCAlt: () -> Unit,
     onRamDrive: () -> Unit,
     onNetfilterMonitor: () -> Unit,
-    onKthreadIoctl: () -> Unit
+    onKthreadIoctl: () -> Unit,
+    onTracepoint: () -> Unit,
+    onKiocb: () -> Unit
 ) {
     Scaffold(
         topBar = {
@@ -87,6 +89,8 @@ fun KernelModuleExamplesHubScreen(
                 ModuleExampleButton("Example RAM Drive Block Device", onRamDrive)
                 ModuleExampleButton("Simple Netfilter Network Monitoring", onNetfilterMonitor)
                 ModuleExampleButton("Simple KThread and IOCTL Module", onKthreadIoctl)
+                ModuleExampleButton("Tracepoint", onTracepoint)
+                ModuleExampleButton("KIOCB (Async Read and Write)", onKiocb)
             }
         }
     }

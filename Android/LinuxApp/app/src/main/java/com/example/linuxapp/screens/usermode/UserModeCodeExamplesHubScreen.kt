@@ -34,7 +34,8 @@ fun UserModeCodeExamplesHubScreen(
     onHttpClient: () -> Unit,
     onFanotifyMonitor: () -> Unit,
     onSignalHandler: () -> Unit,
-    onMinimalVpn: () -> Unit
+    onMinimalVpn: () -> Unit,
+    onForkExecve: () -> Unit
 ) {
     Scaffold(
         topBar = {
@@ -71,6 +72,7 @@ fun UserModeCodeExamplesHubScreen(
                 ModuleExampleButton("File Monitoring with fanotify", onFanotifyMonitor)
                 ModuleExampleButton("Signal Handler", onSignalHandler)
                 ModuleExampleButton("Minimal TUN VPN", onMinimalVpn)
+                ModuleExampleButton("Fork and Execve", onForkExecve)
             }
         }
     }
