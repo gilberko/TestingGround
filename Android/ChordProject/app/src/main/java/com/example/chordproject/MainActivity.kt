@@ -68,6 +68,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -101,9 +102,10 @@ import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import android.widget.Toast
+import com.example.chordproject.minicourses.MiniCoursesScreen
 
 enum class AppState { IDLE, RECORDING, ANALYZING, ANALYZED, PLAYING, PLAYING_MIDI, PLAYING_SIMPLIFIED_MIDI }
-enum class Screen { HOME, RECORDING, LEARNING }
+enum class Screen { HOME, RECORDING, LEARNING, MINI_COURSES }
 enum class PdfDpi(val scale: Double, val label: String, val description: String) {
     DPI_96 (1.0, "96 DPI",  "Draft – small file, lower quality"),
     DPI_144(1.5, "144 DPI", "Standard – balanced quality"),
@@ -138,8 +140,8 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             ChordProjectTheme {
-                var showSplash by remember { mutableStateOf(true) }
-                var currentScreen by remember { mutableStateOf(Screen.HOME) }
+                var showSplash by rememberSaveable { mutableStateOf(true) }
+                var currentScreen by rememberSaveable { mutableStateOf(Screen.HOME) }
                 LaunchedEffect(Unit) {
                     kotlinx.coroutines.delay(2000)
                     showSplash = false
@@ -150,7 +152,8 @@ class MainActivity : ComponentActivity() {
                     when (currentScreen) {
                         Screen.HOME -> HomeScreen(
                             onNavigateToRecording = { currentScreen = Screen.RECORDING },
-                            onNavigateToLearning  = { currentScreen = Screen.LEARNING }
+                            onNavigateToLearning  = { currentScreen = Screen.LEARNING },
+                            onNavigateToMiniCourses = { currentScreen = Screen.MINI_COURSES }
                         )
                         Screen.RECORDING -> Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                             AudioRecorderScreen(
@@ -159,6 +162,7 @@ class MainActivity : ComponentActivity() {
                             )
                         }
                         Screen.LEARNING -> TutorialsScreen(onDismiss = { currentScreen = Screen.HOME })
+                        Screen.MINI_COURSES -> MiniCoursesScreen(onDismiss = { currentScreen = Screen.HOME })
                     }
                 }
             }
@@ -356,7 +360,7 @@ fun SplashScreen() {
             )
             Spacer(modifier = Modifier.height(8.dp))
             Text(
-                "v1.0",
+                "v1.8",
                 fontSize = 13.sp,
                 color = Color(0xFF888888)
             )
@@ -367,7 +371,8 @@ fun SplashScreen() {
 @Composable
 fun HomeScreen(
     onNavigateToRecording: () -> Unit,
-    onNavigateToLearning:  () -> Unit
+    onNavigateToLearning:  () -> Unit,
+    onNavigateToMiniCourses: () -> Unit
 ) {
     Box(modifier = Modifier.fillMaxSize()) {
         Image(
@@ -396,6 +401,13 @@ fun HomeScreen(
                 colors   = ButtonDefaults.buttonColors(containerColor = Color.Black, contentColor = Color.White),
                 shape    = RoundedCornerShape(8.dp)
             ) { Text("Learning", fontSize = 18.sp, fontWeight = FontWeight.SemiBold) }
+            Spacer(modifier = Modifier.height(16.dp))
+            Button(
+                onClick  = onNavigateToMiniCourses,
+                modifier = Modifier.fillMaxWidth().height(56.dp),
+                colors   = ButtonDefaults.buttonColors(containerColor = Color.Black, contentColor = Color.White),
+                shape    = RoundedCornerShape(8.dp)
+            ) { Text("Mini Courses", fontSize = 18.sp, fontWeight = FontWeight.SemiBold) }
         }
     }
 }
@@ -603,7 +615,7 @@ fun AudioRecorderScreen(modifier: Modifier = Modifier, onBack: () -> Unit = {}) 
                 Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back", tint = Color(0xFF888888))
             }
             Text(
-                "v1.0",
+                "v1.8",
                 modifier = Modifier.align(Alignment.Center),
                 style = MaterialTheme.typography.labelSmall,
                 color = Color(0xFF888888)
