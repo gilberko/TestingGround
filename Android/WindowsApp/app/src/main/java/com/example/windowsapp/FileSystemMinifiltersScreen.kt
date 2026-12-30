@@ -61,6 +61,8 @@ fun FileSystemMinifiltersScreen(navController: NavController) {
         Spacer(modifier = Modifier.height(16.dp))
         HackerButton("PRE AND POST OPERATION") { navController.navigate("kernel_fsmf_pre_post") }
         Spacer(modifier = Modifier.height(16.dp))
+        HackerButton("PENDING") { navController.navigate("kernel_fsmf_pending") }
+        Spacer(modifier = Modifier.height(16.dp))
         HackerButton("WHAT IS THE RAW DISK?") { navController.navigate("kernel_fsmf_raw_disk") }
         Spacer(modifier = Modifier.height(16.dp))
         HackerButton("NAMED PIPES") { navController.navigate("kernel_fsmf_named_pipes") }

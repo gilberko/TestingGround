@@ -92,6 +92,31 @@ fun ProtectedPplScreen(navController: NavController) {
 
         Spacer(modifier = Modifier.height(16.dp))
 
+        SectionHeader("WHERE THE PROTECTION STATE IS STORED")
+        Spacer(modifier = Modifier.height(8.dp))
+        BodyText("The PS_PROTECTION value shown above lives in the kernel EPROCESS structure, in its Protection field. It is kernel memory — user mode can read nothing of EPROCESS directly and can never write this field. That is what makes the restriction unspoofable: the single source of truth sits where only the kernel can touch it.")
+        Spacer(modifier = Modifier.height(8.dp))
+        CodeBlock(
+            "EPROCESS\n" +
+            "  ...\n" +
+            "  PS_PROTECTION Protection;   // Type + Signer\n" +
+            "  BYTE SignatureLevel;        // EXE code-integrity\n" +
+            "  BYTE SectionSignatureLevel; // DLL code-integrity\n" +
+            "  ...\n\n" +
+            "Set ONCE, at process creation, by the kernel from:\n" +
+            "  - the image's signature (who signed the EXE), and\n" +
+            "  - the PS_CP_PROTECTION_LEVEL create attribute\n" +
+            "    passed to NtCreateUserProcess, and/or\n" +
+            "  - ELAM / RunAsPPL policy for services.\n\n" +
+            "It is effectively IMMUTABLE at runtime: there is no\n" +
+            "API for a process to raise its own protection after\n" +
+            "it has started."
+        )
+        Spacer(modifier = Modifier.height(8.dp))
+        BodyText("The sibling fields SignatureLevel and SectionSignatureLevel record the code-integrity levels (from the Code Integrity subsystem) that back the signer requirement — they are why a PPL can only load DLLs signed to a matching level. User mode can QUERY the protection level read-only via GetProcessInformation(ProcessProtectionLevelInfo) or NtQueryInformationProcess(ProcessProtectionInformation), but it cannot change it. Tools like Process Explorer and Process Hacker show the Protection column by reading EPROCESS through their own kernel driver.")
+
+        Spacer(modifier = Modifier.height(16.dp))
+
         SectionHeader("ACCESS RESTRICTIONS")
         Spacer(modifier = Modifier.height(8.dp))
         BodyText("A process at a lower protection level (or unprotected) cannot perform the following operations on a Protected or PPL process — even when running as SYSTEM or Administrator:")

@@ -108,7 +108,12 @@ fun AdvancedTopicsScreen(navController: NavController) {
         Spacer(modifier = Modifier.height(8.dp))
         Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Box(modifier = Modifier.weight(1f)) { HackerButton("DLL EXPLOITS,\nPROTECTIONS AND\nMULTIPLE VERSIONS", fontSize = 11.sp) { navController.navigate("advanced_dll_exploits") } }
-            Box(modifier = Modifier.weight(1f)) { }
+            Box(modifier = Modifier.weight(1f)) { HackerButton("fork() IN WINDOWS?", fontSize = 12.sp) { navController.navigate("advanced_fork_snapshots") } }
+        }
+        Spacer(modifier = Modifier.height(8.dp))
+        Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Box(modifier = Modifier.weight(1f)) { HackerButton("SCREEN CAPTURE", fontSize = 12.sp) { navController.navigate("advanced_screen_capture") } }
+            Box(modifier = Modifier.weight(1f)) { HackerButton("EXPLORER\nMODIFICATIONS", fontSize = 11.sp) { navController.navigate("advanced_explorer_mods") } }
         }
 
         Spacer(modifier = Modifier.height(32.dp))

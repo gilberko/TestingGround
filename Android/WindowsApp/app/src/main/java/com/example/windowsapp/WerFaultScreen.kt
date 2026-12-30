@@ -256,6 +256,51 @@ fun WerFaultScreen(navController: NavController) {
             "  Microsoft explicitly configured WerFault so it does NOT automatically get PPL elevation when targeting lsass. This was intentional — WerFault itself would otherwise become an attack vector."
         )
 
+        Spacer(modifier = Modifier.height(16.dp))
+
+        SectionHeader("CAN WERFAULT DUMP A PROTECTED / PPL PROCESS?")
+        Spacer(modifier = Modifier.height(8.dp))
+        BodyText(
+            "No. Ordinary WerFault.exe runs unprotected — its EPROCESS protection level is 0. Dumping any process requires opening it with sensitive rights (PROCESS_VM_READ / PROCESS_ALL_ACCESS), and the kernel denies those rights when an unprotected caller targets a Protected or PPL process — regardless of Administrator or SYSTEM, exactly as for LSASS above.\n\n" +
+            "So when a Protected or PPL process (lsass with RunAsPPL, a PPL antimalware service, a full Protected DRM process) crashes, the normal WerFault path cannot read its memory. MiniDumpWriteDump would fail at the OpenProcess step. A separate mechanism is needed — WerFaultSecure."
+        )
+
+        Spacer(modifier = Modifier.height(16.dp))
+
+        SectionHeader("WERFAULTSECURE — THE PPL CRASH HANDLER")
+        Spacer(modifier = Modifier.height(8.dp))
+        BodyText(
+            "WerFaultSecure.exe is the protected variant of the WER crash handler, built specifically to dump Protected and PPL processes. The WER service (wersvc) launches it instead of plain WerFault when the faulting process is protected.\n\n" +
+            "The key difference: WerFaultSecure itself runs as PPL at the WinTcb signer level — the highest PPL signer. Because the kernel's protection check compares the caller's level against the target's, a WinTcb-level PPL process out-ranks lsass-PPL, antimalware-PPL and the other protected targets, so the kernel permits the OpenProcess + read. It is the only sanctioned way a protected process's crash gets a memory dump."
+        )
+        Spacer(modifier = Modifier.height(8.dp))
+        CodeBlock(
+            "Normal crash:   wersvc -> WerFault.exe\n" +
+            "                  (unprotected, level 0)\n" +
+            "                  OpenProcess(PPL target) -> DENIED\n\n" +
+            "Protected crash: wersvc -> WerFaultSecure.exe\n" +
+            "                  (PPL, Signer = WinTcb, highest)\n" +
+            "                  OpenProcess(PPL target) -> OK\n" +
+            "                  dump succeeds"
+        )
+
+        Spacer(modifier = Modifier.height(16.dp))
+
+        SectionHeader("WHAT WERFAULTSECURE GENERATES")
+        Spacer(modifier = Modifier.height(8.dp))
+        BodyText(
+            "An ENCRYPTED minidump. A protected process's memory holds exactly the secrets protection exists to guard (keys, credentials, DRM state), so WerFaultSecure does not write a readable .dmp. It encrypts the dump with a per-dump symmetric key, and wraps that key with a Microsoft public key.\n\n" +
+            "Consequence: even the WER service, a local administrator, or SYSTEM cannot read the resulting file — only Microsoft, holding the matching private key, can decrypt it offline during analysis. This keeps protected-process memory confidential even as it leaves the machine for error reporting."
+        )
+
+        Spacer(modifier = Modifier.height(16.dp))
+
+        SectionHeader("WHY SECURITY TOOLS WATCH IT")
+        Spacer(modifier = Modifier.height(8.dp))
+        BodyText(
+            "Because WerFaultSecure legitimately runs as WinTcb PPL and legitimately suspends its target to dump it, researchers have abused it as a primitive: launching an old/vulnerable WerFaultSecure binary as PPL to freeze an EDR or antivirus process mid-dump (the 'EDR-Freeze' technique). Detection rules therefore flag WerFaultSecure.exe started by any parent other than the WER service (wersvc). This is context, not a recipe — the takeaway is that a trusted PPL crash handler is a high-value target precisely because of the privileges it must hold."
+        )
+
         Spacer(modifier = Modifier.height(32.dp))
 
         HackerButton("BACK") { navController.popBackStack() }

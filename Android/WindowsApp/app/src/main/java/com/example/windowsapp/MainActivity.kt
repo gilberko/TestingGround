@@ -147,6 +147,11 @@ class MainActivity : ComponentActivity() {
                     composable("user_wdf_umdf") { UmdfScreen(navController) }
                     composable("kernel_drivers_objects") { DriversAndObjectsScreen(navController) }
                     composable("kernel_code_examples") { KernelCodeExamplesScreen(navController) }
+                    composable("advanced_fork_snapshots") { ForkSnapshotsScreen(navController) }
+                    composable("advanced_screen_capture") { ScreenCaptureScreen(navController) }
+                    composable("advanced_explorer_mods") { ExplorerModificationsScreen(navController) }
+                    composable("kernel_fsmf_pending") { FSMFPendingScreen(navController) }
+                    composable("kernel_irp_pend_cancel") { IrpPendCancelScreen(navController) }
                     composable("kernel_ex_loader") { KernelExLoaderScreen(navController) }
                     composable("kernel_ex_signing") { KernelExSigningScreen(navController) }
                     composable("kernel_ex_wdm_device") { KernelExWdmDeviceScreen(navController) }
