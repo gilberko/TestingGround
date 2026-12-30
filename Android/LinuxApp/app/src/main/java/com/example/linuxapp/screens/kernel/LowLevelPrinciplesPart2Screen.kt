@@ -150,7 +150,55 @@ if (spin_trylock(&my_lock)) {
 }"""
             )
             Spacer(modifier = Modifier.height(4.dp))
-            BodyText("Rule: if any interrupt handler accesses the same data as your process-context code, always use spin_lock_irqsave — otherwise a deadlock is possible if an interrupt fires while the lock is held.")
+            BodyText("Rule: if a hard interrupt handler takes the same lock, your process-context code must use spin_lock_irqsave — otherwise a deadlock is possible if an interrupt fires while the lock is held. Inside the handler itself, interrupts are already off, so plain spin_lock is normally enough.")
+        }
+    }
+    item {
+        SectionCard(title = "Does a Spinlock Disable Preemption? Interrupts?") {
+            BodyText("a. Preemption: YES. spin_lock() calls preempt_disable() before taking the lock, on this CPU. Otherwise the holder could be switched out while other CPUs spin for nothing. (PREEMPT_RT is different: there spinlock_t is a sleeping lock and preemption stays on.)")
+            Spacer(modifier = Modifier.height(8.dp))
+            BodyText("b. Interrupts: NO. Plain spin_lock() leaves them enabled. So yes, we can hang:")
+            CodeBlock(
+                """CPU 0, thread     spin_lock(&lock);      /* got it */
+CPU 0, IRQ        spin_lock(&lock);      /* spins forever */
+
+The handler waits for the thread, and the thread
+can't continue until the handler returns."""
+            )
+            BodyText("The cure is spin_lock_irqsave() in the thread. It disables interrupts on this CPU before taking the lock, so the handler can't start in the middle. A handler on another CPU just spins until we unlock.")
+        }
+    }
+    item {
+        SectionCard(title = "spin_lock_bh and the Other Variants") {
+            BodyText("spin_lock_bh() is related, but it solves a different case. BH means bottom half: it disables SOFTIRQS on this CPU (softirqs, tasklets, timers). Hard interrupts still arrive, so it doesn't protect against a hard IRQ handler that takes the lock.")
+            CodeBlock(
+                """                     Preemption  Softirqs   Hard IRQs
+spin_lock            off         on         on
+spin_lock_bh         off         off        on
+spin_lock_irq        off         off *      off
+spin_lock_irqsave    off         off *      off, state saved
+
+*  softirqs run after interrupts, or in ksoftirqd, so they
+   can't start here while interrupts are off"""
+            )
+            CodeBlock(
+                """/* data shared by a thread and a timer (softirq) */
+void from_ioctl(void)
+{
+    spin_lock_bh(&lock);          /* the timer can't run here */
+    counter++;
+    spin_unlock_bh(&lock);
+}
+void my_timer_fn(struct timer_list *t)
+{
+    spin_lock(&lock);             /* already in softirq */
+    counter++;
+    spin_unlock(&lock);
+}"""
+            )
+            BodyText("Why not always use _irqsave? It is correct, but it delays every interrupt on this CPU. _bh is cheaper when no hard IRQ handler uses the lock.")
+            Spacer(modifier = Modifier.height(8.dp))
+            BodyText("More in Linux Kernel Mode Programming → Execution Context Types.")
         }
     }
     item {
@@ -183,8 +231,8 @@ rather than the global lock word.
 On unlock, only the next CPU in the queue is woken.
 Result: one cache-line ping-pong per handoff instead of N.
 
-Implemented in arch/x86/include/asm/qspinlock.h using
-LOCK CMPXCHG instructions for atomic operations."""
+Implemented in kernel/locking/qspinlock.c. On x86 the
+atomic operations are LOCK CMPXCHG instructions."""
             )
             Spacer(modifier = Modifier.height(8.dp))
             BodyText("cpu_relax() is critical inside spin loops:")
@@ -208,7 +256,7 @@ private fun LazyListScope.rwSpinlockTab() {
             CodeBlock(
                 """#include <linux/spinlock.h>
 
-rwlock_t my_rwlock = __RW_LOCK_UNLOCKED(my_rwlock);
+DEFINE_RWLOCK(my_rwlock);
 
 /* Multiple readers can hold this simultaneously: */
 read_lock(&my_rwlock);
@@ -228,7 +276,7 @@ write_lock_irqsave(&my_rwlock, flags);
 write_unlock_irqrestore(&my_rwlock, flags);"""
             )
             Spacer(modifier = Modifier.height(4.dp))
-            BodyText("Caveat: if writes are frequent, readers can starve writers. For read-heavy workloads with rare writes, consider RCU instead.")
+            BodyText("Caveat: every reader still writes to the shared lock word, so many readers on many CPUs slow each other down. Modern kernels use a queued, mostly fair rwlock, so a waiting writer is not starved by ordinary readers; readers in interrupt context may still skip the queue. For read-heavy workloads with rare writes, consider RCU instead.")
         }
     }
 }
@@ -236,13 +284,13 @@ write_unlock_irqrestore(&my_rwlock, flags);"""
 private fun LazyListScope.seqlockTab() {
     item {
         SectionCard(title = "Seqlock") {
-            BodyText("A seqlock is optimized for data that is read very frequently but written rarely. Writers are never blocked. Readers detect if a write occurred and retry:")
+            BodyText("A seqlock is optimized for data that is read very frequently but written rarely. Writers are never blocked by readers (only by another writer). Readers detect if a write occurred and retry:")
             CodeBlock(
                 """#include <linux/seqlock.h>
 
-seqlock_t my_seqlock = SEQLOCK_UNLOCKED;
+DEFINE_SEQLOCK(my_seqlock);     /* or seqlock_init(&my_seqlock) */
 
-/* Writer (never blocks — always proceeds immediately): */
+/* Writer (doesn't wait for readers, only for another writer): */
 write_seqlock(&my_seqlock);
 /* ... update shared data ... */
 write_sequnlock(&my_seqlock);
@@ -703,6 +751,154 @@ if (c) {
             BodyText("Lower-level building blocks: hlist_add_head_rcu, hlist_del_rcu, hlist_for_each_entry_rcu (for your own bucket arrays), and list_for_each_entry_rcu for plain lists. kref_get_unless_zero() is the kref equivalent of refcount_inc_not_zero().")
             Spacer(modifier = Modifier.height(8.dp))
             BodyText("For large or growing tables, use rhashtable (<linux/rhashtable.h>). It resizes automatically in the background, and rhashtable_lookup_fast() / rhashtable_lookup() are RCU-aware lookups. The networking stack uses it heavily.")
+        }
+    }
+    item {
+        SectionCard(title = "RCU List with Reference Counting") {
+            BodyText("Sometimes a reader finds a node and then needs a long time with it: it must sleep, do I/O, or send it over the network. Staying inside rcu_read_lock() all that time is wrong. Sleeping is forbidden there, and every grace period in the system is delayed, so freed memory piles up and synchronize_rcu() callers wait.")
+            Spacer(modifier = Modifier.height(8.dp))
+            BodyText("The solution is to split the two jobs:")
+            CodeBlock(
+                """RCU          protects the SEARCH          very short
+refcount     protects the USE of a node   as long as you like
+
+rcu_read_lock();
+  find the node in the list
+  take a reference
+rcu_read_unlock();        <- writers are no longer delayed
+  long work, may sleep
+drop the reference"""
+            )
+        }
+    }
+    item {
+        SectionCard(title = "The Race: the Count Is Already 0") {
+            BodyText("A reader can arrive at a node just after the writer dropped the last reference:")
+            CodeBlock(
+                """READER (CPU 0)                 WRITER (CPU 1)
+rcu_read_lock()
+finds node N in the list
+                               list_del_rcu(N)
+                               refcount 1 -> 0
+                               kfree_rcu(N): free LATER,
+                               after all current readers
+wants a reference on N
+  count is 0: too late!
+  must not go 0 -> 1
+rcu_read_unlock()
+                               grace period ends
+                               N is freed"""
+            )
+            BodyText("Two different protections are at work:")
+            BodyText("• RCU guarantees that N's MEMORY is still valid, so reading the counter is safe. The writer can't free it while we are inside rcu_read_lock().")
+            BodyText("• The counter says whether N is still ALIVE. Zero means that freeing was already decided and nothing can stop it.")
+            Spacer(modifier = Modifier.height(8.dp))
+            BodyText("If the reader changed 0 to 1, it would leave the read section believing it owns N, and N would be freed under its feet: use after free. So the reader needs an atomic \"increment, but only if not zero\":")
+            CodeBlock(
+                """bool refcount_inc_not_zero(refcount_t *r);    /* false: it
+                                                 was 0 */
+int  kref_get_unless_zero(struct kref *kref); /* 0: it was 0 */"""
+            )
+            BodyText("Checking first and then calling refcount_inc() is not enough. The count can become 0 between the two steps.")
+        }
+    }
+    item {
+        SectionCard(title = "RCU List with Reference Counting: Code") {
+            CodeBlock(
+                """#include <linux/rculist.h>
+#include <linux/refcount.h>
+#include <linux/slab.h>
+#include <linux/spinlock.h>
+
+struct session {
+    int               id;
+    refcount_t        ref;
+    struct list_head  node;
+    struct rcu_head   rcu;
+};
+
+static LIST_HEAD(sessions);
+static DEFINE_SPINLOCK(sessions_lock);     /* writers only */
+
+static void session_put(struct session *s)
+{
+    if (refcount_dec_and_test(&s->ref))
+        kfree_rcu(s, rcu);    /* NOT kfree: a reader may be
+                                 looking at the count now */
+}
+
+/* ---- reader ---- */
+static struct session *session_get(int id)
+{
+    struct session *s, *found = NULL;
+
+    rcu_read_lock();
+    list_for_each_entry_rcu(s, &sessions, node) {
+        if (s->id != id)
+            continue;
+        if (refcount_inc_not_zero(&s->ref))
+            found = s;        /* now it can't disappear */
+        break;                /* count was 0: it's dying,
+                                 the same as "not found" */
+    }
+    rcu_read_unlock();
+    return found;
+}
+
+static int use_session(int id)
+{
+    struct session *s = session_get(id);
+
+    if (!s)
+        return -ENOENT;
+    msleep(500);              /* long work: no RCU, no lock */
+    session_put(s);           /* maybe the last one: frees */
+    return 0;
+}
+
+/* ---- writers ---- */
+static int session_add(int id)
+{
+    struct session *s = kzalloc(sizeof(*s), GFP_KERNEL);
+
+    if (!s)
+        return -ENOMEM;
+    s->id = id;
+    refcount_set(&s->ref, 1);         /* the list's reference */
+    spin_lock(&sessions_lock);
+    list_add_rcu(&s->node, &sessions);
+    spin_unlock(&sessions_lock);
+    return 0;
+}
+
+static int session_remove(int id)
+{
+    struct session *s, *victim = NULL;
+
+    spin_lock(&sessions_lock);
+    list_for_each_entry(s, &sessions, node) {
+        if (s->id == id) {
+            list_del_rcu(&s->node);
+            victim = s;
+            break;
+        }
+    }
+    spin_unlock(&sessions_lock);
+    if (!victim)
+        return -ENOENT;
+    session_put(victim);     /* drop the list's reference;
+                                returns immediately */
+    return 0;
+}"""
+            )
+            BodyText("The writer never waits. If a reader still uses the node, the count stays above 0, and the LAST user frees it.")
+            Spacer(modifier = Modifier.height(8.dp))
+            BodyText("Things to remember:")
+            BodyText("• A reader may still use a node that is no longer in the list. If that matters, add a \"dead\" flag and check it under a lock in the node.")
+            BodyText("• After taking a reference don't continue the walk from that node outside rcu_read_lock(). Its next pointer may be out of date.")
+            BodyText("• The reference protects the node's lifetime, not its fields. Changing fields needs its own lock.")
+            Spacer(modifier = Modifier.height(8.dp))
+            BodyText("An alternative: after list_del_rcu(), the writer waits for a grace period and only then drops the list's reference. A reader inside rcu_read_lock() then never sees 0, and a plain refcount_inc() is enough. The kernel's struct pid works this way.")
         }
     }
 }

@@ -61,7 +61,9 @@ fun PermissionsHubScreen(
     onIoUring: () -> Unit,
     onDaemons: () -> Unit,
     onNatVpn: () -> Unit,
-    onLinuxSubsystems: () -> Unit
+    onLinuxSubsystems: () -> Unit,
+    onPreemptRt: () -> Unit,
+    onOsKernelTypes: () -> Unit
 ) {
     Scaffold(
         containerColor = Color.Transparent,
@@ -258,6 +260,22 @@ fun PermissionsHubScreen(
                     PermissionsHubButton(
                         label = "Linux Subsystems",
                         onClick = onLinuxSubsystems,
+                        modifier = Modifier.weight(1f)
+                    )
+                    PermissionsHubButton(
+                        label = "PREEMPT_RT",
+                        onClick = onPreemptRt,
+                        modifier = Modifier.weight(1f)
+                    )
+                }
+                Spacer(Modifier.height(8.dp))
+                Row(
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    PermissionsHubButton(
+                        label = "OS Kernel Types",
+                        onClick = onOsKernelTypes,
                         modifier = Modifier.weight(1f)
                     )
                 }

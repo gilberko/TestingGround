@@ -133,6 +133,8 @@ import com.example.linuxapp.screens.kernel.TracepointsScreen
 import com.example.linuxapp.screens.kernel.SymbolsTracingDebuggingHubScreen
 import com.example.linuxapp.screens.kernel.RcuGracePeriodScreen
 import com.example.linuxapp.screens.kernel.PreemptionScreen
+import com.example.linuxapp.screens.kernel.ExecutionContextScreen
+import com.example.linuxapp.screens.kernel.ExecutionContextUserMemoryScreen
 import com.example.linuxapp.screens.kernel.InterruptTriggeringScreen
 import com.example.linuxapp.screens.kernel.UserModeDebuggingFlowScreen
 import com.example.linuxapp.screens.LinuxCommandsHubScreen
@@ -142,6 +144,8 @@ import com.example.linuxapp.screens.permissions.IoUringScreen
 import com.example.linuxapp.screens.permissions.DaemonsScreen
 import com.example.linuxapp.screens.permissions.NatVpnScreen
 import com.example.linuxapp.screens.permissions.LinuxSubsystemsScreen
+import com.example.linuxapp.screens.permissions.PreemptRtScreen
+import com.example.linuxapp.screens.permissions.OsKernelTypesScreen
 import com.example.linuxapp.screens.ebpf.AboutEbpfHubScreen
 import com.example.linuxapp.screens.ebpf.WritingEbpfHubScreen
 import com.example.linuxapp.screens.ebpf.EbpfBasicCSyntaxScreen
@@ -290,6 +294,10 @@ sealed class Screen(val route: String) {
     object AdvancedDaemons             : Screen("advanced_daemons")
     object AdvancedNatVpn              : Screen("advanced_nat_vpn")
     object AdvancedLinuxSubsystems     : Screen("advanced_linux_subsystems")
+    object AdvancedPreemptRt           : Screen("advanced_preempt_rt")
+    object AdvancedOsKernelTypes       : Screen("advanced_os_kernel_types")
+    object ExecutionContext            : Screen("execution_context")
+    object ExecutionContextUserMemory  : Screen("execution_context_user_memory")
     object EbpfBpftrace                : Screen("ebpf_bpftrace")
     object EbpfPersistency             : Screen("ebpf_persistency")
     object EbpfLsm                     : Screen("ebpf_lsm")
@@ -403,7 +411,9 @@ fun AppNavGraph(navController: NavHostController) {
                 onSysCalls = { navController.navigate(Screen.SysCalls.route) },
                 onAddingFiles = { navController.navigate(Screen.KernelAddingFiles.route) },
                 onSecurityFeatures = { navController.navigate(Screen.KernelSecurityFeatures.route) },
-                onPatching = { navController.navigate(Screen.KernelPatching.route) }
+                onPatching = { navController.navigate(Screen.KernelPatching.route) },
+                onExecutionContext = { navController.navigate(Screen.ExecutionContext.route) },
+                onExecutionContextUserMemory = { navController.navigate(Screen.ExecutionContextUserMemory.route) }
             )
         }
 
@@ -641,7 +651,9 @@ fun AppNavGraph(navController: NavHostController) {
                 onIoUring = { navController.navigate(Screen.AdvancedIoUring.route) },
                 onDaemons = { navController.navigate(Screen.AdvancedDaemons.route) },
                 onNatVpn = { navController.navigate(Screen.AdvancedNatVpn.route) },
-                onLinuxSubsystems = { navController.navigate(Screen.AdvancedLinuxSubsystems.route) }
+                onLinuxSubsystems = { navController.navigate(Screen.AdvancedLinuxSubsystems.route) },
+                onPreemptRt = { navController.navigate(Screen.AdvancedPreemptRt.route) },
+                onOsKernelTypes = { navController.navigate(Screen.AdvancedOsKernelTypes.route) }
             )
         }
         composable(Screen.NamespacesHub.route) {
@@ -832,6 +844,18 @@ fun AppNavGraph(navController: NavHostController) {
         composable(Screen.AdvancedLinuxSubsystems.route) {
             LinuxSubsystemsScreen(onBack = { navController.popBackStack() })
         }
+        composable(Screen.AdvancedPreemptRt.route) {
+            PreemptRtScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.AdvancedOsKernelTypes.route) {
+            OsKernelTypesScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.ExecutionContext.route) {
+            ExecutionContextScreen(onBack = { navController.popBackStack() })
+        }
+        composable(Screen.ExecutionContextUserMemory.route) {
+            ExecutionContextUserMemoryScreen(onBack = { navController.popBackStack() })
+        }
         composable(Screen.EbpfSharingData.route) {
             EbpfSharingDataScreen(onBack = { navController.popBackStack() })
         }
@@ -889,6 +913,7 @@ fun AppNavGraph(navController: NavHostController) {
                 onNotifierChains     = { navController.navigate(Screen.NotifierChains.route) },
                 onErrorInjection     = { navController.navigate(Screen.KernelErrorInjection.route) },
                 onKprobes            = { navController.navigate(Screen.KernelKprobes.route) },
+                onTracepoints        = { navController.navigate(Screen.KernelTracepoints.route) },
                 onModuleExamples     = { navController.navigate(Screen.KernelModuleExamplesHub.route) }
             )
         }

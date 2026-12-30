@@ -69,7 +69,7 @@ fun PreemptionScreen(onBack: () -> Unit) {
                     BodyText("  - Timer tick: the periodic scheduler tick (scheduler_tick(), renamed sched_tick() in 6.10) calls the class's task_tick(). For CFS/EEVDF, if the task used up its slice, resched_curr() sets the flag.\n  - Wakeup: try_to_wake_up() makes a task runnable; wakeup_preempt() (formerly check_preempt_curr()) checks if the woken task should run before the current one (higher RT priority, earlier EEVDF deadline) and sets the flag - possibly on another CPU via an IPI.\n  - Priority / affinity changes, sched_setscheduler(), migrations, etc.")
                     Spacer(modifier = Modifier.height(8.dp))
                     BodyText("Step 2 - checking the flag at preemption points:")
-                    BodyText("  - Return to USER mode from a syscall, interrupt or exception (exit_to_user_mode_loop()): if the flag is set, call schedule(). Always active.\n  - Return from an INTERRUPT to KERNEL code: if preempt_count == 0 and flag set, call preempt_schedule_irq(). Only on preemptible kernels.\n  - preempt_enable(): when the count drops to 0 and the flag is set, call preempt_schedule(). Only on preemptible kernels.\n  - cond_resched() / might_resched() in long kernel loops: explicit voluntary preemption points (the main mechanism in PREEMPT_VOLUNTARY / NONE kernels).")
+                    BodyText("  - Return to USER mode from a syscall, interrupt or exception (exit_to_user_mode_loop()): if the flag is set, call schedule(). Always active.\n  - Return from an INTERRUPT to KERNEL code: if preempt_count == 0 and flag set, call preempt_schedule_irq(). Only on preemptible kernels.\n  - preempt_enable(): when the count drops to 0 and the flag is set, call preempt_schedule(). Only on preemptible kernels.\n  - cond_resched() / might_resched() in long kernel loops: explicit voluntary preemption points (the main mechanism in PREEMPT_VOLUNTARY / NONE kernels). The function still exists since 7.0, but on kernels with only full and lazy it no longer switches tasks.")
                     CodeBlock(
                         """timer IRQ ---> sched_tick() --> task_tick_fair()
                                      |  slice used up
@@ -110,10 +110,10 @@ IRQ exit:  returning to user?  ---yes--> schedule()
                 SectionCard(title = "4. Preemption Models - Can I Have No Preemption?") {
                     BodyText("Yes. The amount of KERNEL preemption is a build / boot choice (user preemption always exists):")
                     CodeBlock(
-                        """CONFIG_PREEMPT_NONE       "Server". Kernel code is never preempted;
+                        """CONFIG_PREEMPT_NONE *     "Server". Kernel code is never preempted;
                           switches only when it blocks or returns
                           to user. Best throughput, worst latency.
-CONFIG_PREEMPT_VOLUNTARY  "Desktop". NONE + extra might_resched()
+CONFIG_PREEMPT_VOLUNTARY* "Desktop". NONE + extra might_resched()
                           points sprinkled in long code paths.
 CONFIG_PREEMPT            "Low-latency desktop". Kernel code may be
                           preempted anywhere preempt_count == 0.
@@ -122,17 +122,24 @@ CONFIG_PREEMPT_LAZY       (6.13+) like PREEMPT for RT tasks, but
                           next tick / return to user).
 CONFIG_PREEMPT_RT         "Real-time". Mainline since 6.12. Almost
                           everything becomes preemptible (see below).
-CONFIG_PREEMPT_DYNAMIC    Choose at boot: preempt=none | voluntary |
-                          full | lazy  (most distros ship this)"""
+CONFIG_PREEMPT_DYNAMIC    Choose at boot: preempt=none * | voluntary *
+                          | full | lazy  (most distros ship this)
+
+*  No longer available since Linux 7.0 on x86, arm64,
+   riscv, powerpc, s390 and loongarch"""
                     )
                     BodyText("Check what you're running:")
                     CodeBlock(
                         """uname -v                       # e.g. "#1 SMP PREEMPT_DYNAMIC ..."
 grep PREEMPT /boot/config-${'$'}(uname -r)
 cat /sys/kernel/debug/sched/preempt
-#   none voluntary (full) lazy     <- current model in parentheses
-echo none > /sys/kernel/debug/sched/preempt   # switch at runtime (root)"""
+#   none voluntary (full) lazy     <- up to 6.19; current model in ( )
+#   (full) lazy                    <- 7.0 and later
+echo none > /sys/kernel/debug/sched/preempt   # up to 6.19 (root)
+echo lazy > /sys/kernel/debug/sched/preempt   # 6.13 and later"""
                     )
+                    BodyText("Since Linux 7.0, architectures with LAZY support (x86, arm64, riscv and others) offer only full and lazy. NONE and VOLUNTARY remain for the few architectures that need them, and in older long-term kernels. Pros and cons of each: Advanced Topics → PREEMPT_RT.")
+                    Spacer(modifier = Modifier.height(8.dp))
                     BodyText("Note: with preempt=none you still get user preemption and interrupts. 'No preemption' only means kernel code runs until it blocks, calls cond_resched(), or returns to user mode.")
                 }
             }
@@ -200,7 +207,7 @@ raw_spin_lock(&l)              always a real spinning lock (even RT)"""
             }
             item {
                 SectionCard(title = "8. The Per-CPU preempt_count") {
-                    BodyText("Yes - there is a counter that says 'do not preempt now': preempt_count. On x86 it is a per-CPU variable (pcpu_hot.preempt_count); on most other architectures it lives in the task's thread_info. It is not one number but several packed counters:")
+                    BodyText("Yes - there is a counter that says 'do not preempt now': preempt_count. On x86 it is a per-CPU variable (__preempt_count since 6.15, pcpu_hot.preempt_count in 6.2 - 6.14); on most other architectures it lives in the task's thread_info. It is not one number but several packed counters:")
                     CodeBlock(
                         """ bit:  31        23..20    19..16      15..8       7..0
       +--------+---------+----------+-----------+-----------+
@@ -211,7 +218,9 @@ raw_spin_lock(&l)              always a real spinning lock (even RT)"""
        folded,              /irq_exit  disable +2  spin_lock ...
        inverted)                       serving +1"""
                     )
-                    BodyText("Who modifies which field:")
+                    BodyText("This layout is valid up to Linux 7.2. Since 7.3 bits 16-23 are a new field that counts how many times hard interrupts were disabled, HARDIRQ moved to bits 24-27, and NMI starts at bit 28. Use the helper macros below, never the bit numbers.")
+                    Spacer(modifier = Modifier.height(8.dp))
+                    BodyText("Who modifies which field (bit numbers up to 7.2):")
                     BodyText("  - PREEMPT (bits 0-7): preempt_disable()/enable(), spin_lock()/unlock(), get_cpu(), kmap_atomic(), rcu_read_lock() (non-preemptible RCU).\n  - SOFTIRQ (bits 8-15): local_bh_disable() adds 2*SOFTIRQ_OFFSET; while actually SERVING softirqs the kernel adds SOFTIRQ_OFFSET. That's how in_softirq() and in_serving_softirq() differ.\n  - HARDIRQ (bits 16-19): incremented by irq_enter() on interrupt entry, decremented by irq_exit().\n  - NMI (bits 20-23): nmi_enter()/nmi_exit().\n  - NEED_RESCHED (bit 31, x86 only): TIF_NEED_RESCHED folded in INVERTED, so 'preempt_count == 0' means both 'preemptible' and 'reschedule wanted' in one compare - preempt_enable() is a single decrement-and-test.")
                     Spacer(modifier = Modifier.height(8.dp))
                     BodyText("Helper macros (include/linux/preempt.h):")

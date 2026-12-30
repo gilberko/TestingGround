@@ -54,7 +54,9 @@ fun KernelHubScreen(
     onSysCalls: () -> Unit,
     onAddingFiles: () -> Unit,
     onSecurityFeatures: () -> Unit,
-    onPatching: () -> Unit
+    onPatching: () -> Unit,
+    onExecutionContext: () -> Unit,
+    onExecutionContextUserMemory: () -> Unit
 ) {
     Scaffold(
         topBar = {
@@ -139,6 +141,14 @@ fun KernelHubScreen(
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 KernelButton(label = "Patching The\nKernel", modifier = Modifier.weight(1f), onClick = onPatching)
+                KernelButton(label = "Execution\nContext Types", modifier = Modifier.weight(1f), onClick = onExecutionContext)
+            }
+            Spacer(modifier = Modifier.height(12.dp))
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                KernelButton(label = "Execution Context - Working\nWith User Memory", modifier = Modifier.weight(1f), onClick = onExecutionContextUserMemory)
             }
             Spacer(modifier = Modifier.height(16.dp))
         }

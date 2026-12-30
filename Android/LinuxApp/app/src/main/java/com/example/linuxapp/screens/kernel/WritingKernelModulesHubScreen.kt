@@ -57,6 +57,7 @@ fun WritingKernelModulesHubScreen(
     onNotifierChains: () -> Unit,
     onErrorInjection: () -> Unit,
     onKprobes: () -> Unit,
+    onTracepoints: () -> Unit,
     onModuleExamples: () -> Unit
 ) {
     Scaffold(
@@ -157,6 +158,7 @@ fun WritingKernelModulesHubScreen(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
+                    WritingKernelModulesButton(label = "Tracepoints", modifier = Modifier.weight(1f), onClick = onTracepoints)
                     WritingKernelModulesButton(label = "Linux Kernel Mode\nModules Examples", modifier = Modifier.weight(1f), onClick = onModuleExamples)
                 }
                 Spacer(modifier = Modifier.height(16.dp))
