@@ -209,6 +209,9 @@ import com.example.developmentapp.screens.java.JavaReflectionsScreen
 import com.example.developmentapp.screens.java.JavaLargeProjectScreen
 import com.example.developmentapp.screens.RustHubScreen
 import com.example.developmentapp.screens.UnityHubScreen
+import com.example.developmentapp.screens.graphics.GRAPHICS_LESSONS
+import com.example.developmentapp.screens.graphics.GraphicsCourseScreen
+import com.example.developmentapp.screens.graphics.LessonScreen
 import com.example.developmentapp.screens.unity.UnityPhase1HubScreen
 import com.example.developmentapp.screens.unity.UnityPhase2HubScreen
 import com.example.developmentapp.screens.unity.UnityPhase3HubScreen
@@ -517,6 +520,11 @@ sealed class Screen(val route: String) {
     object UnityLesson18   : Screen("unity_lesson_18")
     object UnityLesson19   : Screen("unity_lesson_19")
     object UnityLesson20   : Screen("unity_lesson_20")
+    // Computer Graphics Minicourse
+    object GraphicsCourse  : Screen("graphics_course")
+    object GraphicsLesson  : Screen("graphics_lesson/{number}") {
+        fun of(number: Int) = "graphics_lesson/$number"
+    }
 }
 
 @Composable
@@ -549,7 +557,8 @@ fun AppNavGraph(navController: NavHostController) {
                 onDatabases                  = { navController.navigate(Screen.DatabasesHub.route) },
                 onKotlin                     = { navController.navigate(Screen.KotlinHub.route) },
                 onWebDevelopment             = { navController.navigate(Screen.WebDevHub.route) },
-                onUnityTutorial              = { navController.navigate(Screen.UnityHub.route) }
+                onUnityTutorial              = { navController.navigate(Screen.UnityHub.route) },
+                onGraphicsCourse             = { navController.navigate(Screen.GraphicsCourse.route) }
             )
         }
 
@@ -1141,5 +1150,25 @@ fun AppNavGraph(navController: NavHostController) {
         composable(Screen.UnityLesson18.route) { Lesson18SavingSystemsScreen(onBack = { navController.popBackStack() }) }
         composable(Screen.UnityLesson19.route) { Lesson19OptimizationScreen(onBack = { navController.popBackStack() }) }
         composable(Screen.UnityLesson20.route) { Lesson20BuildPublishScreen(onBack = { navController.popBackStack() }) }
+
+        // ── Computer Graphics Minicourse ──────────────────────────────────
+        composable(Screen.GraphicsCourse.route) {
+            GraphicsCourseScreen(
+                onBack   = { navController.popBackStack() },
+                onLesson = { navController.navigate(Screen.GraphicsLesson.of(it)) { launchSingleTop = true } }
+            )
+        }
+        composable(
+            route = Screen.GraphicsLesson.route,
+            arguments = listOf(navArgument("number") { type = NavType.IntType })
+        ) { entry ->
+            val number = entry.arguments?.getInt("number") ?: 1
+            LessonScreen(
+                lesson         = GRAPHICS_LESSONS.first { it.number == number },
+                onBackToCourse = { navController.popBackStack(Screen.GraphicsCourse.route, inclusive = false) },
+                // Next and Previous replace the lesson, so Back always returns to the course
+                onOpenLesson   = { navController.navigate(Screen.GraphicsLesson.of(it)) { popUpTo(Screen.GraphicsCourse.route) } }
+            )
+        }
     }
 }

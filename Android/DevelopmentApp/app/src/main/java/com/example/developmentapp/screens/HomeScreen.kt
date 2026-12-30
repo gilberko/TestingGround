@@ -41,7 +41,8 @@ fun HomeScreen(
     onDatabases: () -> Unit,
     onKotlin: () -> Unit,
     onWebDevelopment: () -> Unit,
-    onUnityTutorial: () -> Unit
+    onUnityTutorial: () -> Unit,
+    onGraphicsCourse: () -> Unit
 ) {
     HubBackground {
     Column(
@@ -67,7 +68,7 @@ fun HomeScreen(
         Spacer(Modifier.height(12.dp))
         HomeButtonRow("Kotlin And Android", onKotlin, "Web Development", onWebDevelopment)
         Spacer(Modifier.height(12.dp))
-        HomeSingleButton("Unity Tutorial", onUnityTutorial)
+        HomeButtonRow("Unity Tutorial", onUnityTutorial, "Computer Graphics Minicourse", onGraphicsCourse)
     }
     }
 }
@@ -83,28 +84,6 @@ private fun HomeButtonRow(
     ) {
         HomeButton(label1, onClick1, Modifier.weight(1f))
         HomeButton(label2, onClick2, Modifier.weight(1f))
-    }
-}
-
-@Composable
-private fun HomeSingleButton(label: String, onClick: () -> Unit) {
-    OutlinedButton(
-        onClick  = onClick,
-        modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp),
-        border = BorderStroke(1.dp, Color(0xFF00FF41)),
-        colors = ButtonDefaults.outlinedButtonColors(
-            containerColor = Color.Black,
-            contentColor   = Color(0xFF00FF41)
-        )
-    ) {
-        Text(
-            text       = label,
-            fontFamily = FontFamily.Monospace,
-            fontWeight = FontWeight.Medium,
-            color      = Color(0xFF00FF41),
-            textAlign  = TextAlign.Center,
-            fontSize   = 11.sp
-        )
     }
 }
 
