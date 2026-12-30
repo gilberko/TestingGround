@@ -95,6 +95,7 @@ class MainActivity : ComponentActivity() {
                     composable("violence") { ViolenceScreen(navController) }
                     composable("about_thinking") { AboutThinkingScreen(navController) }
                     composable("about_rules") { AboutRulesScreen(navController) }
+                    composable("dealing_with_anxieties") { DealingWithAnxietiesScreen(navController) }
                 }
             }
         }
@@ -119,7 +120,8 @@ fun MainScreen(navController: NavController) {
         "Pondering" to "pondering_hub",
         "Violence" to "violence",
         "About Thinking" to "about_thinking",
-        "About Rules" to "about_rules"
+        "About Rules" to "about_rules",
+        "Dealing With Anxieties, Fears, Hardships and Even Illness" to "dealing_with_anxieties"
     )
     HubBackground {
     Column(
