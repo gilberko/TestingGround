@@ -1,0 +1,552 @@
+PART 4 | Past, Future and Requests | Beginner
+
+LESSON 34 | Past Tense | 았/었/했어요; completed events and past states.
+@intro
+The past tense adds one piece, 았 or 었, between the stem and the ending. If you know the present form with 요, you almost have it already.
+It covers both "I ate" and "I have eaten".
+@rules
+## Formation
+- Take the present form, remove 요, add ㅆ어요: 가요 to 갔어요 (went), 마셔요 to 마셨어요 (drank), 해요 to 했어요 (did).
+- Last vowel ㅏ, ㅗ: 았어요. Others: 었어요: 앉았어요 (sat), 먹었어요 (ate).
+- After the tense marker the ending is always 어요.
+## Irregular verbs
+- They change as in the present: 추웠어요 (was cold), 들었어요 (listened), 몰랐어요 (didn't know).
+## To be
+- 학생이었어요 (was a student), 의사였어요 (was a doctor), 학생이 아니었어요 (was not a student).
+## Other levels
+- Formal 갔습니다. Honorific 가셨어요. Casual 갔어.
+## A state that remains
+- Some past forms describe a present result: 결혼했어요 (is married), 늦었어요 (it's late).
+@tables
+T Present to past
+Dictionary | Present | Past
+가다 (go) | 가요 | 갔어요
+오다 (come) | 와요 | 왔어요
+먹다 (eat) | 먹어요 | 먹었어요
+마시다 (drink) | 마셔요 | 마셨어요
+하다 (do) | 해요 | 했어요
+춥다 (cold) | 추워요 | 추웠어요
+듣다 (listen) | 들어요 | 들었어요
+@examples
+어제 영화를 봤어요. = I watched a film yesterday.
+점심을 먹었어요? = Did you have lunch?
+주말에 뭐 했어요? = What did you do on the weekend?
+친구를 만났어요. = I met a friend.
+버스를 탔어요. = I took the bus.
+작년에 한국에 갔어요. = I went to Korea last year.
+날씨가 추웠어요. = The weather was cold.
+음식이 맛있었어요. = The food was delicious.
+숙제를 안 했어요. = I didn't do the homework.
+저는 선생님이었어요. = I was a teacher.
+아버지께서 전화하셨어요. = Father called.
+저는 결혼했어요. = I'm married.
+@transform
+> Present to past
+책을 읽어요. = I read a book.
+책을 읽었어요. = I read a book. (past)
+> Past negative and question
+갔어요. = I went.
+안 갔어요. = I didn't go.
+갔어요? = Did you go?
+@dialogue
+A: 어제 뭐 했어요? = What did you do yesterday?
+B: 친구를 만났어요. 같이 저녁을 먹었어요. = I met a friend. We had dinner together.
+A: 뭐 먹었어요? = What did you eat?
+B: 냉면을 먹었어요. 맛있었어요. = We had cold noodles. They were delicious.
+@mistakes
+가았어요 | 갔어요 | The vowels merge.
+갔아요 | 갔어요 | After ㅆ always 어요.
+하었어요 | 했어요 | 하다 becomes 했.
+@exercises
+M 오다 (come) in the past is: | 오았어요 / 왔어요 / 웠어요 | 2 | From 와요.
+M "It was cold" is: | 춥었어요 / 추웠어요 / 추었어요 | 2 | From 추워요.
+F 어제 영화를 ___어요. (watched) | 봤 | From 봐요.
+B 갔어요 / 한국에 / 작년에 | 작년에 한국에 갔어요. | Time, place, verb.
+T I met a friend. | 친구를 만났어요. | 만나다 with 를.
+R 숙제를 안 했어요. | I didn't do the homework. | 안 goes right before 했어요.
+@summary
+- Present form without 요 + ㅆ어요.
+- 갔어요, 왔어요, 먹었어요, 했어요.
+- To be: 이었어요, 였어요.
+- Some past forms show a present state: 결혼했어요.
+
+LESSON 35 | Future and Plans | 을/ㄹ 거예요, 겠어요; predictions, intentions and context.
+@intro
+There are two common ways to talk about the future. 을/ㄹ 거예요 is for plans and predictions. 겠어요 expresses the speaker's will or a guess, and lives in many set phrases.
+For fixed near plans the present is often enough: 내일 가요 (I'm going tomorrow).
+@rules
+## Stem + (으)ㄹ 거예요
+- Vowel stem + ㄹ 거예요: 갈 거예요 (will go). Consonant stem + 을 거예요: 먹을 거예요 (will eat). ㄹ stems just add 거예요: 만들 거예요 (will make).
+- Plan: 내일 쉴 거예요 (I'm going to rest tomorrow).
+- Prediction, about others: 비가 올 거예요 (It will probably rain).
+## Stem + 겠어요
+- Will, offered on the spot: 제가 하겠습니다 (I will do it). Formal and firm.
+- Guess from what you see: 맛있겠어요! (That looks delicious!) 아프겠어요 (That must hurt).
+- Set phrases: 알겠습니다 (understood), 모르겠어요 (I don't know), 처음 뵙겠습니다 (How do you do?).
+## Which one?
+- Everyday plan: 을 거예요. Reacting to a situation: 겠어요.
+- 거예요 is said "geo-ye-yo". In formal speech: 갈 겁니다.
+@tables
+T Forming the future
+Dictionary | Future | Meaning
+가다 | 갈 거예요 | will go
+먹다 | 먹을 거예요 | will eat
+만들다 | 만들 거예요 | will make
+듣다 | 들을 거예요 | will listen
+돕다 | 도울 거예요 | will help
+T Two futures
+Use | Form | Example
+plan | (으)ㄹ 거예요 | 공부할 거예요
+prediction | (으)ㄹ 거예요 | 추울 거예요
+will, on the spot | 겠습니다 | 하겠습니다
+guess from evidence | 겠어요 | 맛있겠어요
+@examples
+내일 친구를 만날 거예요. = I'm going to meet a friend tomorrow.
+주말에 뭐 할 거예요? = What are you going to do on the weekend?
+집에서 쉴 거예요. = I'm going to rest at home.
+내일은 비가 올 거예요. = It will rain tomorrow.
+저는 안 갈 거예요. = I'm not going to go.
+다음 달에 이사할 거예요. = I'm going to move next month.
+와, 맛있겠어요! = Wow, that looks delicious!
+피곤하겠어요. = You must be tired.
+네, 알겠습니다. = Yes, understood.
+잘 모르겠어요. = I'm not sure.
+제가 도와드리겠습니다. = I will help you. (formal)
+@transform
+> Past, present, future
+한국에 갔어요. = I went to Korea.
+한국에 가요. = I go to Korea.
+한국에 갈 거예요. = I will go to Korea.
+> Plan and guess
+먹을 거예요. = I'm going to eat it.
+맛있겠어요. = It looks delicious.
+@dialogue
+A: 휴가 때 뭐 할 거예요? = What are you going to do on your vacation?
+B: 제주도에 갈 거예요. = I'm going to go to Jeju Island.
+A: 와, 좋겠어요! = Wow, how nice for you!
+@mistakes
+먹 거예요 | 먹을 거예요 | A consonant stem needs 을.
+만들을 거예요 | 만들 거예요 | ㄹ stems add nothing.
+할 꺼예요 | 할 거예요 | It sounds tense, but it is written 거.
+@exercises
+M "I'm going to eat" is: | 먹을 거예요 / 먹ㄹ 거예요 / 먹겠을 거예요 | 1 | Consonant stem + 을.
+M You see a beautiful cake and say: | 맛있을 거예요 / 맛있겠어요 / 맛있었어요 | 2 | A guess from what you see.
+F 내일 비가 ___ 거예요. (come) | 올 | 오 + ㄹ.
+B 거예요 / 집에서 / 쉴 | 집에서 쉴 거예요. | "I'm going to rest at home."
+T What are you going to do tomorrow? | 내일 뭐 할 거예요? | 하 + ㄹ.
+R 잘 모르겠어요. | I'm not sure. | Softer than 몰라요.
+@summary
+- (으)ㄹ 거예요: plans and predictions.
+- 겠어요: will on the spot, guesses, set phrases.
+- 알겠습니다 (understood), 모르겠어요 (I'm not sure).
+
+LESSON 36 | Promises and Intentions | 을/ㄹ게요 and 을/ㄹ래요; speaker commitments and willingness.
+@intro
+"I'll call you" can be a promise, a decision or a plan. Korean separates them. 을/ㄹ게요 is a promise or offer made to the listener. 을/ㄹ래요 is what you feel like doing.
+Both belong to conversation, not to formal writing.
+@rules
+## (으)ㄹ게요: I'll do it (for you, all right?)
+- Only with "I" or "we", and only as a statement: 제가 할게요 (I'll do it).
+- The decision takes the listener into account: 먼저 갈게요 (I'll be going, then).
+- Not for questions, and not about other people.
+- Said "kkeyo", but written 게요.
+## (으)ㄹ래요: I feel like, do you want to?
+- Statement: 저는 커피 마실래요 (I'll have coffee).
+- Question: 뭐 먹을래요? (What do you want to eat?) Friendly and quite direct. For respect use 드시겠어요? (Would you like some?)
+## Negative
+- 안 갈래요 (I don't want to go). 다시는 안 늦을게요 (I won't be late again).
+## Compared with 을 거예요
+- 갈 거예요: my plan. 갈게요: I promise you. 갈래요: I want to.
+@tables
+T Three ways to say "I'll..."
+Form | Feeling | Example
+(으)ㄹ 거예요 | plan | 전화할 거예요
+(으)ㄹ게요 | promise, offer | 전화할게요
+(으)ㄹ래요 | wish, choice | 전화할래요
+T Forms
+Dictionary | Promise | Choice
+가다 (go) | 갈게요 | 갈래요
+먹다 (eat) | 먹을게요 | 먹을래요
+만들다 (make) | 만들게요 | 만들래요
+@examples
+제가 할게요. = I'll do it.
+나중에 전화할게요. = I'll call you later.
+먼저 갈게요. = I'll be off, then.
+여기서 기다릴게요. = I'll wait here.
+다음에는 안 늦을게요. = I won't be late next time.
+제가 살게요. = It's on me. (I'll buy)
+저는 비빔밥 먹을래요. = I'll have bibimbap.
+뭐 마실래요? = What do you want to drink?
+같이 갈래요? = Do you want to come along?
+저는 집에 있을래요. = I'd rather stay home.
+잘 먹을게요. = Thanks, I'll enjoy it. (accepting food)
+@transform
+> Plan, promise, wish
+내일 올 거예요. = I'm going to come tomorrow.
+내일 올게요. = I'll come tomorrow. (I promise)
+내일 올래요. = I want to come tomorrow.
+> Statement to invitation
+커피 마실래요. = I'll have coffee.
+커피 마실래요? = Do you want some coffee?
+@dialogue
+A: 뭐 먹을래요? = What do you want to eat?
+B: 저는 냉면 먹을래요. = I'll have cold noodles.
+A: 좋아요. 제가 살게요. = OK. It's on me.
+B: 고마워요. 커피는 제가 살게요. = Thanks. I'll get the coffee.
+@mistakes
+민수 씨가 할게요. | 민수 씨가 할 거예요. | 을게요 is only for "I" and "we".
+언제 전화할게요? | 언제 전화할 거예요? | 을게요 cannot ask a question.
+사장님, 커피 마실래요? | 사장님, 커피 드시겠어요? | 을래요 is too direct for your boss.
+@exercises
+M You offer to carry a bag: | 제가 들게요 / 제가 들래요? / 제가 들 거예요? | 1 | An offer to the listener.
+M "Do you want to go together?" (friendly) | 같이 갈게요? / 같이 갈래요? / 같이 갔어요? | 2 | Asking about a wish.
+F 나중에 전화할___요. (promise) | 게 | A promise.
+B 기다릴게요 / 여기서 | 여기서 기다릴게요. | "I'll wait here."
+T I'll do it. | 제가 할게요. | 제가 + 할게요.
+R 먼저 갈게요. | I'll be off, then. | Said "galkkeyo".
+@summary
+- (으)ㄹ게요: my promise or offer to you. Statements only.
+- (으)ㄹ래요: what I want, or "do you want to?"
+- (으)ㄹ 거예요: plain plan.
+
+LESSON 37 | Ability and Possibility | 을/ㄹ 수 있다/없다; 할 줄 알다/모르다.
+@intro
+"I can" is built with 수 있다, literally "a way exists": 갈 수 있어요 (I can go). With 없다 it means "cannot".
+For skills you have learned, such as swimming or driving, there is also 할 줄 알다 (to know how to).
+@rules
+## Possible or able
+- Stem + (으)ㄹ 수 있어요: 갈 수 있어요 (can go), 먹을 수 있어요 (can eat).
+- Stem + (으)ㄹ 수 없어요: 갈 수 없어요 (cannot go).
+- For ability, chance and permission in rules: 여기서 사진을 찍을 수 있어요 (You can take photos here).
+## Know how to
+- Stem + (으)ㄹ 줄 알아요 / 몰라요: 수영할 줄 알아요 (I know how to swim), 운전할 줄 몰라요 (I don't know how to drive).
+- Only for learned skills.
+## Compared with 못
+- 못 가요 and 갈 수 없어요 both mean "can't go". 못 is shorter and more common in talk.
+## Adding 도
+- 그럴 수도 있어요 (That may be so): a possibility.
+@tables
+T Can and cannot
+Dictionary | Can | Cannot
+가다 (go) | 갈 수 있어요 | 갈 수 없어요
+먹다 (eat) | 먹을 수 있어요 | 먹을 수 없어요
+만들다 (make) | 만들 수 있어요 | 만들 수 없어요
+듣다 (listen) | 들을 수 있어요 | 들을 수 없어요
+T Skill
+Korean | English
+할 줄 알아요 | I know how to do it
+할 줄 몰라요 | I don't know how to do it
+@examples
+한국어를 읽을 수 있어요. = I can read Korean.
+내일 올 수 있어요? = Can you come tomorrow?
+지금은 갈 수 없어요. = I can't go now.
+여기서 사진을 찍을 수 있어요? = Can I take photos here?
+수영할 줄 알아요? = Do you know how to swim?
+저는 운전할 줄 몰라요. = I don't know how to drive.
+매운 음식을 먹을 수 있어요. = I can eat spicy food.
+피아노를 칠 줄 알아요. = I can play the piano.
+혼자 할 수 있어요. = I can do it alone.
+믿을 수 없어요! = I can't believe it!
+그럴 수도 있어요. = That may be so.
+@transform
+> Can, can't, can you?
+갈 수 있어요. = I can go.
+갈 수 없어요. = I can't go.
+갈 수 있어요? = Can you go?
+> Present to past ability
+읽을 수 있어요. = I can read it.
+읽을 수 있었어요. = I was able to read it.
+@dialogue
+A: 한국 음식 만들 줄 알아요? = Do you know how to make Korean food?
+B: 네, 김밥을 만들 수 있어요. = Yes, I can make gimbap.
+A: 정말요? 저도 배우고 싶어요. = Really? I want to learn too.
+@mistakes
+갈 수 있다 해요 | 갈 수 있어요 | 있다 itself takes the ending.
+저는 갈 줄 알아요 (I'm able to come) | 저는 갈 수 있어요 | 줄 알다 is only for skills.
+할수 있어요 | 할 수 있어요 | 수 is a separate word: put a space before it.
+@exercises
+M "I can't read it": | 읽을 수 없어요 / 읽을 수 안 있어요 / 읽고 없어요 | 1 | 있다 becomes 없다.
+M For the skill of swimming you can say: | 수영할 줄 알아요 / 수영할게요 / 수영해도 알아요 | 1 | Know how to.
+F 내일 ___ 수 있어요? (come) | 올 | 오 + ㄹ.
+B 있어요 / 수 / 할 / 혼자 | 혼자 할 수 있어요. | "I can do it alone."
+T I don't know how to drive. | 저는 운전할 줄 몰라요. | A learned skill.
+R 믿을 수 없어요! | I can't believe it! | ㄷ links to 을.
+@summary
+- (으)ㄹ 수 있어요 / 없어요: can / cannot.
+- (으)ㄹ 줄 알아요 / 몰라요: know / not know how to.
+- 못 is the short everyday "can't".
+
+LESSON 38 | Desires and Preferences | 고 싶다, 고 싶어 하다, 좋아하다 and 싫어하다.
+@intro
+"I want to go" is 가고 싶어요. For another person Korean uses a different form, 가고 싶어 해요, because you cannot feel another person's wish. You only see it.
+For things you like there are two verbs as well, and each takes its own particle.
+@rules
+## I want to, do you want to?
+- Stem + 고 싶어요: 자고 싶어요 (I want to sleep). In questions to the listener too: 뭐 먹고 싶어요?
+- Past: 가고 싶었어요 (I wanted to go). Negative: 가고 싶지 않아요, 안 가고 싶어요.
+## He or she wants to
+- Stem + 고 싶어 해요: 동생이 가고 싶어 해요 (My younger sibling wants to go).
+## I want a thing
+- Use a verb: 차를 사고 싶어요 (I want to buy a car). With 이/가 갖고 싶어요: 차가 갖고 싶어요 (I want a car).
+- In a shop: 주세요 (please give me).
+## Like and dislike
+- 을/를 좋아해요 (like), 을/를 싫어해요 (dislike). 이/가 좋아요 (is good, I like), 이/가 싫어요 (I don't want it).
+- "I like doing": stem + 는 것을 좋아해요 (spoken 는 거 좋아해요).
+@tables
+T Wanting
+Who | Form | Example
+I | 고 싶어요 | 쉬고 싶어요
+you (question) | 고 싶어요? | 쉬고 싶어요?
+he, she, they | 고 싶어 해요 | 쉬고 싶어 해요
+T Liking
+Verb | Particle | Example
+좋아하다 (to like) | 을/를 | 음악을 좋아해요
+좋다 (to be good) | 이/가 | 음악이 좋아요
+싫어하다 (to dislike) | 을/를 | 벌레를 싫어해요
+싫다 (to be unpleasant) | 이/가 | 벌레가 싫어요
+@examples
+집에 가고 싶어요. = I want to go home.
+뭐 먹고 싶어요? = What do you want to eat?
+한국에서 살고 싶어요. = I want to live in Korea.
+오늘은 일하고 싶지 않아요. = I don't want to work today.
+아이가 밖에서 놀고 싶어 해요. = The child wants to play outside.
+저는 겨울을 좋아해요. = I like winter.
+어떤 음악을 좋아해요? = What kind of music do you like?
+저는 벌레를 싫어해요. = I hate bugs.
+책 읽는 것을 좋아해요. = I like reading books.
+의사가 되고 싶었어요. = I wanted to become a doctor.
+이 색이 좋아요. = I like this color.
+@transform
+> I, then she
+저는 영화를 보고 싶어요. = I want to watch a film.
+지나 씨는 영화를 보고 싶어 해요. = Jina wants to watch a film.
+> Two ways to like
+커피가 좋아요. = I like coffee. (coffee is nice)
+커피를 좋아해요. = I like coffee. (in general)
+@dialogue
+A: 주말에 뭐 하고 싶어요? = What do you want to do on the weekend?
+B: 산에 가고 싶어요. 산을 좋아해요. = I want to go to the mountains. I love them.
+A: 제 동생도 가고 싶어 해요. 같이 가요! = My little brother wants to go too. Let's go together!
+@mistakes
+동생이 가고 싶어요 (My sibling wants to go) | 동생이 가고 싶어 해요 | Other people take 고 싶어 하다.
+커피를 좋아요. | 커피를 좋아해요. | With 를 use 좋아하다.
+저는 물을 원해요 (ordering) | 물 주세요. | 원하다 (to want) sounds heavy. Just say "please give me".
+@exercises
+M "My friend wants to sleep": | 친구가 자고 싶어요 / 친구가 자고 싶어 해요 / 친구를 자고 싶어요 | 2 | Third person.
+M 저는 음악___ 좋아해요. | 이 / 을 / 에 | 2 | 좋아하다 takes 을/를.
+F 집에 가___ 싶어요. | 고 | Stem + 고 싶다.
+B 싶어요 / 살고 / 한국에서 | 한국에서 살고 싶어요. | "I want to live in Korea."
+T What do you want to eat? | 뭐 먹고 싶어요? | Used with the listener in questions.
+R 일하고 싶지 않아요. | I don't want to work. | ㅎ disappears in 않아요.
+@summary
+- I, you: 고 싶어요. Others: 고 싶어 해요.
+- 을/를 좋아해요, 이/가 좋아요.
+- To ask for a thing: 주세요.
+
+LESSON 39 | Obligation and Permission | 아/어야 하다, 아/어도 되다 and 으면 안 되다.
+@intro
+Rules and permission: "I have to", "you may", "you must not". Korean builds all three from the 아/어 form or from "if":
+"must" is literally "only if you do it", "may" is "even if you do it, it's fine", and "must not" is "if you do it, it won't do".
+@rules
+## Must, have to
+- 아/어야 해요 or 아/어야 돼요: 가야 해요 (I have to go), 먹어야 해요 (have to eat). 돼요 is common in speech.
+- Past: 가야 했어요 (I had to go).
+## May, it's OK to
+- 아/어도 돼요: 앉아도 돼요? (May I sit?) Answers: 네, 앉으세요 (Yes, sit down). 네, 돼요 (Yes, you may).
+- 괜찮아요 (it's fine) can replace 돼요.
+## Must not
+- (으)면 안 돼요: 들어가면 안 돼요 (You must not go in).
+## Don't have to
+- 안 아/어도 돼요: 안 가도 돼요 (You don't have to go).
+## Spelling
+- 돼 is short for 되어. If 되어 fits, write 돼.
+@tables
+T Rules and permission
+Meaning | Form | Example
+must | 아/어야 해요 | 가야 해요
+may | 아/어도 돼요 | 가도 돼요
+must not | (으)면 안 돼요 | 가면 안 돼요
+don't have to | 안 아/어도 돼요 | 안 가도 돼요
+@examples
+지금 가야 해요. = I have to go now.
+약을 먹어야 해요. = You have to take medicine.
+내일 일찍 일어나야 돼요. = I have to get up early tomorrow.
+여기 앉아도 돼요? = May I sit here?
+사진 찍어도 돼요? = May I take a photo?
+네, 괜찮아요. = Yes, it's fine.
+여기서 담배를 피우면 안 돼요. = You must not smoke here.
+늦으면 안 돼요. = You must not be late.
+신발을 벗어야 해요. = You have to take off your shoes.
+돈을 안 내도 돼요. = You don't have to pay.
+어제 일해야 했어요. = I had to work yesterday.
+@transform
+> May, must, must not
+들어가도 돼요. = You may go in.
+들어가야 해요. = You must go in.
+들어가면 안 돼요. = You must not go in.
+> Must to need not
+먹어야 해요. = You have to eat it.
+안 먹어도 돼요. = You don't have to eat it.
+@dialogue
+A: 여기서 사진 찍어도 돼요? = May I take photos here?
+B: 아니요, 찍으면 안 돼요. = No, you may not.
+A: 아, 죄송합니다. = Oh, I'm sorry.
+B: 밖에서는 찍어도 돼요. = Outside, you may.
+@mistakes
+가면 안 해요 (must not go) | 가면 안 돼요 | "Must not" ends in 안 돼요.
+안 가야 해요 (You needn't go) | 안 가도 돼요 | "Don't have to" is built from "may".
+가도 되요 | 가도 돼요 | 되어요 shortens to 돼요.
+@exercises
+M A "No entry" sign means: | 들어가도 돼요 / 들어가면 안 돼요 / 들어가야 해요 | 2 | Prohibition.
+M "You don't have to come": | 안 와도 돼요 / 오면 안 돼요 / 안 와야 해요 | 1 | "Even if you don't come, it's OK."
+F 약을 먹어___ 해요. (must) | 야 | 아/어야 하다.
+B 돼요 / 여기 / 앉아도 | 여기 앉아도 돼요? | Asking permission.
+T I have to go now. | 지금 가야 해요. | 돼요 also works.
+R 신발을 벗어야 해요. | You have to take off your shoes. | Useful at a Korean home.
+@summary
+- Must: 아/어야 해요 (돼요).
+- May: 아/어도 돼요.
+- Must not: (으)면 안 돼요.
+- Don't have to: 안 아/어도 돼요.
+
+LESSON 40 | Imperatives and Requests | 아/어, 으세요, 으십시오 and 아/어 주세요; politeness and command strength.
+@intro
+Telling people what to do needs care with politeness. (으)세요 is a polite instruction, "please do". 아/어 주세요 is a request, "please do it for me".
+Casual commands are only for close friends and children.
+@rules
+## Polite instruction: (으)세요
+- 앉으세요 (please sit), 오세요 (come). Used for directions, advice, inviting.
+- Special: 드세요 (please eat), 주무세요 (please sleep), 계세요 (please stay).
+## Request: 아/어 주세요
+- 도와주세요 (please help me), 기다려 주세요 (please wait).
+- Softer: 아/어 주시겠어요? (Would you ...?) 아/어 주실 수 있어요? (Could you ...?)
+- Noun + 주세요: 물 주세요 (Water, please).
+## Formal: (으)십시오
+- For signs, announcements and service: 어서 오십시오 (Welcome), 기다려 주십시오 (Please wait).
+## Casual: 아/어
+- 빨리 와 (Come quickly). 이것 좀 봐 (Look at this).
+## 좀 softens
+- 좀 (a little) makes a request gentle: 물 좀 주세요.
+@tables
+T Strength and politeness
+Form | Use | Example
+아/어 | casual command | 앉아
+(으)세요 | polite instruction | 앉으세요
+(으)십시오 | formal, public | 앉으십시오
+아/어 주세요 | request | 앉아 주세요
+아/어 주시겠어요? | soft request | 앉아 주시겠어요?
+@examples
+여기 앉으세요. = Please sit here.
+이쪽으로 오세요. = Come this way, please.
+천천히 말해 주세요. = Please speak slowly.
+다시 한번 말해 주세요. = Please say it once more.
+도와주세요! = Help me, please!
+메뉴 좀 주세요. = The menu, please.
+사진 좀 찍어 주시겠어요? = Would you take a photo of us?
+잠깐만 기다려 주세요. = Please wait a moment.
+문을 닫아 주세요. = Please close the door.
+어서 오십시오. = Welcome. (formal, in shops)
+빨리 와! = Come quickly! (casual)
+서울역으로 가 주세요. = To Seoul Station, please. (taxi)
+@transform
+> More and more polite
+기다려. = Wait. (casual)
+기다리세요. = Please wait.
+기다려 주세요. = Please wait (for me).
+기다려 주시겠어요? = Would you wait, please?
+> Verb to request
+창문을 열어요. = I open the window.
+창문을 열어 주세요. = Please open the window.
+@dialogue
+A: 어서 오세요. 어디로 갈까요? = Welcome. Where to?
+B: 시청으로 가 주세요. = To City Hall, please.
+A: 네, 알겠습니다. = Yes, certainly.
+B: 여기서 세워 주세요. = Please stop here.
+@mistakes
+도우세요! (Help me!) | 도와주세요! | For something done for you, use 주세요.
+먹으세요 (to a guest) | 드세요 | Use the respectful verb.
+앉아주세요요 | 앉아 주세요 | One 요 at the end is enough.
+@exercises
+M You need help. You call: | 도와주세요 / 도와요 / 도우십시오 | 1 | A request for yourself.
+M On a public sign you will read: | 기다려 / 기다려 주십시오 / 기다릴래요 | 2 | Formal public language.
+F 천천히 말해 ___. (please, for me) | 주세요 | Request.
+B 주세요 / 한번 / 말해 / 다시 | 다시 한번 말해 주세요. | "Please say it once more."
+T Please open the window. | 창문을 열어 주세요. | 열다 + 어 주세요.
+R 잠깐만 기다려 주세요. | Please wait a moment. | 잠깐만 alone also means "just a moment".
+@summary
+- (으)세요: polite instruction. 아/어 주세요: request.
+- (으)십시오: formal and public. 아/어: casual.
+- 좀 and 주시겠어요? make it softer.
+
+LESSON 41 | Negative Commands and Suggestions | 지 마세요, 지 말다, 자, 읍시다/ㅂ시다 and 을/ㄹ까요.
+@intro
+Now the negative side, "please don't", and the friendly side, "let's" and "shall we?".
+"Shall we...?" with 을/ㄹ까요 is the most polite way to suggest something, so it is worth learning first.
+@rules
+## Please don't
+- Stem + 지 마세요: 가지 마세요 (please don't go). Casual: 가지 마. Formal: 가지 마십시오.
+- "Don't do A, do B": 가지 말고 기다리세요 (Don't go, wait).
+## Shall we?
+- (으)ㄹ까요?: 갈까요? (Shall we go?) 먹을까요? (Shall we eat?) With "I": 제가 할까요? (Shall I do it?)
+- It can also wonder: 비가 올까요? (Will it rain, I wonder?)
+## Let's
+- Everyday polite: 가요 with 같이 (together): 같이 가요.
+- (으)ㅂ시다: 갑시다, 먹읍시다. To a group or among equals. Do not say it to older people.
+- Casual: 자: 가자 (Let's go), 먹자 (Let's eat).
+- Let's not: 가지 맙시다, casual 가지 말자.
+@tables
+T Don't
+Level | Form | Example
+casual | 지 마 | 하지 마
+polite | 지 마세요 | 하지 마세요
+formal | 지 마십시오 | 하지 마십시오
+T Suggestions
+Form | Meaning | Example
+(으)ㄹ까요? | shall we? | 먹을까요?
+아/어요 | let's (polite) | 같이 먹어요
+(으)ㅂ시다 | let's (to equals) | 먹읍시다
+자 | let's (casual) | 먹자
+@examples
+걱정하지 마세요. = Please don't worry.
+여기에 주차하지 마세요. = Please don't park here.
+만지지 마세요. = Please don't touch.
+울지 마. = Don't cry. (casual)
+우리 내일 만날까요? = Shall we meet tomorrow?
+뭐 먹을까요? = What shall we eat?
+창문을 열까요? = Shall I open the window?
+같이 점심 먹어요. = Let's have lunch together.
+이제 시작합시다. = Let's begin now. (to a group)
+영화 보러 가자! = Let's go see a film! (casual)
+택시를 타지 말고 걸어요. = Let's not take a taxi, let's walk.
+내일 비가 올까요? = I wonder if it will rain tomorrow.
+@transform
+> Do and don't
+들어오세요. = Please come in.
+들어오지 마세요. = Please don't come in.
+> From question to agreement
+커피 마실까요? = Shall we have coffee?
+네, 마셔요. = Yes, let's.
+> Polite to casual
+같이 가요. = Let's go together.
+같이 가자. = Let's go together. (casual)
+@dialogue
+A: 토요일에 영화 볼까요? = Shall we see a film on Saturday?
+B: 좋아요! 몇 시에 만날까요? = Great! What time shall we meet?
+A: 두 시에 만나요. = Let's meet at two.
+B: 네, 늦지 마세요! = OK, don't be late!
+@mistakes
+안 가세요 (Don't go!) | 가지 마세요 | 안 makes a statement. A prohibition needs 지 마세요.
+사장님, 갑시다. | 사장님, 가실까요? | 읍시다 is not for people above you.
+가자요. | 가요. / 갑시다. | 자 is casual and never takes 요.
+@exercises
+M "Don't worry" is: | 안 걱정하세요 / 걱정하지 마세요 / 걱정 못 하세요 | 2 | Stem + 지 마세요.
+M To a close friend, "Let's eat!" is: | 먹자 / 먹읍시다요 / 드시겠어요 | 1 | Casual 자.
+F 우리 같이 ___까요? (go) | 갈 | 가 + ㄹ까요.
+B 마세요 / 만지지 | 만지지 마세요. | "Please don't touch."
+T Shall we meet tomorrow? | 내일 만날까요? | 만나 + ㄹ까요.
+R 여기에 주차하지 마세요. | Please don't park here. | A common sign.
+@summary
+- Don't: 지 마세요, casual 지 마.
+- Shall we?: (으)ㄹ까요?
+- Let's: 같이 ...아/어요, (으)ㅂ시다, casual 자.
+- A 지 말고 B: not A but B.

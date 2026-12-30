@@ -1,0 +1,676 @@
+PART 1 | Kana and Pronunciation | Beginner
+
+LESSON 1 | Japanese Writing Systems | Hiragana, Katakana, Kanji and rōmaji; explain morae and why kanji need not represent whole words.
+@intro
+**Goals:** know the four ways Japanese is written, and what a mora is.
+**Review:** nothing. This is the very beginning.
+Japanese uses two sound alphabets, hiragana and katakana, together called kana. It also uses kanji, characters that came from China, and sometimes Latin letters, called rōmaji.
+In this course you learn through kana. Kanji is optional. Every Japanese word comes with Latin letters, which you can hide with "Hide abc" at the top once you can read.
+@rules
+## Hiragana and katakana
+- Both show the same sounds. Hiragana is round: ねこ (cat). Katakana is angular: カメラ (camera).
+- Hiragana is for Japanese words and grammar. Katakana is for foreign words, foreign names and emphasis.
+## Kanji
+- A kanji shows meaning as well as sound: 山《やま》 means "mountain".
+- One kanji is not always one word. A word may need two kanji, or a kanji plus hiragana: 食《た》べる (to eat).
+## Morae: the beats of Japanese
+- Japanese counts even beats, called morae. Each kana is one beat: さくら (cherry blossom) has three.
+- Small ゃ, ゅ and ょ share a beat with the kana before them. Small っ, ん and a long vowel are a beat of their own: にっぽん (Japan) has four beats.
+## Spaces
+- Normal Japanese has **no spaces** between words. In this course there are spaces to help you read.
+@tables
+T Four kinds of writing
+Kind | Example | Used for
+Hiragana | ねこ (cat) | Japanese words, grammar
+Katakana | カメラ (camera) | foreign words
+Kanji | 山《やま》 (mountain) | core words
+Rōmaji | the Latin letters under each word | learners, signs
+T Counting beats
+Word | Beats | Meaning
+ねこ | 2 | cat
+きって | 3 | stamp
+とうきょう | 4 | Tokyo
+しんぶん | 4 | newspaper
+@examples
+ひらがな = hiragana
+カタカナ = katakana
+かんじ = kanji
+にほん = Japan
+にほんご = Japanese language
+ねこ = cat
+さくら = cherry blossom
+カメラ = camera
+とうきょう = Tokyo
+きって = postage stamp
+しんぶん = newspaper
+@transform
+> One word, three scripts
+やま = mountain, in hiragana
+ヤマ = mountain, in katakana
+山《やま》 = mountain, in kanji
+> Adding a beat
+きて = come (please)
+きって = postage stamp
+@dialogue
+A: にほんご? = Japanese?
+B: はい、にほんご! = Yes, Japanese!
+@mistakes
+One kanji is always one word | 食《た》べる (to eat) | Many words are kanji + hiragana, or two kanji.
+きって (stamp) said with two beats | きって, with three beats | The small っ is a beat of silence.
+Katakana is used for every noun | ねこ (cat) | Katakana is mainly for foreign words.
+@exercises
+M Which script is used for foreign words? | hiragana / katakana / kanji | 2 | カメラ (camera) is an example.
+M How many beats does とうきょう have? | two / three / four | 3 | To, u, kyo, u.
+F ね___ (cat) | こ | Two beats.
+B ほん / に | にほん | "Japan".
+T cherry blossom | さくら | Three beats.
+R にほんご | Japanese language | Four beats: ん counts as one.
+@summary
+- Hiragana for Japanese words, katakana for foreign words, kanji for meaning.
+- Kana show sounds; each is about one beat (mora).
+- っ, ん and long vowels are beats too.
+- Normal writing has no spaces.
+
+LESSON 2 | Hiragana – Basic Sounds | Teach the 46 basic kana in vowel and consonant rows, stroke order and reading practice.
+@intro
+**Goals:** recognize and write the 46 basic hiragana.
+**Review:** each kana is one beat.
+Learn one row a day. Say each kana aloud while you write it, and follow the stroke order: it makes your writing readable and the characters easier to remember.
+@rules
+## The five vowels
+- あ as in "father", い as in "machine", う like "oo" with relaxed lips, え as in "bed", お as in "or".
+D strokes あ い う え お
+## K and S rows
+- Watch し: "shi", not "si".
+D strokes か き く け こ さ し す せ そ
+## T and N rows
+- ち is "chi" and つ is "tsu", as in "cats".
+D strokes た ち つ て と な に ぬ ね の
+## H and M rows
+- ふ is a soft "fu", blown with both lips. ^は is "ha" inside words, but as a particle it is said "wa".
+D strokes は ひ ふ へ ほ ま み む め も
+## Y, R and W rows, and ん
+- The r is a light tap. を is used only as a particle and is said "o". ん is an "n" with a beat of its own.
+D strokes や ゆ よ ら り る れ ろ わ を ん
+## Look-alikes
+- さ and き, ぬ and め, ね and れ and わ, る and ろ, ^は and ほ. Compare their endings.
+@tables
+T The 46 hiragana
+Row | Kana
+vowels | あ、い、う、え、お
+k | か、き、く、け、こ
+s | さ、し、す、せ、そ
+t | た、ち、つ、て、と
+n | な、に、ぬ、ね、の
+h | ^は、ひ、ふ、^へ、ほ
+m | ま、み、む、め、も
+y | や、ゆ、よ
+r | ら、り、る、れ、ろ
+w, n | わ、を、ん
+T Look-alikes
+First | Second | Difference
+ぬ | め | ぬ has a loop at the end
+る | ろ | る has a loop at the end
+ね | れ | ね has a loop, れ curls out
+さ | き | き has one more line
+@examples
+あお = blue
+いえ = house
+うみ = sea
+かさ = umbrella
+くつ = shoes
+すし = sushi
+て = hand
+なつ = summer
+ひと = person
+ふね = ship
+もり = forest
+ゆき = snow
+わたし = I
+ほん = book
+@transform
+> One kana changes the word
+いぬ = dog
+いえ = house
+いま = now
+> Reading longer words
+さ = the kana sa
+さけ = sake; salmon
+さくら = cherry blossom
+@dialogue
+A: いぬ? = A dog?
+B: いいえ、ねこ。 = No, a cat.
+@mistakes
+し said "see" | し, "shi" | The tongue is a little further back.
+つ said "too" | つ, "tsu" | Start with "ts", as at the end of "cats".
+ふ said with teeth on the lip | ふ, blown softly | Japanese has no English "f".
+@exercises
+M Which one is "nu"? | め / ぬ / ね | 2 | ぬ has a loop at the end.
+M Which one is "ro"? | る / ろ / れ | 2 | No loop at the end.
+M Which one is "chi"? | さ / ち / き | 2 | ち and さ are mirror images.
+F ___み (umi, sea) | う | The vowel u.
+B く / ら / さ | さくら | "Cherry blossom".
+T Write in hiragana: neko (cat) | ねこ | Write it three times, in stroke order.
+T Write in hiragana: hito (person) | ひと | Two kana.
+R ふね | ship | Say fu softly.
+@summary
+- 46 kana in rows: vowel, k, s, t, n, h, m, y, r, w.
+- Special sounds: し shi, ち chi, つ tsu, ふ fu.
+- を is only a particle, said "o".
+- Follow the stroke order.
+
+LESSON 3 | Hiragana – Modified Sounds | Dakuten, handakuten, voiced consonants and small や, ゆ, よ combinations.
+@intro
+**Goals:** read voiced kana and the small や, ゆ, よ combinations.
+**Review:** the 46 basic hiragana. You need the k, s, t and h rows and the い column.
+You do not have to learn new shapes. Two small marks turn "ka" into "ga", and a small kana blends two sounds into one.
+@rules
+## Dakuten: two small strokes
+- They make a sound voiced: か to が, さ to ざ, た to だ, ^は to ば.
+- Put a hand on your throat: it vibrates for が, not for か.
+- じ and ぢ are both "ji", ず and づ are both "zu". Normally write じ and ず.
+## Handakuten: the small circle
+- Only on the h row: ^は to ぱ (pa).
+## Small ゃ, ゅ, ょ
+- After a kana of the い column: き + ゃ = きゃ (kya). Together they are **one** beat.
+- The small kana is about half the size. きよ is two beats, きょ is one.
+## Special spellings in Latin letters
+- しゃ is "sha", ちゃ is "cha", じゃ is "ja".
+@tables
+T Voiced rows
+Row | Kana
+g | が、ぎ、ぐ、げ、ご
+z | ざ、じ、ず、ぜ、ぞ
+d | だ、ぢ、づ、で、ど
+b | ば、び、ぶ、べ、ぼ
+p | ぱ、ぴ、ぷ、ぺ、ぽ
+T Combinations
+Kana | With small ya, yu, yo
+き | きゃ、きゅ、きょ
+し | しゃ、しゅ、しょ
+ち | ちゃ、ちゅ、ちょ
+に | にゃ、にゅ、にょ
+ひ | ひゃ、ひゅ、ひょ
+み | みゃ、みゅ、みょ
+り | りゃ、りゅ、りょ
+ぎ | ぎゃ、ぎゅ、ぎょ
+じ | じゃ、じゅ、じょ
+び | びゃ、びゅ、びょ
+ぴ | ぴゃ、ぴゅ、ぴょ
+@examples
+がくせい = student
+かぎ = key
+でんわ = telephone
+みず = water
+かぜ = wind
+ぶた = pig
+えんぴつ = pencil
+おちゃ = tea
+きゃく = guest
+しゃしん = photo
+ひゃく = one hundred
+りょこう = travel
+じゅぎょう = lesson, class
+@transform
+> Two strokes change the word
+かき = persimmon
+かぎ = key
+> Big and small ya
+きやく = agreement, terms
+きゃく = guest
+@dialogue
+A: おちゃ? = Tea?
+B: いいえ、みず。 = No, water.
+@mistakes
+きやく (guest) | きゃく | The small ゃ makes one beat with き.
+みづ (water) | みず | "Zu" is normally written ず.
+しゃ said "shi-ya" | しゃ, "sha" | One beat.
+@exercises
+M Which one is "ga"? | か / が / ば | 2 | Two strokes make it voiced.
+M How many beats does しゃしん have? | three / four / two | 1 | Sha, shi, n.
+M Which one is "pa"? | ば / ぱ / ^は | 2 | The small circle.
+F ___んわ (denwa, telephone) | で | て with two strokes.
+B く / ひゃ | ひゃく | "One hundred".
+T Write in hiragana: ocha (tea) | おちゃ | Small ゃ.
+R えんぴつ | pencil | ぴ has the circle.
+@summary
+- Two strokes: k to g, s to z, t to d, h to b. Circle: h to p.
+- い-column kana + small ゃ, ゅ, ょ = one beat.
+- じ and ず are the normal spellings of ji and zu.
+
+LESSON 4 | Hiragana – Special Sounds | Small っ, long vowels, syllabic ん and mora timing.
+@intro
+**Goals:** hear and write small っ, long vowels and ん, each worth one beat.
+**Review:** voiced kana, and beats from Lesson 1.
+Length changes meaning in Japanese. おばさん is "aunt" and おばあさん is "grandmother". Clap the beats as you speak.
+@rules
+## Small っ: a silent beat
+- Hold the next consonant for a beat: きって (stamp), ざっし (magazine). In Latin letters the consonant is doubled.
+## Long vowels
+- Hold the vowel for two beats. In Latin letters a line shows it: ō, ū.
+- Long a: おかあさん (mother). Long i: おにいさん (older brother). Long u: くうき (air).
+- Long e is usually written with い: せんせい (teacher). A few words use え: おねえさん (older sister).
+- Long o is usually written with う: おとうさん (father). A few words use お: おおきい (big), とおい (far).
+## ん
+- One full beat. Before p, b and m it sounds like "m": しんぶん (newspaper).
+- Before a vowel or y, keep it separate: きんえん (no smoking) is not きねん (commemoration). Latin letters show this with an apostrophe.
+@tables
+T Short and long
+Short | Long
+おばさん (aunt) | おばあさん (grandmother)
+おじさん (uncle) | おじいさん (grandfather)
+ここ (here) | こうこう (high school)
+ゆき (snow) | ゆうき (courage)
+T Without and with small tsu
+Without | With
+きて (come) | きって (stamp)
+かこ (past) | かっこ (bracket)
+さか (slope) | サッカー (soccer)
+@examples
+きって = postage stamp
+ざっし = magazine
+がっこう = school
+けっこん = marriage
+おかあさん = mother
+おにいさん = older brother
+せんせい = teacher
+おとうさん = father
+おおきい = big
+くうこう = airport
+しんぶん = newspaper
+きんえん = no smoking
+@transform
+> Longer and longer
+え = picture
+ええ = yes (soft)
+> One beat makes a grandmother
+おばさん = aunt
+おばあさん = grandmother
+@dialogue
+A: おばさん? = Your aunt?
+B: いいえ、おばあさん。 = No, my grandmother.
+@mistakes
+おばさん (for "grandmother") | おばあさん | The long vowel is a full extra beat.
+がつこう | がっこう | The っ must be small.
+せんせえ | せんせい | Long e is normally written with い.
+@exercises
+M Which word means "stamp"? | きて / きって / きいて | 2 | A silent beat.
+M How many beats does がっこう have? | two / three / four | 3 | Ga, (hold), ko, u.
+F おか___さん (mother) | あ | The long a.
+B う / こ / がっ | がっこう | "School".
+T Write in hiragana: sensei (teacher) | せんせい | The long e is written えい.
+R おおきい | big | The long o is written with お here.
+@summary
+- っ: hold one beat. ん: one beat.
+- Long e: えい. Long o: おう, in a few words おお.
+- Length changes the meaning.
+
+LESSON 5 | Katakana – Basic Sounds | Teach the corresponding 46 katakana, stroke order and recognition.
+@intro
+**Goals:** recognize and write the 46 basic katakana.
+**Review:** the hiragana rows. The sounds and their order are the same.
+Katakana lines are straight and corners sharp. You will need it for menus, brands and your own name.
+@rules
+## Vowels
+D strokes ア イ ウ エ オ
+## K and S rows
+D strokes カ キ ク ケ コ サ シ ス セ ソ
+## T and N rows
+D strokes タ チ ツ テ ト ナ ニ ヌ ネ ノ
+## H and M rows
+D strokes ハ ヒ フ ヘ ホ マ ミ ム メ モ
+## Y, R and W rows, and ン
+D strokes ヤ ユ ヨ ラ リ ル レ ロ ワ ヲ ン
+## The famous look-alikes
+- シ (shi): the short strokes lie on their side, and the long one goes **up**.
+- ツ (tsu): the short strokes stand upright, and the long one goes **down**.
+- In the same way, ン (n) goes up and ソ (so) goes down.
+## Friends from hiragana
+- カ and か, キ and き, リ and り, ヘ and ^へ look almost the same.
+@tables
+T The 46 katakana
+Row | Kana
+vowels | ア、イ、ウ、エ、オ
+k | カ、キ、ク、ケ、コ
+s | サ、シ、ス、セ、ソ
+t | タ、チ、ツ、テ、ト
+n | ナ、ニ、ヌ、ネ、ノ
+h | ハ、ヒ、フ、ヘ、ホ
+m | マ、ミ、ム、メ、モ
+y | ヤ、ユ、ヨ
+r | ラ、リ、ル、レ、ロ
+w, n | ワ、ヲ、ン
+T Look-alikes
+First | Second | How to tell
+シ | ツ | up from the left, down from the top
+ン | ソ | up from the left, down from the top
+ク | ケ | ケ has a line that sticks out
+ウ | ワ | ウ has a stroke on top
+ヌ | ス | ヌ has a crossing stroke
+@examples
+カメラ = camera
+トマト = tomato
+テスト = test
+ホテル = hotel
+レストラン = restaurant
+ミルク = milk
+アメリカ = America
+イタリア = Italy
+ネクタイ = necktie
+ワイン = wine
+クラス = class
+メロン = melon
+@transform
+> The same sounds in both scripts
+とまと = tomato, in hiragana
+トマト = tomato, in katakana
+> One kana changes the word
+カメ = turtle
+カメラ = camera
+@dialogue
+A: ワイン? = Wine?
+B: いいえ、ミルク。 = No, milk.
+@mistakes
+シ written for "tsu" | ツ | Tsu has upright short strokes.
+ソ written for "n" | ン | N has a long stroke that goes up.
+アメソカ | アメリカ | Ri has two strokes standing side by side.
+@exercises
+M Which one is "shi"? | ツ / シ / ソ | 2 | The strokes lie on their side.
+M Which one is "n"? | ソ / ン / ノ | 2 | The long stroke goes up.
+M Which one is "ke"? | ク / ケ / ワ | 2 | It has a line that sticks out.
+F ト___ト (tomato) | マ | Ma.
+B ル / ホ / テ | ホテル | "Hotel".
+T Write in katakana: kamera (camera) | カメラ | Three kana.
+R レストラン | restaurant | Ends in ン.
+@summary
+- Same sounds as hiragana, straight strokes.
+- シ and ン go up, ツ and ソ go down.
+- Used for foreign words and names.
+
+LESSON 6 | Katakana – Modified and Foreign Sounds | Voicing, combinations, long vowel mark ー and loanword combinations such as ファ and ティ.
+@intro
+**Goals:** read voiced katakana, long vowels with ー and combinations made for foreign sounds.
+**Review:** the basic katakana, dakuten and small ゃ, ゅ, ょ.
+Foreign words are fitted to Japanese beats. Say them aloud in Japanese rhythm, and you will often recognize the English behind them.
+@rules
+## What you already know
+- Voicing works as in hiragana: カ to ガ, ハ to バ and パ. So do small ャ, ュ, ョ and small ッ.
+## The long vowel mark ー
+- It lengthens the vowel before it: コーヒー (coffee), タクシー (taxi). Used in katakana only.
+- When text is written downward, the mark stands upright.
+## Sounds for foreign words
+- With small vowels: ファ (fa), フィ (fi), フェ (fe), フォ (fo), ティ (ti), ディ (di), ウィ (wi), チェ (che), シェ (she), ジェ (je).
+## How words are changed
+- An extra vowel after most consonants: "milk" is ミルク, "test" is テスト.
+- L becomes r, v often becomes b: "television" is テレビ.
+- Long words are cut short: コンビニ (convenience store).
+## False friends
+- マンション is an apartment building, not a mansion.
+@tables
+T Combinations for foreign sounds
+Kana | Example
+ファ | ファイル (file)
+フォ | フォーク (fork)
+ティ | パーティー (party)
+ディ | ディスコ (disco)
+ウェ | ウェブ (web)
+チェ | チェック (check)
+シェ | シェフ (chef)
+T Short and long
+Short | Long
+ビル (building) | ビール (beer)
+チズ (map, in katakana) | チーズ (cheese)
+@examples
+コーヒー = coffee
+ケーキ = cake
+タクシー = taxi
+パン = bread
+バス = bus
+テレビ = television
+コンピューター = computer
+パーティー = party
+フォーク = fork
+チェック = check
+ジュース = juice
+チョコレート = chocolate
+コンビニ = convenience store
+@transform
+> A long mark changes the word
+ビル = building
+ビール = beer
+> From English to Japanese
+ミルク = milk
+ミルクティー = tea with milk
+@dialogue
+A: コーヒー? = Coffee?
+B: いいえ、ジュース! = No, juice!
+@mistakes
+コウヒイ | コーヒー | In katakana, long vowels take ー.
+ビル (for "beer") | ビール | Without the long vowel it is a building.
+マンション (for "mansion") | マンション means an apartment building | Loanwords may change their meaning.
+@exercises
+M What is ビール? | building / beer / bill | 2 | The vowel is long.
+M Which one is "ti" as in "party"? | チ / ティ / テ | 2 | テ + small ィ.
+F コ___ヒー (coffee) | ー | The long vowel mark.
+B キ / ケー | ケーキ | "Cake".
+T Write in katakana: basu (bus) | バス | ハ with two strokes.
+R チョコレート | chocolate | Cho is one beat.
+@summary
+- ー makes a vowel long.
+- Small vowels make foreign sounds: ファ, ティ, チェ.
+- Foreign words get extra vowels and may be cut short.
+
+LESSON 7 | Japanese Pronunciation | Five vowels, Japanese r, vowel devoicing, pitch accent introduction and rhythm; avoid English stress assumptions.
+@intro
+**Goals:** speak with even beats, tap the r, and hear pitch.
+**Review:** beats, っ, ん and long vowels.
+Japanese has few sounds, and most are easy. What makes learners sound foreign is **rhythm** and English stress. The Latin letters do not show pitch, so use your ears as well.
+@rules
+## Five steady vowels
+- They never slide. "O" does not end in "oo", and "e" does not end in "ee".
+## The Japanese r
+- One quick tap behind the upper teeth, between l, r and d: さくら (cherry blossom).
+## Whispered vowels
+- い and う nearly disappear between k, s, t, h and p, or at the end after s: すき (liked) is almost "ski", です (is) almost "des", and ました (past ending) almost "mashta".
+## No stress
+- Do not make one syllable loud and long, as in English "KaraOke". Give every beat the same length.
+## Pitch accent
+- Words have a melody of high and low beats. In standard Tokyo speech, はし is "chopsticks" when it starts high and "bridge" when it starts low.
+- Other regions have other melodies, and the context usually makes things clear. Listen and imitate; do not worry about perfection.
+@tables
+T Same kana, different melody (Tokyo)
+Word | High first | Low first
+はし | chopsticks | bridge
+あめ | rain | candy
+かき | oyster | persimmon
+T Whispered vowels
+Written | Sounds like | Meaning
+すき | "ski" | liked
+です | "des" | is, am, are
+くつ | "kts" | shoes
+した | "shta" | under; did
+@examples
+すき = liked
+くつ = shoes
+はし = chopsticks; bridge
+あめ = rain; candy
+りんご = apple
+ありがとう = thanks
+からおけ = karaoke
+つなみ = tsunami
+おはよう = good morning
+すこし = a little
+ひと = person
+さようなら = goodbye
+@transform
+> Even beats, growing
+か = the kana ka
+から = empty
+からて = karate
+からおけ = karaoke
+> The tap
+ら = the kana ra
+そら = sky
+さくら = cherry blossom
+@dialogue
+A: はし? = Chopsticks?
+B: はい、はし。 = Yes, chopsticks.
+@mistakes
+からおけ said "carry-OH-kee" | からおけ, four even beats | No strong stress.
+りんご with an English r | りんご, with a tap | The tongue touches once.
+Dropping whispered vowels in writing | です | They are always written.
+@exercises
+M The Japanese r is: | rolled / a quick tap / an English r | 2 | Near the d in "ladder".
+M In です the last vowel is: | long / almost silent / stressed | 2 | Almost "des".
+M What does pitch accent change? | how loud a word is / the melody of a word / the spelling | 2 | High and low beats.
+F さく___ (cherry blossom) | ら | A light tap.
+B おけ / から | からおけ | Four even beats.
+T thanks | ありがとう | A long o at the end.
+R すこし | a little | The u is almost silent.
+@summary
+- Five steady vowels, a tapped r, even beats.
+- い and う are often whispered.
+- Pitch, not stress. Latin letters do not show it.
+
+LESSON 8 | Kana Reading Practice | Read words and short phrases in both scripts; distinguish similar-looking characters.
+@intro
+**Goals:** read words and short phrases in both scripts, and tell similar kana apart.
+**Review:** all kana, small letters, long vowels.
+Hide the Latin letters now. Read, check, and read again. Reading slowly without help is worth more than reading fast with it.
+@rules
+## A reading routine
+- Read each word beat by beat, then as a whole.
+- Look for small letters and long marks first: they change the beat.
+## Particles: three special readings
+- Little words after a noun show its role. Three are not read as written: は is "wa", へ is "e", を is "o".
+- ほん を よみます (I read a book). とうきょう へ いきます (I go to Tokyo).
+## Real text has no spaces
+- Our spaces are only a help. In a book the first sentence would be one unbroken line.
+## Punctuation
+- 。 is a period, 、 a comma, 「 」 are quotation marks.
+@tables
+T Tell them apart
+Kana | Sounds
+さ and ち | sa, chi
+ぬ and め | nu, me
+わ, ね and れ | wa, ne, re
+る and ろ | ru, ro
+シ and ツ | shi, tsu
+ソ and ン | so, n
+T Particles
+Kana | As a particle | Inside a word
+は | wa | ^は (はな, flower)
+へ | e | ^へ (へや, room)
+を | o | not used
+@examples
+いぬ と ねこ = a dog and a cat
+あか と しろ = red and white
+コーヒー と ケーキ = coffee and cake
+わたし の ほん = my book
+にほん の おちゃ = Japanese tea
+これ は ペン です。 = This is a pen.
+ほん を よみます。 = I read a book.
+とうきょう へ いきます。 = I go to Tokyo.
+はな と はなび = flowers and fireworks
+おいしい パン = delicious bread
+ちいさい ねこ = a small cat
+アメリカ から きました。 = I came from America.
+@transform
+> From word to sentence
+ほん = book
+わたし の ほん = my book
+わたし の ほん です。 = It is my book.
+> The two readings of one kana
+はな = flower
+はな は きれい です。 = Flowers are pretty.
+@dialogue
+A: これ は なん です か。 = What is this?
+B: それ は ケーキ です。 = That is cake.
+@mistakes
+これ は said "kore ha" | これ は, "kore wa" | As a particle, は is said "wa".
+ほん お よみます | ほん を よみます | The particle is written を.
+ツャツ (shirt) | シャツ | Shi has strokes that lie on their side.
+@exercises
+M In わたし は, how is the particle read? | ha / wa / a | 2 | Topic particle.
+M Which word is "shirt"? | シャツ / ツャシ / ソャツ | 1 | Shi + small ya + tsu.
+F とうきょう ___ いきます。 (to) | へ | Said "e".
+B ねこ / と / いぬ | いぬ と ねこ | "A dog and a cat" (either order is fine).
+T Japanese tea | にほん の おちゃ | の links two nouns.
+R ちいさい ねこ | a small cat | The long i has two beats.
+R コーヒー と ケーキ | coffee and cake | Three long marks.
+@summary
+- Particles: は wa, へ e, を o.
+- Check small letters and long marks first.
+- Real Japanese has no spaces between words.
+
+LESSON 9 | Introduction to Kanji (Optional) | Meaning, on and kun readings, compounds and furigana; no memorization prerequisite.
+@intro
+**Goals:** understand what kanji do and how readings work. This lesson is **optional**: later lessons do not depend on it.
+**Review:** kana reading.
+You do not need to memorize anything here. The aim is that kanji stop looking frightening.
+@rules
+## Meaning
+- A kanji carries a meaning. Some began as pictures: 山《やま》 (mountain), 木《き》 (tree), 川《かわ》 (river).
+- Pictures combine: two trees make 林《はやし》 (woods), three make 森《もり》 (forest).
+## Two kinds of reading
+- **Kun** reading: the old Japanese word, often when the kanji stands alone: 山《やま》 (mountain).
+- **On** reading: from Chinese, often in compounds: 火山《かざん》 (volcano).
+- Many kanji have several readings. Learn words, not lists of readings.
+## Compounds
+- 日本《にほん》 (Japan) is "sun" + "origin". 電話《でんわ》 (telephone) is "electric" + "talk".
+## Kanji + hiragana
+- The kanji holds the meaning, the hiragana the ending: 食《た》べます (eat), 食《た》べました (ate).
+## Furigana
+- Small kana printed beside or above a kanji to show its reading. In this app the reading is in brackets.
+@tables
+T Kun and on
+Kanji | Kun (alone) | On (in a compound)
+山 | 山《やま》 (mountain) | 火山《かざん》 (volcano)
+水 | 水《みず》 (water) | 水曜日《すいようび》 (Wednesday)
+人 | 人《ひと》 (person) | 日本人《にほんじん》 (Japanese person)
+T Numbers
+Kanji | Meaning
+一《いち》 | one
+二《に》 | two
+三《さん》 | three
+十《じゅう》 | ten
+@examples
+山《やま》 = mountain
+川《かわ》 = river
+木《き》 = tree
+水《みず》 = water
+火《ひ》 = fire
+人《ひと》 = person
+日本《にほん》 = Japan
+日本語《にほんご》 = Japanese language
+電話《でんわ》 = telephone
+学生《がくせい》 = student
+入口《いりぐち》 = entrance
+出口《でぐち》 = exit
+@transform
+> One tree, two trees, three trees
+木《き》 = tree
+林《はやし》 = woods
+森《もり》 = forest
+> Kana to kanji
+にほんじん = Japanese person
+日本人《にほんじん》 = Japanese person
+@dialogue
+A: これ は なん です か。 = What is this?
+B: 「山《やま》」 です。 = It's "mountain".
+@mistakes
+日本《にほん》 read by the kun readings of its parts | にほん | Compounds have their own reading.
+Learning every reading before any word | 水《みず》 (water) | Learn a word with its reading.
+食《たべ》る | 食《た》べる (to eat) | The kana after the kanji is part of the word.
+@exercises
+M What is furigana? | a foreign script / small kana that show a reading / a kind of kanji | 2 | A help for readers.
+M 出口《でぐち》 means: | entrance / exit / mouth | 2 | "Go out" + "mouth".
+F 日本___ (Japanese language) | 語《ご》 | The kanji for "language".
+B 本《ほん》 / 日《に》 | 日本《にほん》 | "Sun" + "origin".
+T river | 川《かわ》 | Three flowing lines.
+R 日本人《にほんじん》 | Japanese person | 人 is read jin here.
+@summary
+- Kanji carry meaning and can have several readings.
+- Kun: often alone. On: often in compounds.
+- Hiragana endings follow the kanji. Furigana shows the reading.
+- This is optional; kana is enough for the course.

@@ -1,0 +1,617 @@
+PART 4 | Past, Future, Commands and Requests | Beginner
+
+LESSON 35 | Polite Past Tense | ました and ませんでした; completed events.
+@intro
+**Goals:** say politely what you did and did not do.
+**Review:** ます and ません.
+This is the easiest past tense you will ever learn: ます becomes ました, for every verb and every person.
+@rules
+## Formation
+- ます to ました: たべました (ate). ません to ませんでした: たべませんでした (did not eat).
+- Question: たべました か.
+## Meaning
+- A completed event: きのう えいが を みました (I saw a film yesterday). Also "have done" with もう (already): もう たべました.
+## Time words
+- きのう (yesterday), おととい (the day before yesterday), せんしゅう (last week), きょねん (last year): no に.
+## Short answers
+- はい、みました. いいえ、みませんでした.
+## Reactions
+- そう でした か (Oh, was that so?), たいへん でした ね (That must have been hard).
+@tables
+T Four polite forms
+Meaning | Affirmative | Negative
+non-past | いきます | いきません
+past | いきました | いきませんでした
+T Verbs
+Dictionary | Past | Past negative
+かう (buy) | かいました | かいませんでした
+のむ (drink) | のみました | のみませんでした
+みる (see) | みました | みませんでした
+する (do) | しました | しませんでした
+くる (come) | きました | きませんでした
+@examples
+きのう えいが を みました。 = I saw a film yesterday.
+あさごはん を たべました か。 = Did you eat breakfast?
+いいえ、たべませんでした。 = No, I didn't.
+せんしゅう きょうと へ いきました。 = I went to Kyoto last week.
+デパート で くつ を かいました。 = I bought shoes at the department store.
+しゅうまつ、なに を しました か。 = What did you do on the weekend?
+うち で ほん を よみました。 = I read a book at home.
+ともだち が きました。 = A friend came.
+ゆうべ、よく ねました。 = I slept well last night.
+でんわ しませんでした。 = I didn't call.
+どこ で にほんご を ならいました か。 = Where did you learn Japanese?
+@transform
+> Present to past
+ほん を よみます。 = I read a book.
+ほん を よみました。 = I read a book. (past)
+> All four
+いきます。 = I'm going.
+いきません。 = I'm not going.
+いきました。 = I went.
+いきませんでした。 = I didn't go.
+@dialogue
+A: きのう、なに を しました か。 = What did you do yesterday?
+B: ともだち と かいもの を しました。 = I went shopping with a friend.
+A: なに を かいました か。 = What did you buy?
+B: なに も かいませんでした。 = I didn't buy anything.
+@mistakes
+たべます でした。 | たべました。 | The past is in ました.
+たべないでした。 | たべませんでした | Polite past negative: ませんでした.
+きのう いきます。 | きのう いきました。 | Yesterday needs the past.
+@exercises
+M "I didn't drink": | のみません / のみませんでした / のみました | 2 | Past negative.
+M きのう とうきょう へ ___。 | いきます / いきました / いきましょう | 2 | Yesterday.
+F えいが を み___。 (saw) | ました | Polite past.
+B かいました / くつ を / デパート で | デパート で くつ を かいました。 | Place, object, verb.
+T Did you eat breakfast? | あさごはん を たべました か。 | ました + か.
+R なに も かいませんでした。 | I didn't buy anything. | なに も + negative.
+@summary
+- ました: did. ませんでした: didn't.
+- No に with きのう, せんしゅう, きょねん.
+- もう ... ました: have already.
+
+LESSON 36 | Plain Past Tense | た and なかった; relationship to te-form conjugation.
+@intro
+**Goals:** form the plain past, た and なかった.
+**Review:** the te-form and ない.
+If you know the te-form, you know the plain past: change て to た and で to だ. You need it with friends, and for many patterns to come.
+@rules
+## た
+- かって to かった, のんで to のんだ, かいて to かいた, はなして to はなした, いって to いった, たべて to たべた, して to した, きて to きた.
+## なかった
+- Change ない to なかった: のまない to のまなかった, しない to しなかった, こない to こなかった. ない (there isn't) to なかった.
+## Adjectives and nouns, plain
+- たかかった (was expensive), しずか だった (was quiet), がくせい だった (was a student).
+## Use
+- With friends: きのう なに した? (What did you do yesterday?)
+- Do not mix up かった of かう (bought) and the adjective ending かった.
+@tables
+T From te-form to plain past
+Dictionary | Te-form | Past | Past negative
+かう (buy) | かって | かった | かわなかった
+のむ (drink) | のんで | のんだ | のまなかった
+かく (write) | かいて | かいた | かかなかった
+いく (go) | いって | いった | いかなかった
+たべる (eat) | たべて | たべた | たべなかった
+する (do) | して | した | しなかった
+くる (come) | きて | きた | こなかった
+@examples
+きのう なに した? = What did you do yesterday? (casual)
+えいが を みた。 = I saw a film. (plain)
+もう たべた? = Have you eaten yet? (casual)
+ううん、まだ。 = No, not yet. (casual)
+たなか さん は こなかった。 = Tanaka didn't come. (plain)
+とうきょう へ いった。 = I went to Tokyo. (plain)
+なに も かわなかった。 = I didn't buy anything. (plain)
+たのしかった! = It was fun! (plain)
+わかった。 = Got it. (plain)
+あめ だった。 = It rained. (plain; literally "it was rain")
+じかん が なかった。 = There was no time. (plain)
+@transform
+> Polite to plain
+のみました。 = I drank it.
+のんだ。 = I drank it. (plain)
+> Present to past, plain
+いく。 = I go.
+いった。 = I went.
+いかない。 = I don't go.
+いかなかった。 = I didn't go.
+@dialogue
+A: しゅうまつ、なに した? = What did you do on the weekend? (casual)
+B: うみ に いった。たのしかった よ! = I went to the sea. It was fun! (casual)
+A: いい なあ。 = I'm jealous! (casual)
+@mistakes
+のみた | のんだ | It follows the te-form: のんで to のんだ.
+いかないだった | いかなかった | ない to なかった.
+たかい だった | たかかった | い-adjectives take かった.
+@exercises
+M The plain past of よむ (read): | よみた / よんだ / よった | 2 | よんで to よんだ.
+M The plain past negative of くる: | くなかった / こなかった / きなかった | 2 | From こない.
+F えいが を み___。 (plain: saw) | た | みて to みた.
+B こなかった / たなか さん は | たなか さん は こなかった。 | "Tanaka didn't come."
+T It was fun! (plain) | たのしかった! | い-adjective.
+R わかった。 | Got it. | From わかる.
+@summary
+- て to た, で to だ. ない to なかった.
+- Plain adjectives: たかかった, しずか だった.
+- For friends and inside longer sentences.
+
+LESSON 37 | Past Continuous and Past States | ～ていた and ～ていました; ongoing past actions and resulting states.
+@intro
+**Goals:** say what was going on, and what state things were in.
+**Review:** ています and its three meanings.
+Everything you learned about ています carries over. Put います in the past and you have "was doing", "used to do" or "was in the state of".
+@rules
+## Formation
+- ています to ていました, plain ていた. Negative: ていませんでした, ていなかった.
+## In progress
+- そのとき、ねて いました (I was sleeping at that time).
+- With とき (when): でんわ が きた とき、ごはん を たべて いました.
+## Past habit
+- よく ここ で あそんで いました (I often used to play here).
+## Past state
+- まど が あいて いました (The window was open). きょうと に すんで いました (I lived in Kyoto).
+## ました or ていました?
+- Whole event: ました. In the middle, or a state: ていました. "I knew" is しって いました.
+@tables
+T Present and past
+Present | Past
+たべて います (is eating) | たべて いました (was eating)
+すんで います (lives) | すんで いました (lived)
+あいて います (is open) | あいて いました (was open)
+たべて いない (plain) | たべて いなかった
+@examples
+きのう の よる、なに を して いました か。 = What were you doing last night?
+テレビ を みて いました。 = I was watching television.
+でんわ が きた とき、ねて いました。 = I was asleep when the phone rang.
+あめ が ふって いました。 = It was raining.
+きょねん まで きょうと に すんで いました。 = I lived in Kyoto until last year.
+まど が あいて いました。 = The window was open.
+こども の とき、よく およいで いました。 = I often swam when I was a child.
+その こと は しって いました。 = I knew about that.
+かれ は あおい シャツ を きて いました。 = He was wearing a blue shirt.
+みせ は まだ しまって いませんでした。 = The shop wasn't closed yet.
+まえ は ぎんこう で はたらいて いました。 = I used to work at a bank.
+@transform
+> Past and past progressive
+ほん を よみました。 = I read a book. (past)
+ほん を よんで いました。 = I was reading a book.
+> Present to past
+けっこん して います。 = He is married.
+けっこん して いました。 = He was married.
+@dialogue
+A: きのう でんわ しました よ。 = I called you yesterday, you know.
+B: すみません。シャワー を あびて いました。 = Sorry. I was taking a shower.
+@mistakes
+でんわ が きた とき、ねました。 (was sleeping) | でんわ が きた とき、ねて いました。 | In the middle of it: ていました.
+しりました (I knew already) | しって いました | A past state.
+すみました (I lived there) | すんで いました | A state over time.
+@exercises
+M "I was reading": | よみました / よんで いました / よんで います | 2 | In progress in the past.
+M まど が あいて いました means: | The window was open / The window opened / Someone opens it | 1 | A past state.
+F あめ が ふって い___。 (was raining) | ました | Past of います.
+B いました / を / みて / テレビ | テレビ を みて いました。 | "I was watching TV."
+T I lived in Kyoto. | きょうと に すんで いました。 | A state in the past.
+R その こと は しって いました。 | I knew about that. | A state of knowing.
+@summary
+- ていました / ていた: was doing, used to do, was in a state.
+- ました for the whole event.
+- しって いました: knew. すんで いました: lived.
+
+LESSON 38 | Perfect-like Meanings and Experience | ～た こと が ある, もう, まだ and contextual completion; no direct English perfect tense equivalent.
+@intro
+**Goals:** talk about experience, and say "already" and "not yet".
+**Review:** the plain past た.
+Japanese has no perfect tense. "Have you eaten?" uses もう with the past. "Have you ever been...?" uses こと が あります, literally "Does the fact of having gone exist?"
+@rules
+## Experience: た こと が あります
+- Plain past + こと が あります: いった こと が あります (I have been). Never: いった こと が ありません.
+- Not for recent or everyday events.
+## もう: already, まだ: not yet
+- もう たべました か (Have you eaten yet?). はい、もう たべました. いいえ、**まだ です** or まだ たべて いません.
+- Not まだ たべませんでした: "not yet" is a present state.
+- もう + negative: no longer: もう たべません (I won't eat any more). まだ + affirmative: still: まだ ねて います (still sleeping).
+## Just now
+- た ばかり です: きた ばかり です (I've just come). た ところ です: just finished this moment.
+## So far
+- これまで (so far), はじめて (for the first time).
+@tables
+T もう and まだ
+Word | Affirmative | Negative
+もう | already: もう いきました | no longer: もう いきません
+まだ | still: まだ います | not yet: まだ いって いません
+T English perfect in Japanese
+English | Japanese
+I have eaten (already). | もう たべました。
+I haven't eaten yet. | まだ たべて いません。
+I have eaten it before. | たべた こと が あります。
+I have just eaten. | たべた ばかり です。
+@examples
+にほん へ いった こと が あります か。 = Have you ever been to Japan?
+はい、いちど あります。 = Yes, once.
+いいえ、いった こと が ありません。 = No, I've never been.
+すし を たべた こと が あります。 = I have eaten sushi before.
+もう ひるごはん を たべました か。 = Have you had lunch yet?
+いいえ、まだ です。 = No, not yet.
+まだ しゅくだい を して いません。 = I haven't done my homework yet.
+もう かえりました。 = He has already gone home.
+あかちゃん は まだ ねて います。 = The baby is still sleeping.
+もう おさけ を のみません。 = I don't drink any more.
+にほん に きた ばかり です。 = I've just come to Japan.
+はじめて ふじさん を みました。 = I saw Mount Fuji for the first time.
+@transform
+> Event and experience
+きょねん にほん へ いきました。 = I went to Japan last year.
+にほん へ いった こと が あります。 = I have been to Japan.
+> Not yet, already
+まだ よんで いません。 = I haven't read it yet.
+もう よみました。 = I've already read it.
+@dialogue
+A: この えいが、もう みました か。 = Have you seen this film yet?
+B: いいえ、まだ みて いません。 = No, not yet.
+A: なっとう を たべた こと が あります か。 = Have you ever eaten nattō?
+B: はい、あります。おいしかった です。 = Yes, I have. It was good.
+@mistakes
+まだ たべませんでした。 | まだ たべて いません。 | "Not yet" uses ていません.
+いく こと が あります (I have been) | いった こと が あります | The past form gives the experience.
+きのう いった こと が あります。 | きのう いきました。 | Not for a recent, dated event.
+@exercises
+M "I have never seen it": | みた こと が ありません / みない こと が あります / まだ みます | 1 | Experience, negative.
+M "Have you eaten?" – "Not yet." | まだ です / もう です / まだ たべました | 1 | Short and natural.
+F にほん へ いった こ___ が あります。 | と | こと: the fact.
+B たべました / もう / ひるごはん を | もう ひるごはん を たべました。 | "I've already had lunch."
+T I have been to Japan. | にほん へ いった こと が あります。 | Plain past + こと が あります.
+R まだ ねて います。 | He's still sleeping. | まだ + affirmative: still.
+@summary
+- た こと が あります: have ever done.
+- もう + past: already. まだ + ていません: not yet.
+- た ばかり です: have just.
+
+LESSON 39 | Future Plans and Intentions | Nonpast with future time, ～つもり, ～予定《よてい》 and volitional forms.
+@intro
+**Goals:** talk about plans, intentions and decisions.
+**Review:** the dictionary form; ます for the future.
+ます is enough for the plain future. The forms in this lesson add: "I intend to", "it is scheduled", "I'm thinking of".
+@rules
+## Intention: つもり です
+- Dictionary form + つもり です: にほん へ いく つもり です (I intend to go to Japan). Negative: いかない つもり です.
+- About your own firm intention. Do not ask a superior with it.
+## Schedule: よてい です
+- Dictionary form + よてい です: さんじ に つく よてい です (It is due to arrive at three). Noun + の よてい です.
+## Volitional: よう
+- Group 1: last kana to its お-column + う: いく to いこう, のむ to のもう. Group 2: よう: たべよう. Irregular: しよう, こよう.
+- Casual "let's": いこう! (Let's go!)
+- よう と おもって います: I'm thinking of: かおう と おもって います (I'm thinking of buying it).
+## Change of tense?
+- With らいねん or あした the non-past form is already the future.
+@tables
+T Volitional form
+Dictionary | Volitional | Meaning
+かう (buy) | かおう | let's buy
+いく (go) | いこう | let's go
+のむ (drink) | のもう | let's drink
+かえる (go home) | かえろう | let's go home
+たべる (eat) | たべよう | let's eat
+する (do) | しよう | let's do
+くる (come) | こよう | let's come
+T Talking about the future
+Form | Feeling
+いきます | I will go
+いく つもり です | I intend to go
+いく よてい です | it is scheduled that I go
+いこう と おもって います | I'm thinking of going
+@examples
+らいねん にほん へ いく つもり です。 = I intend to go to Japan next year.
+くるま は かわない つもり です。 = I don't intend to buy a car.
+かいぎ は さんじ に おわる よてい です。 = The meeting is due to end at three.
+らいしゅう は しゅっちょう の よてい です。 = I'm due to go on a business trip next week.
+なつやすみ に なに を する つもり です か。 = What do you plan to do in the summer holidays?
+あたらしい パソコン を かおう と おもって います。 = I'm thinking of buying a new computer.
+こんばん は はやく ねよう と おもいます。 = I think I'll go to bed early tonight.
+さあ、いこう! = Come on, let's go! (casual)
+いっしょ に たべよう。 = Let's eat together. (casual)
+あした、ともだち に あいます。 = I'm meeting a friend tomorrow.
+だいがく で にほんご を べんきょうしよう と おもって います。 = I'm thinking of studying Japanese at university.
+@transform
+> Future, intention, schedule
+あした かえります。 = I'm going home tomorrow.
+あした かえる つもり です。 = I intend to go home tomorrow.
+あした かえる よてい です。 = I'm scheduled to go home tomorrow.
+> Polite and casual "let's"
+いきましょう。 = Let's go.
+いこう。 = Let's go. (casual)
+@dialogue
+A: なつやすみ、どこ か へ いきます か。 = Are you going anywhere in the summer holidays?
+B: ほっかいどう へ いこう と おもって います。 = I'm thinking of going to Hokkaidō.
+A: いい です ね。いつ から です か。 = Nice. Starting when?
+B: はちがつ とおか に でる よてい です。 = I'm due to leave on August 10.
+@mistakes
+いきます つもり です。 | いく つもり です。 | つもり follows the dictionary form.
+たなか さん は いこう と おもいます。 | たなか さん は いこう と おもって います。 | For another person use おもって います.
+のむう | のもう | The last kana moves to the お-column.
+@exercises
+M The volitional of かく (write): | かこう / かきよう / かくよう | 1 | く to こ + う.
+M A train timetable would use: | つもり / よてい / たい | 2 | A schedule.
+F にほん へ いく つ___ です。 (intend) | もり | Intention.
+B おもって います / と / かおう | かおう と おもって います。 | "I'm thinking of buying it."
+T Let's eat together. (casual) | いっしょ に たべよう。 | Group 2 + よう.
+R くるま は かわない つもり です。 | I don't intend to buy a car. | ない + つもり.
+@summary
+- つもり です: I intend. よてい です: it is scheduled.
+- Volitional: いこう, たべよう, しよう, こよう.
+- よう と おもって います: I'm thinking of.
+
+LESSON 40 | Requests and Invitations | ～てください, ～ませんか, ～ましょう and softer requests.
+@intro
+**Goals:** make requests, invite and suggest.
+**Review:** te-form; ます.
+て ください is a polite instruction. It is fine in classrooms and shops, but for a favor a question is softer. For invitations Japanese uses a negative question: "Won't you go?"
+@rules
+## Requests
+- Noun + を ください: みず を ください (Water, please).
+- Te-form + ください: ここ に かいて ください (Please write here).
+- Please don't: ない で ください: とらない で ください (Please don't take [photos]).
+## Softer requests
+- て くれません か, て もらえません か (Could you ...?), very polite て いただけません か.
+- Casual: て くれる? or just て: まって! (Wait!)
+## Invitations: ませんか
+- いっしょ に いきません か (Would you like to come with me?). It leaves the other person free to refuse.
+## Let's, shall we: ましょう
+- いきましょう (Let's go). いきましょう か (Shall we go?). てつだいましょう か (Shall I help you?).
+## Saying no
+- すみません、ちょっと... (I'm sorry, it's a little ...). An unfinished sentence is a polite refusal.
+@tables
+T From casual to very polite
+Japanese | Level
+まって。 | casual
+まって くれる? | casual, friendly
+まって ください。 | polite instruction
+まって くれません か。 | polite request
+まって いただけません か。 | very polite request
+T Inviting
+Japanese | English
+たべません か。 | Would you like to eat?
+たべましょう か。 | Shall we eat?
+たべましょう。 | Let's eat.
+@examples
+なまえ を かいて ください。 = Please write your name.
+もう いちど いって ください。 = Please say it once more.
+ここ で しゃしん を とらない で ください。 = Please don't take photos here.
+すみません、てつだって くれません か。 = Excuse me, could you help me?
+まど を あけて いただけません か。 = Would you mind opening the window?
+いっしょ に えいが を みません か。 = Would you like to see a film together?
+いい です ね。みましょう。 = Good idea. Let's.
+なに を たべましょう か。 = What shall we eat?
+にもつ を もちましょう か。 = Shall I carry your luggage?
+すこし やすみましょう。 = Let's rest a little.
+ちょっと まって! = Wait a moment! (casual)
+メニュー を おねがいします。 = The menu, please.
+@transform
+> Softer and softer
+おしえて ください。 = Please tell me.
+おしえて くれません か。 = Could you tell me?
+おしえて いただけません か。 = Would you be so kind as to tell me?
+> Invitation, question, agreement
+いきません か。 = Would you like to go?
+いきましょう か。 = Shall we go?
+いきましょう。 = Let's go.
+@dialogue
+A: どようび に いっしょ に コンサート へ いきません か。 = Would you like to go to a concert with me on Saturday?
+B: いい です ね! なんじ に あいましょう か。 = Great! What time shall we meet?
+A: ろくじ に えき で あいましょう。 = Let's meet at six at the station.
+@mistakes
+みず ください を。 | みず を ください。 | Thing + を + ください.
+とって ない で ください。 | とらない で ください。 | The ない-form comes first.
+たべたい です か。 (inviting) | たべません か。 | Invite with ません か.
+@exercises
+M You invite a colleague to lunch: | たべて ください / たべません か / たべない で ください | 2 | A negative question.
+M "Please don't smoke": | すわない で ください / すって ください / すいません か | 1 | ない で ください.
+F もう いちど い___ ください。 (say) | って | Te-form of いう.
+B ください / を / みず | みず を ください。 | "Water, please."
+T Shall I help you? | てつだいましょう か。 | An offer.
+R すみません、ちょっと... | I'm sorry, but... | A polite refusal.
+@summary
+- を ください; て ください; ない で ください.
+- Softer: て くれません か, て いただけません か.
+- ません か (invitation), ましょう (let's), ましょう か (shall we).
+
+LESSON 41 | Commands and Prohibitions | Imperative forms, ～な, ～なさい and appropriate register.
+@intro
+**Goals:** understand commands and prohibitions, and know why you should rarely use them.
+**Review:** て ください.
+Direct commands are heard in sports, emergencies, comics and on signs. In normal conversation they are rude. Learn to **recognize** them, and say て ください yourself.
+@rules
+## Imperative
+- Group 1: last kana to its え-column: いく to いけ (Go!), とまる to とまれ (Stop!). Group 2: ろ: たべろ. Irregular: しろ, こい.
+- Rough. Used by men among friends, in shouting, on signs: とまれ (Stop).
+## Prohibition: な
+- Dictionary form + な: はいるな (Don't enter!), さわるな (Don't touch!). Rough, or on signs.
+## なさい
+- ます-stem + なさい: たべなさい (Eat). Parents to children, teachers, exam papers. Not to adults.
+## What to say instead
+- て ください, ない で ください. Casual: て, ない で: いかない で (Don't go).
+## Encouragement
+- がんばれ! (Go for it!), polite がんばって ください.
+@tables
+T Command forms
+Dictionary | Imperative | Prohibition | Parent to child
+いく (go) | いけ | いくな | いきなさい
+のむ (drink) | のめ | のむな | のみなさい
+たべる (eat) | たべろ | たべるな | たべなさい
+する (do) | しろ | するな | しなさい
+くる (come) | こい | くるな | きなさい
+T Say this instead
+Rough | Polite
+まて! | まって ください。
+さわるな! | さわらない で ください。
+@examples
+とまれ = Stop (on the road)
+にげろ! = Run! (emergency)
+がんばれ! = Go for it!
+さわるな! = Don't touch!
+はいるな = Do not enter (sign)
+はやく ねなさい。 = Go to bed now. (parent)
+しゅくだい を しなさい。 = Do your homework. (parent)
+つぎ の ぶん を よみなさい。 = Read the following text. (exam)
+いかない で。 = Don't go. (casual)
+しんぱい しない で ください。 = Please don't worry.
+がんばって ください。 = Good luck. / Do your best.
+@transform
+> From rough to polite
+まて! = Wait! (rough)
+まちなさい。 = Wait. (to a child)
+まって ください。 = Please wait.
+> From rough to polite, negative
+いうな! = Don't say it! (rough)
+いわない で ください。 = Please don't say it.
+@dialogue
+A: もう くじ です よ。はやく ねなさい。 = It's nine already. Go to bed now. (parent)
+B: はあい。おやすみなさい。 = OK. Good night.
+@mistakes
+たべろ (to a guest) | たべて ください / どうぞ | The imperative is rude.
+たべなさい (to your boss) | めしあがって ください | なさい speaks down to people.
+いかないな (Don't go!) | いくな / いかない で | な follows the dictionary form.
+@exercises
+M Who says なさい? | an employee to the boss / a parent to a child / a guest to a waiter | 2 | From above.
+M The sign はいるな means: | Come in / Do not enter / Exit | 2 | Dictionary form + な.
+F さわら___ で ください。 (please don't touch) | ない | Polite prohibition.
+B しなさい / を / しゅくだい | しゅくだい を しなさい。 | Parent to child.
+T Please don't worry. | しんぱい しない で ください。 | ない で ください.
+R とまれ | Stop | On road signs in Japan.
+@summary
+- Imperative: いけ, たべろ, しろ, こい. Rough.
+- な after the dictionary form: don't.
+- なさい: parents and teachers.
+- Say て ください and ない で ください yourself.
+
+LESSON 42 | Permission and Obligation | ～て も いい, ～て は いけない, ～なければ ならない and conversational alternatives.
+@intro
+**Goals:** ask permission, state rules, say "must" and "don't have to".
+**Review:** te-form; ない-form.
+"May I sit?" is すわって も いい です か, literally "Even if I sit, is it good?" "Must" is a double negative: "If I don't go, it won't do."
+@rules
+## May: て も いい です
+- しゃしん を とって も いい です か (May I take a photo?). Answers: はい、どうぞ (Yes, go ahead). すみません、ちょっと... (Sorry, but...).
+## Must not: て は いけません
+- ここ で たべて は いけません (You must not eat here). A rule. Casual: ちゃ だめ, じゃ だめ.
+## Must: なければ なりません
+- ない to なければ なりません: いかなければ なりません (I must go). Also なくて は いけません, ない と いけません.
+- Casual: なきゃ, なくちゃ, ない と: もう いかなきゃ (I've got to go).
+## Don't have to: なくて も いい です
+- いかなくて も いい です (You don't have to go).
+@tables
+T Four patterns
+Meaning | Pattern | With いく (go)
+may | て も いい です | いって も いい です
+must not | て は いけません | いって は いけません
+must | なければ なりません | いかなければ なりません
+don't have to | なくて も いい です | いかなくて も いい です
+T In conversation
+Full | Casual
+たべて は いけない | たべちゃ だめ
+のんで は いけない | のんじゃ だめ
+いかなければ ならない | いかなきゃ
+@examples
+ここ に すわって も いい です か。 = May I sit here?
+はい、どうぞ。 = Yes, please do.
+しゃしん を とって も いい です か。 = May I take a photo?
+ここ で たばこ を すって は いけません。 = You must not smoke here.
+くすり を のまなければ なりません。 = I have to take medicine.
+あした はやく おきなければ なりません。 = I have to get up early tomorrow.
+もう かえらない と いけません。 = I have to go home now.
+おかね を はらわなくて も いい です。 = You don't have to pay.
+くつ を ぬがなければ なりません か。 = Do I have to take off my shoes?
+いいえ、ぬがなくて も いい です。 = No, you don't have to.
+やばい、いかなきゃ! = Oh no, I've got to go! (casual)
+@transform
+> May and must not
+はいって も いい です。 = You may go in.
+はいって は いけません。 = You must not go in.
+> Must and need not
+たべなければ なりません。 = You must eat it.
+たべなくて も いい です。 = You don't have to eat it.
+@dialogue
+A: すみません、ここ で しゃしん を とって も いい です か。 = Excuse me, may I take photos here?
+B: いいえ、ここ で は とって は いけません。 = No, you may not take photos here.
+A: わかりました。すみません。 = I see. I'm sorry.
+@mistakes
+いかない は いい です (don't have to) | いかなくて も いい です | "Even if you don't go, it's fine."
+とって も いい です か – いいえ、いけません (to a customer) | すみません、ちょっと... | いけません is strict.
+たべなければ いい です (must eat) | たべなければ なりません | The ending is なりません.
+@exercises
+M "You don't have to come": | こなくて も いい です / きて は いけません / こなければ なりません | 1 | なくて も いい.
+M もう いかなきゃ means: | I don't want to go / I have to go / I went already | 2 | Casual "must".
+F ここ に すわって ___ いい です か。 | も | Permission.
+B なりません / くすり を / のまなければ | くすり を のまなければ なりません。 | "I must take medicine."
+T May I take a photo? | しゃしん を とって も いい です か。 | Te-form + も いい.
+R ここ で たばこ を すって は いけません。 | You must not smoke here. | A rule.
+@summary
+- て も いい: may. て は いけません: must not.
+- なければ なりません, ない と いけません: must.
+- なくて も いい: don't have to.
+
+LESSON 43 | Advice and Suggestions | ～た ほう が いい, ～ない ほう が いい and ～たら どう.
+@intro
+**Goals:** give advice without sounding bossy.
+**Review:** plain past た and ない.
+ほう が いい means "it is better to". Oddly, with a positive verb it takes the **past** form: やすんだ ほう が いい です (You'd better rest).
+@rules
+## You had better
+- た ほう が いい です: くすり を のんだ ほう が いい です. The past form has no past meaning.
+- It is fairly strong. Add よ to be friendly, と おもいます (I think) to be soft.
+## Better not
+- ない ほう が いい です: いかない ほう が いい です (You'd better not go).
+## How about?
+- たら どう です か: やすんだら どう です か (Why don't you rest?). To friends: やすんだら? To superiors it can sound pushy.
+- て みたら どう です か: How about trying ...?
+## Asking for advice
+- どう したら いい です か (What should I do?). なに を かったら いい です か (What should I buy?).
+## たら
+- Plain past + ら: やすんだら, いったら, したら.
+@tables
+T Advice
+Meaning | Pattern | Example
+had better | た ほう が いい | やすんだ ほう が いい です
+had better not | ない ほう が いい | のまない ほう が いい です
+why don't you | たら どう です か | きいたら どう です か
+what should I | たら いい です か | どう したら いい です か
+@examples
+はやく ねた ほう が いい です よ。 = You'd better go to bed early.
+いしゃ に いった ほう が いい です。 = You should see a doctor.
+かさ を もって いった ほう が いい と おもいます。 = I think you should take an umbrella.
+たばこ は すわない ほう が いい です。 = You'd better not smoke.
+きょう は でかけない ほう が いい です よ。 = You'd better not go out today.
+すこし やすんだら どう です か。 = Why don't you rest a little?
+せんせい に きいたら どう です か。 = How about asking the teacher?
+どう したら いい です か。 = What should I do?
+どこ で かったら いい です か。 = Where should I buy it?
+タクシー で いったら? = Why not go by taxi? (casual)
+もっと みず を のんだ ほう が いい です。 = You should drink more water.
+@transform
+> Do it, don't do it
+たべた ほう が いい です。 = You'd better eat it.
+たべない ほう が いい です。 = You'd better not eat it.
+> Softer
+やすんだ ほう が いい です。 = You'd better rest.
+やすんだ ほう が いい と おもいます。 = I think you'd better rest.
+やすんだら どう です か。 = Why don't you rest?
+@dialogue
+A: あたま が いたい です。 = I have a headache.
+B: だいじょうぶ です か。くすり を のんだ ほう が いい です よ。 = Are you all right? You'd better take some medicine.
+A: そう します。 = I will.
+@mistakes
+やすみます ほう が いい です。 | やすんだ ほう が いい です。 | Use the plain past.
+いかなかった ほう が いい です (advice) | いかない ほう が いい です | The negative is not in the past.
+やすんだら どう です か (to your boss) | おやすみ に なって ください | たら どう can sound pushy.
+@exercises
+M "You'd better go": | いった ほう が いい です / いきます ほう が いい です / いかない ほう が いい です | 1 | Plain past.
+M You ask for help deciding: | どう したら いい です か / どう した ほう です か / なに しません か | 1 | "What should I do?"
+F たばこ は すわ___ ほう が いい です。 | ない | Better not.
+B いい です / ねた / はやく / ほう が | はやく ねた ほう が いい です。 | た + ほう が いい.
+T Why don't you rest a little? | すこし やすんだら どう です か。 | たら どう です か.
+R いしゃ に いった ほう が いい です。 | You should see a doctor. | Advice, not past.
+@summary
+- た ほう が いい: had better. ない ほう が いい: had better not.
+- たら どう です か: why don't you?
+- どう したら いい です か: what should I do?

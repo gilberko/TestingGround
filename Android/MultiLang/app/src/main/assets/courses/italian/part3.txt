@@ -1,0 +1,438 @@
+PART 3 | Past, Future and Commands | Core course
+
+LESSON 23 | Introduction to the Past Tense | Passato prossimo, past participles and auxiliary verbs.
+@intro
+To say what you did yesterday, Italian uses the **passato prossimo**. It looks like English "I have eaten", but in everyday speech it also covers "I ate".
+It has two parts: a helper verb (**avere** or **essere**) and a past participle.
+@rules
+## Formation
+- **avere** or **essere** in the present + past participle: **Ho mangiato** (I ate / have eaten).
+## Regular participles
+- **-are** gives **-ato**: parlare, parlato.
+- **-ere** gives **-uto**: credere, creduto.
+- **-ire** gives **-ito**: dormire, dormito.
+## Which helper?
+- Most verbs take **avere**, especially those with an object: **Ho comprato il pane.**
+- Many verbs of movement and change take **essere**: **Sono andato.** The next lesson covers this fully.
+- With **essere** the participle agrees with the subject: **Anna è andata.**
+## Negatives
+- **Non** goes before the helper: **Non ho dormito.**
+## Short adverbs
+- **già, ancora, mai, sempre, appena** usually go between the two parts: **Ho già mangiato.**
+## Time words
+- **ieri** (yesterday), **ieri sera** (last night), **la settimana scorsa** (last week), **due anni fa** (two years ago).
+@tables
+T With avere and with essere
+Person | mangiare | andare
+io | ho mangiato | sono andato / andata
+tu | hai mangiato | sei andato / andata
+lui / lei | ha mangiato | è andato / andata
+noi | abbiamo mangiato | siamo andati / andate
+voi | avete mangiato | siete andati / andate
+loro | hanno mangiato | sono andati / andate
+T Regular participles
+Infinitive | Participle | English
+parlare | parlato | spoken
+credere | creduto | believed
+avere | avuto | had
+dormire | dormito | slept
+finire | finito | finished
+@examples
+Ho mangiato una pizza. = I ate a pizza.
+Hai dormito bene? = Did you sleep well?
+Paolo ha comprato una macchina. = Paolo bought a car.
+Abbiamo parlato con il direttore. = We spoke with the manager.
+Avete finito i compiti? = Have you finished your homework?
+Hanno venduto la casa. = They sold the house.
+Ieri ho lavorato fino alle otto. = Yesterday I worked until eight.
+Non ho capito la domanda. = I didn't understand the question.
+Ho già pagato. = I have already paid.
+Sei mai stato a Venezia? = Have you ever been to Venice?
+Due anni fa abbiamo visitato Roma. = Two years ago we visited Rome.
+Anna è andata al mercato. = Anna went to the market.
+@transform
+> Present to past
+Mangio una mela. = I eat an apple.
+Ho mangiato una mela. = I ate an apple.
+> Negative and question
+Hai dormito. = You slept.
+Non hai dormito. = You didn't sleep.
+Hai dormito? = Did you sleep?
+> Adding already and not yet
+Ho finito. = I have finished.
+Ho già finito. = I have already finished.
+Non ho ancora finito. = I haven't finished yet.
+@mistakes
+Io mangiato una pizza. | Ho mangiato una pizza. | The helper verb is required.
+Ho non dormito. | Non ho dormito. | **Non** goes before the helper.
+Ho andato al mare. | Sono andato al mare. | **Andare** takes **essere**.
+Ho dormuto. | Ho dormito. | **-ire** verbs take **-ito**.
+@exercises
+F Ieri io ___ parlato con Anna. | ho | **Parlare** takes **avere**.
+F Avete ___ (vendere) la macchina? | venduto | **-ere** gives **-uto**.
+F Non ho ___ mangiato. (yet) | ancora | It goes between the helper and the participle.
+T I bought a book. | Ho comprato un libro. | **Avere** + **comprato**.
+T We didn't sleep. | Non abbiamo dormito. | **Non** before the helper.
+B già / il / pagato / ho / conto | Ho già pagato il conto. | **Già** goes in the middle.
+M The participle of "finire" is: | finuto / finato / finito | 3 | **-ire** gives **-ito**.
+M "Two weeks ago" is: | due settimane fa / fa due settimane scorso / due settimane prima di | 1 | **Fa** comes after the time.
+@summary
+- **avere / essere** + participle.
+- **-ato, -uto, -ito**.
+- It covers both "I ate" and "I have eaten".
+- **Non** before the helper; **già, ancora, mai** in the middle.
+- **ieri, la settimana scorsa, due anni fa**.
+
+LESSON 24 | Essere vs. Avere in the Past | Auxiliary selection, irregular participles and participle agreement.
+@intro
+Two questions come up each time you use the past: **which helper verb**, and **does the participle change?** This lesson answers both and gives you the most useful irregular participles.
+@rules
+## Avere
+- Verbs with a direct object: **Ho letto il libro.**
+- Also some without an object: **dormire, camminare, viaggiare, lavorare, ridere, parlare**.
+## Essere
+- Going and arriving: **andare, venire, arrivare, partire, tornare, uscire, entrare, salire, scendere**.
+- Staying: **stare, restare, rimanere, essere**.
+- Change of state: **nascere, morire, diventare, crescere**.
+- What happens or seems: **succedere, piacere, costare, sembrare**.
+- All reflexive verbs: **Mi sono alzato.**
+## Agreement
+- With **essere** the participle agrees with the subject: **Maria è partita. I ragazzi sono partiti.**
+- With **avere** it does not change: **Maria ha mangiato.** (The exception, with **lo, la, li, le**, comes in Part 5.)
+## Verbs that can take both
+- With an object **avere**, without one **essere**: **Ho finito il lavoro. Il film è finito.** Also **cominciare, cambiare, salire, scendere**.
+## With modal verbs
+- The helper of the second verb is the traditional choice: **Sono dovuto andare. Ho dovuto lavorare.** In everyday speech **ho dovuto andare** is common too.
+@tables
+T Irregular participles
+Infinitive | Participle | English
+fare | fatto | done, made
+dire | detto | said
+scrivere | scritto | written
+leggere | letto | read
+vedere | visto | seen
+prendere | preso | taken
+mettere | messo | put
+aprire | aperto | opened
+chiudere | chiuso | closed
+bere | bevuto | drunk
+chiedere | chiesto | asked
+rispondere | risposto | answered
+T Irregular participles with essere
+Infinitive | Participle | English
+essere, stare | stato | been, stayed
+venire | venuto | come
+nascere | nato | born
+morire | morto | died
+rimanere | rimasto | stayed
+succedere | successo | happened
+T Agreement with essere
+Subject | Participle
+Marco | è andato
+Anna | è andata
+Marco e Anna | sono andati
+Anna e Maria | sono andate
+@examples
+Sono arrivato alle nove. = I arrived at nine. (a man)
+Maria è partita ieri. = Maria left yesterday.
+Siamo tornati tardi. = We came back late.
+Le ragazze sono uscite. = The girls went out.
+Sono nata a Torino. = I was born in Turin. (a woman)
+Che cosa è successo? = What happened?
+Ho visto un bel film. = I saw a good film.
+Che cosa hai fatto ieri? = What did you do yesterday?
+Paolo ha scritto una lettera. = Paolo wrote a letter.
+Abbiamo preso il treno. = We took the train.
+Il film è finito. = The film has ended.
+Ho finito il libro. = I finished the book.
+Quanto è costato? = How much did it cost?
+@transform
+> Changing the subject with essere
+Marco è uscito. = Marco went out.
+Anna è uscita. = Anna went out.
+Marco e Anna sono usciti. = Marco and Anna went out.
+> Same verb, two helpers
+La lezione è cominciata. = The lesson has started.
+Ho cominciato la lezione. = I started the lesson.
+> Present to past
+Vedo Paolo e vado a casa. = I see Paolo and go home.
+Ho visto Paolo e sono andato a casa. = I saw Paolo and went home.
+@mistakes
+Maria è andato via. | Maria è andata via. | With **essere** the participle agrees.
+Maria ha mangiata la pasta. | Maria ha mangiato la pasta. | With **avere** it does not agree with the subject.
+Ho nato a Roma. | Sono nato a Roma. | **Nascere** takes **essere**.
+Ho scrivuto una mail. | Ho scritto una mail. | Irregular participle.
+@exercises
+F Anna ___ arrivata in ritardo. | è | **Arrivare** takes **essere**.
+F Le mie amiche sono ___. (partire) | partite | Feminine plural.
+F Hai ___ (leggere) il giornale? | letto | Irregular participle.
+F Io ___ camminato molto. | ho | Though it is movement, **camminare** takes **avere**.
+T What did you do? (informal) | Che cosa hai fatto? | **Fare, fatto**, with **avere**.
+T We took the train. | Abbiamo preso il treno. | **Prendere, preso**.
+B sera / uscite / le / ieri / sono / ragazze | Ieri sera le ragazze sono uscite. | Agreement with **le ragazze**.
+M Il concerto ___ finito. | ha / è / sta | 2 | No object, so **essere**.
+M The participle of "aprire" is: | aprito / aperto / apruto | 2 | Irregular, like **offrire, offerto**.
+@summary
+- **Avere**: verbs with an object, plus **dormire, camminare, lavorare**.
+- **Essere**: going, staying, changing, happening and all reflexives.
+- With **essere**, agree with the subject.
+- **fatto, detto, scritto, letto, visto, preso, messo, aperto, chiuso, stato, venuto, nato**.
+- Object or not: **Ho finito il libro. Il film è finito.**
+
+LESSON 25 | Future Tense | Futuro semplice, regular and irregular forms, predictions and plans.
+@intro
+The **futuro semplice** is one word: **parlerò** means "I will speak". Use it for predictions, promises and plans that are not immediate.
+For something already arranged, Italians often use the present: **Domani vado a Roma.**
+@rules
+## Formation
+- Take the infinitive, drop the final **-e**, add **-ò, -ai, -à, -emo, -ete, -anno**.
+- **-are** verbs change **a** to **e**: **parlare, parlerò**.
+- **Io** and **lui / lei** have an accent and are stressed at the end.
+## Spelling
+- **-care, -gare** add H: **cercherò, pagherò**.
+- **-ciare, -giare** drop the i: **comincerò, mangerò**.
+## Irregular stems (same endings)
+- **essere, sar-; avere, avr-; andare, andr-; dovere, dovr-; potere, potr-; sapere, sapr-; vedere, vedr-**.
+- Double r: **venire, verr-; volere, vorr-; rimanere, rimarr-; bere, berr-**.
+- **fare, far-; dare, dar-; stare, star-**.
+## Uses
+- Prediction: **Domani pioverà.**
+- Promise or decision: **Ti chiamerò.**
+- A guess about now: **Saranno le tre** (It's probably three). **Dove sarà Marco?** (Where can Marco be?)
+## After se and quando
+- When the main verb is in the future, use the future here too: **Quando arriverò, ti chiamerò** (When I arrive, I'll call you).
+@tables
+T Regular verbs
+Person | parlare | prendere | dormire
+io | parlerò | prenderò | dormirò
+tu | parlerai | prenderai | dormirai
+lui / lei | parlerà | prenderà | dormirà
+noi | parleremo | prenderemo | dormiremo
+voi | parlerete | prenderete | dormirete
+loro | parleranno | prenderanno | dormiranno
+T Irregular stems
+Infinitive | io | loro
+essere | sarò | saranno
+avere | avrò | avranno
+andare | andrò | andranno
+fare | farò | faranno
+venire | verrò | verranno
+volere | vorrò | vorranno
+potere | potrò | potranno
+dovere | dovrò | dovranno
+vedere | vedrò | vedranno
+@examples
+Domani parlerò con il medico. = Tomorrow I will speak with the doctor.
+Che cosa farai dopo la scuola? = What will you do after school?
+Quest'estate andremo in Grecia. = This summer we will go to Greece.
+Domani pioverà. = It will rain tomorrow.
+Ti chiamerò stasera. = I'll call you tonight.
+Un giorno avrò una casa al mare. = One day I'll have a house by the sea.
+I miei genitori verranno a Natale. = My parents will come at Christmas.
+Non sarà facile. = It won't be easy.
+Quando arriverai, mangeremo. = When you arrive, we'll eat.
+Se farà bello, usciremo. = If the weather is nice, we'll go out.
+Che ore sono? – Saranno le tre. = What time is it? – It must be about three.
+Vedrai, tutto andrà bene. = You'll see, everything will be fine.
+@transform
+> Present to future
+Lavoro a Milano. = I work in Milan.
+Lavorerò a Milano. = I will work in Milan.
+> Past, present, future
+Sono andato al mare. = I went to the seaside.
+Vado al mare. = I go to the seaside.
+Andrò al mare. = I will go to the seaside.
+> Fact to guess
+Marco è a casa. = Marco is at home.
+Marco sarà a casa. = Marco is probably at home.
+@mistakes
+parlarò | parlerò | In **-are** verbs the **a** becomes **e**.
+Io parlero domani. | Io parlerò domani. | The accent is required.
+venirò | verrò | The stem is **verr-**.
+Quando arrivo a casa, ti chiamerò (in careful Italian) | Quando arriverò a casa, ti chiamerò. | Future goes with future. The present is often heard in speech.
+@exercises
+F Domani noi ___ (partire) presto. | partiremo | **-emo** for "we".
+F Io ___ (essere) a casa alle otto. | sarò | Irregular stem **sar-**.
+F Loro ___ (venire) in treno. | verranno | Irregular stem **verr-**.
+F Chi ___ (pagare) il conto? | pagherà | H keeps the hard G.
+T It will rain tomorrow. | Domani pioverà. | A prediction.
+T I will call you tonight. (informal) | Ti chiamerò stasera. | A promise.
+B Grecia / andremo / estate / in / quest' | Quest'estate andremo in Grecia. | The stem of **andare** is **andr-**.
+M "Saranno le due" most likely means: | It is probably two / It was two / They are two | 1 | The future can express a guess about now.
+M "I will have" is: | averò / avrò / abbiarò | 2 | The stem is **avr-**.
+@summary
+- Infinitive without **-e** + **ò, ai, à, emo, ete, anno**; **-are** becomes **-er-**.
+- Irregular stems: **sar-, avr-, andr-, far-, verr-, vorr-, potr-, dovr-, vedr-**.
+- For predictions, promises and guesses.
+- **Quando / se** + future with a future main verb.
+- Near plans often use the present.
+
+LESSON 26 | Imperative – Informal Commands | Instructions and commands using tu, noi and voi.
+@intro
+The imperative gives instructions, advice, invitations and orders: **Entra!** (Come in!) **Mangiamo!** (Let's eat!)
+In Italian it is common and not necessarily rude. This lesson covers the informal forms.
+@rules
+## Voi and noi
+- The same as the present: **Parlate! Andiamo!**
+- The **noi** form means "let's": **Andiamo!**
+## Tu
+- **-are** verbs end in **-a**: **parla, guarda, aspetta**.
+- **-ere** and **-ire** verbs are the same as the present: **prendi, dormi, finisci**.
+## Short irregular forms
+- **andare: va' or vai; dare: da' or dai; fare: fa' or fai; stare: sta' or stai; dire: di'**.
+- **essere: sii, siate; avere: abbi, abbiate**.
+- Otherwise irregular verbs use the present form: **vieni, esci, bevi**.
+## Pronouns
+- They attach to the end: **Aspettami!** (Wait for me!) **Prendilo!** (Take it!)
+- After the short forms the consonant doubles, except with **gli**: **dimmi** (tell me), **dammi** (give me), **fallo** (do it), **digli** (tell him).
+## Softening
+- Add **per favore**, **pure** (feel free) or **un attimo**: **Entra pure! Aspetta un attimo.**
+@tables
+T Regular commands
+Person | parlare | prendere | dormire
+tu | parla! | prendi! | dormi!
+noi | parliamo! | prendiamo! | dormiamo!
+voi | parlate! | prendete! | dormite!
+T Irregular commands
+Verb | tu | voi
+andare | va' / vai | andate
+dare | da' / dai | date
+fare | fa' / fai | fate
+stare | sta' / stai | state
+dire | di' | dite
+essere | sii | siate
+avere | abbi | abbiate
+@examples
+Guarda! = Look!
+Aspetta un attimo. = Wait a moment.
+Prendi l'ombrello. = Take the umbrella.
+Chiudi la porta, per favore. = Close the door, please.
+Vieni qui! = Come here!
+Andiamo! = Let's go!
+Ragazzi, ascoltate! = Guys, listen!
+Entrate pure. = Do come in. (to several people)
+Dimmi la verità. = Tell me the truth.
+Dammi una mano. = Give me a hand.
+Sta' attento! = Be careful!
+Abbi pazienza. = Be patient.
+Finisci i compiti! = Finish your homework!
+@transform
+> Statement to command
+Chiudi la porta. = You close the door.
+Chiudi la porta! = Close the door!
+> -are verbs change the ending
+Tu ascolti la musica. = You listen to the music.
+Ascolta la musica! = Listen to the music!
+> Adding a pronoun
+Prendi il libro! = Take the book!
+Prendilo! = Take it!
+> One person to a group
+Vieni qui! = Come here! (one person)
+Venite qui! = Come here! (several people)
+@mistakes
+Marco, ascolti! | Marco, ascolta! | For **-are** verbs the **tu** command ends in **-a**.
+Dica me la verità. | Dimmi la verità. | The pronoun attaches: **di'** + **mi**.
+Damme una mano. | Dammi una mano. | The pronoun is **mi**.
+Sei gentile! (as an order) | Sii gentile! | **Essere** has a special command form.
+@exercises
+F Marco, ___ (guardare) la strada! | guarda | **-are** verbs: **-a**.
+F Paola, ___ (prendere) il pane! | prendi | **-ere** verbs: like the present.
+F Ragazzi, ___ (fare) silenzio! | fate | The **voi** form equals the present.
+T Let's eat! | Mangiamo! | The **noi** form means "let's".
+T Tell me the truth. (informal) | Dimmi la verità. | **Di'** + **mi** doubles the m.
+B porta / favore / chiudi / la / per | Chiudi la porta, per favore. | An informal request.
+M "Wait for me!" (to a friend) is: | Mi aspetta! / Aspettami! / Aspetti me! | 2 | The pronoun attaches to the end.
+M "Be patient!" (to a friend) is: | Hai pazienza! / Abbi pazienza! / Avi pazienza! | 2 | Irregular command of **avere**.
+@summary
+- **tu**: **-are** gives **-a** (parla); others as in the present (prendi, dormi).
+- **noi** (let's) and **voi**: as in the present.
+- Irregular: **va', da', fa', sta', di', sii, abbi**.
+- Pronouns attach: **aspettami, dimmi, dammi**.
+
+LESSON 27 | Imperative – Formal and Negative Commands | Polite Lei commands, negative commands and irregular forms.
+@intro
+With strangers you need the polite form: **Scusi, entri, prenda**. You already know one of these from the first lesson: **scusi** is the formal command of **scusare**.
+This lesson also shows how to say "don't", which works in a surprising way with **tu**.
+@rules
+## Formal commands (Lei)
+- The vowels swap: **-are** verbs take **-i** (parli), **-ere** and **-ire** verbs take **-a** (prenda, dorma, finisca).
+- Irregular verbs start from the **io** form of the present: **vengo, venga; faccio, faccia; vado, vada; dico, dica; esco, esca**.
+- Special: **essere, sia; avere, abbia; dare, dia; stare, stia; sapere, sappia**.
+## Pronouns with Lei
+- They go **before** the verb: **Mi scusi. Si accomodi. Mi dica.** With **tu** they attach: **Scusami.**
+## Negative commands
+- **Tu**: **non** + infinitive: **Non parlare!** (Don't speak!)
+- **Lei, noi, voi**: **non** + the normal command: **Non parli! Non parliamo! Non parlate!**
+- With pronouns in the **tu** form, both places are fine: **Non lo fare! Non farlo!**
+## Signs and instructions
+- Written notices often use the infinitive: **Spingere** (Push), **Non toccare** (Do not touch).
+@tables
+T Informal and formal
+Verb | tu | Lei
+parlare | parla | parli
+prendere | prendi | prenda
+sentire | senti | senta
+finire | finisci | finisca
+T Irregular formal commands
+Verb | Lei | English
+andare | vada | go
+venire | venga | come
+fare | faccia | do
+dire | dica | say
+dare | dia | give
+stare | stia | stay
+essere | sia | be
+avere | abbia | have
+T Negative commands with parlare
+Person | Command | English
+tu | non parlare! | don't speak!
+Lei | non parli! | don't speak! (formal)
+noi | non parliamo! | let's not speak!
+voi | non parlate! | don't speak! (group)
+@examples
+Scusi, signora. = Excuse me, madam.
+Prego, entri. = Please, come in.
+Si accomodi. = Have a seat.
+Mi dica. = Tell me. / How can I help you?
+Prenda la prima strada a destra. = Take the first street on the right.
+Vada sempre dritto. = Go straight ahead.
+Senta, posso fare una domanda? = Listen, may I ask a question?
+Abbia pazienza, signore. = Please be patient, sir.
+Non parlare così forte! = Don't speak so loudly!
+Non toccare! = Don't touch!
+Non si preoccupi. = Don't worry. (formal)
+Non ti preoccupare. = Don't worry. (informal)
+Ragazzi, non correte! = Kids, don't run!
+@transform
+> Informal to formal
+Scusa, senti. = Excuse me, listen.
+Scusi, senta. = Excuse me, listen. (formal)
+> Positive to negative with tu
+Mangia! = Eat!
+Non mangiare! = Don't eat!
+> Positive to negative with voi
+Mangiate! = Eat! (group)
+Non mangiate! = Don't eat! (group)
+> Pronoun position
+Dimmi. = Tell me.
+Mi dica. = Tell me. (formal)
+@mistakes
+Non parla! (to a friend) | Non parlare! | Negative **tu** commands use the infinitive.
+Signora, prendi il numero. | Signora, prenda il numero. | Use the formal form with a stranger.
+Dicami. | Mi dica. | With **Lei** the pronoun goes before.
+Parla più piano, signore. | Parli più piano, signore. | Formal **-are** commands end in **-i**.
+@exercises
+F Signore, ___ (venire) con me. | venga | From **vengo**.
+F Marco, non ___ (gridare)! | gridare | Negative **tu**: infinitive.
+F Signora, ___ (girare) a sinistra. | giri | Formal **-are** command: **-i**.
+T Don't worry! (informal) | Non ti preoccupare! | **Non preoccuparti!** is also correct.
+T Take the second street. (formal) | Prenda la seconda strada. | **-ere** verbs take **-a**.
+B dritto / vada / sempre | Vada sempre dritto. | Formal directions.
+M To a stranger: "Excuse me, tell me..." | Scusa, dimmi / Scusi, mi dica / Scusi, dimmi | 2 | Keep both verbs formal.
+M "Don't run!" (to two children) is: | Non correre! / Non correte! / Non corra! | 2 | A group takes **voi**.
+@summary
+- **Lei**: **-are** gives **-i** (parli); **-ere, -ire** give **-a** (prenda, senta).
+- Irregular: **vada, venga, faccia, dica, dia, stia, sia, abbia**.
+- Pronouns go before with **Lei**: **Mi dica.**
+- Negative **tu**: **non + infinitive**.
+- Others: **non** + normal command.

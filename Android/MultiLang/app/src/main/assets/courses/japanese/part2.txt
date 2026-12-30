@@ -1,0 +1,867 @@
+PART 2 | Basic Sentences and Nouns | Beginner
+
+LESSON 10 | Greetings and Everyday Expressions | Greetings, thanks, apologies, introductions and basic etiquette.
+@intro
+**Goals:** greet, thank, apologize and introduce yourself politely.
+**Review:** kana reading, and the particle は (said "wa").
+Learn these as whole phrases. All are polite unless marked casual.
+@rules
+## Through the day
+- おはよう ございます (good morning), こんにちは (hello, daytime), こんばんは (good evening), おやすみなさい (good night, before sleep).
+- The last sound of こんにちは is written は but said "wa".
+## Thanks and apologies
+- ありがとう ございます (thank you), どういたしまして (you're welcome).
+- すみません means "excuse me", "sorry" and even "thanks for the trouble". ごめんなさい (I'm sorry) is more personal.
+## Meeting someone
+- はじめまして (how do you do), わたし は マリア です (I'm Maria), よろしく おねがいします (pleased to meet you; literally "please treat me well").
+## At the table and at home
+- いただきます before eating, ごちそうさまでした after. Leaving home: いってきます. Coming back: ただいま.
+## Etiquette
+- Bow lightly. さようなら sounds like a long goodbye; with friends say じゃあ、また (see you).
+@tables
+T Polite and casual
+Polite | Casual | Meaning
+おはよう ございます | おはよう | good morning
+ありがとう ございます | ありがとう | thank you
+ごめんなさい | ごめん | sorry
+はい | うん | yes
+いいえ | ううん | no
+T Set pairs
+One person says | The other answers
+いってきます (I'm off) | いってらっしゃい (take care)
+ただいま (I'm home) | おかえりなさい (welcome back)
+@examples
+おはよう ございます。 = Good morning.
+こんにちは。 = Hello.
+こんばんは。 = Good evening.
+おやすみなさい。 = Good night.
+ありがとう ございます。 = Thank you very much.
+どういたしまして。 = You're welcome.
+すみません。 = Excuse me. / I'm sorry.
+はじめまして。 = How do you do?
+わたし は マリア です。 = I'm Maria.
+よろしく おねがいします。 = Pleased to meet you.
+いただきます。 = Thank you for the food. (before eating)
+おげんき です か。 = How are you?
+@transform
+> Casual to polite
+おはよう。 = Morning! (casual)
+おはよう ございます。 = Good morning.
+> Now and then
+ありがとう ございます。 = Thank you.
+ありがとう ございました。 = Thank you (for what you have done).
+@dialogue
+A: はじめまして。わたし は たなか です。 = How do you do? I'm Tanaka.
+B: はじめまして。マリア です。よろしく おねがいします。 = How do you do? I'm Maria. Pleased to meet you.
+A: こちらこそ、よろしく おねがいします。 = The pleasure is mine.
+@mistakes
+こんにちわ | こんにちは | It is written with は.
+わたし は マリア さん です。 | わたし は マリア です。 | Never use さん for yourself.
+おはよう (to your boss) | おはよう ございます | The short form is casual.
+@exercises
+M You want a stranger's attention: | すみません / いただきます / ただいま | 1 | Also means "sorry".
+M You come home. You say: | いってきます / ただいま / おかえりなさい | 2 | The answer is おかえりなさい.
+F はじめ___。 (how do you do) | まして | Only at a first meeting.
+B おねがいします / よろしく | よろしく おねがいします。 | The end of an introduction.
+T Thank you very much. | ありがとう ございます。 | Polite.
+R こんばんは。 | Good evening. | The last kana is said "wa".
+@summary
+- おはよう ございます, こんにちは, こんばんは, おやすみなさい.
+- すみません: excuse me, sorry. ありがとう ございます: thank you.
+- はじめまして ... です。よろしく おねがいします。
+
+LESSON 11 | Sentence Structure | Topic–comment and subject–object–verb order; omitted subjects and context.
+@intro
+**Goals:** build a sentence with the verb last, and leave out what is clear.
+**Review:** the particles は (wa) and を (o).
+Japanese sets the scene first and gives the verb last. Literally: "As for me, book reading-do."
+@rules
+## Topic and comment
+- は marks the topic: "as for". わたし は がくせい です (As for me: student).
+## Subject, object, verb
+- わたし は ほん を よみます: I, book, read. The particle comes **after** its word.
+- The order before the verb is flexible; the verb stays last. Time usually comes early.
+## Leaving out
+- If it is clear, drop it: ほん を よみます can mean I, you, he, she or they read a book.
+## Questions
+- Add か. The order does not change: ほん を よみます か (Do you read books?).
+## Descriptions first
+- What describes a noun stands before it: おおきい いえ (a big house).
+@tables
+T English and Japanese order
+Part | Japanese | English
+topic | わたし は | I
+time | まいにち | every day
+object | ほん を | a book
+verb | よみます | read
+@examples
+わたし は がくせい です。 = I am a student.
+わたし は ほん を よみます。 = I read a book.
+たなか さん は コーヒー を のみます。 = Mr. Tanaka drinks coffee.
+まいにち にほんご を べんきょうします。 = I study Japanese every day.
+すし を たべます か。 = Do you eat sushi?
+はい、たべます。 = Yes, I do.
+いいえ、たべません。 = No, I don't.
+おおきい いえ です。 = It is a big house.
+あした とうきょう へ いきます。 = I'm going to Tokyo tomorrow.
+ともだち が きます。 = A friend is coming.
+テレビ を みません。 = I don't watch television.
+@transform
+> Building from the verb
+よみます。 = I read.
+ほん を よみます。 = I read a book.
+まいにち ほん を よみます。 = I read a book every day.
+わたし は まいにち ほん を よみます。 = As for me, I read a book every day.
+> Statement, negative, question
+のみます。 = I drink it.
+のみません。 = I don't drink it.
+のみます か。 = Do you drink it?
+@dialogue
+A: コーヒー を のみます か。 = Do you drink coffee?
+B: いいえ、のみません。おちゃ を のみます。 = No, I don't. I drink tea.
+@mistakes
+わたし は よみます ほん を。 | わたし は ほん を よみます。 | The verb goes last.
+は わたし がくせい です。 | わたし は がくせい です。 | Particles follow their word.
+わたし は in every sentence | ほん を よみます。 | Drop "I" when it is clear.
+@exercises
+M Where does the verb go? | first / second / last | 3 | Only か and similar words may follow it.
+M たべます can mean: | only "I eat" / I, you, he or they eat / "eat!" | 2 | The verb does not show the person.
+F ほん ___ よみます。 | を | Object particle, said "o".
+B コーヒー を / のみます / わたし は | わたし は コーヒー を のみます。 | Topic, object, verb.
+T Do you eat sushi? | すし を たべます か。 | か at the end.
+R ともだち が きます。 | A friend is coming. | The subject takes が here.
+@summary
+- Topic は, object を, verb last.
+- Particles follow their word.
+- か makes a question. Drop what is clear.
+
+LESSON 12 | Nouns and Number | No grammatical gender or articles; number usually inferred; plural markers such as たち.
+@intro
+**Goals:** use nouns without articles or plural endings, and know when たち helps.
+**Review:** わたし は ... です.
+Nouns never change. ねこ is "a cat", "the cat", "cats" or "the cats". Relax: there is nothing to decline.
+@rules
+## No gender, no articles
+- The situation tells you which is meant. For "that", use その or あの.
+## Number
+- Usually left open. If it matters, give a number or a word such as たくさん (many), すこし (a few).
+## People: たち
+- わたしたち (we), こども たち (children), がくせい たち (students). Optional; not for things.
+- After a name it means "and the others": たなか さん たち (Tanaka and company).
+## Repeated words
+- A few nouns double: ひとびと (people), いろいろ (various).
+## Polite prefixes お and ご
+- おちゃ (tea), おかね (money), ごはん (rice, meal). Many are fixed words. Do not add お to everything.
+@tables
+T One word, many meanings
+Japanese | English
+ねこ が います。 | There is a cat. / There are cats.
+ねこ が にひき います。 | There are two cats.
+ねこ が たくさん います。 | There are many cats.
+T People
+One | Several
+わたし (I) | わたしたち (we)
+こども (child, children) | こども たち (children)
+ひと (person) | ひとびと (people)
+@examples
+ねこ が います。 = There is a cat. / There are cats.
+ほん を かいます。 = I buy a book. / I buy books.
+わたしたち は がくせい です。 = We are students.
+こども たち が あそびます。 = The children play.
+ひと が たくさん います。 = There are many people.
+りんご を ください。 = An apple, please. / Apples, please.
+その ほん を よみます。 = I'll read that book.
+ともだち が ふたり います。 = I have two friends.
+おかね が ありません。 = I have no money.
+はな が きれい です。 = The flowers are pretty.
+せんせい たち が きます。 = The teachers are coming.
+@transform
+> Making the number clear
+ねこ が います。 = There is a cat. / There are cats.
+ねこ が いっぴき います。 = There is one cat.
+ねこ が たくさん います。 = There are many cats.
+> One to many people
+わたし は にほんじん です。 = I am Japanese.
+わたしたち は にほんじん です。 = We are Japanese.
+@dialogue
+A: こども が います か。 = Do you have children?
+B: はい、ふたり います。 = Yes, two.
+@mistakes
+ほん たち | ほん | たち is not used for things.
+ふたり ともだち たち | ともだち が ふたり | With a number, no plural is needed.
+ひとつ の ほん (a book) | ほん | There is no word for "a".
+@exercises
+M りんご can mean: | only one apple / an apple or apples / only "the apples" | 2 | Number is open.
+M Which is natural? | つくえ たち / こども たち / みず たち | 2 | People only.
+F わたし___ は がくせい です。 (we) | たち | "I" + plural.
+B います / たくさん / ひと が | ひと が たくさん います。 | "There are many people."
+T I have no money. | おかね が ありません。 | お is part of the word.
+R たなか さん たち | Tanaka and the others | Not "several Tanakas".
+@summary
+- No gender, no articles, usually no plural.
+- たち for people, optional.
+- Numbers and たくさん make the amount clear.
+
+LESSON 13 | Personal Pronouns | First and second person, names, titles and why pronouns are often omitted.
+@intro
+**Goals:** say "I", avoid "you" politely, and use names with さん.
+**Review:** dropping the topic.
+Japanese has many words for "I" and "you", but uses them rarely. A stream of "I" and "you" sounds foreign, and "you" can sound rude.
+@rules
+## I
+- わたし is safe for everyone. ぼく and おれ are casual and used mostly by men; おれ is rough. わたくし is very formal.
+## You
+- あなた (you) is best avoided. Use the name + さん, or a title: せんせい (teacher).
+- きみ and おまえ are only for close friends or people of lower rank. Do not start with them.
+## He, she, they
+- かれ (he) and かのじょ (she) exist, and also mean "boyfriend" and "girlfriend". Say the name or あの ひと (that person), respectfully あの かた.
+## Names
+- Family name first. さん for almost everyone, never for yourself. ちゃん for small children, くん for boys and juniors.
+## Family
+- Your own: はは (mother), ちち (father). Someone else's: おかあさん, おとうさん.
+@tables
+T Pronouns
+Meaning | Neutral | Casual
+I | わたし | ぼく、おれ
+you | name + さん | きみ
+we | わたしたち | ぼくたち
+that person | あの ひと | あいつ (rough)
+T Family words
+Meaning | My own | Someone else's
+mother | はは | おかあさん
+father | ちち | おとうさん
+older brother | あに | おにいさん
+older sister | あね | おねえさん
+younger brother | おとうと | おとうと さん
+younger sister | いもうと | いもうと さん
+@examples
+わたし は かいしゃいん です。 = I'm an office worker.
+たなか さん は がくせい です か。 = Are you a student, Tanaka?
+せんせい、しつもん が あります。 = Teacher, I have a question.
+あの ひと は だれ です か。 = Who is that person?
+あの かた は やまだ せんせい です。 = That is Professor Yamada. (respectful)
+はは は せんせい です。 = My mother is a teacher.
+おかあさん は おげんき です か。 = How is your mother?
+あに は とうきょう に います。 = My older brother is in Tokyo.
+ぼく は ケン です。 = I'm Ken. (boys and men)
+なまえ は なん です か。 = What is your name?
+かのじょ は ともだち です。 = She is a friend.
+@transform
+> Better and better ways to ask
+あなた は がくせい です か。 = Are you a student? (direct)
+たなか さん は がくせい です か。 = Are you a student, Tanaka?
+がくせい です か。 = Are you a student?
+> My family, your family
+ちち は いしゃ です。 = My father is a doctor.
+おとうさん は いしゃ です か。 = Is your father a doctor?
+@dialogue
+A: すみません、やまだ さん です か。 = Excuse me, are you Ms. Yamada?
+B: はい、やまだ です。 = Yes, I'm Yamada.
+A: はじめまして。スミス です。 = How do you do? I'm Smith.
+@mistakes
+あなた は なに を のみます か。 (to Tanaka) | たなか さん は なに を のみます か。 | Use the name.
+わたし の おかあさん は せんせい です。 (to outsiders) | はは は せんせい です。 | Use the humble word for your own family.
+わたし は スミス さん です。 | わたし は スミス です。 | No さん for yourself.
+@exercises
+M To your teacher you say: | あなた / せんせい / きみ | 2 | Use the title.
+M "My father" when talking to others: | ちち / おとうさん / かれ | 1 | Your own family: plain word.
+F たなか ___ は がくせい です か。 | さん | Polite, for others only.
+B だれ / です か / あの ひと は | あの ひと は だれ です か。 | "Who is that person?"
+T My mother is a teacher. | はは は せんせい です。 | はは, then the particle.
+R あに は とうきょう に います。 | My older brother is in Tokyo. | Your own brother: あに.
+@summary
+- わたし for "I"; name + さん instead of "you".
+- Own family: はは, ちち, あに, あね. Others': おかあさん, おとうさん ...
+- Usually leave pronouns out.
+
+LESSON 14 | To Be – Desu and Da | Polite and plain nominal predicates; affirmative, negative and past forms.
+@intro
+**Goals:** say "is", "is not", "was" and "was not", politely and plainly.
+**Review:** topic は.
+です is polite, だ is plain. They link nouns: A は B です (A is B). They never change for person.
+@rules
+## Polite
+- です (is), じゃ ありません (is not), でした (was), じゃ ありませんでした (was not).
+- では ありません is the more formal negative. じゃ ない です is also common in speech.
+## Plain
+- だ (is), じゃ ない (is not), だった (was), じゃ なかった (was not).
+- For friends, diaries and inside longer sentences.
+## Questions
+- Polite: です か. Plain: no だ and no か, only a rising voice: がくせい? (Are you a student?)
+## Not for location
+- "Is at home" uses います or あります. See Lesson 18.
+@tables
+T Polite and plain
+Meaning | Polite | Plain
+is | がくせい です | がくせい だ
+is not | がくせい じゃ ありません | がくせい じゃ ない
+was | がくせい でした | がくせい だった
+was not | がくせい じゃ ありませんでした | がくせい じゃ なかった
+@examples
+わたし は がくせい です。 = I am a student.
+これ は みず です。 = This is water.
+たなか さん は せんせい じゃ ありません。 = Tanaka is not a teacher.
+にほんじん です か。 = Are you Japanese?
+いいえ、にほんじん じゃ ありません。 = No, I'm not Japanese.
+きょう は げつようび です。 = Today is Monday.
+きのう は やすみ でした。 = Yesterday was a holiday.
+あめ じゃ ありませんでした。 = It wasn't rain.
+ここ は がっこう では ありません。 = This is not a school. (formal)
+わたし も がくせい だ。 = I'm a student too. (plain)
+こども だった。 = I was a child. (plain)
+@transform
+> Four polite forms
+やすみ です。 = It is a holiday.
+やすみ じゃ ありません。 = It is not a holiday.
+やすみ でした。 = It was a holiday.
+やすみ じゃ ありませんでした。 = It was not a holiday.
+> Polite to plain
+ほんとう です か。 = Is it true?
+ほんとう? = Really? (casual)
+@dialogue
+A: アメリカじん です か。 = Are you American?
+B: いいえ、アメリカじん じゃ ありません。イタリアじん です。 = No, I'm not American. I'm Italian.
+A: そう です か。 = I see.
+@mistakes
+がくせい ない です。 | がくせい じゃ ない です。 | After a noun you need じゃ or では.
+わたし は うち です。 (I'm at home) | わたし は うち に います。 | Location uses います.
+がくせい だ か。 | がくせい です か。 / がくせい? | Do not combine だ and か.
+@exercises
+M "Was not" (polite): | じゃ ありません / じゃ ありませんでした / でした | 2 | Negative + past.
+M The plain form of です is: | だ / でした / か | 1 | For friends and diaries.
+F きのう は やすみ ___。 (was) | でした | Polite past.
+B じゃ / せんせい / ありません | せんせい じゃ ありません。 | "Is not a teacher."
+T This is water. | これ は みず です。 | A は B です.
+R いいえ、にほんじん じゃ ありません。 | No, I'm not Japanese. | じゃ is spoken, では formal.
+@summary
+- です, じゃ ありません, でした, じゃ ありませんでした.
+- Plain: だ, じゃ ない, だった, じゃ なかった.
+- Only for noun = noun, not for location.
+
+LESSON 15 | Topic and Subject Particles | は versus が; topic, contrast, focus and new information.
+@intro
+**Goals:** feel the difference between は (wa) and が (ga).
+**Review:** topic は, questions with か.
+Both can follow the subject. は says "as for X, here is something about it". が says "it is X that ...". Even advanced learners slip here, so start with the clear cases.
+@rules
+## は: the topic
+- Something known: わたし は がくせい です (I'm a student).
+- Contrast: コーヒー は のみます。おちゃ は のみません (Coffee I drink. Tea I don't).
+## が: the subject in focus
+- New information: ねこ が います (There's a cat).
+- Question words as subject, and their answers: だれ が きます か (Who is coming?) – たなか さん が きます (Tanaka is).
+- With certain predicates: すき (liked), わかります (understand), あります, います (there is), じょうず (good at).
+## Both together
+- X は Y が ...: ぞう は はな が ながい です (Elephants have long trunks; literally "As for elephants, the nose is long").
+## は replaces が and を
+- Never "が は" or "を は". It follows other particles: に は, で は.
+@tables
+T Compare
+Sentence | Answers the question
+たなか さん は せんせい です。 | What about Tanaka?
+たなか さん が せんせい です。 | Who is the teacher?
+T Typical predicates with が
+Predicate | Example
+すき です (like) | いぬ が すき です。
+わかります (understand) | にほんご が わかります。
+あります / います (there is) | ほん が あります。
+じょうず です (good at) | うた が じょうず です。
+@examples
+わたし は たなか です。 = I am Tanaka.
+わたし が たなか です。 = I'm Tanaka. (the one you are looking for)
+だれ が きます か。 = Who is coming?
+ともだち が きます。 = A friend is coming.
+ねこ が すき です。 = I like cats.
+にほんご が わかります か。 = Do you understand Japanese?
+あめ が ふって います。 = It's raining.
+きょう は いそがしい です。 = Today I'm busy.
+にく は たべません。 = Meat, I don't eat.
+わたし は あたま が いたい です。 = I have a headache.
+ぞう は はな が ながい です。 = Elephants have long trunks.
+@transform
+> New, then known
+ねこ が います。 = There is a cat.
+ねこ は かわいい です。 = The cat is cute.
+> Neutral to contrast
+おさけ を のみません。 = I don't drink alcohol.
+おさけ は のみません。 = Alcohol I don't drink (but other things I do).
+@dialogue
+A: だれ が せんせい です か。 = Who is the teacher?
+B: あの ひと が せんせい です。 = That person is the teacher.
+A: たなか さん は? = And Tanaka?
+B: たなか さん は がくせい です。 = Tanaka is a student.
+@mistakes
+だれ は きます か。 | だれ が きます か。 | A question word as subject takes が.
+ねこ を すき です。 | ねこ が すき です。 | The liked thing normally takes が.
+わたし が は がくせい です。 | わたし は がくせい です。 | は replaces が.
+@exercises
+M だれ ___ きます か。 | は / が / を | 2 | Question word as subject.
+M "Coffee I drink, tea I don't." Which particle? | は / が / を | 1 | Contrast.
+F ねこ ___ すき です。 (I like cats) | が | With すき.
+F きょう ___ いそがしい です。 (as for today) | は | Topic, said "wa".
+B いたい です / あたま が / わたし は | わたし は あたま が いたい です。 | X は Y が.
+T A friend is coming. | ともだち が きます。 | New information.
+R にほんご が わかります か。 | Do you understand Japanese? | わかります takes が.
+@summary
+- は: known topic, contrast. が: new, in focus, question words.
+- が with すき, わかります, あります, います, じょうず.
+- X は Y が: "as for X, Y ...".
+
+LESSON 16 | Demonstratives | これ, それ, あれ, どれ and この, その, あの, どの.
+@intro
+**Goals:** point at things near you, near the listener and far away.
+**Review:** です and か.
+Four beginnings do all the work: こ (near me), そ (near you), あ (over there), ど (which?).
+@rules
+## Things: これ, それ, あれ, どれ
+- They stand alone: これ は なん です か (What is this?).
+- どれ is "which one" of three or more; どちら is "which" of two.
+## Before a noun: この, その, あの, どの
+- They need a noun: この ほん (this book).
+## Places: ここ, そこ, あそこ, どこ
+- Polite: こちら, そちら, あちら, どちら. These also point to people politely.
+## Kinds: こんな, そんな, あんな, どんな
+- どんな ほん (what kind of book).
+## Not visible
+- Something you just mentioned: それ or その. Something you both know: あれ or あの.
+@tables
+T The four families
+Kind | Near me | Near you | Over there
+thing | これ | それ | あれ
+before a noun | この | その | あの
+place | ここ | そこ | あそこ
+kind of | こんな | そんな | あんな
+T Question words
+Japanese | English
+どれ | which one
+どの | which (+ noun)
+どこ | where
+どんな | what kind of
+@examples
+これ は なん です か。 = What is this?
+それ は わたし の かばん です。 = That is my bag.
+あれ は ふじさん です。 = That over there is Mount Fuji.
+この ほん は おもしろい です。 = This book is interesting.
+その ペン を ください。 = That pen, please.
+あの ひと は だれ です か。 = Who is that person?
+ここ は どこ です か。 = Where are we?
+トイレ は あそこ です。 = The toilet is over there.
+どれ が いい です か。 = Which one is good?
+どの バス です か。 = Which bus is it?
+どんな おんがく が すき です か。 = What kind of music do you like?
+こちら は たなか さん です。 = This is Mr. Tanaka. (introducing)
+@transform
+> Moving away
+これ は くるま です。 = This is a car.
+それ は くるま です。 = That is a car.
+あれ は くるま です。 = That over there is a car.
+> With and without a noun
+これ は たかい です。 = This is expensive.
+この とけい は たかい です。 = This watch is expensive.
+@dialogue
+A: すみません、それ は いくら です か。 = Excuse me, how much is that?
+B: これ です か。せんえん です。 = This one? It's 1,000 yen.
+A: じゃあ、それ を ください。 = Then I'll take it.
+@mistakes
+これ ほん | この ほん | Before a noun use この.
+この は なん です か。 | これ は なん です か。 | Alone, use これ.
+あれ (something in the listener's hand) | それ | Near the listener: そ.
+@exercises
+M You hold the pen. You say: | これ / それ / あれ | 1 | Near you.
+M ___ ほん は だれ の です か。 (that, near you) | それ / その / そこ | 2 | A noun follows.
+F トイレ は ど___ です か。 (where) | こ | Place.
+B です か / なん / これ は | これ は なん です か。 | "What is this?"
+T Which one is good? | どれ が いい です か。 | A question word takes が.
+R あの ひと は だれ です か。 | Who is that person? | Far from both.
+@summary
+- こ near me, そ near you, あ over there, ど which.
+- これ alone, この + noun, ここ place.
+- どんな: what kind of.
+
+LESSON 17 | Possession and Description | Particle の, noun modification and possession.
+@intro
+**Goals:** link nouns with の for possession and description.
+**Review:** この and これ.
+の works like "'s" in English, with the same order: わたし の ほん (my book). It does more than possession: the first noun simply narrows down the second.
+@rules
+## Possession
+- Owner + の + thing: たなか さん の くるま (Tanaka's car). だれ の (whose).
+## Description
+- にほんご の せんせい (a teacher of Japanese), き の いす (a wooden chair), にほん の ビール (Japanese beer).
+- The **last** noun is the main one: ほん の なまえ is the name of the book.
+## Leaving out the thing
+- わたし の です (It's mine). あか の は (the red one).
+## Chains
+- わたし の ともだち の いえ (my friend's house).
+## Position
+- つくえ の うえ (on top of the desk): literally "the desk's top".
+## Not with adjectives
+- おおきい いえ (a big house): no の.
+@tables
+T What の can say
+Japanese | English | Relation
+わたし の かさ | my umbrella | owner
+えいご の ほん | an English book | subject
+き の いえ | a wooden house | material
+どようび の よる | Saturday night | time
+つくえ の した | under the desk | position
+@examples
+これ は わたし の ほん です。 = This is my book.
+それ は だれ の かさ です か。 = Whose umbrella is that?
+たなか さん の です。 = It's Tanaka's.
+にほんご の せんせい です。 = She is a Japanese teacher. (teaches Japanese)
+にほん の おちゃ が すき です。 = I like Japanese tea.
+ともだち の いえ へ いきます。 = I'm going to a friend's house.
+とうきょう の ちず です。 = It's a map of Tokyo.
+あした の あさ、いきます。 = I'll go tomorrow morning.
+ほん の なまえ は なん です か。 = What is the name of the book?
+わたし の ともだち の なまえ は ユキ です。 = My friend's name is Yuki.
+あおい の を ください。 = The blue one, please.
+@transform
+> Dropping the thing
+わたし の かばん です。 = It's my bag.
+わたし の です。 = It's mine.
+> A chain
+いえ = house
+ともだち の いえ = a friend's house
+わたし の ともだち の いえ = my friend's house
+@dialogue
+A: これ は だれ の ペン です か。 = Whose pen is this?
+B: わたし の です。ありがとう ございます。 = It's mine. Thank you.
+@mistakes
+わたし ほん | わたし の ほん | Link nouns with の.
+せんせい の にほんご (a teacher of Japanese) | にほんご の せんせい | The main noun comes last.
+おおきい の いえ | おおきい いえ | No の after an い-adjective.
+@exercises
+M "A map of Tokyo": | ちず の とうきょう / とうきょう の ちず / とうきょう ちず の | 2 | The main noun is last.
+M "It's mine": | わたし です / わたし の です / わたし は です | 2 | The thing is dropped.
+F だれ ___ かさ です か。 (whose) | の | Owner + の.
+B の / なまえ / ともだち / の / わたし | わたし の ともだち の なまえ | "My friend's name".
+T a Japanese teacher (teaches Japanese) | にほんご の せんせい | A teacher from Japan would be にほんじん の せんせい.
+R あした の あさ | tomorrow morning | Time + の + time.
+@summary
+- A の B: B belongs to, or is described by, A.
+- The main noun is last.
+- の alone can replace the thing: わたし の です.
+- No の after い-adjectives.
+
+LESSON 18 | Existence and Location | ある and いる, location with に, and existence with が.
+@intro
+**Goals:** say what exists and where it is.
+**Review:** が for new information, の with position words.
+English has one "there is". Japanese has two: います for living things that move, あります for everything else.
+@rules
+## います and あります
+- います: people and animals. あります: things, plants, events.
+- Negative: いません, ありません. Plain forms: いる, ある; negative いない, **ない**.
+## There is
+- Place に thing が あります: つくえ の うえ に ほん が あります (There's a book on the desk).
+## Where it is
+- Thing は place に あります: ほん は つくえ の うえ に あります (The book is on the desk).
+- Shorter: ほん は つくえ の うえ です.
+## To have
+- じかん が あります (I have time). こども が います (I have children).
+## Events
+- パーティー が あります (There is a party). The place of an event takes で.
+@tables
+T Two verbs
+Meaning | Living | Not living
+there is | います | あります
+there isn't | いません | ありません
+plain | いる / いない | ある / ない
+T Position words
+Word | Meaning
+うえ | on, above
+した | under
+なか | inside
+まえ | in front
+うしろ | behind
+となり | next to
+ちかく | near
+@examples
+ねこ が います。 = There is a cat.
+ほん が あります。 = There is a book.
+いぬ は にわ に います。 = The dog is in the garden.
+つくえ の うえ に ペン が あります。 = There is a pen on the desk.
+トイレ は どこ に あります か。 = Where is the toilet?
+えき の まえ に ぎんこう が あります。 = There is a bank in front of the station.
+じかん が ありません。 = I don't have time.
+あに が います。 = I have an older brother.
+きょうしつ に だれ が います か。 = Who is in the classroom?
+だれ も いません。 = There is nobody.
+にわ に おおきい き が あります。 = There is a big tree in the garden.
+@transform
+> There is, isn't, is there?
+みず が あります。 = There is water.
+みず が ありません。 = There is no water.
+みず が あります か。 = Is there any water?
+> New or known
+へや に ねこ が います。 = There is a cat in the room.
+ねこ は へや に います。 = The cat is in the room.
+@dialogue
+A: すみません、ちかく に コンビニ が あります か。 = Excuse me, is there a convenience store nearby?
+B: はい、えき の となり に あります。 = Yes, it's next to the station.
+A: ありがとう ございます。 = Thank you.
+@mistakes
+ねこ が あります。 | ねこ が います。 | Animals take います.
+うち で います。 | うち に います。 | Existence takes に.
+うえ の つくえ に | つくえ の うえ に | The position word follows.
+@exercises
+M き が ___。 (There is a tree.) | います / あります / です | 2 | Plants take あります.
+M "The cat is in the room" (known cat): | ねこ は へや に います / へや は ねこ に います / ねこ を へや に います | 1 | Known thing + は.
+F つくえ の うえ ___ ほん が あります。 | に | Place of existence.
+B あります か / どこ に / トイレ は | トイレ は どこ に あります か。 | "Where is the toilet?"
+T I don't have time. | じかん が ありません。 | "Time does not exist."
+R だれ も いません。 | There is nobody. | だれ も + negative.
+@summary
+- います: people, animals. あります: things, plants, events.
+- Place に X が ...: there is. X は place に ...: X is in.
+- Also "to have".
+
+LESSON 19 | Questions and Answers | か, question words, yes/no answers and casual questions.
+@intro
+**Goals:** ask questions with か and question words, and answer them well.
+**Review:** です, ます, が with question words.
+The word order does not change. The question word stands where the answer will stand.
+@rules
+## Yes and no
+- Add か: いきます か (Are you going?). Answer with はい or いいえ and usually the verb.
+- はい means "that's right": いきません か (Aren't you going?) – はい、いきません (Right, I'm not going). To an **invitation**, the same words are answered with はい、いきます.
+## Question words
+- なに / なん (what), だれ (who), どこ (where), いつ (when), いくら (how much), どう (how), なぜ / どうして (why), いくつ (how many).
+- なん before です, before counters and before t, d, n sounds; otherwise mostly なに.
+- They never take は.
+## Casual
+- Drop か and raise your voice: いく? (Going?) なに? (What?)
+- The question mark is used mostly in casual writing.
+## そう です か
+- With a falling voice: "I see." With a rising voice: "Is that so?"
+@tables
+T Question words
+Word | Meaning | Example
+なに | what | なに を たべます か。
+なん | what | なん です か。
+だれ | who | だれ です か。
+どこ | where | どこ です か。
+いつ | when | いつ いきます か。
+いくら | how much | いくら です か。
+どう | how | どう です か。
+どうして | why | どうして です か。
+@examples
+なに を のみます か。 = What will you drink?
+これ は なん です か。 = What is this?
+だれ と いきます か。 = Who are you going with?
+えき は どこ です か。 = Where is the station?
+いつ にほん へ いきます か。 = When are you going to Japan?
+いくら です か。 = How much is it?
+にほん は どう です か。 = How do you like Japan?
+どうして にほんご を べんきょうします か。 = Why do you study Japanese?
+コーヒー を のみます か。 = Do you drink coffee?
+はい、のみます。 = Yes, I do.
+いいえ、のみません。 = No, I don't.
+なに たべる? = What will you eat? (casual)
+@transform
+> The question word takes the place of the answer
+パン を たべます。 = I eat bread.
+なに を たべます か。 = What do you eat?
+> Polite to casual
+いきます か。 = Are you going?
+いく? = Are you going? (casual)
+@dialogue
+A: あした、どこ へ いきます か。 = Where are you going tomorrow?
+B: きょうと へ いきます。 = To Kyoto.
+A: だれ と いきます か。 = Who with?
+B: ともだち と いきます。 = With a friend.
+@mistakes
+なに は すき です か。 | なに が すき です か。 | Question words take が, not は.
+なに です か。 | なん です か。 | Before です use なん.
+どこ いきます か えき? | えき は どこ です か。 | Topic first, question word near the end.
+@exercises
+M "いきません か" is a real negative question. You are not going: | はい、いきません / いいえ、いきません / はい、いきます | 1 | はい agrees with the sentence.
+M "How much is it?" | いくつ です か / いくら です か / いつ です か | 2 | いくら for prices.
+F ___ が きます か。 (who) | だれ | Subject, so が.
+B です か / どこ / えき は | えき は どこ です か。 | "Where is the station?"
+T When are you going to Japan? | いつ にほん へ いきます か。 | No particle after いつ.
+R にほん は どう です か。 | How do you like Japan? | どう: how.
+@summary
+- か at the end; same word order.
+- なに / なん, だれ, どこ, いつ, いくら, どう, どうして.
+- はい: "that's right". Casual: drop か.
+
+LESSON 20 | Numbers and Ordinals | Numbers, 第《だい》, ～番目《ばんめ》, dates, time, prices and irregular readings.
+@intro
+**Goals:** count, give prices, tell the time and say the date.
+**Review:** です and いくら.
+Numbers are regular up to 99. Then a few sounds change, and dates have their own words. Take one table at a time.
+@rules
+## 1 to 99
+- にじゅう (20) is "two-ten", にじゅうご (25) "two-ten-five".
+- 4 is よん (also し, よ), 7 is なな (also しち), 9 is きゅう (also く).
+## 100, 1,000, 10,000
+- ひゃく, せん, まん. Changes: さんびゃく (300), ろっぴゃく (600), はっぴゃく (800), さんぜん (3,000), はっせん (8,000).
+- Large numbers count in ten thousands: いちまん (10,000), じゅうまん (100,000).
+## Time
+- じ for the hour: よじ (4:00), しちじ (7:00), くじ (9:00). ふん / ぷん for minutes. はん is half: さんじ はん (3:30).
+- ごぜん (a.m.) and ごご (p.m.) come first.
+## Dates
+- Month: number + がつ: しがつ (April), しちがつ (July), くがつ (September). The first ten days have special names.
+## Order: first, second
+- いちばんめ or ひとつめ (first), にばんめ or ふたつめ (second). だい + number is formal: だいいっか (Lesson 1).
+@tables
+T Numbers
+Number | Japanese | Number | Japanese
+1 | いち | 6 | ろく
+2 | に | 7 | なな / しち
+3 | さん | 8 | はち
+4 | よん / し | 9 | きゅう / く
+5 | ご | 10 | じゅう
+T Minutes
+Number | Minutes
+1 | いっぷん
+2 | にふん
+3 | さんぷん
+4 | よんぷん
+5 | ごふん
+10 | じゅっぷん
+30 | さんじゅっぷん / はん
+T Days of the month
+Day | Japanese | Day | Japanese
+1st | ついたち | 6th | むいか
+2nd | ふつか | 7th | なのか
+3rd | みっか | 8th | ようか
+4th | よっか | 9th | ここのか
+5th | いつか | 10th | とおか
+14th | じゅうよっか | 20th | はつか
+T Days of the week
+Day | Japanese
+Monday | げつようび
+Tuesday | かようび
+Wednesday | すいようび
+Thursday | もくようび
+Friday | きんようび
+Saturday | どようび
+Sunday | にちようび
+@examples
+いま なんじ です か。 = What time is it now?
+しちじ はん です。 = It's half past seven.
+ごご よじ です。 = It's 4 p.m.
+これ は さんびゃくえん です。 = This is 300 yen.
+せんはっぴゃくえん です。 = It's 1,800 yen.
+いちまんえん です。 = It's 10,000 yen.
+きょう は なんにち です か。 = What day of the month is it?
+しがつ とおか です。 = It's the tenth of April.
+たんじょうび は くがつ はつか です。 = My birthday is September 20.
+きょう は すいようび です。 = Today is Wednesday.
+にばんめ の えき です。 = It's the second station.
+でんわばんごう は なんばん です か。 = What is your phone number?
+@transform
+> Building a price
+ひゃくえん です。 = It's 100 yen.
+さんびゃくえん です。 = It's 300 yen.
+せんさんびゃくえん です。 = It's 1,300 yen.
+> Building a time
+くじ です。 = It's nine o'clock.
+くじ じゅっぷん です。 = It's 9:10.
+ごぜん くじ じゅっぷん です。 = It's 9:10 a.m.
+@dialogue
+A: すみません、これ は いくら です か。 = Excuse me, how much is this?
+B: ろっぴゃくえん です。 = It's 600 yen.
+A: じゃあ、これ を ください。 = Then I'll take this.
+@mistakes
+よんじ (4:00) | よじ | The hour is よじ.
+さんひゃく | さんびゃく | The sound changes after さん.
+じゅうせん (10,000) | いちまん | There is a separate unit for ten thousand.
+@exercises
+M 8,000 is: | はちせん / はっせん / はちぜん | 2 | A small っ.
+M "The third" (day) is: | さんにち / みっか / よっか | 2 | A special name.
+F いま ___じ です か。 (what time) | なん | なん before a counter.
+B です / はん / しちじ | しちじ はん です。 | "It's 7:30."
+T It's 300 yen. | さんびゃくえん です。 | ひゃく becomes びゃく.
+R くがつ はつか | September 20 | 20th: はつか.
+@summary
+- いち, に, さん, よん, ご, ろく, なな, はち, きゅう, じゅう.
+- ひゃく, せん, まん, with sound changes at 3, 6 and 8.
+- よじ, しちじ, くじ; しがつ, しちがつ, くがつ.
+- Days 1 to 10, 14 and 20 have special names.
+
+LESSON 21 | Counters and Quantities | Common counters, native counting, people, objects and sound changes.
+@intro
+**Goals:** count things, people, bottles and flat objects.
+**Review:** numbers, が あります and を ください.
+Japanese counts with a counter that fits the shape: "paper two-sheets". If you forget the counter, the native numbers ひとつ, ふたつ work for most things.
+@rules
+## Native counting
+- ひとつ, ふたつ, みっつ, よっつ, いつつ, むっつ, ななつ, やっつ, ここのつ, とお. For general things, 1 to 10.
+## Position in the sentence
+- Usually after the particle, right before the verb: りんご を みっつ ください (Three apples, please).
+- Or before the noun with の: みっつ の りんご.
+## People
+- ひとり (1), ふたり (2), then さんにん, **よにん** (4), ごにん.
+## Sound changes
+- With h sounds (ほん, ひき, はい): 1, 6, 8, 10 get っ + p, and 3 gets b: いっぽん, さんぼん, ろっぽん.
+## Asking
+- いくつ (how many things), なんにん (how many people), なんまい (how many sheets).
+## Each and about
+- ひとつ ずつ (one each), とお ぐらい (about ten).
+@tables
+T Common counters
+Counter | For | One, two, three
+つ | things | ひとつ、ふたつ、みっつ
+にん | people | ひとり、ふたり、さんにん
+まい | flat things | いちまい、にまい、さんまい
+ほん | long things | いっぽん、にほん、さんぼん
+ひき | small animals | いっぴき、にひき、さんびき
+さつ | books | いっさつ、にさつ、さんさつ
+はい | cups | いっぱい、にはい、さんばい
+こ | small objects | いっこ、にこ、さんこ
+だい | machines, cars | いちだい、にだい、さんだい
+かい | times | いっかい、にかい、さんかい
+T Native numbers
+Number | Japanese | Number | Japanese
+1 | ひとつ | 6 | むっつ
+2 | ふたつ | 7 | ななつ
+3 | みっつ | 8 | やっつ
+4 | よっつ | 9 | ここのつ
+5 | いつつ | 10 | とお
+@examples
+りんご を みっつ ください。 = Three apples, please.
+ともだち が ふたり います。 = I have two friends.
+ビール を にほん ください。 = Two bottles of beer, please.
+きって を ごまい かいます。 = I'm buying five stamps.
+ねこ が さんびき います。 = There are three cats.
+ほん を いっさつ よみます。 = I read one book.
+コーヒー を いっぱい のみます。 = I drink a cup of coffee.
+なんにん です か。 = How many people?
+よにん です。 = Four people.
+たまご は いくつ あります か。 = How many eggs are there?
+くるま が にだい あります。 = There are two cars.
+いちにち に さんかい たべます。 = I eat three times a day.
+@transform
+> The counter changes with the noun
+かみ が にまい あります。 = There are two sheets of paper.
+ペン が にほん あります。 = There are two pens.
+いぬ が にひき います。 = There are two dogs.
+> Adding an amount
+コーヒー を ください。 = Coffee, please.
+コーヒー を ふたつ ください。 = Two coffees, please.
+@dialogue
+A: いらっしゃいませ。なんめいさま です か。 = Welcome. How many people?
+B: さんにん です。 = Three.
+A: こちら へ どうぞ。 = This way, please.
+B: ビール を にほん と みず を ひとつ ください。 = Two beers and one water, please.
+@mistakes
+みっつ りんご を ください。 | りんご を みっつ ください。 | The number follows the particle.
+よんにん | よにん | Four people is irregular.
+いちほん | いっぽん | The sound changes.
+@exercises
+M Three cats: | ねこ が さんびき / ねこ が さんまい / ねこ が みっつにん | 1 | Small animals: ひき.
+M "Two people": | ににん / ふたり / ふたつ | 2 | Irregular.
+F きって を ご___ ください。 (stamps) | まい | Flat things.
+B ください / みっつ / りんご を | りんご を みっつ ください。 | Noun, particle, number, verb.
+T Two coffees, please. | コーヒー を ふたつ ください。 | Ordering with native numbers.
+R いっぱい のみます。 | I drink one cup. | Said with a different melody, いっぱい also means "a lot".
+@summary
+- ひとつ to とお for things in general.
+- ひとり, ふたり, さんにん, よにん.
+- まい flat, ほん long, ひき animals, さつ books, はい cups.
+- Noun + particle + number + verb.

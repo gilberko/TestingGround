@@ -1,0 +1,755 @@
+PART 2 | Basic Sentences and Nouns | Beginner
+
+LESSON 10 | Greetings and Introductions | Hello, goodbye, thanks, apologies and polite introductions.
+@intro
+Korean greetings change with politeness. This lesson gives you the everyday polite forms, which are safe with almost everyone, and marks the casual ones clearly.
+Treat them as ready-made phrases for now. The grammar inside them comes later.
+@rules
+## Hello and goodbye
+- 안녕하세요 (hello) works at any time of day.
+- There are two goodbyes. To someone who is leaving, say 안녕히 가세요 (go in peace). To someone who is staying, say 안녕히 계세요 (stay in peace).
+- 안녕 is "hi" and "bye", only for close friends and children.
+## Thanks and apologies
+- 감사합니다 and 고맙습니다 both mean "thank you".
+- 죄송합니다 (I'm sorry) is polite. 미안해요 (I'm sorry) is softer, for people you know.
+- 괜찮아요 means "it's all right" and also "no, thank you".
+## Introductions
+- 저는 마리아예요 (I'm Maria). 만나서 반가워요 (Nice to meet you).
+## Etiquette
+- Bow your head slightly as you greet. Give and receive things with both hands.
+@tables
+T Everyday polite and casual
+English | Polite | Casual
+Hello | 안녕하세요 | 안녕
+Thank you | 고마워요 | 고마워
+Sorry | 미안해요 | 미안해
+Yes | 네 | 응
+No | 아니요 | 아니
+T Two goodbyes
+Situation | Phrase
+You stay, the other leaves | 안녕히 가세요
+You leave, the other stays | 안녕히 계세요
+@examples
+안녕하세요? = Hello.
+감사합니다. = Thank you.
+고맙습니다. = Thank you.
+죄송합니다. = I'm sorry.
+괜찮아요. = It's all right.
+안녕히 가세요. = Goodbye. (to someone leaving)
+안녕히 계세요. = Goodbye. (to someone staying)
+저는 마리아예요. = I'm Maria.
+만나서 반가워요. = Nice to meet you.
+잘 먹겠습니다. = Thank you for the meal. (before eating)
+잘 먹었습니다. = Thank you, I ate well. (after eating)
+여기요! = Excuse me! (calling a waiter)
+@transform
+> Casual to polite
+안녕. = Hi.
+안녕하세요. = Hello.
+> More and more formal thanks
+고마워. = Thanks. (casual)
+고마워요. = Thank you.
+고맙습니다. = Thank you. (formal polite)
+@dialogue
+A: 안녕하세요? 저는 민수예요. = Hello. I'm Minsu.
+B: 안녕하세요? 저는 마리아예요. = Hello. I'm Maria.
+A: 만나서 반가워요. = Nice to meet you.
+B: 네, 반가워요. = Nice to meet you too.
+@mistakes
+안녕히 가세요 (when you are the one leaving) | 안녕히 계세요 | The person who stays hears "stay in peace".
+안녕! (to a teacher) | 안녕하세요! | 안녕 is only for close friends and children.
+네 used only for "yes" | 네 | It also means "I see" or "I'm listening".
+@exercises
+M You leave a shop. You say to the owner: | 안녕히 가세요 / 안녕히 계세요 / 안녕 | 2 | The owner is staying.
+M Someone thanks you for a small thing. You can say: | 괜찮아요 / 여기요 / 죄송합니다 | 1 | "It's all right."
+F 만나서 ___요. (Nice to meet you.) | 반가워 | Literally "I'm glad because I met you".
+B 마리아예요 / 저는 | 저는 마리아예요. | "I'm Maria."
+T Thank you. (polite) | 감사합니다. | 고맙습니다 is equally good.
+R 죄송합니다. | I'm sorry. | ㅂ is said m before ㄴ.
+@summary
+- 안녕하세요 (hello), 감사합니다 (thank you), 죄송합니다 (sorry).
+- 안녕히 가세요 to the person leaving, 안녕히 계세요 to the person staying.
+- 네 (yes), 아니요 (no), 괜찮아요 (it's fine).
+
+LESSON 11 | Sentence Structure | Subject–object–verb order, modifiers before nouns and omitted subjects or objects.
+@intro
+The most important fact about Korean sentences: **the verb comes last**. "I eat rice" is "I rice eat".
+The second fact: small endings, called particles, show who does what. The third: anything that is clear from the situation is left out.
+@rules
+## Subject, object, verb
+- 저는 밥을 먹어요: I (저는), rice (밥을), eat (먹어요).
+## Descriptions come first
+- Everything that describes a noun stands before it: 한국 음식 (Korean food), 좋은 책 (a good book).
+- Time and place usually come before the object: 저는 집에서 밥을 먹어요 (I eat at home).
+## Leaving things out
+- If it is clear who you mean, drop the subject: 먹어요 can mean I eat, you eat, he eats or they eat.
+- The object goes too: "Do you drink coffee?" – 네, 마셔요 (Yes, I drink [it]).
+## Questions
+- The order does not change. In the everyday polite style only the voice rises: 먹어요? (Do you eat?)
+@tables
+T English and Korean order
+Part | Korean | English
+subject | 저는 | I
+place | 집에서 | at home
+object | 책을 | a book
+verb | 읽어요 | read
+@examples
+저는 밥을 먹어요. = I eat a meal.
+민수 씨는 커피를 마셔요. = Minsu drinks coffee.
+저는 책을 읽어요. = I read a book.
+친구가 와요. = A friend is coming.
+저는 학교에 가요. = I go to school.
+집에서 공부해요. = I study at home.
+한국 음식을 좋아해요. = I like Korean food.
+오늘 친구를 만나요. = I'm meeting a friend today.
+물을 마셔요? = Do you drink water?
+네, 마셔요. = Yes, I do.
+비가 와요. = It's raining.
+@transform
+> Building from the verb backwards
+읽어요. = I read.
+책을 읽어요. = I read a book.
+집에서 책을 읽어요. = I read a book at home.
+저는 집에서 책을 읽어요. = I read a book at home. (as for me)
+> Statement to question
+커피를 마셔요. = I drink coffee.
+커피를 마셔요? = Do you drink coffee?
+@dialogue
+A: 커피를 마셔요? = Do you drink coffee?
+B: 아니요, 물을 마셔요. = No, I drink water.
+@mistakes
+저는 먹어요 밥을. | 저는 밥을 먹어요. | The verb goes last.
+저는 밥을 먹어요. 저는 물을 마셔요. 저는 가요. | 저는 밥을 먹어요. 물을 마셔요. 그리고 가요. | Do not repeat 저는 (I) once it is clear.
+음식 한국 | 한국 음식 | The describing word comes before the noun.
+@exercises
+M Where does the verb go? | first / after the subject / last | 3 | Always at the end.
+M 가요 can mean: | only "I go" / I, you, he or they go / only "go!" | 2 | The verb does not show the person.
+F 저는 책을 ___. (read) | 읽어요 | The verb closes the sentence.
+B 커피를 / 민수 씨는 / 마셔요 | 민수 씨는 커피를 마셔요. | Subject, object, verb.
+T I study at home. | 집에서 공부해요. | The subject can be left out.
+R 오늘 친구를 만나요. | I'm meeting a friend today. | Time comes first.
+@summary
+- Subject, object, **verb**.
+- Descriptions, time and place come before what they belong to.
+- Drop whatever is clear.
+- A question keeps the order; the voice rises.
+
+LESSON 12 | Personal Pronouns | 나, 저, 너, 우리 and names or titles; why Korean often avoids third-person pronouns and direct forms of you.
+@intro
+Korean has words for "I" and "we", but it avoids "you", and it hardly uses "he", "she" and "they" in speech. People use names, titles or nothing at all.
+Getting this right sounds polite. Getting it wrong, with a direct "you", can sound rude.
+@rules
+## I
+- 저 is the humble, polite "I". 나 is casual, for friends.
+- With the topic particle: 저는, 나는. With the subject particle they change: 제가, 내가.
+## We
+- 저희 is humble, 우리 is neutral. 우리 is also used where English says "my": 우리 집 (my home).
+## You
+- 너 is only for close friends and children. With the subject particle it is 네가, usually said 니가.
+- 당신 (you) exists, but it is mainly for advertising, between some couples, or in arguments. Avoid it.
+- Use the name + 씨 (Mr., Ms.), a title such as 선생님 (teacher), or leave it out.
+## He, she, they
+- In speech: 그 사람 (that person), 그분 (that person, respectful) or the name. 그 (he) and 그녀 (she) belong mostly to writing.
+@tables
+T Pronouns
+Meaning | Polite | Casual
+I (topic) | 저는 | 나는
+I (subject) | 제가 | 내가
+we | 저희 | 우리
+you | name, title | 너
+he, she | 그분 | 걔
+@examples
+저는 학생이에요. = I am a student.
+제가 할게요. = I'll do it.
+나는 괜찮아. = I'm fine. (casual)
+우리 집에 와요. = Come to my home.
+저희 어머니예요. = This is my mother. (humble)
+민수 씨는 회사원이에요? = Are you an office worker, Minsu?
+선생님은 어디 가세요? = Where are you going, teacher?
+너 뭐 해? = What are you doing? (casual)
+그 사람은 의사예요. = That person is a doctor.
+그분은 우리 선생님이에요. = That person is our teacher. (respectful)
+지나 씨도 가요? = Are you going too, Jina?
+@transform
+> Casual to polite
+나는 학생이야. = I'm a student. (casual)
+저는 학생이에요. = I'm a student.
+> How to say "you"
+너는 어디 가? = Where are you going? (casual)
+민수 씨는 어디 가요? = Where are you going, Minsu?
+어디 가요? = Where are you going?
+@dialogue
+A: 지나 씨는 학생이에요? = Are you a student, Jina?
+B: 네, 저는 학생이에요. 민수 씨는요? = Yes, I'm a student. And you, Minsu?
+A: 저는 회사원이에요. = I'm an office worker.
+@mistakes
+당신은 학생이에요? | 지나 씨는 학생이에요? | Use the name instead of a direct "you".
+저가 할게요. | 제가 할게요. | 저 changes to 제 before 가.
+저는 지나 씨예요. | 저는 지나예요. | Never use 씨 for yourself.
+@exercises
+M To a new colleague, "I" is: | 나 / 저 / 너 | 2 | The humble polite form.
+M The best "you" for your teacher is: | 너 / 당신 / 선생님 | 3 | Use the title.
+F ___가 할게요. (I'll do it.) | 제 | The form of 저 before 가.
+B 의사예요 / 그 / 사람은 | 그 사람은 의사예요. | "That person is a doctor."
+T I'm a student. (polite) | 저는 학생이에요. | Topic form 저는.
+R 우리 집 | my home, our home | Koreans say "our" for family and home.
+@summary
+- I: 저 (polite), 나 (casual). As subject: 제가, 내가.
+- We: 우리, or humble 저희.
+- Replace "you" with a name + 씨 or a title.
+- Pronouns are usually left out.
+
+LESSON 13 | Nouns, Gender and Number | No grammatical noun gender or articles; optional plural marker 들; context and specificity.
+@intro
+Good news: Korean nouns have no gender, no articles and usually no plural ending. 책 can be "a book", "the book", "books" or "the books".
+The situation tells you which. This lesson shows what Korean uses when it matters.
+@rules
+## No articles, no gender
+- 사과 있어요 can mean "There is an apple" or "There are apples".
+- To say "the" or "that", use 그 (that): 그 책 (that book, the book).
+- To say "one", use a number: 책 한 권 (one book).
+## The plural marker 들
+- It is optional and mostly for people: 학생들 (students), 친구들 (friends).
+- Do not use it with a number: 학생 세 명 (three students).
+- With things it usually stresses variety, so it is often left out.
+## Men and women
+- When needed, add 남자 (man) or 여자 (woman): 남자 친구 (boyfriend), 여자 친구 (girlfriend).
+## Nouns for people
+- 사람 (person), 아이 (child), 어른 (adult). For respect, 분: 이분 (this person).
+@tables
+T One word, many meanings
+Korean | English
+책 | a book, the book, books
+그 책 | that book, the book
+책 한 권 | one book
+책 두 권 | two books
+T With and without 들
+Korean | English
+친구 | friend, friends
+친구들 | friends
+친구 두 명 | two friends
+우리 | we
+여러분 | everyone, all of you
+@examples
+책이 있어요. = There is a book. / There are books.
+그 책이 좋아요. = That book is good.
+학생들이 많아요. = There are many students.
+학생 세 명이 있어요. = There are three students.
+친구들을 만나요. = I'm meeting friends.
+사과를 사요. = I buy apples.
+아이들이 놀아요. = The children are playing.
+고양이가 귀여워요. = The cat is cute. / Cats are cute.
+여자 친구가 있어요. = I have a girlfriend.
+여러분, 안녕하세요! = Hello, everyone!
+사람이 많아요. = There are many people.
+@transform
+> Making it specific
+책을 읽어요. = I read books.
+그 책을 읽어요. = I read that book.
+책 한 권을 읽어요. = I read one book.
+> Number and plural
+학생들 = students
+학생 세 명 = three students
+@dialogue
+A: 사과 있어요? = Do you have apples?
+B: 네, 있어요. 몇 개요? = Yes, we do. How many?
+A: 두 개요. = Two, please.
+@mistakes
+세 학생들 | 학생 세 명 | With a number there is no 들, and a counter follows.
+사과들을 사요 (I buy apples) | 사과를 사요 | Things normally take no plural marker.
+하나 책 (a book) | 책 | There is no word for "a".
+@exercises
+M 책 can mean: | only one book / a book or books / only "the book" | 2 | The noun does not show number.
+M Which is natural for "three students"? | 세 학생들 / 학생 세 명 / 학생들 셋들 | 2 | Noun + number + counter.
+F 친구___이 와요. (Friends are coming.) | 들 | Optional, common with people.
+B 많아요 / 학생들이 | 학생들이 많아요. | "There are many students."
+T The children are playing. | 아이들이 놀아요. | 아이 + 들.
+R 여러분, 안녕하세요! | Hello, everyone! | 여러분 already means several people.
+@summary
+- No gender, no "a" or "the".
+- 들 is optional, mostly for people, and never used with a number.
+- 그 (that) makes a noun specific.
+- Exact amounts: noun + number + counter.
+
+LESSON 14 | To Be: The Copula | 이다, 이에요/예요 and 아니다; identifying people and things.
+@intro
+To say that one thing **is** another ("I'm a student"), Korean attaches 이다 to the noun. It is written together with the noun, like an ending.
+It only links nouns. "I am happy" and "I am at home" use other words.
+@rules
+## Everyday polite: 이에요 and 예요
+- After a final consonant: 이에요. 학생이에요 (is a student).
+- After a vowel: 예요. 의사예요 (is a doctor).
+## Formal polite: 입니다
+- After any noun: 학생입니다. Used in presentations, news and first meetings.
+- Question: 학생입니까? (Are you a student?)
+## Not to be: 아니에요
+- Noun + 이/가 + 아니에요: 학생이 아니에요 (is not a student), 의사가 아니에요 (is not a doctor).
+## Casual
+- 학생이야, 의사야. Negative: 학생이 아니야.
+## Past
+- 학생이었어요 (was a student), 의사였어요 (was a doctor).
+@tables
+T To be
+Ends in | Is | Is not
+a consonant | 학생이에요 | 학생이 아니에요
+a vowel | 의사예요 | 의사가 아니에요
+T Speech levels
+Level | Is a student | Is not a student
+formal polite | 학생입니다 | 학생이 아닙니다
+everyday polite | 학생이에요 | 학생이 아니에요
+casual | 학생이야 | 학생이 아니야
+@examples
+저는 학생이에요. = I am a student.
+제 이름은 안나예요. = My name is Anna.
+이것은 물이에요. = This is water.
+저는 미국 사람이에요. = I am American.
+민수 씨는 의사예요. = Minsu is a doctor.
+학생이에요? = Are you a student?
+아니요, 학생이 아니에요. = No, I'm not a student.
+이것은 커피가 아니에요. = This is not coffee.
+오늘은 월요일이에요. = Today is Monday.
+여기가 우리 집이에요. = This is my home.
+저는 김민수입니다. = I am Kim Minsu. (formal)
+어제는 휴일이었어요. = Yesterday was a holiday.
+@transform
+> Statement, question, negative
+의사예요. = He is a doctor.
+의사예요? = Is he a doctor?
+의사가 아니에요. = He is not a doctor.
+> Everyday to formal
+저는 학생이에요. = I am a student.
+저는 학생입니다. = I am a student. (formal)
+@dialogue
+A: 한국 사람이에요? = Are you Korean?
+B: 아니요, 한국 사람이 아니에요. 일본 사람이에요. = No, I'm not Korean. I'm Japanese.
+A: 아, 그래요? = Oh, really?
+@mistakes
+저는 학생 이에요. | 저는 학생이에요. | It is attached to the noun, with no space.
+의사이에요 | 의사예요 | After a vowel use 예요.
+학생 안이에요 | 학생이 아니에요 | "Is not" is 아니에요, with 이 or 가 before it.
+@exercises
+M 저는 의사___. | 이에요 / 예요 / 아니에요가 | 2 | 의사 (doctor) ends in a vowel.
+M "It is not water" is: | 물이 아니에요 / 물 안 이에요 / 물예요 | 1 | Noun + 이 + 아니에요.
+F 저는 미국 사람___. (am American) | 이에요 | 사람 (person) ends in a consonant.
+B 이름은 / 안나예요 / 제 | 제 이름은 안나예요. | "My name is Anna."
+T I am not a student. | 저는 학생이 아니에요. | 학생 + 이.
+R 저는 학생입니다. | I am a student. (formal) | ㅂ is said m.
+@summary
+- Consonant + 이에요, vowel + 예요. Formal: 입니다.
+- Not: 이/가 아니에요.
+- Written together with the noun.
+- Only for noun = noun.
+
+LESSON 15 | Topic and Subject Particles | 은/는 versus 이/가; topic, contrast, focus and new information.
+@intro
+Korean marks **what you are talking about** with 은/는 and **who or what does it** with 이/가. English has no equivalent, so learners mix them up for a long time. That is normal, and people will still understand you.
+Start with the basic feeling: 은/는 means "as for...", while 이/가 points at the subject itself.
+@rules
+## Forms
+- After a consonant: 은 and 이. After a vowel: 는 and 가: 책은, 책이; 친구는, 친구가.
+## 은/는: topic
+- Introduces what the sentence is about: 저는 학생이에요 (As for me, I'm a student).
+- Contrast: 커피는 좋아해요. 차는 안 좋아해요 (Coffee I like. Tea I don't).
+- General truths: 고양이는 귀여워요 (Cats are cute).
+## 이/가: subject
+- New information: 친구가 왔어요 (A friend came).
+- Answers "who?" and "what?": 누가 해요? – 제가 해요 (Who does it? – I do).
+- With 있다 (there is), 없다 (there isn't), 아니다 (is not) and most descriptions: 물이 없어요 (There's no water).
+## Together
+- First mention with 이/가, then continue with 은/는.
+- "As for X, Y is...": 저는 머리가 아파요 (I have a headache; literally "As for me, the head hurts").
+@tables
+T Forms
+Ends in | Topic | Subject
+a consonant | 학생은 | 학생이
+a vowel | 친구는 | 친구가
+I (polite) | 저는 | 제가
+T The difference
+Sentence | Answers the question
+민수 씨는 의사예요. | What about Minsu?
+민수 씨가 의사예요. | Who is the doctor?
+@examples
+저는 한국어를 공부해요. = I study Korean.
+제가 민수예요. = I'm Minsu. (the one you are looking for)
+친구가 왔어요. = A friend came.
+날씨가 좋아요. = The weather is nice.
+오늘은 바빠요. = Today I'm busy.
+누가 가요? – 제가 가요. = Who is going? – I am.
+시간이 없어요. = I don't have time.
+고양이는 귀여워요. = Cats are cute.
+저는 머리가 아파요. = I have a headache.
+커피는 마셔요. 술은 안 마셔요. = I drink coffee. I don't drink alcohol.
+코끼리는 코가 길어요. = Elephants have long trunks.
+@transform
+> New, then known
+고양이가 있어요. = There is a cat.
+고양이는 귀여워요. = The cat is cute.
+> Neutral to contrast
+김치를 먹어요. = I eat kimchi.
+김치는 먹어요. = Kimchi I do eat (but not other things).
+@dialogue
+A: 누가 선생님이에요? = Who is the teacher?
+B: 저분이 선생님이에요. = That person is the teacher.
+A: 그럼 지나 씨는요? = And what about you, Jina?
+B: 저는 학생이에요. = I'm a student.
+@mistakes
+누구는 가요? | 누가 가요? | Question words take 이/가. 누구 + 가 becomes 누가.
+시간은 없어요 (simply "no time") | 시간이 없어요 | 있다 and 없다 take 이/가. With 은 it is a contrast.
+책는 | 책은 | After a consonant use 은.
+@exercises
+M 날씨___ 좋아요. (The weather is nice.) | 는은 / 가 / 을 | 2 | A simple observation takes 이/가.
+M "Who did it?" – "___ 했어요." | 저는 / 제가 / 저를 | 2 | The answer to "who" takes 이/가.
+F 저___ 학생이에요. (as for me) | 는 | Topic, after a vowel.
+F 물___ 없어요. | 이 | After a consonant, with 없다.
+B 아파요 / 저는 / 머리가 | 저는 머리가 아파요. | Topic first, then the subject.
+T A friend is coming. | 친구가 와요. | New information.
+R 코끼리는 코가 길어요. | Elephants have long trunks. | Topic + subject in one sentence.
+@summary
+- Topic 은/는: "as for", contrast, general truths.
+- Subject 이/가: new information, answers to "who", with 있다, 없다, 아니다.
+- 저 + 가 is 제가, and 누구 + 가 is 누가.
+
+LESSON 16 | Object Particles | 을/를; identifying direct objects and conversational omission.
+@intro
+The object particle 을/를 marks what receives the action: the thing you eat, read, buy or see.
+Because the particle shows the role, the object can move around in the sentence, and in conversation it is often dropped.
+@rules
+## Forms
+- After a consonant: 을. 밥을 (rice). After a vowel: 를. 커피를 (coffee).
+## Where it goes
+- Usually right before the verb: 저는 커피를 마셔요.
+## Dropping it
+- In casual and everyday speech: 밥 먹었어요? (Have you eaten?) Keep it in writing and for emphasis.
+- In fast speech 를 shrinks: 커피를 becomes 커필 in very casual talk.
+## Different from English
+- 만나다 (to meet), 타다 (to ride, take a bus) and 배우다 (to learn) take 을/를: 친구를 만나요, 버스를 타요.
+- 좋아하다 (to like) takes 을/를, but 좋다 (to be good) takes 이/가: 커피를 좋아해요, 커피가 좋아요.
+## Noun + 하다
+- 공부하다 (to study) can split: 공부를 해요. With another object, do not split: 한국어를 공부해요.
+@tables
+T Object particle
+Ends in | Particle | Example
+a consonant | 을 | 책을 읽어요
+a vowel | 를 | 영화를 봐요
+T Three particles
+Role | Particle | Example
+topic | 은/는 | 저는
+subject | 이/가 | 친구가
+object | 을/를 | 친구를
+@examples
+밥을 먹어요. = I eat a meal.
+커피를 마셔요. = I drink coffee.
+영화를 봐요. = I watch a film.
+친구를 만나요. = I meet a friend.
+버스를 타요. = I take the bus.
+한국어를 배워요. = I'm learning Korean.
+음악을 들어요. = I listen to music.
+옷을 사요. = I buy clothes.
+누구를 만나요? = Who are you meeting?
+저는 고양이를 좋아해요. = I like cats.
+밥 먹었어요? = Have you eaten? (particle dropped)
+@transform
+> Changing the object
+책을 읽어요. = I read a book.
+신문을 읽어요. = I read a newspaper.
+잡지를 읽어요. = I read a magazine.
+> Full and dropped
+커피를 마셔요? = Do you drink coffee?
+커피 마셔요? = Do you drink coffee? (conversational)
+@dialogue
+A: 주말에 뭐 해요? = What do you do on weekends?
+B: 영화를 봐요. 민수 씨는요? = I watch films. And you, Minsu?
+A: 저는 친구를 만나요. = I meet friends.
+@mistakes
+친구가 만나요 (I meet a friend) | 친구를 만나요 | The person you meet is the object.
+커피를 좋아요. | 커피를 좋아해요. / 커피가 좋아요. | 좋다 takes 이/가. 좋아하다 takes 을/를.
+물를 | 물을 | After a consonant, including ㄹ, use 을.
+@exercises
+M 버스___ 타요. | 를 / 에 / 가 | 1 | You "ride the bus" with an object.
+M In 밥 먹었어요? what is missing? | the subject marker / the object particle / the verb | 2 | 밥을, dropped in speech.
+F 음악___ 들어요. | 을 | 음악 (music) ends in a consonant.
+B 배워요 / 저는 / 한국어를 | 저는 한국어를 배워요. | Object right before the verb.
+T I like cats. | 저는 고양이를 좋아해요. | 좋아하다 with 를.
+R 신문을 읽어요. | I read a newspaper. | Linking in both words.
+@summary
+- Consonant + 을, vowel + 를.
+- It goes on the thing acted on, just before the verb.
+- Often dropped in speech.
+- 만나다, 타다, 좋아하다 take 을/를.
+
+LESSON 17 | Demonstratives | 이, 그, 저; 이것, 그것, 저것; here, there and over there.
+@intro
+English points with "this" and "that". Korean has three distances: near me (이), near you (그), and far from both of us (저).
+그 is also used for something you both know but cannot see.
+@rules
+## Before a noun
+- 이 책 (this book), 그 책 (that book near you, or the one we talked about), 저 책 (that book over there).
+- They never stand alone, and there is a space after them.
+## Things
+- 이것, 그것, 저것 (this, that, that over there). In speech: 이거, 그거, 저거.
+- With particles they shorten: 이것은 to 이건 (this, topic), 이것이 to 이게 (this, subject), 이것을 to 이걸 (this, object).
+## Places
+- 여기 (here), 거기 (there, near you), 저기 (over there).
+## People
+- 이 사람 (this person), respectful 이분.
+## Like this
+- 이렇게 (like this), 그렇게 (like that), 저렇게 (like that over there).
+@tables
+T Three distances
+Near me | Near you / known | Over there
+이 | 그 | 저
+이것 | 그것 | 저것
+여기 | 거기 | 저기
+이분 | 그분 | 저분
+T Spoken forms
+Full | Spoken | Role
+이것은 | 이건 | topic
+이것이 | 이게 | subject
+이것을 | 이걸 | object
+@examples
+이 책은 재미있어요. = This book is interesting.
+그 가방은 비싸요. = That bag is expensive.
+저 건물이 뭐예요? = What is that building over there?
+이거 얼마예요? = How much is this?
+그건 제 거예요. = That's mine.
+저것은 산이에요. = That over there is a mountain.
+여기가 어디예요? = Where are we?
+거기 사람이 많아요? = Are there many people there?
+화장실은 저기 있어요. = The toilet is over there.
+저분이 우리 선생님이에요. = That person is our teacher.
+이렇게 하세요. = Do it like this.
+@transform
+> Moving away
+이 책 = this book
+그 책 = that book (by you)
+저 책 = that book over there
+> Full to spoken
+이것은 뭐예요? = What is this?
+이건 뭐예요? = What's this?
+@dialogue
+A: 이거 얼마예요? = How much is this?
+B: 그건 만 원이에요. = That's ten thousand won.
+A: 저건요? = And that one over there?
+B: 저건 이만 원이에요. = That one is twenty thousand won.
+@mistakes
+이는 책이에요. | 이것은 책이에요. | 이 needs a noun after it.
+저 책 (a book you talked about yesterday) | 그 책 | For known things that you cannot see, use 그.
+이책 | 이 책 | Leave a space.
+@exercises
+M You point at something in the other person's hand: | 이거 / 그거 / 저거 | 2 | Near the listener.
+M "Over there" is: | 여기 / 거기 / 저기 | 3 | Far from both.
+F ___ 책은 재미있어요. (this) | 이 | Before a noun.
+B 얼마예요 / 이거 | 이거 얼마예요? | The most useful shopping question.
+T What is that building over there? | 저 건물이 뭐예요? | Far from both: 저.
+R 화장실은 저기 있어요. | The toilet is over there. | Said while pointing.
+@summary
+- 이 near me, 그 near you or known, 저 over there.
+- Things: 이것, 그것, 저것; spoken 이거, 그거, 저거.
+- Places: 여기, 거기, 저기.
+
+LESSON 18 | Existence and Possession | 있다, 없다; expressing location, existence and having something.
+@intro
+있다 means "to exist, to be somewhere, to have", and 없다 is its opposite. With these two verbs you can ask for almost anything in a shop and say where everything is.
+@rules
+## There is, there isn't
+- Thing + 이/가 + 있어요 or 없어요: 자리가 있어요 (There's a seat). 자리가 없어요 (There are no seats).
+## Where something is
+- Place + 에 + 있어요: 민수 씨는 집에 있어요 (Minsu is at home).
+- "Is" with a place is 있어요, never 이에요.
+## To have
+- Person + 은/는, thing + 이/가: 저는 차가 있어요 (I have a car; literally "As for me, a car exists").
+## Position words
+- They follow the noun: 책상 위에 (on the desk), 의자 밑에 (under the chair), 집 앞에 (in front of the house), 가방 안에 (in the bag).
+## Respect
+- For people you honor: 계세요 (is somewhere), 안 계세요 (is not here). For what they have: 있으세요.
+@tables
+T Forms
+Meaning | Polite | Casual
+there is, have | 있어요 | 있어
+there isn't, don't have | 없어요 | 없어
+is there? (to a shop) | 있어요? | 있어?
+T Position words
+Word | Meaning | Example
+위 | on, above | 책상 위에
+밑 / 아래 | under | 침대 밑에
+앞 | in front | 은행 앞에
+뒤 | behind | 학교 뒤에
+안 | inside | 가방 안에
+옆 | beside | 병원 옆에
+@examples
+시간이 있어요? = Do you have time?
+물이 없어요. = There's no water.
+민수 씨는 집에 있어요. = Minsu is at home.
+저는 동생이 있어요. = I have a younger sibling.
+책이 책상 위에 있어요. = The book is on the desk.
+은행은 병원 옆에 있어요. = The bank is next to the hospital.
+고양이가 침대 밑에 있어요. = The cat is under the bed.
+비빔밥 있어요? = Do you have bibimbap?
+오늘 약속이 없어요. = I have no plans today.
+선생님은 교실에 계세요. = The teacher is in the classroom. (respectful)
+근처에 지하철역이 있어요? = Is there a subway station nearby?
+@transform
+> There is, isn't, is there?
+자리가 있어요. = There is a seat.
+자리가 없어요. = There is no seat.
+자리가 있어요? = Is there a seat?
+> Existence to location
+열쇠가 있어요. = There is a key.
+열쇠가 가방 안에 있어요. = The key is in the bag.
+@dialogue
+A: 우산 있어요? = Do you have an umbrella?
+B: 네, 있어요. = Yes, I do.
+A: 어디에 있어요? = Where is it?
+B: 가방 안에 있어요. = It's in the bag.
+@mistakes
+저는 집이에요 (I'm at home) | 저는 집에 있어요. | Location uses 있다. The first means "I am a house".
+시간을 있어요. | 시간이 있어요. | The thing you have takes 이/가.
+위 책상에 | 책상 위에 | The position word comes after the noun.
+@exercises
+M "The cat is under the bed": | 고양이가 침대 밑에 있어요 / 고양이가 밑 침대예요 / 고양이를 침대 있어요 | 1 | Noun + position + 에 + 있다.
+M For your grandmother, "is at home" is: | 집에 있어 / 집에 계세요 / 집이에요 | 2 | The respectful verb.
+F 시간이 ___. (I have no time.) | 없어요 | The opposite of 있어요.
+B 있어요 / 책이 / 위에 / 책상 | 책이 책상 위에 있어요. | Place, then the verb.
+T Do you have time? | 시간이 있어요? | 시간 + 이.
+R 저는 동생이 있어요. | I have a younger sibling. | Link ㅇ smoothly: "dongsaeng-i".
+@summary
+- 있어요: there is, is at, have. 없어요: the opposite.
+- Thing + 이/가, place + 에.
+- Position words follow the noun: 책상 위에.
+- Respectful: 계세요.
+
+LESSON 19 | Possessives | 의, 제, 내, 우리; possessive relationships and common contractions.
+@intro
+To show possession, put the owner before the thing, linked by 의: 민수의 책 (Minsu's book). In speech 의 is usually dropped, and "my" and "your" have short forms of their own.
+@rules
+## The particle 의
+- Owner + 의 + thing: 친구의 차 (a friend's car). It is normally pronounced like 에.
+- In speech it is often dropped: 친구 차.
+## My, your
+- 저의 becomes 제 (my, polite). 나의 becomes 내 (my, casual). 너의 becomes 네 (your, casual), usually said 니.
+- For a polite "your", use the name or title: 민수 씨 전화번호 (your phone number, Minsu).
+## Our
+- Family, home, school, company and country take 우리: 우리 엄마 (my mom), 우리 나라 (my country).
+- But 제 동생 (my younger sibling) and 제 친구 (my friend) are normal.
+## Mine
+- 거 (thing) + possessive: 제 거 (mine), 민수 씨 거 (Minsu's).
+@tables
+T Short forms
+Full | Short | Meaning
+저의 | 제 | my (polite)
+나의 | 내 | my (casual)
+너의 | 네 | your (casual)
+저의 것 | 제 거 | mine
+T My or our?
+Korean | English
+제 이름 | my name
+제 가방 | my bag
+우리 집 | my home
+우리 아버지 | my father
+우리 회사 | my company
+@examples
+제 이름은 수진이에요. = My name is Sujin.
+이건 제 거예요. = This is mine.
+민수 씨 차예요? = Is it Minsu's car?
+친구의 생일이에요. = It's a friend's birthday.
+우리 엄마는 선생님이에요. = My mom is a teacher.
+이거 누구 거예요? = Whose is this?
+내 가방 어디 있어? = Where's my bag? (casual)
+한국의 수도는 서울이에요. = The capital of Korea is Seoul.
+제 동생은 대학생이에요. = My younger sibling is a university student.
+선생님 성함이 어떻게 되세요? = What is your name? (respectful)
+우리 회사는 작아요. = My company is small.
+@transform
+> Full to spoken
+민수의 책 = Minsu's book
+민수 책 = Minsu's book (spoken)
+> With and without the noun
+제 우산이에요. = It's my umbrella.
+제 거예요. = It's mine.
+@dialogue
+A: 이 우산 누구 거예요? = Whose umbrella is this?
+B: 제 거예요. = It's mine.
+A: 그럼 저건요? = And that one over there?
+B: 지나 씨 거예요. = It's Jina's.
+@mistakes
+저 이름 | 제 이름 | 저 means "I" (or "that"). "My" is 제.
+제 엄마 (not wrong, but unusual) | 우리 엄마 | Family members normally take 우리.
+차의 민수 | 민수의 차 | The owner comes first.
+@exercises
+M "My name" (polite) is: | 저 이름 / 제 이름 / 나 이름 | 2 | Short for 저의.
+M How is 의 (possessive) usually said? | like 에 / like 아 / it is always silent | 1 | Spelled 의, said like 에.
+F 이건 제 ___예요. (mine) | 거 | Short for 것 (thing).
+B 거예요 / 이거 / 누구 | 이거 누구 거예요? | "Whose is this?"
+T My home is small. | 우리 집은 작아요. | Koreans say "our home".
+R 한국의 수도는 서울이에요. | The capital of Korea is Seoul. | Say 의 like 에.
+@summary
+- Owner + (의) + thing.
+- 제 (my, polite), 내 (my, casual).
+- 우리 for family, home and company.
+- 제 거 (mine), 누구 거 (whose).
+
+LESSON 20 | Descriptive Verbs | Korean adjectives as predicates; 크다, 작다, 좋다; noun modifiers introduced briefly.
+@intro
+In Korean, "to be big" is one word: 크다. Words that English treats as adjectives behave like verbs: they change their endings and need no "to be".
+They are called descriptive verbs.
+@rules
+## As the end of a sentence
+- 커요 (it's big), 작아요 (it's small), 좋아요 (it's good). No 이에요.
+- The thing described takes 이/가 or 은/는: 집이 커요 (The house is big).
+## Everyday polite forms
+- 크다 to 커요, 작다 to 작아요, 좋다 to 좋아요, 예쁘다 to 예뻐요, 비싸다 to 비싸요.
+- Many end in ㅂ and change: 덥다 to 더워요 (it's hot), 맵다 to 매워요 (it's spicy).
+## Before a noun
+- They take ㄴ or 은: 큰 집 (a big house), 작은 집 (a small house), 좋은 사람 (a good person). Words with 있다, 없다 take 는: 맛있는 음식 (delicious food).
+- You will study this fully in Part 6.
+## Negative
+- 안 커요, or 크지 않아요 (it's not big).
+@tables
+T Common descriptive verbs
+Dictionary form | Polite | Before a noun
+크다 (big) | 커요 | 큰
+작다 (small) | 작아요 | 작은
+좋다 (good) | 좋아요 | 좋은
+비싸다 (expensive) | 비싸요 | 비싼
+예쁘다 (pretty) | 예뻐요 | 예쁜
+맛있다 (delicious) | 맛있어요 | 맛있는
+춥다 (cold) | 추워요 | 추운
+@examples
+집이 커요. = The house is big.
+방이 작아요. = The room is small.
+날씨가 좋아요. = The weather is good.
+이 옷은 비싸요. = These clothes are expensive.
+꽃이 예뻐요. = The flowers are pretty.
+오늘은 추워요. = It's cold today.
+김치가 매워요. = The kimchi is spicy.
+이 영화는 재미있어요. = This film is interesting.
+한국어는 어렵지 않아요. = Korean is not difficult.
+큰 가방이 필요해요. = I need a big bag.
+좋은 사람이에요. = He is a good person.
+맛있는 음식을 먹어요. = I eat delicious food.
+@transform
+> End of sentence to before the noun
+가방이 커요. = The bag is big.
+큰 가방 = a big bag
+> Statement, negative, question
+비싸요. = It's expensive.
+안 비싸요. = It's not expensive.
+비싸요? = Is it expensive?
+@dialogue
+A: 이 김치 매워요? = Is this kimchi spicy?
+B: 네, 조금 매워요. 하지만 맛있어요. = Yes, a little spicy. But it's delicious.
+@mistakes
+집이 커요이에요. | 집이 커요. | "To be" is already inside 커요.
+크다 집 | 큰 집 | Before a noun the ending changes.
+날씨를 좋아요. | 날씨가 좋아요. | The thing described takes 이/가.
+@exercises
+M "The room is small" is: | 방이 작아요 / 방이 작다이에요 / 작은 방을 | 1 | The descriptive verb ends the sentence.
+M "A good person" is: | 좋아요 사람 / 좋은 사람 / 좋다 사람 | 2 | 좋 + 은.
+F 오늘은 ___. (cold) | 추워요 | 춥다 changes ㅂ to 우.
+B 비싸요 / 옷은 / 이 | 이 옷은 비싸요. | Demonstrative + noun + topic.
+T The film is interesting. | 영화가 재미있어요. | 재미있다 (to be fun, interesting).
+R 꽃이 예뻐요. | The flowers are pretty. | ㅊ links: "kkochi".
+@summary
+- Korean adjectives are verbs: 커요 already means "is big".
+- The thing described takes 이/가.
+- Before a noun: 큰, 작은, 좋은, 맛있는.

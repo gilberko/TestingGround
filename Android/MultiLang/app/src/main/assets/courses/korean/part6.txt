@@ -1,0 +1,656 @@
+PART 6 | Objects, Modifiers and Advanced Sentence Structure | Lower intermediate
+
+LESSON 53 | Omitting Repeated Nouns | Context-based omission of subjects, direct and indirect objects; contrast with English object pronouns.
+@intro
+English cannot say "I like" and stop: it needs "it". Korean can. When something is clear, it simply disappears. There is no small word like "it", "him" or "them" to put in its place.
+Leaving things out is not careless Korean. It **is** correct Korean.
+@rules
+## What can disappear
+- Subject: 어디 가요? (Where are [you] going?)
+- Object: 봤어요? (Did you see [it]?) – 네, 봤어요 (Yes, I saw [it]).
+- Receiver: 줬어요 ([I] gave [it to him]).
+## How the listener knows
+- From the situation, from the sentence before, and from the verb: 드렸어요 (gave, respectfully) shows that the receiver is honored.
+## When to keep the noun
+- When it is new, contrasted or unclear. Repeat the noun or use 이거, 그거 (this, that): 그거 어디서 샀어요? (Where did you buy that?)
+- 그것 is not "it": use it only to point.
+## People
+- Instead of "him, her": 그 사람, a name, or nothing.
+@tables
+T English needs a word, Korean does not
+English | Korean | Left out
+I love it. | 정말 좋아해요. | I, it
+I'll give it to him. | 줄게요. | I, it, to him
+Did you eat it? | 먹었어요? | you, it
+She is coming. | 와요. | she
+@examples
+이 영화 봤어요? – 네, 봤어요. = Have you seen this film? – Yes, I have.
+커피 마실래요? – 네, 마실래요. = Will you have coffee? – Yes, I will.
+열쇠 찾았어요? – 아직 못 찾았어요. = Did you find the key? – I haven't found it yet.
+지나 씨한테 말했어요? – 네, 말했어요. = Did you tell Jina? – Yes, I told her.
+어디서 샀어요? = Where did you buy it?
+제가 가져올게요. = I'll bring it.
+사랑해요. = I love you.
+보고 싶어요. = I miss you. / I want to see it.
+그거 주세요. = Give me that one, please.
+책은 책상 위에 있어요. 가져가세요. = The book is on the desk. Take it.
+알아요. = I know (it, him, her).
+@transform
+> Taking away what is known
+저는 그 책을 읽었어요. = I read that book.
+그 책 읽었어요. = I read that book.
+읽었어요. = I read it.
+> Bringing it back for contrast
+좋아해요. = I like it.
+커피는 좋아해요. = Coffee, I like.
+@dialogue
+A: 이 가방 예쁘네요. 어디서 샀어요? = This bag is pretty. Where did you buy it?
+B: 동대문에서 샀어요. = I bought it in Dongdaemun.
+A: 비쌌어요? = Was it expensive?
+B: 아니요, 쌌어요. = No, it was cheap.
+@mistakes
+네, 저는 그것을 좋아해요. (every time) | 네, 좋아해요. | Do not translate "it".
+저는 당신을 사랑해요. | 사랑해요. | "I" and "you" are clear.
+그를 봤어요. (speech) | 봤어요. / 그 사람 봤어요. | 그 (he) sounds like a novel.
+@exercises
+M "Did you eat it?" is best said: | 당신은 그것을 먹었어요? / 먹었어요? / 그것이 먹었어요? | 2 | Everything clear is dropped.
+M In 드렸어요 the verb shows that: | the receiver is respected / the speaker is respected / nothing was given | 1 | A humble verb of giving.
+F ___고 싶어요. (I miss you.) | 보 | Literally "I want to see".
+B 샀어요 / 가방 / 어디서 / 이 | 이 가방 어디서 샀어요? | The particle is dropped too.
+T I'll bring it. | 제가 가져올게요. | No word for "it".
+R 아직 못 찾았어요. | I haven't found it yet. | 못 before the verb.
+@summary
+- Drop subject, object and receiver when they are clear.
+- There is no "it, him, them" to fill the gap.
+- Repeat the noun, or use 이거, 그거, for contrast or when unclear.
+
+LESSON 54 | Giving and Receiving | 주다, 받다, 드리다; recipient particles and respectful giving.
+@intro
+Giving and receiving show relationships in Korean. "To give" is 주다 to equals and younger people, and 드리다 to those you respect. "To receive" is 받다.
+When a respected person gives, the verb is 주시다.
+@rules
+## Give: 주다
+- Giver 이/가, receiver 한테 / 에게, thing 을/를: 제가 친구한테 책을 줬어요 (I gave a friend a book).
+## Give respectfully: 드리다
+- The **receiver** is respected: 선생님께 꽃을 드렸어요 (I gave the teacher flowers).
+## A respected person gives: 주시다
+- The **giver** is respected: 선생님께서 책을 주셨어요 (The teacher gave me a book).
+## Receive: 받다
+- From: 한테서, 에게서, 께: 친구한테서 선물을 받았어요 (I got a present from a friend). For a respected receiver: 받으시다.
+## In shops
+- 주세요 (please give me). 드릴게요 (I'll give it to you). 여기 있어요 (Here you are).
+## Hands
+- Use two hands to give to and receive from older people.
+@tables
+T Who is respected?
+Respected person | Verb | Example
+nobody | 주다 | 동생한테 줬어요
+the receiver | 드리다 | 할머니께 드렸어요
+the giver | 주시다 | 할머니께서 주셨어요
+@examples
+친구한테 선물을 줬어요. = I gave a friend a present.
+어머니께 꽃을 드렸어요. = I gave my mother flowers.
+할아버지께서 용돈을 주셨어요. = Grandfather gave me pocket money.
+생일에 뭐 받았어요? = What did you get for your birthday?
+형한테서 시계를 받았어요. = I got a watch from my older brother.
+영수증 드릴까요? = Would you like a receipt?
+봉투도 주세요. = A bag too, please.
+이거 누가 줬어요? = Who gave you this?
+사장님께 드릴 거예요. = I'm going to give it to the boss.
+전화번호 좀 주세요. = Please give me your phone number.
+고양이한테 밥을 줬어요? = Did you feed the cat?
+@transform
+> The receiver changes the verb
+동생한테 책을 줬어요. = I gave my younger brother a book.
+선생님께 책을 드렸어요. = I gave the teacher a book.
+> Two sides of one gift
+언니가 저한테 가방을 줬어요. = My sister gave me a bag.
+저는 언니한테서 가방을 받았어요. = I received a bag from my sister.
+@dialogue
+A: 어서 오세요. 뭐 드릴까요? = Welcome. What can I get you?
+B: 사과 다섯 개 주세요. = Five apples, please.
+A: 봉투 드릴까요? = Would you like a bag?
+B: 네, 주세요. = Yes, please.
+@mistakes
+할머니한테 줬어요. | 할머니께 드렸어요. | A respected receiver.
+선생님께서 저한테 드렸어요. | 선생님께서 저한테 주셨어요. | 드리다 honors the receiver. You cannot honor yourself.
+친구를 책을 줬어요. | 친구한테 책을 줬어요. | The receiver takes 한테 or 에게.
+@exercises
+M You give your boss a letter: | 줬어요 / 드렸어요 / 주셨어요 | 2 | The receiver is respected.
+M Your teacher gives you a book: | 선생님께서 주셨어요 / 선생님께서 드렸어요 / 선생님께 줬어요 | 1 | The giver is respected.
+F 친구한테서 선물을 ___어요. (received) | 받았 | 받다 (receive).
+B 드렸어요 / 어머니께 / 꽃을 | 어머니께 꽃을 드렸어요. | Receiver, thing, verb.
+T Who gave you this? | 이거 누가 줬어요? | 누가 as the subject.
+R 영수증 드릴까요? | Would you like a receipt? | Said by shop staff.
+@summary
+- 주다 (give), 드리다 (give to someone respected), 주시다 (a respected person gives).
+- 받다 (receive) + 한테서, 에게서, 께.
+
+LESSON 55 | Benefactive Expressions | 아/어 주다, 아/어 드리다 and 아/어 받다 where natural; asking someone to do something for you.
+@intro
+Add 주다 (to give) to another verb and the action becomes a favor: 도와줬어요 (helped me, as a kindness). You already use it in requests: 기다려 주세요.
+The rules of respect are the same as for real gifts.
+@rules
+## Doing something for someone
+- 아/어 주다: 문을 열어 줬어요 (He opened the door for me).
+- 아/어 드리다, for a respected person: 할머니를 도와드렸어요 (I helped Grandmother).
+- 아/어 주시다, by a respected person: 선생님이 가르쳐 주셨어요 (The teacher taught me).
+## Asking
+- 아/어 주세요, 아/어 주시겠어요? (Would you?), 아/어 줄래요? (Will you?, friendly).
+## Offering
+- 아/어 드릴까요? (Shall I ... for you?): 도와드릴까요? (May I help you?)
+- 아/어 줄게요, respectful 드릴게요 (I'll do it for you).
+## Receiving a favor
+- There is no common 아/어 받다. Say who gave: 친구가 도와줬어요. With some nouns: 도움을 받았어요 (I got help), 초대받았어요 (I was invited).
+@tables
+T Favors
+Situation | Form | Example
+for a friend, or by a friend | 아/어 주다 | 사 줬어요
+for a respected person | 아/어 드리다 | 사 드렸어요
+by a respected person | 아/어 주시다 | 사 주셨어요
+request | 아/어 주세요 | 사 주세요
+offer | 아/어 드릴까요? | 사 드릴까요?
+@examples
+친구가 저를 도와줬어요. = A friend helped me.
+어머니가 옷을 사 주셨어요. = My mother bought me clothes.
+제가 저녁을 만들어 줄게요. = I'll make dinner for you.
+동생한테 책을 읽어 줬어요. = I read a book to my little brother.
+사진 좀 찍어 주세요. = Please take a photo for me.
+도와드릴까요? = May I help you?
+제가 들어 드릴게요. = I'll carry it for you.
+길을 가르쳐 주시겠어요? = Could you tell me the way?
+할머니께 문을 열어 드렸어요. = I opened the door for Grandmother.
+이름을 여기에 써 주세요. = Please write your name here.
+많은 도움을 받았어요. = I got a lot of help.
+@transform
+> Action to favor
+문을 열었어요. = He opened the door.
+문을 열어 줬어요. = He opened the door for me.
+> Request, offer, promise
+열어 주세요. = Please open it for me.
+열어 드릴까요? = Shall I open it for you?
+열어 드릴게요. = I'll open it for you.
+@dialogue
+A: 가방이 무거워요? 들어 드릴까요? = Is your bag heavy? Shall I carry it for you?
+B: 감사합니다. 저기까지만 들어 주세요. = Thank you. Just up to over there, please.
+A: 네, 들어 드릴게요. = Sure, I'll carry it.
+@mistakes
+할머니를 도와줬어요. | 할머니를 도와드렸어요. | For a respected person use 드리다.
+도와 받았어요. | 도움을 받았어요. / 도와줬어요. | "Receiving" a favor is not built like this.
+제가 도와주세요? | 제가 도와드릴까요? | An offer is 드릴까요?
+@exercises
+M You offer to help a stranger: | 도와주세요 / 도와드릴까요? / 도와줬어요? | 2 | Offer + respect.
+M "The teacher taught me": | 선생님이 가르쳐 드렸어요 / 선생님이 가르쳐 주셨어요 / 선생님이 가르쳐 받았어요 | 2 | A respected giver.
+F 사진 좀 찍어 ___. (please) | 주세요 | A request.
+B 줬어요 / 저를 / 친구가 / 도와 | 친구가 저를 도와줬어요. | 도와주다 is written as one word.
+T I'll make dinner for you. (friendly) | 저녁을 만들어 줄게요. | A promise + a favor.
+R 길을 가르쳐 주시겠어요? | Could you tell me the way? | A very polite request.
+@summary
+- 아/어 주다: do for someone. 드리다 and 주시다 show respect.
+- Request 주세요, offer 드릴까요?, promise 줄게요 / 드릴게요.
+- Receiving help: 도움을 받다, or say who helped.
+
+LESSON 56 | Noun-Modifying Clauses | Action verbs: 는, 은/ㄴ, 을/ㄹ; descriptive verbs: 은/ㄴ; past and future modifiers.
+@intro
+To describe a noun with a verb, Korean puts the verb **in front** and gives it a special ending: 자는 아이 (a sleeping child), 먹은 사과 (the apple I ate).
+The ending shows the time: now, before or later.
+@rules
+## Action verbs
+- Present: stem + 는: 가는 사람 (a person who goes), 먹는 음식 (food one eats).
+- Past: stem + ㄴ / 은: 간 사람 (a person who went), 먹은 음식 (food one ate).
+- Future: stem + ㄹ / 을: 갈 사람 (a person who will go), 먹을 음식 (food to eat).
+## Descriptive verbs
+- Present: ㄴ / 은: 큰 집 (a big house), 좋은 책 (a good book), 매운 음식 (spicy food).
+- Past: 았/었던: 컸던 나무 (a tree that was big).
+## 있다 and 없다
+- Always 는: 재미있는 책 (an interesting book), 맛없는 커피 (bad coffee).
+## To be
+- 인: 의사인 친구 (a friend who is a doctor).
+## Careful
+- ㄴ / 은 is **past** with action verbs and **present** with descriptive verbs.
+- ㄹ stems drop ㄹ: 사는 곳 (the place one lives), 만든 빵 (bread someone made), 긴 머리 (long hair).
+@tables
+T Action verbs
+Verb | Present | Past | Future
+가다 (go) | 가는 | 간 | 갈
+먹다 (eat) | 먹는 | 먹은 | 먹을
+만들다 (make) | 만드는 | 만든 | 만들
+듣다 (listen) | 듣는 | 들은 | 들을
+T Descriptive verbs
+Verb | Before a noun
+크다 (big) | 큰
+작다 (small) | 작은
+춥다 (cold) | 추운
+길다 (long) | 긴
+재미있다 (interesting) | 재미있는
+@examples
+자는 아이 = a sleeping child
+지금 읽는 책 = the book I'm reading now
+어제 만난 친구 = the friend I met yesterday
+내일 볼 영화 = the film I'll see tomorrow
+좋은 생각이에요. = It's a good idea.
+매운 음식을 못 먹어요. = I can't eat spicy food.
+재미있는 이야기를 해 주세요. = Tell me an interesting story.
+할 일이 많아요. = I have a lot to do.
+마실 것 있어요? = Is there anything to drink?
+따뜻한 물 주세요. = Warm water, please.
+긴 머리가 예뻐요. = Long hair is pretty.
+@transform
+> One verb, three times
+먹는 빵 = the bread I eat
+먹은 빵 = the bread I ate
+먹을 빵 = the bread I will eat
+> End of sentence to modifier
+날씨가 추워요. = The weather is cold.
+추운 날씨 = cold weather
+@dialogue
+A: 지금 듣는 노래가 뭐예요? = What song are you listening to now?
+B: 어제 나온 노래예요. 좋은 노래예요. = It's a song that came out yesterday. It's a good song.
+@mistakes
+맛있은 음식 | 맛있는 음식 | Words with 있다 take 는.
+크는 집 | 큰 집 | Descriptive verbs take ㄴ or 은.
+어제 먹는 빵 | 어제 먹은 빵 | Yesterday needs the past form.
+@exercises
+M "The film I'll see tomorrow": | 내일 본 영화 / 내일 볼 영화 / 내일 봤는 영화 | 2 | Future: ㄹ.
+M 작은 in 작은 방 means: | was small / small / will be small | 2 | Descriptive verb: present.
+F 어제 만___ 친구 (the friend I met) | 난 | Past: 만나 + ㄴ.
+B 많아요 / 일이 / 할 | 할 일이 많아요. | "Work to do".
+T an interesting book | 재미있는 책 | 는 with 있다.
+R 따뜻한 물 주세요. | Warm water, please. | 따뜻하 + ㄴ.
+@summary
+- Action verbs: 는 (now), (으)ㄴ (past), (으)ㄹ (future).
+- Descriptive verbs: (으)ㄴ. 있다 / 없다: 는.
+- The verb comes before the noun.
+
+LESSON 57 | Relative Clauses | The person I saw, the book I bought and the place I live; no separate relative pronoun.
+@intro
+"The person **who** I met", "the book **that** I bought": English adds a relative pronoun. Korean has none. It puts the whole clause before the noun with the endings from the last lesson.
+Read it backwards from English: [yesterday I met] person.
+@rules
+## Building it
+- Start: 제가 책을 샀어요 (I bought a book). Move the noun to the end and change the verb: 제가 산 책 (the book I bought).
+- The noun loses its old particle and takes a new one for its place in the main sentence: 제가 산 책이 재미있어요 (The book I bought is interesting).
+## The subject inside
+- Takes 이/가, never 은/는: 제가 산 책, not 저는 산 책.
+## Place, time, person
+- "Where, when, with whom" are not translated: 제가 사는 곳 (the place where I live), 처음 만난 날 (the day we first met), 같이 일하는 사람 (a person I work with).
+## Longer chains
+- Everything belonging to the clause stays before its verb: 어제 백화점에서 산 옷 (the clothes I bought yesterday at the department store).
+@tables
+T From sentence to clause
+Sentence | Clause + noun
+친구가 만들었어요. | 친구가 만든 케이크
+저는 이 집에 살아요. | 제가 사는 집
+사람이 왔어요. | 온 사람
+내일 만날 거예요. | 내일 만날 사람
+@examples
+어제 만난 사람은 제 친구예요. = The person I met yesterday is my friend.
+제가 산 책이 재미있어요. = The book I bought is interesting.
+제가 사는 곳은 조용해요. = The place where I live is quiet.
+모자를 쓴 사람이 누구예요? = Who is the person wearing a hat?
+어머니가 만드신 김치가 제일 맛있어요. = The kimchi my mother makes is the best.
+한국에서 찍은 사진이에요. = It's a photo I took in Korea.
+제가 좋아하는 가수예요. = It's a singer I like.
+지금 전화하는 사람이 우리 형이에요. = The person on the phone now is my brother.
+같이 갈 사람 있어요? = Is there anyone who will go with me?
+처음 만난 날을 기억해요. = I remember the day we first met.
+아까 말한 식당이 어디예요? = Where is the restaurant you mentioned earlier?
+@transform
+> Building the clause
+친구가 빵을 만들었어요. = A friend made bread.
+친구가 만든 빵 = the bread a friend made
+친구가 만든 빵이 맛있어요. = The bread a friend made is delicious.
+> Changing the time
+제가 읽는 책 = the book I'm reading
+제가 읽은 책 = the book I read
+제가 읽을 책 = the book I'm going to read
+@dialogue
+A: 저기 안경 쓴 사람이 누구예요? = Who is that person with glasses?
+B: 같이 일하는 사람이에요. = It's someone I work with.
+A: 어제 전화한 사람이에요? = Is it the one who called yesterday?
+B: 네, 맞아요. = Yes, that's right.
+@mistakes
+책 제가 산 | 제가 산 책 | The clause comes before the noun.
+저는 산 책 | 제가 산 책 | Inside the clause the subject takes 이/가.
+누구 어제 온 사람 | 어제 온 사람 | There is no word for "who".
+@exercises
+M "The person who came yesterday": | 어제 온 사람 / 사람 어제 왔어요 / 어제 오는 사람 | 1 | Past modifier, then the noun.
+M In 제가 사는 곳, "where" is: | 제가 / 사는 / not said at all | 3 | The clause alone is enough.
+F 제가 좋아하___ 가수예요. | 는 | Present, action verb.
+B 재미있어요 / 산 / 제가 / 책이 | 제가 산 책이 재미있어요. | [I bought] book.
+T It's a photo I took in Korea. | 한국에서 찍은 사진이에요. | 찍다 + 은.
+R 제가 사는 곳은 조용해요. | The place where I live is quiet. | 살다 drops ㄹ.
+@summary
+- Clause + noun, with 는, (으)ㄴ or (으)ㄹ. No "who, which, where".
+- Subject inside the clause: 이/가.
+- The noun takes the particle of the main sentence.
+
+LESSON 58 | Nominalization | 기, 는 것 and 음/ㅁ; turning actions and clauses into nouns.
+@intro
+"Swimming is fun", "I know that he left": here a verb or a whole sentence works as a noun. Korean has three tools for this: 기, 는 것 and 음.
+는 것 is the most useful and the safest.
+@rules
+## 는 것: doing, the fact that
+- Works like a modifier + 것 (thing): 읽는 것 (reading), 읽은 것 (having read), 읽을 것 (going to read).
+- Spoken: 는 거, with particles 는 게 (subject), 는 걸 (object): 책 읽는 걸 좋아해요 (I like reading).
+## 기
+- Fixed with certain words: 기 쉽다 (easy to), 기 어렵다 (hard to), 기 시작하다 (begin to), 기 전에 (before), 기 때문에 (because), 기로 하다 (decide to).
+- Also lists, notes and goals: 매일 운동하기 (exercise every day).
+## 음 / ㅁ
+- For notes and formal writing: 회의 있음 (There is a meeting). Many have become ordinary nouns: 웃음 (laughter), 꿈 (dream), 삶 (life), 도움 (help).
+@tables
+T Three nominalizers
+Form | Feeling | Example
+는 것 (는 거) | general, spoken | 먹는 것
+기 | fixed patterns, goals | 먹기
+음 / ㅁ | notes, set nouns | 먹음
+T Patterns with 기
+Pattern | Meaning
+기 쉬워요 | easy to
+기 어려워요 | hard to
+기 시작했어요 | began to
+기로 했어요 | decided to
+기 싫어요 | don't feel like
+@examples
+책 읽는 것을 좋아해요. = I like reading.
+한국어 배우는 게 재미있어요. = Learning Korean is fun.
+혼자 사는 건 힘들어요. = Living alone is hard.
+비가 오기 시작했어요. = It started to rain.
+이 책은 읽기 쉬워요. = This book is easy to read.
+이름을 기억하기 어려워요. = Names are hard to remember.
+일찍 일어나기 싫어요. = I don't feel like getting up early.
+내일 만나기로 했어요. = We decided to meet tomorrow.
+제 취미는 요리하는 것이에요. = My hobby is cooking.
+도움이 필요해요. = I need help.
+민수 씨가 결혼한 것을 몰랐어요. = I didn't know that Minsu got married.
+@transform
+> Verb to noun
+수영해요. = I swim.
+수영하는 것 = swimming
+수영하는 것을 좋아해요. = I like swimming.
+> Written to spoken
+요리하는 것이 재미있어요. = Cooking is fun.
+요리하는 게 재미있어요. = Cooking is fun. (spoken)
+@dialogue
+A: 취미가 뭐예요? = What is your hobby?
+B: 사진 찍는 걸 좋아해요. = I like taking photos.
+A: 저는 요즘 피아노를 배우기 시작했어요. = I've just started learning the piano.
+@mistakes
+읽다 좋아해요 | 읽는 것을 좋아해요 | A verb cannot be an object without a nominalizer.
+비가 오는 것 시작했어요 | 비가 오기 시작했어요 | 시작하다 takes 기.
+만나는 것으로 했어요 (decided to meet) | 만나기로 했어요 | "Decide to" is 기로 하다.
+@exercises
+M "I like cooking": | 요리하기 좋아요해요 / 요리하는 걸 좋아해요 / 요리함 좋아요 | 2 | 는 것을, short 는 걸.
+M "It started to rain": | 비가 오기 시작했어요 / 비가 오는 시작했어요 / 비가 옴 시작했어요 | 1 | 기 시작하다.
+F 이 책은 읽___ 쉬워요. (easy to read) | 기 | 기 쉽다.
+B 했어요 / 내일 / 만나기로 | 내일 만나기로 했어요. | "We decided to meet tomorrow."
+T Learning Korean is fun. | 한국어 배우는 게 재미있어요. | 는 것이 becomes 는 게.
+R 도움이 필요해요. | I need help. | 도움 comes from 돕다 (to help).
+@summary
+- 는 것 (는 거, 는 게, 는 걸): general.
+- 기: 기 쉽다, 기 시작하다, 기로 하다, 기 전에.
+- 음: notes, and nouns such as 꿈, 도움, 웃음.
+
+LESSON 59 | Embedded Questions | 는지, 은지/ㄴ지, 을지/ㄹ지; knowing, wondering and asking.
+@intro
+"Where is he?" is a question. "I don't know **where he is**" has the same question inside another sentence. Korean marks this with 는지: 어디 있는지 몰라요.
+@rules
+## Forming 는지
+- Action verbs, 있다, 없다: 는지: 가는지, 있는지. Descriptive verbs: ㄴ지 / 은지: 비싼지, 좋은지. To be: 인지: 누구인지.
+- Past, all verbs: 는지: 갔는지. Future: ㄹ지 / 을지: 갈지, 먹을지.
+## With question words
+- 언제 오는지 알아요? (Do you know when he's coming?)
+## Whether
+- Without a question word: 오는지 몰라요 (I don't know if he's coming). Often doubled: 오는지 안 오는지 (whether or not).
+## Main verbs
+- 알다 (know), 모르다 (not know), 물어보다 (ask), 궁금하다 (wonder), 기억나다 (remember), 확인하다 (check).
+## Another meaning
+- (으)ㄴ 지 with a space: "since": 한국에 온 지 일 년 됐어요 (It's been a year since I came to Korea).
+@tables
+T Forms
+Kind | Question | Inside a sentence
+action | 어디 가요? | 어디 가는지
+descriptive | 얼마나 커요? | 얼마나 큰지
+to be | 누구예요? | 누구인지
+past | 뭐 했어요? | 뭐 했는지
+future | 뭐 할까요? | 뭐 할지
+@examples
+화장실이 어디 있는지 아세요? = Do you know where the toilet is?
+언제 오는지 몰라요. = I don't know when he's coming.
+이름이 뭔지 물어봤어요. = I asked what his name was.
+얼마인지 물어보세요. = Ask how much it is.
+어떻게 가는지 가르쳐 주세요. = Please tell me how to get there.
+왜 그랬는지 모르겠어요. = I don't know why he did that.
+내일 비가 올지 모르겠어요. = I don't know if it will rain tomorrow.
+맛있는지 먹어 보세요. = Try it and see if it's good.
+뭘 먹을지 생각하고 있어요. = I'm thinking about what to eat.
+어디에 놓았는지 기억이 안 나요. = I don't remember where I put it.
+한국에 온 지 육 개월 됐어요. = It's been six months since I came to Korea.
+@transform
+> Question to embedded question
+어디 살아요? = Where does he live?
+어디 사는지 알아요? = Do you know where he lives?
+> Past, present, future
+뭐 했는지 몰라요. = I don't know what he did.
+뭐 하는지 몰라요. = I don't know what he's doing.
+뭐 할지 몰라요. = I don't know what he'll do.
+@dialogue
+A: 지나 씨가 어디 있는지 알아요? = Do you know where Jina is?
+B: 아니요, 모르겠어요. 전화해 봤어요? = No, I don't. Have you tried calling?
+A: 네. 왜 안 받는지 모르겠어요. = Yes. I don't know why she isn't answering.
+@mistakes
+어디 있어요 알아요? | 어디 있는지 알아요? | The inner question needs 는지.
+비싸는지 | 비싼지 | Descriptive verbs take (으)ㄴ지.
+누구는지 | 누구인지 | To be: 인지.
+@exercises
+M "I don't know who he is": | 누구인지 몰라요 / 누구예요 몰라요 / 누구 몰라는지 | 1 | 이다 + ㄴ지.
+M Past of 가다 with 는지: | 간지 / 갔는지 / 가는지 | 2 | Past marker + 는지.
+F 언제 오___ 아세요? | 는지 | Action verb.
+B 아세요 / 화장실이 / 있는지 / 어디 | 화장실이 어디 있는지 아세요? | A very polite way to ask.
+T Ask how much it is. | 얼마인지 물어보세요. | 얼마 + 인지.
+R 왜 그랬는지 모르겠어요. | I don't know why he did that. | 그렇다 in the past: 그랬.
+@summary
+- 는지 (action), (으)ㄴ지 (descriptive), 인지 (to be), 았/었는지 (past), (으)ㄹ지 (future).
+- With 알다, 모르다, 물어보다, 궁금하다.
+- (으)ㄴ 지 + time: since.
+
+LESSON 60 | Reflexive and Reciprocal Expressions | 자기, 자신, 스스로, 서로; Korean does not have a Romance-style reflexive conjugation.
+@intro
+Some languages have special reflexive verbs, such as "I wash myself". Korean has none. 씻어요 already means "I wash (myself)".
+When you do need "oneself" or "each other", there are a few separate words.
+@rules
+## Usually nothing
+- 씻다 (wash), 일어나다 (get up), 옷을 입다 (get dressed), 앉다 (sit down): no "myself".
+## Oneself
+- 자기: he himself, she herself, mostly third person: 자기 방 (one's own room). Between couples it also means "darling".
+- 자신: self, emphatic, all persons: 저 자신 (I myself), 자기 자신 (oneself), 자신을 믿으세요 (Believe in yourself).
+- 직접: in person, with one's own hands: 제가 직접 만들었어요 (I made it myself).
+- 스스로: by oneself, of one's own will: 스스로 결정했어요 (decided on my own).
+- 혼자: alone: 혼자 살아요 (I live alone).
+## Each other
+- 서로: 서로 사랑해요 (They love each other). Verbs with "with": 친구하고 만나요, 싸워요 (meet, fight).
+@tables
+T Which "self"?
+Word | Meaning | Example
+자기 | his own, her own | 자기 일
+자신 | self | 저 자신
+직접 | in person | 직접 가요
+스스로 | on one's own | 스스로 해요
+혼자 | alone | 혼자 먹어요
+서로 | each other | 서로 도와요
+@examples
+아침에 씻고 옷을 입어요. = In the morning I wash and get dressed.
+제가 직접 만들었어요. = I made it myself.
+자신을 믿으세요. = Believe in yourself.
+아이가 스스로 옷을 입어요. = The child dresses by himself.
+저는 혼자 살아요. = I live alone.
+민수 씨는 자기 일을 좋아해요. = Minsu likes his (own) job.
+우리는 서로 도와줘요. = We help each other.
+두 사람은 서로 사랑해요. = The two love each other.
+서로 인사했어요. = They greeted each other.
+거울을 봤어요. = I looked at myself in the mirror.
+저 자신도 몰랐어요. = I myself didn't know.
+@transform
+> With help, alone, by hand
+친구하고 만들었어요. = I made it with a friend.
+혼자 만들었어요. = I made it alone.
+제가 직접 만들었어요. = I made it myself.
+> One direction to both
+지나 씨가 민수 씨를 도와줘요. = Jina helps Minsu.
+지나 씨하고 민수 씨는 서로 도와줘요. = Jina and Minsu help each other.
+@dialogue
+A: 이 케이크 샀어요? = Did you buy this cake?
+B: 아니요, 제가 직접 만들었어요. = No, I made it myself.
+A: 혼자요? 대단해요! = Alone? That's impressive!
+@mistakes
+저는 저를 씻어요. | 씻어요. | Ordinary actions need no "myself".
+저는 자기를 믿어요. | 저는 저 자신을 믿어요. | 자기 is mostly for a third person.
+서로를 만나요 (meet as usual) | 만나요 | 만나다 already implies both sides.
+@exercises
+M "I made it myself" (with my own hands): | 서로 만들었어요 / 직접 만들었어요 / 자기 만들었어요 | 2 | In person.
+M "They help each other": | 서로 도와요 / 혼자 도와요 / 스스로 도와요 | 1 | 서로.
+F 저는 ___ 살아요. (alone) | 혼자 | On my own.
+B 믿으세요 / 자신을 | 자신을 믿으세요. | "Believe in yourself."
+T I live alone. | 저는 혼자 살아요. | No reflexive verb.
+R 두 사람은 서로 사랑해요. | The two love each other. | ㅎ is said in 사랑해요.
+@summary
+- No reflexive conjugation: 씻다 already means "wash oneself".
+- Self: 자기, 자신. By hand: 직접. On one's own: 스스로, 혼자.
+- Each other: 서로.
+
+LESSON 61 | Passive Voice | Common passive suffixes 이/히/리/기, 아/어지다 and 되다; lexical restrictions.
+@intro
+Korean uses the passive less than English. It has three ways to form it, and each verb allows only certain ones, so learn passive verbs as vocabulary.
+"I was given a book" cannot be passive in Korean. Say 받았어요 (I received it).
+@rules
+## 1. Suffix 이, 히, 리, 기
+- 보다 to 보이다 (be seen), 닫다 to 닫히다 (be closed), 듣다 to 들리다 (be heard), 안다 to 안기다 (be hugged). Which one you need must be learned.
+## 2. 아/어지다
+- 만들다 to 만들어지다 (be made), 쓰다 to 써지다 (be written). With descriptive verbs it means "become": 추워졌어요 (It got cold).
+## 3. 하다 to 되다
+- 사용하다 to 사용되다 (be used), 시작하다 to 시작되다 (begin). Some take 받다: 초대받다 (be invited).
+## The doer
+- A person or animal: 에게, 한테: 개한테 물렸어요 (I was bitten by a dog). Formal: 에 의해(서).
+## State or event
+- 문이 닫혔어요 (The door closed). 문이 닫혀 있어요 (The door is closed).
+@tables
+T Active and passive
+Active | Passive | Meaning
+보다 (see) | 보이다 | be seen, be visible
+듣다 (hear) | 들리다 | be heard
+열다 (open) | 열리다 | open, be opened
+닫다 (close) | 닫히다 | be closed
+잡다 (catch) | 잡히다 | be caught
+팔다 (sell) | 팔리다 | be sold
+바꾸다 (change) | 바뀌다 | be changed
+사용하다 (use) | 사용되다 | be used
+@examples
+산이 보여요. = You can see the mountain.
+음악 소리가 들려요. = I can hear music.
+문이 열렸어요. = The door opened.
+창문이 닫혀 있어요. = The window is closed.
+도둑이 경찰에게 잡혔어요. = The thief was caught by the police.
+이 책은 많이 팔려요. = This book sells well.
+날씨가 추워졌어요. = The weather has become cold.
+영화가 곧 시작돼요. = The film is about to begin.
+전화번호가 바뀌었어요. = The phone number has changed.
+생일 파티에 초대받았어요. = I was invited to a birthday party.
+한글은 세종대왕 때 만들어졌어요. = Hangul was created in the time of King Sejong.
+@transform
+> Active to passive
+경찰이 도둑을 잡았어요. = The police caught the thief.
+도둑이 경찰에게 잡혔어요. = The thief was caught by the police.
+> Event to state
+문이 열렸어요. = The door opened.
+문이 열려 있어요. = The door is open.
+> Descriptive verb to "become"
+추워요. = It's cold.
+추워졌어요. = It has become cold.
+@dialogue
+A: 여보세요? 잘 들려요? = Hello? Can you hear me well?
+B: 아니요, 잘 안 들려요. = No, I can't hear you well.
+A: 지금은요? = And now?
+B: 네, 이제 잘 들려요. = Yes, now I can.
+@mistakes
+산을 보여요. | 산이 보여요. | The thing seen is the subject.
+책을 주어졌어요 (I was given a book) | 책을 받았어요 | Use 받다 (receive).
+열려지다 | 열리다 | One passive is enough.
+@exercises
+M "The door is closed" (state): | 문이 닫혀 있어요 / 문을 닫았어요 / 문이 닫고 있어요 | 1 | Passive + 아/어 있다.
+M 사용하다 (use) in the passive is: | 사용히다 / 사용되다 / 사용이다 | 2 | 하다 becomes 되다.
+F 음악 소리가 들___요. | 려 | 들리 + 어.
+B 잡혔어요 / 경찰에게 / 도둑이 | 도둑이 경찰에게 잡혔어요. | The doer takes 에게.
+T The weather has become cold. | 날씨가 추워졌어요. | 추워 + 지다.
+R 산이 보여요. | You can see the mountain. | 보이 + 어 = 보여.
+@summary
+- Suffixes 이/히/리/기: 보이다, 닫히다, 들리다, 안기다. Learn each verb.
+- 아/어지다: be done, become. 하다 to 되다.
+- Doer: 에게, 한테.
+- "Was given": 받다.
+
+LESSON 62 | Causative Voice | Causative suffixes and 게 하다; making or allowing someone to act.
+@intro
+A causative says that one person makes or lets another do something: "feed the baby", "put the child to bed", "make him study".
+Korean has short causative verbs for everyday care, and a general pattern, 게 하다, that works with every verb.
+@rules
+## Suffixes 이, 히, 리, 기, 우, 추
+- 먹다 to 먹이다 (feed), 입다 to 입히다 (dress someone), 울다 to 울리다 (make cry), 웃다 to 웃기다 (make laugh), 자다 to 재우다 (put to sleep), 늦다 to 늦추다 (delay).
+- The causer acts directly. Learn them as words.
+- Some look like passives: 보이다 is "be seen" and also "show".
+## 게 하다: make, let
+- Stem + 게 하다: 공부하게 해요 (makes him study), 가게 했어요 (let or made him go).
+- The other person takes 을/를, 에게 or 이/가: 아이를 자게 했어요, 아이에게 먹게 했어요.
+- Whether it is "make" or "let" depends on the situation. For "let" you can also use 도록 허락하다 (permit).
+## 시키다: have someone do, order
+- 일을 시켜요 (gives him work), 공부시키다 (make study). Also for food: 피자를 시켰어요 (I ordered pizza).
+@tables
+T Causative verbs
+Basic | Causative | Meaning
+먹다 (eat) | 먹이다 | feed
+입다 (wear) | 입히다 | dress
+앉다 (sit) | 앉히다 | seat
+울다 (cry) | 울리다 | make cry
+웃다 (laugh) | 웃기다 | make laugh
+자다 (sleep) | 재우다 | put to sleep
+깨다 (wake) | 깨우다 | wake someone up
+보다 (see) | 보이다 | show
+@examples
+아기에게 우유를 먹여요. = I feed the baby milk.
+아이에게 옷을 입혔어요. = I dressed the child.
+아기를 재웠어요. = I put the baby to sleep.
+일곱 시에 깨워 주세요. = Please wake me at seven.
+민수 씨는 항상 저를 웃겨요. = Minsu always makes me laugh.
+동생을 울리지 마세요. = Don't make your brother cry.
+어머니는 저를 일찍 자게 하셨어요. = My mother made me go to bed early.
+선생님이 학생들에게 책을 읽게 했어요. = The teacher had the students read.
+기다리게 해서 죄송합니다. = Sorry to keep you waiting.
+피자 시킬까요? = Shall we order pizza?
+사진을 보여 주세요. = Please show me the photo.
+@transform
+> Doing it, making someone do it
+아이가 밥을 먹어요. = The child eats.
+아이에게 밥을 먹여요. = I feed the child.
+아이에게 밥을 먹게 해요. = I make the child eat.
+> Waking
+저는 일곱 시에 깨요. = I wake up at seven.
+어머니가 저를 깨워요. = My mother wakes me.
+@dialogue
+A: 아기 자요? = Is the baby asleep?
+B: 네, 지금 막 재웠어요. = Yes, I've just put him to sleep.
+A: 그럼 저녁 시킬까요? = Then shall we order dinner?
+B: 좋아요. 저도 배고파요. = Good idea. I'm hungry too.
+@mistakes
+아기를 자요 (put to sleep) | 아기를 재워요 | Use the causative verb.
+저를 웃어요 (makes me laugh) | 저를 웃겨요 | 웃다 to 웃기다.
+기다려서 죄송합니다 (for keeping you waiting) | 기다리게 해서 죄송합니다 | You made the other person wait.
+@exercises
+M "Please wake me at seven": | 일곱 시에 깨 주세요 / 일곱 시에 깨워 주세요 / 일곱 시에 깨져 주세요 | 2 | Causative of 깨다.
+M 게 하다 can mean: | only "make" / only "let" / "make" or "let" | 3 | The situation decides.
+F 아기에게 우유를 먹___요. (feed) | 여 | 먹이 + 어.
+B 죄송합니다 / 해서 / 기다리게 | 기다리게 해서 죄송합니다. | "Sorry to keep you waiting."
+T Please show me the photo. | 사진을 보여 주세요. | 보이다 (show) + 어 주세요.
+R 피자 시킬까요? | Shall we order pizza? | 시키다 for food.
+@summary
+- Causative verbs: 먹이다, 입히다, 재우다, 깨우다, 웃기다, 보이다.
+- 게 하다: make or let, any verb.
+- 시키다: have someone do; order food.

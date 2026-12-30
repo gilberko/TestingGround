@@ -1,0 +1,662 @@
+PART 6 | Objects and Advanced Verb Structures | Lower intermediate
+
+LESSON 56 | Avoiding Repetition | Omit recoverable subjects and objects; use demonstratives when needed; no Italian-style object clitics.
+@intro
+**Goals:** drop what is clear, and point back when you must.
+**Review:** Lesson 11; これ, それ, あれ.
+In English you must say "I bought **it**". In Japanese you say "bought". There is no small word for "it", "him" or "them", so do not look for one.
+@rules
+## Drop it
+- Subject, object, place and even particles vanish once known: みました か。– はい、みました (Did you see it? – Yes, I did).
+## How listeners know
+- From the situation, the last topic, and the verb: くれました (gave me) already contains "me".
+## Keep the topic going
+- Once は has set the topic, it holds until a new one appears.
+## When you must point
+- それ, その ひと, その こと (that matter) for something just mentioned. あれ, あの for something both know.
+- Or repeat the noun. Repeating is not bad style in Japanese.
+## Do not translate pronouns
+- かれ and かのじょ are rare in talk. A name is better.
+@tables
+T Words English needs
+English | Japanese | Left out
+I bought it. | かいました。 | I, it
+Do you like her? | すき です か。 | you, her
+I'll show it to you. | みせましょう。 | I, it, you
+He gave it to me. | くれました。 | he, it, me
+@examples
+この ほん、よみました か。 = Have you read this book?
+はい、よみました。 = Yes, I have.
+どこ で かいました か。 = Where did you buy it?
+えき の ちかく で かいました。 = I bought it near the station.
+やまだ さん に いいました か。 = Did you tell Yamada?
+まだ いって いません。 = I haven't told her yet.
+わたし が もって いきます。 = I'll take it there.
+その こと は しりませんでした。 = I didn't know about that.
+かぎ は つくえ の うえ です。もって いって ください。 = The key is on the desk. Take it with you.
+だいすき です。 = I love it.
+あの ひと、だれ でした か。 = Who was that person again?
+@transform
+> Taking away what is known
+わたし は その えいが を みました。 = I saw that film.
+その えいが を みました。 = I saw that film.
+みました。 = I saw it.
+> Bringing it back for contrast
+すき です。 = I like it.
+おちゃ は すき です。 = Tea, I like.
+@dialogue
+A: きのう、かさ を かいました。 = I bought an umbrella yesterday.
+B: どこ で? = Where?
+A: デパート で。やすかった です よ。 = At the department store. It was cheap.
+B: みせて ください。 = Show me.
+@mistakes
+はい、わたし は それ を よみました。 (every time) | はい、よみました。 | Do not translate "I" and "it".
+かれ は かれ の かばん を もって います。 | かばん を もって います。 | "His" is clear.
+それ は さむい です (It's cold) | さむい です | Weather has no "it".
+@exercises
+M "I love it" is naturally: | わたし は それ を あいします / だいすき です / それ が わたし です | 2 | Everything clear is dropped.
+M "It's raining" in Japanese has: | a word for "it" / no word for "it" / a word for "is" only | 2 | あめ が ふって います.
+F ど___ で かいました か。 (where did you buy it) | こ | No word for "it".
+B いません / いって / まだ | まだ いって いません。 | "I haven't told her yet."
+T Did you see it? | みました か。 | One verb is enough.
+R その こと は しりませんでした。 | I didn't know about that. | その こと points back.
+@summary
+- Drop subject, object and place when clear.
+- Point back with それ, その + noun, or repeat the noun.
+- The verb often shows who is involved.
+
+LESSON 57 | Giving and Receiving | あげる, くれる, もらう and viewpoint.
+@intro
+**Goals:** use the three verbs of giving and receiving.
+**Review:** に for the receiver.
+English "give" is two verbs in Japanese. あげる points **away** from me, くれる points **toward** me. もらう means "get". The viewpoint is always mine, or my group's.
+@rules
+## あげる: give (outward)
+- わたし は ともだち に ほん を あげました (I gave a friend a book). Also between other people.
+## くれる: give (to me or my family)
+- ともだち が わたし に ほん を くれました (A friend gave me a book). わたし に is usually dropped.
+## もらう: receive
+- わたし は ともだち に ほん を もらいました (I got a book from a friend). From: に or から. From an organization: から.
+## Respect
+- From a superior: くださる (くださいました), いただく (いただきました). To a superior: さしあげる.
+## Pets and plants
+- やる is used, though many say あげる.
+@tables
+T Viewpoint
+Verb | Direction | Subject
+あげる | from me outward | the giver
+くれる | toward me | the giver
+もらう | toward me | the receiver
+T With respect
+Neutral | Respectful or humble
+くれました | くださいました (a superior gave me)
+もらいました | いただきました (I received)
+あげました | さしあげました (I gave)
+@examples
+はは に はな を あげました。 = I gave my mother flowers.
+ともだち が プレゼント を くれました。 = A friend gave me a present.
+ともだち に プレゼント を もらいました。 = I got a present from a friend.
+だれ が くれました か。 = Who gave it to you?
+あに に とけい を もらいました。 = I got a watch from my older brother.
+せんせい が ほん を くださいました。 = The teacher gave me a book.
+せんせい に ほん を いただきました。 = I received a book from the teacher.
+たんじょうび に なに を もらいました か。 = What did you get for your birthday?
+やまだ さん は たなか さん に チョコレート を あげました。 = Yamada gave Tanaka chocolate.
+おばあさん が いもうと に にんぎょう を くれました。 = An old lady gave my little sister a doll.
+かいしゃ から てがみ を もらいました。 = I got a letter from the company.
+@transform
+> Three views of giving
+わたし は ケン さん に ほん を あげました。 = I gave Ken a book.
+ケン さん が ほん を くれました。 = Ken gave me a book.
+ケン さん に ほん を もらいました。 = I got a book from Ken.
+> Neutral to respectful
+くれました。 = He gave it to me.
+くださいました。 = He gave it to me. (a superior)
+@dialogue
+A: すてき な かばん です ね。 = What a lovely bag.
+B: ありがとう。あね が くれました。 = Thanks. My older sister gave it to me.
+A: いい です ね。わたし は なに も もらいませんでした。 = Lucky you. I didn't get anything.
+@mistakes
+ともだち が わたし に ほん を あげました。 | ともだち が ほん を くれました。 | Toward me: くれる.
+わたし は ともだち に ほん を くれました。 | わたし は ともだち に ほん を あげました。 | Away from me: あげる.
+ともだち が もらいました (I got it from a friend) | ともだち に もらいました | The giver takes に or から.
+@exercises
+M A friend gives you a pen: | あげました / くれました / やりました | 2 | Toward me.
+M せんせい ___ ほん を いただきました。 | に / が / を | 1 | The source.
+F はは に はな を ___ました。 (gave) | あげ | Away from me.
+B くれました / を / ともだち が / プレゼント | ともだち が プレゼント を くれました。 | The giver is the subject.
+T Who gave it to you? | だれ が くれました か。 | くれる also points toward "you" in questions.
+R あに に とけい を もらいました。 | I got a watch from my older brother. | に: from.
+@summary
+- あげる: outward. くれる: to me or mine. もらう: receive (に, から).
+- Respect: くださる, いただく, さしあげる.
+
+LESSON 58 | Doing Favors | ～てあげる, ～てくれる and ～て もらう.
+@intro
+**Goals:** say who does a favor for whom.
+**Review:** あげる, くれる, もらう; te-form.
+Add the giving verbs to a te-form and an action becomes a kindness. Without them "He helped" sounds bare. てくれました says "and I'm grateful".
+@rules
+## て くれる: does it for me
+- ともだち が てつだって くれました (A friend helped me).
+## て もらう: I have someone do it
+- ともだち に てつだって もらいました (I got a friend to help me). The helper takes に. It suggests that I asked.
+## て あげる: I do it for someone
+- いもうと に ほん を よんで あげました. Careful: said to the person's face it sounds as if you want thanks. Offer with ましょう か instead.
+- The person helped may keep を: いもうと を てつだって あげました.
+## Respect
+- て くださる, て いただく: せんせい が おしえて くださいました.
+## Requests
+- て くれません か, て もらえません か, て いただけません か.
+@tables
+T Whose favor?
+Pattern | Meaning
+おしえて くれました | taught me (kindly)
+おしえて もらいました | I had someone teach me
+おしえて あげました | I taught someone (kindly)
+T Particles
+Pattern | The helper takes
+て くれる | が or は
+て もらう | に (or から)
+@examples
+ともだち が てつだって くれました。 = A friend helped me.
+ともだち に てつだって もらいました。 = I had a friend help me.
+はは が ケーキ を つくって くれました。 = My mother made me a cake.
+みち を おしえて もらいました。 = I had someone tell me the way.
+おとうと に しゅくだい を おしえて あげました。 = I helped my younger brother with his homework.
+せんせい が せつめいして くださいました。 = The teacher explained it to me.
+しゃしん を とって くれません か。 = Could you take a photo for me?
+だれ に おしえて もらいました か。 = Who taught you?
+えき まで おくって くれました。 = He took me to the station.
+にほんじん の ともだち に なおして もらいました。 = I had a Japanese friend correct it.
+てつだって くれて、ありがとう。 = Thanks for helping me.
+@transform
+> Bare action to kindness
+ともだち が まって いました。 = My friend was waiting.
+ともだち が まって いて くれました。 = My friend kindly waited for me.
+> The same help, two views
+やまだ さん が おしえて くれました。 = Yamada told me.
+やまだ さん に おしえて もらいました。 = I had Yamada tell me.
+@dialogue
+A: その ひっこし、ひとり で しました か。 = Did you do that move by yourself?
+B: いいえ、ともだち に てつだって もらいました。 = No, I had friends help me.
+A: いい ともだち です ね。 = They are good friends.
+@mistakes
+ともだち が てつだって あげました (helped me) | ともだち が てつだって くれました | Toward me: くれる.
+てつだって あげましょう か (to your boss) | てつだいましょう か / おてつだいしましょう か | て あげる sounds condescending.
+ともだち が てつだって もらいました。 (I was helped) | ともだち に てつだって もらいました。 | With もらう the helper takes に.
+@exercises
+M "My mother made it for me": | はは が つくって くれました / はは が つくって あげました / はは が つくって もらいました | 1 | Toward me.
+M With て もらう the helper is marked by: | を / に / は only | 2 | Source of the favor.
+F しゃしん を とって ___ません か。 | くれ | A request.
+B もらいました / ともだち に / てつだって | ともだち に てつだって もらいました。 | "I had a friend help me."
+T Thanks for helping me. (casual) | てつだって くれて、ありがとう。 | Te-form of くれる.
+R せんせい が せつめいして くださいました。 | The teacher explained it to me. | Respectful くれる.
+@summary
+- て くれる: for me. て もらう: I have it done (helper に). て あげる: for someone else.
+- Thank with て くれて ありがとう.
+
+LESSON 59 | Transitive and Intransitive Verbs | Pairs such as あける and あく; particles and resulting states.
+@intro
+**Goals:** use pairs such as "open something" and "something opens".
+**Review:** を and が; ています for states.
+English "open" does both jobs. Japanese has two verbs: あける (someone opens it) and あく (it opens). The particle tells them apart.
+@rules
+## Transitive: someone does it
+- を: ドア を あけます (I open the door).
+## Intransitive: it happens
+- が: ドア が あきます (The door opens).
+## States
+- Intransitive + て います: ドア が あいて います (The door is open). Transitive + て あります: ドア が あけて あります (The door has been opened, on purpose).
+## Patterns to help you
+- Many transitive verbs end in す: だす (take out), けす (turn off), おとす (drop). Many pairs have あ and え: しまる (close, itself), しめる (close it). But there is no single rule.
+## Which would Japanese use?
+- Japanese likes to describe the result: でんき が つきました (The light came on), even where English says "I turned it on".
+@tables
+T Common pairs
+Someone does it | It happens | Meaning
+あける | あく | open
+しめる | しまる | close
+つける | つく | turn on
+けす | きえる | turn off, go out
+はじめる | はじまる | begin
+とめる | とまる | stop
+おとす | おちる | drop, fall
+こわす | こわれる | break
+いれる | はいる | put in, go in
+だす | でる | take out, go out
+@examples
+まど を あけて ください。 = Please open the window.
+ドア が あきました。 = The door opened.
+みせ は くじ に あきます。 = The shop opens at nine.
+でんき を けしました か。 = Did you turn off the light?
+でんき が きえました。 = The light went out.
+かいぎ が はじまります。 = The meeting is starting.
+かいぎ を はじめましょう。 = Let's start the meeting.
+パソコン が こわれました。 = The computer broke.
+だれ が こわしました か。 = Who broke it?
+でんしゃ が とまって います。 = The train has stopped.
+さいふ を おとしました。 = I dropped my wallet. / I lost my wallet.
+おゆ が わきました。 = The water has boiled.
+@transform
+> Someone does it, it happens, it is so
+まど を しめます。 = I close the window.
+まど が しまります。 = The window closes.
+まど が しまって います。 = The window is closed.
+> Another pair
+テレビ を つけます。 = I turn on the TV.
+テレビ が つきます。 = The TV comes on.
+テレビ が ついて います。 = The TV is on.
+@dialogue
+A: さむい です ね。まど が あいて います よ。 = It's cold. The window is open.
+B: すみません。わたし が あけました。しめましょう か。 = Sorry. I opened it. Shall I close it?
+A: おねがいします。 = Yes, please.
+@mistakes
+ドア が あけます (It opens) | ドア が あきます | It happens by itself: あく.
+まど を あいて ください。 | まど を あけて ください。 | Someone does it: あける.
+でんき が つけて います (is on) | でんき が ついて います | State: intransitive + て います.
+@exercises
+M かいぎ ___ はじまります。 | を / が / に | 2 | Intransitive.
+M "Please turn off the light": | でんき が きえて ください / でんき を けして ください / でんき を きえて ください | 2 | Transitive.
+F まど が し___って います。 (is closed) | ま | しまる.
+B こわれました / が / パソコン | パソコン が こわれました。 | It happened.
+T The door opened. | ドア が あきました。 | Nobody is mentioned.
+R さいふ を おとしました。 | I dropped my wallet. | を + おとす.
+@summary
+- を + transitive (あける). が + intransitive (あく).
+- State: が ... て います. Prepared state: が ... て あります.
+- Learn verbs in pairs.
+
+LESSON 60 | Reflexive and Reciprocal Meanings | 自分《じぶん》, 自分自身《じぶんじしん》 and ～合《あ》う; no general reflexive conjugation.
+@intro
+**Goals:** say "myself" and "each other".
+**Review:** ひとり で.
+Japanese verbs have no reflexive form. あらう is simply "wash". When "self" matters, use じぶん, and for "each other" use あう after a verb.
+@rules
+## じぶん: self
+- For any person: じぶん の へや (one's own room), じぶん で (by oneself): じぶん で つくりました (I made it myself).
+- It usually refers to the subject.
+- じぶん じしん is stronger: じぶん じしん を しんじて ください (Believe in yourself).
+## ひとり で or じぶん で?
+- ひとり で: alone, without company. じぶん で: with one's own hands, without help.
+## Body verbs
+- Name the body part: て を あらいます (wash one's hands), は を みがきます (brush one's teeth), かみ を きります (cut or have one's hair cut). No "my".
+## Each other
+- ます-stem + あう: たすけあう (help each other), はなしあう (discuss). Or おたがい に (mutually). Two-sided verbs with と: けっこん する, けんか する.
+@tables
+T Self and each other
+Japanese | English
+じぶん の かばん | one's own bag
+じぶん で する | do it oneself
+ひとり で いく | go alone
+たすけあう | help each other
+おたがい に | mutually
+@examples
+じぶん で つくりました。 = I made it myself.
+こども が じぶん で ふく を きます。 = The child gets dressed by himself.
+じぶん の へや が ほしい です。 = I want my own room.
+じぶん の こと を はなして ください。 = Please talk about yourself.
+じぶん じしん を しんじて ください。 = Believe in yourself.
+まいあさ かお を あらいます。 = I wash my face every morning.
+は を みがいて から ねます。 = I go to bed after brushing my teeth.
+わたしたち は たすけあって います。 = We help each other.
+みんな で はなしあいましょう。 = Let's discuss it together.
+ふたり は おたがい に あいさつ しました。 = The two greeted each other.
+ひとり で りょこう する の が すき です。 = I like traveling alone.
+@transform
+> Alone or by hand
+ひとり で たべました。 = I ate alone.
+じぶん で つくりました。 = I made it myself.
+> One direction to both
+わたし は ともだち を たすけます。 = I help my friend.
+わたしたち は たすけあいます。 = We help each other.
+@dialogue
+A: この ケーキ、かいました か。 = Did you buy this cake?
+B: いいえ、じぶん で つくりました。 = No, I made it myself.
+A: すごい です ね! = That's impressive!
+@mistakes
+わたし を あらいます (I wash) | からだ を あらいます / おふろ に はいります | Name the body, or say you take a bath.
+わたし の て を あらいます。 | て を あらいます。 | No "my" with body parts.
+じぶん に つくりました (by myself) | じぶん で つくりました | "By oneself" takes で.
+@exercises
+M "I made it myself" (no help): | ひとり に / じぶん で / おたがい に | 2 | With one's own hands.
+M はなしあう means: | talk to oneself / discuss with each other / speak well | 2 | Stem + あう.
+F じぶん ___ へや (one's own room) | の | Possession.
+B から / みがいて / は を / ねます | は を みがいて から ねます。 | "I go to bed after brushing my teeth."
+T We help each other. | わたしたち は たすけあって います。 | たすける + あう.
+R ひとり で りょこう する の が すき です。 | I like traveling alone. | ひとり で: without company.
+@summary
+- No reflexive verbs. じぶん: self; じぶん で: by oneself; じぶん の: one's own.
+- Stem + あう, おたがい に: each other.
+- Body parts without "my".
+
+LESSON 61 | Passive Voice | Direct and indirect passive, agent with に and affected-person passive.
+@intro
+**Goals:** form the passive, and understand the "suffering" passive.
+**Review:** ない-form of Group 1; に.
+The passive often tells that something was done **to** you. Japanese even has a passive for verbs without an object: "I was rained on".
+@rules
+## Formation
+- Group 1: あ-column + れる: かく to かかれる, いう to いわれる. Group 2: られる: たべられる. する to される, くる to こられる.
+- The result is a Group 2 verb. For Group 2 it looks the same as the potential.
+## Direct passive
+- せんせい が がくせい を ほめました to がくせい が せんせい に ほめられました (The student was praised by the teacher). The doer takes に.
+- For the author of a work: に よって: かれ に よって かかれた ほん (a book written by him).
+## Facts without a doer
+- この おてら は ろっぴゃくねん まえ に たてられました (This temple was built 600 years ago).
+## Affected person
+- The person is the subject, the thing keeps を: わたし は さいふ を ぬすまれました (I had my wallet stolen). Never "わたし の さいふ は" as the first choice.
+- Without an object: あめ に ふられました (I got caught in the rain), こども に なかれました (the child cried on me).
+@tables
+T Passive forms
+Dictionary | Passive | Meaning
+かく (write) | かかれる | be written
+よむ (read) | よまれる | be read
+いう (say) | いわれる | be told
+ぬすむ (steal) | ぬすまれる | be stolen
+ほめる (praise) | ほめられる | be praised
+する (do) | される | be done
+くる (come) | こられる | have someone come
+@examples
+せんせい に ほめられました。 = I was praised by the teacher.
+はは に しかられました。 = I was scolded by my mother.
+さいふ を ぬすまれました。 = I had my wallet stolen.
+でんしゃ で あし を ふまれました。 = Someone stepped on my foot on the train.
+あめ に ふられました。 = I got caught in the rain.
+この ほん は おおく の ひと に よまれて います。 = This book is read by many people.
+パーティー に しょうたい されました。 = I was invited to a party.
+この おてら は ずっと まえ に たてられました。 = This temple was built long ago.
+にほんご は にほん で はなされて います。 = Japanese is spoken in Japan.
+ともだち に わらわれました。 = I was laughed at by my friends.
+となり の ひと に なまえ を きかれました。 = The person next to me asked my name.
+@transform
+> Active to passive
+はは が わたし を しかりました。 = My mother scolded me.
+わたし は はは に しかられました。 = I was scolded by my mother.
+> A thing of mine
+だれ か が かさ を ぬすみました。 = Someone stole an umbrella.
+かさ を ぬすまれました。 = I had my umbrella stolen.
+@dialogue
+A: どう しました か。 = What happened?
+B: でんしゃ で さいふ を ぬすまれました。 = I had my wallet stolen on the train.
+A: ええっ、たいへん です ね。けいさつ に いいました か。 = Oh no, that's terrible. Did you tell the police?
+@mistakes
+わたし の さいふ が ぬすまれました (usual order for "my wallet was stolen") | さいふ を ぬすまれました | The affected person is the subject.
+せんせい を ほめられました。 | せんせい に ほめられました。 | The doer takes に.
+かかられる | かかれる | Group 1 takes れる.
+@exercises
+M The passive of よむ is: | よめる / よまれる / よみられる | 2 | あ-column + れる.
+M はは ___ しかられました。 | に / を / で | 1 | The doer.
+F さいふ ___ ぬすまれました。 | を | The thing keeps を.
+B されました / パーティー に / しょうたい | パーティー に しょうたい されました。 | する to される.
+T I was praised by the teacher. | せんせい に ほめられました。 | Group 2: られる.
+R あめ に ふられました。 | I got caught in the rain. | A passive of trouble.
+@summary
+- Group 1 あ-column + れる, Group 2 られる, される, こられる.
+- Doer に. Affected person as subject, thing with を.
+- あめ に ふられる: be bothered by rain.
+
+LESSON 62 | Causative Voice | Making or letting someone act; causative conjugation and particles.
+@intro
+**Goals:** say "make someone do" and "let someone do".
+**Review:** ない-form; に and を.
+One form covers both meanings. Whether it is "make" or "let" depends on whether the person wanted to do it.
+@rules
+## Formation
+- Group 1: あ-column + せる: いく to いかせる, のむ to のませる, かう to かわせる. Group 2: させる: たべさせる. する to させる, くる to こさせる.
+- Result: a Group 2 verb.
+## Particles
+- Verb without an object: the person takes を (or に for "let"): こども を いかせます.
+- Verb with an object: the person takes に: こども に やさい を たべさせます (I make my child eat vegetables). Never two を.
+## Make or let
+- With て あげる, て くれる or て もらう it means "let": ちち は わたし を りゅうがく させて くれました (My father let me study abroad).
+## Permission for yourself
+- させて ください (Please let me): わたし に はらわせて ください (Let me pay).
+## Feelings
+- しんぱい させる (worry someone), わらわせる (make laugh).
+## Register
+- Used from higher to lower. For a superior say て いただく.
+@tables
+T Causative forms
+Dictionary | Causative | Meaning
+いく (go) | いかせる | make / let go
+よむ (read) | よませる | make / let read
+まつ (wait) | またせる | keep waiting
+たべる (eat) | たべさせる | make / let eat, feed
+する (do) | させる | make / let do
+くる (come) | こさせる | make / let come
+@examples
+はは は こども に やさい を たべさせました。 = The mother made her child eat vegetables.
+こども を そと で あそばせます。 = I let the children play outside.
+せんせい は がくせい に ほん を よませました。 = The teacher had the students read.
+おまたせ しました。 = Sorry to have kept you waiting.
+わたし に はらわせて ください。 = Please let me pay.
+すこし かんがえさせて ください。 = Please let me think a little.
+ちち は りゅうがく させて くれました。 = My father let me study abroad.
+かれ は いつも みんな を わらわせます。 = He always makes everyone laugh.
+ごめん、しんぱい させて。 = Sorry for worrying you. (casual)
+きょう は はやく かえらせて ください。 = Please let me go home early today.
+むすこ に へや を そうじ させました。 = I made my son clean his room.
+@transform
+> Doing it, making someone do it
+こども が くすり を のみます。 = The child takes medicine.
+こども に くすり を のませます。 = I make the child take medicine.
+> Make to let
+いかせました。 = I made him go. / I let him go.
+いかせて あげました。 = I let him go. (kindly)
+@dialogue
+A: ここ は わたし に はらわせて ください。 = Please let me pay for this.
+B: いえいえ、わたし が はらいます。 = No, no, I'll pay.
+A: このまえ はらって いただきました から。 = But you paid last time.
+B: そう です か。じゃあ、ごちそうさま です。 = All right. Then thank you for the meal.
+@mistakes
+こども を やさい を たべさせます。 | こども に やさい を たべさせます。 | Only one を.
+のみさせる | のませる | Group 1: あ-column + せる.
+しゃちょう に こさせました。 | しゃちょう に きて いただきました。 | Not for superiors.
+@exercises
+M The causative of かく (write): | かかせる / かけさせる / かきせる | 1 | あ-column + せる.
+M わたし に はらわせて ください means: | Please pay for me / Please let me pay / Make him pay | 2 | Asking for permission.
+F こども ___ やさい を たべさせます。 | に | を is already taken.
+B ください / かんがえさせて / すこし | すこし かんがえさせて ください。 | "Let me think a little."
+T He always makes everyone laugh. | かれ は いつも みんな を わらわせます。 | わらう to わらわせる.
+R おまたせ しました。 | Sorry to have kept you waiting. | From またせる.
+@summary
+- Group 1 あ-column + せる, Group 2 させる, させる, こさせる.
+- Person: を, or に if there is already an object.
+- させて ください: please let me.
+
+LESSON 63 | Causative Passive | Being made to do something; conjugation and common contractions.
+@intro
+**Goals:** say "I was made to do it".
+**Review:** causative and passive.
+Put the causative into the passive: たべさせる (make eat) to たべさせられる (be made to eat). The feeling is nearly always "against my will".
+@rules
+## Formation
+- Causative + られる: Group 2: たべさせられる. する to させられる, くる to こさせられる.
+- Group 1: いかせる to いかせられる. In speech this contracts to **いかされる**: あ-column + される.
+- No contraction for verbs in す: はなす to はなさせられる.
+## Particles
+- I am the subject. The one who forces takes に: はは に やさい を たべさせられました (I was made to eat vegetables by my mother).
+## Not always force
+- With feelings: caused by a thing: かんがえさせられました (It made me think).
+## Compare
+- はは は わたし に たべさせました: my mother made me eat (neutral). たべさせられました: I had to, and I did not like it.
+@tables
+T Causative passive
+Dictionary | Causative | Causative passive | Short form
+いく (go) | いかせる | いかせられる | いかされる
+のむ (drink) | のませる | のませられる | のまされる
+まつ (wait) | またせる | またせられる | またされる
+たべる (eat) | たべさせる | たべさせられる | –
+する (do) | させる | させられる | –
+@examples
+にじかん も またされました。 = I was kept waiting for two whole hours.
+こども の とき、やさい を たべさせられました。 = As a child I was made to eat vegetables.
+はは に へや を そうじ させられました。 = My mother made me clean my room.
+せんぱい に おさけ を のまされました。 = I was made to drink by an older colleague.
+まいにち かんじ を かかされました。 = I was made to write kanji every day.
+ちち に びょういん へ いかされました。 = My father made me go to the hospital.
+みんな の まえ で うたわされました。 = I was made to sing in front of everyone.
+この えいが に は かんがえさせられました。 = This film made me think.
+しごと を やめさせられました。 = I was made to quit my job.
+ざんぎょう させられて います。 = I'm being made to work overtime.
+ピアノ を ならわされました。 = I was made to learn the piano.
+@transform
+> Three voices
+わたし は まちました。 = I waited.
+かれ は わたし を またせました。 = He made me wait.
+わたし は かれ に またされました。 = I was made to wait by him.
+> Long to short
+のませられました。 = I was made to drink.
+のまされました。 = I was made to drink. (usual in speech)
+@dialogue
+A: おそかった です ね。 = You're late.
+B: すみません。びょういん で いちじかん も またされました。 = I'm sorry. I was kept waiting at the hospital for a whole hour.
+A: それ は たいへん でした ね。 = That must have been tiring.
+@mistakes
+はなされられる | はなさせられる | No short form for verbs in す.
+はは が やさい を たべさせられました (Mother made me) | はは に やさい を たべさせられました | The one who forces takes に.
+うれしくて、たべさせられました (was happily treated) | ごちそう して もらいました | The form expresses unwillingness.
+@exercises
+M またされました means: | I waited gladly / I was made to wait / I made him wait | 2 | Against my will.
+M The short form of のませられる is: | のまれる / のまされる / のめさせる | 2 | あ-column + される.
+F はは ___ そうじ させられました。 | に | The person who forces.
+B たべさせられました / やさい を / はは に | はは に やさい を たべさせられました。 | Forcer, thing, verb.
+T I was made to sing. | うたわされました。 | うたわせられました is the long form.
+R この えいが に は かんがえさせられました。 | This film made me think. | Not force, but effect.
+@summary
+- Causative + られる: be made to.
+- Group 1 short form: あ-column + される, not for verbs in す.
+- Forcer に. Usually unwilling.
+
+LESSON 64 | Compound Verb Patterns | ～始《はじ》める, ～終《お》わる, ～続《つづ》ける, ～すぎる and ～やすい/にくい.
+@intro
+**Goals:** build new meanings from the ます-stem.
+**Review:** ます-stem; adjectives.
+Attach a second word to the stem and you get "begin to", "finish", "too much", "easy to". One pattern gives you hundreds of new expressions.
+@rules
+## Begin, continue, finish
+- はじめる: よみはじめる (begin to read). つづける: よみつづける (keep reading). おわる: よみおわる (finish reading).
+- だす: begin suddenly: なきだす (burst into tears).
+## Too much: すぎる
+- Verb stem: たべすぎる (eat too much). い-adjectives drop い: たかすぎる (too expensive). な-adjectives: しずかすぎる. As a noun: のみすぎ.
+- All are Group 2 verbs.
+## Easy and hard
+- やすい: よみやすい (easy to read). にくい: わかりにくい (hard to understand). They change like い-adjectives.
+- Also "tends to": こわれやすい (breaks easily).
+## The way of doing
+- かた: つかいかた (how to use), よみかた (how to read). The object takes の: かんじ の よみかた.
+@tables
+T Second parts
+Second part | Meaning | Example
+はじめる | begin to | たべはじめる
+つづける | keep on | たべつづける
+おわる | finish | たべおわる
+すぎる | too much | たべすぎる
+やすい | easy to | たべやすい
+にくい | hard to | たべにくい
+かた | way of | たべかた
+@examples
+あめ が ふりはじめました。 = It has started to rain.
+ほん を よみおわりました。 = I've finished reading the book.
+さんじかん あるきつづけました。 = I kept walking for three hours.
+きのう のみすぎました。 = I drank too much yesterday.
+この くつ は たかすぎます。 = These shoes are too expensive.
+この ペン は かきやすい です。 = This pen is easy to write with.
+この ほん は わかりにくい です。 = This book is hard to understand.
+はし の つかいかた を おしえて ください。 = Please teach me how to use chopsticks.
+この かんじ の よみかた は なん です か。 = How do you read this kanji?
+あかちゃん が なきだしました。 = The baby burst into tears.
+はたらきすぎない で ください。 = Please don't work too much.
+@transform
+> Start, middle, end
+よみはじめます。 = I begin to read.
+よみつづけます。 = I keep reading.
+よみおわります。 = I finish reading.
+> Easy, hard, too much
+たべやすい です。 = It's easy to eat.
+たべにくい です。 = It's hard to eat.
+たべすぎました。 = I ate too much.
+@dialogue
+A: にほんご は いつ べんきょうしはじめました か。 = When did you start learning Japanese?
+B: きょねん です。この ほん は とても わかりやすい です よ。 = Last year. This book is very easy to understand.
+A: いい です ね。わたし の は むずかしすぎます。 = Nice. Mine is too difficult.
+@mistakes
+たべるすぎる | たべすぎる | Use the ます-stem.
+たかいすぎる | たかすぎる | Drop い.
+つかう かた (how to use) | つかいかた | Stem + かた.
+@exercises
+M "Easy to read": | よむやすい / よみやすい / よんでやすい | 2 | Stem + やすい.
+M "Too expensive": | たかすぎます / たかいすぎます / たかくすぎます | 1 | Without い.
+F あめ が ふり___ました。 (started) | はじめ | Begin to.
+B よみおわりました / を / ほん | ほん を よみおわりました。 | "I've finished the book."
+T Please teach me how to use it. | つかいかた を おしえて ください。 | つかう + かた.
+R きのう のみすぎました。 | I drank too much yesterday. | Stem + すぎる.
+@summary
+- はじめる, つづける, おわる, だす.
+- すぎる: too (much). やすい / にくい: easy / hard to.
+- かた: way of doing.
+
+LESSON 65 | Aspect and Auxiliary Expressions | ～てしまう, ～ておく, ～てみる, ～てある, ～ていく and ～てくる.
+@intro
+**Goals:** use six helper verbs after the te-form.
+**Review:** te-form; transitive verbs.
+These little verbs show how an action is seen: finished, prepared, tried, left in a state, going on from now, or coming up to now.
+@rules
+## て しまう: completely, unfortunately
+- ぜんぶ たべて しまいました (I ate it all up). わすれて しまいました (I'm afraid I forgot).
+## て おく: in advance
+- よやく して おきます (I'll book ahead). Also "leave as it is": あけて おいて ください.
+## て みる: try and see
+- たべて みて ください (Try it). Not "try hard to".
+## て ある: has been done
+- Transitive verb, thing with が: なまえ が かいて あります (A name is written there).
+## て いく and て くる: away and toward
+- Movement: もって いく (take along), もって くる (bring), かって くる (go and buy, and come back).
+- Time: て くる up to now: さむく なって きました (It has been getting cold). て いく from now on: かわって いきます (will go on changing).
+@tables
+T Six helpers
+Form | Meaning | Example
+て しまう | completely; alas | たべて しまう
+て おく | in advance | かって おく
+て みる | try and see | きて みる
+て ある | has been done | かいて ある
+て いく | away; from now on | もって いく
+て くる | toward; until now | もって くる
+@examples
+でんしゃ に かさ を わすれて しまいました。 = I left my umbrella on the train.
+しゅくだい を ぜんぶ して しまいました。 = I've done all my homework.
+ホテル を よやく して おきました。 = I booked the hotel in advance.
+のみもの を かって おきます。 = I'll buy the drinks beforehand.
+この シャツ を きて みて も いい です か。 = May I try on this shirt?
+にほん の おさけ を のんで みたい です。 = I'd like to try Japanese sake.
+ドア に なまえ が かいて あります。 = There is a name written on the door.
+おべんとう を もって いきます。 = I'll take a packed lunch.
+ちょっと みず を かって きます。 = I'll just go and buy some water.
+だんだん さむく なって きました。 = It has gradually been getting colder.
+これから も べんきょうして いきます。 = I'll go on studying.
+@transform
+> One verb, many views
+たべました。 = I ate it.
+たべて みました。 = I tried it.
+たべて しまいました。 = I ate it all up.
+> Prepared, and the result
+ビール を ひやして おきます。 = I'll chill the beer in advance.
+ビール が ひやして あります。 = The beer has been chilled.
+@dialogue
+A: あした の パーティー、なに を もって いきましょう か。 = What shall I bring to the party tomorrow?
+B: のみもの は もう かって あります。 = The drinks have already been bought.
+A: じゃあ、ケーキ を つくって いきます。 = Then I'll make a cake and bring it.
+@mistakes
+にほんご を べんきょうして みます (try hard) | がんばって べんきょうします | て みる is "try and see".
+なまえ を かいて います (is written) | なまえ が かいて あります | A result left on purpose.
+みず を かって いきます (and come back with it) | みず を かって きます | Coming back: くる.
+@exercises
+M "I'll book in advance": | よやく して みます / よやく して おきます / よやく して しまいます | 2 | Preparation.
+M さいふ を わすれて しまいました expresses: | regret / preparation / a try | 1 | "Alas."
+F この シャツ を きて ___ も いい です か。 (try) | みて | て みる.
+B きます / みず を / かって | みず を かって きます。 | "I'll go and buy water (and return)."
+T There is a name written on it. | なまえ が かいて あります。 | が + て ある.
+R だんだん さむく なって きました。 | It has gradually been getting colder. | Up to now.
+@summary
+- しまう: completely, alas. おく: in advance. みる: try. ある: has been done. いく / くる: away / toward, future / up to now.

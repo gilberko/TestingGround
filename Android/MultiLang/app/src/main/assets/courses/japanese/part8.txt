@@ -1,0 +1,501 @@
+PART 8 | Natural Japanese and Integration | Intermediate
+
+LESSON 76 | Politeness Levels | Plain and polite speech, choosing register by relationship and situation.
+@intro
+**Goals:** choose the right level for the person and the place.
+**Review:** plain and polite forms.
+You know both styles. What matters now is **who** you are talking to. Two questions help: Is this person inside or outside my circle? Above me or equal?
+@rules
+## Polite: です, ます
+- Strangers, colleagues, shops, first meetings, older people. Your default.
+## Plain
+- Family, close friends, children, diary, thoughts. Only the **end** of the sentence shows the level: inside a sentence the plain form is normal even in polite speech.
+## Moving to plain
+- Let the older or senior person begin. A mixture is common as people get closer.
+## More than verbs
+- Casual talk drops particles and か, uses うん and ううん, and adds よ and ね.
+## Inside and outside
+- To outsiders speak modestly of your own group, even of your boss: no さん for a colleague when talking to a customer.
+@tables
+T The same sentence
+Meaning | Polite | Plain
+I'm going | いきます | いく
+Is it good? | おいしい です か | おいしい?
+I'm a student | がくせい です | がくせい (だ)
+What will you do? | なに を します か | なに する?
+Please wait | まって ください | まって
+@examples
+あした いきます か。 = Are you going tomorrow?
+あした いく? = Are you going tomorrow? (casual)
+なに を のみます か。 = What will you drink?
+なに のむ? = What'll you have? (casual)
+これ、たべて も いい? = Can I eat this? (casual)
+うん、いい よ。 = Sure. (casual)
+すみません、いま よろしい です か。 = Excuse me, do you have a moment? (very polite)
+おつかれさま でした。 = Thank you for your work. (to colleagues)
+たなか は いま せき を はずして おります。 = Tanaka is away from his desk. (to a customer)
+もっと らく に はなして ください。 = Please speak more casually with me.
+いそがしい と おもいます が、てつだって くれません か。 = I know you're busy, but could you help me?
+@transform
+> Casual to polite
+なに してる? = What are you doing? (casual)
+なに を して います か。 = What are you doing?
+> Only the end changes
+かった ほん、おもしろい。 = The book I bought is good. (casual)
+かった ほん は おもしろい です。 = The book I bought is good.
+@dialogue
+A: ねえ、あした ひま? = Hey, are you free tomorrow? (casual)
+B: うん、ひま だ よ。なに する? = Yeah. What shall we do? (casual)
+A: えいが、みない? = Want to see a film? (casual)
+B: いい ね! = Great! (casual)
+@mistakes
+せんせい、なに のむ? | せんせい、なに を のみます か。 | The plain form is too familiar.
+かいました ほん は おもしろい です。 | かった ほん は おもしろい です。 | Inside: plain form.
+おつかれさま to a customer | ありがとう ございました | The phrase is for colleagues.
+@exercises
+M To a new neighbor: | どこ から きた? / どこ から きました か / どこ から こい | 2 | Polite by default.
+M Where is the politeness shown? | in every verb / at the end of the sentence / in the nouns | 2 | Inside clauses stay plain.
+F なに ___る? (casual: What are you doing?) | して | Short for して いる.
+B いい / も / たべて / これ、 | これ、たべて も いい? | Casual permission.
+T Are you free tomorrow? (casual) | あした ひま? | No だ, no か.
+R うん、いい よ。 | Sure. | うん is casual "yes".
+@summary
+- です / ます by default; plain with close people.
+- The sentence ending shows the level.
+- Speak modestly of your own group to outsiders.
+
+LESSON 77 | Honorific and Humble Language | Respectful and humble expressions, common irregular forms and service encounters.
+@intro
+**Goals:** understand respectful and humble language, and use the basics.
+**Review:** politeness levels.
+In shops, hotels and offices you will **hear** this language all day. You need to understand it; for speaking, です and ます are enough at first.
+@rules
+## Two directions
+- Respectful raises the **other** person's action. Humble lowers **my** action. Never mix them up.
+## Regular patterns
+- Respectful: お + stem + に なる: おまち に なります (you wait). Humble: お + stem + する: おもち します (I'll carry it for you).
+- With する-nouns often ご: ごせつめい します.
+- The passive form is also used as light respect: いかれます か.
+## Special verbs
+- いらっしゃる (go, come, be), めしあがる (eat, drink), なさる (do), おっしゃる (say), ごらん に なる (see).
+- Humble: まいる (go, come), いただく (eat, receive), いたす (do), もうす (say), うかがう (visit, ask), おる (be).
+- いらっしゃいます, なさいます, おっしゃいます: with い before ます.
+## In shops
+- いらっしゃいませ (welcome): no answer needed. ございます is a polite あります.
+@tables
+T Special verbs
+Neutral | Respectful (you) | Humble (I)
+いく、くる | いらっしゃる | まいる
+いる | いらっしゃる | おる
+たべる、のむ | めしあがる | いただく
+する | なさる | いたす
+いう | おっしゃる | もうす
+みる | ごらん に なる | はいけん する
+@examples
+いらっしゃいませ。 = Welcome. (in a shop)
+なんめいさま です か。 = How many people? (restaurant)
+しょうしょう おまち ください。 = Just a moment, please.
+なに を めしあがります か。 = What would you like to eat?
+せんせい は いらっしゃいます か。 = Is the professor here?
+おもち します。 = I'll carry it for you. (humble)
+はじめまして、たなか と もうします。 = How do you do? My name is Tanaka. (humble)
+アメリカ から まいりました。 = I come from America. (humble)
+こちら を ごらん ください。 = Please look here.
+おなまえ は なん と おっしゃいます か。 = May I have your name?
+トイレ は あちら に ございます。 = The restroom is over there.
+かしこまりました。 = Certainly. (staff to a customer)
+@transform
+> Neutral, respectful, humble
+たべます。 = I eat. / You eat.
+めしあがります。 = You eat. (respectful)
+いただきます。 = I eat. (humble)
+> A question to a guest
+どこ から きました か。 = Where do you come from?
+どちら から いらっしゃいました か。 = Where do you come from? (respectful)
+@dialogue
+A: いらっしゃいませ。ごちゅうもん は おきまり です か。 = Welcome. Have you decided on your order?
+B: コーヒー を ふたつ おねがいします。 = Two coffees, please.
+A: かしこまりました。しょうしょう おまち ください。 = Certainly. One moment, please.
+@mistakes
+わたし は めしあがります。 | わたし は いただきます。 | Never raise your own action.
+せんせい が まいりました。 (the professor came) | せんせい が いらっしゃいました。 | Never lower the other person's action.
+いらっしゃいませ (as a customer's reply) | a nod, or こんにちは | Only staff say it.
+@exercises
+M "I am called Tanaka" (humble): | たなか と おっしゃいます / たなか と もうします / たなか と なさいます | 2 | もうす lowers me.
+M めしあがる means: | you eat (respectful) / I eat (humble) / we cook | 1 | For the other person.
+F しょうしょう お___ ください。 (please wait) | まち | お + stem + ください.
+B いらっしゃいます か / は / せんせい | せんせい は いらっしゃいます か。 | Respectful いる.
+T I'll carry it for you. (humble) | おもち します。 | お + もち + する.
+R トイレ は あちら に ございます。 | The restroom is over there. | Polite あります.
+@summary
+- Respectful: いらっしゃる, めしあがる, なさる, おっしゃる; お ... に なる.
+- Humble: まいる, いただく, いたす, もうす; お ... する.
+- Never respectful for yourself.
+
+LESSON 78 | Contractions and Sound Changes | ～てる, ～ちゃう, ～とく, じゃ and んです; distinguish casual from formal writing.
+@intro
+**Goals:** understand fast, casual Japanese.
+**Review:** ている, てしまう, ておく, なければ.
+Real speech swallows sounds: たべて いる becomes たべてる. These are the everyday forms. In letters, reports and exams, write the full ones.
+@rules
+## て + helper
+- て いる to てる: みてる. て いく to てく. て おく to とく: かっとく; で おく to どく: よんどく.
+- て しまう to ちゃう, で しまう to じゃう: たべちゃう, のんじゃう.
+## は and ば
+- て は to ちゃ, で は to じゃ: たべちゃ だめ. なければ to なきゃ. なくて は to なくちゃ.
+## の to ん
+- いく の です to いく ん です; なん です is not this pattern.
+## Others
+- と いう, と to って. けれど to けど. すみません to すいません. わからない to わかんない. もの to もん.
+## Where?
+- In talk, even polite talk: たべてます か. In writing only messages and comics.
+@tables
+T Full and short
+Full | Short | Meaning
+みて いる | みてる | is watching
+たべて しまった | たべちゃった | ate it all, alas
+のんで しまった | のんじゃった | drank it all, alas
+かって おく | かっとく | buy in advance
+いって は だめ | いっちゃ だめ | you mustn't go
+いかなければ | いかなきゃ | have to go
+わからない | わかんない | I don't know
+@examples
+なに してる? = What are you doing? (casual)
+もう たべちゃった。 = I've already eaten it all. (casual)
+わすれちゃった! = I forgot! (casual)
+ビール、かっとく ね。 = I'll get the beer in. (casual)
+もう いかなきゃ。 = I have to go now. (casual)
+ここ で たべちゃ だめ だ よ。 = You mustn't eat here. (casual)
+どこ に すんでます か。 = Where do you live? (spoken, polite)
+ぜんぜん わかんない。 = I have no idea. (casual)
+たなか さん、こない って。 = Tanaka says he's not coming. (casual)
+あたま が いたい ん です。 = You see, I have a headache.
+じゃあ、また ね。 = See you, then. (casual)
+@transform
+> Full to spoken
+テレビ を みて います。 = I'm watching TV.
+テレビ を みてます。 = I'm watching TV. (spoken)
+テレビ みてる。 = I'm watching TV. (casual)
+> Regret, shorter
+なくして しまいました。 = I'm afraid I've lost it.
+なくしちゃった。 = I've lost it! (casual)
+@dialogue
+A: ごめん、おくれちゃった。 = Sorry, I'm late. (casual)
+B: だいじょうぶ。なに か のむ? = No problem. Want something to drink? (casual)
+A: ううん、もう のんで きた。はやく いかなきゃ! = No, I've had something. We've got to go! (casual)
+@mistakes
+たべちゃった (in a report) | たべて しまいました | Short forms are for speech.
+のんちゃった | のんじゃった | After ん: じゃう.
+よんとく | よんどく | で おく to どく.
+@exercises
+M かっとく is short for: | かって いく / かって おく / かって しまう | 2 | In advance.
+M のんじゃった is short for: | のんで しまった / のんで いた / のんで おいた | 1 | Completely, alas.
+F なに し___? (casual: What are you doing?) | てる | している without い.
+B いかなきゃ / もう | もう いかなきゃ。 | "I have to go now."
+T I forgot! (casual) | わすれちゃった! | わすれて しまった.
+R ぜんぜん わかんない。 | I have no idea. | わからない.
+@summary
+- てる, とく, ちゃう / じゃう, ちゃ / じゃ, なきゃ, ん です, って.
+- Speak and understand them; write the full forms.
+
+LESSON 79 | Explanations and Nuance | ～の だ/ん です, わけ, and context-dependent emphasis.
+@intro
+**Goals:** explain and ask for explanations with ん です and わけ.
+**Review:** plain forms; から.
+"いきません" just states "I'm not going". "いかない ん です" says "the thing is, I'm not going": it links the words to a situation both people share. English does this with the voice.
+@rules
+## The forms: の です and ん です
+- Plain form + ん です. Nouns and な-adjectives: **な** ん です. Written: の です. Casual: の or ん だ.
+## Use
+- Explaining: あたま が いたい ん です (You see, I have a headache).
+- Asking for the story: どう した ん です か (What happened?). Where you notice something: でかける ん です か (Oh, are you going out?).
+- Leading to a request: みち が わからない ん です が... (I don't know the way, so...).
+- Not in every sentence: without a shared situation it sounds pushy.
+## わけ です: no wonder
+- A logical conclusion: それ で さむい わけ です (So that's why it's cold).
+- わけ が ない: there's no way. わけ じゃ ない: it's not that: きらい な わけ じゃ ない です (It's not that I dislike it).
+@tables
+T Forms
+Kind | With んです
+verb | いく ん です
+い-adjective | たかい ん です
+な-adjective | ひま な ん です
+noun | やすみ な ん です
+past | いった ん です
+T わけ
+Pattern | Meaning
+わけ です | so that's why; it follows that
+わけ が ない | it's impossible that
+わけ じゃ ない | it doesn't mean that
+@examples
+どう した ん です か。 = What's the matter?
+あたま が いたい ん です。 = I have a headache, you see.
+どうして たべない ん です か。 = Why aren't you eating?
+もう おなか が いっぱい な ん です。 = It's because I'm already full.
+えき に いきたい ん です が、みち が わかりません。 = I'd like to go to the station, but I don't know the way.
+きょう は やすみ な ん です。 = Today is my day off, you see.
+でかける ん です か。 = Oh, are you going out?
+まど が あいて います。さむい わけ です。 = The window is open. No wonder it's cold.
+かれ が うそ を いう わけ が ない です。 = There's no way he would lie.
+きらい な わけ じゃ ない です。 = It's not that I dislike it.
+どこ いく の? = Where are you off to? (casual)
+@transform
+> Statement to explanation
+いそがしい です。 = I'm busy.
+いそがしい ん です。 = The thing is, I'm busy.
+> Neutral and interested question
+どこ へ いきます か。 = Where are you going?
+どこ へ いく ん です か。 = Oh, where are you going?
+@dialogue
+A: げんき が ない です ね。どう した ん です か。 = You look down. What's the matter?
+B: ねこ が いなく なった ん です。 = My cat has disappeared.
+A: それ は しんぱい です ね。 = That must be worrying.
+@mistakes
+やすみ ん です。 | やすみ な ん です。 | A noun takes な.
+わたし は たなか な ん です。 (first introduction) | わたし は たなか です。 | There is nothing to explain.
+いきます ん です。 | いく ん です。 | Plain form.
+@exercises
+M You see a friend crying: | なく か / どう した ん です か / なきます | 2 | Asking for the background.
+M きらい な わけ じゃ ない です means: | I hate it / It's not that I dislike it / I can't dislike it | 2 | A soft denial.
+F やすみ ___ ん です。 | な | Noun.
+B いたい / です / ん / あたま が | あたま が いたい ん です。 | An explanation.
+T Why aren't you eating? | どうして たべない ん です か。 | Asks for the reason.
+R さむい わけ です。 | No wonder it's cold. | A conclusion.
+@summary
+- ん です: explanation, interest, lead-in. Noun and な: な ん です.
+- わけ です: no wonder. わけ が ない: impossible. わけ じゃ ない: not necessarily.
+
+LESSON 80 | Practical Dialogues | Restaurants, shopping, directions, travel, introductions and everyday conversation.
+@intro
+**Goals:** manage everyday situations: restaurant, shop, street, travel, meeting people.
+**Review:** requests, counters, ある and いる, て も いい.
+Nothing new here, only useful sentences. Read each scene aloud, then play your part without looking.
+@rules
+## Restaurant
+- Order: thing + を + number + ください or おねがいします. Pay: おかいけい、おねがいします (The bill, please). No tip in Japan.
+## Shop
+- いくら です か, みて いる だけ です (I'm just looking), これ に します (I'll take this).
+## Directions
+- どう いけば いい です か. まっすぐ, みぎ, ひだり, かど, しんごう (traffic light).
+## Travel
+- ばんせん (platform number), きっぷ (ticket), かたみち (one way), おうふく (round trip).
+## When you don't understand
+- もう いちど おねがいします (once more, please), ゆっくり おねがいします (slowly, please), えいご の メニュー (a menu in English).
+@tables
+T Set phrases by place
+Place | You hear | You say
+restaurant | ごちゅうもん は? | これ を ください。
+shop | ふくろ は? | おねがいします。 / けっこう です。
+station | なんばんせん です か。 | さんばんせん です。
+hotel | おなまえ は? | スミス です。
+@examples
+えいご の メニュー は あります か。 = Do you have a menu in English?
+おすすめ は なん です か。 = What do you recommend?
+おかいけい、おねがいします。 = The bill, please.
+みて いる だけ です。 = I'm just looking.
+これ に します。 = I'll take this.
+ふくろ は けっこう です。 = I don't need a bag, thank you.
+しぶや まで いくら です か。 = How much is it to Shibuya?
+この でんしゃ は しんじゅく に とまります か。 = Does this train stop at Shinjuku?
+よやく した スミス です。 = I'm Smith; I have a reservation.
+すみません、もう いちど おねがいします。 = Sorry, once more, please.
+たすけて ください! = Help!
+しゅっしん は どちら です か。 = Where are you from?
+@transform
+> A bare order to a polite one
+ビール。 = Beer. (too short)
+ビール を ください。 = A beer, please.
+ビール を ひとつ おねがいします。 = One beer, please.
+> A question to directions
+えき は どこ です か。 = Where is the station?
+えき へ は どう いけば いい です か。 = How do I get to the station?
+@dialogue
+A: すみません、とうきょう えき へ は どう いけば いい です か。 = Excuse me, how do I get to Tokyo Station?
+B: あの しんごう を みぎ に まがって、まっすぐ いって ください。 = Turn right at that traffic light and go straight.
+A: あるいて どのぐらい です か。 = How long is it on foot?
+B: ごふん ぐらい です。りょこう です か。 = About five minutes. Are you traveling?
+A: はい、カナダ から きました。 = Yes, I'm from Canada.
+B: にほんご が じょうず です ね。き を つけて! = Your Japanese is good. Take care!
+@mistakes
+みず が ほしい です。 (ordering) | みず を ください。 | Ask, don't state a wish.
+いい です (to accept a bag) | はい、おねがいします | いい です can mean "no, thank you".
+これ です か を ください | これ を ください | Point and use を ください.
+@exercises
+M Staff ask ふくろ は? You don't need one: | けっこう です / おねがいします / ください | 1 | "I'm fine, thank you."
+M "I'll take this": | これ に します / これ が あります / これ は だれ です か | 1 | に する: decide on.
+F おかいけい、おねがい___。 | します | At the end of a meal.
+B とまります か / しんじゅく に / この でんしゃ は | この でんしゃ は しんじゅく に とまります か。 | Asked on the platform.
+T Do you have a menu in English? | えいご の メニュー は あります か。 | ある for things.
+R よやく した スミス です。 | I'm Smith; I have a reservation. | "Smith who reserved".
+@summary
+- を ください, おねがいします, これ に します.
+- どう いけば いい です か; もう いちど おねがいします.
+- けっこう です: no, thank you.
+
+LESSON 81 | Integrated Sentence Construction | Combine particles, clauses, tense, aspect, conditionals and politeness.
+@intro
+**Goals:** put particles, clauses, tenses, conditions and politeness together.
+**Review:** the whole course.
+Build long sentences from the **end**. Choose the last verb and its politeness, then put before it the object, the place, the time, the reason, and a description of each noun.
+@rules
+## A checklist
+- Last verb: tense and politeness. Everything inside: plain forms.
+- Particles: は topic, が subject, を object, に / で / へ place, と with.
+- Descriptions before their noun: きのう かった ほん.
+- Joining: て, から, ので, が, けど, たら, ながら.
+- Leave out what is clear.
+## Growing a sentence
+- かいました (bought). ほん を かいました. よみたかった ほん を かいました. ほんや へ いって、よみたかった ほん を かいました (I went to the bookshop and bought a book I had wanted to read).
+## Telling a story
+- まず (first), それから (then), でも (but), さいご に (finally).
+@tables
+T Choosing a connection
+You want to say | Use
+and then | て
+because (soft) | ので
+but | が、けど
+if, when | たら
+while | ながら
+before / after | まえ に、あと で
+I think that | と おもいます
+T One verb through the course
+Japanese | English
+よみます | I read
+よんで います | I'm reading
+よみました | I read (past)
+よみたい です | I want to read
+よめます | I can read
+よまなければ なりません | I have to read
+よんだ こと が あります | I have read it before
+よめば よかった です | I should have read it
+@examples
+きのう かった ほん を よんで いる ところ です。 = I'm just reading the book I bought yesterday.
+あした はれたら、ともだち と うみ へ いく つもり です。 = If it's sunny tomorrow, I intend to go to the sea with a friend.
+あたま が いたい ので、くすり を のんで、はやく ねます。 = I have a headache, so I'll take some medicine and go to bed early.
+にほん へ いった こと が ありません が、いつか いって みたい です。 = I've never been to Japan, but I'd like to go some day.
+おんがく を ききながら、あるいて かいしゃ へ いきます。 = I walk to work while listening to music.
+たなか さん は いそがしい と いって いた ので、こない かもしれません。 = Tanaka said he was busy, so he might not come.
+ねる まえ に、まど が しまって いる か どうか みて ください。 = Before you go to bed, please check whether the window is closed.
+ともだち が おしえて くれた レストラン は、とても おいしかった です。 = The restaurant a friend told me about was very good.
+にほん で はたらける よう に、まいにち べんきょうして います。 = I study every day so that I'll be able to work in Japan.
+もっと はやく でて いれば、でんしゃ に のれた のに。 = If only we had left earlier, we could have caught the train.
+わからない こと が あったら、いつ でも きいて ください。 = If there is anything you don't understand, please ask any time.
+@transform
+> One sentence through the grammar
+ほん を よみます。 = I read a book.
+ほん を よんで います。 = I am reading a book.
+ほん を よみました。 = I read a book (past).
+ほん を よんで いました。 = I was reading a book.
+ほん を よみたい です。 = I want to read a book.
+ほん を よめます。 = I can read a book.
+じかん が あれば、ほん を よみます。 = If I have time, I will read a book.
+> Growing from the end
+いきました。 = I went.
+ほんや へ いきました。 = I went to a bookshop.
+ほん を かい に ほんや へ いきました。 = I went to a bookshop to buy a book.
+ともだち が すすめて くれた ほん を かい に ほんや へ いきました。 = I went to a bookshop to buy a book that a friend had recommended.
+@dialogue
+A: おひさしぶり です。おげんき でした か。 = Long time no see. Have you been well?
+B: はい、おかげさまで。いま、にほんご を べんきょうして いる ん です。 = Yes, thank you. I'm studying Japanese now, you see.
+A: そう です か。どうして はじめた ん です か。 = Really? Why did you start?
+B: らいねん にほん へ いく こと に した から です。いった こと が あります か。 = Because I've decided to go to Japan next year. Have you ever been?
+A: ええ、きょねん いきました。きょうと へ いく なら、あき が いい です よ。 = Yes, I went last year. If you're going to Kyoto, autumn is best.
+B: じゃあ、あき に いって みます。ありがとう ございます。 = Then I'll try going in autumn. Thank you.
+@mistakes
+きのう かいました ほん を よみます。 | きのう かった ほん を よみます。 | Plain form inside.
+あたま が いたくて、くすり を のんで ください。 | あたま が いたい なら、くすり を のんで ください。 | No te-form reason before a request.
+いきました ほんや へ ほん を かい に。 | ほん を かい に ほんや へ いきました。 | The last verb closes the sentence.
+@exercises
+M Inside a longer sentence verbs are usually: | polite / plain / imperative | 2 | Only the end is polite.
+M あした はれ___、いきます。 (if) | たら / ながら / ので | 1 | Condition for one occasion.
+F ともだち が おしえて ___ レストラン (told me about, kindly) | くれた | A favor to me.
+F いそがしい ___ いって いました。 | と | Quotation.
+B いきました / ほんや へ / ほん を かい に | ほん を かい に ほんや へ いきました。 | Purpose, place, verb.
+T I've never been to Japan, but I'd like to go. | にほん へ いった こと が ありません が、いきたい です。 | けど in casual speech.
+R いつ でも きいて ください。 | Please ask any time. | いつ でも: any time.
+@summary
+- End first, then build forward.
+- Plain inside, politeness at the end.
+- Descriptions before nouns; clear things left out.
+- おつかれさま でした! Well done: the main course is complete.
+
+LESSON 82 | Optional Kanji Transition | Introduce common characters with kana readings and rōmaji; gradually add mixed-script reading.
+@intro
+**Goals:** meet common kanji in sentences you already know. This lesson is **optional**.
+**Review:** Lesson 9, and any grammar you like.
+In the examples the reading stands in brackets after each kanji. Read the sentence once with its reading, then cover the brackets. Notice how kanji show where words begin: that is why Japanese needs no spaces.
+@rules
+## Learn kanji in words
+- Learn 日本《にほん》 (Japan), not only 日.
+## Same kanji, different readings
+- 人《ひと》 (person), 三人《さんにん》 (three people), 日本人《にほんじん》 (Japanese person).
+## Verbs and adjectives
+- The kanji holds the stem, the kana the ending: 見《み》る (see), 見《み》ます, 見《み》ました.
+## What stays in kana
+- Particles, endings, and many small words: は, を, です, ください, これ.
+## Next steps
+- About 2,100 kanji are in general use. Start with 100 of the most common, five a day. Use graded readers with furigana.
+@tables
+T First kanji: time and nature
+Kanji | Meaning
+日《ひ》 | day, sun
+月《つき》 | moon, month
+年《とし》 | year
+火《ひ》 | fire
+水《みず》 | water
+T First kanji: people and places
+Kanji | Meaning
+人《ひと》 | person
+私《わたし》 | I
+学校《がっこう》 | school
+駅《えき》 | station
+国《くに》 | country
+T First verbs
+Kanji | Meaning
+行《い》く | go
+来《く》る | come
+食《た》べる | eat
+飲《の》む | drink
+見《み》る | see
+読《よ》む | read
+@examples
+私《わたし》 は 学生《がくせい》 です。 = I am a student.
+本《ほん》 を 読《よ》みます。 = I read a book.
+水《みず》 を 飲《の》みます。 = I drink water.
+今日《きょう》 は 月曜日《げつようび》 です。 = Today is Monday.
+日本《にほん》 へ 行《い》きたい です。 = I want to go to Japan.
+友《とも》だち と 映画《えいが》 を 見《み》ました。 = I saw a film with a friend.
+駅《えき》 は どこ です か。 = Where is the station?
+日本語《にほんご》 が 話《はな》せます。 = I can speak Japanese.
+大《おお》きい 山《やま》 です。 = It is a big mountain.
+母《はは》 は 先生《せんせい》 です。 = My mother is a teacher.
+毎日《まいにち》 学校《がっこう》 へ 行《い》きます。 = I go to school every day.
+@transform
+> From kana to mixed writing
+ほん を よみます。 = I read a book.
+本《ほん》 を よみます。 = I read a book. (one kanji)
+本《ほん》 を 読《よ》みます。 = I read a book. (as it is normally written)
+> One kanji, many endings
+食《た》べます。 = I eat.
+食《た》べました。 = I ate.
+食《た》べたい です。 = I want to eat.
+@dialogue
+A: これ は 何《なん》 と 読《よ》みます か。 = How do you read this?
+B: 「駅《えき》」 と 読《よ》みます。 = It's read "eki".
+A: 日本語《にほんご》 は 面白《おもしろ》い です ね。 = Japanese is interesting, isn't it?
+@mistakes
+Writing every word in kanji | これ は 本《ほん》 です。 | Particles and small words stay in kana.
+日《ひ》 is always "hi" | 今日《きょう》 (today) | Some words have readings of their own.
+食《たべ》る | 食《た》べる | The kana ending is written out.
+@exercises
+M Which kanji means "water"? | 火《ひ》 / 水《みず》 / 木《き》 | 2 | The middle line looks like a stream.
+M What stays in kana? | particles and endings / nouns / names of places | 1 | は, を, です and so on.
+F 本《ほん》 を ___みます。 (read) | 読《よ》 | The kanji holds the stem.
+B 行《い》きます / 学校《がっこう》 へ / 毎日《まいにち》 | 毎日《まいにち》 学校《がっこう》 へ 行《い》きます。 | Time, place, verb.
+T I drink water. | 水《みず》 を 飲《の》みます。 | Kana alone is also correct.
+R 日本《にほん》 へ 行《い》きたい です。 | I want to go to Japan. | 行 is read i here.
+@summary
+- Learn kanji inside words, with their endings.
+- Particles, endings and small words stay in kana.
+- Kanji and kana together make reading easy without spaces.
+- よく がんばりました! You worked hard. Well done!

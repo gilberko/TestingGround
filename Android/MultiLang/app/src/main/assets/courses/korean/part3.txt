@@ -1,0 +1,912 @@
+PART 3 | Numbers, Present Tense and Everyday Speech | Beginner
+
+LESSON 21 | Native Korean Numbers | Counting, age, hours and native number forms before counters.
+@intro
+Korean has two sets of numbers. The native set is for **counting**: things, people, age and hours. The Sino-Korean set, in the next lesson, is for dates, money and minutes.
+Native numbers go up to 99. Learn 1 to 10 first; the rest is combination.
+@rules
+## One to ten
+- 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열.
+## Tens
+- 스물 (20), 서른 (30), 마흔 (40), 쉰 (50), 예순 (60), 일흔 (70), 여든 (80), 아흔 (90).
+- Combine by putting the unit after: 열하나 (11), 스물다섯 (25).
+## Before a counter
+- Five numbers shorten: 하나 to 한, 둘 to 두, 셋 to 세, 넷 to 네, 스물 to 스무.
+- 한 개 (one item), 두 명 (two people), 스무 살 (twenty years old). But 스물한 살 (21 years old).
+## Age and hours
+- 살 for years of age: 서른 살 (30 years old).
+- 시 for the hour: 세 시 (three o'clock).
+@tables
+T Native numbers
+Number | Alone | Before a counter
+1 | 하나 | 한
+2 | 둘 | 두
+3 | 셋 | 세
+4 | 넷 | 네
+5 | 다섯 | 다섯
+6 | 여섯 | 여섯
+7 | 일곱 | 일곱
+8 | 여덟 | 여덟
+9 | 아홉 | 아홉
+10 | 열 | 열
+20 | 스물 | 스무
+@examples
+하나, 둘, 셋! = One, two, three!
+사과 한 개 주세요. = One apple, please.
+저는 스무 살이에요. = I am twenty years old.
+동생은 열다섯 살이에요. = My younger sibling is fifteen.
+세 시에 만나요. = Let's meet at three o'clock.
+지금 열두 시예요. = It's twelve o'clock now.
+학생이 다섯 명 있어요. = There are five students.
+커피 두 잔 주세요. = Two coffees, please.
+아이가 몇 살이에요? = How old is the child?
+일곱 살이에요. = He is seven.
+하나 더 주세요. = One more, please.
+@transform
+> Alone and before a counter
+하나 = one
+한 개 = one item
+> Growing numbers
+열 = ten
+열셋 = thirteen
+열세 살 = thirteen years old
+@dialogue
+A: 몇 살이에요? = How old are you?
+B: 스물네 살이에요. = I'm twenty-four.
+A: 저는 서른 살이에요. = I'm thirty.
+@mistakes
+하나 개 | 한 개 | Before a counter, 하나 becomes 한.
+스물 살 | 스무 살 | 20 alone before a counter is 스무.
+삼 시 (three o'clock) | 세 시 | Hours take native numbers.
+@exercises
+M "Two people" is: | 둘 명 / 두 명 / 이 명 | 2 | 둘 shortens to 두.
+M 마흔 is: | 40 / 50 / 14 | 1 | 쉰 is 50.
+F 사과 ___ 개 주세요. (three) | 세 | 셋 before a counter.
+B 두 / 주세요 / 잔 / 커피 | 커피 두 잔 주세요. | Noun + number + counter.
+T I am twenty years old. | 저는 스무 살이에요. | 스물 becomes 스무.
+R 여덟 시 | eight o'clock | Only ㄹ is said in 여덟 here.
+@summary
+- Native numbers: counting, age, hours.
+- 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열.
+- Before a counter: 한, 두, 세, 네, 스무.
+
+LESSON 22 | Sino-Korean Numbers | Dates, minutes, money, phone numbers and large numbers.
+@intro
+The second set of numbers came from Chinese. It is used for **dates, minutes, money, phone numbers** and everything from 100 up.
+It is very regular: 25 is literally "two-ten-five".
+@rules
+## Zero to ten
+- 일, 이, 삼, 사, 오, 육, 칠, 팔, 구, 십. Zero is 영, or 공 in phone numbers.
+## Building
+- 십일 (11), 이십 (20), 이십오 (25), 구십구 (99).
+- 백 (100), 천 (1,000), 만 (10,000).
+## Large numbers count in ten thousands
+- 만 is the key unit: 십만 (100,000), 백만 (one million), 억 (one hundred million).
+- For 100, 1,000 and 10,000 alone, do not say "one": 백, 천, 만.
+## Uses
+- Money: 오천 원 (5,000 won). Floors: 삼 층 (third floor). Phone: 공일공 (010).
+- Pronunciation: 십육 (16) is said "simnyuk".
+@tables
+T Sino-Korean numbers
+Number | Korean | Number | Korean
+1 | 일 | 6 | 육
+2 | 이 | 7 | 칠
+3 | 삼 | 8 | 팔
+4 | 사 | 9 | 구
+5 | 오 | 10 | 십
+T Bigger numbers
+Number | Korean
+15 | 십오
+30 | 삼십
+100 | 백
+1,000 | 천
+10,000 | 만
+100,000 | 십만
+1,000,000 | 백만
+@examples
+오천 원이에요. = It's 5,000 won.
+만 원 주세요. = Ten thousand won, please.
+이만 오천 원이에요. = It's 25,000 won.
+제 방은 삼 층에 있어요. = My room is on the third floor.
+오늘은 십이 일이에요. = Today is the twelfth.
+십 분 기다리세요. = Please wait ten minutes.
+이 번 버스를 타요. = I take bus number two.
+전화번호가 몇 번이에요? = What is your phone number?
+백 명이 왔어요. = A hundred people came.
+십육 번 출구예요. = It's exit number sixteen.
+천 원 있어요? = Do you have a thousand won?
+@transform
+> Building a price
+천 원 = 1,000 won
+삼천 원 = 3,000 won
+만 삼천 원 = 13,000 won
+> Two number systems in one time
+세 시 = three o'clock
+세 시 십 분 = ten past three
+@dialogue
+A: 이거 얼마예요? = How much is this?
+B: 만 오천 원이에요. = It's 15,000 won.
+A: 이만 원 여기 있어요. = Here's 20,000 won.
+B: 오천 원 받으세요. = Here's 5,000 won back.
+@mistakes
+일만 원 (10,000 won, in speech) | 만 원 | "One" is normally not said before 만.
+다섯천 원 | 오천 원 | Money takes Sino-Korean numbers.
+십천 (10,000) | 만 | There is a separate word for ten thousand.
+@exercises
+M 35 is: | 삼십오 / 셋열다섯 / 삼오십 | 1 | Three-ten-five.
+M 백만 is: | 10,000 / 100,000 / 1,000,000 | 3 | A hundred ten-thousands.
+F ___천 원이에요. (5,000) | 오 | Sino-Korean five.
+B 삼 / 있어요 / 방은 / 제 / 층에 | 제 방은 삼 층에 있어요. | Floors use this system.
+T It's 10,000 won. | 만 원이에요. | No "one" before 만.
+R 이만 오천 원 | 25,000 won | 2 x 10,000 + 5,000.
+@summary
+- 일 이 삼 사 오 육 칠 팔 구 십.
+- 백 (100), 천 (1,000), 만 (10,000).
+- For money, dates, minutes, floors and phone numbers.
+
+LESSON 23 | Counters and Ordinals | 개, 명, 분, 마리, 권; 첫 번째 and 두 번째; selecting number systems.
+@intro
+To count in Korean you need a **counter**, as in English "two cups of coffee" or "three sheets of paper". Korean does this with everything.
+The order is noun, number, counter: 커피 두 잔 (coffee, two cups).
+@rules
+## Common counters (native numbers)
+- 개 things, 명 people, 분 people (respectful), 마리 animals, 권 books, 잔 cups, 병 bottles, 장 flat things, 대 vehicles and machines, 살 years of age, 번 times.
+- When unsure about a thing, use 개.
+## With Sino-Korean numbers
+- 원 won, 분 minutes, 층 floors, 년 years, 월 months, 일 days, 번 number (label), 인분 portions of food.
+- Watch out: 두 번 is "two times", 이 번 is "number two".
+## Order: first, second
+- 첫 번째 (first), 두 번째 (second), 세 번째 (third). First is 첫, not 한.
+- In dates and formal lists: 제일 (first), 제이 (second), as in 제이 과 (Lesson 2).
+@tables
+T Counters
+Counter | For | Example
+개 | things | 사과 세 개
+명 | people | 친구 두 명
+분 | people (respect) | 손님 네 분
+마리 | animals | 개 한 마리
+권 | books | 책 다섯 권
+잔 | cups, glasses | 물 한 잔
+병 | bottles | 맥주 두 병
+장 | flat things | 표 세 장
+@examples
+사과 다섯 개 주세요. = Five apples, please.
+친구 세 명이 와요. = Three friends are coming.
+손님 두 분이 계세요. = There are two guests. (respectful)
+고양이 한 마리가 있어요. = I have one cat.
+책을 두 권 샀어요. = I bought two books.
+물 한 잔 주세요. = A glass of water, please.
+표 네 장 주세요. = Four tickets, please.
+첫 번째 집이에요. = It's the first house.
+두 번째 문제가 어려워요. = The second question is difficult.
+몇 명이에요? = How many people?
+세 번 봤어요. = I've seen it three times.
+삼겹살 이 인분 주세요. = Two portions of pork belly, please.
+@transform
+> The counter changes with the noun
+사과 두 개 = two apples
+책 두 권 = two books
+개 두 마리 = two dogs
+> Amount to order
+두 개 = two (things)
+두 번째 = the second
+@dialogue
+A: 어서 오세요. 몇 분이세요? = Welcome. How many people?
+B: 세 명이에요. = Three.
+A: 뭐 드릴까요? = What can I get you?
+B: 비빔밥 세 개하고 물 한 병 주세요. = Three bibimbap and a bottle of water, please.
+@mistakes
+두 책 | 책 두 권 | Noun first, then number and counter.
+개 두 개 (two dogs) | 개 두 마리 | Animals take 마리.
+한 번째 | 첫 번째 | "First" is irregular.
+@exercises
+M Three tickets: | 표 세 장 / 표 세 마리 / 세 표 개 | 1 | Flat things take 장.
+M 이 번 버스 is: | bus number two / two buses / this time's bus | 1 | A label takes a Sino-Korean number.
+F 고양이 두 ___ (two cats) | 마리 | The counter for animals.
+B 한 / 물 / 주세요 / 잔 | 물 한 잔 주세요. | "A glass of water, please."
+T the second house | 두 번째 집 | Native number + 번째.
+R 손님 네 분 | four guests | 분 is the respectful counter.
+@summary
+- Noun + number + counter: 책 두 권.
+- 개 things, 명 / 분 people, 마리 animals, 권 books, 잔 cups.
+- 첫 번째, 두 번째, 세 번째.
+- 두 번 (twice), 이 번 (number two).
+
+LESSON 24 | Dates and Time | Days, months, years, clock time and time expressions.
+@intro
+Korean dates go from big to small: year, month, day, weekday. For the time you use **both** number systems: native for the hour, Sino-Korean for the minutes.
+@rules
+## Dates
+- 년 (year), 월 (month), 일 (day), all with Sino-Korean numbers: 이천이십오 년 삼 월 일 일 (1 March 2025).
+- Two months drop a consonant: 유월 (June), 시월 (October).
+## Days of the week
+- 월요일 (Monday), 화요일 (Tuesday), 수요일 (Wednesday), 목요일 (Thursday), 금요일 (Friday), 토요일 (Saturday), 일요일 (Sunday).
+## Time
+- Hour: native + 시. Minutes: Sino-Korean + 분: 두 시 십오 분 (2:15). Half: 반: 두 시 반 (2:30).
+- 오전 (a.m.) and 오후 (p.m.) come first: 오후 세 시 (3 p.m.).
+## The particle 에
+- "At, on, in" for time: 세 시에 (at three), 월요일에 (on Monday), 여름에 (in summer).
+- Not with 오늘 (today), 어제 (yesterday), 내일 (tomorrow), 지금 (now), 매일 (every day).
+@tables
+T Time words
+Past | Present | Future
+어제 (yesterday) | 오늘 (today) | 내일 (tomorrow)
+지난주 (last week) | 이번 주 (this week) | 다음 주 (next week)
+지난달 (last month) | 이번 달 (this month) | 다음 달 (next month)
+작년 (last year) | 올해 (this year) | 내년 (next year)
+T Clock time
+Time | Korean
+1:00 | 한 시
+2:10 | 두 시 십 분
+6:30 | 여섯 시 반
+12:45 | 열두 시 사십오 분
+@examples
+지금 몇 시예요? = What time is it now?
+네 시 이십 분이에요. = It's 4:20.
+일곱 시 반에 일어나요. = I get up at 7:30.
+오늘은 무슨 요일이에요? = What day is it today?
+목요일이에요. = It's Thursday.
+생일이 언제예요? = When is your birthday?
+오월 십 일이에요. = It's the tenth of May.
+내일 오후 두 시에 만나요. = Let's meet tomorrow at 2 p.m.
+시월에 한국에 가요. = I'm going to Korea in October.
+주말에 뭐 해요? = What are you doing on the weekend?
+작년에 결혼했어요. = I got married last year.
+오늘은 몇 월 며칠이에요? = What is today's date?
+@transform
+> Adding "at"
+여섯 시예요. = It's six o'clock.
+여섯 시에 끝나요. = It ends at six.
+> Big to small
+오후 세 시 = 3 p.m.
+내일 오후 세 시 = tomorrow at 3 p.m.
+월요일 오후 세 시 = Monday at 3 p.m.
+@dialogue
+A: 내일 시간 있어요? = Do you have time tomorrow?
+B: 네, 오후에 있어요. = Yes, in the afternoon.
+A: 그럼 세 시에 만나요. = Then let's meet at three.
+@mistakes
+내일에 만나요. | 내일 만나요. | 오늘, 어제, 내일 take no 에.
+이 시 십 분 (2:10) | 두 시 십 분 | The hour uses native numbers.
+육월, 십월 | 유월, 시월 | June and October lose their final consonant.
+@exercises
+M 5:15 is: | 오 시 열다섯 분 / 다섯 시 십오 분 / 다섯 시 열다섯 분 | 2 | Native hour, Sino-Korean minutes.
+M Which one takes 에? | 어제 / 월요일 / 지금 | 2 | On Monday: 월요일에.
+F 지금 ___ 시예요? (what time) | 몇 | "How many hours?"
+B 일어나요 / 반에 / 일곱 / 시 | 일곱 시 반에 일어나요. | 반 (half) comes after 시.
+T Let's meet tomorrow at three. | 내일 세 시에 만나요. | No 에 after 내일.
+R 시월 십 일 | the tenth of October | 시월, not 십월.
+@summary
+- Date: 년, 월, 일 with Sino-Korean numbers. 유월, 시월.
+- Time: native hour + 시, Sino-Korean minutes + 분, half 반.
+- 에 for "at, on, in", but not with 오늘, 내일, 어제.
+
+LESSON 25 | Verb Stems and Dictionary Forms | Removing 다; action versus descriptive verbs; conjugation by stem.
+@intro
+In a dictionary every Korean verb ends in 다: 가다 (to go), 먹다 (to eat), 크다 (to be big). Remove 다 and you have the **stem**. All endings attach to it.
+The verb never changes for person: one form serves I, you, she and they.
+@rules
+## Finding the stem
+- 가다 to 가, 먹다 to 먹, 공부하다 to 공부하.
+## Two kinds of stem
+- Ends in a vowel: 가 (go), 마시 (drink). Ends in a consonant: 먹 (eat), 읽 (read). Many endings have two shapes to fit.
+## Action and descriptive verbs
+- Action verbs say what happens: 가다 (to go). Descriptive verbs say what something is like: 크다 (to be big).
+- They share most endings, but action verbs alone can give commands or show ongoing action.
+## Kinds of ending
+- Added directly to the stem: 고 (and), 지만 (but), 고 싶어요 (want to): 먹고, 가지만.
+- Added after 으 when the stem ends in a consonant: 면 / 으면 (if): 가면, 먹으면.
+- Starting with 아 or 어: 가요, 먹어요. The next lesson explains these.
+## The form with 다
+- It is for dictionaries. It also appears as a plain style in writing, often with changes: 먹는다 (eats).
+@tables
+T Stem and endings
+Dictionary | Stem | + 고 (and) | + (으)면 (if)
+가다 (go) | 가 | 가고 | 가면
+먹다 (eat) | 먹 | 먹고 | 먹으면
+읽다 (read) | 읽 | 읽고 | 읽으면
+크다 (big) | 크 | 크고 | 크면
+좋다 (good) | 좋 | 좋고 | 좋으면
+@examples
+가다 = to go
+오다 = to come
+먹다 = to eat
+마시다 = to drink
+보다 = to see, watch
+자다 = to sleep
+읽다 = to read
+살다 = to live
+공부하다 = to study
+크다 = to be big
+재미있다 = to be fun
+저는 가고 싶어요. = I want to go.
+크고 좋아요. = It's big and good.
+@transform
+> One stem, many endings
+먹다 = to eat
+먹고 = eat and...
+먹지만 = eat, but...
+먹으면 = if (I) eat
+먹어요 = I eat
+> The person does not change the verb
+저는 가요. = I go.
+친구가 가요. = My friend goes.
+@dialogue
+A: "가다"가 무슨 뜻이에요? = What does "gada" mean?
+B: "to go"예요. = It's "to go".
+@mistakes
+저는 먹다. (speaking to someone) | 저는 먹어요. | The dictionary form is not used to speak to people.
+먹다고 | 먹고 | Remove 다 before adding an ending.
+가으면 | 가면 | 으 is only for stems that end in a consonant.
+@exercises
+M The stem of 마시다 (to drink) is: | 마 / 마시 / 마시다 | 2 | Remove only 다.
+M Which is a descriptive verb? | 오다 / 크다 / 읽다 | 2 | "To be big."
+F 먹___면 (if I eat) | 으 | The stem ends in a consonant.
+B 싶어요 / 가고 / 저는 | 저는 가고 싶어요. | Stem + 고 싶어요.
+T to study (dictionary form) | 공부하다 | Noun + 하다.
+R 읽다 | to read | The two final consonants are ㄹㄱ.
+@summary
+- Stem = dictionary form without 다.
+- Endings attach to the stem. The person does not matter.
+- Vowel or consonant stems choose between endings such as 면 and 으면.
+
+LESSON 26 | Polite Present Tense | 아/어요 and 해요; vowel harmony and common contractions.
+@intro
+This is the form you will use most: the everyday polite present, ending in 요. It covers "I eat", "I'm eating" and often "I'm going to eat".
+It is made with 아요 or 어요. The last vowel of the stem decides which.
+@rules
+## Vowel harmony
+- Last vowel ㅏ or ㅗ: add 아요. 앉다 to 앉아요 (sit), 좋다 to 좋아요 (is good).
+- Any other vowel: add 어요. 먹다 to 먹어요 (eat), 읽다 to 읽어요 (read).
+- 하다 becomes 해요: 공부해요 (study).
+## Contractions
+- ㅏ + 아: 가다 to 가요 (go). ㅓ + 어: 서다 to 서요 (stand).
+- ㅗ + 아 becomes ㅘ: 오다 to 와요 (come), 보다 to 봐요 (see).
+- ㅜ + 어 becomes ㅝ: 배우다 to 배워요 (learn).
+- ㅣ + 어 becomes ㅕ: 마시다 to 마셔요 (drink).
+- ㅐ + 어: 보내다 to 보내요 (send).
+- 되다 becomes 돼요 (become, be OK).
+## Four uses in one form
+- Statement 가요. Question 가요? Suggestion 가요! (Let's go!) Soft command 가요. The voice and situation tell you which.
+@tables
+T Making the polite present
+Dictionary | Polite | Rule
+가다 (go) | 가요 | same vowel merges
+앉다 (sit) | 앉아요 | ㅏ + 아요
+오다 (come) | 와요 | ㅗ + 아 = ㅘ
+먹다 (eat) | 먹어요 | other vowels + 어요
+배우다 (learn) | 배워요 | ㅜ + 어 = ㅝ
+마시다 (drink) | 마셔요 | ㅣ + 어 = ㅕ
+하다 (do) | 해요 | irregular
+@examples
+매일 운동해요. = I exercise every day.
+학교에 가요. = I go to school.
+친구가 와요. = A friend is coming.
+텔레비전을 봐요. = I watch television.
+한국어를 배워요. = I learn Korean.
+물을 마셔요. = I drink water.
+여기 앉아요. = I sit here.
+열한 시에 자요. = I go to bed at eleven.
+어디에 살아요? = Where do you live?
+서울에 살아요. = I live in Seoul.
+사진을 찍어요. = I take photos.
+이메일을 보내요. = I send an email.
+@transform
+> From dictionary to conversation
+보다 = to see, watch
+봐요 = I watch
+영화를 봐요. = I watch a film.
+> One form, different uses
+같이 가요? = Are we going together?
+같이 가요! = Let's go together!
+@dialogue
+A: 지금 뭐 해요? = What are you doing now?
+B: 음악을 들어요. 지나 씨는요? = I'm listening to music. And you, Jina?
+A: 저는 커피를 마셔요. = I'm drinking coffee.
+@mistakes
+먹아요 | 먹어요 | The vowel is ㅓ, so 어요.
+하아요 | 해요 | 하다 is irregular.
+마시어요 (in speech) | 마셔요 | The vowels contract.
+@exercises
+M 오다 (to come) becomes: | 오요 / 와요 / 워요 | 2 | ㅗ + 아 = ㅘ.
+M 배우다 (to learn) becomes: | 배워요 / 배와요 / 배우아요 | 1 | ㅜ + 어 = ㅝ.
+F 물을 ___요. (drink) | 마셔 | ㅣ + 어 = ㅕ.
+B 서울에 / 저는 / 살아요 | 저는 서울에 살아요. | ㅏ takes 아요.
+T I watch a film. | 영화를 봐요. | 보다 to 봐요.
+R 여기 앉아요. | I sit here. | ㅈ links: "anjayo".
+@summary
+- ㅏ, ㅗ + 아요. Other vowels + 어요. 하다 to 해요.
+- Contractions: 가요, 와요, 배워요, 마셔요, 봐요.
+- One form for statements, questions and "let's".
+
+LESSON 27 | Speech Levels | Everyday polite 해요체, formal polite 합니다체 and casual 해체; when each is appropriate.
+@intro
+Korean chooses its verb ending according to the listener. The three styles you will meet most are everyday polite, formal polite and casual.
+The meaning stays the same. What changes is the relationship.
+@rules
+## Everyday polite: 해요체 (the 해요 style)
+- 가요, 먹어요. For shops, colleagues, neighbors, strangers. Your default.
+## Formal polite: 합니다체 (the 합니다 style)
+- Vowel stem + ㅂ니다, consonant stem + 습니다: 갑니다, 먹습니다. Questions: 갑니까? 먹습니까?
+- For news, speeches, the army, announcements and business.
+## Casual: 해체, called 반말 (casual speech)
+- Drop 요: 가, 먹어. 이에요 becomes 이야, 예요 becomes 야.
+- For close friends of the same age, younger family members and children.
+## Moving to casual
+- Do not switch on your own. The older person offers, or friends agree: 말 놓을까요? (Shall we speak casually?)
+## Mixing
+- In business, formal and everyday polite are often mixed in one conversation. Casual is not mixed in.
+@tables
+T Three styles
+Dictionary | Formal polite | Everyday polite | Casual
+가다 (go) | 갑니다 | 가요 | 가
+먹다 (eat) | 먹습니다 | 먹어요 | 먹어
+하다 (do) | 합니다 | 해요 | 해
+좋다 (good) | 좋습니다 | 좋아요 | 좋아
+학생이다 (is a student) | 학생입니다 | 학생이에요 | 학생이야
+@examples
+저는 회사에 갑니다. = I go to the office. (formal)
+저는 회사에 가요. = I go to the office.
+나는 회사에 가. = I go to the office. (casual)
+질문 있습니까? = Are there any questions? (formal)
+만나서 반갑습니다. = Pleased to meet you. (formal)
+다음 역은 시청역입니다. = The next station is City Hall. (announcement)
+지금 뭐 해? = What are you doing now? (casual)
+밥 먹었어? = Have you eaten? (casual)
+비빔밥 맛있어요? = Is the bibimbap good?
+응, 맛있어. = Yeah, it's good. (casual)
+우리 친구야. = We're friends. (casual)
+@transform
+> One sentence, three styles
+커피를 마십니다. = I drink coffee. (formal)
+커피를 마셔요. = I drink coffee.
+커피를 마셔. = I drink coffee. (casual)
+> Formal statement to question
+시간이 있습니다. = I have time. (formal)
+시간이 있습니까? = Do you have time? (formal)
+@dialogue
+A: 안녕? 어디 가? = Hi! Where are you going? (casual)
+B: 학교에 가. 너는? = To school. And you? (casual)
+A: 나는 집에 가. = I'm going home. (casual)
+@mistakes
+어디 가? (to an older stranger) | 어디 가세요? | Casual speech to a stranger is rude.
+저는 가. | 저는 가요. / 나는 가. | Polite 저 does not go with a casual verb.
+먹ㅂ니다 | 먹습니다 | After a consonant use 습니다.
+@exercises
+M In a job interview you say: | 저는 학생이야 / 저는 학생입니다 / 나 학생 | 2 | Formal polite.
+M The casual form of 좋아요 is: | 좋아 / 좋다요 / 좋습니다 | 1 | Drop 요.
+F 저는 매일 운동___. (formal: exercise) | 합니다 | 하 + ㅂ니다.
+B 갑니다 / 회사에 / 저는 | 저는 회사에 갑니다. | Formal polite.
+T What are you doing? (casual) | 뭐 해? | Between friends.
+R 만나서 반갑습니다. | Pleased to meet you. (formal) | ㅂ is said m.
+@summary
+- Formal polite: ㅂ니다, 습니다. Everyday polite: 요. Casual: without 요.
+- Default to 요.
+- Go casual only when you both agree.
+- 저 with polite, 나 with casual.
+
+LESSON 28 | Honorifics | 시/으시, honorific vocabulary and the distinction between subject honorifics and listener politeness.
+@intro
+Speech levels show respect to the **listener**. Honorifics show respect to the **person in the sentence**. They are separate: you can speak casually to your sister about your grandmother and still honor your grandmother.
+The marker is 시, added to the verb.
+@rules
+## Forming honorific verbs
+- Vowel stem + 시, consonant stem + 으시. In the everyday polite style they become 세요 and 으세요: 가세요, 읽으세요.
+- Past: 가셨어요, 읽으셨어요. Formal: 가십니다.
+## Whom to honor
+- Older people, teachers, customers, bosses, strangers. Never yourself.
+## Special verbs
+- 먹다 (eat), 마시다 (drink) to 드시다. 자다 (sleep) to 주무시다. 있다 (be somewhere) to 계시다. 말하다 (speak) to 말씀하시다.
+## Special nouns
+- 이름 to 성함 (name), 나이 to 연세 (age), 집 to 댁 (home), 밥 to 진지 (meal), 사람 to 분 (person).
+## Special particles
+- 이/가 to 께서 (subject), 에게 to 께 (to): 할머니께서 주무세요 (Grandmother is sleeping).
+@tables
+T Honorific verbs
+Plain | Honorific, polite | Meaning
+가요 | 가세요 | go
+읽어요 | 읽으세요 | read
+먹어요 | 드세요 | eat
+자요 | 주무세요 | sleep
+있어요 | 계세요 | be somewhere
+T Listener and subject
+Speaking to | About | Example
+a friend | a friend | 민수 가.
+a friend | grandmother | 할머니 가셔.
+a teacher | a friend | 민수가 가요.
+a teacher | grandmother | 할머니께서 가세요.
+@examples
+어디 가세요? = Where are you going?
+선생님은 책을 읽으세요. = The teacher is reading a book.
+할머니께서 주무세요. = Grandmother is sleeping.
+아버지는 회사에 계세요. = Father is at the office.
+많이 드세요. = Please eat a lot. / Enjoy your meal.
+성함이 어떻게 되세요? = May I ask your name?
+연세가 어떻게 되세요? = May I ask your age?
+할아버지는 한국 분이세요. = My grandfather is Korean.
+사장님은 바쁘세요. = The boss is busy.
+할머니가 병원에 가셨어요. = Grandmother went to the hospital.
+시간 있으세요? = Do you have time?
+@transform
+> Plain to honorific
+친구가 자요. = My friend is sleeping.
+할머니께서 주무세요. = Grandmother is sleeping.
+> Same honor, different listener
+할머니께서 가셨어요. = Grandmother left. (polite)
+할머니 가셨어. = Grandmother left. (to a friend)
+@dialogue
+A: 할머니는 어디 계세요? = Where is your grandmother?
+B: 방에 계세요. 지금 주무세요. = She's in her room. She's sleeping now.
+@mistakes
+저는 집에 가세요. | 저는 집에 가요. | Never honor yourself.
+할머니가 밥을 먹어요. | 할머니께서 진지를 드세요. | For an elder, use the special words.
+선생님, 이름이 뭐예요? | 선생님, 성함이 어떻게 되세요? | Asking a name respectfully.
+@exercises
+M "Father is sleeping": | 아버지가 자요 / 아버지께서 주무세요 / 아버지를 주무세요 | 2 | A special honorific verb.
+M Who can never take 시? | the listener / your boss / yourself | 3 | You do not honor yourself.
+F 선생님은 교실에 ___. (is, respectful) | 계세요 | Honorific of 있어요.
+B 읽으세요 / 선생님은 / 책을 | 선생님은 책을 읽으세요. | Consonant stem + 으세요.
+T Where are you going? (respectful) | 어디 가세요? | 가 + 세요.
+R 많이 드세요. | Enjoy your meal. | Literally "Eat a lot".
+@summary
+- (으)시 honors the person in the sentence: 가세요, 읽으세요.
+- Special: 드시다, 주무시다, 계시다, 말씀하시다.
+- Nouns: 성함, 연세, 댁, 분.
+- Never for yourself.
+
+LESSON 29 | Irregular Conjugations | ㄷ, ㅂ, 르, ㅅ, ㅎ, ㅡ and ㄹ patterns; common regular exceptions.
+@intro
+Some very common verbs change their stem before certain endings. They are grouped by the last letter of the stem, and each group follows its own simple rule.
+The change nearly always appears before a vowel, such as in 아요 and 어요.
+@rules
+## ㅂ: becomes 우
+- 덥다 to 더워요 (hot), 맵다 to 매워요 (spicy), 어렵다 to 어려워요 (difficult). 돕다 (help) to 도와요.
+- Regular: 입다 to 입어요 (wear), 좁다 to 좁아요 (narrow).
+## ㄷ: becomes ㄹ
+- 듣다 to 들어요 (listen), 걷다 to 걸어요 (walk). Regular: 닫다 to 닫아요 (close), 받다 to 받아요 (receive).
+## 르: becomes ㄹㄹ
+- 모르다 to 몰라요 (not know), 빠르다 to 빨라요 (fast).
+## ㅡ: disappears
+- 쓰다 to 써요 (write), 크다 to 커요 (big), 바쁘다 to 바빠요 (busy). The vowel before it decides between 아 and 어.
+## ㅅ: disappears
+- 낫다 to 나아요 (get better), 짓다 to 지어요 (build). Regular: 웃다 to 웃어요 (laugh), 씻다 to 씻어요 (wash).
+## ㄹ: drops before ㄴ, ㅂ, ㅅ
+- 살다 to 사세요, 삽니다 (live). But 살아요 is regular.
+## ㅎ: color and "how" words
+- 그렇다 to 그래요 (be so), 빨갛다 to 빨개요 (red), 어떻다 to 어때요 (how is). 좋다 is regular.
+@tables
+T The seven patterns
+Type | Dictionary | Polite
+ㅂ | 춥다 (cold) | 추워요
+ㄷ | 듣다 (listen) | 들어요
+르 | 모르다 (not know) | 몰라요
+ㅡ | 쓰다 (write) | 써요
+ㅅ | 낫다 (get better) | 나아요
+ㅎ | 그렇다 (be so) | 그래요
+ㄹ | 살다 (live) | 살아요, 사세요
+T Look-alikes that are regular
+Dictionary | Polite
+입다 (wear) | 입어요
+닫다 (close) | 닫아요
+씻다 (wash) | 씻어요
+좋다 (good) | 좋아요
+@examples
+오늘 너무 더워요. = It's too hot today.
+한국어가 어려워요? = Is Korean difficult?
+음악을 들어요. = I listen to music.
+학교까지 걸어요. = I walk to school.
+저는 잘 몰라요. = I don't really know.
+비행기가 빨라요. = Planes are fast.
+편지를 써요. = I write a letter.
+요즘 바빠요. = I'm busy these days.
+감기가 다 나았어요. = My cold is all better.
+어디에 사세요? = Where do you live?
+한국 음식이 어때요? = How is Korean food?
+옷을 입어요. = I put on clothes. (regular)
+@transform
+> The change comes only before a vowel
+듣고 = listen and...
+들어요 = I listen
+> ㅂ comes back before a consonant
+추워요 = it's cold
+춥지만 = it's cold, but...
+@dialogue
+A: 이 노래 알아요? = Do you know this song?
+B: 아니요, 몰라요. 어때요? = No, I don't. How is it?
+A: 정말 좋아요. 들어 보세요. = It's really good. Try listening.
+@mistakes
+덥어요 | 더워요 | ㅂ becomes 우 before a vowel.
+듣어요 | 들어요 | ㄷ becomes ㄹ.
+살으세요 | 사세요 | ㄹ drops, and no 으 is added.
+@exercises
+M 모르다 (not know) becomes: | 모러요 / 몰라요 / 모르어요 | 2 | 르 doubles ㄹ.
+M Which one is regular? | 춥다 / 입다 / 돕다 | 2 | 입어요 keeps ㅂ.
+F 편지를 ___요. (write) | 써 | ㅡ disappears.
+B 어려워요 / 한국어가 | 한국어가 어려워요. | ㅂ becomes 우.
+T I listen to music. | 음악을 들어요. | ㄷ becomes ㄹ.
+R 요즘 바빠요. | I'm busy these days. | 바쁘다 loses ㅡ.
+@summary
+- ㅂ to 우, ㄷ to ㄹ, 르 to ㄹㄹ. ㅡ and ㅅ disappear. ㅎ words take ㅐ.
+- ㄹ drops before ㄴ, ㅂ, ㅅ.
+- Regular exceptions: 입다, 닫다, 받다, 웃다, 씻다, 좋다.
+
+LESSON 30 | Negation | 안, 못, 지 않다, 지 못하다; inability versus ordinary negation.
+@intro
+Korean has two short negatives. 안 means you do not, or choose not to. 못 means you **cannot**. English "I didn't go" hides this difference, but Korean shows it.
+Each has a longer form after the verb.
+@rules
+## Short forms
+- 안 + verb: 안 가요 (I don't go). 못 + verb: 못 가요 (I can't go).
+- With noun + 하다, put it in the middle: 공부 안 해요 (I don't study), 운동 못 해요 (I can't exercise).
+## Long forms
+- Stem + 지 않아요: 가지 않아요 (don't go). Stem + 지 못해요: 가지 못해요 (cannot go).
+- They are a little more formal, and good with long verbs.
+## Descriptive verbs
+- 안 커요, 크지 않아요 (is not big). 못 is not used in this way.
+## Verbs with their own negative
+- 있다 / 없다 (exist / not exist), 알다 / 모르다 (know / not know), 이다 / 아니다 (be / not be).
+## Saying it
+- 못 changes with the next sound: 못 먹어요 (can't eat) is said "mon meogeoyo", 못 해요 (can't do) "motaeyo".
+@tables
+T Will not and cannot
+Type | Short | Long
+do not | 안 먹어요 | 먹지 않아요
+cannot | 못 먹어요 | 먹지 못해요
+is not | 안 비싸요 | 비싸지 않아요
+T Built-in negatives
+Positive | Negative
+있어요 (there is) | 없어요
+알아요 (I know) | 몰라요
+맛있어요 (delicious) | 맛없어요
+재미있어요 (fun) | 재미없어요
+@examples
+고기를 안 먹어요. = I don't eat meat.
+고기를 못 먹어요. = I can't eat meat.
+오늘은 안 추워요. = It's not cold today.
+저는 술을 마시지 않아요. = I don't drink alcohol.
+주말에 일 안 해요. = I don't work on weekends.
+수영을 못 해요. = I can't swim.
+어제 잠을 못 잤어요. = I couldn't sleep last night.
+이 가방은 비싸지 않아요. = This bag is not expensive.
+저는 몰라요. = I don't know.
+이 영화는 재미없어요. = This film is boring.
+바빠서 가지 못해요. = I'm busy, so I can't go.
+@transform
+> Choice or inability
+가요. = I'm going.
+안 가요. = I'm not going.
+못 가요. = I can't go.
+> Short to long
+안 먹어요. = I don't eat it.
+먹지 않아요. = I don't eat it. (longer form)
+@dialogue
+A: 매운 음식을 먹어요? = Do you eat spicy food?
+B: 아니요, 못 먹어요. 너무 매워요. = No, I can't. It's too spicy.
+A: 김치도 안 먹어요? = You don't eat kimchi either?
+B: 김치는 먹어요. = Kimchi I do eat.
+@mistakes
+안 공부해요 | 공부 안 해요 | With noun + 하다, 안 goes before 해요.
+안 있어요 | 없어요 | 있다 has its own negative.
+못 비싸요 | 안 비싸요 | Descriptive verbs do not take 못.
+@exercises
+M You are allergic to milk. You say: | 우유를 안 마셔요 / 우유를 못 마셔요 / 우유를 없어요 | 2 | Inability: 못.
+M "I don't know" is: | 안 알아요 / 몰라요 / 못 있어요 | 2 | 알다 has its own opposite.
+F 저는 술을 마시___ 않아요. | 지 | The long negative.
+B 해요 / 주말에 / 안 / 일 | 주말에 일 안 해요. | 안 before 해요.
+T I can't go today. | 오늘 못 가요. | 오늘은 가지 못해요 also works.
+R 못 먹어요. | I can't eat it. | Said "mon meogeoyo".
+@summary
+- 안 (don't), 못 (can't), before the verb.
+- Long: 지 않아요, 지 못해요.
+- Noun + 안 해요: 일 안 해요.
+- 없다, 모르다, 아니다 are built-in negatives.
+
+LESSON 31 | Questions and Answers | Intonation, 누구, 뭐, 어디, 언제, 왜, 어떻게, 얼마 and 어느; yes/no responses to negative questions.
+@intro
+Korean questions keep the normal word order. The question word simply stands where the answer would stand.
+One thing surprises learners: 네 (yes) means "that is correct". After a negative question it works the opposite way from English.
+@rules
+## Yes or no
+- Everyday polite: a rising voice: 바빠요? (Are you busy?) Formal: 바쁩니까?
+## Question words
+- 누구 (who), 누가 (who, subject), 뭐 / 무엇 (what), 어디 (where), 언제 (when), 왜 (why), 어떻게 (how), 얼마 (how much), 몇 (how many).
+- Before a noun: 무슨 (what kind of), 어느 (which of several), 어떤 (what sort of).
+## Place in the sentence
+- Usually right before the verb: 점심에 뭐 먹어요? (What do you eat for lunch?)
+## Negative questions
+- 안 추워요? (Aren't you cold?) – 네, 안 추워요 (Right, I'm not cold). 아니요, 추워요 (Wrong, I am cold).
+## Something, someone
+- With flat intonation the same words mean "something, someone, somewhere": 뭐 먹어요? can ask "Are you eating something?"
+@tables
+T Question words
+Word | Meaning | Example
+누구 | who | 누구예요?
+뭐 | what | 뭐예요?
+어디 | where | 어디예요?
+언제 | when | 언제 와요?
+왜 | why | 왜요?
+어떻게 | how | 어떻게 가요?
+얼마 | how much | 얼마예요?
+몇 | how many | 몇 명이에요?
+어느 | which | 어느 나라 사람이에요?
+@examples
+이 사람이 누구예요? = Who is this person?
+누가 왔어요? = Who came?
+뭐 먹을까요? = What shall we eat?
+화장실이 어디예요? = Where is the toilet?
+언제 한국에 왔어요? = When did you come to Korea?
+왜 한국어를 배워요? = Why are you learning Korean?
+서울역에 어떻게 가요? = How do I get to Seoul Station?
+이거 얼마예요? = How much is this?
+어느 나라 사람이에요? = What country are you from?
+무슨 음식을 좋아해요? = What kind of food do you like?
+커피 안 마셔요? – 네, 안 마셔요. = You don't drink coffee? – No, I don't.
+@transform
+> The question word takes the place of the answer
+저는 집에 가요. = I'm going home.
+저는 어디에 가요? = Where am I going?
+> Question and answer
+언제 만나요? = When are we meeting?
+토요일에 만나요. = We're meeting on Saturday.
+@dialogue
+A: 어디 가요? = Where are you going?
+B: 시장에 가요. = To the market.
+A: 왜요? 뭐 사요? = Why? What are you buying?
+B: 과일을 사요. = I'm buying fruit.
+@mistakes
+뭐 이름이에요? | 이름이 뭐예요? | The question word stands near the verb.
+누구가 왔어요? | 누가 왔어요? | The subject form is 누가.
+"안 먹어요?" – "아니요." (I don't eat it) | "네, 안 먹어요." | 네 confirms the negative sentence.
+@exercises
+M "안 바빠요?" You are not busy. You say: | 네, 안 바빠요 / 아니요, 안 바빠요 / 네, 바빠요 | 1 | 네 agrees with the sentence.
+M "Which country?" is: | 무슨 나라 몇 / 어느 나라 / 얼마 나라 | 2 | One of a set: 어느.
+F 이거 ___예요? (how much) | 얼마 | For prices.
+B 가요 / 어떻게 / 서울역에 | 서울역에 어떻게 가요? | The question word comes before the verb.
+T Who came? | 누가 왔어요? | Subject: 누가.
+R 왜 한국어를 배워요? | Why are you learning Korean? | 왜 is one syllable, "wae".
+@summary
+- Same order; the voice rises.
+- 누구, 뭐, 어디, 언제, 왜, 어떻게, 얼마, 몇, 어느.
+- 네 = "that's right", also after a negative question.
+
+LESSON 32 | Adverbs and Frequency | 잘, 빨리, 자주, 항상, 가끔; 게 adverbs and placement.
+@intro
+Adverbs tell how, how often and how much. In Korean they stand **before** the verb: 빨리 와요 (come quickly).
+You can also make adverbs from descriptive verbs with 게.
+@rules
+## Position
+- Right before the verb, or before the word they describe: 아주 잘 먹어요 (eats very well).
+## Common ones
+- 잘 (well), 빨리 (quickly), 천천히 (slowly), 많이 (a lot), 조금 / 좀 (a little), 다 (all), 같이 (together), 혼자 (alone), 아직 (still, yet), 벌써 (already).
+## Degree
+- 아주 (very), 정말 / 진짜 (really), 너무 (too, so). In speech 너무 is also positive: 너무 좋아요 (I love it).
+## Frequency
+- 항상 / 늘 (always), 보통 (usually), 자주 (often), 가끔 (sometimes), 거의 (almost), 별로 (not particularly), 전혀 (not at all).
+- 별로 and 전혀 need a negative verb: 별로 안 좋아해요 (I don't like it much).
+## Making adverbs: 게
+- Stem + 게: 크게 (loudly, big), 맛있게 (deliciously), 예쁘게 (prettily).
+@tables
+T How often
+Word | Meaning | Verb
+항상 | always | positive
+보통 | usually | positive
+자주 | often | positive
+가끔 | sometimes | positive
+거의 안 | hardly ever | negative
+전혀 | never, not at all | negative
+T Adverbs with 게
+Descriptive verb | Adverb
+크다 (big) | 크게
+쉽다 (easy) | 쉽게
+맛있다 (delicious) | 맛있게
+늦다 (late) | 늦게
+@examples
+한국어를 잘해요. = You speak Korean well.
+빨리 오세요. = Please come quickly.
+천천히 말해 주세요. = Please speak slowly.
+저는 자주 운동해요. = I often exercise.
+가끔 영화를 봐요. = I sometimes watch films.
+보통 여덟 시에 일어나요. = I usually get up at eight.
+이 옷은 아주 비싸요. = These clothes are very expensive.
+커피를 별로 안 좋아해요. = I don't like coffee much.
+맛있게 드세요. = Enjoy your meal.
+크게 말하세요. = Speak loudly, please.
+벌써 열두 시예요. = It's already twelve.
+아직 안 왔어요. = He hasn't come yet.
+@transform
+> Changing how often
+항상 아침을 먹어요. = I always eat breakfast.
+가끔 아침을 먹어요. = I sometimes eat breakfast.
+아침을 거의 안 먹어요. = I hardly ever eat breakfast.
+> Descriptive verb to adverb
+음식이 맛있어요. = The food is delicious.
+음식을 맛있게 먹어요. = I enjoy the food.
+@dialogue
+A: 운동을 자주 해요? = Do you exercise often?
+B: 아니요, 거의 안 해요. 민수 씨는요? = No, hardly ever. And you, Minsu?
+A: 저는 매일 해요. = I do it every day.
+@mistakes
+와요 빨리. | 빨리 와요. | The adverb goes before the verb.
+별로 좋아해요. | 별로 안 좋아해요. | 별로 needs a negative.
+좋은 해요 (do well) | 잘 해요 | "Well" is 잘.
+@exercises
+M "I sometimes cook": | 요리를 항상 해요 / 요리를 가끔 해요 / 요리를 전혀 해요 | 2 | 가끔 (sometimes).
+M Which one needs a negative verb? | 자주 / 전혀 / 보통 | 2 | "Not at all."
+F ___ 말해 주세요. (slowly) | 천천히 | Very useful for learners.
+B 드세요 / 맛있게 | 맛있게 드세요. | Said to people who are about to eat.
+T I often watch films. | 영화를 자주 봐요. | 자주 before the verb.
+R 아직 안 왔어요. | He hasn't come yet. | 아직 + negative = not yet.
+@summary
+- Adverbs go before the verb.
+- 항상, 보통, 자주, 가끔; 거의, 별로, 전혀 + negative.
+- Stem + 게: 크게, 맛있게.
+
+LESSON 33 | Present Progressive | 고 있다 for ongoing actions; contrast with simple present and state readings.
+@intro
+To stress that something is going on **right now**, use stem + 고 있어요: 먹고 있어요 (I'm eating).
+The simple form 먹어요 can also mean "I'm eating", so use the progressive when "in the middle of it" matters.
+@rules
+## Formation
+- Stem + 고 있어요, for every action verb: 가고 있어요, 읽고 있어요. Honorific: 고 계세요.
+## Negative
+- 안 자고 있어요, or 자고 있지 않아요 (I'm not sleeping).
+## Longer situations
+- Also for things going on these days: 요즘 한국어를 배우고 있어요 (I'm learning Korean these days).
+## Clothes: two readings
+- 옷을 입고 있어요: "is putting on" or, more often, "is wearing". The same with 신다 (shoes) and 쓰다 (hats, glasses).
+## States that continue
+- 알고 있어요 (I know), 가지고 있어요 (I have it with me).
+## Not for the future
+- "I'm leaving tomorrow" is 내일 떠나요, not 떠나고 있어요. Descriptive verbs do not take it at all.
+@tables
+T Simple and progressive
+Simple | Progressive | English
+먹어요 | 먹고 있어요 | eating
+봐요 | 보고 있어요 | watching
+일해요 | 일하고 있어요 | working
+기다려요 | 기다리고 있어요 | waiting
+T Speech levels
+Level | He is reading
+formal polite | 읽고 있습니다
+everyday polite | 읽고 있어요
+honorific | 읽고 계세요
+casual | 읽고 있어
+@examples
+지금 밥을 먹고 있어요. = I'm eating now.
+뭐 하고 있어요? = What are you doing?
+친구를 기다리고 있어요. = I'm waiting for a friend.
+아이가 자고 있어요. = The child is sleeping.
+비가 오고 있어요. = It's raining.
+요즘 운전을 배우고 있어요. = I'm learning to drive these days.
+빨간 옷을 입고 있어요. = She is wearing red clothes.
+안경을 쓰고 있어요. = He is wearing glasses.
+알고 있어요. = I know.
+어머니는 요리하고 계세요. = Mother is cooking.
+텔레비전을 안 보고 있어요. = I'm not watching television.
+@transform
+> Simple to progressive
+책을 읽어요. = I read a book.
+책을 읽고 있어요. = I am reading a book.
+> Polite to honorific
+기다리고 있어요. = I'm waiting.
+기다리고 계세요. = He is waiting. (respectful)
+@dialogue
+A: 여보세요? 지금 뭐 하고 있어요? = Hello? What are you doing now?
+B: 저녁을 만들고 있어요. = I'm making dinner.
+A: 아, 그럼 나중에 전화할게요. = Oh, then I'll call later.
+@mistakes
+내일 가고 있어요. | 내일 가요. | Not for future plans.
+예쁘고 있어요. | 예뻐요. | Descriptive verbs have no progressive.
+먹어 있어요 (is eating) | 먹고 있어요 | The action in progress is 고 있다.
+@exercises
+M "She is wearing a hat": | 모자를 쓰고 있어요 / 모자를 써고 있어요 / 모자가 있고 써요 | 1 | 쓰다 + 고 있다.
+M Which is right for a grandfather? | 자고 있어 / 주무시고 계세요 / 자고 있어요 | 2 | Honorific in both parts.
+F 친구를 기다리___ 있어요. | 고 | Stem + 고 있다.
+B 있어요 / 지금 / 먹고 / 밥을 | 지금 밥을 먹고 있어요. | "I'm eating now."
+T What are you doing? (right now) | 뭐 하고 있어요? | 뭐 해요? is also common.
+R 책을 읽고 있어요. | I am reading a book. | ㄺ before 고: a tense "kk" sound.
+@summary
+- Stem + 고 있어요: in progress now, or these days.
+- Honorific: 고 계세요.
+- With clothes it usually means "is wearing".
+- Not for the future or for descriptive verbs.

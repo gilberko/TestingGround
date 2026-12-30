@@ -1,0 +1,802 @@
+PART 5 | Particles and Connecting Ideas | Lower intermediate
+
+LESSON 44 | Location and Direction | に, へ, で and を for paths; destination versus action location.
+@intro
+**Goals:** choose between に, へ, で and を for places.
+**Review:** います and あります with に; を with でます.
+Ask what the place **is** for the verb: where something is, where you go, where you do something, or what you pass through.
+@rules
+## に: the point
+- Where something is: うち に います (is at home). Where you arrive: うち に かえります (go home). Where you put something or sit: いす に すわります (sit on a chair).
+## へ: the direction
+- Said "e": とうきょう へ いきます. With going, coming and returning, に and へ are both fine; へ stresses the direction.
+## で: the place of an action
+- うち で たべます (eat at home), こうえん で あそびます (play in the park).
+## を: through, along, away from
+- こうえん を さんぽします (walk through the park), はし を わたります (cross the bridge), バス を おります (get off the bus).
+## Directions
+- みぎ (right), ひだり (left), まっすぐ (straight). かど を まがります (turn at the corner).
+@tables
+T Which particle?
+Particle | Use | Example
+に | is at, arrives at | えき に います、えき に つきます
+へ | toward | えき へ いきます
+で | does something at | えき で まちます
+を | through, along, off | こうえん を あるきます
+T Compare
+Japanese | English
+うみ に いきます | go to the sea
+うみ で およぎます | swim in the sea
+うみ に います | be at the sea
+@examples
+としょかん で べんきょうします。 = I study at the library.
+としょかん に います。 = I'm at the library.
+らいしゅう きょうと へ いきます。 = I'm going to Kyoto next week.
+くじ に えき に つきました。 = I arrived at the station at nine.
+この いす に すわって ください。 = Please sit on this chair.
+レストラン で ばんごはん を たべました。 = I had dinner at a restaurant.
+まいあさ こうえん を さんぽします。 = I take a walk through the park every morning.
+つぎ の かど を みぎ に まがって ください。 = Turn right at the next corner.
+あの はし を わたって ください。 = Please cross that bridge.
+しんじゅく で でんしゃ を おります。 = I get off the train at Shinjuku.
+どこ で かいました か。 = Where did you buy it?
+@transform
+> One place, three particles
+こうえん へ いきます。 = I go to the park.
+こうえん に います。 = I'm in the park.
+こうえん で あそびます。 = I play in the park.
+こうえん を あるきます。 = I walk through the park.
+@dialogue
+A: すみません、ゆうびんきょく は どこ です か。 = Excuse me, where is the post office?
+B: この みち を まっすぐ いって、ふたつめ の かど を ひだり に まがって ください。 = Go straight along this road and turn left at the second corner.
+A: ありがとう ございます。 = Thank you.
+@mistakes
+としょかん に べんきょうします。 | としょかん で べんきょうします。 | An action takes で.
+うち で います。 | うち に います。 | Being somewhere takes に.
+バス から おります (everyday) | バス を おります | The usual particle is を.
+@exercises
+M レストラン ___ たべます。 | に / で / を | 2 | An action.
+M はし ___ わたります。 | を / に / で | 1 | Through or across.
+F とうきょう ___ すんで います。 | に | Living somewhere.
+B まがって ください / みぎ に / かど を | かど を みぎ に まがって ください。 | "Turn right at the corner."
+T I walk through the park. | こうえん を あるきます。 | Path: を.
+R しんじゅく で でんしゃ を おります。 | I get off the train at Shinjuku. | で: place of the action. を: what you leave.
+@summary
+- に: is at, arrives at. へ: toward. で: does at. を: through, off.
+
+LESSON 45 | Time, Source and Destination | に, から, まで and duration expressions.
+@intro
+**Goals:** say from when, until when, by when and for how long.
+**Review:** time with に; duration.
+から (from) and まで (until, as far as) work for time and place alike. Unlike in English there is no separate word for each.
+@rules
+## から and まで
+- くじ から ごじ まで (from nine to five), うち から えき まで (from home to the station).
+- Each can stand alone.
+## まで and までに
+- まで: the action continues up to then: ごじ まで まちます (I'll wait until five).
+- まで に: a deadline: ごじ まで に きて ください (Come by five).
+## に for a target
+- Receiver: ともだち に あげます (give to a friend). Purpose of going: ます-stem + に: えいが を み に いきます (go to see a film).
+## From a person
+- に or から: ともだち に ききました (heard from a friend), はは から てがみ が きました (a letter came from my mother).
+## Duration
+- No particle, or の あいだ (during): なつやすみ の あいだ (during the summer holidays).
+@tables
+T Points and periods
+Japanese | English
+さんじ に | at three
+さんじ から | from three
+さんじ まで | until three
+さんじ まで に | by three
+さんじかん | for three hours
+T Direction of に
+Use | Example
+time | くじ に おきます
+place reached | えき に つきます
+receiver | はは に でんわします
+purpose | かい に いきます
+@examples
+くじ から ごじ まで はたらきます。 = I work from nine to five.
+うち から えき まで あるきます。 = I walk from home to the station.
+ぎんこう は さんじ まで です。 = The bank is open until three.
+きんようび まで に だして ください。 = Please hand it in by Friday.
+じゅうにじ まで おきて いました。 = I was up until twelve.
+どこ から きました か。 = Where do you come from?
+カナダ から きました。 = I come from Canada.
+はは に でんわしました。 = I called my mother.
+ともだち から メール が きました。 = I got an e-mail from a friend.
+にほん へ にほんご を べんきょうし に きました。 = I came to Japan to study Japanese.
+ひるごはん を たべ に いきません か。 = Shall we go and have lunch?
+なつやすみ の あいだ、アルバイト を しました。 = I had a part-time job during the summer holidays.
+@transform
+> Until and by
+ごじ まで います。 = I'll be here until five.
+ごじ まで に かえります。 = I'll be home by five.
+> Going, and going to do
+デパート へ いきます。 = I'm going to the department store.
+デパート へ くつ を かい に いきます。 = I'm going to the department store to buy shoes.
+@dialogue
+A: みせ は なんじ から なんじ まで です か。 = What are the shop's hours?
+B: じゅうじ から はちじ まで です。 = From ten to eight.
+A: じゃあ、はちじ まで に いきます。 = Then I'll come by eight.
+@mistakes
+ごじ まで きて ください (by five) | ごじ まで に きて ください | A deadline needs に.
+えいが を みる に いきます。 | えいが を み に いきます。 | Use the ます-stem.
+さんじ から に | さんじ から | No に after から.
+@exercises
+M "Hand it in by Friday": | きんようび まで / きんようび まで に / きんようび から | 2 | A deadline.
+M A verb of going + purpose: | かい に いきます / かう に いきます / かって に いきます | 1 | ます-stem + に.
+F うち ___ えき まで あるきます。 | から | Starting point.
+B でんわしました / はは に | はは に でんわしました。 | The receiver takes に.
+T I work from nine to five. | くじ から ごじ まで はたらきます。 | から ... まで.
+R どこ から きました か。 | Where do you come from? | Asks for your country or home town.
+@summary
+- から: from. まで: until, as far as. まで に: by.
+- Stem + に いきます: go in order to.
+- から or に: from a person.
+
+LESSON 46 | Means and Companionship | で, と and related patterns.
+@intro
+**Goals:** say how, with what and with whom.
+**Review:** で for the place of an action.
+で has one basic idea: the setting or tool of an action. と means "together with" and also "and" between nouns.
+@rules
+## で: by means of
+- Transport: バス で (by bus). On foot: あるいて. Tool: はし で (with chopsticks). Language: にほんご で (in Japanese). Material: き で (of wood).
+## で: other uses
+- Total: ぜんぶ で (in all), ふたり で (the two of us), ひとり で (alone). Cause: かぜ で (because of a cold).
+## と: with
+- ともだち と いきます (go with a friend). Stress with いっしょ に: ともだち と いっしょ に.
+- Two-sided verbs: と けっこんします (marry), と はなします (talk with), と けんかします (quarrel).
+## に or と?
+- ともだち に あいます (I meet a friend); と also occurs, when both agreed. せんせい に はなします (tell the teacher), せんせい と はなします (talk with the teacher).
+## No と for tools
+- "With a pen" is ペン で.
+@tables
+T "With" and "by"
+English | Japanese
+with a friend | ともだち と
+with a pen | ペン で
+by train | でんしゃ で
+in English | えいご で
+alone | ひとり で
+three people together | さんにん で
+@examples
+バス で かいしゃ へ いきます。 = I go to work by bus.
+えき まで あるいて いきます。 = I walk to the station.
+はし で たべます。 = I eat with chopsticks.
+にほんご で はなして ください。 = Please speak in Japanese.
+これ は えいご で なん です か。 = What is this in English?
+ともだち と えいが を みました。 = I saw a film with a friend.
+だれ と いっしょ に いきます か。 = Who are you going with?
+ひとり で すんで います。 = I live alone.
+ぜんぶ で いくら です か。 = How much is it in all?
+あね は アメリカじん と けっこん しました。 = My older sister married an American.
+かぜ で しごと を やすみました。 = I missed work because of a cold.
+とうふ は だいず で つくります。 = Tōfu is made from soybeans.
+@transform
+> Adding how and with whom
+きょうと へ いきます。 = I'm going to Kyoto.
+しんかんせん で きょうと へ いきます。 = I'm going to Kyoto by bullet train.
+ともだち と しんかんせん で きょうと へ いきます。 = I'm going to Kyoto by bullet train with a friend.
+> Tool or partner
+ペン で かきます。 = I write with a pen.
+ともだち と かきます。 = I write together with a friend.
+@dialogue
+A: かいしゃ へ なん で いきます か。 = How do you get to work?
+B: でんしゃ で いきます。 = By train.
+A: ひとり で いきます か。 = Do you go alone?
+B: いいえ、どうりょう と いっしょ に いきます。 = No, together with a colleague.
+@mistakes
+バス と いきます。 | バス で いきます。 | Means of transport: で.
+ともだち で いきます。 | ともだち と いきます。 | A companion: と.
+ひとり に すんで います (alone) | ひとり で すんで います | "Alone" is ひとり で.
+@exercises
+M はし ___ たべます。 | と / で / に | 2 | A tool.
+M だれ ___ いきます か。 (with whom) | と / で / を | 1 | A companion.
+F ぜんぶ ___ いくら です か。 | で | A total.
+B バス / いきます / で | バス で いきます。 | Means + で.
+T I live alone. | ひとり で すんで います。 | ひとり で.
+R にほんご で はなして ください。 | Please speak in Japanese. | Language as a means.
+@summary
+- で: by, with (tool), in (language), in total, because of.
+- と: together with. ひとり で: alone.
+- On foot: あるいて.
+
+LESSON 47 | Addition, Limits and Emphasis | も, だけ, しか with negatives, まで and さえ.
+@intro
+**Goals:** say "also", "only", "nothing but" and "even".
+**Review:** は, が and を.
+These particles add a viewpoint. も replaces は, が and を, but stands after other particles.
+@rules
+## も: also
+- わたし も いきます (I'm going too). とうきょう に も (in Tokyo too). A も B も: both A and B. With a negative: neither.
+- Question word + も + negative: なに も (nothing), だれ も (nobody), どこ に も (nowhere).
+- After a number: as many as: さんじかん も まちました (I waited a whole three hours).
+## だけ: only (neutral)
+- ひとつ だけ (just one). It usually replaces nothing: みず だけ のみます.
+## しか + negative: only, no more than
+- せんえん しか ありません (I have only 1,000 yen). It feels like too little. しか replaces は, が and を.
+## まで and さえ: even
+- こども まで (even children, going that far). さえ is stronger: なまえ さえ かけません (can't even write his name). In speech も or でも often does the job.
+@tables
+T Limits
+Particle | Verb | Feeling
+だけ | any | only, neutral
+しか | negative only | only, too little
+も | any | also; as many as
+さえ | any | even (surprising)
+T Nothing, nobody, nowhere
+Japanese | English
+なに も ありません | there is nothing
+だれ も いません | there is nobody
+どこ に も いきません | I'm not going anywhere
+@examples
+わたし も がくせい です。 = I'm a student too.
+コーヒー も おちゃ も すき です。 = I like both coffee and tea.
+きょう は なに も たべて いません。 = I haven't eaten anything today.
+だれ も いません でした。 = There was nobody.
+ひとつ だけ ください。 = Just one, please.
+にほんご だけ で はなしましょう。 = Let's speak only in Japanese.
+せんえん しか ありません。 = I have only 1,000 yen.
+ゆうべ さんじかん しか ねませんでした。 = I slept only three hours last night.
+にじかん も まちました。 = I waited two whole hours.
+いそがしくて、ごはん を たべる じかん さえ ありません。 = I'm so busy that I don't even have time to eat.
+こども でも わかります。 = Even a child can understand it.
+きょうと に も いきたい です。 = I want to go to Kyoto too.
+@transform
+> Also, only, nothing but
+みず を のみます。 = I drink water.
+みず も のみます。 = I drink water too.
+みず だけ のみます。 = I drink only water.
+みず しか のみません。 = I drink nothing but water.
+> Two feelings about one amount
+せんえん だけ あります。 = I have just 1,000 yen.
+せんえん しか ありません。 = I have only 1,000 yen. (not enough)
+@dialogue
+A: ビール を のみます か。 = Will you have a beer?
+B: いいえ、おさけ は のみません。 = No, I don't drink alcohol.
+A: そう です か。わたし も です。 = I see. Me neither.
+@mistakes
+わたし は も いきます。 | わたし も いきます。 | も replaces は.
+せんえん しか あります。 | せんえん しか ありません。 | しか needs a negative.
+なに も たべます。 | なに も たべません。 | なに も goes with a negative.
+@exercises
+M "Just one, please": | ひとつ しか ください / ひとつ だけ ください / ひとつ も ください | 2 | だけ with an affirmative.
+M だれ も ___。 | います / いません / です | 2 | "Nobody."
+F わたし ___ いきます。 (too) | も | It replaces は.
+B しか / ありません / せんえん | せんえん しか ありません。 | しか + negative.
+T I like both coffee and tea. | コーヒー も おちゃ も すき です。 | も ... も.
+R こども でも わかります。 | Even a child can understand it. | でも: even.
+@summary
+- も: also (replaces は, が, を). だけ: only. しか + negative: only, not enough.
+- なに も, だれ も + negative. さえ, まで, でも: even.
+
+LESSON 48 | Lists and Alternatives | と, や, など, か and たり～たり.
+@intro
+**Goals:** make complete and open lists, and offer alternatives.
+**Review:** と between nouns; plain past.
+Japanese distinguishes a complete list, "A and B, that's all", from an open one, "things like A and B".
+@rules
+## Nouns
+- と: complete: パン と たまご (bread and eggs). や: open: パン や たまご (bread, eggs and so on), often with など (and the like) at the end: パン や たまご など.
+- か: or: コーヒー か おちゃ (coffee or tea).
+- とか: open and casual: ケーキ とか アイスクリーム とか.
+## Actions: たり ... たり する
+- Plain past + り: みたり, よんだり. Always finish with する: ほん を よんだり、おんがく を きいたり します (I do things like reading and listening to music).
+- One example alone is possible. Opposites: いったり きたり する (go back and forth).
+## Alternatives between sentences
+- それとも (or, in questions): コーヒー です か、それとも、おちゃ です か. また は (or, formal).
+@tables
+T Listing
+Form | Meaning | Example
+と | A and B, complete | いぬ と ねこ
+や (など) | A, B and others | いぬ や ねこ など
+か | A or B | いぬ か ねこ
+とか | things like (casual) | いぬ とか ねこ とか
+T たり from the plain past
+Dictionary | Past | Listing form
+みる (see) | みた | みたり
+のむ (drink) | のんだ | のんだり
+する (do) | した | したり
+@examples
+パン と ぎゅうにゅう を かいました。 = I bought bread and milk.
+くだもの や やさい を かいました。 = I bought fruit, vegetables and so on.
+かばん の なか に ほん や ペン など が あります。 = There are books, pens and other things in the bag.
+コーヒー か おちゃ を のみます。 = I'll have coffee or tea.
+あした か あさって いきます。 = I'll go tomorrow or the day after.
+にちようび は ほん を よんだり、えいが を みたり します。 = On Sundays I read, watch films and so on.
+きのう は そうじ を したり、りょうり を したり しました。 = Yesterday I cleaned, cooked and did things like that.
+コーヒー に します か、それとも、おちゃ に します か。 = Will you have coffee, or tea?
+あめ が ふったり やんだり して います。 = It rains on and off.
+すし とか てんぷら とか が すき。 = I like sushi, tempura, that sort of thing. (casual)
+なまえ また は ばんごう を かいて ください。 = Please write your name or number.
+@transform
+> Complete to open
+りんご と バナナ を かいました。 = I bought apples and bananas.
+りんご や バナナ を かいました。 = I bought apples, bananas and so on.
+りんご か バナナ を かいます。 = I'll buy apples or bananas.
+> In order, or as examples
+ごはん を たべて、テレビ を みました。 = I ate and then watched TV.
+ごはん を たべたり、テレビ を みたり しました。 = I ate, watched TV and so on.
+@dialogue
+A: しゅうまつ は なに を します か。 = What do you do on weekends?
+B: かいもの を したり、ともだち に あったり します。たなか さん は? = I go shopping, meet friends and so on. And you, Tanaka?
+A: わたし は ねたり たべたり して います。 = I sleep and eat.
+@mistakes
+ほん を よみます と おんがく を ききます。 | ほん を よんだり、おんがく を きいたり します。 | と does not join verbs.
+よんだり、きいたり。 | よんだり、きいたり します。 | The pattern ends in する.
+コーヒー や おちゃ? (which one?) | コーヒー か おちゃ? | "Or" is か.
+@exercises
+M An open list "books, pens and so on": | ほん と ペン / ほん や ペン など / ほん か ペン | 2 | や ... など.
+M The たり form of のむ: | のみたり / のんだり / のむたり | 2 | Plain past + り.
+F コーヒー ___ おちゃ を のみます。 (or) | か | A choice.
+B します / みたり / よんだり / えいが を / ほん を | ほん を よんだり、えいが を みたり します。 | The other order is also right.
+T I bought bread and milk. | パン と ぎゅうにゅう を かいました。 | A complete list.
+R あした か あさって いきます。 | I'll go tomorrow or the day after. | か: or.
+@summary
+- と complete, や (など) open, か or, とか casual.
+- Verbs: たり ... たり します.
+- それとも: or (between questions).
+
+LESSON 49 | Connecting Actions | Te-form sequencing, ～てから, ～前《まえ》 に and ～後《あと》 で.
+@intro
+**Goals:** put actions in order: and then, after, before.
+**Review:** te-form; plain past.
+The te-form lists steps. For a clear "after" or "before" there are special patterns, and each needs a certain verb form. The tense of the first verb is **fixed** and does not depend on the main verb.
+@rules
+## Te-form: and then
+- おきて、かお を あらって、でかけます (get up, wash my face and go out).
+## て から: after, since
+- Stresses the order: て を あらって から、たべます (I eat after washing my hands). Also "since": にほん に きて から (since coming to Japan).
+## まえ に: before
+- Always the **dictionary form**: ねる まえ に (before going to bed), even in past sentences. Noun: しょくじ の まえ に. Time: さんねん まえ に (three years ago).
+## あと で: after
+- Always the **plain past**: たべた あと で (after eating). Noun: しごと の あと で.
+@tables
+T Which form?
+Meaning | Form | Example
+and then | te-form | たべて、ねます
+after (clear order) | て から | たべて から ねます
+before | dictionary + まえ に | たべる まえ に
+after | past + あと で | たべた あと で
+before / after a noun | の まえ に、の あと で | しごと の あと で
+@examples
+あさ おきて、かお を あらって、でかけます。 = I get up, wash my face and go out.
+て を あらって から、たべて ください。 = Please eat after washing your hands.
+ねる まえ に ほん を よみます。 = I read before going to bed.
+にほん へ いく まえ に、にほんご を べんきょうしました。 = I studied Japanese before I went to Japan.
+しょくじ の まえ に くすり を のみます。 = I take the medicine before meals.
+えいが を みた あと で、ばんごはん を たべました。 = After seeing the film we had dinner.
+しごと の あと で のみ に いきましょう。 = Let's go for a drink after work.
+にほん に きて から、いちねん に なります。 = It's been a year since I came to Japan.
+さんねん まえ に けっこん しました。 = I got married three years ago.
+シャワー を あびて から ねます。 = I'll go to bed after a shower.
+でんしゃ を おりて、バス に のりました。 = I got off the train and took a bus.
+@transform
+> The same two actions
+しゅくだい を して、あそびます。 = I do my homework and play.
+しゅくだい を して から、あそびます。 = I play after doing my homework.
+あそぶ まえ に、しゅくだい を します。 = Before playing I do my homework.
+しゅくだい を した あと で、あそびます。 = After I've done my homework I play.
+@dialogue
+A: しごと の あと で、なに を します か。 = What are you doing after work?
+B: うち へ かえる まえ に、かいもの を します。 = I'll do some shopping before going home.
+A: じゃあ、いっしょ に いきましょう。 = Then let's go together.
+@mistakes
+ねた まえ に ほん を よみました。 | ねる まえ に ほん を よみました。 | Before まえ に always the dictionary form.
+たべる あと で | たべた あと で | Before あと で always the past.
+しごと まえ に | しごと の まえ に | After a noun use の.
+@exercises
+M "Before I went to Japan": | にほん へ いった まえ に / にほん へ いく まえ に / にほん へ いって まえ に | 2 | Dictionary form.
+M て を あらって ___、たべます。 (after) | から / まで / まえ に | 1 | て から.
+F たべ___ あと で (after eating) | た | Plain past.
+B よみます / ほん を / まえ に / ねる | ねる まえ に ほん を よみます。 | "I read before going to bed."
+T after work | しごと の あと で | Noun + の.
+R さんねん まえ に けっこん しました。 | I got married three years ago. | A time + まえ に: ago.
+@summary
+- Te-form: and then. て から: after, since.
+- Dictionary form + まえ に. Past + あと で. Noun + の.
+
+LESSON 50 | Reasons and Results | から, ので, だから and それで.
+@intro
+**Goals:** give reasons and results.
+**Review:** plain forms; です.
+The reason comes first, and the marker stands **after** it: "it's raining から, I'm not going". English speakers often put it before the reason, which turns the meaning around.
+@rules
+## から: because
+- After plain or polite forms: あつい から, あつい です から. Nouns and な-adjectives: だ から or です から.
+- Clear and personal. Good before commands and suggestions.
+## ので: since, as
+- Softer and more objective, good for apologies and reasons to superiors. Nouns and な-adjectives take **な**: びょうき な ので (because I'm ill).
+## Te-form
+- A light "and so": かぜ を ひいて、やすみました (I caught a cold and stayed home). Not with commands.
+## Between sentences
+- だから / です から (so), それで (and so, that's why): あめ が ふりました。それで、いきませんでした.
+## Answering "why"
+- どうして です か – いそがしい です から (Why? – Because I'm busy).
+@tables
+T Forms
+Kind | から | ので
+verb | いく から | いく ので
+い-adjective | たかい から | たかい ので
+な-adjective | ひま だ から | ひま な ので
+noun | あめ だ から | あめ な ので
+T Choosing
+Marker | Feeling
+から | direct, personal
+ので | soft, polite
+te-form | light, a natural result
+@examples
+あつい です から、まど を あけましょう。 = It's hot, so let's open the window.
+じかん が ない から、いそいで ください。 = There's no time, so please hurry.
+あした は やすみ だ から、いきましょう。 = Tomorrow is a holiday, so let's go.
+あたま が いたい ので、かえって も いい です か。 = I have a headache, so may I go home?
+びょうき な ので、やすみます。 = I'm ill, so I'll take the day off.
+でんしゃ が おくれた ので、ちこく しました。 = The train was late, so I was late.
+おくれて、すみません。 = Sorry I'm late.
+かぜ を ひいて、がっこう を やすみました。 = I caught a cold and stayed home from school.
+どうして いきません か。 = Why aren't you going?
+いそがしい です から。 = Because I'm busy.
+ゆき が ふりました。それで、バス が とまりました。 = It snowed. So the buses stopped.
+たかい です。だから、かいません。 = It's expensive. So I won't buy it.
+@transform
+> Two sentences into one
+つかれました。はやく ねます。 = I'm tired. I'm going to bed early.
+つかれた から、はやく ねます。 = I'm tired, so I'm going to bed early.
+> Direct to soft
+いそがしい から、いけません。 = I can't go because I'm busy.
+いそがしい ので、いけません。 = I'm afraid I can't go, as I'm busy.
+@dialogue
+A: どうして きのう こなかった ん です か。 = Why didn't you come yesterday?
+B: すみません。ねつ が あった ので、うち で ねて いました。 = I'm sorry. I had a fever, so I was in bed at home.
+A: そう です か。もう だいじょうぶ です か。 = I see. Are you all right now?
+@mistakes
+から いそがしい、いきません。 | いそがしい から、いきません。 | から follows the reason.
+びょうき ので | びょうき な ので | A noun takes な before ので.
+あつくて、まど を あけて ください。 | あつい から、まど を あけて ください。 | No te-form reason before a request.
+@exercises
+M ひま ___、あそび に きて ください。 | から / だ から / な から | 2 | な-adjective + だ から.
+M To your boss, the softer choice is: | から / ので / だから | 2 | Objective and polite.
+F やすみ ___ ので、うち に います。 | な | Noun + な ので.
+B ねます / はやく / から / つかれた | つかれた から、はやく ねます。 | Reason first.
+T Sorry I'm late. | おくれて、すみません。 | Te-form in apologies.
+R いそがしい です から。 | Because I'm busy. | An answer to どうして.
+@summary
+- Reason + から / ので, then the result.
+- ので is softer; nouns and な-adjectives: な ので, but だ から.
+- だから, それで start a sentence.
+
+LESSON 51 | Contrast and Concession | けど, が, のに, ～て も and でも.
+@intro
+**Goals:** contrast ideas: but, although, even if.
+**Review:** te-form; な ので.
+Like から, the word for "but" is attached to the end of the **first** half. Japanese also uses it just to soften the opening of a request.
+@rules
+## が and けど: but
+- が is polite and written: たかい です が、おいしい です. けど (けれど, けれども) is spoken, after plain or polite forms: たかい けど、おいしい.
+- Nouns and な-adjectives in the plain style: だ けど.
+- Softening: すみません が、えき は どこ です か (Excuse me, but where is the station?).
+## のに: although, and yet
+- Surprise or complaint: べんきょうした のに、わかりません (I studied, and yet I don't understand). Nouns and な-adjectives: な のに. No request after it.
+## ても: even if
+- Te-form + も: あめ が ふって も、いきます (I'll go even if it rains). い-adjectives: たかくて も. Nouns, な-adjectives: で も. Negative: なくて も.
+- いくら ... て も: however much.
+## でも: but
+- Starts a new sentence: でも、たかい です (But it's expensive). しかし is formal.
+@tables
+T Four contrasts
+Form | Meaning | Followed by
+が / けど | but | anything
+のに | although (surprise) | a fact
+て も | even if | anything
+でも | But, ... | a new sentence
+T Forms
+Kind | けど | のに | て も
+verb | いく けど | いく のに | いって も
+い | たかい けど | たかい のに | たかくて も
+な, noun | ひま だ けど | ひま な のに | ひま で も
+@examples
+この みせ は たかい です が、おいしい です。 = This place is expensive but good.
+にほんご は むずかしい けど、おもしろい です。 = Japanese is difficult but interesting.
+すみません が、いま なんじ です か。 = Excuse me, what time is it?
+いきたい です が、じかん が ありません。 = I'd like to go, but I have no time.
+べんきょうした のに、テスト が できませんでした。 = Although I studied, I failed the test.
+まだ ごがつ な のに、あつい です ね。 = It's only May, and yet it's hot.
+あめ が ふって も、いきます。 = I'll go even if it rains.
+たかくて も、かいたい です。 = I want to buy it even if it's expensive.
+いくら かんがえて も、わかりません。 = However much I think, I don't understand.
+おいしい です。でも、たかい です。 = It's good. But it's expensive.
+いそがしくなくて も、いきません。 = Even if I'm not busy, I won't go.
+@transform
+> But, although, even if
+たかい けど、かいます。 = It's expensive, but I'll buy it.
+たかい のに、かいました。 = He bought it although it was expensive.
+たかくて も、かいます。 = I'll buy it even if it's expensive.
+> Two sentences to one
+せまい です。でも、きれい です。 = It's small. But it's clean.
+せまい です が、きれい です。 = It's small but clean.
+@dialogue
+A: あした、テニス を しません か。 = Would you like to play tennis tomorrow?
+B: したい です が、あめ が ふる と おもいます よ。 = I'd like to, but I think it will rain.
+A: ふって も、だいじょうぶ です。なか で できます。 = Even if it does, it's fine. We can play inside.
+@mistakes
+けど たかい、おいしい。 | たかい けど、おいしい。 | けど follows the first half.
+やすみ のに | やすみ な のに | Nouns take な.
+さむい のに、まど を しめて ください。 | さむい から、まど を しめて ください。 | のに does not lead to a request.
+@exercises
+M あめ が ___、いきます。 (even if it rains) | ふって も / ふる のに / ふる から | 1 | A condition.
+M すみません ___、トイレ は どこ です か。 | が / ても / のに | 1 | Softening.
+F べんきょうした ___、わかりません。 (although) | のに | Disappointment.
+B けど / むずかしい / おもしろい です | むずかしい けど、おもしろい です。 | "Difficult but interesting" (the reverse order means "interesting but difficult").
+T I want to go, but I have no time. | いきたい です が、じかん が ありません。 | けど in casual speech.
+R いくら かんがえて も、わかりません。 | However much I think, I don't understand. | いくら ... て も.
+@summary
+- が, けど: but, after the first half. Also softens.
+- のに: although, with surprise. て も: even if.
+- でも starts a new sentence.
+
+LESSON 52 | Simultaneous Actions | ～ながら and ～間《あいだ》; subject and timing restrictions.
+@intro
+**Goals:** say that things happen at the same time.
+**Review:** ます-stem; ています.
+Two questions decide the form: Is it **one** person doing both? And does the second thing fill the whole time, or only happen within it?
+@rules
+## ながら: while (one person)
+- ます-stem + ながら: おんがく を ききながら、べんきょうします (I study while listening to music).
+- The **main** action comes last. The subject is the same.
+## あいだ: throughout
+- ている あいだ: こども が ねて いる あいだ、ほん を よんで いました (I read the whole time the child slept). Subjects may differ.
+## あいだ に: at some time within
+- こども が ねて いる あいだ に、かいもの に いきました (While the child slept, I went shopping).
+## Nouns
+- なつやすみ の あいだ (に) (during the summer holidays).
+## うち に
+- While it is still so, before it changes: あたたかい うち に たべて ください (Eat it while it's warm).
+@tables
+T While
+Form | Subjects | Second action
+ながら | one | the main action, at the same time
+あいだ | one or two | lasts the whole time
+あいだ に | one or two | happens within the time
+T From the ます-stem
+Dictionary | While doing
+きく (listen) | ききながら
+のむ (drink) | のみながら
+たべる (eat) | たべながら
+する (do) | しながら
+@examples
+おんがく を ききながら、べんきょうします。 = I study while listening to music.
+テレビ を みながら、ごはん を たべます。 = I eat while watching TV.
+あるきながら、はなしましょう。 = Let's talk while we walk.
+コーヒー を のみながら、しんぶん を よみます。 = I read the paper over a coffee.
+はたらきながら、だいがく に かよって います。 = I'm going to university while working.
+わたし が りょうり を して いる あいだ、かれ は そうじ を して いました。 = While I was cooking, he was cleaning.
+るす の あいだ に、にもつ が とどきました。 = A parcel arrived while I was out.
+にほん に いる あいだ に、きょうと へ いきたい です。 = I want to go to Kyoto while I'm in Japan.
+あたたかい うち に、たべて ください。 = Please eat it while it's warm.
+うんてんしながら、でんわ を して は いけません。 = You must not phone while driving.
+まって いる あいだ、ほん を よんで いました。 = I read a book while I was waiting.
+@transform
+> Two actions into one sentence
+うたいます。りょうり を します。 = I sing. I cook.
+うたいながら、りょうり を します。 = I cook while singing.
+> The whole time, or within it
+かれ が ねて いる あいだ、まって いました。 = I waited the whole time he slept.
+かれ が ねて いる あいだ に、かえりました。 = I went home while he slept.
+@dialogue
+A: いつ にほんご を べんきょうします か。 = When do you study Japanese?
+B: でんしゃ に のって いる あいだ に、べんきょうします。 = While I'm on the train.
+A: わたし は おんがく を ききながら します。 = I do it while listening to music.
+@mistakes
+わたし が りょうり しながら、かれ が そうじ しました。 | わたし が りょうり して いる あいだ に、かれ が そうじ しました。 | ながら needs one subject.
+きくながら | ききながら | Use the ます-stem.
+べんきょうしながら、おんがく を ききます (studying is the main thing) | おんがく を ききながら、べんきょうします | The main action comes last.
+@exercises
+M "I eat while watching TV": | テレビ を みながら たべます / テレビ を みて いる あいだ に いきます / たべる テレビ を みる | 1 | One person.
+M るす の あいだ に means: | while I was out / before I left / after I came home | 1 | Within that time.
+F おんがく を きき___ べんきょうします。 | ながら | Stem + ながら.
+B はなしましょう / あるきながら | あるきながら、はなしましょう。 | Main action last.
+T Please eat it while it's warm. | あたたかい うち に、たべて ください。 | うち に: before it changes.
+R まって いる あいだ、ほん を よんで いました。 | I read a book while I was waiting. | The whole time.
+@summary
+- ながら: one person, main action last.
+- あいだ: the whole time. あいだ に: within the time.
+- うち に: while it is still so.
+
+LESSON 53 | Relative Clauses | Modify nouns with preceding clauses; no relative pronoun equivalent to who or which.
+@intro
+**Goals:** describe a noun with a whole sentence.
+**Review:** plain forms.
+"The book **that I bought yesterday**" is "yesterday bought book". There is no "who", "which" or "that". The clause simply stands before the noun, in the **plain** form.
+@rules
+## Building it
+- きのう ほん を かいました (I bought a book yesterday) becomes きのう かった ほん (the book I bought yesterday).
+- Only plain forms: かく, かかない, かいた, かかなかった, かいて いる.
+## Subject inside the clause
+- が or の, never は: わたし が かった ほん or わたし の かった ほん.
+## In the sentence
+- The whole thing acts as one noun: きのう かった ほん は おもしろい です.
+## Place, time, person
+- "Where", "when" are not translated: うまれた まち (the town where I was born), はじめて あった ひ (the day we first met).
+## With adjectives and nouns
+- かみ が ながい ひと (a person with long hair), しずか な まち.
+@tables
+T From sentence to description
+Sentence | Description
+ひと が きました。 | きた ひと (the person who came)
+わたし が つくりました。 | わたし が つくった ケーキ (the cake I made)
+ここ に すんで います。 | ここ に すんで いる ひと (a person who lives here)
+にく を たべません。 | にく を たべない ひと (a person who doesn't eat meat)
+@examples
+きのう かった ほん は おもしろい です。 = The book I bought yesterday is interesting.
+わたし が つくった ケーキ です。 = It's a cake I made.
+あそこ に いる ひと は だれ です か。 = Who is the person over there?
+めがね を かけて いる ひと が たなか さん です。 = The person wearing glasses is Tanaka.
+うまれた まち は ちいさい です。 = The town where I was born is small.
+あした いく レストラン は どこ です か。 = Where is the restaurant we're going to tomorrow?
+にほんご が わかる ひと は います か。 = Is there anyone who understands Japanese?
+はは の つくる りょうり が いちばん すき です。 = I like my mother's cooking best.
+のみたくない ひと は のまなくて も いい です。 = People who don't want to drink don't have to.
+にほん で とった しゃしん を みせて ください。 = Please show me the photos you took in Japan.
+かみ が ながい ひと が あね です。 = The one with long hair is my older sister.
+@transform
+> Building the description
+ともだち が ほん を かきました。 = A friend wrote a book.
+ともだち が かいた ほん = the book a friend wrote
+ともだち が かいた ほん を よみました。 = I read the book a friend wrote.
+> Changing the time
+よむ ほん = the book I read, or will read
+よんで いる ほん = the book I'm reading
+よんだ ほん = the book I read (past)
+@dialogue
+A: あの あかい シャツ を きて いる ひと は だれ です か。 = Who is that person in the red shirt?
+B: おなじ かいしゃ で はたらいて いる やまだ さん です。 = That's Yamada, who works at the same company.
+@mistakes
+ほん きのう かった | きのう かった ほん | The description comes first.
+きのう かいました ほん | きのう かった ほん | Use the plain form.
+わたし は つくった ケーキ | わたし が つくった ケーキ | Inside the clause: が or の.
+@exercises
+M "The person who came yesterday": | きのう きた ひと / ひと きのう きた / きのう きました ひと | 1 | Plain past + noun.
+M Which particle fits: はは ___ つくる りょうり? | は / の / を | 2 | が is possible too.
+F にほん で とっ___ しゃしん (photos I took) | た | Plain past.
+B です / ケーキ / つくった / わたし が | わたし が つくった ケーキ です。 | [I made] cake.
+T the town where I was born | うまれた まち | "Where" is not said.
+R にほんご が わかる ひと は います か。 | Is there anyone who understands Japanese? | わかる ひと: a person who understands.
+@summary
+- Plain-form clause + noun. No "who, which, where".
+- Subject inside: が or の.
+- きのう かった ほん は おもしろい です。
+
+LESSON 54 | Nominalization | の and こと; turning actions into noun-like expressions.
+@intro
+**Goals:** turn an action into a noun.
+**Review:** relative clauses; すき.
+"Swimming is fun" needs a noun. Put の or こと after a plain verb: およぐ の は たのしい です. Often both work, but some patterns allow only one.
+@rules
+## の
+- Everyday, concrete: ほん を よむ の が すき です (I like reading).
+- Only の with verbs of seeing and hearing: こども が あそんで いる の を みました (I saw the children playing); and with てつだう (help), まつ (wait).
+## こと
+- More abstract, written. Only こと in fixed patterns: こと が できます (can), た こと が あります (have ever), and at the end with です: しゅみ は ほん を よむ こと です (My hobby is reading).
+## Before the marker
+- Plain form. Nouns and な-adjectives: な の, な こと, という こと.
+## The fact that
+- かれ が きた の を しって います か (Do you know that he came?).
+## "It is ... that": の は ... です
+- わたし が すき な の は なつ です (What I like is summer).
+@tables
+T の or こと?
+Pattern | Marker
+I like doing | の (or こと) が すき
+see, hear someone doing | の only
+can do | こと が できます
+have ever done | こと が あります
+my hobby is doing | こと です
+@examples
+ほん を よむ の が すき です。 = I like reading books.
+にほんご を はなす の は たのしい です。 = Speaking Japanese is fun.
+わたし の しゅみ は しゃしん を とる こと です。 = My hobby is taking photos.
+はやく おきる の は たいへん です。 = Getting up early is hard.
+こども が あそんで いる の を みました。 = I saw the children playing.
+だれ か が うたって いる の が きこえます。 = I can hear someone singing.
+でんわ する の を わすれました。 = I forgot to call.
+たなか さん が けっこん した の を しって います か。 = Do you know that Tanaka got married?
+いちばん たいせつ な の は けんこう です。 = The most important thing is health.
+りょうり を する の が じょうず です ね。 = You're good at cooking.
+かんじ を おぼえる こと は むずかしい です。 = Memorizing kanji is difficult.
+@transform
+> Verb to noun
+およぎます。 = I swim.
+およぐ の = swimming
+およぐ の が すき です。 = I like swimming.
+> Plain statement to emphasis
+なつ が すき です。 = I like summer.
+すき な の は なつ です。 = What I like is summer.
+@dialogue
+A: しゅみ は なん です か。 = What is your hobby?
+B: え を かく こと です。たなか さん は? = Drawing pictures. And you, Tanaka?
+A: わたし は やま に のぼる の が すき です。 = I like climbing mountains.
+@mistakes
+よむ が すき です。 | よむ の が すき です。 | A verb needs の or こと.
+しゅみ は よむ の です。 | しゅみ は よむ こと です。 | At the end with です: こと.
+あそんで いる こと を みました。 | あそんで いる の を みました。 | Seeing and hearing take の.
+@exercises
+M しゅみ は えいが を みる ___ です。 | の / こと / もの | 2 | Before です.
+M うたって いる ___ が きこえます。 | の / こと / とき | 1 | Hearing: の.
+F ほん を よむ ___ が すき です。 | の | こと is possible, の more usual.
+B たいへん です / の は / おきる / はやく | はやく おきる の は たいへん です。 | "Getting up early is hard."
+T I like swimming. | およぐ の が すき です。 | Dictionary form + の.
+R でんわ する の を わすれました。 | I forgot to call. | の makes "calling".
+@summary
+- Plain verb + の / こと is a noun.
+- の: seeing, hearing, everyday. こと: ability, experience, before です.
+- ... の は ... です: what ... is ...
+
+LESSON 55 | Sentence-ending Particles | ね, よ, よね, かな and か; nuance and conversational register.
+@intro
+**Goals:** use the small words at the end that show your attitude.
+**Review:** か.
+ね, よ and friends change nothing in the facts but a lot in the feeling. Without them conversation sounds cold. With too many you sound pushy.
+@rules
+## ね: isn't it?
+- You expect agreement: いい てんき です ね (Nice weather, isn't it?). Also softens.
+## よ: I'm telling you
+- New information for the listener: おいしい です よ (It's good, you know). Too much よ sounds like lecturing.
+## よね: right?
+- You believe it and check: あした です よね (It's tomorrow, right?).
+## かな: I wonder
+- Talking to yourself, casual: くる かな (I wonder if he'll come).
+## か
+- A question. Falling: そう です か (I see).
+## Casual and gendered
+- な or なあ: feeling, to oneself: いい なあ (how nice). ぞ and ぜ: rough, mostly men. わ (rising): traditionally feminine in Tokyo.
+- With です or ます: ね, よ and よね are fine.
+@tables
+T What it tells the listener
+Particle | Attitude | Example
+ね | we agree, don't we? | おいしい です ね。
+よ | let me tell you | おいしい です よ。
+よね | I think so; right? | おいしい です よね。
+かな | I wonder | おいしい かな。
+@examples
+いい てんき です ね。 = Nice weather, isn't it?
+この ケーキ、おいしい です よ。 = This cake is good, you know.
+かいぎ は さんじ です よね。 = The meeting is at three, right?
+あした、はれる かな。 = I wonder if it will be sunny tomorrow. (casual)
+そう です ね。 = That's right. / Let me see...
+そう です か。 = I see.
+にほんご が じょうず です ね。 = Your Japanese is good.
+あぶない です よ! = Watch out, that's dangerous!
+いい なあ。 = How nice! / I'm jealous. (casual)
+また あした ね。 = See you tomorrow. (casual)
+だいじょうぶ です よ。 = It's all right, don't worry.
+@transform
+> One fact, four feelings
+さむい です。 = It's cold.
+さむい です ね。 = It's cold, isn't it?
+さむい です よ。 = It's cold, I tell you.
+さむい です よね。 = It's cold, right?
+> Question and wondering
+くる? = Is he coming? (casual)
+くる かな。 = I wonder if he's coming. (casual)
+@dialogue
+A: いい レストラン です ね。 = It's a nice restaurant, isn't it?
+B: そう です ね。ここ の すし は おいしい です よ。 = Yes, it is. The sushi here is good, you know.
+A: やすい です よね。 = And it's cheap, right?
+B: ええ、とても。 = Yes, very.
+@mistakes
+わたし は がくせい です ね。 (to a stranger) | わたし は がくせい です。 | The listener cannot agree with what they don't know.
+はい、わかりました よ。 (to your boss) | はい、わかりました。 | よ sounds impatient here.
+くる かな です か。 | くる かな。 | かな ends the sentence.
+@exercises
+M You both look at the snow: | きれい です ね / きれい です か / きれい な の | 1 | Shared feeling.
+M You tell a friend something new: | この みせ、やすい よ / この みせ、やすい ね / この みせ、やすい かな | 1 | よ gives information.
+F かいぎ は さんじ です よ___。 (right?) | ね | Checking.
+B です ね / てんき / いい | いい てんき です ね。 | The classic opening.
+T I wonder if he'll come. (casual) | くる かな。 | Plain form + かな.
+R だいじょうぶ です よ。 | It's all right, don't worry. | よ reassures.
+@summary
+- ね: agreement. よ: information. よね: checking. かな: wondering.
+- Leave them out rather than overuse よ.

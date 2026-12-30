@@ -1,0 +1,410 @@
+PART 4 | Prepositions and Connecting Sentences | Core course
+
+LESSON 28 | Basic Prepositions | Di, a, da, in, con, su, per, tra and fra.
+@intro
+Prepositions are small words that link things: **of, to, from, in, with**. Italian has nine basic ones, and they rarely match English one to one.
+Learn the core idea of each, then learn the common phrases as whole blocks.
+@rules
+## Core ideas
+- **di**: of, possession, material, origin with **essere**: **il libro di Anna, di legno, sono di Roma**.
+- **a**: to, at, in (cities), also "to" a person: **vado a Roma, a scuola, scrivo a Marco**.
+- **da**: from, by, since, at someone's place: **vengo da Milano, da due anni, vado dal medico**.
+- **in**: in, to (countries, regions, many places), by (transport): **in Italia, in banca, in treno**.
+- **con**: with: **con gli amici**.
+- **su**: on, about: **un libro su Roma**.
+- **per**: for, in order to, through: **per te, per imparare**.
+- **tra / fra**: between, among, in (future time): **tra due ore**. The two are the same; choose the one that sounds better.
+## Shortening
+- **Di** often becomes **d'** before **i**: **d'Italia**. **A** becomes **ad** before a word starting with **a**: **ad Anna**.
+## Useful pairs
+- Origin: **sono di** Roma, but **vengo da** Roma.
+- Purpose of an object: **da** + infinitive or noun: **occhiali da sole** (sunglasses), **qualcosa da bere** (something to drink).
+@tables
+T The nine prepositions
+Italian | Main meaning | Example
+di | of | la casa di Paolo
+a | to, at | vado a casa
+da | from, by | vengo da Pisa
+in | in, to | vivo in Francia
+con | with | con mia sorella
+su | on, about | su questo tema
+per | for | un regalo per te
+tra / fra | between, in (time) | tra noi
+@examples
+Questa è la macchina di Paolo. = This is Paolo's car.
+Vado a Firenze domani. = I'm going to Florence tomorrow.
+Vengo da Barcellona. = I come from Barcelona.
+Abito in Germania. = I live in Germany.
+Esco con i miei amici. = I'm going out with my friends.
+Leggo un articolo su Venezia. = I'm reading an article about Venice.
+Questo regalo è per te. = This present is for you.
+Torno tra un'ora. = I'll be back in an hour.
+La banca è tra il bar e la farmacia. = The bank is between the bar and the pharmacy.
+Studio per imparare. = I study in order to learn.
+Vuoi qualcosa da mangiare? = Do you want something to eat?
+Scrivo ad Anna. = I'm writing to Anna.
+Un bicchiere di vino, per favore. = A glass of wine, please.
+@transform
+> To, in, from
+Vado a Roma. = I go to Rome.
+Sono a Roma. = I am in Rome.
+Vengo da Roma. = I come from Rome.
+> City to country
+Abito a Parigi. = I live in Paris.
+Abito in Francia. = I live in France.
+> A glass for or of
+un bicchiere di vino = a glass of wine
+un bicchiere da vino = a wine glass
+@mistakes
+Vado in Roma. | Vado a Roma. | Cities take **a**.
+Abito a Italia. | Abito in Italia. | Countries take **in**.
+Paolo's macchina | la macchina di Paolo | Possession with a name uses **di**.
+Torno in un'ora (meaning: an hour from now) | Torno tra un'ora. | "In" + future time is **tra / fra**.
+@exercises
+F Abito ___ Napoli. | a | Cities take **a**.
+F Questo è il telefono ___ Marta. | di | Possession.
+F Il treno parte ___ dieci minuti. (in) | tra | **Fra** is also correct.
+F Vado ___ Spagna. | in | Countries take **in**.
+T I'm going out with Marco. | Esco con Marco. | **Con** means "with".
+T This present is for Anna. | Questo regalo è per Anna. | **Per** means "for".
+B qualcosa / vuoi / bere / da | Vuoi qualcosa da bere? | **Da** + infinitive shows purpose.
+M "I come from Milan" is: | Vengo di Milano / Vengo da Milano / Vengo a Milano | 2 | **Venire da**, but **essere di**.
+M "A wine glass" (empty) is: | un bicchiere di vino / un bicchiere da vino / un bicchiere per di vino | 2 | **Da** shows what it is for.
+@summary
+- **di** of, **a** to / at, **da** from, **in** in, **con** with, **su** on / about, **per** for, **tra / fra** between.
+- **a** + city, **in** + country.
+- **essere di**, **venire da**.
+- **tra** + time: in an hour from now.
+- **da** for purpose: **occhiali da sole**.
+
+LESSON 29 | Prepositions Combined with Articles | Del, della, al, alla, nel, nella, sul, sulla and other combinations.
+@intro
+When **di, a, da, in, su** meet a definite article, the two join into one word: **di + il** becomes **del**. English does nothing like this, but the pattern is very regular.
+You will need it in nearly every sentence.
+@rules
+## The pattern
+- **di** becomes **de-**, **in** becomes **ne-**; **a, da, su** keep their vowel.
+- Then add the article. When the article starts with **l**, the l doubles: **della, allo, nell'**. **Il** loses its i: **del, al, nel**.
+## Not combined
+- **per, tra, fra** never combine: **per il lavoro**.
+- **con** is normally separate: **con il treno**. You may also see **col**.
+## Some of
+- **Di** + article also means "some": **del pane** (some bread), **degli amici** (some friends).
+## When there is no article
+- No article means no combination: **a casa, in Italia, di Paolo, a mia madre**.
+- Article needed: **alla stazione, nel mio ufficio**.
+## In or nel?
+- Many places take plain **in**: **in cucina, in ufficio, in centro**. Add a description and the article returns: **nella cucina nuova, nell'ufficio di Marco**.
+@tables
+T Combinations, singular
+ Preposition | il | lo / l' | la
+di | del | dello / dell' | della
+a | al | allo / all' | alla
+da | dal | dallo / dall' | dalla
+in | nel | nello / nell' | nella
+su | sul | sullo / sull' | sulla
+T Combinations, plural
+Preposition | i | gli | le
+di | dei | degli | delle
+a | ai | agli | alle
+da | dai | dagli | dalle
+in | nei | negli | nelle
+su | sui | sugli | sulle
+@examples
+Vado al mercato. = I'm going to the market.
+Il libro è sulla sedia. = The book is on the chair.
+Le chiavi sono nella borsa. = The keys are in the bag.
+Il colore del cielo è bello. = The color of the sky is beautiful.
+Torno dall'ufficio alle sei. = I come back from the office at six.
+Studio all'università. = I study at the university.
+La lezione comincia alle nove. = The lesson starts at nine.
+Vorrei del pane. = I'd like some bread.
+Ho degli amici a Bari. = I have some friends in Bari.
+Oggi vado dal dentista. = I'm going to the dentist today.
+Il gatto dorme sul divano. = The cat sleeps on the sofa.
+I nomi degli studenti sono qui. = The students' names are here.
+Lavoro per il comune. = I work for the city council.
+@transform
+> Adding the article
+di + il libro = of + the book
+del libro = of the book
+> Changing the noun
+Vado al parco. = I go to the park.
+Vado alla spiaggia. = I go to the beach.
+Vado allo stadio. = I go to the stadium.
+Vado all'aeroporto. = I go to the airport.
+> Singular to plural
+Parlo dello studente. = I speak about the student.
+Parlo degli studenti. = I speak about the students.
+@mistakes
+Vado a il cinema. | Vado al cinema. | **A + il** must combine.
+in la borsa | nella borsa | **In** becomes **ne-**.
+nella Italia | in Italia | A country alone takes plain **in**.
+peril lavoro | per il lavoro | **Per** never combines.
+@exercises
+F Il gatto è ___ tavolo. (on the) | sul | **su + il**.
+F Andiamo ___ stadio. (to the) | allo | **a + lo**, because of s + consonant.
+F Le chiavi sono ___ macchina. (in the) | nella | **in + la**.
+F Il treno parte ___ otto. | alle | **a + le** for hours.
+T The color of the car is beautiful. | Il colore della macchina è bello. | **di + la**.
+T I'd like some bread. | Vorrei del pane. | **Di** + article means "some".
+B dall' / torno / sei / ufficio / alle | Torno dall'ufficio alle sei. | **da + l'** and **a + le**.
+M in + gli = | negli / ingli / nelli | 1 | **In** becomes **ne-**.
+M Which one never combines with the article? | su / per / da | 2 | **Per il**, always separate.
+@summary
+- **di, a, da, in, su** + article join: **del, al, dal, nel, sul**.
+- The l doubles: **della, alla, dalla, nella, sulla**.
+- **per, tra, fra** never join; **con** usually doesn't.
+- **del, della, dei** can mean "some".
+- No article, no combination: **in Italia, a casa**.
+
+LESSON 30 | Prepositions of Time and Place | At home, in Italy, from Rome, for two hours, since Monday and until tomorrow.
+@intro
+Now put the prepositions to work for the two most common needs: **where** and **when**. The same place phrase is used for being there and for going there: **Sono a casa, vado a casa**.
+@rules
+## Place
+- **a** + city or small island: **a Roma, a Capri**. Also **a casa, a scuola, a teatro, a letto**.
+- **in** + country, region, large island, continent: **in Italia, in Toscana, in Sicilia**. Also **in banca, in ufficio, in montagna, in centro, in biblioteca**.
+- Plural or modified countries take the article: **negli Stati Uniti, nell'Italia del nord**.
+- **al** + many places: **al mare, al ristorante, al cinema, al bar, al supermercato**.
+- **da** + person: at or to their place: **da Marco, dal medico, da me**.
+- "From": **da**: **da Roma, dall'Italia**.
+## Time: how long
+- **per** + a finished or complete duration: **Ho studiato per due ore.**
+- **da** + an action still going on, with the **present**: **Studio l'italiano da due anni** (I have been studying Italian for two years).
+- **in** + time needed: **Ho finito in un'ora.**
+## Time: when
+- **a** + hour or month: **alle otto, a maggio**. **In** also works with months: **in maggio**.
+- **in** + season or year: **in estate, nel 2020**.
+- **di** + part of the day: **di mattina, di notte**.
+- **tra / fra** + time from now: **tra una settimana**. **Fa** + time ago: **due anni fa**.
+- **da ... a**: **dalle nove alle cinque**. **fino a**: until: **fino a domani**.
+## Days
+- No preposition. **Lunedì** is "on Monday"; **il lunedì** is "every Monday".
+@tables
+T Where
+Italian | English
+a casa | at home
+in ufficio | in the office
+al mare | at the seaside
+in montagna | in the mountains
+in Italia | in Italy
+negli Stati Uniti | in the United States
+da Paolo | at Paolo's
+T When
+Italian | English
+alle tre | at three
+di sera | in the evening
+in inverno | in winter
+nel 1990 | in 1990
+da lunedì | since / from Monday
+fino a domani | until tomorrow
+tra due giorni | in two days
+due giorni fa | two days ago
+@examples
+Stasera resto a casa. = I'm staying at home tonight.
+Andiamo al mare in agosto. = We go to the seaside in August.
+Mio zio vive negli Stati Uniti. = My uncle lives in the United States.
+Il volo da Roma arriva alle sei. = The flight from Rome arrives at six.
+Ceniamo da Marco. = We're having dinner at Marco's.
+Studio l'italiano da due anni. = I've been studying Italian for two years.
+Ho aspettato per due ore. = I waited for two hours.
+Lavoro qui da lunedì. = I've been working here since Monday.
+Resto fino a domani. = I'm staying until tomorrow.
+Lavoro dalle nove alle cinque. = I work from nine to five.
+Sono nato nel 1990. = I was born in 1990.
+Il lunedì vado in palestra. = On Mondays I go to the gym.
+Partiamo tra una settimana. = We're leaving in a week.
+@transform
+> For: finished or still going on
+Ho abitato a Roma per tre anni. = I lived in Rome for three years.
+Abito a Roma da tre anni. = I have lived in Rome for three years.
+> Ago, now, from now
+Sono partito due giorni fa. = I left two days ago.
+Parto adesso. = I'm leaving now.
+Parto tra due giorni. = I'm leaving in two days.
+> Once or every week
+Lunedì vado dal medico. = On Monday I'm going to the doctor.
+Il lunedì vado in piscina. = On Mondays I go to the pool.
+@mistakes
+Ho studiato l'italiano da due anni (still studying) | Studio l'italiano da due anni. | An action still going on uses the present + **da**.
+Stasera ceno a Marco. | Stasera ceno da Marco. | "At someone's place" is **da** + person.
+Vado a Sicilia. | Vado in Sicilia. | Regions and large islands take **in**.
+su lunedì | lunedì | Days take no preposition.
+@exercises
+F Abito qui ___ cinque anni. (and I still do) | da | Still going on: present + **da**.
+F Ho dormito ___ otto ore. | per | A complete duration.
+F Vado ___ medico. | dal | **Da** + person, with the article.
+F In estate andiamo ___ mare. | al | A fixed phrase: **al mare**.
+T I'm staying until Monday. | Resto fino a lunedì. | **Fino a** means "until".
+T I work from nine to five. | Lavoro dalle nove alle cinque. | **Da ... a** with articles for hours.
+B nel / nato / 1985 / sono | Sono nato nel 1985. | Years take **nel**.
+M "On Mondays" (every week) is: | lunedì / il lunedì / a lunedì | 2 | The article means "every".
+M "In two days" (from now) is: | tra due giorni / due giorni fa / per due giorni | 1 | **Tra / fra** for future time.
+@summary
+- **a** + city, **in** + country or region, **da** + person.
+- **a casa, al mare, in ufficio, in montagna**.
+- **da** + present: still going on. **per**: complete duration.
+- **fa** ago, **tra** from now, **fino a** until, **da ... a** from ... to.
+- **lunedì** on Monday, **il lunedì** every Monday.
+
+LESSON 31 | Conjunctions | And, or, but, because, although, therefore, while, when and if.
+@intro
+Conjunctions join ideas. With **e, ma, perché, quando** you can already turn short sentences into real conversation.
+Most of them work just as in English. A few need a special verb form, the subjunctive, which you will study in Part 7.
+@rules
+## Joining
+- **e** (and) often becomes **ed** before a word starting with **e**: **ed ecco**.
+- **o / oppure** or; **anche** also; **né ... né** neither ... nor; **sia ... sia / sia ... che** both ... and.
+## Contrast
+- **ma / però** but. **Però** can also go in the middle or at the end: **È bello, però è caro.**
+- **invece** instead, on the other hand; **anzi** in fact, rather.
+- **anche se** even if, although + normal verb: **Anche se piove, esco.**
+- **benché / sebbene** although + subjunctive: **Benché piova, esco.** For now, use **anche se**.
+## Cause and result
+- **perché** because, in the middle of the sentence. To start with the reason, use **siccome** or **dato che**: **Siccome piove, resto a casa.**
+- **quindi, perciò, così** so, therefore.
+## Time
+- **quando** when; **mentre** while; **appena** as soon as; **prima** before; **dopo** after; **poi** then.
+- **Prima di** + infinitive: **prima di uscire** (before going out).
+## Condition
+- **se** if: **Se hai tempo, vieni.**
+@tables
+T Common conjunctions
+Italian | English | Example
+e / ed | and | pane e vino
+o / oppure | or | oggi o domani
+ma / però | but | bello ma caro
+perché | because | perché ho fame
+siccome | since, as | siccome è tardi
+quindi / perciò | so, therefore | quindi vado
+anche se | although | anche se piove
+mentre | while | mentre mangio
+quando | when | quando arrivo
+se | if | se vuoi
+@examples
+Compro pane e latte. = I buy bread and milk.
+Vuoi tè o caffè? = Do you want tea or coffee?
+Il vestito è bello, ma è caro. = The dress is nice, but it's expensive.
+Resto a casa perché sono stanco. = I'm staying home because I'm tired.
+Siccome piove, prendo l'autobus. = Since it's raining, I'm taking the bus.
+È tardi, quindi vado a letto. = It's late, so I'm going to bed.
+Anche se è difficile, mi piace. = Although it's difficult, I like it.
+Mentre cucino, ascolto la radio. = While I cook, I listen to the radio.
+Quando arrivi, chiamami. = When you arrive, call me.
+Se vuoi, andiamo insieme. = If you want, we'll go together.
+Appena finisco, vengo. = As soon as I finish, I'll come.
+Non bevo né birra né vino. = I drink neither beer nor wine.
+Io lavoro, Paolo invece dorme. = I'm working; Paolo, on the other hand, is sleeping.
+@transform
+> Joining two sentences
+Sono stanco. Vado a letto. = I'm tired. I'm going to bed.
+Sono stanco, quindi vado a letto. = I'm tired, so I'm going to bed.
+Vado a letto perché sono stanco. = I'm going to bed because I'm tired.
+Siccome sono stanco, vado a letto. = Since I'm tired, I'm going to bed.
+> Contrast
+Piove. Esco. = It's raining. I'm going out.
+Piove, ma esco. = It's raining, but I'm going out.
+Anche se piove, esco. = Although it's raining, I'm going out.
+@mistakes
+Perché piove, resto a casa. | Siccome piove, resto a casa. | To begin with the reason, use **siccome**.
+Prima di io esco, mangio. | Prima di uscire, mangio. | **Prima di** + infinitive when the subject is the same.
+Durante mangio, guardo la TV. | Mentre mangio, guardo la TV. | **Durante** goes before a noun (**durante la cena**). Before a verb use **mentre**.
+Benché piove, esco. | Anche se piove, esco. | **Benché** needs the subjunctive (**piova**). **Anche se** takes the normal verb.
+@exercises
+F Resto a casa ___ sono malato. (because) | perché | The reason comes second.
+F ___ ho fame, mangio. (since) | Siccome | The reason comes first.
+F ___ guido, non uso il telefono. (while) | Mentre | Two actions at the same time.
+T It's late, so I'm going home. | È tardi, quindi vado a casa. | **Perciò** and **così** also work.
+T If you want, we'll go together. (informal) | Se vuoi, andiamo insieme. | **Se** + present.
+B piove / esco / anche / se | Anche se piove, esco. | "Although it's raining, I'm going out."
+M Which means "before eating"? | prima mangiare / prima di mangiare / prima che mangiare | 2 | **Prima di** + infinitive.
+M È bello, ___ costa troppo. | però / perché / quindi | 1 | A contrast needs "but".
+@summary
+- **e, o, ma, però, né ... né**.
+- Reason: **perché** in the middle, **siccome** at the start.
+- Result: **quindi, perciò, così**.
+- **Anche se** + normal verb.
+- Time: **quando, mentre, appena, prima di** + infinitive.
+- **se** if.
+
+LESSON 32 | Relative Pronouns | Che, cui, il quale and connecting sentences without repeating nouns.
+@intro
+Relative pronouns join two sentences about the same thing: "I have a friend. The friend lives in Rome" becomes "I have a friend **who** lives in Rome".
+Italian needs only two words for almost everything: **che** and **cui**.
+@rules
+## Che
+- Who, whom, which, that. It is the subject or the direct object, and it never changes: **il ragazzo che parla, il libro che leggo**.
+- It can never be left out: "the book I'm reading" is **il libro che leggo**.
+## Cui
+- Used after a preposition: **la ragazza con cui esco** (the girl I'm going out with), **la città in cui vivo** (the city I live in).
+- **Il motivo per cui** is "the reason why".
+- **A cui** can lose its **a**: **la persona (a) cui penso**.
+## Dove
+- For places, **dove** often replaces **in cui**: **la casa dove abito**.
+## Whose
+- Article + **cui** + noun; the article matches the thing: **il ragazzo la cui madre è medico** (the boy whose mother is a doctor).
+## Il quale
+- **il quale, la quale, i quali, le quali** can replace **che** or **cui**, mostly in formal language or to avoid confusion: **la ragazza con la quale parlo**.
+## What, the one who
+- **quello che / ciò che** what: **Non capisco quello che dici.**
+- **chi** he who, people who, with a singular verb: **Chi dorme non piglia pesci** (literally: He who sleeps catches no fish).
+@tables
+T Which one?
+Role | Pronoun | Example
+subject | che | l'uomo che parla
+direct object | che | l'uomo che vedo
+after a preposition | cui | l'uomo con cui parlo
+place | in cui / dove | la casa in cui vivo
+whose | il / la / i / le cui | l'uomo il cui figlio studia
+what | quello che / ciò che | quello che dici
+T Il quale with prepositions
+With cui | With il quale (masculine) | With la quale (feminine)
+di cui | del quale | della quale
+a cui | al quale | alla quale
+con cui | con il quale | con la quale
+in cui | nel quale | nella quale
+@examples
+Ho un amico che vive a Roma. = I have a friend who lives in Rome.
+Il libro che leggo è interessante. = The book I'm reading is interesting.
+La ragazza con cui parlo è mia cugina. = The girl I'm talking to is my cousin.
+Questa è la casa in cui sono nato. = This is the house where I was born.
+Il film di cui ti ho parlato è al cinema. = The film I told you about is at the cinema.
+La città dove abito è piccola. = The city where I live is small.
+Non capisco quello che dici. = I don't understand what you are saying.
+Il motivo per cui studio è semplice. = The reason why I study is simple.
+Chi arriva tardi aspetta fuori. = Those who arrive late wait outside.
+Conosco una donna il cui figlio è attore. = I know a woman whose son is an actor.
+La persona a cui scrivo è il mio capo. = The person I'm writing to is my boss.
+È la cosa più bella che ho. = It's the most beautiful thing I have.
+@transform
+> Joining with che
+Ho un'amica. L'amica parla russo. = I have a friend. The friend speaks Russian.
+Ho un'amica che parla russo. = I have a friend who speaks Russian.
+> Joining with cui
+Questo è il collega. Lavoro con il collega. = This is the colleague. I work with the colleague.
+Questo è il collega con cui lavoro. = This is the colleague I work with.
+> Everyday to formal
+la ragione per cui scrivo = the reason why I'm writing
+la ragione per la quale scrivo = the reason for which I'm writing
+@mistakes
+il libro leggo | il libro che leggo | **Che** can never be left out.
+la ragazza con che parlo | la ragazza con cui parlo | After a preposition use **cui**.
+l'uomo chi parla | l'uomo che parla | After a noun use **che**. **Chi** has no noun before it.
+Non capisco che dici. | Non capisco quello che dici. | "What" is **quello che**.
+@exercises
+F La pizza ___ mangio è buona. | che | Direct object.
+F Il ragazzo ___ cui esco si chiama Luca. | con | "Go out with": **uscire con**, so **con cui**.
+F Non so ___ che vuole. (what) | quello | **Ciò** is also correct.
+T I have a brother who lives in Milan. | Ho un fratello che vive a Milano. | Subject: **che**. **Abita** is fine too.
+T The house I live in is small. | La casa in cui vivo è piccola. | **Dove** also works here.
+B che / interessante / libro / è / leggo / il | Il libro che leggo è interessante. | **Che** can't be dropped.
+M La persona ___ penso sei tu. | che / a cui / chi | 2 | **Pensare a**, so **a cui**.
+M "Those who study learn" is: | Chi studia impara / Che studia impara / Cui studia impara | 1 | With no noun before, use **chi**.
+@summary
+- **che**: subject or direct object, never dropped.
+- Preposition + **cui**.
+- **dove** for places.
+- **il cui, la cui**: whose.
+- **quello che / ciò che**: what. **chi**: those who.
+- **il quale**: more formal alternative.

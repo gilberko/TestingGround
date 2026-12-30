@@ -1,0 +1,970 @@
+PART 2 | Basic Grammar and Present Tense | Core course
+
+LESSON 11 | To Have – Avere | Possession, age, hunger, thirst and common expressions.
+@intro
+**Avere** (to have) expresses possession, but Italians also use it where English uses "to be": you **have** hunger, thirst, sleep, heat, and years.
+It is also the helper verb for most past tenses, so it is worth learning very well.
+@rules
+## Forms
+- Four forms start with a silent **h**: **ho, hai, ha, hanno**. The H only separates them in writing from **o** (or), **ai** (to the), **a** (to) and **anno** (year).
+## Possession
+- **Ho una macchina** (I have a car). **Non abbiamo tempo** (We don't have time).
+## Expressions with avere
+- No article: **avere fame, sete, sonno, caldo, freddo, fretta, paura, ragione, torto**.
+- **Avere bisogno di** (to need) and **avere voglia di** (to feel like) take **di** + noun or infinitive.
+- "Very" is **molto** with masculine nouns and **molta** with feminine ones: **molto sonno, molta fame**.
+## Age
+- **Quanti anni hai?** – **Ho trent'anni.**
+## Pain
+- **Ho mal di testa** (I have a headache), **mal di denti** (toothache).
+@tables
+T Avere in the present
+Person | Form | Meaning
+io | ho | I have
+tu | hai | you have
+lui / lei / Lei | ha | he / she has, you have (formal)
+noi | abbiamo | we have
+voi | avete | you have (plural)
+loro | hanno | they have
+T "To be" in English, avere in Italian
+Italian | Literally | English
+ho fame | I have hunger | I'm hungry
+ho sete | I have thirst | I'm thirsty
+ho sonno | I have sleep | I'm sleepy
+ho caldo / freddo | I have heat / cold | I'm hot / cold
+ho fretta | I have hurry | I'm in a hurry
+ho paura | I have fear | I'm afraid
+ho ragione / torto | I have reason / wrong | I'm right / wrong
+@examples
+Ho due fratelli. = I have two brothers.
+Hai una penna? = Do you have a pen?
+Anna ha i capelli lunghi. = Anna has long hair.
+Non abbiamo tempo. = We don't have time.
+Avete un tavolo per due? = Do you have a table for two?
+I bambini hanno sonno. = The children are sleepy.
+Ho molta fame. = I'm very hungry.
+Quanti anni ha tuo padre? = How old is your father?
+Mio padre ha sessant'anni. = My father is sixty.
+Hai ragione tu. = You're right.
+Ho bisogno di un medico. = I need a doctor.
+Ho voglia di un gelato. = I feel like an ice cream.
+Ho mal di testa. = I have a headache.
+@transform
+> Statement, negative, question
+Hai fame. = You are hungry.
+Non hai fame. = You are not hungry.
+Hai fame? = Are you hungry?
+> Adding "very"
+Ho freddo. = I'm cold.
+Ho molto freddo. = I'm very cold.
+> From a noun to an action
+Ho bisogno di aiuto. = I need help.
+Ho bisogno di dormire. = I need to sleep.
+@mistakes
+Sono fame. | Ho fame. | Hunger, thirst and sleep use **avere**.
+Sono venti anni. | Ho vent'anni. | Age uses **avere**.
+Lui a una macchina. | Lui ha una macchina. | Don't forget the silent H.
+Ho bisogno un caffè. | Ho bisogno di un caffè. | The expression is **avere bisogno di**.
+@exercises
+F Noi ___ una casa in montagna. | abbiamo | The "we" form.
+F I bambini ___ sete. | hanno | The "they" form, with H.
+F Ho bisogno ___ aiuto. | di | **Avere bisogno di**.
+T I am thirty years old. | Ho trent'anni. | You "have" years; **trenta** drops its vowel before **anni**.
+T Are you sleepy? (informal) | Hai sonno? | Literally "Do you have sleep?"
+B mal / ho / testa / di | Ho mal di testa. | "I have a headache."
+M "You're right" is: | Sei ragione / Hai ragione / Fai ragione | 2 | **Avere ragione** means "to be right".
+M Which sentence is correct? | Ho molta fame / Sono molto fame / Ho molto fame | 1 | **Fame** is a feminine noun, so **molta**.
+@summary
+- **ho, hai, ha, abbiamo, avete, hanno**.
+- H is silent.
+- **Avere** + fame, sete, sonno, caldo, freddo, fretta, paura, ragione, torto.
+- Age: **Ho vent'anni**.
+- **Avere bisogno di, avere voglia di** + noun or infinitive.
+
+LESSON 12 | Present Tense – Regular Verbs | -are, -ere and -ire conjugations, including -isc- verbs.
+@intro
+Italian verbs fall into three families, by the ending of their dictionary form: **-are** (parlare), **-ere** (prendere) and **-ire** (dormire). Learn one model for each and you can conjugate thousands of verbs.
+The present covers "I speak", "I am speaking" and often the near future: **Domani parto** (I'm leaving tomorrow).
+@rules
+## How to form it
+- Remove **-are, -ere, -ire** and add the ending for the person.
+- All verbs share **-o** (I), **-i** (you), **-iamo** (we).
+## -isc- verbs
+- Many **-ire** verbs insert **-isc-** in all forms except **noi** and **voi**: **capisco**, but **capiamo**.
+- Common ones: **capire, finire, preferire, pulire, spedire, costruire**.
+- Without **-isc-**: **dormire, partire, aprire, sentire, offrire, seguire**.
+## Spelling
+- **-care, -gare** add H before i: **cerchi, paghiamo**.
+- **-ciare, -giare** don't double the i: **mangi, cominciamo**.
+## Stress
+- In the **loro** form the stress stays on the stem: **PAR-la-no**, not "par-LA-no".
+@tables
+T The three families
+Person | parlare | prendere | dormire
+io | parlo | prendo | dormo
+tu | parli | prendi | dormi
+lui / lei | parla | prende | dorme
+noi | parliamo | prendiamo | dormiamo
+voi | parlate | prendete | dormite
+loro | parlano | prendono | dormono
+T Verbs with -isc-
+Person | capire | finire
+io | capisco | finisco
+tu | capisci | finisci
+lui / lei | capisce | finisce
+noi | capiamo | finiamo
+voi | capite | finite
+loro | capiscono | finiscono
+@examples
+Parlo un po' di italiano. = I speak a little Italian.
+Abiti a Roma? = Do you live in Rome?
+Paola lavora in banca. = Paola works in a bank.
+Mangiamo alle otto. = We eat at eight.
+Guardate la partita? = Are you watching the match?
+Loro comprano il pane. = They buy the bread.
+Prendo un cappuccino. = I'll have a cappuccino.
+Marta scrive una mail. = Marta writes an email.
+Leggete il giornale? = Do you read the newspaper?
+Non capisco. = I don't understand.
+Finiamo alle sei. = We finish at six.
+I ragazzi dormono ancora. = The kids are still sleeping.
+Domani partiamo per la Sicilia. = Tomorrow we leave for Sicily.
+@transform
+> Changing the person
+Parlo italiano. = I speak Italian.
+Parla italiano. = He or she speaks Italian.
+Parlano italiano. = They speak Italian.
+> With and without -isc-
+Capisco la domanda. = I understand the question.
+Capiamo la domanda. = We understand the question.
+> Now to the near future
+Lavoro oggi. = I work today.
+Lavoro anche domani. = I'm working tomorrow too.
+@mistakes
+Io capo. | Io capisco. | **Capire** takes **-isc-**.
+Noi capisciamo. | Noi capiamo. | There is no **-isc-** with **noi** and **voi**.
+Tu cerci le chiavi. | Tu cerchi le chiavi. | Verbs in **-care** add H before **i**.
+Loro prendano il treno. | Loro prendono il treno. | **-ere** and **-ire** verbs take **-ono**; only **-are** verbs take **-ano**.
+@exercises
+F Noi ___ (parlare) con Marco. | parliamo | **-iamo** is the "we" ending for all families.
+F Lei ___ (preferire) il tè. | preferisce | An **-isc-** verb.
+F Loro ___ (prendere) l'autobus. | prendono | **-ere** verbs take **-ono**.
+F Tu ___ (pagare) il conto? | paghi | H keeps the hard G.
+T I don't understand. | Non capisco. | **Capire** with **-isc-**.
+T We leave tomorrow. | Partiamo domani. | The present can express the near future.
+B Roma / lavorano / a / genitori / i / miei | I miei genitori lavorano a Roma. | **-are** verbs take **-ano** with "they".
+M "Voi" form of "dormire": | dormite / dormete / dormate | 1 | **-ire** verbs take **-ite**.
+M Which is correct? | noi finisciamo / noi finiamo / noi finamo | 2 | No **-isc-** in the "we" form.
+@summary
+- **-are**: o, i, a, iamo, ate, ano.
+- **-ere**: o, i, e, iamo, ete, ono.
+- **-ire**: o, i, e, iamo, ite, ono.
+- **-isc-** verbs: capisco, capisci, capisce, capiamo, capite, capiscono.
+- **-care / -gare** add H before i.
+
+LESSON 13 | Present Tense – Irregular Verbs | Fare, andare, venire, dire, dare, stare, uscire and other common verbs.
+@intro
+The verbs you use most are often irregular: go, come, do, say, give, stay. The good news is that the **noi** and **voi** forms are nearly regular, and several verbs share the same patterns.
+@rules
+## Patterns to notice
+- **Andare, dare, fare, stare** double the n in the "they" form: **vanno, danno, fanno, stanno**.
+- **Venire, tenere, rimanere** take **-ng-** in **io** and **loro**: **vengo, vengono; rimango, rimangono**.
+- **Fare, dire, bere** come from older long forms, so they use the stems **fac-, dic-, bev-**: **facciamo, diciamo, beviamo**.
+- **Uscire** changes **u** to **e** when stressed: **esco**, but **usciamo**.
+- **Dà** (gives) has an accent, to separate it from **da** (from).
+## Useful meanings
+- **Fare** makes many expressions: **fare colazione** (have breakfast), **fare la spesa** (do the grocery shopping), **fa caldo** (it's hot).
+- **Andare a** + infinitive: **Vado a dormire** (I'm going to sleep).
+- **Stare** is for health and staying: **Sto bene. Sto a casa.**
+- **Uscire** is to go out; **partire** is to leave on a trip; **lasciare** is to leave something.
+@tables
+T Andare, dare, stare
+Person | andare (go) | dare (give) | stare (stay)
+io | vado | do | sto
+tu | vai | dai | stai
+lui / lei | va | dà | sta
+noi | andiamo | diamo | stiamo
+voi | andate | date | state
+loro | vanno | danno | stanno
+T Fare, dire, bere
+Person | fare (do) | dire (say) | bere (drink)
+io | faccio | dico | bevo
+tu | fai | dici | bevi
+lui / lei | fa | dice | beve
+noi | facciamo | diciamo | beviamo
+voi | fate | dite | bevete
+loro | fanno | dicono | bevono
+T Venire, uscire, rimanere
+Person | venire (come) | uscire (go out) | rimanere (stay)
+io | vengo | esco | rimango
+tu | vieni | esci | rimani
+lui / lei | viene | esce | rimane
+noi | veniamo | usciamo | rimaniamo
+voi | venite | uscite | rimanete
+loro | vengono | escono | rimangono
+@examples
+Vado al lavoro in bici. = I go to work by bike.
+Dove andate in vacanza? = Where are you going on vacation?
+Vieni alla festa? = Are you coming to the party?
+Che cosa fai stasera? = What are you doing tonight?
+Facciamo colazione alle sette. = We have breakfast at seven.
+Come stanno i tuoi genitori? = How are your parents?
+Stasera non esco. = I'm not going out tonight.
+Anna dice sempre la verità. = Anna always tells the truth.
+Che cosa bevete? = What are you drinking?
+Paolo dà un libro a Maria. = Paolo gives a book to Maria.
+Vengono da Torino. = They come from Turin.
+Oggi fa freddo. = It's cold today.
+Rimango a casa. = I'm staying home.
+@transform
+> I to they
+Vado a casa. = I go home.
+Vanno a casa. = They go home.
+> I to we
+Esco con gli amici. = I go out with friends.
+Usciamo con gli amici. = We go out with friends.
+> Adding an action
+Vado al mercato. = I go to the market.
+Vado a comprare il pane. = I'm going to buy bread.
+@mistakes
+Io ando a scuola. | Io vado a scuola. | **Andare** is irregular: vado, vai, va.
+Noi fariamo una torta. | Noi facciamo una torta. | The stem is **fac-**.
+Loro usciono. | Loro escono. | Stressed **u** becomes **e**.
+Faccio una doccia e parto la casa. | Faccio una doccia ed esco di casa. | Leaving the house is **uscire di casa**.
+@exercises
+F Io ___ (andare) al cinema. | vado | Irregular: vado, vai, va.
+F Loro ___ (fare) i compiti. | fanno | Double n, like **vanno**.
+F Tu ___ (uscire) stasera? | esci | Stressed **u** becomes **e**.
+F Che cosa ___ (dire), Marco? (he) | dice | The stem is **dic-**.
+T We come from Rome. | Veniamo da Roma. | **Venire da** for origin.
+T It's hot today. | Oggi fa caldo. | Weather uses **fare**.
+B colazione / alle / facciamo / otto | Facciamo colazione alle otto. | **Fare colazione** means "to have breakfast".
+M "They stay" is: | stano / stanno / stannono | 2 | Double n, one ending.
+M "I drink" is: | bevo / bero / bevio | 1 | **Bere** uses the stem **bev-**.
+@summary
+- **vado, faccio, sto, do, dico, bevo, vengo, esco, rimango**.
+- They: **vanno, fanno, stanno, danno, dicono, bevono, vengono, escono**.
+- **noi** and **voi** are nearly regular.
+- **Fare** for weather and many expressions.
+- **Andare a** + infinitive: going to do something.
+
+LESSON 14 | Modal Verbs | Potere, volere, dovere and sapere followed by infinitives.
+@intro
+Modal verbs say whether you **can**, **want to**, **must** or **know how to** do something. You conjugate the modal and leave the second verb in the infinitive, so with four verbs you can suddenly say a lot.
+@rules
+## The structure
+- **Modal + infinitive**, with no preposition: **Voglio mangiare** (I want to eat).
+## Meanings
+- **Potere**: can, may – ability in a situation, or permission. **Posso entrare?** (May I come in?)
+- **Volere**: to want. In a request, **vorrei** (I would like) is more polite than **voglio**.
+- **Dovere**: must, have to. **Devo studiare.** Negative **non devi** usually means "you must not"; for "you don't have to", say **non è necessario** or **non devi per forza**.
+- **Sapere**: to know a fact, or to know how to do something. **So nuotare** (I can swim).
+## Sapere or potere?
+- A learned skill is **sapere**; a possibility right now is **potere**: **So nuotare, ma oggi non posso** (I can swim, but today I can't).
+## Sapere or conoscere?
+- **Sapere** for facts and skills, **conoscere** for people and places: **Conosco Roma. So dov'è Roma.**
+## With a noun
+- **Volere** and **sapere** can take a noun directly: **Voglio un gelato. So la risposta.**
+@tables
+T Potere, volere, dovere
+Person | potere | volere | dovere
+io | posso | voglio | devo
+tu | puoi | vuoi | devi
+lui / lei | può | vuole | deve
+noi | possiamo | vogliamo | dobbiamo
+voi | potete | volete | dovete
+loro | possono | vogliono | devono
+T Sapere
+Person | Form
+io | so
+tu | sai
+lui / lei | sa
+noi | sappiamo
+voi | sapete
+loro | sanno
+@examples
+Posso entrare? = May I come in?
+Non posso venire domani. = I can't come tomorrow.
+Puoi aprire la finestra? = Can you open the window?
+Voglio imparare l'italiano. = I want to learn Italian.
+Volete mangiare qui? = Do you want to eat here?
+Vorrei un bicchiere d'acqua. = I would like a glass of water.
+Devo lavorare anche sabato. = I have to work on Saturday too.
+Dobbiamo prendere il treno. = We have to take the train.
+Sai cucinare? = Can you cook?
+Mio figlio sa già leggere. = My son can already read.
+Non so dove abita Paolo. = I don't know where Paolo lives.
+Qui non si può fumare. = You can't smoke here.
+@transform
+> Adding a modal
+Studio l'italiano. = I study Italian.
+Voglio studiare l'italiano. = I want to study Italian.
+Devo studiare l'italiano. = I have to study Italian.
+Posso studiare l'italiano. = I can study Italian.
+> Making it polite
+Voglio un caffè. = I want a coffee.
+Vorrei un caffè. = I would like a coffee.
+> Skill or possibility
+So nuotare. = I know how to swim.
+Oggi non posso nuotare. = I can't swim today.
+@mistakes
+Voglio di mangiare. | Voglio mangiare. | There is no preposition between a modal and the infinitive.
+Posso nuotare (meaning: I have the skill) | So nuotare | Learned skills use **sapere**.
+Devo studio. | Devo studiare. | The second verb stays in the infinitive.
+So Marco. | Conosco Marco. | Knowing people and places is **conoscere**.
+@exercises
+F Noi ___ (dovere) partire presto. | dobbiamo | Irregular "we" form.
+F ___ (potere, io) usare il telefono? | Posso | Asking permission.
+F Anna ___ (sapere) parlare tre lingue. | sa | A learned skill.
+T I want to eat a pizza. | Voglio mangiare una pizza. | Modal + infinitive.
+T Can you swim? (informal, skill) | Sai nuotare? | A skill uses **sapere**.
+B prendere / dobbiamo / treno / il | Dobbiamo prendere il treno. | The modal comes first, then the infinitive.
+M The polite way to order: | Voglio un caffè / Vorrei un caffè / Devo un caffè | 2 | **Vorrei** means "I would like".
+M "They can" is: | possono / potono / puonno | 1 | The "they" form of **potere**.
+@summary
+- **Modal + infinitive**, no preposition.
+- **posso, voglio, devo, so**.
+- **Sapere** = a skill or fact; **potere** = possibility or permission; **conoscere** = people and places.
+- Polite request: **vorrei**.
+
+LESSON 15 | Negation | Non, mai, niente, nessuno, più and neanche.
+@intro
+To make a sentence negative, put **non** before the verb. That is all you need for a simple "not".
+For "never", "nothing", "nobody", "no longer" and "not even", Italian normally uses **two** negative words together. This is correct grammar, not a double-negative error.
+@rules
+## Simple negation
+- **Non** goes right before the verb: **Non lavoro.** No word for "do" or "does".
+- Object pronouns stay between them: **Non lo so.**
+- **No** is the answer; **non** negates a verb: **No, non lavoro.**
+## Double negatives: non + verb + word
+- **non ... mai** never
+- **non ... niente / nulla** nothing
+- **non ... nessuno** nobody
+- **non ... più** no longer, not any more
+- **non ... ancora** not yet
+- **non ... neanche / nemmeno / neppure** not even, not either
+- **non ... né ... né** neither ... nor
+## When the negative word comes first
+- Drop **non**: **Nessuno parla** (Nobody speaks), **Niente è facile** (Nothing is easy).
+## Nessuno with a noun
+- It behaves like **un**: **nessun problema, nessuna idea, nessuno studente**, always singular.
+## Me neither
+- **Neanch'io** or **Neanche io**.
+@tables
+T Negative words
+Italian | English | Example
+non ... mai | never | Non fumo mai.
+non ... niente | nothing | Non vedo niente.
+non ... nessuno | nobody | Non conosco nessuno.
+non ... più | no longer | Non lavoro più.
+non ... ancora | not yet | Non è ancora pronto.
+non ... neanche | not even, either | Non ho neanche un euro.
+non ... né ... né | neither ... nor | Non bevo né vino né birra.
+@examples
+Non parlo tedesco. = I don't speak German.
+No, non ho fame. = No, I'm not hungry.
+Non mangio mai carne. = I never eat meat.
+Non c'è niente nel frigo. = There is nothing in the fridge.
+Non conosco nessuno qui. = I don't know anyone here.
+Nessuno risponde al telefono. = Nobody answers the phone.
+Marco non abita più a Roma. = Marco no longer lives in Rome.
+La cena non è ancora pronta. = Dinner isn't ready yet.
+Non ho neanche un minuto. = I don't have even a minute.
+Non bevo né caffè né tè. = I drink neither coffee nor tea.
+Nessun problema! = No problem!
+Non lo so. – Neanch'io. = I don't know. – Me neither.
+@transform
+> Different kinds of "no"
+Mangio carne. = I eat meat.
+Non mangio carne. = I don't eat meat.
+Non mangio mai carne. = I never eat meat.
+Non mangio più carne. = I don't eat meat any more.
+> Moving the negative word
+Non parla nessuno. = Nobody speaks.
+Nessuno parla. = Nobody speaks.
+@mistakes
+Io no parlo inglese. | Io non parlo inglese. | **No** is only an answer. Use **non** before a verb.
+Vedo niente. | Non vedo niente. | When the negative word follows the verb, you need **non** too.
+Nessuno non viene. | Nessuno viene. | When it comes first, drop **non**.
+Anch'io non lo so. | Neanch'io lo so. | "Me neither" uses **neanche**, not **anche**.
+@exercises
+F ___ capisco la domanda. (not) | Non | **Non** goes before the verb.
+F Non vado ___ al cinema. (never) | mai | **Non ... mai**.
+F ___ viene alla festa. (nobody) | Nessuno | It comes first, so there is no **non**.
+T I don't see anything. | Non vedo niente. | **Nulla** is also correct.
+T Paolo no longer works here. | Paolo non lavora più qui. | **Non ... più**.
+B nessuno / qui / conosco / non | Non conosco nessuno qui. | Two negative words are needed.
+M "Me neither" is: | Anch'io / Neanch'io / Nessun'io | 2 | **Neanche** + **io**.
+M Which is correct? | Non ho ancora fame / Ho non ancora fame / Ancora no ho fame | 1 | "I'm not hungry yet": **non** + verb + **ancora**.
+@summary
+- **Non** + verb.
+- **Non ... mai / niente / nessuno / più / ancora / neanche**.
+- Negative word first: no **non** (**Nessuno viene**).
+- **Nessun** behaves like **un**: **nessun problema**.
+- "Me neither": **neanch'io**.
+
+LESSON 16 | Questions and Answers | Yes/no questions, chi, cosa, dove, quando, perché, come, quale and quanto.
+@intro
+Asking questions in Italian is easy: there is no "do" or "does" and no special word order for yes/no questions. You only change the tone of your voice.
+For more information, start with a question word.
+@rules
+## Yes/no questions
+- Say the statement with a rising voice: **Parli inglese?**
+- Add **vero?** or **no?** for "right?": **Sei italiano, vero?**
+## Question words
+- They come first, and the subject usually goes after the verb: **Dove lavora Anna?**
+- **Chi** who, **che cosa / cosa / che** what, **dove** where, **quando** when, **come** how, **perché** why.
+- **Perché** also means "because".
+## Quale and quanto
+- **Quale** (singular), **quali** (plural): which. Before **è** it becomes **qual**, with no apostrophe: **Qual è?**
+- **Quanto** agrees with its noun: **quanto tempo, quanta acqua, quanti anni, quante persone**.
+## Prepositions come first
+- **Con chi parli?** (Who are you talking to?) **Di dove sei?** **A che ora?** Never leave the preposition at the end.
+## Shortened forms
+- **Dov'è?** (Where is?) **Com'è?** (What is it like?) **Cos'è?** (What is it?)
+@tables
+T Question words
+Italian | English | Example
+chi? | who? | Chi è?
+che cosa? | what? | Che cosa fai?
+dove? | where? | Dove abiti?
+quando? | when? | Quando parti?
+come? | how? | Come stai?
+perché? | why? | Perché ridi?
+quale? / quali? | which? | Quale preferisci?
+quanto? | how much? | Quanto costa?
+quanti? / quante? | how many? | Quanti siete?
+@examples
+Parli inglese? = Do you speak English?
+Sei stanco, vero? = You're tired, right?
+Chi è quella ragazza? = Who is that girl?
+Che cosa mangi? = What are you eating?
+Dove abiti? = Where do you live?
+Dov'è il bagno? = Where is the bathroom?
+Quando comincia il film? = When does the film start?
+Come si dice "book" in italiano? = How do you say "book" in Italian?
+Perché studi l'italiano? – Perché amo l'Italia. = Why do you study Italian? – Because I love Italy.
+Qual è il tuo numero di telefono? = What is your phone number?
+Quanto costa questo? = How much does this cost?
+Quante persone vengono? = How many people are coming?
+Con chi vai al cinema? = Who are you going to the cinema with?
+@transform
+> Statement to question
+Marco lavora qui. = Marco works here.
+Marco lavora qui? = Does Marco work here?
+Dove lavora Marco? = Where does Marco work?
+> Adding a preposition
+Chi inviti? = Who are you inviting?
+Con chi esci? = Who are you going out with?
+> Quanto agrees
+Quanto pane vuoi? = How much bread do you want?
+Quante mele vuoi? = How many apples do you want?
+@mistakes
+Fai parli inglese? | Parli inglese? | "Do" is not translated.
+Qual'è il problema? | Qual è il problema? | **Qual è** has no apostrophe.
+Chi parli con? | Con chi parli? | The preposition goes first.
+Quanto anni hai? | Quanti anni hai? | **Quanto** agrees with **anni**.
+@exercises
+F ___ abiti? – A Milano. | Dove | The answer is a place.
+F ___ anni ha tua sorella? | Quanti | **Anni** is masculine plural.
+F ___ è il tuo colore preferito? | Qual | **Qual è**, with no apostrophe.
+T Why are you laughing? (informal) | Perché ridi? | **Perché** means both "why" and "because".
+T Where is the station? | Dov'è la stazione? | **Dove** + **è** becomes **dov'è**.
+B film / comincia / quando / il | Quando comincia il film? | The subject goes after the verb.
+M "Who are you speaking to?" is: | Chi parli con? / Con chi parli? / Chi con parli? | 2 | Preposition + **chi**.
+M ___ acqua bevi al giorno? | Quanto / Quanta / Quante | 2 | **Acqua** is feminine singular.
+@summary
+- Yes/no: same words, rising voice.
+- **chi, che cosa, dove, quando, come, perché, quale, quanto**.
+- **Quanto** and **quale** agree with the noun.
+- The preposition goes before the question word: **Con chi?**
+- **Qual è** with no apostrophe.
+
+LESSON 17 | Present Continuous | Stare + gerundio; sto mangiando; contrast with simple present.
+@intro
+To stress that something is happening right now, Italian uses **stare + gerund**: **Sto mangiando** (I'm eating).
+Unlike English, this form is optional. The simple present often does the same job: **Mangio** can also mean "I'm eating".
+@rules
+## Formation
+- **Stare** in the present + gerund.
+- Gerund: **-are** gives **-ando**; **-ere** and **-ire** give **-endo**: **parlando, leggendo, dormendo**.
+- The gerund never changes for gender or number.
+## Irregular gerunds
+- Verbs with an old long stem: **fare, facendo; dire, dicendo; bere, bevendo**.
+## When to use it
+- Only for an action in progress at this moment: **Non posso parlare, sto guidando.**
+## When not to use it
+- Future plans: **Domani parto**, not **sto partendo domani**.
+- Habits: **Lavoro in banca.**
+- States such as **essere, avere** (possession), **sapere, volere**.
+- Positions: "is sitting" is **è seduto**, "is standing" is **è in piedi**.
+## About to
+- **Stare per** + infinitive: **Sto per uscire** (I'm about to go out).
+@tables
+T Stare + gerund
+Person | stare | mangiare
+io | sto | mangiando
+tu | stai | mangiando
+lui / lei | sta | mangiando
+noi | stiamo | mangiando
+voi | state | mangiando
+loro | stanno | mangiando
+T Gerunds
+Infinitive | Gerund
+parlare | parlando
+leggere | leggendo
+dormire | dormendo
+finire | finendo
+fare | facendo
+dire | dicendo
+bere | bevendo
+@examples
+Sto mangiando. = I'm eating.
+Che cosa stai facendo? = What are you doing?
+Marco sta dormendo. = Marco is sleeping.
+Stiamo guardando un film. = We're watching a film.
+State aspettando l'autobus? = Are you waiting for the bus?
+I bambini stanno giocando in giardino. = The children are playing in the garden.
+Sta piovendo. = It's raining.
+Non sto scherzando! = I'm not joking!
+Anna sta parlando al telefono. = Anna is talking on the phone.
+Sto cercando le chiavi. = I'm looking for the keys.
+Il treno sta arrivando. = The train is arriving.
+Sto per uscire. = I'm about to go out.
+@transform
+> Simple to continuous
+Leggo un libro. = I read a book.
+Sto leggendo un libro. = I'm reading a book (right now).
+> About to, in progress
+Sto per mangiare. = I'm about to eat.
+Sto mangiando. = I'm eating.
+> Habit or right now
+Di solito lavoro a casa. = I usually work at home.
+Adesso sto lavorando a casa. = Right now I'm working at home.
+@mistakes
+Sono mangiando. | Sto mangiando. | The helper verb is **stare**, not **essere**.
+Domani sto partendo per Roma. | Domani parto per Roma. | Future plans use the simple present.
+Sto faccendo i compiti. | Sto facendo i compiti. | The gerund of **fare** is **facendo**, with one c.
+Anna sta sedendo sul divano. | Anna è seduta sul divano. | Positions use **essere** + participle.
+@exercises
+F Io ___ leggendo. | sto | The "I" form of **stare**.
+F Che cosa stai ___? (fare) | facendo | Irregular gerund.
+F I ragazzi stanno ___. (dormire) | dormendo | **-ire** gives **-endo**.
+T It's raining. | Sta piovendo. | **Piove** is also correct.
+T We are watching a film. | Stiamo guardando un film. | **Stare** + **guardando**.
+B telefono / sta / Anna / al / parlando | Anna sta parlando al telefono. | **Stare** comes before the gerund.
+M "I'm leaving tomorrow" is: | Sto partendo domani / Parto domani / Sono partendo domani | 2 | The continuous is not used for future plans.
+M "I'm about to eat" is: | Sto mangiando / Sto per mangiare / Sto a mangiare | 2 | **Stare per** + infinitive.
+@summary
+- **Stare + -ando / -endo**: action in progress now.
+- Irregular: **facendo, dicendo, bevendo**.
+- Not for the future, habits, states or positions.
+- The simple present is often enough.
+- **Stare per** + infinitive: about to.
+
+LESSON 18 | Adverbs | Time, frequency, manner, place, quantity and -mente formation.
+@intro
+Adverbs tell you **how, when, where, how often** and **how much**. They make simple sentences precise: "I eat" becomes "I always eat well here".
+Adverbs never change form, which makes them easier than adjectives.
+@rules
+## Forming adverbs with -mente
+- Feminine adjective + **-mente** (English -ly): **lento, lentamente**.
+- Adjectives in **-e** just add it: **veloce, velocemente**.
+- Adjectives in **-le, -re** after a vowel drop the e: **facile, facilmente; regolare, regolarmente**.
+## Irregular
+- **buono, bene** (well); **cattivo, male** (badly).
+## Position
+- Usually right after the verb: **Mangio spesso fuori.**
+- Before an adjective or another adverb: **molto bello, troppo tardi**.
+- Time words can start the sentence: **Oggi non lavoro.**
+## Molto: adverb or adjective?
+- As an adverb (very, a lot) it never changes: **Anna è molto alta. Lavoriamo molto.**
+- As an adjective (much, many) it agrees: **molti libri, molte case**. The same goes for **poco, tanto, troppo**.
+@tables
+T Common adverbs
+Type | Italian | English
+time | oggi, ieri, domani | today, yesterday, tomorrow
+time | adesso / ora, presto, tardi | now, early / soon, late
+time | già, ancora | already, still
+place | qui / qua, lì / là | here, there
+place | vicino, lontano | near, far
+manner | bene, male | well, badly
+manner | piano, forte | slowly / quietly, loudly / hard
+quantity | poco, abbastanza | little, enough / quite
+quantity | molto, troppo | very / a lot, too much
+T Frequency
+Italian | English
+sempre | always
+di solito | usually
+spesso | often
+qualche volta / a volte | sometimes
+raramente | rarely
+non ... mai | never
+@examples
+Marco parla lentamente. = Marco speaks slowly.
+Anna canta bene. = Anna sings well.
+Oggi mi sento male. = Today I feel ill.
+Vado spesso al mercato. = I often go to the market.
+Di solito ceno alle otto. = I usually have dinner at eight.
+A volte lavoro da casa. = Sometimes I work from home.
+Sono sempre in ritardo. = I'm always late.
+La stazione è molto lontana. = The station is very far.
+Mangi troppo! = You eat too much!
+Può parlare più piano? = Can you speak more slowly?
+Abito qui vicino. = I live near here.
+Il film è già finito. = The film is already over.
+Capisco perfettamente. = I understand perfectly.
+@transform
+> Adjective to adverb
+Il treno è lento. = The train is slow.
+Il treno va lentamente. = The train goes slowly.
+> Good and well
+Paolo è un buon cuoco. = Paolo is a good cook.
+Paolo cucina bene. = Paolo cooks well.
+> Molto as adverb and adjective
+Lavoro molto. = I work a lot.
+Ho molte amiche. = I have many (female) friends.
+@mistakes
+Parlo italiano buono. | Parlo bene l'italiano. | "Well" is **bene**.
+Anna è molta stanca. | Anna è molto stanca. | Before an adjective **molto** does not change.
+facilemente | facilmente | Drop the **e** after **-le**.
+Io sempre mangio qui. | Io mangio sempre qui. | Frequency adverbs normally follow the verb.
+@exercises
+F Il treno va ___. (lento) | lentamente | Feminine **lenta** + **-mente**.
+F Maria canta ___. (buono) | bene | Irregular adverb.
+F Le ragazze sono ___ simpatiche. (very) | molto | As an adverb it never changes.
+T I often go to the cinema. | Vado spesso al cinema. | The adverb follows the verb.
+T I'm always tired. (a man) | Sono sempre stanco. | **Sempre** follows **sono**.
+B otto / solito / alle / di / ceno | Di solito ceno alle otto. | **Di solito** can start the sentence.
+M The adverb of "facile" is: | facilemente / facilmente / facilamente | 2 | **-le** loses its **e**.
+M Ho ___ amici a Roma. | molto / molti / molte | 2 | Before a noun it is an adjective and agrees.
+@summary
+- Feminine adjective + **-mente**; **-le, -re** drop the e.
+- **bene, male** are irregular.
+- After the verb; before an adjective.
+- **Molto** + adjective never changes; **molto** + noun agrees.
+- **sempre, di solito, spesso, a volte, raramente, mai**.
+
+LESSON 19 | Possessives | Mio, tuo, suo, nostro, vostro, loro, agreement and family-member exceptions.
+@intro
+Possessives say who something belongs to: my, your, his. Italian differs from English in two ways: they normally take the article (**il mio libro**), and they agree with **the thing owned**, not with the owner.
+So **la sua macchina** can mean "his car" or "her car".
+@rules
+## Basic form
+- **Article + possessive + noun**: **il mio cane, la mia casa, i miei amici, le mie amiche**.
+- **Loro** never changes, but it keeps its article: **la loro casa, i loro figli**.
+## Suo
+- **Suo / sua** means his, her, its and formal "your". If unclear, say **di lui, di lei** or the name: **la macchina di Anna**.
+## Family members: no article
+- One family member in the singular takes no article: **mio padre, tua sorella, nostro zio**.
+- The article comes back:
+- in the plural: **i miei fratelli**
+- with **loro**: **il loro padre**
+- with an adjective or a modified form: **la mia cara zia, il mio fratellino**
+- **Mamma** and **papà** are often used with the article: **la mia mamma**.
+## After essere
+- With no noun, the article is often left out for simple ownership: **È mio** (It's mine).
+## Fixed phrases
+- **casa mia** (my place), **colpa mia** (my fault), **Mamma mia!**
+@tables
+T Possessives, singular things
+Owner | Masculine | Feminine
+my | il mio | la mia
+your | il tuo | la tua
+his / her | il suo | la sua
+our | il nostro | la nostra
+your (plural) | il vostro | la vostra
+their | il loro | la loro
+T Possessives, plural things
+Owner | Masculine | Feminine
+my | i miei | le mie
+your | i tuoi | le tue
+his / her | i suoi | le sue
+our | i nostri | le nostre
+your (plural) | i vostri | le vostre
+their | i loro | le loro
+@examples
+Il mio telefono è nuovo. = My phone is new.
+Dov'è la tua macchina? = Where is your car?
+Paolo cerca le sue chiavi. = Paolo is looking for his keys.
+Anna parla con il suo capo. = Anna is talking to her boss.
+La nostra casa è piccola. = Our house is small.
+I vostri bambini sono simpatici. = Your children are nice.
+Il loro giardino è bellissimo. = Their garden is beautiful.
+Mia madre è di Bologna. = My mother is from Bologna.
+Mio fratello vive a Londra. = My brother lives in London.
+I miei fratelli vivono a Londra. = My brothers live in London.
+Questo libro è mio. = This book is mine.
+Vieni a casa mia? = Are you coming to my place?
+Il mio migliore amico si chiama Luca. = My best friend is called Luca.
+@transform
+> The thing owned decides
+Marco ama il suo cane. = Marco loves his dog.
+Marco ama la sua gatta. = Marco loves his (female) cat.
+> Family, singular to plural
+Mia sorella studia. = My sister studies.
+Le mie sorelle studiano. = My sisters study.
+> Family with loro
+Nostro padre lavora. = Our father works.
+Il loro padre lavora. = Their father works.
+@mistakes
+Mio libro è qui. | Il mio libro è qui. | Possessives normally need the article.
+La mia sorella studia. | Mia sorella studia. | One family member, no article.
+Miei genitori sono qui. | I miei genitori sono qui. | In the plural the article comes back.
+Anna ama la sua marito. | Anna ama suo marito. | Agree with **marito**, not with Anna.
+@exercises
+F ___ madre è insegnante. (my) | Mia | Singular family member, no article.
+F ___ amici sono simpatici. (my) | I miei | The plural keeps the article.
+F Maria cerca ___ telefono. (her) | il suo | **Telefono** is masculine.
+T Our house is big. | La nostra casa è grande. | Article + possessive.
+T My brothers live in Rome. | I miei fratelli vivono a Roma. | Plural family needs the article. **Abitano** is fine too.
+B padre / loro / il / medico / è | Il loro padre è medico. | **Loro** always keeps the article.
+M "His car" is: | il suo macchina / la sua macchina / la suo macchina | 2 | Agree with **macchina**.
+M Which is correct? | mia zia / la mia zia / le mia zia | 1 | Singular family member, no article.
+@summary
+- **Article + possessive + noun**, agreeing with the thing owned.
+- **mio, tuo, suo, nostro, vostro, loro**.
+- **Suo** is his, her and formal your.
+- Singular family: no article (**mia madre**). Plural and **loro**: article (**i miei fratelli, il loro padre**).
+
+LESSON 20 | Demonstratives | Questo, quello and their gender and number forms.
+@intro
+Demonstratives point at things: **questo** is "this", near the speaker; **quello** is "that", farther away.
+**Questo** is simple. **Quello** changes its shape before a noun, copying the definite article.
+@rules
+## Questo (this)
+- Four forms: **questo, questa, questi, queste**.
+- Before a vowel, the singular is often shortened: **quest'anno, quest'estate**.
+## Quello before a noun
+- It follows the pattern of the article: **il libro, quel libro; lo studente, quello studente; l'uomo, quell'uomo; i libri, quei libri; gli studenti, quegli studenti; la casa, quella casa; le case, quelle case**.
+## On their own
+- With no noun there are only four forms: **quello, quella, quelli, quelle**: **Preferisco quello** (I prefer that one).
+## No extra article
+- Never combine them with the article: **questo libro**, not **il questo libro**.
+## This and that in general
+- **Questo è vero** (This is true). For "that" as an idea, use **quello** or **ciò**: **quello che dici** (what you say).
+## Adding here and there
+- **questo qui, quello lì** make it clearer in speech.
+@tables
+T Questo
+Gender | Singular | Plural
+masculine | questo | questi
+feminine | questa | queste
+T Quello before a noun
+Article | Quello | Example
+il | quel | quel libro
+lo | quello | quello zaino
+l' | quell' | quell'albero, quell'amica
+i | quei | quei libri
+gli | quegli | quegli zaini
+la | quella | quella casa
+le | quelle | quelle case
+@examples
+Questo libro è interessante. = This book is interesting.
+Questa pizza è buonissima. = This pizza is delicious.
+Questi esercizi sono facili. = These exercises are easy.
+Queste scarpe sono care. = These shoes are expensive.
+Quest'anno vado in Italia. = This year I'm going to Italy.
+Quel ragazzo è mio cugino. = That boy is my cousin.
+Quell'albero è molto vecchio. = That tree is very old.
+Quello studente è bravo. = That student is good.
+Quei bambini fanno rumore. = Those children are making noise.
+Quegli uomini parlano russo. = Those men speak Russian.
+Quelle montagne sono alte. = Those mountains are high.
+Quale vuoi, questo o quello? = Which do you want, this one or that one?
+Questa è mia moglie. = This is my wife.
+@transform
+> Near to far
+Questo libro è mio. = This book is mine.
+Quel libro è tuo. = That book is yours.
+> With and without a noun
+Voglio quel vestito. = I want that dress.
+Voglio quello. = I want that one.
+> Singular to plural
+Quello zaino è pesante. = That backpack is heavy.
+Quegli zaini sono pesanti. = Those backpacks are heavy.
+@mistakes
+quello libro | quel libro | Like **il libro**: **quel**.
+la questa casa | questa casa | No article with demonstratives.
+quelli ragazzi | quei ragazzi | Before a noun the plural is **quei** or **quegli**.
+Voglio quel. | Voglio quello. | Without a noun, use the full form.
+@exercises
+F ___ scarpe sono nuove. (these) | Queste | Feminine plural.
+F ___ uomo è mio zio. (that) | Quell' | Like **l'uomo**.
+F ___ studenti sono francesi. (those) | Quegli | Like **gli studenti**.
+T This pizza is good. | Questa pizza è buona. | Feminine singular.
+T I prefer that one. (masculine) | Preferisco quello. | No noun, so the full form.
+B cugino / quel / è / ragazzo / mio | Quel ragazzo è mio cugino. | **Quel** like **il**; no article with **mio cugino**.
+M ___ libri sono vecchi. (those) | Quei / Quelli / Quegli | 1 | Like **i libri**.
+M "This year" is: | quel anno / quest'anno / questa anno | 2 | **Questo** shortens before a vowel.
+@summary
+- This: **questo, questa, questi, queste**.
+- That + noun copies the article: **quel, quello, quell', quei, quegli, quella, quelle**.
+- Alone: **quello, quella, quelli, quelle**.
+- No article before a demonstrative.
+
+LESSON 21 | Existence and Location | C'è, ci sono, essere versus stare and location.
+@intro
+To say that something exists or is present, Italian uses **c'è** (there is) and **ci sono** (there are). To say where a known thing is, it uses **essere**.
+This lesson also compares **essere** and **stare**, which can both be translated "to be".
+@rules
+## C'è and ci sono
+- **C'è** + singular: **C'è un problema.** **Ci sono** + plural: **Ci sono due problemi.**
+- Negative: **Non c'è, non ci sono.** Question: the same words with a rising voice.
+- **C'è Marco?** means "Is Marco there / in?"
+## C'è or è?
+- New information, something exists: **C'è un gatto in giardino** (There's a cat in the garden).
+- A known thing, where is it: **Il gatto è in giardino** (The cat is in the garden).
+## Essere or stare?
+- **Essere**: identity, qualities, location: **Sono a Roma.**
+- **Stare**: health and mood (**Come stai? Sto bene**), remaining somewhere (**Oggi sto a casa**), the continuous (**Sto leggendo**).
+- In parts of southern Italy **stare** is also used for location. Standard Italian uses **essere**.
+## Position words
+- With **a** or **di**: **vicino a, davanti a, accanto a, di fronte a, in mezzo a; prima di, fuori di**.
+- With no preposition: **sopra, sotto, dietro, dentro** + article: **sotto il letto**.
+## Ecco
+- **Ecco** points at something: **Ecco il treno!** (Here's the train!)
+@tables
+T There is, there are
+Form | Italian | English
+singular | c'è | there is
+plural | ci sono | there are
+negative | non c'è / non ci sono | there isn't / aren't
+past | c'era / c'erano | there was / were
+T Where things are
+Italian | English
+sopra il tavolo | above / on top of the table
+sotto il letto | under the bed
+davanti alla scuola | in front of the school
+dietro la porta | behind the door
+accanto alla banca | next to the bank
+vicino al parco | near the park
+tra il bar e la chiesa | between the bar and the church
+@examples
+C'è un ristorante qui vicino? = Is there a restaurant near here?
+Ci sono molti turisti a Venezia. = There are many tourists in Venice.
+Non c'è tempo. = There is no time.
+Non ci sono posti liberi. = There are no free seats.
+C'è qualcuno? = Is anybody there?
+Il gatto è sotto il letto. = The cat is under the bed.
+La farmacia è accanto alla banca. = The pharmacy is next to the bank.
+Dove sono le chiavi? = Where are the keys?
+Le chiavi sono sul tavolo. = The keys are on the table.
+Oggi sto a casa. = Today I'm staying home.
+Sto bene, grazie. = I'm fine, thanks.
+Ecco il conto. = Here's the bill.
+@transform
+> Singular to plural
+C'è un libro sul tavolo. = There is a book on the table.
+Ci sono tre libri sul tavolo. = There are three books on the table.
+> Existence to location
+C'è una banca in centro. = There is a bank in the center.
+La banca è in centro. = The bank is in the center.
+> Statement, negative, question
+C'è latte. = There is milk.
+Non c'è latte. = There is no milk.
+C'è latte? = Is there any milk?
+@mistakes
+C'è due letti. | Ci sono due letti. | Use **ci sono** with a plural.
+È un problema con il conto. | C'è un problema con il conto. | "There is" needs **c'è**.
+Sono bene. | Sto bene. | Health uses **stare**.
+vicino il parco | vicino al parco | **Vicino** takes **a**.
+@exercises
+F ___ molte persone in piazza. | Ci sono | The noun is plural.
+F Non ___ pane. | c'è | Singular.
+F La scuola è davanti ___ chiesa. | alla | **Davanti a** + **la**.
+T There is a cat in the garden. | C'è un gatto in giardino. | New information uses **c'è**.
+T The keys are on the table. | Le chiavi sono sul tavolo. | Known things use **essere**.
+B un / vicino / c'è / qui / bar | C'è un bar qui vicino. | "There's a bar near here."
+M "I'm fine" is: | Sono bene / Sto bene / Ho bene | 2 | Health uses **stare**.
+M You see the train arrive. You say: | C'è il treno sono! / Ecco il treno! / Sta il treno! | 2 | **Ecco** points at something.
+@summary
+- **C'è** + singular, **ci sono** + plural.
+- **C'è** = something exists; **è** = where a known thing is.
+- **Essere**: identity, qualities, location. **Stare**: health, staying, continuous.
+- **vicino a, davanti a, accanto a**; **sotto, sopra, dietro** + article.
+- **Ecco!** Here is!
+
+LESSON 22 | Comparatives and Superlatives | More, less, equality, best, worst and -issimo.
+@intro
+Comparing things is part of daily talk: cheaper, faster, the best. Italian mostly uses **più** (more) and **meno** (less) where English often changes the word (tall, taller).
+The one real decision is whether "than" is **di** or **che**.
+@rules
+## More and less
+- **più / meno** + adjective: **più alto** (taller), **meno caro** (less expensive).
+## Than: di
+- Before a noun, pronoun or number, when comparing two different things: **Marco è più alto di Paolo; più di me; più di dieci**.
+- **Di** joins with the article: **più veloce del treno**.
+## Than: che
+- When comparing two qualities, two actions or two quantities of the same subject, or before a preposition: **più bello che utile; Mi piace più leggere che scrivere; Bevo più tè che caffè; Fa più caldo a Roma che a Milano**.
+## As ... as
+- **(così) ... come** or **(tanto) ... quanto**; the first word is usually dropped: **Anna è alta come me.**
+## The most
+- Article + **più / meno**: **il più alto della classe** (the tallest in the class). "In" is **di**.
+- Don't repeat the article after the noun: **la città più bella**.
+## Very: -issimo
+- Drop the last vowel and add **-issimo**: **bello, bellissimo; grande, grandissimo**. It agrees like any **-o** adjective.
+## Irregular
+- **buono, migliore** (better); **cattivo, peggiore** (worse). Regular **più buono** is also used, especially for food.
+- Adverbs: **bene, meglio; male, peggio**.
+@tables
+T Comparison
+Type | Italian | English
+more | più alto di | taller than
+less | meno alto di | less tall than
+equal | alto come | as tall as
+the most | il più alto di | the tallest in / of
+very | altissimo | very tall
+T Irregular forms
+Basic | Better / worse | The best / worst
+buono | migliore | il migliore
+cattivo | peggiore | il peggiore
+bene | meglio | –
+male | peggio | –
+@examples
+Marco è più alto di Paolo. = Marco is taller than Paolo.
+Il treno è più veloce dell'autobus. = The train is faster than the bus.
+Questo vestito è meno caro. = This dress is less expensive.
+Anna è alta come sua madre. = Anna is as tall as her mother.
+Bevo più tè che caffè. = I drink more tea than coffee.
+È più facile parlare che scrivere. = It's easier to speak than to write.
+Roma è la città più grande d'Italia. = Rome is the biggest city in Italy.
+Questo è il ristorante migliore della città. = This is the best restaurant in the city.
+La pizza è buonissima! = The pizza is delicious!
+Oggi sto meglio. = I feel better today.
+Tu cucini meglio di me. = You cook better than me.
+Ci sono più di cento persone. = There are more than a hundred people.
+@transform
+> From basic to superlative
+Il monte è alto. = The mountain is high.
+Il monte è più alto della collina. = The mountain is higher than the hill.
+È il monte più alto d'Europa. = It's the highest mountain in Europe.
+Il monte è altissimo. = The mountain is very high.
+> Good, better, best
+un buon vino = a good wine
+un vino migliore = a better wine
+il vino migliore = the best wine
+> Well, better
+Anna canta bene. = Anna sings well.
+Anna canta meglio di me. = Anna sings better than me.
+@mistakes
+più alto che me | più alto di me | Before a pronoun use **di**.
+la città la più bella | la città più bella | Use the article only once.
+più migliore | migliore | **Migliore** already means "better".
+Lei canta migliore di me. | Lei canta meglio di me. | With a verb, use the adverb **meglio**.
+@exercises
+F Anna è più giovane ___ Marco. | di | Comparing two people.
+F Mi piace più nuotare ___ correre. | che | Comparing two actions.
+F Il Po è il fiume più lungo ___ Italia. | d' | "In" after a superlative is **di**, here shortened.
+T This book is more interesting. | Questo libro è più interessante. | **Più** + adjective.
+T Rome is bigger than Florence. | Roma è più grande di Firenze. | **Di** before a noun.
+B classe / più / della / alto / Marco / è / il | Marco è il più alto della classe. | Article + **più**, then **di** + article.
+M "You cook better than me" is: | Cucini migliore di me / Cucini meglio di me / Cucini più buono che me | 2 | **Meglio** goes with verbs.
+M "Very beautiful" (a woman) is: | bellissima / bellissimo / più bella | 1 | **-issimo** agrees with the person.
+@summary
+- **più / meno** + adjective + **di** (nouns, pronouns, numbers).
+- **che** between two qualities, actions or quantities.
+- **come** for equality.
+- Article + **più**: the most; "in" is **di**.
+- **-issimo**: very.
+- **migliore, peggiore** (adjectives); **meglio, peggio** (adverbs).

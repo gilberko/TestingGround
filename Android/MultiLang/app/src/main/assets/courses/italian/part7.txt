@@ -1,0 +1,725 @@
+PART 7 | Conditions, Hypotheticals and Wishes | Intermediate course
+
+LESSON 47 | Present Conditional | Would, could, should, polite requests and hypothetical actions.
+@intro
+The conditional is the "would" form: **mangerei** (I would eat). You already use one: **vorrei** (I would like).
+It makes requests polite, gives gentle advice, and talks about things that depend on a condition.
+@rules
+## Formation
+- The same stem as the future, with new endings: **-ei, -esti, -ebbe, -emmo, -este, -ebbero**.
+- So **parlerò, parlerei; sarò, sarei; vorrò, vorrei**. If you know the future, you know the conditional.
+## Uses
+- Polite requests: **Vorrei un tè. Potrebbe aiutarmi?**
+- Advice: **Dovresti riposare** (You should rest).
+- Wishes and preferences: **Mi piacerebbe viaggiare** (I'd like to travel).
+- What would happen: **Al posto tuo, partirei** (In your place, I would leave).
+- News that is not confirmed: **Il presidente sarebbe malato** (The president is reportedly ill).
+## The three modals
+- **potrei** I could, **dovrei** I should, **vorrei** I would like.
+## Watch out
+- "Would" for past habits ("Every summer we would go...") is the imperfect: **andavamo**.
+- "We": **parleremo** (future, one m) and **parleremmo** (conditional, two m).
+@tables
+T Regular verbs
+Person | parlare | prendere | dormire
+io | parlerei | prenderei | dormirei
+tu | parleresti | prenderesti | dormiresti
+lui / lei | parlerebbe | prenderebbe | dormirebbe
+noi | parleremmo | prenderemmo | dormiremmo
+voi | parlereste | prendereste | dormireste
+loro | parlerebbero | prenderebbero | dormirebbero
+T Irregular stems
+Infinitive | Conditional (io) | English
+essere | sarei | I would be
+avere | avrei | I would have
+fare | farei | I would do
+andare | andrei | I would go
+venire | verrei | I would come
+potere | potrei | I could
+dovere | dovrei | I should
+volere | vorrei | I would like
+@examples
+Vorrei un bicchiere d'acqua. = I would like a glass of water.
+Potrebbe ripetere, per favore? = Could you repeat, please? (formal)
+Mi daresti una mano? = Would you give me a hand?
+Dovresti dormire di più. = You should sleep more.
+Mi piacerebbe visitare la Sicilia. = I would like to visit Sicily.
+Al posto tuo, parlerei con lui. = In your place, I would talk to him.
+Verrei volentieri, ma devo lavorare. = I'd gladly come, but I have to work.
+Che cosa faresti tu? = What would you do?
+Sarebbe bello! = That would be nice!
+Preferiremmo un tavolo fuori. = We would prefer a table outside.
+Potremmo andare al cinema. = We could go to the cinema.
+Non lo farei mai. = I would never do it.
+Vivrebbero volentieri in Italia. = They would gladly live in Italy.
+@transform
+> Direct to polite
+Voglio un caffè. = I want a coffee.
+Vorrei un caffè. = I would like a coffee.
+> Order to advice
+Devi studiare. = You must study.
+Dovresti studiare. = You should study.
+> Future to conditional
+Andrò a Roma. = I will go to Rome.
+Andrei a Roma. = I would go to Rome.
+@mistakes
+Io volerei un tè. | Io vorrei un tè. | The stem of **volere** is **vorr-**. (**Volerei** means "I would fly".)
+Noi parleremo con lui, ma è tardi. (would) | Noi parleremmo con lui, ma è tardi. | The conditional has a double m.
+Ogni estate andremmo al mare. (past habit) | Ogni estate andavamo al mare. | Past habits use the imperfect.
+Mi piacerei viaggiare. | Mi piacerebbe viaggiare. | The subject is the action, so use the third person.
+@exercises
+F Io ___ (volere) prenotare un tavolo. | vorrei | Polite request.
+F Tu ___ (dovere) mangiare meglio. | dovresti | Advice.
+F Loro ___ (venire) volentieri. | verrebbero | Stem **verr-**.
+T Could you help me? (formal) | Potrebbe aiutarmi? | **Mi potrebbe aiutare?** is also correct.
+T It would be nice. | Sarebbe bello. | Stem **sar-**.
+B viaggiare / mi / di / piacerebbe / più | Mi piacerebbe viaggiare di più. | "I would like to travel more."
+M "We would go" is: | andremo / andremmo / andavamo | 2 | Two m's for the conditional.
+M The most polite request is: | Dammi il menù / Mi dai il menù? / Potrebbe darmi il menù? | 3 | Conditional + formal **Lei**.
+@summary
+- Future stem + **ei, esti, ebbe, emmo, este, ebbero**.
+- **vorrei, potrei, dovrei**: would like, could, should.
+- Polite requests, advice, wishes, hypotheses.
+- **-emo** future, **-emmo** conditional.
+- Past habits: imperfect.
+
+LESSON 48 | Past Conditional | Would have, could have, should have and unfulfilled intentions.
+@intro
+The past conditional talks about what **would have** happened but didn't: **Sarei venuto, ma ero malato** (I would have come, but I was ill).
+It is the tense of regrets, missed chances and "I should have known".
+@rules
+## Formation
+- **avere** or **essere** in the conditional + past participle: **avrei mangiato, sarei andato**.
+- Helper and agreement are as usual.
+## Uses
+- Something that did not happen: **Avrei comprato la casa, ma costava troppo.**
+- Regret or criticism with modals:
+- **avrei dovuto** + infinitive: I should have
+- **avrei potuto** + infinitive: I could have
+- **avrei voluto** + infinitive: I would have liked to
+- Unconfirmed news about the past: **Il ladro sarebbe scappato** (The thief has reportedly escaped).
+## Future in the past
+- After a past verb, "would" is the **past** conditional in Italian: **Ha detto che sarebbe venuto** (He said he would come). English uses the simple form here, so this needs attention.
+## Modals and helpers
+- With an **essere** verb: **Sarei dovuto andare**; in everyday speech **avrei dovuto andare** is also common.
+@tables
+T With avere and essere
+Person | comprare | andare
+io | avrei comprato | sarei andato / a
+tu | avresti comprato | saresti andato / a
+lui / lei | avrebbe comprato | sarebbe andato / a
+noi | avremmo comprato | saremmo andati / e
+voi | avreste comprato | sareste andati / e
+loro | avrebbero comprato | sarebbero andati / e
+T Regrets
+Italian | English
+Avrei dovuto studiare. | I should have studied.
+Avrei potuto vincere. | I could have won.
+Avrei voluto vederti. | I would have liked to see you.
+Mi sarebbe piaciuto. | I would have liked it.
+@examples
+Sarei venuto, ma ero malato. = I would have come, but I was ill.
+Avrei dovuto chiamarti prima. = I should have called you earlier.
+Avresti potuto dirmelo! = You could have told me!
+Avremmo voluto restare di più. = We would have liked to stay longer.
+Ha detto che sarebbe arrivato alle nove. = He said he would arrive at nine.
+Mi sarebbe piaciuto conoscerla. = I would have liked to meet her.
+Che cosa avresti fatto tu? = What would you have done?
+Anna sarebbe partita, ma non aveva soldi. = Anna would have left, but she had no money.
+Non l'avrei mai immaginato. = I would never have imagined it.
+Sapevo che avrebbero vinto. = I knew they would win.
+Avrei preferito il pesce. = I would have preferred the fish.
+Al posto tuo non avrei detto niente. = In your place I wouldn't have said anything.
+@transform
+> Would to would have
+Comprerei quella casa. = I would buy that house.
+Avrei comprato quella casa. = I would have bought that house.
+> Should to should have
+Dovresti studiare. = You should study.
+Avresti dovuto studiare. = You should have studied.
+> Future seen from now and from the past
+Dice che verrà. = He says he will come.
+Ha detto che sarebbe venuto. = He said he would come.
+@mistakes
+Ha detto che verrebbe domani. | Ha detto che sarebbe venuto. | Future in the past takes the past conditional.
+Dovrei avere studiato (as a regret) | Avrei dovuto studiare. | The modal goes into the past, not the second verb.
+Avrei andato. | Sarei andato. | **Andare** takes **essere**.
+Mi avrei piaciuto. | Mi sarebbe piaciuto. | **Piacere** takes **essere**, third person.
+@exercises
+F Io ___ venuto, ma non avevo tempo. | sarei | **Venire** takes **essere**.
+F Avresti ___ (dovere) ascoltarmi. | dovuto | Should have.
+F Ha promesso che ___ telefonato. (he) | avrebbe | Future in the past.
+T I should have studied more. | Avrei dovuto studiare di più. | **Avrei dovuto** + infinitive.
+T What would you have done? (informal) | Che cosa avresti fatto? | **Fare** takes **avere**.
+B potuto / avresti / prima / dirmelo | Avresti potuto dirmelo prima! | "You could have told me earlier!"
+M "He said he would come" is: | Ha detto che verrebbe / Ha detto che sarebbe venuto / Ha detto che verrà venuto | 2 | Past verb + past conditional.
+M "Anna would have left" is: | Anna sarebbe partita / Anna avrebbe partito / Anna sarebbe partito | 1 | **Essere** + agreement.
+@summary
+- **avrei / sarei** + participle.
+- **avrei dovuto** should have, **avrei potuto** could have, **avrei voluto** would have liked to.
+- Future in the past: **Ha detto che sarebbe venuto.**
+- **Mi sarebbe piaciuto** I would have liked it.
+
+LESSON 49 | Introduction to the Subjunctive | Congiuntivo; uncertainty, opinions, emotions, necessity and desire.
+@intro
+So far your verbs have stated facts: **Marco è a casa**. The **congiuntivo** (subjunctive) shows that something is not presented as a fact but as an opinion, a wish, a doubt or a feeling: **Penso che Marco sia a casa** (I think Marco is at home).
+It nearly always appears in the second half of a sentence, after **che**. Learn **when** to use it first; the next lesson gives all the forms.
+@rules
+## What triggers it
+- Opinion: **penso che, credo che, mi sembra che**.
+- Doubt: **non sono sicuro che, dubito che**.
+- Desire: **voglio che, spero che, preferisco che**.
+- Emotion: **sono contento che, ho paura che, mi dispiace che**.
+- Necessity and judgment: **bisogna che, è importante che, è possibile che, è meglio che**.
+## What does not
+- Certainty and simple statements: **so che, è vero che, dico che, sono sicuro che** + normal verb: **So che è qui.**
+- **Secondo me, forse, anche se** + normal verb: **Secondo me è tardi.**
+## Same subject: infinitive
+- If both verbs have the same subject, use **di** + infinitive (or just the infinitive after **volere** and **preferire**): **Penso di partire** (I think I'll leave). **Voglio partire.**
+- Different subjects: **Voglio che tu parta** (I want you to leave).
+## Words that always need it
+- **prima che** before, **perché / affinché** so that, **benché / sebbene** although, **a meno che non** unless, **senza che** without.
+## A few forms to start with
+- **sia** (essere), **abbia** (avere), **faccia** (fare), **vada** (andare), **possa** (potere), **parli** (parlare). They are the same forms as the polite commands you know.
+@tables
+T Fact or not?
+Normal verb | Subjunctive
+So che è vero. | Penso che sia vero.
+È certo che viene. | È possibile che venga.
+Secondo me ha ragione. | Credo che abbia ragione.
+Dico che va bene. | Spero che vada bene.
+T Triggers
+Idea | Expression | English
+opinion | penso che | I think that
+doubt | dubito che | I doubt that
+desire | voglio che | I want
+hope | spero che | I hope that
+emotion | sono felice che | I'm happy that
+necessity | bisogna che | it is necessary that
+T Same or different subject
+Same subject | Different subjects
+Spero di venire. (I hope to come.) | Spero che lui venga. (I hope he comes.)
+Voglio mangiare. (I want to eat.) | Voglio che tu mangi. (I want you to eat.)
+@examples
+Penso che Marco sia a casa. = I think Marco is at home.
+Credo che abbiano ragione. = I believe they are right.
+Spero che tu stia bene. = I hope you are well.
+Voglio che tu venga con me. = I want you to come with me.
+È importante che tutti ascoltino. = It's important that everyone listens.
+Mi dispiace che non possiate venire. = I'm sorry you can't come.
+Sono contento che ti piaccia. = I'm glad you like it.
+Non sono sicuro che sia una buona idea. = I'm not sure it's a good idea.
+Bisogna che io vada. = I have to go.
+È possibile che piova. = It may rain.
+So che è difficile. = I know it's difficult.
+Penso di partire domani. = I think I'll leave tomorrow.
+Usciamo prima che piova. = Let's go out before it rains.
+@transform
+> Fact to opinion
+Marco è stanco. = Marco is tired.
+Penso che Marco sia stanco. = I think Marco is tired.
+> Fact to feeling
+Hai una casa nuova. = You have a new house.
+Sono felice che tu abbia una casa nuova. = I'm happy that you have a new house.
+> Same subject to different subjects
+Voglio partire. = I want to leave.
+Voglio che tu parta. = I want you to leave.
+@mistakes
+Penso che lui è stanco (in careful Italian) | Penso che lui sia stanco. | Opinion verbs call for the subjunctive. The other is heard in casual speech.
+Voglio te venire. | Voglio che tu venga. | "I want you to..." needs **che** + subjunctive.
+So che sia vero. | So che è vero. | **Sapere** states a fact.
+Penso che io parta. | Penso di partire. | Same subject: **di** + infinitive.
+@exercises
+M Which one needs the subjunctive? | So che / Credo che / È vero che | 2 | An opinion, not a fact.
+M Secondo me Paolo ___ ragione. | ha / abbia | 1 | **Secondo me** takes the normal verb.
+F Spero che tu ___ bene. (stare) | stia | Hope + different subject.
+F Penso che lei ___ italiana. (essere) | sia | Opinion.
+F Spero ___ arrivare presto. (I hope to) | di | Same subject.
+T I think he is right. | Penso che abbia ragione. | **Credo che** also works.
+T I want you to come. (informal) | Voglio che tu venga. | Two different subjects.
+B possibile / piova / che / è | È possibile che piova. | Possibility + subjunctive.
+@summary
+- The subjunctive marks opinion, doubt, desire, emotion or necessity after **che**.
+- Facts keep the normal verb: **so che, è vero che, secondo me**.
+- Same subject: **di** + infinitive.
+- **prima che, benché, affinché, a meno che non** always take it.
+- Start with **sia, abbia, faccia, vada, venga, possa**.
+
+LESSON 50 | Present and Past Subjunctive | Congiuntivo presente and passato; conjugation and usage.
+@intro
+Now the forms. The present subjunctive is for something happening **now or later**: **Credo che parta** (I think he's leaving). The past subjunctive is for something that has **already happened**: **Credo che sia partito** (I think he has left).
+@rules
+## Present: regular
+- **-are**: **-i, -i, -i, -iamo, -iate, -ino**.
+- **-ere, -ire**: **-a, -a, -a, -iamo, -iate, -ano**. **-isc-** verbs keep it: **finisca, finiscano**.
+- The three singular forms are the same, so add the pronoun when unclear: **Penso che tu sia...**
+## Present: irregular
+- Start from the **io** form of the present: **vengo, venga; faccio, faccia; dico, dica; esco, esca; posso, possa; voglio, voglia; bevo, beva**.
+- The **noi** form is the same as in the normal present: **veniamo, facciamo**.
+- Special: **essere, sia; avere, abbia; stare, stia; dare, dia; sapere, sappia; andare, vada; dovere, debba**.
+## Past
+- Present subjunctive of **avere** or **essere** + participle: **abbia mangiato, sia andato**.
+## Choosing
+- The main verb is in the present in both cases.
+- Same time or later: present subjunctive. Earlier: past subjunctive.
+- For the future, the simple future is also possible after opinions: **Penso che verrà.**
+@tables
+T Present: regular verbs
+Person | parlare | prendere | finire
+io | parli | prenda | finisca
+tu | parli | prenda | finisca
+lui / lei | parli | prenda | finisca
+noi | parliamo | prendiamo | finiamo
+voi | parliate | prendiate | finiate
+loro | parlino | prendano | finiscano
+T Present: essere, avere, fare
+Person | essere | avere | fare
+io, tu, lui / lei | sia | abbia | faccia
+noi | siamo | abbiamo | facciamo
+voi | siate | abbiate | facciate
+loro | siano | abbiano | facciano
+T Past
+Person | mangiare | andare
+io, tu, lui / lei | abbia mangiato | sia andato / a
+noi | abbiamo mangiato | siamo andati / e
+voi | abbiate mangiato | siate andati / e
+loro | abbiano mangiato | siano andati / e
+@examples
+Penso che Anna parli bene l'inglese. = I think Anna speaks English well.
+Spero che voi capiate. = I hope you understand.
+È meglio che loro prendano il treno. = It's better that they take the train.
+Credo che i negozi chiudano alle otto. = I think the shops close at eight.
+Non credo che lui dica la verità. = I don't believe he is telling the truth.
+Vuoi che io faccia la spesa? = Do you want me to do the shopping?
+Penso che Marco sia già partito. = I think Marco has already left.
+Sono contento che tu abbia trovato lavoro. = I'm glad you found a job.
+Spero che vi siate divertiti. = I hope you had fun.
+È strano che non abbiano chiamato. = It's strange that they haven't called.
+Benché sia tardi, lavora ancora. = Although it's late, he's still working.
+Temo che abbiano perso il treno. = I'm afraid they've missed the train.
+@transform
+> Now or earlier
+Credo che Anna parta oggi. = I think Anna is leaving today.
+Credo che Anna sia partita ieri. = I think Anna left yesterday.
+> Statement to opinion, in the past
+Hanno vinto. = They won.
+Penso che abbiano vinto. = I think they won.
+> Changing the trigger
+So che viene. = I know he's coming.
+Spero che venga. = I hope he comes.
+Sono felice che sia venuto. = I'm happy he came.
+@mistakes
+Penso che lui parla bene (in careful Italian) | Penso che lui parli bene. | **-are** verbs take **-i**.
+Spero che loro vengono. | Spero che loro vengano. | The subjunctive is **vengano**.
+Credo che lui parta ieri. | Credo che lui sia partito ieri. | An earlier event needs the past subjunctive.
+Penso che Maria sia andato via. | Penso che Maria sia andata via. | With **essere** the participle agrees.
+@exercises
+F Spero che voi ___ (stare) bene. | stiate | Irregular.
+F È importante che tu ___ (finire) i compiti. | finisca | Keeps **-isc-**.
+F Penso che loro ___ (abitare) a Bari. | abitino | **-are**: **-ino**.
+F Credo che Paolo ___ già mangiato. | abbia | Past subjunctive with **avere**.
+T I hope they come. | Spero che vengano. | From **vengo**.
+T I'm glad you came. (to a man, informal) | Sono contento che tu sia venuto. | Earlier event.
+B abbiano / che / treno / temo / il / perso | Temo che abbiano perso il treno. | Past subjunctive.
+M Non credo che lui ___ la verità. | dice / dica / dici | 2 | From **dico**.
+M "I think Anna left yesterday" is: | Penso che Anna parta ieri / Penso che Anna sia partita ieri / Penso che Anna partisca ieri | 2 | Earlier than the main verb.
+@summary
+- **-are**: i, i, i, iamo, iate, ino. **-ere / -ire**: a, a, a, iamo, iate, ano.
+- Irregular from the **io** form: **venga, faccia, dica, esca, possa**.
+- Special: **sia, abbia, stia, dia, sappia, vada, debba**.
+- Past: **abbia / sia** + participle, for earlier events.
+
+LESSON 51 | Imperfect and Past Perfect Subjunctive | Congiuntivo imperfetto and trapassato.
+@intro
+When the main verb moves into the past, the subjunctive moves too: **Penso che sia stanco** becomes **Pensavo che fosse stanco** (I thought he was tired).
+These two tenses are also the key to "if I had..." sentences, so they are worth the effort.
+@rules
+## Imperfect subjunctive
+- Drop **-re** from the infinitive and add **-ssi, -ssi, -sse, -ssimo, -ste, -ssero**: **parlassi, prendessi, dormissi**.
+- Irregular: **essere, fossi; stare, stessi; dare, dessi; fare, facessi; dire, dicessi; bere, bevessi**.
+- The **io** and **tu** forms are the same.
+## Past perfect subjunctive
+- **avessi** or **fossi** + participle: **avessi mangiato, fossi andato**.
+## Matching the tenses
+- Main verb in the past or conditional:
+- same time or later: imperfect: **Pensavo che dormisse.**
+- earlier: past perfect: **Pensavo che avesse dormito.**
+- **Vorrei che** always takes the imperfect: **Vorrei che tu venissi** (I would like you to come).
+## Other uses
+- **Come se** (as if): **Parla come se sapesse tutto** (He talks as if he knew everything).
+- **Magari** + imperfect: **Magari fosse vero!** (If only it were true!)
+@tables
+T Imperfect subjunctive
+Person | parlare | prendere | essere
+io | parlassi | prendessi | fossi
+tu | parlassi | prendessi | fossi
+lui / lei | parlasse | prendesse | fosse
+noi | parlassimo | prendessimo | fossimo
+voi | parlaste | prendeste | foste
+loro | parlassero | prendessero | fossero
+T Past perfect subjunctive
+Person | mangiare | andare
+io, tu | avessi mangiato | fossi andato / a
+lui / lei | avesse mangiato | fosse andato / a
+noi | avessimo mangiato | fossimo andati / e
+voi | aveste mangiato | foste andati / e
+loro | avessero mangiato | fossero andati / e
+T Which subjunctive?
+Main verb | Same time or later | Earlier
+penso (present) | che sia | che sia stato
+pensavo (past) | che fosse | che fosse stato
+vorrei (conditional) | che fosse | che fosse stato
+@examples
+Pensavo che fosse più facile. = I thought it was easier.
+Credevo che tu fossi a casa. = I thought you were at home.
+Volevo che venissero anche loro. = I wanted them to come too.
+Vorrei che tu mi ascoltassi. = I would like you to listen to me.
+Era importante che tutti capissero. = It was important that everyone understood.
+Non sapevo che avessi un fratello. = I didn't know you had a brother.
+Speravo che facesse bel tempo. = I was hoping the weather would be nice.
+Pensavo che Anna fosse già partita. = I thought Anna had already left.
+Credevo che aveste finito. = I thought you had finished.
+Parla come se sapesse tutto. = He talks as if he knew everything.
+Era il film più bello che avessi mai visto. = It was the most beautiful film I had ever seen.
+Magari fosse vero! = If only it were true!
+@transform
+> Present to past
+Penso che sia tardi. = I think it's late.
+Pensavo che fosse tardi. = I thought it was late.
+> Same time to earlier
+Credevo che dormisse. = I thought he was sleeping.
+Credevo che avesse dormito. = I thought he had slept.
+> Order to wish
+Voglio che tu venga. = I want you to come.
+Vorrei che tu venissi. = I would like you to come.
+@mistakes
+Vorrei che tu venga. | Vorrei che tu venissi. | After **vorrei** use the imperfect subjunctive.
+Pensavo che sia tardi. | Pensavo che fosse tardi. | A past main verb needs the imperfect subjunctive.
+Se io stassi bene... | Se io stessi bene... | **Stare** and **dare** have **e**: **stessi, dessi**.
+Pensavo che voi foste andato. | Pensavo che voi foste andati. | The participle agrees with **voi**.
+@exercises
+F Pensavo che tu ___ (essere) stanco. | fossi | Past main verb.
+F Vorrei che loro ___ (parlare) più piano. | parlassero | After **vorrei**.
+F Speravo che Marco ___ (dire) di sì. | dicesse | Stem **dice-**.
+F Credevo che voi ___ già partiti. | foste | Earlier event, with **essere**.
+T I thought it was late. | Pensavo che fosse tardi. | **Credevo che** also works.
+T I would like you to come. (informal) | Vorrei che tu venissi. | Conditional + imperfect subjunctive.
+B tutto / come / parla / sapesse / se | Parla come se sapesse tutto. | **Come se** + imperfect subjunctive.
+M Volevo che lui ___ la verità. | dica / dicesse / diceva | 2 | Wish in the past.
+M "I thought Anna had left" is: | Pensavo che Anna sia partita / Pensavo che Anna partisse / Pensavo che Anna fosse partita | 3 | Earlier than a past main verb.
+@summary
+- Imperfect: infinitive without **-re** + **ssi, ssi, sse, ssimo, ste, ssero**.
+- Irregular: **fossi, stessi, dessi, facessi, dicessi, bevessi**.
+- Past perfect: **avessi / fossi** + participle.
+- Past main verb or **vorrei che**: use these tenses.
+- **Come se, magari** take them too.
+
+LESSON 52 | Real Conditional Sentences | Se ho tempo, vengo. – If I have time, I'll come.
+@intro
+There are three kinds of "if" sentences. The first is about **real, likely** situations: if this happens, that happens.
+The verbs are the normal ones you already know: no subjunctive here.
+@rules
+## Patterns
+- **Se** + present, present: **Se ho tempo, vengo.** Very common, also for the future.
+- **Se** + future, future: **Se avrò tempo, verrò.** More careful, clearly about the future.
+- **Se** + present, command: **Se vedi Marco, salutalo.**
+## Order
+- Either half can come first: **Vengo se ho tempo.**
+- Unlike English, Italian allows the future after **se**: **Se avrò tempo, verrò**, not only the present.
+## General truths
+- **Se mangio troppo, sto male** (If I eat too much, I feel ill).
+## In the past
+- A real past situation takes normal past tenses: **Se hai studiato, passerai l'esame** (If you studied, you'll pass the exam).
+## Se as "whether"
+- **Non so se viene** (I don't know whether he's coming).
+## Related words
+- **Se no / altrimenti** otherwise. **A meno che non** + subjunctive: unless.
+@tables
+T Patterns
+If-part | Result | Example
+present | present | Se piove, resto a casa.
+future | future | Se pioverà, resterò a casa.
+present | future | Se piove, resterò a casa.
+present | command | Se piove, prendi l'ombrello!
+T Three kinds of "if" (preview)
+Kind | Example | Meaning
+real | Se ho tempo, vengo. | likely
+hypothetical | Se avessi tempo, verrei. | unlikely or imagined
+unreal past | Se avessi avuto tempo, sarei venuto. | it didn't happen
+@examples
+Se ho tempo, vengo. = If I have time, I'll come.
+Se piove, restiamo a casa. = If it rains, we'll stay at home.
+Se avrò i soldi, comprerò una bici. = If I have the money, I'll buy a bike.
+Se vuoi, ti aiuto. = If you want, I'll help you.
+Se vedi Paolo, digli di chiamarmi. = If you see Paolo, tell him to call me.
+Se mangio troppo, sto male. = If I eat too much, I feel ill.
+Vieni con noi se puoi. = Come with us if you can.
+Se non capisci, chiedi. = If you don't understand, ask.
+Se partiamo adesso, arriviamo alle sei. = If we leave now, we'll arrive at six.
+Se hai finito, possiamo andare. = If you've finished, we can go.
+Non so se Anna viene. = I don't know if Anna is coming.
+Sbrigati, se no perdiamo il treno. = Hurry up, or we'll miss the train.
+@transform
+> Two sentences into one
+Forse ho tempo. Vengo. = Maybe I have time. I'll come.
+Se ho tempo, vengo. = If I have time, I'll come.
+> Present to future
+Se fa bello, usciamo. = If the weather is nice, we'll go out.
+Se farà bello, usciremo. = If the weather is nice, we will go out.
+> Result to command
+Se hai fame, puoi mangiare. = If you're hungry, you can eat.
+Se hai fame, mangia! = If you're hungry, eat!
+@mistakes
+Se avessi tempo, vengo. | Se ho tempo, vengo. | Don't mix a hypothetical "if" with a real result.
+Se avrei tempo, vengo. | Se ho tempo, vengo. | The conditional never follows **se** in an "if" condition.
+Quando piove, resto a casa (meaning: if it happens to rain) | Se piove, resto a casa. | **Quando** means it surely happens.
+Se tu puoi, tu vieni. | Se puoi, vieni. | Drop the pronouns.
+@exercises
+F Se ___ (avere, io) fame, mangio. | ho | Real condition, present.
+F Se pioverà, noi ___ (restare) a casa. | resteremo | Future with future.
+F Se vedi Anna, ___ (salutare)la! | saluta | Command, **tu** form.
+T If you want, I'll come. (informal) | Se vuoi, vengo. | Present + present.
+T I don't know if he's coming. | Non so se viene. | **Se** as "whether".
+B andare / se / possiamo / finito / hai | Se hai finito, possiamo andare. | A real past condition.
+M Se partiamo ora, ___ in tempo. | arriveremmo / arriviamo / arrivassimo | 2 | Real: present + present.
+M Which form can never follow "se" in a condition? | present / future / conditional | 3 | **Se avrei** is a classic mistake.
+@summary
+- Real "if": **se** + present or future; result in the present, future or a command.
+- The future is allowed after **se**.
+- Never the conditional after **se** in a condition.
+- **Se** also means "whether".
+- **se no** otherwise.
+
+LESSON 53 | Hypothetical Conditional Sentences | Se avessi tempo, verrei. – If I had time, I would come.
+@intro
+The second kind of "if" sentence imagines something unlikely or not true now: "If I had time (but I don't), I would come".
+Italian combines two forms you have already learned: the **imperfect subjunctive** and the **present conditional**.
+@rules
+## The pattern
+- **Se** + imperfect subjunctive, present conditional: **Se avessi tempo, verrei.**
+- The halves can swap: **Verrei se avessi tempo.**
+## Remember
+- "If" half: **-ssi** forms (**avessi, fossi, potessi**).
+- "Would" half: **-rei** forms (**verrei, sarei, farei**).
+- Never put **-rei** right after **se**.
+## Advice
+- **Se fossi in te, ...** (If I were you): **Se fossi in te, accetterei.**
+## Real or hypothetical?
+- **Se vinco, ti invito** (I may well win). **Se vincessi, ti inviterei** (I probably won't).
+## Politeness
+- **Se potesse aiutarmi, sarei molto grato** (If you could help me, I'd be very grateful).
+## Without a result
+- **E se andassimo al mare?** (What if we went to the seaside?) is a friendly suggestion.
+@tables
+T Building the sentence
+If-half | Result half
+Se avessi tempo | verrei
+Se fossi ricco | viaggerei
+Se potessi | lo farei
+Se parlasse italiano | lavorerebbe a Roma
+Se sapessimo la risposta | te la diremmo
+T Useful pairs
+Verb | After se | Result
+essere | se fossi | sarei
+avere | se avessi | avrei
+fare | se facessi | farei
+potere | se potessi | potrei
+venire | se venissi | verrei
+volere | se volessi | vorrei
+@examples
+Se avessi tempo, verrei. = If I had time, I would come.
+Se fossi ricco, viaggerei sempre. = If I were rich, I would always travel.
+Se fossi in te, accetterei. = If I were you, I would accept.
+Se potessi, ti aiuterei. = If I could, I would help you.
+Che cosa faresti se vincessi un milione? = What would you do if you won a million?
+Comprerei una casa se avessi i soldi. = I would buy a house if I had the money.
+Se Anna fosse qui, sarebbe felice. = If Anna were here, she would be happy.
+Se abitassimo in Italia, parleremmo meglio. = If we lived in Italy, we would speak better.
+Se sapessero la verità, si arrabbierebbero. = If they knew the truth, they would get angry.
+Se non piovesse, usciremmo. = If it weren't raining, we would go out.
+E se andassimo al cinema? = What if we went to the cinema?
+Se tu mi ascoltassi, capiresti. = If you listened to me, you would understand.
+@transform
+> Real to hypothetical
+Se ho tempo, vengo. = If I have time, I'll come.
+Se avessi tempo, verrei. = If I had time, I would come.
+> From reality to imagination
+Non ho una macchina. Non guido. = I don't have a car. I don't drive.
+Se avessi una macchina, guiderei. = If I had a car, I would drive.
+> Swapping the halves
+Se potessi, partirei. = If I could, I would leave.
+Partirei, se potessi. = I would leave, if I could.
+@mistakes
+Se avrei tempo, verrei. | Se avessi tempo, verrei. | After **se** use the subjunctive, not the conditional.
+Se avevo tempo, verrei. | Se avessi tempo, verrei. | English "had" here is not the imperfect.
+Se avessi tempo, venissi. | Se avessi tempo, verrei. | The result takes the conditional.
+Se ero in te, accetterei. | Se fossi in te, accetterei. | "If I were you" uses **fossi**.
+@exercises
+F Se ___ (essere, io) ricco, comprerei una barca. | fossi | "If" half: subjunctive.
+F Se avessi fame, ___ (mangiare, io). | mangerei | Result half: conditional.
+F Se loro ___ (potere), verrebbero. | potessero | Subjunctive, "they" form.
+T If I were you, I would leave. (informal) | Se fossi in te, partirei. | **Me ne andrei** also works.
+T If I could, I would help you. (informal) | Se potessi, ti aiuterei. | Subjunctive + conditional.
+B casa / avessi / se / soldi / una / comprerei / i | Se avessi i soldi, comprerei una casa. | The result half can also come first.
+M Se Marco ___ qui, sarebbe contento. | fosse / sarebbe / era | 1 | Subjunctive after **se**.
+M "What if we went to Rome?" is: | E se andremmo a Roma? / E se andassimo a Roma? / E se andiamo andati a Roma? | 2 | **E se** + imperfect subjunctive.
+@summary
+- **Se** + imperfect subjunctive, conditional: **Se avessi tempo, verrei.**
+- **-ssi** after **se**, **-rei** in the result.
+- **Se fossi in te**: if I were you.
+- **E se andassimo...?**: what if we went...?
+
+LESSON 54 | Unreal Past Conditions | Se avessi saputo, sarei venuto. – If I had known, I would have come.
+@intro
+The third kind of "if" sentence looks back at something that **did not happen**: "If I had known (I didn't), I would have come (I didn't)".
+It is the same pattern as the last lesson, with both halves moved one step into the past.
+@rules
+## The pattern
+- **Se** + past perfect subjunctive, past conditional: **Se avessi saputo, sarei venuto.**
+- "If" half: **avessi / fossi** + participle. Result half: **avrei / sarei** + participle.
+## Choose the helper separately
+- Each verb keeps its own helper: **Se fossi partito prima, avrei preso il treno.**
+## Mixed: past condition, present result
+- **Se avessi studiato medicina, adesso sarei medico** (If I had studied medicine, I would now be a doctor).
+## Mixed: general condition, past result
+- **Se fossi più coraggioso, gli avrei parlato** (If I were braver, I would have talked to him).
+## In conversation
+- Speakers often use the imperfect in both halves: **Se lo sapevo, venivo.** You will hear it all the time, but avoid it in writing.
+@tables
+T The three kinds together
+Kind | If-half | Result half
+real | Se ho tempo | vengo
+hypothetical | Se avessi tempo | verrei
+unreal past | Se avessi avuto tempo | sarei venuto
+T Helper in each half
+Condition | Result
+Se avessi studiato | avrei passato l'esame
+Se fossi uscito prima | non avrei perso il treno
+Se avesse chiamato | saremmo andati da lui
+Se fossero venuti | si sarebbero divertiti
+@examples
+Se avessi saputo, sarei venuto. = If I had known, I would have come.
+Se avessi studiato, avresti passato l'esame. = If you had studied, you would have passed the exam.
+Se fossimo partiti prima, non avremmo perso il treno. = If we had left earlier, we wouldn't have missed the train.
+Se mi avessi chiamato, ti avrei aiutato. = If you had called me, I would have helped you.
+Se non avesse piovuto, saremmo andati al mare. = If it hadn't rained, we would have gone to the seaside.
+Avrei comprato il vestito se fosse costato meno. = I would have bought the dress if it had cost less.
+Se Anna fosse venuta, si sarebbe divertita. = If Anna had come, she would have had fun.
+Se avessi studiato medicina, adesso sarei medico. = If I had studied medicine, I would now be a doctor.
+Che cosa avresti fatto se avessi perso il volo? = What would you have done if you had missed the flight?
+Se l'avessimo saputo, te l'avremmo detto. = If we had known, we would have told you.
+Se non fossi stato malato, avrei lavorato. = If I hadn't been ill, I would have worked.
+Se lo sapevo, venivo. = If I'd known, I would have come. (informal speech only)
+@transform
+> The three kinds
+Se ho tempo, vengo. = If I have time, I'll come.
+Se avessi tempo, verrei. = If I had time, I would come.
+Se avessi avuto tempo, sarei venuto. = If I had had time, I would have come.
+> From fact to regret
+Non ho studiato. Non ho passato l'esame. = I didn't study. I didn't pass the exam.
+Se avessi studiato, avrei passato l'esame. = If I had studied, I would have passed the exam.
+> Past result to present result
+Se avessi dormito, sarei stato meglio. = If I had slept, I would have felt better.
+Se avessi dormito, adesso starei meglio. = If I had slept, I would feel better now.
+@mistakes
+Se avrei saputo, sarei venuto. | Se avessi saputo, sarei venuto. | No conditional after **se**.
+Se avessi saputo, fossi venuto. | Se avessi saputo, sarei venuto. | The result takes the conditional.
+Se avessi partito prima... | Se fossi partito prima... | **Partire** takes **essere** in every compound tense.
+Se avessi saputo, verrei ieri. | Se avessi saputo, sarei venuto ieri. | A past result needs the past conditional.
+@exercises
+F Se ___ saputo, ti avrei chiamato. (I) | avessi | "If" half: subjunctive.
+F Se fossi venuto, ti ___ divertito. | saresti | Result: reflexive, so **essere**.
+F Se avessimo avuto i soldi, ___ comprato la casa. | avremmo | "We", with a double m.
+T If I had studied, I would have passed the exam. | Se avessi studiato, avrei passato l'esame. | Both verbs take **avere**.
+T If you had called me, I would have come. (informal; a man speaking) | Se mi avessi chiamato, sarei venuto. | Each verb has its own helper.
+B perso / fossi / avrei / se / treno / prima / non / uscito / il | Se fossi uscito prima, non avrei perso il treno. | **Uscire** with **essere**, **perdere** with **avere**.
+M Se avesse piovuto, noi ___ a casa. | resteremmo ieri / saremmo restati / fossimo restati | 2 | Past conditional in the result.
+M "Se avessi studiato medicina, ora ___ medico." | sarei / sarei stato / fossi | 1 | The result is in the present.
+@summary
+- **Se** + **avessi / fossi** + participle, **avrei / sarei** + participle.
+- Each verb keeps its own helper.
+- Present result: **adesso sarei...**
+- **Se lo sapevo, venivo** is informal speech only.
+
+LESSON 55 | Wishes, Hopes and Regrets | Magari, vorrei, spero che, desidero che and wishful thinking.
+@intro
+This lesson brings Part 7 together to express what you hope for, what you wish were different, and what you regret.
+The choice of form shows how realistic you think it is: **Spero che venga** (I hope he comes, and he may) or **Magari venisse!** (If only he would come!).
+@rules
+## Hopes: possible
+- **Spero che** + present subjunctive: **Spero che tu stia bene.** The future is also used: **Spero che verrai.**
+- Same subject: **Spero di** + infinitive: **Spero di rivederti.**
+- About the past: **Spero che sia andata bene** (I hope it went well).
+## Wishes
+- **Vorrei** + infinitive (same subject): **Vorrei imparare a cucinare.**
+- **Vorrei che** + imperfect subjunctive (different subject): **Vorrei che fossi qui** (I wish you were here).
+- **Desidero che** + present subjunctive is formal.
+## Magari
+- Alone, as an answer: "I wish!": **Sei ricco? – Magari!**
+- **Magari** + imperfect subjunctive: wish about now: **Magari potessi!**
+- **Magari** + past perfect subjunctive: regret: **Magari avessi studiato!**
+- With a normal verb it means "maybe": **Magari vengo domani.**
+## Regrets
+- **Mi dispiace di / che**, **mi pento di** (I regret), **peccato che** + subjunctive (it's a shame that).
+- **Se solo...** (if only) works like **magari**: **Se solo l'avessi saputo!**
+- **Avrei dovuto** + infinitive: I should have.
+## Good wishes
+- **In bocca al lupo!** (Good luck!) – the answer is **Crepi!** or **Grazie!** **Auguri! Buon viaggio!**
+@tables
+T How realistic is it?
+Feeling | Form | Example
+possible | spero che + present subj. | Spero che venga.
+wish | vorrei che + imperfect subj. | Vorrei che venisse.
+unlikely now | magari + imperfect subj. | Magari venisse!
+too late | magari + past perfect subj. | Magari fosse venuto!
+T Magari
+Use | Example | English
+alone | Magari! | I wish!
++ subjunctive | Magari fosse vero! | If only it were true!
++ normal verb | Magari è a casa. | Maybe he's at home.
+@examples
+Spero che tutto vada bene. = I hope everything goes well.
+Spero di rivederti presto. = I hope to see you again soon.
+Vorrei che tu fossi qui. = I wish you were here.
+Vorrei parlare bene l'italiano. = I would like to speak Italian well.
+Sei in vacanza? – Magari! = Are you on vacation? – I wish!
+Magari avessi più tempo! = If only I had more time!
+Magari avessi ascoltato mio padre! = If only I had listened to my father!
+Se solo l'avessi saputo! = If only I had known!
+Peccato che non possiate venire. = It's a shame you can't come.
+Mi dispiace di averti svegliato. = I'm sorry I woke you up.
+Mi pento di averlo detto. = I regret saying it.
+Avrei dovuto dirti la verità. = I should have told you the truth.
+Magari ci vediamo domani. = Maybe we'll see each other tomorrow.
+@transform
+> From hope to regret
+Spero che venga. = I hope he comes.
+Vorrei che venisse. = I wish he would come.
+Magari fosse venuto! = If only he had come!
+> Same subject to different subject
+Spero di partire. = I hope to leave.
+Spero che tu parta. = I hope you leave.
+> Fact to wish
+Non ho tempo. = I don't have time.
+Magari avessi tempo! = If only I had time!
+@mistakes
+Vorrei che tu sei qui. | Vorrei che tu fossi qui. | **Vorrei che** + imperfect subjunctive.
+Spero che io passo l'esame. | Spero di passare l'esame. | Same subject: **di** + infinitive.
+Magari ho più tempo! (as a wish) | Magari avessi più tempo! | With the normal verb it means "maybe".
+Peccato che non puoi venire (careful Italian) | Peccato che tu non possa venire. | **Peccato che** takes the subjunctive.
+@exercises
+F Spero che voi ___ (divertirsi) alla festa. | vi divertiate | Present subjunctive, reflexive.
+F Vorrei che mio figlio ___ (studiare) di più. | studiasse | After **vorrei che**.
+F Spero ___ trovare lavoro. | di | Same subject.
+F Magari ___ (potere, io) venire! | potessi | A wish about now.
+T I wish you were here. (informal) | Vorrei che tu fossi qui. | Imperfect subjunctive of **essere**.
+T If only I had known! | Magari l'avessi saputo! | **Se solo l'avessi saputo!** is just as good.
+B rivederti / di / presto / spero | Spero di rivederti presto. | Same subject: infinitive.
+M "Hai vinto alla lotteria?" – "I wish!" | Spero! / Magari! / Vorrei! | 2 | **Magari** alone means "I wish!"
+M "Magari viene domani" means: | If only he came tomorrow / Maybe he's coming tomorrow | 2 | With the normal verb it means "maybe".
+@summary
+- Hope: **spero che** + subjunctive; **spero di** + infinitive.
+- Wish: **vorrei che** + imperfect subjunctive.
+- **Magari!** I wish! With the normal verb: maybe.
+- Regret: **magari / se solo** + **avessi / fossi** + participle; **avrei dovuto**.
+- **Peccato che** + subjunctive.

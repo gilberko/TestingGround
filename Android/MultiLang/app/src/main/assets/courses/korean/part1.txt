@@ -1,0 +1,631 @@
+PART 1 | Hangul and Pronunciation | Beginner
+
+LESSON 1 | Introduction to Hangul | Writing system, syllable blocks, reading direction and letter positions.
+@intro
+Korean is written with Hangul, an alphabet made in the 15th century under King Sejong so that everyone could learn to read. It has only 24 basic letters, and most learners can read slowly after a few days.
+Letters are not written in a row as in English. They are grouped into square blocks, and each block is one syllable.
+In this course every Korean word comes with Latin letters (Revised Romanization). They are a help, not a guide to English-style reading. Use "Hide abc" at the top as soon as you can.
+@rules
+## Syllable blocks
+- 한글 (Hangul) is two blocks. The first, 한, contains three letters: ㅎ (h), ㅏ (a) and ㄴ (n).
+- Every block starts with a consonant and has a vowel. A consonant at the bottom is optional.
+D blocks 한 글 나 무
+## Letter positions
+- Tall vowels such as ㅏ and ㅣ stand to the right of the consonant.
+- Flat vowels such as ㅗ and ㅜ go below it.
+- The final consonant always goes at the bottom.
+## Reading direction
+- Left to right, then down, as in English. There are spaces between words, and there are no capital letters.
+@tables
+T Inside a block
+Block | Letters | Meaning
+나 | ㄴ + ㅏ | I, me (casual)
+소 | ㅅ + ㅗ | cow
+문 | ㅁ + ㅜ + ㄴ | door
+집 | ㅈ + ㅣ + ㅂ | house
+@examples
+한글 = Hangul, the Korean alphabet
+한국 = Korea
+나무 = tree
+나라 = country
+소 = cow
+집 = house
+문 = door
+물 = water
+사람 = person
+이름 = name
+서울 = Seoul
+@transform
+> Adding letters to a block
+나 = I, me (casual)
+난 = as for me (short, casual)
+> Adding blocks to a word
+한국 = Korea
+한국 사람 = a Korean person
+@dialogue
+A: 한국? = Korea?
+B: 네, 한국! = Yes, Korea!
+@mistakes
+ㅎㅏㄴ | 한 | Letters are grouped into a block, never left in a row.
+"han-guk" with English stress on "han" | 한국 | Korean gives syllables about equal weight.
+Reading Hangul as picture symbols | 나 is ㄴ + ㅏ | Each block is spelled out from letters. There is nothing to memorize as a picture.
+@exercises
+M How many syllables does 한국 사람 have? | two / four / nine | 2 | One block is one syllable.
+M Where does ㅗ go in a block? | to the right / below the consonant / on top | 2 | Flat vowels go underneath.
+F ㅁ + ㅜ + ㄴ = ___ (door) | 문 | The vowel goes under the first consonant, and the final consonant at the bottom.
+B 사람 / 한국 | 한국 사람 | "A Korean person": the describing word comes first.
+T Korea | 한국 | Two blocks.
+R 나무 | tree | Two open syllables.
+@summary
+- Hangul is an alphabet. Letters are grouped into syllable blocks.
+- A block is consonant + vowel, with an optional final consonant.
+- Tall vowels go to the right, flat vowels below.
+
+LESSON 2 | Basic Vowels | ㅏ, ㅓ, ㅗ, ㅜ, ㅡ, ㅣ; mouth position and sound contrasts.
+@intro
+Six simple vowels carry most of Korean. Each has one steady sound: unlike English vowels, it does not slide into another sound at the end.
+Two of them, ㅓ and ㅡ, have no exact English match, so watch your mouth in a mirror.
+@rules
+## Mouth positions
+D mouth ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ
+## The sounds
+- ㅏ (a): as in "father".
+- ㅓ (eo): between "u" in "cup" and "aw" in "saw", with relaxed, unrounded lips.
+- ㅗ (o): like "oh", lips small and round, with no glide.
+- ㅜ (u): as in "moon", lips pushed forward.
+- ㅡ (eu): say "oo", then pull your lips flat without moving your tongue.
+- ㅣ (i): as in "machine".
+## Pairs to keep apart
+- ㅓ and ㅗ: only ㅗ is rounded.
+- ㅡ and ㅜ: only ㅜ is rounded.
+## Writing them alone
+- A vowel needs a consonant in front. If there is no sound, write a silent ㅇ: 아 (a), 어 (eo), 오 (o), 우 (u), 으 (eu), 이 (i).
+@tables
+T Basic vowels
+Letter | Written alone | Lips
+ㅏ | 아 | open
+ㅓ | 어 | open, relaxed
+ㅗ | 오 | rounded
+ㅜ | 우 | rounded, forward
+ㅡ | 으 | flat
+ㅣ | 이 | spread
+@examples
+아이 = child
+오이 = cucumber
+이 = tooth; two
+오 = five
+어머니 = mother
+아버지 = father
+우리 = we, our
+나이 = age
+다리 = leg; bridge
+머리 = head; hair
+그 = that (near you)
+고기 = meat
+@transform
+> One vowel changes the word
+너 = you (casual)
+노 = oar
+> Rounded and flat
+구 = nine
+그 = that
+> Adding a syllable
+이 = two
+이마 = forehead
+@dialogue
+A: 어머니? = Mother?
+B: 아니요, 아버지. = No, Father.
+@mistakes
+어 said as English "oh" | 어, with open lips | Rounding the lips turns it into 오.
+으 said as "oo" | 으, with flat lips | Rounding turns it into 우.
+eo read as two vowels, "e-o" | 어 is one sound | In romanization, eo and eu are each a single vowel.
+@exercises
+M Which vowel has rounded lips? | ㅓ / ㅗ / ㅡ | 2 | Small and round, like "oh".
+M Which vowel is written "eu"? | ㅡ / ㅜ / ㅓ | 1 | Flat lips.
+F 어머___ (mother) | 니 | ㄴ + ㅣ.
+B 이 / 아 | 아이 | "Child".
+T cucumber | 오이 | Both blocks start with a silent ㅇ.
+R 우리 | we, our | Two rounded-then-spread sounds: ㅜ, ㅣ.
+@summary
+- ㅏ a, ㅓ eo, ㅗ o, ㅜ u, ㅡ eu, ㅣ i.
+- Rounded: ㅗ, ㅜ. Not rounded: ㅓ, ㅡ.
+- A syllable that begins with a vowel is written with a silent ㅇ.
+
+LESSON 3 | Basic Consonants | ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅅ, ㅇ, ㅈ, ㅎ and aspirated consonants ㅋ, ㅌ, ㅍ, ㅊ.
+@intro
+Now the consonants. Ten basic ones and four aspirated ones, which have a strong puff of air, are enough to read thousands of words.
+Several letters sound a little different at the start and in the middle of a word. Koreans hear them as the same letter.
+@rules
+## Basic consonants
+- ㄱ (g/k): back of the tongue. Between vowels like "g", at the start closer to a soft "k".
+- ㄴ (n): tongue tip behind the teeth.
+- ㄷ (d/t): the same place as ㄴ.
+- ㄹ (r/l): a quick tap, as in the American "water". At the end of a syllable it is like "l".
+- ㅁ (m) and ㅂ (b/p): both lips.
+- ㅅ (s): softer than English. Before ㅣ it is close to "sh": 시 (o'clock).
+- ㅇ: silent at the start, "ng" at the end.
+- ㅈ (j): tongue flat behind the teeth.
+- ㅎ (h): a light breath.
+## Aspirated consonants
+- ㅋ (k), ㅌ (t), ㅍ (p), ㅊ (ch): an extra puff of air. Hold your hand before your mouth: you should feel it.
+- The letters show it: ㄱ gains a stroke and becomes ㅋ, ㄷ becomes ㅌ, ㅈ becomes ㅊ.
+@tables
+T Plain and aspirated
+Plain | Aspirated | Where it is made
+ㄱ | ㅋ | back of the tongue
+ㄷ | ㅌ | tongue behind the teeth
+ㅂ | ㅍ | lips
+ㅈ | ㅊ | flat tongue
+T The other basics
+Letter | Sound | Example
+ㄴ | n | 나비 (butterfly)
+ㄹ | r, l | 라디오 (radio)
+ㅁ | m | 모자 (hat)
+ㅅ | s | 사자 (lion)
+ㅎ | h | 하나 (one)
+@examples
+가구 = furniture
+나비 = butterfly
+다리 = leg; bridge
+라디오 = radio
+모자 = hat
+바다 = sea
+사자 = lion
+지도 = map
+하나 = one
+코 = nose
+토마토 = tomato
+포도 = grapes
+기차 = train
+@transform
+> A puff of air changes the word
+자다 = to sleep
+차다 = to be cold
+> Plain to aspirated
+비 = rain
+피 = blood
+@dialogue
+A: 포도? = Grapes?
+B: 아니요, 토마토. = No, tomatoes.
+@mistakes
+라 said with an English "r" | 라, a quick tap | The tongue tip touches once. It does not curl back.
+비 and 피 said alike | 비 / 피 | Only 피 (blood) has a strong puff of air.
+시 said "see" | 시, close to "she" | ㅅ softens before ㅣ.
+@exercises
+M Which letter has a puff of air? | ㄷ / ㅌ / ㄴ | 2 | It is ㄷ with an extra stroke.
+M What sound does ㅇ have at the start of a syllable? | ng / none / h | 2 | It only fills the place.
+F ___도 (map) | 지 | ㅈ + ㅣ.
+B 토 / 마 / 토 | 토마토 | "Tomato".
+T sea | 바다 | Two open syllables.
+R 기차 | train | ㄱ + ㅣ, ㅊ + ㅏ.
+@summary
+- Basic: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅎ.
+- Aspirated: ㅋ ㅌ ㅍ ㅊ, with a puff of air.
+- ㄹ is a tap at the start and "l" at the end.
+- ㅇ is silent at the start and "ng" at the end.
+
+LESSON 4 | Compound Vowels | ㅐ, ㅔ, ㅑ, ㅕ, ㅛ, ㅠ, ㅘ, ㅝ, ㅚ, ㅟ, ㅢ and remaining combinations.
+@intro
+The remaining vowels are built from the six you know. Add one short stroke and you get a "y" sound. Join two vowels and you get a "w" sound.
+@rules
+## Add a stroke: y
+- ㅏ to ㅑ (ya), ㅓ to ㅕ (yeo), ㅗ to ㅛ (yo), ㅜ to ㅠ (yu).
+## ㅐ and ㅔ
+- ㅐ (ae) and ㅔ (e): once different, now the same for most speakers, like "e" in "bed". You must remember the spelling.
+- With y: ㅒ (yae) and ㅖ (ye).
+## Combined: w
+- ㅘ (wa), ㅝ (wo), ㅟ (wi).
+- ㅙ (wae), ㅚ (oe) and ㅞ (we) sound alike today, like "we" in "wet".
+## ㅢ
+- ㅢ (ui) starts flat and glides to ㅣ: 의자 (chair).
+- After a consonant, and often inside a word, it is said like ㅣ: 희망 (hope) sounds like "himang". The romanization still writes ui.
+- As the possessive particle 의 (of) it is usually said like ㅔ.
+@tables
+T Vowels with y
+Plain | With y | Example
+ㅏ | ㅑ | 야구 (baseball)
+ㅓ | ㅕ | 여자 (woman)
+ㅗ | ㅛ | 요리 (cooking)
+ㅜ | ㅠ | 우유 (milk)
+T Vowels with w
+Letter | Sound | Example
+ㅘ | wa | 사과 (apple)
+ㅝ | wo | 뭐 (what)
+ㅟ | wi | 귀 (ear)
+ㅚ | we (written oe) | 회사 (company)
+ㅙ | wae | 돼지 (pig)
+ㅞ | we | 웨이터 (waiter)
+@examples
+야구 = baseball
+여자 = woman
+요리 = cooking
+우유 = milk
+개 = dog
+가게 = shop
+얘기 = talk, story
+시계 = clock, watch
+사과 = apple
+회사 = company
+돼지 = pig
+귀 = ear
+의자 = chair
+@transform
+> Adding a stroke
+어 = eo, the vowel alone
+여 = yeo, with a y sound
+여자 = woman
+> Joining two vowels
+오 = five
+와 = wow; and
+@dialogue
+A: 우유? = Milk?
+B: 네, 우유! = Yes, milk!
+@mistakes
+회 said "ho-eh" | 회, like "hwe" | ㅚ is one sound today, even though it is written "oe".
+여 said "ye-oh" | 여, one syllable | Say y + ㅓ quickly.
+게 (crab) written for 개 (dog) | 개 (dog) | They sound the same, so the spelling must be learned.
+@exercises
+M Which one says "wa"? | ㅝ / ㅘ / ㅟ | 2 | ㅗ + ㅏ.
+M ㅐ and ㅔ today are: | very different / nearly the same / both silent | 2 | Most speakers no longer separate them.
+F 우___ (milk) | 유 | y + ㅜ.
+B 자 / 의 | 의자 | "Chair".
+T apple | 사과 | ㅅ + ㅏ, ㄱ + ㅘ.
+R 회사 | company | Say 회 like "hwe".
+@summary
+- Extra stroke: ㅑ ㅕ ㅛ ㅠ (y).
+- ㅐ and ㅔ sound the same for most people.
+- ㅘ ㅝ ㅟ, and ㅙ ㅚ ㅞ, which sound alike.
+- ㅢ is often said like ㅣ inside words.
+
+LESSON 5 | Tense and Aspirated Consonants | Plain, tense and aspirated contrasts; ㄲ, ㄸ, ㅃ, ㅆ, ㅉ.
+@intro
+Korean has a three-way contrast that English lacks: plain ㄱ, aspirated ㅋ and tense ㄲ. To Koreans these are three different sounds, and the words change with them.
+Tense consonants are written double, but they are not longer. The throat is tight and no air comes out.
+@rules
+## Three kinds
+- Plain (ㄱ ㄷ ㅂ ㅅ ㅈ): relaxed, with a little air. The following vowel starts at a lower pitch.
+- Aspirated (ㅋ ㅌ ㅍ ㅊ): strong air, higher pitch.
+- Tense (ㄲ ㄸ ㅃ ㅆ ㅉ): no air, tight throat, higher pitch.
+## Finding the tense sounds
+- In "sky", "stop" and "spy" the English k, t and p have no puff of air. That is close to ㄲ, ㄸ and ㅃ.
+- ㅆ is a sharp, strong "s", and ㅉ a tight "j".
+## A paper test
+- Hold a strip of paper before your lips. With ㅍ it flies, with ㅂ it moves a little, with ㅃ it stays still.
+@tables
+T The contrast
+Plain | Aspirated | Tense
+ㄱ g | ㅋ k | ㄲ kk
+ㄷ d | ㅌ t | ㄸ tt
+ㅂ b | ㅍ p | ㅃ pp
+ㅈ j | ㅊ ch | ㅉ jj
+ㅅ s | – | ㅆ ss
+T Three words, three sounds
+Plain | Aspirated | Tense
+달 (moon) | 탈 (mask) | 딸 (daughter)
+불 (fire) | 풀 (grass) | 뿔 (horn)
+자다 (to sleep) | 차다 (to kick) | 짜다 (to be salty)
+@examples
+까치 = magpie
+토끼 = rabbit
+딸 = daughter
+머리띠 = hairband
+빵 = bread
+아빠 = dad
+오빠 = older brother (of a woman)
+쌀 = uncooked rice
+씨 = seed; Mr., Ms.
+짜다 = to be salty
+비싸다 = to be expensive
+아저씨 = middle-aged man
+@transform
+> Plain, aspirated, tense
+달 = moon
+탈 = mask
+딸 = daughter
+> Plain and tense
+사다 = to buy
+싸다 = to be cheap
+@dialogue
+A: 비싸요? = Is it expensive?
+B: 아니요, 싸요! = No, it's cheap!
+@mistakes
+빵 said "b-bang", twice | 빵, one tight sound | A double letter is one tense consonant.
+딸 (daughter) said as 탈 (mask) | 딸, with no air | Hold back the breath.
+사요 (I buy) for "It's cheap" | 싸요 (It's cheap) | Plain ㅅ and tense ㅆ are different words.
+@exercises
+M Which word means "daughter"? | 달 / 탈 / 딸 | 3 | The tense one.
+M Tense consonants have: | a strong puff of air / no puff of air / a long vowel | 2 | Tight throat, no air.
+F 토___ (rabbit) | 끼 | Tense ㄲ.
+B 싸 / 비 / 요 | 비싸요 | "It's expensive."
+T bread | 빵 | Tense ㅃ and a final ㅇ (ng).
+R 아빠 | dad | Tense ㅃ.
+@summary
+- Plain: relaxed. Aspirated: strong air. Tense: no air, tight throat.
+- Tense letters: ㄲ ㄸ ㅃ ㅆ ㅉ.
+- 달, 탈, 딸 (moon, mask, daughter) are three different words.
+
+LESSON 6 | Building Syllables | Combine initial consonants, vowels and optional final consonants; silent initial ㅇ.
+@intro
+You know the letters. Now put them together quickly. Every syllable block follows one of a few layouts, and the layout depends only on the vowel and on whether there is a final consonant.
+@rules
+## The layouts
+D blocks 가 고 과 각 곡 앉
+- Tall vowel: the consonant is on the left, the vowel on the right.
+- Flat vowel: the consonant is on top, the vowel below.
+- Combined vowel such as ㅘ: it wraps around, below and to the right.
+- A final consonant, single or double, sits at the bottom.
+## Silent ㅇ
+- A block cannot begin with a vowel letter. Put ㅇ first: 아, 오, 이.
+- The same letter at the bottom is "ng": 강 (river). In 영 (zero) it is silent at the top and "ng" at the bottom.
+## Writing order
+- First consonant, vowel, final consonant. Within letters: top to bottom, left to right.
+## Foreign words
+- Korean does not allow consonant groups at the start of a syllable, so ㅡ is added: 스키 (ski), 버스 (bus), 크림 (cream).
+@tables
+T Building blocks
+Letters | Block | Meaning
+ㅋ + ㅗ | 코 | nose
+ㅂ + ㅏ + ㅁ | 밤 | night; chestnut
+ㄱ + ㅗ + ㅁ | 곰 | bear
+ㅇ + ㅗ + ㅅ | 옷 | clothes
+ㄱ + ㅏ + ㅇ | 강 | river
+@examples
+가방 = bag
+공 = ball
+곰 = bear
+밤 = night; chestnut
+눈 = eye; snow
+옷 = clothes
+강 = river
+영 = zero
+버스 = bus
+스키 = ski
+커피 = coffee
+텔레비전 = television
+컴퓨터 = computer
+@transform
+> Growing a block
+가 = ga, an open syllable
+강 = river
+> From letters to a word
+고 = go, a flat vowel below
+공 = ball
+공원 = park
+@dialogue
+A: 커피? = Coffee?
+B: 네, 커피! = Yes, coffee!
+@mistakes
+ㅏ방 | 가방 | A vowel letter can never stand without a consonant or ㅇ.
+스키 said with a strong "seu" | 스키, with a very light first vowel | The added ㅡ is short and weak.
+강 said "gan-guh" | 강 | The final "ng" stops in the nose, with no "g" after it.
+@exercises
+M Which block is correct for "oh"? | ㅗ / 오 / ㅇ | 2 | Silent ㅇ fills the consonant place.
+M In 영 the two ㅇ are: | both silent / silent, then "ng" / both "ng" | 2 | Top silent, bottom "ng".
+F ㄱ + ㅗ + ㅁ = ___ (bear) | 곰 | Three layers, top to bottom.
+B 방 / 가 | 가방 | "Bag".
+T coffee | 커피 | English f becomes ㅍ.
+R 컴퓨터 | computer | Three blocks.
+@summary
+- Tall vowel on the right, flat vowel below, final consonant at the bottom.
+- Silent ㅇ starts a syllable that begins with a vowel.
+- Foreign consonant groups are split with ㅡ.
+
+LESSON 7 | Final Consonants (Batchim) | Seven basic final sounds, double final consonants and final ㅇ.
+@intro
+The consonant at the bottom of a block is called 받침 (batchim, final consonant). Many letters can be written there, but only seven sounds come out.
+So 낫, 낮 and 낯 are spelled differently (sickle, daytime, face) but said alike on their own.
+@rules
+## Seven sounds
+- k: ㄱ ㅋ ㄲ. n: ㄴ. t: ㄷ ㅌ ㅅ ㅆ ㅈ ㅊ ㅎ. l: ㄹ. m: ㅁ. p: ㅂ ㅍ. ng: ㅇ.
+## Do not release them
+- Stop the air and hold it. In 밥 (cooked rice, meal) the lips close and stay closed. In 옷 (clothes) the tongue closes on "t" and stays there.
+## Double finals
+- Two different letters can share the bottom: 값 (price), 닭 (chicken), 여덟 (eight).
+- At the end of a word only one is said, usually the first: 값 (price) is "gap", 여덟 (eight) is "yeodeol".
+- The second one is said in 닭 (chicken, "dak"), 삶 (life, "sam") and most words with ㄹㄱ or ㄹㅁ.
+- Before a vowel both can be heard. You will see this in the next lesson.
+@tables
+T Seven final sounds
+Sound | Letters | Example
+k | ㄱ ㅋ ㄲ | 부엌 (kitchen)
+n | ㄴ | 산 (mountain)
+t | ㄷ ㅌ ㅅ ㅆ ㅈ ㅊ ㅎ | 꽃 (flower)
+l | ㄹ | 물 (water)
+m | ㅁ | 봄 (spring)
+p | ㅂ ㅍ | 앞 (front)
+ng | ㅇ | 방 (room)
+T Double finals
+Word | Said | Meaning
+값 | ㅂ | price
+여덟 | ㄹ | eight
+닭 | ㄱ | chicken
+삶 | ㅁ | life
+@examples
+책 = book
+부엌 = kitchen
+산 = mountain
+옷 = clothes
+꽃 = flower
+낮 = daytime
+끝 = end
+물 = water
+봄 = spring (season)
+밥 = cooked rice, meal
+앞 = front
+방 = room
+값 = price
+닭 = chicken
+@transform
+> Same sound, different spelling
+낮 = daytime
+낯 = face
+> Adding a final consonant
+바 = bar
+방 = room
+밥 = cooked rice, meal
+@dialogue
+A: 밥? = Rice?
+B: 네, 밥! = Yes, rice!
+@mistakes
+옷 said "os" | 옷, "ot" | ㅅ at the end becomes an unreleased t.
+밥 said "bap-puh" | 밥 | Keep your lips closed at the end.
+값 said "gaps" | 값, "gap" | Alone, only one of the two finals is said.
+@exercises
+M How does 꽃 (flower) end? | ch / t / s | 2 | ㅊ at the end is said as t.
+M How many final sounds are there? | seven / fourteen / nineteen | 1 | Many letters, seven sounds.
+F 부___ (kitchen) | 엌 | The final ㅋ is said like k.
+B 덟 / 여 | 여덟 | "Eight".
+T book | 책 | Final ㄱ.
+R 앞 | front | Final ㅍ is an unreleased p.
+@summary
+- Seven final sounds: k, n, t, l, m, p, ng.
+- ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ at the end all become t.
+- Finals are held, not released.
+- Double finals: one is said at the end of a word.
+
+LESSON 8 | Sound Changes and Linking | Liaison, nasal assimilation, tensification, aspiration, palatalization and ㄹ changes; introduce common patterns gradually.
+@intro
+Korean words flow into one another, so what you hear is not always what you see. The changes are regular and make speaking easier.
+Do not try to learn them all today. Start with linking, the most common, and come back for the rest.
+@rules
+## 1. Linking
+- A final consonant moves to a following silent ㅇ: 한국어 (Korean language) sounds like "han-gu-geo".
+- Double finals split: 읽어요 (I read) is "il-geo-yo".
+## 2. Nasal sounds
+- Before ㄴ or ㅁ, a final k becomes ng, t becomes n, p becomes m: 감사합니다 (thank you) is "-hamnida", 한국말 (Korean speech) is "han-gung-mal".
+## 3. ㄹ changes
+- ㄴ + ㄹ and ㄹ + ㄴ become "ll": 신라 (Silla, an old kingdom), 설날 (Lunar New Year).
+- After ㅁ and ㅇ, ㄹ becomes "n": 음료수 (soft drink), 종로 (Jongno, a street in Seoul).
+## 4. ㅎ
+- With ㄱ, ㄷ, ㅈ it makes them aspirated: 좋다 (to be good) is "jota".
+- Before a vowel it disappears: 좋아요 (it's good) is "joayo".
+## 5. Before ㅣ
+- ㄷ and ㅌ become "j" and "ch": 같이 (together) is "gachi", 굳이 (insistently) is "guji".
+## 6. Tensing
+- After a final k, t or p sound, the next plain consonant becomes tense: 학교 (school) is said "hak-kkyo". Romanization does not show this, so listen for it.
+@tables
+T Spelling and sound
+Word | Change | Meaning
+옷이 | ㅅ moves over | clothes (subject)
+한국말 | ㄱ becomes ng | Korean speech
+설날 | ㄴ becomes l | Lunar New Year
+좋다 | ㅎ + ㄷ become t | to be good
+같이 | ㅌ becomes ch | together
+학교 | ㄱ becomes tense | school
+@examples
+한국어 = Korean language
+음악 = music
+읽어요. = I read.
+감사합니다. = Thank you.
+한국말 = Korean speech
+작년 = last year
+설날 = Lunar New Year
+음료수 = soft drink
+좋아요. = It's good.
+같이 = together
+학교 = school
+식당 = restaurant
+없어요. = There isn't any.
+@transform
+> Linking appears when a vowel follows
+옷 = clothes
+옷이 = clothes (as the subject)
+> ㅎ changes with what follows
+좋다 = to be good
+좋아요 = it's good
+좋네요 = oh, it's good
+@dialogue
+A: 같이 가요! = Let's go together!
+B: 좋아요! = Sounds good!
+@mistakes
+감사합니다 said "hap-ni-da" | 감사합니다, "ham-ni-da" | ㅂ becomes m before ㄴ.
+같이 said "ga-ti" | 같이, "ga-chi" | ㅌ before ㅣ becomes "ch".
+좋아요 said "jo-ha-yo" | 좋아요, "jo-a-yo" | ㅎ disappears before a vowel.
+@exercises
+M How is 작년 (last year) said? | jak-nyeon / jang-nyeon / ja-nyeon | 2 | k becomes ng before ㄴ.
+M How is 음악 (music) said? | eum-ak / eu-mak / eung-ak | 2 | ㅁ moves to the next syllable.
+F 감사___니다. (Thank you.) | 합 | Written ㅂ, said m.
+B 가요 / 같이 | 같이 가요. | "Let's go together."
+T Korean language | 한국어 | ㄱ links to the vowel.
+R 설날 | Lunar New Year | Said with a long l: "seollal".
+@summary
+- Linking: a final consonant moves to a following vowel.
+- k, t, p become ng, n, m before ㄴ and ㅁ.
+- ㄴ + ㄹ gives "ll".
+- ㅎ makes aspirated sounds, or disappears before a vowel.
+- 같이 (together) is "gachi".
+
+LESSON 9 | Reading Practice | Read everyday words, signs, names and short sentences; compare spelling and actual pronunciation.
+@intro
+Time to read real Korean. In this lesson you read signs, names, food and short sentences. Hide the Latin letters, read aloud, then show them and check.
+You do not need the grammar yet. Watch for the sound changes from the last lesson.
+@rules
+## How to practice
+- Read slowly, one block at a time, then again as a whole word.
+- Look for a silent ㅇ after a final consonant: that is where linking happens.
+- Then listen to the word, if your phone has a Korean voice.
+## Foreign words
+- Many everyday words come from English: 택시 (taxi), 호텔 (hotel), 아이스크림 (ice cream). Say them aloud and you can often guess them.
+- f becomes ㅍ, v becomes ㅂ, and "th" becomes ㅅ or ㄷ.
+## Names
+- The family name comes first, usually one syllable: 김민수 (Kim Minsu).
+- Many people spell their names in their own way in Latin letters, such as "Kim" for 김, which would be "Gim" in this system.
+@tables
+T Signs
+Sign | Meaning
+입구 | entrance
+출구 | exit
+화장실 | toilet
+영업 중 | open for business
+지하철 | subway
+금연 | no smoking
+T Spelling and sound
+Word | Sounds like | Meaning
+입구 | ip-kku | entrance
+약국 | yak-kkuk | pharmacy
+독립문 | dong-nim-mun | Independence Gate
+꽃잎 | kkon-nip | petal
+@examples
+입구 = entrance
+출구 = exit
+화장실 = toilet
+지하철 = subway
+약국 = pharmacy
+병원 = hospital
+은행 = bank
+택시 = taxi
+아이스크림 = ice cream
+비빔밥 = bibimbap, rice with vegetables
+부산 = Busan
+김민수 = Kim Minsu (a name)
+안녕하세요. = Hello.
+한국 음식이 맛있어요. = Korean food is delicious.
+@transform
+> From word to sentence
+음식 = food
+한국 음식 = Korean food
+한국 음식이 맛있어요. = Korean food is delicious.
+> A sign grows
+역 = station
+서울역 = Seoul Station
+@dialogue
+A: 안녕하세요! = Hello!
+B: 안녕하세요! 화장실이 어디예요? = Hello! Where is the toilet?
+A: 저기예요. = It's over there.
+@mistakes
+독립문 read letter by letter | 독립문, "dong-nim-mun" | Two nasal changes happen in one word.
+민수 김 | 김민수 | The family name comes first.
+음식이 said "eum-sik-i" | 음식이, "eum-si-gi" | ㄱ links to the next vowel.
+@exercises
+M 출구 on a sign means: | entrance / exit / toilet | 2 | 입구 is the entrance.
+M Which word is "hotel"? | 호텔 / 택시 / 병원 | 1 | Say it aloud.
+F 화장___ (toilet) | 실 | It means "room" in many place words.
+B 맛있어요 / 음식이 / 한국 | 한국 음식이 맛있어요. | The verb comes last.
+T subway | 지하철 | Literally "underground iron (road)".
+R 병원 | hospital | Final ㅇ, then a vowel.
+R 약국 | pharmacy | The second ㄱ sounds tense.
+@summary
+- Read block by block, then as a whole.
+- Signs: 입구 (entrance), 출구 (exit), 화장실 (toilet).
+- English loanwords are everywhere: say them aloud.
+- The family name comes before the given name.

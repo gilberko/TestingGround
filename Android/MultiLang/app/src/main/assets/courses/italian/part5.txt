@@ -1,0 +1,657 @@
+PART 5 | Object Pronouns and Reflexive Verbs | Core course
+
+LESSON 33 | Direct Object Pronouns | Mi, ti, lo, la, ci, vi, li, le. Vedo il ragazzo → Lo vedo.
+@intro
+Direct object pronouns replace the person or thing that receives the action: "I see **the boy**" becomes "I see **him**".
+Without them you would repeat every noun. In Italian they go **before** the verb: **Lo vedo.**
+@rules
+## The pronouns
+- **mi** me, **ti** you, **lo** him / it (masculine), **la** her / it (feminine), **La** you (formal), **ci** us, **vi** you (plural), **li** them (masculine), **le** them (feminine).
+## Position
+- Right before the conjugated verb: **Compro il pane, Lo compro.**
+- **Non** goes before the pronoun: **Non lo compro.**
+## Choosing lo, la, li, le
+- Match the noun you replace: **la pizza, la; i libri, li**. Things have gender too.
+- **Lo** can replace a whole idea: **Lo so** (I know).
+## Shortening
+- **Lo** and **la** become **l'** before **ho, hai, ha...** and often before other vowels: **L'ho visto. L'aspetto.** **Li** and **le** are never shortened.
+## In the past
+- With **lo, la, li, le** the participle agrees with the pronoun: **L'ho vista** (I saw her), **Li ho comprati**.
+## Verbs that differ from English
+- These take a direct object in Italian: **aspettare** (wait for), **cercare** (look for), **guardare** (look at), **ascoltare** (listen to): **Lo aspetto.**
+@tables
+T Direct object pronouns
+Pronoun | English | Example
+mi | me | Mi vedi?
+ti | you | Ti sento.
+lo | him, it | Lo conosco.
+la | her, it | La mangio.
+La | you (formal) | La ringrazio.
+ci | us | Ci invitano.
+vi | you (plural) | Vi aspetto.
+li | them (masc.) | Li compro.
+le | them (fem.) | Le chiudo.
+T Agreement in the past
+Object | Sentence
+il libro | L'ho letto.
+la lettera | L'ho letta.
+i libri | Li ho letti.
+le lettere | Le ho lette.
+@examples
+Vedo il ragazzo. Lo vedo. = I see the boy. I see him.
+Conosci Anna? – Sì, la conosco. = Do you know Anna? – Yes, I know her.
+Chi porta il vino? – Lo porto io. = Who's bringing the wine? – I am.
+Compro le mele e le mangio. = I buy the apples and eat them.
+I biglietti? Li ho io. = The tickets? I have them.
+Mi senti? = Can you hear me?
+Ti amo. = I love you.
+Ci chiamano ogni domenica. = They call us every Sunday.
+Vi aspetto al bar. = I'll wait for you at the bar.
+Non lo so. = I don't know.
+La ringrazio, signora. = Thank you, madam.
+Hai visto Maria? – No, non l'ho vista. = Have you seen Maria? – No, I haven't seen her.
+Dove hai comprato le scarpe? – Le ho comprate in centro. = Where did you buy the shoes? – I bought them downtown.
+@transform
+> Noun to pronoun
+Vedo il ragazzo. = I see the boy.
+Lo vedo. = I see him.
+> Negative
+Lo vedo. = I see him.
+Non lo vedo. = I don't see him.
+> Into the past
+Vedo la ragazza. = I see the girl.
+La vedo. = I see her.
+L'ho vista. = I saw her.
+> Changing gender and number
+Leggo il libro. Lo leggo. = I read the book. I read it.
+Leggo i libri. Li leggo. = I read the books. I read them.
+Leggo le lettere. Le leggo. = I read the letters. I read them.
+@mistakes
+Vedo lo. | Lo vedo. | The pronoun goes before the verb.
+La pizza? Lo mangio. | La pizza? La mangio. | **Pizza** is feminine, so **la**.
+Lo non conosco. | Non lo conosco. | **Non** comes before the pronoun.
+Anna? L'ho visto. | Anna? L'ho vista. | The participle agrees with **la**.
+@exercises
+F Il caffè? ___ bevo senza zucchero. | Lo | **Caffè** is masculine singular.
+F Le chiavi? Non ___ trovo. | le | Feminine plural.
+F Ho comprato i fiori: li ho ___ (comprare) ieri. | comprati | It agrees with **li**.
+T I don't know her. | Non la conosco. | **Non** + pronoun + verb.
+T We're waiting for you. (informal, one person) | Ti aspettiamo. | **Aspettare** takes a direct object.
+B chiamano / domenica / ci / ogni | Ci chiamano ogni domenica. | The pronoun comes before the verb.
+M Conosci i miei genitori? – Sì, ___ conosco. | lo / li / le | 2 | Masculine plural.
+M "I saw her" is: | L'ho visto / L'ho vista / La ho visto | 2 | **La** shortens and the participle agrees.
+@summary
+- **mi, ti, lo, la, ci, vi, li, le**, before the verb.
+- **Non** + pronoun + verb.
+- **Lo / la** become **l'** before **ho, ha**.
+- Past: the participle agrees with **lo, la, li, le**.
+- **aspettare, cercare, guardare, ascoltare** take a direct object.
+
+LESSON 34 | Indirect Object Pronouns | Mi, ti, gli, le, ci, vi. Parlo a Marco → Gli parlo.
+@intro
+Indirect object pronouns replace **a + person**: "I speak **to Marco**" becomes "I speak **to him**".
+Most are the same as the direct ones. Only **gli** (to him, to them) and **le** (to her) are new.
+@rules
+## The pronouns
+- **mi** to me, **ti** to you, **gli** to him, **le** to her, **Le** to you (formal), **ci** to us, **vi** to you (plural).
+- "To them" is **gli** in everyday Italian. The formal **loro** goes after the verb: **Parlo loro.**
+## Position
+- Before the conjugated verb: **Gli parlo.**
+## Which verbs?
+- Verbs of giving and communicating: **dare, dire, parlare, scrivere, telefonare, rispondere, chiedere, mandare, regalare, spiegare, insegnare**.
+- Watch out: **telefonare a** and **rispondere a** take an indirect object, unlike "to call" and "to answer": **Le telefono.** But **chiamare** is direct: **La chiamo.**
+## Piacere
+- **Mi piace** literally means "it is pleasing to me". One thing or an action: **piace**. Several things: **piacciono**.
+- **Mi piace il gelato. Mi piace leggere. Mi piacciono i libri.**
+## In the past
+- The participle does **not** agree with indirect pronouns: **Le ho parlato** (I spoke to her).
+@tables
+T Direct and indirect
+Person | Direct | Indirect
+me | mi | mi
+you | ti | ti
+him | lo | gli
+her | la | le
+you (formal) | La | Le
+us | ci | ci
+you (plural) | vi | vi
+them | li / le | gli (loro)
+T Piacere
+One thing or an action | Several things
+mi piace la pizza | mi piacciono le olive
+ti piace viaggiare | ti piacciono i gatti
+gli piace il vino | gli piacciono i film
+@examples
+Parlo a Marco. Gli parlo. = I speak to Marco. I speak to him.
+Scrivo a Maria. Le scrivo. = I write to Maria. I write to her.
+Mi dai una penna? = Will you give me a pen?
+Ti telefono domani. = I'll phone you tomorrow.
+Il professore ci spiega la regola. = The teacher explains the rule to us.
+Vi mando le foto. = I'll send you the photos.
+Gli ho detto la verità. = I told him the truth.
+Le ho regalato un libro. = I gave her a book.
+Mi piace il mare. = I like the sea.
+Non ci piacciono i film dell'orrore. = We don't like horror films.
+Signora, Le piace il caffè? = Madam, do you like the coffee?
+I miei nonni? Gli telefono ogni sera. = My grandparents? I phone them every evening.
+@transform
+> Noun to pronoun
+Telefono a Paolo. = I phone Paolo.
+Gli telefono. = I phone him.
+> Him to her
+Gli scrivo una lettera. = I write him a letter.
+Le scrivo una lettera. = I write her a letter.
+> Piacere, singular to plural
+Mi piace questo quadro. = I like this painting.
+Mi piacciono questi quadri. = I like these paintings.
+> Into the past
+Le parlo. = I speak to her.
+Le ho parlato. = I spoke to her.
+@mistakes
+Lo telefono. | Gli telefono. | **Telefonare a** needs the indirect pronoun.
+La ho detto tutto. | Le ho detto tutto. | "To her" is **le**.
+Io piaccio la pizza. | Mi piace la pizza. | The pizza is the subject: it pleases me.
+Mi piace i gatti. | Mi piacciono i gatti. | Plural things take **piacciono**.
+@exercises
+F Vedo Marco e ___ parlo. (to him) | gli | **Parlare a**.
+F È il compleanno di Anna: ___ regalo un libro. | le | To her.
+F Ti ___ gli spaghetti? (piacere) | piacciono | Plural.
+T I wrote to her. | Le ho scritto. | No agreement with an indirect pronoun.
+T We like to travel. | Ci piace viaggiare. | With an infinitive use **piace**.
+B dai / mano / mi / una | Mi dai una mano? | "Will you give me a hand?"
+M "I phone her" is: | La telefono / Le telefono / Gli telefona | 2 | **Telefonare a**, so **le**.
+M Which verb takes a direct object? | telefonare / chiamare / rispondere | 2 | **Lo chiamo**, but **gli telefono**.
+@summary
+- **mi, ti, gli, le, ci, vi, gli** = **a** + person.
+- Used with giving and communicating verbs.
+- **telefonare a, rispondere a** are indirect.
+- **Mi piace** + one thing or action; **mi piacciono** + several things.
+- No participle agreement.
+
+LESSON 35 | Stressed Object Pronouns | Me, te, lui, lei, noi, voi, loro; con me, per lui.
+@intro
+Besides the small pronouns that hug the verb, Italian has **stressed** pronouns: **me, te, lui, lei, noi, voi, loro**.
+Use them after prepositions and when you want to emphasize the person.
+@rules
+## Forms
+- Only **me** and **te** differ from the subject pronouns. The rest are the same.
+- **sé** means himself, herself, themselves: **Pensa solo a sé.**
+## After prepositions
+- **con me, per te, da lui, a noi, senza di voi**.
+- Some prepositions add **di** before a pronoun: **senza di me, dopo di te, dietro di lui, sopra di noi**.
+## Emphasis and contrast
+- After the verb: **Amo te, non lui** (I love you, not him).
+- With **a**: **A me piace, a lui no** (I like it, he doesn't).
+## Position
+- They go after the verb or at the beginning, never squeezed between subject pronoun and verb like **mi** or **ti**.
+## Other uses
+- Comparisons: **più alto di me**.
+- Doing it alone: **da me, da solo**: **L'ho fatto da solo.**
+- Exclamations: **Beato te!** (Lucky you!)
+- At someone's place: **Vieni da me?**
+@tables
+T Weak and stressed
+Person | Weak (before verb) | Stressed
+me | mi | me
+you | ti | te
+him | lo / gli | lui
+her | la / le | lei
+us | ci | noi
+you (plural) | vi | voi
+them | li / le / gli | loro
+T With prepositions
+Italian | English
+con me | with me
+per te | for you
+da lui | from him, at his place
+senza di lei | without her
+tra noi | between us
+secondo me | in my opinion
+@examples
+Vieni con me? = Are you coming with me?
+Questo regalo è per te. = This present is for you.
+Ceniamo da loro. = We're having dinner at their place.
+Non posso vivere senza di te. = I can't live without you.
+Parlano sempre di lui. = They always talk about him.
+Amo te, non lei. = I love you, not her.
+A me piace il tè, a lui piace il caffè. = I like tea, he likes coffee.
+Secondo me hai ragione. = In my opinion you're right.
+Marco è più alto di me. = Marco is taller than me.
+Hanno invitato noi, non voi. = They invited us, not you.
+Dopo di Lei, signora. = After you, madam.
+Beato te! = Lucky you!
+@transform
+> Neutral to emphatic
+Ti amo. = I love you.
+Amo te. = It's you I love.
+> With piacere
+Mi piace. = I like it.
+A me piace, a te no. = I like it, you don't.
+> Noun to pronoun after a preposition
+Esco con Marco. = I go out with Marco.
+Esco con lui. = I go out with him.
+@mistakes
+Vieni con mi? | Vieni con me? | After a preposition use the stressed form.
+per io | per me | Not the subject pronoun.
+A me mi piace (in careful Italian) | A me piace / Mi piace | Use one or the other. Together they are heard only in informal speech.
+senza te lui | senza di lui | **Senza** adds **di** before a pronoun.
+@exercises
+F Questo caffè è per ___. (you, informal) | te | After a preposition.
+F Andiamo da ___ stasera? (them) | loro | "To their place".
+F Paolo è più giovane di ___. (me) | me | After **di** in a comparison.
+T Do you want to come with us? (informal) | Vuoi venire con noi? | **Con** + stressed pronoun.
+T In my opinion it's late. | Secondo me è tardi. | A fixed expression.
+B te / senza / non / di / esco | Non esco senza di te. | **Senza di** + pronoun.
+M To stress "HIM, not her": | Lo vedo, non la / Vedo lui, non lei / Vedo gli, non le | 2 | Contrast needs stressed pronouns.
+M ___ piace il jazz, a lui no. | Mi a / A me / Me | 2 | **A me** for contrast.
+@summary
+- **me, te, lui, lei, noi, voi, loro** (and **sé**).
+- After prepositions: **con me, per te**.
+- For contrast: **Amo te. A me piace.**
+- **senza di, dopo di** + pronoun.
+- **secondo me** in my opinion; **da me** at my place.
+
+LESSON 36 | Combined Object Pronouns | Me lo, te la, glielo, ce li. Do il libro a Marco → Glielo do.
+@intro
+"I give **it** to **him**" contains two pronouns. In Italian both go before the verb, in a fixed order: **first the person, then the thing**: **Glielo do.**
+The forms change slightly to sound better.
+@rules
+## Order
+- **Indirect + direct + verb**: **Me lo dai?** (Will you give it to me?)
+## Changes
+- Before **lo, la, li, le, ne** the **-i** becomes **-e**: **me lo, te lo, ce lo, ve lo**.
+- **Gli** and **le** both become **glie-**, joined to the next pronoun: **glielo, gliela, glieli, gliele, gliene**.
+- So **glielo** can mean it to him, to her, to them, or to you (formal). The context tells you.
+## In the past
+- **Lo** and **la** shorten: **Me l'ha dato. Gliel'ho dato.**
+- The participle agrees with the thing: **Le chiavi? Gliele ho date.**
+## Negative
+- **Non** goes before both: **Non te lo dico.**
+@tables
+T Combined pronouns
+To whom | + lo | + la | + li / le
+mi | me lo | me la | me li / me le
+ti | te lo | te la | te li / te le
+gli / le | glielo | gliela | glieli / gliele
+ci | ce lo | ce la | ce li / ce le
+vi | ve lo | ve la | ve li / ve le
+T Agreement in the past
+Thing | Sentence
+il libro | Gliel'ho dato.
+la penna | Gliel'ho data.
+i libri | Glieli ho dati.
+le chiavi | Gliele ho date.
+@examples
+Do il libro a Marco. Glielo do. = I give the book to Marco. I give it to him.
+Mi presti la penna? – Sì, te la presto. = Will you lend me the pen? – Yes, I'll lend it to you.
+Me lo dici? = Will you tell me (it)?
+Non te lo dico. = I'm not telling you.
+Scrivo la lettera ad Anna. Gliela scrivo. = I write the letter to Anna. I write it to her.
+Le foto? Ve le mando stasera. = The photos? I'll send them to you tonight.
+Il cameriere ce li porta. = The waiter brings them to us.
+Chi te l'ha detto? = Who told you?
+Me l'ha detto Paolo. = Paolo told me.
+Gliel'ho già spiegato. = I've already explained it to him.
+Le chiavi? Gliele ho date ieri. = The keys? I gave them to him yesterday.
+Signora, glielo porto subito. = Madam, I'll bring it to you right away.
+@transform
+> From nouns to two pronouns
+Do il libro a Marco. = I give the book to Marco.
+Gli do il libro. = I give him the book.
+Glielo do. = I give it to him.
+> Across the tenses
+Glielo do. = I give it to him.
+Gliel'ho dato. = I gave it to him.
+Glielo darò. = I will give it to him.
+> Changing the person
+Me lo porta. = He brings it to me.
+Te lo porta. = He brings it to you.
+Ce lo porta. = He brings it to us.
+@mistakes
+Lo mi dai? | Me lo dai? | The person comes first.
+Mi lo dai? | Me lo dai? | **Mi** becomes **me** before **lo**.
+Gli lo do. | Glielo do. | **Gli** + **lo** joins into one word.
+Le chiavi? Gliele ho dato. | Le chiavi? Gliele ho date. | The participle agrees with **le**.
+@exercises
+F Mi dai il giornale? – Sì, ___ do. (it to you) | te lo | **Ti** becomes **te**.
+F Porto la torta a Maria: ___ porto. | gliela | **Le + la**.
+F Ci mandi i documenti? ___ mandi? | Ce li | **Ci + li**.
+T I'll tell you tomorrow. (informal, "it") | Te lo dico domani. | Italian normally includes **lo**.
+T I gave it to him. (il libro) | Gliel'ho dato. | **Glielo** + **ho** shortens.
+B detto / te / chi / l'ha | Chi te l'ha detto? | "Who told you?"
+M "Do you lend them to me?" (i libri) is: | Mi li presti? / Me li presti? / Li mi presti? | 2 | **Mi** becomes **me**, before **li**.
+M "Gliela do" can mean: | only "to him" / only "to her" / to him, to her or to them | 3 | **Glie-** covers all of these.
+@summary
+- Person + thing + verb: **me lo, te lo, ce lo, ve lo**.
+- **gli / le** + lo = **glielo** (one word).
+- Past: **gliel'ho dato**, agreeing with the thing.
+- **Non** before both: **Non te lo dico.**
+
+LESSON 37 | Pronoun Placement | Before conjugated verbs or attached to infinitives, gerunds and affirmative commands.
+@intro
+You know the pronouns; now make sure they land in the right place. The rule is short: **before** a conjugated verb, **attached to the end** of an infinitive, a gerund or an informal command.
+With modal verbs you can choose.
+@rules
+## Before the verb
+- With all conjugated forms: **Lo vedo. L'ho visto. Lo vedrò. Non lo vedrei.**
+- With formal commands: **Mi dica. Lo prenda.**
+## Attached
+- Infinitive (drops its **-e**): **vedere, vederlo**: **È bello vederti.**
+- Gerund: **vedendolo**.
+- Commands with **tu, noi, voi**: **Prendilo! Prendiamolo! Prendetelo!**
+- **Ecco**: **Eccomi! Eccolo!**
+- Two pronouns attach together: **darglielo, dammelo**.
+## Your choice
+- Modal + infinitive: **Lo voglio vedere / Voglio vederlo.**
+- **Stare** + gerund: **Lo sto leggendo / Sto leggendolo.** The first is more common.
+- Negative **tu** command: **Non lo fare / Non farlo.**
+## Stress
+- Attached pronouns don't move the stress: **PREN-di-lo, TE-le-fo-na-mi**.
+@tables
+T Where does it go?
+Verb form | Position | Example
+present, past, future | before | Lo leggo.
+infinitive | attached | per leggerlo
+gerund | attached | leggendolo
+tu, noi, voi command | attached | Leggilo!
+Lei command | before | Lo legga.
+modal + infinitive | either | Lo posso leggere. / Posso leggerlo.
+stare + gerund | either | Lo sto leggendo. / Sto leggendolo.
+@examples
+Lo compro domani. = I'll buy it tomorrow.
+Sono felice di vederti. = I'm happy to see you.
+Devo dirti una cosa. = I have to tell you something.
+Ti devo dire una cosa. = I have something to tell you.
+Voglio comprarlo. = I want to buy it.
+Non posso aiutarvi. = I can't help you. (plural)
+Leggendolo, ho imparato molto. = By reading it, I learned a lot.
+Lo sto cercando. = I'm looking for it.
+Chiamami stasera! = Call me tonight!
+Dammelo, per favore. = Give it to me, please.
+Mi scusi, signore. = Excuse me, sir.
+Eccoci! = Here we are!
+Non toccarlo! = Don't touch it!
+@transform
+> Two correct positions
+Lo voglio leggere. = I want to read it.
+Voglio leggerlo. = I want to read it.
+> Informal to formal command
+Dimmelo! = Tell me (it)!
+Me lo dica. = Tell me. (formal)
+> Positive to negative command
+Prendilo! = Take it!
+Non prenderlo! = Don't take it!
+> Two pronouns with a modal
+Glielo devo dire. = I have to tell him.
+Devo dirglielo. = I have to tell him.
+@mistakes
+Voglio lo comprare. | Voglio comprarlo. | The pronoun goes before the modal or after the infinitive, never between them.
+vederelo | vederlo | The infinitive drops its final **-e**.
+Lo prendi! (as an order) | Prendilo! | Attach it to an informal command.
+Scusimi, signora. | Mi scusi, signora. | With **Lei** the pronoun goes before.
+@exercises
+F Sono felice di veder___. (you, informal) | ti | Attached to the infinitive.
+F Il libro? ___ sto leggendo. | Lo | Before **stare**.
+F Marco, chiama___ stasera! (me) | mi | Attached to an informal command.
+T I want to see her. | Voglio vederla. | **La voglio vedere** is equally correct.
+T Give it to me! (informal, il libro) | Dammelo! | **Da'** + **me** + **lo**, with a double m.
+B aiutare / posso / ti | Ti posso aiutare? | One word order; **Posso aiutarti?** means the same.
+M Which is wrong? | Lo devo fare / Devo farlo / Devo lo fare | 3 | Never between the modal and the infinitive.
+M To a stranger: "Take it, please." | Prendilo, prego / Lo prenda, prego / Prendalo, prego | 2 | Formal commands put it before.
+@summary
+- Before: conjugated verbs and **Lei** commands.
+- Attached: infinitives, gerunds, **tu / noi / voi** commands, **ecco**.
+- Either: modals, **stare** + gerund, negative **tu** commands.
+- Never between the modal and the infinitive.
+
+LESSON 38 | Ci and Ne | Replacing locations, quantities and expressions introduced by certain prepositions.
+@intro
+**Ci** and **ne** are two tiny words with no single English equivalent, and you hear them all the time.
+In short: **ci** replaces **a / in / su + something** (often a place), and **ne** replaces **di + something** (often a quantity).
+@rules
+## Ci for places
+- "There": **Vai a Roma? – Sì, ci vado.** You know it from **c'è**.
+## Ci for a / su / in + a thing
+- **pensare a, credere a, riuscire a, contare su**: **Ci penso** (I'm thinking about it), **Ci credo**, **Non ci riesco** (I can't manage it).
+## Ne for quantities
+- "Of it, of them", required when you give a number or amount: **Quante mele vuoi? – Ne voglio tre.**
+- In the past the participle agrees when the quantity is of a noun: **Ne ho comprate tre.**
+- For "all", use **lo, la, li, le**: **Le ho mangiate tutte.**
+## Ne for di + something
+- **parlare di, avere bisogno di, avere voglia di, pensare di** (opinion): **Ne parliamo domani. Ne ho bisogno. Che ne pensi?**
+## Ne for da + a place
+- "From there": **Ne sono uscito ieri.**
+## Position
+- As with other pronouns: **Voglio andarci. Prendine due!**
+## Combined
+- **Ci** becomes **ce** before **ne**: **Ce ne sono tre** (There are three of them). **Me ne dai uno?**
+@tables
+T Ci or ne?
+Replaces | Use | Example
+a / in + place | ci | Ci vado.
+a + thing | ci | Ci penso.
+su + thing | ci | Ci conto.
+number of | ne | Ne ho due.
+di + thing | ne | Ne parlo.
+T Useful expressions
+Italian | English
+Ci penso io. | I'll take care of it.
+Non ci credo! | I don't believe it!
+Non ce la faccio. | I can't do it.
+Che ne dici? | What do you say?
+Non ne ho idea. | I have no idea.
+Me ne vado. | I'm leaving.
+@examples
+Vai spesso al mare? – Ci vado ogni estate. = Do you often go to the seaside? – I go there every summer.
+Sei mai stato a Napoli? – Sì, ci sono stato. = Have you ever been to Naples? – Yes, I have (been there).
+Pensi al futuro? – Ci penso sempre. = Do you think about the future? – I always think about it.
+Non ci riesco. = I can't manage it.
+Quanti figli hai? – Ne ho due. = How many children do you have? – I have two.
+Vuoi del vino? – Ne prendo un po'. = Would you like some wine? – I'll have a little.
+Che ne pensi? = What do you think of it?
+Ne parliamo domani. = We'll talk about it tomorrow.
+Ho comprato le mele. Ne ho comprate sei. = I bought the apples. I bought six of them.
+Non ne ho bisogno. = I don't need it.
+Quanti studenti ci sono? – Ce ne sono venti. = How many students are there? – There are twenty.
+Ci penso io! = I'll take care of it!
+@transform
+> Place to ci
+Vado a Roma. = I go to Rome.
+Ci vado. = I go there.
+Ci sono andato. = I went there. (a man)
+> Quantity to ne
+Voglio due caffè. = I want two coffees.
+Ne voglio due. = I want two (of them).
+> Some or all
+Ne ho mangiati tre. = I ate three of them. (i biscotti)
+Li ho mangiati tutti. = I ate them all.
+@mistakes
+Quanti anni hai? – Ho venti. | Quanti anni hai? – Ne ho venti. | A number without its noun needs **ne**.
+Lo penso sempre. (about the future) | Ci penso sempre. | **Pensare a** takes **ci**.
+Ci sono tre di loro. | Ce ne sono tre. | "There are three of them" needs **ce ne**.
+Io vado ci. | Ci vado. | It goes before the verb.
+@exercises
+F Vai in palestra? – Sì, ___ vado il lunedì. | ci | It replaces a place.
+F Quante sorelle hai? – ___ ho una. | Ne | A quantity.
+F Hai bisogno di aiuto? – No, non ___ ho bisogno. | ne | **Avere bisogno di**.
+F Quante sedie ci sono? – ___ sono sei. | Ce ne | **Ci + ne** becomes **ce ne**.
+T We'll talk about it tomorrow. | Ne parliamo domani. | **Parlare di**, so **ne**.
+T I don't believe it! | Non ci credo! | **Credere a**, so **ci**.
+B penso / io / ci | Ci penso io! | "I'll take care of it."
+M Quanti libri hai comprato? | Li ho comprati tre / Ne ho comprati tre / Ci ho comprati tre | 2 | A number needs **ne**.
+M "What do you think of it?" is: | Che ci pensi? / Che ne pensi? / Che lo pensi? | 2 | Opinion: **pensare di**, so **ne**.
+@summary
+- **ci**: there; **a / in / su** + thing.
+- **ne**: of it, of them; **di** + thing; required with numbers.
+- "All" uses **lo, la, li, le**, not **ne**.
+- **ci + ne** = **ce ne**.
+- **Ci penso io. Che ne dici? Non ne ho idea.**
+
+LESSON 39 | Reflexive Verbs | Mi lavo, ti svegli, si veste; reflexive conjugation.
+@intro
+With a reflexive verb the action comes back to the subject: **Mi lavo** is "I wash myself".
+Italian uses these far more than English, especially for daily routine: getting up, getting dressed, falling asleep. You already know one: **Mi chiamo...**
+@rules
+## Form
+- The infinitive ends in **-si**: **lavarsi, svegliarsi, vestirsi**.
+- Put the reflexive pronoun before the verb: **mi, ti, si, ci, vi, si**. Conjugate the verb as usual.
+## Body and clothes
+- Use the article, not "my": **Mi lavo le mani** (I wash my hands). **Mi metto la giacca** (I put on my jacket).
+## In the past
+- Always with **essere**, so the participle agrees: **Anna si è alzata.**
+## Position
+- With an infinitive the pronoun attaches and still matches the subject: **Devo alzarmi / Mi devo alzare.**
+- Commands: **Alzati! Alzatevi! Si alzi!**
+## Meaning can change
+- **chiamare** (to call), **chiamarsi** (to be called); **alzare** (to lift), **alzarsi** (to get up); **sentire** (to hear), **sentirsi** (to feel); **trovare** (to find), **trovarsi** (to be located).
+@tables
+T Lavarsi
+Person | Present | Past
+io | mi lavo | mi sono lavato / a
+tu | ti lavi | ti sei lavato / a
+lui / lei | si lava | si è lavato / a
+noi | ci laviamo | ci siamo lavati / e
+voi | vi lavate | vi siete lavati / e
+loro | si lavano | si sono lavati / e
+T Daily routine
+Italian | English
+svegliarsi | to wake up
+alzarsi | to get up
+lavarsi | to wash
+vestirsi | to get dressed
+sedersi | to sit down
+riposarsi | to rest
+divertirsi | to have fun
+addormentarsi | to fall asleep
+@examples
+Mi sveglio alle sette. = I wake up at seven.
+A che ora ti alzi? = What time do you get up?
+Marco si fa la barba. = Marco shaves.
+Ci vestiamo in fretta. = We get dressed in a hurry.
+Vi divertite? = Are you having fun?
+I bambini si addormentano presto. = The children fall asleep early.
+Mi lavo i denti. = I brush my teeth.
+Come ti senti? = How do you feel?
+Anna si è alzata tardi. = Anna got up late.
+Ci siamo divertiti molto. = We had a lot of fun.
+Devo prepararmi. = I have to get ready.
+Siediti, per favore. = Sit down, please.
+Non mi ricordo il suo nome. = I don't remember his name.
+@transform
+> Not reflexive to reflexive
+Lavo la macchina. = I wash the car.
+Mi lavo. = I wash (myself).
+> Present to past
+Anna si sveglia alle sei. = Anna wakes up at six.
+Anna si è svegliata alle sei. = Anna woke up at six.
+> With a modal
+Mi alzo presto. = I get up early.
+Devo alzarmi presto. = I have to get up early.
+Mi devo alzare presto. = I have to get up early.
+@mistakes
+Io lavo ogni mattina (meaning: myself) | Mi lavo ogni mattina. | The reflexive pronoun is needed.
+Mi ho svegliato tardi. | Mi sono svegliato tardi. | Reflexive verbs take **essere**.
+Mi lavo le mie mani. | Mi lavo le mani. | The pronoun already shows whose hands.
+Devo alzarsi. | Devo alzarmi. | The pronoun matches the subject, even on an infinitive.
+@exercises
+F Io ___ sveglio alle sei. | mi | First person.
+F Noi ___ divertiamo sempre. | ci | "We" form.
+F Maria si è ___ (vestirsi). | vestita | **Essere**, so it agrees with Maria.
+F Vuoi riposar___? | ti | It matches **tu**.
+T I get up at eight. | Mi alzo alle otto. | **Alzarsi**.
+T We had fun. (men or a mixed group) | Ci siamo divertiti. | **Essere** + plural participle.
+B lavo / mani / mi / le | Mi lavo le mani. | Article, not "my".
+M "Anna woke up" is: | Anna ha svegliato / Anna si è svegliata / Anna si ha svegliata | 2 | Reflexive: **si** + **essere**.
+M "How do you feel?" is: | Come senti? / Come ti senti? / Come ti sente? | 2 | **Sentirsi**, **tu** form.
+@summary
+- **mi, ti, si, ci, vi, si** + verb.
+- Past: **essere** + agreeing participle.
+- The pronoun matches the subject even when attached: **Devo alzarmi.**
+- Body and clothes: article, not possessive.
+- Some meanings change: **sentire / sentirsi**.
+
+LESSON 40 | Reciprocal and Pronominal Verbs | Actions performed on each other; andarsene, farcela and sentirsi.
+@intro
+The reflexive pronouns have two more jobs. They can mean "each other": **Ci vediamo** (We'll see each other / see you). And some verbs carry one or two fixed little pronouns that create a new meaning, such as **farcela** (to manage).
+These verbs make you sound natural.
+@rules
+## Each other
+- With **ci, vi, si** and a plural verb: **Si amano** (They love each other).
+- Past with **essere**: **Ci siamo conosciuti a Roma.**
+- To avoid confusion with "themselves", add **a vicenda** or **l'un l'altro**: **Si aiutano a vicenda.**
+## Verbs with ne: andarsene
+- **me ne vado, te ne vai, se ne va, ce ne andiamo, ve ne andate, se ne vanno**: to go away, to leave.
+- Past: **Me ne sono andato.** Command: **Vattene!** (Go away!)
+## Verbs with la: farcela
+- **ce la faccio, ce la fai, ce la fa...**: to manage, to make it. **Ce la** never changes.
+- Past with **avere**: **Ce l'ho fatta!** (I made it!) – always **fatta**.
+- **Prendersela** (to take offense): **Non te la prendere!** **Cavarsela** (to get by): **Me la cavo.**
+## Verbs with ci
+- **volerci** and **metterci** are for time (Part 8). **Entrarci**: **Che c'entra?** (What does that have to do with it?)
+## Sentirsi
+- To feel: **Mi sento bene.** Reciprocal: to be in touch: **Ci sentiamo domani** (Talk to you tomorrow).
+- **Sentirsela**: to feel up to it: **Non me la sento.**
+@tables
+T Andarsene and farcela
+Person | andarsene | farcela
+io | me ne vado | ce la faccio
+tu | te ne vai | ce la fai
+lui / lei | se ne va | ce la fa
+noi | ce ne andiamo | ce la facciamo
+voi | ve ne andate | ce la fate
+loro | se ne vanno | ce la fanno
+T Reciprocal verbs
+Italian | English
+vedersi | to see each other
+incontrarsi | to meet
+conoscersi | to know / meet each other
+abbracciarsi | to hug
+salutarsi | to greet each other
+scriversi | to write to each other
+sposarsi | to get married
+@examples
+Ci vediamo domani! = See you tomorrow!
+Marco e Anna si amano. = Marco and Anna love each other.
+Vi conoscete da molto tempo? = Have you known each other for long?
+Ci siamo incontrati alla stazione. = We met at the station.
+Si sono sposati a giugno. = They got married in June.
+Me ne vado. = I'm leaving.
+Se ne sono andati senza salutare. = They left without saying goodbye.
+Non ce la faccio più! = I can't take it any more!
+Ce l'abbiamo fatta! = We made it!
+Ci sentiamo stasera. = Talk to you tonight.
+Oggi non mi sento bene. = I don't feel well today.
+Non te la prendere! = Don't take it personally!
+Come va con l'italiano? – Me la cavo. = How is your Italian? – I get by.
+@transform
+> One direction to both
+Io vedo Anna e Anna vede me. = I see Anna and Anna sees me.
+Io e Anna ci vediamo. = Anna and I see each other.
+> Andare to andarsene
+Vado a casa. = I go home.
+Me ne vado. = I'm leaving.
+Me ne sono andato. = I left. (a man)
+> Farcela through time
+Ce la faccio. = I can manage.
+Ce l'ho fatta. = I made it.
+Ce la farò. = I will make it.
+@mistakes
+Vediamo domani! (as a goodbye) | Ci vediamo domani! | "Each other" needs **ci**.
+Si hanno sposati. | Si sono sposati. | Reciprocal verbs take **essere**.
+Ce l'ho fatto! | Ce l'ho fatta! | With **farcela** it is always **fatta**.
+Mi ne vado. | Me ne vado. | **Mi** becomes **me** before **ne**.
+@exercises
+F Marco e Paola ___ scrivono ogni giorno. | si | "Each other" in the third person.
+F È tardi, me ___ vado. | ne | **Andarsene**.
+F Non ce ___ faccio! | la | **Farcela**, with fixed **la**.
+T See you on Monday! | Ci vediamo lunedì! | Literally "We see each other Monday".
+T We made it! | Ce l'abbiamo fatta! | Always **fatta**.
+B sposati / a / sono / giugno / si | Si sono sposati a giugno. | **Essere** + plural participle.
+M "I'm leaving" (going away) is: | Me ne vado / Mi vado / Ne me vado | 1 | **Andarsene**.
+M "Non me la sento" means: | I can't hear her / I don't feel up to it / I'm not sorry | 2 | **Sentirsela**: to feel up to something.
+@summary
+- **ci, vi, si** + plural verb: each other. Past with **essere**.
+- **andarsene**: me ne vado, me ne sono andato.
+- **farcela**: ce la faccio, ce l'ho fatta.
+- **prendersela, cavarsela, sentirsela** have fixed **la**.
+- **Ci vediamo! Ci sentiamo!**

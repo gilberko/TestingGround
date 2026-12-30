@@ -1,0 +1,761 @@
+PART 8 | Advanced Sentence Construction | Advanced grammar extension
+
+LESSON 56 | Passive Voice | Essere + past participle, venire and identifying the agent with da.
+@intro
+In an active sentence the subject acts: **Marco scrive la lettera**. In a passive one the subject receives the action: **La lettera è scritta da Marco** (The letter is written by Marco).
+Use it when what happened matters more than who did it. It is common in news, instructions and formal texts.
+@rules
+## Formation
+- **essere** (in the tense you need) + past participle, which agrees with the subject: **La casa è stata venduta.**
+- The person or thing doing it takes **da**: **da Marco, dalla polizia**.
+- Only verbs with a direct object can become passive.
+## Changing tense
+- Only **essere** changes: **è scritto, era scritto, è stato scritto, sarà scritto, sarebbe scritto**.
+## Venire
+- **Venire** can replace **essere** in simple tenses and stresses the action: **La porta viene chiusa alle otto** (The door gets closed at eight). **È chiusa** may just mean "is shut".
+- Never in compound tenses: **è stato chiuso**.
+## Andare
+- **Andare** + participle means "must be": **Va fatto subito** (It must be done right away).
+## In conversation
+- Italians often prefer **si** (next lesson) or an active sentence with "they": **Hanno rubato la macchina** (The car was stolen).
+@tables
+T Active to passive by tense
+Tense | Active | Passive
+present | Marco apre la porta | La porta è aperta da Marco
+past | Marco ha aperto la porta | La porta è stata aperta da Marco
+imperfect | Marco apriva la porta | La porta era aperta da Marco
+future | Marco aprirà la porta | La porta sarà aperta da Marco
+T Essere, venire, andare
+Form | Meaning
+Il conto è pagato. | The bill is paid.
+Il conto viene pagato. | The bill gets paid.
+Il conto va pagato. | The bill must be paid.
+@examples
+La lettera è scritta da Anna. = The letter is written by Anna.
+Il museo è stato costruito nel 1900. = The museum was built in 1900.
+La Gioconda è stata dipinta da Leonardo. = The Mona Lisa was painted by Leonardo.
+I ladri sono stati arrestati dalla polizia. = The thieves were arrested by the police.
+La cena sarà servita alle otto. = Dinner will be served at eight.
+Il pane viene fatto ogni mattina. = The bread is made every morning.
+Le finestre vengono chiuse di notte. = The windows are closed at night.
+Questo libro è letto in tutto il mondo. = This book is read all over the world.
+Il problema va risolto subito. = The problem must be solved right away.
+Siamo stati invitati da Paolo. = We were invited by Paolo.
+La casa era circondata dagli alberi. = The house was surrounded by trees.
+Mi hanno rubato la bici. = My bike was stolen.
+@transform
+> Active to passive
+Paolo scrive il libro. = Paolo writes the book.
+Il libro è scritto da Paolo. = The book is written by Paolo.
+> Through the tenses
+Il ponte è costruito. = The bridge is built.
+Il ponte è stato costruito. = The bridge was built.
+Il ponte sarà costruito. = The bridge will be built.
+> State or action
+Il negozio è chiuso. = The shop is closed.
+Il negozio viene chiuso alle otto. = The shop gets closed at eight.
+@mistakes
+La lettera è stata scritto. | La lettera è stata scritta. | Both participles agree with the subject.
+scritto per Dante | scritto da Dante | "By" is **da**.
+Il libro è venuto scritto. | Il libro è stato scritto. | **Venire** is not used in compound tenses.
+Sono stato dato un libro. | Mi hanno dato un libro. | "I was given a book" can't be passive in Italian: "me" is an indirect object.
+@exercises
+F Il film è stato girato ___ Fellini. | da | The agent takes **da**.
+F Le case sono state ___ (vendere). | vendute | Feminine plural.
+F Il conto ___ pagato entro lunedì. (must be) | va | **Andare** + participle.
+T The museum was built in 1900. | Il museo è stato costruito nel 1900. | **Essere stato** + participle.
+T Dinner will be served at nine. | La cena sarà servita alle nove. | The future of **essere**; **verrà servita** also works.
+B polizia / ladro / arrestato / il / dalla / stato / è | Il ladro è stato arrestato dalla polizia. | **Da** + **la**.
+M Which is correct? | È venuto fatto / Viene fatto / Ha venuto fatto | 2 | **Venire** only in simple tenses.
+M "I was given a gift" is best said: | Sono stato dato un regalo / Mi hanno dato un regalo / Un regalo mi sono dato | 2 | Use an active "they" sentence.
+@summary
+- **essere** + participle (agreeing) + **da** + agent.
+- Change the tense of **essere** only.
+- **venire** + participle: action, simple tenses only.
+- **andare** + participle: must be done.
+- For "I was given": **Mi hanno dato...**
+
+LESSON 57 | Impersonal and Passive Si | Si parla italiano, si mangia bene, si vendono case.
+@intro
+How do you say "you eat well here" or "Italian is spoken" when no particular person is meant? Italian uses **si** + verb: **Qui si mangia bene. Si parla italiano.**
+You will see it on signs, in recipes and in rules, and hear it constantly.
+@rules
+## Impersonal si: people in general
+- **Si** + third person singular: **Si vive bene qui** (Life is good here / One lives well here).
+- English "you", "one", "people", "they".
+## Passive si: with an object
+- The verb agrees with the thing: **Si vende una casa** (A house is for sale). **Si vendono case** (Houses for sale).
+## Asking and rules
+- **Come si dice...? Come si scrive? Si può entrare? Non si fuma.**
+## With essere and adjectives
+- The adjective is masculine plural: **Quando si è giovani...** (When one is young...).
+## With reflexive verbs
+- **si si** becomes **ci si**: **Ci si alza presto** (People get up early).
+## In the past
+- Always with **essere**: **Si è mangiato bene. Si sono viste molte cose.**
+## Si meaning "we"
+- In Tuscany, and informally elsewhere, **si va** can mean "we go": **Si va?** (Shall we go?)
+@tables
+T Singular or plural?
+Object | Example | English
+none | Si mangia bene. | One eats well.
+singular | Si mangia la pasta. | Pasta is eaten.
+plural | Si mangiano gli spaghetti. | Spaghetti is eaten.
+T Everyday phrases
+Italian | English
+Come si dice? | How do you say it?
+Come si fa? | How is it done?
+Non si sa mai. | You never know.
+Si può? | May I?
+Affittasi | For rent
+Vendesi | For sale
+@examples
+In questo ristorante si mangia bene. = You eat well in this restaurant.
+Qui si parla italiano. = Italian is spoken here.
+Si vendono appartamenti. = Apartments for sale.
+Come si dice "cheese" in italiano? = How do you say "cheese" in Italian?
+Non si può parcheggiare qui. = You can't park here.
+In Italia si cena tardi. = In Italy people have dinner late.
+Dal balcone si vedono le montagne. = From the balcony you can see the mountains.
+Come si arriva alla stazione? = How do you get to the station?
+Non si sa mai! = You never know!
+Quando si è stanchi, si lavora male. = When you're tired, you work badly.
+In vacanza ci si alza tardi. = On vacation people get up late.
+Prima si taglia la cipolla, poi si aggiunge l'olio. = First you chop the onion, then you add the oil.
+@transform
+> Personal to impersonal
+In Italia tutti mangiano bene. = In Italy everyone eats well.
+In Italia si mangia bene. = In Italy you eat well.
+> Singular to plural
+Si vende una casa. = A house is for sale.
+Si vendono due case. = Two houses are for sale.
+> Passive to si
+Il vino è prodotto in Toscana. = Wine is produced in Tuscany.
+In Toscana si produce il vino. = Wine is produced in Tuscany.
+@mistakes
+Si vende case. | Si vendono case. | The verb agrees with a plural object.
+In vacanza si si alza tardi. | In vacanza ci si alza tardi. | **Si si** becomes **ci si**.
+Quando si è giovane... | Quando si è giovani... | The adjective is plural after impersonal **si**.
+Come tu dici "book"? | Come si dice "book"? | General questions use **si**.
+@exercises
+F Qui ___ mangia benissimo. | si | People in general.
+F In questo negozio si ___ (vendere) scarpe. | vendono | **Scarpe** is plural.
+F La domenica ___ si riposa. (people rest) | ci | Reflexive: **ci si**.
+T How do you say "dog" in Italian? | Come si dice "dog" in italiano? | General "you".
+T You can't smoke here. | Qui non si può fumare. | **Non** before **si**.
+B vedono / dal / le / balcone / montagne / si | Dal balcone si vedono le montagne. | Plural object, plural verb.
+M In Italia ___ molti gelati. | si mangia / si mangiano / ci mangia | 2 | **Gelati** is plural.
+M Quando si è ___, si dorme bene. | stanco / stanchi / stanca | 2 | Masculine plural after **si è**.
+@summary
+- **si** + singular verb: people in general.
+- With a plural object the verb is plural: **si vendono case**.
+- **si è** + plural adjective.
+- Reflexive: **ci si alza**.
+- **Come si dice...? Non si può... Non si sa mai.**
+
+LESSON 58 | Infinitives, Gerunds and Participles | Non-conjugated verb forms and complex sentences.
+@intro
+These three forms have no person ending: **mangiare, mangiando, mangiato**. They let you pack two ideas into one elegant sentence: **Avendo finito il lavoro, sono uscito** (Having finished the work, I went out).
+The biggest trap for English speakers: the English "-ing" form is often an **infinitive** in Italian.
+@rules
+## Infinitive
+- As a noun or subject: **Fumare fa male** (Smoking is bad for you).
+- After prepositions: **prima di mangiare, senza parlare, per imparare**.
+- After another verb: **Amo leggere** (I love reading).
+- Past infinitive, **avere / essere** + participle: **dopo aver mangiato** (after eating), **dopo essere arrivati**.
+## Gerund
+- How, why or while; normally the same subject as the main verb: **Sbagliando si impara** (You learn by making mistakes). **Camminando, ho visto Paolo.**
+- Past gerund: **avendo mangiato, essendo arrivato** (having eaten, having arrived).
+- **Pur** + gerund: although: **Pur essendo stanco, lavora.**
+- Never after a preposition and never as a noun.
+## Past participle
+- As an adjective: **una porta chiusa**.
+- Instead of "when / after": **Finita la cena, siamo usciti** (Dinner over, we went out). It agrees with the noun.
+## Pronouns
+- They attach: **vederlo, vedendolo, avendolo visto, vistolo**.
+## Present participle
+- **-ante, -ente** forms are now mostly adjectives and nouns: **interessante, sorridente, cantante**.
+@tables
+T The forms
+Form | Present | Past
+infinitive (-are) | parlare | aver parlato
+infinitive (essere verb) | partire | essere partito
+gerund (-are) | parlando | avendo parlato
+gerund (essere verb) | partendo | essendo partito
+T English -ing in Italian
+English | Italian | Form
+Swimming is fun. | Nuotare è divertente. | infinitive
+without speaking | senza parlare | infinitive
+I'm speaking. | Sto parlando. | gerund
+by studying | studiando | gerund
+a boy who is smiling | un ragazzo che sorride | relative clause
+@examples
+Fumare fa male. = Smoking is bad for you.
+Mi piace cucinare. = I like cooking.
+Prima di uscire, chiudi la porta. = Before going out, close the door.
+È partito senza salutare. = He left without saying goodbye.
+Dopo aver mangiato, abbiamo dormito. = After eating, we slept.
+Sbagliando si impara. = You learn from your mistakes.
+Ascoltando la radio, ho imparato molte parole. = By listening to the radio, I learned many words.
+Essendo malato, non è venuto. = Being ill, he didn't come.
+Avendo perso il treno, ho preso un taxi. = Having missed the train, I took a taxi.
+Pur avendo paura, è entrata. = Although she was afraid, she went in.
+Finita la lezione, siamo andati al bar. = The lesson over, we went to the bar.
+Ho visto Anna uscire. = I saw Anna go out.
+@transform
+> Two sentences into one, with a gerund
+Ero stanco. Sono andato a letto. = I was tired. I went to bed.
+Essendo stanco, sono andato a letto. = Being tired, I went to bed.
+> After, in three ways
+Quando ho finito il lavoro, sono uscito. = When I finished work, I went out.
+Dopo aver finito il lavoro, sono uscito. = After finishing work, I went out.
+Finito il lavoro, sono uscito. = Work finished, I went out.
+> Before
+Mangio. Prima mi lavo le mani. = I eat. First I wash my hands.
+Prima di mangiare, mi lavo le mani. = Before eating, I wash my hands.
+@mistakes
+Nuotando è bello. | Nuotare è bello. | An "-ing" subject is an infinitive.
+senza parlando | senza parlare | After a preposition use the infinitive.
+Ho visto Marco uscendo (meaning: Marco was leaving) | Ho visto Marco uscire / che usciva. | The gerund would refer to "I".
+Dopo mangiando, esco. | Dopo aver mangiato, esco. | **Dopo** takes the past infinitive.
+@exercises
+F ___ (leggere) è importante. | Leggere | As a subject: infinitive.
+F ___ (studiare), si impara. (by studying) | Studiando | How: gerund.
+F Dopo ___ mangiato, usciamo. | aver | Past infinitive; **avere** also works.
+F È uscito senza ___ (parlare). | parlare | Preposition + infinitive.
+T Before eating, I wash my hands. | Prima di mangiare, mi lavo le mani. | **Prima di** + infinitive.
+T Being tired, I stayed at home. (a man) | Essendo stanco, sono restato a casa. | A gerund of cause. **Rimasto** is fine too.
+B lezione / usciti / la / siamo / finita | Finita la lezione, siamo usciti. | The participle agrees with **lezione**.
+M "I love dancing" is: | Amo ballando / Amo ballare / Amo ballato | 2 | Verb + infinitive.
+M "Pur essendo ricco" means: | because he is rich / although he is rich / if he is rich | 2 | **Pur** + gerund: although.
+@summary
+- Infinitive: subject, after prepositions, after verbs. English "-ing" is often an infinitive.
+- **dopo aver(e)** + participle.
+- Gerund: by, while, because; same subject.
+- **pur** + gerund: although.
+- Participle: **Finita la cena, siamo usciti.**
+
+LESSON 59 | Causative Structures | Fare and lasciare + infinitive; making or letting someone do something.
+@intro
+"I make him study", "I have the car repaired", "I let her talk": English has several structures. Italian uses two verbs: **fare** + infinitive (make, have, get done) and **lasciare** + infinitive (let).
+@rules
+## Fare + infinitive
+- Make or have someone do something: **Faccio studiare i ragazzi** (I make the kids study).
+- Have something done: **Faccio riparare la macchina** (I'm having the car repaired).
+- The two verbs stay together; the noun comes after: **Faccio studiare Marco**, not "faccio Marco studiare".
+## Who does it, and what
+- One object is direct: **Faccio cantare Anna. La faccio cantare.**
+- With two objects, the person takes **a** (or **da**): **Faccio scrivere la lettera a Marco. Gli faccio scrivere la lettera. Gliela faccio scrivere.**
+## Pronouns
+- Before **fare**: **Lo faccio entrare.** Attached to an infinitive or informal command: **Fallo entrare! Voglio farlo entrare.**
+## For yourself
+- **Farsi** + infinitive: **Mi faccio tagliare i capelli** (I'm getting my hair cut). Past with **essere**: **Mi sono fatto tagliare i capelli.**
+## Lasciare + infinitive
+- **Lascio parlare Anna. La lascio parlare.** Also **lascio che** + subjunctive.
+- **Lascia stare! Lascia perdere!** (Leave it! Forget it!)
+## Common pairs
+- **far vedere** show, **far sapere** let know, **far ridere** make laugh, **far pagare** charge, **far aspettare** keep waiting. **Fare** often drops its **-e** here.
+@tables
+T Make, have, let
+English | Italian
+I make Marco study. | Faccio studiare Marco.
+I make him study. | Lo faccio studiare.
+I have the car washed. | Faccio lavare la macchina.
+I have it washed. | La faccio lavare.
+I let Anna sleep. | Lascio dormire Anna.
+I let her sleep. | La lascio dormire.
+T Useful phrases
+Italian | English
+Fammi vedere! | Show me! / Let me see!
+Fammi sapere. | Let me know.
+Non farmi ridere! | Don't make me laugh!
+Lasciami stare! | Leave me alone!
+Lascia perdere. | Forget it.
+@examples
+Il film mi ha fatto piangere. = The film made me cry.
+Faccio riparare la macchina. = I'm having the car repaired.
+La mamma fa mangiare il bambino. = Mom feeds the child.
+Fammi vedere le foto! = Show me the photos!
+Ti faccio sapere domani. = I'll let you know tomorrow.
+Mi sono fatta tagliare i capelli. = I got my hair cut. (a woman)
+Scusa se ti ho fatto aspettare. = Sorry I kept you waiting.
+Lasciami parlare! = Let me speak!
+I miei genitori mi lasciano uscire. = My parents let me go out.
+Lo faccio entrare? = Shall I let him in?
+Il professore ci fa leggere molto. = The teacher makes us read a lot.
+Ho fatto scrivere la lettera a Marco. = I had Marco write the letter.
+Lascia stare, pago io. = Leave it, I'm paying.
+@transform
+> Doing it yourself or having it done
+Lavo la macchina. = I wash the car.
+Faccio lavare la macchina. = I have the car washed.
+La faccio lavare. = I have it washed.
+> Someone acts, someone causes it
+Marco studia. = Marco studies.
+Faccio studiare Marco. = I make Marco study.
+Lo faccio studiare. = I make him study.
+> Make or let
+La faccio parlare. = I make her speak.
+La lascio parlare. = I let her speak.
+@mistakes
+Faccio Marco studiare. | Faccio studiare Marco. | Nothing stands between **fare** and the infinitive except a few adverbs.
+Taglio i capelli (at the hairdresser's) | Mi faccio tagliare i capelli. | Someone else does it for you.
+Faccio lo studiare. | Lo faccio studiare. | The pronoun goes before **fare**.
+Mi ho fatto tagliare i capelli. | Mi sono fatto tagliare i capelli. | **Farsi** is reflexive, so **essere**.
+@exercises
+F Il film mi ha ___ ridere. | fatto | Past of **fare** + infinitive.
+F Mamma, ___ uscire! (let me) | lasciami | **Lasciare** + attached pronoun.
+F Mi ___ tagliare i capelli domani. | faccio | **Farsi** + infinitive.
+T I'm having the car repaired. | Faccio riparare la macchina. | **Fare** + infinitive.
+T Let me know! (informal) | Fammi sapere! | **Fa'** + **mi** doubles the m.
+B aspettare / hai / mi / fatto | Mi hai fatto aspettare. | "You kept me waiting."
+M "I make him study" is: | Faccio lui studiare / Lo faccio studiare / Gli studio fare | 2 | Pronoun + **fare** + infinitive.
+M "Let her speak!" (informal) is: | Lasciala parlare! / Falla parlata! / Lascia parla! | 1 | **Lasciare** means "let".
+@summary
+- **fare** + infinitive: make someone do, have something done.
+- **lasciare** + infinitive: let.
+- Noun after the infinitive, pronoun before **fare**.
+- **farsi** + infinitive: **Mi faccio tagliare i capelli.**
+- **Fammi vedere. Fammi sapere. Lascia stare.**
+
+LESSON 60 | Direct and Indirect Speech | Reporting statements, questions and thoughts; tense changes.
+@intro
+Direct speech repeats the exact words: **Marco dice: "Sono stanco."** Indirect speech reports them: **Marco dice che è stanco.**
+When the reporting verb is in the past, tenses, pronouns and time words usually shift, much as in English.
+@rules
+## Reporting in the present
+- **dice che** + the same tense: **"Parto"** becomes **dice che parte**. Only the person changes.
+## Reporting in the past
+- **ha detto che**, and the tense steps back:
+- present becomes imperfect: **"Sono stanco", ha detto che era stanco**
+- passato prossimo becomes past perfect: **"Ho mangiato", ha detto che aveva mangiato**
+- future becomes past conditional: **"Verrò", ha detto che sarebbe venuto**
+- The imperfect does not change.
+- If the fact is still true, the present can stay: **Ha detto che abita a Roma.**
+## Commands
+- **di** + infinitive: **"Aspetta!", mi ha detto di aspettare** (He told me to wait).
+## Questions
+- Yes/no: **se**: **Mi ha chiesto se avevo fame** (or, more formally, **se avessi fame**).
+- Others keep the question word: **Mi ha chiesto dove abitavo.**
+## Words that shift
+- **oggi, quel giorno; ieri, il giorno prima; domani, il giorno dopo; qui, lì; questo, quello; fa, prima**.
+@tables
+T Tense changes after a past verb
+Direct | Indirect
+Lavoro. (present) | Ha detto che lavorava.
+Ho lavorato. (past) | Ha detto che aveva lavorato.
+Lavoravo. (imperfect) | Ha detto che lavorava.
+Lavorerò. (future) | Ha detto che avrebbe lavorato.
+Lavorerei. (conditional) | Ha detto che avrebbe lavorato.
+Lavora! (command) | Ha detto di lavorare.
+T Time and place words
+Direct | Indirect
+oggi | quel giorno
+ieri | il giorno prima
+domani | il giorno dopo
+adesso | in quel momento
+qui | lì
+due anni fa | due anni prima
+@examples
+Marco dice che è stanco. = Marco says he is tired.
+Anna ha detto che era stanca. = Anna said she was tired.
+Ha detto che aveva già mangiato. = He said he had already eaten.
+Mi ha detto che sarebbe venuto. = He told me he would come.
+Il medico mi ha detto di riposare. = The doctor told me to rest.
+Mi ha chiesto se avevo tempo. = She asked me if I had time.
+Mi hanno chiesto dove abitavo. = They asked me where I lived.
+Le ho chiesto come si chiamava. = I asked her what her name was.
+Ci ha detto di non fare rumore. = He told us not to make noise.
+Ha detto che partiva il giorno dopo. = He said he was leaving the next day.
+Pensavo che fossi già a casa. = I thought you were already home.
+Ha risposto che non lo sapeva. = He answered that he didn't know.
+@transform
+> Statement
+"Ho fame." = "I'm hungry."
+Dice che ha fame. = He says he's hungry.
+Ha detto che aveva fame. = He said he was hungry.
+> Future
+"Ti chiamerò domani." = "I'll call you tomorrow."
+Ha detto che mi avrebbe chiamato il giorno dopo. = He said he would call me the next day.
+> Command
+"Chiudi la porta!" = "Close the door!"
+Mi ha detto di chiudere la porta. = He told me to close the door.
+> Question
+"Dove vai?" = "Where are you going?"
+Mi ha chiesto dove andavo. = He asked me where I was going.
+@mistakes
+Ha detto che verrebbe. | Ha detto che sarebbe venuto. | Future in the past takes the past conditional.
+Mi ha detto che aspetto. (command) | Mi ha detto di aspettare. | Reported commands use **di** + infinitive.
+Ha chiesto che ho fame. | Ha chiesto se avevo fame. | A yes/no question is reported with **se**.
+Dice è stanco. | Dice che è stanco. | **Che** can't be left out.
+@exercises
+F Marco dice ___ non viene. | che | Reported statement.
+F Mi ha detto ___ non toccare niente. | di | Reported command.
+F Mi ha chiesto ___ ero italiano. | se | A yes/no question.
+F "Ho finito." Ha detto che ___ finito. | aveva | It steps back to the past perfect.
+T He said he was tired. | Ha detto che era stanco. | Present becomes imperfect.
+T She told me to wait. | Mi ha detto di aspettare. | **Di** + infinitive.
+B chiesto / abitavo / mi / dove / ha | Mi ha chiesto dove abitavo. | The question word stays.
+M "Verrò." Ha detto che ___. | verrà venuto / sarebbe venuto / verrebbe | 2 | Future in the past.
+M "Domani" in a report about the past becomes: | ieri / il giorno dopo / il giorno prima | 2 | "The next day".
+@summary
+- **dice che** + same tense; **ha detto che** + a step back.
+- Present to imperfect; past to past perfect; future to past conditional.
+- Commands: **di** + infinitive.
+- Yes/no questions: **se**; others keep the question word.
+- **domani** becomes **il giorno dopo**.
+
+LESSON 61 | Elision and Truncation | L'amico, un'amica, bell'uomo, buon giorno, qual è.
+@intro
+Italian likes words to flow together. Two habits help: **elision** drops a final vowel before another vowel and leaves an apostrophe (**lo amico, l'amico**); **truncation** cuts the end of a word **without** an apostrophe (**buono giorno, buon giorno**).
+The question for writing is always the same: apostrophe or not?
+@rules
+## Elision: apostrophe
+- **lo, la**: **l'amico, l'amica**; also **dell', all', nell'**.
+- **una**: **un'amica**. **Bello, quello, santo**: **bell'uomo, quell'albero, Sant'Anna**.
+- **ci** before **e, i**: **c'è, c'era**. **Di**: **d'accordo, d'Italia**. **Come, dove, cosa** + è: **com'è, dov'è, cos'è**.
+- Optional with **mi, ti, si, questo**: **m'ha detto, quest'anno**.
+## Truncation: no apostrophe
+- **uno**: **un amico, un libro**. **Buono**: **buon amico, buon giorno**. **Nessuno, alcuno**: **nessun problema**.
+- **Quale**: **qual è**, never with an apostrophe.
+- **Bello, quello, santo, grande** before a consonant: **bel libro, quel giorno, San Marco, gran parte**.
+- Titles before a name: **signor Rossi, dottor Bianchi**.
+- Infinitives: **aver fatto, far vedere**.
+## A useful test
+- If the short form can also stand before a **consonant** (**un libro, buon libro, qual buon vento**), it is truncation: no apostrophe before a vowel either.
+## Apostrophes that mark a cut
+- **un po'** (= poco), and commands **va', da', fa', sta', di'**. Write **po'** with an apostrophe, not an accent.
+## Extra letters
+- **e, a** become **ed, ad** mainly before the same vowel: **ed ecco, ad Anna**.
+@tables
+T Apostrophe or not?
+With apostrophe | Without
+un'amica | un amico
+un'altra volta | un altro giorno
+bell'uomo | bel ragazzo
+quell'anno | quel giorno
+buon'idea (or buona idea) | buon amico
+dov'è, com'è, cos'è | qual è
+T Santo and bello
+Before | santo | bello
+consonant | San Marco | bel quadro
+s + consonant, z | Santo Stefano | bello specchio
+vowel | Sant'Antonio | bell'albero
+feminine + consonant | Santa Maria | bella casa
+@examples
+L'amico di Paolo è simpatico. = Paolo's friend is nice.
+Anna è un'amica cara. = Anna is a dear friend.
+Marco è un amico caro. = Marco is a dear friend.
+Che bell'uomo! = What a handsome man!
+Buon giorno, signor Rossi. = Good morning, Mr. Rossi.
+Qual è il problema? = What is the problem?
+Dov'è la fermata? = Where is the stop?
+Quest'anno andiamo in Sardegna. = This year we're going to Sardinia.
+C'era una volta un re. = Once upon a time there was a king.
+Parlo un po' d'italiano. = I speak a little Italian.
+Non c'è nessun problema. = There's no problem.
+Visitiamo la basilica di San Marco. = We're visiting St. Mark's Basilica.
+D'accordo, a domani! = Agreed, see you tomorrow!
+@transform
+> Masculine to feminine
+un amico = a (male) friend
+un'amica = a (female) friend
+> Consonant to vowel
+quel libro = that book
+quell'albero = that tree
+> Full form to short form
+Come è? = What is it like?
+Com'è? = What is it like?
+@mistakes
+qual'è | qual è | This is truncation, so no apostrophe.
+un'amico | un amico | Masculine **un** never takes an apostrophe.
+un pò | un po' | A cut word takes an apostrophe, not an accent.
+un amica | un'amica | **Una** loses its vowel, so an apostrophe is needed.
+@exercises
+M Which is correct? | qual'è / qual è / quale è' | 2 | No apostrophe.
+M Which is correct? | un'altro giorno / un altro giorno | 2 | **Giorno** is masculine: **un**.
+M Which is correct? | San Antonio / Sant'Antonio / Santo Antonio | 2 | Before a vowel: **Sant'**.
+F È ___ amica di Maria. (a) | un' | Feminine before a vowel.
+F Che ___ albero! (bello) | bell' | Before a vowel, like **l'albero**.
+F Vorrei un ___ di zucchero. (a little) | po' | Short for **poco**.
+T What is your name? (use "quale") | Qual è il tuo nome? | **Qual è** without an apostrophe.
+T Where is the hotel? | Dov'è l'albergo? | Two elisions. **L'hotel** is fine too.
+B nessun / c'è / problema / non | Non c'è nessun problema. | **Nessun** like **un**.
+@summary
+- Elision: a vowel drops before a vowel, with an apostrophe: **l'amico, un'amica, bell'uomo, dov'è**.
+- Truncation: no apostrophe: **un amico, buon giorno, qual è, San Marco**.
+- Masculine **un** never has one; feminine **un'** does before a vowel.
+- **un po'** with an apostrophe.
+
+LESSON 62 | Verb and Preposition Combinations | Cominciare a, cercare di, pensare a, riuscire a.
+@intro
+Many Italian verbs need a fixed preposition before the next verb or noun: **comincio a studiare**, but **finisco di studiare**. English gives no reliable clue.
+Learn each verb **together with** its preposition, as one unit. A few patterns will help.
+@rules
+## Verb + a + infinitive
+- Often starting, continuing, learning, helping, moving: **cominciare a, continuare a, imparare a, insegnare a, aiutare a, andare a, venire a, riuscire a, provare a**.
+## Verb + di + infinitive
+- Often finishing, deciding, trying, hoping, saying: **finire di, smettere di, decidere di, cercare di, sperare di, credere di, dimenticare di, ricordarsi di, promettere di, chiedere di**.
+## No preposition
+- Modals and verbs of liking or preferring: **potere, volere, dovere, sapere, preferire, amare, desiderare**, also **piacere, bisogna, basta**.
+## Verb + preposition + noun
+- **pensare a** (think about), **parlare di** (talk about), **credere a / in**, **innamorarsi di** (fall in love with), **dipendere da** (depend on), **occuparsi di** (deal with), **partecipare a** (take part in), **fidarsi di** (trust), **contare su** (count on).
+## No preposition in Italian, but one in English
+- **aspettare, cercare, guardare, ascoltare, pagare** (the thing): **Aspetto il treno.**
+## The meaning can change
+- **pensare a** think about; **pensare di** plan to, or have an opinion of.
+- **cercare** + noun look for; **cercare di** + infinitive try to.
+- **finire di** finish doing; **finire per** end up doing.
+## Pronouns
+- **a** + thing becomes **ci**, **di** + thing becomes **ne**: **Ci penso. Ne parlo.**
+@tables
+T Before an infinitive
+With a | With di | With nothing
+cominciare a | finire di | volere
+continuare a | smettere di | potere
+imparare a | cercare di | dovere
+riuscire a | decidere di | preferire
+aiutare a | sperare di | amare
+provare a | dimenticare di | desiderare
+T Before a noun
+Italian | English
+pensare a | to think about
+parlare di | to talk about
+dipendere da | to depend on
+innamorarsi di | to fall in love with
+fidarsi di | to trust
+contare su | to count on
+partecipare a | to take part in
+@examples
+Comincio a capire. = I'm starting to understand.
+Ho finito di lavorare. = I've finished working.
+Cerco di dormire. = I'm trying to sleep.
+Non riesco a trovare le chiavi. = I can't find the keys.
+Penso spesso a te. = I often think of you.
+Penso di restare a casa. = I'm thinking of staying home.
+Marco ha smesso di fumare. = Marco has stopped smoking.
+Mi aiuti a cucinare? = Will you help me cook?
+Abbiamo deciso di partire. = We decided to leave.
+Dipende da te. = It depends on you.
+Si è innamorato di Giulia. = He fell in love with Giulia.
+Non dimenticare di chiamarmi! = Don't forget to call me!
+Preferisco andare a piedi. = I prefer to go on foot.
+@transform
+> Start, continue, stop
+Comincio a lavorare. = I start working.
+Continuo a lavorare. = I keep working.
+Smetto di lavorare. = I stop working.
+> Trying and succeeding
+Cerco di aprire la porta. = I try to open the door.
+Riesco ad aprire la porta. = I manage to open the door.
+> Verb and pronoun
+Penso alle vacanze. = I'm thinking about the vacation.
+Ci penso. = I'm thinking about it.
+@mistakes
+Comincio di studiare. | Comincio a studiare. | **Cominciare** takes **a**.
+Cerco a capire. | Cerco di capire. | "Try" is **cercare di** (but **provare a**).
+Dipende su te. | Dipende da te. | "Depend on" is **dipendere da**.
+Aspetto per il treno. | Aspetto il treno. | **Aspettare** takes no preposition.
+@exercises
+F Ho deciso ___ cambiare lavoro. | di | **Decidere di**.
+F Non riesco ___ dormire. | a | **Riuscire a**.
+F Voglio smettere ___ fumare. | di | **Smettere di**.
+F Dipende ___ tempo. (the weather) | dal | **Dipendere da** + **il**.
+T I'm learning to drive. | Imparo a guidare. | **Imparare a**; **Sto imparando a guidare** is also good.
+T I'm thinking about you. (informal) | Penso a te. | **Ti penso** is also possible.
+B chiamare / dimenticato / Anna / ho / di | Ho dimenticato di chiamare Anna. | **Dimenticare di**.
+M Which verb takes no preposition before an infinitive? | cominciare / preferire / sperare | 2 | **Preferisco restare.**
+M "He fell in love with Anna": | Si è innamorato con Anna / Si è innamorato di Anna / Si è innamorato a Anna | 2 | **Innamorarsi di**.
+@summary
+- **a**: cominciare, continuare, imparare, riuscire, aiutare, provare.
+- **di**: finire, smettere, cercare, decidere, sperare, dimenticare.
+- Nothing: modals, **preferire, amare, piacere**.
+- Nouns: **pensare a, parlare di, dipendere da, contare su**.
+- **aspettare, cercare, guardare, ascoltare** + direct object.
+
+LESSON 63 | Common Conversational Structures | Piacere, mancare, servire, volerci, metterci.
+@intro
+Some of the most common Italian verbs work "backwards" compared with English. "I miss you" is **Mi manchi**, literally "you are missing to me".
+Once you see that they all follow the pattern of **mi piace**, they become easy.
+@rules
+## The shared pattern
+- **Indirect pronoun + verb + thing**. The thing is the grammatical subject, so the verb agrees with it: **Mi piace il libro. Mi piacciono i libri.**
+## The verbs
+- **piacere** to like: **Ti piace?**
+- **mancare** to miss, to be lacking: **Mi manchi** (I miss you). **Manca il sale** (There's no salt).
+- **servire** to need: **Mi serve una penna** (I need a pen). **Mi servono due uova.**
+- **bastare** to be enough: **Mi basta un'ora.**
+- **interessare** to interest: **Non mi interessa.**
+- **sembrare** to seem: **Mi sembra strano.**
+- **dispiacere** to be sorry: **Mi dispiace.** **Ti dispiace se...?** (Do you mind if...?)
+- **andare**: **Ti va un caffè?** (Do you feel like a coffee?)
+## With names
+- Use **a**: **A Marco piace il calcio.** **Ai bambini piacciono i dolci.**
+## In the past
+- With **essere**, agreeing with the thing: **Mi è piaciuta la cena. Mi sono piaciuti i film.**
+## Volerci: how long it takes in general
+- **Ci vuole un'ora. Ci vogliono due ore.** Past: **Ci è voluta un'ora. Ci sono volute due ore.**
+## Metterci: how long a person takes
+- **Ci metto un'ora** (It takes me an hour). It is conjugated for the person. Past with **avere**: **Ci ho messo due ore.**
+@tables
+T Backwards verbs
+Italian | Literally | English
+mi piace | it pleases me | I like it
+mi manchi | you are missing to me | I miss you
+mi serve | it is useful to me | I need it
+mi basta | it is enough for me | it's enough for me
+mi sembra | it seems to me | it seems to me
+ti va? | does it go to you? | do you feel like it?
+T Volerci and metterci
+Person | metterci | volerci
+io | ci metto | –
+tu | ci metti | –
+lui / lei | ci mette | ci vuole (one unit)
+noi | ci mettiamo | –
+voi | ci mettete | –
+loro | ci mettono | ci vogliono (several)
+@examples
+Ti piace la musica italiana? = Do you like Italian music?
+A mia madre piacciono i fiori. = My mother likes flowers.
+Mi manchi. = I miss you.
+Mi mancano i miei amici. = I miss my friends.
+Mi serve un coltello. = I need a knife.
+Ti servono soldi? = Do you need money?
+Ci vogliono due ore per arrivare a Roma. = It takes two hours to get to Rome.
+Quanto ci metti per andare al lavoro? = How long does it take you to get to work?
+Ci metto mezz'ora. = It takes me half an hour.
+Mi è piaciuta molto la cena. = I really liked the dinner.
+Ti va di uscire? = Do you feel like going out?
+Ti dispiace se apro la finestra? = Do you mind if I open the window?
+Non mi interessa. = I'm not interested.
+Mi sembra una buona idea. = It seems like a good idea to me.
+@transform
+> One to many
+Mi piace questo film. = I like this film.
+Mi piacciono questi film. = I like these films.
+> Who misses whom
+Mi manchi. = I miss you.
+Ti manco? = Do you miss me?
+> Present to past
+Mi piace la città. = I like the city.
+Mi è piaciuta la città. = I liked the city.
+> In general or for me
+Ci vuole un'ora. = It takes an hour.
+Ci metto un'ora. = It takes me an hour.
+@mistakes
+Ti manco (meaning: I miss you) | Mi manchi. | The person missed is the subject. **Ti manco** is "You miss me".
+Io piaccio il vino. | Mi piace il vino. | The wine is the subject.
+Marco piace il calcio. | A Marco piace il calcio. | A name needs **a**.
+Ci vuole tre ore. | Ci vogliono tre ore. | It agrees with the number of hours.
+@exercises
+F Mi ___ (mancare) la mia famiglia. | manca | **Famiglia** is singular.
+F Ci ___ tre ore per arrivare. | vogliono | Plural.
+F ___ Anna piace ballare. | Ad | **A** becomes **ad** before **a**; plain **a Anna** is also seen.
+F Mi sono ___ (piacere) gli spaghetti. | piaciuti | Agreement with **spaghetti**.
+T I miss you. (informal) | Mi manchi. | Literally "You are missing to me".
+T I need a pen. | Mi serve una penna. | **Ho bisogno di una penna** also works.
+B metti / quanto / arrivare / ci / per | Quanto ci metti per arrivare? | How long a person takes: **metterci**.
+M "It takes two hours" (in general) is: | Ci vuole due ore / Ci vogliono due ore / Ci mettono due ore io | 2 | **Volerci**, plural.
+M "Ti manco?" means: | Do you miss me? / Do I miss you? / Are you missing? | 1 | I am the one who is missing.
+@summary
+- Indirect pronoun + verb + thing: **mi piace, mi manca, mi serve, mi basta, mi sembra**.
+- The verb agrees with the thing.
+- Past with **essere**: **Mi è piaciuta.**
+- **Ci vuole / ci vogliono**: time needed in general.
+- **Ci metto, ci metti**: time a person takes.
+- **Mi manchi**: I miss you.
+
+LESSON 64 | Putting Everything Together | Combining tenses, pronouns, conjunctions and grammatical structures.
+@intro
+You now have all the main building blocks. This last lesson adds no new rules. It shows how to combine what you know into longer, natural sentences.
+A good method: say the main idea first, then add when, why and what if, one piece at a time.
+@rules
+## Build in layers
+- Main idea: **Ho comprato un libro.**
+- Add who and which: **Ho comprato il libro che mi avevi consigliato.**
+- Add a reason: **... perché volevo leggerlo in vacanza.**
+## Choosing a past tense
+- Event: passato prossimo. Background: imperfect. Earlier: past perfect. **Quando sono arrivato, Anna cucinava e i bambini avevano già mangiato.**
+## Pronoun checklist
+- Direct or indirect? Before or attached? One or two? Does the participle agree? **Gliel'ho data.**
+## Fact, opinion or hypothesis?
+- Fact: **So che viene.** Opinion: **Penso che venga.** Hypothesis: **Se venisse, sarei felice.**
+## Linking words that raise your level
+- **innanzitutto** first of all, **inoltre** besides, **tuttavia** however, **comunque** anyway, **infatti** indeed, **insomma** in short, **nel frattempo** in the meantime.
+## Style
+- Two or three linked ideas per sentence are enough. Prefer clear to complicated.
+@tables
+T Which form do I need?
+I want to say | Use | Example
+what happened | passato prossimo | È arrivato.
+what it was like | imperfect | Pioveva.
+what had happened before | past perfect | Era già partito.
+what will happen | future or present | Partirò.
+what would happen | conditional | Partirei.
+what I think or hope | subjunctive | Spero che parta.
+if it were so | se + imperfect subj. | Se partisse...
+T One idea, many forms
+Italian | English
+Glielo do. | I give it to him.
+Gliel'ho dato. | I gave it to him.
+Glielo darò. | I will give it to him.
+Glielo darei. | I would give it to him.
+Glielo avrei dato. | I would have given it to him.
+Dovrei darglielo. | I should give it to him.
+Daglielo! | Give it to him!
+@examples
+Quando sono arrivato, Anna cucinava e i bambini avevano già mangiato. = When I arrived, Anna was cooking and the children had already eaten.
+Ho comprato il libro che mi avevi consigliato. = I bought the book you had recommended to me.
+Se avessi saputo che venivi, ti avrei preparato una torta. = If I had known you were coming, I would have made you a cake.
+Non gliel'ho detto perché non volevo che si preoccupasse. = I didn't tell her because I didn't want her to worry.
+Mi piacerebbe che ci vedessimo più spesso. = I would like us to see each other more often.
+Appena avrò finito, te lo farò sapere. = As soon as I've finished, I'll let you know.
+La ragazza con cui parlavi è quella che ho conosciuto a Roma. = The girl you were talking to is the one I met in Rome.
+Anche se era tardi, abbiamo continuato a parlare. = Although it was late, we kept talking.
+Pensavo che ci volesse un'ora, invece ci abbiamo messo tre ore. = I thought it would take an hour, but it took us three.
+Mi ha chiesto se potevo aiutarlo e gli ho detto di sì. = He asked me if I could help him and I said yes.
+Dopo aver cenato, ci siamo seduti fuori e abbiamo guardato le stelle. = After having dinner, we sat outside and looked at the stars.
+Spero che tu ti sia divertito e che torni presto. = I hope you had fun and that you'll come back soon.
+@transform
+> From the course plan: one sentence through the grammar
+Vedo il ragazzo. = I see the boy.
+Lo vedo. = I see him.
+Ho visto il ragazzo. = I saw the boy.
+L'ho visto. = I saw him.
+> Giving, from simple to complex
+Gli do il libro. = I give him the book.
+Glielo do. = I give it to him.
+Gliel'ho dato. = I gave it to him.
+Glielo darei. = I would give it to him.
+Glielo avrei dato. = I would have given it to him.
+> Growing a sentence in layers
+Sono uscito. = I went out.
+Sono uscito anche se pioveva. = I went out although it was raining.
+Sono uscito anche se pioveva, perché avevo promesso a Marco di aiutarlo. = I went out although it was raining, because I had promised Marco to help him.
+> Fact, opinion, hypothesis
+Anna viene. = Anna is coming.
+Penso che Anna venga. = I think Anna is coming.
+Se Anna venisse, sarei contento. = If Anna came, I would be happy.
+@mistakes
+Quando arrivavo, Anna ha cucinato (one arrival, cooking in progress) | Quando sono arrivato, Anna cucinava. | Event: passato prossimo; background: imperfect.
+Se avrei saputo, te lo direi. | Se avessi saputo, te l'avrei detto. | Subjunctive after **se**; past conditional for a past result.
+Voglio che lo gli dici. | Voglio che tu glielo dica. | Subjunctive after **voglio che**, and person before thing: **glielo**.
+La ragazza che ho parlato con | La ragazza con cui ho parlato | Preposition + **cui**.
+@exercises
+F Quando sono entrato, tutti ___ (dormire). | dormivano | Background: imperfect.
+F Il libro? ___'ho già dato. (it to her) | Gliel | **Le + lo** before **ho**.
+F Penso che Marco ___ già partito. | sia | Opinion about an earlier event.
+F Se avessi tempo, ti ___ (aiutare). | aiuterei | Hypothetical result.
+T I bought the book you told me about. (informal) | Ho comprato il libro di cui mi hai parlato. | **Parlare di**, so **di cui**.
+T If I had known, I would have told you. (informal) | Se l'avessi saputo, te l'avrei detto. | Unreal past with combined pronouns.
+B sapere / avrò / te / appena / farò / lo / finito | Appena avrò finito, te lo farò sapere. | Future perfect + causative + two pronouns.
+B se / detto / era / uscito / ha / che / pioveva / anche / Marco | Marco ha detto che era uscito anche se pioveva. | Reported speech with a contrast.
+M Non volevo che tu ___. | ti preoccupi / ti preoccupassi / ti preoccupavi | 2 | A past wish + imperfect subjunctive.
+M "I should give it to him" is: | Glielo dovrei dare / Lo gli dovrei dare / Dovrei gliela dare | 1 | **Dovrei darglielo** is just as good.
+@summary
+- Build in layers: main idea, then which, when, why, if.
+- Past: event, background, earlier event.
+- Pronouns: person before thing; before the verb or attached.
+- Fact: normal verb. Opinion and wish: subjunctive. Hypothesis: **se** + **-ssi**, **-rei**.
+- Link ideas: **anche se, perché, quindi, tuttavia, inoltre, infatti**.
+- Complimenti! You have finished the course.

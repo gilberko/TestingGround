@@ -1,0 +1,834 @@
+PART 1 | Italian Fundamentals | Core course
+
+LESSON 1 | Alphabet and Pronunciation | Letters, vowels, consonants, stress, double consonants, C, G, CH, GH, SC, GN and GLI.
+@intro
+Italian spelling is very regular. Once you know a small set of rules, you can read almost any word aloud correctly, even if you have never seen it before.
+This matters from the first day: a wrong sound can change the meaning. **Pala** is a shovel, **palla** is a ball.
+@rules
+## Letters
+- The Italian alphabet has 21 letters. **J, K, W, X, Y** appear mostly in foreign words: **jeans, taxi, yogurt**.
+- **H** is always silent: **hotel** sounds like "otel".
+## Vowels
+- Vowels are short and clear, and they never fade as they do in English: **a** (father), **e** (bed, or closer to "ay" without the glide), **i** (machine), **o** (more), **u** (rule).
+- Pronounce every vowel, including the last one: **grazie** is "GRA-tsye", not "GRATS".
+## C and G
+- Before **a, o, u**: hard sounds, as in "cat" and "go": **casa, gatto**.
+- Before **e, i**: soft sounds, as in "church" and "gem": **cena, gelato**.
+- **CH** and **GH** keep the sound hard before e and i: **che, chiesa, spaghetti**.
+- **CI** and **GI** before another vowel make the sound soft, and the i is usually silent: **ciao, giorno**.
+## SC, GN, GLI
+- **SC** before e, i is "sh": **pesce, sci**. Before a, o, u, or h it is "sk": **scuola, schiena**.
+- **GN** is like "ny" in "canyon": **bagno**.
+- **GLI** is close to "lli" in "million": **famiglia**.
+## Double consonants
+- Hold a double consonant longer: **nonno** (grandfather) and **nono** (ninth) are different words.
+## Stress
+- Most words are stressed on the second-to-last syllable: **ra-GAZ-zo**.
+- An accent mark shows stress on the last vowel: **città, caffè, perché**.
+- Some words are stressed earlier, with no mark, so learn them one by one: **TA-vo-lo, TE-le-fo-no**.
+@tables
+T C, G and SC
+Spelling | Sound | Example
+ca, co, cu | k | casa (house)
+ce, ci | ch in church | cena (dinner)
+che, chi | k | chiesa (church)
+ga, go, gu | g in go | gatto (cat)
+ge, gi | j in jam | gelato (ice cream)
+ghe, ghi | g in go | funghi (mushrooms)
+sce, sci | sh | pesce (fish)
+sca, sco, scu, sche, schi | sk | scuola (school)
+gn | ny | bagno (bathroom)
+gli | lli in million | figlio (son)
+T Single or double?
+Single | Double
+pala (shovel) | palla (ball)
+nono (ninth) | nonno (grandfather)
+capello (a hair) | cappello (hat)
+sete (thirst) | sette (seven)
+casa (house) | cassa (cash desk)
+@examples
+Ciao, come stai? = Hi, how are you?
+La chiesa è chiusa. = The church is closed.
+Il gelato è buono. = The ice cream is good.
+Mangio gli spaghetti con i funghi. = I eat spaghetti with mushrooms.
+Il pesce è fresco. = The fish is fresh.
+La scuola è vicina. = The school is nearby.
+Il bagno è qui. = The bathroom is here.
+Mio figlio ha sette anni. = My son is seven years old.
+Il nonno ha un cappello. = Grandfather has a hat.
+La città è bella. = The city is beautiful.
+Il caffè è caldo. = The coffee is hot.
+Buongiorno, signora! = Good morning, madam!
+@transform
+> One sound changes the word
+pala = shovel
+palla = ball
+> Adding H keeps the hard sound in the plural
+amica = (female) friend
+amiche = (female) friends
+> Adding H keeps the hard G
+lago = lake
+laghi = lakes
+> An accent mark changes the meaning
+e = and
+è = is
+@mistakes
+"chi" said as "chee" in "cheese" | "chi" said as "kee" | **CH** is always hard in Italian, the opposite of English.
+"grazie" said as "grats" | "GRA-tsye" | Final vowels are always pronounced.
+anno said as "ano" | "an-no", with a long n | **Anno** means year. With a short n it is a different word, and an embarrassing one.
+"bagno" said as "bag-no" | "BA-nyo" | **GN** is one sound, like "ny".
+@exercises
+M Which word starts with a K sound? | cena / chiesa / ciao | 2 | **CH** before i is hard: "KYE-za".
+M How is SC said in "pesce"? | sh / sk / s | 1 | **SC** before e or i is "sh".
+M Which word means "hat"? | capello / cappello | 2 | **Cappello** with a double p is a hat; **capello** is a single hair.
+F Il plurale di "amica" è "ami___e". | ch | The H keeps the hard K sound before e.
+F The word for city is "citt___". | à | The stress is on the last vowel, so it is written with an accent.
+T The ice cream is good. | Il gelato è buono. | **È** with an accent means "is".
+T The bathroom is here. | Il bagno è qui. | Remember the "ny" sound in **bagno**.
+B è / la / chiusa / chiesa | La chiesa è chiusa. | "The church is closed." Both CH are hard.
+@summary
+- **C, G** are hard before a, o, u and soft before e, i.
+- **CH, GH** are always hard. **CI, GI** + vowel are soft.
+- **SC** + e, i is "sh". **GN** is "ny". **GLI** is like "lli" in "million".
+- **H** is silent.
+- Hold double consonants longer.
+- Stress is usually on the second-to-last syllable. An accent mark means the last one.
+
+LESSON 2 | Greetings and Basic Expressions | Greetings, introductions, thanks, apologies, formal and informal expressions.
+@intro
+Greetings are the first thing you will use. In Italian you also choose between two levels of politeness: **informal** (friends, family, children, people your age) and **formal** (strangers, older people, shops, offices).
+Choosing the right one is part of saying hello correctly.
+@rules
+## Hello and goodbye
+- **Ciao** is both "hi" and "bye", but only informally.
+- **Buongiorno** (good morning, good day) and **buonasera** (good evening) work with everyone.
+- When people switch to **buonasera** varies by region, usually sometime in the afternoon.
+- **Buonanotte** is only for going to bed or parting late at night.
+- **Salve** is a neutral hello when you are unsure.
+- **Arrivederci** is a normal goodbye. **ArrivederLa** is very formal.
+## Informal and formal
+- Informal "you" is **tu**; formal "you" is **Lei**, for men and women alike.
+- **Come stai?** is informal, **Come sta?** is formal.
+- **Scusa** is informal, **scusi** is formal.
+## Introductions
+- **Mi chiamo Anna** literally means "I call myself Anna". **Sono Anna** is also common.
+- **Piacere** means "pleased to meet you".
+## Thanks and apologies
+- **Grazie** – **Prego** (you're welcome). **Prego** also means "go ahead" or "after you".
+- **Per favore** and **per piacere** both mean please.
+- **Scusi** gets attention or apologizes for something small. **Mi dispiace** means "I'm sorry".
+- **Permesso** asks to pass by or to enter someone's home.
+@tables
+T Informal and formal
+English | Informal | Formal
+Hello | Ciao | Buongiorno
+How are you? | Come stai? | Come sta?
+And you? | E tu? | E Lei?
+What's your name? | Come ti chiami? | Come si chiama?
+Excuse me | Scusa | Scusi
+Goodbye | Ciao | Arrivederci
+T Useful replies
+Italian | English
+Bene, grazie. | Fine, thanks.
+Così così. | So-so.
+Non c'è male. | Not bad.
+Prego. | You're welcome.
+Di niente. | It's nothing.
+Non fa niente. | It doesn't matter.
+@examples
+Ciao, come stai? = Hi, how are you? (informal)
+Buongiorno, come sta? = Good morning, how are you? (formal)
+Bene, grazie. E tu? = Fine, thanks. And you?
+Mi chiamo Marco. = My name is Marco.
+Piacere, sono Giulia. = Nice to meet you, I'm Giulia.
+Come si chiama, signore? = What is your name, sir?
+Grazie mille! = Thank you very much!
+Un caffè, per favore. = A coffee, please.
+Scusi, dov'è la stazione? = Excuse me, where is the station?
+Mi dispiace, non lo so. = I'm sorry, I don't know.
+A domani! = See you tomorrow!
+Buonanotte e sogni d'oro. = Good night and sweet dreams.
+@transform
+> Informal to formal
+Ciao, come stai? = Hi, how are you?
+Buongiorno, come sta? = Good morning, how are you?
+> Asking a name, informal to formal
+Come ti chiami? = What's your name?
+Come si chiama? = What's your name? (formal)
+> Making a request more polite
+Un caffè. = A coffee.
+Un caffè, per favore. = A coffee, please.
+Scusi, un caffè, per favore. = Excuse me, a coffee, please.
+@mistakes
+Ciao, professore! | Buongiorno, professore! | **Ciao** is too familiar for people you address with **Lei**.
+Buonanotte (on arriving at 8 pm) | Buonasera | **Buonanotte** is only a farewell before sleep.
+Il mio nome è Anna (every time) | Mi chiamo Anna | The first is correct but stiff. Italians normally say **mi chiamo**.
+Sono bene. | Sto bene. | Health and mood use **stare**, not **essere**.
+@exercises
+M You enter a shop at 10 am. What do you say? | Ciao / Buongiorno / Buonanotte | 2 | A shop is a formal setting, and it is morning.
+M Someone says "Grazie". You answer: | Prego / Scusi / Permesso | 1 | **Prego** means "you're welcome".
+F Come ___ chiami? (informal) | ti | **Ti** goes with **tu**: come ti chiami?
+F ___, dov'è il bagno? (to a stranger) | Scusi | The formal form is **scusi**; the informal one is **scusa**.
+T My name is Laura. | Mi chiamo Laura. | Literally "I call myself Laura". **Sono Laura** also works.
+T Fine, thanks. And you? (formal) | Bene, grazie. E Lei? | The formal "you" is **Lei**.
+B favore / caffè / un / per | Un caffè, per favore. | "A coffee, please."
+B sta / signora / come | Come sta, signora? | **Signora** calls for the formal **sta**.
+@summary
+- Informal: **ciao, come stai?, scusa, tu**.
+- Formal: **buongiorno / buonasera, come sta?, scusi, Lei**.
+- **Mi chiamo...** – **Piacere!**
+- **Grazie** – **Prego**. **Per favore**.
+- **Mi dispiace** means "I'm sorry". **Permesso** means "may I pass / come in?".
+
+LESSON 3 | Basic Sentence Structure | Subject, verb, object, word order and affirmative sentences.
+@intro
+The basic Italian sentence has the same order as English: who does it, what they do, and to what. **Marco mangia la pizza** is "Marco eats the pizza".
+The important difference is that the Italian verb ending already tells you who is acting, so the subject can often disappear.
+@rules
+## The basic order
+- **Subject + verb + object**: **Anna legge un libro** (Anna reads a book).
+- The verb agrees with the subject: **io mangio, tu mangi**.
+## Leaving out the subject
+- The ending shows the person, so **Mangio la pizza** is a complete sentence: "I eat the pizza".
+## Adding more
+- Time words usually go at the beginning or the end: **Oggi lavoro**, **Lavoro oggi**.
+- Place usually comes after the verb: **Lavoro a Roma**.
+- Most descriptive adjectives come after the noun: **una macchina rossa** (a red car).
+## Flexible order
+- The most important or newest information tends to come last: **Arriva Marco!** (Here comes Marco!)
+- For now, use subject + verb + object. It is always safe.
+@tables
+T Building a sentence
+Subject | Verb | Object or rest
+Marco | mangia | la pizza
+Anna | legge | un libro
+Noi | parliamo | italiano
+I bambini | giocano | nel parco
+(io) | bevo | un caffè
+@examples
+Marco mangia una mela. = Marco eats an apple.
+Anna legge un libro. = Anna reads a book.
+Bevo un caffè. = I drink a coffee.
+Parliamo italiano. = We speak Italian.
+Il cane dorme. = The dog sleeps.
+I bambini giocano nel parco. = The children play in the park.
+Oggi lavoro a casa. = Today I work at home.
+Paolo compra una macchina rossa. = Paolo buys a red car.
+La mattina bevo il tè. = In the morning I drink tea.
+Maria studia a Milano. = Maria studies in Milan.
+Arriva il treno! = The train is coming!
+Mio fratello guarda la televisione. = My brother watches television.
+@transform
+> Growing a sentence
+Anna legge. = Anna reads.
+Anna legge un libro. = Anna reads a book.
+Anna legge un libro interessante. = Anna reads an interesting book.
+La sera Anna legge un libro interessante. = In the evening Anna reads an interesting book.
+> Dropping the subject
+Io parlo italiano. = I speak Italian.
+Parlo italiano. = I speak Italian.
+> Changing the subject changes the verb
+Mangio una mela. = I eat an apple.
+Mangi una mela. = You eat an apple.
+Mangiamo una mela. = We eat an apple.
+@mistakes
+Compro una rossa macchina. | Compro una macchina rossa. | Colors come after the noun.
+Io mangio e io bevo e io dormo. | Mangio, bevo e dormo. | Repeating **io** sounds unnatural. The endings already say "I".
+Marco mangiare la pizza. | Marco mangia la pizza. | The verb must be conjugated. **Mangiare** means "to eat".
+@exercises
+T Anna eats an apple. | Anna mangia una mela. | Subject, verb, object, as in English.
+T We speak Italian. | Parliamo italiano. | The ending **-iamo** already means "we".
+F Il cane ___. (sleeps) | dorme | He, she and it forms of **dormire** end in **-e**.
+F Oggi ___ a casa. (I work) | lavoro | The **-o** ending means "I".
+B libro / legge / un / Paolo | Paolo legge un libro. | Subject, verb, object.
+B rossa / una / compro / macchina | Compro una macchina rossa. | The color follows the noun.
+M Which sentence means "I drink a coffee"? | Beve un caffè / Bevo un caffè / Bevi un caffè | 2 | **-o** is the "I" ending.
+M Why can Italians say just "Parlo italiano"? | The verb ending shows the subject / The subject is unknown / It is a question | 1 | **-o** can only mean "I" here.
+@summary
+- Basic order: **subject + verb + object**.
+- The verb ending shows the subject, so pronouns are usually dropped.
+- Colors and most adjectives follow the noun.
+- Time words go at the beginning or the end.
+
+LESSON 4 | Subject Pronouns | Io, tu, lui, lei, noi, voi, loro, formal Lei and omitted subjects.
+@intro
+Subject pronouns are the words for I, you, he, she, we and they. You need them to learn verb tables, and to be clear when there is contrast or doubt.
+In real sentences they are often left out, so knowing **when** to use them matters as much as knowing the words.
+@rules
+## The pronouns
+- **io** I, **tu** you (one person, informal), **lui** he, **lei** she, **noi** we, **voi** you (more than one person), **loro** they.
+- **Io** is not capitalized in the middle of a sentence.
+## Formal Lei
+- To be polite to one person, use **Lei**, for a man or a woman, with the **he/she** form of the verb: **Lei parla italiano?**
+- It is often written with a capital L to avoid confusion with "she".
+- To several people, use **voi**, even formally.
+## When to keep the pronoun
+- Contrast: **Io lavoro, tu dormi** (I work, you sleep).
+- Emphasis: **Pago io!** (I'm paying!) – the pronoun goes after the verb.
+- After **anche** (also): **anch'io, anche tu**.
+- When the form is unclear.
+## When to drop it
+- In all other cases: **Sono stanco**, not **Io sono stanco**.
+## "It"
+- There is normally no word for "it" as a subject: **È tardi** (It is late), **Piove** (It is raining).
+@tables
+T Subject pronouns with parlare
+Pronoun | Meaning | Verb
+io | I | parlo
+tu | you (informal) | parli
+lui / lei | he / she | parla
+Lei | you (formal) | parla
+noi | we | parliamo
+voi | you (plural) | parlate
+loro | they | parlano
+@examples
+Io sono italiano, tu sei americano. = I am Italian, you are American.
+Lui lavora, lei studia. = He works, she studies.
+Noi restiamo, voi andate. = We're staying, you're going.
+Loro parlano francese. = They speak French.
+Lei è il signor Rossi? = Are you Mr. Rossi?
+Signora, Lei parla inglese? = Madam, do you speak English?
+Pago io! = I'm paying!
+Anch'io ho fame. = I'm hungry too.
+Anche loro vengono. = They are coming too.
+È tardi. = It is late.
+Sono stanco. = I am tired. (a man speaking)
+Chi è? – Sono io. = Who is it? – It's me.
+@transform
+> Neutral to emphatic
+Pago. = I pay.
+Io pago. = I pay (as for me).
+Pago io. = I'm the one paying.
+> Informal to formal
+Tu parli inglese? = Do you speak English?
+Lei parla inglese? = Do you speak English? (formal)
+> One person to several
+Tu sei stanco. = You are tired.
+Voi siete stanchi. = You are all tired.
+@mistakes
+Io sono Anna. Io ho 20 anni. Io studio. | Sono Anna. Ho 20 anni. Studio. | Drop **io** unless you want contrast.
+Tu è molto gentile, signora. | Lei è molto gentile, signora. | With a stranger use **Lei** + the he/she form.
+Anche io e te siete amici. | Io e te siamo amici. | "You and I" makes "we", so the verb is **siamo**.
+Esso è tardi. | È tardi. | Do not translate "it" as a subject.
+@exercises
+F ___ lavoro e tu dormi. | Io | The contrast with **tu** makes the pronoun necessary.
+F Signore, ___ parla italiano? | Lei | Formal "you" with the he/she verb form.
+T They speak French. (stress on "they") | Loro parlano francese. | Without stress you would just say **Parlano francese**.
+T It is late. | È tardi. | "It" is not translated.
+B fame / anch' / ho / io | Anch'io ho fame. | **Anche** + **io** becomes **anch'io**.
+B loro / anche / vengono | Anche loro vengono. | **Anche** comes right before the word it refers to.
+M Talking to two friends, you use: | tu / Lei / voi | 3 | **Voi** is "you" for more than one person.
+M "I'm paying!" (nobody else) is: | Pago io! / Io pagare! / Mi pago! | 1 | A pronoun after the verb gives strong emphasis.
+@summary
+- **io, tu, lui/lei, noi, voi, loro**.
+- **Lei** is formal "you" and takes the he/she verb form.
+- **Voi** is "you" for a group.
+- Drop the pronoun unless there is contrast, emphasis, **anche** or doubt.
+- No word for "it": **È tardi**.
+
+LESSON 5 | To Be – Essere | Identity, nationality, profession, location and descriptions.
+@intro
+**Essere** (to be) is the most important verb in Italian. You use it to say who you are, where you are from, what you do and what things are like. It also helps to build past tenses later.
+It is irregular, so learn its six forms by heart now.
+@rules
+## Uses
+- Identity: **Sono Luca.**
+- Nationality: **Siamo italiani.** Nationalities are not capitalized.
+- Origin: **Sono di Roma** (I'm from Rome) – **essere + di** + city.
+- Profession: **È medico** or **Fa il medico** (He is a doctor). With **essere**, usually no article.
+- Description: **La casa è grande.**
+- Location: **Il libro è sul tavolo.**
+- Time and dates: **È lunedì** (It's Monday).
+## Agreement
+- The adjective matches the subject: **Marco è alto, Anna è alta**.
+## Questions
+- Same words, rising voice: **Sei italiano?**
+## Negatives
+- Put **non** before the verb: **Non sono stanco.**
+## Not everything that is "to be" in English
+- Age, hunger and thirst use **avere**: **Ho 20 anni.** Health uses **stare**: **Sto bene.**
+@tables
+T Essere in the present
+Person | Form | Meaning
+io | sono | I am
+tu | sei | you are
+lui / lei / Lei | è | he / she is, you are (formal)
+noi | siamo | we are
+voi | siete | you are (plural)
+loro | sono | they are
+@examples
+Sono Luca. = I am Luca.
+Sei italiana? = Are you Italian? (to a woman)
+Marco è di Napoli. = Marco is from Naples.
+Mia madre è insegnante. = My mother is a teacher.
+Siamo studenti. = We are students.
+Siete pronti? = Are you ready? (to a group)
+I ragazzi sono a scuola. = The kids are at school.
+La casa è grande e luminosa. = The house is big and bright.
+Il telefono è sul tavolo. = The phone is on the table.
+Non sono stanca. = I am not tired. (a woman speaking)
+Oggi è lunedì. = Today is Monday.
+Di dove sei? – Sono di Londra. = Where are you from? – I'm from London.
+@transform
+> Statement, negative, question
+Sei italiano. = You are Italian.
+Non sei italiano. = You are not Italian.
+Sei italiano? = Are you Italian?
+> Changing the subject
+Marco è alto. = Marco is tall.
+Anna è alta. = Anna is tall.
+Marco e Anna sono alti. = Marco and Anna are tall.
+> Changing the person
+Sono di Roma. = I am from Rome.
+Siamo di Roma. = We are from Rome.
+@mistakes
+Lui e alto. | Lui è alto. | **È** with an accent means "is". **E** without it means "and".
+Sono 20 anni. | Ho 20 anni. | Age uses **avere**: you "have" years.
+Sono da Roma. | Sono di Roma. | Origin with **essere** takes **di**.
+Sono un medico (as a simple job statement) | Sono medico. | The article is normally left out with **essere** + profession, unless you add a description: **È un bravo medico**.
+@exercises
+F Noi ___ studenti. | siamo | The "we" form of essere.
+F Anna ___ di Firenze. | è | He/she form, with the accent.
+F Voi ___ pronti? | siete | The "you" plural form.
+T I am from Milan. | Sono di Milano. | **Essere + di** for origin.
+T The house is not big. | La casa non è grande. | **Non** goes right before the verb.
+B è / tavolo / il / sul / telefono | Il telefono è sul tavolo. | Location with **essere**.
+M "They are tired" is: | Sono stanchi / È stanco / Siete stanchi | 1 | **Sono** is also the "they" form; the adjective is plural.
+M Which sentence is correct? | Sono 30 anni / Ho 30 anni / Sto 30 anni | 2 | Age uses **avere**.
+@summary
+- **sono, sei, è, siamo, siete, sono**.
+- Used for identity, nationality, origin (**di**), profession, description, location and dates.
+- Adjectives agree with the subject.
+- **Non** before the verb makes it negative.
+- Age, hunger and thirst: **avere**. Health: **stare**.
+
+LESSON 6 | Nouns and Gender | Masculine and feminine nouns, endings and exceptions. Italian has no productive neuter noun gender.
+@intro
+Every Italian noun is either masculine or feminine, including things and ideas. There is no "it" gender for you to choose.
+Gender decides the article, the adjective and the pronoun that go with the noun, so always learn a noun together with its article: **il libro**, **la casa**.
+@rules
+## The main pattern
+- Nouns in **-o** are usually masculine: **il libro, il ragazzo**.
+- Nouns in **-a** are usually feminine: **la casa, la ragazza**.
+- Nouns in **-e** can be either: **il padre, la madre; il mare, la notte**. Learn these one by one.
+## Helpful endings
+- Usually masculine: **-ore** (il fiore, il colore), **-ale** (il giornale), **-ame** (l'esame), and nouns ending in a consonant (il bar, lo sport).
+- Usually feminine: **-zione, -sione** (la stazione, la televisione), **-tà, -tù** (la città, la virtù), **-trice** (l'attrice).
+## Exceptions
+- Masculine in **-a**, many of Greek origin: **il problema, il sistema, il tema, il programma, il clima, il cinema**.
+- Feminine in **-o**: **la mano** (hand), and short forms such as **la foto, la moto, l'auto, la radio**.
+## People
+- Many pairs just change the ending: **amico / amica, figlio / figlia**.
+- Some use a different ending: **attore / attrice, studente / studentessa**.
+- Some do not change: **il cantante / la cantante, il turista / la turista**.
+## No neuter
+- Italian has no working neuter gender. A few body-part and other nouns do change from masculine singular to feminine plural, a trace of the Latin neuter: **il braccio, le braccia**. You will see them in the next lesson.
+@tables
+T Typical endings
+Ending | Gender | Example
+-o | masculine | il libro (book)
+-a | feminine | la casa (house)
+-e | either | il mare (sea), la notte (night)
+-ore | masculine | il fiore (flower)
+-zione / -sione | feminine | la stazione (station)
+-tà / -tù | feminine | la città (city)
+-ma (Greek) | masculine | il problema (problem)
+T People
+Masculine | Feminine | English
+il ragazzo | la ragazza | boy / girl
+l'amico | l'amica | friend
+lo studente | la studentessa | student
+l'attore | l'attrice | actor / actress
+il cantante | la cantante | singer
+il turista | la turista | tourist
+@examples
+Il libro è nuovo. = The book is new.
+La casa è vecchia. = The house is old.
+Il mare è calmo. = The sea is calm.
+La notte è lunga. = The night is long.
+Il problema è serio. = The problem is serious.
+La mano è fredda. = The hand is cold.
+La foto è bella. = The photo is beautiful.
+La stazione è lontana. = The station is far away.
+Il fiore è giallo. = The flower is yellow.
+Il cinema è chiuso. = The cinema is closed.
+Mia sorella è una brava cantante. = My sister is a good singer.
+L'attrice è famosa. = The actress is famous.
+@transform
+> Masculine to feminine people
+Il ragazzo è simpatico. = The boy is nice.
+La ragazza è simpatica. = The girl is nice.
+> Same noun, different gender
+Il cantante è italiano. = The (male) singer is Italian.
+La cantante è italiana. = The (female) singer is Italian.
+> A different ending
+Lo studente è bravo. = The (male) student is good.
+La studentessa è brava. = The (female) student is good.
+@mistakes
+la problema | il problema | Nouns in **-ma** of Greek origin are masculine.
+il mano | la mano | **Mano** is feminine even though it ends in **-o**.
+il foto | la foto | It is short for **la fotografia**, so it stays feminine.
+il stazione | la stazione | Nouns in **-zione** are feminine.
+@exercises
+M Which article goes with "problema"? | il / la | 1 | It is masculine despite the **-a**.
+M Which noun is feminine? | fiore / mare / notte | 3 | **La notte**, but **il fiore** and **il mare**.
+F ___ mano è fredda. | La | **Mano** is a feminine exception.
+F ___ stazione è vicina. | La | **-zione** means feminine.
+T The photo is beautiful. | La foto è bella. | **Foto** is feminine, so the adjective is **bella**.
+T The flower is yellow. | Il fiore è giallo. | **-ore** is usually masculine.
+B famosa / l' / è / attrice | L'attrice è famosa. | **-trice** is feminine.
+B è / problema / serio / il | Il problema è serio. | The adjective is masculine too.
+@summary
+- **-o** is usually masculine, **-a** usually feminine, **-e** can be either.
+- **-ore** masculine; **-zione, -sione, -tà, -tù, -trice** feminine.
+- Exceptions: **il problema, il cinema; la mano, la foto, la moto, la radio**.
+- No neuter: every noun is masculine or feminine.
+- Learn each noun with its article.
+
+LESSON 7 | Singular and Plural | Regular and irregular plurals, invariable nouns.
+@intro
+English adds -s for the plural. Italian changes the last vowel instead: **libro** becomes **libri**, **casa** becomes **case**.
+There are only a few patterns, plus a group of nouns that never change and a small set of irregular ones.
+@rules
+## Regular plurals
+- **-o** becomes **-i**: libro, libri.
+- **-a** becomes **-e**: casa, case.
+- **-e** becomes **-i** for both genders: il padre, i padri; la notte, le notti.
+- Masculine **-a** becomes **-i**: il problema, i problemi; il turista, i turisti.
+## Spelling changes
+- **-ca, -ga** become **-che, -ghe**: amica, amiche; riga, righe.
+- **-co, -go** usually become **-chi, -ghi** when the stress is on the syllable just before: **parco, parchi; lago, laghi**. Exceptions: **amico, amici; greco, greci**.
+- When the stress is earlier, they usually become **-ci, -gi**: **medico, medici**.
+- **-io** becomes **-i**: figlio, figli. If the i is stressed, it stays: zio, zii.
+- **-cia, -gia** usually keep the i after a vowel and drop it after a consonant: camicia, camicie; arancia, arance.
+## Nouns that do not change
+- Words with a final accent: la città, le città; il caffè, i caffè.
+- Words ending in a consonant: il bar, i bar; il film, i film.
+- Short forms: la foto, le foto; la moto, le moto.
+- One-syllable words: il re, i re.
+## Irregular
+- **l'uomo, gli uomini** (men); **la mano, le mani** (hands).
+- Masculine singular, feminine plural: **il braccio, le braccia; il dito, le dita; l'uovo, le uova; il paio, le paia**.
+@tables
+T Regular plurals
+Singular | Plural | Example
+-o | -i | libro, libri
+-a (feminine) | -e | casa, case
+-e | -i | notte, notti
+-a (masculine) | -i | problema, problemi
+T Irregular plurals
+Singular | Plural | English
+l'uomo | gli uomini | man, men
+la mano | le mani | hand, hands
+l'uovo | le uova | egg, eggs
+il braccio | le braccia | arm, arms
+il dito | le dita | finger, fingers
+il ginocchio | le ginocchia (or i ginocchi) | knee, knees
+@examples
+I libri sono nuovi. = The books are new.
+Le case sono grandi. = The houses are big.
+Le notti sono fredde. = The nights are cold.
+Ho due problemi. = I have two problems.
+Le mie amiche sono simpatiche. = My (female) friends are nice.
+I miei amici sono italiani. = My friends are Italian.
+Due caffè, per favore. = Two coffees, please.
+Le città italiane sono belle. = Italian cities are beautiful.
+Gli uomini lavorano. = The men work.
+Compro sei uova. = I buy six eggs.
+Ho le mani fredde. = My hands are cold.
+In Italia ci sono molti laghi. = In Italy there are many lakes.
+@transform
+> Singular to plural, masculine
+Il libro è nuovo. = The book is new.
+I libri sono nuovi. = The books are new.
+> Singular to plural, feminine
+La casa è piccola. = The house is small.
+Le case sono piccole. = The houses are small.
+> A noun that does not change
+La città è bella. = The city is beautiful.
+Le città sono belle. = The cities are beautiful.
+> From masculine to feminine
+L'uovo è fresco. = The egg is fresh.
+Le uova sono fresche. = The eggs are fresh.
+@mistakes
+due caffès | due caffè | Never add **-s**. Nouns with a final accent do not change.
+le amice | le amiche | The H keeps the hard K sound.
+gli uomi | gli uomini | **Uomo** has an irregular plural.
+i uovi | le uova | The plural is feminine and ends in **-a**.
+@exercises
+F Due ___, per favore. (caffè) | caffè | It has a final accent, so it does not change.
+F Le ___ sono italiane. (amica) | amiche | **-ca** becomes **-che**.
+F Compro sei ___. (uovo) | uova | Irregular feminine plural.
+T The books are new. | I libri sono nuovi. | The article, noun, verb and adjective all become plural.
+T The nights are cold. | Le notti sono fredde. | **Notte** becomes **notti**; the adjective is feminine plural.
+B belle / le / sono / città | Le città sono belle. | **Città** stays the same; the article shows the plural.
+M The plural of "problema" is: | probleme / problemi / problemas | 2 | Masculine nouns in **-a** take **-i**.
+M The plural of "uomo" is: | uomi / uomini / uome | 2 | An irregular plural to memorize.
+@summary
+- **-o** to **-i**, feminine **-a** to **-e**, **-e** to **-i**, masculine **-a** to **-i**.
+- **-ca / -ga** to **-che / -ghe**.
+- No change: final accent, final consonant, short forms (**foto**).
+- Irregular: **uomini, mani, uova, braccia, dita**.
+
+LESSON 8 | Definite and Indefinite Articles | Il, lo, la, l', i, gli, le, un, uno, una and un'.
+@intro
+English has one word for "the" and two for "a". Italian has several, and the choice depends on two things: the noun's gender and number, and the **first sound of the next word**.
+The goal is easy pronunciation: **lo studente** is easier to say than "il studente".
+@rules
+## The: masculine
+- **il** (plural **i**) before most consonants: il libro, i libri.
+- **lo** (plural **gli**) before **s + consonant, z, gn, ps, x, y**: lo studente, gli zaini, lo psicologo.
+- **l'** (plural **gli**) before a vowel: l'amico, gli amici.
+## The: feminine
+- **la** (plural **le**) before any consonant: la casa, la studentessa.
+- **l'** (plural **le**) before a vowel: l'amica, le amiche.
+## A, an
+- Masculine: **un** before most consonants and all vowels: un libro, un amico. **Uno** where you would use **lo** before a consonant: uno studente, uno zaino.
+- Feminine: **una** before consonants, **un'** before a vowel: una casa, un'amica.
+- Only the feminine **un'** has an apostrophe.
+## The next word decides
+- **lo studente**, but **il bravo studente**; **l'amico**, but **il mio amico**.
+## Where Italian uses "the" and English does not
+- General statements: **Mi piace il caffè** (I like coffee).
+- Titles, when talking about someone: **il signor Rossi**.
+- Countries: **l'Italia, la Francia**.
+@tables
+T Definite articles (the)
+Before | Masculine | Feminine
+most consonants | il, plural i | la, plural le
+s + consonant, z, gn, ps | lo, plural gli | la, plural le
+a vowel | l', plural gli | l', plural le
+T Indefinite articles (a, an)
+Before | Masculine | Feminine
+most consonants | un libro | una casa
+s + consonant, z, gn, ps | uno studente | una studentessa
+a vowel | un amico | un'amica
+@examples
+Il treno è in ritardo. = The train is late.
+Lo studente legge. = The student reads.
+Lo zaino è pesante. = The backpack is heavy.
+L'albero è alto. = The tree is tall.
+L'acqua è fredda. = The water is cold.
+I bambini giocano. = The children play.
+Gli amici arrivano stasera. = The friends arrive tonight.
+Le ragazze ballano. = The girls dance.
+Ho un cane e una gatta. = I have a dog and a (female) cat.
+Cerco uno specchio. = I'm looking for a mirror.
+Anna è un'amica di Paolo. = Anna is a friend of Paolo's.
+Mi piace la musica. = I like music.
+@transform
+> A to the
+Un libro è sul tavolo. = A book is on the table.
+Il libro è sul tavolo. = The book is on the table.
+> Singular to plural
+Lo studente studia. = The student studies.
+Gli studenti studiano. = The students study.
+> The next word changes the article
+l'amico = the friend
+il mio amico = my friend
+> Masculine to feminine
+un amico = a (male) friend
+un'amica = a (female) friend
+@mistakes
+il studente | lo studente | **S + consonant** needs **lo**.
+un'amico | un amico | The apostrophe is only for the feminine.
+i amici | gli amici | Before a vowel the masculine plural is **gli**.
+Mi piace caffè. | Mi piace il caffè. | General statements need the article.
+@exercises
+F ___ zaino è nuovo. (the) | Lo | **Z** needs **lo**.
+F ___ amiche di Anna sono qui. (the) | Le | The feminine plural is always **le**.
+F Ho ___ idea! (an) | un' | **Idea** is feminine and starts with a vowel.
+T The students are Italian. | Gli studenti sono italiani. | **S + consonant** in the plural takes **gli**.
+T I like music. | Mi piace la musica. | A general statement uses the article in Italian.
+B cane / ho / una / un / e / gatta | Ho un cane e una gatta. | **Un** is masculine, **una** is feminine.
+M Choose the correct article: ___ psicologo | il / lo / l' | 2 | **PS** takes **lo**.
+M Which is correct? | un'albero / un albero / uno albero | 2 | **Albero** is masculine: **un**, no apostrophe.
+@summary
+- Masculine: **il / i**; **lo / gli** before s + consonant, z, gn, ps; **l' / gli** before a vowel.
+- Feminine: **la / le**; **l' / le** before a vowel.
+- A: **un, uno, una, un'** (apostrophe only in the feminine).
+- Look at the word that comes right after the article.
+- Use the article in general statements: **Mi piace il caffè**.
+
+LESSON 9 | Adjectives | Gender and number agreement, placement and descriptions.
+@intro
+Adjectives describe nouns: a **red** car, a **difficult** exam. In Italian the adjective copies the gender and number of its noun, so the same word can have four forms.
+Its place is different too: usually after the noun.
+@rules
+## Two groups
+- Adjectives in **-o** have four forms: **rosso, rossa, rossi, rosse**.
+- Adjectives in **-e** have two forms: **grande** (singular), **grandi** (plural), the same for both genders.
+## Agreement
+- It matches the noun's gender, not its ending: **la mano fredda, il problema serio**.
+- For a mixed group, use the masculine plural: **Marco e Anna sono alti**.
+## Placement
+- Usually after the noun: **un libro interessante**.
+- Always after: colors, nationalities, shapes: **una macchina rossa, un ragazzo francese**.
+- Often before: short, common ones such as **bello, brutto, buono, cattivo, grande, piccolo, nuovo, vecchio, giovane**.
+- **Molto, poco, tanto, questo, altro** go before.
+- Position can change the meaning: **un vecchio amico** (a friend of many years), **un amico vecchio** (an elderly friend).
+## Bello and buono before a noun
+- **Bello** behaves like the definite article: **bel ragazzo, bell'uomo, bello specchio, bei ragazzi, begli occhi**.
+- **Buono** in the singular behaves like **un**: **buon libro, buono studente, buona idea**.
+## Colors that never change
+- **blu, rosa, viola**: due gonne blu.
+@tables
+T Adjectives in -o: rosso
+Gender | Singular | Plural
+masculine | rosso | rossi
+feminine | rossa | rosse
+T Adjectives in -e: grande
+Gender | Singular | Plural
+masculine | grande | grandi
+feminine | grande | grandi
+T Opposites
+Adjective | Meaning | Opposite
+grande | big | piccolo
+nuovo | new | vecchio
+bello | beautiful | brutto
+facile | easy | difficile
+caldo | hot | freddo
+alto | tall, high | basso
+@examples
+Ho una macchina rossa. = I have a red car.
+È un libro interessante. = It's an interesting book.
+Le ragazze sono simpatiche. = The girls are nice.
+Gli esercizi sono facili. = The exercises are easy.
+La mia casa è piccola. = My house is small.
+Paolo ha gli occhi verdi. = Paolo has green eyes.
+Che bella giornata! = What a beautiful day!
+È una buona idea. = It's a good idea.
+Mangiamo in un ristorante cinese. = We eat in a Chinese restaurant.
+Ci sono molti turisti stranieri. = There are many foreign tourists.
+Che begli occhi! = What beautiful eyes!
+Marco e Anna sono stanchi. = Marco and Anna are tired.
+@transform
+> The four forms
+Il vestito è nuovo. = The dress is new.
+La giacca è nuova. = The jacket is new.
+I vestiti sono nuovi. = The dresses are new.
+Le giacche sono nuove. = The jackets are new.
+> Two forms only
+La lezione è difficile. = The lesson is difficult.
+Le lezioni sono difficili. = The lessons are difficult.
+> Position changes the meaning
+un amico vecchio = an elderly friend
+un vecchio amico = an old friend (known for a long time)
+@mistakes
+una rossa macchina | una macchina rossa | Colors go after the noun.
+la mano freddo | la mano fredda | **Mano** is feminine, so the adjective is too.
+le ragazze grande | le ragazze grandi | **-e** adjectives take **-i** in the plural, for both genders.
+un bello ragazzo | un bel ragazzo | Before most consonants **bello** becomes **bel**, as **lo** becomes **il**.
+@exercises
+F Le scarpe sono ___. (nuovo) | nuove | **Scarpe** is feminine plural.
+F I problemi sono ___. (difficile) | difficili | **-e** becomes **-i** in the plural.
+F Che ___ ragazzo! (bello) | bel | Like **il ragazzo**: **bel ragazzo**.
+T I have a red car. | Ho una macchina rossa. | The color goes after and is feminine.
+T The girls are nice. | Le ragazze sono simpatiche. | Feminine plural; the H keeps the hard sound.
+B interessante / è / libro / un | È un libro interessante. | The adjective follows the noun.
+M Marco e Anna sono ___. | alti / alte / alto | 1 | A mixed group takes the masculine plural.
+M Which is correct? | due gonne blui / due gonne blu / due gonne blue | 2 | **Blu** never changes.
+@summary
+- **-o** adjectives: four forms. **-e** adjectives: two forms.
+- They match the noun's real gender and number.
+- Usually after the noun; colors and nationalities always after.
+- Common short ones often go before: **bello, buono, grande, piccolo**.
+- **Bel, bell', bei, begli** follow the pattern of the article.
+
+LESSON 10 | Numbers and Ordinals | Cardinal and ordinal numbers, quantities, prices, dates and time.
+@intro
+You need numbers for prices, phone numbers, ages, dates and time. The system is regular after 20, and long numbers are written as one word.
+@rules
+## Cardinal numbers
+- 1 to 20 must be learned by heart.
+- From 21, join the parts: **ventidue, trentacinque**.
+- Drop the last vowel of the ten before **uno** and **otto**: **ventuno, trentotto**.
+- **Tre** at the end of a longer number takes an accent: **ventitré**.
+- **Cento** (100) does not change: **duecento**. **Mille** (1,000) becomes **mila**: **duemila**.
+- Italian writes 1.000 with a dot and 1,50 with a comma.
+## Ordinal numbers
+- First to tenth: **primo, secondo, terzo, quarto, quinto, sesto, settimo, ottavo, nono, decimo**.
+- From 11th, drop the last vowel and add **-esimo**: **undicesimo, ventesimo**. Numbers ending in **tre** and **sei** keep it: **ventitreesimo, ventiseiesimo**.
+- They agree like adjectives and go before the noun: **la seconda strada**.
+## Prices
+- **Quanto costa?** (How much is it?) **Costa tre euro.** **Euro** does not change in the plural.
+## Dates
+- Use cardinal numbers, except for the first: **il primo maggio, il due giugno**.
+- Days and months are not capitalized.
+## Time
+- **Che ore sono?** – **Sono le tre** (It's three). **È l'una** (It's one). **È mezzogiorno** (It's noon).
+- **e** for minutes past, **meno** for minutes to: **le tre e dieci, le quattro meno un quarto**.
+- "At" is **alle**: **alle otto**; but **all'una, a mezzogiorno**.
+@tables
+T Numbers 1–20
+Number | Italian | Number | Italian
+1 | uno | 11 | undici
+2 | due | 12 | dodici
+3 | tre | 13 | tredici
+4 | quattro | 14 | quattordici
+5 | cinque | 15 | quindici
+6 | sei | 16 | sedici
+7 | sette | 17 | diciassette
+8 | otto | 18 | diciotto
+9 | nove | 19 | diciannove
+10 | dieci | 20 | venti
+T Tens and more
+Number | Italian | Number | Italian
+30 | trenta | 80 | ottanta
+40 | quaranta | 90 | novanta
+50 | cinquanta | 100 | cento
+60 | sessanta | 1.000 | mille
+70 | settanta | 2.000 | duemila
+T Telling the time
+Time | Italian
+1:00 | È l'una.
+3:00 | Sono le tre.
+3:15 | Sono le tre e un quarto.
+3:30 | Sono le tre e mezza.
+3:45 | Sono le quattro meno un quarto.
+12:00 (day) | È mezzogiorno.
+@examples
+Ho ventotto anni. = I am twenty-eight years old.
+Quanto costa? – Costa dieci euro. = How much is it? – It costs ten euros.
+Abito al terzo piano. = I live on the third floor.
+È la prima volta. = It's the first time.
+Oggi è il primo maggio. = Today is the first of May.
+Il mio compleanno è il due giugno. = My birthday is on the second of June.
+Che ore sono? – Sono le tre e mezza. = What time is it? – It's half past three.
+È l'una. = It's one o'clock.
+Il treno parte alle otto e dieci. = The train leaves at ten past eight.
+Vorrei un chilo di mele. = I'd like a kilo of apples.
+Ci sono duecento persone. = There are two hundred people.
+La lezione comincia alle nove. = The lesson starts at nine.
+@transform
+> Time to "at what time"
+Sono le otto. = It's eight o'clock.
+Il film comincia alle otto. = The film starts at eight.
+> Cardinal to ordinal
+due strade = two streets
+la seconda strada = the second street
+> Hundreds and thousands
+cento euro = a hundred euros
+duecento euro = two hundred euros
+mille euro = a thousand euros
+duemila euro = two thousand euros
+@mistakes
+ventiuno | ventuno | Drop the vowel before **uno** and **otto**.
+Sono l'una. | È l'una. | One o'clock is singular.
+duemille | duemila | **Mille** becomes **mila** in the plural.
+cinque euros | cinque euro | **Euro** has no plural form.
+@exercises
+F 28 = vent___ | otto | The **i** of **venti** drops: **ventotto**.
+F ___ le cinque. (It's five.) | Sono | Hours after one are plural.
+F Oggi è il ___ gennaio. (1st) | primo | Only the first of the month is an ordinal.
+T I live on the second floor. | Abito al secondo piano. | The ordinal goes before the noun.
+T The train leaves at nine. | Il treno parte alle nove. | "At" + hour is **alle**.
+B costa / euro / libro / dieci / il | Il libro costa dieci euro. | **Euro** stays the same in the plural.
+M 3:45 is: | le tre e un quarto / le quattro meno un quarto / le quattro e un quarto | 2 | "Four minus a quarter".
+M 2.000 is: | duemille / duemila / due mille | 2 | **Mila** is the plural of **mille**.
+@summary
+- Join numbers: **ventidue**; drop the vowel before **uno** and **otto**: **ventuno, ventotto**.
+- **cento, duecento; mille, duemila**.
+- Ordinals: **primo ... decimo**, then **-esimo**; they agree with the noun.
+- Dates: **il primo**, then **il due, il tre**.
+- **È l'una, sono le due**; "at": **alle due**.

@@ -1,0 +1,480 @@
+PART 6 | Advanced Past and Future Tenses | Intermediate course
+
+LESSON 41 | Imperfect Past – Imperfetto | Past habits, descriptions, repeated actions and ongoing situations.
+@intro
+The **passato prossimo** tells what happened. The **imperfetto** paints the background: what used to happen, what things were like, what was going on.
+It is one of the most regular tenses in Italian, so it is quick to learn.
+@rules
+## Formation
+- Drop **-re** from the infinitive and add **-vo, -vi, -va, -vamo, -vate, -vano**.
+- The vowel of the family stays: **parlavo, prendevo, dormivo**.
+## Irregular
+- **essere: ero, eri, era, eravamo, eravate, erano**.
+- **fare: facevo; dire: dicevo; bere: bevevo**: the same old long stems you have met before.
+## Uses
+- Habits: **Da bambino giocavo a calcio** (As a child I used to play football).
+- Descriptions: **La casa era grande.**
+- Age, time, weather: **Avevo dieci anni. Erano le tre. Pioveva.**
+- Feelings and states: **Ero stanco. Volevo dormire.**
+- An action in progress: **Leggevo quando...**
+- Two actions at the same time: **Mentre cucinavo, lui leggeva.**
+## Still going on in the past
+- **Da** + imperfect: **Abitavo lì da due anni** (I had been living there for two years).
+## Politeness
+- **Volevo chiedere...** (I wanted to ask...) is a soft way to begin a request.
+@tables
+T Regular verbs
+Person | parlare | prendere | dormire
+io | parlavo | prendevo | dormivo
+tu | parlavi | prendevi | dormivi
+lui / lei | parlava | prendeva | dormiva
+noi | parlavamo | prendevamo | dormivamo
+voi | parlavate | prendevate | dormivate
+loro | parlavano | prendevano | dormivano
+T Irregular verbs
+Person | essere | fare | dire
+io | ero | facevo | dicevo
+tu | eri | facevi | dicevi
+lui / lei | era | faceva | diceva
+noi | eravamo | facevamo | dicevamo
+voi | eravate | facevate | dicevate
+loro | erano | facevano | dicevano
+@examples
+Da bambino giocavo a calcio. = As a child I used to play football.
+Ogni estate andavamo al mare. = Every summer we used to go to the seaside.
+Mia nonna cucinava benissimo. = My grandmother cooked very well.
+La casa era vecchia ma bella. = The house was old but beautiful.
+Avevo dieci anni. = I was ten years old.
+Erano le otto di sera. = It was eight in the evening.
+Faceva freddo e pioveva. = It was cold and raining.
+Ero stanca e volevo dormire. = I was tired and wanted to sleep. (a woman)
+Mentre cucinavo, Paolo leggeva. = While I was cooking, Paolo was reading.
+Che cosa facevi alle cinque? = What were you doing at five?
+Di solito prendevano l'autobus. = They usually took the bus.
+Volevo chiedere un'informazione. = I wanted to ask for some information.
+Abitavamo lì da tre anni. = We had been living there for three years.
+@transform
+> Now to then
+Gioco a tennis ogni domenica. = I play tennis every Sunday.
+Giocavo a tennis ogni domenica. = I used to play tennis every Sunday.
+> Describing the present and the past
+C'è il sole e fa caldo. = It's sunny and hot.
+C'era il sole e faceva caldo. = It was sunny and hot.
+> Changing the person
+Ero giovane. = I was young.
+Eravamo giovani. = We were young.
+@mistakes
+Quando sono stato bambino, ho giocato sempre. | Quando ero bambino, giocavo sempre. | States and habits in the past use the imperfect.
+Io facevo dieci anni. | Avevo dieci anni. | Age uses **avere**.
+Io favo colazione. | Io facevo colazione. | The stem is **face-**.
+Noi eramo stanchi. | Noi eravamo stanchi. | The "we" form is **eravamo**.
+@exercises
+F Da piccolo ___ (vivere, io) in campagna. | vivevo | Past situation.
+F Noi ___ (essere) molto stanchi. | eravamo | Irregular.
+F Mio nonno ___ (bere) sempre un bicchiere di vino. | beveva | Stem **beve-**.
+F Mentre ___ (mangiare, loro), la TV era accesa. | mangiavano | In progress.
+T We used to go to the seaside every year. | Andavamo al mare ogni anno. | "Used to" is the imperfect.
+T It was raining. | Pioveva. | Weather in the background.
+B anni / avevo / quando / vivevo / Londra / a / dieci | Quando avevo dieci anni vivevo a Londra. | Age and situation, both imperfect.
+M "It was three o'clock" is: | Sono state le tre / Erano le tre / Era le tre | 2 | Time in the past: imperfect, plural.
+M "They used to say" is: | dicevano / direvano / dicavano | 1 | Stem **dice-**.
+@summary
+- Infinitive without **-re** + **vo, vi, va, vamo, vate, vano**.
+- **ero, eri, era, eravamo, eravate, erano**.
+- **facevo, dicevo, bevevo**.
+- Habits, descriptions, age, time, weather, feelings, actions in progress.
+- **Mentre** + imperfect.
+
+LESSON 42 | Passato Prossimo vs. Imperfetto | Completed events versus ongoing situations, habits and background descriptions.
+@intro
+English often uses the same form for both ("I ate"), so choosing between the two Italian tenses takes practice.
+Think of a film: the **imperfetto** is the scenery and what was already going on; the **passato prossimo** is each new event that moves the story forward.
+@rules
+## Passato prossimo
+- A completed event: **Ieri ho visto Marco.**
+- A series of events: **Mi sono alzato, ho fatto colazione e sono uscito.**
+- A stated, finished duration or number of times: **Ho vissuto lì per tre anni. Ci sono andato due volte.**
+## Imperfetto
+- Habit: **Vedevo Marco ogni giorno.**
+- Description, state, age, time: **Era alto e aveva i capelli neri.**
+- In progress, with no stated end: **Leggevo.**
+## Together
+- Background + event: **Dormivo quando è suonato il telefono** (I was sleeping when the phone rang).
+## Signal words
+- Passato prossimo: **ieri, una volta, all'improvviso, per due ore, poi**.
+- Imperfetto: **sempre, di solito, ogni giorno, mentre, da bambino**. These are hints, not laws: **Ho sempre amato Roma** (I have always loved Rome).
+## Verbs whose translation changes
+- **sapevo** I knew; **ho saputo** I found out.
+- **conoscevo** I knew (a person); **ho conosciuto** I met.
+- **volevo** I wanted to; **ho voluto** I wanted to (and did, or insisted).
+- **potevo** I could; **ho potuto** I was able to (and did).
+- **dovevo** I was supposed to; **ho dovuto** I had to (and did).
+@tables
+T Which tense?
+Situation | Tense | Example
+single event | passato prossimo | È arrivato alle otto.
+series of events | passato prossimo | Ho mangiato e sono uscito.
+finished duration | passato prossimo | Ho lavorato per due ore.
+habit | imperfetto | Lavoravo ogni sabato.
+description | imperfetto | Il mare era calmo.
+in progress | imperfetto | Lavoravo quando...
+T Different translations
+Verb | Imperfetto | Passato prossimo
+sapere | sapevo: I knew | ho saputo: I found out
+conoscere | conoscevo: I knew | ho conosciuto: I met
+dovere | dovevo: I was supposed to | ho dovuto: I had to
+potere | potevo: I could | ho potuto: I managed to
+@examples
+Dormivo quando è suonato il telefono. = I was sleeping when the phone rang.
+Mentre camminavo, ho incontrato Paolo. = While I was walking, I met Paolo.
+Ieri sera ho guardato un film. = Last night I watched a film.
+Da bambina guardavo sempre i cartoni. = As a girl I always watched cartoons.
+Ho abitato a Roma per cinque anni. = I lived in Rome for five years.
+Quando abitavo a Roma, prendevo la metro. = When I lived in Rome, I took the metro.
+Era tardi, così siamo tornati a casa. = It was late, so we went back home.
+Faceva caldo e abbiamo aperto la finestra. = It was hot and we opened the window.
+Ho conosciuto mia moglie nel 2010. = I met my wife in 2010.
+Non conoscevo nessuno alla festa. = I didn't know anyone at the party.
+Ho saputo la notizia ieri. = I found out the news yesterday.
+Dovevo studiare, ma sono uscito. = I was supposed to study, but I went out.
+@transform
+> Event to habit
+Ieri sono andato al cinema. = Yesterday I went to the cinema.
+Ogni sabato andavo al cinema. = Every Saturday I used to go to the cinema.
+> Adding an event to the background
+Mangiavo. = I was eating.
+Mangiavo quando è arrivata Anna. = I was eating when Anna arrived.
+> The tense changes the message
+Dovevo telefonare a Marco. = I was supposed to phone Marco.
+Ho dovuto telefonare a Marco. = I had to phone Marco (and I did).
+@mistakes
+Ieri mangiavo una pizza e andavo a letto. | Ieri ho mangiato una pizza e sono andato a letto. | A series of completed events.
+Ho dormito quando è suonato il telefono (meaning: was sleeping) | Dormivo quando è suonato il telefono. | The action in progress is imperfect.
+Abitavo a Roma per cinque anni. | Ho abitato a Roma per cinque anni. | A stated, finished duration.
+Conoscevo mia moglie a una festa. | Ho conosciuto mia moglie a una festa. | "Met" is an event.
+@exercises
+F Mentre ___ (guidare, io), è cominciata la pioggia. | guidavo | In progress.
+F Ieri Anna ___ (comprare) una borsa. | ha comprato | A single completed event.
+F Da ragazzi noi ___ (giocare) ogni giorno. | giocavamo | A habit.
+F Ho lavorato lì ___ due anni. (finished) | per | Finished duration with passato prossimo.
+T I was reading when Marco arrived. | Leggevo quando è arrivato Marco. | Background + event.
+T I met Paolo last year. | Ho conosciuto Paolo l'anno scorso. | **Ho conosciuto** means "I met".
+B siamo / era / usciti / quando / notte | Era notte quando siamo usciti. | Description + event.
+M Ieri ___ tre caffè. | bevevo / ho bevuto / ero bevuto | 2 | A counted, finished action.
+M "Dovevo uscire" suggests that: | I certainly went out / I was supposed to go out / I will go out | 2 | The imperfect leaves the result open.
+@summary
+- **Passato prossimo**: events, sequences, finished durations.
+- **Imperfetto**: habits, descriptions, actions in progress.
+- Together: **Dormivo quando è suonato il telefono.**
+- **ho conosciuto** met, **ho saputo** found out, **ho dovuto** had to (and did).
+
+LESSON 43 | Past Continuous | Imperfect of stare + gerund; stavo mangiando.
+@intro
+You already know **sto mangiando** (I'm eating). Put **stare** in the imperfect and you get **stavo mangiando** (I was eating).
+It stresses that the action was in full progress at a precise moment in the past.
+@rules
+## Formation
+- **stavo, stavi, stava, stavamo, stavate, stavano** + gerund.
+## Stavo mangiando or mangiavo?
+- Often both are fine: **Mangiavo / Stavo mangiando quando sei arrivato.** The continuous is more vivid.
+- For habits and descriptions only the imperfect works: **Da bambino mangiavo molto.**
+## Typical sentence
+- Continuous + **quando** + passato prossimo: **Stavo dormendo quando hai chiamato.**
+## Not with
+- **essere, avere** (possession), **sapere, volere**, or positions: **Era seduto**, not **stava sedendo**.
+- A stated duration: "I was reading for two hours" is **Ho letto per due ore**.
+## Pronouns
+- Usually before **stare**: **Lo stavo leggendo. Mi stavo lavando.**
+## About to in the past
+- **Stavo per** + infinitive: **Stavo per uscire** (I was about to go out).
+@tables
+T Stare in the imperfect
+Person | stare | + gerund
+io | stavo | mangiando
+tu | stavi | mangiando
+lui / lei | stava | mangiando
+noi | stavamo | mangiando
+voi | stavate | mangiando
+loro | stavano | mangiando
+T Three moments
+Italian | English
+stavo per mangiare | I was about to eat
+stavo mangiando | I was eating
+avevo appena mangiato | I had just eaten
+@examples
+Stavo mangiando quando hai chiamato. = I was eating when you called.
+Che cosa stavi facendo? = What were you doing?
+Anna stava parlando al telefono. = Anna was talking on the phone.
+Stavamo guardando la partita. = We were watching the match.
+I bambini stavano dormendo. = The children were sleeping.
+Stava piovendo quando siamo usciti. = It was raining when we went out.
+Ti stavo cercando. = I was looking for you.
+Mi stavo lavando i denti. = I was brushing my teeth.
+State ridendo di me? – No, stavamo scherzando. = Are you laughing at me? – No, we were joking.
+Stavo per uscire quando è arrivato Paolo. = I was about to go out when Paolo arrived.
+Non stavo ascoltando, scusa. = I wasn't listening, sorry.
+Stavo pensando a te. = I was thinking of you.
+@transform
+> Present to past continuous
+Sto lavorando. = I'm working.
+Stavo lavorando. = I was working.
+> Adding the interruption
+Stavo leggendo. = I was reading.
+Stavo leggendo quando è andata via la luce. = I was reading when the power went out.
+> Adding a pronoun
+Stavo leggendo il giornale. = I was reading the newspaper.
+Lo stavo leggendo. = I was reading it.
+@mistakes
+Ero mangiando. | Stavo mangiando. | The helper is **stare**, not **essere**.
+Sono stato mangiando. | Stavo mangiando. | Only the imperfect of **stare** is used.
+Da bambino stavo giocando a calcio ogni giorno. | Da bambino giocavo a calcio ogni giorno. | Habits use the plain imperfect.
+Stavo leggendo per due ore. | Ho letto per due ore. | A finished duration uses the passato prossimo.
+@exercises
+F Noi ___ cenando quando è arrivato. | stavamo | "We" form.
+F Che cosa stavi ___? (dire) | dicendo | Irregular gerund.
+F Stavo ___ uscire, ma ha cominciato a piovere. | per | About to.
+T I was sleeping. | Stavo dormendo. | **Dormivo** is also possible.
+T They were waiting for the train. | Stavano aspettando il treno. | **Aspettare** takes a direct object.
+B cercando / stavo / ti | Ti stavo cercando. | The pronoun goes before **stare**.
+M "What were you doing?" (informal) is: | Che cosa eri facendo? / Che cosa stavi facendo? / Che cosa sei stato facendo? | 2 | Imperfect of **stare** + gerund.
+M As a child I read a lot: "Da bambino ___ molto." | stavo leggendo / leggevo | 2 | A habit takes the plain imperfect.
+@summary
+- **stavo, stavi, stava, stavamo, stavate, stavano** + **-ando / -endo**.
+- An action in full progress at a past moment.
+- Not for habits, descriptions or stated durations.
+- **Stavo per** + infinitive: was about to.
+
+LESSON 44 | Past Perfect – Trapassato Prossimo | Events that had happened before another past event.
+@intro
+When you are already talking about the past and need to go one step further back, use the **trapassato prossimo**: **Il treno era già partito** (The train had already left).
+It works just like English "had" + participle.
+@rules
+## Formation
+- **avere** or **essere** in the imperfect + past participle: **avevo mangiato, ero andato**.
+- The choice of helper and the agreement are the same as in the passato prossimo.
+## Uses
+- The earlier of two past events: **Quando sono arrivato, il film era cominciato.**
+- Explaining a past situation: **Ero stanco perché avevo lavorato troppo.**
+- With **già** (already), **appena** (just), **non ancora** (not yet), **mai** (never).
+- Reported speech: **Ha detto che aveva capito.**
+## Remember
+- In Italian this tense is needed more strictly than in English. "After I ate, I left" often stays simple in English, but the idea "I had eaten" is clear in Italian: **Avevo già mangiato quando sei arrivato.**
+- After **dopo**, when the subject is the same, the past infinitive is common: **Dopo aver mangiato, sono uscito** (After eating, I went out).
+@tables
+T With avere and essere
+Person | mangiare | andare
+io | avevo mangiato | ero andato / a
+tu | avevi mangiato | eri andato / a
+lui / lei | aveva mangiato | era andato / a
+noi | avevamo mangiato | eravamo andati / e
+voi | avevate mangiato | eravate andati / e
+loro | avevano mangiato | erano andati / e
+T Order of events
+First | Then
+Il treno era partito. | Sono arrivato.
+Avevo studiato molto. | Ho superato l'esame.
+Non avevo dormito. | Ero stanco.
+@examples
+Quando sono arrivato, il treno era già partito. = When I arrived, the train had already left.
+Ero stanco perché avevo lavorato tutto il giorno. = I was tired because I had worked all day.
+Non avevo mai visto il mare. = I had never seen the sea.
+Avevamo appena finito di cenare. = We had just finished dinner.
+Anna era uscita senza ombrello. = Anna had gone out without an umbrella.
+Ha detto che aveva capito tutto. = He said he had understood everything.
+Avevi già mangiato quando ti ho chiamato? = Had you already eaten when I called you?
+Non trovavo le chiavi: le avevo lasciate in ufficio. = I couldn't find the keys: I had left them at the office.
+I ragazzi si erano già addormentati. = The kids had already fallen asleep.
+Volevo comprare quella casa, ma l'avevano già venduta. = I wanted to buy that house, but they had already sold it.
+La lezione non era ancora cominciata. = The lesson had not started yet.
+Te l'avevo detto! = I told you so!
+@transform
+> One step back in time
+Ho mangiato. = I ate.
+Avevo mangiato. = I had eaten.
+> Two events in order
+Il film è cominciato. Sono arrivato. = The film started. I arrived.
+Quando sono arrivato, il film era già cominciato. = When I arrived, the film had already started.
+> Adding the reason
+Ero felice. = I was happy.
+Ero felice perché avevo trovato lavoro. = I was happy because I had found a job.
+@mistakes
+Quando sono arrivato, il treno è già partito. | Quando sono arrivato, il treno era già partito. | The earlier event needs the past perfect.
+Avevo andato via. | Ero andato via. | **Andare** takes **essere** here too.
+Ho avuto mangiato. | Avevo mangiato. | The helper is in the imperfect.
+Anna era partito. | Anna era partita. | With **essere** the participle agrees.
+@exercises
+F Quando ho telefonato, Marco ___ già uscito. | era | **Uscire** takes **essere**.
+F Avevo sonno perché non ___ dormito. | avevo | **Dormire** takes **avere**.
+F Le ragazze erano ___ (partire). | partite | Feminine plural.
+T I had never eaten sushi. | Non avevo mai mangiato il sushi. | **Mai** goes between the two parts.
+T The lesson had already started. | La lezione era già cominciata. | No object, so **essere**.
+B detto / te / avevo / l' | Te l'avevo detto! | "I told you so!"
+M Ero stanco perché ___ molto. | lavoro / avevo lavorato / lavorerò | 2 | The cause came earlier.
+M "They had left" is: | avevano partito / erano partiti / sono partiti | 2 | Imperfect of **essere** + participle.
+@summary
+- **avevo / ero** + participle.
+- For the earlier of two past events.
+- Same helper and agreement rules as the passato prossimo.
+- Often with **già, appena, mai, non ancora**.
+- **Te l'avevo detto!**
+
+LESSON 45 | Remote Past – Passato Remoto | Historical events, literature and regional usage; primarily for recognition.
+@intro
+Open an Italian novel or a history book and you will meet the **passato remoto**: **Dante nacque a Firenze** (Dante was born in Florence).
+In conversation, most of northern and central-northern Italy uses the passato prossimo instead. Your goal here is to **recognize** it, not to master it.
+@rules
+## When it is used
+- Historical events, novels, fairy tales, biographies.
+- In much of the south, and in parts of Tuscany, also in everyday speech.
+- It presents an event as finished and cut off from the present.
+## With the imperfect
+- It replaces the passato prossimo in stories. The imperfect keeps its role: **Era notte quando arrivò** (It was night when he arrived).
+## Regular endings
+- **-are**: -ai, -asti, -ò, -ammo, -aste, -arono.
+- **-ere**: -ei (-etti), -esti, -é (-ette), -emmo, -este, -erono (-ettero).
+- **-ire**: -ii, -isti, -ì, -immo, -iste, -irono.
+## Irregular verbs
+- Many **-ere** verbs are irregular only in **io, lui / lei, loro**: **scrissi, scrisse, scrissero**, but **scrivesti, scrivemmo, scriveste**.
+- To recognize them, look at the start of the word: **vide** (vedere), **prese** (prendere), **disse** (dire), **fece** (fare).
+@tables
+T Regular verbs
+Person | parlare | credere | finire
+io | parlai | credei / credetti | finii
+tu | parlasti | credesti | finisti
+lui / lei | parlò | credé / credette | finì
+noi | parlammo | credemmo | finimmo
+voi | parlaste | credeste | finiste
+loro | parlarono | crederono / credettero | finirono
+T Essere and avere
+Person | essere | avere
+io | fui | ebbi
+tu | fosti | avesti
+lui / lei | fu | ebbe
+noi | fummo | avemmo
+voi | foste | aveste
+loro | furono | ebbero
+T Forms to recognize (he / she)
+Infinitive | Remote past | English
+fare | fece | did, made
+dire | disse | said
+vedere | vide | saw
+venire | venne | came
+nascere | nacque | was born
+scrivere | scrisse | wrote
+prendere | prese | took
+morire | morì | died
+@examples
+Dante nacque a Firenze nel 1265. = Dante was born in Florence in 1265.
+Colombo arrivò in America nel 1492. = Columbus arrived in America in 1492.
+Leonardo dipinse la Gioconda. = Leonardo painted the Mona Lisa.
+Manzoni scrisse "I promessi sposi". = Manzoni wrote "The Betrothed".
+La guerra finì nel 1945. = The war ended in 1945.
+Il re disse: "Venite!" = The king said: "Come!"
+Aprì la porta e vide un uomo. = He opened the door and saw a man.
+Era notte quando arrivarono. = It was night when they arrived.
+Verdi morì a Milano nel 1901. = Verdi died in Milan in 1901.
+Vissero felici e contenti. = They lived happily ever after.
+I Romani costruirono molte strade. = The Romans built many roads.
+Il principe prese la spada. = The prince took the sword.
+@transform
+> Everyday to literary
+È arrivato di notte. = He arrived at night.
+Arrivò di notte. = He arrived at night. (literary)
+> A sequence in a story
+Ha aperto la lettera e ha pianto. = She opened the letter and cried.
+Aprì la lettera e pianse. = She opened the letter and cried. (literary)
+> The imperfect does not change
+Pioveva quando è uscito. = It was raining when he went out.
+Pioveva quando uscì. = It was raining when he went out. (literary)
+@mistakes
+Stamattina bevvi un caffè (in standard conversation) | Stamattina ho bevuto un caffè. | Events of today use the passato prossimo.
+Dante naccò nel 1265. | Dante nacque nel 1265. | **Nascere** is irregular.
+parlo read as "he spoke" | parlò | The accent matters: **parlo** is "I speak", **parlò** is "he spoke".
+fu taken for "fare" | fu = essere | **Fu** is "was"; "did" is **fece**.
+@exercises
+F Michelangelo ___ (nascere) nel 1475. | nacque | Irregular; the form for he / she.
+F I soldati ___ (arrivare) all'alba. | arrivarono | Regular **-are**, they.
+F Il lupo ___ (dire): "Chi è?" | disse | From **dire**.
+T The war ended in 1918. (literary) | La guerra finì nel 1918. | Regular **-ire**.
+T He saw a light. (literary) | Vide una luce. | From **vedere**.
+B felici / vissero / contenti / e | Vissero felici e contenti. | The classic fairy-tale ending.
+M "Fece" comes from: | essere / fare / finire | 2 | **Fare, fece**.
+M In conversation in Milan, "I saw Marco yesterday" is normally: | Ieri vidi Marco / Ieri ho visto Marco / Ieri vedevo Marco | 2 | Everyday speech prefers the passato prossimo.
+@summary
+- Used in history, literature and tales; in speech in some regions.
+- **-ai, -ò, -arono; -ii, -ì, -irono**.
+- **fu, ebbe, fece, disse, vide, venne, nacque, scrisse, prese**.
+- The imperfect still gives the background.
+- Learn to recognize it; use the passato prossimo in conversation.
+
+LESSON 46 | Future Perfect – Futuro Anteriore | Events that will have happened before another future event.
+@intro
+The **futuro anteriore** looks back from a point in the future: **Alle otto avrò finito** (By eight I will have finished).
+It has a second use that is very common in conversation: guessing about the past. **Sarà uscito** means "He must have gone out".
+@rules
+## Formation
+- **avere** or **essere** in the future + past participle: **avrò mangiato, sarò andato**.
+- Helper choice and agreement are as in the other compound tenses.
+## The first of two future events
+- After **quando, appena, dopo che**: **Quando avrò finito, ti chiamerò** (When I've finished, I'll call you).
+- English uses "have finished" here, not "will have".
+- In speech the simple future or present often replaces it: **Quando finisco, ti chiamo.**
+## By a certain time
+- **Entro** (by) + time: **Entro lunedì avrò letto il libro.**
+## Guessing about the past
+- **Avrà perso il treno** (He must have missed the train). Compare the simple future for guesses about now: **Sarà a casa** (He's probably at home).
+@tables
+T With avere and essere
+Person | finire | partire
+io | avrò finito | sarò partito / a
+tu | avrai finito | sarai partito / a
+lui / lei | avrà finito | sarà partito / a
+noi | avremo finito | saremo partiti / e
+voi | avrete finito | sarete partiti / e
+loro | avranno finito | saranno partiti / e
+T Guessing
+About | Tense | Example
+now | simple future | Sarà stanco. (He's probably tired.)
+the past | future perfect | Avrà dormito poco. (He probably slept little.)
+@examples
+Alle otto avrò finito. = By eight I will have finished.
+Quando avrò finito, ti chiamerò. = When I've finished, I'll call you.
+Appena saremo arrivati, vi scriveremo. = As soon as we've arrived, we'll write to you.
+Entro domani avrai ricevuto il pacco. = By tomorrow you will have received the package.
+Dopo che avrete mangiato, usciremo. = After you've eaten, we'll go out.
+Marco non risponde: sarà uscito. = Marco isn't answering: he must have gone out.
+Avranno perso il treno. = They must have missed the train.
+Dove avrò messo le chiavi? = Where can I have put the keys?
+Tra un anno avremo comprato una casa. = In a year we will have bought a house.
+Avrà avuto vent'anni. = He must have been twenty.
+A quell'ora i bambini si saranno addormentati. = By then the children will have fallen asleep.
+Non avrà capito. = He probably didn't understand.
+@transform
+> Simple future to future perfect
+Finirò il lavoro. = I will finish the work.
+Entro venerdì avrò finito il lavoro. = By Friday I will have finished the work.
+> Two future events in order
+Mangerò. Uscirò. = I will eat. I will go out.
+Quando avrò mangiato, uscirò. = When I've eaten, I'll go out.
+> Fact to guess
+Anna è partita. = Anna has left.
+Anna sarà partita. = Anna must have left.
+@mistakes
+Quando ho finito, ti chiamerò. (careful Italian) | Quando avrò finito, ti chiamerò. | A future main verb calls for the future perfect here.
+Avrò partito. | Sarò partito. | **Partire** takes **essere**.
+Deve ha perso il treno. | Avrà perso il treno. | "Must have" as a guess is the future perfect.
+Per lunedì avrò letto (meaning: by Monday, at the latest) | Entro lunedì avrò letto | The clearest word for a deadline is **entro**.
+@exercises
+F Appena ___ finito, usciremo. (we) | avremo | **Finire** + object idea takes **avere**.
+F Entro le sei Anna sarà già ___ (partire). | partita | It agrees with Anna.
+F Marco non c'è: ___ andato a casa. (guess) | sarà | "He must have gone home."
+T By tomorrow I will have finished. | Entro domani avrò finito. | **Entro** for a deadline.
+T They must have missed the bus. | Avranno perso l'autobus. | A guess about the past.
+B avrò / uscirò / quando / mangiato | Quando avrò mangiato, uscirò. | The first event takes the future perfect.
+M "Sarà uscito" most often means: | He will go out / He must have gone out / He was going out | 2 | A guess about the past.
+M "When you've eaten, we'll leave": | Quando avrai mangiato, partiremo / Quando mangiavi, partiremo / Quando hai mangiando, partiremo | 1 | Future perfect, then simple future.
+@summary
+- **avrò / sarò** + participle.
+- The earlier of two future events: **Quando avrò finito, ti chiamerò.**
+- Deadline: **entro** + time.
+- Guess about the past: **Sarà uscito.**

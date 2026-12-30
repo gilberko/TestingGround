@@ -1,0 +1,359 @@
+PART 8 | Natural Korean and Integration | Intermediate extension
+
+LESSON 73 | Sentence Endings and Nuance | 네요, 군요, 죠/지요, 거든요 and 잖아요; shared knowledge, surprise and explanation.
+@intro
+The last syllables of a Korean sentence carry feeling. They show whether something is new to you, whether the listener already knows it, or whether you are explaining.
+Without them your Korean is correct but flat.
+@rules
+## 네요: oh, I see that...
+- You notice something now: 비가 오네요 (Oh, it's raining). 한국어 잘하시네요 (You speak Korean well!).
+## 군요: I realize
+- Like 네요, a bit more thoughtful, also for news you have just heard: 그렇군요 (I see). Action verbs: 는군요: 가는군요. Casual: 구나.
+## 죠, full form 지요: right? of course
+- Both know or agree: 춥죠? (Cold, isn't it?) 그렇죠 (That's right).
+- With question words it is soft: 이름이 뭐죠? (What was your name, please?)
+## 거든요: you see, because
+- Gives a reason the listener does not know: 내일 시험이 있거든요 (I have an exam tomorrow, you see). Not at the very start of a conversation.
+## 잖아요: as you know
+- The listener should know it already: 제가 말했잖아요 (I told you, didn't I?). It can sound annoyed. Be careful with older people.
+@tables
+T Who knows it?
+Ending | Knowledge | Example
+네요 | new to me, just noticed | 맛있네요
+군요 | new to me, now I understand | 맛있군요
+죠 | we both know | 맛있죠?
+거든요 | I know, you don't | 맛있거든요
+잖아요 | you know it, too | 맛있잖아요
+@examples
+와, 눈이 오네요! = Oh, it's snowing!
+한국어를 정말 잘하시네요. = You speak Korean really well.
+아, 그렇군요. = Ah, I see.
+벌써 결혼하셨군요! = Oh, you're already married!
+오늘 덥죠? = It's hot today, isn't it?
+민수 씨죠? = You're Minsu, right?
+화장실이 어디죠? = Where is the toilet, please?
+저는 안 먹을래요. 배가 부르거든요. = I won't have any. I'm full, you see.
+오늘 일찍 가야 해요. 약속이 있거든요. = I have to leave early. I have an appointment, you see.
+오늘 일요일이잖아요. = But it's Sunday today, you know.
+제가 말했잖아요. = I told you so.
+@transform
+> One fact, five feelings
+비싸요. = It's expensive.
+비싸네요. = Oh, it's expensive.
+비싸죠? = It's expensive, isn't it?
+비싸거든요. = It's expensive, you see.
+비싸잖아요. = It's expensive, as you know.
+@dialogue
+A: 와, 이 집 음식 맛있네요! = Wow, the food here is good!
+B: 맛있죠? 제가 자주 오거든요. = It is, isn't it? I come here often, you see.
+A: 그래서 잘 아시는군요. = So that's why you know it so well.
+@mistakes
+저는 배고프네요요 | 저는 배고프네요 | 네요 already contains 요.
+Telling news with 잖아요 | 거든요 / plain 요 | 잖아요 says "you should know this".
+가군요 | 가는군요 | Action verbs take 는군요.
+@exercises
+M You taste something and are surprised: | 맛있네요! / 맛있잖아요! / 맛있거든요! | 1 | Just noticed.
+M You explain why you must leave: | 약속이 있거든요 / 약속이 있군요 / 약속이 있네요 | 1 | A reason the listener does not know.
+F 오늘 춥___? (isn't it?) | 죠 | Shared knowledge.
+B 잘하시네요 / 정말 / 한국어를 | 한국어를 정말 잘하시네요. | A compliment you will hear.
+T Ah, I see. | 아, 그렇군요. | Realizing something.
+R 오늘 일요일이잖아요. | But it's Sunday today, you know. | ㅎ is silent before a vowel.
+@summary
+- 네요 noticed now, 군요 realized, 죠 shared, 거든요 "you see", 잖아요 "as you know".
+- 잖아요 can sound impatient.
+
+LESSON 74 | Contractions and Spoken Korean | 저는→전, 이것은→이건, 무엇을→뭘, 하여→해; distinguish spelling, sound changes and informal reductions.
+@intro
+Spoken Korean shortens a lot. If you only know the full forms, natural speech will sound like another language.
+Keep three things apart: contractions that are also **written**, reductions that are only **spoken**, and sound changes that are never written.
+@rules
+## Particles join the word (spoken and informal writing)
+- 저는 to 전, 나는 to 난, 이것은 to 이건, 이것이 to 이게, 저것을 to 저걸, 무엇을 to 뭘, 누구를 to 누굴, 여기에서 to 여기서.
+## Verbs (fully standard)
+- 하여 to 해, 되어 to 돼, 보아 to 봐, 주어 to 줘, 그러면 to 그럼, 그런데 to 근데 (informal).
+## Only spoken
+- 뭐 하고 to 뭐 하구, 네가 to 니가, 좀 said "jjom", 거 for 것, 되게 or 진짜 (really) for 아주.
+- Do not write these in schoolwork or official text.
+## Sound, not spelling
+- 같이 is said "gachi", 좋아요 "joayo", 할 거예요 "hal kkeoyeyo". The spelling stays.
+@tables
+T Written contractions
+Full | Short | Meaning
+저는 | 전 | as for me
+이것은 | 이건 | this (topic)
+그것이 | 그게 | that (subject)
+무엇을 | 뭘 | what (object)
+되어요 | 돼요 | it works, may
+그러면 | 그럼 | then
+T Written and spoken
+Written | Spoken
+무엇을 하고 있어요? | 뭐 하고 있어요?
+이것은 무엇이에요? | 이건 뭐예요?
+그런데 왜 안 와요? | 근데 왜 안 와요?
+@examples
+전 괜찮아요. = I'm fine.
+이건 뭐예요? = What's this?
+그게 아니에요. = It's not that.
+뭘 찾으세요? = What are you looking for?
+누굴 만났어요? = Whom did you meet?
+여기서 기다릴게요. = I'll wait here.
+그럼 내일 봐요. = See you tomorrow, then.
+근데 지금 어디예요? = But where are you now?
+그건 제 거예요. = That's mine.
+이걸 보세요. = Look at this.
+그래도 돼요? = Is it OK to do that?
+@transform
+> Full to natural
+이것은 무엇이에요? = What is this?
+이것은 뭐예요? = What is this?
+이건 뭐예요? = What's this?
+> Book to conversation
+저는 무엇을 하면 되어요? = What should I do?
+전 뭘 하면 돼요? = What should I do?
+@dialogue
+A: 뭘 찾으세요? = What are you looking for?
+B: 이거보다 큰 거 있어요? = Do you have a bigger one than this?
+A: 이건 어때요? = How about this?
+B: 네, 그걸로 주세요. = Yes, I'll take that.
+@mistakes
+가치 가요 (written) | 같이 가요 | A sound change is never written.
+안 되요 | 안 돼요 | 되어요 shortens to 돼요.
+이게는 | 이건 | 이게 already contains the subject particle.
+@exercises
+M 무엇을 shortens to: | 뭐가 / 뭘 / 뭔 | 2 | 무엇 + 을.
+M Which spelling is correct? | 돼요 / 되요 / 됴요 | 1 | From 되어요.
+F ___ 뭐예요? (this, topic) | 이건 | 이것은.
+B 기다릴게요 / 여기서 | 여기서 기다릴게요. | 여기에서 becomes 여기서.
+T What are you looking for? | 뭘 찾으세요? | Said by shop staff.
+R 근데 지금 어디예요? | But where are you now? | Short for 그런데.
+@summary
+- Written and spoken: 전, 난, 이건, 이게, 뭘, 돼요, 그럼.
+- Informal only: 근데, 거, 니가.
+- Sound changes are not spelled: 같이, not "가치".
+
+LESSON 75 | Spacing and Punctuation | Particles attached to nouns, word spacing, dependent nouns and common spelling conventions.
+@intro
+Korean has spaces, but the rules are not the same as in English: particles are glued to the noun, and small "dependent" nouns stand apart.
+Even Koreans disagree about some cases, so aim for the main rules.
+@rules
+## Attached
+- Particles: 학교에서 (at school), 저도 (me too), 집까지만 (only as far as home).
+- The copula: 학생이에요. Endings: 먹었어요, 가면.
+## Separate
+- Each word: 한국 음식을 먹어요.
+- Dependent nouns: 수, 것, 때, 적, 지 (since): 할 수 있어요, 먹을 것, 갈 때.
+- Counters: 책 두 권, 사과 세 개. With digits they may be joined.
+- 안 and 못: 안 가요, 못 가요. But 안되다 (be a pity) and 못하다 (be bad at) are single words.
+- Helping verbs: 먹어 보세요. Joining is also allowed in many cases, and required in 도와주다.
+## Punctuation
+- Period, comma and question mark as in English. Quotation marks "...". The middle dot joins items: 서울·부산.
+- ~ shows a range, and in messages it softens the tone: 네~.
+## Loanwords
+- Only seven finals are used in spelling foreign words: 로봇 (robot), 슈퍼마켓 (supermarket), 커피숍 (coffee shop).
+@tables
+T Together or apart?
+Correct | Not | Why
+학교에 가요 | 학교 에 가요 | particle
+할 수 있어요 | 할수있어요 | dependent noun
+안 먹어요 | 안먹어요 | negative word
+두 개 | 두개 | counter
+학생이에요 | 학생 이에요 | copula
+@examples
+저는 학교에서 공부해요. = I study at school.
+수영할 수 있어요. = I can swim.
+먹을 것이 없어요. = There's nothing to eat.
+한국에 간 적이 있어요. = I have been to Korea.
+사과 두 개 주세요. = Two apples, please.
+안 바빠요. = I'm not busy.
+집에 갈 때 전화하세요. = Call me when you go home.
+이것은 제 책이에요. = This is my book.
+저만 몰랐어요. = Only I didn't know.
+아버지가 방에 들어가세요. = Father goes into the room.
+한국에 온 지 일 년 됐어요. = It's been a year since I came to Korea.
+@transform
+> A space changes the meaning
+아버지가 방에 들어가세요. = Father goes into the room.
+아버지 가방에 들어가세요. = Get into Father's bag. (a famous joke)
+> Particle or dependent noun
+너만큼 = as much as you
+먹을 만큼 = as much as (one) will eat
+@dialogue
+A: "할 수 있어요"는 어떻게 띄어 써요? = How do you space "hal su isseoyo"?
+B: "수" 앞에 띄어 써요. = You put a space before "su".
+A: 아, 어렵네요! = Oh, that's difficult!
+@mistakes
+저 는 학생 이에요. | 저는 학생이에요. | Particles and the copula are attached.
+갈수있어요 | 갈 수 있어요 | 수 stands alone.
+안가요 | 안 가요 | 안 is a separate word.
+@exercises
+M Which is correct? | 먹을것 / 먹을 것 / 먹 을것 | 2 | 것 is a dependent noun.
+M Which is correct? | 집 에서 / 집에서 / 집에 서 | 2 | Particle.
+F 할 ___ 있어요. (can do) | 수 | With spaces on both sides.
+B 개 / 두 / 주세요 / 사과 | 사과 두 개 주세요. | Three words + the verb.
+T I have been to Korea. | 한국에 간 적이 있어요. | 적 is written apart.
+R 아버지가 방에 들어가세요. | Father goes into the room. | Pause after 아버지가.
+@summary
+- Attached: particles, copula, endings.
+- Apart: 수, 것, 때, 적, counters, 안, 못.
+- A space can change the meaning.
+
+LESSON 76 | Formal and Informal Conversation | Switching registers appropriately, titles, respectful address and conversational omission.
+@intro
+Choosing the right style is part of the message. The same request, "Give me water", can be warm, neutral or rude depending on the ending and on how you address the person.
+Look at three things: age, closeness and setting.
+@rules
+## Choosing a style
+- Formal polite 합니다: presentations, interviews, service.
+- Everyday polite 해요: nearly everyone else. When in doubt, use it.
+- Casual 해: close friends, younger family. Only after agreement.
+## Addressing people
+- Name + 씨: colleagues of similar rank. Not for a boss, a teacher or someone older.
+- Title + 님: 선생님 (teacher), 사장님 (boss, shop owner), 과장님 (section head), 고객님 (customer).
+- Family words for friends and others: 언니, 오빠, 누나, 형 (older sister, brother), 아저씨, 아주머니 (middle-aged man, woman). Waiters: 저기요, 여기요 (excuse me).
+## Leaving things out
+- Close friends drop almost everything: 밥? (Shall we eat?) With strangers, full sentences are politer.
+## Mixing
+- Changing from 해요 to 합니다 for key sentences sounds careful and natural: 안녕하세요? 김민수입니다.
+@tables
+T One request, three styles
+Situation | Korean
+a close friend | 물 좀 줘.
+a waiter | 물 좀 주세요.
+a customer, formally | 물 좀 드릴까요?
+T Address
+Person | Say | Avoid
+teacher | 선생님 | 지나 씨
+boss | 사장님 | 당신
+colleague | 민수 씨 | 민수야
+close friend | 민수야 | 민수 님
+@examples
+안녕하십니까? 저는 김민수입니다. = How do you do? I am Kim Minsu. (formal)
+사장님, 커피 드시겠어요? = Would you like some coffee, sir? (to a boss)
+민수 씨, 점심 먹었어요? = Minsu, have you had lunch?
+민수야, 밥 먹었어? = Minsu, have you eaten? (casual)
+저기요, 주문할게요. = Excuse me, I'd like to order.
+고객님, 이쪽으로 오십시오. = This way, please. (to a customer)
+말씀 많이 들었습니다. = I've heard a lot about you. (formal)
+잘 부탁드립니다. = I look forward to working with you.
+우리 말 놓을까요? = Shall we speak casually?
+언니, 이거 어때? = What do you think of this, sis? (woman to an older sister)
+수고하셨습니다. = Thank you for your work.
+@transform
+> One question, up the ladder
+어디 가? = Where are you going? (casual)
+어디 가요? = Where are you going?
+어디 가세요? = Where are you going? (respectful)
+어디 가십니까? = Where are you going? (formal, respectful)
+> Full to friendly
+밥을 먹으러 갈까요? = Shall we go and eat?
+밥 먹으러 갈까? = Shall we go eat? (casual)
+@dialogue
+A: 처음 뵙겠습니다. 박지나입니다. = How do you do? I'm Park Jina.
+B: 안녕하십니까? 김민수입니다. 잘 부탁드립니다. = How do you do? I'm Kim Minsu. I look forward to working with you.
+A: 저도 잘 부탁드립니다. = Likewise.
+B: 커피 드시겠어요? = Would you like some coffee?
+@mistakes
+김 씨! (calling a colleague) | 민수 씨! / 김민수 씨! | A family name + 씨 alone can sound rude.
+선생님, 뭐 해? | 선생님, 뭐 하세요? | A title does not go with casual speech.
+너 (to a new acquaintance) | the name + 씨 | 너 needs closeness.
+@exercises
+M You call a waiter: | 저기요 / 너 / 당신 | 1 | Literally "over there".
+M For your boss, "Have you eaten?" is: | 밥 먹었어? / 식사하셨어요? / 밥 먹자 | 2 | Honorific verb and noun.
+F 잘 부탁___니다. (first meeting) | 드립 | A set phrase of new contacts.
+B 주문할게요 / 저기요 | 저기요, 주문할게요. | In a restaurant.
+T Shall we speak casually? | 우리 말 놓을까요? | Asked politely, before the change.
+R 처음 뵙겠습니다. | How do you do? | Only at a first meeting.
+@summary
+- When in doubt: 해요 style with (으)세요 for the other person.
+- Title + 님, or full name + 씨.
+- Casual only after agreement.
+- 저기요, 여기요 to get attention.
+
+LESSON 77 | Putting Everything Together | Dialogues, narratives, questions, requests, past events, plans, conditions and complex sentences.
+@intro
+You have reached the end of the course. This lesson brings everything together in longer sentences and a complete conversation. There are no new rules.
+Build a long sentence from the **end**: choose the main verb first, then put reasons, times, conditions and descriptions in front of it.
+@rules
+## A checklist
+- Main verb at the end, in the right style.
+- Before it: object 을/를, place 에 or 에서, time.
+- Descriptions right before their noun: 어제 산 책.
+- Joined with the right ending: 고, 아/어서, (으)니까, 는데, (으)면.
+- Drop what is clear.
+## Building a sentence
+- 샀어요 (bought). 책을 샀어요 (bought a book). 읽고 싶었던 책을 샀어요 (bought a book I had wanted to read). 서점에 가서 읽고 싶었던 책을 샀어요 (went to the bookshop and bought a book I had wanted to read).
+## Telling a story
+- 먼저 (first), 그다음에 (next), 그런데 (but then), 결국 (in the end).
+## Going on
+- Keep reading aloud, listen every day, and write three sentences about your day.
+@tables
+T Choosing an ending
+You want to say | Use
+and then (linked) | 아/어서
+because, before a command | (으)니까
+background, soft but | 는데
+if, when | (으)면
+even if | 아/어도
+in order to | (으)려고, (으)러
+said that | 다고 했어요
+T One verb through the course
+Korean | English
+읽어요 | I read
+읽고 있어요 | I'm reading
+읽었어요 | I read (past)
+읽을 거예요 | I will read
+읽고 싶어요 | I want to read
+읽을 수 있어요 | I can read
+읽어야 해요 | I have to read
+읽어 본 적 있어요 | I have read it before
+@examples
+어제 친구를 만나서 저녁을 먹고 영화를 봤어요. = Yesterday I met a friend, we had dinner and saw a film.
+한국에 가 본 적은 없지만 꼭 가 보고 싶어요. = I've never been to Korea, but I really want to go.
+비가 오니까 우산을 가져가는 게 좋을 것 같아요. = It's raining, so I think it's better to take an umbrella.
+제가 어제 산 책을 읽고 있는데 정말 재미있어요. = I'm reading the book I bought yesterday, and it's really good.
+시간이 있으면 저한테 전화해 주세요. = If you have time, please call me.
+한국 회사에서 일하려고 한국어를 배우기 시작했어요. = I started learning Korean in order to work at a Korean company.
+민수 씨가 내일 바쁘다고 해서 다음 주에 만나기로 했어요. = Minsu said he's busy tomorrow, so we decided to meet next week.
+일찍 일어났더라면 기차를 탈 수 있었을 텐데요. = If I had got up early, I could have caught the train.
+집에 도착하자마자 비가 오기 시작했어요. = As soon as I got home, it started to rain.
+아무리 어려워도 포기하지 않을 거예요. = However difficult it is, I won't give up.
+화장실이 어디 있는지 가르쳐 주시겠어요? = Could you tell me where the toilet is?
+@transform
+> One sentence through the grammar
+책을 읽어요. = I read a book.
+책을 읽고 있어요. = I am reading a book.
+책을 읽었어요. = I read a book. (past)
+책을 읽고 있었어요. = I was reading a book.
+책을 읽을 거예요. = I will read a book.
+책을 읽고 싶어요. = I want to read a book.
+책을 읽을 수 있어요. = I can read a book.
+시간이 있으면 책을 읽어요. = If I have time, I read a book.
+> Growing from the end
+갔어요. = I went.
+서점에 갔어요. = I went to a bookshop.
+책을 사러 서점에 갔어요. = I went to a bookshop to buy a book.
+친구가 추천한 책을 사러 서점에 갔어요. = I went to a bookshop to buy a book that a friend recommended.
+@dialogue
+A: 오랜만이에요! 잘 지냈어요? = Long time no see! How have you been?
+B: 네, 잘 지냈어요. 요즘 한국어를 배우고 있어요. = Fine, thanks. I'm learning Korean these days.
+A: 정말요? 왜 배우기 시작했어요? = Really? Why did you start?
+B: 내년에 한국에 가려고요. 가 본 적 있어요? = I'm planning to go to Korea next year. Have you ever been?
+A: 네, 작년에 갔는데 정말 좋았어요. 시간이 있으면 부산에도 가 보세요. = Yes, I went last year and it was great. If you have time, go to Busan too.
+B: 네, 꼭 가 볼게요. 고마워요! = I'll be sure to. Thank you!
+@mistakes
+저는 갔어요 서점에 책을 사러 | 저는 책을 사러 서점에 갔어요 | The main verb is always last.
+비가 와서 우산을 가져가세요 | 비가 오니까 우산을 가져가세요 | Before a command use (으)니까.
+제가 산 어제 책 | 제가 어제 산 책 | The modifier verb stands right before the noun.
+@exercises
+M 한국어를 배우___ 학원에 다녀요. (in order to) | 려고 / 아도 / 거나 | 1 | Purpose.
+M "The film I saw yesterday was good": | 어제 본 영화가 좋았어요 / 어제 보는 영화가 좋았어요 / 영화 어제 봤어요 좋았어요 | 1 | Past modifier + noun.
+F 시간이 있___ 전화해 주세요. (if) | 으면 | Condition.
+F 민수 씨가 바쁘___ 했어요. (said that) | 다고 | Reported speech.
+B 싶어요 / 보고 / 한국에 / 가 | 한국에 가 보고 싶어요. | Try + want.
+T As soon as I got home, I slept. | 집에 오자마자 잤어요. | 도착하자마자 also works.
+R 아무리 어려워도 포기하지 않을 거예요. | However difficult it is, I won't give up. | A good motto for learners.
+@summary
+- Verb last, descriptions before the noun, clear things left out.
+- Join with 아/어서, (으)니까, 는데, (으)면, 아/어도.
+- Speak in the 해요 style by default.
+- 수고하셨습니다! Well done: you have finished the course.

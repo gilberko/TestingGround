@@ -1,0 +1,671 @@
+PART 7 | Conditions, Hypotheticals and Wishes | Intermediate
+
+LESSON 66 | Natural Conditions | ～と for predictable consequences; restrictions on commands and intentions.
+@intro
+**Goals:** use と for results that always follow.
+**Review:** the dictionary form and ない.
+Japanese has four main ways to say "if". Start with the simplest, と: "whenever A, then B". Push the button, and the door opens.
+@rules
+## Formation
+- Plain **non-past** + と: おす と (if you push), おさない と (if you don't push). い-adjectives: さむい と. Nouns and な-adjectives: だ と: あめ だ と.
+- Never the past form before と, even in stories.
+## Use
+- Nature and machines: はる に なる と、さくら が さきます (When spring comes, cherry trees bloom).
+- Directions: まっすぐ いく と、えき が あります (Go straight and there is the station).
+- Habits: あさ おきる と、みず を のみます.
+## Restriction
+- The second half cannot be a command, request, invitation or intention. Use たら there.
+## With a past main clause
+- "When I did, I found": ドア を あける と、ねこ が いました (When I opened the door, there was a cat).
+@tables
+T Before と
+Kind | Affirmative | Negative
+verb | いく と | いかない と
+い-adjective | やすい と | やすくない と
+な-adjective | ひま だ と | ひま じゃ ない と
+noun | あめ だ と | あめ じゃ ない と
+@examples
+この ボタン を おす と、ドア が あきます。 = If you press this button, the door opens.
+はる に なる と、さくら が さきます。 = When spring comes, the cherry trees bloom.
+まっすぐ いく と、みぎ に ぎんこう が あります。 = Go straight and the bank is on the right.
+おさけ を のむ と、ねむく なります。 = When I drink alcohol I get sleepy.
+はやく しない と、おくれます よ。 = If you don't hurry, you'll be late.
+めがね が ない と、よめません。 = I can't read without my glasses.
+あさ おきる と、まず コーヒー を のみます。 = When I get up, I first drink coffee.
+ふゆ に なる と、ゆき が ふります。 = When winter comes, it snows.
+ドア を あける と、ねこ が いました。 = When I opened the door, there was a cat.
+やすい と、たくさん かって しまいます。 = When things are cheap, I end up buying a lot.
+ひま だ と、つまらない です。 = It's boring when I have nothing to do.
+@transform
+> Two facts into one rule
+ボタン を おします。でんき が つきます。 = You press the button. The light comes on.
+ボタン を おす と、でんき が つきます。 = When you press the button, the light comes on.
+> Affirmative and negative condition
+いそぐ と、まにあいます。 = If you hurry, you'll be in time.
+いそがない と、まにあいません。 = If you don't hurry, you won't be in time.
+@dialogue
+A: すみません、えき は どこ です か。 = Excuse me, where is the station?
+B: あの かど を ひだり に まがる と、すぐ みえます。 = Turn left at that corner and you'll see it right away.
+A: ありがとう ございます。 = Thank you.
+@mistakes
+ボタン を おした と、あきます。 | ボタン を おす と、あきます。 | Never the past before と.
+あめ が ふる と、うち に いて ください。 | あめ が ふったら、うち に いて ください。 | No request after と.
+あめ と、いきません。 (if it rains) | あめ だ と、いけません。 | A noun needs だ.
+@exercises
+M Which sentence is right? | はる に なる と、いきましょう。 / はる に なる と、あたたかく なります。 / はる に なった と、あたたかい です。 | 2 | A natural result.
+M と is typical of: | invitations / directions and natural facts / wishes | 2 | Predictable results.
+F はやく し___ と、おくれます。 (if you don't) | ない | Negative condition.
+B あきます / おす と / ドア が / ボタン を | ボタン を おす と、ドア が あきます。 | Condition first.
+T When winter comes, it snows. | ふゆ に なる と、ゆき が ふります。 | A natural rule.
+R めがね が ない と、よめません。 | I can't read without my glasses. | ない と: if there isn't.
+@summary
+- Plain non-past + と: whenever, naturally.
+- Nature, machines, directions, habits.
+- No commands, invitations or intentions afterwards.
+
+LESSON 67 | Hypothetical Conditions | ～ば and its conjugation; comparison with と.
+@intro
+**Goals:** form ば and use it for "if (and only if)".
+**Review:** と; adjectives.
+ば puts the weight on the **condition**: "as long as this is true, the result follows". It is common in advice and proverbs.
+@rules
+## Verbs
+- All groups: last u-sound to e + ば: いく to いけば, よむ to よめば, たべる to たべれば, する to すれば, くる to くれば, ある to あれば.
+## Adjectives and negatives
+- い to ければ: やすければ (if it's cheap), いい to **よければ**, ない to なければ, いかない to いかなければ.
+- Nouns and な-adjectives: なら (ば): あめ なら (if it's rain). See Lesson 69.
+## Compared with と
+- と: automatic result. ば: the result depends on the condition: やすければ、かいます (I'll buy it if it's cheap).
+- A request or intention may follow only if the first half is a **state** (ある, いる, できる, adjectives, ない): じかん が あれば、きて ください.
+## Useful patterns
+- どう すれば いい です か (What should I do?). ば ... ほど: the more ...: はやければ はやい ほど いい です (The sooner the better).
+@tables
+T Making ば
+Dictionary | If | If not
+いく (go) | いけば | いかなければ
+のむ (drink) | のめば | のまなければ
+たべる (eat) | たべれば | たべなければ
+する (do) | すれば | しなければ
+くる (come) | くれば | こなければ
+やすい (cheap) | やすければ | やすくなければ
+いい (good) | よければ | よくなければ
+@examples
+じかん が あれば、ほん を よみます。 = If I have time, I will read a book.
+やすければ、かいます。 = If it's cheap, I'll buy it.
+この くすり を のめば、なおります。 = If you take this medicine, you'll get better.
+いま でれば、まにあいます。 = If we leave now, we'll be in time.
+よければ、いっしょ に いきません か。 = If you like, would you come with me?
+べんきょうすれば、わかります。 = If you study, you'll understand.
+どう すれば いい です か。 = What should I do?
+えき へ は、どう いけば いい です か。 = How do I get to the station?
+わからなければ、きいて ください。 = If you don't understand, please ask.
+はやければ はやい ほど いい です。 = The sooner the better.
+あめ が ふらなければ、いきます。 = If it doesn't rain, I'll go.
+@transform
+> Fact, condition
+じかん が あります。いきます。 = I have time. I'm going.
+じかん が あれば、いきます。 = If I have time, I'll go.
+じかん が なければ、いきません。 = If I have no time, I won't go.
+> Automatic, or depending
+はる に なる と、あたたかく なります。 = When spring comes, it gets warm.
+あたたかければ、いきます。 = If it's warm, I'll go.
+@dialogue
+A: きょうと へ いきたい です。どう いけば いい です か。 = I want to go to Kyoto. How do I get there?
+B: しんかんせん で いけば、にじかん ぐらい です。 = About two hours if you go by bullet train.
+A: よければ、いっしょ に いきません か。 = If you like, shall we go together?
+@mistakes
+いければ (if I go) | いけば | いければ means "if I can go".
+いいければ | よければ | いい is irregular.
+やすいば | やすければ | い to ければ.
+@exercises
+M する + ば: | すれば / しれば / するば | 1 | Irregular but simple.
+M "If you like" is: | いけば / よければ / よめば | 2 | From いい, よい.
+F じかん が あ___ば、いきます。 | れ | ある to あれば.
+B かいます / やすければ | やすければ、かいます。 | Condition first.
+T If you don't understand, please ask. | わからなければ、きいて ください。 | ない to なければ, a state.
+R どう すれば いい です か。 | What should I do? | "If I do how, is it good?"
+@summary
+- Verbs: e + ば. Adjectives: ければ, よければ. Negative: なければ.
+- The result depends on the condition.
+- どう すれば いい です か; ば ... ほど.
+
+LESSON 68 | Situational Conditions | ～たら for conditions and temporal sequences.
+@intro
+**Goals:** use たら, the most flexible "if".
+**Review:** plain past.
+If you want to learn only one "if" for speaking, take たら. It means "if" or "when", and anything may follow: requests, plans, invitations.
+@rules
+## Formation
+- Plain past + ら: いったら, のんだら, たべたら, したら, きたら. Negative: いかなかったら. Adjectives: やすかったら, よかったら. Nouns, な-adjectives: あめ だったら.
+## If
+- あめ が ふったら、いきません (If it rains, I won't go).
+## When, after
+- The first action is completed first: えき に ついたら、でんわして ください (Call me when you get to the station).
+## Discovery in the past
+- うち へ かえったら、てがみ が きて いました (When I got home, a letter had come). The result was not planned.
+## Suggestions
+- たら どう です か (why don't you), casual たら?
+## もし
+- もし (if, supposing) at the start stresses "if".
+@tables
+T Making たら
+Kind | Affirmative | Negative
+verb | いったら | いかなかったら
+い-adjective | やすかったら | やすくなかったら
+な-adjective | ひま だったら | ひま じゃ なかったら
+noun | あめ だったら | あめ じゃ なかったら
+@examples
+あめ が ふったら、いきません。 = If it rains, I won't go.
+えき に ついたら、でんわして ください。 = Please call me when you arrive at the station.
+ひま だったら、あそび に きて ください。 = If you're free, come and visit.
+やすかったら、かいましょう。 = If it's cheap, let's buy it.
+しごと が おわったら、のみ に いきません か。 = Shall we go for a drink when work is over?
+もし おかね が たくさん あったら、なに を します か。 = If you had a lot of money, what would you do?
+うち へ かえったら、てがみ が きて いました。 = When I got home, a letter had come.
+じゅうはっさい に なったら、うんてん できます。 = You can drive when you turn eighteen.
+わからなかったら、きいて ください。 = If you don't understand, please ask.
+くすり を のんだら、よく なりました。 = After I took the medicine, I got better.
+よかったら、どうぞ。 = Please have some, if you like.
+@transform
+> Two sentences into one
+うち に つきます。でんわします。 = I get home. I call.
+うち に ついたら、でんわします。 = I'll call when I get home.
+> Affirmative and negative
+じかん が あったら、いきます。 = If I have time, I'll go.
+じかん が なかったら、いきません。 = If I have no time, I won't go.
+@dialogue
+A: あした はれたら、うみ に いきません か。 = If it's sunny tomorrow, would you like to go to the sea?
+B: いい です ね。あめ だったら? = Nice. And if it rains?
+A: あめ だったら、えいが を みましょう。 = If it rains, let's see a film.
+@mistakes
+えき に つく と、でんわして ください。 | えき に ついたら、でんわして ください。 | A request follows.
+いくたら | いったら | Built from the past form.
+あめ たら | あめ だったら | Noun + だったら.
+@exercises
+M "Call me when you arrive": | ついたら、でんわして / つけば と、でんわして / ついて と、でんわして | 1 | Time sequence + request.
+M うち へ かえったら、ねこ が いました. The cat was: | expected / a discovery / a condition | 2 | たら with a past result.
+F ひま だっ___、きて ください。 | たら | だった + ら.
+B いきません / ふったら / あめ が | あめ が ふったら、いきません。 | Condition first.
+T If it's cheap, let's buy it. | やすかったら、かいましょう。 | やすければ also works.
+R よかったら、どうぞ。 | Please have some, if you like. | From いい.
+@summary
+- Plain past + ら: if, when. Anything may follow.
+- Past result: discovery.
+- When in doubt, use たら.
+
+LESSON 69 | Contextual Conditions | ～なら and comparison of all four conditional patterns.
+@intro
+**Goals:** use なら, and choose among all four conditions.
+**Review:** と, ば, たら.
+なら takes up what the other person has just said or what is plain to see: "if that is the case, then ...". With it, the second event may even come **before** the first.
+@rules
+## Formation
+- Plain form + なら: いく なら, たかい なら. Nouns and な-adjectives directly: にほん なら, ひま なら.
+## Use
+- Reacting: きょうと に いく なら、あき が いい です よ (If you're going to Kyoto, autumn is best).
+- As for: すし なら、この みせ です (If it's sushi you want, this is the place).
+## Order of events
+- のんだら、うんてんしない で (If you have drunk, don't drive). うんてんする なら、のまない で (If you are going to drive, don't drink).
+## Choosing
+- と: always happens. ば: depends on the condition. たら: if or when, one occasion. なら: given that.
+@tables
+T Four conditions
+Form | Core idea | Example
+と | automatic result | おす と あきます
+ば | if, as long as | やすければ かいます
+たら | if / when it has happened | ついたら でんわします
+なら | if that's the case | いく なら おしえます
+T Request or invitation afterwards?
+Form | Possible?
+と | no
+ば | only after a state
+たら | yes
+なら | yes
+@examples
+きょうと に いく なら、あき が いい です よ。 = If you're going to Kyoto, autumn is best.
+すし なら、あの みせ が おいしい です。 = For sushi, that place is good.
+ひま なら、てつだって ください。 = If you're free, please help me.
+たなか さん なら、もう かえりました。 = If you mean Tanaka, he has already gone home.
+うんてんする なら、のまない で ください。 = If you're going to drive, please don't drink.
+にほんご なら、すこし はなせます。 = If it's Japanese, I can speak a little.
+かう なら、あたらしい の が いい です。 = If I'm going to buy one, I want a new one.
+いきたくない なら、いかなくて も いい です。 = If you don't want to go, you don't have to.
+パソコン なら、あきはばら が やすい です。 = For computers, Akihabara is cheap.
+さむい なら、まど を しめましょう か。 = If you're cold, shall I close the window?
+わたし なら、いきません。 = If it were me, I wouldn't go.
+@transform
+> One verb, four conditions
+いく と、あります。 = If you go, there it is.
+いけば、わかります。 = If you go, you'll understand.
+いったら、でんわして ください。 = Call me when you've got there.
+いく なら、おしえて ください。 = If you're going, let me know.
+@dialogue
+A: らいげつ にほん へ いきます。 = I'm going to Japan next month.
+B: にほん へ いく なら、おんせん に はいって ください。 = If you're going to Japan, take a hot spring bath.
+A: どこ が いい です か。 = Where is a good place?
+B: おんせん なら、はこね が いい です。 = For hot springs, Hakone is good.
+@mistakes
+にほん だ なら | にほん なら | No だ before なら.
+はる に なる なら、さくら が さきます。 | はる に なる と、さくら が さきます。 | A sure event is not "if that's the case".
+きょうと に いったら、しんかんせん が いい です。 (planning the trip) | きょうと に いく なら、しんかんせん が いい です。 | The advice concerns what comes before.
+@exercises
+M Your friend says "I want to eat sushi." You reply: | すし と、あの みせ です / すし なら、あの みせ です / すし ば、あの みせ です | 2 | Taking up the topic.
+M Which one fits a vending machine: おかね を いれる ___、でます? | と / なら / ても | 1 | An automatic result.
+F ひま ___、てつだって ください。 (if that's so) | なら | Directly after a な-adjective.
+B いきません / なら / わたし | わたし なら、いきません。 | Advice.
+T If you're cold, shall I close the window? | さむい なら、まど を しめましょう か。 | You notice that they're cold.
+R にほんご なら、すこし はなせます。 | If it's Japanese, I can speak a little. | "As for".
+@summary
+- なら: given that, as for.
+- と automatic, ば condition, たら if / when, なら given that.
+- Requests after たら and なら, not after と.
+
+LESSON 70 | Unreal Past and Regret | Contextual counterfactuals, ～ていれば and ～ば よかった.
+@intro
+**Goals:** talk about what might have been, and express regret.
+**Review:** ば, たら; ている.
+Japanese has no special verb form for "would have". The context, のに, and a past ending show that it did not happen.
+@rules
+## Unreal conditions
+- たら or ば + past, often with のに (if only) or でしょう (probably): しって いたら、いきました (If I had known, I would have gone).
+- ていれば, ていたら stress the unreal state: べんきょうして いれば、ごうかく した でしょう (If I had studied, I would have passed).
+- Present: おかね が あれば、かう のに (If I had money, I'd buy it).
+## Regret: ば よかった
+- いけば よかった です (I should have gone; "if I had gone, it would have been good"). Negative: いわなければ よかった です (I shouldn't have said it).
+- Also たら よかった. With のに about someone else, or with stronger regret: くれば よかった のに (You should have come!).
+## Real or unreal?
+- いったら、あいました really happened. Only the context tells.
+@tables
+T Regret
+Meaning | Pattern
+I should have done it | すれば よかった です
+I shouldn't have done it | しなければ よかった です
+You should have done it (casual) | すれば よかった のに
+T Conditions
+Real | Unreal
+じかん が あれば、いきます | じかん が あれば、いった のに
+If I have time, I'll go | If I had had time, I would have gone
+@examples
+しって いたら、いきました。 = If I had known, I would have gone.
+もっと べんきょうして いれば、ごうかく した でしょう。 = If I had studied more, I would have passed.
+おかね が あれば、かう のに。 = If I had money, I'd buy it.
+もっと はやく おきれば よかった です。 = I should have got up earlier.
+かさ を もって くれば よかった です。 = I should have brought an umbrella.
+あんな こと を いわなければ よかった です。 = I shouldn't have said that.
+あなた も くれば よかった のに。 = You should have come too! (casual)
+タクシー に のって いれば、まにあった でしょう。 = If I had taken a taxi, I would have been in time.
+わかい とき、もっと りょこう すれば よかった です。 = I should have traveled more when I was young.
+あなた が いなかったら、できませんでした。 = I couldn't have done it without you.
+もう すこし やすかったら、かった のに。 = I would have bought it if it had been a little cheaper.
+@transform
+> Fact to regret
+いきませんでした。 = I didn't go.
+いけば よかった です。 = I should have gone.
+> The other way round
+たべすぎました。 = I ate too much.
+たべすぎなければ よかった です。 = I shouldn't have eaten so much.
+> Real to unreal
+しって いたら、いいます。 = If I know, I'll tell you.
+しって いたら、いいました。 = If I had known, I would have told you.
+@dialogue
+A: きのう の コンサート、とても よかった です よ。 = Yesterday's concert was very good.
+B: わたし も いけば よかった です。 = I should have gone too.
+A: しごと が なければ、いけた のに ね。 = If it hadn't been for work, you could have.
+@mistakes
+いく よかった です。 | いけば よかった です。 | Use the ば form.
+いかない ば よかった | いかなければ よかった | ない to なければ.
+いけば よかった です (I'm glad I went) | いって よかった です | "Glad I did" is て よかった.
+@exercises
+M "I should have bought it": | かって よかった です / かえば よかった です / かう と よかった です | 2 | ば よかった.
+M いって よかった です means: | I should have gone / I'm glad I went / I shouldn't have gone | 2 | て + よかった.
+F いわな___ば よかった です。 (I shouldn't have said it) | けれ | なければ.
+B です / よかった / くれば / もって / かさ を | かさ を もって くれば よかった です。 | "I should have brought an umbrella."
+T If I had known, I would have gone. | しって いたら、いきました。 | しって いれば also works.
+R おかね が あれば、かう のに。 | If I had money, I'd buy it. | のに: but I don't.
+@summary
+- たら, ば, ていれば + past or のに: unreal.
+- ば よかった: should have. なければ よかった: shouldn't have.
+- て よかった: glad I did.
+
+LESSON 71 | Wishes and Hopes | ～と いい, ～ます よう に, ～ば いい and ～たい.
+@intro
+**Goals:** express hopes and wishes.
+**Review:** と, ば, たい.
+"I hope" in Japanese is "it would be good if": はれる と いい です ね. For wishes made to heaven or on cards there is よう に.
+@rules
+## と いい です, たら いい です: I hope
+- For what you cannot control: あした はれる と いい です ね (I hope it's sunny tomorrow). Add ね for shared hopes, が or けど for doubts.
+## ば いい: need only; advice
+- どう すれば いい です か. きけば いい です (You just have to ask).
+## ます よう に: may it be so
+- はやく よく なります よう に (May you get well soon). On New Year's cards, at shrines.
+## たい: my own wishes
+- いきたい です. For another person's action: て ほしい: きて ほしい です (I want you to come). Negative: いかない で ほしい です.
+## If only
+- と いい のに (If only ...; it is not so).
+@tables
+T Which wish?
+Wish | Pattern | Example
+I want to do | たい | いきたい です
+I want someone to do | て ほしい | きて ほしい です
+I hope it happens | と いい | はれる と いい です
+a prayer or card | ます よう に | はれます よう に
+@examples
+あした はれる と いい です ね。 = I hope it's sunny tomorrow.
+テスト が かんたん だ と いい です。 = I hope the test is easy.
+はやく よく なる と いい です ね。 = I hope you get well soon.
+また あえる と いい です ね。 = I hope we can meet again.
+せかい が へいわ で あります よう に。 = May there be peace in the world.
+ごうかく します よう に。 = May I pass the exam!
+いつか にほん に すみたい です。 = I'd like to live in Japan some day.
+かれ に きて ほしい です。 = I want him to come.
+だれ に も いわない で ほしい です。 = I don't want you to tell anyone.
+もっと じかん が ある と いい のに。 = If only I had more time.
+わからない とき は、せんせい に きけば いい です。 = When you don't understand, just ask the teacher.
+よい おとし を。 = Happy New Year. (said before the year ends)
+@transform
+> Fact, hope, prayer
+あした はれます。 = It will be sunny tomorrow.
+あした はれる と いい です。 = I hope it's sunny tomorrow.
+あした はれます よう に。 = May it be sunny tomorrow!
+> My action, your action
+いきたい です。 = I want to go.
+いって ほしい です。 = I want you to go.
+@dialogue
+A: らいしゅう、しけん が あります。 = I have an exam next week.
+B: ごうかく できる と いい です ね。がんばって ください。 = I hope you pass. Do your best!
+A: ありがとう ございます。 = Thank you.
+@mistakes
+あした はれたい です。 | あした はれる と いい です。 | たい is only for your own actions.
+かれ が くる ほしい です。 | かれ に きて ほしい です。 | Te-form + ほしい, person with に.
+はれた と いい です。 | はれる と いい です。 | Non-past before と.
+@exercises
+M "I want him to come": | かれ に きて ほしい です / かれ が きたい です / かれ を こよう です | 1 | て ほしい.
+M On a card at a shrine you write: | ごうかく します よう に / ごうかく しました か / ごうかく して ください よ | 1 | A prayer.
+F はれる ___ いい です ね。 | と | I hope.
+B いい です ね / あえる と / また | また あえる と いい です ね。 | "I hope we can meet again."
+T I'd like to live in Japan some day. | いつか にほん に すみたい です。 | My own wish: たい.
+R もっと じかん が ある と いい のに。 | If only I had more time. | It is not so.
+@summary
+- と いい です (ね): I hope. ます よう に: may ...
+- て ほしい: want someone to. たい: want to.
+- と いい のに: if only.
+
+LESSON 72 | Possibility and Probability | ～かもしれない, ～でしょう and ～はず.
+@intro
+**Goals:** say how sure you are.
+**Review:** plain forms.
+Three steps: かもしれない is "might" (perhaps half), でしょう "probably", はず "should be, I have reason to expect". All follow the plain form.
+@rules
+## かもしれません: might
+- いく かもしれません (I might go). Casual: かもしれない, かも. Nouns and な-adjectives directly: あめ かもしれません.
+## でしょう: probably
+- あした は あめ でしょう (It will probably rain tomorrow). Plain: だろう.
+- Rising, it asks for agreement: いい でしょう? (Nice, isn't it?)
+- たぶん (probably) often comes with it.
+## はず です: should, I expect
+- Based on facts: もう ついた はず です (They should have arrived by now). Nouns: の はず, な-adjectives: な はず.
+- はず が ありません: there's no way that.
+- Not for duty: "You should study" is ほう が いい.
+## にちがいない
+- Must be, I'm certain: a firm conclusion.
+@tables
+T How sure?
+Form | Certainty | Example
+かもしれません | possible | くる かもしれません
+でしょう | probable | くる でしょう
+はず です | expected, with reasons | くる はず です
+に ちがい ありません | certain | くる に ちがい ありません
+T Before the forms
+Kind | かもしれません | はず です
+noun | やすみ かもしれません | やすみ の はず です
+な-adjective | ひま かもしれません | ひま な はず です
+past verb | いった かもしれません | いった はず です
+@examples
+あした は ゆき が ふる かもしれません。 = It might snow tomorrow.
+すこし おくれる かもしれません。 = I might be a little late.
+かれ は びょうき かもしれません。 = He may be ill.
+あした は はれる でしょう。 = It will probably be sunny tomorrow.
+たぶん こない でしょう。 = He probably won't come.
+たなか さん は もう ついた はず です。 = Tanaka should have arrived by now.
+かぎ は かばん の なか に ある はず です。 = The key should be in the bag.
+きょう は みせ は やすみ の はず です。 = The shop should be closed today.
+そんな はず が ありません。 = That can't be.
+これ、おいしい でしょう? = This is good, isn't it?
+あの ひと は せんせい に ちがい ありません。 = That person must be a teacher.
+@transform
+> More and more certain
+くる かもしれません。 = He might come.
+くる でしょう。 = He will probably come.
+くる はず です。 = He should be coming. (I have reason to think so)
+> Polite to casual
+いく かもしれません。 = I might go.
+いく かも。 = I might go. (casual)
+@dialogue
+A: やまだ さん は きます か。 = Is Yamada coming?
+B: くる はず です。きのう でんわ で はなしました から。 = She should be. I spoke to her on the phone yesterday.
+A: でんしゃ が おくれて いる かもしれません ね。 = Maybe the train is late.
+@mistakes
+べんきょうする はず です。 (You ought to study) | べんきょうした ほう が いい です。 | はず is expectation, not duty.
+びょうき だ かもしれません。 | びょうき かもしれません。 | No だ.
+いきます かもしれません。 | いく かもしれません。 | Plain form.
+@exercises
+M You have the timetable: "The bus should come at three." | さんじ に くる かも / さんじ に くる はず です / さんじ に くる ほしい です | 2 | Expectation with a reason.
+M The weakest guess is: | でしょう / かもしれません / はず です | 2 | "Might."
+F ひま ___ はず です。 | な | な-adjective.
+B かもしれません / すこし / おくれる | すこし おくれる かもしれません。 | Plain form first.
+T It will probably be sunny. | はれる でしょう。 | Typical of weather forecasts.
+R そんな はず が ありません。 | That can't be. | "There is no such expectation."
+@summary
+- かもしれません: might. でしょう: probably. はず です: should be.
+- Plain form before them; no だ.
+- はず is not duty.
+
+LESSON 73 | Appearance and Hearsay | ～そう, ～よう, ～みたい and ～らしい; distinguish appearance from reported information.
+@intro
+**Goals:** separate what you see from what you hear.
+**Review:** plain forms; ます-stem.
+"It looks delicious" and "I hear it's delicious" both use そう in Japanese. The difference is **what comes before it**. Take care: one small い changes the meaning.
+@rules
+## Looks like: stem + そう
+- おいしそう です (looks delicious; い dropped), ふりそう です (looks like rain), げんき そう です (looks well). いい to **よさそう**, ない to なさそう.
+- An impression at first sight. Before a noun: おいしそう な ケーキ. Not with nouns, nor with obvious things such as きれい.
+## I hear: plain form + そう
+- おいしい そう です (I hear it's delicious), ふる そう です. Nouns: だ そう です. Source: に よる と (according to).
+## よう です, みたい です: seems
+- A conclusion from what you notice: だれ も いない よう です. みたい is casual. Nouns: の よう, but みたい directly.
+- Also "like": ゆめ の よう, ゆめ みたい (like a dream).
+## らしい: apparently
+- From what you heard or read. After a noun also "typical of": おとこ らしい (manly).
+@tables
+T Compare
+Japanese | Meaning | Source
+おいしそう です | looks delicious | my eyes
+おいしい そう です | is said to be delicious | someone told me
+おいしい よう です | seems to be delicious | my reasoning
+おいしい らしい です | is apparently delicious | rumor, information
+T Forms before そう
+Kind | Looks | Is said to
+ふる (rain falls) | ふりそう | ふる そう
+たかい (expensive) | たかそう | たかい そう
+いい (good) | よさそう | いい そう
+ひま (free) | ひま そう | ひま だ そう
+@examples
+この ケーキ は おいしそう です。 = This cake looks delicious.
+この みせ は おいしい そう です。 = They say this place is good.
+あめ が ふりそう です。 = It looks like rain.
+あした あめ が ふる そう です。 = I hear it will rain tomorrow.
+かれ は いそがしそう です。 = He looks busy.
+てんき よほう に よる と、ゆき だ そう です。 = According to the forecast, it will snow.
+だれ も いない よう です。 = It seems that nobody is here.
+かぜ を ひいた みたい です。 = I seem to have caught a cold.
+やまだ さん は けっこん する らしい です。 = Apparently Yamada is getting married.
+ゆめ みたい です。 = It's like a dream.
+この かばん は よさそう です ね。 = This bag looks good.
+たのしそう な パーティー です ね。 = It looks like a fun party.
+@transform
+> See or hear
+たかそう です。 = It looks expensive.
+たかい そう です。 = I hear it's expensive.
+> Fact, conclusion, hearsay
+かえりました。 = He went home.
+かえった よう です。 = He seems to have gone home.
+かえった そう です。 = I'm told he went home.
+@dialogue
+A: そら が くらい です ね。ふりそう です。 = The sky is dark. It looks like rain.
+B: ニュース に よる と、ゆうがた から ふる そう です よ。 = According to the news, it will rain from the evening.
+A: じゃあ、かさ を もって いきましょう。 = Then let's take umbrellas.
+@mistakes
+おいしい そう です (looks good) | おいしそう です | Drop い for an impression.
+いそう です (looks good) | よさそう です | いい is irregular.
+きれい そう です (she looks pretty) | きれい です | What is obvious needs no "looks".
+@exercises
+M You look at a cake: | おいしい そう です / おいしそう です / おいしい らしい です | 2 | Your eyes.
+M ふる そう です means: | It looks like rain / I hear it will rain / I hope it rains | 2 | Plain form + そう.
+F かぜ を ひいた ___ です。 (it seems, casual) | みたい | A conclusion about signs.
+B ふりそう です / が / あめ | あめ が ふりそう です。 | Stem + そう.
+T Apparently she is getting married. | けっこん する らしい です。 | そう です is also possible.
+R ゆめ みたい です。 | It's like a dream. | みたい: like.
+@summary
+- Stem + そう: looks. Plain + そう: I hear.
+- よう, みたい: seems, like. らしい: apparently.
+- いい to よさそう.
+
+LESSON 74 | Opinions and Reported Speech | ～と 思《おも》う, ～と 言《い》う, quotation particle と and embedded questions.
+@intro
+**Goals:** quote, report and give opinions.
+**Review:** plain forms; かな.
+The particle と works like quotation marks. What stands before it is the content of the thought or the words. Reported speech keeps its **original tense**.
+@rules
+## と おもいます: I think
+- Plain form + と おもいます: いい と おもいます (I think it's good). Nouns, な-adjectives: だ と: ほんとう だ と おもいます.
+- "I don't think" is usually built inside: こない と おもいます (I don't think he'll come).
+- Another person's opinion: と おもって います.
+## と いいます: say
+- Exact words: 「いきます」 と いいました. Reported: いく と いいました, or と いって いました (was saying).
+- Name: ケン と いいます (My name is Ken).
+- Casual って: いく って (He says he's going).
+## Embedded questions
+- With a question word: plain + か: どこ に いる か しりません (I don't know where he is). Whether: か どうか: くる か どうか わかりません. No だ before か.
+## Reported requests
+- よう に いいました: まつ よう に いいました (told me to wait).
+@tables
+T Reporting
+Type | Direct | Reported
+statement | 「いきます。」 | いく と いいました
+noun | 「がくせい です。」 | がくせい だ と いいました
+question word | 「どこ です か。」 | どこ か ききました
+yes / no question | 「きます か。」 | くる か どうか ききました
+request | 「まって ください。」 | まつ よう に いいました
+@examples
+この えいが は おもしろい と おもいます。 = I think this film is interesting.
+あした は あめ だ と おもいます。 = I think it will rain tomorrow.
+かれ は こない と おもいます。 = I don't think he'll come.
+どう おもいます か。 = What do you think?
+たなか さん は いそがしい と いって いました。 = Tanaka said he was busy.
+「ありがとう」 と いいました。 = "Thank you," she said.
+わたし は マリア と いいます。 = My name is Maria.
+これ は にほんご で なん と いいます か。 = What do you call this in Japanese?
+どこ に ある か しって います か。 = Do you know where it is?
+いつ くる か わかりません。 = I don't know when he's coming.
+ほんとう か どうか わかりません。 = I don't know whether it's true.
+いしゃ は やすむ よう に いいました。 = The doctor told me to rest.
+@transform
+> Statement
+「あした いきます。」 = "I'm going tomorrow."
+あした いく と いいました。 = She said she was going tomorrow.
+> Question
+どこ に います か。 = Where is he?
+どこ に いる か わかりません。 = I don't know where he is.
+> Fact to opinion
+おいしい です。 = It's good.
+おいしい と おもいます。 = I think it's good.
+@dialogue
+A: やまだ さん は なん と いいました か。 = What did Yamada say?
+B: きょう は こられない と いって いました。 = She said she can't come today.
+A: あした は くる と おもいます か。 = Do you think she'll come tomorrow?
+B: くる か どうか わかりません。 = I don't know whether she will.
+@mistakes
+いい です と おもいます。 | いい と おもいます。 | Plain form before と.
+ほんとう と おもいます。 | ほんとう だ と おもいます。 | A noun needs だ.
+どこ に います か しりません。 | どこ に いる か しりません。 | Plain form inside.
+@exercises
+M "I think it's true": | ほんとう と おもいます / ほんとう だ と おもいます / ほんとう な と おもいます | 2 | だ before と.
+M "Whether he's coming": | くる か どうか / くる と どう / きます か どこ | 1 | か どうか.
+F いく ___ いって いました。 | と | Quotation.
+B わかりません / か / くる / いつ | いつ くる か わかりません。 | Question word ... か.
+T What do you call this in Japanese? | これ は にほんご で なん と いいます か。 | Very useful.
+R どう おもいます か。 | What do you think? | どう, not なに.
+@summary
+- Plain + と おもいます / いいます. Noun + だ と.
+- Tense stays as in the original.
+- Question word ... か; か どうか. Requests: よう に いう.
+
+LESSON 75 | Purpose and Change | ～ため に, ～よう に, ～よう に なる and ～こと に する.
+@intro
+**Goals:** say what something is for, and how things change.
+**Review:** potential form; なります; こと.
+ため に is for a goal you decide on. よう に is for a result you hope to reach. The verb before them tells you which one fits.
+@rules
+## ため に: in order to
+- Dictionary form of a verb you **control**: いえ を かう ため に、はたらきます (I work in order to buy a house). Noun: の ため に: かぞく の ため に (for my family). Same subject.
+- After the past, or の, it can also mean "because of" (formal).
+## よう に: so that
+- Potential, ない or a verb without control: よめる よう に、おおきく かきます (I write it large so that it can be read). わすれない よう に (so as not to forget).
+## よう に なる: come to
+- はなせる よう に なりました (I've become able to speak). Negative: なく なる: たべなく なりました (stopped eating).
+## よう に する: make an effort
+- まいにち あるく よう に して います (I try to walk every day).
+## こと に する, こと に なる
+- I decide: やめる こと に しました. It is decided: てんきん する こと に なりました (It has been decided that I'm being transferred).
+@tables
+T Purpose
+Form | Verb before it | Example
+ため に | controlled action | かう ため に
+よう に | ability, negative, no control | かえる よう に
+stem + に | with go, come | かい に いく
+T Change and decision
+Form | Meaning
+よう に なる | gradually come to
+よう に する | try to, make sure
+こと に する | I decide to
+こと に なる | it is decided that
+@examples
+いえ を かう ため に、おかね を ためて います。 = I'm saving money to buy a house.
+けんこう の ため に、まいにち あるきます。 = I walk every day for my health.
+わすれない よう に、メモ を します。 = I take notes so that I don't forget.
+みんな に きこえる よう に、おおきい こえ で はなして ください。 = Please speak loudly so that everyone can hear.
+にほんご が はなせる よう に なりました。 = I've become able to speak Japanese.
+さいきん、あさごはん を たべる よう に なりました。 = Recently I've started eating breakfast.
+まいにち やさい を たべる よう に して います。 = I try to eat vegetables every day.
+たばこ を やめる こと に しました。 = I've decided to give up smoking.
+らいねん おおさか へ ひっこす こと に なりました。 = It's been decided that I'm moving to Osaka next year.
+おくれない よう に して ください。 = Please make sure you're not late.
+むかし の こと を おもいださなく なりました。 = I no longer think of the old days.
+@transform
+> Goal or hoped-for result
+にほん で はたらく ため に、べんきょうします。 = I study in order to work in Japan.
+にほん で はたらける よう に、べんきょうします。 = I study so that I'll be able to work in Japan.
+> Ability and change
+かんじ が よめます。 = I can read kanji.
+かんじ が よめる よう に なりました。 = I've learned to read kanji.
+@dialogue
+A: どうして にほんご を べんきょうして います か。 = Why are you studying Japanese?
+B: にほん の かいしゃ で はたらく ため に です。らいねん いく こと に しました。 = To work at a Japanese company. I've decided to go next year.
+A: すごい!もう しんぶん が よめます か。 = Wow! Can you read a newspaper yet?
+B: すこし よめる よう に なりました。 = I've become able to read a little.
+@mistakes
+わすれない ため に、メモ を します。 (everyday) | わすれない よう に、メモ を します。 | Negative purpose usually takes よう に.
+はなせる に なりました。 | はなせる よう に なりました。 | A verb needs よう に before なる.
+やめる こと に なりました (my own decision) | やめる こと に しました | "I decide" is する.
+@exercises
+M かぞく ___ ため に はたらきます。 | の / を / が | 1 | Noun + の ため に.
+M "I've decided to go": | いく こと に しました / いく よう に なりました / いく ため に しました | 1 | My decision.
+F わすれない ___ に、かきます。 (so that) | よう | A hoped-for result.
+B なりました / はなせる / よう に / にほんご が | にほんご が はなせる よう に なりました。 | A change in ability.
+T I try to walk every day. | まいにち あるく よう に して います。 | A continuing effort.
+R けんこう の ため に、まいにち あるきます。 | I walk every day for my health. | Noun + の ため に.
+@summary
+- ため に: goal you control. よう に: so that (ability, negative).
+- よう に なる: come to. よう に する: try to.
+- こと に する: decide. こと に なる: be decided.

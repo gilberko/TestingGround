@@ -1,0 +1,722 @@
+PART 5 | Particles and Connecting Ideas | Lower intermediate
+
+LESSON 42 | Location and Direction | 에, 에서, 으로/로; destination, action location and means.
+@intro
+Three particles cover most of "at", "to" and "by": 에, 에서 and (으)로. The choice between 에 and 에서 depends on the verb.
+Ask yourself: is something simply **located** there or moving there, or is an **action** taking place there?
+@rules
+## 에: location and destination
+- With 있다, 없다, 살다: 집에 있어요 (is at home).
+- With going and coming: 학교에 가요 (go to school).
+## 에서: where an action happens
+- 도서관에서 공부해요 (study in the library). Also "from" a place: 부산에서 왔어요 (came from Busan).
+- 살다 (to live) takes either one.
+## (으)로: direction and means
+- After a consonant 으로, after a vowel or ㄹ 로: 왼쪽으로 (to the left), 서울로 (toward Seoul).
+- Means: 버스로 (by bus), 한국어로 (in Korean), 젓가락으로 (with chopsticks).
+- Change and choice: 지하철로 갈아타요 (change to the subway), 이걸로 주세요 (I'll take this one).
+@tables
+T Which particle?
+Particle | Use | Example
+에 | is at, goes to | 집에 있어요, 집에 가요
+에서 | action at; from | 집에서 일해요
+(으)로 | toward, by, with | 왼쪽으로, 버스로
+T Directions
+Korean | English
+오른쪽으로 | to the right
+왼쪽으로 | to the left
+똑바로 | straight ahead
+앞으로 | forward
+@examples
+동생은 방에 있어요. = My brother is in the room.
+내일 부산에 가요. = I'm going to Busan tomorrow.
+도서관에서 공부해요. = I study in the library.
+식당에서 밥을 먹었어요. = I ate at a restaurant.
+저는 캐나다에서 왔어요. = I come from Canada.
+오른쪽으로 가세요. = Go to the right.
+지하철로 출근해요. = I commute by subway.
+한국어로 말해 주세요. = Please say it in Korean.
+젓가락으로 먹어요. = I eat with chopsticks.
+이걸로 주세요. = I'll take this one.
+어디에서 만날까요? = Where shall we meet?
+@transform
+> Location or action
+집에 있어요. = I'm at home.
+집에서 쉬어요. = I'm resting at home.
+> Destination, then means
+학교에 가요. = I go to school.
+버스로 학교에 가요. = I go to school by bus.
+@dialogue
+A: 회사에 어떻게 가요? = How do you get to work?
+B: 지하철로 가요. = By subway.
+A: 어디에서 내려요? = Where do you get off?
+B: 시청역에서 내려요. = At City Hall Station.
+@mistakes
+도서관에 공부해요. | 도서관에서 공부해요. | An action takes 에서.
+집에서 있어요. | 집에 있어요. | 있다 takes 에.
+지하철으로 | 지하철로 | After ㄹ use 로.
+@exercises
+M 식당___ 점심을 먹어요. | 에 / 에서 / 로 | 2 | Eating is an action.
+M "By bus" is: | 버스에 / 버스에서 / 버스로 | 3 | Means.
+F 오른쪽___ 가세요. | 으로 | Direction, after a consonant.
+B 왔어요 / 저는 / 캐나다에서 | 저는 캐나다에서 왔어요. | 에서 also means "from".
+T I'm resting at home. | 집에서 쉬어요. | An action, so 에서.
+R 한국어로 말해 주세요. | Please say it in Korean. | (으)로 = by means of.
+@summary
+- 에: is at, goes to. 에서: action at, from. (으)로: toward, by, with.
+- After ㄹ: 로 (지하철로).
+
+LESSON 43 | Time, Origin and Limits | 부터, 까지, 에, 에서; starting and ending points.
+@intro
+"From Monday to Friday", "from Seoul to Busan": Korean uses the same end word, 까지, for both, but two different start words. Time starts with 부터, places start with 에서.
+@rules
+## Start and end
+- Time: 부터 ... 까지: 아홉 시부터 여섯 시까지 (from nine to six).
+- Place: 에서 ... 까지: 서울에서 부산까지 (from Seoul to Busan).
+- Each can stand alone: 내일부터 (from tomorrow), 세 시까지 (until three, by three).
+## 까지 has two meanings
+- "Until": 열 시까지 잤어요 (slept until ten). "By": 내일까지 하세요 (Do it by tomorrow).
+## Point in time: 에
+- 세 시에 (at three). It does not go together with 부터 or 까지.
+## How long
+- Duration has no particle, or 동안 (for, during): 두 시간 동안 (for two hours).
+- 걸려요 (it takes): 한 시간 걸려요 (It takes an hour).
+## First of all
+- 부터 after a noun can also mean "starting with": 손부터 씻으세요 (Wash your hands first).
+@tables
+T From and to
+Kind | Start | End
+time | 월요일부터 | 금요일까지
+place | 집에서 | 회사까지
+T Time and duration
+Korean | English
+세 시에 | at three
+세 시부터 | from three
+세 시까지 | until / by three
+세 시간 동안 | for three hours
+@examples
+아홉 시부터 여섯 시까지 일해요. = I work from nine to six.
+월요일부터 금요일까지 학교에 가요. = I go to school from Monday to Friday.
+서울에서 부산까지 세 시간 걸려요. = It takes three hours from Seoul to Busan.
+집에서 회사까지 멀어요? = Is it far from home to the office?
+어제 열두 시까지 공부했어요. = I studied until twelve last night.
+내일까지 해야 해요. = I have to do it by tomorrow.
+다음 주부터 휴가예요. = My vacation starts next week.
+두 시간 동안 기다렸어요. = I waited for two hours.
+얼마나 걸려요? = How long does it take?
+역까지 걸어갈까요? = Shall we walk to the station?
+손부터 씻으세요. = Wash your hands first.
+@transform
+> At, from, until
+세 시에 자요. = I sleep at three.
+세 시부터 자요. = I sleep from three.
+세 시까지 자요. = I sleep until three.
+> Place, then time
+집에서 역까지 = from home to the station
+한 시부터 두 시까지 = from one to two
+@dialogue
+A: 가게가 몇 시까지 해요? = Until what time is the shop open?
+B: 오전 열 시부터 오후 여덟 시까지 해요. = From 10 a.m. to 8 p.m.
+A: 일요일에도 해요? = On Sundays too?
+B: 아니요, 일요일은 쉬어요. = No, we're closed on Sundays.
+@mistakes
+아홉 시에서 여섯 시에 | 아홉 시부터 여섯 시까지 | Time uses 부터 ... 까지. (에서 is sometimes heard for the start.)
+세 시까지에 | 세 시까지 | No 에 after 까지.
+세 시 동안 (for three hours) | 세 시간 동안 | 시 is a clock hour, 시간 a duration.
+@exercises
+M 서울___ 부산까지 | 부터만 / 에서 / 에 | 2 | Place.
+M 내일까지 하세요 means: | Do it by tomorrow / Do it from tomorrow / Do it for one day | 1 | A deadline.
+F 월요일___ 금요일까지 | 부터 | Time.
+B 걸려요 / 한 / 집에서 / 시간 / 회사까지 | 집에서 회사까지 한 시간 걸려요. | "It takes an hour from home to work."
+T I waited for two hours. | 두 시간 동안 기다렸어요. | Duration.
+R 얼마나 걸려요? | How long does it take? | A key travel question.
+@summary
+- Time: 부터 ... 까지. Place: 에서 ... 까지.
+- 까지 = until, by.
+- 동안 = for (a duration). 걸려요 = it takes.
+
+LESSON 44 | Recipients and Sources | 에게, 한테, 께, 에게서, 한테서; giving, telling and receiving.
+@intro
+When you give, tell, call or send, someone receives. That person takes 에게, 한테 or 께 (to). When you are the receiver, the source takes 에게서 or 한테서 (from).
+The difference is style and respect, not meaning.
+@rules
+## To a person
+- 한테: spoken. 에게: neutral, written. 께: respectful.
+- 친구한테 전화해요 (I call a friend). 선생님께 드려요 (I give it to the teacher).
+## From a person
+- 한테서, 에게서; the 서 is often dropped: 친구한테(서) 들었어요 (I heard it from a friend). Respectful: 께.
+## People and animals only
+- For places and organizations use 에: 회사에 전화해요 (I call the company). From: 에서.
+## Verbs that need them
+- 주다 (give), 말하다 (tell), 물어보다 (ask), 보내다 (send), 가르치다 (teach), 전화하다 (call); 받다 (receive), 듣다 (hear), 배우다 (learn).
+## Going to a person
+- 의사한테 가요 (I'm going to the doctor).
+@tables
+T To and from
+Style | To | From
+spoken | 친구한테 | 친구한테서
+neutral | 친구에게 | 친구에게서
+respectful | 선생님께 | 선생님께
+a place | 학교에 | 학교에서
+@examples
+친구한테 선물을 줬어요. = I gave a friend a present.
+동생에게 편지를 써요. = I write a letter to my younger sibling.
+선생님께 물어보세요. = Ask the teacher.
+부모님께 전화했어요. = I called my parents.
+누구한테 말했어요? = Whom did you tell?
+친구한테서 선물을 받았어요. = I got a present from a friend.
+지나 씨한테 들었어요. = I heard it from Jina.
+할머니께 배웠어요. = I learned it from my grandmother.
+고양이한테 물을 주세요. = Give the cat some water.
+은행에 전화했어요. = I called the bank.
+저한테 보내 주세요. = Please send it to me.
+@transform
+> Changing the receiver
+친구한테 줬어요. = I gave it to a friend.
+선생님께 드렸어요. = I gave it to the teacher. (respectful)
+> Giving and getting
+친구한테 책을 줬어요. = I gave a book to a friend.
+친구한테서 책을 받았어요. = I got a book from a friend.
+@dialogue
+A: 이 시계 예뻐요! 샀어요? = What a pretty watch! Did you buy it?
+B: 아니요, 아버지께 받았어요. = No, I got it from my father.
+A: 저는 언니한테서 가방을 받았어요. = I got a bag from my older sister.
+@mistakes
+선생님한테 줬어요. | 선생님께 드렸어요. | Respect changes both the particle and the verb.
+은행한테 전화했어요. | 은행에 전화했어요. | Places and organizations take 에.
+친구를 전화했어요. | 친구한테 전화했어요. | You call "to" a person.
+@exercises
+M To your grandmother: | 할머니한테 / 할머니께 / 할머니에 | 2 | Respectful.
+M 회사___ 이메일을 보냈어요. | 에 / 한테 / 께 | 1 | A company is not a person.
+F 친구한테___ 들었어요. (from) | 서 | Often dropped in speech.
+B 줬어요 / 동생한테 / 책을 | 동생한테 책을 줬어요. | Receiver, object, verb.
+T Please send it to me. | 저한테 보내 주세요. | 저에게 is neutral style.
+R 부모님께 전화했어요. | I called my parents. | 께 for respect.
+@summary
+- To: 한테 (spoken), 에게 (neutral), 께 (respect).
+- From: 한테서, 에게서, 께.
+- Places: 에, 에서.
+
+LESSON 45 | Together, Also and Only | 와/과, 하고, 이랑/랑, 도, 만, 밖에 with negation.
+@intro
+This lesson gathers small particles with big effects: "and", "with", "also" and "only". Korean uses the same words for "and" between nouns and for "with".
+@rules
+## And, with
+- 하고: everyday, any noun: 빵하고 우유 (bread and milk).
+- 와 after a vowel, 과 after a consonant: more formal: 커피와 빵, 빵과 커피.
+- 랑 after a vowel, 이랑 after a consonant: casual: 친구랑 (with a friend), 동생이랑.
+- With 같이 (together): 친구하고 같이 가요 (I go with a friend).
+- Only between nouns. To join sentences, use other endings.
+## 도: also, even
+- Replaces 은/는, 이/가, 을/를: 저도 가요 (I'm going too). Stays after others: 집에서도 (at home too).
+## 만: only
+- 물만 마셔요 (I drink only water).
+## 밖에 + negative: nothing but
+- 물밖에 안 마셔요 (I drink nothing but water). 천 원밖에 없어요 (I have only 1,000 won). It feels like "too little".
+@tables
+T And, with
+Style | After a consonant | After a vowel
+everyday | 빵하고 | 우유하고
+formal, written | 빵과 | 우유와
+casual | 빵이랑 | 우유랑
+T Also and only
+Particle | Verb | Example
+도 | any | 저도 알아요
+만 | any | 저만 알아요
+밖에 | negative | 저밖에 몰라요
+@examples
+빵하고 우유를 샀어요. = I bought bread and milk.
+친구하고 영화를 봤어요. = I watched a film with a friend.
+저는 부모님과 살아요. = I live with my parents.
+동생이랑 싸웠어요. = I had a fight with my brother. (casual)
+누구하고 같이 가요? = Who are you going with?
+저도 학생이에요. = I'm a student too.
+내일도 바빠요. = I'm busy tomorrow too.
+하나만 주세요. = Just one, please.
+한국어만 하세요. = Speak only Korean, please.
+돈이 조금밖에 없어요. = I have only a little money.
+한 시간밖에 못 잤어요. = I slept only one hour.
+@transform
+> Alone, too, only
+저는 가요. = I'm going.
+저도 가요. = I'm going too.
+저만 가요. = Only I am going.
+> Two kinds of "only"
+오천 원만 있어요. = I have just 5,000 won.
+오천 원밖에 없어요. = I have only 5,000 won. (not enough)
+@dialogue
+A: 주말에 뭐 했어요? = What did you do on the weekend?
+B: 친구하고 등산했어요. 지나 씨는요? = I went hiking with a friend. And you, Jina?
+A: 저도 등산했어요! = I went hiking too!
+@mistakes
+저는도 가요. | 저도 가요. | 도 replaces 는.
+물밖에 마셔요. | 물밖에 안 마셔요. | 밖에 needs a negative verb.
+밥을 먹었어요하고 잤어요. | 밥을 먹고 잤어요. | 하고 joins nouns, not sentences.
+@exercises
+M "Just one, please": | 하나도 주세요 / 하나만 주세요 / 하나밖에 주세요 | 2 | 만 with a positive verb.
+M 책___ 연필 (book and pencil, formal) | 와 / 과 / 랑 | 2 | After a consonant.
+F 천 원___ 없어요. (only) | 밖에 | With a negative.
+B 같이 / 가요 / 친구하고 | 친구하고 같이 가요. | With + together.
+T I'm a student too. | 저도 학생이에요. | 도 replaces 는.
+R 누구하고 같이 가요? | Who are you going with? | 같이 is "gachi".
+@summary
+- And, with: 하고, 와/과, 이랑/랑. Nouns only.
+- 도 also, 만 only, 밖에 + negative "nothing but".
+
+LESSON 46 | Comparison and Choice | 보다, 더, 가장, 제일, 처럼, 만큼 and 이나/나.
+@intro
+To compare in Korean, you do not change the adjective. You mark the thing you compare **with**: 저보다 (than me). 더 (more) is optional.
+@rules
+## More than
+- A보다 B가 (더) + verb: 버스보다 지하철이 빨라요 (The subway is faster than the bus).
+- The order can change; 보다 always stays on the "than" word.
+- Less: 덜: 덜 매워요 (less spicy).
+## The most
+- 가장 or 제일 (most): 제일 좋아해요 (I like it best). 가장 is a little more written.
+- Among: 중에서: 과일 중에서 (among fruits).
+## Like, as ... as
+- 처럼 / 같이 (like): 새처럼 (like a bird).
+- 만큼 (as much as): 형만큼 커요 (as tall as my brother). Not as: 만큼 안 ...
+## Or
+- 이나 after a consonant, 나 after a vowel: 커피나 차 (coffee or tea).
+- After an amount it means "as many as": 열 시간이나 잤어요 (I slept a whole ten hours).
+- After one thing: "... or something": 커피나 마실까요? (Shall we have coffee or something?)
+@tables
+T Comparing
+Meaning | Korean | Example
+more than | 보다 (더) | 저보다 커요
+less | 덜 | 덜 비싸요
+most | 가장 / 제일 | 제일 커요
+like | 처럼 | 물처럼
+as ... as | 만큼 | 저만큼 커요
+or | (이)나 | 물이나 주스
+@examples
+서울이 부산보다 커요. = Seoul is bigger than Busan.
+오늘이 어제보다 더 추워요. = Today is colder than yesterday.
+저는 커피보다 차를 좋아해요. = I like tea more than coffee.
+이게 제일 싸요. = This is the cheapest.
+어떤 계절을 가장 좋아해요? = Which season do you like best?
+과일 중에서 사과를 제일 좋아해요. = Of all fruits I like apples best.
+가수처럼 노래해요. = She sings like a singer.
+저는 형만큼 크지 않아요. = I'm not as tall as my older brother.
+버스나 지하철을 타세요. = Take the bus or the subway.
+열 시간이나 잤어요. = I slept as long as ten hours.
+좀 덜 매운 거 있어요? = Do you have something less spicy?
+@transform
+> From basic to most
+커요. = It's big.
+더 커요. = It's bigger.
+제일 커요. = It's the biggest.
+> And to or
+커피와 차 = coffee and tea
+커피나 차 = coffee or tea
+@dialogue
+A: 여름하고 겨울 중에서 뭐가 더 좋아요? = Which do you like better, summer or winter?
+B: 여름보다 겨울이 더 좋아요. = I like winter better than summer.
+A: 저는 봄이 제일 좋아요. = I like spring best.
+@mistakes
+저는 크다 형보다 | 저는 형보다 커요 | The verb stays at the end.
+부산이 서울보다 커요 (Seoul is bigger) | 서울이 부산보다 커요 | 보다 goes on the thing you compare with.
+커피이나 차 | 커피나 차 | After a vowel use 나.
+@exercises
+M "Faster than the bus": | 버스처럼 빨라요 / 버스보다 빨라요 / 버스만 빨라요 | 2 | 보다 = than.
+M "The most expensive": | 제일 비싸요 / 덜 비싸요 / 비싼만큼 | 1 | 가장 also works.
+F 물___ 주스 주세요. (or) | 이나 | After a consonant.
+B 추워요 / 어제보다 / 오늘이 | 오늘이 어제보다 추워요. | 보다 marks "than".
+T I like tea more than coffee. | 저는 커피보다 차를 좋아해요. | 더 can be added.
+R 어떤 계절을 가장 좋아해요? | Which season do you like best? | 어떤 = what sort of, which.
+@summary
+- Than: 보다 (더). Less: 덜. Most: 가장, 제일.
+- Like: 처럼. As ... as: 만큼. Or: (이)나.
+
+LESSON 47 | Connecting Actions | 고, 아/어서 and 고 나서; sequence and related actions.
+@intro
+Korean joins actions by changing the ending of the first verb. The two most important endings are 고 and 아/어서. Both can be translated "and", but they feel different.
+고 simply lists. 아/어서 ties the second action to the first.
+@rules
+## 고: and
+- Two facts or actions side by side: 싸고 맛있어요 (cheap and tasty). Also one after another: 밥을 먹고 커피를 마셔요.
+- No tense is needed before 고 when the actions follow each other.
+## 아/어서: and then, with a link
+- The first action leads to the second: 친구를 만나서 영화를 봤어요 (I met a friend and we saw a film, together).
+- Typical with going and coming, sitting, getting up, making, buying.
+- Never put the past before 서: 만나서, not 만났어서.
+## 고 나서: after finishing
+- Stresses that the first action is over: 숙제를 하고 나서 놀아요 (I play after finishing homework).
+## Same scene or not?
+- 시장에 가서 과일을 샀어요: went to the market and bought fruit **there**.
+- 시장에 가고 과일을 샀어요: two separate things.
+@tables
+T Three endings
+Ending | Feeling | Example
+고 | list, then | 씻고 자요
+아/어서 | linked steps | 가서 사요
+고 나서 | after completing | 먹고 나서 자요
+@examples
+이 식당은 싸고 맛있어요. = This restaurant is cheap and good.
+저는 학생이고 동생은 회사원이에요. = I'm a student and my brother is an office worker.
+손을 씻고 밥을 먹어요. = I wash my hands and eat.
+친구를 만나서 커피를 마셨어요. = I met a friend and we had coffee.
+도서관에 가서 공부했어요. = I went to the library and studied there.
+아침에 일어나서 물을 마셔요. = In the morning I get up and drink water.
+김밥을 만들어서 먹었어요. = I made gimbap and ate it.
+여기 앉아서 기다리세요. = Please sit here and wait.
+일을 끝내고 나서 전화할게요. = I'll call after I finish work.
+음악을 들으면서 걷고, 집에 와서 쉬어요. = I walk listening to music, then come home and rest.
+내려서 오른쪽으로 가세요. = Get off and go right.
+@transform
+> Two sentences into one
+시장에 가요. 과일을 사요. = I go to the market. I buy fruit.
+시장에 가서 과일을 사요. = I go to the market and buy fruit.
+> List or link
+친구를 만나고 영화를 봤어요. = I met a friend, and I saw a film. (separately)
+친구를 만나서 영화를 봤어요. = I met a friend and we saw a film. (together)
+@dialogue
+A: 어제 뭐 했어요? = What did you do yesterday?
+B: 명동에 가서 옷을 샀어요. = I went to Myeongdong and bought clothes.
+A: 그리고요? = And then?
+B: 친구를 만나서 저녁을 먹었어요. = I met a friend and we had dinner.
+@mistakes
+만났어서 영화를 봤어요. | 만나서 영화를 봤어요. | No past tense before 서.
+시장에 가고 과일을 샀어요 (bought it there) | 시장에 가서 과일을 샀어요. | Linked steps need 서.
+싸서 맛있어요 (cheap and tasty) | 싸고 맛있어요 | 서 would say "tasty because it's cheap".
+@exercises
+M "I went home and slept" (there): | 집에 가고 잤어요 / 집에 가서 잤어요 / 집에 갔어서 잤어요 | 2 | Linked, no past marker.
+M "Pretty and kind": | 예쁘고 친절해요 / 예뻐서 친절해요 / 예쁘나 친절해요 | 1 | A simple list.
+F 손을 씻___ 밥을 먹어요. | 고 | One after the other.
+B 공부했어요 / 가서 / 도서관에 | 도서관에 가서 공부했어요. | Went and studied there.
+T Please sit here and wait. | 여기 앉아서 기다리세요. | 앉다 + 아서.
+R 싸고 맛있어요. | It's cheap and delicious. | Two qualities side by side.
+@summary
+- 고: and, listing or one after another.
+- 아/어서: linked steps, no past before it.
+- 고 나서: after finishing.
+
+LESSON 48 | Reasons and Results | 아/어서, 으니까, 기 때문에 and 그래서; restrictions with commands and suggestions.
+@intro
+Korean puts the reason first and the result last: "it's raining, so I'm staying home". There are several endings for "because", and one rule matters most: with a command or suggestion, use (으)니까, not 아/어서.
+@rules
+## 아/어서: because, so
+- Natural for facts, thanks and apologies: 늦어서 죄송합니다 (Sorry I'm late).
+- No past tense before it, and no command or suggestion after it.
+## (으)니까: since, because
+- Vowel stem 니까, consonant stem 으니까: 가니까, 먹으니까. The past is fine: 먹었으니까.
+- Use it with commands and suggestions: 비가 오니까 우산을 가져가세요 (It's raining, so take an umbrella).
+- In statements it can sound like arguing. Do not use it to apologize.
+## 기 때문에: because
+- Stem + 기 때문에: formal, clear cause: 바쁘기 때문에. Past: 바빴기 때문에. After a noun: 때문에: 비 때문에 (because of the rain).
+- Not with commands either.
+## Between sentences
+- 그래서 (so): 피곤해요. 그래서 집에 있어요. 그러니까 (so, therefore) with commands.
+@tables
+T Because
+Form | Past before it? | Command after it? | Example
+아/어서 | no | no | 아파서 쉬어요
+(으)니까 | yes | yes | 추우니까 들어오세요
+기 때문에 | yes | no | 아프기 때문에 쉬어요
+T After a noun
+Korean | English
+비 때문에 | because of the rain
+일 때문에 | because of work
+학생이라서 | because (I) am a student
+@examples
+피곤해서 일찍 잤어요. = I was tired, so I went to bed early.
+늦어서 죄송합니다. = I'm sorry I'm late.
+도와주셔서 감사합니다. = Thank you for helping me.
+배가 아파서 못 가요. = I can't go because my stomach hurts.
+비가 오니까 택시를 탑시다. = It's raining, so let's take a taxi.
+시간이 없으니까 빨리 하세요. = There's no time, so please hurry.
+어제 먹었으니까 오늘은 다른 거 먹어요. = We had it yesterday, so let's eat something else today.
+일이 많기 때문에 바빠요. = I'm busy because I have a lot of work.
+비 때문에 못 갔어요. = I couldn't go because of the rain.
+길이 막혔어요. 그래서 늦었어요. = There was traffic. So I was late.
+왜냐하면 시간이 없었기 때문이에요. = That is because I had no time.
+@transform
+> Two sentences into one
+배가 고파요. 밥을 먹어요. = I'm hungry. I eat.
+배가 고파서 밥을 먹어요. = I'm hungry, so I eat.
+> Fact to suggestion
+더워서 창문을 열었어요. = It was hot, so I opened the window.
+더우니까 창문을 열까요? = It's hot, so shall we open the window?
+@dialogue
+A: 왜 어제 안 왔어요? = Why didn't you come yesterday?
+B: 감기에 걸려서 못 갔어요. = I couldn't go because I caught a cold.
+A: 오늘도 추우니까 따뜻하게 입으세요. = It's cold today too, so dress warmly.
+@mistakes
+추워서 들어오세요. | 추우니까 들어오세요. | Before a command use (으)니까.
+늦었어서 죄송합니다. | 늦어서 죄송합니다. | No past before 서.
+늦었으니까 죄송합니다. | 늦어서 죄송합니다. | Apologies and thanks take 아/어서.
+@exercises
+M 비가 ___ 우산을 가져가세요. | 와서 / 오니까 / 오기 때문에 | 2 | A command follows.
+M "Thank you for coming": | 와 주셔서 감사합니다 / 오니까 감사합니다 / 왔어서 감사합니다 | 1 | Thanks take 서.
+F 비 ___에 못 갔어요. (because of) | 때문 | After a noun.
+B 잤어요 / 피곤해서 / 일찍 | 피곤해서 일찍 잤어요. | Reason first.
+T I'm sorry I'm late. | 늦어서 죄송합니다. | 늦다 + 어서.
+R 배가 고파서 밥을 먹어요. | I'm hungry, so I eat. | 고프다 loses ㅡ.
+@summary
+- 아/어서: facts, thanks, apologies. No past, no command.
+- (으)니까: commands and suggestions; past is fine.
+- 기 때문에, noun + 때문에: clear, formal cause.
+- 그래서 starts a new sentence.
+
+LESSON 49 | Contrast and Background | 지만, 는데/은데/ㄴ데 and 그런데.
+@intro
+지만 means "but". 는데 is softer and far more common in conversation: it gives the background before you say the main thing.
+"I went to the shop, and it was closed" needs that background feeling, and 는데 supplies it.
+@rules
+## 지만: but
+- Stem + 지만, also after the past: 비싸지만 좋아요 (expensive but good), 먹었지만 (ate, but).
+## 는데: background, soft but
+- Action verbs, 있다, 없다: 는데: 가는데, 있는데.
+- Descriptive verbs: vowel ㄴ데, consonant 은데: 비싼데, 좋은데.
+- To be: 인데: 학생인데. Past, all verbs: 는데: 갔는데.
+## What it does
+- Contrast: 저는 가는데 동생은 안 가요 (I'm going, but my brother isn't).
+- Setting the scene: 어제 영화를 봤는데 재미있었어요 (I saw a film yesterday, and it was good).
+- Leading to a request: 추운데 창문을 닫을까요? (It's cold. Shall we close the window?)
+## At the end: 는데요
+- Leaves something unsaid, politely: 지금 바쁜데요 (Well, I'm busy now...).
+## Between sentences
+- 그런데 (but, by the way), short 근데. 하지만 (but) is more written.
+@tables
+T Forming 는데
+Kind | Dictionary | With 는데
+action | 가다 (go) | 가는데
+descriptive, vowel | 비싸다 (expensive) | 비싼데
+descriptive, consonant | 좋다 (good) | 좋은데
+있다 | 맛있다 (delicious) | 맛있는데
+to be | 학생이다 (is a student) | 학생인데
+past | 갔다 (went) | 갔는데
+@examples
+비싸지만 맛있어요. = It's expensive but delicious.
+한국어는 어렵지만 재미있어요. = Korean is difficult but fun.
+가고 싶지만 시간이 없어요. = I want to go, but I have no time.
+저는 커피를 좋아하는데 언니는 차를 좋아해요. = I like coffee, but my sister likes tea.
+어제 시장에 갔는데 사람이 많았어요. = I went to the market yesterday, and it was crowded.
+비가 오는데 우산이 없어요. = It's raining and I have no umbrella.
+배고픈데 뭐 먹을까요? = I'm hungry. Shall we eat something?
+저는 외국인인데 좀 도와주세요. = I'm a foreigner. Could you help me?
+지금 바쁜데요. = Well, I'm busy right now...
+방은 작은데 깨끗해요. = The room is small but clean.
+그런데 지나 씨는 어디 있어요? = By the way, where is Jina?
+@transform
+> Two sentences into one
+가방이 예뻐요. 비싸요. = The bag is pretty. It's expensive.
+가방이 예쁘지만 비싸요. = The bag is pretty but expensive.
+가방이 예쁜데 비싸요. = The bag is pretty, but it's expensive. (softer)
+> Background to request
+더워요. 문을 열어 주세요. = It's hot. Please open the door.
+더운데 문을 열어 주세요. = It's hot, so could you open the door?
+@dialogue
+A: 토요일에 등산 갈까요? = Shall we go hiking on Saturday?
+B: 가고 싶은데 토요일에는 일이 있어요. = I'd like to, but I have something on Saturday.
+A: 그럼 일요일은 어때요? = Then how about Sunday?
+B: 일요일은 괜찮아요. = Sunday is fine.
+@mistakes
+비싸는데 | 비싼데 | Descriptive verbs take (으)ㄴ데.
+학생이는데 | 학생인데 | To be: 인데.
+좋았은데 | 좋았는데 | After the past always 는데.
+@exercises
+M 좋다 (good) + 는데: | 좋는데 / 좋은데 / 좋인데 | 2 | Descriptive, after a consonant.
+M 지금 바쁜데요 politely suggests: | please go on / not now, please / I'm free | 2 | The rest is left unsaid.
+F 한국어는 어렵___ 재미있어요. (but) | 지만 | Direct contrast.
+B 없어요 / 비가 / 우산이 / 오는데 | 비가 오는데 우산이 없어요. | Background first.
+T It's small but clean. | 작지만 깨끗해요. | 작은데 is softer.
+R 어제 영화를 봤는데 재미있었어요. | I saw a film yesterday, and it was good. | ㅆ before ㄴ sounds like n.
+@summary
+- 지만: but. 는데 / (으)ㄴ데 / 인데: background, soft contrast.
+- 는데요 at the end is a polite hint.
+- 그런데, 근데: but, by the way.
+
+LESSON 50 | Time Clauses | 을/ㄹ 때, 기 전에, 은/ㄴ 후에, 으면서 and 자마자.
+@intro
+"When", "before", "after", "while" and "as soon as" are all endings or short phrases attached to the first verb. The time clause always comes first.
+@rules
+## When: (으)ㄹ 때
+- 갈 때 (when going), 먹을 때 (when eating). Past: 갔을 때 (when I had gone, when I was there). Noun: 때: 학생 때 (when I was a student).
+## Before: 기 전에
+- 자기 전에 (before sleeping). Noun: 전에: 식사 전에 (before the meal). Never with the past marker.
+## After: (으)ㄴ 후에, (으)ㄴ 다음에
+- 먹은 후에 (after eating). Noun: 후에: 수업 후에 (after class).
+## While: (으)면서
+- One person, two actions: 음악을 들으면서 공부해요 (I study while listening to music).
+- For two people: 는 동안: 제가 요리하는 동안 (while I was cooking).
+## As soon as: 자마자
+- 집에 오자마자 잤어요 (I slept as soon as I got home).
+@tables
+T Time clauses
+Meaning | Form | Example
+when | (으)ㄹ 때 | 갈 때
+before | 기 전에 | 가기 전에
+after | (으)ㄴ 후에 | 간 후에
+while (same person) | (으)면서 | 가면서
+while (two people) | 는 동안 | 가는 동안
+as soon as | 자마자 | 가자마자
+@examples
+한국에 갈 때 비행기를 타요. = When I go to Korea, I take a plane.
+어렸을 때 부산에 살았어요. = When I was little, I lived in Busan.
+피곤할 때 커피를 마셔요. = I drink coffee when I'm tired.
+자기 전에 책을 읽어요. = I read before going to bed.
+밥을 먹기 전에 손을 씻으세요. = Wash your hands before eating.
+수업이 끝난 후에 만나요. = Let's meet after class ends.
+운동한 다음에 샤워해요. = I shower after exercising.
+텔레비전을 보면서 저녁을 먹어요. = I have dinner while watching TV.
+제가 요리하는 동안 동생은 청소했어요. = While I cooked, my brother cleaned.
+집에 오자마자 잤어요. = I fell asleep as soon as I got home.
+시험 전에 긴장돼요. = I get nervous before exams.
+@transform
+> Around one event
+먹기 전에 = before eating
+먹을 때 = when eating
+먹은 후에 = after eating
+> Two actions at once
+노래해요. 걸어요. = I sing. I walk.
+노래하면서 걸어요. = I sing while walking.
+@dialogue
+A: 한국에 오기 전에 한국어를 배웠어요? = Did you learn Korean before you came to Korea?
+B: 아니요, 온 후에 배웠어요. = No, I learned it after I came.
+A: 심심할 때 뭐 해요? = What do you do when you're bored?
+B: 음악을 들으면서 산책해요. = I take walks while listening to music.
+@mistakes
+먹었기 전에 | 먹기 전에 | No past marker before 기 전에.
+먹고 후에 | 먹은 후에 | 후에 follows (으)ㄴ.
+제가 요리하면서 동생이 청소했어요. | 제가 요리하는 동안 동생이 청소했어요. | 면서 is only for one person.
+@exercises
+M "Before sleeping": | 자기 전에 / 잔 전에 / 잘 전에 | 1 | Stem + 기 전에.
+M 집에 오___ 잤어요. (as soon as) | 자마자 / 면서 / 기 전에 | 1 | One right after the other.
+F 피곤___ 때 커피를 마셔요. | 할 | 하 + ㄹ.
+B 공부해요 / 들으면서 / 음악을 | 음악을 들으면서 공부해요. | 듣다 becomes 들으.
+T Let's meet after class. | 수업 후에 만나요. | Noun + 후에.
+R 어렸을 때 부산에 살았어요. | When I was little, I lived in Busan. | Past + 을 때.
+@summary
+- When (으)ㄹ 때, before 기 전에, after (으)ㄴ 후에.
+- While (으)면서 (one person), 는 동안 (two).
+- As soon as 자마자.
+
+LESSON 51 | Purpose and Movement | 으러 가다, 으려고, 기 위해서 and 도록.
+@intro
+Why do you go, study or save money? Korean has several ways to say "in order to", and each fits certain verbs. With going and coming there is a special one, (으)러.
+@rules
+## (으)러 가다 / 오다: go or come to do
+- Only with verbs of movement: 밥 먹으러 가요 (I'm going to eat). 친구를 만나러 왔어요 (I came to meet a friend).
+## (으)려고: intending to
+- With any verb: 한국에서 일하려고 한국어를 배워요 (I'm learning Korean to work in Korea).
+- Same subject, no commands after it. (으)려고 해요: I plan to: 이사하려고 해요.
+## 기 위해서: in order to
+- More formal and goal-oriented: 건강해지기 위해서 운동해요. Noun: 을/를 위해서: 가족을 위해서 (for my family).
+## 도록: so that
+- The two halves can have different subjects, and commands are fine: 늦지 않도록 일찍 출발하세요 (Leave early so that you're not late).
+@tables
+T Purpose
+Form | Use | Example
+(으)러 | with go, come | 사러 가요
+(으)려고 | intention, any verb | 사려고 돈을 모아요
+기 위해서 | goal, formal | 사기 위해서
+도록 | so that | 잊지 않도록
+@examples
+점심 먹으러 갈까요? = Shall we go and have lunch?
+옷을 사러 백화점에 갔어요. = I went to the department store to buy clothes.
+한국어를 배우러 한국에 왔어요. = I came to Korea to learn Korean.
+차를 사려고 돈을 모아요. = I'm saving money to buy a car.
+내일은 집에서 쉬려고 해요. = I plan to rest at home tomorrow.
+시험을 잘 보기 위해서 열심히 공부해요. = I study hard to do well in the exam.
+가족을 위해서 일해요. = I work for my family.
+늦지 않도록 일찍 일어나세요. = Get up early so that you won't be late.
+모두 들을 수 있도록 크게 말해 주세요. = Speak loudly so that everyone can hear.
+놀러 오세요! = Come and visit!
+우유를 사려고 했는데 가게가 닫았어요. = I was going to buy milk, but the shop was closed.
+@transform
+> With and without movement
+책을 빌리러 도서관에 가요. = I go to the library to borrow a book.
+책을 빌리려고 카드를 만들었어요. = I got a card in order to borrow books.
+> Intention to plan
+한국에 가려고 한국어를 배워요. = I'm learning Korean to go to Korea.
+한국에 가려고 해요. = I'm planning to go to Korea.
+@dialogue
+A: 어디 가요? = Where are you going?
+B: 친구 만나러 가요. = I'm going to meet a friend.
+A: 휴가 때 뭐 하려고 해요? = What are you planning to do on your vacation?
+B: 쉬려고 해요. = I plan to rest.
+@mistakes
+한국어를 배우러 책을 샀어요. | 한국어를 배우려고 책을 샀어요. | (으)러 is only with verbs of movement.
+건강하려고 운동하세요. | 건강하도록 운동하세요. | No commands after (으)려고.
+밥 먹으려고 가요 (just "going to eat") | 밥 먹으러 가요 | With 가다, (으)러 is natural.
+@exercises
+M 영화를 보___ 가요. | 러 / 도록 / 기 위해 | 1 | Movement.
+M Which works with a command after it? | (으)려고 / 도록 / (으)러만 | 2 | 늦지 않도록 하세요.
+F 가족을 ___해서 일해요. (for) | 위 | Noun + 을 위해서.
+B 왔어요 / 배우러 / 한국에 / 한국어를 | 한국어를 배우러 한국에 왔어요. | Purpose + 왔어요.
+T Shall we go and have lunch? | 점심 먹으러 갈까요? | 먹다 + 으러.
+R 놀러 오세요! | Come and visit! | A warm invitation.
+@summary
+- (으)러 + go / come. (으)려고 + any verb.
+- (으)려고 해요: I'm planning to.
+- 기 위해서: formal goal. 도록: so that.
+
+LESSON 52 | Conjunctions and Discourse | 그리고, 하지만, 또는, 그러면, 그래도 and natural sentence transitions.
+@intro
+You can now build good sentences. This lesson links sentence to sentence, so that your Korean sounds like one flow and not a list.
+Most linking words contain 그 (that): 그래서 is literally "being so", 그러면 "if so".
+@rules
+## Adding
+- 그리고 (and), 또 (also, again), 게다가 (besides).
+## Contrast
+- 하지만 (but), 그런데 (but, by the way), 그래도 (even so), 반면에 (on the other hand).
+## Result
+- 그래서 (so), 그러니까 (so, therefore), 따라서 (therefore, formal).
+## Condition
+- 그러면 (then, in that case), short 그럼. 안 그러면 (otherwise).
+## Choice
+- 또는 (or, written), 아니면 (or, spoken): 커피 아니면 차 (coffee or tea).
+## Example and summary
+- 예를 들면 (for example), 즉 (that is), 어쨌든 (anyway).
+## Style
+- In speech Koreans join with endings more than with separate words: 비싸지만 is smoother than 비싸요. 하지만...
+@tables
+T Linking words
+Meaning | Neutral | Spoken
+and | 그리고 | 그리고
+but | 하지만 | 근데
+so | 그래서 | 그래서
+then | 그러면 | 그럼
+or | 또는 | 아니면
+even so | 그래도 | 그래도
+@examples
+밥을 먹었어요. 그리고 커피를 마셨어요. = I ate. And I drank coffee.
+비싸요. 하지만 좋아요. = It's expensive. But it's good.
+피곤해요. 그래도 가야 해요. = I'm tired. Even so, I have to go.
+비가 와요. 그래서 집에 있어요. = It's raining. So I'm at home.
+시간이 없어요? 그러면 내일 만나요. = You have no time? Then let's meet tomorrow.
+그럼 이걸로 주세요. = Then I'll take this one.
+커피 드릴까요, 아니면 차 드릴까요? = Shall I give you coffee, or tea?
+이름 또는 번호를 쓰세요. = Write your name or number.
+빨리 가세요. 안 그러면 늦어요. = Go quickly. Otherwise you'll be late.
+매운 음식, 예를 들면 떡볶이를 좋아해요. = I like spicy food, for example tteokbokki.
+그런데 지금 몇 시예요? = By the way, what time is it?
+@transform
+> Two ways to link
+추워요. 하지만 나갈 거예요. = It's cold. But I'll go out.
+춥지만 나갈 거예요. = It's cold, but I'll go out.
+> Reason and result
+늦게 일어났어요. 그래서 지각했어요. = I got up late. So I was late.
+늦게 일어나서 지각했어요. = I got up late, so I was late.
+@dialogue
+A: 오늘 저녁에 시간 있어요? = Do you have time this evening?
+B: 오늘은 바빠요. 그런데 왜요? = I'm busy today. Why?
+A: 영화 표가 있어요. 그럼 내일은 어때요? = I have film tickets. Then how about tomorrow?
+B: 내일은 괜찮아요. 그럼 내일 봐요! = Tomorrow is fine. See you tomorrow, then!
+@mistakes
+밥 그리고 물 주세요. (speech) | 밥하고 물 주세요. | Between nouns, 하고 is more natural.
+하지만 to change the subject | 그런데 | "By the way" is 그런데.
+그래서 문을 닫으세요. | 그러니까 문을 닫으세요. | With a command use 그러니까.
+@exercises
+M 피곤해요. ___ 일해야 해요. (even so) | 그래서 / 그래도 / 그러면 | 2 | Contrast with what is expected.
+M "Then, in that case" (spoken) is: | 그럼 / 근데 / 또 | 1 | Short for 그러면.
+F 비가 와요. 그래___ 집에 있어요. (so) | 서 | Result.
+B 드릴까요 / 아니면 / 커피 / 드릴까요 / 차 | 커피 드릴까요, 아니면 차 드릴까요? | Offering a choice.
+T It's expensive. But it's good. | 비싸요. 하지만 좋아요. | 비싸지만 좋아요 joins them.
+R 그런데 지금 몇 시예요? | By the way, what time is it? | Changing the subject.
+@summary
+- 그리고, 하지만, 그런데, 그래서, 그러면 (그럼), 그래도.
+- Or: 또는 (written), 아니면 (spoken).
+- Endings such as 지만 and 아/어서 often sound smoother.
