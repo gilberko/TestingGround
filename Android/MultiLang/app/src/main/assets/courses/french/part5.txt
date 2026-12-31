@@ -1,0 +1,821 @@
+PART 5 | Objects, Clitics and Reflexive Verbs | Intermediate
+
+LESSON 53 | Direct Object Pronouns | Me, te, le/la, nous, vous, les; replace a direct object and elide before a vowel.
+@intro
+In French the object pronoun jumps in front of the verb: **Je vois le garçon → Je le vois** (I see him). It feels backwards at first, but the position is very regular.
+@rules
+## Forms
+- **me** me, **te** you, **le** him, it, **la** her, it, **nous** us, **vous** you, **les** them.
+- Before a vowel: **m’, t’, l’**: **Je t’aime. Je l’ai.**
+## Position
+D slots Je:subject | le:object | vois:verb
+- In the passé composé before the helper: **Je l’ai vu.** With an infinitive before the infinitive: **Je veux le voir.**
+## Negative
+- **ne** + pronoun + verb + **pas**: **Je ne le vois pas.**
+## For things too
+- **Tu prends la valise ? – Oui, je la prends.** Gender of the noun decides.
+## Le for a whole idea
+- **Tu sais qu’il est parti ? – Oui, je le sais.**
+## Which verbs?
+- Those with a direct object: **voir, aimer, connaître, prendre, attendre, écouter, chercher, regarder**.
+@tables
+T Direct object pronouns
+Pronoun | English | Example
+me / m’ | me | Il me voit.
+te / t’ | you | Je t’aime.
+le / l’ | him, it | Je le connais.
+la / l’ | her, it | Je la connais.
+nous | us | Elle nous attend.
+vous | you | Je vous écoute.
+les | them | Tu les prends.
+@examples
+Je le vois. = I see him.
+Je la connais. = I know her.
+Tu m’entends ? = Can you hear me?
+Je t’aime. = I love you.
+Il nous attend. = He’s waiting for us.
+Je vous écoute. = I’m listening to you.
+Ces chaussures ? Je les prends. = These shoes? I’ll take them.
+Le livre ? Je ne l’ai pas. = The book? I don’t have it.
+Je ne le sais pas. = I don’t know (it).
+Tu veux la voir ? = Do you want to see her?
+Nous l’avons trouvé. = We found it.
+Je les cherche partout. = I’m looking for them everywhere.
+@transform
+> Noun to pronoun
+Je vois le garçon. = I see the boy.
+Je le vois. = I see him.
+> Statement, negative, question
+Tu la connais. = You know her.
+Tu ne la connais pas. = You don’t know her.
+Tu la connais ? = Do you know her?
+> Through the tenses
+Je l’achète. = I’m buying it.
+Je l’ai acheté. = I bought it.
+Je vais l’acheter. = I’m going to buy it.
+@dialogue
+A: Tu connais mes parents ? = Do you know my parents?
+B: Non, je ne les connais pas. = No, I don’t know them.
+A: Je les invite dimanche. Tu viens ? = I’m inviting them on Sunday. Are you coming?
+B: Avec plaisir ! Je vous remercie. = With pleasure! Thank you both.
+@mistakes
+Je vois le. | Je le vois. | Before the verb.
+Je le aime. | Je l’aime. | Elision.
+J’attends pour lui. | Je l’attends. | **attendre** has a direct object.
+@exercises
+F Marie ? Je ___ connais bien. | la | Feminine.
+F Les clés ? Je ne ___ trouve pas. | les | Plural.
+F Paul ? Je ___ ai vu hier. | l’ | Before a vowel.
+F Il ne ___ comprend pas. (me) | me | Between **ne** and the verb.
+M "I want to see him" is: | Je le veux voir / Je veux le voir / Je veux voir le | 2 | Before the infinitive.
+M "Tu prends le bus ? – Oui, ___" | je la prends / je le prends / je prends | 2 | **bus** is masculine.
+T I love you. (informal) | Je t’aime. | **te** + vowel.
+T I don’t know them. (people) | Je ne les connais pas. | **connaître**.
+B pas / vois / ne / je / le | Je ne le vois pas. | "I don’t see him."
+@summary
+- **me, te, le, la, nous, vous, les**; **m’, t’, l’** before a vowel.
+- Before the verb, the helper, or the infinitive.
+- **ne le ... pas**.
+- **le** can stand for a whole idea.
+
+LESSON 54 | Indirect Object Pronouns | Me, te, lui, nous, vous, leur; verbs that use indirect clitics versus stressed forms.
+@intro
+When the person is linked with **à** (speak **to**, give **to**), use the indirect pronouns: **Je parle à Marie → Je lui parle.**
+@rules
+## Forms
+- **me, te, nous, vous** as before; new: **lui** to him, to her; **leur** to them.
+- **lui** does not show man or woman. **leur** has no **-s** here.
+## Verbs with à + person
+- **parler, téléphoner, écrire, répondre, donner, dire, demander, montrer, expliquer, offrir, plaire, ressembler**.
+- Watch out: **téléphoner à, répondre à, demander à** are direct in English: **Je lui téléphone** (I phone him / her).
+## Position
+D slots Je:subject | lui:to him, her | donne:verb | le livre:object
+## Not with these verbs
+- **penser à, s’intéresser à, tenir à, être à**: stressed pronoun after: **Je pense à lui.**
+## Lui twice
+- **Je lui parle** (to him or her); **avec lui** (with him only).
+@tables
+T Direct or indirect?
+Direct | Indirect
+Je le vois. (voir quelqu’un) | Je lui parle. (parler à quelqu’un)
+Je la regarde. | Je lui réponds.
+Je les invite. | Je leur écris.
+Il m’aime. | Il me téléphone.
+@examples
+Je lui parle. = I’m talking to him / to her.
+Je lui donne le livre. = I give him the book.
+Elle leur écrit souvent. = She often writes to them.
+Tu me donnes ton numéro ? = Will you give me your number?
+Je te téléphone ce soir. = I’ll phone you tonight.
+Il nous a montré sa maison. = He showed us his house.
+Je vous explique le problème. = I’ll explain the problem to you.
+Ce film leur a plu. = They liked this film.
+Je ne lui ai pas répondu. = I didn’t answer him.
+Tu peux leur dire bonjour ? = Can you say hello to them?
+Il me ressemble. = He looks like me.
+Je pense à elle. = I’m thinking of her.
+@transform
+> Noun to pronoun
+Je téléphone à ma mère. = I phone my mother.
+Je lui téléphone. = I phone her.
+> One person, several
+Je lui écris. = I write to him.
+Je leur écris. = I write to them.
+> Into the past
+Je lui donne une fleur. = I give her a flower.
+Je lui ai donné une fleur. = I gave her a flower.
+@dialogue
+A: Tu as répondu à Julie ? = Have you answered Julie?
+B: Oui, je lui ai écrit ce matin. = Yes, I wrote to her this morning.
+A: Et tes parents, tu leur as dit ? = And your parents, have you told them?
+B: Pas encore. Je leur téléphone demain. = Not yet. I’ll phone them tomorrow.
+@mistakes
+Je la téléphone. | Je lui téléphone. | **téléphoner à**.
+Je leurs parle. | Je leur parle. | No **-s** as a pronoun.
+Je lui pense. | Je pense à lui. | **penser à** takes the stressed pronoun.
+@exercises
+F Je parle à Paul. Je ___ parle. | lui | Indirect.
+F Je réponds aux clients. Je ___ réponds. | leur | Plural.
+F Tu ___ donnes un café ? (me) | me | Same form as direct.
+F Elle ___ a écrit. (to you, informal) | t’ | Before a vowel.
+M "I invite them" is: | Je leur invite / Je les invite / J’invite leur | 2 | **inviter** is direct.
+M "Je lui ai parlé" means I spoke to: | a man / a woman / either | 3 | No gender.
+T I give him the book. | Je lui donne le livre. | Before the verb.
+T I’m thinking of him. | Je pense à lui. | Stressed.
+B téléphone / soir / te / je / ce | Je te téléphone ce soir. | "I’ll phone you tonight."
+@summary
+- **me, te, lui, nous, vous, leur**.
+- For **à** + person: **parler, téléphoner, répondre, donner, dire**.
+- **penser à lui / à elle**: stressed.
+- **leur** pronoun: never **-s**.
+
+LESSON 55 | Stressed Pronouns | Moi, toi, lui, elle, nous, vous, eux, elles, soi; emphasis and prepositions.
+@intro
+**Moi, toi, lui, elle...** are the strong forms. They can stand alone, after a preposition, or in front of the sentence for emphasis: **Moi, je reste.**
+@rules
+## Forms
+- **moi, toi, lui, elle, soi, nous, vous, eux, elles**.
+## Where they are used
+- Alone: **Qui veut du café ? – Moi !**
+- After a preposition: **avec moi, sans eux, pour toi, chez nous**.
+- For emphasis: **Lui, il ne vient pas.**
+- After **c’est**: **C’est moi. C’est eux** (formal **ce sont eux**).
+- In comparisons: **plus grand que toi**. With **et, ou, ni**: **Marie et moi, nous partons.** With **aussi, non plus, seul**: **toi aussi**.
+## Soi
+- With **on, chacun, tout le monde**: **On est bien chez soi** (There’s no place like home).
+## -même
+- "Self": **moi-même, eux-mêmes**: **Je l’ai fait moi-même.**
+## Possession
+- **C’est à moi** (It’s mine).
+@tables
+T Stressed pronouns
+Subject | Stressed | Example
+je | moi | avec moi
+tu | toi | pour toi
+il | lui | chez lui
+elle | elle | sans elle
+nous / vous | nous / vous | avec vous
+ils | eux | c’est pour eux
+elles | elles | sans elles
+@examples
+Moi, je préfère le thé. = I prefer tea.
+Et toi, tu viens ? = And you, are you coming?
+C’est pour vous. = It’s for you.
+Je pars avec eux. = I’m leaving with them.
+Qui a fait ça ? – Lui ! = Who did that? – He did!
+C’est moi ! = It’s me!
+Elle est plus jeune que lui. = She’s younger than him.
+Marie et moi, on part demain. = Marie and I are leaving tomorrow.
+Rentre chez toi ! = Go home!
+Ce sac est à elle. = This bag is hers.
+J’ai construit la table moi-même. = I built the table myself.
+On travaille mieux chez soi. = People work better at home.
+@transform
+> Adding emphasis
+Je ne sais pas. = I don’t know.
+Moi, je ne sais pas. = I don’t know. (others may)
+> Name to pronoun
+Je danse avec Paul. = I’m dancing with Paul.
+Je danse avec lui. = I’m dancing with him.
+> Whose?
+C’est mon stylo. = It’s my pen.
+Il est à moi. = It’s mine.
+@dialogue
+A: Qui veut venir avec moi ? = Who wants to come with me?
+B: Moi ! Et Paul aussi. = Me! And Paul too.
+A: Non, pas lui, il conduit trop vite. = No, not him, he drives too fast.
+B: Alors, sans lui ! = Without him, then!
+@mistakes
+avec je | avec moi | After a preposition: stressed.
+Me, je reste. | Moi, je reste. | Emphasis: **moi**.
+pour ils | pour eux | Stressed form of **ils**.
+@exercises
+F C’est pour ___ ? (me) | moi | After **pour**.
+F Je vais chez ___. (them, m.) | eux | From **ils**.
+F ___, tu exagères ! (you) | Toi | Emphasis.
+F Il est plus grand que ___. (she) | elle | Comparison.
+F Il l’a fait lui-___. | même | "Himself."
+M "It’s hers" is: | C’est à elle / C’est elle / C’est à la | 1 | **être à**.
+M After "on", "at one’s own home" is: | chez lui / chez soi / chez on | 2 | General.
+T It’s me! | C’est moi ! | After **c’est**.
+T Marie and I are leaving. (nous) | Marie et moi, nous partons. | Sum up with **nous**.
+B eux / je / avec / pars | Je pars avec eux. | "I’m leaving with them."
+@summary
+- **moi, toi, lui, elle, soi, nous, vous, eux, elles**.
+- Alone, after prepositions, for emphasis, after **c’est** and **que**.
+- **à moi**: mine. **moi-même**: myself.
+
+LESSON 56 | Combined Object Pronouns | Me le, le lui, nous en, y and en sequencing; compare affirmative imperative order.
+@intro
+Now two pronouns at once: **Je le lui donne** (I give it to him). The order is fixed. Learn it in three small steps.
+@rules
+## Step 1: me, te, nous, vous come first
+D slots Il:subject | me / te / nous / vous:person | le / la / les:thing | donne:verb
+## Step 2: with lui and leur, the thing comes first
+D slots Je:subject | le / la / les:thing | lui / leur:person | donne:verb
+## Step 3: y and en come last
+- **Il m’en donne** (He gives me some). **Je lui en parle. Il y en a.**
+## In positive commands
+- As in English: verb, thing, person: **Donne-le-moi ! Donne-la-lui !** With **en**: **Donne-m’en !**
+## Negative commands
+- Normal order again: **Ne me le donne pas !**
+## Not possible
+- **me, te, nous, vous** do not combine with **lui, leur**: **Je te présente à lui**, not "te lui".
+@tables
+T Order before the verb
+1 | 2 | 3 | 4
+me, te, se, nous, vous | le, la, les | lui, leur | y, en
+Il me | le | – | donne.
+Je – | le | lui | donne.
+Il m’ | – | – | en donne.
+@examples
+Je le lui donne. = I give it to him.
+Il me le donne. = He gives it to me.
+Tu me la prêtes ? = Will you lend it to me? (la voiture)
+Je vous les envoie demain. = I’ll send them to you tomorrow.
+Elle nous l’a dit. = She told us.
+Je le leur ai expliqué. = I explained it to them.
+Il m’en a parlé. = He told me about it.
+Je lui en donne deux. = I give him two of them.
+Il n’y en a plus. = There aren’t any left.
+Je le lui ai donné. = I gave it to him.
+Tu peux me le montrer ? = Can you show it to me?
+Donne-le-moi ! = Give it to me!
+Je te l’avais dit ! = I told you so!
+@transform
+> Step by step
+Je donne le livre à Paul. = I give the book to Paul.
+Je le donne à Paul. = I give it to Paul.
+Je lui donne le livre. = I give him the book.
+Je le lui donne. = I give it to him.
+> The order turns round
+Il me le donne. = He gives it to me.
+Il le lui donne. = He gives it to him.
+> Command and negative command
+Montre-le-moi ! = Show it to me!
+Ne me le montre pas ! = Don’t show it to me!
+@dialogue
+A: Tu as rendu la clé au voisin ? = Did you give the key back to the neighbour?
+B: Oui, je la lui ai rendue hier. = Yes, I gave it back to him yesterday.
+A: Et mon livre ? Tu me le rends quand ? = And my book? When will you give it back to me?
+B: Je te l’apporte demain, promis ! = I’ll bring it to you tomorrow, I promise!
+@mistakes
+Je lui le donne. | Je le lui donne. | With **lui**: the thing first.
+Il le me donne. | Il me le donne. | With **me**: the person first.
+Donne-moi-le ! (standard) | Donne-le-moi ! | Verb, thing, person. The other order is heard in casual speech.
+@exercises
+F Ce livre, je ___ lui donne. | le | The thing first.
+F Ces photos, il me ___ montre. | les | Person, then thing.
+F Du café ? Je t’___ donne. | en | Last place.
+F Les clés ? Je les ___ ai données. (to them) | leur | After **les**.
+M "She gives it to us" is: | Elle le nous donne / Elle nous le donne / Elle donne nous le | 2 | **nous** first.
+M "Give it to me!" is: | Me le donne ! / Donne-le-moi ! / Donne-me-le ! | 2 | Positive command.
+T I give it to him. (le) | Je le lui donne. | Thing + **lui**.
+T I gave it to him. (le) | Je le lui ai donné. | Before **ai**.
+B dit / me / l’a / il | Il me l’a dit. | "He told me."
+@summary
+- **me, te, nous, vous** + **le, la, les**.
+- **le, la, les** + **lui, leur**.
+- **y, en** last.
+- Positive command: **Donne-le-moi !**
+
+LESSON 57 | The Pronoun Y | Location and selected à + thing phrases; not a general substitute for people.
+@intro
+**Y** means "there", and also replaces **à** + a thing: **Tu vas à Paris ? – Oui, j’y vais. Tu penses à ton examen ? – Oui, j’y pense.**
+@rules
+## Place
+- Replaces **à, en, dans, sur, chez** + place: **Je suis au bureau → J’y suis.** Not "from there": that is **en**.
+## À + thing or idea
+- **penser à, répondre à, participer à, croire à, s’intéresser à, réfléchir à**: **J’y réfléchis.**
+## Not for people
+- **Je pense à Paul → Je pense à lui. Je téléphone à Paul → Je lui téléphone.**
+## Position
+- As other pronouns: **Je n’y vais pas. J’y suis allé. Je veux y aller.** Command: **Vas-y ! N’y va pas !**
+## With aller
+- **aller** needs a place: "I’m going" is **J’y vais**. Not in the future tense: **J’irai**.
+## Fixed phrases
+- **il y a** there is; **Ça y est !** That’s it, done!; **Je n’y peux rien** I can’t help it; **On y va !** Let’s go!
+@tables
+T Y or a person’s pronoun?
+Phrase | With pronoun
+Je vais à la plage. | J’y vais.
+Je réponds à la lettre. | J’y réponds.
+Je réponds à Paul. | Je lui réponds.
+Je pense au travail. | J’y pense.
+Je pense à Marie. | Je pense à elle.
+@examples
+Tu vas à la gare ? – Oui, j’y vais. = Are you going to the station? – Yes, I am.
+On y va ! = Let’s go!
+Je n’y suis jamais allé. = I’ve never been there.
+Elle y habite depuis dix ans. = She’s lived there for ten years.
+J’y pense souvent. = I often think about it.
+Vas-y, essaie ! = Go on, try!
+N’y touche pas ! = Don’t touch it!
+Nous y sommes arrivés à midi. = We got there at noon.
+Tu veux y retourner ? = Do you want to go back there?
+Ça y est, j’ai fini ! = That’s it, I’ve finished!
+Je n’y comprends rien. = I don’t understand a thing.
+Est-ce que tu y crois ? = Do you believe in it?
+@transform
+> Place to pronoun
+Je mange au restaurant. = I eat at the restaurant.
+J’y mange. = I eat there.
+> Through the tenses
+J’y vais. = I’m going there.
+J’y suis allé. = I went there.
+Je vais y aller. = I’m going to go there.
+> Thing and person
+Je pense à mon voyage. J’y pense. = I’m thinking about my trip. I’m thinking about it.
+Je pense à mon père. Je pense à lui. = I’m thinking about my father. I’m thinking about him.
+@dialogue
+A: Tu connais le nouveau café ? = Do you know the new café?
+B: Oui, j’y vais souvent. = Yes, I go there often.
+A: On y va maintenant ? = Shall we go there now?
+B: D’accord, allons-y ! = OK, let’s go!
+@mistakes
+Tu vas au marché ? – Oui, je vais. | Tu vas au marché ? – Oui, j’y vais. | **aller** needs a place.
+Je y vais. | J’y vais. | Elision.
+Paul ? J’y pense. | Paul ? Je pense à lui. | A person.
+@exercises
+F Tu vas au marché ? – Oui, j’___ vais. | y | Place.
+F ___-y ! (tu, aller) | Vas | With **-s**.
+F Je n’___ suis pas allé. | y | Before the helper.
+F Marie ? Je pense à ___. | elle | Person: stressed.
+M "I want to go there" is: | J’y veux aller / Je veux y aller / Je veux aller y | 2 | Before the infinitive.
+M "Je réponds à la question" with a pronoun: | Je lui réponds / J’y réponds / Je la réponds | 2 | A thing.
+T Let’s go! (with on) | On y va ! | Very common.
+T I’ve never been there. (a man) | Je n’y suis jamais allé. | **y** before **suis**.
+B habite / ans / elle / dix / y / depuis | Elle y habite depuis dix ans. | "She’s lived there for ten years."
+@summary
+- **y**: there; **à** + thing.
+- People: **lui, leur**, or **à lui, à elle**.
+- **J’y vais. Je veux y aller. Vas-y !**
+- **Ça y est ! On y va !**
+
+LESSON 58 | The Pronoun En | De-phrases, quantities, unspecified objects and common restrictions.
+@intro
+**En** replaces **de** + something, and also any amount: **Tu veux du pain ? – Oui, j’en veux. Combien ? – J’en veux deux.**
+@rules
+## Some
+- Replaces **du, de la, des, de** + noun: **J’en mange. Je n’en mange pas.**
+## With a number or quantity
+- The number stays: **J’ai trois frères → J’en ai trois. J’en ai beaucoup.** English drops it ("I have three"); French cannot.
+## De + thing
+- **parler de, avoir besoin de, avoir envie de, se souvenir de**: **J’en ai besoin. Il s’en souvient.**
+## From there
+- **Tu viens du marché ? – Oui, j’en viens.**
+## People
+- Undefined people: yes: **Des amis ? J’en ai beaucoup.** A definite person: **Je parle de lui.**
+## No agreement
+- **Des pommes ? J’en ai mangé.**
+## Position
+- Last of all pronouns: **Il m’en donne.** Command: **Prends-en ! Manges-en !**
+## Fixed phrases
+- **Je m’en vais** I’m leaving; **J’en ai marre !** I’m fed up! (informal); **Je n’en peux plus** I can’t take any more.
+@tables
+T What en replaces
+Phrase | With en
+Je bois du lait. | J’en bois.
+J’ai deux chats. | J’en ai deux.
+Il a beaucoup d’argent. | Il en a beaucoup.
+J’ai besoin de ce livre. | J’en ai besoin.
+Il revient de Rome. | Il en revient.
+@examples
+Tu veux du café ? – Oui, j’en veux. = Do you want coffee? – Yes, I do.
+Des enfants ? J’en ai trois. = Children? I have three.
+Je n’en ai pas. = I don’t have any.
+Il y en a beaucoup. = There are a lot (of them).
+Prends-en un ! = Take one!
+On en parle demain. = We’ll talk about it tomorrow.
+J’en ai besoin. = I need it.
+Tu en veux encore ? = Do you want some more?
+Elle en a acheté deux kilos. = She bought two kilos of it.
+Qu’est-ce que tu en penses ? = What do you think of it?
+Je m’en vais. = I’m leaving.
+J’en ai marre ! = I’m fed up! (informal)
+@transform
+> Some, none, two
+J’ai des stylos. J’en ai. = I have pens. I have some.
+Je n’en ai pas. = I don’t have any.
+J’en ai deux. = I have two.
+> One definite, some
+Je mange la pomme. Je la mange. = I’m eating the apple. I’m eating it.
+Je mange de la soupe. J’en mange. = I’m eating soup. I’m eating some.
+> Two pronouns
+Il me donne du pain. = He gives me some bread.
+Il m’en donne. = He gives me some.
+@dialogue
+A: Il reste du fromage ? = Is there any cheese left?
+B: Oui, il y en a un peu. Tu en veux ? = Yes, there’s a little. Do you want some?
+A: Oui, et du pain aussi. = Yes, and some bread too.
+B: Du pain, je n’en ai plus. = Bread, I don’t have any left.
+@mistakes
+Des frères ? J’ai deux. | Des frères ? J’en ai deux. | **en** is needed with the number.
+J’en ai besoin de ça. | J’en ai besoin. | **en** already says "of it".
+Paul ? J’en parle. (a person) | Paul ? Je parle de lui. | A definite person.
+@exercises
+F Des œufs ? J’___ ai six. | en | With the number.
+F Du sucre ? Il n’y ___ a plus. | en | After **y**.
+F Ce livre ? Je ___ veux. (definite) | le | Definite object.
+F Tu ___ as envie ? | en | **avoir envie de**.
+M "I have a lot of them" is: | J’ai beaucoup / J’en ai beaucoup / Je les ai beaucoup | 2 | Quantity.
+M "What do you think of it?" is: | Qu’est-ce que tu y penses ? / Qu’est-ce que tu en penses ? / Qu’est-ce que tu le penses ? | 2 | **penser de**.
+T I need it. | J’en ai besoin. | **avoir besoin de**.
+T I don’t have any. | Je n’en ai pas. | Before **ai**.
+B trois / j’en / ai | J’en ai trois. | "I have three."
+@summary
+- **en**: some, of it, from there.
+- With numbers it cannot be dropped: **J’en ai deux.**
+- **de** + thing; definite people: **de lui, d’elle**.
+- Always the last pronoun.
+
+LESSON 59 | Pronoun Placement with Different Verb Forms | Before finite verb/auxiliary or relevant infinitive; affirmative imperative hyphens and order; negative imperative.
+@intro
+All pronouns follow the same placement rules. This lesson puts the positions side by side, so you can place any pronoun in any sentence.
+@rules
+## One verb: before it
+- **Je le vois. Je ne le vois pas. Le vois-tu ?**
+## Compound past: before the helper
+D slots Je:subject | ne:ne | l’:pronoun | ai:helper | pas:pas | vu:participle
+## Verb + infinitive: before the infinitive
+D slots Je:subject | veux:verb | le:pronoun | voir:infinitive
+- The pronoun belongs to the verb it depends on: **Je lui demande de venir** (ask him); **Je veux lui parler** (speak to him).
+- Exception: **faire, laisser, voir, entendre** + infinitive: before the first verb: **Je le fais réparer** (lesson 77).
+## Positive command: after, with hyphens
+- **Dis-le-moi ! Allez-y ! Parlez-lui-en !**
+## Negative command: before
+- **Ne le dis pas ! N’y allez pas !**
+## Voici, voilà
+- **Le voilà ! Me voici !**
+@tables
+T Where does the pronoun go?
+Form | Example | English
+present | Je l’achète. | I buy it.
+negative | Je ne l’achète pas. | I don’t buy it.
+past | Je l’ai acheté. | I bought it.
+infinitive | Je vais l’acheter. | I’m going to buy it.
+command | Achète-le ! | Buy it!
+negative command | Ne l’achète pas ! | Don’t buy it!
+@examples
+Je ne l’ai pas vu. = I haven’t seen him.
+Tu lui as téléphoné ? = Did you phone him?
+Nous allons les inviter. = We’re going to invite them.
+Je peux vous aider ? = Can I help you?
+L’as-tu fini ? = Have you finished it? (formal)
+Il faut le faire. = It has to be done.
+Je viens de lui parler. = I’ve just talked to him.
+Attends-moi ! = Wait for me!
+Ne m’attends pas ! = Don’t wait for me!
+Dites-le-lui ! = Tell him!
+Je n’ai pas pu y aller. = I couldn’t go there.
+Le voilà ! = There he is!
+@transform
+> One pronoun, six positions
+Je le prends. = I take it.
+Je ne le prends pas. = I don’t take it.
+Je l’ai pris. = I took it.
+Je veux le prendre. = I want to take it.
+Prends-le ! = Take it!
+Ne le prends pas ! = Don’t take it!
+> Whose pronoun is it?
+Je lui dis de partir. = I tell him to leave.
+Je veux lui dire bonjour. = I want to say hello to him.
+@dialogue
+A: Tu as vu le nouveau film de Klapisch ? = Have you seen Klapisch’s new film?
+B: Non, je ne l’ai pas encore vu. Je veux le voir ! = No, I haven’t seen it yet. I want to see it!
+A: Va le voir, il est super. = Go and see it, it’s great.
+B: Vas-y avec moi ! = Go with me!
+@mistakes
+J’ai le vu. | Je l’ai vu. | Before the helper.
+Je le vais voir. | Je vais le voir. | Before the infinitive.
+Ne dis-le pas ! | Ne le dis pas ! | Negative: before.
+@exercises
+F Je ne ___ ai pas compris. (it, masc.) | l’ | Before **ai**.
+F Je vais ___ appeler. (you, informal) | t’ | Before the infinitive.
+F Donne-___ ton numéro ! (me) | moi | After the verb.
+F Ne ___ regarde pas ! (them) | les | Before the verb.
+M "Can I help you?" is: | Je vous peux aider ? / Je peux vous aider ? / Je peux aider vous ? | 2 | Before **aider**.
+M "I couldn’t do it" is: | Je n’ai pas pu le faire / Je ne l’ai pas pu faire / Je n’ai pas le pu faire | 1 | Before **faire**.
+T Wait for me! (informal) | Attends-moi ! | After, with a hyphen.
+T I haven’t seen her. | Je ne l’ai pas vue. | Agreement **-e**.
+B inviter / allons / les / nous | Nous allons les inviter. | "We’re going to invite them."
+@summary
+- Before the verb, the helper, or the infinitive it belongs to.
+- After only in a positive command.
+- **ne** + pronoun + verb / helper + **pas**.
+
+LESSON 60 | Reflexive Verbs | Se laver, se lever, s’appeler; me/te/se/nous/vous/se with subject agreement.
+@intro
+A reflexive verb has an extra pronoun that points back to the subject: **Je me lave** (I wash myself). Many daily-routine verbs work this way.
+@rules
+## Forms
+- **me, te, se, nous, vous, se**; **m’, t’, s’** before a vowel.
+D slots Je:subject | me:reflexive | lève:verb | tôt:rest
+## Daily routine
+- **se réveiller, se lever, se laver, s’habiller, se brosser les dents, se dépêcher, se reposer, se coucher, s’endormir**.
+## With and without
+- **Je lave la voiture. Je me lave. Il appelle Paul. Il s’appelle Paul.**
+## Negative and question
+- **Je ne me lève pas. Tu te lèves quand ? Vous levez-vous tôt ?**
+## Past: être
+- **Je me suis levé(e).**
+## Infinitive
+- The pronoun follows the subject: **Je vais me coucher. Nous voulons nous reposer.**
+## Command
+- **Lève-toi ! Dépêchez-vous ! Ne te lève pas !**
+## Body
+- Article, not possessive: **Je me lave les mains.**
+@tables
+T Se lever, get up
+Person | Present | Passé composé
+je | me lève | me suis levé(e)
+tu | te lèves | t’es levé(e)
+il / elle | se lève | s’est levé(e)
+nous | nous levons | nous sommes levé(e)s
+vous | vous levez | vous êtes levé(e)(s)
+ils / elles | se lèvent | se sont levé(e)s
+@examples
+Je me lève à sept heures. = I get up at seven.
+Il s’appelle Karim. = His name is Karim.
+Nous nous couchons tard. = We go to bed late.
+Tu te brosses les dents ? = Are you brushing your teeth?
+Elle s’habille vite. = She gets dressed quickly.
+Je ne me sens pas bien. = I don’t feel well.
+Les enfants se sont endormis. = The children have fallen asleep.
+Je vais me reposer. = I’m going to rest.
+Dépêche-toi ! = Hurry up!
+Vous vous réveillez à quelle heure ? = What time do you wake up?
+Je me suis lavé les mains. = I washed my hands.
+Ne t’énerve pas ! = Don’t get upset!
+@transform
+> Someone else and yourself
+Je réveille mon fils. = I wake my son up.
+Je me réveille. = I wake up.
+> Changing the person
+Je me repose. = I’m resting.
+Nous nous reposons. = We’re resting.
+> Through the tenses
+Elle se couche. = She goes to bed.
+Elle s’est couchée. = She went to bed.
+Elle va se coucher. = She’s going to go to bed.
+@dialogue
+A: Tu te lèves à quelle heure le dimanche ? = What time do you get up on Sundays?
+B: À onze heures ! Je me repose. = At eleven! I rest.
+A: Moi, je me réveille toujours à six heures. = I always wake up at six.
+B: Et tu te couches quand ? = And when do you go to bed?
+@mistakes
+Je lève à sept heures. | Je me lève à sept heures. | The pronoun is part of the verb.
+Je m’ai levé. | Je me suis levé. | Always **être**.
+Je vais se coucher. | Je vais me coucher. | It follows the subject.
+@exercises
+F Tu ___ appelles comment ? | t’ | **te** before a vowel.
+F Nous ___ levons tôt. | nous | Subject and reflexive.
+F Elle s’___ réveillée à midi. | est | **être**.
+F Je veux ___ reposer. | me | Follows **je**.
+F Dépêchez-___ ! | vous | Command.
+M "I wash my hands" is: | Je lave mes mains / Je me lave les mains / Je me lave mes mains | 2 | The usual form.
+T I don’t feel well. | Je ne me sens pas bien. | **se sentir**.
+T What time do you wake up? (informal, tu ... à quelle heure) | Tu te réveilles à quelle heure ? | Everyday order.
+B tard / couchons / nous / nous | Nous nous couchons tard. | "We go to bed late."
+@summary
+- **me, te, se, nous, vous, se** before the verb.
+- Past with **être**; the infinitive keeps the right person.
+- Commands: **Lève-toi !**
+- **se laver les mains**: article with the body.
+
+LESSON 61 | Reciprocal and Pronominal Verbs | Se parler, se rencontrer, s’en aller, se souvenir de and lexical uses.
+@intro
+**Se** can also mean "each other": **Ils se parlent** (They talk to each other). And some verbs simply have **se** with no visible reason: **se souvenir, s’en aller**.
+@rules
+## Each other
+- With a plural subject or **on**: **Nous nous connaissons. On s’écrit.**
+- To make it clear: **l’un l’autre, les uns les autres**: **Ils s’aident les uns les autres.**
+## A different meaning with se
+- **trouver** find, **se trouver** be located; **appeler** call, **s’appeler** be called; **demander** ask, **se demander** wonder; **mettre** put, **se mettre à** start; **tromper** deceive, **se tromper** be mistaken; **entendre** hear, **s’entendre** get on; **servir** serve, **se servir de** use.
+## Only with se
+- **se souvenir de** remember, **se moquer de** make fun of, **s’enfuir** run away.
+## S’en aller
+- "Leave": **Je m’en vais. Va-t’en !** Past: **Il s’en est allé** (formal); everyday **Il est parti.**
+## Like a passive
+- **Ça se mange froid** (It’s eaten cold). **Ce mot ne se dit plus** (That word is no longer used).
+@tables
+T Without and with se
+Verb | English | With se | English
+tromper | deceive | se tromper | be wrong
+demander | ask | se demander | wonder
+occuper | occupy | s’occuper de | look after
+rendre | give back | se rendre à | go to
+passer | pass | se passer | happen
+@examples
+Ils se parlent tous les jours. = They talk to each other every day.
+Nous nous sommes rencontrés à Paris. = We met in Paris.
+On se voit demain ? = Shall we see each other tomorrow?
+Je me souviens de toi. = I remember you.
+Tu te trompes. = You’re wrong.
+Je me demande où il est. = I wonder where he is.
+Je m’en vais. = I’m leaving.
+Elles s’entendent bien. = They get on well.
+Qu’est-ce qui se passe ? = What’s happening?
+Je m’occupe des enfants. = I’m looking after the children.
+Ça ne se fait pas ! = That’s not done!
+Le vin blanc se boit frais. = White wine is drunk chilled.
+@transform
+> One way and both ways
+Paul aime Marie. = Paul loves Marie.
+Paul et Marie s’aiment. = Paul and Marie love each other.
+> The meaning changes
+Je demande l’heure. = I ask the time.
+Je me demande quelle heure il est. = I wonder what time it is.
+> On and se
+On vend ce livre partout. = They sell this book everywhere.
+Ce livre se vend partout. = This book is sold everywhere.
+@dialogue
+A: Vous vous connaissez ? = Do you know each other?
+B: Oui, on s’est rencontrés au travail. = Yes, we met at work.
+A: Et vous vous entendez bien ? = And do you get on well?
+B: Très bien, sauf quand il se trompe ! = Very well, except when he’s wrong!
+@mistakes
+Je souviens de lui. | Je me souviens de lui. | Always with **se**.
+Je demande si c’est vrai. (wonder) | Je me demande si c’est vrai. | "Wonder" is **se demander**.
+Nous parlons l’un l’autre. | Nous nous parlons. | The pronoun is needed.
+@exercises
+F Ils ___ écrivent souvent. (each other) | s’ | Before a vowel.
+F Tu ___ souviens de moi ? | te | **se souvenir**.
+F Je m’___ vais. (leave) | en | **s’en aller**.
+F Où ___ trouve la gare ? | se | "Is located."
+M "You’re wrong" is: | Tu trompes / Tu te trompes / Tu es trompe | 2 | **se tromper**.
+M "What’s happening?" is: | Qu’est-ce qui se passe ? / Qu’est-ce qui passe ? / Qu’est-ce que se passe ? | 1 | **se passer**, subject question.
+T We met in Paris. (nous, a couple) | Nous nous sommes rencontrés à Paris. | **être** + agreement.
+T I wonder where he is. | Je me demande où il est. | **se demander**.
+B demain / voit / on / se | On se voit demain. | "We’ll see each other tomorrow."
+@summary
+- **se** + plural: each other.
+- **se tromper, se demander, s’entendre, se passer** have their own meanings.
+- **se souvenir de, s’en aller**: always with **se**.
+- **Ça se dit**: a passive sense.
+
+LESSON 62 | Reflexive Past Participle Agreement | Direct versus indirect reflexive objects, following direct object and lexical exceptions.
+@intro
+Reflexive verbs take **être**, but the participle does not simply follow the subject. It agrees only if **se** is the **direct** object: **Elle s’est lavée**, but **Elle s’est lavé les mains**.
+@rules
+## Ask: wash whom?
+- **Elle s’est lavée**: she washed herself: **se** is direct: agree.
+- **Elle s’est lavé les mains**: she washed the hands: **les mains** is the direct object and comes after: no agreement.
+## Se is indirect
+- Verbs with **à**: **se parler, se téléphoner, s’écrire, se dire, se plaire, se ressembler**: no agreement: **Elles se sont parlé.**
+## Direct object in front
+- **Les mains ? Elle se les est lavées.**
+## Only with se
+- **se souvenir, s’en aller, s’enfuir, se tromper, se taire**: agree with the subject: **Elle s’est souvenue.**
+## Se faire, se laisser + infinitive
+- **Elle s’est fait couper les cheveux** (She had her hair cut): **fait** never agrees.
+## In practice
+- You hear it only in a few verbs: **Elle s’est assise. Elle s’est mise à rire.**
+@tables
+T Agree or not?
+Sentence | Agreement | Reason
+Elle s’est blessée. | yes | herself, direct
+Elle s’est cassé le bras. | no | the arm is the object
+Ils se sont vus. | yes | each other, direct
+Ils se sont téléphoné. | no | téléphoner à
+Elle s’est trompée. | yes | lexical verb
+@examples
+Elle s’est lavée. = She washed (herself).
+Elle s’est lavé les cheveux. = She washed her hair.
+Ils se sont rencontrés hier. = They met yesterday.
+Ils se sont parlé. = They talked to each other.
+Anne s’est cassé la jambe. = Anne broke her leg.
+Elles se sont téléphoné. = They phoned each other.
+Marie s’est souvenue de mon nom. = Marie remembered my name.
+Nous nous sommes trompés. = We were wrong.
+Elle s’est assise. = She sat down.
+Les filles se sont mises à rire. = The girls started to laugh.
+Elle s’est fait couper les cheveux. = She had her hair cut.
+Ils se sont écrit pendant un an. = They wrote to each other for a year.
+@transform
+> With and without another object
+Elle s’est coupée. = She cut herself.
+Elle s’est coupé le doigt. = She cut her finger.
+> Direct and indirect
+Ils se sont vus. = They saw each other.
+Ils se sont dit bonjour. = They said hello to each other.
+> Audible agreement
+Il s’est assis. = He sat down.
+Elle s’est assise. = She sat down.
+@dialogue
+A: Pourquoi Léa ne joue pas ? = Why isn’t Léa playing?
+B: Elle s’est blessée. Elle s’est cassé le bras. = She hurt herself. She broke her arm.
+A: Oh ! Vous vous êtes parlé ? = Oh! Have you talked?
+B: Oui, on s’est téléphoné hier. = Yes, we phoned each other yesterday.
+@mistakes
+Elle s’est lavée les mains. | Elle s’est lavé les mains. | The object comes after.
+Elles se sont parlées. | Elles se sont parlé. | **parler à**: indirect.
+Elle s’est faite couper les cheveux. | Elle s’est fait couper les cheveux. | **fait** + infinitive is fixed.
+@exercises
+F Elle s’est ___ (lever) tôt. | levée | Direct.
+F Elle s’est ___ (brosser) les dents. | brossé | Object after.
+F Ils se sont ___ (écrire). | écrit | **écrire à**.
+F Elles se sont ___ (tromper). | trompées | Lexical verb.
+F Elle s’est ___ (asseoir). | assise | You hear the "z".
+M "Ils se sont téléphoné" has no -s because: | it is spoken / téléphoner takes à / they are men | 2 | Indirect.
+T She broke her leg. | Elle s’est cassé la jambe. | No agreement.
+T They met yesterday. (ils) | Ils se sont rencontrés hier. | Direct: agree.
+B parlé / sont / ils / se | Ils se sont parlé. | "They talked to each other."
+@summary
+- **se** direct: agree. **se** indirect, or a direct object after: no agreement.
+- **se parler, se téléphoner, s’écrire, se dire**: never.
+- **se souvenir, se tromper, s’en aller**: with the subject.
+- **s’est fait** + infinitive: fixed.
+
+LESSON 63 | Demonstrative and Indefinite Pronouns | Celui qui, le mien, quelqu’un, personne, chacun, tout and rien.
+@intro
+These pronouns stand in for a noun: "mine", "the one who", "somebody", "everyone". Most agree, a few never change.
+@rules
+## The one who
+- **celui qui, celle que, ceux dont**: **Celui qui parle est mon frère.**
+## Mine, yours
+- With article: **le mien, la mienne, les miens, les miennes; le tien; le sien; le nôtre, le vôtre, le leur**. It agrees with the thing: **ma voiture et la tienne**. Note **ô** in **nôtre, vôtre**.
+## Somebody, nobody
+- **quelqu’un, quelque chose; ne ... personne, ne ... rien**. With an adjective: **de**: **quelque chose de bon, rien de nouveau, quelqu’un d’intéressant**.
+## Each and several
+- **chacun(e)** each one, **quelques-uns** a few, **certains** some, **plusieurs** several, **aucun(e)** none, **l’autre** the other.
+## Tout
+- **tout** everything; **tous** (say the **s**) and **toutes** everyone, all of them. As an adjective: **tout le pain, toute la nuit, tous les jours** (silent s), **toutes les filles**.
+- **tout le monde** everyone + singular.
+@tables
+T Possessive pronouns
+Owner | masculine | feminine | plural
+je | le mien | la mienne | les miens, les miennes
+tu | le tien | la tienne | les tiens, les tiennes
+il / elle | le sien | la sienne | les siens, les siennes
+nous | le nôtre | la nôtre | les nôtres
+vous | le vôtre | la vôtre | les vôtres
+ils / elles | le leur | la leur | les leurs
+@examples
+Ton café est froid, le mien est chaud. = Your coffee is cold, mine is hot.
+Ma maison est plus petite que la vôtre. = My house is smaller than yours.
+Celui qui a gagné, c’est Paul. = The one who won is Paul.
+Quelqu’un a appelé. = Somebody called.
+J’ai vu quelque chose de bizarre. = I saw something strange.
+Il n’y a rien de nouveau. = There’s nothing new.
+Personne n’est parfait. = Nobody is perfect.
+Chacun a sa chambre. = Everyone has their own room.
+Tout va bien. = Everything’s fine.
+Tout le monde est là. = Everyone is here.
+Ils sont tous partis. = They’ve all left.
+Je travaille tous les jours. = I work every day.
+J’ai plusieurs amis, mais aucun n’habite ici. = I have several friends, but none lives here.
+@transform
+> Noun to pronoun
+C’est mon sac. = It’s my bag.
+C’est le mien. = It’s mine.
+> Somebody, nobody
+Quelqu’un vient. = Somebody is coming.
+Personne ne vient. = Nobody is coming.
+> All day, every day
+toute la journée = all day
+tous les jours = every day
+@dialogue
+A: C’est ton parapluie ? = Is this your umbrella?
+B: Non, le mien est noir. C’est peut-être celui de Marc. = No, mine is black. Perhaps it’s Marc’s.
+A: Quelqu’un l’a oublié hier. = Somebody forgot it yesterday.
+B: Tout le monde oublie quelque chose ici ! = Everyone forgets something here!
+@mistakes
+Tout le monde sont là. | Tout le monde est là. | Singular verb.
+quelque chose bon | quelque chose de bon | **de** + masculine adjective.
+Ma voiture et ta. | Ma voiture et la tienne. | Alone: the pronoun form.
+@exercises
+F Ma sœur et la ___ (yours, informal) | tienne | Feminine.
+F Rien ___ nouveau ? | de | Before the adjective.
+F Je lis ___ les soirs. | tous | Masculine plural.
+F ___ qui veulent partir peuvent partir. (those) | Ceux | Plural.
+F ___ n’est venu. (nobody) | Personne | With **ne**.
+M In "Ils sont tous là", the final s of "tous" is: | silent / pronounced | 2 | As a pronoun.
+T Everything’s fine. | Tout va bien. | Singular.
+T Mine is black. (le parapluie) | Le mien est noir. | Masculine.
+B bizarre / vu / de / j’ai / quelque / chose | J’ai vu quelque chose de bizarre. | "I saw something strange."
+@summary
+- **celui qui, celle que, ceux dont**.
+- **le mien, le tien, le sien, le nôtre, le vôtre, le leur**.
+- **quelqu’un, personne, quelque chose, rien** + **de** + adjective.
+- **tout, tous, toutes; tout le monde** + singular.

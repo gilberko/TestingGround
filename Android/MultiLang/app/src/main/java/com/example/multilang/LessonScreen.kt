@@ -45,8 +45,7 @@ fun LessonScreen(course: Course, lesson: Lesson, onLessonClick: (Lesson) -> Unit
     var tab by rememberSaveable { mutableIntStateOf(0) }
     val tabStates = rememberSaveableStateHolder()
     val index = course.lessons.indexOf(lesson)
-    val style = LocalScriptStyle.current
-    val review = remember(lesson) { if (style.script == null) emptyList() else course.reviewBefore(lesson) }
+    val review = remember(lesson) { course.reviewBefore(lesson) }
     val tabs = lesson.sections.map { it.kind.tabTitle to it.blocks } +
         (if (review.isEmpty()) emptyList() else listOf("Review" to review))
 
@@ -262,7 +261,7 @@ private fun ExerciseView(exercise: Block.Exercise) {
                 TextButton(onClick = { revealed = !revealed }) {
                     Text(if (revealed) "Hide Answer" else "Show Answer")
                 }
-                if (revealed && reading) ScriptText(exercise.question, alwaysRomanize = true)
+                if (revealed && reading && LocalScriptStyle.current.script != null) ScriptText(exercise.question, alwaysRomanize = true)
                 if (revealed) ScriptText(exercise.answer)
                 if (revealed) ListenButton(if (reading) exercise.question else exercise.answer)
             }

@@ -1,0 +1,646 @@
+PART 5 | Objects, Pronoun Placement and Reflexive Verbs | Intermediate
+
+LESSON 48 | Direct Object Pronouns | Me, te, lo, la, nos, os, los, las and accepted regional leísmo.
+@intro
+Object pronouns avoid repeating a noun: "I see **him**", "I buy **it**". In Spanish they normally stand **before** the verb: **Lo veo**.
+@rules
+## Forms
+- **me, te, lo, la, nos, os, los, las**.
+- **lo / la** agree with the noun they replace, also for things: **el libro: lo leo; la carta: la leo**.
+- **lo** can also stand for an idea: **No lo sé** (I don't know).
+## Position
+D slots No:negative | lo:pronoun | veo:verb
+- Directly before the conjugated verb, after **no**.
+## Formal you
+- **lo / la, los / las**: **La llamo mañana, señora.**
+## Leísmo
+- In much of Spain people say **le** for a man: **Le vi ayer**. The Academy accepts this for one male person; **lo vi** is correct everywhere.
+@tables
+T Direct object pronouns
+Person | Pronoun | Example
+me | me | me ve
+you (tú, vos) | te | te ve
+him, it, you formal | lo | lo ve
+her, it, you formal | la | la ve
+us | nos | nos ve
+you plural (Spain) | os | os ve
+them, you plural | los / las | los ve
+@examples
+Lo veo. = I see him.
+¿La carta? La tengo aquí. = The letter? I have it here.
+Te quiero. = I love you.
+No los conozco. = I don't know them.
+¿Me oyes? = Can you hear me?
+Las llaves, ¿las tienes tú? = The keys, do you have them?
+Ana nos invita a cenar. = Ana is inviting us to dinner.
+Os llamo mañana. = I'll call you tomorrow. (Spain, to several people)
+Lo compré ayer. = I bought it yesterday.
+No lo sé. = I don't know.
+La he visto esta mañana. = I've seen her this morning.
+¿Quién lo dice? = Who says so?
+@transform
+> Noun to pronoun
+Veo al chico. = I see the boy.
+Lo veo. = I see him.
+> Gender and number
+Leo el libro. Lo leo. = I read the book. I read it.
+Leo la revista. La leo. = I read the magazine. I read it.
+Leo los correos. Los leo. = I read the emails. I read them.
+> Statement, negative, question
+La conoces. = You know her.
+No la conoces. = You don't know her.
+¿La conoces? = Do you know her?
+@dialogue
+A: ¿Tienes mi paraguas? = Do you have my umbrella?
+B: No, no lo tengo. = No, I don't have it.
+A: ¿Y las gafas? = And the glasses?
+B: Las he visto en la cocina. = I've seen them in the kitchen.
+@mistakes
+Veo lo. | Lo veo. | The pronoun goes before the verb.
+¿El café? La quiero. | ¿El café? Lo quiero. | **Café** is masculine.
+Lo no veo. | No lo veo. | **No** goes first.
+@exercises
+F ¿La película? ___ vi ayer. | La | Feminine singular.
+F ¿Los zapatos? No ___ compro. | los | Masculine plural.
+F ¿Me quieres? Sí, ___ quiero. | te | "I love you".
+M "I don't know" is: | No sé lo / No lo sé / Lo no sé | 2 | **Lo** stands for the idea.
+M "Le vi ayer" (a man, in Madrid) is: | accepted usage in Spain / a serious error everywhere / feminine | 1 | Leísmo for one man is accepted.
+T I see her. | La veo. | Before the verb.
+T Do you know them? (men, informal) | ¿Los conoces? | Masculine plural.
+B llamo / te / mañana | Te llamo mañana. | "I'll call you tomorrow."
+@summary
+- **me, te, lo, la, nos, os, los, las**, before the verb.
+- **No** + pronoun + verb.
+- They agree with the noun they replace.
+- **Lo** for ideas; **le** for a man is accepted in Spain.
+
+LESSON 49 | Indirect Object Pronouns | Me, te, le, nos, os, les; doubling and clarification with a + person.
+@intro
+The indirect object is the person who receives something or is affected: "I give **him** the book". Only the third person differs from the direct pronouns: **le** and **les**.
+@rules
+## Forms
+- **me, te, le, nos, os, les**. No difference between "him" and "her".
+## Typical verbs
+- **dar, decir, escribir, enviar, regalar, prestar, preguntar, pedir, explicar, enseñar**.
+## Doubling
+- Spanish often says the person twice: **Le doy el libro a Ana.** This is normal, not a mistake.
+- With **a mí, a ti, a él**... the small pronoun is required: **A mí me dijo la verdad.**
+## Clearing up "le"
+- **Le escribo** may be to him, her or you (formal). Add **a él, a ella, a usted**.
+## Affecting someone
+- **Le robaron el bolso** (They stole her bag). **Me lavaron el coche.**
+@tables
+T Direct and indirect
+Person | Direct | Indirect
+him, you formal | lo | le
+her, you formal | la | le
+them, you plural | los, las | les
+me, you, us | me, te, nos, os | the same
+@examples
+Le doy el libro. = I give him the book.
+Le escribo a mi madre. = I'm writing to my mother.
+¿Me prestas tu coche? = Will you lend me your car?
+Te digo la verdad. = I'm telling you the truth.
+Les envié una postal. = I sent them a postcard.
+El profesor nos explicó la lección. = The teacher explained the lesson to us.
+Le pregunté la hora a un señor. = I asked a man the time.
+¿Os traigo algo? = Shall I bring you anything? (Spain)
+A ella no le dije nada. = I didn't tell her anything.
+Le regalamos flores a Eva. = We gave Eva flowers.
+Me robaron la cartera. = They stole my wallet.
+¿Le ayudo, señora? = Can I help you, madam?
+@transform
+> Adding the person
+Doy un regalo. = I give a present.
+Le doy un regalo. = I give him or her a present.
+Le doy un regalo a Luis. = I give Luis a present.
+> Making it clear
+Le escribo. = I write to him or her.
+Le escribo a ella. = I write to her.
+> One person, several people
+Le dije que no. = I told him or her no.
+Les dije que no. = I told them no.
+@dialogue
+A: ¿Qué le regalas a tu padre? = What are you giving your father?
+B: Le compré un libro. ¿Y tú? = I bought him a book. And you?
+A: Mi padre me pidió una camisa. = My father asked me for a shirt.
+B: A los padres siempre les gustan las camisas. = Fathers always like shirts.
+@mistakes
+La doy el libro a Ana. | Le doy el libro a Ana. | The receiver is **le**, also for a woman.
+Le dije a mis padres. | Les dije a mis padres. | Several people: **les**.
+A mí gusta. | A mí me gusta. | The small pronoun is required.
+@exercises
+F ___ doy el dinero a Pedro. | Le | It doubles **a Pedro**.
+F ¿___ prestas un bolígrafo? (to me) | Me | The receiver.
+F ___ escribí a mis abuelos. | Les | Plural.
+M "I told her the truth" is: | La dije la verdad / Le dije la verdad / Lo dije la verdad | 2 | Indirect: **le** for "her".
+M "Le escribo a usted" means: | I write to him / I write to you (formal) / I write to them | 2 | **A usted** makes it clear.
+T Will you lend me your pen? (informal) | ¿Me prestas tu bolígrafo? | Present tense for a request.
+T I sent them a postcard. | Les envié una postal. | **Mandé** is also right.
+B verdad / la / digo / te | Te digo la verdad. | "I'm telling you the truth."
+@summary
+- **me, te, le, nos, os, les**: the receiver.
+- Naming the person as well is normal: **Le doy... a Ana**.
+- **A él, a ella, a usted** make **le** clear.
+
+LESSON 50 | Stressed Pronouns | Mí, ti, él, ella, sí; conmigo, contigo and prepositional exceptions.
+@intro
+After a preposition you need stressed pronouns: **para mí** (for me), **sin ti** (without you). Only "me" and "you" have special forms; the rest are the subject pronouns.
+@rules
+## Forms
+- **mí, ti, él, ella, usted, nosotros, vosotros, ellos, ellas, ustedes**. **Vos** stays **vos**: **para vos**.
+- **mí** has an accent (**mi** is "my"); **ti** never has one.
+## Reflexive
+- **sí**: for himself, themselves: **Solo piensa en sí mismo.**
+## With con
+- **conmigo, contigo, consigo**. The others are regular: **con él, con nosotros, con vos**.
+## Exceptions
+- **entre, según, excepto, menos, salvo** take subject pronouns: **entre tú y yo, según tú**.
+## For contrast
+- **A mí me gusta, pero a él no.**
+@tables
+T After a preposition
+Subject | After a preposition | After con
+yo | para mí | conmigo
+tú | para ti | contigo
+vos | para vos | con vos
+él / ella | para él / ella | con él / ella
+nosotros | para nosotros | con nosotros
+ellos | para ellos | con ellos
+@examples
+Este café es para mí. = This coffee is for me.
+No puedo vivir sin ti. = I can't live without you.
+¿Vienes conmigo? = Are you coming with me?
+Quiero hablar contigo. = I want to talk to you.
+Pienso mucho en ella. = I think of her a lot.
+Según él, es fácil. = According to him, it's easy.
+Entre tú y yo, no me gusta. = Between you and me, I don't like it.
+Todos menos yo comieron carne. = Everyone but me ate meat.
+¿Hay una carta para nosotros? = Is there a letter for us?
+Solo piensa en sí mismo. = He only thinks of himself.
+A ti te lo digo. = I'm saying it to you.
+Vivo cerca de ellos. = I live near them.
+@transform
+> Changing the person
+Es para mí. = It's for me.
+Es para ti. = It's for you.
+Es para ellas. = It's for them. (women)
+> With con
+Voy con Ana. = I'm going with Ana.
+Voy con ella. = I'm going with her.
+Voy contigo. = I'm going with you.
+> Adding contrast
+No me gusta. = I don't like it.
+A mí no me gusta, pero a ella sí. = I don't like it, but she does.
+@dialogue
+A: ¿Este regalo es para mí? = Is this present for me?
+B: Sí, es para ti, de parte de todos. = Yes, it's for you, from all of us.
+A: ¡Gracias! ¿Coméis conmigo? = Thank you! Will you have lunch with me?
+B: Claro que comemos contigo. = Of course we'll have lunch with you.
+@mistakes
+para yo | para mí | After a preposition, "me" is **mí**.
+con mí | conmigo | A special form.
+entre ti y mí | entre tú y yo | **Entre** takes subject pronouns.
+@exercises
+F Este libro es para ___. (you, informal) | ti | Without an accent.
+F ¿Quieres venir ___? (with me) | conmigo | One word.
+F Según ___, va a llover. (you, informal) | tú | A subject pronoun after **según**.
+M "For me" is written: | para mi / para mí / para yo | 2 | **Mi** without an accent is "my".
+M "With you" in Argentina, informal: | con vos / convos / contivos | 1 | **Vos** does not change.
+T I can't live without you. (informal) | No puedo vivir sin ti. | **Sin** + **ti**.
+T I live near them. | Vivo cerca de ellos. | The normal pronoun.
+B contigo / hablar / quiero | Quiero hablar contigo. | "I want to talk to you."
+@summary
+- **mí, ti** after prepositions; the others do not change.
+- **conmigo, contigo, consigo**.
+- **entre tú y yo, según tú, menos yo**.
+
+LESSON 51 | Combined Object Pronouns | Me lo, te la, nos los and le/les → se before lo/la/los/las.
+@intro
+When both pronouns are used, the person comes first and the thing second: **Me lo da** (He gives it to me). And **le** or **les** turns into **se** before **lo, la, los, las**.
+@rules
+## Order
+D slots Se:to him | lo:it | doy:I give
+- Indirect, then direct, then the verb: **Te la compro.**
+## Le to se
+- **le lo** does not exist: **Se lo doy.** This **se** means to him, her, them or you (formal).
+- Clear it up with **a él, a ella, a ellos**.
+## Agreement
+- The second pronoun matches the thing: **el libro: se lo; la carta: se la; los libros: se los**.
+## Negative
+- **No me lo digas. No se lo he dicho.**
+@tables
+T Combinations
+Receiver | it (masc.) | it (fem.) | them
+to me | me lo | me la | me los / las
+to you | te lo | te la | te los / las
+to him, her, them | se lo | se la | se los / las
+to us | nos lo | nos la | nos los / las
+to you (Spain) | os lo | os la | os los / las
+@examples
+Se lo doy. = I give it to him.
+¿Me lo prestas? = Will you lend it to me?
+Te la envío mañana. = I'll send it to you tomorrow.
+Se los compré a mi hija. = I bought them for my daughter.
+Nos lo explicó muy bien. = He or she explained it to us very well.
+No me lo creo. = I don't believe it.
+¿Quién te lo ha dicho? = Who told you?
+Ya se lo dije a tus padres. = I already told your parents.
+Os las traigo ahora. = I'll bring them to you now. (Spain)
+La carta se la escribí a ella. = I wrote the letter to her.
+¿Se la enseñaste? = Did you show it to him or her?
+No se lo digas a nadie. = Don't tell anyone.
+@transform
+> Step by step to two pronouns
+Le doy el libro. = I give him the book.
+Se lo doy. = I give it to him.
+> Changing the thing
+Me trae el café. Me lo trae. = He brings me the coffee. He brings it to me.
+Me trae la cuenta. Me la trae. = He brings me the bill. He brings it to me.
+> Through the tenses
+Se lo doy. = I give it to him.
+Se lo di. = I gave it to him.
+Se lo he dado. = I have given it to him.
+@dialogue
+A: ¿Le diste las llaves a Marta? = Did you give Marta the keys?
+B: Sí, se las di ayer. = Yes, I gave them to her yesterday.
+A: ¿Y el dinero? = And the money?
+B: Se lo doy esta tarde. = I'll give it to her this afternoon.
+@mistakes
+Le lo doy. | Se lo doy. | **Le** becomes **se** before **lo**.
+Lo me das. | Me lo das. | The person comes first.
+Se lo doy (la carta). | Se la doy. | The second pronoun agrees with the thing.
+@exercises
+F ¿El libro? ___ lo doy a Ana. | Se | From **le**.
+F ¿La foto? Te ___ envío. | la | **Foto** is feminine.
+F ¿Las flores? Se ___ compré a mi madre. | las | Feminine plural.
+M "He told it to me" is: | Lo me dijo / Me lo dijo / Se me dijo | 2 | Person first, thing second.
+M In "Se lo dije a ellos", "se" stands for: | le / les / sí | 2 | **Les** also becomes **se**.
+T I'll give it to you tomorrow. (el libro, informal) | Te lo doy mañana. | Present for the near future.
+T Who told you? (informal) | ¿Quién te lo ha dicho? | Or **¿Quién te lo dijo?**
+B explicó / lo / bien / nos / muy | Nos lo explicó muy bien. | "He explained it to us very well."
+@summary
+- Person before thing: **me lo, te la, nos los**.
+- **le / les + lo** gives **se lo**.
+- The second pronoun agrees with the thing.
+
+LESSON 52 | Object Pronoun Placement | Before finite verbs; attached to affirmative commands, infinitives and gerunds; accent changes.
+@intro
+Pronouns stand before a conjugated verb, but they are attached to the end of an infinitive, a gerund or a positive command. With two verbs you may often choose.
+@rules
+## Before the verb
+- With conjugated verbs and negative commands: **Lo compro. No lo compres.**
+## Attached
+- Positive command: **Cómpralo.** Infinitive: **para comprarlo.** Gerund: **comprándolo**.
+## Two verbs: both are right
+- **Lo quiero comprar** or **Quiero comprarlo**. **Lo estoy leyendo** or **Estoy leyéndolo**.
+- Never in the middle: "Quiero lo comprar" is wrong.
+- After **haber** no pronoun is attached: **Lo he comprado.**
+## Accents
+- The stress stays where it was, so longer words need an accent: **compra, cómpralo; dando, dándolo**.
+- Infinitive + two pronouns: **dármelo**. Short commands with one pronoun need none: **dime, hazlo**; with two they do: **dímelo**.
+@tables
+T Where does the pronoun go?
+Form | Position | Example
+present, past, future | before | lo compro
+negative command | before | no lo compres
+positive command | attached | cómpralo
+infinitive | attached | comprarlo
+gerund | attached | comprándolo
+@examples
+Quiero verlo. = I want to see it.
+Lo quiero ver. = I want to see it.
+Estoy preparándola. = I'm preparing it. (la cena)
+La estoy preparando. = I'm preparing it.
+Dímelo. = Tell me.
+No me lo digas. = Don't tell me.
+Voy a llamarte. = I'm going to call you.
+Tengo que enviárselo. = I have to send it to him or her.
+Siéntense, por favor. = Sit down, please. (to several people)
+Escríbeme pronto. = Write to me soon.
+Gracias por ayudarme. = Thanks for helping me.
+Se lo voy a explicar. = I'm going to explain it to him or her.
+@transform
+> Command: positive and negative
+Cómpralo. = Buy it.
+No lo compres. = Don't buy it.
+> Two possible places
+Te puedo ayudar. = I can help you.
+Puedo ayudarte. = I can help you.
+> Adding pronouns and an accent
+Da el libro a Eva. = Give Eva the book.
+Dale el libro. = Give her the book.
+Dáselo. = Give it to her.
+@dialogue
+A: ¿Me puedes traer la sal? = Can you bring me the salt?
+B: Ahora no puedo traértela. = I can't bring it to you now.
+A: Pues dime dónde está. = Then tell me where it is.
+B: Búscala en el armario. = Look for it in the cupboard.
+@mistakes
+Quiero lo ver. | Quiero verlo. | Attached, or before **quiero**.
+Me di. | Dime. | Positive command: attached.
+Compralo. | Cómpralo. | The accent keeps the stress on **com**.
+@exercises
+F ¿La puerta? ___ (cerrar, tú, + la). | Ciérrala | Accent and stem change.
+F Voy a ___ (comprar + lo). | comprarlo | Attached to the infinitive.
+F No ___ toques. (it, masc.) | lo | Before a negative command.
+M Which is wrong? | Lo puedo hacer / Puedo hacerlo / Puedo lo hacer | 3 | Never between the two verbs.
+M "I have seen it" is: | He vístolo / Lo he visto / He lo visto | 2 | With **haber** the pronoun goes first.
+T I want to help you. (informal) | Quiero ayudarte. | **Te quiero ayudar** is also right.
+T Tell me (it)! (informal) | ¡Dímelo! | Two pronouns, one accent.
+B a / explicar / se / voy / lo | Se lo voy a explicar. | "I'm going to explain it to him."
+@summary
+- Before conjugated verbs and negative commands.
+- Attached to positive commands, infinitives and gerunds.
+- Two verbs: before the first or after the second, never between.
+- Add an accent to keep the stress.
+
+LESSON 53 | Reflexive Verbs | Lavarse, despertarse and vestirse; reflexive versus ordinary use.
+@intro
+With a reflexive verb you do something to yourself: **Me lavo** (I wash myself). Spanish uses this for most of the daily routine, where English often has no "myself".
+@rules
+## Pronouns
+- **me, te, se, nos, os, se**. The dictionary form ends in **-se**: **lavarse**.
+- They go before the verb: **Me levanto.** Attached to infinitives and commands: **levantarse, levántate**.
+## With and without se
+- **Lavo el coche** (I wash the car). **Me lavo** (I wash myself).
+- **Despierto a los niños** (I wake the children). **Me despierto** (I wake up).
+## Body and clothes
+- Use the article, not the possessive: **Me lavo las manos. Se pone el abrigo.**
+## Two verbs
+- The pronoun still matches the person: **Quiero ducharme. ¿Quieres ducharte?**
+@tables
+T Lavarse
+Person | Form | English
+yo | me lavo | I wash
+tú / vos | te lavas (te lavás) | you wash
+él / ella / usted | se lava | he or she washes
+nosotros | nos lavamos | we wash
+vosotros | os laváis | you wash
+ellos / ustedes | se lavan | they wash
+T Daily routine
+Verb | English
+despertarse | wake up
+levantarse | get up
+ducharse | have a shower
+vestirse | get dressed
+acostarse | go to bed
+@examples
+Me levanto a las siete. = I get up at seven.
+¿A qué hora te acuestas? = What time do you go to bed?
+Mi hermano se ducha por la noche. = My brother showers at night.
+Nos vestimos rápido. = We get dressed quickly.
+Los niños se lavan los dientes. = The children brush their teeth.
+Me pongo el abrigo. = I put on my coat.
+¿Os sentáis aquí? = Will you sit here? (Spain)
+Ayer me desperté tarde. = I woke up late yesterday.
+No me he afeitado. = I haven't shaved.
+Quiero ducharme. = I want to have a shower.
+Se llama Teresa. = Her name is Teresa.
+Quítate los zapatos. = Take off your shoes.
+@transform
+> Someone else and yourself
+Visto a mi hija. = I dress my daughter.
+Me visto. = I get dressed.
+> Changing the person
+Me acuesto tarde. = I go to bed late.
+Se acuesta tarde. = He or she goes to bed late.
+Nos acostamos tarde. = We go to bed late.
+> Into the past
+Me ducho. = I have a shower.
+Me duché. = I had a shower.
+Me he duchado. = I've had a shower.
+@dialogue
+A: ¿A qué hora te levantas? = What time do you get up?
+B: Me despierto a las seis, pero me levanto a las seis y media. = I wake up at six, but I get up at half past.
+A: ¿Y te duchas antes de desayunar? = And do you shower before breakfast?
+B: No, después. Primero me tomo un café. = No, after. First I have a coffee.
+@mistakes
+Lavo mis manos. | Me lavo las manos. | Reflexive verb + article.
+Quiero ducharse. | Quiero ducharme. | The pronoun matches "I".
+Yo levanto a las ocho. | Me levanto a las ocho. | Without **me** you lift something.
+@exercises
+F ¿A qué hora ___ levantas? | te | Matches **tú**.
+F Nosotros ___ acostamos a las once. | nos | Matches **nosotros**.
+F Ella ___ pone el sombrero. | se | Putting on clothes: **ponerse**.
+M "I wash the car" is: | Me lavo el coche / Lavo el coche / Se lava el coche | 2 | You don't wash yourself here.
+M "We want to sit down" is: | Queremos sentarse / Queremos sentarnos / Quieremos nos sentar | 2 | **Nos** matches "we".
+T I get up at seven. | Me levanto a las siete. | **Levantarse**.
+T The children brush their teeth. | Los niños se lavan los dientes. | Article with the body.
+B desperté / me / tarde / ayer | Ayer me desperté tarde. | "I woke up late yesterday."
+@summary
+- **me, te, se, nos, os, se** before the verb, or attached to an infinitive or command.
+- Same verb without the pronoun: the action goes to someone else.
+- Body and clothes take **el, la, los, las**.
+
+LESSON 54 | Reciprocal and Pronominal Verbs | Se ayudan, irse, darse cuenta, quejarse and changes of meaning.
+@intro
+The same small pronouns do two more jobs. They can mean "each other", and with some verbs they are simply part of the verb, often with a new meaning: **ir** (go), **irse** (leave).
+@rules
+## Each other
+- Only plural: **Se ayudan. Nos vemos mañana.**
+- To make it clear, add **el uno al otro** or **mutuamente**.
+## Verbs that always have the pronoun
+- **quejarse de** (complain), **arrepentirse de** (regret), **atreverse a** (dare).
+## A change of meaning
+- **ir** go, **irse** leave; **dormir** sleep, **dormirse** fall asleep; **parecer** seem, **parecerse a** look like; **quedar** arrange to meet, **quedarse** stay; **acordar** agree, **acordarse de** remember.
+## Darse cuenta de
+- To realise: **Me di cuenta del error.** (**Realizar** means "carry out".)
+## Complete consumption
+- **Se comió toda la tarta** (He ate up the whole cake).
+@tables
+T With and without se
+Plain verb | Meaning | With se | Meaning
+ir | go | irse | leave
+dormir | sleep | dormirse | fall asleep
+quedar | arrange to meet | quedarse | stay
+parecer | seem | parecerse | look like
+llevar | carry, wear | llevarse | take away
+poner | put | ponerse | put on, become
+@examples
+Mis padres se quieren mucho. = My parents love each other very much.
+Nos conocemos desde niños. = We've known each other since childhood.
+¿Os escribís a menudo? = Do you write to each other often? (Spain)
+Me voy, es tarde. = I'm leaving, it's late.
+El bebé se durmió. = The baby fell asleep.
+Siempre se queja del ruido. = He or she always complains about the noise.
+No me di cuenta. = I didn't notice.
+Te pareces a tu madre. = You look like your mother.
+Hoy me quedo en casa. = I'm staying at home today.
+Se puso muy nervioso. = He got very nervous.
+Se bebió toda la leche. = He or she drank all the milk.
+¿Te atreves a saltar? = Do you dare to jump?
+@transform
+> Go and leave
+Voy a casa de Ana. = I'm going to Ana's house.
+Me voy de casa de Ana. = I'm leaving Ana's house.
+> One direction, both directions
+Ana ayuda a Luis. = Ana helps Luis.
+Ana y Luis se ayudan. = Ana and Luis help each other.
+> Sleep and fall asleep
+Dormí ocho horas. = I slept for eight hours.
+Me dormí a las once. = I fell asleep at eleven.
+@dialogue
+A: ¿Ya te vas? = Are you leaving already?
+B: Sí, me voy. ¿Nos vemos el lunes? = Yes, I'm off. See you on Monday?
+A: Vale. ¡Ah, te dejas el móvil! = OK. Oh, you're leaving your phone behind!
+B: ¡No me había dado cuenta! = I hadn't noticed!
+@mistakes
+Realicé que era tarde. | Me di cuenta de que era tarde. | **Realizar** is "carry out".
+Quejo del ruido. | Me quejo del ruido. | This verb always has the pronoun.
+Dormí a las once (fell asleep). | Me dormí a las once. | Falling asleep is **dormirse**.
+@exercises
+F Mis abuelos ___ escriben cartas. (to each other) | se | Reciprocal.
+F ___ voy a casa. Adiós. | Me | **Irse**: leave.
+F Te pareces ___ tu padre. | a | **Parecerse a**.
+M "I realised" is: | Realicé / Me di cuenta / Me realicé | 2 | From **darse cuenta**.
+M "Nos vemos" means: | we see ourselves / see you / both are possible | 3 | The context decides; as a goodbye it is "see you".
+T I'm staying at home. | Me quedo en casa. | **Quedarse**.
+T They help each other. | Se ayudan. | Reciprocal **se**.
+B quieren / se / padres / mucho / mis | Mis padres se quieren mucho. | "My parents love each other very much."
+@summary
+- Plural pronoun: each other.
+- Always with **se**: **quejarse, arrepentirse, atreverse**.
+- New meaning: **irse, dormirse, quedarse, parecerse**.
+- **Darse cuenta de** is "realise".
+
+LESSON 55 | Accidental and Involuntary Se | Se me cayó, se me olvidó; affected participant and resulting event.
+@intro
+When something goes wrong by accident, Spanish does not blame you: **Se me cayó el vaso** (literally "The glass fell itself on me"). You are only the person affected.
+@rules
+## Structure
+D slots Se:event | me:person affected | cayó:verb | el vaso:subject
+- **se** + **me, te, le, nos, os, les** + verb + thing.
+- The verb agrees with the thing: **Se me cayó el vaso. Se me cayeron los vasos.**
+## Typical verbs
+- **caer** (drop), **romper** (break), **olvidar** (forget), **perder** (lose), **acabar** (run out), **quemar** (burn), **ocurrir** (occur to).
+## Naming the person
+- **A Ana se le perdió el móvil.**
+## Accident or intention
+- **Rompí el vaso** just states it, or suggests responsibility; **Se me rompió el vaso** says it was an accident.
+@tables
+T Accidents
+Spanish | English
+se me cayó | I dropped it
+se te olvidó | you forgot it
+se le rompió | he or she broke it (by accident)
+se nos acabó | we ran out of it
+se les perdió | they lost it
+@examples
+Se me cayó el vaso. = I dropped the glass.
+Se me olvidaron las llaves. = I forgot my keys.
+¿Se te ha roto el móvil? = Has your phone broken?
+A mi hermana se le perdió el pasaporte. = My sister lost her passport.
+Se nos acabó el café. = We've run out of coffee.
+Se me quemó la cena. = I burnt the dinner. (by accident)
+Se me ocurre una idea. = I have an idea.
+No se me ocurre nada. = I can't think of anything.
+Se le escapó el perro. = His or her dog got away.
+¿Se os ha olvidado el vino? = Have you forgotten the wine? (Spain)
+Se me fue el autobús. = The bus left without me.
+Se les murió el gato. = Their cat died.
+@transform
+> Neutral and accidental
+Se cayó el plato. = The plate fell.
+Se me cayó el plato. = I dropped the plate.
+> One thing, several things
+Se me rompió la taza. = I broke the cup.
+Se me rompieron las tazas. = I broke the cups.
+> Changing the person
+Se me olvidó. = I forgot.
+Se le olvidó. = He or she forgot.
+@dialogue
+A: ¿Has traído el pan? = Have you brought the bread?
+B: ¡Ay! Se me olvidó. = Oh! I forgot.
+A: ¿Y los huevos? = And the eggs?
+B: Se me cayeron en la calle. = I dropped them in the street.
+@mistakes
+Me se cayó el vaso. | Se me cayó el vaso. | **Se** comes first.
+Se me cayó los vasos. | Se me cayeron los vasos. | The verb agrees with the things.
+Ana se le perdió el bolso. | A Ana se le perdió el bolso. | The person needs **a**.
+@exercises
+F Se ___ olvidó la cita. (I) | me | The person affected.
+F Se me ___ (caer) los libros. | cayeron | Plural subject.
+F A Luis se ___ rompió la bici. | le | Matches **a Luis**.
+M "We ran out of milk" is: | Se nos acabó la leche / Nos se acabó la leche / Se acabamos la leche | 1 | **Se**, then the person.
+M "No se me ocurre nada" means: | nothing happens to me / I can't think of anything / I don't run | 2 | **Ocurrírsele** a someone: come to mind.
+T I dropped the glass. | Se me cayó el vaso. | An accident.
+T Did you forget the keys? (informal) | ¿Se te olvidaron las llaves? | Plural subject.
+B el / nos / café / acabó / se | Se nos acabó el café. | "We ran out of coffee."
+@summary
+- **se** + affected person + verb + thing.
+- The verb agrees with the thing.
+- Shows an accident, not a fault.
+- Name the person with **a**: **A Ana se le...**
+
+LESSON 56 | Special Uses of Lo | Lo + adjective, lo que and neuter pronoun references.
+@intro
+**Lo** is a small word with several jobs. It turns adjectives into ideas, introduces "what" in **lo que**, and refers to things already said.
+@rules
+## Lo + adjective
+- The ... thing, the ... part: **lo mejor** (the best thing), **lo difícil** (the hard part).
+- The adjective is masculine singular.
+## Lo que
+- What, the thing that: **No entiendo lo que dices.**
+- **todo lo que**: everything that.
+- In questions use **qué**: **¿Qué dices?**
+## Lo de
+- The matter of: **Lo de ayer fue un error** (What happened yesterday was a mistake).
+## Lo + adjective or adverb + que
+- How: **No sabes lo cansada que estoy** (You don't know how tired I am). Here the adjective agrees.
+## Lo as a pronoun
+- For an idea or after **ser, estar, parecer**: **¿Estás cansado? – Sí, lo estoy.**
+@tables
+T Uses of lo
+Pattern | English | Example
+lo + adjective | the ... thing | lo importante
+lo que | what | lo que quiero
+lo de | the matter of | lo de Ana
+lo ... que | how | lo bien que canta
+@examples
+Lo mejor es el postre. = The best thing is the dessert.
+Lo importante es participar. = The important thing is to take part.
+No entiendo lo que dices. = I don't understand what you're saying.
+Haz lo que quieras. = Do what you like.
+Eso es todo lo que sé. = That's all I know.
+¿Sabes lo de Pedro? = Have you heard about Pedro?
+No sabes lo bien que cocina. = You don't know how well he or she cooks.
+Lo siento. = I'm sorry.
+¿Es médica? Sí, lo es. = Is she a doctor? Yes, she is.
+Lo malo es que no tengo dinero. = The bad thing is that I have no money.
+Lo que más me gusta es el mar. = What I like most is the sea.
+Lo antes posible. = As soon as possible.
+@transform
+> From adjective to idea
+La casa es bonita. = The house is pretty.
+Lo bonito de la casa es el jardín. = The nice thing about the house is the garden.
+> Question to clause
+¿Qué quieres? = What do you want?
+No sé lo que quieres. = I don't know what you want.
+> A fact to "how"
+Estoy cansada. = I'm tired. (a woman)
+No sabes lo cansada que estoy. = You don't know how tired I am.
+@dialogue
+A: ¿Qué es lo que más te gusta de Cádiz? = What do you like most about Cádiz?
+B: Lo mejor es la gente. = The best thing is the people.
+A: ¿Y lo peor? = And the worst?
+B: Lo peor es el viento. = The worst is the wind.
+@mistakes
+El importante es escuchar. | Lo importante es escuchar. | An idea takes **lo**.
+No entiendo que dices. | No entiendo lo que dices. | "What" as a relative is **lo que**.
+¿Lo que quieres? (as a question) | ¿Qué quieres? | Direct questions use **qué**.
+@exercises
+F ___ difícil es empezar. | Lo | The hard part.
+F No es ___ que quiero. (what) | lo | **Lo que**.
+F ¿Estás enfermo? No, no ___ estoy. | lo | It stands for **enfermo**.
+M "The best thing about the film" is: | el mejor de la película / lo mejor de la película / la mejor de la película | 2 | An idea, not an object.
+M "Lo de anoche" means: | last night's one / what happened last night / last night's man | 2 | **Lo de**: the matter of.
+T I don't understand what you're saying. (informal) | No entiendo lo que dices. | **Lo que**, not **qué**, in a statement; **no entiendo qué dices** is possible too.
+T The important thing is to rest. | Lo importante es descansar. | Infinitive for the action.
+B lo / sé / eso / que / es / todo | Eso es todo lo que sé. | "That's all I know."
+@summary
+- **lo** + adjective: the ... thing.
+- **lo que**: what; **todo lo que**: everything that.
+- **lo de**: the matter of.
+- **lo bien que...**: how well...
+- **Sí, lo es**: "Yes, she is".

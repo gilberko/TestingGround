@@ -1,0 +1,1067 @@
+PART 4 | Prepositions, Pronouns and Word Order | Intermediate
+
+LESSON 37 | Accusative Prepositions | Durch, für, gegen, ohne, um and bis patterns.
+@intro
+Every German preposition decides the case of the noun after it. One small group always takes the accusative, whatever the meaning.
+@rules
+## The group
+- **durch** through, **für** for, **gegen** against, around (time), **ohne** without, **um** around, at (time), **bis** until, as far as.
+- Remember them as **durch, für, gegen, ohne, um**.
+## Forms
+- {A:den, die, das}, {A:einen, eine, ein}, {A:mich, dich, ihn}: **für** {A:den Mann}, **ohne** {A:dich}.
+- Joined in speech and writing: **fürs, durchs, ums** (für das, durch das, um das).
+## Bis
+- Alone with times and cities: **bis Montag, bis Köln**. With an article add another preposition, which decides the case: **bis zum Bahnhof, bis an die Grenze**.
+## Um and gegen
+- **um acht Uhr** exactly at eight; **gegen acht Uhr** around eight. **um den Tisch** around the table.
+## After the noun
+- **entlang**: **die Straße entlang** (along the street).
+@tables
+T Accusative prepositions
+Preposition | English | Example
+durch | through | durch den Park
+für | for | für meine Mutter
+gegen | against | gegen die Wand
+ohne | without | ohne Zucker
+um | around, at | um die Ecke
+bis | until | bis nächsten Montag
+@examples
+Wir gehen durch den Park. = We walk through the park.
+Das Geschenk ist für dich. = The present is for you.
+Ich kaufe Blumen für meine Mutter. = I'm buying flowers for my mother.
+Er ist gegen den Plan. = He's against the plan.
+Das Auto fuhr gegen einen Baum. = The car drove into a tree.
+Ich trinke Kaffee ohne Milch. = I drink coffee without milk.
+Ohne ihn gehe ich nicht. = I'm not going without him.
+Die Bank ist um die Ecke. = The bank is around the corner.
+Der Kurs beginnt um neun Uhr. = The course starts at nine.
+Ich komme gegen acht. = I'll come at around eight.
+Wir bleiben bis Sonntag. = We're staying until Sunday.
+Wir laufen den Fluss entlang. = We're walking along the river.
+@transform
+> With and without
+Tee mit Zucker = tea with sugar
+Tee ohne Zucker = tea without sugar
+> Noun to pronoun
+Das ist für den Chef. = That's for the boss.
+Das ist für ihn. = That's for him.
+> Exact and rough time
+Ich komme um sieben. = I'll come at seven.
+Ich komme gegen sieben. = I'll come at around seven.
+@dialogue
+A: Für wen ist der Kuchen? = Who is the cake for?
+B: Für meinen Bruder. Er hat Geburtstag. = For my brother. It's his birthday.
+A: Feiert ihr ohne mich? = Are you celebrating without me?
+B: Nein! Komm um drei! = No! Come at three!
+@mistakes
+für mir | für mich | **für** takes the accusative.
+durch dem Park | durch den Park | Accusative.
+Kaffee ohne den Zucker | Kaffee ohne Zucker | **ohne** usually stands without an article.
+@exercises
+F Das ist für ___ Lehrer. (the, one man) | den | Accusative.
+F Wir fahren durch ___ Tunnel. (a) | einen | Accusative masculine.
+F Ich gehe nicht ohne ___. (you, informal) | dich | Accusative pronoun.
+F Der Film beginnt ___ acht Uhr. (exactly) | um | Clock time.
+M "The café is around the corner" is: | Das Café ist um die Ecke / Das Café ist um der Ecke / Das Café ist gegen die Ecke | 1 | **die Ecke** stays **die**.
+T The present is for him. | Das Geschenk ist für ihn. | Accusative.
+T I'm against the plan. | Ich bin gegen den Plan. | Masculine.
+B wir / Park / den / durch / gehen | Wir gehen durch den Park. | "We walk through the park."
+@summary
+- **durch, für, gegen, ohne, um, bis** + accusative.
+- **für mich, ohne ihn, gegen den Plan**.
+- **um acht** exactly, **gegen acht** roughly.
+
+LESSON 38 | Dative Prepositions | Aus, bei, mit, nach, seit, von, zu, gegenüber.
+@intro
+A second group always takes the dative. These are among the most frequent words in the language, so their phrases soon become automatic: **mit dem Bus, zu Hause, nach Berlin**.
+@rules
+## The group
+- **aus** out of, from; **bei** at, near, with; **mit** with, by; **nach** after, to; **seit** since, for; **von** from, of; **zu** to; **gegenüber** opposite.
+## To: nach or zu?
+- **nach**: cities, countries without article, and **nach Hause**: **nach Rom, nach Italien**.
+- **zu**: people, places, events: **zum Arzt, zu meiner Oma, zur Schule**. But **zu Hause** is "at home".
+## From: aus or von?
+- **aus**: origin and out of a space: **aus Polen, aus dem Haus**. **von**: a person, a starting point: **von Anna, vom Bahnhof**.
+## Bei
+- At someone's place or company: **bei meinen Eltern, beim Friseur, bei Siemens**.
+## Seit
+- With the present: **Ich lerne seit einem Jahr Deutsch.**
+## Joined forms
+- **zum, zur, beim, vom** (lesson 41).
+@tables
+T Dative prepositions
+Preposition | English | Example
+aus | from, out of | aus der Schweiz
+bei | at, with | bei meinem Bruder
+mit | with, by | mit dem Zug
+nach | after, to | nach dem Essen
+seit | since, for | seit einer Woche
+von | from, of | von meiner Tante
+zu | to | zu den Nachbarn
+@examples
+Ich komme aus der Türkei. = I come from Turkey.
+Sie wohnt bei ihren Eltern. = She lives with her parents.
+Wir fahren mit dem Auto. = We're going by car.
+Nach der Arbeit gehe ich schwimmen. = After work I go swimming.
+Im Sommer fliegen wir nach Spanien. = In summer we're flying to Spain.
+Ich lerne seit einem Jahr Deutsch. = I've been learning German for a year.
+Der Brief ist von meiner Oma. = The letter is from my grandma.
+Ich gehe zum Arzt. = I'm going to the doctor.
+Er ist beim Friseur. = He's at the hairdresser's.
+Kommst du mit mir? = Are you coming with me?
+Ich bin zu Hause. = I'm at home.
+Das Hotel ist gegenüber dem Bahnhof. = The hotel is opposite the station.
+@transform
+> Going there, being there, coming from there
+Ich gehe zu Lisa. = I'm going to Lisa's.
+Ich bin bei Lisa. = I'm at Lisa's.
+Ich komme von Lisa. = I'm coming from Lisa's.
+> Home
+Ich gehe nach Hause. = I'm going home.
+Ich bin zu Hause. = I'm at home.
+> Noun to pronoun
+Ich fahre mit meinem Bruder. = I'm going with my brother.
+Ich fahre mit ihm. = I'm going with him.
+@dialogue
+A: Wie kommst du zur Arbeit? = How do you get to work?
+B: Mit dem Rad. Und du? = By bike. And you?
+A: Mit der Bahn. Nach der Arbeit gehe ich zum Sport. = By train. After work I go to the gym.
+B: Ich gehe direkt nach Hause! = I go straight home!
+@mistakes
+mit das Auto | mit dem Auto | Always dative.
+Ich gehe zu Hause. | Ich gehe nach Hause. | Direction: **nach Hause**; **zu Hause** is "at home".
+Ich fahre zu Berlin. | Ich fahre nach Berlin. | Cities take **nach**.
+@exercises
+F Ich fahre mit ___ Bus. (the) | dem | Masculine dative.
+F Nach ___ Schule spielen wir. (the) | der | Feminine dative.
+F Seit ___ Monat wohne ich hier. (one) | einem | Masculine dative.
+F Wir fliegen ___ Japan. (to) | nach | A country without an article.
+M "I'm at the doctor's" is: | Ich bin zum Arzt / Ich bin beim Arzt / Ich bin nach dem Arzt | 2 | Being there: **bei**.
+M "She comes from Turkey" is: | Sie kommt aus Türkei / Sie kommt aus der Türkei / Sie kommt von Türkei | 2 | **die Türkei**, dative **der**.
+T I live with my parents. | Ich wohne bei meinen Eltern. | "At their place": **bei**.
+T Are you coming with me? (informal) | Kommst du mit mir? | Dative pronoun.
+B Auto / dem / fahren / mit / wir | Wir fahren mit dem Auto. | "We're going by car."
+@summary
+- **aus, bei, mit, nach, seit, von, zu, gegenüber** + dative.
+- **nach** cities, countries, **nach Hause**; **zu** people and places.
+- **zu Hause** at home, **bei** at someone's.
+- **seit** + present.
+
+LESSON 39 | Two-way Prepositions | An, auf, hinter, in, neben, über, unter, vor, zwischen; location versus destination.
+@intro
+Nine prepositions can take both cases. The question decides: **Wohin?** (where to?) takes the accusative, **Wo?** (where?) takes the dative.
+@rules
+## The nine
+- **an** at, on (a vertical surface, edge); **auf** on (top); **hinter** behind; **in** in; **neben** next to; **über** above, over; **unter** under; **vor** in front of; **zwischen** between.
+## The test
+- **Wohin?** Movement to a new place: **Ich gehe** {A:in den Park}.
+- **Wo?** Position, or movement inside a place: **Ich bin** {D:im Park}. **Ich laufe** {D:im Park}.
+## Verb pairs
+- Put and be: **stellen / stehen** (upright), **legen / liegen** (flat), **setzen / sitzen** (sit), **hängen / hängen** (hang).
+- **Ich lege das Buch** {A:auf den Tisch}. **Das Buch liegt** {D:auf dem Tisch}.
+## Time
+- **an, in, vor** with time: dative: **am Montag, im Mai, vor einem Jahr** (a year ago).
+## Useful places
+- **ins Kino, in die Schule, ans Meer, auf die Post, in die Schweiz**.
+@tables
+T Where to, or where?
+Preposition | Wohin? Accusative | Wo? Dative
+in | in die Küche | in der Küche
+auf | auf den Tisch | auf dem Tisch
+an | an die Wand | an der Wand
+unter | unter das Bett | unter dem Bett
+vor | vor die Tür | vor der Tür
+neben | neben den Stuhl | neben dem Stuhl
+@examples
+Ich gehe in die Küche. = I'm going into the kitchen.
+Ich koche in der Küche. = I'm cooking in the kitchen.
+Leg das Buch auf den Tisch! = Put the book on the table!
+Das Buch liegt auf dem Tisch. = The book is on the table.
+Das Bild hängt an der Wand. = The picture is hanging on the wall.
+Die Katze schläft unter dem Bett. = The cat is sleeping under the bed.
+Wir fahren ans Meer. = We're going to the seaside.
+Im Sommer sind wir am Meer. = In summer we're at the seaside.
+Das Auto steht vor dem Haus. = The car is in front of the house.
+Setz dich neben mich! = Sit down next to me!
+Vor einem Jahr war ich in Wien. = A year ago I was in Vienna.
+Die Lampe hängt über dem Tisch. = The lamp hangs over the table.
+@transform
+> Going and being
+Ich gehe ins Kino. = I'm going to the cinema.
+Ich bin im Kino. = I'm at the cinema.
+> Putting and lying
+Ich stelle die Flasche auf den Tisch. = I put the bottle on the table.
+Die Flasche steht auf dem Tisch. = The bottle is on the table.
+> Into the street and in the street
+Die Kinder laufen auf die Straße. = The children run into the street.
+Die Kinder spielen auf der Straße. = The children play in the street.
+@dialogue
+A: Wo ist meine Brille? = Where are my glasses?
+B: Sie liegt neben dem Fernseher. = They're next to the TV.
+A: Und wohin hast du die Zeitung gelegt? = And where did you put the newspaper?
+B: Ich habe sie auf den Stuhl gelegt. = I put it on the chair.
+@mistakes
+Ich bin in die Schule. | Ich bin in der Schule. | Position: dative.
+Ich gehe im Kino. (to the cinema) | Ich gehe ins Kino. | Direction: accusative.
+Ich lege auf dem Bett. | Ich liege auf dem Bett. | **legen** needs an object; you yourself **liegen**.
+@exercises
+F Wir gehen in ___ Garten. (the, direction) | den | Accusative.
+F Wir sitzen in ___ Garten. (the) | dem | Usually joined: **im**.
+F Das Bild hängt an ___ Wand. | der | Position, feminine.
+F Ich hänge das Bild an ___ Wand. | die | Direction.
+F Die Schuhe stehen unter ___ Bett. | dem | Position, neuter.
+M "Wo?" asks for: | accusative / dative / genitive | 2 | Position.
+M "Put the book on the table" is: | Leg das Buch auf dem Tisch / Leg das Buch auf den Tisch / Lieg das Buch auf den Tisch | 2 | Direction and **legen**.
+T The cat is under the bed. | Die Katze ist unter dem Bett. | Position.
+B Meer / fahren / wir / ans | Wir fahren ans Meer. | "We're going to the seaside."
+@summary
+- **an, auf, hinter, in, neben, über, unter, vor, zwischen**.
+- **Wohin?** accusative; **Wo?** dative.
+- **legen, stellen, setzen** + accusative; **liegen, stehen, sitzen** + dative.
+- With time: dative.
+
+LESSON 40 | Genitive Prepositions | Während, wegen, trotz, statt and register variation.
+@intro
+A few prepositions take the genitive. They belong mostly to written and careful German. In conversation many people use the dative with them, and you will hear both.
+@rules
+## The main ones
+- **während** during, **wegen** because of, **trotz** in spite of, **(an)statt** instead of.
+- Also **innerhalb** within, **außerhalb** outside.
+## Forms
+- {G:des ... -s} masculine and neuter, {G:der} feminine and plural: **während** {G:des Films}, **wegen** {G:der Kälte}, **trotz** {G:der Probleme}.
+## Spoken German
+- **wegen dem Regen, während dem Essen**. Common in speech; avoid it in formal writing.
+- With pronouns: **meinetwegen, deinetwegen**; in speech **wegen mir, wegen dir**.
+## Plural without an article
+- Dative, because the genitive would be invisible: **wegen Problemen**.
+## Während twice
+- Preposition: **während des Essens**. Conjunction with a verb: **während ich esse**.
+@tables
+T Genitive prepositions
+Preposition | English | Example
+während | during | während der Woche
+wegen | because of | wegen des Wetters
+trotz | in spite of | trotz des Regens
+statt | instead of | statt eines Autos
+innerhalb | within | innerhalb eines Jahres
+außerhalb | outside | außerhalb der Stadt
+@examples
+Während der Woche habe ich keine Zeit. = During the week I have no time.
+Wegen des Regens bleiben wir zu Hause. = Because of the rain we're staying at home.
+Trotz der Kälte gehen wir spazieren. = In spite of the cold we're going for a walk.
+Statt eines Kuchens kaufe ich Obst. = Instead of a cake I'm buying fruit.
+Während des Films hat er geschlafen. = He slept during the film.
+Wir wohnen außerhalb der Stadt. = We live outside the city.
+Sie antwortet innerhalb eines Tages. = She answers within a day.
+Wegen dem Stau komme ich später. = Because of the traffic jam I'll be late. (spoken)
+Deinetwegen sind wir zu spät! = Because of you we're late!
+Trotz allem war es schön. = In spite of everything it was nice.
+Während der Ferien arbeitet sie. = She works during the holidays.
+Wegen einer Krankheit ist das Geschäft geschlossen. = The shop is closed because of illness.
+@transform
+> Spoken and written
+wegen dem Wetter = because of the weather (spoken)
+wegen des Wetters = because of the weather (written)
+> Clause to preposition
+Weil es regnet, bleibe ich hier. = Because it's raining, I'm staying here.
+Wegen des Regens bleibe ich hier. = Because of the rain I'm staying here.
+> During and while
+während des Essens = during the meal
+während wir essen = while we're eating
+@dialogue
+A: Warum ist der Zug so spät? = Why is the train so late?
+B: Wegen eines Unfalls. = Because of an accident.
+A: Fährt er trotz des Schnees? = Is it running in spite of the snow?
+B: Ja, aber während der Nacht nicht. = Yes, but not during the night.
+@mistakes
+wegen des Regen | wegen des Regens | The noun needs **-s**.
+trotz es regnet | obwohl es regnet | With a verb, use the conjunction **obwohl**.
+während die Woche | während der Woche | Genitive feminine: **der**.
+@exercises
+F Trotz ___ Wetters gehen wir raus. (the) | des | Neuter genitive.
+F Während ___ Pause trinke ich Kaffee. (the) | der | Feminine genitive.
+F Wegen des ___ (Unfall) ist die Straße zu. | Unfalls | **-s**.
+F Statt ___ Autos kauft er ein Rad. (a) | eines | Neuter genitive.
+M In a formal letter you write: | wegen dem schlechten Wetter / wegen des schlechten Wetters / wegen das schlechte Wetter | 2 | Genitive.
+M "Because of me" can be: | meinetwegen / wegen ich / meinwegen | 1 | In speech also **wegen mir**.
+T During the week I have no time. | Während der Woche habe ich keine Zeit. | Verb second.
+B Stadt / der / außerhalb / wohnen / wir | Wir wohnen außerhalb der Stadt. | "We live outside the city."
+@summary
+- **während, wegen, trotz, statt, innerhalb, außerhalb** + genitive.
+- In speech often dative: **wegen dem Regen**.
+- With a verb use **während, weil, obwohl**.
+
+LESSON 41 | Contractions | Am, im, ins, zum, zur, beim, vom; distinguish contracted and uncontracted articles.
+@intro
+Prepositions often join with the article: **in dem** becomes **im**. Some of these forms are practically obligatory; leaving the article separate gives it extra weight: "in that".
+@rules
+## Standard short forms
+- **am** (an dem), **im** (in dem), **ins** (in das), **ans** (an das), **zum** (zu dem), **zur** (zu der), **beim** (bei dem), **vom** (von dem).
+- Only **zur** exists for a feminine article: **in der, bei der, von der** stay apart.
+## Always joined
+- Dates, days, seasons: **am Montag, im Winter**. Fixed phrases: **zum Beispiel, im Moment, zur Schule gehen**. Superlative: **am besten**. Infinitive nouns: **beim Essen, zum Trinken**.
+## Kept apart
+- When the article means "that particular one": **in dem Haus, das du siehst** (in the house that you see).
+- Before **ein**: never joined: **in einem Haus**.
+## Informal
+- **aufs, fürs, durchs, ums** are normal in speech and writing; **aufm, inner** only in speech.
+@tables
+T Contractions
+Full | Short | Example
+an dem | am | am Fenster
+in dem | im | im Büro
+in das | ins | ins Bett
+zu dem | zum | zum Bahnhof
+zu der | zur | zur Post
+bei dem | beim | beim Arzt
+von dem | vom | vom Markt
+an das | ans | ans Meer
+@examples
+Am Montag arbeite ich nicht. = I don't work on Monday.
+Im Winter ist es dunkel. = In winter it's dark.
+Ich gehe ins Bett. = I'm going to bed.
+Wie komme ich zum Bahnhof? = How do I get to the station?
+Sie geht zur Schule. = She goes to school.
+Er kommt vom Markt. = He's coming from the market.
+Beim Essen reden wir viel. = We talk a lot while eating.
+Hast du etwas zum Trinken? = Do you have something to drink?
+Zum Beispiel am Abend. = For example, in the evening.
+Ich wohne in dem Haus da. = I live in that house there.
+Der Hund liegt am Fenster. = The dog is lying by the window.
+Er ist im Moment nicht da. = He's not here at the moment.
+@transform
+> Where to and where
+Ich gehe ins Büro. = I'm going to the office.
+Ich bin im Büro. = I'm at the office.
+> Masculine and feminine
+Ich gehe zum Markt. = I'm going to the market.
+Ich gehe zur Bank. = I'm going to the bank.
+> The house, that house
+Ich bin im Haus. = I'm in the house.
+Ich wohne in dem Haus, das du siehst. = I live in the house you can see.
+@dialogue
+A: Gehst du heute ins Kino? = Are you going to the cinema today?
+B: Nein, ich muss zum Zahnarzt. = No, I have to go to the dentist.
+A: Oh! Und am Samstag? = Oh! And on Saturday?
+B: Am Samstag gern! = On Saturday, gladly!
+@mistakes
+in dem Montag | am Montag | Days take **am**.
+Ich gehe zum Schule. | Ich gehe zur Schule. | **die Schule**: zu der.
+im einem Haus | in einem Haus | **im** already contains "the".
+@exercises
+F Ich gehe ___ Post. (zu der) | zur | Feminine.
+F ___ Sommer schwimmen wir. (in dem) | Im | Seasons.
+F Er ist ___ Friseur. (bei dem) | beim | At someone's.
+F Wir gehen ___ Theater. (in das) | ins | Direction, neuter.
+M "On Friday" is: | im Freitag / am Freitag / zum Freitag | 2 | Days take **am**.
+M Which cannot be joined? | in der / in dem / zu der | 1 | There is no short form.
+T I'm going to bed. | Ich gehe ins Bett. | **in das Bett**.
+T How do I get to the station? | Wie komme ich zum Bahnhof? | **zu dem**.
+B zum / muss / Zahnarzt / ich | Ich muss zum Zahnarzt. | "I have to go to the dentist." No second verb needed.
+@summary
+- **am, im, ins, ans, zum, zur, beim, vom**.
+- Days **am**, months and seasons **im**.
+- Apart when you mean "that one"; never before **ein**.
+
+LESSON 42 | Direct and Indirect Object Pronouns | Mich/mir, ihn/ihm etc.; case selection.
+@intro
+You have met the accusative and dative pronouns separately. Now put them side by side and practise choosing: is the person the target of the action (**mich**), or the receiver (**mir**)?
+@rules
+## Three things decide the case
+- The role: direct object {A:ihn}, receiver {D:ihm}.
+- The verb: **sehen, lieben, fragen, anrufen, kennen** + accusative; **helfen, danken, gefallen, gehören, glauben** + dative.
+- The preposition: **für** {A:mich}, **mit** {D:mir}.
+## Watch out for English
+- "I ask him": **Ich frage** {A:ihn}. "I call her": **Ich rufe** {A:sie} **an**. "I help him": **Ich helfe** {D:ihm}. "I answer him": **Ich antworte** {D:ihm}.
+## Things too
+- **Der Schlüssel? Ich suche** {A:ihn}.
+## Position
+- Pronouns come early, right after the verb: **Ich habe ihn gestern gesehen.**
+@tables
+T Pronouns in three cases
+Nominative | Accusative | Dative
+ich | mich | mir
+du | dich | dir
+er | ihn | ihm
+sie | sie | ihr
+es | es | ihm
+wir | uns | uns
+ihr | euch | euch
+sie / Sie | sie / Sie | ihnen / Ihnen
+@examples
+Ich sehe ihn. = I see him.
+Ich helfe ihm. = I help him.
+Er ruft sie an. = He calls her.
+Er schreibt ihr. = He writes to her.
+Kannst du mich hören? = Can you hear me?
+Kannst du mir zuhören? = Can you listen to me?
+Ich frage Sie. = I'm asking you. (formal)
+Ich danke Ihnen. = I thank you. (formal)
+Die Schuhe gefallen mir. Ich kaufe sie. = I like the shoes. I'm buying them.
+Hat er euch besucht? = Did he visit you?
+Glaubst du mir nicht? = Don't you believe me?
+Ich habe dich vermisst. = I missed you.
+@transform
+> Same person, two cases
+Ich kenne Anna. Ich kenne sie. = I know Anna. I know her.
+Ich danke Anna. Ich danke ihr. = I thank Anna. I thank her.
+> With prepositions
+Das ist für dich. = That's for you.
+Das ist von dir. = That's from you.
+> Asking and answering
+Er fragt mich. = He asks me.
+Ich antworte ihm. = I answer him.
+@dialogue
+A: Hast du Paul gesehen? = Have you seen Paul?
+B: Ja, ich habe ihn getroffen und ihm alles erzählt. = Yes, I met him and told him everything.
+A: Hat er dir geglaubt? = Did he believe you?
+B: Nein, er hat mich nur angelacht. = No, he just smiled at me.
+@mistakes
+Ich frage ihm. | Ich frage ihn. | **fragen** takes the accusative.
+Ich helfe sie. | Ich helfe ihr. | **helfen** takes the dative.
+Ruf mir an! | Ruf mich an! | **anrufen** takes the accusative in standard German.
+@exercises
+F Ich liebe ___. (you, informal) | dich | Accusative.
+F Das gehört ___. (him) | ihm | **gehören** + dative.
+F Kannst du ___ helfen? (us) | uns | Same form in both cases.
+F Ich rufe ___ morgen an. (you, formal) | Sie | Accusative.
+M "I believe her" is: | Ich glaube sie / Ich glaube ihr / Ich glaube ihre | 2 | **glauben** + dative.
+M "Ask him!" is: | Frag ihm! / Frag ihn! / Frag er! | 2 | Accusative.
+T He writes to me every day. | Er schreibt mir jeden Tag. | Dative, right after the verb.
+T I've known them for years. | Ich kenne sie seit Jahren. | Present with **seit**.
+B gestern / habe / ihn / gesehen / ich | Ich habe ihn gestern gesehen. | The pronoun comes early.
+@summary
+- **mich / mir, dich / dir, ihn / ihm, sie / ihr, sie / ihnen**.
+- Role, verb or preposition decides.
+- Accusative: **fragen, anrufen**. Dative: **helfen, danken, glauben, antworten**.
+
+LESSON 43 | Multiple Objects | Noun versus pronoun ordering: Ich gebe dem Jungen das Buch → Ich gebe es ihm.
+@intro
+When a sentence has two objects, their order depends on whether they are nouns or pronouns. The rule is short, and one chain of sentences shows all of it: **Ich gebe dem Jungen das Buch → Ich gebe es ihm.**
+@rules
+## Two nouns: dative first
+D slots Ich gebe:verb | {D:dem Jungen}:dative | {A:das Buch}:accusative
+## One pronoun: the pronoun first
+D slots Ich gebe:verb | {D:ihm}:pronoun | {A:das Buch}:noun
+D slots Ich gebe:verb | {A:es}:pronoun | {D:dem Jungen}:noun
+## Two pronouns: accusative first
+D slots Ich gebe:verb | {A:es}:accusative | {D:ihm}:dative
+## In the bracket
+- The same order inside longer sentences: **Ich habe es ihm gegeben. Ich will es ihr zeigen.**
+## With another first element
+- Pronouns follow the verb and subject: **Morgen gebe ich es dir.**
+@tables
+T Order of two objects
+Objects | Order | Example
+noun + noun | dative, accusative | dem Kind den Ball
+one pronoun | pronoun first | ihm den Ball / ihn dem Kind
+two pronouns | accusative, dative | ihn ihm
+@examples
+Ich gebe dem Jungen das Buch. = I give the boy the book.
+Ich gebe ihm das Buch. = I give him the book.
+Ich gebe es dem Jungen. = I give it to the boy.
+Ich gebe es ihm. = I give it to him.
+Kannst du es mir zeigen? = Can you show it to me?
+Sie hat ihn mir geschenkt. = She gave it to me. (den Ring)
+Er erklärt den Kindern die Regel. = He explains the rule to the children.
+Er erklärt sie ihnen. = He explains it to them.
+Morgen bringe ich es dir. = I'll bring it to you tomorrow.
+Hast du es ihr gesagt? = Did you tell her?
+Ich kann es Ihnen empfehlen. = I can recommend it to you. (formal)
+Schick sie mir bitte! = Send them to me, please! (die Fotos)
+@transform
+> The whole chain
+Ich gebe dem Jungen das Buch. = I give the boy the book.
+Ich gebe ihm das Buch. = I give him the book.
+Ich gebe es ihm. = I give it to him.
+> Into the past
+Ich gebe es ihm. = I give it to him.
+Ich habe es ihm gegeben. = I gave it to him.
+> With another gender
+Ich kaufe dir den Mantel. = I'm buying you the coat.
+Ich kaufe ihn dir. = I'm buying it for you.
+@dialogue
+A: Hast du Mama das Foto gezeigt? = Have you shown Mum the photo?
+B: Nein, ich zeige es ihr heute Abend. = No, I'll show it to her this evening.
+A: Kannst du es mir auch schicken? = Can you send it to me too?
+B: Klar, ich schicke es dir jetzt. = Sure, I'll send it to you now.
+@mistakes
+Ich gebe ihm es. | Ich gebe es ihm. | Two pronouns: accusative first.
+Ich gebe das Buch ihm. | Ich gebe ihm das Buch. | A pronoun goes before a noun.
+Ich habe gegeben es ihm. | Ich habe es ihm gegeben. | The participle stays at the end.
+@exercises
+F Der Ball? Ich gebe ___ dir. | ihn | Masculine accusative.
+F Die Rechnung? Ich zahle ___ dir nicht! | sie | Feminine.
+F Ich zeige es ___. (them) | ihnen | Dative second.
+M "I'll show it (das Haus) to you": | Ich zeige dir es / Ich zeige es dir / Ich zeige es dich | 2 | Accusative, then dative.
+M With two nouns the usual order is: | accusative, dative / dative, accusative / free | 2 | The person first.
+T I gave it to him. (es) | Ich habe es ihm gegeben. | Inside the bracket.
+T Can you explain it to me? (es, informal) | Kannst du es mir erklären? | Infinitive last.
+B dir / bringe / morgen / es / ich | Morgen bringe ich es dir. | **Ich bringe es dir morgen** is right too.
+@summary
+- Nouns: dative, then accusative.
+- A pronoun goes before a noun.
+- Two pronouns: accusative, then dative: **es ihm**.
+
+LESSON 44 | Reflexive Verbs | Sich, dich/dir etc.; accusative/dative reflexives and fixed reflexive verbs.
+@intro
+Reflexive verbs carry a pronoun that points back to the subject: **Ich wasche mich** (I wash myself). German has many more of them than English, often without any idea of "self": **Ich freue mich** (I'm glad).
+@rules
+## Accusative
+- **mich, dich, sich, uns, euch, sich**. Only **sich** is new: for **er, sie, es, sie, Sie**.
+## Dative
+- If there is another object, the pronoun is dative: **Ich wasche** {D:mir} {A:die Hände}. **Ich kaufe** {D:mir} {A:ein Eis}.
+- Only **mir** and **dir** look different.
+## Always reflexive
+- **sich freuen** be glad, **sich beeilen** hurry, **sich erinnern** remember, **sich interessieren** be interested, **sich erkälten** catch a cold, **sich verspäten** be late.
+## Position
+- Right after the verb, or after a pronoun subject: **Heute fühle ich mich gut.**
+## Perfekt
+- Always with **haben**: **Ich habe mich verlaufen** (I got lost).
+@tables
+T Reflexive pronouns
+Person | Accusative | Dative
+ich | mich | mir
+du | dich | dir
+er / sie / es | sich | sich
+wir | uns | uns
+ihr | euch | euch
+sie / Sie | sich | sich
+@examples
+Ich wasche mich. = I wash (myself).
+Ich wasche mir die Hände. = I wash my hands.
+Beeil dich! = Hurry up!
+Wir freuen uns auf die Ferien. = We're looking forward to the holidays.
+Er interessiert sich für Musik. = He's interested in music.
+Setzen Sie sich, bitte! = Please sit down! (formal)
+Ich habe mich erkältet. = I've caught a cold.
+Erinnerst du dich an mich? = Do you remember me?
+Sie zieht sich an. = She's getting dressed.
+Putz dir die Zähne! = Brush your teeth!
+Wie fühlst du dich? = How do you feel?
+Ich kann mir das nicht vorstellen. = I can't imagine that.
+@transform
+> Someone else and yourself
+Ich wasche das Kind. = I wash the child.
+Ich wasche mich. = I wash myself.
+> Accusative and dative
+Ich kämme mich. = I comb my hair.
+Ich kämme mir die Haare. = I comb my hair.
+> Changing the person
+Ich freue mich. = I'm glad.
+Sie freut sich. = She's glad.
+Wir freuen uns. = We're glad.
+@dialogue
+A: Beeil dich, wir verspäten uns! = Hurry up, we're going to be late!
+B: Ich muss mir noch die Schuhe anziehen. = I still have to put on my shoes.
+A: Freust du dich auf das Konzert? = Are you looking forward to the concert?
+B: Ja, sehr! = Yes, very much!
+@mistakes
+Ich freue auf den Urlaub. | Ich freue mich auf den Urlaub. | The pronoun is part of the verb.
+Ich wasche mich die Hände. | Ich wasche mir die Hände. | With another object: dative.
+Er wäscht ihn. (himself) | Er wäscht sich. | **ihn** would be another person.
+@exercises
+F Ich interessiere ___ für Kunst. | mich | Accusative.
+F Putz ___ die Zähne! | dir | Dative, because of **die Zähne**.
+F Anna setzt ___. | sich | Third person.
+F Wir haben ___ verlaufen. | uns | "We got lost."
+M "She's getting dressed" is: | Sie zieht an / Sie zieht sich an / Sie zieht ihr an | 2 | Reflexive and separable.
+M "Do you remember?" (informal) is: | Erinnerst du? / Erinnerst du dich? / Erinnerst du dir? | 2 | Accusative.
+T Hurry up! (informal) | Beeil dich! | **sich beeilen**.
+T I've caught a cold. | Ich habe mich erkältet. | With **haben**.
+B uns / auf / freuen / Ferien / wir / die | Wir freuen uns auf die Ferien. | "We're looking forward to the holidays."
+@summary
+- **mich, dich, sich, uns, euch, sich**; dative **mir, dir** with another object.
+- Many verbs are always reflexive: **sich freuen, sich beeilen**.
+- Perfekt with **haben**.
+
+LESSON 45 | Reciprocal and Indefinite Pronouns | Einander, man, jemand, niemand, etwas and nichts.
+@intro
+This lesson covers small words for "each other", "one", "somebody" and "nothing". They are short, very frequent, and their forms change only a little.
+@rules
+## Each other
+- **einander**, or simply **sich / uns / euch**: **Sie lieben sich. Wir helfen uns.**
+- With prepositions, one word: **miteinander, voneinander, nebeneinander**.
+## Man
+- "One, you, people, they": **Hier spricht man Deutsch.** Verb in the **er** form. Accusative {A:einen}, dative {D:einem}. Do not write it like **der Mann**.
+## Somebody, nobody
+- **jemand, niemand**: accusative **jemanden, niemanden**; dative **jemandem, niemandem**. In speech the endings often drop.
+## Something, nothing
+- **etwas** (spoken **was**), **nichts**. With an adjective: capital letter and **-es**: **etwas Gutes, nichts Neues**.
+## Everything, everyone
+- **alles** everything, **alle** everyone (plural), **jeder** each. **einer, eine, eins** one of them; **keiner** none.
+@tables
+T Indefinite pronouns
+Nominative | Accusative | Dative
+man | einen | einem
+jemand | jemanden | jemandem
+niemand | niemanden | niemandem
+keiner | keinen | keinem
+@examples
+Wir kennen uns seit Jahren. = We've known each other for years.
+Sie sprechen nicht miteinander. = They don't talk to each other.
+Wie sagt man das auf Deutsch? = How do you say that in German?
+Man darf hier nicht parken. = You can't park here.
+Jemand hat angerufen. = Somebody called.
+Ich kenne hier niemanden. = I don't know anybody here.
+Möchtest du etwas trinken? = Would you like something to drink?
+Es gibt nichts Neues. = There's nothing new.
+Alles ist gut. = Everything is fine.
+Alle sind da. = Everyone is here.
+Keiner weiß es. = Nobody knows.
+Hast du ein Taschentuch? Ja, hier ist eins. = Do you have a tissue? Yes, here's one.
+@transform
+> One direction and both
+Ich helfe ihm und er hilft mir. = I help him and he helps me.
+Wir helfen uns. = We help each other.
+> Somebody and nobody
+Ich sehe jemanden. = I see somebody.
+Ich sehe niemanden. = I don't see anybody.
+> With an adjective
+etwas = something
+etwas Schönes = something beautiful
+@dialogue
+A: Ist da jemand? = Is anybody there?
+B: Nein, ich sehe niemanden. = No, I don't see anybody.
+A: Hast du etwas gehört? = Did you hear something?
+B: Nein, nichts. = No, nothing.
+@mistakes
+Mann spricht hier Deutsch. | Man spricht hier Deutsch. | **Mann** is "man" (male person).
+Ich sehe nicht jemanden. | Ich sehe niemanden. | "Not anybody" is **niemand**.
+etwas gutes | etwas Gutes | Capital letter: it acts as a noun.
+@exercises
+F ___ sagt "Guten Appetit". (one) | Man | General statement.
+F Ich habe ___ gesehen. (nobody) | niemanden | Accusative.
+F Wir wollen etwas ___ essen. (warm) | Warmes | Capital and **-es**.
+F Sie wohnen ___ einander. (next to; one word) | neben | **nebeneinander**.
+M "Everyone is here" is: | Alles ist da / Alle sind da / Jeder sind da | 2 | **alle** is plural.
+M "They love each other" is: | Sie lieben sie / Sie lieben sich / Sie lieben selbst | 2 | Reciprocal **sich**.
+T How do you say that in German? | Wie sagt man das auf Deutsch? | **auf Deutsch**.
+T There's nothing new. | Es gibt nichts Neues. | Capital **N**.
+B niemanden / kenne / hier / ich | Ich kenne hier niemanden. | "I don't know anybody here."
+@summary
+- **sich, uns, einander, miteinander**: each other.
+- **man** + **er** form.
+- **jemand / niemand** + case endings.
+- **etwas Gutes, nichts Neues**; **alles** things, **alle** people.
+
+LESSON 46 | Da- and Wo-compounds | Darauf, damit, darüber, worauf, womit; prepositional objects with people versus things.
+@intro
+After a preposition you cannot say "it" for a thing in German. Instead of "with it" you say **damit**, instead of "about it" **darüber**. Questions work the same way with **wo-**: **womit? worüber?**
+@rules
+## Da-compounds
+- **da** + preposition: **damit, dafür, davon, danach**. With **r** before a vowel: **daran, darauf, darin, darüber**.
+- Only for things and ideas: **Ich warte auf den Bus. – Ich warte darauf.**
+- People take the pronoun: **Ich warte auf Paul. – Ich warte auf ihn.**
+## Wo-compounds
+- Things: **Worauf wartest du?** People: **Auf wen wartest du?**
+- In speech also **Auf was wartest du?**
+## Pointing forward
+- **da-** can announce a clause: **Ich freue mich darauf, dich zu sehen. Es hängt davon ab, ob er kommt.**
+## Not possible
+- With **ohne, seit, gegenüber** and the genitive prepositions.
+@tables
+T Thing or person?
+Verb | Thing | Person
+warten auf | darauf / worauf? | auf ihn / auf wen?
+sprechen über | darüber / worüber? | über sie / über wen?
+denken an | daran / woran? | an dich / an wen?
+fahren mit | damit / womit? | mit ihr / mit wem?
+@examples
+Worauf wartest du? = What are you waiting for?
+Auf wen wartest du? = Who are you waiting for?
+Ich warte schon lange darauf. = I've been waiting for it for a long time.
+Womit fährst du zur Arbeit? = What do you go to work by?
+Ich denke oft daran. = I often think of it.
+Worüber sprecht ihr? = What are you talking about?
+Ich bin dafür. = I'm in favour.
+Ich bin dagegen. = I'm against it.
+Hast du etwas dagegen? = Do you mind?
+Er hat einen Hammer und arbeitet damit. = He has a hammer and works with it.
+Was ist darin? = What's in it?
+Ich freue mich darauf, dich zu sehen. = I'm looking forward to seeing you.
+@transform
+> Thing and person
+Ich spreche über den Film. Ich spreche darüber. = I'm talking about the film. I'm talking about it.
+Ich spreche über Anna. Ich spreche über sie. = I'm talking about Anna. I'm talking about her.
+> Statement to question
+Ich denke an den Urlaub. = I'm thinking of the holiday.
+Woran denkst du? = What are you thinking of?
+> Pointing to a clause
+Ich warte auf den Sommer. = I'm waiting for the summer.
+Ich warte darauf, dass es Sommer wird. = I'm waiting for summer to come.
+@dialogue
+A: Worüber lachst du? = What are you laughing about?
+B: Über den Film von gestern. = About yesterday's film.
+A: Ach, darüber musste ich auch lachen. = Oh, I had to laugh about that too.
+B: Und an wen hat dich der Mann erinnert? = And who did the man remind you of?
+@mistakes
+Ich warte auf es. | Ich warte darauf. | Things: **da-** + preposition.
+Paul? Ich denke oft daran. | Paul? Ich denke oft an ihn. | People take the pronoun.
+Was wartest du auf? | Worauf wartest du? | The preposition joins the question word.
+@exercises
+F ___ fährst du? – Mit dem Zug. | Womit | A thing.
+F Mit ___ fährst du? – Mit Lena. | wem | A person, dative.
+F Ich freue mich ___. (auf + it) | darauf | With **r** before a vowel.
+F Wir sind ___. (against it) | dagegen | **da** + **gegen**.
+M "Ich spreche über Tom" with a pronoun: | Ich spreche darüber / Ich spreche über ihn / Ich spreche über es | 2 | A person.
+M "What are you thinking about?" is: | An was du denkst? / Woran denkst du? / Was denkst du an? | 2 | **denken an**.
+T What are you waiting for? (informal) | Worauf wartest du? | **warten auf**.
+T Do you mind? (informal) | Hast du etwas dagegen? | Literally "have something against it".
+B oft / daran / denke / ich | Ich denke oft daran. | "I often think of it."
+@summary
+- Things: **damit, darauf, darüber**; questions **womit, worauf, worüber**.
+- People: preposition + pronoun; **auf wen, mit wem**.
+- **da-** can point to a following clause.
+
+LESSON 47 | Word Order in Main Clauses | Verb-second after fronted time/place/topic; inversion and sentence brackets.
+@intro
+You already know "verb second". Now look at the whole main clause as a frame: the first position, the two verb positions, and the space between them.
+@rules
+## The frame
+D slots Gestern:first position | habe:verb | ich meinem Bruder ein Buch:middle | gekauft:second verb part
+- The end holds the infinitive, participle or separable prefix.
+## First position
+- One element only: subject, time, place, object, or a whole clause: **Wenn es regnet, bleibe ich hier.**
+- Not counted: **und, oder, aber, denn, sondern** and **ja, nein** with a comma.
+- What you put first is what you talk about.
+## The middle
+- Pronouns early; then time, reason, manner, place: **Ich fahre morgen wegen der Arbeit mit dem Zug nach Bonn.**
+- Known things before new things: **Ich habe das Buch gestern einem Freund gegeben.**
+## Nicht
+- Before the part it cancels, or late in the middle: **Ich habe ihn gestern nicht gesehen.**
+@tables
+T The main clause
+First | Verb | Middle | End
+Ich | habe | gestern Paul | getroffen.
+Morgen | muss | ich früh | aufstehen.
+Den Film | kenne | ich schon. | –
+Um sechs | steht | sie | auf.
+@examples
+Gestern habe ich lange gearbeitet. = Yesterday I worked for a long time.
+Den Wein bringe ich mit. = The wine, I'll bring.
+In Deutschland trinkt man viel Kaffee. = In Germany people drink a lot of coffee.
+Morgen muss ich früh aufstehen. = Tomorrow I have to get up early.
+Leider kann ich nicht kommen. = Unfortunately I can't come.
+Wenn es regnet, bleibe ich zu Hause. = If it rains, I'll stay at home.
+Wir fahren im Sommer mit dem Auto nach Italien. = We're driving to Italy in summer.
+Mir gefällt das nicht. = I don't like that.
+Nein, das weiß ich nicht. = No, I don't know that.
+Und dann ist er gegangen. = And then he left.
+Heute Abend rufe ich dich an. = I'll call you this evening.
+Dem Chef habe ich nichts gesagt. = I said nothing to the boss.
+@transform
+> Four starts for one sentence
+Ich habe meinem Vater gestern das Auto geliehen. = I lent my father the car yesterday.
+Gestern habe ich meinem Vater das Auto geliehen. = Yesterday I lent my father the car.
+Meinem Vater habe ich gestern das Auto geliehen. = To my father I lent the car yesterday.
+Das Auto habe ich gestern meinem Vater geliehen. = The car I lent to my father yesterday.
+> Filling the middle
+Ich fahre nach Bonn. = I'm going to Bonn.
+Ich fahre morgen nach Bonn. = I'm going to Bonn tomorrow.
+Ich fahre morgen mit dem Zug nach Bonn. = I'm going to Bonn by train tomorrow.
+@dialogue
+A: Kommst du am Freitag mit? = Are you coming along on Friday?
+B: Am Freitag kann ich leider nicht. = On Friday I can't, unfortunately.
+A: Und am Samstag? = And on Saturday?
+B: Samstag habe ich Zeit. = On Saturday I have time.
+@mistakes
+Gestern ich habe gearbeitet. | Gestern habe ich gearbeitet. | Only one element before the verb.
+Ich fahre nach Bonn morgen mit dem Zug. | Ich fahre morgen mit dem Zug nach Bonn. | Time, manner, place.
+Wenn es regnet, ich bleibe hier. | Wenn es regnet, bleibe ich hier. | The clause fills position one.
+@exercises
+F Heute ___ ich keine Zeit. (haben) | habe | Verb second.
+F Morgen stehe ich um sechs ___. (aufstehen) | auf | The prefix closes the frame.
+M Which is correct? | Leider ich kann nicht / Leider kann ich nicht / Leider nicht ich kann | 2 | **Leider** is position one.
+M Best order: | Wir fliegen nach Rom im Mai / Wir fliegen im Mai nach Rom / Wir im Mai fliegen nach Rom | 2 | Time before place.
+T Tomorrow I have to work. | Morgen muss ich arbeiten. | Infinitive last.
+T I didn't see him yesterday. | Ich habe ihn gestern nicht gesehen. | Pronoun, time, **nicht**, participle.
+B ich / an / Abend / dich / heute / rufe | Heute Abend rufe ich dich an. | **Ich rufe dich heute Abend an** also works.
+@summary
+- One element, verb, middle, second verb part.
+- **und, aber, oder, denn** do not count.
+- Middle: pronouns first, then time, manner, place.
+
+LESSON 48 | Coordinating Conjunctions | Und, oder, aber, denn, sondern; unchanged main-clause verb order.
+@intro
+Five small words join two main clauses without changing anything in the word order: **und, oder, aber, denn, sondern**. They sit between the sentences at "position zero".
+@rules
+## Position zero
+D slots aber:0 | ich:1 | habe:2 verb | keine Zeit:rest
+## Meanings
+- **und** and; **oder** or; **aber** but; **denn** because; **sondern** but rather, after a negative.
+## Aber or sondern
+- **Er ist nicht arm, aber er spart** (contrast). **Er ist nicht arm, sondern reich** (correction).
+- **nicht nur ..., sondern auch ...**: not only ... but also.
+## Denn or weil
+- Both mean "because". **denn** keeps the verb second, **weil** sends it to the end.
+## Commas
+- Always before **aber, denn, sondern**; not needed before **und, oder**.
+## Look-alikes that do change the order
+- **deshalb** (therefore), **trotzdem** (nevertheless), **dann** (then) take position one: **Ich bin krank, deshalb bleibe ich hier.**
+@tables
+T Position zero or position one?
+Word | Position | Example
+und, aber, denn | 0 | ..., aber ich komme.
+deshalb, trotzdem, dann | 1 | ..., trotzdem komme ich.
+weil, dass, wenn | verb last | ..., weil ich komme.
+@examples
+Ich koche und du deckst den Tisch. = I cook and you lay the table.
+Kommst du mit oder bleibst du hier? = Are you coming along or staying here?
+Ich möchte kommen, aber ich habe keine Zeit. = I'd like to come, but I have no time.
+Ich bleibe zu Hause, denn ich bin krank. = I'm staying at home because I'm ill.
+Das ist kein Hund, sondern ein Wolf. = That's not a dog, but a wolf.
+Er spricht nicht nur Deutsch, sondern auch Polnisch. = He speaks not only German but also Polish.
+Ich bin müde, deshalb gehe ich ins Bett. = I'm tired, so I'm going to bed.
+Es regnet, trotzdem gehen wir spazieren. = It's raining; we're going for a walk anyway.
+Erst essen wir, dann sehen wir fern. = First we eat, then we watch TV.
+Sie ist jung, aber sehr erfahren. = She's young but very experienced.
+Entweder kommst du jetzt oder du bleibst hier. = Either you come now or you stay here.
+Ich trinke weder Bier noch Wein. = I drink neither beer nor wine.
+@transform
+> Joining two sentences
+Ich habe Hunger. Ich esse nichts. = I'm hungry. I'm not eating anything.
+Ich habe Hunger, aber ich esse nichts. = I'm hungry, but I'm not eating anything.
+> Reason and result
+Ich komme nicht, denn ich bin krank. = I'm not coming because I'm ill.
+Ich bin krank, deshalb komme ich nicht. = I'm ill, so I'm not coming.
+> Contrast and correction
+Das Haus ist nicht neu, aber schön. = The house isn't new, but it's nice.
+Das Haus ist nicht neu, sondern alt. = The house isn't new, but old.
+@dialogue
+A: Gehen wir ins Kino oder ins Theater? = Shall we go to the cinema or the theatre?
+B: Ich gehe gern ins Theater, aber es ist teuer. = I like going to the theatre, but it's expensive.
+A: Dann gehen wir ins Kino, denn da kostet es nur neun Euro. = Then we'll go to the cinema, because it's only nine euros there.
+B: Gut, aber nicht heute, sondern morgen. = OK, but not today, tomorrow.
+@mistakes
+Ich bin krank, deshalb ich bleibe hier. | Ich bin krank, deshalb bleibe ich hier. | **deshalb** is position one.
+Er ist nicht alt, aber jung. | Er ist nicht alt, sondern jung. | A correction: **sondern**.
+..., denn ich krank bin. | ..., denn ich bin krank. | After **denn** the verb is second.
+@exercises
+F Das ist nicht rot, ___ blau. | sondern | Correction after **nicht**.
+F Ich komme nicht, ___ ich habe Fieber. (because) | denn | Verb second follows.
+F Es ist kalt, ___ gehe ich schwimmen. (nevertheless) | trotzdem | Position one.
+M Which is correct? | Ich bin müde, aber gehe ich / Ich bin müde, aber ich gehe / Ich bin müde, aber gehe | 2 | Position zero.
+M "Not only ... but also": | nicht nur ... aber auch / nicht nur ... sondern auch / nicht nur ... und auch | 2 | A fixed pair.
+T I'm tired, so I'm going to bed. | Ich bin müde, deshalb gehe ich ins Bett. | Verb after **deshalb**.
+T I'd like to come, but I have no time. | Ich möchte kommen, aber ich habe keine Zeit. | Normal order.
+B deckst / und / koche / du / ich / Tisch / den | Ich koche und du deckst den Tisch. | "I cook and you lay the table."
+@summary
+- **und, oder, aber, denn, sondern**: no change in order.
+- **sondern** corrects a negative.
+- **deshalb, trotzdem, dann**: the verb follows directly.
+
+LESSON 49 | Subordinating Conjunctions | Weil, dass, wenn, obwohl, bevor, nachdem, während; verb-final.
+@intro
+A subordinate clause depends on another sentence and starts with a word such as **weil** or **dass**. Its mark is the verb at the **very end**: **..., weil ich müde bin.**
+@rules
+## Verb last
+D slots weil:conjunction | ich:subject | heute:middle | arbeiten:infinitive | muss:conjugated verb, last
+- Separable verbs are whole: **weil ich früh aufstehe**. In the Perfekt the helper is last: **weil ich gegessen habe**.
+## Common conjunctions
+- **weil** because, **dass** that, **wenn** if, whenever, **ob** whether, **obwohl** although, **bevor** before, **nachdem** after, **während** while, **bis** until, **seit** since, **damit** so that.
+## Clause first
+- The main clause then begins with its verb: **Weil ich krank bin, bleibe ich hier.**
+## Comma
+- Always between the two clauses.
+## Indirect questions
+- Verb last as well: **Ich weiß nicht, wo er wohnt. Ich weiß nicht, ob er kommt.**
+@tables
+T Main and subordinate clause
+Main clause | Subordinate clause
+Ich bin müde. | ..., weil ich müde bin.
+Er kommt morgen. | ..., dass er morgen kommt.
+Sie hat angerufen. | ..., ob sie angerufen hat.
+Ich stehe früh auf. | ..., wenn ich früh aufstehe.
+@examples
+Ich lerne Deutsch, weil ich in Wien arbeite. = I'm learning German because I work in Vienna.
+Ich glaube, dass er recht hat. = I think that he's right.
+Wenn ich Zeit habe, lese ich. = When I have time, I read.
+Weißt du, ob das Museum offen ist? = Do you know whether the museum is open?
+Obwohl es regnet, gehen wir raus. = Although it's raining, we're going out.
+Bevor ich schlafe, trinke ich Tee. = Before I sleep, I drink tea.
+Warte, bis ich fertig bin! = Wait until I'm ready!
+Ich weiß nicht, wo er wohnt. = I don't know where he lives.
+Er ist müde, weil er schlecht geschlafen hat. = He's tired because he slept badly.
+Sag mir, wann du kommst! = Tell me when you're coming!
+Ich spreche langsam, damit du mich verstehst. = I speak slowly so that you understand me.
+Seit ich hier wohne, bin ich glücklich. = Since I've been living here, I've been happy.
+@transform
+> Joining with weil
+Ich bleibe hier. Ich bin krank. = I'm staying here. I'm ill.
+Ich bleibe hier, weil ich krank bin. = I'm staying here because I'm ill.
+> Clause first
+Ich bleibe hier, weil ich krank bin. = I'm staying here because I'm ill.
+Weil ich krank bin, bleibe ich hier. = Because I'm ill, I'm staying here.
+> Direct and indirect question
+Wo wohnt er? = Where does he live?
+Ich weiß nicht, wo er wohnt. = I don't know where he lives.
+@dialogue
+A: Warum kommst du nicht mit? = Why aren't you coming along?
+B: Weil ich morgen früh aufstehen muss. = Because I have to get up early tomorrow.
+A: Weißt du, ob Lisa kommt? = Do you know if Lisa is coming?
+B: Sie hat gesagt, dass sie keine Zeit hat. = She said that she has no time.
+@mistakes
+..., weil ich bin müde. | ..., weil ich müde bin. | Verb last. (After a pause you hear verb second in speech, but not in standard writing.)
+Ich weiß nicht, wenn er kommt. | Ich weiß nicht, ob er kommt. | "If" meaning "whether" is **ob**.
+Weil ich krank bin, ich bleibe hier. | Weil ich krank bin, bleibe ich hier. | Verb right after the comma.
+@exercises
+F Ich glaube, ___ sie kommt. (that) | dass | With double **s**.
+F Ich weiß nicht, ___ er Zeit hat. (whether) | ob | Yes/no question.
+F Ich bleibe zu Hause, weil ich krank ___. | bin | The verb closes the clause.
+F ___ es kalt ist, trägt er keine Jacke. (although) | Obwohl | Contrast.
+M Which is correct? | ..., dass er hat angerufen / ..., dass er angerufen hat / ..., dass hat er angerufen | 2 | Helper last.
+M "Wenn ich Zeit habe, ___": | ich rufe dich an / rufe ich dich an / ich dich anrufe | 2 | Verb first after the clause.
+T I don't know where he lives. | Ich weiß nicht, wo er wohnt. | Verb last.
+B weil / Hunger / isst / er / er / hat | Er isst, weil er Hunger hat. | "He's eating because he's hungry."
+@summary
+- **weil, dass, wenn, ob, obwohl, bevor, nachdem...**: verb at the end.
+- Clause first: then the verb of the main clause.
+- Indirect questions too: **wo er wohnt, ob er kommt**.
+
+LESSON 50 | Relative Clauses | Relative pronouns declined by their role in the relative clause and antecedent gender/number.
+@intro
+A relative clause describes a noun: "the man **who lives here**". The German relative pronoun looks almost like **der, die, das**, and its verb goes to the end.
+@rules
+## Two questions
+- Gender and number: from the noun it refers to. Case: from its job inside the clause.
+D slots der Mann:masculine | , {A:den}:object of "sehe" | ich sehe:clause, verb last
+## Forms
+- As the article, except dative plural **denen** and genitive **dessen, deren**.
+## Never left out
+- English "the book I'm reading": **das Buch, das ich lese**.
+## With prepositions
+- Before the pronoun: **der Freund, mit** {D:dem} **ich reise**.
+## Whose
+- **der Mann,** {G:dessen} **Auto rot ist; die Frau,** {G:deren} **Auto rot ist**.
+## Was and wo
+- After **alles, etwas, nichts, das**: **was**: **alles, was ich habe**. For places: **die Stadt, in der / wo ich wohne**.
+@tables
+T Relative pronouns
+Case | masculine | feminine | neuter
+Nominative | der | die | das
+Accusative | den | die | das
+Dative | dem | der | dem
+Genitive | dessen | deren | dessen
+T Plural
+Case | Pronoun | Example
+Nominative, Accusative | die | die Leute, die ich kenne
+Dative | denen | die Leute, denen ich helfe
+Genitive | deren | die Leute, deren Haus alt ist
+@examples
+Der Mann, der dort steht, ist mein Chef. = The man standing there is my boss.
+Das Buch, das ich lese, ist spannend. = The book I'm reading is exciting.
+Der Film, den wir gesehen haben, war gut. = The film we saw was good.
+Die Frau, die nebenan wohnt, ist Ärztin. = The woman who lives next door is a doctor.
+Der Freund, dem ich helfe, heißt Jan. = The friend I'm helping is called Jan.
+Die Kollegin, mit der ich arbeite, ist nett. = The colleague I work with is nice.
+Die Leute, die ich kenne, sind freundlich. = The people I know are friendly.
+Kennst du den Mann, dessen Auto rot ist? = Do you know the man whose car is red?
+Das ist alles, was ich weiß. = That's all I know.
+Die Stadt, in der ich wohne, ist klein. = The town I live in is small.
+Die Kinder, denen wir Eis gekauft haben, sind glücklich. = The children we bought ice cream for are happy.
+Ich suche jemanden, der Deutsch spricht. = I'm looking for somebody who speaks German.
+@transform
+> Two sentences to one
+Das ist der Mann. Er wohnt hier. = That's the man. He lives here.
+Das ist der Mann, der hier wohnt. = That's the man who lives here.
+> The case changes
+Das ist der Mann, der mich kennt. = That's the man who knows me.
+Das ist der Mann, den ich kenne. = That's the man I know.
+Das ist der Mann, dem ich helfe. = That's the man I'm helping.
+> With a preposition
+Ich warte auf den Bus. = I'm waiting for the bus.
+der Bus, auf den ich warte = the bus I'm waiting for
+@dialogue
+A: Wer ist die Frau, die da sitzt? = Who's the woman sitting there?
+B: Das ist die Lehrerin, von der ich erzählt habe. = That's the teacher I told you about.
+A: Die, die aus Prag kommt? = The one who comes from Prague?
+B: Genau, die. = Exactly, her.
+@mistakes
+das Buch ich lese | das Buch, das ich lese | The pronoun is never left out.
+der Mann, der ich sehe | der Mann, den ich sehe | Object: accusative.
+der Freund, ich reise mit | der Freund, mit dem ich reise | Preposition before the pronoun.
+@exercises
+F Der Hund, ___ dort liegt, ist alt. | der | Subject, masculine.
+F Der Kuchen, ___ du gebacken hast, ist lecker. | den | Object, masculine.
+F Die Freundin, mit ___ ich reise, heißt Eva. | der | **mit** + dative, feminine.
+F Die Kinder, ___ ich helfe, sind klein. | denen | Dative plural.
+F Das ist alles, ___ ich habe. | was | After **alles**.
+M "The woman whose son is ill": | die Frau, dessen Sohn krank ist / die Frau, deren Sohn krank ist / die Frau, die Sohn krank ist | 2 | Feminine owner: **deren**.
+T The film we saw was good. | Der Film, den wir gesehen haben, war gut. | Accusative, commas on both sides.
+B wohnt / das / Mann / hier / der / der / ist | Das ist der Mann, der hier wohnt. | "That's the man who lives here."
+@summary
+- Gender from the noun, case from the clause.
+- **der, den, dem, dessen; die, der, deren; denen**.
+- Never left out; verb last; commas.
+- **alles, was...**; **die Stadt, in der...**
+
+LESSON 51 | Infinitive Clauses | Zu, um…zu, ohne…zu and statt…zu; separable verbs with zu.
+@intro
+English "to do" is often **zu** + infinitive in German, and it goes to the end: **Ich versuche, dich zu verstehen** (I'm trying to understand you).
+@rules
+## Position
+D slots Ich versuche,:main clause | dich:object | zu verstehen:zu + infinitive, last
+## With zu
+- After verbs such as **versuchen, anfangen, hoffen, vergessen**; after nouns and adjectives: **Zeit haben, Lust haben, es ist schön**.
+## Without zu
+- After modal verbs, **werden, lassen, sehen, hören, gehen**: **Ich gehe schwimmen.**
+## Separable verbs
+- **zu** goes between: **aufzustehen, einzukaufen**.
+## Three pairs
+- **um ... zu** in order to; **ohne ... zu** without; **(an)statt ... zu** instead of. The subject must be the same.
+- Different subject: **damit** for purpose: **Ich rufe an, damit du es weißt.** Also **ohne dass**.
+## Wanting someone else to do it
+- **Ich möchte, dass du kommst** (I'd like you to come).
+@tables
+T With or without zu?
+Without zu | With zu
+Ich will gehen. | Ich habe vor zu gehen.
+Ich kann dir helfen. | Ich versuche, dir zu helfen.
+Ich gehe einkaufen. | Ich habe Lust einzukaufen.
+@examples
+Ich versuche, dich zu verstehen. = I'm trying to understand you.
+Es ist schön, dich zu sehen. = It's nice to see you.
+Hast du Lust, ins Kino zu gehen? = Do you feel like going to the cinema?
+Vergiss nicht, die Tür abzuschließen! = Don't forget to lock the door!
+Ich lerne Deutsch, um in Berlin zu arbeiten. = I'm learning German in order to work in Berlin.
+Er ging, ohne etwas zu sagen. = He left without saying anything.
+Statt zu lernen, sieht er fern. = Instead of studying, he's watching TV.
+Es fängt an zu regnen. = It's starting to rain.
+Ich habe keine Zeit, dir zu helfen. = I have no time to help you.
+Wir gehen heute schwimmen. = We're going swimming today.
+Ich möchte, dass du mitkommst. = I'd like you to come along.
+Ich öffne das Fenster, damit es kühler wird. = I'm opening the window so that it gets cooler.
+@transform
+> Without and with zu
+Ich muss aufstehen. = I have to get up.
+Ich versuche aufzustehen. = I'm trying to get up.
+> Purpose
+Ich spare. Ich will reisen. = I'm saving. I want to travel.
+Ich spare, um zu reisen. = I'm saving in order to travel.
+> One person or two
+Ich rufe an, um Hallo zu sagen. = I'm calling to say hello.
+Ich rufe an, damit du mich nicht vergisst. = I'm calling so that you don't forget me.
+@dialogue
+A: Hast du Lust, heute essen zu gehen? = Do you feel like going out to eat today?
+B: Ja, aber ich habe vergessen, Geld zu holen. = Yes, but I forgot to get money.
+A: Kein Problem, ich lade dich ein. = No problem, it's my treat.
+B: Das ist nett! Ich ziehe mich um, ohne lange zu suchen. = That's nice! I'll get changed without searching for long.
+@mistakes
+Ich kann zu schwimmen. | Ich kann schwimmen. | No **zu** after modal verbs.
+für zu lernen | um zu lernen | Purpose is **um ... zu**.
+Ich will dich zu kommen. | Ich will, dass du kommst. | Another subject needs a **dass** clause.
+@exercises
+F Ich hoffe, dich bald ___ sehen. | zu | **hoffen** + **zu**.
+F Er arbeitet viel, ___ Geld zu verdienen. | um | Purpose.
+F Sie ging, ___ zu bezahlen. (without) | ohne | **ohne ... zu**.
+F Es ist schwer, früh ___ (aufstehen). | aufzustehen | **zu** in the middle.
+M Which one needs "zu"? | Ich will ___ gehen / Ich habe Zeit ___ gehen / Ich muss ___ gehen | 2 | After a noun phrase.
+M "I'd like you to come" is: | Ich möchte dich kommen / Ich möchte, dass du kommst / Ich möchte dich zu kommen | 2 | Different subject.
+T It's nice to see you. (informal) | Es ist schön, dich zu sehen. | Object before **zu sehen**.
+B zu / an / fängt / regnen / es | Es fängt an zu regnen. | "It's starting to rain."
+@summary
+- **zu** + infinitive at the end; **aufzustehen** in one word.
+- No **zu** after modals, **lassen, gehen, sehen**.
+- **um ... zu, ohne ... zu, statt ... zu**: same subject.
+- Different subject: **damit, dass**.

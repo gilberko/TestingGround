@@ -1,0 +1,898 @@
+PART 1 | Alphabet, Nouns and Simple Sentences | Beginner
+
+LESSON 1 | Alphabet and Pronunciation | Letters, ñ, vowels, syllables, diphthongs, stress and written accents.
+@intro
+Spanish spelling is a good guide to pronunciation: once you know the rules, you can read almost any word aloud correctly. The alphabet has 27 letters: the 26 of English plus **ñ**.
+The five vowels always keep the same short, clear sound. That one habit will make you understood quickly.
+@rules
+## Vowels
+- **a** as in "father", **e** as in "bed", **i** as in "machine", **o** as in "more" without the final glide, **u** as in "rule".
+- They never turn into a weak "uh", even without stress: **banana** has three equal a's.
+## Ñ
+- **ñ** sounds like "ny" in "canyon": **niño, mañana**. It is a separate letter: **ano** and **año** are different words.
+## Syllables and diphthongs
+- A consonant between two vowels starts the next syllable: **ca-sa, me-sa**.
+- **i** or **u** next to another vowel makes one syllable: **bien, bueno, seis**.
+- An accent on the **í** or **ú** breaks the pair: **dí-a, pa-ís**.
+## Stress
+- Words ending in a vowel, **n** or **s**: stress the next-to-last syllable: **CA-sa, HA-blan**.
+- Words ending in another consonant: stress the last one: **ha-BLAR, ciu-DAD**.
+- A written accent marks every exception: **ca-FÉ, LÁ-piz, MÉ-di-co**.
+- The accent also separates short words: **tú** (you) and **tu** (your), **sí** (yes) and **si** (if).
+@tables
+T The vowels
+Letter | Sound | Example
+a | father | casa (house)
+e | bed | mesa (table)
+i | machine | libro (book)
+o | more | ojo (eye)
+u | rule | uva (grape)
+T Where is the stress?
+Ending | Stress | Example
+vowel, n, s | next to last | cara, joven, lunes
+other consonant | last | papel, señor
+written accent | where it is written | sofá, árbol
+@examples
+casa = house
+niño = boy, child
+mañana = morning, tomorrow
+bueno = good
+siete = seven
+día = day
+país = country
+café = coffee
+árbol = tree
+teléfono = telephone
+ciudad = city
+canción = song
+El niño bebe agua. = The boy drinks water.
+@transform
+> The accent changes the word
+papa = potato
+papá = dad
+> The tilde changes the word
+una cana = a grey hair
+una caña = a cane, a small glass of beer
+> A statement becomes a question by intonation
+Es español. = He is Spanish.
+¿Es español? = Is he Spanish?
+@dialogue
+A: ¿Cómo se escribe "año"? = How do you spell "año"?
+B: A, eñe, o. = A, ñ, o.
+A: ¿Y "café"? = And "café"?
+B: Ce, a, efe, e con acento. = C, a, f, e with an accent.
+@mistakes
+ano (for "year") | año | Without the tilde it means "anus". The mark is not optional.
+Hablo con mi papa. | Hablo con mi papá. | **Papá** is dad; **papa** is a potato.
+telefono | teléfono | The stress is third from the end, so the accent must be written.
+@exercises
+M Which word is stressed on the last syllable? | casa / hablar / lunes | 2 | It ends in **r** and has no written accent.
+M How many syllables does "día" have? | one / two / three | 2 | The accent on **í** separates the vowels: **dí-a**.
+F Ma___ana es lunes. | ñ | **Mañana** (tomorrow) is written with **ñ**.
+T The city | La ciudad | **Ciudad** ends in **d**, so the stress is on **-dad**.
+B agua / niño / bebe / el | El niño bebe agua. | "The boy drinks water."
+R La canción es bonita. | The song is pretty. | Stress: can-CIÓN, bo-NI-ta.
+R El médico vive en el país. | The doctor lives in the country. | Stress: MÉ-di-co, pa-ÍS.
+@summary
+- Five vowels, always the same sound.
+- **ñ** is "ny".
+- Vowel, **n**, **s** ending: stress the next to last. Otherwise the last.
+- A written accent shows every exception.
+
+LESSON 2 | Consonant and Regional Sounds | C/z, g/j, qu/gu, h, r/rr, ll/y; seseo, distinción, yeísmo and pronunciation variation.
+@intro
+Most Spanish consonants are close to English, but a few letters follow their own rules, and some change from region to region. This course uses the pronunciation of central and northern Spain as its reference and names the American one beside it. Both are correct everywhere.
+@rules
+## C and z
+- **c** before **a, o, u** is a K: **casa, cosa**.
+- **c** before **e, i**, and **z** everywhere: "th" as in "think" in most of Spain, "s" in Latin America, the Canary Islands and parts of Andalusia.
+- Keeping "th" and "s" apart is called **distinción**; using "s" for both is **seseo**.
+## G and j
+- **g** before **a, o, u** is hard: **gato**. Before **e, i** it sounds like **j**: **gente**.
+- **j** is a strong H from the throat, like "ch" in Scottish "loch"; softer in the Caribbean.
+- **gu** before **e, i** keeps the G hard, and the U is silent: **guitarra**. With two dots the U is heard: **pingüino**.
+## Qu, h, b and v
+- **qu** is a K: **queso, aquí**.
+- **h** is always silent: **hola, hotel**.
+- **b** and **v** are the same sound.
+## R and rr
+- One tap between vowels: **pero**. A roll for **rr**, and for **r** at the start of a word: **perro, rojo**.
+## Ll and y
+- Most speakers say both like the Y in "yes": this is **yeísmo**. Around Buenos Aires they sound like "sh".
+@tables
+T C and G before vowels
+Before a, o, u | Before e, i | Example
+c is K | c is "th" or "s" | casa, cena
+g is hard | g is like j | gato, gente
+to keep K: c | write qu | queso, quince
+to keep hard G: g | write gu | guerra, guitarra
+T Two pronunciations
+Word | Most of Spain | Latin America
+gracias | GRA-thyas | GRA-syas
+zapato | tha-PA-to | sa-PA-to
+cinco | THIN-ko | SIN-ko
+@examples
+gracias = thank you
+zapato = shoe
+cinco = five
+queso = cheese
+guitarra = guitar
+gente = people
+jamón = ham
+hola = hello
+pero = but
+perro = dog
+llave = key
+yo = I
+vino = wine
+@transform
+> One R or two
+caro = expensive
+carro = cart; car in much of Latin America
+> The same sound, a new spelling
+saco = I take out
+saqué = I took out
+> C or z before different vowels
+una vez = once
+dos veces = twice
+@dialogue
+A: ¿Quieres queso o jamón? = Do you want cheese or ham?
+B: Jamón, gracias. = Ham, thanks.
+A: ¿Y para el perro? = And for the dog?
+B: Para el perro, agua. = For the dog, water.
+@mistakes
+hola with an English H | hola with a silent H | The letter **h** has no sound in Spanish.
+pero (for "dog") | perro | The long roll changes the word: **pero** means "but".
+Saying the U in "queso" | queso with a silent U | In **que, qui, gue, gui** the U only guides the sound.
+@exercises
+M In which word is the G like a J? | gato / gente / guitarra | 2 | **g** before **e** sounds like **j**.
+M "Seseo" means: | z sounds like s / ll sounds like y / h is silent | 1 | It is the normal pronunciation of Latin America.
+F El ___erro es grande. (dog) | p | **Perro**, with a rolled **rr**.
+F ___ola, Ana. | H | Silent, but always written.
+T Cheese and wine | Queso y vino | **qu** is a K sound; **v** sounds like **b**.
+B queso / quieres / jamón / o | ¿Quieres queso o jamón? | "Do you want cheese or ham?"
+R La gente toca la guitarra. | People play the guitar. | **ge** like J, **gui** with a hard G.
+R El zapato rojo es caro. | The red shoe is expensive. | Roll the R of **rojo**, tap the one of **caro**.
+@summary
+- **ce, ci, z**: "th" in most of Spain, "s" in Latin America.
+- **ge, gi, j**: a strong H.
+- **que, qui, gue, gui**: silent U. **h**: silent.
+- **r** tap, **rr** roll.
+- **ll** and **y** usually sound the same.
+
+LESSON 3 | Greetings and Basic Expressions | Introductions, thanks, apologies, tú, usted and forms of address.
+@intro
+With greetings, thanks and apologies you can already be polite in any shop or café. You also need to choose between two ways of saying "you": **tú** with friends, family and people your age, and **usted** with strangers you want to show respect to.
+@rules
+## Greetings
+- **Hola** works at any time. **Buenos días** until lunch, **buenas tardes** in the afternoon, **buenas noches** in the evening and at night.
+## Tú and usted
+- **¿Cómo estás?** is informal; **¿Cómo está?** is formal.
+- In Spain **tú** is very common, also between strangers. In Colombia, Costa Rica and other places **usted** is used much more.
+- **Señor** and **señora** go before a surname: **señor López**.
+## Introducing yourself
+- **Me llamo Ana** (literally "I call myself Ana") or **Soy Ana**.
+- **Mucho gusto** or **Encantado** (man speaking) / **Encantada** (woman speaking).
+## Thanks and apologies
+- **Gracias** – **De nada**. **Por favor** is "please".
+- **Perdón** or **Perdona** (informal) / **Perdone** (formal) to get attention; **Lo siento** when you are truly sorry.
+@tables
+T Informal and formal
+English | tú | usted
+How are you? | ¿Cómo estás? | ¿Cómo está?
+What is your name? | ¿Cómo te llamas? | ¿Cómo se llama?
+And you? | ¿Y tú? | ¿Y usted?
+Excuse me | Perdona | Perdone
+@examples
+¡Hola! ¿Qué tal? = Hi! How are things?
+¡Buenos días! = Good morning!
+Buenas tardes, señora Ruiz. = Good afternoon, Mrs Ruiz.
+¿Cómo te llamas? = What's your name? (informal)
+Me llamo Lucía. = My name is Lucía.
+Mucho gusto. = Nice to meet you.
+Muy bien, gracias. ¿Y usted? = Very well, thank you. And you? (formal)
+Un café, por favor. = A coffee, please.
+De nada. = You're welcome.
+Perdone, ¿dónde está el baño? = Excuse me, where is the bathroom? (formal)
+Lo siento mucho. = I'm very sorry.
+Hasta luego. = See you later.
+¡Adiós! = Goodbye!
+@transform
+> From informal to formal
+¿Cómo te llamas? = What's your name? (informal)
+¿Cómo se llama usted? = What's your name? (formal)
+> From alone to polite
+Un té. = A tea.
+Un té, por favor. = A tea, please.
+> Man and woman speaking
+Encantado. = Pleased to meet you. (a man speaking)
+Encantada. = Pleased to meet you. (a woman speaking)
+@dialogue
+A: Hola, me llamo Marcos. ¿Y tú? = Hi, my name is Marcos. And you?
+B: Soy Elena. Encantada. = I'm Elena. Pleased to meet you.
+A: ¿Qué tal, Elena? = How are you, Elena?
+B: Bien, gracias. = Fine, thanks.
+@mistakes
+Buenos tardes | Buenas tardes | **Tarde** and **noche** are feminine; **día** is masculine.
+Me llamo es Ana. | Me llamo Ana. | **Me llamo** already contains the verb.
+¿Cómo estás usted? | ¿Cómo está usted? | **Usted** takes the same verb form as "he" and "she".
+@exercises
+M You meet a much older stranger in Bogotá. You ask: | ¿Cómo estás? / ¿Cómo está? / ¿Qué tal, tío? | 2 | **Usted** shows respect.
+M A reply to "Gracias" is: | De nada / Perdón / Mucho gusto | 1 | Literally "of nothing".
+F Buenas ___, señora. (evening) | noches | From about nightfall on.
+F Me ___ Pablo. | llamo | "I call myself Pablo."
+T A coffee, please. | Un café, por favor. | **Por favor** may also come first.
+T What's your name? (informal) | ¿Cómo te llamas? | Literally "How do you call yourself?"
+B luego / gracias / hasta / y | Gracias y hasta luego. | "Thanks and see you later."
+R ¡Buenos días! ¿Cómo está usted? | Good morning! How are you? | Formal, with **usted**.
+@summary
+- **Hola, buenos días, buenas tardes, buenas noches**.
+- **Tú** is informal, **usted** formal.
+- **Me llamo...** / **Soy...**
+- **Por favor, gracias, de nada, perdón, lo siento**.
+
+LESSON 4 | Basic Sentence Structure | Subject–verb–object, flexible word order, omitted subjects and basic clauses.
+@intro
+A simple Spanish sentence has the same order as English: subject, verb, object. The big difference is that you usually drop the subject, because the verb ending already shows who acts.
+@rules
+## The basic order
+- **Ana compra pan** (Ana buys bread): subject, verb, object.
+D slots Ana:who | compra:verb | pan:what
+## Leaving out the subject
+- **Compro pan** means "I buy bread". The **-o** says "I".
+- Add the pronoun only for contrast or to avoid confusion.
+## Flexible order
+- The subject can follow the verb, especially when it is the news: **Llama Ana** (Ana is calling).
+- Time and place are free to move: **Hoy trabajo** or **Trabajo hoy**.
+## No "do"
+- Negative: put **no** before the verb: **No compro pan**.
+- Question: change the intonation or put the subject after the verb: **¿Compra Ana pan?** Write **¿** at the start.
+@tables
+T One sentence, three types
+Type | Spanish | English
+Statement | Ana trabaja hoy. | Ana works today.
+Negative | Ana no trabaja hoy. | Ana doesn't work today.
+Question | ¿Ana trabaja hoy? | Does Ana work today?
+@examples
+Pablo lee un libro. = Pablo reads a book.
+Compro pan. = I buy bread.
+Mi madre habla inglés. = My mother speaks English.
+Hoy trabajo en casa. = Today I work at home.
+No bebo café. = I don't drink coffee.
+¿Vives aquí? = Do you live here?
+¿Trabaja Ana los sábados? = Does Ana work on Saturdays?
+Viene el autobús. = The bus is coming.
+Los niños comen fruta. = The children eat fruit.
+Llueve. = It's raining.
+Es tarde. = It's late.
+Ana canta y Luis baila. = Ana sings and Luis dances.
+@transform
+> Dropping the subject
+Yo compro pan. = I (and not someone else) buy bread.
+Compro pan. = I buy bread.
+> Statement, negative, question
+Vives aquí. = You live here.
+No vives aquí. = You don't live here.
+¿Vives aquí? = Do you live here?
+> Moving the time
+Trabajo en casa hoy. = I work at home today.
+Hoy trabajo en casa. = Today I work at home.
+@dialogue
+A: ¿Quién llama? = Who's calling?
+B: Llama Ana. = It's Ana calling.
+A: ¿Viene hoy? = Is she coming today?
+B: No, hoy no viene. = No, she isn't coming today.
+@mistakes
+Ello llueve. | Llueve. | There is no "it" for weather, time or general statements.
+Yo no hago beber café. | No bebo café. | There is no "do" in negatives.
+Vives aquí? | ¿Vives aquí? | Questions open with **¿**.
+@exercises
+F Ana ___ bebe leche. (not) | no | **No** goes right before the verb.
+M "Compro pan" means: | He buys bread / I buy bread / You buy bread | 2 | The ending **-o** is "I".
+M "It's late" is: | Ello es tarde / Es tarde / Está tarde | 2 | No word for "it".
+T I don't drink coffee. | No bebo café. | No pronoun, and no "do".
+T Pablo reads a book. | Pablo lee un libro. | Subject, verb, object.
+B casa / en / hoy / trabajo | Hoy trabajo en casa. | You can also end with **hoy**.
+R Los niños comen fruta. | The children eat fruit. | Stress: NI-ños, CO-men.
+@summary
+- Subject + verb + object, but the subject is usually dropped.
+- **No** before the verb.
+- Questions: intonation or verb first, with **¿ ?**.
+- No word for "it" in **Llueve, Es tarde**.
+
+LESSON 5 | Subject Pronouns | Yo, tú, él/ella, usted, nosotros, vosotros, ellos/ellas, ustedes; introduce regional vos.
+@intro
+You will often leave subject pronouns out, but you need them to learn verbs, to contrast people and to answer "Who?". Spanish makes more distinctions than English: "you" can be **tú, usted, vosotros, ustedes** or, in some countries, **vos**.
+@rules
+## The pronouns
+- **Yo** is written with a small letter, unlike English "I".
+- **Nosotros** and **vosotros** have feminine forms for groups of only women: **nosotras, vosotras**.
+- **Ellos** is used for men or mixed groups, **ellas** only for women.
+## Plural "you"
+- Spain: **vosotros** is informal, **ustedes** formal.
+- Latin America and the Canary Islands: **ustedes** for everyone.
+- **Usted** and **ustedes** take the same verb forms as "he" and "they".
+## Vos
+- In Argentina, Uruguay, Paraguay, much of Central America and other areas, **vos** is the everyday word instead of **tú**, with its own forms: **vos hablás, vos sos**. This is called **voseo**.
+## When to say the pronoun
+- For contrast: **Yo trabajo y ella estudia**.
+- After a question with "who": **¿Quién paga? – Yo.**
+- To make clear who is meant: **él habla / ella habla**.
+@tables
+T Subject pronouns
+Person | Singular | Plural
+1st | yo | nosotros / nosotras
+2nd informal | tú (vos) | vosotros / vosotras (Spain)
+2nd formal | usted | ustedes
+3rd | él, ella | ellos, ellas
+@examples
+Yo soy Marta. = I'm Marta.
+¿Tú hablas inglés? = Do you speak English?
+Él trabaja y ella estudia. = He works and she studies.
+Usted es muy amable. = You are very kind. (formal)
+Nosotras vivimos juntas. = We live together. (women)
+¿Vosotros coméis carne? = Do you all eat meat? (Spain)
+¿Ustedes comen carne? = Do you all eat meat? (Latin America; formal in Spain)
+Ellos son mis hermanos. = They are my brothers.
+Ellas no vienen. = They aren't coming. (women)
+¿Quién paga? Yo. = Who's paying? Me.
+¿Vos sos argentina? = Are you Argentinian? (voseo)
+Tú y yo somos amigos. = You and I are friends.
+@transform
+> One "you" to several, in Spain
+Tú hablas bien. = You speak well.
+Vosotros habláis bien. = You all speak well.
+> The same in Latin America
+Tú hablas bien. = You speak well.
+Ustedes hablan bien. = You all speak well.
+> Tú and vos
+¿De dónde eres? = Where are you from?
+¿De dónde sos? = Where are you from? (with vos)
+@dialogue
+A: ¿Quién es ella? = Who is she?
+B: Es Rosa. Ella es mi hermana. = That's Rosa. She's my sister.
+A: ¿Y ellos? = And them?
+B: Ellos son mis primos. = They're my cousins.
+@mistakes
+Ustedes habláis | Ustedes hablan | **Ustedes** takes the "they" form in standard Spanish.
+Usted hablas | Usted habla | **Usted** takes the "he/she" form.
+Yo soy Yo Marta, Yo vivo aquí, Yo trabajo... | Soy Marta, vivo aquí y trabajo... | Repeating **yo** sounds heavy; the verb shows the person.
+@exercises
+M To two friends in Madrid you say: | ustedes / vosotros / ellos | 2 | Informal plural in Spain.
+M To two friends in Mexico you say: | ustedes / vosotros / vos | 1 | **Vosotros** is not used in Latin America.
+F ___ y yo somos amigos. (you, informal) | Tú | With an accent: **tu** means "your".
+F Ana y Eva son hermanas. ___ viven aquí. | Ellas | Only women, so the feminine form.
+T I work and she studies. | Yo trabajo y ella estudia. | Say both pronouns, for contrast.
+B somos / nosotros / amigos | Nosotros somos amigos. | "We are friends."
+R Ellos trabajan y nosotros estudiamos. | They work and we study. | The double L sounds like Y.
+@summary
+- **yo, tú, él, ella, usted, nosotros/as, vosotros/as, ellos, ellas, ustedes**.
+- **Usted** and **ustedes** use third-person verbs.
+- **Vosotros** in Spain; **ustedes** for all in Latin America.
+- **Vos** replaces **tú** in several countries.
+- Say the pronoun only for contrast or clarity.
+
+LESSON 6 | To Be – Ser | Identity, origin, nationality, profession and characteristic descriptions.
+@intro
+Spanish has two verbs for "to be". **Ser** says what someone or something **is**: identity, origin, profession, material, character. The other verb, **estar**, comes in the next lesson.
+@rules
+## Forms
+- **Soy, eres, es, somos, sois, son**. With **vos**: **sos**.
+## Uses
+- Identity: **Soy Ana. Es mi hermano.**
+- Origin and material, with **de**: **Somos de Chile. La mesa es de madera.**
+- Nationality, profession, religion: **Es española. Soy médico.** No article before a plain profession, and nationalities take a small letter.
+- Description: **La casa es grande. Pablo es simpático.**
+- Time and dates: **Son las tres. Hoy es lunes.**
+- Events: **La fiesta es en mi casa** (The party is at my house).
+## Agreement
+- The adjective matches the person: **Él es alto, ella es alta, ellos son altos**.
+@tables
+T Ser in the present
+Person | Form | Meaning
+yo | soy | I am
+tú (vos) | eres (sos) | you are
+él / ella / usted | es | he / she is, you are (formal)
+nosotros | somos | we are
+vosotros | sois | you are (plural, Spain)
+ellos / ustedes | son | they are, you are (plural)
+@examples
+Soy estudiante. = I am a student.
+Eres muy amable. = You are very kind.
+Mi padre es profesor. = My father is a teacher.
+Somos de Perú. = We are from Peru.
+¿Sois hermanos? = Are you brothers? (Spain)
+Los libros son caros. = The books are expensive.
+¿De dónde es usted? = Where are you from? (formal)
+La mesa es de madera. = The table is made of wood.
+Hoy es martes. = Today is Tuesday.
+Son las cinco. = It's five o'clock.
+El concierto es en el parque. = The concert is in the park.
+No soy inglesa, soy irlandesa. = I'm not English, I'm Irish. (a woman speaking)
+@transform
+> Changing the person
+Soy de Madrid. = I am from Madrid.
+Son de Madrid. = They are from Madrid.
+> Man, woman, group
+Pedro es alto. = Pedro is tall.
+Eva es alta. = Eva is tall.
+Pedro y Eva son altos. = Pedro and Eva are tall.
+> Statement, negative, question
+Es médica. = She is a doctor.
+No es médica. = She isn't a doctor.
+¿Es médica? = Is she a doctor?
+@dialogue
+A: ¿Eres español? = Are you Spanish?
+B: No, soy colombiano. ¿Y tú? = No, I'm Colombian. And you?
+A: Soy de Sevilla. ¿Eres estudiante? = I'm from Seville. Are you a student?
+B: No, soy cocinero. = No, I'm a cook.
+@mistakes
+Soy un médico. | Soy médico. | No article before a profession, unless you add a description: **Soy un médico joven**.
+Ella es alto. | Ella es alta. | The adjective agrees with the person.
+Soy Español. | Soy español. | Nationalities are written with a small letter.
+@exercises
+F Nosotros ___ de Italia. | somos | The "we" form of **ser**.
+F ¿Tú ___ estudiante? | eres | With **vos** it would be **sos**.
+F Mis padres ___ profesores. | son | "They" form.
+M "I am a teacher" is: | Soy un profesor / Soy profesor / Es profesor | 2 | No article with the plain profession.
+M The party is at my house: | La fiesta es en mi casa / La fiesta soy en mi casa / La fiesta eres en mi casa | 1 | Events take **ser** for where they happen.
+T Where are you from? (informal) | ¿De dónde eres? | **De** comes first: "From where are you?"
+T The house is big. | La casa es grande. | A description.
+B de / es / madera / mesa / la | La mesa es de madera. | **De** gives the material.
+R Somos de Perú y ellos son de Chile. | We are from Peru and they are from Chile. | Stress: SO-mos, Pe-RÚ.
+@summary
+- **soy, eres, es, somos, sois, son**.
+- Identity, origin, nationality, profession, material, character, time, place of an event.
+- No article before a plain profession.
+- Adjectives agree.
+
+LESSON 7 | To Be – Estar | Location, states and results; compare with ser without reducing it to permanent versus temporary.
+@intro
+**Estar** is the second verb for "to be". It says **where** something is and **what state** it is in: tired, open, broken, well. The common rule "ser is permanent, estar is temporary" fails quickly: **Está muerto** (He is dead) takes **estar**, because it is a resulting state.
+@rules
+## Forms
+- **Estoy, estás, está, estamos, estáis, están**. Note the accents.
+## Uses
+- Where a person or thing is: **Estoy en casa. Madrid está en España** (even though it never moves).
+- State or condition: **Estoy cansado. La sopa está fría.**
+- Result of a change: **La puerta está abierta. El reloj está roto.**
+- **Bien** and **mal**: **Estoy bien.**
+## Ser or estar with an adjective
+- **Ser** classifies: **La nieve es blanca** (snow is white). **Estar** tells how you find it now, compared with other states: **¡Qué guapo estás!** (How handsome you look!).
+- Some adjectives change meaning: **es listo** (he is clever), **está listo** (he is ready); **es aburrido** (he is boring), **está aburrido** (he is bored).
+@tables
+T Estar in the present
+Person | Form | Meaning
+yo | estoy | I am
+tú / vos | estás | you are
+él / ella / usted | está | he / she is, you are (formal)
+nosotros | estamos | we are
+vosotros | estáis | you are (plural, Spain)
+ellos / ustedes | están | they are, you are (plural)
+T One adjective, two meanings
+Adjective | With ser | With estar
+listo | clever | ready
+aburrido | boring | bored
+rico | rich | tasty
+malo | bad | ill
+verde | green | unripe
+@examples
+Estoy en la oficina. = I'm at the office.
+¿Dónde estás? = Where are you?
+Barcelona está en España. = Barcelona is in Spain.
+Estamos muy cansados. = We are very tired.
+La sopa está fría. = The soup is cold.
+El banco está cerrado. = The bank is closed.
+Mi abuela está bien. = My grandmother is well.
+Las llaves están en la mesa. = The keys are on the table.
+El café está muy rico. = The coffee is delicious.
+¿Estáis listos? = Are you ready? (Spain)
+El ordenador está roto. = The computer is broken. (Latin America: la computadora)
+No estoy de acuerdo. = I don't agree.
+@transform
+> What it is and how it is
+El hielo es frío. = Ice is cold. (that is its nature)
+El café está frío. = The coffee is cold. (this one, now)
+> Clever or ready
+Marta es lista. = Marta is clever.
+Marta está lista. = Marta is ready.
+> Thing and event
+El teatro está en el centro. = The theatre is in the centre.
+La obra es en el centro. = The play takes place in the centre.
+@dialogue
+A: ¿Dónde está Luis? = Where is Luis?
+B: Está en casa. Está enfermo. = He's at home. He's ill.
+A: ¿Está mal? = Is he in a bad way?
+B: No, solo está cansado. = No, he's just tired.
+@mistakes
+Soy cansado. | Estoy cansado. | A state takes **estar**.
+Madrid es en España. | Madrid está en España. | Location takes **estar**, even when it is permanent.
+Estoy profesor. | Soy profesor. | A profession is part of identity: **ser**.
+@exercises
+F Las llaves ___ en la mesa. | están | Location, plural.
+F El banco ___ cerrado. | está | The result of closing.
+F Mi hermano ___ médico. | es | Profession: **ser**.
+M "The boy is bored" is: | El chico es aburrido / El chico está aburrido / El chico es aburrir | 2 | With **ser** it would mean "boring".
+M Where is the concert? | ¿Dónde está el concierto? / ¿Dónde es el concierto? / ¿Dónde son el concierto? | 2 | An event takes **ser**.
+T We are tired. | Estamos cansados. | Only women: **cansadas**.
+T Where are you? (informal) | ¿Dónde estás? | Location.
+B muy / está / rico / café / el | El café está muy rico. | "The coffee is delicious."
+R Estoy bien, pero estoy cansada. | I'm fine, but I'm tired. | Stress: es-TOY, can-SA-da.
+@summary
+- **estoy, estás, está, estamos, estáis, están**.
+- **Estar**: location of people and things, states, results, **bien / mal**.
+- **Ser**: what it is; also where an event happens.
+- Some adjectives change meaning: **listo, aburrido, rico, malo**.
+
+LESSON 8 | Nouns and Gender | Masculine/feminine patterns, exceptions and limited neuter forms such as lo.
+@intro
+Every Spanish noun is masculine or feminine, also words for things. The gender decides the form of the article and the adjective, so learn each noun together with its article: **el libro, la mesa**.
+@rules
+## Usual patterns
+- Masculine: most nouns in **-o**, and many in **-or, -aje, -ón**: **el libro, el color, el viaje, el corazón**.
+- Feminine: most nouns in **-a**, and those in **-ción, -sión, -dad, -tad, -umbre**: **la mesa, la canción, la ciudad**.
+- Nouns in **-e** or another consonant can be either: **el coche, la noche; el sol, la sal**.
+## Exceptions
+- Feminine with **-o**: **la mano, la foto, la moto, la radio** (in Spain).
+- Masculine with **-a**: **el día, el mapa, el planeta**, and Greek words in **-ma**: **el problema, el tema, el idioma**.
+## People
+- **-o** changes to **-a**: **amigo, amiga**. Consonants add **-a**: **profesor, profesora**.
+- **-ista** and **-ante** often stay the same: **el / la artista, el / la cantante**.
+## Lo
+- There are no neuter nouns. The neuter article **lo** goes with an adjective to make an idea: **lo bueno** (the good thing).
+@tables
+T Endings and gender
+Ending | Gender | Example
+-o | masculine | el vaso (glass)
+-a | feminine | la silla (chair)
+-ción, -sión | feminine | la estación (station)
+-dad, -tad | feminine | la libertad (freedom)
+-ma (Greek) | masculine | el sistema (system)
+-aje | masculine | el equipaje (luggage)
+@examples
+el libro = the book
+la mesa = the table
+el problema = the problem
+la mano = the hand
+el día = the day
+la noche = the night
+la canción = the song
+el viaje = the trip
+Mi amiga es cantante. = My friend is a singer. (a woman)
+El profesor y la profesora = the male teacher and the female teacher
+La foto es bonita. = The photo is pretty.
+El idioma es difícil. = The language is difficult.
+Lo bueno es el precio. = The good thing is the price.
+@transform
+> Man and woman
+el amigo = the (male) friend
+la amiga = the (female) friend
+> Only the article changes
+el artista = the (male) artist
+la artista = the (female) artist
+> From adjective to idea
+un día bueno = a good day
+lo bueno del día = the good part of the day
+@dialogue
+A: ¿Tienes un mapa? = Do you have a map?
+B: No, pero tengo una foto del mapa. = No, but I have a photo of the map.
+A: ¿Hay algún problema? = Is there a problem?
+B: Sí, la foto es muy pequeña. = Yes, the photo is very small.
+@mistakes
+la problema | el problema | Greek words in **-ma** are masculine.
+el mano | la mano | **Mano** ends in **-o** but is feminine.
+la día | el día | **Día** is masculine: **buenos días**.
+@exercises
+F ___ mano (the) | la | An exception: feminine with **-o**.
+F ___ problema (the) | el | Masculine, from Greek.
+F ___ ciudad (the) | la | All nouns in **-dad** are feminine.
+M Which noun is feminine? | viaje / canción / color | 2 | Nouns in **-ción** are feminine.
+M "Lo importante" means: | the important man / the important thing / the important woman | 2 | **Lo** makes an idea, not a noun with gender.
+T The day and the night | El día y la noche | Masculine, then feminine.
+T My friend is a singer. (a woman) | Mi amiga es cantante. | **Cantante** does not change.
+B es / foto / bonita / la | La foto es bonita. | **Foto** is short for **fotografía**, so it is feminine.
+R El idioma es un problema. | The language is a problem. | Both nouns are masculine.
+@summary
+- **-o** usually masculine, **-a** usually feminine.
+- **-ción, -sión, -dad, -tad** feminine; **-aje** masculine.
+- Exceptions: **la mano, la foto, el día, el mapa, el problema**.
+- **Lo** + adjective: an idea, "the ... thing".
+
+LESSON 9 | Singular and Plural | Vowel and consonant endings, z to ces, accent changes and invariable nouns.
+@intro
+Making a plural is easy: add **-s** or **-es**. The article and the adjective become plural too, so one plural noun changes several words.
+@rules
+## The rule
+- Ends in a vowel: add **-s**: **libro, libros; café, cafés**.
+- Ends in a consonant: add **-es**: **ciudad, ciudades; país, países**.
+- Ends in **-í** or **-ú**: **-es** or **-s**: **rubíes** or **rubís**.
+## Spelling
+- **-z** becomes **-ces**: **vez, veces; luz, luces**.
+- Accents can disappear, because the word is longer: **canción, canciones; inglés, ingleses**.
+- Others appear: **joven, jóvenes; examen, exámenes**.
+## No change
+- Words ending in **-s** without stress on the last syllable: **el lunes, los lunes; la crisis, las crisis**.
+- Many compounds: **el paraguas, los paraguas** (umbrella).
+## Mixed groups
+- The masculine plural covers both: **mis padres** (my parents), **los hijos** (the children).
+@tables
+T Making plurals
+Singular | Plural | Rule
+casa | casas | vowel + s
+color | colores | consonant + es
+lápiz | lápices | z to ces
+estación | estaciones | the accent goes
+joven | jóvenes | an accent appears
+martes | martes | no change
+@examples
+dos cafés = two coffees
+tres ciudades = three cities
+las luces = the lights
+muchas veces = many times
+los lápices rojos = the red pencils
+las canciones españolas = the Spanish songs
+los lunes = on Mondays
+dos paraguas = two umbrellas
+Mis padres son jóvenes. = My parents are young.
+Los exámenes son difíciles. = The exams are difficult.
+Tengo tres hijos. = I have three children.
+Los hoteles son caros. = The hotels are expensive.
+@transform
+> One and many
+La flor es bonita. = The flower is pretty.
+Las flores son bonitas. = The flowers are pretty.
+> The accent goes
+el ratón = the mouse
+los ratones = the mice
+> No change in the noun
+el jueves = on Thursday
+los jueves = on Thursdays
+@dialogue
+A: ¿Cuántos hermanos tienes? = How many brothers and sisters do you have?
+B: Tengo dos hermanos y una hermana. = I have two brothers and a sister.
+A: ¿Y tus padres? = And your parents?
+B: Mis padres viven en dos ciudades. = My parents live in two cities.
+@mistakes
+los lápizes | los lápices | **z** becomes **c** before **e**.
+las canciónes | las canciones | The stress now follows the normal rule, so there is no accent.
+los luneses | los lunes | Days in **-s** do not change.
+@exercises
+F dos ___ (luz) | luces | **z** to **ces**.
+F tres ___ (país) | países | The accent stays, to separate **a** and **í**.
+M The plural of "joven" is: | jovenes / jóvenes / jóvens | 2 | The stress stays on **jó**, so it needs an accent.
+M The plural of "el paraguas" is: | los paraguases / los paraguas / las paraguas | 2 | Only the article changes.
+T The cities are expensive. | Las ciudades son caras. | Article, verb and adjective are all plural.
+T My parents are young. | Mis padres son jóvenes. | **Padres** covers mother and father.
+B son / los / difíciles / exámenes | Los exámenes son difíciles. | "The exams are difficult."
+R Las flores y los árboles | the flowers and the trees | Stress: FLO-res, ÁR-bo-les.
+@summary
+- Vowel + **s**, consonant + **es**.
+- **-z** to **-ces**.
+- **-ción** to **-ciones**; **joven** to **jóvenes**.
+- **Lunes, crisis, paraguas** do not change.
+
+LESSON 10 | Definite and Indefinite Articles | El/la/los/las, un/una/unos/unas; al/del, and stressed initial a exceptions.
+@intro
+Articles agree with the noun in gender and number. Spanish uses "the" more than English, for example with general ideas and days, and leaves out "a" before professions.
+@rules
+## The definite article
+- **el, la, los, las**.
+- Use it for things in general: **Me gusta el café** (I like coffee), **La vida es corta** (Life is short).
+- With days: **el lunes** (on Monday). With titles when talking about someone: **el señor López**.
+## The indefinite article
+- **un, una**; the plural **unos, unas** means "some" or "about": **unos amigos, unos veinte euros**.
+- **Un** is short for **uno** before a noun.
+- None before professions, or before **otro**: **otro café** (another coffee).
+## Contractions
+- **a + el** is **al**; **de + el** is **del**. No others: **a la, de los**.
+## El agua
+- Feminine nouns that start with a stressed **a** sound take **el** and **un** in the singular: **el agua, un águila**. They stay feminine: **el agua fría, las aguas**.
+- This does not happen when another word comes between: **la misma agua**.
+@tables
+T Articles
+Gender and number | the | a, some
+masculine singular | el libro | un libro
+feminine singular | la casa | una casa
+masculine plural | los libros | unos libros
+feminine plural | las casas | unas casas
+@examples
+el tren = the train
+una estación = a station
+unos amigos = some friends
+Voy al mercado. = I'm going to the market.
+El coche del vecino es nuevo. = The neighbour's car is new.
+Me gusta la música. = I like music.
+El agua está fría. = The water is cold.
+Tengo hambre; quiero un bocadillo. = I'm hungry; I want a sandwich.
+Trabajo los sábados. = I work on Saturdays.
+Otro café, por favor. = Another coffee, please.
+La señora Gil es dentista. = Mrs Gil is a dentist.
+Vuelvo a la oficina. = I'm going back to the office.
+Las aguas del río son claras. = The waters of the river are clear.
+@transform
+> From "a" to "the"
+Hay un perro en la calle. = There is a dog in the street.
+El perro es de Ana. = The dog is Ana's.
+> With al and del
+Voy a la playa. = I'm going to the beach.
+Voy al cine. = I'm going to the cinema.
+> El agua in the plural
+el agua limpia = the clean water
+las aguas limpias = the clean waters
+@dialogue
+A: ¿Vas al cine? = Are you going to the cinema?
+B: No, voy a la biblioteca. = No, I'm going to the library.
+A: ¿Está lejos del centro? = Is it far from the centre?
+B: No, está al lado del museo. = No, it's next to the museum.
+@mistakes
+Voy a el cine. | Voy al cine. | **a + el** always joins.
+un otro café | otro café | No article before **otro**.
+el agua frío | el agua fría | **Agua** is feminine; only the article changes.
+@exercises
+F Vengo ___ mercado. (from the) | del | **de + el**.
+F ___ agua está caliente. | El | Stressed **a** at the start.
+F Necesito ___ silla. (a) | una | Feminine.
+M "I like coffee" is: | Me gusta café / Me gusta el café / Me gusta un café | 2 | Things in general take the article.
+M Which is correct? | el águila negra / la águila negra / el águila negro | 1 | **Águila** (eagle) is feminine but takes **el**.
+T Another beer, please. | Otra cerveza, por favor. | No **una** before **otra**.
+T I'm going to the market. | Voy al mercado. | **a + el**.
+B vecino / nuevo / es / coche / el / del | El coche del vecino es nuevo. | **Del** shows the owner.
+R El agua del río está fría. | The river water is cold. | **Río** has two syllables.
+@summary
+- **el, la, los, las; un, una, unos, unas**.
+- **al, del** are the only contractions.
+- General ideas take "the": **La vida es corta**.
+- **El agua fría**: feminine, with **el**.
+
+LESSON 11 | Adjectives | Gender/number agreement, adjective position and meaning changes.
+@intro
+Adjectives agree with their noun in gender and number, and they usually come **after** it: **una casa blanca** (a white house). A few change meaning when they move in front.
+@rules
+## Agreement
+- **-o** has four forms: **blanco, blanca, blancos, blancas**.
+- **-e** and most consonants have two: **grande, grandes; azul, azules**.
+- Nationalities in a consonant, and **-or**, add **-a**: **español, española; trabajador, trabajadora**.
+## Position
+- After the noun: colour, shape, nationality, type: **vino tinto, comida mexicana**.
+- Before it: quantity words such as **mucho, poco, otro**: **muchos amigos**.
+- Before it for a personal or poetic tone: **un pequeño problema**.
+## Position and meaning
+- **un amigo viejo** (an elderly friend), **un viejo amigo** (a friend of many years).
+- **un hombre pobre** (without money), **un pobre hombre** (unlucky).
+- **un hombre grande** (big), **un gran hombre** (great).
+## Two nouns
+- Masculine and feminine together take the masculine plural: **una camisa y un pantalón negros**.
+@tables
+T Four forms and two forms
+Type | Masculine | Feminine | Plural
+-o | alto | alta | altos, altas
+-e | verde | verde | verdes
+consonant | fácil | fácil | fáciles
+nationality | inglés | inglesa | ingleses, inglesas
+@examples
+una casa blanca = a white house
+los zapatos negros = the black shoes
+una chica inglesa = an English girl
+dos coches azules = two blue cars
+un ejercicio fácil = an easy exercise
+muchas personas = many people
+Mi hermana es muy trabajadora. = My sister is very hard-working.
+Es un viejo amigo. = He's an old friend. (of many years)
+Es una gran idea. = It's a great idea.
+Tengo un pequeño problema. = I have a small problem.
+La comida mexicana es picante. = Mexican food is spicy.
+Las ventanas están abiertas. = The windows are open.
+@transform
+> Gender and number
+un gato negro = a black cat
+una gata negra = a black (female) cat
+unos gatos negros = some black cats
+> Before or after
+un hombre pobre = a poor man (no money)
+un pobre hombre = a poor man (unlucky)
+> Into the plural
+La calle es larga. = The street is long.
+Las calles son largas. = The streets are long.
+@dialogue
+A: ¿Qué camisa prefieres? = Which shirt do you prefer?
+B: La camisa azul. = The blue shirt.
+A: ¿Y los zapatos? = And the shoes?
+B: Los zapatos negros son muy elegantes. = The black shoes are very elegant.
+@mistakes
+una blanca casa | una casa blanca | Colours go after the noun.
+dos coches azul | dos coches azules | Adjectives have a plural.
+una mujer español | una mujer española | Nationalities change, also after a consonant.
+@exercises
+F una chica ___ (alto) | alta | Feminine singular.
+F los libros ___ (interesante) | interesantes | **-e** only adds **-s**.
+F una amiga ___ (francés) | francesa | The accent disappears.
+M "A great man" is: | un hombre grande / un gran hombre / un grande hombre | 2 | In front, it means "great" and becomes **gran**.
+M "A black shirt and a black hat": | una camisa y un sombrero negros / una camisa y un sombrero negras / una camisa y un sombrero negra | 1 | Mixed genders take the masculine plural.
+T Two blue cars | dos coches azules | Consonant + **es**.
+T Mexican food is spicy. | La comida mexicana es picante. | With **la**, because it is general.
+B amigo / un / es / viejo | Es un viejo amigo. | In front: a friend of many years.
+R La niña pequeña tiene los ojos verdes. | The little girl has green eyes. | Three agreements in one sentence.
+@summary
+- Four forms for **-o**, two for **-e** and most consonants.
+- Usually after the noun; quantities before.
+- **viejo, pobre, grande** change meaning before the noun.
+- Mixed group: masculine plural.
+
+LESSON 12 | Numbers and Ordinals | Cardinals, ordinals, prices, dates and time.
+@intro
+You need numbers for prices, times, dates and phone numbers. Up to fifteen they are separate words; after that they are built from parts.
+@rules
+## Cardinals
+- 0–15: **cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez, once, doce, trece, catorce, quince**.
+- 16–29 are one word: **dieciséis, veintidós**. From 31 use **y**: **treinta y uno**.
+- **Uno** becomes **un** before a masculine noun and **una** before a feminine one: **veintiún años, veintiuna horas**.
+- **Cien** is exactly 100; **ciento** goes before smaller numbers: **ciento dos**. No **y** after hundreds.
+- Hundreds agree: **doscientos euros, doscientas páginas**. Irregular: **quinientos, setecientos, novecientos**.
+## Ordinals
+- **primero, segundo, tercero, cuarto, quinto, sexto, séptimo, octavo, noveno, décimo**. They agree; **primero** and **tercero** drop **-o** before a masculine noun: **el primer día**.
+- Above ten, people normally use cardinals: **el piso doce**.
+## Time
+- **Es la una**, but **Son las dos**. **y media** (half past), **y cuarto** (quarter past), **menos cuarto** (quarter to).
+- **a las ocho** (at eight); **de la mañana, de la tarde, de la noche**.
+## Dates
+- **el 5 de mayo de 2026** (**el cinco de mayo de dos mil veintiséis**). The first may be **el uno** or **el primero**, which is usual in Latin America.
+@tables
+T Tens and hundreds
+Number | Spanish | Number | Spanish
+20 | veinte | 100 | cien
+30 | treinta | 200 | doscientos
+40 | cuarenta | 500 | quinientos
+50 | cincuenta | 700 | setecientos
+60 | sesenta | 900 | novecientos
+70 | setenta | 1.000 | mil
+80 | ochenta | 1.000.000 | un millón
+90 | noventa | 21 | veintiuno
+@examples
+Son doce euros. = It's twelve euros.
+Tengo veintiún años. = I'm twenty-one.
+¿Cuánto cuesta? = How much does it cost?
+Cuesta treinta y cinco euros. = It costs thirty-five euros.
+Es la una y media. = It's half past one.
+Son las ocho menos cuarto. = It's a quarter to eight.
+La reunión es a las diez de la mañana. = The meeting is at ten in the morning.
+Hoy es el tres de abril. = Today is the third of April.
+Vivo en el segundo piso. = I live on the second floor.
+Es mi primer viaje. = It's my first trip.
+El libro tiene doscientas páginas. = The book has two hundred pages.
+Mil gracias. = A thousand thanks.
+@transform
+> Uno before a noun
+veintiuno = twenty-one
+veintiún días = twenty-one days
+veintiuna noches = twenty-one nights
+> From one o'clock to later
+Es la una. = It's one o'clock.
+Son las dos. = It's two o'clock.
+> Ordinals before nouns
+el tercero = the third one
+el tercer día = the third day
+@dialogue
+A: Perdone, ¿qué hora es? = Excuse me, what time is it?
+B: Son las cinco y cuarto. = It's a quarter past five.
+A: ¿A qué hora sale el tren? = What time does the train leave?
+B: A las seis menos diez. = At ten to six.
+@mistakes
+Es las tres. | Son las tres. | Only one o'clock is singular.
+cien y dos | ciento dos | **Ciento** before smaller numbers, without **y**.
+doscientos páginas | doscientas páginas | Hundreds agree with the noun.
+@exercises
+F Son las nueve ___ media. | y | "Half past nine."
+F ___ la una. | Es | One o'clock is singular.
+F el ___ día (first) | primer | **Primero** loses its **-o**.
+M 500 is: | cincocientos / quinientos / cinco cientos | 2 | An irregular hundred.
+M 31 books: | treinta y uno libros / treinta y un libros / treinta y una libros | 2 | **Un** before a masculine noun.
+T It costs forty euros. | Cuesta cuarenta euros. | **Son cuarenta euros** is also fine.
+T The train leaves at six. | El tren sale a las seis. | **A las** for the time of an event.
+B tres / abril / es / hoy / el / de | Hoy es el tres de abril. | Dates use **de** before the month.
+R Son las siete y veinte de la tarde. | It's twenty past seven in the evening. | Stress: VEIN-te, TAR-de.
+@summary
+- 16–29 in one word; from 31 with **y**.
+- **Cien** alone, **ciento** before smaller numbers; hundreds agree.
+- **primer** and **tercer** before masculine nouns.
+- **Es la una, son las dos; y media, menos cuarto**.
+- **el 5 de mayo de 2026**.

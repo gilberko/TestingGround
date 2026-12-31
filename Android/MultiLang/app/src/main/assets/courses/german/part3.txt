@@ -1,0 +1,724 @@
+PART 3 | Past, Future and Commands | Lower intermediate
+
+LESSON 27 | Perfect Past – Perfekt | Past participles, auxiliary + participle and sentence bracket.
+@intro
+The **Perfekt** is the normal past in conversation. It looks like English "I have bought", but it simply means "I bought": **Ich habe gestern ein Buch gekauft** (I bought a book yesterday).
+@rules
+## Sentence bracket
+D slots Ich:1 | habe:haben or sein | gestern ein Buch:middle | gekauft:participle, end
+## Regular participles
+- **ge-** + stem + **-t**: **kaufen: gekauft; machen: gemacht**. Extra **e** after **d, t**: **gearbeitet**.
+## Strong participles
+- **ge-** + stem + **-en**, often a new vowel: **trinken: getrunken; schreiben: geschrieben; sehen: gesehen**.
+## Mixed
+- New vowel, but **-t**: **bringen: gebracht; denken: gedacht; wissen: gewusst; kennen: gekannt**.
+## No ge-
+- Verbs in **-ieren**: **studiert, telefoniert**. Verbs with **be-, ver-, er-...**: **besucht, verstanden** (next lesson).
+## Which helper?
+- Most verbs take **haben**; movement and change take **sein** (next lesson).
+@tables
+T Participles to learn
+Infinitive | Participle | English
+essen | gegessen | eaten
+trinken | getrunken | drunk
+nehmen | genommen | taken
+sprechen | gesprochen | spoken
+finden | gefunden | found
+lesen | gelesen | read
+geben | gegeben | given
+bringen | gebracht | brought
+@examples
+Ich habe gestern gearbeitet. = I worked yesterday.
+Hast du gut geschlafen? = Did you sleep well?
+Wir haben Pizza gegessen. = We ate pizza.
+Sie hat einen Brief geschrieben. = She wrote a letter.
+Was habt ihr gemacht? = What did you do? (several friends)
+Ich habe den Film schon gesehen. = I've already seen the film.
+Er hat nichts gesagt. = He said nothing.
+Haben Sie den Schlüssel gefunden? = Did you find the key? (formal)
+Ich habe es ihm gegeben. = I gave it to him.
+Mein Vater hat in Bonn studiert. = My father studied in Bonn.
+Das habe ich nicht gewusst. = I didn't know that.
+Wir haben viel gelacht. = We laughed a lot.
+@transform
+> Present to past
+Ich kaufe Brot. = I'm buying bread.
+Ich habe Brot gekauft. = I bought bread.
+> Statement, negative, question
+Du hast gegessen. = You've eaten.
+Du hast nicht gegessen. = You haven't eaten.
+Hast du gegessen? = Have you eaten?
+> Something else first
+Ich habe gestern Tennis gespielt. = I played tennis yesterday.
+Gestern habe ich Tennis gespielt. = Yesterday I played tennis.
+@dialogue
+A: Was hast du am Wochenende gemacht? = What did you do at the weekend?
+B: Ich habe einen Freund getroffen. = I met a friend.
+A: Habt ihr etwas Schönes gemacht? = Did you do anything nice?
+B: Ja, wir haben zusammen gekocht. = Yes, we cooked together.
+@mistakes
+Ich habe gekauft ein Buch. | Ich habe ein Buch gekauft. | The participle goes to the end.
+Ich habe gesehen gestern den Film. | Ich habe gestern den Film gesehen. | Everything else stands inside the bracket.
+Ich habe gestudiert. | Ich habe studiert. | No **ge-** with **-ieren**.
+@exercises
+F Ich habe Kaffee ___ (trinken). | getrunken | Strong, new vowel.
+F Er ___ nichts gesagt. | hat | Helper **haben**.
+F Wir haben viel ___ (arbeiten). | gearbeitet | Extra **e**.
+F Hast du das Buch ___ (lesen)? | gelesen | Strong, same vowel.
+M Participle of "telefonieren": | getelefoniert / telefoniert / telefonieren | 2 | No **ge-**.
+T I bought a book yesterday. | Ich habe gestern ein Buch gekauft. | Participle last.
+T Did you sleep well? (informal) | Hast du gut geschlafen? | Verb first.
+B gegessen / haben / Pizza / wir / gestern | Wir haben gestern Pizza gegessen. | **Gestern haben wir Pizza gegessen** is right too.
+@summary
+- **haben / sein** second, participle at the end.
+- Regular **ge-...-t**, strong **ge-...-en**.
+- No **ge-** with **-ieren** and inseparable prefixes.
+- The spoken past for "I did" and "I have done".
+
+LESSON 28 | Haben vs Sein in Perfekt | Movement/state changes, exceptions, separable/inseparable participles.
+@intro
+Some verbs build the Perfekt with **sein**: those that show movement to another place or a change of state: **Ich bin nach Hause gegangen** (I went home). **Er ist eingeschlafen** (He fell asleep).
+@rules
+## Sein
+- From A to B: **gehen, fahren, kommen, fliegen, laufen, reisen**.
+- A new state: **aufwachen, einschlafen, sterben, werden, wachsen**.
+- Exceptions without movement: **sein, bleiben**. Also **passieren** (happen).
+## Haben
+- All others, always with an accusative object: **Ich habe das Auto gefahren** (I drove the car), but **Ich bin nach Köln gefahren**.
+- Position verbs: **sitzen, stehen, liegen**: **haben** in standard German; **sein** in the south, Austria and Switzerland.
+## Separable
+- **ge** goes in the middle: **aufstehen: aufgestanden; einkaufen: eingekauft; anrufen: angerufen**.
+## Inseparable
+- No **ge**: **besuchen: besucht; verstehen: verstanden; bekommen: bekommen**.
+@tables
+T With sein
+Infinitive | Perfekt | English
+gehen | ist gegangen | went
+fahren | ist gefahren | went, drove
+kommen | ist gekommen | came
+bleiben | ist geblieben | stayed
+sein | ist gewesen | was
+werden | ist geworden | became
+aufstehen | ist aufgestanden | got up
+@examples
+Ich bin nach Berlin gefahren. = I went to Berlin.
+Sie ist um acht gekommen. = She came at eight.
+Wir sind zu Hause geblieben. = We stayed at home.
+Wann bist du aufgestanden? = When did you get up?
+Das Baby ist eingeschlafen. = The baby has fallen asleep.
+Seid ihr schon in Wien gewesen? = Have you been to Vienna yet?
+Mein Opa ist gestorben. = My grandpa has died.
+Was ist passiert? = What happened?
+Ich habe dich angerufen. = I called you.
+Wir haben gestern eingekauft. = We went shopping yesterday.
+Hast du alles verstanden? = Did you understand everything?
+Sie hat ihre Tante besucht. = She visited her aunt.
+@transform
+> Movement and activity
+Ich bin nach Hause gelaufen. = I walked home.
+Ich habe zu Hause gearbeitet. = I worked at home.
+> Three kinds of participle
+Ich habe gekauft. = I bought.
+Ich habe eingekauft. = I went shopping.
+Ich habe verkauft. = I sold.
+> Falling asleep and sleeping
+Er ist eingeschlafen. = He fell asleep.
+Er hat geschlafen. = He slept.
+@dialogue
+A: Wie bist du hierhergekommen? = How did you get here?
+B: Ich bin mit dem Bus gefahren. = I came by bus.
+A: Und warum bist du so spät? = And why are you so late?
+B: Ich habe den ersten Bus verpasst. = I missed the first bus.
+@mistakes
+Ich habe nach Hause gegangen. | Ich bin nach Hause gegangen. | Movement takes **sein**.
+Ich habe geaufgestanden. | Ich bin aufgestanden. | **ge** in the middle, helper **sein**.
+Ich habe geverstanden. | Ich habe verstanden. | No **ge** with **ver-**.
+@exercises
+F Wir ___ nach Rom geflogen. | sind | Movement.
+F Er ___ zu Hause geblieben. | ist | An exception: no movement.
+F Ich ___ meine Oma besucht. | habe | It has an object.
+F Ich habe dich gestern ___ (anrufen). | angerufen | **ge** in the middle.
+M Participle of "bekommen": | gebekommen / bekommen / bekommt | 2 | Same as the infinitive.
+M "I drove the car" is: | Ich bin das Auto gefahren / Ich habe das Auto gefahren / Ich habe das Auto fahren | 2 | With an object: **haben**.
+T When did you get up? (informal) | Wann bist du aufgestanden? | Change of state: **sein**.
+T What happened? | Was ist passiert? | **passieren** takes **sein**.
+B Hause / sind / geblieben / wir / zu | Wir sind zu Hause geblieben. | "We stayed at home."
+@summary
+- **sein**: movement to a place, change of state, **sein, bleiben, passieren**.
+- **haben**: everything else, always with an object.
+- Separable: **aufgestanden**. Inseparable: **besucht**.
+
+LESSON 29 | Simple Past – Präteritum | Regular and strong past forms; sein, haben and modals; narrative register.
+@intro
+The **Präteritum** is a one-word past: **ich war, ich hatte, er sagte, sie ging**. In speech it is normal for **sein, haben** and modal verbs. In stories, reports and newspapers it is used for all verbs.
+@rules
+## Regular (weak)
+- Stem + **-te, -test, -te, -ten, -tet, -ten**: **ich machte, du machtest**. After **d, t**: **arbeitete**.
+## Strong
+- New vowel, no ending in **ich** and **er**: **gehen: ging; kommen: kam; sehen: sah; schreiben: schrieb**.
+- Endings: **-, -st, -, -en, -t, -en**.
+## Mixed
+- New vowel + **-te**: **bringen: brachte; denken: dachte; wissen: wusste**.
+## Sein, haben, modals
+- **war, hatte, konnte, musste, durfte, wollte, sollte, mochte**. No umlaut in the past of modals.
+## Learn three forms
+- **gehen – ging – gegangen; sprechen – sprach – gesprochen**.
+@tables
+T Everyday past forms
+Person | sein | haben | können
+ich / er / sie | war | hatte | konnte
+du | warst | hattest | konntest
+wir / sie / Sie | waren | hatten | konnten
+ihr | wart | hattet | konntet
+T Strong verbs
+Infinitive | Präteritum | Participle | English
+gehen | ging | gegangen | go
+kommen | kam | gekommen | come
+geben | gab | gegeben | give
+finden | fand | gefunden | find
+schreiben | schrieb | geschrieben | write
+fahren | fuhr | gefahren | drive
+@examples
+Ich war gestern krank. = I was ill yesterday.
+Wo warst du? = Where were you?
+Wir hatten keine Zeit. = We had no time.
+Ich konnte nicht schlafen. = I couldn't sleep.
+Sie musste lange warten. = She had to wait a long time.
+Er wollte Pilot werden. = He wanted to become a pilot.
+Es war einmal ein König. = Once upon a time there was a king.
+Der König hatte drei Töchter. = The king had three daughters.
+Sie ging in den Wald. = She went into the forest.
+Der Mann öffnete die Tür. = The man opened the door.
+Es gab viele Probleme. = There were many problems.
+Er dachte lange nach. = He thought for a long time.
+@transform
+> Present to past
+Ich bin müde. = I'm tired.
+Ich war müde. = I was tired.
+> A modal verb in the past
+Ich muss arbeiten. = I have to work.
+Ich musste arbeiten. = I had to work.
+> Spoken and written
+Er ist nach Hause gegangen. = He went home. (conversation)
+Er ging nach Hause. = He went home. (story)
+@dialogue
+A: Wo warst du gestern? = Where were you yesterday?
+B: Ich war zu Hause. Ich hatte Fieber. = I was at home. I had a temperature.
+A: Oh! Konntest du schlafen? = Oh! Were you able to sleep?
+B: Ja, und ich musste viel trinken. = Yes, and I had to drink a lot.
+@mistakes
+Ich könnte nicht kommen. (for "wasn't able to") | Ich konnte nicht kommen. | With an umlaut it means "could" in the sense of "would be able to".
+Er gingte nach Hause. | Er ging nach Hause. | Strong verbs have no **-te**.
+Ich bin gestern krank gewesen und habe Fieber gehabt. (in the north) | Ich war gestern krank und hatte Fieber. | Not wrong, but with **sein** and **haben** the short form is more usual.
+@exercises
+F Gestern ___ ich krank. (sein) | war | Everyday past of **sein**.
+F Wir ___ keine Zeit. (haben) | hatten | "We" form.
+F Er ___ nicht kommen. (können) | konnte | No umlaut.
+F Sie ___ einen Brief. (schreiben, story) | schrieb | Strong: no ending.
+M "Es gab" is the past of: | es gibt / es geht / er gibt auf | 1 | "There was / were".
+M Präteritum of "wissen": | wisste / wusste / wissen | 2 | Mixed verb.
+T Where were you? (informal) | Wo warst du? | **warst**.
+T I had to work. | Ich musste arbeiten. | Infinitive at the end.
+B schlafen / konnte / nicht / ich | Ich konnte nicht schlafen. | "I couldn't sleep."
+@summary
+- **war, hatte, konnte, musste, wollte**: also in speech.
+- Weak: **-te**. Strong: new vowel, no ending: **ging, kam**.
+- In stories and news for all verbs.
+- Learn three forms: **gehen, ging, gegangen**.
+
+LESSON 30 | Perfekt vs Präteritum | Spoken versus written preferences, regional variation and meaning.
+@intro
+**Ich habe gesagt** or **ich sagte**? There is no difference in time, only in style and region. That is unlike English, where "I have said" and "I said" differ in meaning.
+@rules
+## In conversation
+- Perfekt for most verbs: **Ich habe ihn gestern gesehen.**
+- Präteritum for **sein, haben, modals**, and often **es gab, ich dachte, ich wusste**.
+## In writing
+- Stories, novels, news reports: Präteritum. Personal letters and messages: Perfekt.
+## Region
+- In southern Germany, Austria and Switzerland the Perfekt dominates in speech, even **ich bin gewesen**. In the north you hear more Präteritum. Both are correct.
+## Yesterday with Perfekt
+- **Gestern habe ich...** is perfectly normal, unlike English "I have ... yesterday".
+## Since
+- Up to now: present, not Perfekt: **Ich wohne seit drei Jahren hier.**
+@tables
+T Same meaning, different setting
+Perfekt | Präteritum | English
+Ich habe gekocht. | Ich kochte. | I cooked.
+Sie ist gekommen. | Sie kam. | She came.
+Ich bin gewesen. | Ich war. | I was.
+Es hat geregnet. | Es regnete. | It rained.
+@examples
+Gestern habe ich Anna getroffen. = Yesterday I met Anna.
+Wir waren im Kino. = We were at the cinema.
+Der Film hat mir gefallen. = I liked the film.
+Ich hatte leider keine Zeit. = Unfortunately I had no time.
+Er öffnete den Brief und las ihn. = He opened the letter and read it. (novel)
+Der Minister trat gestern zurück. = The minister resigned yesterday. (news)
+Hast du das gehört? = Did you hear that?
+Ich dachte, du bist krank. = I thought you were ill.
+Es gab nichts zu essen. = There was nothing to eat.
+Ich wohne seit drei Jahren hier. = I've lived here for three years.
+Vor drei Jahren bin ich umgezogen. = I moved three years ago.
+Bist du schon mal geflogen? = Have you ever flown?
+@transform
+> From speech to a story
+Sie hat die Tür aufgemacht. = She opened the door. (spoken)
+Sie machte die Tür auf. = She opened the door. (story)
+> Finished and still going on
+Ich habe zwei Jahre in Köln gewohnt. = I lived in Cologne for two years. (not now)
+Ich wohne seit zwei Jahren in Köln. = I've lived in Cologne for two years. (still)
+> Mixed in one conversation
+Ich war müde. = I was tired.
+Ich war müde und bin nach Hause gegangen. = I was tired and went home.
+@dialogue
+A: Wie war der Urlaub? = How was the holiday?
+B: Super! Wir haben viel gesehen. = Great! We saw a lot.
+A: Hattet ihr gutes Wetter? = Did you have good weather?
+B: Ja, es hat nur einmal geregnet. = Yes, it only rained once.
+@mistakes
+Ich habe hier seit drei Jahren gewohnt. (still living here) | Ich wohne seit drei Jahren hier. | Still true: present.
+Ich ging gestern ins Kino. (chatting in Munich) | Ich bin gestern ins Kino gegangen. | Not wrong, but bookish in everyday southern speech.
+Avoiding "gestern" with Perfekt | Gestern habe ich gearbeitet. | Perfekt goes with any past time.
+@exercises
+M A novel most likely says: | Er hat die Tür geöffnet / Er öffnete die Tür / Er öffnet gestern die Tür | 2 | Narrative style.
+M In a chat with friends you say: | Ich kaufte gestern Brot / Ich habe gestern Brot gekauft / Ich hatte Brot kaufen | 2 | Spoken past.
+F Ich ___ seit 2019 hier. (arbeiten) | arbeite | Still true: present.
+F Wie ___ das Konzert? (sein) | war | Short form also in speech.
+F Wir ___ Glück. (haben, past) | hatten | Short form also in speech.
+T I met Anna yesterday. | Ich habe gestern Anna getroffen. | Perfekt with **gestern**.
+T There was nothing to eat. | Es gab nichts zu essen. | Common in speech too.
+B umgezogen / vor / ich / Jahren / bin / drei | Vor drei Jahren bin ich umgezogen. | **Ich bin vor drei Jahren umgezogen** also works.
+@summary
+- Same meaning; Perfekt in speech, Präteritum in narrative writing.
+- **war, hatte, konnte, es gab** are normal in speech.
+- South: more Perfekt; north: more Präteritum.
+- **seit** + present for what is still going on.
+
+LESSON 31 | Past Background and Ongoing Events | Als/während, gerade and past context; no dedicated imperfect/progressive opposition.
+@intro
+English separates "I read" and "I was reading". German does not have two past forms for this. The background is shown by small words: **während** (while), **als** (when), **gerade** (just then).
+@rules
+## Background and event
+D slots Ich habe gerade gekocht:background | , als:when | er angerufen hat:event
+## Als, wenn, wann
+- **als**: one time in the past: **Als ich klein war, ...**
+- **wenn**: every time, or present and future: **Immer wenn ich krank war, ...**
+- **wann**: only in questions: **Wann kommst du?**
+## Während
+- Two things at the same time: **Während ich kochte, las er.**
+## Word order
+- After **als, wenn, während** the verb goes to the end. If this part comes first, the main clause begins with its verb: **Als ich kam, schlief er.**
+## Habits
+- **früher** (in the past), **immer**, **jeden Tag**: **Früher habe ich geraucht** (I used to smoke).
+@tables
+T Als or wenn?
+Situation | Word | Example
+once in the past | als | Als ich ankam, regnete es.
+again and again | wenn | Wenn es regnete, blieben wir da.
+present, future | wenn | Wenn ich ankomme, rufe ich an.
+question | wann | Wann kommst du an?
+@examples
+Als ich klein war, wohnten wir in Kiel. = When I was little, we lived in Kiel.
+Ich habe gerade geduscht, als du angerufen hast. = I was having a shower when you called.
+Als ich nach Hause kam, schliefen alle. = When I came home, everyone was asleep.
+Während ich kochte, spielten die Kinder. = While I was cooking, the children were playing.
+Immer wenn Oma kam, gab es Kuchen. = Whenever grandma came, there was cake.
+Früher habe ich geraucht. = I used to smoke.
+Früher gab es hier ein Kino. = There used to be a cinema here.
+Was hast du um acht Uhr gemacht? = What were you doing at eight o'clock?
+Es regnete, als wir losfuhren. = It was raining when we set off.
+Ich wollte gerade gehen. = I was just about to leave.
+Jeden Sommer fuhren wir ans Meer. = Every summer we went to the seaside.
+Sie las, während er schlief. = She was reading while he slept.
+@transform
+> Two sentences joined
+Ich habe geschlafen. Das Telefon hat geklingelt. = I was sleeping. The phone rang.
+Ich habe geschlafen, als das Telefon geklingelt hat. = I was sleeping when the phone rang.
+> Changing the order
+Es regnete, als ich ankam. = It was raining when I arrived.
+Als ich ankam, regnete es. = When I arrived, it was raining.
+> Once and every time
+Als ich krank war, kam Oma. = When I was ill, grandma came. (once)
+Wenn ich krank war, kam Oma. = Whenever I was ill, grandma came.
+@dialogue
+A: Warum bist du nicht ans Telefon gegangen? = Why didn't you answer the phone?
+B: Ich habe gerade gebadet, als du angerufen hast. = I was having a bath when you called.
+A: Und danach? = And afterwards?
+B: Danach war ich müde und bin eingeschlafen. = Afterwards I was tired and fell asleep.
+@mistakes
+Wenn ich zehn war, ... | Als ich zehn war, ... | One period in the past: **als**.
+Als ich kam, er schlief. | Als ich kam, schlief er. | The main clause starts with its verb.
+Ich war kochen, als er kam. | Ich habe gerade gekocht, als er kam. | **Ich war kochen** is not "I was cooking".
+@exercises
+F ___ ich zwanzig war, habe ich in Wien gelebt. | Als | One period in the past.
+F Immer ___ es schneite, fuhren wir Schlitten. | wenn | Repeated.
+F ___ kommst du? | Wann | A question.
+F Ich habe ___ gelesen, als er kam. (just then) | gerade | Shows the ongoing action.
+M "I used to play tennis" is: | Ich benutzte Tennis spielen / Früher habe ich Tennis gespielt / Ich habe gerade Tennis gespielt | 2 | **früher** + past.
+T When I came home, she was sleeping. | Als ich nach Hause kam, schlief sie. | Verb first after the comma.
+T While I was cooking, he was reading. | Während ich kochte, las er. | Both verbs stand next to the comma.
+B losfuhren / regnete / als / es / wir | Es regnete, als wir losfuhren. | "It was raining when we set off."
+@summary
+- No separate past continuous.
+- **gerade, während, als** show the background.
+- **als** once, **wenn** repeatedly, **wann** in questions.
+- "Used to": **früher** + past.
+
+LESSON 32 | Past Perfect – Plusquamperfekt | Hatte/war + participle; prior past events.
+@intro
+The **Plusquamperfekt** is the past before the past: "had done". It is built like the Perfekt, with the helper in the Präteritum: **Ich hatte gegessen. Ich war gegangen.**
+@rules
+## Formation
+D slots hatte / war:helper, past | gegessen / gegangen:participle, end
+- The same choice of **haben** or **sein** as in the Perfekt.
+## Use
+- The earlier of two past events: **Als ich ankam, war der Zug schon abgefahren.**
+- Often with **nachdem** (after): **Nachdem wir gegessen hatten, gingen wir spazieren.**
+- With **schon** (already), **noch nie** (never before), **vorher** (before).
+## Word order after nachdem
+- The helper is last: **nachdem ich gegessen hatte**.
+## When not needed
+- If the order is clear: **Ich habe gegessen und bin dann gegangen.**
+@tables
+T Perfekt and Plusquamperfekt
+Perfekt | Plusquamperfekt | English
+ich habe gegessen | ich hatte gegessen | I had eaten
+du hast gesehen | du hattest gesehen | you had seen
+er ist gegangen | er war gegangen | he had gone
+wir sind geblieben | wir waren geblieben | we had stayed
+@examples
+Der Film hatte schon angefangen. = The film had already started.
+Als ich ankam, war der Zug schon abgefahren. = When I arrived, the train had already left.
+Ich hatte meinen Schlüssel vergessen. = I had forgotten my key.
+Nachdem wir gegessen hatten, gingen wir spazieren. = After we had eaten, we went for a walk.
+Sie war noch nie geflogen. = She had never flown before.
+Wir hatten alles vorbereitet. = We had prepared everything.
+Er war müde, weil er schlecht geschlafen hatte. = He was tired because he had slept badly.
+Hattest du ihn vorher schon getroffen? = Had you met him before?
+Die Gäste waren schon gegangen. = The guests had already gone.
+Ich fand die Brille, die ich verloren hatte. = I found the glasses I had lost.
+Es hatte die ganze Nacht geregnet. = It had rained all night.
+Nachdem er angerufen hatte, ging ich schlafen. = After he had called, I went to bed.
+@transform
+> One step back
+Der Zug fährt ab. = The train is leaving.
+Der Zug ist abgefahren. = The train has left.
+Der Zug war abgefahren. = The train had left.
+> Joining with nachdem
+Ich hatte gegessen. Dann ging ich. = I had eaten. Then I left.
+Nachdem ich gegessen hatte, ging ich. = After I had eaten, I left.
+> The reason lies further back
+Die Straße war nass. = The road was wet.
+Die Straße war nass, weil es geregnet hatte. = The road was wet because it had rained.
+@dialogue
+A: Warum bist du nicht reingegangen? = Why didn't you go in?
+B: Ich hatte meine Karte vergessen. = I had forgotten my ticket.
+A: Und deine Freunde? = And your friends?
+B: Die waren schon reingegangen. = They had already gone in.
+@mistakes
+Als ich ankam, ist der Zug schon abgefahren. | Als ich ankam, war der Zug schon abgefahren. | The earlier event goes one step back.
+Ich hatte nach Hause gegangen. | Ich war nach Hause gegangen. | Movement: **sein**.
+nachdem ich hatte gegessen | nachdem ich gegessen hatte | The helper is last after **nachdem**.
+@exercises
+F Als wir kamen, ___ er schon gegangen. | war | **sein** in the past.
+F Ich ___ das Buch schon gelesen. (had) | hatte | **haben** in the past.
+F Nachdem sie gefrühstückt ___, fuhr sie los. | hatte | Helper at the end.
+M "She had never flown" is: | Sie hat noch nie geflogen / Sie war noch nie geflogen / Sie hatte noch nie geflogen | 2 | **fliegen** takes **sein**.
+M Which happened first? "Er schlief, weil er viel gearbeitet hatte." | sleeping / working / together | 2 | The Plusquamperfekt is earlier.
+T I had forgotten my key. | Ich hatte meinen Schlüssel vergessen. | No **ge-** in **vergessen**.
+T The film had already started. | Der Film hatte schon angefangen. | **angefangen**.
+B gegangen / Gäste / waren / schon / die | Die Gäste waren schon gegangen. | "The guests had already gone."
+@summary
+- **hatte / war** + participle.
+- For the earlier of two past events.
+- Typical with **nachdem, schon, noch nie, weil**.
+
+LESSON 33 | Future – Futur I | Werden + infinitive, predictions and present with future time.
+@intro
+German often uses the present for the future: **Morgen fahre ich nach Köln.** The **Futur I**, **werden** + infinitive, is for predictions, promises and guesses.
+@rules
+## Formation
+D slots Es:1 | wird:werden | morgen:middle | regnen:infinitive, end
+- **ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden**.
+## When the present is enough
+- With a time word, or if the plan is clear: **Ich komme morgen. Ich rufe dich an.**
+## When to use werden
+- Prediction: **Es wird schneien.** Promise or firm intention: **Ich werde dir helfen.**
+- Guess about now, often with **wohl**: **Er wird (wohl) zu Hause sein** (He's probably at home).
+## Three uses of werden
+- + adjective or noun: become: **Es wird kalt.** + infinitive: future. + participle: passive (lesson 58).
+## Not wollen
+- **Ich will gehen** is "I want to go".
+@tables
+T Futur I
+Person | German | English
+ich | werde kommen | I will come
+du | wirst kommen | you will come
+er / sie / es | wird kommen | he, she, it will come
+wir | werden kommen | we will come
+ihr | werdet kommen | you will come
+sie / Sie | werden kommen | they, you will come
+@examples
+Es wird morgen regnen. = It will rain tomorrow.
+Ich werde dir helfen. = I will help you.
+Du wirst das schaffen. = You'll manage it.
+Er wird bald kommen. = He'll come soon.
+Wir werden sehen. = We'll see.
+Das wird nicht funktionieren. = That won't work.
+Morgen fahre ich nach Köln. = Tomorrow I'm going to Cologne.
+Ich rufe dich später an. = I'll call you later.
+Sie wird wohl im Büro sein. = She's probably at the office.
+Werdet ihr heiraten? = Will you get married?
+Nächstes Jahr ziehen wir um. = We're moving next year.
+Ich werde nie wieder rauchen! = I'll never smoke again!
+@transform
+> Present and future
+Ich helfe dir. = I'll help you. (plain)
+Ich werde dir helfen. = I will help you. (promise)
+> Fact and guess
+Er ist krank. = He's ill.
+Er wird wohl krank sein. = He's probably ill.
+> Want and will
+Ich will kommen. = I want to come.
+Ich werde kommen. = I will come.
+@dialogue
+A: Wie wird das Wetter am Wochenende? = What will the weather be like at the weekend?
+B: Am Samstag wird es sonnig, aber am Sonntag regnet es. = It'll be sunny on Saturday, but it'll rain on Sunday.
+A: Dann gehen wir am Samstag wandern. = Then we'll go hiking on Saturday.
+B: Gute Idee! Ich rufe Lena an. = Good idea! I'll call Lena.
+@mistakes
+Ich will morgen kommen. (for "I will") | Ich komme morgen. | **will** means "want".
+Es wird regnen morgen. | Es wird morgen regnen. | The infinitive is last.
+Er werdet kommen. | Er wird kommen. | **werden** changes to **wird**.
+@exercises
+F Es ___ morgen schneien. | wird | Prediction.
+F Ich ___ das nie vergessen. | werde | A promise.
+F Er wird wohl zu Hause ___. | sein | A guess: infinitive last.
+M "I'll call you later" in normal speech: | Ich will dich später anrufen / Ich rufe dich später an / Ich werde später anrufen dich | 2 | The present is enough.
+M In "Es wird dunkel", "wird" means: | will / becomes / is done | 2 | With an adjective.
+T We'll see. | Wir werden sehen. | A set phrase.
+T That won't work. | Das wird nicht funktionieren. | **nicht** before the infinitive.
+B helfen / dir / werde / ich | Ich werde dir helfen. | "I will help you."
+@summary
+- Present + time word: the usual future.
+- **werden** + infinitive: prediction, promise, guess.
+- **werden** also means "become".
+- **ich will** is "I want".
+
+LESSON 34 | Future Perfect – Futur II | Werden + past participle + haben/sein; completion and inference.
+@intro
+The **Futur II** says that something will be finished by a certain time: "will have done". In everyday German it is more often a guess about the past: **Er wird den Bus verpasst haben** (He has probably missed the bus).
+@rules
+## Formation
+D slots Bis Montag:1 | werde:werden | ich es:middle | gelesen:participle | haben:haben or sein
+- **sein** with the usual verbs: **Er wird angekommen sein.**
+## Uses
+- Finished in the future: **Bis Freitag werde ich alles erledigt haben.**
+- Guess about the past, often with **wohl, sicher, wahrscheinlich**: **Sie wird wohl geschlafen haben.**
+## In everyday speech
+- For the future, the Perfekt is usually enough: **Bis Freitag habe ich alles erledigt.**
+## Do not confuse
+- **werden** + participle + **haben**: Futur II. **werden** + participle alone: passive.
+@tables
+T Four ways with werden
+German | English
+Er wird kommen. | He will come.
+Er wird gekommen sein. | He will have come; he has probably come.
+Es wird gemacht. | It is being done.
+Es wird kalt. | It's getting cold.
+@examples
+Bis morgen werde ich das Buch gelesen haben. = By tomorrow I will have read the book.
+In einem Jahr werden wir das Haus gebaut haben. = In a year we will have built the house.
+Um acht wird sie schon gegangen sein. = At eight she'll already have left.
+Er wird den Bus verpasst haben. = He has probably missed the bus.
+Du wirst dich geirrt haben. = You were probably mistaken.
+Sie werden wohl im Stau gestanden haben. = They were probably stuck in traffic.
+Bis dahin habe ich gegessen. = By then I'll have eaten. (everyday)
+Morgen um diese Zeit sind wir schon angekommen. = This time tomorrow we'll have arrived. (everyday)
+Er wird es vergessen haben. = He has probably forgotten it.
+Wer wird das getan haben? = Who can have done that?
+Bald wirst du alles verstanden haben. = Soon you'll have understood everything.
+Sie wird sicher gut geschlafen haben. = She surely slept well.
+@transform
+> From fact to guess
+Er hat den Zug verpasst. = He missed the train.
+Er wird den Zug verpasst haben. = He has probably missed the train.
+> Will do, will have done
+Ich werde den Brief schreiben. = I will write the letter.
+Ich werde den Brief geschrieben haben. = I will have written the letter.
+> Formal and everyday
+Bis Montag werde ich es gemacht haben. = I'll have done it by Monday.
+Bis Montag habe ich es gemacht. = I'll have done it by Monday.
+@dialogue
+A: Wo bleibt Tim? = Where's Tim?
+B: Er wird verschlafen haben. = He's probably overslept.
+A: Schon wieder? = Again?
+B: Bis zehn Uhr ist er sicher da. = He'll be here by ten for sure.
+@mistakes
+Er wird den Bus haben verpasst. | Er wird den Bus verpasst haben. | Participle first, helper last.
+Er wird gegangen haben. | Er wird gegangen sein. | Movement: **sein**.
+Bis morgen werde ich es gemacht. | Bis morgen werde ich es gemacht haben. | Without **haben** the form is incomplete.
+@exercises
+F Er wird den Schlüssel vergessen ___. | haben | Helper at the end.
+F Sie wird schon angekommen ___. | sein | **ankommen** takes **sein**.
+F Bis Freitag ___ wir alles erledigt haben. | werden | "We" form.
+M "Er wird krank gewesen sein" most likely means: | he will be ill / he was probably ill / he became ill | 2 | A guess about the past.
+M Everyday German for "By Monday I'll have done it": | Bis Montag habe ich es gemacht / Bis Montag machte ich es / Bis Montag hatte ich es gemacht | 1 | The Perfekt does the job.
+T He has probably forgotten it. | Er wird es vergessen haben. | Or **Er hat es wohl vergessen**.
+T By tomorrow I will have read the book. | Bis morgen werde ich das Buch gelesen haben. | Two verbs at the end.
+B verpasst / wird / Bus / haben / er / den | Er wird den Bus verpasst haben. | "He has probably missed the bus."
+@summary
+- **werden** + participle + **haben / sein**.
+- Finished by a future point, mostly formal.
+- Often a guess about the past, with **wohl**.
+- Everyday future: just the Perfekt.
+
+LESSON 35 | Imperatives | Du, ihr, Sie, irregular forms and inclusive lass uns.
+@intro
+Commands exist in three forms, one for each kind of "you": **Komm! Kommt! Kommen Sie!** With **bitte** they are friendly and quite normal.
+@rules
+## Du
+- Take the **du** form without **-st** and without **du**: **du kommst: Komm! du nimmst: Nimm! du liest: Lies!**
+- No umlaut from **a** verbs: **du fährst: Fahr! du schläfst: Schlaf!**
+- After **d, t** and some clusters add **-e**: **Warte! Öffne!**
+## Ihr
+- The **ihr** form without **ihr**: **Kommt! Wartet!**
+## Sie
+- Verb + **Sie**: **Kommen Sie! Warten Sie!**
+## Sein
+- **Sei! Seid! Seien Sie!**
+## Separable
+- Prefix at the end: **Mach die Tür zu!**
+## Let's
+- **Lass uns gehen!** (one friend), **Lasst uns gehen!** (several), or **Gehen wir!**
+## Negative
+- Just add **nicht** or **kein**: **Hab keine Angst!**
+@tables
+T Command forms
+Infinitive | du | ihr | Sie
+kommen | Komm! | Kommt! | Kommen Sie!
+warten | Warte! | Wartet! | Warten Sie!
+nehmen | Nimm! | Nehmt! | Nehmen Sie!
+fahren | Fahr! | Fahrt! | Fahren Sie!
+sein | Sei! | Seid! | Seien Sie!
+haben | Hab! | Habt! | Haben Sie!
+@examples
+Komm bitte her! = Please come here!
+Warte einen Moment! = Wait a moment!
+Iss deine Suppe! = Eat your soup!
+Fahr nicht so schnell! = Don't drive so fast!
+Seid bitte leise! = Please be quiet! (several people)
+Nehmen Sie bitte Platz! = Please take a seat! (formal)
+Mach das Licht aus! = Turn off the light!
+Hab keine Angst! = Don't be afraid!
+Gebt mir bitte das Salz! = Please give me the salt! (several people)
+Seien Sie vorsichtig! = Be careful! (formal)
+Lass uns etwas essen! = Let's eat something!
+Gehen wir! = Let's go!
+@transform
+> One friend, several, a stranger
+Hilf mir! = Help me!
+Helft mir! = Help me! (several)
+Helfen Sie mir! = Help me! (formal)
+> Statement to command
+Du liest den Text. = You read the text.
+Lies den Text! = Read the text!
+> Positive and negative
+Ruf mich an! = Call me!
+Ruf mich nicht an! = Don't call me!
+@dialogue
+A: Kommen Sie herein! = Come in!
+B: Danke. Störe ich nicht? = Thanks. I'm not disturbing you?
+A: Nein, setzen Sie sich! Nehmen Sie einen Keks! = No, sit down! Have a biscuit!
+B: Das ist sehr nett. = That's very kind.
+@mistakes
+Nehme den Bus! | Nimm den Bus! | Verbs with **e–i** keep the **i**.
+Fähr langsam! | Fahr langsam! | No umlaut in the command.
+Warten hier! (formal) | Warten Sie hier! | **Sie** must be said.
+@exercises
+F ___ (sprechen, du) langsamer! | Sprich | **e** to **i**.
+F ___ (kommen, ihr) schnell! | Kommt | The **ihr** form.
+F ___ (sein, du) nicht traurig! | Sei | Irregular.
+F Machen ___ bitte das Fenster zu! (formal) | Sie | Always with **Sie**.
+M "Let's go!" is: | Lass uns gehen! / Lass wir gehen! / Lässt uns gehen! | 1 | **uns** is accusative.
+T Wait a moment! (informal) | Warte einen Moment! | Extra **-e** after **t**.
+T Don't be afraid! (informal) | Hab keine Angst! | **Angst haben**.
+B bitte / Tür / mach / zu / die | Mach bitte die Tür zu! | Prefix last.
+@summary
+- **du**: stem without **-st**: **Komm! Nimm! Fahr!**
+- **ihr**: **Kommt!** **Sie**: **Kommen Sie!**
+- **Sei! Seid! Seien Sie!**
+- **Lass uns...!, Gehen wir!**
+
+LESSON 36 | Requests, Permission and Obligation | Bitte, höfliche requests, dürfen, müssen, nicht müssen versus nicht dürfen.
+@intro
+A plain command can sound hard to a stranger. This lesson shows how to ask softly, how to give and refuse permission, and why "must not" and **nicht müssen** are opposites.
+@rules
+## From direct to polite
+- **Mach das Fenster zu! – Kannst du das Fenster zumachen? – Könntest du bitte das Fenster zumachen? – Würden Sie bitte das Fenster zumachen?**
+- **Könnte, würde, hätte gern** are forms of the Konjunktiv II; use them as ready phrases for now.
+- In shops: **Ich hätte gern ein Brot. Ich möchte zahlen.**
+## Permission
+- **Darf ich ...? Kann ich ...?** Answers: **Ja, natürlich. Gern. / Leider nicht.**
+## Obligation
+- **müssen**: necessity. **sollen**: someone else wants it. **sollte**: advice: **Du solltest zum Arzt gehen.**
+## Must not, need not
+- **nicht dürfen**: forbidden. **nicht müssen** or **nicht brauchen zu**: not necessary: **Du brauchst nicht zu warten.**
+## Signs
+- Infinitive: **Bitte nicht rauchen!**
+@tables
+T Allowed, forbidden, necessary
+German | English
+Du darfst gehen. | You may go.
+Du darfst nicht gehen. | You must not go.
+Du musst gehen. | You have to go.
+Du musst nicht gehen. | You don't have to go.
+Du solltest gehen. | You should go.
+@examples
+Könnten Sie mir bitte helfen? = Could you help me, please? (formal)
+Würdest du bitte warten? = Would you please wait?
+Ich hätte gern zwei Brötchen. = I'd like two rolls, please.
+Darf ich hier sitzen? = May I sit here?
+Ja, natürlich. = Yes, of course.
+Hier dürfen Sie nicht parken. = You're not allowed to park here.
+Du musst nicht alles essen. = You don't have to eat everything.
+Du brauchst keine Angst zu haben. = You needn't be afraid.
+Du solltest mehr schlafen. = You should sleep more.
+Der Arzt sagt, ich soll viel trinken. = The doctor says I should drink a lot.
+Bitte nicht füttern! = Please do not feed!
+Kann ich bitte die Rechnung haben? = Can I have the bill, please?
+@transform
+> More and more polite
+Hilf mir! = Help me!
+Kannst du mir helfen? = Can you help me?
+Könntest du mir bitte helfen? = Could you please help me?
+> Forbidden and unnecessary
+Sie dürfen nicht warten. = You must not wait.
+Sie müssen nicht warten. = You don't have to wait.
+> Duty and advice
+Du musst Sport machen. = You have to do sport.
+Du solltest Sport machen. = You should do sport.
+@dialogue
+A: Entschuldigung, dürfte ich kurz vorbei? = Excuse me, could I get past for a moment?
+B: Natürlich. Könnten Sie mir sagen, wie spät es ist? = Of course. Could you tell me what time it is?
+A: Gern. Es ist halb zehn. = Certainly. It's half past nine.
+B: Vielen Dank! = Thank you very much!
+@mistakes
+Du musst nicht rauchen hier. (forbidden) | Du darfst hier nicht rauchen. | "Must not" is **nicht dürfen**.
+Ich will ein Brot. (in a shop) | Ich hätte gern ein Brot. | **Ich will** sounds rude.
+Du brauchst nicht warten zu. | Du brauchst nicht zu warten. | **zu** goes before the infinitive.
+@exercises
+F Hier ___ man nicht schwimmen. (forbidden) | darf | **nicht dürfen**.
+F Ich ___ gern einen Tee. (would like) | hätte | Ordering politely.
+F Du ___ zum Arzt gehen. (advice) | solltest | Softer than **musst**.
+F Du brauchst nicht ___ kommen. | zu | **brauchen** + **zu**.
+M "You don't have to pay" is: | Sie dürfen nicht zahlen / Sie müssen nicht zahlen / Sie sollen zahlen nicht | 2 | Not necessary.
+M The most polite one: | Fenster zu! / Mach das Fenster zu! / Könnten Sie bitte das Fenster zumachen? | 3 | A question with **könnten** and **bitte**.
+T May I sit here? | Darf ich hier sitzen? | Asking permission.
+T Could you help me, please? (formal) | Könnten Sie mir bitte helfen? | **helfen** + dative.
+B Rechnung / ich / bitte / haben / kann / die | Kann ich bitte die Rechnung haben? | "Can I have the bill, please?"
+@summary
+- Polite: **Könnten Sie ...? Würden Sie ...? Ich hätte gern ...**
+- **dürfen** permission, **müssen** necessity, **sollte** advice.
+- **nicht dürfen** forbidden, **nicht müssen** not necessary.

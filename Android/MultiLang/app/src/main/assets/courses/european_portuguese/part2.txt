@@ -1,0 +1,971 @@
+PART 2 | Present Tense and Everyday Speech | Beginner
+
+LESSON 14 | To Have – Ter | Possession, age, hunger, thirst and fixed expressions.
+@intro
+**Ter** (to have) is used for possession and age, and in many phrases where English says "to be". Later it also helps to build the past tenses.
+@rules
+## Present
+- **tenho, tens, tem, temos, têm**. The plural **têm** has a circumflex and a longer sound.
+## Possession
+- **Tenho dois gatos.** Negative: **Não tenho tempo.** No special word for "any".
+## Age
+- **Tenho trinta anos.** Say **anos**.
+## To be hungry
+- **ter fome, sede, frio, calor, sono, medo, razão, sorte, pressa**: hungry, thirsty, cold, hot, sleepy, afraid, right, lucky, in a hurry. Often also **estar com fome** for right now.
+## More phrases
+- **ter de** + infinitive: have to (lesson 17). **ter saudades de**: miss: **Tenho saudades tuas** (I miss you). **O que é que tens?** What's wrong?
+## Very hungry
+- **muita fome**: **fome** is a noun, so **muito** agrees.
+@tables
+T Ter, present
+Person | Form | English
+eu | tenho | I have
+tu | tens | you have
+ele / ela / o senhor | tem | he, she has; you have
+nós | temos | we have
+vocês / eles | têm | you, they have
+@examples
+Tenho um irmão. = I have a brother.
+Tens tempo? = Do you have time?
+Quantos anos tens? = How old are you?
+Tenho vinte e dois anos. = I'm twenty-two.
+O Rui tem fome. = Rui is hungry.
+Temos muita sede. = We're very thirsty.
+Eles têm uma casa no Algarve. = They have a house in the Algarve.
+A senhora tem razão. = You're right. (formal)
+Não tenho medo. = I'm not afraid.
+Que sorte tens! = How lucky you are!
+Tenho saudades da minha família. = I miss my family.
+O que é que tens? = What's the matter?
+@transform
+> Have and not have
+Tenho carro. = I have a car.
+Não tenho carro. = I don't have a car.
+> In general, right now
+Tenho fome. = I'm hungry.
+Estou com fome. = I'm hungry. (right now)
+> Changing the person
+Ela tem dez anos. = She's ten.
+Elas têm dez anos. = They're ten.
+@dialogue
+A: Tens fome? = Are you hungry?
+B: Não, mas tenho sede. = No, but I'm thirsty.
+A: Tenho sumo de laranja. Queres? = I have orange juice. Do you want some?
+B: Quero! Tenho mesmo muita sede. = I do! I'm really very thirsty.
+@mistakes
+Sou vinte anos. | Tenho vinte anos. | Age takes **ter**.
+Tenho muito fome. | Tenho muita fome. | **fome** is a feminine noun.
+Eles tem um cão. | Eles têm um cão. | Plural with a circumflex.
+@exercises
+F Eu ___ dois filhos. | tenho | First person.
+F Quantos anos ___ o teu pai? | tem | "How old is".
+F Os meus pais ___ um barco. | têm | Plural.
+F Tenho ___ sede. (very, much) | muita | Agrees with **sede**.
+M "I'm right" is: | Sou direito / Tenho razão / Estou razão | 2 | **ter razão**.
+M "I miss you" is: | Falto-te / Tenho saudades tuas / Sinto-te | 2 | The famous **saudade**.
+T I'm thirty. | Tenho trinta anos. | With **anos**.
+T We don't have time. | Não temos tempo. | **não** before the verb.
+B Algarve / têm / uma / no / casa / eles | Eles têm uma casa no Algarve. | "They have a house in the Algarve."
+@summary
+- **tenho, tens, tem, temos, têm**.
+- Age: **ter ... anos**.
+- **ter fome, sede, frio, medo, razão, sorte, sono**.
+- **ter saudades de** = miss.
+
+LESSON 15 | Present Regular Verbs | Ar/er/ir conjugations and subject agreement.
+@intro
+Regular verbs end in **-ar, -er** or **-ir**. Learn one model for each and you can use hundreds of verbs.
+@rules
+## Endings
+- **-ar** falar: **falo, falas, fala, falamos, falam**.
+- **-er** comer: **como, comes, come, comemos, comem**.
+- **-ir** abrir: **abro, abres, abre, abrimos, abrem**.
+## Vowel changes in -ir
+- The **eu** form changes: **dormir: durmo, dormes; sentir: sinto, sentes; preferir: prefiro; servir: sirvo**.
+## Spelling
+- **conhecer: conheço; dirigir: dirijo; ficar** has no change here.
+## Meaning
+- Habit or general fact: **Trabalho aqui.** For right now Portugal says **estou a trabalhar** (lesson 20).
+- Near future: **Telefono-te amanhã.**
+## Short answers
+- Repeat the verb: **Falas inglês? – Falo.**
+@tables
+T Regular verbs
+Person | falar | comer | abrir
+eu | falo | como | abro
+tu | falas | comes | abres
+ele / ela | fala | come | abre
+nós | falamos | comemos | abrimos
+vocês / eles | falam | comem | abrem
+@examples
+Falo inglês e francês. = I speak English and French.
+Trabalhas num banco? = Do you work in a bank?
+A minha mãe cozinha bem. = My mother cooks well.
+Moramos perto do mar. = We live near the sea.
+Eles estudam em Coimbra. = They study in Coimbra.
+Como peixe todos os dias. = I eat fish every day.
+O que bebes? = What do you drink?
+A loja abre às dez. = The shop opens at ten.
+Durmo oito horas. = I sleep eight hours.
+Prefiro chá. = I prefer tea.
+Não conheço essa rua. = I don't know that street.
+Vocês vivem aqui? – Vivemos. = Do you live here? – Yes, we do.
+@transform
+> One verb, all persons
+Como sopa. = I eat soup.
+Comes sopa. = You eat soup.
+Comemos sopa. = We eat soup.
+> Question and short answer
+Gostas de vinho? = Do you like wine?
+Gosto. = Yes, I do.
+> The vowel changes
+Tu dormes muito. = You sleep a lot.
+Eu durmo pouco. = I sleep little.
+@dialogue
+A: Onde trabalha? = Where do you work? (formal)
+B: Trabalho num hospital. = I work in a hospital.
+A: Come lá? = Do you eat there?
+B: Não, almoço sempre em casa. = No, I always have lunch at home.
+@mistakes
+Eu fala português. | Eu falo português. | **-o** for "I".
+Eu dormo pouco. | Eu durmo pouco. | **o** becomes **u**.
+Falas inglês? – Sim, faço. | Falas inglês? – Falo. | Repeat the same verb.
+@exercises
+F Nós ___ (morar) em Aveiro. | moramos | **-amos**.
+F Tu ___ (beber) leite? | bebes | **-es**.
+F O banco ___ (abrir) às nove. | abre | **-e**.
+F Eu ___ (preferir) café. | prefiro | **e** to **i**.
+F Eles ___ (comer) tarde. | comem | **-em**.
+M Gostas de queijo? The natural "yes" is: | Sim faço / Gosto / É | 2 | The verb itself.
+T I sleep eight hours. | Durmo oito horas. | **durmo**.
+T Do you work here? (informal) | Trabalhas aqui? | No "do".
+B dias / peixe / os / como / todos | Como peixe todos os dias. | "I eat fish every day."
+@summary
+- **-o, -as, -a, -amos, -am; -o, -es, -e, -emos / -imos, -em**.
+- **-ir** verbs: **durmo, sinto, prefiro, sirvo**.
+- Short answers repeat the verb.
+
+LESSON 16 | Present Irregular Verbs | Ir, fazer, dizer, vir, pôr, saber, dar, trazer, ver, poder and querer.
+@intro
+The most frequent verbs are irregular, mainly in the **eu** form: **faço, digo, venho, ponho**. Once you know it, the rest is usually simple.
+@rules
+## Very irregular
+- **ir** (go): **vou, vais, vai, vamos, vão**. **vir** (come): **venho, vens, vem, vimos, vêm**. **pôr** (put): **ponho, pões, põe, pomos, põem**.
+## Irregular "I", regular rest
+- **fazer** (do, make): **faço, fazes, faz, fazemos, fazem**. **dizer** (say): **digo, dizes, diz**. **trazer** (bring): **trago, trazes, traz**.
+- **saber** (know): **sei, sabes, sabe**. **poder** (can): **posso, podes, pode**. **ouvir** (hear): **ouço** or **oiço, ouves**. **pedir** (ask for): **peço, pedes**. **perder** (lose): **perco**.
+- **ver** (see): **vejo, vês, vê, vemos, veem**. **dar** (give): **dou, dás, dá, damos, dão**. **querer** (want): **quero, queres, quer**.
+## Know: two verbs
+- **saber** facts and skills; **conhecer** people and places.
+## Come and go
+- **vir** is towards the speaker: **Vens à minha festa? – Vou!** The answer uses **ir**.
+@tables
+T Irregular verbs
+Person | ir | vir | fazer
+eu | vou | venho | faço
+tu | vais | vens | fazes
+ele / ela | vai | vem | faz
+nós | vamos | vimos | fazemos
+vocês / eles | vão | vêm | fazem
+T More irregular verbs
+Person | ver | dar | pôr
+eu | vejo | dou | ponho
+tu | vês | dás | pões
+ele / ela | vê | dá | põe
+nós | vemos | damos | pomos
+vocês / eles | veem | dão | põem
+@examples
+Vou ao mercado. = I'm going to the market.
+O que fazes hoje? = What are you doing today?
+Ele diz a verdade. = He's telling the truth.
+Vêm connosco? = Are you coming with us? (several people)
+Ponho a mesa às oito. = I lay the table at eight.
+Não sei. = I don't know.
+Conheces o Porto? = Do you know Porto?
+Trago o vinho. = I'll bring the wine.
+Vejo o mar da janela. = I see the sea from the window.
+Dou aulas de inglês. = I give English lessons.
+Eles vão de comboio. = They're going by train.
+Queres um bolo? = Do you want a cake?
+Faz frio em janeiro. = It's cold in January.
+@transform
+> I and the others
+Tu fazes o jantar. = You make dinner.
+Eu faço o jantar. = I make dinner.
+> Know a fact, know a person
+Sei onde ela mora. = I know where she lives.
+Conheço a irmã dela. = I know her sister.
+> Come and go
+Vens a minha casa? = Are you coming to my place?
+Vou a tua casa. = I'm coming to your place.
+@dialogue
+A: Vens ao cinema connosco? = Are you coming to the cinema with us?
+B: Vou! A que horas? = I am! What time?
+A: Às nove. Trazes o carro? = At nine. Are you bringing the car?
+B: Não, vou a pé. = No, I'm walking.
+@mistakes
+Eu fazo o jantar. | Eu faço o jantar. | Irregular **faço**.
+Sei o João. | Conheço o João. | People: **conhecer**.
+Vens? – Sim, venho. (I'm coming to you) | Vens? – Vou! | Moving away from here: **ir**.
+@exercises
+F Eu ___ (ir) à praia. | vou | Irregular.
+F Eu não ___ (saber). | sei | "I don't know."
+F Eles ___ (vir) de avião. | vêm | With a circumflex.
+F Eu ___ (dizer) sempre a verdade. | digo | Irregular "I".
+F Tu ___ (ver) televisão? | vês | With a circumflex.
+F Eu ___ (pôr) o casaco. | ponho | From **pôr**.
+M "I know Lisbon" is: | Sei Lisboa / Conheço Lisboa / Conheço a saber Lisboa | 2 | A place.
+T What are you doing today? (informal) | O que fazes hoje? | Also **O que é que fazes hoje?**
+T I'll bring the wine. | Trago o vinho. | Present for the near future.
+B comboio / vão / de / eles | Eles vão de comboio. | "They're going by train."
+@summary
+- **vou, venho, faço, digo, trago, ponho, sei, posso, vejo, dou**.
+- **saber** facts, **conhecer** people and places.
+- **vir** towards here, **ir** away.
+
+LESSON 17 | Modal and Infinitive Structures | Poder, querer, dever, ter de/ter que, precisar de and haver de.
+@intro
+To say can, want or must, put an infinitive after another verb: **Quero dormir. Posso entrar? Tenho de ir.**
+@rules
+## Can
+- **poder**: possible, allowed: **posso, podes, pode, podemos, podem**. **saber**: know how to: **Sei nadar.** **conseguir**: manage to: **Não consigo dormir** (I can't sleep).
+## Want
+- **querer** + infinitive. Polite: **queria**: **Queria um café** (I'd like a coffee).
+## Must
+- **ter de** (or **ter que**): have to: **Tenho de trabalhar.** **dever**: should, probably: **Deves descansar. Deve ser tarde.** **precisar de**: need to.
+D slots Tenho:verb | de:link | trabalhar:infinitive | amanhã:rest
+## Haver de
+- A firm intention or hope: **Hei de voltar** (I'll be back one day).
+## Impersonal
+- **É preciso reservar** (You have to book).
+## Negative
+- **Não posso ir.** **Não tens de vir** (You don't have to come). **Não podes entrar** (You mustn't go in).
+@tables
+T Verb + infinitive
+Phrase | English
+Posso sair. | I can / may go out.
+Sei cozinhar. | I can cook.
+Quero comer. | I want to eat.
+Tenho de estudar. | I have to study.
+Preciso de descansar. | I need to rest.
+Devo telefonar. | I should phone.
+@examples
+Quero aprender português. = I want to learn Portuguese.
+Posso entrar? = May I come in?
+Podes ajudar-me? = Can you help me?
+Sei nadar. = I can swim.
+Não consigo abrir a porta. = I can't get the door open.
+Tenho de ir. = I have to go.
+Preciso de comprar pão. = I need to buy bread.
+Deves beber mais água. = You should drink more water.
+Deve ser o carteiro. = It must be the postman.
+Queria pagar, por favor. = I'd like to pay, please.
+Não tens de esperar. = You don't have to wait.
+Hei de ir ao Japão! = One day I'll go to Japan!
+É preciso ter paciência. = You have to be patient.
+@transform
+> Adding a verb
+Falo com ela. = I talk to her.
+Quero falar com ela. = I want to talk to her.
+Tenho de falar com ela. = I have to talk to her.
+> Three kinds of can't
+Não posso nadar hoje. = I can't swim today. (I'm ill)
+Não sei nadar. = I can't swim. (never learned)
+Não consigo nadar mais. = I can't swim any more. (too tired)
+> Forbidden and unnecessary
+Não podes vir. = You can't come.
+Não tens de vir. = You don't have to come.
+@dialogue
+A: Podes vir jantar hoje? = Can you come to dinner tonight?
+B: Quero, mas não posso. Tenho de trabalhar. = I want to, but I can't. I have to work.
+A: E amanhã? = And tomorrow?
+B: Amanhã posso! O que devo levar? = Tomorrow I can! What should I bring?
+@mistakes
+Tenho trabalhar. | Tenho de trabalhar. | **ter de** needs **de**.
+Posso nadar. (skill) | Sei nadar. | Learned: **saber**.
+Preciso comprar pão. | Preciso de comprar pão. | In Portugal **precisar de**.
+@exercises
+F Tenho ___ estudar. | de | Also **que**.
+F Eu ___ (poder) ajudar? | posso | "Can I".
+F Ela ___ tocar piano. (can: skill) | sabe | Learned.
+F Preciso ___ dormir. | de | **precisar de**.
+F Não ___ encontrar as chaves. (I can't manage) | consigo | **conseguir**.
+M "You don't have to pay" is: | Não podes pagar / Não tens de pagar / Não deves pagar | 2 | Not necessary.
+M Polite in a café: | Quero um café! / Queria um café, por favor. / Dá café | 2 | **queria**.
+T I have to go. | Tenho de ir. | **ter de**.
+T May I come in? | Posso entrar? | Permission.
+B português / aprender / quero | Quero aprender português. | "I want to learn Portuguese."
+@summary
+- **poder** possible, allowed; **saber** skill; **conseguir** manage.
+- **querer**, polite **queria**.
+- **ter de** must, **dever** should, **precisar de** need.
+- **não ter de**: not necessary.
+
+LESSON 18 | Negation | Não, nunca, nada, ninguém, nem and negative concord.
+@intro
+**Não** goes before the verb. Unlike English, Portuguese uses two negatives together: **Não vejo nada** (literally "I don't see nothing").
+@rules
+## The simple negative
+D slots Não:não | quero:verb | café:rest
+- As an answer: **Não, não quero.** The first is "no", the second "not".
+## With other negative words
+- After the verb, **não** is needed: **Não conheço ninguém. Não tenho nada. Não vou nunca.**
+- Before the verb, no **não**: **Ninguém sabe. Nunca bebo café. Nada mudou.**
+## Words
+- **nada** nothing, **ninguém** nobody, **nunca** never, **nenhum / nenhuma** no, none, **nem** nor, not even, **já não** no longer, **ainda não** not yet.
+## Neither ... nor
+- **Não como nem carne nem peixe.**
+## Me neither
+- **Eu também não.**
+## Pronouns move
+- After **não** they stand before the verb: **Chamo-me Ana. Não me chamo Ana** (lesson 53).
+@tables
+T Two positions
+After the verb | Before the verb | English
+Não vem ninguém. | Ninguém vem. | Nobody is coming.
+Não fumo nunca. | Nunca fumo. | I never smoke.
+Não mudou nada. | Nada mudou. | Nothing changed.
+@examples
+Não falo alemão. = I don't speak German.
+Não, não quero. = No, I don't want to.
+Não vejo nada. = I can't see anything.
+Não está ninguém em casa. = There's nobody at home.
+Nunca bebo cerveja. = I never drink beer.
+Não tenho nenhum problema. = I don't have any problem.
+Já não moro aqui. = I don't live here any more.
+Ainda não sei. = I don't know yet.
+Não como nem carne nem peixe. = I eat neither meat nor fish.
+Ninguém fala inglês aqui. = Nobody speaks English here.
+Eu também não. = Me neither.
+Nem pensar! = No way!
+@transform
+> Positive to negative
+Vejo alguém. = I see somebody.
+Não vejo ninguém. = I don't see anybody.
+> Two ways to say never
+Não vou nunca ao cinema. = I never go to the cinema.
+Nunca vou ao cinema. = I never go to the cinema.
+> Still, no longer
+Ainda trabalho lá. = I still work there.
+Já não trabalho lá. = I no longer work there.
+@dialogue
+A: Queres mais sopa? = Do you want more soup?
+B: Não, obrigada. Já não tenho fome. = No, thanks. I'm not hungry any more.
+A: E sobremesa? = And dessert?
+B: Nunca como doces. Bem... quase nunca! = I never eat sweets. Well... almost never!
+@mistakes
+Vejo nada. | Não vejo nada. | **não** is needed before the verb.
+Não ninguém sabe. | Ninguém sabe. | No **não** when the negative comes first.
+Não mais moro aqui. | Já não moro aqui. | "No longer" is **já não**.
+@exercises
+F ___ quero ir. (not) | Não | Before the verb.
+F Não conheço ___ aqui. (nobody) | ninguém | Two negatives.
+F ___ não acabei. (yet) | Ainda | "Not yet."
+F Não tenho ___ livro. (any) | nenhum | Masculine.
+F Não falo francês ___ alemão. | nem | "Nor".
+M "I never smoke" is: | Fumo nunca / Nunca fumo / Não nunca fumo | 2 | **Não fumo nunca** also works.
+T I can't see anything. | Não vejo nada. | **não ... nada**.
+T Nobody knows. | Ninguém sabe. | No **não**.
+B aqui / já / moro / não | Já não moro aqui. | "I don't live here any more."
+@summary
+- **não** + verb.
+- **não ... nada, ninguém, nunca, nenhum**; first in the sentence, without **não**.
+- **já não** no longer, **ainda não** not yet.
+- **também não** neither.
+
+LESSON 19 | Questions and Answers | Quem, que/o que, onde, quando, porquê, como, qual, quanto; é que and intonation.
+@intro
+A yes / no question is just a statement with a rising voice. For the other questions Portuguese very often adds **é que** after the question word: **Onde é que moras?**
+@rules
+## Question words
+- **quem** who, **o que / que** what, **onde** where, **quando** when, **porque / porquê** why, **como** how, **qual, quais** which, **quanto(s), quanta(s)** how much, how many.
+## With é que
+D slots Onde:question word | é que:é que | moras:verb
+- Without **é que** the verb comes right after: **Onde moras? Onde mora a Ana?** With it, the subject can go first: **Onde é que a Ana mora?**
+## What
+- **O que fazes? O que é que fazes?** + noun: **Que carro tens?** Alone or at the end: **quê**: **O quê?**
+## Why
+- In a question: **Porque é que...?** Alone: **Porquê?** Answer: **Porque...**
+## Which
+- **Qual é o teu nome?** (What is your name?) **Quais são...?**
+## Prepositions first
+- **Com quem falas? De onde és? A que horas?**
+## Tags
+- **É bom, não é? Vens, não vens?**
+@tables
+T Question words
+Word | English | Example
+quem | who | Quem é?
+o que | what | O que é isto?
+onde | where | Onde está?
+quando | when | Quando vens?
+como | how | Como estás?
+quanto | how much | Quanto custa?
+@examples
+Falas português? = Do you speak Portuguese?
+Quem é aquele senhor? = Who is that gentleman?
+O que é isto? = What is this?
+O que é que queres? = What do you want?
+Onde fica a estação? = Where is the station?
+Quando é que chegas? = When do you arrive?
+Porque é que estás triste? = Why are you sad?
+Como se diz isto em português? = How do you say this in Portuguese?
+Qual é a tua morada? = What's your address?
+Quanto custa? = How much does it cost?
+Quantas pessoas vêm? = How many people are coming?
+De onde és? = Where are you from?
+Está calor, não está? = It's hot, isn't it?
+@transform
+> Short and with é que
+Onde moras? = Where do you live?
+Onde é que moras? = Where do you live?
+> Asking for a part
+Chegas às oito. = You arrive at eight.
+A que horas chegas? = What time do you arrive?
+> Question and answer
+Porque é que não vens? = Why aren't you coming?
+Porque estou doente. = Because I'm ill.
+@dialogue
+A: Desculpe, onde é que fica o museu? = Excuse me, where is the museum?
+B: Qual museu? Há dois. = Which museum? There are two.
+A: O dos azulejos. = The tile museum.
+B: É longe. Porque é que não vai de autocarro? = It's far. Why don't you go by bus?
+@mistakes
+Onde a Ana mora? | Onde mora a Ana? / Onde é que a Ana mora? | Without **é que** the verb comes first.
+O que é o teu nome? | Qual é o teu nome? | "What" from a set of possibilities: **qual**.
+Porque? | Porquê? | Alone: with an accent.
+@exercises
+F ___ custa o bilhete? (how much) | Quanto | Price.
+F ___ é que vais? (when) | Quando | Time.
+F ___ pessoas estão aqui? (how many) | Quantas | Feminine plural.
+F ___ é o teu número? (what) | Qual | Choice.
+F Com ___ vais? (whom) | quem | A person.
+M Which is correct? | Onde o Rui está? / Onde é que o Rui está? / Onde é o Rui está? | 2 | With **é que** the subject may come first.
+M "É bom, ___?" | não é / sim é / é não | 1 | Tag question.
+T What is this? | O que é isto? | Unknown thing: **isto**.
+T Where are you from? (informal) | De onde és? | Preposition first.
+B triste / é / porque / estás / que | Porque é que estás triste? | "Why are you sad?"
+@summary
+- Rising voice for yes / no.
+- Question word + **é que** + normal order, or question word + verb.
+- **qual** for choices, **que** + noun, **porquê** alone.
+- Tags: **não é?**
+
+LESSON 20 | Present Continuous | Estar a + infinitive as the common European choice; compare regional gerund constructions.
+@intro
+For an action going on right now, Portugal says **estar a** + infinitive: **Estou a trabalhar** (I'm working). This is one of the clearest differences from Brazil.
+@rules
+## Formation
+D slots Estou:estar | a:a | ler:infinitive | um livro:rest
+## Use
+- What is happening now, or these days: **Estou a aprender português.**
+## Simple present or this form?
+- Habit: **Bebo café** (I drink coffee). Now: **Estou a beber café.**
+- Not for plans: "I'm leaving tomorrow" is **Parto amanhã / Vou partir amanhã**.
+- Not usual with **saber, querer, ter, conhecer**.
+## Pronouns
+- After the infinitive, or after **estar**: **Estou a vê-lo. Estou-te a ouvir.**
+## Gerund forms
+- **Estou trabalhando** is the norm in Brazil, and is also heard in the Alentejo, the Algarve and the islands. Not a mistake, but not the standard form in Portugal.
+## Related
+- **andar a**: over a period: **Ando a ler muito** (I've been reading a lot).
+@tables
+T Habit and now
+Habit | Now
+Trabalho em casa. | Estou a trabalhar em casa.
+Chove muito no norte. | Está a chover.
+O que fazes? | O que estás a fazer?
+Ele dorme oito horas. | Ele está a dormir.
+@examples
+Estou a trabalhar. = I'm working.
+O que estás a fazer? = What are you doing?
+Está a chover. = It's raining.
+Estamos a jantar. = We're having dinner.
+As crianças estão a dormir. = The children are sleeping.
+Ela está a falar ao telefone. = She's talking on the phone.
+Não estou a perceber. = I don't understand. / I'm not following.
+Estás a brincar! = You're joking!
+Estou a aprender português. = I'm learning Portuguese.
+O comboio está a chegar. = The train is arriving.
+De que estão a falar? = What are you talking about? (several people)
+Ando a dormir mal. = I've been sleeping badly.
+@transform
+> Habit to now
+Leio o jornal. = I read the newspaper.
+Estou a ler o jornal. = I'm reading the newspaper.
+> Statement, negative, question
+Estás a ouvir. = You're listening.
+Não estás a ouvir. = You're not listening.
+Estás a ouvir? = Are you listening?
+> Now and soon
+Estou a sair. = I'm just leaving.
+Vou sair. = I'm going to leave.
+@dialogue
+A: Estou? O que estás a fazer? = Hello? What are you doing?
+B: Estou a fazer o jantar. E tu? = I'm making dinner. And you?
+A: Estou a ver o jogo. = I'm watching the match.
+B: Quem está a ganhar? = Who's winning?
+@mistakes
+Estou trabalhando. (in Lisbon) | Estou a trabalhar. | Standard in Portugal.
+Sou a comer. | Estou a comer. | Always **estar**.
+Estou a partir amanhã. | Parto amanhã. | A plan, not now.
+@exercises
+F Estou ___ escrever. | a | The link.
+F Ela ___ a tomar banho. | está | From **estar**.
+F Os miúdos estão a ___ (brincar). | brincar | Infinitive.
+F O que ___ a fazer? (tu) | estás | "What are you doing?"
+M "It's raining" is: | Chove sempre / Está a chover / É a chover | 2 | Now.
+M A habit: | Estou a beber café de manhã / Bebo café de manhã | 2 | Simple present.
+T I'm learning Portuguese. | Estou a aprender português. | These days.
+T We're having dinner. | Estamos a jantar. | One verb: **jantar**.
+B dormir / crianças / estão / as / a | As crianças estão a dormir. | "The children are sleeping."
+@summary
+- **estar a** + infinitive: now.
+- Simple present: habits.
+- The gerund (**estou trabalhando**) is Brazilian and regional.
+- **andar a**: over a period.
+
+LESSON 21 | Adverbs | Time, place, manner, frequency, degree and -mente.
+@intro
+Adverbs tell when, where, how and how much. Many are formed like English "-ly", with **-mente** on the feminine adjective.
+@rules
+## -mente
+- **lenta, lentamente; fácil, facilmente**. The written accent disappears. With two, only the last has it: **lenta e claramente**.
+## Without -mente
+- **bem** well, **mal** badly, **depressa** fast, **devagar** slowly, **alto** loudly, **só** only.
+## Time and frequency
+- **hoje, ontem, amanhã, agora, já, ainda, cedo, tarde; sempre, muitas vezes, às vezes, raramente, nunca**.
+## Já
+- "Already, right away, now": **Já comi. Vou já.**
+## Place
+- **aqui** here (near me), **aí** there (near you), **ali** over there, **lá** there (far, out of sight), **perto, longe**.
+## Degree
+- **muito, pouco, bastante, demasiado / demais, tão, mais, menos**. Before adjectives and with verbs they do not change.
+## Position
+- Mostly after the verb: **Fala bem.** **Já, ainda, sempre, só** often before.
+@tables
+T Adjective and adverb
+Adjective | Adverb | English
+rápido | rapidamente, depressa | fast
+lento | lentamente, devagar | slow, slowly
+bom | bem | good, well
+mau | mal | bad, badly
+claro | claramente | clear, clearly
+@examples
+Ela fala bem inglês. = She speaks English well.
+O Rui conduz devagar. = Rui drives slowly.
+Fala mais devagar, por favor! = Speak more slowly, please!
+Vou já! = I'm coming right away!
+Ainda estou em casa. = I'm still at home.
+Às vezes vamos à praia. = Sometimes we go to the beach.
+Acordo sempre cedo. = I always wake up early.
+A escola é perto. = The school is near.
+Estás aí? = Are you there?
+Gosto muito de ti. = I like you a lot.
+A sopa está muito boa. = The soup is very good.
+Felizmente não chove. = Fortunately it's not raining.
+Trabalhas demais. = You work too much.
+@transform
+> Adjective to adverb
+É um exercício fácil. = It's an easy exercise.
+Faço isto facilmente. = I do this easily.
+> Still, already, no longer
+Ainda chove. = It's still raining.
+Já chove. = It's already raining.
+Já não chove. = It's not raining any more.
+> Very and a lot
+Ela é muito simpática. = She's very nice.
+Ela trabalha muito. = She works a lot.
+@dialogue
+A: Já almoçaste? = Have you had lunch yet?
+B: Ainda não. Almoço sempre tarde. = Not yet. I always have lunch late.
+A: Há um bom restaurante aqui perto. = There's a good restaurant near here.
+B: Então vamos já! = Let's go right away, then!
+@mistakes
+Ela fala bom inglês e canta bom. | Ela fala bom inglês e canta bem. | With a verb: **bem**.
+fácilmente | facilmente | No written accent before **-mente**.
+Fala rápido devagar! | Fala mais devagar! | "More slowly": **mais devagar**.
+@exercises
+F Canto muito ___. (badly) | mal | Not **mau**.
+F Ele fala ___. (claro) | claramente | Feminine + **-mente**.
+F ___ estou a trabalhar. (still) | Ainda | Before the verb.
+F O carro está ___. (over there) | ali | Away from both of us.
+F Acordo ___ às sete. (always) | sempre | Frequency.
+M "I'm coming right away" is: | Ainda vou / Vou já / Vou nunca | 2 | **já**.
+T She speaks Portuguese well. | Ela fala bem português. | Also **fala português bem**.
+T I like it a lot. | Gosto muito. | After the verb.
+B devagar / favor / fale / por / mais | Fale mais devagar, por favor. | "Speak more slowly, please."
+@summary
+- Feminine + **-mente**, without a written accent.
+- **bem, mal, depressa, devagar**.
+- **já, ainda, já não, ainda não**.
+- **aqui, aí, ali, lá**.
+
+LESSON 22 | Possessives | Meu, teu, seu, nosso, vosso; definite article, dele/dela and ambiguity.
+@intro
+"My" agrees with the thing, and in Portugal it takes the article: **o meu carro, a minha casa**.
+@rules
+## Forms
+- **o meu, a minha, os meus, as minhas**; **o teu, a tua**; **o seu, a sua**; **o nosso, a nossa**; **o vosso, a vossa** (of you all).
+## His, her, their
+- **seu / sua** is mostly understood as "your" (formal). For "his, her, their" use **dele, dela, deles, delas** after the noun: **o carro dele, a casa deles**.
+## Without the article
+- After **ser**, saying whose: **É meu. O livro é teu.** "A friend of mine": **um amigo meu**. In lists and fixed phrases: **em minha casa** or **na minha casa**.
+## Standing alone
+- With the article: **O meu é azul** (Mine is blue).
+## Body and clothes
+- Usually only the article: **Lavo as mãos. Põe o casaco!**
+## Brazilian note
+- In Brazil the article is often left out, and **seu** is the usual "your".
+@tables
+T Possessives
+Owner | o carro | a casa | plural
+eu | o meu | a minha | os meus, as minhas
+tu | o teu | a tua | os teus, as tuas
+o senhor | o seu | a sua | os seus, as suas
+nós | o nosso | a nossa | os nossos, as nossas
+vocês | o vosso | a vossa | os vossos, as vossas
+ele / ela | o carro dele / dela | a casa dele / dela | os livros dele / dela
+@examples
+O meu pai é cozinheiro. = My father is a cook.
+A minha irmã mora em Londres. = My sister lives in London.
+Onde estão as tuas chaves? = Where are your keys?
+Qual é o seu nome? = What's your name? (formal)
+A nossa casa é pequena. = Our house is small.
+Os vossos filhos são simpáticos. = Your children are nice. (of several people)
+O carro dele é velho. = His car is old.
+A mãe dela é professora. = Her mother is a teacher.
+O apartamento deles fica no centro. = Their flat is in the centre.
+Este livro é meu. = This book is mine.
+O meu é azul e o teu é verde. = Mine is blue and yours is green.
+Um amigo meu vive aqui. = A friend of mine lives here.
+@transform
+> The thing decides
+o meu quarto = my room
+a minha cama = my bed
+os meus livros = my books
+> His or her
+o cão do Rui, o cão dele = Rui's dog, his dog
+o cão da Rita, o cão dela = Rita's dog, her dog
+> My, mine
+É o meu copo. = It's my glass.
+O copo é meu. = The glass is mine.
+@dialogue
+A: Esta é a tua mala? = Is this your suitcase?
+B: Não, a minha é preta. = No, mine is black.
+A: Então é da Marta? = Is it Marta's, then?
+B: Sim, a mala dela é azul. = Yes, her suitcase is blue.
+@mistakes
+Meu pai é alto. (in Portugal) | O meu pai é alto. | With the article.
+A Rita e o seu marido (unclear) | A Rita e o marido dela | **dela** is clear.
+a minha carro | o meu carro | Agrees with **carro**.
+@exercises
+F ___ mãe chama-se Rosa. (my) | A minha | Article + **minha**.
+F Onde está o ___ carro? (your, informal) | teu | Masculine.
+F A casa ___ é grande. (his) | dele | After the noun.
+F Os ___ amigos chegaram. (our) | nossos | Plural.
+F Esta caneta é ___? (yours, informal) | tua | After **ser**, no article.
+M "Her brother" is: | o seu irmão / o irmão dela / a irmã dela | 2 | Clear and normal.
+T My father is a cook. | O meu pai é cozinheiro. | With the article.
+T Mine is blue. (o carro) | O meu é azul. | Article + possessive.
+B centro / apartamento / fica / o / no / deles | O apartamento deles fica no centro. | "Their flat is in the centre."
+@summary
+- **o meu, a minha, o teu, a tua, o nosso, o vosso**: with the article.
+- **o seu**: your, formal.
+- **dele, dela, deles, delas**: his, her, their.
+- **É meu**: mine, without the article.
+
+LESSON 23 | Demonstratives | Este, esse, aquele; isto, isso, aquilo and location.
+@intro
+Portuguese divides space in three: near me (**este**), near you (**esse**), away from both (**aquele**). It matches **aqui, aí, ali**.
+@rules
+## With a noun, or for it
+- **este, esta, estes, estas** this; **esse, essa, esses, essas** that (near you); **aquele, aquela, aqueles, aquelas** that over there.
+## Things without a name
+- **isto, isso, aquilo**: never change: **O que é isto?**
+## Beyond space
+- What you just said: **isso**: **Isso é verdade.** What I am about to say: **isto**.
+- Time: **esta semana** this week; **naquele tempo** in those days.
+## Phrases
+- **É isso!** That's it! **Por isso** therefore. **Isso mesmo!** Exactly!
+## Joined forms
+- **de: deste, disso, daquele; em: neste, nisso, naquele; a: àquele**.
+## The one
+- Before **de** or **que**: just the article: **o de ontem, a que comprei** (yesterday's, the one I bought).
+@tables
+T Three distances
+Where | with a noun | without a name | place
+near me | este livro | isto | aqui
+near you | esse livro | isso | aí
+over there | aquele livro | aquilo | ali
+@examples
+Este vinho é bom. = This wine is good.
+Esta é a minha mulher. = This is my wife.
+Esse casaco é teu? = Is that coat yours? (near you)
+Aquela casa é antiga. = That house over there is old.
+O que é isto? = What's this?
+O que é aquilo ali? = What's that over there?
+Isso não é verdade. = That's not true.
+Prefiro estes sapatos. = I prefer these shoes.
+Quero aquele, por favor. = I want that one, please.
+Esta noite fico em casa. = Tonight I'm staying at home.
+Está a chover, por isso não saio. = It's raining, so I'm not going out.
+Neste momento não posso. = I can't at the moment.
+O meu carro é o da esquerda. = My car is the one on the left.
+@transform
+> Near me, near you, far
+este copo = this glass
+esse copo = that glass (by you)
+aquele copo = that glass over there
+> The name is known, unknown
+O que é isto? = What's this?
+Que livro é este? = Which book is this?
+> With a preposition
+Moro nesta rua. = I live in this street.
+Moro naquela rua. = I live in that street over there.
+@dialogue
+A: Quanto custa esse queijo? = How much is that cheese? (near you)
+B: Este? Doze euros o quilo. = This one? Twelve euros a kilo.
+A: E aquele ali? = And that one over there?
+B: Aquele é mais barato. = That one is cheaper.
+@mistakes
+Isto livro é bom. | Este livro é bom. | **isto** never goes with a noun.
+O que é este? (unknown thing) | O que é isto? | No name yet: **isto**.
+em esta rua | nesta rua | Always joined.
+@exercises
+F ___ mesa é nova. (this) | Esta | Feminine.
+F ___ rapazes ali são meus primos. (those) | Aqueles | Far from both.
+F O que é ___? (this thing) | isto | No noun.
+F Moro ___ casa. (in this) | nesta | **em + esta**.
+F Está frio, por ___ fecho a janela. | isso | "Therefore."
+M A shirt your friend is holding: | esta camisa / essa camisa / aquela camisa | 2 | Near the listener.
+T That's not true. | Isso não é verdade. | What was just said.
+T I prefer these shoes. | Prefiro estes sapatos. | Plural.
+B antiga / casa / é / aquela | Aquela casa é antiga. | "That house over there is old."
+@summary
+- **este** near me, **esse** near you, **aquele** far.
+- **isto, isso, aquilo** for things without a noun.
+- Joined: **neste, desse, naquele**.
+- **por isso** = therefore.
+
+LESSON 24 | Existence and Location | Haver impersonal, existir, estar and ter; standard European usage.
+@intro
+"There is" and "there are" are both **há**. It never changes for number: **Há um café. Há três cafés.**
+@rules
+## Há
+- From **haver**: present **há**, past **havia, houve**, future **vai haver**. Always singular.
+- Negative: **Não há leite.** Question: **Há uma farmácia aqui perto?**
+## Há or está?
+- Something new: **há**. Something known: **está / estão** (movable), **é / fica** (buildings): **Há um banco na praça. O banco fica na praça.**
+## Ter for "there is"
+- **Tem um banco ali** is Brazilian and informal; in Portugal it means "he / she / it has": **O hotel tem piscina.**
+## Existir
+- "Exist": agrees: **Existem várias soluções.** More formal.
+## Há with time
+- "Ago", "for": **há dois dias** (lesson 42).
+## Useful phrases
+- **Não há problema! O que há de novo? Há lugar para todos. Há quem diga...**
+## Where things are
+- **em cima de** on top of, **debaixo de** under, **ao lado de** next to, **em frente de** in front of, opposite, **atrás de** behind, **entre** between.
+@tables
+T Existence or position
+Portuguese | English | Use
+Há um gato no jardim. | There's a cat in the garden. | new
+O gato está no jardim. | The cat is in the garden. | known, movable
+O museu fica no centro. | The museum is in the centre. | building
+O quarto tem varanda. | The room has a balcony. | has
+@examples
+Há uma farmácia na esquina. = There's a pharmacy on the corner.
+Há muitos turistas em agosto. = There are many tourists in August.
+Não há pão. = There's no bread.
+Há comboios para o Porto? = Are there trains to Porto?
+Havia muita gente. = There were a lot of people.
+Houve um acidente. = There was an accident.
+Amanhã vai haver festa. = There's going to be a party tomorrow.
+As chaves estão em cima da mesa. = The keys are on the table.
+O banco fica ao lado do café. = The bank is next to the café.
+O hotel tem piscina. = The hotel has a swimming pool.
+Existem duas soluções. = There are two solutions.
+Não há problema! = No problem!
+@transform
+> New and known
+Há um livro na mesa. = There's a book on the table.
+O livro está na mesa. = The book is on the table.
+> One and many
+Há uma cadeira. = There's a chair.
+Há dez cadeiras. = There are ten chairs.
+> Through time
+Há um concerto. = There's a concert.
+Houve um concerto. = There was a concert.
+Vai haver um concerto. = There's going to be a concert.
+@dialogue
+A: Boa tarde. Há quartos livres? = Good afternoon. Are there any free rooms?
+B: Há um, no segundo andar. = There's one, on the second floor.
+A: Tem casa de banho? = Does it have a bathroom?
+B: Tem. E há pequeno-almoço das oito às dez. = It does. And there's breakfast from eight to ten.
+@mistakes
+Hão três quartos. | Há três quartos. | Never plural.
+Tem um café na praça. (in Portugal) | Há um café na praça. | "There is": **há**.
+Á um problema. | Há um problema. | With **h**.
+@exercises
+F ___ dois hotéis na praia. (there are) | Há | Singular verb.
+F Os copos ___ na cozinha. | estão | Known things.
+F Ontem ___ uma festa. (there was) | houve | An event.
+F O museu ___ perto da estação. (is situated) | fica | Building.
+F O gato está ___ da cama. (under) | debaixo | **debaixo de**.
+M "The room has a balcony" is: | O quarto há varanda / O quarto tem varanda / O quarto está varanda | 2 | **ter**.
+T There's no bread. | Não há pão. | **não há**.
+T No problem! | Não há problema! | Very common.
+B perto / farmácia / uma / há / aqui | Há uma farmácia aqui perto? | "Is there a pharmacy near here?"
+@summary
+- **há**: there is, there are; past **havia, houve**.
+- Known things: **estar**; buildings: **ficar, ser**.
+- **ter** is "have", not "there is", in Portugal.
+- **existir** agrees.
+
+LESSON 25 | Comparatives and Superlatives | Mais/menos…do que, tão…como, melhor/pior, o mais and -íssimo.
+@intro
+Comparisons use **mais** and **menos**; four common adjectives have their own forms: **melhor, pior, maior, menor**.
+@rules
+## More and less
+D slots O Rui é:subject, verb | mais:mais / menos | alto:adjective | do que o João:do que + second
+- **do que** or just **que**.
+## As ... as
+- **tão ... como**: **tão alto como**. With nouns: **tanto(a)(s) ... como**: **tantos livros como tu**. With verbs: **tanto como**.
+## Special forms
+- **bom, bem: melhor; mau, mal: pior; grande: maior; pequeno**: in Portugal usually **mais pequeno**, also **menor**.
+## The most
+- **o mais alto da turma** (the tallest in the class): **de**, not "in". **o melhor, a pior**.
+## -íssimo
+- Very, very: **caríssimo, lindíssima, muitíssimo; ótimo** (excellent), **péssimo** (terrible).
+## Than what
+- Before a verb: **mais do que pensas** (more than you think).
+## The more, the more
+- **Quanto mais estudo, mais aprendo.**
+@tables
+T Special comparatives
+Adjective | More | The most
+bom | melhor | o melhor
+mau | pior | o pior
+grande | maior | o maior
+pequeno | mais pequeno | o mais pequeno
+@examples
+O Rui é mais alto do que o João. = Rui is taller than João.
+Este hotel é menos caro. = This hotel is less expensive.
+A Ana é tão simpática como a irmã. = Ana is as nice as her sister.
+Não tenho tantos livros como tu. = I don't have as many books as you.
+Este vinho é melhor do que o outro. = This wine is better than the other.
+O trânsito está pior hoje. = The traffic is worse today.
+Lisboa é maior do que o Porto. = Lisbon is bigger than Porto.
+É a praia mais bonita do Algarve. = It's the most beautiful beach in the Algarve.
+É o melhor restaurante da cidade. = It's the best restaurant in town.
+A comida estava ótima! = The food was excellent!
+Este casaco é caríssimo. = This coat is extremely expensive.
+Ela canta melhor do que eu. = She sings better than me.
+@transform
+> More, less, as
+O comboio é mais rápido do que o autocarro. = The train is faster than the bus.
+O autocarro é menos rápido do que o comboio. = The bus is less fast than the train.
+O carro é tão rápido como o comboio. = The car is as fast as the train.
+> Good, better, best
+um bom café = a good coffee
+um café melhor = a better coffee
+o melhor café = the best coffee
+> Very, extremely
+É muito barato. = It's very cheap.
+É baratíssimo. = It's extremely cheap.
+@dialogue
+A: Qual é o melhor caminho para a praia? = What's the best way to the beach?
+B: Este é mais curto, mas aquele é mais bonito. = This one is shorter, but that one is prettier.
+A: E qual é o mais fácil? = And which is the easiest?
+B: O de autocarro é facílimo! = The one by bus is as easy as can be!
+@mistakes
+mais bom | melhor | Special form.
+o mais alto na turma | o mais alto da turma | After a superlative: **de**.
+tão alto que ele | tão alto como ele | "As ... as" is **tão ... como**.
+@exercises
+F Sou mais velho ___ que tu. | do | **do que**.
+F Ela é ___ alta como eu. (as) | tão | With an adjective.
+F Este bolo é ___ do que o outro. (better) | melhor | Not "mais bom".
+F É a cidade mais antiga ___ país. (de + o) | do | "In the country".
+F O meu quarto é o ___ pequeno. | mais | Superlative.
+M "I have as much work as you" is: | tão trabalho como tu / tanto trabalho como tu / mais trabalho como tu | 2 | Noun: **tanto**.
+T Lisbon is bigger than Porto. | Lisboa é maior do que o Porto. | **o Porto** with an article.
+T She sings better than me. | Ela canta melhor do que eu. | **do que eu**.
+B cidade / o / da / restaurante / melhor / é | É o melhor restaurante da cidade. | "It's the best restaurant in town."
+@summary
+- **mais, menos ... do que; tão ... como; tanto ... como**.
+- **melhor, pior, maior, mais pequeno**.
+- **o mais ... de**.
+- **-íssimo; ótimo, péssimo**.
+
+LESSON 26 | Personal Infinitive – Introduction | Inflected infinitive endings and basic constructions such as para fazermos.
+@intro
+Portuguese can add a person to an infinitive: **para fazermos** (for us to do). Almost no other language does this. It is easy to form and saves you many complicated clauses.
+@rules
+## Endings
+- Infinitive + **–, -es, –, -mos, -em**: **falar, falares, falar, falarmos, falarem**. It works for every verb, also irregular ones: **ser, seres, ser, sermos, serem**. (**vós**: **-des**.)
+## When to use it
+- When the infinitive has its own subject: **É bom falares com ela** (It's good that you talk to her).
+D slots para:preposition | nós:subject, optional | comermos:infinitive + ending
+- After **para, sem, antes de, depois de, até**; after **é bom, é melhor, é importante, é difícil**.
+## When not
+- After **poder, querer, ter de**: plain infinitive: **Queremos ir.**
+## In speech
+- The **eu** and **ele** forms look like the plain infinitive; add the pronoun if it is unclear: **para eu ler** (for me to read). Note **para eu**, not "para mim ler".
+@tables
+T Personal infinitive
+Person | falar | comer | ir
+eu | falar | comer | ir
+tu | falares | comeres | ires
+ele / ela | falar | comer | ir
+nós | falarmos | comermos | irmos
+vocês / eles | falarem | comerem | irem
+@examples
+É melhor irmos agora. = It's better for us to go now.
+Trouxe um bolo para comermos. = I brought a cake for us to eat.
+É importante descansares. = It's important for you to rest.
+Isto é para eu ler? = Is this for me to read?
+Fecha a porta antes de saíres. = Close the door before you leave.
+É pena não poderem vir. = It's a pity they can't come.
+Telefona-me depois de chegares. = Phone me after you arrive.
+O professor pediu para falarmos mais alto. = The teacher asked us to speak louder.
+É difícil eles perceberem. = It's hard for them to understand.
+Fico aqui até voltares. = I'll stay here until you come back.
+Comprei água para vocês beberem. = I bought water for you to drink.
+Não é normal o Rui chegar tarde. = It's not normal for Rui to arrive late.
+@transform
+> In general, and for somebody
+É bom viajar. = It's good to travel.
+É bom viajares. = It's good for you to travel.
+É bom viajarmos. = It's good for us to travel.
+> Same person, another person
+Comprei o livro para ler. = I bought the book to read.
+Comprei o livro para tu leres. = I bought the book for you to read.
+> One verb, new endings
+fazer = to do
+para fazermos = for us to do
+@dialogue
+A: É melhor chamarmos um táxi. = We'd better call a taxi.
+B: Boa ideia. É para irmos aonde? = Good idea. Where are we supposed to go?
+A: Ao aeroporto. Antes de saíres, fecha as janelas. = To the airport. Before you leave, close the windows.
+B: Está bem! = OK!
+@mistakes
+É melhor nós ir. | É melhor irmos. | The ending shows "we".
+para mim ler | para eu ler | Subject of the infinitive: **eu**.
+Queremos irmos. | Queremos ir. | Plain infinitive after **querer**.
+@exercises
+F É melhor ___ (ir, nós) embora. | irmos | **-mos**.
+F Antes de ___ (comer, tu), lava as mãos. | comeres | **-es**.
+F Trouxe jogos para eles ___ (brincar). | brincarem | **-em**.
+F Este livro é para ___ ler. (me) | eu | Subject form.
+M "We want to eat" is: | Queremos comermos / Queremos comer | 2 | Same subject after **querer**.
+M "É bom estudares" means: | It's good to study / It's good that you study / They study well | 2 | **-es** is "you".
+T It's better for us to go now. (é melhor) | É melhor irmos agora. | **irmos**.
+T Phone me after you arrive. (informal) | Telefona-me depois de chegares. | **depois de** + ending.
+B comermos / bolo / para / trouxe / um | Trouxe um bolo para comermos. | "I brought a cake for us to eat."
+@summary
+- Infinitive + **–, -es, –, -mos, -em**.
+- When the infinitive has its own subject.
+- After **para, sem, antes de, depois de, até, é melhor, é bom**.
+- **para eu ler**; plain after **querer, poder**.

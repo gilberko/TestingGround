@@ -1,0 +1,916 @@
+PART 6 | Conditionals, Subjunctive and Wishes | Upper intermediate
+
+LESSON 59 | Conditional – Condicional Simples | Would, politeness, future-in-the-past and conversational imperfect alternatives.
+@intro
+"Would" has two forms in Portugal: the **condicional** **compraria**, mostly written, and the **imperfeito** **comprava**, used in everyday speech: **Eu comprava essa casa** (I would buy that house).
+@rules
+## Formation
+- Infinitive + **-ia, -ias, -ia, -íamos, -iam**: **falaria, comeria**. Short stems: **faria, diria, traria**.
+## In speech
+- Imperfeito: **Gostava de viver no mar. Ia contigo, mas...**
+## Uses
+- Politeness: **Gostaria / Gostava de falar consigo. Poderia / Podia ajudar-me?**
+- Imagined: **No teu lugar, eu aceitava** (In your place I would accept).
+- Future seen from the past: **Disse que viria / vinha** (He said he would come).
+- Guess about the past: **Seriam dez horas** (It must have been about ten).
+## Should
+- **devia**: **Devias descansar.**
+## Pronouns
+- **Dar-lho-ia** (formal), **Dava-lho** (speech).
+@tables
+T Would: written and spoken
+Condicional | In speech | English
+eu falaria | eu falava | I would speak
+tu farias | tu fazias | you would do
+ele diria | ele dizia | he would say
+nós iríamos | nós íamos | we would go
+eles teriam | eles tinham | they would have
+@examples
+Gostava de viajar mais. = I'd like to travel more.
+Gostaria de fazer uma pergunta. = I would like to ask a question. (formal)
+Podia abrir a janela? = Could you open the window?
+No teu lugar, eu não ia. = In your place I wouldn't go.
+Seria uma boa ideia. = It would be a good idea.
+Ela disse que telefonava. = She said she'd phone.
+Devias comer mais fruta. = You should eat more fruit.
+O que farias? = What would you do?
+Comprava-o já! = I'd buy it right away!
+Preferia ficar em casa. = I'd prefer to stay at home.
+Seriam umas dez horas. = It must have been about ten.
+Quem diria! = Who would have thought it!
+@transform
+> Direct to polite
+Quero falar com o diretor. = I want to speak to the manager.
+Queria falar com o diretor. = I'd like to speak to the manager.
+Gostaria de falar com o diretor. = I would like to speak to the manager. (formal)
+> Written and spoken
+Eu compraria a casa. = I would buy the house.
+Eu comprava a casa. = I'd buy the house.
+> Will and would
+Ele diz que vem. = He says he'll come.
+Ele disse que vinha. = He said he would come.
+@dialogue
+A: Bom dia, queria uma informação. = Good morning, I'd like some information.
+B: Claro. Em que posso ajudar? = Of course. How can I help?
+A: Gostava de visitar o castelo. O que me aconselhava? = I'd like to visit the castle. What would you advise?
+B: Eu ia de manhã, há menos gente. = I'd go in the morning, there are fewer people.
+@mistakes
+Eu fazeria | Eu faria | Short stem.
+Eu gosto de um café. (ordering) | Queria um café. | **gosto** is a fact, not a wish.
+Quando era criança, brincaria na rua. | Quando era criança, brincava na rua. | Habit: imperfeito only.
+@exercises
+F ___ de falar consigo. (gostar, formal) | Gostaria | Condicional.
+F No teu lugar, eu ___ (aceitar, spoken). | aceitava | Imperfeito as "would".
+F Nós ___ (ir, written) com prazer. | iríamos | Accent.
+F ___ (dever, tu) dormir mais. | Devias | "You should".
+M "Ele disse que vinha" means: | He said he came / He said he would come | 2 | Future in the past.
+M The formal text form of "I would do" is: | faria / fazia / fizera | 1 | Condicional.
+T I'd like to travel more. (everyday) | Gostava de viajar mais. | Also **Gostaria**.
+T What would you do? (informal, formal form) | O que farias? | In speech **O que fazias?**
+B ideia / uma / seria / boa | Seria uma boa ideia. | "It would be a good idea."
+@summary
+- **-ia, -ias, -ia, -íamos, -iam; faria, diria, traria**.
+- In speech usually the imperfeito.
+- Politeness, advice, imagined situations, future in the past.
+- **devia** = should.
+
+LESSON 60 | Past Conditional | Teria + past participle and unrealized actions.
+@intro
+"Would have done" is **teria feito**, in speech often **tinha feito**: **Eu teria ido contigo** (I would have gone with you).
+@rules
+## Formation
+D slots Eu:subject | teria:ter, condicional | ido:participle | contigo:rest
+- Speech: **tinha ido**. The context, or a condition, makes the meaning clear.
+## Should have, could have
+- **devia ter** + participle: **Devias ter telefonado.** **podia ter** + participle: **Podias ter avisado!**
+## Uses
+- Something that did not happen: **Sem ti, não teria conseguido.**
+- Unconfirmed news: **O ministro teria pedido desculpa** (is said to have apologised).
+- With a condition: lesson 69.
+## Almost
+- **quase** + present or perfeito: **Quase caí** (I almost fell). **por pouco não**: **Por pouco não perdi o comboio.**
+@tables
+T Would have, should have, could have
+Portuguese | English
+Teria ido. | I would have gone.
+Devia ter ido. | I should have gone.
+Podia ter ido. | I could have gone.
+Gostava de ter ido. | I would have liked to go.
+@examples
+Eu teria ido contigo. = I would have gone with you.
+Sem ti, não teria conseguido. = Without you I wouldn't have managed it.
+O que terias feito? = What would you have done?
+Devias ter telefonado. = You should have phoned.
+Podias ter avisado! = You could have warned me!
+Não devia ter comido tanto. = I shouldn't have eaten so much.
+Gostava de ter visto isso. = I would have liked to see that.
+No teu lugar, tinha esperado. = In your place I would have waited. (spoken)
+Teríamos chegado mais cedo de comboio. = We would have arrived earlier by train.
+O ladrão teria fugido a pé. = The thief is said to have escaped on foot.
+Nunca teria pensado nisso. = I would never have thought of that.
+Por pouco não perdi o avião. = I almost missed the plane.
+@transform
+> Would, would have
+Eu diria que não. = I would say no.
+Eu teria dito que não. = I would have said no.
+> Should, should have
+Devias estudar. = You should study.
+Devias ter estudado. = You should have studied.
+> Written, spoken
+Eu teria comprado a casa. = I would have bought the house.
+Eu tinha comprado a casa. = I would have bought the house. (spoken)
+@dialogue
+A: Perdemos o concerto! = We missed the concert!
+B: Devíamos ter saído mais cedo. = We should have left earlier.
+A: Podias ter conduzido mais depressa. = You could have driven faster.
+B: E tu podias ter escolhido os sapatos mais depressa! = And you could have chosen your shoes faster!
+@mistakes
+Eu seria ido. | Eu teria ido. | Always **ter**.
+Devias telefonar ontem. | Devias ter telefonado ontem. | Past: **ter** + participle.
+Eu teria chegada | Eu teria chegado | Fixed participle.
+@exercises
+F Eu ___ dito a verdade. (would have, written) | teria | Condicional of **ter**.
+F Devias ___ dormido mais. | ter | "Should have".
+F Nós teríamos ___ (fazer) melhor. | feito | Participle.
+F Podias ter ___ (avisar)! | avisado | "Could have".
+M "Quase caí" means: | I fell / I almost fell / I would fall | 2 | **quase**.
+M "I shouldn't have eaten so much": | Não devo comer tanto / Não devia ter comido tanto / Não teria comido tanto | 2 | **devia ter**.
+T What would you have done? (informal, written form) | O que terias feito? | **terias**.
+T You should have phoned. (informal) | Devias ter telefonado. | **dever** + **ter**.
+B nisso / nunca / pensado / teria | Nunca teria pensado nisso. | "I would never have thought of that."
+@summary
+- **teria** (speech **tinha**) + participle.
+- **devia ter** should have, **podia ter** could have.
+- **gostava de ter** would have liked to.
+- **quase, por pouco não**: almost.
+
+LESSON 61 | Present Subjunctive – Presente do Conjuntivo | Formation and irregular stems; wish, doubt, necessity, emotions and influence.
+@intro
+The **conjuntivo** (subjunctive) presents an action as wanted, felt or doubted, not as a fact. You already know the forms from the formal commands: **Quero que venhas** (I want you to come).
+@rules
+## Forms
+- From the **eu** form: **falo: fale, fales, fale, falemos, falem; como: coma, comas...; faço: faça; digo: diga; venho: venha; tenho: tenha; vejo: veja; posso: possa**.
+## Irregular
+- **ser: seja, estar: esteja, ir: vá, dar: dê, saber: saiba, querer: queira, haver: haja**.
+## When
+- Two subjects and **que** after: wish (**quero que, prefiro que**), emotion (**tenho medo que, é pena que**), necessity (**é preciso que**), influence (**peço que**), doubt (**duvido que, não acho que**).
+- After **talvez** before the verb: **Talvez chova.** After **oxalá**.
+## Not after
+- **acho que, sei que, digo que, é verdade que**: **Acho que vem.** But **Não acho que venha.**
+## Same subject
+- Infinitive: **Quero vir.**
+@tables
+T Presente do conjuntivo
+Person | falar | comer | fazer
+eu | fale | coma | faça
+tu | fales | comas | faças
+ele / ela | fale | coma | faça
+nós | falemos | comamos | façamos
+vocês / eles | falem | comam | façam
+T Irregular
+Person | ser | ir | dar
+eu | seja | vá | dê
+tu | sejas | vás | dês
+ele / ela | seja | vá | dê
+nós | sejamos | vamos | dêmos
+vocês / eles | sejam | vão | deem
+@examples
+Quero que venhas comigo. = I want you to come with me.
+Espero que estejas bem. = I hope you're well.
+É preciso que todos ajudem. = Everyone needs to help.
+É pena que não possas vir. = It's a pity you can't come.
+Tenho medo que chova. = I'm afraid it'll rain.
+Duvido que ele saiba. = I doubt he knows.
+Não acho que seja verdade. = I don't think it's true.
+Acho que é verdade. = I think it's true.
+Talvez vá ao cinema. = Maybe I'll go to the cinema.
+O médico quer que eu faça exercício. = The doctor wants me to exercise.
+Peço-lhe que espere. = I ask you to wait. (formal)
+Estou contente que estejas aqui. = I'm glad you're here.
+@transform
+> One person, two people
+Quero sair. = I want to go out.
+Quero que saias. = I want you to go out.
+> Opinion and doubt
+Acho que ele tem razão. = I think he's right.
+Não acho que ele tenha razão. = I don't think he's right.
+> Perhaps
+Ela está em casa. = She's at home.
+Talvez ela esteja em casa. = Maybe she's at home.
+@dialogue
+A: O que queres que eu traga para o jantar? = What do you want me to bring for dinner?
+B: Traz vinho. Espero que a Ana também venha. = Bring wine. I hope Ana comes too.
+A: Talvez venha, mas duvido que chegue a horas. = Maybe she will, but I doubt she'll arrive on time.
+B: Não faz mal! = It doesn't matter!
+@mistakes
+Quero que vens. | Quero que venhas. | Wish: conjuntivo.
+Quero que eu durma. | Quero dormir. | Same subject: infinitive.
+Acho que seja bom. | Acho que é bom. | Positive opinion: indicative.
+@exercises
+F Quero que tu me ___ (ouvir). | ouças | From **ouço**.
+F Espero que ele ___ (ter) tempo. | tenha | From **tenho**.
+F É preciso que nós ___ (falar). | falemos | **-emos**.
+F Talvez eles ___ (estar) em casa. | estejam | Irregular.
+F Acho que ela ___ (ser) simpática. | é | Indicative.
+F Duvido que ele ___ (querer) vir. | queira | Irregular.
+M Which takes the conjuntivo? | sei que / é pena que / digo que | 2 | Emotion.
+T I hope you're well. (informal) | Espero que estejas bem. | **estar**.
+T I don't think it's true. | Não acho que seja verdade. | **seja**.
+B comigo / que / quero / venhas | Quero que venhas comigo. | "I want you to come with me."
+@summary
+- **eu** stem + **-e** (-ar) or **-a** (-er, -ir).
+- **seja, esteja, vá, dê, saiba, queira, haja**.
+- Wish, emotion, necessity, doubt, **talvez**.
+- Same subject: infinitive.
+
+LESSON 62 | Perfect Subjunctive | Tenha + participle; completed relevant actions.
+@intro
+If the action after **que** is already finished, use **tenha** + participle: **Espero que tenhas dormido bem** (I hope you slept well).
+@rules
+## Formation
+D slots que tu:subject | tenhas:ter, conjuntivo | dormido:participle | bem:rest
+- **tenha, tenhas, tenha, tenhamos, tenham**.
+## Present or perfect?
+- Now or later: **Espero que chegues bem.** Already done: **Espero que tenhas chegado bem.**
+## Done by a future moment
+- **Espero que tenham acabado antes das seis** (I hope they'll have finished before six).
+## Same triggers
+- As in lesson 61: hope, emotion, doubt, **talvez**, **embora**: **Talvez ela já tenha saído.**
+## With the indicative
+- **Acho que chegou bem** (I think he arrived safely).
+@tables
+T Now or already
+Present | Perfect
+Espero que ganhes. (I hope you win.) | Espero que tenhas ganhado. (I hope you've won.)
+Duvido que ela venha. (I doubt she's coming.) | Duvido que ela tenha vindo. (I doubt she came.)
+Talvez esteja a dormir. (Maybe he's asleep.) | Talvez tenha adormecido. (Maybe he's fallen asleep.)
+@examples
+Espero que tenhas dormido bem. = I hope you slept well.
+É pena que não tenham vindo. = It's a pity they didn't come.
+Talvez ela já tenha saído. = Maybe she's already left.
+Duvido que ele tenha dito isso. = I doubt he said that.
+Não acho que tenhamos perdido muito. = I don't think we've lost much.
+Fico feliz que tenhas gostado. = I'm glad you liked it.
+Espero que não tenha sido nada grave. = I hope it wasn't anything serious.
+Embora tenha chovido, foi um bom dia. = Although it rained, it was a good day.
+É possível que tenham mudado de número. = It's possible that they've changed their number.
+Lamento que tenha esperado tanto. = I'm sorry you've waited so long. (formal)
+Oxalá tenham chegado bem! = I hope they've arrived safely!
+Não conheço ninguém que tenha lido o livro todo. = I don't know anyone who has read the whole book.
+@transform
+> Now, already
+Espero que chegues bem. = I hope you arrive safely.
+Espero que tenhas chegado bem. = I hope you've arrived safely.
+> Fact and feeling
+Ela não veio. = She didn't come.
+É pena que ela não tenha vindo. = It's a pity she didn't come.
+> Certain and doubtful
+Acho que ele percebeu. = I think he understood.
+Não acho que ele tenha percebido. = I don't think he understood.
+@dialogue
+A: O Rui não atende. Talvez tenha adormecido. = Rui isn't answering. Maybe he's fallen asleep.
+B: Ou talvez tenha perdido o telemóvel outra vez. = Or maybe he's lost his phone again.
+A: Espero que não lhe tenha acontecido nada. = I hope nothing has happened to him.
+B: Calma, é cedo! = Relax, it's early!
+@mistakes
+Espero que dormiste bem. | Espero que tenhas dormido bem. | Hope: conjuntivo.
+Talvez ela já saiu. | Talvez ela já tenha saído. | After **talvez**.
+É pena que não venham ontem. | É pena que não tenham vindo ontem. | Finished: perfect.
+@exercises
+F Espero que tu ___ comido. | tenhas | **ter** in the conjuntivo.
+F Talvez eles ___ perdido o autocarro. | tenham | Plural.
+F Duvido que ela tenha ___ (ver) o filme. | visto | Participle.
+F É pena que nós não ___ ganhado. | tenhamos | **-amos**.
+M "I hope you arrive safely" (still travelling): | Espero que chegues bem / Espero que tenhas chegado bem | 1 | Still to come.
+T I'm glad you liked it. (informal, fico feliz) | Fico feliz que tenhas gostado. | Emotion.
+T Maybe she's already left. | Talvez ela já tenha saído. | **talvez**.
+B isso / dito / tenha / que / ele / duvido | Duvido que ele tenha dito isso. | "I doubt he said that."
+@summary
+- **tenha** + participle.
+- For something finished, or finished by a certain moment.
+- Same triggers as the present conjuntivo.
+
+LESSON 63 | Imperfect Subjunctive | Tivesse, fosse, fizesse, regular formations and past or hypothetical clauses.
+@intro
+After a past verb, or for something imagined, use the **imperfeito do conjuntivo**: **Queria que viesses** (I wanted you to come). **Se eu fosse rico...** (If I were rich...).
+@rules
+## Formation
+- **eles** form of the simple past, without **-ram**, + **-sse, -sses, -sse, -ssemos, -ssem**: **falaram: falasse; comeram: comesse; fizeram: fizesse; foram: fosse; tiveram: tivesse; vieram: viesse; disseram: dissesse; puderam: pudesse**.
+- Accent in **nós**: **falássemos, comêssemos, fizéssemos, fôssemos**.
+## Where
+- Past main verb + trigger: **Ele pediu que eu esperasse.** Polite: **Queria que me ajudasse** (I'd like you to help me).
+- After **se** for something unreal: lesson 68. After **como se**: **Fala como se soubesse tudo** (as if he knew everything).
+- Wish: **Quem me dera que fosse verdade!**
+- After **embora, para que, antes que** in the past.
+@tables
+T Imperfeito do conjuntivo
+Person | falar | ter | ser / ir
+eu | falasse | tivesse | fosse
+tu | falasses | tivesses | fosses
+ele / ela | falasse | tivesse | fosse
+nós | falássemos | tivéssemos | fôssemos
+vocês / eles | falassem | tivessem | fossem
+@examples
+Queria que viesses. = I wanted you to come. / I'd like you to come.
+Se eu fosse rico, viajava muito. = If I were rich, I'd travel a lot.
+Ela pediu que falássemos mais baixo. = She asked us to speak more quietly.
+Tinha medo que ele caísse. = I was afraid he would fall.
+Era preciso que alguém ficasse. = Somebody had to stay.
+Ele fala como se fosse o chefe. = He talks as if he were the boss.
+Gostava que me ajudasses. = I'd like you to help me.
+Não achava que fosse possível. = I didn't think it was possible.
+Embora chovesse, fomos passear. = Although it was raining, we went for a walk.
+Duvidava que ela soubesse. = I doubted that she knew.
+Quem me dera que fosse sexta-feira! = I wish it were Friday!
+O professor não queria que usássemos o telemóvel. = The teacher didn't want us to use our phones.
+@transform
+> Building the form
+eles fizeram = they did
+se eu fizesse = if I did
+> Now and then
+Quero que venhas. = I want you to come.
+Queria que viesses. = I wanted you to come.
+> Doubt, then and now
+Duvido que ele tenha dinheiro. = I doubt he has money.
+Duvidava que ele tivesse dinheiro. = I doubted that he had money.
+@dialogue
+A: O que é que a professora queria? = What did the teacher want?
+B: Queria que eu fizesse o trabalho outra vez. = She wanted me to do the work again.
+A: E tu fizeste? = And did you?
+B: Fiz, como se tivesse tempo para isso! = I did, as if I had time for that!
+@mistakes
+Queria que vens. | Queria que viesses. | Past main verb: imperfeito.
+se eu era rico | se eu fosse rico | Unreal: conjuntivo.
+fazesse | fizesse | From **fizeram**.
+@exercises
+F Queria que tu ___ (ficar). | ficasses | **-asses**.
+F Se eu ___ (poder)... | pudesse | From **puderam**.
+F Ele pediu que nós ___ (esperar). | esperássemos | Accent.
+F Fala como se ___ (saber) tudo. | soubesse | From **souberam**.
+F Era pena que eles não ___ (vir). | viessem | From **vieram**.
+M "Fosse" belongs to: | ser and ir / fazer / ficar | 1 | From **foram**.
+T I'd like you to help me. (informal, gostava) | Gostava que me ajudasses. | Polite wish.
+T I didn't think it was possible. | Não achava que fosse possível. | **fosse**.
+B chefe / como / fala / fosse / o / se | Fala como se fosse o chefe. | "He talks as if he were the boss."
+@summary
+- **eles** past minus **-ram** + **-sse**.
+- **fosse, tivesse, fizesse, viesse, pudesse, soubesse**.
+- After past triggers, unreal **se**, **como se**.
+- **Queria / Gostava que** + this form: polite wish.
+
+LESSON 64 | Pluperfect Subjunctive | Tivesse + participle; unfulfilled earlier conditions.
+@intro
+**Tivesse** + participle goes one step further back: **Se tivesse sabido, teria vindo** (If I had known, I would have come).
+@rules
+## Formation
+D slots se eu:if I | tivesse:ter, imperfeito do conjuntivo | sabido:participle
+- **tivesse, tivesses, tivesse, tivéssemos, tivessem**.
+## Uses
+- Unreal past after **se**: lesson 69.
+- After a past trigger, for something earlier: **Duvidava que ela tivesse dito isso.**
+- Regret: **Quem me dera que não tivesse acontecido! Oxalá tivesse ido!**
+- **como se**: **Olhou para mim como se tivesse visto um fantasma** (as if he had seen a ghost).
+- **embora**: **Embora tivesse estudado, não passou.**
+@tables
+T Four conjuntivo forms
+Form | Example | When
+present | Espero que venhas. | now, later
+perfect | Espero que tenhas vindo. | already done
+imperfect | Esperava que viesses. | from a past view
+pluperfect | Esperava que tivesses vindo. | before a past view
+@examples
+Se tivesse sabido, teria vindo. = If I had known, I would have come.
+Quem me dera que tivesses visto! = I wish you had seen it!
+Duvidava que ela tivesse dito isso. = I doubted that she had said that.
+Era pena que não tivessem ganhado. = It was a pity they hadn't won.
+Falava como se nada tivesse acontecido. = He talked as if nothing had happened.
+Embora tivesse estudado, não passou. = Although she had studied, she didn't pass.
+Fiquei contente que tivesses telefonado. = I was glad you had phoned.
+Não acreditei que ele tivesse feito tudo sozinho. = I didn't believe he had done everything on his own.
+Se não tivesse chovido, tínhamos ido à praia. = If it hadn't rained, we'd have gone to the beach.
+Olhou para mim como se tivesse visto um fantasma. = He looked at me as if he had seen a ghost.
+Talvez tivesse sido melhor esperar. = Maybe it would have been better to wait.
+Se ao menos me tivesses avisado! = If only you had warned me!
+@transform
+> One step back
+Se eu soubesse... = If I knew...
+Se eu tivesse sabido... = If I had known...
+> Doubt about earlier events
+Duvido que ele tenha vindo. = I doubt he came.
+Duvidava que ele tivesse vindo. = I doubted that he had come.
+> Regret
+Não estudei. = I didn't study.
+Quem me dera ter estudado! = I wish I had studied!
+Se ao menos tivesse estudado! = If only I had studied!
+@dialogue
+A: A Marta estava estranha ontem. = Marta was strange yesterday.
+B: Pois, como se tivesse chorado. = Yes, as if she had been crying.
+A: Se tivéssemos falado com ela... = If we had talked to her...
+B: Ainda vamos a tempo. Liga-lhe! = It's not too late. Call her!
+@mistakes
+Se tinha sabido, teria vindo. | Se tivesse sabido, teria vindo. | Conjuntivo after unreal **se**.
+Se eu teria sabido | Se eu tivesse sabido | No condicional after **se**.
+Duvidava que ela disse isso. | Duvidava que ela tivesse dito isso. | Doubt: conjuntivo.
+@exercises
+F Se eu ___ visto isso, tinha rido. | tivesse | Unreal past.
+F Era pena que eles não ___ vindo. | tivessem | Plural.
+F Como se nada tivesse ___ (acontecer) | acontecido | Participle.
+F Se nós ___ saído mais cedo... | tivéssemos | Accent.
+M "Se ao menos me tivesses dito!" expresses: | a plan / a reproach, regret / a question | 2 | "If only you had told me!"
+M "Tivesse feito" in English is: | would do / had done (unreal) / has done | 2 | With **se**.
+T If I had known... | Se tivesse sabido... | Also **Se eu tivesse sabido**.
+T He talked as if nothing had happened. | Falava como se nada tivesse acontecido. | **como se**.
+B avisado / se / me / ao / tivesses / menos | Se ao menos me tivesses avisado! | "If only you had warned me!"
+@summary
+- **tivesse** + participle.
+- Unreal past conditions, doubts and regrets about earlier events.
+- **como se tivesse...**: as if ... had.
+- **Se ao menos...!** If only...!
+
+LESSON 65 | Future Subjunctive – Futuro do Conjuntivo | Quando eu for, se tiver, assim que chegar; unique high-frequency Portuguese structure.
+@intro
+Portuguese has a subjunctive for the future, and it is used every day: **Quando chegares, liga-me** (When you arrive, call me). English uses a plain present here.
+@rules
+## Formation
+- **eles** form of the simple past, without **-am**, + **–, -es, –, -mos, -em**: **falaram: falar, falares, falar, falarmos, falarem; fizeram: fizer, fizeres...**
+- Irregular stems: **ser, ir: for; ter: tiver; estar: estiver; fazer: fizer; dizer: disser; vir: vier; ver: vir; pôr: puser; poder: puder; querer: quiser; saber: souber; dar: der; trazer: trouxer**.
+## Regular verbs look like the personal infinitive
+- **quando falares, para falares**. Irregular ones differ: **quando fizeres, para fazeres**.
+## When
+- A future event after: **quando, se, assim que, logo que, enquanto, sempre que, como, onde, quem, o que**.
+D slots Quando:when | eu for:future subjunctive | grande:rest
+- **Faz como quiseres** (Do as you like). **Quem quiser, pode vir.**
+## Not for habits
+- **Quando chego a casa, descanso** (always).
+@tables
+T Futuro do conjuntivo
+Person | falar | ser / ir | ter
+eu | falar | for | tiver
+tu | falares | fores | tiveres
+ele / ela | falar | for | tiver
+nós | falarmos | formos | tivermos
+vocês / eles | falarem | forem | tiverem
+T Careful with ver and vir
+Verb | Future subjunctive | English
+ver | quando eu vir | when I see
+vir | quando eu vier | when I come
+@examples
+Quando chegares, liga-me. = When you arrive, call me.
+Se tiver tempo, dou-lho. = If I have time, I will give it to him.
+Quando eu for grande, quero ser médica. = When I grow up, I want to be a doctor.
+Assim que puder, telefono-te. = As soon as I can, I'll phone you.
+Se quiseres, vamos juntos. = If you like, we'll go together.
+Faz como quiseres. = Do as you like.
+Quem souber a resposta, levante a mão. = Whoever knows the answer, raise your hand.
+Enquanto estiver a chover, fico aqui. = As long as it's raining, I'm staying here.
+Quando vires a Ana, dá-lhe um beijinho. = When you see Ana, give her a kiss.
+Se fores ao mercado, compra ovos. = If you go to the market, buy eggs.
+Quando vier a Lisboa, visite o castelo. = When you come to Lisbon, visit the castle. (formal)
+Seja como for, eu vou. = Be that as it may, I'm going.
+@transform
+> Habit and future
+Quando chego a casa, janto. = When I get home, I have dinner.
+Quando chegar a casa, janto. = When I get home (today), I'll have dinner.
+> Two forms side by side
+para fazeres isto = for you to do this
+se fizeres isto = if you do this
+> Changing the person
+Se eu puder, vou. = If I can, I'll go.
+Se nós pudermos, vamos. = If we can, we'll go.
+@dialogue
+A: Quando é que me devolves o livro? = When will you give me the book back?
+B: Assim que acabar de o ler. = As soon as I finish reading it.
+A: E se eu precisar dele antes? = And if I need it before then?
+B: Se precisares, diz-me e trago-to logo. = If you need it, tell me and I'll bring it to you at once.
+@mistakes
+Quando chegas, liga-me. (future) | Quando chegares, liga-me. | Future event: this form.
+Se eu ter tempo, vou. | Se eu tiver tempo, vou. | Irregular **tiver**.
+Quando veres a Ana | Quando vires a Ana | **ver** gives **vir-**.
+@exercises
+F Se tu ___ (querer), vamos ao cinema. | quiseres | **quis-**.
+F Quando eu ___ (ser) velho, quero viver aqui. | for | Like **ir**.
+F Assim que eles ___ (chegar), comemos. | chegarem | **-em**.
+F Se ___ (estar) sol, vamos à praia. | estiver | **estiv-**.
+F Quando nós ___ (ter) dinheiro, compramos um barco. | tivermos | **tiv-**.
+F Quando ___ (ver, tu) o Rui, diz-lhe olá. | vires | From **viram**.
+M A habit: | Quando chego, descanso / Quando chegar, descanso | 1 | Ordinary present.
+T If I have time, I'll give it to him. | Se tiver tempo, dou-lho. | Syllabus classic.
+T Do as you like. (informal) | Faz como quiseres. | **como** + future subjunctive.
+B ligo-te / puder / que / assim | Assim que puder, ligo-te. | "As soon as I can, I'll call you."
+@summary
+- **eles** past minus **-am** + **–, -es, –, -mos, -em**.
+- **for, tiver, estiver, fizer, vier, vir, puder, quiser, souber**.
+- After **quando, se, assim que, enquanto, como, quem** for the future.
+- Everyday Portuguese, not formal.
+
+LESSON 66 | Compound Future Subjunctive | Tiver + participle; completion before a future event.
+@intro
+**Tiver** + participle says that something must be finished before another future event: **Quando tiveres acabado, podes sair** (When you have finished, you can go out).
+@rules
+## Formation
+D slots Quando tu:when you | tiveres:ter, future subjunctive | acabado:participle | , podes sair:result
+- **tiver, tiveres, tiver, tivermos, tiverem**.
+## Use
+- After **quando, assim que, logo que, depois que, se** when the finishing matters.
+- **Se não tiver chovido até lá, vamos** (If it hasn't rained by then, we'll go).
+## Or the simple form
+- **Quando acabares, podes sair** means nearly the same and is more frequent. The compound form stresses completion.
+## In the main clause
+- Present, future, command.
+@tables
+T Simple and compound
+Simple | Compound | English
+quando chegares | quando tiveres chegado | when you arrive / have arrived
+se acabarmos | se tivermos acabado | if we finish / have finished
+assim que lerem | assim que tiverem lido | as soon as they read / have read
+@examples
+Quando tiveres acabado, podes sair. = When you've finished, you can go out.
+Assim que tiver lido o livro, devolvo-to. = As soon as I've read the book, I'll give it back to you.
+Se já tiverem jantado, bebemos um café. = If they've already had dinner, we'll have a coffee.
+Quando tivermos poupado o suficiente, compramos a casa. = When we've saved enough, we'll buy the house.
+Se não tiver chovido, a estrada está boa. = If it hasn't rained, the road will be fine.
+Só saio quando ele tiver chegado. = I'm only leaving when he has arrived.
+Logo que tiveres falado com ela, avisa-me. = As soon as you've spoken to her, let me know.
+Quem tiver terminado pode sair. = Anyone who has finished may leave.
+Se tiveres perdido o bilhete, compra outro. = If you've lost the ticket, buy another one.
+Quando tiverem visto o filme, falamos. = When you've seen the film, we'll talk. (several people)
+Assim que tiveres comido, lava os dentes. = As soon as you've eaten, brush your teeth.
+Quando acabares, avisa-me. = When you finish, let me know.
+@transform
+> Finish and have finished
+Quando ler a carta, respondo. = When I read the letter, I'll answer.
+Quando tiver lido a carta, respondo. = When I've read the letter, I'll answer.
+> First this, then that
+Comes. Depois sais. = You eat. Then you go out.
+Quando tiveres comido, sais. = When you've eaten, you can go out.
+@dialogue
+A: Posso ir brincar? = Can I go and play?
+B: Quando tiveres arrumado o quarto. = When you've tidied your room.
+A: E se já o tiver arrumado? = And if I've already tidied it?
+B: Então mostra-mo! = Then show it to me!
+@mistakes
+Quando terás acabado, sais. | Quando tiveres acabado, sais. | No future indicative after **quando**.
+Quando tens acabado, sais. | Quando tiveres acabado, sais. | Future event: **tiver**.
+Quando tiver acabada | Quando tiver acabado | Fixed participle.
+@exercises
+F Quando eu ___ terminado, ligo-te. | tiver | "When I have finished".
+F Assim que vocês ___ comido, saímos. | tiverem | Plural.
+F Se já tiveres ___ (ver) o filme, vemos outro. | visto | Participle.
+F Quando nós ___ chegado, telefonamos. | tivermos | **-mos**.
+M The simpler everyday version of "Quando tiveres acabado": | Quando acabas / Quando acabares / Quando acabaste | 2 | Simple future subjunctive.
+T When you've finished, you can go out. (informal, acabar) | Quando tiveres acabado, podes sair. | Completion first.
+T If they've already had dinner, we'll have a coffee. (beber) | Se já tiverem jantado, bebemos um café. | **se já**.
+B chegado / quando / saio / tiver / só / ele | Só saio quando ele tiver chegado. | "I'm only leaving when he has arrived."
+@summary
+- **tiver** + participle.
+- Completed before another future event.
+- Often replaced by the simple form: **quando acabares**.
+
+LESSON 67 | Real Conditional Sentences | Se + present or future subjunctive with appropriate result clauses.
+@intro
+A real condition about the future uses the future subjunctive: **Se tiver tempo, vou** (If I have time, I'll go). This is where Portuguese differs from Spanish, French and Italian.
+@rules
+## Future or open condition
+D slots Se:if | puderes:future subjunctive | , vem:present, future, command | connosco:rest
+- Result: present (most usual), **ir** + infinitive, future or command.
+## General truth or habit
+- Present indicative: **Se bebo café à noite, não durmo** (whenever).
+## A present fact
+- **Se estás cansado, descansa** (you are tired, I can see it).
+## Unless, provided, in case
+- **a não ser que** + conjuntivo: unless; **desde que** + conjuntivo: provided; **caso** + conjuntivo: in case. **senão** otherwise.
+## Whether
+- **Não sei se ele vem / virá**: ordinary tenses.
+@tables
+T Which form after se?
+Condition | After se | Example
+future, open | future subjunctive | Se chover, fico.
+habit, general | present indicative | Se chove, fico.
+fact now | present indicative | Se tens fome, come.
+imagined | imperfect subjunctive | Se chovesse, ficava.
+@examples
+Se chover, ficamos em casa. = If it rains, we'll stay at home.
+Se puderes, vem connosco. = If you can, come with us.
+Se fores de carro, leva-me. = If you go by car, take me.
+Se não estudares, não passas. = If you don't study, you won't pass.
+Se houver bilhetes, compro dois. = If there are tickets, I'll buy two.
+Se quiser, eu ajudo-a. = If you like, I'll help you. (formal, to a woman)
+Se tens frio, veste o casaco. = If you're cold, put on your coat.
+Se bebo café à noite, não durmo. = If I drink coffee at night, I don't sleep.
+O que fazes se perderes o emprego? = What will you do if you lose your job?
+Vou à praia, a não ser que chova. = I'm going to the beach unless it rains.
+Empresto-te o carro, desde que tenhas cuidado. = I'll lend you the car provided you're careful.
+Despacha-te, senão perdemos o comboio! = Hurry up, otherwise we'll miss the train!
+@transform
+> Always and this time
+Se chove, vou de autocarro. = If it rains, I go by bus. (always)
+Se chover, vou de autocarro. = If it rains, I'll go by bus. (tomorrow)
+> Two sentences to a condition
+Talvez tenhas tempo. Liga-me! = Maybe you'll have time. Call me!
+Se tiveres tempo, liga-me! = If you have time, call me!
+> Changing the order
+Se ela vier, fico feliz. = If she comes, I'll be happy.
+Fico feliz se ela vier. = I'll be happy if she comes.
+@dialogue
+A: O que fazemos amanhã? = What shall we do tomorrow?
+B: Se fizer sol, vamos à praia. = If it's sunny, we'll go to the beach.
+A: E se não fizer? = And if it isn't?
+B: Se não fizer, vamos ao Oceanário. = If it isn't, we'll go to the Oceanarium.
+@mistakes
+Se tenho tempo amanhã, vou. | Se tiver tempo amanhã, vou. | Future: future subjunctive.
+Se eu terei tempo | Se eu tiver tempo | Never the future indicative.
+Não sei se ele vier. | Não sei se ele vem. | "Whether": ordinary tense.
+@exercises
+F Se ___ (fazer) frio, acendo a lareira. | fizer | Future condition.
+F Se tu ___ (ir) à padaria, traz pão. | fores | From **ir**.
+F Se ___ (haver) problemas, liga. | houver | From **haver**.
+F Se vocês ___ (querer), podemos sair. | quiserem | Plural.
+F Se ___ (ter, tu) fome agora, come! (I see you're hungry) | tens | A present fact.
+M "If it rains tomorrow" is: | Se chove amanhã / Se chover amanhã / Se choverá amanhã | 2 | Future subjunctive.
+T If you can, come with us. (informal) | Se puderes, vem connosco. | Command.
+T If it rains, we'll stay at home. | Se chover, ficamos em casa. | Present result.
+B dois / houver / se / bilhetes / compro | Se houver bilhetes, compro dois. | "If there are tickets, I'll buy two."
+@summary
+- **se** + future subjunctive + present, future or command.
+- **se** + present for habits and facts.
+- **a não ser que, desde que, caso** + conjuntivo.
+- "Whether": ordinary tenses.
+
+LESSON 68 | Hypothetical Conditions | Se + imperfect subjunctive with conditional or natural imperfect result.
+@intro
+For something imagined now or in the future: **se** + imperfeito do conjuntivo, and "would" in the other part: **Se tivesse tempo, dava-lho** (If I had time, I would give it to him).
+@rules
+## Pattern
+D slots Se:if | tivesse:imperfect subjunctive | tempo:object | viajava / viajaria:would
+- Speech: imperfeito (**viajava**). Writing: condicional (**viajaria**).
+## Compared with real
+- **Se tiver tempo, vou** (perhaps I will). **Se tivesse tempo, ia** (but I don't).
+## If I were you
+- **Se eu fosse a ti, ... / Se eu fosse tu, ... / No teu lugar, ...** The first is the usual one in Portugal.
+## Order
+- Free: **Ia contigo se pudesse.**
+## Suggestion
+- **E se fôssemos ao cinema?** (How about going to the cinema?)
+## Even if
+- **mesmo que** + the same form: **Mesmo que pudesse, não ia.**
+@tables
+T Real and imagined
+Real | Imagined | English
+Se puder, vou. | Se pudesse, ia. | If I can / could...
+Se tiver dinheiro, compro. | Se tivesse dinheiro, comprava. | If I have / had money...
+Se quiseres, ajudo-te. | Se quisesses, ajudava-te. | If you like / wanted...
+@examples
+Se tivesse tempo, dava-lho. = If I had time, I would give it to him.
+Se fosse rico, comprava uma ilha. = If I were rich, I'd buy an island.
+Se eu fosse a ti, falava com ela. = If I were you, I'd talk to her.
+O que farias se ganhasses a lotaria? = What would you do if you won the lottery?
+Se soubesse cozinhar, convidava-vos. = If I could cook, I'd invite you all.
+Ia contigo se pudesse. = I'd go with you if I could.
+Se não chovesse, íamos à praia. = If it weren't raining, we'd go to the beach.
+Se morássemos no campo, teríamos galinhas. = If we lived in the country, we'd have chickens.
+Seria mais fácil se falasses devagar. = It would be easier if you spoke slowly.
+E se fôssemos jantar fora? = How about eating out?
+Se houvesse mais comboios, não ia de carro. = If there were more trains, I wouldn't go by car.
+Mesmo que me pagassem, não ia. = Even if they paid me, I wouldn't go.
+@transform
+> Real to imagined
+Se puder, ajudo-te. = If I can, I'll help you.
+Se pudesse, ajudava-te. = If I could, I'd help you.
+> Spoken, written
+Se tivesse dinheiro, viajava. = If I had money, I'd travel.
+Se tivesse dinheiro, viajaria. = If I had money, I would travel. (written)
+> From fact to dream
+Não tenho jardim. = I don't have a garden.
+Se tivesse um jardim, plantava rosas. = If I had a garden, I'd plant roses.
+@dialogue
+A: Se pudesses viver noutro país, qual escolhias? = If you could live in another country, which would you choose?
+B: Escolhia a Itália, por causa da comida! E tu? = I'd choose Italy, because of the food! And you?
+A: Eu ficava em Portugal. = I'd stay in Portugal.
+B: Mesmo que ganhasses a lotaria? = Even if you won the lottery?
+@mistakes
+Se teria tempo, ia. | Se tivesse tempo, ia. | No condicional after **se**.
+Se eu era a ti | Se eu fosse a ti | Conjuntivo.
+Se tivesse tempo, vou. | Se tivesse tempo, ia. | "Would" in the result.
+@exercises
+F Se eu ___ (poder), ajudava-te. | pudesse | Imagined.
+F Se tu ___ (estar) aqui, eu era feliz. | estivesses | **estiv-**.
+F Se tivesse férias, ___ (ir, eu) aos Açores. (spoken) | ia | Imperfeito as "would".
+F E se ___ (nós, sair) hoje? | saíssemos | Suggestion.
+M Which one is still quite possible? | Se tiver tempo, vou / Se tivesse tempo, ia | 1 | Future subjunctive.
+M "If I were you" in Portugal: | Se eu fosse a ti / Se eu era tu / Se eu for ti | 1 | Usual phrase.
+T If I were rich, I'd travel a lot. (a man, spoken) | Se fosse rico, viajava muito. | **viajaria** in writing.
+T I'd go with you if I could. (informal, spoken) | Ia contigo se pudesse. | Order free.
+B dava-lho / tempo / se / tivesse | Se tivesse tempo, dava-lho. | "If I had time, I would give it to him."
+@summary
+- **se** + **-sse**, then imperfeito (speech) or condicional (writing).
+- **Se eu fosse a ti...**
+- **E se fôssemos...?** suggestion.
+- Never condicional after **se**.
+
+LESSON 69 | Unreal Past Conditions | Se + pluperfect subjunctive, conditional perfect and mixed conditions.
+@intro
+For the past that did not happen: **Se tivesse sabido, tinha vindo** (If I had known, I would have come).
+@rules
+## Pattern
+D slots Se tivesse:se + tivesse | sabido:participle | , teria / tinha:would have | vindo:participle
+- Writing **teria vindo**, speech **tinha vindo**.
+## Mixed
+- Past condition, present result: **Se tivesse estudado, era médico agora.** Present condition, past result: **Se fosse mais alto, tinha jogado basquetebol.**
+## The three steps
+- **Se puder, vou.** (open) **Se pudesse, ia.** (imagined) **Se tivesse podido, tinha ido.** (too late)
+## Without se
+- **Sem ti, não tinha conseguido. No teu lugar, tinha esperado.**
+@tables
+T Three conditions
+Kind | After se | Result
+open | tiver | vou, vou ir, irei
+imagined | tivesse | ia, iria
+unreal past | tivesse tido | tinha ido, teria ido
+@examples
+Se tivesse sabido, tinha vindo. = If I had known, I would have come.
+Se me tivesses telefonado, teria ido buscar-te. = If you had phoned me, I would have picked you up.
+Se não tivesse chovido, tínhamos ido à praia. = If it hadn't rained, we would have gone to the beach.
+Se tivéssemos saído mais cedo, não perdíamos o comboio. = If we had left earlier, we wouldn't have missed the train. (spoken)
+Teria sido melhor se tivesses esperado. = It would have been better if you had waited.
+Se tivesse estudado, era médico agora. = If I had studied, I'd be a doctor now.
+Se tivesses comido, não tinhas fome. = If you had eaten, you wouldn't be hungry.
+O que terias feito se eu não tivesse vindo? = What would you have done if I hadn't come?
+Se ela não fosse tão tímida, tinha falado com ele. = If she weren't so shy, she would have talked to him.
+Sem a tua ajuda, eu teria desistido. = Without your help I would have given up.
+Se o tivesse visto, tinha-lhe dito. = If I had seen him, I would have told him.
+Se tivesse reservado, tínhamos mesa. = If I had booked, we'd have a table.
+@transform
+> Three views of one situation
+Se vieres, fico contente. = If you come, I'll be glad.
+Se viesses, ficava contente. = If you came, I'd be glad.
+Se tivesses vindo, tinha ficado contente. = If you had come, I would have been glad.
+> From fact to unreal
+Corri e caí. = I ran and fell.
+Se não tivesse corrido, não tinha caído. = If I hadn't run, I wouldn't have fallen.
+> Past or present result
+Se tivesse dormido, tinha trabalhado melhor. = If I had slept, I would have worked better.
+Se tivesse dormido, estava melhor agora. = If I had slept, I'd be better now.
+@dialogue
+A: Já não há bilhetes! = There are no tickets left!
+B: Se tivesses comprado ontem, não estávamos aqui à chuva. = If you had bought them yesterday, we wouldn't be here in the rain.
+A: E se tu me tivesses lembrado... = And if you had reminded me...
+B: Pronto, pronto. Vamos ao café! = All right, all right. Let's go to the café!
+@mistakes
+Se teria sabido, vinha. | Se tivesse sabido, tinha vindo. | **tivesse** after **se**.
+Se tinha sabido | Se tivesse sabido | Conjuntivo.
+Se tivesse sabido, viria ontem. | Se tivesse sabido, teria vindo ontem. | "Would have": **teria** + participle.
+@exercises
+F Se eu ___ dormido, estava bem. | tivesse | Unreal past.
+F Se tivesses pedido, eu ___ ajudado. (written) | teria | "Would have".
+F Se nós ___ sabido, tínhamos vindo. | tivéssemos | Accent.
+F Teria sido melhor se tivéssemos ___ (ir) de comboio. | ido | Participle.
+M "If I had studied, I'd be a doctor now" ends: | tinha sido médico / era médico agora / sou médico agora | 2 | Present result.
+T If I had known, I would have come. (spoken) | Se tivesse sabido, tinha vindo. | Writing: **teria vindo**.
+T Without your help I would have given up. (informal, written) | Sem a tua ajuda, teria desistido. | Without **se**.
+B caído / tivesse / não / não / se / corrido / tinha | Se não tivesse corrido, não tinha caído. | "If I hadn't run, I wouldn't have fallen."
+@summary
+- **se tivesse** + participle, **teria / tinha** + participle.
+- Mixed: **..., era médico agora**.
+- Open, imagined, too late: **vou, ia, tinha ido**.
+
+LESSON 70 | Wishes, Hopes and Regrets | Oxalá, espero que, gostava de, quem me dera and wishful thinking.
+@intro
+Portuguese is rich in ways to wish and regret: **Oxalá! Tomara! Quem me dera!** Each has its own verb form.
+@rules
+## Hope
+- **Espero que** + conjuntivo: **Espero que corra bem.** Same subject: **Espero conseguir.**
+- **Oxalá / Tomara (que)** + conjuntivo: **Oxalá não chova!** (from Arabic, "God willing").
+## I would like
+- **Gostava de** + infinitive; other person: **Gostava que** + **-sse**: **Gostava que viesses.**
+## I wish: unreal
+- **Quem me dera** + infinitive: **Quem me dera ter tempo!** or **que** + **-sse**: **Quem me dera que estivesses aqui!**
+## Regret
+- **Quem me dera ter ido! Se ao menos tivesse ido!** **Arrependo-me de** + infinitive: I regret. **Devia ter...** **Tenho pena de não poder ir.**
+## Good wishes
+- **Boa sorte! Boa viagem! Bom apetite! Parabéns! Feliz Natal! As melhoras!** (Get well soon!) **Que tudo corra bem! Bom fim de semana!**
+@tables
+T From hope to regret
+Portuguese | English | Chance
+Espero que venhas. | I hope you come. | possible
+Oxalá venhas! | I do hope you come! | possible
+Gostava que viesses. | I'd like you to come. | a wish
+Quem me dera que viesses! | I wish you would come! | unlikely
+Quem me dera que tivesses vindo! | I wish you had come! | too late
+@examples
+Espero que gostes do presente. = I hope you like the present.
+Oxalá não chova amanhã! = I hope it doesn't rain tomorrow!
+Tomara que seja verdade! = I hope it's true!
+Gostava de aprender a surfar. = I'd like to learn to surf.
+Gostava que ficasses mais um pouco. = I'd like you to stay a bit longer.
+Quem me dera ter um jardim! = I wish I had a garden!
+Quem me dera que estivesses aqui! = I wish you were here!
+Se ao menos tivesse ouvido o teu conselho! = If only I had listened to your advice!
+Arrependo-me de ter dito isso. = I regret saying that.
+Tenho pena de não poder ir. = I'm sorry I can't go.
+Boa viagem! = Have a good trip!
+As melhoras! = Get well soon!
+Que tenhas muita sorte! = May you be very lucky!
+@transform
+> Hope and wish
+Espero que venhas. = I hope you come.
+Gostava que viesses. = I'd like you to come.
+> Now and past
+Quem me dera estar na praia! = I wish I were at the beach!
+Quem me dera ter estado na praia! = I wish I had been at the beach!
+> Myself, another person
+Gostava de ir. = I'd like to go.
+Gostava que tu fosses. = I'd like you to go.
+@dialogue
+A: Amanhã tenho a entrevista de emprego. = I have the job interview tomorrow.
+B: Boa sorte! Oxalá corra bem! = Good luck! I hope it goes well!
+A: Quem me dera estar tão calmo como tu! = I wish I were as calm as you!
+B: Não te preocupes. Vai correr tudo bem. = Don't worry. Everything will go well.
+@mistakes
+Espero que vens. | Espero que venhas. | In Portuguese, hope takes the conjuntivo.
+Gostava que venhas. | Gostava que viesses. | After **gostava**: **-sse**.
+Quem me dera que estás aqui! | Quem me dera que estivesses aqui! | Unreal.
+@exercises
+F Oxalá ela ___ (vir)! | venha | Present conjuntivo.
+F Gostava que me ___ (ajudar, tu). | ajudasses | **-sses**.
+F Quem me ___ ter férias! | dera | Fixed phrase.
+F Espero que ___ (ter, vocês) boa viagem. | tenham | Hope.
+F Arrependo-me ___ ter gritado. | de | **arrepender-se de**.
+M To somebody who is ill you say: | Parabéns! / As melhoras! / Bom apetite! | 2 | "Get well soon."
+T I wish you were here! (informal) | Quem me dera que estivesses aqui! | Unreal.
+T I hope it doesn't rain tomorrow! (oxalá) | Oxalá não chova amanhã! | **chova**.
+B isso / dito / de / arrependo-me / ter | Arrependo-me de ter dito isso. | "I regret saying that."
+@summary
+- **Espero que, Oxalá, Tomara** + present conjuntivo.
+- **Gostava que, Quem me dera que** + **-sse**.
+- Regret: **Quem me dera ter..., Se ao menos tivesse..., Arrependo-me de**.
+- **Boa sorte! As melhoras! Parabéns!**
+
+LESSON 71 | Subjunctive with Conjunctions | Embora, caso, para que, até que, antes que and tense/meaning contrast.
+@intro
+Some connectors always need the conjuntivo. The tense follows the main verb: present now, imperfeito in the past.
+@rules
+## Always conjuntivo
+- **embora** although, **para que** so that, **antes que** before, **até que** until, **caso** in case, **sem que** without, **a não ser que** unless, **desde que** provided, **mesmo que** even if, **por mais que** however much.
+## Which tense?
+- Main verb present or future: **Falo devagar para que percebas.** Past: **Falei devagar para que percebesses.**
+## Indicative
+- **porque, como, já que, enquanto, visto que**: facts.
+- **desde que**: since (time) + indicative; provided + conjuntivo.
+## Future subjunctive
+- **quando, assim que, logo que, enquanto, se** for the future (lesson 65).
+## Shorter
+- Personal infinitive: **para perceberes, antes de ele chegar, sem eu saber, apesar de estar cansado**.
+@tables
+T Conjunction and form
+Conjunction | Now | Past
+embora | embora chova | embora chovesse
+para que | para que saibas | para que soubesses
+antes que | antes que chegue | antes que chegasse
+sem que | sem que ele veja | sem que ele visse
+@examples
+Embora esteja cansada, vou sair. = Although I'm tired, I'm going out.
+Falo devagar para que me percebas. = I speak slowly so that you understand me.
+Vamos embora antes que chova. = Let's leave before it rains.
+Leva o guarda-chuva, caso chova. = Take the umbrella in case it rains.
+Saiu sem que ninguém o visse. = He left without anyone seeing him.
+Fico aqui até que voltes. = I'll stay here until you come back.
+Vou, mesmo que não queiras. = I'm going even if you don't want me to.
+Por mais que tente, não consigo. = However much I try, I can't.
+Embora fosse tarde, ele telefonou. = Although it was late, he phoned.
+Podes ir, desde que voltes cedo. = You can go provided you come back early.
+Já que estás aqui, ajuda-me! = Since you're here, help me!
+Desde que moro aqui, durmo melhor. = Since I've been living here, I've been sleeping better.
+@transform
+> Now and then
+Embora chova, saio. = Although it's raining, I'm going out.
+Embora chovesse, saí. = Although it was raining, I went out.
+> Clause and infinitive
+Fecha a janela antes que ele chegue. = Close the window before he arrives.
+Fecha a janela antes de ele chegar. = Close the window before he arrives.
+> But and although
+É caro, mas compro. = It's expensive, but I'm buying it.
+Embora seja caro, compro. = Although it's expensive, I'm buying it.
+@dialogue
+A: Vais à festa, embora não conheças ninguém? = Are you going to the party, although you don't know anyone?
+B: Vou, desde que venhas comigo! = I am, provided you come with me!
+A: Está bem, a não ser que tenha de trabalhar. = OK, unless I have to work.
+B: Liga-me antes que seja tarde. = Call me before it's too late.
+@mistakes
+Embora é caro | Embora seja caro | Conjuntivo.
+Falei devagar para que percebas. | Falei devagar para que percebesses. | Past main verb.
+Caso chove | Caso chova | Conjuntivo after **caso**.
+@exercises
+F Embora ___ (ser) novo, sabe muito. | seja | Concession.
+F Explico para que tu ___ (saber). | saibas | Purpose.
+F Saí antes que ela ___ (chegar). | chegasse | Past.
+F Leva água, caso ___ (ter, tu) sede. | tenhas | In case.
+F Mesmo que ___ (poder, eu), não ia. | pudesse | Unreal.
+M In "Desde que moro aqui", "desde que" means: | provided / since | 2 | Indicative.
+T Although I'm tired, I'm going out. (a woman) | Embora esteja cansada, vou sair. | **esteja**.
+T Let's leave before it rains. (embora) | Vamos embora antes que chova. | **antes que**.
+B voltes / aqui / até / fico / que | Fico aqui até que voltes. | "I'll stay here until you come back."
+@summary
+- **embora, para que, antes que, até que, caso, sem que, a não ser que, mesmo que** + conjuntivo.
+- Present after now, **-sse** after the past.
+- **porque, como, já que** + indicative.
+- Often shorter: personal infinitive.

@@ -1,0 +1,1010 @@
+PART 5 | Conditions, Wishes and Advanced Structures | Upper intermediate
+
+LESSON 52 | Present Conditional – Konjunktiv II | Würde + infinitive, hätte, wäre and modal forms.
+@intro
+The **Konjunktiv II** is the "would" form. It makes requests polite and talks about things that are not real: **Ich hätte gern Tee. Ich würde gern reisen.**
+@rules
+## Most verbs: würde + infinitive
+D slots Ich:1 | würde:würde | gern:middle | mitkommen:infinitive, end
+- **ich würde, du würdest, er würde, wir würden, ihr würdet, sie würden**.
+## Own forms: the most common verbs
+- **sein: wäre; haben: hätte; können: könnte; müssen: müsste; dürfen: dürfte; sollen: sollte; wollen: wollte**. Also **käme, ginge, wüsste, gäbe, bräuchte**.
+- They come from the Präteritum, usually with an umlaut: **war, wäre; hatte, hätte**.
+## Uses
+- Polite: **Könnten Sie ...? Ich hätte gern ...**
+- Advice: **Du solltest ... An deiner Stelle würde ich ...** (In your place I would ...).
+- Unreal: **Ohne dich wäre ich verloren.**
+## One umlaut, another meaning
+- **konnte** was able to, **könnte** could; **hatte** had, **hätte** would have.
+@tables
+T Konjunktiv II
+Person | sein | haben | können
+ich / er / sie | wäre | hätte | könnte
+du | wärst | hättest | könntest
+wir / sie / Sie | wären | hätten | könnten
+ihr | wärt | hättet | könntet
+@examples
+Ich hätte gern einen Tee. = I'd like a tea.
+Könnten Sie das wiederholen? = Could you repeat that? (formal)
+Ich würde gern mitkommen. = I'd like to come along.
+Was würdest du machen? = What would you do?
+An deiner Stelle würde ich warten. = In your place I would wait.
+Du solltest zum Arzt gehen. = You should go to the doctor.
+Das wäre schön! = That would be nice!
+Ich würde es ihm geben. = I would give it to him.
+Hättest du morgen Zeit? = Would you have time tomorrow?
+Wir könnten ins Kino gehen. = We could go to the cinema.
+Ohne Kaffee könnte ich nicht leben. = I couldn't live without coffee.
+Ich wüsste gern, wo er ist. = I'd like to know where he is.
+@transform
+> Real and unreal
+Ich habe Zeit. = I have time.
+Ich hätte gern Zeit. = I'd like to have time.
+> Direct to polite
+Kannst du mir helfen? = Can you help me?
+Könntest du mir helfen? = Could you help me?
+> With würde
+Ich kaufe das Haus. = I'm buying the house.
+Ich würde das Haus kaufen. = I would buy the house.
+@dialogue
+A: Hätten Sie einen Moment Zeit? = Would you have a moment?
+B: Ja, natürlich. Was kann ich für Sie tun? = Yes, of course. What can I do for you?
+A: Könnten Sie mir den Weg zum Bahnhof zeigen? = Could you show me the way to the station?
+B: Gern. Ich würde an Ihrer Stelle den Bus nehmen. = Certainly. In your place I'd take the bus.
+@mistakes
+Ich würde haben Zeit. | Ich hätte Zeit. | **haben** and **sein** use their own forms.
+Ich würde können kommen. | Ich könnte kommen. | Modal verbs too.
+Ich hatte gern einen Kaffee. | Ich hätte gern einen Kaffee. | Without the umlaut it is the past.
+@exercises
+F Ich ___ gern ein Eis. (haben) | hätte | Polite order.
+F Das ___ toll! (sein) | wäre | "That would be great!"
+F ___ du mir helfen? (können) | Könntest | Polite request.
+F Ich ___ das nicht machen. (würde) | würde | Same form for "I" and "he".
+M "He would come" (everyday) is: | Er würde kommen / Er werde kommen / Er wurde kommen | 1 | **würde** + infinitive.
+M "Ich konnte nicht kommen" means: | I couldn't come (past) / I couldn't come (if...) / I can't come | 1 | No umlaut: past.
+T What would you do? (informal) | Was würdest du machen? | Infinitive at the end.
+T You should sleep more. (informal) | Du solltest mehr schlafen. | Advice.
+B mitkommen / gern / würde / ich | Ich würde gern mitkommen. | "I'd like to come along."
+@summary
+- **würde** + infinitive for most verbs.
+- **wäre, hätte, könnte, müsste, dürfte, sollte**.
+- Politeness, advice, unreal situations.
+- The umlaut matters: **hatte / hätte, konnte / könnte**.
+
+LESSON 53 | Past Conditional | Hätte/wäre + participle; would have and unreal past situations.
+@intro
+To say what **would have** happened, put the Perfekt into the Konjunktiv II: **Ich hätte angerufen** (I would have called), **Ich wäre gekommen** (I would have come).
+@rules
+## Formation
+D slots Ich:1 | hätte / wäre:helper | dich:middle | angerufen / gekommen:participle, end
+- **haben** or **sein**, as in the Perfekt. No **würde**.
+## One form for all pasts
+- It is the unreal version of Perfekt, Präteritum and Plusquamperfekt alike.
+## With modal verbs
+- **hätte** + infinitive + modal infinitive: **Du hättest anrufen sollen** (You should have called). **Ich hätte helfen können** (I could have helped).
+## Almost
+- **fast / beinahe** + this form: **Ich wäre fast gefallen** (I almost fell).
+## Subordinate clause
+- With two infinitives the helper comes before them: **..., dass du hättest anrufen sollen**.
+@tables
+T Real and unreal past
+Real | Unreal | English
+ich habe gekauft | ich hätte gekauft | I would have bought
+er ist gegangen | er wäre gegangen | he would have gone
+wir waren | wir wären gewesen | we would have been
+ich konnte helfen | ich hätte helfen können | I could have helped
+@examples
+Ich hätte dich angerufen. = I would have called you.
+Wir wären gern gekommen. = We would have liked to come.
+Das hätte ich nicht gedacht. = I wouldn't have thought that.
+Was hättest du gemacht? = What would you have done?
+Sie wäre nie allein gereist. = She would never have travelled alone.
+Du hättest mich fragen sollen. = You should have asked me.
+Ich hätte dir helfen können. = I could have helped you.
+Ich wäre fast eingeschlafen. = I almost fell asleep.
+Das wäre nicht nötig gewesen! = You shouldn't have! (thanking for a present)
+Mit dem Auto wären wir schneller gewesen. = By car we would have been faster.
+Er hätte das nicht sagen dürfen. = He shouldn't have said that.
+Ohne dich hätte ich es nicht geschafft. = Without you I wouldn't have managed it.
+@transform
+> Would, would have
+Ich würde kommen. = I would come.
+Ich wäre gekommen. = I would have come.
+> Should, should have
+Du solltest warten. = You should wait.
+Du hättest warten sollen. = You should have waited.
+> What happened, what didn't
+Ich habe nichts gesagt. = I said nothing.
+Ich hätte etwas gesagt, aber er war weg. = I would have said something, but he was gone.
+@dialogue
+A: Warum hast du nichts gesagt? = Why didn't you say anything?
+B: Ich hätte es dir gesagt, aber du warst nicht da. = I would have told you, but you weren't there.
+A: Du hättest schreiben können. = You could have written.
+B: Stimmt. Das hätte ich tun sollen. = True. I should have done that.
+@mistakes
+Ich würde gekommen. | Ich wäre gekommen. | Helper **wäre / hätte**, not **würde**.
+Ich hätte gegangen. | Ich wäre gegangen. | Movement: **sein**.
+Du solltest angerufen haben. (for "should have called") | Du hättest anrufen sollen. | Two infinitives with **hätte**.
+@exercises
+F Ich ___ das nicht gekauft. | hätte | **kaufen** takes **haben**.
+F Wir ___ gern geblieben. | wären | **bleiben** takes **sein**.
+F Du hättest mich fragen ___. (should) | sollen | Infinitive, not participle.
+F Ich ___ fast gefallen. | wäre | **fallen** takes **sein**.
+M "I could have helped" is: | Ich könnte geholfen / Ich hätte helfen können / Ich hätte geholfen können | 2 | **hätte** + two infinitives.
+M "Ich wäre fast gefallen": did I fall? | yes / no / unknown | 2 | "Almost" with an unreal form.
+T What would you have done? (informal) | Was hättest du gemacht? | Participle last.
+T I wouldn't have thought that. | Das hätte ich nicht gedacht. | A common phrase.
+B geschafft / ohne / hätte / ich / dich / es / nicht | Ohne dich hätte ich es nicht geschafft. | "Without you I wouldn't have managed it."
+@summary
+- **hätte / wäre** + participle.
+- One form for every unreal past.
+- **hätte** + infinitive + **sollen / können / müssen**: should have, could have.
+- **fast** + this form: almost.
+
+LESSON 54 | Real Conditions | Wenn/falls with indicative and ordinary future meaning.
+@intro
+A real condition can happen: **Wenn es regnet, bleiben wir zu Hause** (If it rains, we'll stay at home). Both parts use ordinary tenses, and **wenn** sends its verb to the end.
+@rules
+## The pattern
+D slots Wenn:wenn | es regnet:verb last | , bleiben:main verb | wir zu Hause:rest
+- Present in both parts is enough, also for the future. **werden** is possible in the main clause.
+## Wenn or falls
+- **falls** means "in case" and leaves more doubt: **Falls du Hilfe brauchst, ruf an!**
+- **wenn** can be "if" or "whenever"; **falls** is only "if".
+## Order
+- **Ich komme, wenn ich Zeit habe.** Or: **Wenn ich Zeit habe, (dann) komme ich.**
+## Without wenn
+- Verb first, mostly written: **Regnet es, bleiben wir zu Hause.**
+## Other connectors
+- **außer wenn / es sei denn** unless; **sonst** otherwise: **Beeil dich, sonst kommen wir zu spät.**
+@tables
+T Real conditions
+Condition | Result | English
+Wenn du willst, | gehen wir. | If you like, we'll go.
+Wenn es kalt ist, | nimm eine Jacke mit! | If it's cold, take a jacket.
+Falls er anruft, | sag mir Bescheid! | In case he calls, let me know.
+Wenn du lernst, | wirst du bestehen. | If you study, you'll pass.
+@examples
+Wenn es regnet, bleiben wir zu Hause. = If it rains, we'll stay at home.
+Ich helfe dir, wenn du willst. = I'll help you if you like.
+Falls du Hilfe brauchst, ruf mich an! = In case you need help, call me!
+Wenn du müde bist, geh ins Bett! = If you're tired, go to bed!
+Wenn ich Zeit habe, komme ich vorbei. = If I have time, I'll come by.
+Was machst du, wenn er nicht kommt? = What will you do if he doesn't come?
+Wenn man Wasser erhitzt, kocht es. = If you heat water, it boils.
+Beeil dich, sonst verpassen wir den Bus! = Hurry up, otherwise we'll miss the bus!
+Wenn du fertig bist, können wir gehen. = When you're ready, we can go.
+Hast du Fragen, melde dich! = If you have questions, get in touch!
+Ich komme, es sei denn, ich bin krank. = I'll come unless I'm ill.
+Wenn alles gut geht, sind wir um acht da. = If all goes well, we'll be there at eight.
+@transform
+> Two sentences to a condition
+Du hast Hunger. Iss etwas! = You're hungry. Eat something!
+Wenn du Hunger hast, iss etwas! = If you're hungry, eat something!
+> Changing the order
+Ich rufe an, wenn ich ankomme. = I'll call when I arrive.
+Wenn ich ankomme, rufe ich an. = When I arrive, I'll call.
+> With and without wenn
+Wenn du Zeit hast, komm vorbei! = If you have time, come by!
+Hast du Zeit, komm vorbei! = If you have time, come by!
+@dialogue
+A: Was machen wir, wenn es morgen regnet? = What do we do if it rains tomorrow?
+B: Dann gehen wir ins Museum. = Then we'll go to the museum.
+A: Und falls es geschlossen ist? = And in case it's closed?
+B: Dann bleiben wir zu Hause und kochen. = Then we'll stay at home and cook.
+@mistakes
+Wenn es regnet, wir bleiben hier. | Wenn es regnet, bleiben wir hier. | Verb first after the clause.
+Wenn es wird regnen, ... | Wenn es regnet, ... | Present after **wenn**.
+Ich weiß nicht, wenn er kommt. | Ich weiß nicht, ob er kommt. | "Whether" is **ob**.
+@exercises
+F Wenn du Zeit ___, komm mit! | hast | Verb last.
+F ___ es Probleme gibt, ruf an! (in case) | Falls | More doubt than **wenn**.
+F Schnell, ___ kommen wir zu spät! (otherwise) | sonst | Verb follows directly.
+M Which is correct? | Wenn ich komme an, ich rufe / Wenn ich ankomme, rufe ich an / Wenn ankomme ich, rufe ich an | 2 | Separable verb whole in the clause.
+M "Regnet es, bleiben wir hier" means: | Is it raining? / If it rains, we'll stay here / It rains and we stay | 2 | A condition without **wenn**.
+T If it rains, I'll stay at home. | Wenn es regnet, bleibe ich zu Hause. | Present in both parts.
+T If you like, I'll help you. (informal) | Wenn du willst, helfe ich dir. | Verb after the comma.
+B du / dir / willst / helfe / wenn / ich | Ich helfe dir, wenn du willst. | "I'll help you if you like."
+@summary
+- **wenn / falls** + verb last; main clause starts with the verb if it comes second.
+- Present tense in both parts.
+- Verb first instead of **wenn** in writing.
+- **sonst** otherwise, **es sei denn** unless.
+
+LESSON 55 | Hypothetical Conditions | Wenn + Konjunktiv II, present/future unreal conditions and inversion.
+@intro
+When the condition is only imagined, both parts take the Konjunktiv II: **Wenn ich Zeit hätte, würde ich es ihm geben** (If I had time, I would give it to him).
+@rules
+## Now or in the future
+D slots Wenn ich Zeit hätte:condition | , würde ich:main clause | es ihm geben:infinitive last
+- Unlike English, **würde** may also stand in the **wenn** part, but the short forms **hätte, wäre, könnte** are better: **Wenn ich reich wäre, ...**
+## In the past
+- **hätte / wäre** + participle in both parts: **Wenn ich das gewusst hätte, wäre ich gekommen.**
+## Mixed
+- **Wenn ich mehr gelernt hätte, hätte ich jetzt einen besseren Job.**
+## Without wenn
+- **Hätte ich Zeit, würde ich kommen. Hätte ich das gewusst, ...**
+## If I were you
+- **Wenn ich du wäre, ... / An deiner Stelle ...**
+@tables
+T Three kinds of condition
+Kind | Condition | Result
+real | Wenn ich Zeit habe, | komme ich.
+imagined | Wenn ich Zeit hätte, | würde ich kommen.
+unreal past | Wenn ich Zeit gehabt hätte, | wäre ich gekommen.
+@examples
+Wenn ich Zeit hätte, würde ich es ihm geben. = If I had time, I would give it to him.
+Wenn ich reich wäre, würde ich reisen. = If I were rich, I would travel.
+Wenn du hier wärst, wäre ich glücklich. = If you were here, I'd be happy.
+Was würdest du tun, wenn du eine Million hättest? = What would you do if you had a million?
+Wenn ich du wäre, würde ich ihn anrufen. = If I were you, I'd call him.
+Wenn ich fliegen könnte, würde ich nach Australien fliegen. = If I could fly, I'd fly to Australia.
+Hätte ich ein Auto, könnte ich dich abholen. = If I had a car, I could pick you up.
+Wenn ich das gewusst hätte, wäre ich gekommen. = If I had known that, I would have come.
+Wenn wir früher losgefahren wären, hätten wir den Zug bekommen. = If we had left earlier, we would have caught the train.
+Hätte ich das gewusst, hätte ich nichts gesagt. = Had I known that, I would have said nothing.
+Wenn ich mehr gelernt hätte, hätte ich jetzt einen besseren Job. = If I had studied more, I'd have a better job now.
+Es wäre schön, wenn du mitkommen könntest. = It would be nice if you could come along.
+@transform
+> One situation, three views
+Wenn ich Geld habe, kaufe ich es. = If I have money, I'll buy it.
+Wenn ich Geld hätte, würde ich es kaufen. = If I had money, I would buy it.
+Wenn ich Geld gehabt hätte, hätte ich es gekauft. = If I had had money, I would have bought it.
+> Dropping wenn
+Wenn ich Zeit hätte, würde ich helfen. = If I had time, I would help.
+Hätte ich Zeit, würde ich helfen. = If I had time, I would help.
+> From fact to dream
+Ich bin krank. Ich gehe nicht raus. = I'm ill. I'm not going out.
+Wenn ich nicht krank wäre, würde ich rausgehen. = If I weren't ill, I would go out.
+@dialogue
+A: Was würdest du machen, wenn du im Lotto gewinnen würdest? = What would you do if you won the lottery?
+B: Ich würde ein Haus am Meer kaufen. = I'd buy a house by the sea.
+A: Und wenn du nur hundert Euro gewinnen würdest? = And if you only won a hundred euros?
+B: Dann würde ich dich zum Essen einladen. = Then I'd invite you to dinner.
+@mistakes
+Wenn ich würde Zeit haben, ... | Wenn ich Zeit hätte, ... | Short form, verb last.
+Wenn ich habe Zeit, würde ich kommen. | Wenn ich Zeit hätte, würde ich kommen. | Both parts unreal.
+Wenn ich das würde gewusst haben | Wenn ich das gewusst hätte | Past: **hätte / wäre** + participle.
+@exercises
+F Wenn ich Zeit ___, würde ich lesen. | hätte | Imagined.
+F Wenn er hier ___, wäre alles leichter. | wäre | From **sein**.
+F Wenn ich es gewusst hätte, ___ ich gekommen. | wäre | **kommen** takes **sein**.
+F ___ ich mehr Geld, würde ich umziehen. | Hätte | Condition without **wenn**.
+M "If I were you" is: | Wenn ich du bin / Wenn ich du wäre / Wenn ich dich wäre | 2 | Konjunktiv II of **sein**.
+M "Wenn ich gewonnen hätte" means the person: | won / didn't win / may win | 2 | Unreal past.
+T If I were rich, I would travel. | Wenn ich reich wäre, würde ich reisen. | Verb last, then verb first.
+T If I had known that, I would have come. | Wenn ich das gewusst hätte, wäre ich gekommen. | Unreal past.
+B wärst / wenn / wäre / hier / du / ich / glücklich | Wenn du hier wärst, wäre ich glücklich. | "If you were here, I'd be happy."
+@summary
+- Imagined: **wenn ... hätte / wäre**, then **würde** + infinitive.
+- Past: **wenn ... participle + hätte / wäre**, then **hätte / wäre** + participle.
+- Without **wenn**: verb first.
+
+LESSON 56 | Wishes and Regrets | Wenn doch, ich wünschte, hätte ich doch; polite requests.
+@intro
+To wish for something that is not so, German uses the unreal condition without its second half: **Wenn ich doch Zeit hätte!** (If only I had time!)
+@rules
+## If only
+- **Wenn ... doch / nur / bloß** + Konjunktiv II, verb last: **Wenn er doch käme!**
+- Without **wenn**, verb first: **Hätte ich doch mehr Zeit! Wäre ich nur zu Hause!**
+## Regret about the past
+- **Hätte ich doch gewartet!** (If only I had waited!) **Wäre ich doch zu Hause geblieben!**
+## I wish
+- **Ich wünschte, ich hätte mehr Zeit.** No **dass** needed.
+- **Ich wünsche dir viel Glück** is a real wish: "I wish you luck".
+## Hope is real
+- **Ich hoffe, dass du kommst** / **Hoffentlich kommst du**: ordinary tenses.
+## Polite wishes
+- **Ich hätte gern ... Ich würde gern ... Es wäre nett, wenn ...**
+## As if
+- **als ob** + Konjunktiv II: **Er tut, als ob er schlafen würde.**
+@tables
+T From hope to regret
+German | English | Chance
+Hoffentlich kommt er. | I hope he comes. | possible
+Ich würde mich freuen, wenn er käme. | I'd be glad if he came. | a wish
+Wenn er doch käme! | If only he would come! | unlikely
+Wäre er doch gekommen! | If only he had come! | too late
+@examples
+Wenn ich doch mehr Zeit hätte! = If only I had more time!
+Hätte ich nur einen Bruder! = If only I had a brother!
+Wäre es doch schon Freitag! = If only it were Friday already!
+Ich wünschte, du wärst hier. = I wish you were here.
+Hätte ich doch gewartet! = If only I had waited!
+Wäre ich bloß nicht so spät ins Bett gegangen! = If only I hadn't gone to bed so late!
+Hoffentlich regnet es nicht. = I hope it doesn't rain.
+Ich hoffe, dass es dir gut geht. = I hope you're well.
+Ich wünsche dir alles Gute! = I wish you all the best!
+Es wäre nett, wenn Sie mir helfen könnten. = It would be kind if you could help me. (formal)
+Er tut so, als ob er alles wüsste. = He acts as if he knew everything.
+Ich würde so gern ans Meer fahren. = I'd so love to go to the seaside.
+@transform
+> Fact and wish
+Ich habe keine Zeit. = I have no time.
+Wenn ich doch Zeit hätte! = If only I had time!
+> Now and past
+Wäre ich doch zu Hause! = If only I were at home!
+Wäre ich doch zu Hause geblieben! = If only I had stayed at home!
+> Hope and wish
+Ich hoffe, er kommt. = I hope he comes.
+Ich wünschte, er käme. = I wish he would come.
+@dialogue
+A: Hoffentlich finden wir einen Parkplatz. = I hope we find a parking space.
+B: Hätten wir doch den Bus genommen! = If only we had taken the bus!
+A: Ich wünschte, du wärst nicht immer so negativ. = I wish you weren't always so negative.
+B: Entschuldige. Da vorne ist ja einer! = Sorry. Look, there's one up ahead!
+@mistakes
+Ich wünsche, du bist hier. | Ich wünschte, du wärst hier. | Unreal: **wünschte** + Konjunktiv II.
+Ich hoffe, du wärst gesund. | Ich hoffe, du bist gesund. | Hope takes ordinary tenses.
+Hätte ich doch gegangen! | Wäre ich doch gegangen! | Movement: **sein**.
+@exercises
+F Wenn ich doch reich ___! | wäre | Unreal wish.
+F ___ ich doch nichts gesagt! | Hätte | Regret, verb first.
+F Ich wünschte, ich ___ fliegen. (können) | könnte | Unreal.
+F ___ kommt der Bus bald. (I hope) | Hoffentlich | A real hope: present tense.
+M "If only he had called!" is: | Hätte er doch angerufen! / Hat er doch angerufen! / Würde er doch anrufen! | 1 | Unreal past.
+M "Ich wünsche dir viel Glück" is: | an unreal wish / a real good wish / a regret | 2 | Ordinary present.
+T I wish you were here. (informal) | Ich wünschte, du wärst hier. | No **dass**.
+T I hope it doesn't rain. | Hoffentlich regnet es nicht. | Or **Ich hoffe, es regnet nicht**.
+B Freitag / doch / wäre / schon / es | Wäre es doch schon Freitag! | "If only it were Friday already!"
+@summary
+- **Wenn ich doch ... hätte! / Hätte ich doch ...!**
+- Regret: **Hätte ich doch gewartet! Wäre ich doch geblieben!**
+- **Ich wünschte, ...** + Konjunktiv II; **hoffentlich** + ordinary tense.
+- **als ob** + Konjunktiv II.
+
+LESSON 57 | Reported Speech – Konjunktiv I | Indirect reporting, especially formal writing; alternative Konjunktiv II and dass clauses.
+@intro
+News and formal texts mark reported words with the **Konjunktiv I**: **Er sagt, er sei krank** (He says he is ill). The writer passes the words on without saying whether they are true. In conversation people use the normal indicative or **dass**.
+@rules
+## Formation
+- Infinitive stem + **-e, -est, -e, -en, -et, -en**: **er habe, er komme, er könne**. Only **sein** is irregular: **sei, seien**.
+- In practice mostly the third person singular.
+## When it looks like the indicative
+- Use the Konjunktiv II: **sie haben** becomes **sie hätten**: **Sie sagen, sie hätten keine Zeit.**
+## Tenses
+- Now: **er habe**. Past: **er habe gesagt, er sei gekommen**. Future: **er werde kommen**. There is no shift as in English.
+## Spoken
+- **Er hat gesagt, dass er krank ist. Er hat gesagt, er ist krank.**
+## Questions and orders
+- **Sie fragt, ob er komme.** Order: **Er sagt, ich solle warten.**
+## Pronouns and time words shift
+- **"Ich komme morgen." – Er sagt, er komme am nächsten Tag.**
+@tables
+T Konjunktiv I, third person
+Verb | Indicative | Konjunktiv I
+sein | er ist | er sei
+haben | er hat | er habe
+werden | er wird | er werde
+können | er kann | er könne
+kommen | er kommt | er komme
+wissen | er weiß | er wisse
+@examples
+Der Minister sagt, er sei zufrieden. = The minister says he is satisfied.
+Sie sagt, sie habe keine Zeit. = She says she has no time.
+Er sagte, er komme später. = He said he was coming later.
+Der Zeuge erklärt, er habe nichts gesehen. = The witness states that he saw nothing.
+Die Firma teilt mit, der Preis werde steigen. = The company announces that the price will rise.
+Die Nachbarn sagen, sie hätten nichts gehört. = The neighbours say they heard nothing.
+Man fragte ihn, ob er kommen könne. = He was asked whether he could come.
+Der Arzt sagt, ich solle mehr schlafen. = The doctor says I should sleep more.
+Sie hat gesagt, dass sie krank ist. = She said that she is ill. (spoken)
+Er meint, das ist nicht wichtig. = He thinks that's not important. (spoken)
+Es heißt, sie sei sehr reich. = It is said that she is very rich.
+Laut Polizei sei niemand verletzt. = According to the police nobody is injured.
+@transform
+> Direct, spoken, formal
+"Ich bin müde." = "I'm tired."
+Er sagt, dass er müde ist. = He says that he's tired.
+Er sagt, er sei müde. = He says he's tired. (formal)
+> Past
+"Ich habe gewonnen." = "I won."
+Sie sagt, sie habe gewonnen. = She says she won.
+> Replacing a form that is not clear
+Sie sagen, sie haben Hunger. = They say they are hungry. (indicative)
+Sie sagen, sie hätten Hunger. = They say they are hungry. (reported)
+@dialogue
+A: Was hat der Chef gesagt? = What did the boss say?
+B: Er hat gesagt, dass wir morgen freihaben. = He said that we have tomorrow off.
+A: Wirklich? In der E-Mail steht, das Büro sei geöffnet. = Really? The email says the office is open.
+B: Dann frage ich ihn, was stimmt. = Then I'll ask him which is right.
+@mistakes
+Er sagt, er seit krank. | Er sagt, er sei krank. | **seit** is "since".
+Er sagte, dass er war krank. | Er sagte, dass er krank war / sei. | Verb last after **dass**.
+Er sagte, er hatte keine Zeit. (he has none now) | Er sagte, er habe keine Zeit. | No automatic shift to the past.
+@exercises
+F Sie sagt, sie ___ krank. (sein, formal) | sei | Konjunktiv I.
+F Er behauptet, er ___ alles bezahlt. (haben, formal) | habe | Reported past.
+F Sie sagen, sie ___ kein Geld. (haben, formal) | hätten | **haben** would look like the indicative.
+M In a newspaper, "er habe" shows: | a wish / reported words / a command | 2 | The paper does not vouch for it.
+M Spoken German for "He said he's coming": | Er hat gesagt, dass er kommt / Er hat gesagt, er komme / Er hat gesagt, dass kommt er | 1 | Indicative with **dass**.
+T She says she has no time. (formal) | Sie sagt, sie habe keine Zeit. | Konjunktiv I.
+T He said that he is ill. (spoken) | Er hat gesagt, dass er krank ist. | Verb last.
+B nichts / habe / er / er / sagt / gesehen | Er sagt, er habe nichts gesehen. | "He says he saw nothing."
+@summary
+- **er sei, er habe, er komme, er könne, er werde**.
+- Formal reporting; no tense shift.
+- Unclear form: Konjunktiv II: **sie hätten**.
+- Spoken: **dass** + indicative.
+
+LESSON 58 | Passive Voice – Process | Werden + past participle, agent with von/durch and tenses.
+@intro
+The passive looks at the action, not at who does it: **Das Haus wird gebaut** (The house is being built). German builds it with **werden** + participle.
+@rules
+## Formation
+D slots Das Haus:subject | wird:werden | von der Firma:agent | gebaut:participle, end
+- The accusative object of the active becomes the subject.
+## Tenses
+- Present: **wird gebaut**. Past: **wurde gebaut**. Perfekt: **ist gebaut worden** (**worden**, not "geworden"). Future: **wird gebaut werden**.
+- With a modal: **muss gebaut werden**.
+## The agent
+- **von** + dative for people: **von meinem Vater**. **durch** + accusative for means and causes: **durch das Feuer**. Often left out.
+## Dative stays dative
+- **Man hilft mir. –** {D:Mir} **wird geholfen.** Not "Ich werde geholfen".
+## Alternatives
+- **man**: **Man spricht hier Deutsch.** **sich lassen**: **Das lässt sich reparieren** (That can be repaired).
+@tables
+T Passive tenses
+Tense | German | English
+present | Es wird gemacht. | It is (being) done.
+past | Es wurde gemacht. | It was done.
+perfect | Es ist gemacht worden. | It has been done.
+future | Es wird gemacht werden. | It will be done.
+modal | Es muss gemacht werden. | It must be done.
+@examples
+Hier wird Deutsch gesprochen. = German is spoken here.
+Das Haus wird gerade gebaut. = The house is being built.
+Das Auto wurde gestern repariert. = The car was repaired yesterday.
+Der Film wurde von einem Österreicher gemacht. = The film was made by an Austrian.
+Die Stadt wurde durch ein Feuer zerstört. = The city was destroyed by a fire.
+Der Brief ist schon geschrieben worden. = The letter has already been written.
+Die Fenster müssen geputzt werden. = The windows have to be cleaned.
+Mir wurde geholfen. = I was helped.
+Wann wurde die Kirche gebaut? = When was the church built?
+Das kann nicht geändert werden. = That can't be changed.
+Das Paket wird morgen geliefert. = The parcel will be delivered tomorrow.
+Die Rechnung muss heute bezahlt werden. = The bill must be paid today.
+@transform
+> Active to passive
+Der Koch macht die Suppe. = The cook makes the soup.
+Die Suppe wird vom Koch gemacht. = The soup is made by the cook.
+> Through the tenses
+Das Paket wird geliefert. = The parcel is being delivered.
+Das Paket wurde geliefert. = The parcel was delivered.
+Das Paket ist geliefert worden. = The parcel has been delivered.
+> Man and passive
+Man trinkt hier viel Bier. = People drink a lot of beer here.
+Hier wird viel Bier getrunken. = A lot of beer is drunk here.
+@dialogue
+A: Wann wird mein Auto repariert? = When will my car be repaired?
+B: Es wird morgen fertig gemacht. = It'll be finished tomorrow.
+A: Wurde es schon untersucht? = Has it been examined yet?
+B: Ja, die Bremsen müssen gewechselt werden. = Yes, the brakes have to be replaced.
+@mistakes
+Das Haus ist gebaut geworden. | Das Haus ist gebaut worden. | **worden** in the passive.
+Ich wurde geholfen. | Mir wurde geholfen. | Dative verbs keep the dative.
+Der Brief wurde bei Anna geschrieben. (by Anna) | Der Brief wurde von Anna geschrieben. | The agent takes **von**.
+@exercises
+F Das Brot ___ jeden Morgen gebacken. | wird | Present passive.
+F Das Haus ___ 1920 gebaut. | wurde | Past passive.
+F Das Buch wurde ___ einer Frau geschrieben. | von | Person: **von**.
+F Der Müll muss rausgebracht ___. | werden | With a modal verb.
+M "It has been sold" is: | Es ist verkauft geworden / Es ist verkauft worden / Es hat verkauft worden | 2 | **sein ... worden**.
+M "I was thanked" is: | Ich wurde gedankt / Mir wurde gedankt / Mich wurde gedankt | 2 | **danken** + dative.
+T When was the church built? | Wann wurde die Kirche gebaut? | Participle last.
+T The windows have to be cleaned. | Die Fenster müssen geputzt werden. | Participle + **werden**.
+B gesprochen / hier / Deutsch / wird | Hier wird Deutsch gesprochen. | "German is spoken here."
+@summary
+- **werden** + participle; past **wurde**; perfect **ist ... worden**.
+- Agent: **von** + dative, cause: **durch** + accusative.
+- Dative verbs: **Mir wurde geholfen**.
+- **man** is the simple alternative.
+
+LESSON 59 | Passive Voice – State | Sein + past participle; contrast completed state with process.
+@intro
+**Die Tür wird geschlossen** describes the action: someone is closing the door. **Die Tür ist geschlossen** describes the result: the door is closed. The second is the **state** passive, with **sein**.
+@rules
+## Process and state
+D slots wird geschlossen:is being closed | ist geschlossen worden:has been closed | ist geschlossen:is closed (state)
+## Formation
+- **sein** + participle: present **ist geöffnet**, past **war geöffnet**.
+- The participle works like an adjective: **Die Tür ist offen / geschlossen / kaputt.**
+## Test
+- Can you add "right now, by someone"? **werden**. Can you say "already done"? **sein**.
+## English hides the difference
+- "The shop was closed at eight": **wurde um acht geschlossen** (someone closed it) or **war um acht geschlossen** (it was not open).
+## Common phrases
+- **Das ist verboten / erlaubt. Der Platz ist besetzt / reserviert. Ich bin verheiratet.**
+@tables
+T Action or result?
+Process | State
+Der Tisch wird gedeckt. | Der Tisch ist gedeckt.
+Die Rechnung wurde bezahlt. | Die Rechnung war bezahlt.
+Das Fenster wird geputzt. | Das Fenster ist geputzt.
+@examples
+Die Tür ist geschlossen. = The door is closed.
+Die Tür wird um acht geschlossen. = The door is closed (by someone) at eight.
+Das Essen ist fertig gekocht. = The food is cooked.
+Der Platz ist leider besetzt. = The seat is taken, I'm afraid.
+Rauchen ist hier verboten. = Smoking is forbidden here.
+Der Tisch ist für acht Uhr reserviert. = The table is reserved for eight o'clock.
+Das Museum war gestern geschlossen. = The museum was closed yesterday.
+Die Koffer sind gepackt. = The suitcases are packed.
+Ist die Rechnung schon bezahlt? = Is the bill paid already?
+Mein Handy ist kaputt. = My phone is broken.
+Sie sind seit zehn Jahren verheiratet. = They've been married for ten years.
+Das Haus ist verkauft. = The house is sold.
+@transform
+> From action to result
+Ich packe den Koffer. = I'm packing the suitcase.
+Der Koffer wird gepackt. = The suitcase is being packed.
+Der Koffer ist gepackt. = The suitcase is packed.
+> In the past
+Der Laden wurde um sechs geschlossen. = The shop was closed (by someone) at six.
+Der Laden war um sechs geschlossen. = The shop was (already) closed at six.
+> State and adjective
+Das Fenster ist geöffnet. = The window is open(ed).
+Das Fenster ist offen. = The window is open.
+@dialogue
+A: Ist der Platz hier frei? = Is this seat free?
+B: Nein, er ist leider besetzt. = No, I'm afraid it's taken.
+A: Und der Tisch da? = And that table there?
+B: Der wird gerade gedeckt. = It's being laid right now.
+@mistakes
+Das Museum wird montags geschlossen. (is not open) | Das Museum ist montags geschlossen. | A state takes **sein**.
+Das Auto ist gerade repariert. (is being) | Das Auto wird gerade repariert. | A process takes **werden**.
+Hier wird Rauchen verboten. (on a sign) | Rauchen ist hier verboten. | The rule is a state.
+@exercises
+F Die Suppe ___ schon gekocht; wir können essen. | ist | Result.
+F Vorsicht, der Boden ___ gerade geputzt! | wird | Process.
+F Parken ___ hier verboten. | ist | State.
+F Gestern ___ das Geschäft den ganzen Tag geschlossen. | war | State in the past.
+M "The house is being sold" is: | Das Haus ist verkauft / Das Haus wird verkauft / Das Haus war verkauft | 2 | Process.
+M "Der Tisch ist gedeckt" means: | someone is laying it / it's ready / it will be laid | 2 | Result.
+T The suitcases are packed. | Die Koffer sind gepackt. | Result, plural.
+T The seat is taken. | Der Platz ist besetzt. | A useful phrase.
+B geschlossen / gestern / war / Museum / das | Das Museum war gestern geschlossen. | "The museum was closed yesterday."
+@summary
+- **werden** + participle: something is being done.
+- **sein** + participle: it is done, the result.
+- **ist geöffnet, verboten, besetzt, reserviert**.
+
+LESSON 60 | Impersonal Structures | Es gibt, es ist, man, es wird and impersonal passive.
+@intro
+Some sentences have no real person as subject: **Es regnet. Es gibt Kaffee. Man lernt nie aus.** German fills the place with **es** or **man**.
+@rules
+## Es gibt
+- "There is / are", always singular, + accusative: **Es gibt** {A:einen Park}. For existence in general.
+- For something at a particular place, often **ist / sind**: **Im Kühlschrank ist Milch.**
+## Es as a formal subject
+- Weather, time, condition: **Es schneit. Es ist spät. Es geht mir gut.**
+- Fixed verbs: **es klingelt, es klopft, es brennt, es riecht gut**.
+## Es holding a place
+- For a clause: **Es ist wichtig, dass du kommst.** It disappears if the clause comes first: **Dass du kommst, ist wichtig.**
+- For a later subject: **Es kamen viele Leute** (Many people came).
+## Man
+- General statements: **Man muss vorsichtig sein.**
+## Impersonal passive
+- Verbs without an object: **Es wird getanzt. Hier wird nicht geraucht!** The verb is singular; **es** drops when something else is first.
+@tables
+T No real subject
+Structure | Example | English
+es gibt | Es gibt Suppe. | There's soup.
+weather | Es ist windig. | It's windy.
+man | Man sagt das so. | People say it like that.
+impersonal passive | Es wird gelacht. | There is laughing.
+place holder | Es ist schade, dass... | It's a pity that...
+@examples
+Es gibt hier viele Seen. = There are many lakes here.
+Was gibt es zu essen? = What is there to eat?
+Es gab ein Problem. = There was a problem.
+Es ist kalt und es schneit. = It's cold and it's snowing.
+Wie geht es dir? = How are you?
+Es klingelt an der Tür. = The doorbell is ringing.
+Es ist wichtig, dass du pünktlich bist. = It's important that you're on time.
+Es freut mich, dich zu sehen. = I'm glad to see you.
+Man lernt nie aus. = You never stop learning.
+Hier wird nicht geraucht! = No smoking here!
+Auf der Party wurde viel getanzt. = There was a lot of dancing at the party.
+Es ist noch Kuchen da. = There's still some cake.
+@transform
+> Es gibt through the tenses
+Es gibt ein Fest. = There is a festival.
+Es gab ein Fest. = There was a festival.
+Es wird ein Fest geben. = There will be a festival.
+> Es drops
+Es wird viel gelacht. = There's a lot of laughing.
+Hier wird viel gelacht. = There's a lot of laughing here.
+> Moving the clause
+Es ist klar, dass er lügt. = It's clear that he's lying.
+Dass er lügt, ist klar. = That he's lying is clear.
+@dialogue
+A: Gibt es hier ein Restaurant? = Is there a restaurant here?
+B: Ja, es gibt eins am Marktplatz. = Yes, there's one on the market square.
+A: Kann man dort draußen sitzen? = Can you sit outside there?
+B: Ja, wenn es nicht regnet. = Yes, if it isn't raining.
+@mistakes
+Es geben viele Probleme. | Es gibt viele Probleme. | Always singular.
+Es gibt ein Mann an der Tür. | Da ist ein Mann an der Tür. | A particular person at a place: **ist**; and **es gibt** takes the accusative.
+Ist kalt heute. | Es ist kalt heute. | The subject **es** is needed.
+@exercises
+F ___ gibt keinen Zucker mehr. | Es | Fixed subject.
+F Es gibt hier ___ Bahnhof. (a) | einen | Accusative.
+F ___ darf hier nicht parken. (one) | Man | General.
+F Heute ___ nicht gearbeitet. (passive) | wird | Impersonal passive without **es**.
+M "Many guests came" can be: | Es kam viele Gäste / Es kamen viele Gäste / Es gibt gekommen viele Gäste | 2 | The verb agrees with **Gäste**.
+M In "Dass du hier bist, ist schön", "es" is: | missing by mistake / not needed / hidden in "dass" | 2 | The clause comes first.
+T What is there to eat? | Was gibt es zu essen? | **es gibt** + **zu**.
+T There was a problem. | Es gab ein Problem. | Past of **es gibt**.
+B wichtig / dass / kommst / ist / du / es | Es ist wichtig, dass du kommst. | "It's important that you come."
+@summary
+- **es gibt** + accusative, always singular.
+- **es** for weather, time, feelings, and as a place holder.
+- **man** for people in general.
+- **Es wird getanzt**: passive without a subject.
+
+LESSON 61 | Participles and Extended Attributive Phrases | Present/past participles as modifiers, advanced reading.
+@intro
+In newspapers and official letters you will meet long phrases such as **der gestern verhaftete Mann** (the man arrested yesterday). They pack a relative clause in front of the noun. You need to read them; you do not need to speak like that.
+@rules
+## Present participle
+- Infinitive + **-d**, with adjective endings: something is doing it: **das schlafende Kind** (the sleeping child), **kochendes Wasser**.
+## Past participle
+- With adjective endings: something has been done, or has happened: **das gekochte Ei** (the boiled egg), **der verlorene Schlüssel**.
+## Extended phrase
+D slots das:article | von meiner Oma gebackene:extra words + participle | Brot:noun
+- How to read it: find the article, jump to the noun, then read the part in between: "the bread – baked by my grandma".
+## Rewriting
+- As a relative clause: **das Brot, das von meiner Oma gebacken wurde**.
+## Zu + present participle
+- "To be done": **die zu bezahlende Rechnung** (the bill to be paid). Very formal.
+## Nouns from participles
+- **der Reisende** (traveller), **die Angestellte** (employee), with adjective endings.
+@tables
+T Two participles
+Phrase | English | Meaning
+das spielende Kind | the playing child | is doing it
+das gespielte Lied | the played song | has been done
+der ankommende Zug | the arriving train | is arriving
+der angekommene Zug | the arrived train | has arrived
+@examples
+das schlafende Baby = the sleeping baby
+kochendes Wasser = boiling water
+ein gekochtes Ei = a boiled egg
+frisch gebackenes Brot = freshly baked bread
+die geschlossene Tür = the closed door
+der verlorene Schlüssel = the lost key
+die steigenden Preise = the rising prices
+der gestern verhaftete Mann = the man arrested yesterday
+die in Köln wohnende Familie = the family living in Cologne
+das von meiner Oma gebackene Brot = the bread baked by my grandma
+die zu bezahlende Rechnung = the bill to be paid
+Sie kam lachend ins Zimmer. = She came into the room laughing.
+@transform
+> Relative clause to participle
+das Kind, das schläft = the child who is sleeping
+das schlafende Kind = the sleeping child
+> Adding information
+der Brief = the letter
+der geschriebene Brief = the written letter
+der gestern geschriebene Brief = the letter written yesterday
+> Active and passive meaning
+der lesende Schüler = the reading pupil
+das gelesene Buch = the book that has been read
+@dialogue
+A: Was heißt "die am Montag beginnende Messe"? = What does "die am Montag beginnende Messe" mean?
+B: Die Messe, die am Montag beginnt. = The trade fair that begins on Monday.
+A: Warum schreibt man das so kompliziert? = Why do people write it in such a complicated way?
+B: Das ist Zeitungsdeutsch. = That's newspaper German.
+@mistakes
+das schlafend Kind | das schlafende Kind | It takes adjective endings.
+das kochende Ei (already boiled) | das gekochte Ei | Finished: past participle.
+Ich bin schlafend. | Ich schlafe (gerade). | The **-d** form does not build a tense.
+@exercises
+F das ___ (weinen) Kind | weinende | Is doing it: **-end** + ending.
+F die ___ (reparieren) Uhr (already done) | reparierte | Past participle + **-e**.
+F Vorsicht, ___ (kochen) Wasser! | kochendes | No article: **-es**.
+M "Der von allen geliebte Lehrer" is: | the teacher who loves everyone / the teacher loved by everyone / everyone's beloved is a teacher | 2 | Past participle: he is loved.
+M To read a long phrase, first find: | the participle / the article and its noun / the verb | 2 | Then the middle.
+T a boiled egg | ein gekochtes Ei | Neuter after **ein**: **-es**.
+T the sleeping baby | das schlafende Baby | Present participle.
+B gestern / Mann / der / verhaftete | der gestern verhaftete Mann | "the man arrested yesterday"
+@summary
+- **-end-**: doing it now. Past participle: done.
+- Both take adjective endings.
+- Long phrases: article ... noun, then the middle.
+- Mostly written; in speech use a relative clause.
+
+LESSON 62 | Verb–Preposition Combinations | Warten auf, denken an, sich freuen über/auf; fixed case and question forms.
+@intro
+Many verbs come with a fixed preposition and a fixed case. English often uses a different word: **warten auf** (wait **for**), **denken an** (think **of**). Learn verb, preposition and case as one unit.
+@rules
+## With the accusative
+- **warten auf, sich freuen auf, sich freuen über, denken an, sich erinnern an, sprechen über, sich interessieren für, bitten um, antworten auf, sich kümmern um**.
+## With the dative
+- **Angst haben vor, träumen von, abhängen von, teilnehmen an, sprechen mit, fragen nach, anfangen mit, einladen zu**.
+## Auf and über
+- **sich freuen auf**: look forward to. **sich freuen über**: be pleased about something that is here.
+## Two at once
+- **Ich spreche** {D:mit ihm} {A:über den Film}. **Ich danke dir für die Hilfe.**
+## Questions and pronouns
+- Things: **Worauf wartest du? – Darauf.** People: **Auf wen? – Auf ihn.** (lesson 46)
+@tables
+T Verbs with prepositions
+Verb | Case | English
+warten auf | accusative | wait for
+denken an | accusative | think of
+sich freuen auf | accusative | look forward to
+sich interessieren für | accusative | be interested in
+träumen von | dative | dream of
+Angst haben vor | dative | be afraid of
+teilnehmen an | dative | take part in
+abhängen von | dative | depend on
+@examples
+Ich warte auf den Bus. = I'm waiting for the bus.
+Denkst du oft an ihn? = Do you often think of him?
+Wir freuen uns auf den Urlaub. = We're looking forward to the holiday.
+Sie freut sich über das Geschenk. = She's pleased about the present.
+Er interessiert sich für Politik. = He's interested in politics.
+Ich habe Angst vor Spinnen. = I'm afraid of spiders.
+Heute Nacht habe ich von dir geträumt. = I dreamed of you last night.
+Das hängt vom Wetter ab. = That depends on the weather.
+Sprecht ihr über mich? = Are you talking about me?
+Ich danke dir für deine Hilfe. = Thank you for your help.
+Kümmerst du dich um die Kinder? = Will you look after the children?
+Ich möchte an dem Kurs teilnehmen. = I'd like to take part in the course.
+@transform
+> Statement and question
+Ich warte auf einen Brief. = I'm waiting for a letter.
+Worauf wartest du? = What are you waiting for?
+> Before and after
+Ich freue mich auf das Fest. = I'm looking forward to the party.
+Ich freue mich über das Fest. = I'm happy about the party.
+> With a clause
+Das hängt vom Preis ab. = That depends on the price.
+Das hängt davon ab, was es kostet. = That depends on what it costs.
+@dialogue
+A: Woran denkst du? = What are you thinking of?
+B: An den Test. Ich habe Angst davor. = The test. I'm afraid of it.
+A: Denk lieber an die Ferien! = Think of the holidays instead!
+B: Ja, darauf freue ich mich schon. = Yes, I'm already looking forward to them.
+@mistakes
+Ich warte für dich. | Ich warte auf dich. | **warten auf**.
+Ich denke von dir. | Ich denke an dich. | **denken an** + accusative.
+Ich bin interessiert in Musik. | Ich interessiere mich für Musik. | **sich interessieren für**.
+@exercises
+F Ich warte ___ dich. | auf | **auf** + accusative.
+F Er träumt ___ einem Haus. | von | **von** + dative.
+F Sie hat Angst ___ Hunden. | vor | **vor** + dative.
+F ___ freust du dich? (auf, thing) | Worauf | **wo** + **r** + **auf**.
+M You already have the present: | Ich freue mich auf das Geschenk / Ich freue mich über das Geschenk / Ich freue mich für das Geschenk | 2 | **über** for what is here.
+M "It depends on the weather" is: | Es hängt auf das Wetter ab / Es hängt vom Wetter ab / Es hängt an dem Wetter | 2 | **abhängen von**.
+T I'm interested in music. | Ich interessiere mich für Musik. | Reflexive.
+T Thank you for your help. (informal) | Ich danke dir für deine Hilfe. | Or **Danke für deine Hilfe**.
+B Bus / warten / den / wir / auf | Wir warten auf den Bus. | "We're waiting for the bus."
+@summary
+- Learn verb + preposition + case together.
+- **auf, an, über, für, um**: accusative here. **von, vor, mit, nach, zu**: dative.
+- **sich freuen auf** (future), **über** (present).
+- **worauf? darauf** for things.
+
+LESSON 63 | Compound Nouns and Word Formation | Head noun determines gender; common prefixes and suffixes.
+@intro
+German builds new words like toy bricks. If you can take a long word apart from the back, you can understand thousands of words you have never seen: **Krankenversicherungskarte** is the card (**Karte**) of the insurance (**Versicherung**) for the ill (**Kranken**).
+@rules
+## Compounds
+D slots Haus:describes | tür:head (gender and meaning)
+- The last part is the head: it gives gender and basic meaning: **die Tür: die Haustür; der Schlüssel: der Haustürschlüssel**.
+- Stress on the first part. Often a joining **-s-, -n-** or **-e-**: **Arbeitstag, Blumenladen**.
+- First parts can also be verbs or adjectives: **Schlafzimmer** (bedroom), **Großstadt** (big city).
+## Suffixes
+- Person: **-er**: **lehren, der Lehrer**; woman **-in**. Action: **-ung**: **wohnen, die Wohnung**. Quality: **-heit, -keit**: **frei, die Freiheit**.
+- Adjectives: **-lich, -ig, -isch**; **-bar** "-able": **essbar**; **-los** "-less": **arbeitslos**.
+- Small: **-chen**, with umlaut: **das Häuschen**.
+## Prefixes
+- **un-** opposite: **unmöglich**. On verbs: **ver-** often wrong or away: **sich verlaufen**; **zer-** to pieces: **zerbrechen**.
+@tables
+T Word families
+Base | Family | English
+fahren | die Fahrt, der Fahrer, abfahren | ride, driver, depart
+sprechen | die Sprache, das Gespräch | language, conversation
+arbeiten | die Arbeit, der Arbeiter, arbeitslos | work, worker, unemployed
+krank | die Krankheit, das Krankenhaus | illness, hospital
+@examples
+der Haustürschlüssel = the front door key
+das Schlafzimmer = the bedroom
+die Kaffeemaschine = the coffee machine
+der Geburtstagskuchen = the birthday cake
+die Freiheit = freedom
+die Möglichkeit = the possibility
+Das Wasser ist trinkbar. = The water is drinkable.
+Er ist seit einem Jahr arbeitslos. = He's been unemployed for a year.
+Das ist unmöglich! = That's impossible!
+Wir haben uns verlaufen. = We've got lost.
+Ein Häuschen im Grünen wäre schön. = A little house in the country would be nice.
+Der Regenschirm ist kaputt. = The umbrella is broken.
+@transform
+> The word grows
+die Tür = the door
+die Haustür = the front door
+der Haustürschlüssel = the front door key
+> The order matters
+der Orangensaft = orange juice
+die Saftorange = a juicing orange
+> Verb to nouns
+wohnen = to live
+die Wohnung = the flat
+der Bewohner = the resident
+@dialogue
+A: Was ist ein "Handschuh"? = What is a "Handschuh"?
+B: Hand und Schuh: ein Schuh für die Hand! = Hand and shoe: a shoe for the hand!
+A: Ach, ein "glove"! Das ist lustig. = Oh, a glove! That's funny.
+B: Und eine Schildkröte ist eine Kröte mit Schild. = And a tortoise is a toad with a shield.
+@mistakes
+das Haustür (because of das Haus) | die Haustür | The last part decides.
+der Haus Tür Schlüssel | der Haustürschlüssel | Compounds are one word.
+unmöglichkeit | die Unmöglichkeit | **-keit** makes a noun: capital letter.
+@exercises
+F ___ Sonnenbrille (sunglasses; die Brille) | die | The head is **Brille**.
+F Das ist ___möglich. (im-) | un | The opposite.
+F die Frei___ | heit | Quality: feminine.
+F Das ist nicht ess___. (-able) | bar | "Not edible."
+M "Autobahnraststätte": the head is: | Auto / Bahn / Raststätte | 3 | A rest stop on the motorway.
+M "Weinflasche" is: | bottle for wine / wine in a bottle / to bottle wine | 1 | The head is **Flasche**.
+T the coffee cup | die Kaffeetasse | **die Tasse** is the head.
+T the front door key | der Haustürschlüssel | Three nouns in one.
+B unmöglich / das / ist | Das ist unmöglich. | "That's impossible."
+@summary
+- The last part gives gender and meaning.
+- Joining letters **-s-, -n-**.
+- **-er, -ung, -heit, -keit, -chen; -bar, -los, -lich, -ig**.
+- **un-, ver-, zer-**.
+
+LESSON 64 | Modal Particles | Doch, ja, mal, denn, eben, halt; conversational nuance.
+@intro
+Spoken German is full of tiny words that add no information but a lot of feeling: **doch, ja, mal, denn, eben, halt**. Leave them out and the sentence is still correct; put them in and it sounds alive.
+@rules
+## Where they stand
+- In the middle of the sentence, after the verb and pronouns, never first, never stressed.
+## What they add
+- **mal**: makes a request casual: **Komm mal her!**
+- **doch**: "you know this", or friendly pressure: **Das habe ich doch gesagt! Setz dich doch!**
+- **ja**: shared knowledge or surprise: **Du weißt ja, wie er ist. Das ist ja toll!**
+- **denn**: interest, only in questions: **Wie heißt du denn?**
+- **eben / halt**: "that's how it is": **Das ist eben so.** **Halt** is more common in the south.
+- **wohl**: probably: **Er ist wohl krank.** **eigentlich**: actually, by the way: **Was machst du eigentlich?**
+## Same word, other jobs
+- **ja** yes; **denn** because; **doch** yes, against a negative; **mal** times: **zweimal**.
+## Combined
+- **Komm doch mal vorbei!** (Do drop by some time!)
+@tables
+T Without and with a particle
+Plain | With particle | Effect
+Warte! | Warte mal! | casual
+Komm mit! | Komm doch mit! | inviting
+Was ist das? | Was ist das denn? | surprised, curious
+Das ist schön. | Das ist ja schön! | surprise
+So ist es. | So ist es halt. | acceptance
+@examples
+Komm mal bitte her! = Come here for a moment, please!
+Kannst du mir mal helfen? = Can you just help me?
+Setz dich doch! = Do sit down!
+Das weißt du doch! = You know that!
+Das ist ja super! = That's great! (I'm surprised)
+Es ist ja schon spät. = It's late already, as you know.
+Was machst du denn da? = What are you doing there?
+Wo warst du denn? = So where were you?
+Das ist eben so. = That's just the way it is.
+Dann gehen wir halt zu Fuß. = Then we'll just walk.
+Er wird wohl noch schlafen. = He's probably still asleep.
+Wie alt bist du eigentlich? = How old are you, by the way?
+@transform
+> A command softens
+Gib mir das Salz! = Give me the salt!
+Gib mir mal das Salz! = Just give me the salt, will you?
+Gib mir doch bitte mal das Salz! = Would you just pass me the salt, please?
+> A question warms up
+Wie heißt du? = What's your name?
+Wie heißt du denn? = And what's your name?
+> Doch as an answer and as a particle
+Kommst du nicht? Doch! = Aren't you coming? Yes, I am!
+Komm doch! = Do come!
+@dialogue
+A: Was ist denn hier los? = What's going on here?
+B: Ach, der Computer geht mal wieder nicht. = Oh, the computer isn't working yet again.
+A: Dann mach ihn doch mal aus und wieder an! = Then just turn it off and on again!
+B: Das habe ich ja schon gemacht. = I've already done that, you know.
+@mistakes
+Denn was machst du? | Was machst du denn? | The particle stands in the middle.
+Du kommst denn. | Kommst du denn? | **denn** as a particle only in questions.
+Mal komm her! | Komm mal her! | Never first.
+@exercises
+F Komm ___ her! (casual) | mal | Softens a request.
+F Was ist ___ passiert? (interest, concern) | denn | Only in questions.
+F Das ist ___ schön! (surprise) | ja | Surprise.
+F Kommst du nicht mit? – ___! (yes, I am) | Doch | Here it is an answer.
+M "Das ist halt so" expresses: | surprise / acceptance / a question | 2 | Nothing can be done.
+M Where can "doch" stand? | Doch du weißt das / Du weißt das doch / Du doch weißt das | 2 | After verb and pronouns.
+T Do sit down! (informal) | Setz dich doch! | Friendly invitation.
+T What are you doing there? (curious, informal) | Was machst du denn da? | **denn**.
+B mal / doch / vorbei / komm | Komm doch mal vorbei! | "Do drop by some time!"
+@summary
+- Particles colour the sentence; they stand in the middle, unstressed.
+- **mal** casual, **doch** reminder or invitation, **ja** shared or surprising, **denn** interest, **eben / halt** acceptance.
+- The same words also have ordinary meanings.
+
+LESSON 65 | Putting Everything Together | Dialogues and narratives with cases, verb order, tenses, conditions and register.
+@intro
+In this last lesson everything works together: cases, verb positions, tenses and tone. Follow one idea through all its forms, then read a short story and watch where every verb stands.
+@rules
+## Three questions for every sentence
+D slots who, whom, to whom?:case | when?:tense | real or not?:Konjunktiv | which clause?:verb position
+## Verb positions
+- Main clause: second. Question, command: first. Subordinate clause: last. Second verb part: at the end.
+## A short story
+- Als ich gestern nach Hause **kam**, **stand** ein Mann vor der Tür. Er **sagte**, er **habe** seinen Schlüssel **verloren**. Ich **kannte** ihn nicht, aber er **tat** mir **leid**. „**Kommen** Sie herein“, **sagte** ich, „Sie **können** hier **telefonieren**.“ Wenn ich **gewusst hätte**, dass er mein neuer Nachbar **ist**, **hätte** ich gleich Kaffee **gemacht**!
+## Register
+- Speaking: Perfekt, **würde**, particles, **weil**. Writing: Präteritum, genitive, Konjunktiv I.
+@tables
+T One idea in many forms
+German | English
+Ich gebe dem Jungen das Buch. | I give the boy the book.
+Ich gebe es ihm. | I give it to him.
+Ich habe es ihm gegeben. | I gave it to him.
+Ich muss es ihm geben. | I have to give it to him.
+Ich würde es ihm geben. | I would give it to him.
+Ich hätte es ihm gegeben. | I would have given it to him.
+Es wird ihm gegeben. | It is given to him.
+@examples
+Guten Morgen! Ich bin Student. = Good morning! I am a student.
+Ich sehe den Jungen und gebe ihm ein Eis. = I see the boy and give him an ice cream.
+Weil es geregnet hat, sind wir zu Hause geblieben. = Because it rained, we stayed at home.
+Kannst du mir sagen, wo der Bahnhof ist? = Can you tell me where the station is?
+Der Mann, dem ich geholfen habe, war sehr nett. = The man I helped was very nice.
+Wenn du Lust hast, können wir morgen schwimmen gehen. = If you like, we can go swimming tomorrow.
+Ich freue mich darauf, euch wiederzusehen. = I'm looking forward to seeing you again.
+Nachdem sie gegessen hatten, spielten sie Karten. = After they had eaten, they played cards.
+Das Haus, in dem wir wohnen, wurde 1910 gebaut. = The house we live in was built in 1910.
+Ich hätte gern gewusst, ob noch Plätze frei sind. = I'd like to know whether there are any seats left.
+Er lernt Deutsch, um in Zürich arbeiten zu können. = He's learning German to be able to work in Zurich.
+Hättest du mich angerufen, wäre ich gekommen. = If you had called me, I would have come.
+@transform
+> From a noun to two pronouns, through the tenses
+Ich sehe den Jungen. = I see the boy.
+Ich sehe ihn. = I see him.
+Ich gebe ihm das Buch. = I give him the book.
+Ich gebe es ihm. = I give it to him.
+Ich habe es ihm gegeben. = I gave it to him.
+Ich würde es ihm geben. = I would give it to him.
+Wenn ich Zeit hätte, würde ich es ihm geben. = If I had time, I would give it to him.
+> The verb moves
+Er kommt morgen. = He's coming tomorrow.
+Kommt er morgen? = Is he coming tomorrow?
+Ich hoffe, dass er morgen kommt. = I hope that he's coming tomorrow.
+@dialogue
+A: Lange nicht gesehen! Wie geht es dir denn? = Long time no see! So how are you?
+B: Gut! Ich bin gerade nach Leipzig gezogen. = Good! I've just moved to Leipzig.
+A: Echt? Wenn ich das gewusst hätte, hätte ich dir geholfen. = Really? If I'd known, I would have helped you.
+B: Danke! Komm mich doch mal besuchen! = Thanks! Do come and visit me some time!
+A: Gern! Hast du etwas dagegen, wenn ich meinen Hund mitbringe? = Gladly! Do you mind if I bring my dog?
+B: Überhaupt nicht. Ich freue mich darauf, ihn kennenzulernen. = Not at all. I'm looking forward to meeting him.
+@mistakes
+Gestern ich habe ihm es gegeben. | Gestern habe ich es ihm gegeben. | Verb second; accusative pronoun first.
+Ich weiß nicht, wo ist der Bahnhof. | Ich weiß nicht, wo der Bahnhof ist. | Indirect question: verb last.
+Wenn ich würde Zeit haben, ich komme. | Wenn ich Zeit hätte, würde ich kommen. | Unreal in both parts, verb after the comma.
+@exercises
+F Der Ball gehört ___ Jungen. (the) | dem | Dative, weak noun.
+F Ich weiß, dass du recht ___. | hast | Verb last.
+F Wenn ich Flügel ___, würde ich fliegen. | hätte | Unreal.
+F Die Frau, mit ___ ich gesprochen habe, ist Ärztin. | der | **mit** + dative, feminine.
+M "Can you tell me what time it is?" is: | Kannst du mir sagen, wie spät ist es? / Kannst du mir sagen, wie spät es ist? / Kannst du mich sagen, wie spät es ist? | 2 | Dative **mir**, verb last.
+M In a news report you expect: | Er sagte, er sei unschuldig / Er hat halt gesagt, dass er nichts gemacht hat / Er sagt mal nichts | 1 | Konjunktiv I, Präteritum.
+T I gave it to him yesterday. (es) | Ich habe es ihm gestern gegeben. | Pronouns, time, participle.
+T If you had called me, I would have come. (informal) | Wenn du mich angerufen hättest, wäre ich gekommen. | Or **Hättest du mich angerufen, ...**
+T The house was built in 1910. | Das Haus wurde 1910 gebaut. | No "in" before the year.
+B weil / krank / bleibe / Hause / ich / ich / zu / bin | Ich bleibe zu Hause, weil ich krank bin. | "I'm staying at home because I'm ill."
+@summary
+- Ask: which case, which tense, real or not, where does the verb go?
+- Main clause second, question first, subordinate clause last.
+- **Ich gebe es ihm, habe es ihm gegeben, würde es ihm geben.**
+- Speak with Perfekt and particles; write with Präteritum. Viel Erfolg!

@@ -1,0 +1,834 @@
+PART 6 | Conditionals, Subjunctive and Advanced Tenses | Upper intermediate
+
+LESSON 57 | Present Conditional | Would/could/should, politeness, hypothetical events and future-in-the-past.
+@intro
+The conditional is "would": **Me gustaría un café** (I would like a coffee). It makes requests softer, gives advice and talks about imagined situations.
+@rules
+## Formation
+- Infinitive + **-ía, -ías, -ía, -íamos, -íais, -ían**, for all verbs: **hablaría, comería, viviría**.
+- The same irregular stems as the future: **tendría, podría, haría, diría, saldría, vendría, pondría, sabría, querría, habría**.
+## Uses
+- Politeness: **¿Podría ayudarme? Querría una mesa.**
+- Advice: **Deberías descansar. Yo que tú, llamaría** (If I were you, I'd call).
+- Imagined situations: **Viviría en la playa.**
+- Future seen from the past: **Dijo que vendría** (He said he would come).
+- A guess about the past: **Serían las diez** (It was probably ten).
+@tables
+T Conditional
+Person | hablar | poder | hacer
+yo | hablaría | podría | haría
+tú / vos | hablarías | podrías | harías
+él / ella / usted | hablaría | podría | haría
+nosotros | hablaríamos | podríamos | haríamos
+vosotros | hablaríais | podríais | haríais
+ellos / ustedes | hablarían | podrían | harían
+@examples
+Me gustaría viajar a Chile. = I would like to travel to Chile.
+¿Podrías abrir la ventana? = Could you open the window?
+Deberías dormir más. = You should sleep more.
+Yo no haría eso. = I wouldn't do that.
+Se lo daría. = I would give it to him.
+¿Qué harías tú? = What would you do?
+Yo que tú, hablaría con ella. = If I were you, I'd talk to her.
+Dijo que llegaría tarde. = He or she said they would arrive late.
+Serían las tres cuando volvió. = It was probably three when he or she came back.
+¿Le importaría esperar? = Would you mind waiting? (formal)
+Preferiríamos una mesa fuera. = We would prefer a table outside.
+Sería una buena idea. = It would be a good idea.
+@transform
+> Softer and softer
+Quiero un café. = I want a coffee.
+Querría un café. = I would like a coffee.
+Me gustaría tomar un café. = I'd like to have a coffee.
+> Will and would
+Dice que vendrá. = He says he will come.
+Dijo que vendría. = He said he would come.
+> Duty and advice
+Debes estudiar. = You must study.
+Deberías estudiar. = You should study.
+@dialogue
+A: ¿Podría decirme dónde está la salida? = Could you tell me where the exit is?
+B: Claro. Está al fondo. = Of course. It's at the end.
+A: ¿Y qué museo me recomendaría? = And which museum would you recommend?
+B: Yo iría al Museo del Prado. = I would go to the Prado Museum.
+@mistakes
+Yo tenería miedo. | Yo tendría miedo. | Same stem as the future: **tendr-**.
+Me gustaría que un café. | Me gustaría un café. | A noun or infinitive follows directly.
+De niño jugaría en la calle. (habit) | De niño jugaba en la calle. | "Would" for past habits is the imperfecto.
+@exercises
+F ¿___ (poder, tú) ayudarme? | Podrías | A polite request.
+F Yo no ___ (decir) nada. | diría | Stem **dir-**.
+F Nosotros ___ (vivir) en el campo. | viviríamos | With an accent.
+M "You should eat" is: | Debes comerías / Deberías comer / Deberás comías | 2 | **Deberías** + infinitive.
+M "Dijo que llamaría" means: | he said he called / he said he would call / he says he will call | 2 | Future seen from the past.
+T I would like to travel. | Me gustaría viajar. | **Gustar** in the conditional.
+T What would you do? (informal) | ¿Qué harías? | Stem **har-**.
+B haría / yo / eso / no | Yo no haría eso. | "I wouldn't do that."
+@summary
+- Infinitive or future stem + **-ía**.
+- Politeness, advice, imagined events, future in the past, guess about the past.
+- Past habits: imperfecto, not conditional.
+
+LESSON 58 | Past Conditional | Habría + participle, unfulfilled possibilities and inference.
+@intro
+The **condicional compuesto** says what would have happened, but did not: **Habría ido** (I would have gone).
+@rules
+## Formation
+D slots Habría:haber, conditional | ido:participle
+- **habría, habrías, habría, habríamos, habríais, habrían** + participle.
+## Uses
+- Something that did not happen: **Te habría llamado, pero no tenía tu número.**
+- Criticism, regret: **Deberías haber llamado** (You should have called). In speech also **Tendrías que haber llamado**.
+- A guess about an earlier past: **Habría salido ya** (He had probably left already).
+- Reported speech: **Dijo que a las ocho habría terminado.**
+## Hubiera
+- Many speakers use **hubiera** in the same place: **Te hubiera llamado.** This is accepted.
+@tables
+T Real and unreal
+Spanish | English
+voy | I go
+iría | I would go
+fui | I went
+habría ido | I would have gone
+debería ir | I should go
+debería haber ido | I should have gone
+@examples
+Habría sido más fácil. = It would have been easier.
+Yo no habría dicho eso. = I wouldn't have said that.
+Te habríamos ayudado. = We would have helped you.
+¿Qué habrías hecho tú? = What would you have done?
+Me habría gustado verte. = I would have liked to see you.
+Deberías haber llamado. = You should have called.
+No deberían haber venido. = They shouldn't have come.
+Habría comprado más pan, pero no había. = I would have bought more bread, but there wasn't any.
+Con más tiempo, habríamos visitado Cuenca. = With more time, we would have visited Cuenca.
+Habrían llegado antes en tren. = They would have arrived earlier by train.
+Tendrías que haberme avisado. = You should have told me.
+Supuse que ya habría cenado. = I supposed he or she had already had dinner.
+@transform
+> Would, would have
+Iría contigo. = I would go with you.
+Habría ido contigo. = I would have gone with you.
+> Should, should have
+Deberías comer. = You should eat.
+Deberías haber comido. = You should have eaten.
+> What happened and what didn't
+No te llamé. = I didn't call you.
+Te habría llamado, pero perdí el móvil. = I would have called you, but I lost my phone.
+@dialogue
+A: ¿Por qué no me lo dijiste? = Why didn't you tell me?
+B: Te lo habría dicho, pero no estabas. = I would have told you, but you weren't there.
+A: Podrías haberme escrito. = You could have written to me.
+B: Es verdad. Lo siento. = That's true. I'm sorry.
+@mistakes
+Habría voy. | Habría ido. | A participle follows **habría**.
+Debería haber fui. | Debería haber ido. | **Haber** + participle.
+Yo sería ido. | Yo habría ido. | The helper is always **haber**, also for movement.
+@exercises
+F Yo no ___ hecho eso. (would have) | habría | The conditional of **haber**.
+F Deberías ___ estudiado más. | haber | Infinitive after **deberías**.
+F ¿Qué habrías ___ (decir) tú? | dicho | Irregular participle.
+M "I would have liked to go" is: | Me gustaría haber ir / Me habría gustado ir / Me había gustado ir | 2 | **Habría gustado** + infinitive.
+M "Deberías haber venido" tells us the person: | came / didn't come / will come | 2 | It is a criticism of what did not happen.
+T We would have helped you. (informal) | Te habríamos ayudado. | Pronoun before **haber**.
+T You should have called. (informal) | Deberías haber llamado. | **Debiste llamar** also exists.
+B sido / más / habría / fácil | Habría sido más fácil. | "It would have been easier."
+@summary
+- **habría** + participle: would have done.
+- **debería haber** + participle: should have done.
+- **podría haber** + participle: could have done.
+- **hubiera** is a common alternative.
+
+LESSON 59 | Introduction to the Subjunctive | Desire, emotion, doubt, influence, denial, evaluation and unknown referents.
+@intro
+So far every verb stated facts. The **subjunctive** is the form for things that are not simply stated: wishes, feelings, doubts, orders. It usually stands after **que**, in the second part of the sentence: **Quiero que vengas** (I want you to come).
+@rules
+## The pattern
+D slots Quiero:main verb | que:que | vengas:subjunctive, new subject
+- Two different subjects joined by **que**. With one subject, use the infinitive: **Quiero venir.**
+## What calls for it
+- Desire: **quiero que, espero que, prefiero que**.
+- Emotion: **me alegro de que, siento que, me gusta que**.
+- Doubt and denial: **dudo que, no creo que, no es verdad que**.
+- Influence: **te pido que, te recomiendo que, es necesario que**.
+- Evaluation: **es bueno que, es raro que**.
+- Something unknown or non-existent: **Busco a alguien que hable ruso.**
+## Facts keep the indicative
+- **Creo que, sé que, es verdad que, veo que**: **Creo que viene.** But: **No creo que venga.**
+@tables
+T Indicative or subjunctive?
+Indicative | Subjunctive
+Creo que viene. | No creo que venga.
+Es verdad que es caro. | No es verdad que sea caro.
+Sé que está aquí. | Dudo que esté aquí.
+Tengo un piso que tiene balcón. | Busco un piso que tenga balcón.
+@examples
+Quiero que vengas. = I want you to come.
+Espero que estés bien. = I hope you're well.
+Me alegro de que te guste. = I'm glad you like it.
+No creo que llueva. = I don't think it will rain.
+Creo que llueve. = I think it's raining.
+Es importante que descanses. = It's important that you rest.
+Te recomiendo que comas aquí. = I recommend you eat here.
+Dudo que sepa la verdad. = I doubt he or she knows the truth.
+Busco un hotel que tenga piscina. = I'm looking for a hotel that has a pool.
+No hay nadie que hable inglés. = There's nobody who speaks English.
+Es raro que no llame. = It's strange that he or she isn't calling.
+Quiero salir. = I want to go out.
+@transform
+> Same subject, another subject
+Quiero comer. = I want to eat.
+Quiero que comas. = I want you to eat.
+> Belief and doubt
+Creo que es verdad. = I think it's true.
+No creo que sea verdad. = I don't think it's true.
+> Known and unknown
+Conozco a una chica que habla chino. = I know a girl who speaks Chinese.
+Busco una chica que hable chino. = I'm looking for a girl who speaks Chinese.
+@dialogue
+A: ¿Quieres que te ayude? = Do you want me to help you?
+B: Sí, necesito que me traigas una silla. = Yes, I need you to bring me a chair.
+A: Creo que hay una en la cocina. = I think there's one in the kitchen.
+B: Espero que no esté rota. = I hope it isn't broken.
+@mistakes
+Quiero que vienes. | Quiero que vengas. | A wish for someone else takes the subjunctive.
+Quiero que yo coma. | Quiero comer. | One subject: infinitive.
+Quiero ti venir. | Quiero que vengas. | English "want you to" is **querer que** in Spanish.
+@exercises
+F Espero que ___ (estar, tú) bien. | estés | Hope.
+F Creo que Ana ___ (ser) médica. | es | Belief: indicative.
+F No creo que Ana ___ (ser) médica. | sea | Denied belief: subjunctive.
+M "I want you to eat" is: | Quiero tú comer / Quiero que comas / Quiero que comes | 2 | **Querer que** + subjunctive.
+M Which one is a real, known flat? | Busco un piso que tenga balcón / Tengo un piso que tiene balcón / Quiero un piso que tenga balcón | 2 | Indicative for what exists.
+T I hope you like it. (informal) | Espero que te guste. | Subjunctive of **gustar**.
+T I doubt it's true. | Dudo que sea verdad. | Doubt.
+B que / no / llueva / creo | No creo que llueva. | "I don't think it will rain."
+@summary
+- Wish, feeling, doubt, influence, judgement or unknown + **que** + subjunctive.
+- **Creo que, sé que**: indicative; **no creo que**: subjunctive.
+- Same subject: infinitive.
+
+LESSON 60 | Present Subjunctive | Formation, stem changes, irregular forms and trigger clauses.
+@intro
+You already know most of these forms from formal commands. The present subjunctive takes the "I" form of the present and switches to the opposite vowel.
+@rules
+## Formation
+- **-ar**: **-e, -es, -e, -emos, -éis, -en**. **-er, -ir**: **-a, -as, -a, -amos, -áis, -an**.
+- From the "I" form: **tengo: tenga; hago: haga; conozco: conozca; digo: diga**.
+## Stem changes
+- **-ar, -er** verbs as in the present: **piense, pensemos; pueda, podamos**.
+- **-ir** verbs also change with **nosotros, vosotros**: **pida, pidamos; duerma, durmamos; sienta, sintamos**.
+## Six irregular verbs
+- **ser: sea; ir: vaya; estar: esté; dar: dé; saber: sepa; haber: haya**.
+## Spelling
+- **buscar: busque; llegar: llegue; empezar: empiece; coger: coja**.
+## Alone
+- **Ojalá venga** (I hope he comes); **quizás / tal vez** + subjunctive or indicative; **¡Que descanses!** (Sleep well!)
+@tables
+T Regular verbs
+Person | hablar | comer | vivir
+yo | hable | coma | viva
+tú / vos | hables | comas | vivas
+él / ella / usted | hable | coma | viva
+nosotros | hablemos | comamos | vivamos
+vosotros | habléis | comáis | viváis
+ellos / ustedes | hablen | coman | vivan
+T Irregular verbs
+Person | ser | ir | estar
+yo | sea | vaya | esté
+tú / vos | seas | vayas | estés
+él / ella / usted | sea | vaya | esté
+nosotros | seamos | vayamos | estemos
+vosotros | seáis | vayáis | estéis
+ellos / ustedes | sean | vayan | estén
+@examples
+Espero que tengas suerte. = I hope you have luck.
+Es mejor que vayamos en tren. = It's better that we go by train.
+Quiero que hagas los deberes. = I want you to do your homework.
+No creo que puedan venir. = I don't think they can come.
+Me piden que hable más alto. = They ask me to speak louder.
+Es posible que haya tráfico. = There may be traffic.
+Ojalá salga el sol. = I hope the sun comes out.
+Quizás lleguemos tarde. = Maybe we'll arrive late.
+¡Que te mejores! = Get well soon!
+Siento que estés enfermo. = I'm sorry you're ill.
+Mi madre prefiere que durmamos aquí. = My mother prefers us to sleep here.
+Necesito que me digas la verdad. = I need you to tell me the truth.
+@transform
+> From the "I" form
+Conozco a Eva. = I know Eva.
+Quiero que conozcas a Eva. = I want you to meet Eva.
+> Certain and possible
+Hay tráfico. = There is traffic.
+Es posible que haya tráfico. = There may be traffic.
+> Changing the person
+Quiere que salga. = He or she wants me to go out.
+Quiere que salgamos. = He or she wants us to go out.
+@dialogue
+A: Es posible que mañana no pueda ir. = It's possible I can't go tomorrow.
+B: ¡Qué pena! ¿Quieres que cambiemos el día? = What a pity! Do you want us to change the day?
+A: No, prefiero que vayáis vosotros. = No, I prefer you to go.
+B: Vale. ¡Que descanses! = OK. Have a good rest!
+@mistakes
+Espero que tenes tiempo. | Espero que tengas tiempo. | Start from **tengo**.
+Quiero que hablas. | Quiero que hables. | **-ar** verbs take **-e**.
+No creo que va. | No creo que vaya. | The subjunctive of **ir** is **vaya**.
+@exercises
+F Quiero que ___ (comer, tú) más. | comas | **-er** verb: **-as**.
+F Es importante que ___ (llegar, nosotros) pronto. | lleguemos | **gu** before **e**.
+F Dudo que ellos ___ (saber) algo. | sepan | Irregular.
+F Ojalá ___ (hacer) sol. | haga | From **hago**.
+M "Nosotros" form of "dormir": | dormamos / durmamos / duermamos | 2 | **-ir** verbs change to **u**.
+T I hope you have time. (informal) | Espero que tengas tiempo. | From **tengo**.
+T Get well soon! (informal) | ¡Que te mejores! | A wish with **que**.
+B verdad / que / me / digas / la / necesito | Necesito que me digas la verdad. | "I need you to tell me the truth."
+@summary
+- "I" form + opposite vowel.
+- **sea, vaya, esté, dé, sepa, haya**.
+- **-ir** verbs with a change: **pidamos, durmamos**.
+- **Ojalá, quizás, ¡Que...!**
+
+LESSON 61 | Perfect Subjunctive | Haya + participle, relevant completed events in subordinate clauses.
+@intro
+When the second verb is about something already finished, but the first part still asks for the subjunctive, use **haya** + participle: **Espero que hayas dormido bien** (I hope you slept well).
+@rules
+## Formation
+- **haya, hayas, haya, hayamos, hayáis, hayan** + participle.
+## Use
+- Main verb in the present or future, event before that: **Me alegro de que hayas venido.**
+- It covers both English "has done" and "did".
+- Something finished in the future: **Cuando hayas terminado, llámame.**
+## Compare
+- **Espero que llegue** (I hope he arrives). **Espero que haya llegado** (I hope he has arrived).
+## Unknown people
+- **¿Hay alguien que haya visto esta película?**
+@tables
+T Present or perfect subjunctive
+Spanish | English | Event
+Dudo que coma. | I doubt he eats / will eat. | now or later
+Dudo que haya comido. | I doubt he has eaten. | before now
+Creo que ha comido. | I think he has eaten. | fact for me
+@examples
+Me alegro de que hayas venido. = I'm glad you came.
+Espero que hayáis comido bien. = I hope you ate well. (Spain)
+No creo que hayan llegado. = I don't think they've arrived.
+Siento que hayas perdido el tren. = I'm sorry you missed the train.
+Es una pena que no haya ganado. = It's a pity he or she didn't win.
+Dudo que lo haya hecho solo. = I doubt he did it alone.
+Es posible que se haya olvidado. = It's possible he or she has forgotten.
+¿Hay alguien que haya estado en Japón? = Is there anyone who has been to Japan?
+Cuando hayas terminado, avísame. = When you've finished, let me know.
+Ojalá hayan encontrado las llaves. = I hope they've found the keys.
+Es increíble que haya dicho eso. = It's incredible that he or she said that.
+No me parece bien que se hayan ido. = I don't think it's right that they left.
+@transform
+> Now and before
+Espero que estés bien. = I hope you're well.
+Espero que hayas estado bien. = I hope you've been well.
+> Certain and uncertain
+Ha llovido. = It has rained.
+No creo que haya llovido. = I don't think it has rained.
+> A fact and a feeling
+Has aprobado. = You passed.
+¡Qué bien que hayas aprobado! = How good that you passed!
+@dialogue
+A: ¿Dónde está Rosa? = Where's Rosa?
+B: No sé. Es posible que haya perdido el autobús. = I don't know. She may have missed the bus.
+A: Espero que no le haya pasado nada. = I hope nothing has happened to her.
+B: Tranquila, me ha escrito. Llega en cinco minutos. = Don't worry, she's written to me. She'll be here in five minutes.
+@mistakes
+Me alegro de que has venido. | Me alegro de que hayas venido. | Emotion takes the subjunctive.
+Espero que has dormido bien. | Espero que hayas dormido bien. | **Hayas** + participle.
+No creo que han llegado. | No creo que hayan llegado. | Doubt.
+@exercises
+F Espero que ___ dormido bien. (you, informal) | hayas | The subjunctive of **has**.
+F No creo que Ana lo haya ___ (ver). | visto | Irregular participle.
+F Siento que no ___ podido venir. (you, formal, plural) | hayan | **Ustedes** form.
+M "I'm glad you called" is: | Me alegro de que has llamado / Me alegro de que hayas llamado / Me alegro de que llamas | 2 | Emotion about a finished event.
+M After "Creo que": | haya llegado / ha llegado / llegue | 2 | Belief takes the indicative.
+T I hope you ate well. (informal) | Espero que hayas comido bien. | Finished event.
+T I don't think they've arrived. | No creo que hayan llegado. | Denied belief.
+B pena / es / no / una / venido / que / hayas | Es una pena que no hayas venido. | "It's a pity you didn't come."
+@summary
+- **haya, hayas, haya, hayamos, hayáis, hayan** + participle.
+- For events that are finished, seen from now.
+- Same triggers as the present subjunctive.
+
+LESSON 62 | Imperfect Subjunctive | Ra/se forms, tense sequence and hypothetical past/present.
+@intro
+When the main verb is in the past or the conditional, the subjunctive moves to the past too: **Quería que vinieras** (I wanted you to come). It has two sets of endings, **-ra** and **-se**, with the same meaning.
+@rules
+## Formation
+- Take the "they" form of the indefinido, drop **-ron**, add **-ra, -ras, -ra, -ramos, -rais, -ran**: **hablaron: hablara; tuvieron: tuviera; fueron: fuera**.
+- The other set: **-se, -ses, -se, -semos, -seis, -sen**: **hablase**. More common in writing, and in Spain.
+- **nosotros** has an accent: **habláramos**.
+## Sequence of tenses
+- Present, future, command + present subjunctive: **Quiero que vengas.**
+- Past, conditional + imperfect subjunctive: **Quería / Querría que vinieras.**
+## Other uses
+- **como si** (as if): **Habla como si fuera rico.**
+- Unreal wishes: **Ojalá tuviera tiempo** (I wish I had time).
+- Very polite: **Quisiera un café.**
+@tables
+T Imperfect subjunctive
+Person | hablar | tener | ser / ir
+yo | hablara | tuviera | fuera
+tú / vos | hablaras | tuvieras | fueras
+él / ella / usted | hablara | tuviera | fuera
+nosotros | habláramos | tuviéramos | fuéramos
+vosotros | hablarais | tuvierais | fuerais
+ellos / ustedes | hablaran | tuvieran | fueran
+@examples
+Quería que vinieras. = I wanted you to come.
+Me pidió que cerrara la puerta. = He or she asked me to close the door.
+Era importante que lo supieran. = It was important that they knew.
+Me gustaría que fuéramos juntos. = I'd like us to go together.
+No creía que fuera verdad. = I didn't think it was true.
+Habla como si fuera mi jefe. = He or she talks as if they were my boss.
+Ojalá tuviera más tiempo. = I wish I had more time.
+Quisiera una habitación doble. = I would like a double room.
+Buscaban a alguien que hablara árabe. = They were looking for someone who spoke Arabic.
+Mis padres no querían que saliese sola. = My parents didn't want me to go out alone. (-se form)
+Te dije que no lo hicieras. = I told you not to do it.
+Sería mejor que esperáramos. = It would be better if we waited.
+@transform
+> Present to past
+Quiero que comas. = I want you to eat.
+Quería que comieras. = I wanted you to eat.
+> Two sets, one meaning
+Me pidió que hablara. = He asked me to speak.
+Me pidió que hablase. = He asked me to speak.
+> Possible and unreal wish
+Ojalá tenga tiempo. = I hope I have time.
+Ojalá tuviera tiempo. = I wish I had time.
+@dialogue
+A: ¿Qué te dijo el médico? = What did the doctor tell you?
+B: Que comiera menos sal y durmiera más. = To eat less salt and sleep more.
+A: Me gustaría que le hicieras caso. = I'd like you to listen to him.
+B: Hablas como si fueras mi madre. = You talk as if you were my mother.
+@mistakes
+Quería que vienes. | Quería que vinieras. | Past main verb: imperfect subjunctive.
+como si es rico | como si fuera rico | **Como si** always takes this form.
+Quería que tenieras suerte. | Quería que tuvieras suerte. | Start from **tuvieron**.
+@exercises
+F Me pidió que ___ (hablar, yo) más alto. | hablara | From **hablaron**.
+F Ojalá ___ (ser, tú) mi vecino. | fueras | An unreal wish.
+F Era raro que no ___ (haber) nadie. | hubiera | From **hubieron**.
+F Quería que ellos ___ (decir) la verdad. | dijeran | From **dijeron**.
+M "As if I were stupid" is: | como si soy tonto / como si fuera tonto / como si sea tonto | 2 | **Como si** + imperfect subjunctive.
+T I wanted you to come. (informal) | Quería que vinieras. | **Quise** if it was one moment.
+T I wish I had more money. | Ojalá tuviera más dinero. | Unreal now.
+B hicieras / no / te / dije / lo / que | Te dije que no lo hicieras. | "I told you not to do it."
+@summary
+- "They" form of the indefinido minus **-ron** + **-ra** or **-se**.
+- After a past or conditional main verb.
+- **como si, ojalá** (unreal), **quisiera** (polite).
+
+LESSON 63 | Pluperfect Subjunctive | Hubiera/hubiese + participle and unreal past events.
+@intro
+The last subjunctive tense looks back at something that did not happen, or had happened before another past moment: **Ojalá hubiera venido** (I wish he had come).
+@rules
+## Formation
+- **hubiera, hubieras, hubiera, hubiéramos, hubierais, hubieran** + participle. The **hubiese** set means the same.
+## Uses
+- Regret, unreal past wishes: **Ojalá no lo hubiera dicho.**
+- After a past main verb, for something earlier: **Me alegré de que hubieras venido.**
+- **como si** for an earlier unreal event: **Me miró como si hubiera visto un fantasma.**
+- Unreal conditions: **Si lo hubiera sabido...** (see lesson 66).
+- As "would have": **Yo no lo hubiera hecho.**
+@tables
+T Four subjunctive tenses
+Tense | Form | Example
+present | venga | Quiero que venga.
+perfect | haya venido | Me alegro de que haya venido.
+imperfect | viniera | Quería que viniera.
+pluperfect | hubiera venido | Ojalá hubiera venido.
+@examples
+Ojalá hubiera estudiado más. = I wish I had studied more.
+Ojalá no hubieras vendido el coche. = I wish you hadn't sold the car.
+Me extrañó que no hubieran llamado. = I found it strange that they hadn't called.
+No creía que hubieras dicho eso. = I didn't believe you had said that.
+Me miró como si no me hubiera visto nunca. = He or she looked at me as if they had never seen me.
+Era imposible que lo hubiesen terminado. = It was impossible that they had finished it. (-se form)
+Yo no lo hubiera comprado. = I wouldn't have bought it.
+Fue una pena que se hubieran ido. = It was a pity that they had left.
+Nos alegramos de que hubiera aprobado. = We were glad he or she had passed.
+Me habría gustado que hubieras estado allí. = I would have liked you to have been there.
+Hubiera sido mejor esperar. = It would have been better to wait.
+¡Quién hubiera pensado eso! = Who would have thought that!
+@transform
+> Hope, wish, regret
+Ojalá venga. = I hope he or she comes.
+Ojalá viniera. = I wish he or she would come.
+Ojalá hubiera venido. = I wish he or she had come.
+> Fact and regret
+No lo compré. = I didn't buy it.
+Ojalá lo hubiera comprado. = I wish I had bought it.
+> Now and earlier
+Habla como si estuviera enfermo. = He talks as if he were ill.
+Habla como si hubiera estado enfermo. = He talks as if he had been ill.
+@dialogue
+A: ¡Qué película tan mala! = What a bad film!
+B: Sí, ojalá nos hubiéramos quedado en casa. = Yes, I wish we had stayed at home.
+A: O hubiera sido mejor ir al teatro. = Or it would have been better to go to the theatre.
+B: Nadie nos dijo que fuera tan larga. = Nobody told us it was so long.
+@mistakes
+Ojalá habría venido. | Ojalá hubiera venido. | **Ojalá** never takes the conditional.
+Ojalá hubiera estudio. | Ojalá hubiera estudiado. | A participle is needed.
+como si había visto | como si hubiera visto | **Como si** takes the subjunctive.
+@exercises
+F Ojalá lo ___ sabido antes. (I) | hubiera | An unreal past wish.
+F Me extrañó que no hubieras ___ (escribir). | escrito | Irregular participle.
+F Ojalá nosotros ___ salido antes. | hubiéramos | With an accent.
+M "I wish I hadn't said it" is: | Ojalá no lo dijera / Ojalá no lo hubiera dicho / Ojalá no lo haya digo | 2 | Regret about the past.
+M "Hubiese" means: | the same as hubiera / the opposite of hubiera / I would be | 1 | Two sets of endings.
+T I wish you had come. (informal) | Ojalá hubieras venido. | Unreal past.
+T It would have been better to wait. | Hubiera sido mejor esperar. | **Habría sido** is also right.
+B estudiado / ojalá / más / hubiera | Ojalá hubiera estudiado más. | "I wish I had studied more."
+@summary
+- **hubiera / hubiese** + participle.
+- Regret, earlier past after a past verb, **como si**, unreal conditions.
+- Three wishes: **ojalá venga, viniera, hubiera venido**.
+
+LESSON 64 | Real Conditional Sentences | Si + indicative, present/future and commands; avoid future after ordinary conditional si.
+@intro
+A real condition may well happen: **Si llueve, me quedo en casa** (If it rains, I'll stay at home). After **si** you use the present, never the future.
+@rules
+## The pattern
+D slots Si llueve:si + present | me quedo:present, future or command
+- **Si** + present, + present: **Si tengo tiempo, leo.**
+- + future: **Si tengo tiempo, iré.**
+- + command: **Si tienes tiempo, llámame.**
+## Not after si
+- No future and no present subjunctive in this kind of condition.
+- An exception that is not a condition: **No sé si vendrá** (whether).
+## Past
+- A real habit in the past: **Si llovía, jugábamos en casa.**
+## Order
+- **Me quedo en casa si llueve.** No comma when **si** comes second.
+## Si and sí
+- **si** (if) has no accent; **sí** (yes) has one.
+@tables
+T Real conditions
+If part | Result | English
+Si comes, | engordas. | If you eat, you put on weight.
+Si vienes, | te esperaré. | If you come, I'll wait for you.
+Si puedes, | ven. | If you can, come.
+Si ha llegado, | dímelo. | If he has arrived, tell me.
+@examples
+Si llueve, me quedo en casa. = If it rains, I'll stay at home.
+Si tienes hambre, come algo. = If you're hungry, eat something.
+Si estudias, aprobarás. = If you study, you'll pass.
+Te llamo si hay noticias. = I'll call you if there's any news.
+Si no te gusta, no lo compres. = If you don't like it, don't buy it.
+Si vais a Granada, visitad la Alhambra. = If you go to Granada, visit the Alhambra. (Spain)
+¿Qué haces si pierdes el tren? = What do you do if you miss the train?
+Si quieres, vamos juntos. = If you like, we'll go together.
+No sé si vendrá. = I don't know whether he or she will come.
+Si has terminado, puedes salir. = If you've finished, you can leave.
+Si hacía sol, comíamos fuera. = If it was sunny, we used to eat outside.
+Solo iré si vienes tú. = I'll only go if you come.
+@transform
+> Two sentences to a condition
+Mañana hace sol. Vamos a la playa. = It's sunny tomorrow. We go to the beach.
+Si mañana hace sol, vamos a la playa. = If it's sunny tomorrow, we'll go to the beach.
+> Changing the result
+Si tienes tiempo, puedes venir. = If you have time, you can come.
+Si tienes tiempo, ven. = If you have time, come.
+> Changing the order
+Si puedo, voy. = If I can, I'll go.
+Voy si puedo. = I'll go if I can.
+@dialogue
+A: Si terminas pronto, ¿vienes a cenar? = If you finish early, will you come to dinner?
+B: Si no hay tráfico, llegaré a las nueve. = If there's no traffic, I'll be there at nine.
+A: Si llegas tarde, te guardo un plato. = If you're late, I'll keep you a plate.
+B: ¡Eres un sol! = You're a star!
+@mistakes
+Si lloverá, no salgo. | Si llueve, no salgo. | No future after **si**.
+Si tenga tiempo, voy. | Si tengo tiempo, voy. | No present subjunctive after **si**.
+Sí quieres, ven. | Si quieres, ven. | "If" has no accent.
+@exercises
+F Si ___ (tener, tú) sed, bebe agua. | tienes | Present after **si**.
+F Si hace frío, ___ (cerrar, tú) la ventana. | cierra | A command as the result.
+F No sé si ___ (llover) mañana. | lloverá | "Whether": the future is possible.
+M Which is correct? | Si vendrás, comemos / Si vienes, comemos / Si vengas, comemos | 2 | Present indicative.
+M "Come if you can" is: | Ven si puedes / Ven si podrás / Ven sí puedes | 1 | No accent, no future.
+T If it rains, I'll stay at home. | Si llueve, me quedo en casa. | Or **me quedaré**.
+T I'll call you if I can. (informal) | Te llamo si puedo. | Or **Te llamaré**.
+B estudias / aprobarás / si | Si estudias, aprobarás. | "If you study, you'll pass."
+@summary
+- **Si** + present, then present, future or command.
+- Never a future or present subjunctive after conditional **si**.
+- **No sé si vendrá**: here **si** is "whether".
+
+LESSON 65 | Hypothetical Conditions | Si + imperfect subjunctive, conditional result.
+@intro
+For imagined situations, now or in the future, Spanish uses **si** + imperfect subjunctive and the conditional: **Si tuviera tiempo, se lo daría** (If I had time, I would give it to him).
+@rules
+## The pattern
+D slots Si tuviera dinero:si + imperfect subjunctive | viajaría:conditional
+- The past form does not talk about the past: it shows that this is not real, or not likely.
+## Rules
+- No conditional after **si**: "si tendría" is not standard.
+- Either form works: **tuviera** or **tuviese**.
+- The order can change: **Viajaría si tuviera dinero.**
+## Real or imagined?
+- **Si tengo tiempo, iré** (it may happen). **Si tuviera tiempo, iría** (I don't have it).
+## If I were you
+- **Si yo fuera tú, ... / Yo en tu lugar, ... / Yo que tú, ...** + conditional.
+@tables
+T Real and imagined
+Real | Imagined
+Si puedo, voy. | Si pudiera, iría.
+Si es barato, lo compro. | Si fuera barato, lo compraría.
+Si sé algo, te lo digo. | Si supiera algo, te lo diría.
+@examples
+Si tuviera tiempo, se lo daría. = If I had time, I would give it to him.
+Si fuera rico, no trabajaría. = If I were rich, I wouldn't work.
+Si viviéramos en la costa, nadaríamos cada día. = If we lived on the coast, we'd swim every day.
+¿Qué harías si ganaras la lotería? = What would you do if you won the lottery?
+Compraría esa casa si no fuera tan cara. = I'd buy that house if it weren't so expensive.
+Si supiera la respuesta, te la diría. = If I knew the answer, I'd tell you.
+Si hiciera sol, iríamos a la playa. = If it were sunny, we'd go to the beach.
+Si yo fuera tú, hablaría con ella. = If I were you, I'd talk to her.
+Si comieras menos dulces, te sentirías mejor. = If you ate fewer sweets, you'd feel better.
+Si pudiera elegir, viviría en Chile. = If I could choose, I'd live in Chile.
+No lo diría si no fuera verdad. = I wouldn't say it if it weren't true.
+Si alguien te viera, se reiría. = If anyone saw you, they would laugh.
+@transform
+> Real to imagined
+Si tengo dinero, viajo. = If I have money, I travel.
+Si tuviera dinero, viajaría. = If I had money, I would travel.
+> From the facts
+No tengo coche. Voy a pie. = I don't have a car. I walk.
+Si tuviera coche, no iría a pie. = If I had a car, I wouldn't walk.
+> Question about a dream
+¿Dónde vives? = Where do you live?
+¿Dónde vivirías si pudieras elegir? = Where would you live if you could choose?
+@dialogue
+A: ¿Qué harías si tuvieras un año libre? = What would you do if you had a year off?
+B: Viajaría por América del Sur. ¿Y tú? = I'd travel around South America. And you?
+A: Si no tuviera hijos, iría contigo. = If I didn't have children, I'd go with you.
+B: Podríais venir todos. = You could all come.
+@mistakes
+Si tendría tiempo, iría. | Si tuviera tiempo, iría. | No conditional after **si** in standard Spanish.
+Si tuviera tiempo, voy. | Si tuviera tiempo, iría. | The result takes the conditional.
+Si yo era tú | Si yo fuera tú | Unreal: subjunctive.
+@exercises
+F Si ___ (ser, yo) presidente, bajaría los impuestos. | fuera | Imagined.
+F Si pudiera, te ___ (ayudar). | ayudaría | The result.
+F ¿Qué harías si ___ (perder, tú) el trabajo? | perdieras | From **perdieron**.
+M "If I had a car" is: | Si tendría un coche / Si tuviera un coche / Si tenía un coche | 2 | Imperfect subjunctive.
+M "Si tuviera hambre, comería" tells us the person: | is hungry / is not hungry / was hungry | 2 | The condition is not real.
+T If I were rich, I wouldn't work. | Si fuera rico, no trabajaría. | A woman says **rica**.
+T If I knew, I would tell you. (informal) | Si lo supiera, te lo diría. | **Lo** in both parts.
+B pudiera / viviría / si / aquí | Si pudiera, viviría aquí. | "If I could, I would live here."
+@summary
+- **Si** + **tuviera / tuviese**, then **-ría**.
+- Unreal or unlikely, now or later.
+- Never **si** + conditional.
+- **Yo que tú** + conditional for advice.
+
+LESSON 66 | Unreal Past Conditions | Si + pluperfect subjunctive, conditional perfect; mixed conditions.
+@intro
+To imagine a different past, both parts move one step back: **Si lo hubiera sabido, habría venido** (If I had known, I would have come).
+@rules
+## The pattern
+D slots Si hubiera sabido:si + pluperfect subjunctive | habría venido:conditional perfect
+- **Hubiera** is accepted in the result as well: **Si lo hubiera sabido, hubiera venido.**
+- **Habría** is not used after **si**.
+## Mixed conditions
+- Past condition, present result: **Si hubiera estudiado medicina, ahora sería médico.**
+- General condition, past result: **Si fuera más alto, habría jugado al baloncesto.**
+## Shorter
+- **De haberlo sabido, habría venido.** More formal.
+- In speech: **Si lo sé, no vengo** (If I'd known, I wouldn't have come).
+@tables
+T Three kinds of condition
+Kind | If part | Result
+real | Si puedo, | voy / iré.
+imagined now | Si pudiera, | iría.
+unreal past | Si hubiera podido, | habría ido.
+@examples
+Si lo hubiera sabido, habría venido. = If I had known, I would have come.
+Si hubieras llamado, te habría esperado. = If you had called, I would have waited for you.
+Si no hubiera llovido, habríamos salido. = If it hadn't rained, we would have gone out.
+Habría aprobado si hubiera estudiado. = I would have passed if I had studied.
+Si hubiéramos salido antes, no habríamos perdido el tren. = If we had left earlier, we wouldn't have missed the train.
+¿Qué habrías hecho si te hubieran visto? = What would you have done if they had seen you?
+Si hubiera estudiado medicina, ahora sería médico. = If I had studied medicine, I would be a doctor now.
+Si no hubiera bebido tanto, hoy estaría bien. = If I hadn't drunk so much, I'd be fine today.
+Si fuera más valiente, se lo habría dicho. = If I were braver, I would have told him or her.
+De haberlo sabido, no lo hubiera comprado. = Had I known, I wouldn't have bought it.
+Si me lo hubieras pedido, te lo habría dado. = If you had asked me for it, I would have given it to you.
+Si hubiesen venido, los habríamos visto. = If they had come, we would have seen them. (-se form)
+@transform
+> One situation, three views
+Si tengo tiempo, te ayudo. = If I have time, I'll help you.
+Si tuviera tiempo, te ayudaría. = If I had time, I would help you.
+Si hubiera tenido tiempo, te habría ayudado. = If I had had time, I would have helped you.
+> From facts to regret
+No estudié. No aprobé. = I didn't study. I didn't pass.
+Si hubiera estudiado, habría aprobado. = If I had studied, I would have passed.
+@dialogue
+A: Si hubiéramos reservado, tendríamos mesa. = If we had booked, we'd have a table.
+B: Si me lo hubieras recordado, habría llamado. = If you had reminded me, I would have called.
+A: ¡Te lo recordé dos veces! = I reminded you twice!
+B: Entonces es culpa mía. ¿Una pizza? = Then it's my fault. A pizza?
+@mistakes
+Si habría sabido, habría venido. | Si hubiera sabido, habría venido. | No **habría** after **si** in standard Spanish.
+Si hubiera estudiado, aprobaría ayer. | Si hubiera estudiado, habría aprobado ayer. | A past result: **habría** + participle.
+Si hubiera sabo | Si hubiera sabido | A participle is needed.
+@exercises
+F Si ___ llegado antes, la habrías visto. (you, informal) | hubieras | The condition.
+F Si hubieras venido, te ___ divertido. | habrías | The result.
+F Si no hubiera comido tanto, ahora no me ___ (doler) el estómago. | dolería | A result in the present.
+M "If I had known" is: | Si había sabido / Si hubiera sabido / Si habría sabido | 2 | Pluperfect subjunctive.
+M "Si hubiera ganado, estaría contento" means the person: | won and is happy / didn't win and isn't happy / will win | 2 | Unreal past, result now.
+T If it hadn't rained, we would have gone out. | Si no hubiera llovido, habríamos salido. | Both parts one step back.
+T If you had called, I would have come. (informal) | Si hubieras llamado, habría venido. | Same pattern.
+B lo / venido / sabido / si / habría / hubiera | Si lo hubiera sabido, habría venido. | "If I had known, I would have come."
+@summary
+- **Si** + **hubiera** + participle, then **habría** (or **hubiera**) + participle.
+- Mixed: **Si hubiera estudiado, ahora sería...**
+- **De haberlo sabido, ...** as a short form.
+
+LESSON 67 | Wishes, Hopes and Regrets | Ojalá, espero que, quisiera, me gustaría, si tan solo.
+@intro
+Wishes run on a scale: things you hope for, things you would like, and things that can no longer be changed. The verb form shows where on the scale you are.
+@rules
+## Hope: possible
+- **Espero que, ojalá** + present subjunctive: **Ojalá venga.** Same subject: **Espero verte pronto.**
+## Would like
+- **Me gustaría, quisiera, me encantaría** + infinitive, or + **que** + imperfect subjunctive.
+## Unreal now
+- **Ojalá** + imperfect subjunctive: **Ojalá pudiera volar.**
+- **Si tan solo** + the same: **Si tan solo tuviera una hora más** (If only I had one more hour).
+## Regret
+- **Ojalá** + **hubiera** + participle. **Me arrepiento de haber...** (I regret having...). **Qué pena que...**
+## Set wishes
+- **¡Que tengas buen viaje! ¡Que aproveche! ¡Que cumplas muchos más!**
+@tables
+T From hope to regret
+Spanish | English | Chance
+Ojalá venga. | I hope he comes. | possible
+Me gustaría que viniera. | I'd like him to come. | a wish
+Ojalá viniera. | I wish he would come. | unlikely
+Ojalá hubiera venido. | I wish he had come. | too late
+@examples
+Espero verte pronto. = I hope to see you soon.
+Espero que te vaya bien. = I hope it goes well for you.
+Ojalá ganemos el partido. = I hope we win the match.
+Me gustaría vivir cerca del mar. = I'd like to live near the sea.
+Me gustaría que me escribieras. = I'd like you to write to me.
+Quisiera hablar con el director. = I would like to speak to the director.
+Ojalá pudiera quedarme. = I wish I could stay.
+Ojalá no fuera lunes. = I wish it weren't Monday.
+Si tan solo supiera cocinar... = If only I could cook...
+Ojalá te hubiera escuchado. = I wish I had listened to you.
+Me arrepiento de haberlo vendido. = I regret having sold it.
+¡Que tengas un buen viaje! = Have a good trip!
+¡Que aproveche! = Enjoy your meal!
+@transform
+> One wish, three distances
+Ojalá haga sol. = I hope it's sunny.
+Ojalá hiciera sol. = I wish it were sunny.
+Ojalá hubiera hecho sol. = I wish it had been sunny.
+> My wish about me, my wish about you
+Me gustaría cantar. = I'd like to sing.
+Me gustaría que cantaras. = I'd like you to sing.
+@dialogue
+A: Mañana es mi examen. = My exam is tomorrow.
+B: ¡Que tengas suerte! Espero que sea fácil. = Good luck! I hope it's easy.
+A: Ojalá hubiera estudiado más. = I wish I had studied more.
+B: Tranquilo, seguro que apruebas. = Don't worry, I'm sure you'll pass.
+@mistakes
+Ojalá que viene. | Ojalá que venga. | **Ojalá** always takes the subjunctive, with or without **que**.
+Espero que yo te vea. | Espero verte. | Same subject: infinitive.
+Me gustaría que vengas. | Me gustaría que vinieras. | After a conditional, standard usage prefers the imperfect subjunctive; the present is heard in Latin America.
+@exercises
+F Espero que ___ (tener, tú) un buen día. | tengas | A possible wish.
+F Ojalá ___ (poder, yo) ir, pero no puedo. | pudiera | Unreal now.
+F ¡Que ___ (descansar, tú)! | descanses | A set wish.
+F Me arrepiento de no ___ ido. | haber | **De** + **haber** + participle.
+M You see someone eating. You say: | ¡Que aproveche! / ¡Ojalá comiera! / ¡Que te mejores! | 1 | "Enjoy your meal."
+T I hope to see you soon. (informal) | Espero verte pronto. | One subject.
+T I wish it weren't Monday. | Ojalá no fuera lunes. | Unreal now.
+B mar / me / cerca / vivir / gustaría / del | Me gustaría vivir cerca del mar. | "I'd like to live near the sea."
+@summary
+- Possible: **ojalá / espero que** + present subjunctive.
+- Wish: **me gustaría que** + imperfect subjunctive.
+- Unreal: **ojalá** + **-ra**. Regret: **ojalá hubiera**...
+- **¡Que...!** for good wishes.
+
+LESSON 68 | Subjunctive with Conjunctions | Para que, antes de que, cuando/ hasta que with future reference, aunque and meaning contrasts.
+@intro
+Some conjunctions always call for the subjunctive, some never, and a third group changes with the meaning: **Cuando llega, comemos** (whenever he arrives) but **Cuando llegue, comeremos** (when he arrives, in the future).
+@rules
+## Always subjunctive
+- **para que** (so that), **antes de que** (before), **sin que** (without), **a menos que** (unless), **con tal de que** (provided that).
+- Same subject: **para, antes de, sin** + infinitive.
+## Time words: future or fact
+- **cuando, hasta que, en cuanto, después de que, mientras**.
+- Still to come: subjunctive: **Te llamo cuando llegue.**
+- Habit or past: indicative: **Te llamo cuando llego. Te llamé cuando llegué.**
+## Aunque
+- A fact: indicative: **Aunque llueve, salgo** (Although it's raining).
+- Even if, or a fact taken as unimportant: subjunctive: **Aunque llueva, saldré.**
+## Always indicative
+- **porque, ya que, puesto que**. But **no porque** + subjunctive.
+@tables
+T Which form?
+Conjunction | Form | Example
+para que | subjunctive | para que lo sepas
+antes de que | subjunctive | antes de que salga
+cuando (future) | subjunctive | cuando llegues
+cuando (habit, past) | indicative | cuando llegas
+aunque (fact) | indicative | aunque es caro
+aunque (even if) | subjunctive | aunque sea caro
+@examples
+Te lo digo para que lo sepas. = I'm telling you so that you know.
+Vámonos antes de que llueva. = Let's go before it rains.
+Cuando seas mayor, lo entenderás. = When you're older, you'll understand.
+Cuando era niño, vivía aquí. = When I was a child, I lived here.
+Espera hasta que vuelva. = Wait until I come back.
+Esperé hasta que volvió. = I waited until he or she came back.
+En cuanto sepa algo, te aviso. = As soon as I know anything, I'll tell you.
+Aunque es caro, lo compro. = Although it's expensive, I'm buying it.
+Aunque sea caro, lo compraré. = Even if it's expensive, I'll buy it.
+Salió sin que nadie lo viera. = He left without anyone seeing him.
+No iré a menos que me inviten. = I won't go unless they invite me.
+Hablo despacio para que me entiendan. = I speak slowly so that they understand me.
+@transform
+> Habit and future
+Cuando tengo tiempo, leo. = When I have time, I read.
+Cuando tenga tiempo, leeré. = When I have time, I'll read.
+> One subject, two subjects
+Cierro la ventana para dormir. = I close the window to sleep.
+Cierro la ventana para que duermas. = I close the window so that you can sleep.
+> Although, even if
+Aunque está cansado, trabaja. = Although he's tired, he's working.
+Aunque esté cansado, trabajará. = Even if he's tired, he'll work.
+@dialogue
+A: Llámame cuando llegues. = Call me when you arrive.
+B: Te llamaré en cuanto baje del avión. = I'll call you as soon as I get off the plane.
+A: No me acuesto hasta que me llames. = I won't go to bed until you call me.
+B: ¡Pero llego a las tres de la mañana! = But I arrive at three in the morning!
+@mistakes
+Cuando llegaré, te llamo. | Cuando llegue, te llamo. | Future after **cuando**: subjunctive.
+para que lo sabes | para que lo sepas | **Para que** always takes the subjunctive.
+antes de que yo salgo | antes de salir | One subject: infinitive.
+@exercises
+F Te aviso cuando ___ (saber, yo) algo. | sepa | Still to come.
+F Siempre me llama cuando ___ (llegar) a casa. | llega | A habit.
+F Lo explico para que lo ___ (entender, tú). | entiendas | Purpose, another subject.
+F No saldremos hasta que ___ (parar) de llover. | pare | Still to come.
+M "Even if it rains, we'll go" is: | Aunque llueve, vamos siempre / Aunque llueva, iremos / Aunque lloverá, iremos | 2 | Subjunctive for "even if".
+T When you arrive, call me. (informal) | Cuando llegues, llámame. | Future + command.
+T I left before it rained. (use "antes de que") | Salí antes de que lloviera. | Past: imperfect subjunctive.
+B vuelva / hasta / espera / que | Espera hasta que vuelva. | "Wait until I come back."
+@summary
+- Always subjunctive: **para que, antes de que, sin que, a menos que**.
+- **cuando, hasta que, en cuanto**: subjunctive only for the future.
+- **aunque**: fact with indicative, "even if" with subjunctive.
+- One subject: preposition + infinitive.

@@ -1,0 +1,652 @@
+PART 7 | Advanced Structure and Spoken European Portuguese | Upper intermediate
+
+LESSON 72 | Passive Voice | Ser + agreeing participle, por agent and estar result state.
+@intro
+The passive puts the thing first: **A ponte foi construída em 1998** (The bridge was built in 1998). Portuguese uses **ser** for the action and **estar** for the result.
+@rules
+## Action: ser + participle
+D slots A carta:subject | foi:ser in any tense | escrita:participle, agrees | pela Ana:agent
+- **é feita, foi feita, era feita, vai ser feita, tem sido feita, deve ser feita**.
+## The agent
+- **por**, joined **pelo, pela**.
+## Result: estar + participle
+- **A porta está fechada** (is shut). **A porta foi fechada** (was shut by someone).
+- **ficar** for the resulting change: **Ficou destruída** (It ended up destroyed).
+## Which participle?
+- The short one: **aceite, pago, entregue, preso, morto** (lesson 36).
+## No passive for receivers
+- "I was told" is **Disseram-me**: **they** form without a subject.
+## In speech
+- Active or **se** is more common (lesson 73).
+@tables
+T Action or result
+Action | Result
+O bolo é cortado. | O bolo está cortado.
+A loja foi aberta às nove. | A loja está aberta.
+O trabalho foi feito. | O trabalho está feito.
+@examples
+A ponte foi construída em 1998. = The bridge was built in 1998.
+O livro foi escrito por Saramago. = The book was written by Saramago.
+As janelas foram abertas pelo vento. = The windows were opened by the wind.
+O jantar é servido às oito. = Dinner is served at eight.
+A loja está fechada. = The shop is closed.
+O museu vai ser renovado. = The museum is going to be renovated.
+O ladrão foi preso ontem. = The thief was arrested yesterday.
+A casa ficou destruída. = The house was left in ruins.
+O problema deve ser resolvido hoje. = The problem must be solved today.
+Disseram-me que estavas doente. = I was told you were ill.
+Roubaram-me a carteira! = My wallet was stolen!
+A proposta foi aceite. = The proposal was accepted.
+@transform
+> Active to passive
+O Rui pintou a parede. = Rui painted the wall.
+A parede foi pintada pelo Rui. = The wall was painted by Rui.
+> Action and result
+A mesa foi reservada. = The table was booked.
+A mesa está reservada. = The table is reserved.
+> Without an agent
+Construíram um hotel. = They built a hotel.
+Foi construído um hotel. = A hotel was built.
+@dialogue
+A: Quando foi construído este mosteiro? = When was this monastery built?
+B: Foi começado no século XVI. = It was begun in the 16th century.
+A: E está bem conservado! = And it's well preserved!
+B: Sim, foi restaurado há pouco tempo. = Yes, it was restored recently.
+@mistakes
+A ponte foi construído. | A ponte foi construída. | Agreement.
+O livro foi escrito de Saramago. | O livro foi escrito por Saramago. | Agent: **por**.
+Eu fui dito que... | Disseram-me que... | No passive for the receiver.
+@exercises
+F A carta foi ___ (escrever) ontem. | escrita | Feminine.
+F O quadro foi pintado ___ uma mulher. | por | Agent.
+F Os bilhetes já ___ vendidos. (were, action) | foram | Plural.
+F A porta ___ aberta; entra! (result) | está | Result.
+F A conta foi ___ (pagar). | paga | Short participle.
+M "I was told" is: | Fui dito / Disseram-me / Estou dito | 2 | **they** form.
+T The bridge was built in 1998. | A ponte foi construída em 1998. | **ser**.
+T My wallet was stolen! | Roubaram-me a carteira! | Literally "they stole me the wallet".
+B oito / servido / jantar / às / é / o | O jantar é servido às oito. | "Dinner is served at eight."
+@summary
+- **ser** + agreeing participle + **por**: action.
+- **estar** + participle: result; **ficar**: ended up.
+- **Disseram-me**: I was told.
+
+LESSON 73 | Passive and Impersonal Se | Vendem-se casas versus vive-se bem; agreement and natural alternatives.
+@intro
+On doors and windows you see **Vendem-se casas** (Houses for sale). With **se**, Portuguese speaks of an action without naming who does it.
+@rules
+## Passive se
+- With an object, the verb agrees: **Vende-se uma casa. Vendem-se casas. Aqui falam-se três línguas.**
+- The unagreeing form (**Vende-se casas**) is common on signs and in speech; careful writing avoids it.
+## Impersonal se
+- Without an object, always singular: **Vive-se bem aqui. Trabalha-se muito. Precisa-se de empregados** (**de**: no agreement).
+## Placement
+- As other pronouns: **Diz-se que... Como se diz? Não se pode fumar.**
+## Alternatives
+- **a gente**, **as pessoas**, **uma pessoa**, the **they** form: **Dizem que vai chover.**
+## Recipes and instructions
+- **Corta-se a cebola e junta-se o azeite.**
+## No agent
+- Never "por alguém" with **se**.
+@tables
+T Agree or not?
+Sentence | Verb | Why
+Alugam-se quartos. | plural | quartos is what is rented
+Aluga-se um quarto. | singular | one room
+Precisa-se de cozinheiros. | singular | de + noun
+Come-se bem aqui. | singular | no object
+@examples
+Vendem-se casas. = Houses for sale.
+Aluga-se apartamento. = Flat to let.
+Vive-se bem no campo. = Life is good in the country.
+Precisa-se de empregado. = Assistant wanted.
+Aqui fala-se inglês. = English is spoken here.
+Não se pode fumar aqui. = You can't smoke here.
+Como se diz "spoon" em português? = How do you say "spoon" in Portuguese?
+Diz-se que o verão vai ser quente. = They say the summer will be hot.
+Bebe-se muito café em Portugal. = A lot of coffee is drunk in Portugal.
+As sardinhas comem-se com pão. = Sardines are eaten with bread.
+Batem-se os ovos e junta-se o açúcar. = The eggs are beaten and the sugar is added.
+Dizem que ele é milionário. = They say he's a millionaire.
+@transform
+> One and many
+Vende-se um carro. = Car for sale.
+Vendem-se carros. = Cars for sale.
+> Three ways to be general
+Em Portugal as pessoas jantam tarde. = In Portugal people eat dinner late.
+Em Portugal janta-se tarde. = In Portugal dinner is eaten late.
+> Passive and se
+O pão é feito com farinha. = Bread is made with flour.
+O pão faz-se com farinha. = Bread is made with flour.
+@dialogue
+A: Como se faz o caldo verde? = How do you make caldo verde?
+B: Cozem-se as batatas e junta-se a couve cortada fina. = You boil the potatoes and add the finely cut cabbage.
+A: Come-se quente ou frio? = Is it eaten hot or cold?
+B: Quente, claro! Com uma rodela de chouriço. = Hot, of course! With a slice of chouriço.
+@mistakes
+Vende-se casas. (careful writing) | Vendem-se casas. | The verb agrees with **casas**.
+Precisam-se de empregados. | Precisa-se de empregados. | **de**: no agreement.
+Não pode-se fumar. | Não se pode fumar. | Magnet **não**.
+@exercises
+F ___-se quartos. (alugar) | Alugam | Plural.
+F ___-se bem aqui. (comer) | Come | No object: singular.
+F Como ___ escreve isto? | se | After **como**, before the verb.
+F ___-se de motoristas. (precisar) | Precisa | With **de**.
+M "In Portugal dinner is eaten late": | Em Portugal janta-se tarde / Em Portugal jantam-se tarde | 1 | Impersonal: singular.
+T You can't smoke here. | Não se pode fumar aqui. | **não se pode**.
+T Houses for sale. | Vendem-se casas. | A common sign.
+B café / Portugal / muito / em / bebe-se | Bebe-se muito café em Portugal. | "A lot of coffee is drunk in Portugal."
+@summary
+- **se** + object: verb agrees: **Vendem-se casas.**
+- **se** without object or with **de**: singular.
+- Placement as usual: **Diz-se; Não se diz.**
+- Also **Dizem que, as pessoas, a gente**.
+
+LESSON 74 | Causative Structures | Fazer/deixar + infinitive, mandar and personal infinitive/subject choices.
+@intro
+To make, have or let somebody do something: **fazer, mandar, deixar** + infinitive: **Deixa-me falar!** (Let me speak!)
+@rules
+## Three verbs
+- **fazer** make: **Este filme faz-me chorar.** **mandar** order, have done: **Mandei arranjar o carro** (I had the car fixed). **deixar** let: **Deixa entrar o gato.**
+## The person
+- Pronoun direct: **Mandei-o sair. Deixa-as brincar.** With a second object often **lhe**: **Fiz-lhe ler a carta.**
+## Noun as subject: personal infinitive possible
+- **Mandei os alunos sair / saírem.** **Deixa os miúdos brincarem.** Both are used; with a pronoun the plain infinitive.
+## With que
+- **Mandou que saíssemos. Fez com que todos rissem** (It made everyone laugh). **Deixa que eu faço!** (Let me do it!)
+## To get something done for you
+- **Cortei o cabelo** is usually "I had my hair cut". Clear: **Fui cortar o cabelo.**
+## Make + adjective
+- **deixar, pôr, fazer**: **Isto deixa-me triste. Fazes-me feliz.**
+@tables
+T Make, have, let
+Portuguese | English
+Fez-me rir. | He made me laugh.
+Mandei pintar a casa. | I had the house painted.
+Deixei-o dormir. | I let him sleep.
+Isso põe-me nervoso. | That makes me nervous.
+@examples
+Deixa-me falar! = Let me speak!
+Este filme faz-me chorar. = This film makes me cry.
+Mandei arranjar o carro. = I had the car fixed.
+Deixa entrar o gato. = Let the cat in.
+O professor mandou-nos sair. = The teacher made us leave.
+Não me faças rir! = Don't make me laugh!
+Os pais deixam-na sair à noite. = Her parents let her go out at night.
+Deixa os miúdos brincarem. = Let the kids play.
+Fizeste-me esperar uma hora! = You made me wait an hour!
+A notícia deixou-me triste. = The news made me sad.
+Vou cortar o cabelo amanhã. = I'm getting my hair cut tomorrow.
+O discurso fez com que todos rissem. = The speech made everyone laugh.
+@transform
+> Do it, have it done
+Lavei o carro. = I washed the car.
+Mandei lavar o carro. = I had the car washed.
+> Make and let
+Ela faz-me trabalhar. = She makes me work.
+Ela deixa-me trabalhar. = She lets me work.
+> With a noun, with a pronoun
+Deixei as crianças verem o filme. = I let the children watch the film.
+Deixei-as ver o filme. = I let them watch the film.
+@dialogue
+A: Porque estás a rir? = Why are you laughing?
+B: O Zé faz-me sempre rir! = Zé always makes me laugh!
+A: Deixa-me ver o vídeo! = Let me see the video!
+B: Não posso, mandaram-me desligar o telemóvel. = I can't, they told me to switch off my phone.
+@mistakes
+Deixa eu falar! (in Portugal) | Deixa-me falar! | **deixa eu** is Brazilian speech.
+Fiz o carro arranjar. (had it fixed) | Mandei arranjar o carro. | Services: **mandar**.
+Deixei-as verem o filme. | Deixei-as ver o filme. | Plain infinitive with a pronoun.
+@exercises
+F Deixa-___ passar! (me) | me | Pronoun after the verb.
+F ___ pintar a casa. (I had) | Mandei | **mandar**.
+F Não me ___ (fazer, tu) rir! | faças | Negative command.
+F Isso ___-me feliz. (fazer) | faz | "Makes me happy".
+M "I let him sleep" is: | Deixei-o dormir / Deixei ele dormir / Mandei-o dormir | 1 | **deixar** + direct pronoun.
+M "Fui cortar o cabelo" usually means: | I cut my own hair / I had my hair cut | 2 | At the hairdresser's.
+T Let me speak! (informal) | Deixa-me falar! | Command.
+T This film makes me cry. | Este filme faz-me chorar. | **fazer** + infinitive.
+B carro / arranjar / mandei / o | Mandei arranjar o carro. | "I had the car fixed."
+@summary
+- **fazer** make, **mandar** have done, order, **deixar** let.
+- Pronoun: **Mandei-o sair.**
+- Noun + infinitive with or without an ending.
+- **deixar / pôr / fazer** + adjective.
+
+LESSON 75 | Direct and Indirect Speech | Reported statements, questions, commands and sequence of tenses.
+@intro
+Reporting words later shifts tenses, pronouns and time words: **"Venho amanhã." → Ele disse que vinha no dia seguinte.**
+@rules
+## Statements
+- **dizer que, contar que, responder que**. Present report: no shift: **Diz que vem.**
+## After a past verb
+- Present to imperfeito: **"Estou bem": disse que estava bem.** Perfeito to mais-que-perfeito: **"Comi": disse que tinha comido.** Future to condicional or imperfeito: **"Irei / Vou": disse que iria / ia.**
+- Imperfeito stays.
+## Questions
+- **perguntar se**; with question words: **Perguntou onde eu morava.** No **é que** needed.
+## Commands
+- **pedir / dizer / mandar para** + personal infinitive: **Disse-me para esperar.** Formal: **que** + conjuntivo: **Disse-me que esperasse.**
+## Words that shift
+- **hoje: nesse dia; ontem: no dia anterior; amanhã: no dia seguinte; aqui: ali; este: aquele; vir: ir**.
+@tables
+T Tenses after a past verb
+Direct | Reported
+"Moro aqui." | disse que morava ali
+"Perdi a chave." | disse que tinha perdido a chave
+"Vou ligar." | disse que ia ligar
+"Espera!" | disse-me para esperar
+@examples
+Ela diz que está cansada. = She says she's tired.
+Ela disse que estava cansada. = She said she was tired.
+Ele contou que tinha vendido o carro. = He said he had sold the car.
+O Rui prometeu que vinha. = Rui promised he'd come.
+Perguntou-me se eu tinha fome. = He asked me if I was hungry.
+Perguntaram onde ficava a estação. = They asked where the station was.
+A médica disse-me para descansar. = The doctor told me to rest.
+Pedi-lhe para não fazer barulho. = I asked him not to make noise.
+Disse que voltava no dia seguinte. = He said he'd be back the next day.
+Diz-lhe que eu já saí. = Tell her I've already left.
+Queria saber o que se passava. = I wanted to know what was going on.
+Disseram-me que o museu estava fechado. = I was told the museum was closed.
+@transform
+> Statement
+"Tenho sono." = "I'm sleepy."
+Ele diz que tem sono. = He says he's sleepy.
+Ele disse que tinha sono. = He said he was sleepy.
+> Question
+"Falas inglês?" = "Do you speak English?"
+Perguntou-me se eu falava inglês. = He asked me if I spoke English.
+> Command
+"Fecha a porta!" = "Close the door!"
+Disse-me para fechar a porta. = He told me to close the door.
+@dialogue
+A: O que disse a Marta? = What did Marta say?
+B: Disse que chegava tarde e que não esperássemos por ela. = She said she'd be late and that we shouldn't wait for her.
+A: Perguntaste-lhe se trazia a sobremesa? = Did you ask her if she was bringing dessert?
+B: Perguntei. Respondeu que a tinha esquecido em casa! = I did. She answered that she'd forgotten it at home!
+@mistakes
+Disse ele vem. | Disse que ele vinha. | **que** is needed.
+Perguntou se onde eu morava. | Perguntou onde eu morava. | No **se** with a question word.
+Disse-me esperar. | Disse-me para esperar. | Command: **para** + infinitive.
+@exercises
+F Ele disse que ___ (estar) doente. | estava | Present to imperfeito.
+F Ela disse que já ___ comido. | tinha | Perfeito to mais-que-perfeito.
+F Perguntou-me ___ eu queria chá. | se | Yes/no question.
+F Disse-me ___ não fumar. | para | Command.
+F Prometeu que ___ (telefonar, spoken). | telefonava | Future to imperfeito.
+M "Amanhã" reported later is: | ontem / no dia seguinte / hoje | 2 | "The next day".
+T She said she was tired. | Ela disse que estava cansada. | Shift.
+T He told me to wait. | Ele disse-me para esperar. | **para**.
+B ficava / estação / onde / a / perguntaram | Perguntaram onde ficava a estação. | "They asked where the station was."
+@summary
+- **que, se, onde...**; commands **para** + infinitive.
+- After a past verb: **-ava / -ia, tinha feito, iria / ia**.
+- **no dia seguinte, no dia anterior, nesse dia**.
+
+LESSON 76 | Verbal Periphrases | Andar a, continuar a, acabar de, voltar a, deixar de, ficar a and estar para.
+@intro
+Verb phrases show the stage of an action: starting, going on, stopping, repeating. You know **estar a**. Here is the whole family.
+@rules
+## Starting
+- **começar a**; **pôr-se a** suddenly: **Pôs-se a chorar.** **desatar a** burst into.
+## Going on
+- **estar a** now; **andar a** these days; **continuar a** go on; **ir** + gerund: little by little: **Vou andando** (I'd better be off). **ficar a** stay doing: **Fiquei a ver televisão.**
+## Ending
+- **acabar de** finish, have just; **deixar de, parar de** stop; **acabar por** end up: **Acabei por ficar.**
+## Again
+- **voltar a**: **Voltou a chover.** **tornar a** (more formal).
+## About to
+- **estar para**: **Estou para sair**; **estar prestes a**. **estar por** + infinitive: still to be done: **A cama está por fazer.**
+## Used to
+- **costumar**: no link: **Costumo correr de manhã** (I usually run in the morning).
+## Get to
+- **chegar a**: **Cheguei a pensar que...** (I even thought that...)
+@tables
+T Stages of an action
+Phrase | English
+Estou para ler. | I'm about to read.
+Começo a ler. | I start reading.
+Continuo a ler. | I go on reading.
+Acabei de ler. | I've just finished reading.
+Voltei a ler. | I read again.
+Deixei de ler. | I stopped reading.
+@examples
+Começou a nevar. = It started to snow.
+Ela pôs-se a rir. = She started laughing.
+Ando a aprender italiano. = I've been learning Italian.
+Continua a falar, estou a ouvir. = Go on talking, I'm listening.
+Acabo de falar com ele. = I've just spoken to him.
+Deixei de comer carne. = I've stopped eating meat.
+Voltaste a perder as chaves? = Have you lost your keys again?
+Acabámos por ficar em casa. = We ended up staying at home.
+Costumo almoçar à uma. = I usually have lunch at one.
+Fiquei a dormir até tarde. = I slept in.
+O trabalho ainda está por fazer. = The work still has to be done.
+Para de gritar! = Stop shouting!
+Bem, vou andando. = Well, I'd better be going.
+@transform
+> Four stages
+Vou trabalhar. = I'm going to work.
+Comecei a trabalhar. = I started working.
+Estou a trabalhar. = I'm working.
+Acabei de trabalhar. = I've finished working.
+> Finish and end up
+Acabei de comprar o carro. = I've just bought the car.
+Acabei por comprar o carro. = I ended up buying the car.
+> Usually, used to
+Costumo correr. = I usually run.
+Costumava correr. = I used to run.
+@dialogue
+A: Ainda andas a estudar japonês? = Are you still studying Japanese?
+B: Não, deixei de estudar. Mas vou voltar a tentar! = No, I stopped. But I'm going to try again!
+A: Eu acabei por escolher o português. = I ended up choosing Portuguese.
+B: E continuas a gostar? = And do you still like it?
+@mistakes
+Acabei de ficar em casa. (ended up) | Acabei por ficar em casa. | **acabar por**.
+Parei a fumar. | Parei de fumar. | **parar de, deixar de**.
+Costumo de almoçar cedo. | Costumo almoçar cedo. | No link word.
+@exercises
+F Voltou ___ chover. | a | "Again".
+F Acabei ___ chegar. (have just) | de | **acabar de**.
+F Acabámos ___ ir a pé. (ended up) | por | **acabar por**.
+F Ele deixou ___ fumar. | de | Stop.
+F Eu ___ jantar às oito. (usually) | costumo | No preposition.
+F Ainda está tudo ___ fazer! | por | Still to be done.
+M "Ando a dormir mal" refers to: | right now / the last days or weeks | 2 | A period.
+T She started laughing. (pôr-se) | Ela pôs-se a rir. | Suddenly.
+T I usually have lunch at one. | Costumo almoçar à uma. | **costumar**.
+B carne / de / deixei / comer | Deixei de comer carne. | "I've stopped eating meat."
+@summary
+- Start: **começar a, pôr-se a**. Go on: **continuar a, andar a**.
+- Stop: **deixar de, parar de**. Just done: **acabar de**; end up: **acabar por**.
+- Again: **voltar a**. Usually: **costumar**.
+
+LESSON 77 | Elision, Linking and Contractions | Natural sound linking, unstressed vowel reduction, written contractions and clitic spelling.
+@intro
+Fast European Portuguese seems to swallow half the letters. Once you know which ones go, listening becomes far easier.
+@rules
+## Vowels that vanish
+- Unstressed **e**: **de repente** "d'rrpent", **pequeno** "p'keno", **telefone** "tl'fon". Final **e** after a consonant: **noite** "noit". Unstressed **o** as a short "oo", often nearly silent: **bonito** "bunit".
+## Vowels that meet
+- Two equal ones become one: **a amiga** "amiga". Final **e** or **o** before a vowel becomes a glide or drops: **de avião** "djavião" in fast speech, **como está** "komushtá".
+## Final s
+- "Sh", but "z" before a vowel, "zh" before a voiced consonant: **as aulas** "az aulas", **os dias** "ozh dias".
+## Short forms in speech
+- **está: 'tá; estou: 'tou; para: p'ra; para o: pró; com o: co'o; você: 'cê** is Brazilian.
+## Written contractions
+- Obligatory: **do, na, pelo, neste, daquele**. With an apostrophe only in fixed names: **copo-d'água** (wedding reception).
+## Clitics on paper
+- Hyphens: **dá-mo, vê-lo, levantamo-nos**. In speech they are one word with the verb.
+@tables
+T Written and heard
+Written | Sounds like | English
+Está bem. | 'tá bem | OK.
+Estou aqui. | 'tou aqui | I'm here.
+para mim | p'ra mim | for me
+os amigos | ozamigush | the friends
+mais ou menos | maizoumenush | more or less
+excelente | shlent | excellent
+@examples
+Está bem! = OK!
+Estou aqui. = I'm here.
+De nada. = You're welcome.
+mais ou menos = more or less, so-so
+as horas = the hours
+os olhos azuis = the blue eyes
+Vou para casa. = I'm going home.
+Como está? = How are you? (formal)
+Até amanhã! = See you tomorrow!
+O telefone está desligado. = The telephone is switched off.
+Fecha a janela. = Close the window.
+Esqueceste-te? = Did you forget?
+É excelente! = It's excellent!
+@transform
+> From careful to fast
+Estou a ver. = I see.
+'Tou a ver. = I see. (as spoken)
+> The final s changes
+as mesas = the tables (sh)
+as aulas = the classes (z)
+> Two vowels become one
+a amiga = the friend
+a hora = the hour
+@dialogue
+A: 'Tás aí? = Are you there? (as spoken)
+B: 'Tou! Já vou p'ra baixo. = I am! I'm coming down. (as spoken)
+A: 'Tá bem, espero aqui. = OK, I'll wait here. (as spoken)
+B: São só cinco minutos! = Just five minutes!
+@mistakes
+Writing 'tou in an application | Estou | Short forms belong to speech and messages.
+Pronouncing every vowel in **telefone** | tl'fon | Unstressed **e** nearly disappears.
+"ush amigush" with sh in **os** | ozamigush | Before a vowel the **s** becomes "z".
+@exercises
+M "'Tá bem" stands for: | Estava bem / Está bem / Até bem | 2 | "OK".
+M In "as aulas" the first s sounds: | sh / z / s | 2 | Before a vowel.
+M In "os dias" the first s sounds: | zh / s / silent | 1 | Before a voiced consonant.
+F Written form: 'tou = ___ | estou | From **estar**.
+F Written form: p'ra = ___ | para | Preposition.
+T I'm going home. | Vou para casa. | Spoken "p'ra casa".
+T See you tomorrow! | Até amanhã! | The vowels link: "at'amanhã".
+B desligado / telefone / o / está | O telefone está desligado. | "The telephone is switched off."
+R Os meus amigos estão à espera de um comboio excelente. | My friends are waiting for an excellent train. | "ozh meuz amigush shtão..."
+@summary
+- Unstressed **e** and **o** shrink or vanish.
+- Final **s**: "sh", "z" before a vowel, "zh" before a voiced consonant.
+- **'tou, 'tá, p'ra** in speech only.
+- Written: **do, na, pelo**, hyphens with pronouns.
+
+LESSON 78 | Idiomatic Structures | Dar-se com, apetecer, custar, faltar, levar time, haver and common European phrases.
+@intro
+Some everyday ideas have their own structure in Portuguese. The thing is the subject and the person appears as **me, te, lhe**: **Apetece-me um gelado** (I feel like an ice cream).
+@rules
+## Verbs that turn things round
+- **apetecer** feel like: **Apetece-te sair?** **custar** cost, be hard: **Custa-me levantar cedo.** **faltar** be missing: **Faltam-me dois euros.** **doer** hurt: **Doem-me os pés.** **fazer falta** be needed. **parecer** seem.
+- The verb agrees with the thing: **Doem-me os pés.**
+## Take time
+- **levar, demorar**: **O comboio leva três horas. Demoraste muito!**
+## Dar
+- **dar-se bem com** get on with; **dar jeito** be handy: **Dava-me jeito um carro**; **dar para** be enough, possible: **Dá para dois?**; **dar uma volta** go for a walk; **tanto me dá** I don't mind.
+## Ficar
+- **ficar** + adjective: become: **Fiquei contente.** **ficar bem a**: suit: **Fica-te bem!**
+## Handy phrases
+- **ter jeito para** be good at; **fazer anos** have a birthday; **valer a pena** be worth it; **estar farto de** be fed up with; **não faz mal** it doesn't matter; **pois é; se calhar** maybe; **ora bem** well then.
+@tables
+T Turned-round verbs
+Portuguese | Literally | English
+Apetece-me um café. | a coffee appeals to me | I feel like a coffee.
+Falta-me tempo. | time is lacking to me | I don't have enough time.
+Doem-me os olhos. | the eyes hurt me | My eyes hurt.
+Custa-me dizer isto. | it costs me to say this | It's hard for me to say this.
+@examples
+Apetece-me um gelado. = I feel like an ice cream.
+Não me apetece sair. = I don't feel like going out.
+Faltam dois dias para as férias. = There are two days left until the holidays.
+Doem-me as costas. = My back hurts.
+A viagem leva três horas. = The journey takes three hours.
+Dou-me bem com a minha sogra. = I get on well with my mother-in-law.
+Dava-me jeito uma ajuda. = Some help would come in handy.
+Vamos dar uma volta? = Shall we go for a walk?
+Esse casaco fica-te bem! = That coat suits you!
+Vale a pena visitar Óbidos. = It's worth visiting Óbidos.
+Estou farta de esperar! = I'm fed up with waiting! (a woman)
+Se calhar ele não vem. = Maybe he's not coming.
+Hoje faço anos! = It's my birthday today!
+@transform
+> The person becomes a small pronoun
+Quero um gelado. = I want an ice cream.
+Apetece-me um gelado. = I feel like an ice cream.
+> One and many
+Dói-me o pé. = My foot hurts.
+Doem-me os pés. = My feet hurt.
+> Two kinds of maybe
+Talvez ele venha. = Maybe he'll come.
+Se calhar ele vem. = Maybe he'll come. (everyday)
+@dialogue
+A: Apetece-te ir ao cinema? = Do you feel like going to the cinema?
+B: Hoje não, dói-me a cabeça. = Not today, I have a headache.
+A: Que pena! Se calhar vou sozinha. = What a pity! Maybe I'll go alone.
+B: Vai! Dizem que o filme vale a pena. = Go! They say the film is worth it.
+@mistakes
+Eu apeteço um café. | Apetece-me um café. | The coffee is the subject.
+Dói-me os pés. | Doem-me os pés. | The verb agrees with **pés**.
+Se calhar ele venha. | Se calhar ele vem. | **se calhar** + indicative.
+@exercises
+F Apetece-___ uma sopa? (you, informal) | te | Receiver.
+F ___-me as pernas. (doer) | Doem | Plural.
+F A viagem ___ duas horas. (levar) | leva | "Takes".
+F Vale a ___ esperar. | pena | "Worth it".
+F Hoje a Rita faz ___. | anos | Birthday.
+M "Fica-te bem" is said about: | clothes that suit you / your health / a place | 1 | "It suits you."
+T I don't feel like going out. | Não me apetece sair. | Magnet **não**.
+T I get on well with my mother-in-law. | Dou-me bem com a minha sogra. | **dar-se bem com**.
+B volta / dar / vamos / uma | Vamos dar uma volta? | "Shall we go for a walk?"
+@summary
+- **apetece-me, dói-me, falta-me, custa-me**: the thing is the subject.
+- **levar / demorar** time; **dar-se bem com; dar jeito; vale a pena**.
+- **fica-te bem, faço anos, se calhar, estar farto de**.
+
+LESSON 79 | Register, Dialect and Practical Dialogues | Portuguese forms of address, colloquial discourse markers, regional variation and everyday situations.
+@intro
+The way you speak in Portugal depends on who is listening. This lesson compares registers, shows typical filler words and points out regional and Brazilian differences.
+@rules
+## Address, from close to distant
+- **tu – name or family word (a Ana, a mãe) – no pronoun – o senhor, a senhora – o doutor, a senhora engenheira**: titles are common at work.
+## Fillers and reactions
+- **pois** right; **pronto** well, that's it; **então** so, well; **olha / olhe** look; **ora** well; **pá** (very informal, "man"); **tipo** like; **epá!** wow; **a sério?** really?; **que giro!** how nice!
+## Informal words
+- **fixe** cool; **giro** cute, funny; **bué** very, lots (young people); **chato** boring, annoying; **malta** the folks; **miúdo** kid; **bica** espresso in Lisbon, **cimbalino** or simply **café** in Porto.
+## Regions
+- North: **v** can sound like "b", **vós** forms survive. Alentejo and Algarve: gerund (**estou comendo**). Madeira and Azores have their own accents. All are Portuguese.
+## Portugal and Brazil
+- **autocarro / ônibus; comboio / trem; pequeno-almoço / café da manhã; telemóvel / celular; casa de banho / banheiro; sumo / suco; gelado / sorvete**.
+@tables
+T Three levels
+Informal | Neutral | Formal
+Tás bom? | Tudo bem? | Como está o senhor?
+Fixe! | Ótimo! | Com certeza.
+Olha lá! | Desculpa! | Com licença, por favor.
+Tchau! | Até logo! | Com os melhores cumprimentos (letter)
+@examples
+Então, tudo bem? = So, how are things?
+Pois, tens razão. = Right, you're right.
+Pronto, vamos embora. = OK then, let's go.
+Que giro! = How nice! / How cute!
+A festa foi bué fixe! = The party was really cool! (young people)
+A sério? = Really?
+O senhor doutor pode receber-me? = Can you see me, doctor? (formal)
+A mãe quer um chá? = Would you like a tea, Mum? (polite, family)
+Perdi o autocarro. = I missed the bus.
+Onde é a casa de banho? = Where's the toilet?
+Uma bica, se faz favor. = An espresso, please. (Lisbon)
+Com os melhores cumprimentos = Kind regards (end of a letter)
+@transform
+> The same request, three levels
+Passa-me o sal. = Pass me the salt.
+Podes passar-me o sal? = Can you pass me the salt?
+A senhora podia passar-me o sal, por favor? = Could you pass me the salt, please? (formal)
+> Portugal, Brazil
+Vou de autocarro. = I'm going by bus.
+Vou de ônibus. = I'm going by bus. (Brazilian)
+@dialogue
+A: Bom dia! Queria marcar uma consulta. = Good morning! I'd like to make an appointment.
+B: Com certeza. Para que dia dava jeito à senhora? = Certainly. Which day would suit you?
+A: Pode ser quinta-feira de manhã? = Could it be Thursday morning?
+B: Pode, às dez e meia. Então até quinta! = Yes, at half past ten. See you on Thursday, then!
+@mistakes
+Tu podes ajudar-me? (to a policeman) | O senhor podia ajudar-me? | Formal.
+Onde é o banheiro? (in Portugal) | Onde é a casa de banho? | Brazilian word; understood, but different.
+Bué obrigado! (at an interview) | Muito obrigado! | **bué** is slang.
+@exercises
+M "Fixe" means: | fixed / cool / fish | 2 | Informal.
+M In Portugal, a train is: | o trem / o comboio / o autocarro | 2 | **trem** is Brazilian.
+M "Pois" most often shows: | disagreement / that you are listening and agree / surprise | 2 | Very frequent.
+F Vou de ___. (bus, Portugal) | autocarro | Brazil: **ônibus**.
+F O meu ___ está sem bateria. (mobile phone, Portugal) | telemóvel | Brazil: **celular**.
+F A ___? Não acredito! (really?) | sério | **a sério**.
+T Where's the toilet? | Onde é a casa de banho? | Also **Onde fica**.
+T I'd like to make an appointment. | Queria marcar uma consulta. | Polite imperfeito.
+B embora / vamos / pronto | Pronto, vamos embora. | "OK then, let's go."
+@summary
+- Choose **tu**, a name, no pronoun, or **o senhor / a senhora**.
+- **pois, pronto, então, olha, a sério?**
+- Slang: **fixe, giro, bué, malta**.
+- Portugal: **autocarro, comboio, telemóvel, casa de banho**.
+
+LESSON 80 | Putting Everything Together | Build connected narratives using clitics, aspect, conditions, personal infinitive and subjunctive.
+@intro
+Everything comes together here. Follow one idea through its forms, then read a short story and notice the pronouns, the tenses and the two special Portuguese tools: the personal infinitive and the future subjunctive.
+@rules
+## Checks for every sentence
+D slots who?:verb ending | whom?:pronoun and its place | when?:tense | fact or wish?:conjuntivo
+## A short story
+- Ontem **estava a chover** quando **saí** do trabalho. **Tinha-me esquecido** do guarda-chuva e **corri** até à paragem. Uma senhora **disse-me**: "**Entre** aqui, antes de **ficar** todo molhado!" **Dei-lhe** os meus agradecimentos e **ficámos** à conversa. Afinal, **era** a mãe de um colega meu! "**Quando o vir**", disse ela, "**dou-lhe** um abraço seu." Se não **tivesse chovido**, nunca a **teria conhecido**.
+## Where is the pronoun?
+- After: **Dou-lhe.** Magnet: **Não lhe dou. Quando o vir.** With **ter**: **Tinha-me esquecido.**
+## Special tools
+- **antes de saíres, para comermos**; **quando chegares, se puder**.
+@tables
+T One idea in many forms
+Portuguese | English
+Dou o livro ao rapaz. | I give the boy the book.
+Dou-lhe o livro. | I give him the book.
+Dou-lho. | I give it to him.
+Não lho dou. | I don't give it to him.
+Dei-lho. | I gave it to him.
+Vou dar-lho. | I'm going to give it to him.
+Quero que lho dês. | I want you to give it to him.
+Se puder, dou-lho. | If I can, I'll give it to him.
+Se pudesse, dava-lho. | If I could, I'd give it to him.
+@examples
+Bom dia! Sou estudante e moro em Lisboa há dois anos. = Good morning! I'm a student and I've lived in Lisbon for two years.
+Quando cheguei, eles já tinham jantado. = When I arrived, they had already had dinner.
+Trouxe umas fotos para tu veres. = I brought some photos for you to see.
+Quando tiveres tempo, passa por cá. = When you have time, drop by.
+Acho que ela não se lembra de mim. = I think she doesn't remember me.
+Se me tivesses pedido, tinha-to emprestado. = If you had asked me, I would have lent it to you.
+Gostava que me explicasses isto outra vez. = I'd like you to explain this to me again.
+Estava a preparar o jantar quando faltou a luz. = I was making dinner when the lights went out.
+O bairro onde vivemos foi construído nos anos sessenta. = The neighbourhood where we live was built in the sixties.
+Tenho andado a ler um livro que me deram nos anos. = I've been reading a book I was given for my birthday.
+Embora seja difícil, vale a pena continuar. = Although it's difficult, it's worth going on.
+Ao sairmos do teatro, encontrámos o Miguel, que não víamos há anos. = As we left the theatre, we met Miguel, whom we hadn't seen for years.
+@transform
+> From a noun to one short word
+Vejo o rapaz. = I see the boy.
+Vejo-o. = I see him.
+Dou-lhe o livro. = I give him the book.
+Dou-lho. = I give it to him.
+Dei-lho. = I gave it to him.
+Se tivesse tempo, dava-lho. = If I had time, I would give it to him.
+Se tiver tempo, dou-lho. = If I have time, I will give it to him.
+> Fact, hope, wish
+Ele vem. = He's coming.
+Espero que ele venha. = I hope he comes.
+Gostava que ele viesse. = I'd like him to come.
+@dialogue
+A: Há quanto tempo! Então, o que tens feito? = Long time no see! So, what have you been up to?
+B: Mudei-me para Setúbal. Ando a remodelar a casa. = I've moved to Setúbal. I've been renovating the house.
+A: Se eu soubesse, tinha-te ajudado! = If I'd known, I would have helped you!
+B: Ainda há muito por fazer... Quando puderes, aparece! = There's still a lot to do... When you can, drop in!
+A: Combinado! É melhor eu levar as ferramentas? = It's a deal! Had I better bring the tools?
+B: Leva, e fica para jantar connosco. = Do, and stay for dinner with us.
+@mistakes
+Não dou-lho. | Não lho dou. | Magnet **não**.
+Quando chegas, liga-me. | Quando chegares, liga-me. | Future subjunctive.
+Se teria tempo, dava-lho. | Se tivesse tempo, dava-lho. | Conjuntivo after **se**.
+@exercises
+F Quando ___ (ver, tu) a Ana, dá-lhe um beijinho. | vires | Future subjunctive of **ver**.
+F Trouxe pão para nós ___ (comer). | comermos | Personal infinitive.
+F Se eu ___ (ser) a ti, ia ao médico. | fosse | Unreal.
+F Já não ___ via há anos! (you, informal) | te | Magnet **não**.
+F Ele disse que ___ (vir) no dia seguinte. | vinha | Reported speech.
+M "I've been working a lot lately" is: | Trabalhei muito ontem / Tenho trabalhado muito / Tinha trabalhado muito | 2 | Repeated up to now.
+M In Portugal "I'm eating" is: | Estou comendo / Estou a comer / Sou a comer | 2 | **estar a**.
+T I gave it to him. (o livro) | Dei-lho. | **lhe + o**.
+T If I had known, I would have come. (spoken) | Se tivesse sabido, tinha vindo. | Unreal past.
+T I hope you like it. (informal) | Espero que gostes. | Conjuntivo.
+B tempo / cá / quando / por / passa / tiveres | Quando tiveres tempo, passa por cá. | "When you have time, drop by."
+@summary
+- **Dou-lho, não lho dou, vou dar-lho, dava-lho.**
+- **estar a** now, **tenho feito** lately, **tinha feito** before.
+- **para comermos, quando chegares**: the special Portuguese tools.
+- Listen a lot: the vowels hide, but the grammar is all there. Bom trabalho e até breve!

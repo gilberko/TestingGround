@@ -1,0 +1,797 @@
+PART 1 | Alphabet and Fundamentals | Beginner
+
+LESSON 1 | Alphabet and Spelling | Latin alphabet, ä/ö/ü, ß, noun capitalization and spelling conventions.
+@intro
+German uses the same 26 letters as English plus four more: **ä, ö, ü** and **ß**. Spelling is regular, so after a few rules you can read almost any word aloud.
+The most visible difference: every noun is written with a capital letter.
+@rules
+## The extra letters
+- **ä, ö, ü** are vowels of their own, not decoration: **schon** (already) and **schön** (beautiful) are different words.
+- If you cannot type them, write **ae, oe, ue**.
+- **ß** (Eszett) is a sharp S. It stands after long vowels and diphthongs: **Straße, heiß**. After short vowels write **ss**: **Wasser**. Switzerland uses **ss** everywhere.
+## Capital letters
+- All nouns: **das Haus, die Liebe**. Also the formal **Sie** (you) and **Ihr** (your).
+- **ich** (I) is small, except at the start of a sentence. Adjectives of nationality are small: **deutsch**.
+## Letter names
+- **J** is "yott", **V** is "fow", **W** is "vay", **Y** is "üpsilon", **Z** is "tsett". **E** sounds like "ay" and **I** like "ee".
+## Long words
+- Nouns are joined without spaces: **Haustür** (house door).
+@tables
+T Special letters
+Letter | Hint | Example
+ä | like "e" in "bed" | der Käse (cheese)
+ö | say "ay" with round lips | schön (beautiful)
+ü | say "ee" with round lips | die Tür (door)
+ß | sharp "s" | die Straße (street)
+@examples
+der Apfel = the apple
+die Äpfel = the apples
+das Mädchen = the girl
+das Öl = the oil
+fünf = five
+groß = big
+das Wasser = the water
+die Straße = the street
+der Schlüssel = the key
+die Haustür = the front door
+Ich heiße Jörg. = My name is Jörg.
+Wie schreibt man das? = How do you spell that?
+@transform
+> Two dots change the word
+schon = already
+schön = beautiful
+> Two dots can make a plural
+die Mutter = the mother
+die Mütter = the mothers
+> Two words become one
+der Kaffee + die Tasse = coffee + cup
+die Kaffeetasse = the coffee cup
+@dialogue
+A: Wie heißen Sie? = What is your name?
+B: Jäger. J, Ä, G, E, R. = Jäger. J, Ä, G, E, R.
+A: Mit Ä? = With Ä?
+B: Ja, mit Ä. = Yes, with Ä.
+@mistakes
+das haus | das Haus | Every noun has a capital letter.
+Ich bin Deutsch. | Ich bin deutsch. | An adjective of nationality is small.
+die Strase | die Straße | The sharp S after a long vowel is **ß**.
+@exercises
+M Which word is written correctly? | das buch / das Buch / Das buch | 2 | Nouns take a capital letter.
+M Without an umlaut key you write "Müller" as: | Muller / Mueller / Miller | 2 | **ü** becomes **ue**.
+F die Stra___e (street) | ß | After a long vowel.
+F f___nf (five) | ü | Round lips, tongue as for "ee".
+T the apples | die Äpfel | The plural only adds the umlaut.
+B Jörg / heiße / ich | Ich heiße Jörg. | "My name is Jörg."
+R Das Mädchen wohnt in einer schönen Straße. | The girl lives in a beautiful street. | **ß** is a sharp S.
+@summary
+- **ä, ö, ü** are separate vowels; **ß** is a sharp S after a long vowel.
+- All nouns have a capital letter.
+- **ich** is small, formal **Sie** is not.
+- Nouns join into one long word.
+
+LESSON 2 | Vowels and Diphthongs | Long/short vowels, ei/ie, eu/äu and umlauts.
+@intro
+German vowels are pure: they do not glide as in English "go". Each one has a long and a short version, and the difference can change the word: **Staat** (state) and **Stadt** (city).
+@rules
+## Long or short?
+- Long: doubled (**Tee**), before **h** (**fahren**), or before one consonant (**Tag**).
+- Short: before a double consonant or several consonants: **Mann, Bett, Hund**.
+- This **h** is silent: **Sohn, gehen**.
+## Two that are often mixed up
+- **ei** is "eye": **mein, drei**. **ie** is "ee": **sie, vier**. Read the name of the second letter in English.
+## Other pairs
+- **eu** and **äu** are "oy": **neu, Häuser**. **au** is "ow" in "cow": **Haus**.
+## Umlauts
+- **ö**: say "ay", then round your lips. **ü**: say "ee", then round your lips.
+- Both have a long and a short version: **schön, zwölf; Tür, fünf**.
+## Endings
+- A final **-e** is a weak "uh" and always pronounced: **Name** has two syllables. Final **-er** sounds like a light "ah": **Vater**.
+@tables
+T Vowel pairs
+Spelling | Sound | Example
+ei, ai | eye | mein, Mai
+ie | ee | Liebe
+eu, äu | oy | Freund, Bäume
+au | ow | Frau
+T Long and short
+Long | Short
+der Staat (state) | die Stadt (city)
+der Ofen (oven) | offen (open)
+die Höhle (cave) | die Hölle (hell)
+fühlen (feel) | füllen (fill)
+@examples
+der Tee = the tea
+das Bett = the bed
+mein Name = my name
+drei Kinder = three children
+vier Tiere = four animals
+der Freund = the friend
+die Häuser = the houses
+die Frau = the woman
+zwölf = twelve
+die Tür = the door
+Ich liebe dich. = I love you.
+Heute ist es heiß. = It's hot today.
+@transform
+> Long to short
+die Höhle = the cave
+die Hölle = hell
+> ei and ie
+das Lied = the song
+das Leid = the suffering
+> One house, many houses
+das Haus = the house
+die Häuser = the houses
+@dialogue
+A: Wie viele Kinder haben Sie? = How many children do you have?
+B: Drei. Und Sie? = Three. And you?
+A: Vier! = Four!
+B: Vier Kinder? Das ist schön. = Four children? That's nice.
+@mistakes
+Reading "vier" as "fire" | vier like "feer" | **ie** is "ee".
+Reading "drei" as "dree" | drei like "dry" | **ei** is "eye".
+Leaving out the last sound in "Name" | Name with two syllables | A final **-e** is pronounced.
+@exercises
+M Which word has the sound "eye"? | Liebe / mein / Tier | 2 | **ei** is "eye".
+M Which word has a short vowel? | Ofen / offen / Staat | 2 | A double consonant shows a short vowel.
+F Fr___nd (friend) | eu | The sound "oy".
+F v___r (four) | ie | The sound "ee".
+T the house, the houses | das Haus, die Häuser | **au** becomes **äu**, "oy".
+B heute / heiß / es / ist | Heute ist es heiß. | "It's hot today."
+R Meine Freunde haben vier Tiere. | My friends have four animals. | eye, oy, ee, ee.
+R Die Häuser sind neu und schön. | The houses are new and beautiful. | **äu** and **eu** sound the same.
+@summary
+- Double consonant: short vowel. **h** or a double vowel: long.
+- **ei** "eye", **ie** "ee", **eu / äu** "oy", **au** "ow".
+- **ö** and **ü**: "ay" and "ee" with round lips.
+- Pronounce the final **-e**.
+
+LESSON 3 | Consonants and Pronunciation | ch, sch, sp/st, z, s, r, final devoicing and stress.
+@intro
+A few German consonants look familiar but sound different: **w** is a V, **v** is usually an F, **z** is "ts". The only new sounds are the two kinds of **ch** and the R from the throat.
+@rules
+## Simple changes
+- **w** like V: **Wein**. **v** like F: **Vater** (but V in foreign words: **Vase**). **j** like Y: **ja**.
+- **z** and **tz** like "ts": **Zeit, Katze**.
+- **s** before a vowel like Z: **Sonne**. **ss, ß** sharp.
+## Sch, st, sp
+- **sch** is "sh": **Schule**. At the start of a word or stem **st** and **sp** are "sht" and "shp": **Stein, Sport**.
+## Two kinds of ch
+- After **a, o, u, au**: a rough sound at the back, as in Scottish "loch": **Buch, acht**.
+- After other vowels and consonants: a soft hiss, like a strong "h" in "huge": **ich, Milch**.
+- **-ig** at the end sounds like **-ich** in standard German: **wichtig**; in the south like "-ik".
+## R
+- Before a vowel: made in the throat. After a vowel it turns into a light "ah": **Uhr**.
+## Hard endings
+- At the end of a word **b, d, g** sound like P, T, K: **halb, Hund, Tag**.
+## Stress
+- Usually on the first syllable: **AR-bei-ten**. Prefixes such as **be-, ge-, ver-** are not stressed: **ver-STE-hen**.
+@tables
+T Letters and sounds
+Letters | Sound | Example
+w | v | Wasser
+v | f | viel
+z | ts | zehn
+s + vowel | z | sagen
+sch | sh | schnell
+st-, sp- | sht, shp | spielen
+final d | t | Kind
+@examples
+der Wein = the wine
+der Vater = the father
+die Zeit = the time
+die Sonne = the sun
+die Schule = the school
+der Sport = the sport
+das Buch = the book
+die Milch = the milk
+acht = eight
+wichtig = important
+der Hund = the dog
+Ich spreche ein bisschen Deutsch. = I speak a little German.
+@transform
+> The final sound changes back
+der Tag = the day (sounds like "tahk")
+die Tage = the days (with a real G)
+> Rough and soft ch
+das Buch = the book (rough)
+die Bücher = the books (soft)
+> Stress
+die Arbeit = the work (stress on AR)
+besuchen = to visit (stress on SU)
+@dialogue
+A: Sprechen Sie Deutsch? = Do you speak German?
+B: Ja, ein bisschen. = Yes, a little.
+A: Woher kommen Sie? = Where do you come from?
+B: Ich komme aus Zürich. = I come from Zurich.
+@mistakes
+Wein with an English W | Wein with a V sound | **w** is always V.
+ich as "ick" or "ish" | ich with a soft hiss | "Ick" is Berlin dialect; standard is the soft **ch**.
+Zeit with a Z as in "zoo" | Zeit with "ts" | **z** is "ts".
+@exercises
+M Which word begins with an F sound? | Wein / Vater / Wasser | 2 | **v** is usually F.
+M In which word is the ch rough? | ich / Buch / Milch | 2 | After **u**.
+M How does "Hund" end? | with D / with T / silently | 2 | Final **d** is hard.
+F ___port (shp-) | S | Written **sp**, spoken "shp".
+T I speak a little German. | Ich spreche ein bisschen Deutsch. | Languages are nouns, with a capital.
+B aus / komme / Zürich / ich | Ich komme aus Zürich. | "I come from Zurich."
+R Mein Vater spielt am Sonntag Tennis. | My father plays tennis on Sunday. | v as F, sp as "shp", s as Z, final g as K.
+R Das Kind sucht acht Bücher. | The child is looking for eight books. | Rough **ch** in **sucht, acht**; soft in **Bücher**.
+@summary
+- **w** V, **v** F, **z** "ts", **j** Y, **s** before a vowel Z.
+- **st-, sp-** "sht, shp"; **sch** "sh".
+- **ch**: rough after a, o, u, au; soft elsewhere.
+- Final **b, d, g** are hard: P, T, K.
+
+LESSON 4 | Greetings and Basic Expressions | Introductions, politeness, formal Sie versus informal du.
+@intro
+German has two words for "you" in the singular: **du** for family, friends and children, and **Sie** for adults you do not know. When in doubt, use **Sie** until someone offers you the **du**.
+@rules
+## Greetings
+- **Guten Morgen** until about ten, **Guten Tag** during the day, **Guten Abend** in the evening, **Gute Nacht** only before sleeping.
+- Informal: **Hallo**. Regional: **Moin** in the north, **Servus** and **Grüß Gott** in Bavaria and Austria, **Grüezi** in Switzerland.
+- Leaving: **Auf Wiedersehen** (formal), **Tschüss** (informal), **Bis bald**.
+## Du or Sie
+- **Wie heißt du? / Wie heißen Sie? Wie geht es dir? / Wie geht es Ihnen?**
+- **Sie** always has a capital letter.
+## Please and thank you
+- **Danke, vielen Dank. – Bitte. / Gern geschehen.**
+- **Bitte** is "please", "you're welcome" and "here you are". **Wie bitte?** is "Pardon?"
+## Excuse me, sorry
+- **Entschuldigung** for both; **Es tut mir leid** when you are really sorry.
+@tables
+T Informal and formal
+English | du | Sie
+What's your name? | Wie heißt du? | Wie heißen Sie?
+How are you? | Wie geht es dir? | Wie geht es Ihnen?
+Where are you from? | Woher kommst du? | Woher kommen Sie?
+And you? | Und du? | Und Sie?
+@examples
+Guten Morgen! = Good morning!
+Guten Tag, Frau Weber. = Hello, Mrs Weber.
+Hallo, wie geht's? = Hi, how are things?
+Danke, gut. Und dir? = Fine, thanks. And you? (informal)
+Wie heißen Sie? = What's your name? (formal)
+Ich heiße Anna Schmidt. = My name is Anna Schmidt.
+Freut mich. = Pleased to meet you.
+Einen Kaffee, bitte. = A coffee, please.
+Vielen Dank! = Thank you very much!
+Gern geschehen. = You're welcome.
+Entschuldigung, wo ist der Bahnhof? = Excuse me, where is the station?
+Es tut mir leid. = I'm sorry.
+Tschüss, bis morgen! = Bye, see you tomorrow!
+@transform
+> Informal to formal
+Wie heißt du? = What's your name? (informal)
+Wie heißen Sie? = What's your name? (formal)
+> How are you?
+Wie geht es dir? = How are you? (informal)
+Wie geht es Ihnen? = How are you? (formal)
+> A polite order
+Einen Tee. = A tea.
+Einen Tee, bitte. = A tea, please.
+@dialogue
+A: Guten Tag. Mein Name ist Keller. = Hello. My name is Keller.
+B: Guten Tag, Herr Keller. Ich bin Maria Lang. = Hello, Mr Keller. I'm Maria Lang.
+A: Freut mich. Wie geht es Ihnen? = Pleased to meet you. How are you?
+B: Danke, sehr gut. Und Ihnen? = Very well, thank you. And you?
+@mistakes
+Gute Morgen! | Guten Morgen! | **Morgen, Tag, Abend** take **guten**; only **Nacht** takes **gute**.
+Gute Nacht! (when arriving at a dinner) | Guten Abend! | **Gute Nacht** is only for going to bed.
+Wie geht es Sie? | Wie geht es Ihnen? | This phrase needs the dative form.
+@exercises
+M You meet your new boss. You say: | Wie heißt du? / Wie heißen Sie? / Wie heiße ich? | 2 | Formal **Sie**.
+M Someone says "Danke". You answer: | Bitte / Entschuldigung / Hallo | 1 | "You're welcome."
+F Guten ___, Herr Braun! (evening) | Abend | A noun: capital letter.
+F Wie geht es ___? (informal) | dir | Formal: **Ihnen**.
+T A coffee, please. | Einen Kaffee, bitte. | The article is in the accusative; see lesson 15.
+T My name is Anna. | Ich heiße Anna. | Also **Mein Name ist Anna**.
+B Sie / kommen / woher | Woher kommen Sie? | "Where do you come from?"
+@summary
+- **Guten Morgen, Guten Tag, Guten Abend; Gute Nacht** before bed.
+- **du** informal, **Sie** formal, with a capital.
+- **bitte**: please, you're welcome, here you are.
+- **Entschuldigung; Es tut mir leid.**
+
+LESSON 5 | Basic Sentence Structure | Subject, finite verb and object; verb-second in statements.
+@intro
+The one rule that shapes every German statement: the conjugated verb is the **second element**. What comes first can change, the verb does not move.
+@rules
+## Verb second
+D slots Ich:1 | trinke:2 verb | Kaffee:3
+D slots Heute:1 | trinke:2 verb | ich:3 | Kaffee:4
+- "Second" means second idea, not second word: **Am Montag arbeite ich.**
+- If something else comes first, the subject moves behind the verb.
+## Subject is required
+- German does not drop pronouns: **Ich wohne hier.** Weather uses **es**: **Es regnet.**
+## No "do", no "-ing"
+- **Ich arbeite** covers "I work" and "I am working".
+- Question: verb first: **Trinkst du Kaffee?** Negative: **Ich arbeite nicht.**
+## Time before place
+- **Ich fahre morgen nach Berlin** (tomorrow, to Berlin).
+@tables
+T The verb stays second
+Position 1 | Position 2 | The rest
+Ich | wohne | in Bonn.
+Jetzt | wohne | ich in Bonn.
+In Bonn | wohnt | meine Schwester.
+@examples
+Ich trinke Kaffee. = I drink coffee.
+Heute trinke ich Tee. = Today I'm drinking tea.
+Anna wohnt in Hamburg. = Anna lives in Hamburg.
+In Hamburg regnet es oft. = In Hamburg it often rains.
+Am Montag arbeite ich. = On Monday I work.
+Wir lernen Deutsch. = We are learning German.
+Ich fahre morgen nach Berlin. = I'm going to Berlin tomorrow.
+Mein Bruder kommt nicht. = My brother isn't coming.
+Trinkst du Kaffee? = Do you drink coffee?
+Es ist kalt. = It's cold.
+Jetzt esse ich. = I'm eating now.
+Das Buch lese ich gern. = I like reading this book. (the book first, for emphasis)
+@transform
+> Something else comes first
+Ich arbeite heute. = I'm working today.
+Heute arbeite ich. = Today I'm working.
+> Statement, negative, question
+Du arbeitest heute. = You're working today.
+Du arbeitest heute nicht. = You're not working today.
+Arbeitest du heute? = Are you working today?
+> Adding time and place
+Ich fahre. = I'm going.
+Ich fahre morgen. = I'm going tomorrow.
+Ich fahre morgen nach Köln. = I'm going to Cologne tomorrow.
+@dialogue
+A: Was machst du heute? = What are you doing today?
+B: Heute lerne ich Deutsch. = Today I'm studying German.
+A: Und morgen? = And tomorrow?
+B: Morgen fahre ich nach Köln. = Tomorrow I'm going to Cologne.
+@mistakes
+Heute ich arbeite. | Heute arbeite ich. | The verb must be second.
+Ich bin arbeiten. | Ich arbeite. | There is no form with "am ... -ing".
+Regnet heute. | Heute regnet es. | A subject is needed: **es**.
+@exercises
+F Morgen ___ ich nach Berlin. (fahren) | fahre | Verb in second position.
+F ___ regnet. (it) | Es | The subject cannot be left out.
+M Which is correct? | Heute wir lernen / Heute lernen wir / Lernen heute wir | 2 | Verb second, subject behind it.
+M "Am Montag arbeite ich": which position is "arbeite"? | second / third / fourth | 1 | **Am Montag** is one idea.
+T Today I'm drinking tea. | Heute trinke ich Tee. | Or **Ich trinke heute Tee.**
+T Do you drink coffee? (informal) | Trinkst du Kaffee? | Verb first.
+B Köln / ich / morgen / nach / fahre | Morgen fahre ich nach Köln. | **Ich fahre morgen nach Köln** is right too.
+@summary
+- The conjugated verb is the second idea in a statement.
+- First position is free: subject, time, place, object.
+- A subject is always needed.
+- Questions: verb first. Time before place.
+
+LESSON 6 | Subject Pronouns | Ich, du, er, sie, es, wir, ihr, sie/Sie and agreement.
+@intro
+German pronouns are always said, so you need them from the first day. One word needs care: **sie** can mean "she", "they" or, with a capital, "you".
+@rules
+## The pronouns
+- **ich, du, er, sie, es, wir, ihr, sie, Sie**.
+- **ihr** is "you" for several friends; **Sie** is formal for one or several.
+## Things have gender too
+- Use **er, sie, es** by the gender of the noun: **Der Tisch ist neu. Er ist groß.** (The table is new. It is big.)
+## Which "sie"?
+- The verb helps: **sie wohnt** (she lives), **sie wohnen** (they live). **Sie wohnen** with a capital is "you live".
+## Man
+- **man** is "one, people, you": **Man spricht hier Deutsch.** It takes the **er** form. See lesson 45.
+@tables
+T Subject pronouns and verb endings
+Pronoun | wohnen | English
+ich | wohne | I live
+du | wohnst | you live (one friend)
+er / sie / es | wohnt | he / she / it lives
+wir | wohnen | we live
+ihr | wohnt | you live (several friends)
+sie | wohnen | they live
+Sie | wohnen | you live (formal)
+@examples
+Ich bin müde. = I'm tired.
+Du bist nett. = You're nice.
+Er kommt aus Wien. = He comes from Vienna.
+Sie arbeitet hier. = She works here.
+Sie arbeiten hier. = They work here; you work here (formal).
+Wir sind Freunde. = We are friends.
+Kommt ihr heute? = Are you coming today? (several friends)
+Wohnen Sie in Berlin? = Do you live in Berlin? (formal)
+Der Film ist gut. Er ist lang. = The film is good. It is long.
+Die Suppe ist kalt. Sie ist nicht gut. = The soup is cold. It isn't good.
+Das Auto ist alt. Es ist blau. = The car is old. It is blue.
+Man spricht hier Deutsch. = German is spoken here.
+@transform
+> One friend, several friends, a stranger
+Kommst du? = Are you coming? (one friend)
+Kommt ihr? = Are you coming? (several friends)
+Kommen Sie? = Are you coming? (formal)
+> Name to pronoun
+Peter wohnt hier. = Peter lives here.
+Er wohnt hier. = He lives here.
+> She and they
+Sie wohnt hier. = She lives here.
+Sie wohnen hier. = They live here.
+@dialogue
+A: Wer ist das? = Who is that?
+B: Das ist Lena. Sie kommt aus Graz. = That's Lena. She comes from Graz.
+A: Und die zwei? = And those two?
+B: Sie kommen aus Bern. = They come from Bern.
+@mistakes
+Der Tisch ist neu. Es ist groß. | Der Tisch ist neu. Er ist groß. | "It" follows the gender of the noun.
+Kommt Sie? (formal) | Kommen Sie? | Formal **Sie** takes the plural form.
+Ich, Ich and Du in the middle of a sentence | ich, du | Only **Sie** has a capital inside a sentence.
+@exercises
+F ___ bin müde. | Ich | The form **bin** belongs to "I".
+F Die Lampe ist schön. ___ ist neu. | Sie | **Lampe** is feminine.
+F Der Kaffee ist kalt. ___ ist nicht gut. | Er | **Kaffee** is masculine.
+M To three friends you say: | Kommen Sie? / Kommst du? / Kommt ihr? | 3 | Informal plural.
+M "Sie wohnt hier" means: | they live here / she lives here / you live here | 2 | The ending **-t** shows "she".
+T They live here. | Sie wohnen hier. | Ending **-en**.
+T Are you coming? (formal) | Kommen Sie? | Capital **S**.
+B Wien / aus / er / kommt | Er kommt aus Wien. | "He comes from Vienna."
+@summary
+- **ich, du, er / sie / es, wir, ihr, sie, Sie**.
+- Things are **er, sie** or **es**, by gender.
+- **sie wohnt** she, **sie wohnen** they, **Sie wohnen** you.
+- Only **Sie** has a capital.
+
+LESSON 7 | To Be – Sein | Present forms, identity, profession, nationality and description.
+@intro
+**Sein** (to be) is irregular, like English "be". You need it for names, jobs, nationalities, places and descriptions.
+@rules
+## Forms
+- **ich bin, du bist, er ist, wir sind, ihr seid, sie sind, Sie sind**.
+## Professions and nationality
+- No article: **Ich bin Lehrer. Sie ist Ärztin.** Women usually take **-in**: **Studentin**.
+- Nationality as a noun: **Er ist Deutscher. Sie ist Spanierin.**
+- An article comes back with an adjective: **Er ist ein guter Lehrer.**
+## Description and place
+- **Das Haus ist alt. Wir sind zu Hause.**
+## Case
+- Both sides of **sein** are in the nominative: {N:Das} ist {N:der Mann}.
+## Not always "to be"
+- **Ich habe Hunger** (I'm hungry), **Mir ist kalt** (I'm cold), **Wie geht es dir?**
+@tables
+T Sein in the present
+Person | Form | English
+ich | bin | I am
+du | bist | you are
+er / sie / es | ist | he / she / it is
+wir | sind | we are
+ihr | seid | you are (plural)
+sie / Sie | sind | they are, you are (formal)
+@examples
+Ich bin Student. = I am a student.
+Sie ist Ärztin. = She is a doctor.
+Bist du müde? = Are you tired?
+Er ist nicht hier. = He isn't here.
+Wir sind aus Kanada. = We are from Canada.
+Seid ihr fertig? = Are you ready? (several friends)
+Sind Sie Herr Klein? = Are you Mr Klein? (formal)
+Meine Eltern sind zu Hause. = My parents are at home.
+Das ist mein Bruder. = That is my brother.
+Das Wetter ist schön. = The weather is nice.
+Er ist ein guter Koch. = He's a good cook.
+Mir ist kalt. = I'm cold.
+@transform
+> Changing the person
+Ich bin müde. = I'm tired.
+Wir sind müde. = We're tired.
+> Man and woman
+Er ist Lehrer. = He is a teacher.
+Sie ist Lehrerin. = She is a teacher.
+> Statement, negative, question
+Das ist richtig. = That's right.
+Das ist nicht richtig. = That's not right.
+Ist das richtig? = Is that right?
+@dialogue
+A: Sind Sie Engländerin? = Are you English?
+B: Nein, ich bin Irin. Und Sie? = No, I'm Irish. And you?
+A: Ich bin Österreicher. Ich bin Koch. = I'm Austrian. I'm a cook.
+B: Oh, das ist interessant! = Oh, that's interesting!
+@mistakes
+Ich bin ein Student. | Ich bin Student. | No article before a plain profession.
+Ihr sind fertig. | Ihr seid fertig. | **ihr** has its own form **seid**.
+Ich bin kalt. | Mir ist kalt. | **Ich bin kalt** describes a cold person, not the feeling.
+@exercises
+F Wir ___ zu Hause. | sind | "We" form.
+F ___ du aus Polen? | Bist | Verb first in a question.
+F Ihr ___ sehr nett. | seid | Not to be confused with **seit** (since).
+M "She is a teacher" is: | Sie ist Lehrer / Sie ist Lehrerin / Sie ist eine Lehrer | 2 | Feminine form, no article.
+M "I'm hungry" is: | Ich bin Hunger / Ich habe Hunger / Mir ist Hunger | 2 | German "has" hunger.
+T I am a student. (male) | Ich bin Student. | No article.
+T Are you ready? (several friends) | Seid ihr fertig? | **seid** with **ihr**.
+B Eltern / Hause / zu / sind / meine | Meine Eltern sind zu Hause. | "My parents are at home."
+@summary
+- **bin, bist, ist, sind, seid, sind**.
+- No article before professions; women **-in**.
+- Nominative on both sides.
+- **Ich habe Hunger, Mir ist kalt**.
+
+LESSON 8 | Nouns and Grammatical Gender | Masculine, feminine and neuter; common endings and learning nouns with articles.
+@intro
+Every German noun is masculine, feminine or neuter. Gender is part of the word, not of the thing: a spoon is masculine, a fork feminine, a knife neuter. Always learn the noun with **der, die** or **das**.
+@rules
+## Masculine: der
+- Men, days, months, seasons, most weather: **der Vater, der Montag, der Sommer, der Regen**.
+- Endings **-er** (person or tool), **-ling, -ismus**: **der Lehrer, der Frühling**.
+## Feminine: die
+- Endings **-ung, -heit, -keit, -schaft, -ion, -tät, -ei, -in**: **die Wohnung, die Freiheit, die Nation**. Always reliable.
+- Most nouns in **-e**: **die Lampe** (but **der Name, das Ende**).
+## Neuter: das
+- Endings **-chen, -lein**: **das Mädchen, das Brötchen**. Also **-ment, -um**: **das Dokument, das Museum**.
+- Infinitives used as nouns: **das Essen** (the food, the eating).
+## Compounds
+- The last word decides: **das Haus + die Tür = die Haustür**.
+@tables
+T Useful endings
+Ending | Gender | Example
+-ung | die | die Zeitung (newspaper)
+-heit, -keit | die | die Krankheit (illness)
+-ion | die | die Station
+-chen | das | das Brötchen (roll)
+-um | das | das Zentrum
+-ling | der | der Schmetterling (butterfly)
+@examples
+der Tisch = the table
+die Lampe = the lamp
+das Buch = the book
+der Löffel, die Gabel, das Messer = the spoon, the fork, the knife
+das Mädchen = the girl
+die Zeitung = the newspaper
+der Montag = Monday
+die Freundin = the (female) friend
+das Essen = the food
+Der Kaffee ist heiß. = The coffee is hot.
+Die Wohnung ist klein. = The flat is small.
+Das Kind schläft. = The child is sleeping.
+@transform
+> Man and woman
+der Freund = the (male) friend
+die Freundin = the (female) friend
+> Small things become neuter
+der Hund = the dog
+das Hündchen = the little dog
+> Verb to noun
+schwimmen = to swim
+das Schwimmen = swimming
+@dialogue
+A: Wo ist die Zeitung? = Where is the newspaper?
+B: Sie ist in der Küche. = It's in the kitchen.
+A: Und das Messer? = And the knife?
+B: Es ist auch in der Küche. = It's in the kitchen too.
+@mistakes
+die Mädchen (one girl) | das Mädchen | **-chen** is always neuter.
+das Wohnung | die Wohnung | **-ung** is always feminine.
+Learning "Tisch = table" | der Tisch = the table | Without the article you miss the gender.
+@exercises
+F ___ Zeitung | die | Ending **-ung**.
+F ___ Mädchen (singular) | das | Ending **-chen**.
+F ___ Sommer | der | Seasons are masculine.
+F ___ Haustür | die | The last part, **Tür**, decides.
+M Which noun is neuter? | Freiheit / Brötchen / Lehrer | 2 | Ending **-chen**.
+M Which ending is feminine? | -ling / -schaft / -chen | 2 | **die Freundschaft** (friendship).
+T The child is sleeping. | Das Kind schläft. | **Kind** is neuter for boys and girls.
+B klein / Wohnung / ist / die | Die Wohnung ist klein. | "The flat is small."
+@summary
+- **der, die, das**: learn them with the noun.
+- **-ung, -heit, -keit, -schaft, -ion, -tät, -in**: feminine.
+- **-chen, -lein, -um**: neuter. Days, months, seasons: masculine.
+- The last part of a compound gives the gender.
+
+LESSON 9 | Singular and Plural | Plural patterns, umlauts and irregular nouns.
+@intro
+German has several plural endings, and many words also add an umlaut. The good news: the plural article is always **die**, for all three genders.
+@rules
+## Main patterns
+- **-e**, often with an umlaut, many masculine nouns: **der Tisch, die Tische; der Baum, die Bäume**.
+- **-er**, umlaut when possible, many neuter nouns: **das Kind, die Kinder; das Buch, die Bücher**.
+- **-n / -en**, most feminine nouns: **die Lampe, die Lampen; die Frau, die Frauen**. Women in **-in**: **-innen**.
+- No ending for **-er, -el, -en, -chen**, sometimes an umlaut: **der Lehrer, die Lehrer; der Vater, die Väter**.
+- **-s**, foreign and short words: **das Auto, die Autos**.
+## Irregular
+- **das Museum, die Museen; die Firma, die Firmen**.
+## Only one number
+- Only plural: **die Leute, die Eltern, die Ferien**. Usually singular: **das Obst** (fruit), **die Polizei**.
+## In the dictionary
+- **der Baum, ¨-e** means: umlaut plus **-e**.
+@tables
+T Plural patterns
+Singular | Plural | Pattern
+der Tag | die Tage | -e
+die Stadt | die Städte | umlaut + e
+das Haus | die Häuser | umlaut + er
+die Woche | die Wochen | -n
+der Apfel | die Äpfel | umlaut only
+das Hotel | die Hotels | -s
+@examples
+zwei Tische = two tables
+die Bäume im Park = the trees in the park
+drei Kinder = three children
+viele Bücher = many books
+zwei Tassen Kaffee = two cups of coffee
+die Studentinnen = the (female) students
+Die Lehrer sind nett. = The teachers are nice.
+Meine Brüder wohnen in Rom. = My brothers live in Rome.
+Die Autos sind neu. = The cars are new.
+Die Leute warten. = The people are waiting.
+Die Städte sind groß. = The cities are big.
+Die Mädchen spielen. = The girls are playing.
+@transform
+> One and many
+Das Kind spielt. = The child is playing.
+Die Kinder spielen. = The children are playing.
+> Only the article shows it
+das Zimmer = the room
+die Zimmer = the rooms
+> With an umlaut
+die Nacht = the night
+die Nächte = the nights
+@dialogue
+A: Haben Sie Kinder? = Do you have children?
+B: Ja, zwei Töchter und einen Sohn. = Yes, two daughters and a son.
+A: Und Haustiere? = And pets?
+B: Zwei Hunde und drei Katzen. = Two dogs and three cats.
+@mistakes
+zwei Buchs | zwei Bücher | **-s** is only for some words.
+drei Lehrers | drei Lehrer | Nouns in **-er** usually add nothing.
+Die Leute ist nett. | Die Leute sind nett. | **Leute** is always plural.
+@exercises
+F zwei ___ (Kind) | Kinder | **-er**.
+F drei ___ (Frau) | Frauen | Feminine: **-en**.
+F fünf ___ (Apfel) | Äpfel | Umlaut only.
+F zwei ___ (Auto) | Autos | A foreign word: **-s**.
+M The plural of "das Mädchen" is: | die Mädchens / die Mädchen / das Mädchen | 2 | No change in the noun.
+M The plural article for "der Mann" is: | der / die / das | 2 | Always **die**: **die Männer**.
+T The children are playing. | Die Kinder spielen. | The verb is plural too.
+B wohnen / Rom / Brüder / in / meine | Meine Brüder wohnen in Rom. | "My brothers live in Rome."
+@summary
+- Plural article: always **die**.
+- **-e, -er, -(e)n, -s** or nothing, often with an umlaut.
+- Most feminine nouns: **-(e)n**; **-in** gives **-innen**.
+- Learn: **der Baum, die Bäume**.
+
+LESSON 10 | Definite and Indefinite Articles | Der/die/das, ein/eine, zero article and nominative forms.
+@intro
+Articles show the gender now and, later, the case. This lesson uses the nominative, the form for the subject of the sentence.
+@rules
+## The
+- {N:der} masculine, {N:die} feminine, {N:das} neuter, {N:die} plural.
+## A
+- {N:ein} masculine and neuter, {N:eine} feminine. No plural: **Kinder** is "children" or "some children".
+- "Not a, no" is **kein, keine, kein**, plural **keine**.
+## No article
+- Professions, nationalities: **Ich bin Arzt.** Materials and uncounted food: **Ich trinke Wasser.** Cities and most countries: **Berlin, Italien**.
+- With an article: **die Schweiz, die Türkei, die USA** (plural), **der Iran**.
+## German says "the" more often
+- In general statements often, and for days and months in phrases: **am Montag, im Mai** (an dem, in dem).
+@tables
+T Articles in the nominative
+Gender | the | a | no
+masculine | der Mann | ein Mann | kein Mann
+feminine | die Frau | eine Frau | keine Frau
+neuter | das Kind | ein Kind | kein Kind
+plural | die Kinder | Kinder | keine Kinder
+@examples
+Das ist ein Hund. = That's a dog.
+Der Hund heißt Max. = The dog is called Max.
+Das ist eine Kirche. = That's a church.
+Die Kirche ist alt. = The church is old.
+Ein Kind weint. = A child is crying.
+Das Kind hat Hunger. = The child is hungry.
+Das sind Freunde. = These are friends.
+Das ist kein Problem. = That's no problem.
+Ich trinke Wasser. = I drink water.
+Die Schweiz ist schön. = Switzerland is beautiful.
+Italien ist warm. = Italy is warm.
+Mein Vater ist Arzt. = My father is a doctor.
+@transform
+> New, then known
+Da ist ein Café. = There's a café.
+Das Café ist gemütlich. = The café is cosy.
+> A and no
+Das ist eine Katze. = That's a cat.
+Das ist keine Katze. = That's not a cat.
+> Singular to plural
+Das ist ein Buch. = That's a book.
+Das sind Bücher. = Those are books.
+@dialogue
+A: Was ist das? = What is that?
+B: Das ist ein Museum. = That's a museum.
+A: Ist das Museum heute offen? = Is the museum open today?
+B: Nein, heute ist Montag. = No, today is Monday.
+@mistakes
+Das ist ein Lampe. | Das ist eine Lampe. | Feminine: **eine**.
+Das sind eine Bücher. | Das sind Bücher. | There is no plural "a".
+Ich wohne in Schweiz. | Ich wohne in der Schweiz. | **Schweiz** always has the article.
+@exercises
+F Das ist ___ Tisch. (a) | ein | Masculine.
+F Das ist ___ Tür. (a) | eine | Feminine.
+F ___ Auto ist neu. (the) | Das | Neuter.
+F Das ist ___ Problem. (no) | kein | Neuter: **kein**.
+M "Those are cars" is: | Das sind eine Autos / Das sind Autos / Das ist Autos | 2 | No article, plural verb.
+M Which country needs an article? | Italien / Schweiz / Polen | 2 | **die Schweiz**.
+T The dog is called Max. | Der Hund heißt Max. | Masculine.
+B ist / Problem / kein / das | Das ist kein Problem. | "That's no problem."
+@summary
+- **der, die, das, die**; **ein, eine, ein**; no plural for "a".
+- **kein** follows **ein** and has a plural: **keine**.
+- No article: professions, materials, most countries.
+- With article: **die Schweiz, die Türkei, die USA**.
+
+LESSON 11 | Numbers and Ordinals | Cardinals, ordinals, prices, dates and telling time.
+@intro
+German numbers are regular, with one surprise: from 21 to 99 the small number comes first. 24 is **vierundzwanzig**, "four-and-twenty".
+@rules
+## Cardinals
+- 0–12: **null, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf**.
+- 13–19: **-zehn**: **dreizehn**; short: **sechzehn, siebzehn**.
+- Tens: **zwanzig, dreißig, vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig**.
+- One word, small number first: **einundzwanzig** (without **s**). **hundert, zweihundert, tausend**.
+- **eins** alone; **ein, eine** before a noun: **ein Euro**.
+## Ordinals
+- 1–19: **-te**: **der zweite, der vierte**. Irregular: **erste, dritte, siebte, achte**. From 20: **-ste**: **der zwanzigste**. In figures: a full stop: **3. Mai**.
+## Dates
+- **Heute ist der dritte Mai. Am dritten Mai.** Years: **neunzehnhundertneunzig** (1990), **zweitausendsechsundzwanzig** (2026).
+## Prices and time
+- 2,50 €: **zwei Euro fünfzig**. German uses a decimal comma.
+- **Es ist drei Uhr.** **halb vier** is half past **three** (half way to four). **Viertel nach drei, Viertel vor drei.** At: **um acht Uhr**.
+@tables
+T Building numbers
+Number | German | Number | German
+16 | sechzehn | 60 | sechzig
+17 | siebzehn | 70 | siebzig
+21 | einundzwanzig | 100 | hundert
+35 | fünfunddreißig | 1.000 | tausend
+T Telling the time
+Time | German
+3:00 | drei Uhr
+3:15 | Viertel nach drei
+3:30 | halb vier
+3:45 | Viertel vor vier
+15:20 | fünfzehn Uhr zwanzig
+@examples
+Ich bin dreiundzwanzig. = I'm twenty-three.
+Das kostet zwölf Euro. = That costs twelve euros.
+Was kostet das Buch? = How much is the book?
+Es kostet neun Euro neunzig. = It's nine euros ninety.
+Wie spät ist es? = What time is it?
+Es ist halb acht. = It's half past seven.
+Der Zug fährt um 14 Uhr 10. = The train leaves at 2:10 pm.
+Heute ist der erste April. = Today is the first of April.
+Ich habe am zehnten Mai Geburtstag. = My birthday is on the tenth of May.
+Wir wohnen im dritten Stock. = We live on the third floor.
+Meine Nummer ist null eins sieben. = My number is zero one seven.
+Das Haus ist hundert Jahre alt. = The house is a hundred years old.
+@transform
+> Number and order
+drei = three
+der dritte Tag = the third day
+> Eins and ein
+eins = one
+ein Kaffee = one coffee
+> The clock
+Es ist sieben Uhr. = It's seven o'clock.
+Es ist halb acht. = It's half past seven.
+@dialogue
+A: Entschuldigung, wie spät ist es? = Excuse me, what time is it?
+B: Es ist Viertel nach zwei. = It's a quarter past two.
+A: Wann beginnt der Film? = When does the film begin?
+B: Um halb drei. = At half past two.
+@mistakes
+halb vier (for 4:30) | halb fünf | **halb** counts towards the next hour.
+zwanzigvier | vierundzwanzig | The small number comes first.
+sechszehn | sechzehn | The **s** drops in 16 and 60.
+@exercises
+M "halb neun" is: | 8:30 / 9:30 / 9:15 | 1 | Half way to nine.
+M 47 is: | vierzigsieben / siebenundvierzig / siebenvierzig | 2 | Small number + **und** + ten.
+F 17: ___zehn | sieb | **siebzehn**, short form.
+F Heute ist der ___ Mai. (1st) | erste | Irregular ordinal.
+F Der Film beginnt ___ acht Uhr. | um | "At" with clock times.
+T That costs twenty-five euros. | Das kostet fünfundzwanzig Euro. | **Euro** stays singular after numbers.
+T What time is it? | Wie spät ist es? | Or **Wie viel Uhr ist es?**
+B Stock / im / wohnen / dritten / wir | Wir wohnen im dritten Stock. | "We live on the third floor."
+@summary
+- 21–99: small number first: **einundzwanzig**.
+- Short forms: **sechzehn, siebzehn, sechzig, siebzig**.
+- Ordinals: **-te**, from 20 **-ste**.
+- **halb vier** is 3:30. **um** + clock time.

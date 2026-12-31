@@ -1,5 +1,7 @@
 package com.example.multilang.course
 
+import kotlin.random.Random
+
 /**
  * Reads one part of a course from its asset file. Blank lines are ignored.
  *
@@ -15,8 +17,8 @@ package com.example.multilang.course
  *                                 "R text to read | English | explanation"
  *                                 "M question | option / option | number of the right one | explanation"
  *
- * In @rules, "D blocks|mouth|strokes item item" draws a diagram.
- * Text may contain **bold**. Malformed input throws with the file name and line number.
+ * In @rules, "D blocks|mouth|strokes item item" draws a diagram, and "D slots word:label | word:label" boxes.
+ * Text may contain **bold** and cases such as {A:den Jungen}. Malformed input throws with the file name and line number.
  */
 class CourseParser(private val fileName: String) {
     private var lineNumber = 0
@@ -98,7 +100,13 @@ class CourseParser(private val fileName: String) {
                             val words = line.drop(2).split(" ")
                             val diagram = DiagramKind.entries.find { it.marker == words[0] }
                                 ?: fail("unknown diagram: $line")
-                            Block.Diagram(diagram, words.drop(1))
+                            if (diagram == DiagramKind.SLOTS) {
+                                val slots = line.removePrefix("D slots ").split(" | ").map(String::trim)
+                                if (slots.any { ":" !in it }) fail("expected word:label: $line")
+                                Block.Diagram(diagram, slots)
+                            } else {
+                                Block.Diagram(diagram, words.drop(1))
+                            }
                         }
                         line.startsWith("- ") -> Block.Bullet(line.drop(2))
                         else -> Block.Paragraph(line)
@@ -145,7 +153,9 @@ class CourseParser(private val fileName: String) {
         val options = optionText.split(" / ").map(String::trim)
         val answer = correct.toIntOrNull()?.let { options.getOrNull(it - 1) }
             ?: fail("no option number '$correct'")
-        return Block.Exercise(kind, question, options, answer, explanation)
+        // The files often have the answer in the same place. Mixed here, always the same way for a question.
+        val mixed = if ("both" in options.last()) options else options.shuffled(Random(line.hashCode()))
+        return Block.Exercise(kind, question, mixed, answer, explanation)
     }
 
     private fun fields(text: String, count: Int): List<String> {

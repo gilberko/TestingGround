@@ -1,0 +1,790 @@
+PART 6 | Conditional, Subjunctive and Wishes | Upper intermediate
+
+LESSON 64 | Present Conditional | Would/could/should, polite requests, hypothetical situations and reported future.
+@intro
+The **conditionnel présent** is "would": **Je voudrais un thé** (I would like a tea). You already use it for politeness; now learn how it is built and what else it does.
+@rules
+## Formation
+- Stem of the future + endings of the imparfait: **je parler-ais, tu parler-ais, il parler-ait, nous parler-ions, vous parler-iez, ils parler-aient**.
+- The irregular stems are those of the future: **ser-, aur-, ir-, fer-, pourr-, voudr-, devr-, viendr-, saur-, verr-**.
+## Uses
+- Polite: **Pourriez-vous... ? J’aimerais...**
+- Advice: **Tu devrais dormir** (You should sleep). Suggestion: **On pourrait sortir** (We could go out).
+- Unreal: **À ta place, je partirais** (In your place I would leave).
+- Future seen from the past: **Il a dit qu’il viendrait** (He said he would come).
+- News, not confirmed: **Il y aurait deux blessés** (Two people are reportedly injured).
+## Future or conditional?
+- **je parlerai / je parlerais**: many speakers say them alike.
+## "Would" for habits
+- Not the conditional: **Le soir, il lisait** (In the evening he would read).
+@tables
+T Conditional
+Person | aimer | être | pouvoir
+je / j’ | aimerais | serais | pourrais
+tu | aimerais | serais | pourrais
+il / on | aimerait | serait | pourrait
+nous | aimerions | serions | pourrions
+vous | aimeriez | seriez | pourriez
+ils | aimeraient | seraient | pourraient
+@examples
+Je voudrais une baguette, s’il vous plaît. = I’d like a baguette, please.
+Pourriez-vous m’aider ? = Could you help me? (formal)
+Tu devrais te reposer. = You should rest.
+On pourrait aller à la plage. = We could go to the beach.
+J’aimerais vivre à la mer. = I’d like to live by the sea.
+À ta place, je dirais non. = In your place, I’d say no.
+Ce serait bien ! = That would be nice!
+Je le lui donnerais. = I would give it to him.
+Il a promis qu’il appellerait. = He promised he would call.
+Sans toi, je serais perdu. = Without you I’d be lost.
+Le président serait malade. = The president is reportedly ill.
+Auriez-vous une chambre libre ? = Would you have a room free?
+@transform
+> Direct to polite
+Je veux un café. = I want a coffee.
+Je voudrais un café. = I’d like a coffee.
+> Will and would
+J’irai à Rome. = I will go to Rome.
+J’irais à Rome. = I would go to Rome.
+> Must and should
+Tu dois partir. = You have to leave.
+Tu devrais partir. = You should leave.
+@dialogue
+A: Qu’est-ce que vous aimeriez boire ? = What would you like to drink?
+B: Je prendrais bien un jus d’orange. = I’d love an orange juice.
+A: Et votre ami ? = And your friend?
+B: Il voudrait de l’eau. Vous auriez aussi des glaçons ? = He’d like water. Would you have some ice cubes too?
+@mistakes
+Je voulerais | Je voudrais | Stem **voudr-**.
+Je serais là demain. (a promise) | Je serai là demain. | Future: "I will be".
+Quand j’étais petit, je jouerais ici. | Quand j’étais petit, je jouais ici. | Past habit: imparfait.
+@exercises
+F Je ___ (aimer) un thé. | aimerais | Polite wish.
+F ___-vous (pouvoir) répéter ? | Pourriez | Formal request.
+F Tu ___ (devoir) manger plus. | devrais | Advice.
+F Nous ___ (être) contents de vous voir. | serions | **ser-**.
+F Il a dit qu’il ___ (venir). | viendrait | Future in the past.
+M A news text says "Il y aurait un mort". It means: | There is one dead for certain / One person is reportedly dead / One person would like to die | 2 | Not confirmed.
+T That would be nice! | Ce serait bien ! | **c’est** in the conditional.
+T I would give it to him. (le) | Je le lui donnerais. | Two pronouns.
+B place / partirais / à / je / ta | À ta place, je partirais. | "In your place, I’d leave."
+@summary
+- Future stem + **-ais, -ais, -ait, -ions, -iez, -aient**.
+- Politeness, advice, imagined situations.
+- Future in the past; unconfirmed news.
+
+LESSON 65 | Past Conditional | Aurait/serait + past participle for unfulfilled actions and reported uncertainty.
+@intro
+"Would have done" is the **conditionnel passé**: **J’aurais appelé** (I would have called), **Je serais venu** (I would have come).
+@rules
+## Formation
+D slots J’:subject | aurais:avoir, conditional | dû:participle | appeler:rest
+- **avoir** or **être** and agreement, as in the passé composé.
+## Should have, could have
+- **J’aurais dû** + infinitive: I should have. **J’aurais pu** + infinitive: I could have. **J’aurais voulu**: I would have liked.
+## Uses
+- Something that did not happen; regret and reproach: **Tu aurais pu m’aider !**
+- With **si** (lesson 72).
+- Unconfirmed past: **Il aurait volé la voiture** (He is said to have stolen the car).
+- From the past: **Il a dit qu’il aurait fini lundi** (He said he would have finished by Monday).
+@tables
+T Would, would have
+Present conditional | Past conditional | English
+je mangerais | j’aurais mangé | I would have eaten
+tu viendrais | tu serais venu | you would have come
+elle devrait | elle aurait dû | she should have
+nous pourrions | nous aurions pu | we could have
+@examples
+J’aurais aimé te voir. = I would have liked to see you.
+Nous serions venus en train. = We would have come by train.
+Tu aurais dû me le dire. = You should have told me.
+J’aurais pu t’aider. = I could have helped you.
+Elle serait restée plus longtemps. = She would have stayed longer.
+À ta place, j’aurais attendu. = In your place I would have waited.
+Je n’aurais pas dû manger ça. = I shouldn’t have eaten that.
+Qu’est-ce que tu aurais fait ? = What would you have done?
+Le voleur serait parti en voiture. = The thief is said to have left by car.
+Sans la pluie, on aurait gagné. = Without the rain we would have won.
+Il aurait fallu réserver. = We should have booked.
+Je n’aurais jamais cru ça ! = I would never have believed that!
+@transform
+> Would and would have
+Je dirais oui. = I would say yes.
+J’aurais dit oui. = I would have said yes.
+> Should and should have
+Tu devrais partir. = You should leave.
+Tu aurais dû partir. = You should have left.
+> Fact and report
+Il a vendu sa maison. = He sold his house.
+Il aurait vendu sa maison. = He is said to have sold his house.
+@dialogue
+A: Tu n’es pas venu hier ! = You didn’t come yesterday!
+B: J’aurais bien voulu, mais je travaillais. = I would have liked to, but I was working.
+A: Tu aurais pu téléphoner. = You could have phoned.
+B: Tu as raison, j’aurais dû. = You’re right, I should have.
+@mistakes
+Je devrais appeler hier. | J’aurais dû appeler hier. | Past: **aurais dû**.
+J’aurais venu. | Je serais venu. | **venir** takes **être**.
+J’aurai aimé (would have) | J’aurais aimé | **-ais**: conditional; **-ai**: future perfect.
+@exercises
+F J’___ dit non. | aurais | Conditional of **avoir**.
+F Elle ___ partie plus tôt. | serait | Conditional of **être**.
+F Tu aurais ___ (devoir) m’appeler. | dû | "Should have."
+F Nous aurions ___ (pouvoir) gagner. | pu | "Could have."
+M "Il aurait menti" in the news: | He would lie / He is said to have lied / He will have lied | 2 | Not confirmed.
+M "I shouldn’t have eaten that": | Je ne devrais pas manger ça / Je n’aurais pas dû manger ça / Je ne dois pas avoir mangé ça | 2 | **aurais dû**.
+T What would you have done? (informal, with est-ce que) | Qu’est-ce que tu aurais fait ? | **faire: fait**.
+T I could have helped you. (informal) | J’aurais pu t’aider. | **pu** + infinitive.
+B dire / aurais / me / dû / le / tu | Tu aurais dû me le dire. | "You should have told me."
+@summary
+- **aurais / serais** + participle.
+- **aurais dû** should have, **aurais pu** could have, **aurais voulu** would have liked.
+- Unreal past, regret, unconfirmed reports.
+
+LESSON 66 | Introduction to the Subjunctive | Desire, emotion, judgment, necessity, doubt and uncertainty; subordinate clauses with que.
+@intro
+The **subjonctif** is not a time but a view: the action is wanted, felt or doubted rather than stated as fact. It almost always follows **que**: **Je veux que tu viennes** (I want you to come).
+@rules
+## Two conditions
+- A trigger in the main clause, and **two different subjects**. Same subject: infinitive: **Je veux venir.**
+D slots Je veux:trigger | que:que | tu:new subject | viennes:subjunctive
+## Triggers
+- Wish: **vouloir que, aimer que, préférer que, demander que**.
+- Emotion: **être content que, avoir peur que, regretter que, c’est dommage que**.
+- Necessity: **il faut que, il est important que**.
+- Doubt: **douter que, je ne pense pas que, ce n’est pas sûr que**.
+- Judgment: **il est normal que, c’est bizarre que**.
+## No subjunctive
+- Fact and opinion: **savoir que, dire que, penser que, croire que, être sûr que, il est vrai que**: **Je pense qu’il vient.** Negative: **Je ne pense pas qu’il vienne.**
+## English
+- No matching form: "I want you to...", "I’m glad that...".
+@tables
+T Which mood?
+Main clause | Mood | Example
+Je sais que | indicative | tu es là.
+Je pense que | indicative | tu es là.
+Je veux que | subjunctive | tu sois là.
+Je suis content que | subjunctive | tu sois là.
+Il faut que | subjunctive | tu sois là.
+Je doute que | subjunctive | tu sois là.
+@examples
+Je veux que tu viennes. = I want you to come.
+Il faut que je parte. = I have to leave.
+Je suis content que tu sois là. = I’m glad you’re here.
+J’ai peur qu’il soit malade. = I’m afraid he’s ill.
+C’est dommage qu’elle ne puisse pas venir. = It’s a pity she can’t come.
+Je ne pense pas que ce soit vrai. = I don’t think it’s true.
+Je pense que c’est vrai. = I think it’s true.
+Il est important que vous dormiez. = It’s important that you sleep.
+Je doute qu’il réussisse. = I doubt he’ll succeed.
+Mes parents préfèrent que je reste. = My parents prefer me to stay.
+Je sais qu’il est là. = I know he’s here.
+Je veux partir. = I want to leave.
+@transform
+> One person, two people
+Je veux partir. = I want to leave.
+Je veux que tu partes. = I want you to leave.
+> Opinion and doubt
+Je crois qu’il est malade. = I think he’s ill.
+Je ne crois pas qu’il soit malade. = I don’t think he’s ill.
+> General and personal necessity
+Il faut manger. = One has to eat.
+Il faut que tu manges. = You have to eat.
+@dialogue
+A: Il faut que je parte. = I have to go.
+B: Déjà ? Je voulais que tu restes dîner. = Already? I wanted you to stay for dinner.
+A: C’est gentil, mais j’ai peur de rater le bus. = That’s kind, but I’m afraid of missing the bus.
+B: Je suis contente que tu sois venu ! = I’m glad you came!
+@mistakes
+Je veux tu viens. | Je veux que tu viennes. | **que** + subjunctive.
+Je veux que je parte. | Je veux partir. | Same subject: infinitive.
+Je pense qu’il soit là. | Je pense qu’il est là. | Positive opinion: indicative.
+@exercises
+M Which one takes the subjunctive? | Je sais que / Il faut que / Je dis que | 2 | Necessity.
+M Which one takes the indicative? | Je suis sûr que / Je doute que / J’ai peur que | 1 | Certainty.
+M "I want to sleep" is: | Je veux que je dorme / Je veux dormir / Je veux que dormir | 2 | Same subject.
+F Je suis triste ___ tu partes. | que | Links the two clauses.
+F Je crois qu’il ___ (être) là. | est | Opinion: indicative.
+F Il faut que tu ___ (être) calme. | sois | Necessity.
+T I’m glad you’re here. (a man, informal) | Je suis content que tu sois là. | Emotion.
+T I think it’s true. | Je pense que c’est vrai. | Indicative.
+B viennes / veux / tu / je / que | Je veux que tu viennes. | "I want you to come."
+@summary
+- Trigger + **que** + new subject + subjunctive.
+- Wish, emotion, necessity, doubt, judgment.
+- **penser, croire, savoir, dire**: indicative; with a negative often subjunctive.
+- Same subject: infinitive.
+
+LESSON 67 | Present Subjunctive | Regular formation, common irregular être/avoir/aller/faire/pouvoir/savoir and stem variants.
+@intro
+Now the forms. For most verbs the present subjunctive is easy: you have already heard it, because it often sounds like the **ils** form of the present.
+@rules
+## Regular
+- **ils** form without **-ent** + **-e, -es, -e, -ions, -iez, -ent**: **ils finissent: que je finisse**.
+- **-er** verbs look like the present, except **nous parlions, vous parliez**.
+## Two stems
+- **nous, vous** come from the **nous** stem: **venir: que je vienne, que nous venions; prendre: prenne, prenions; boire: boive, buvions; voir: voie, voyions; devoir: doive, devions**.
+## Irregular
+- **être: sois, sois, soit, soyons, soyez, soient**. **avoir: aie, aies, ait, ayons, ayez, aient**.
+- **aller: aille, allions; faire: fasse; pouvoir: puisse; savoir: sache; vouloir: veuille, voulions**.
+- **il faut: qu’il faille; il pleut: qu’il pleuve**.
+## Time
+- No future subjunctive: the present covers the future: **Je veux qu’il vienne demain.**
+@tables
+T Regular and with two stems
+Person | parler | finir | venir
+que je | parle | finisse | vienne
+que tu | parles | finisses | viennes
+qu’il | parle | finisse | vienne
+que nous | parlions | finissions | venions
+que vous | parliez | finissiez | veniez
+qu’ils | parlent | finissent | viennent
+T Irregular
+Person | être | avoir | faire
+que je / j’ | sois | aie | fasse
+que tu | sois | aies | fasses
+qu’il | soit | ait | fasse
+que nous | soyons | ayons | fassions
+que vous | soyez | ayez | fassiez
+qu’ils | soient | aient | fassent
+@examples
+Il faut que je finisse ce travail. = I have to finish this work.
+Je veux que tu m’écoutes. = I want you to listen to me.
+Il faut que nous parlions. = We need to talk.
+Je suis triste qu’elle parte. = I’m sad she’s leaving.
+Il faut que tu fasses tes devoirs. = You have to do your homework.
+J’ai peur qu’il ait froid. = I’m afraid he’s cold.
+Je voudrais que vous veniez. = I’d like you to come.
+Il faut que j’aille chez le médecin. = I have to go to the doctor’s.
+C’est bien que tu puisses venir. = It’s good that you can come.
+Je ne crois pas qu’il sache nager. = I don’t think he can swim.
+Il est possible qu’il pleuve. = It’s possible that it’ll rain.
+Il faut que vous preniez le train. = You have to take the train.
+@transform
+> From the present to the subjunctive
+Ils finissent. = They finish.
+Il faut qu’ils finissent. = They have to finish.
+> One stem, two stems
+Il faut que je vienne. = I have to come.
+Il faut que nous venions. = We have to come.
+> From devoir to il faut que
+Tu dois aller à l’école. = You have to go to school.
+Il faut que tu ailles à l’école. = You have to go to school.
+@dialogue
+A: Il faut que tu saches quelque chose. = There’s something you need to know.
+B: Quoi ? J’ai peur que ce soit grave. = What? I’m afraid it’s serious.
+A: Non ! Je veux que tu viennes à mon mariage. = No! I want you to come to my wedding.
+B: Félicitations ! Je suis heureuse que tu te maries ! = Congratulations! I’m happy that you’re getting married!
+@mistakes
+Il faut que tu fais | Il faut que tu fasses | Irregular **fass-**.
+que nous soyions | que nous soyons | No extra **i** in **soyons, soyez, ayons, ayez**.
+Il faut que je vais | Il faut que j’aille | **aller: aille**.
+@exercises
+F Il faut que tu ___ (être) à l’heure. | sois | Irregular.
+F Je veux qu’il ___ (finir). | finisse | From **finissent**.
+F Il faut que nous ___ (partir). | partions | **-ions**.
+F Je suis content que tu ___ (avoir) du travail. | aies | Irregular.
+F Il faut que vous ___ (prendre) le bus. | preniez | **nous** stem.
+F Je doute qu’il ___ (pouvoir) venir. | puisse | Irregular.
+M "Que je sache" is from: | savoir / cacher / sacrer | 1 | **sache**.
+T I have to go to the doctor’s. (il faut que) | Il faut que j’aille chez le médecin. | **aille**.
+T We need to talk. (il faut que, nous) | Il faut que nous parlions. | **-ions**.
+B fasses / faut / devoirs / il / tu / que / tes | Il faut que tu fasses tes devoirs. | "You have to do your homework."
+@summary
+- **ils** stem + **-e, -es, -e, -ions, -iez, -ent**.
+- **nous, vous** often another stem: **vienne, venions**.
+- **sois, aie, aille, fasse, puisse, sache, veuille**.
+
+LESSON 68 | Past Subjunctive | Aie/sois + past participle, completion in subjunctive contexts.
+@intro
+If the action after **que** is already finished, use the **subjonctif passé**: **Je suis content que tu aies réussi** (I’m glad you succeeded).
+@rules
+## Formation
+D slots que tu:subject | aies / sois:helper, subjunctive | réussi / venu:participle
+- **avoir** or **être** and agreement as in the passé composé.
+## Present or past?
+- At the same time or later: present: **Je suis content que tu viennes.** Before: past: **Je suis content que tu sois venu.**
+## After a past main verb
+- The same choice: **J’étais content que tu viennes / que tu sois venu.**
+## Completed by a moment
+- **Il faut que tu aies fini avant midi** (You must have finished by noon).
+## With avant que, bien que
+- **Bien qu’il ait plu, on est sortis** (Although it rained, we went out).
+@tables
+T Now or before
+Present subjunctive | Past subjunctive
+Je doute qu’il vienne. (I doubt he’s coming.) | Je doute qu’il soit venu. (I doubt he came.)
+J’ai peur qu’elle parte. (I’m afraid she’ll leave.) | J’ai peur qu’elle soit partie. (I’m afraid she’s left.)
+C’est bien que tu manges. (It’s good you’re eating.) | C’est bien que tu aies mangé. (It’s good you ate.)
+@examples
+Je suis content que tu aies réussi. = I’m glad you succeeded.
+C’est dommage qu’il soit parti. = It’s a pity he left.
+Je ne crois pas qu’elle ait menti. = I don’t think she lied.
+J’ai peur qu’ils aient raté le train. = I’m afraid they’ve missed the train.
+Il est possible que j’aie oublié la clé. = It’s possible I’ve forgotten the key.
+Je regrette que vous ne soyez pas venus. = I’m sorry you didn’t come.
+Il faut que tu aies fini avant midi. = You must have finished before noon.
+Bien qu’il ait plu, nous sommes sortis. = Although it rained, we went out.
+C’est la plus belle ville que j’aie vue. = It’s the most beautiful city I’ve seen.
+Je suis surpris qu’elle se soit levée si tôt. = I’m surprised she got up so early.
+On doute qu’il l’ait fait seul. = People doubt that he did it alone.
+Elle était triste que tu n’aies pas écrit. = She was sad you hadn’t written.
+@transform
+> At the same time and before
+Je suis heureux que tu viennes. = I’m happy you’re coming.
+Je suis heureux que tu sois venu. = I’m happy you came.
+> Fact and feeling
+Il a gagné. = He won.
+Je suis content qu’il ait gagné. = I’m glad he won.
+> Opinion and doubt
+Je pense qu’il est sorti. = I think he went out.
+Je ne pense pas qu’il soit sorti. = I don’t think he went out.
+@dialogue
+A: Paul n’a pas répondu. J’ai peur qu’il ait eu un accident ! = Paul hasn’t answered. I’m afraid he’s had an accident!
+B: Mais non. Il est possible qu’il ait oublié son téléphone. = Of course not. It’s possible that he’s forgotten his phone.
+A: Le voilà ! Je suis contente que tu sois arrivé ! = There he is! I’m glad you’ve arrived!
+B: Tu vois ? = You see?
+@mistakes
+Je suis content que tu as réussi. | Je suis content que tu aies réussi. | Emotion: subjunctive.
+qu’il aie | qu’il ait | **ait** with **-t**.
+C’est dommage qu’elle ait partie. | C’est dommage qu’elle soit partie. | **partir** takes **être**.
+@exercises
+F Je suis content qu’il ___ gagné. | ait | Helper **avoir**.
+F C’est dommage que tu ne ___ pas venu. | sois | Helper **être**.
+F J’ai peur qu’ils ___ perdu. | aient | Plural.
+F Je doute qu’elle ait ___ (comprendre). | compris | Participle.
+M "I’m glad you’re coming" is: | que tu sois venu / que tu viennes / que tu viens | 2 | Now or later: present.
+M "Bien qu’il ait plu": the rain | came before / is still to come | 1 | Past.
+T It’s a pity he left. | C’est dommage qu’il soit parti. | **être**.
+T I don’t think she lied. | Je ne crois pas qu’elle ait menti. | Also **Je ne pense pas**.
+B réussi / content / tu / suis / aies / je / que | Je suis content que tu aies réussi. | "I’m glad you succeeded."
+@summary
+- **aie / sois** + participle.
+- For something already finished.
+- Same triggers as the present subjunctive.
+
+LESSON 69 | Literary Subjunctive Forms | Imparfait and plus-que-parfait du subjonctif for recognition; ordinary contemporary alternatives.
+@intro
+Older literature has two more subjunctive tenses. Nobody uses them in conversation, and modern texts mostly avoid them. You only need to know what **qu’il fût** and **qu’il eût** are.
+@rules
+## Imparfait du subjonctif
+- From the passé simple: **il fut: qu’il fût; il eut: qu’il eût; il parla: qu’il parlât; il vint: qu’il vînt**. Look for the **circumflex + t** in the third person.
+- Other persons sound odd today: **que je parlasse**.
+## Plus-que-parfait du subjonctif
+- **eût / fût** + participle: **qu’il eût parlé, qu’il fût venu**. In old texts it can also mean "would have": **Il eût préféré** = **Il aurait préféré**.
+## When it was used
+- After a past main verb: **Il voulait qu’elle vînt.**
+## Today
+- Present and past subjunctive: **Il voulait qu’elle vienne. Il était content qu’elle soit venue.**
+## Fixed phrases still alive
+- **ne fût-ce que** (if only), **fût-il** (even if he were).
+@tables
+T Literary and today
+Literary | Today | English
+qu’il fût | qu’il soit | that he be
+qu’il eût | qu’il ait | that he have
+qu’elle vînt | qu’elle vienne | that she come
+qu’il eût fini | qu’il ait fini | that he had finished
+il eût aimé | il aurait aimé | he would have liked
+@examples
+Il voulait qu’elle vînt. = He wanted her to come. (literary)
+Il voulait qu’elle vienne. = He wanted her to come.
+Je craignais qu’il ne fût trop tard. = I feared it was too late. (literary)
+Je craignais qu’il soit trop tard. = I feared it was too late.
+Bien qu’il eût peur, il entra. = Although he was afraid, he went in. (literary)
+Bien qu’il ait eu peur, il est entré. = Although he was afraid, he went in.
+Elle attendit qu’il parlât. = She waited for him to speak. (literary)
+Elle a attendu qu’il parle. = She waited for him to speak.
+Il eût préféré rester. = He would have preferred to stay. (literary)
+Il aurait préféré rester. = He would have preferred to stay.
+Il fallait qu’on le sût. = It had to be known. (literary)
+Il fallait qu’on le sache. = It had to be known.
+@transform
+> From the book to today
+Il était rare qu’il fît beau. = It was rare for the weather to be fine. (literary)
+Il était rare qu’il fasse beau. = It was rare for the weather to be fine.
+> Would have, old and new
+Qui l’eût cru ? = Who would have believed it? (literary, still used as a phrase)
+Qui l’aurait cru ? = Who would have believed it?
+@dialogue
+A: Dans ce roman, il y a « qu’il fût ». C’est une faute ? = In this novel there’s "qu’il fût". Is it a mistake?
+B: Non, c’est l’imparfait du subjonctif. = No, it’s the imperfect subjunctive.
+A: Et je dis quoi, moi ? = And what do I say?
+B: Tu dis « qu’il soit ». C’est tout. = You say "qu’il soit". That’s all.
+@mistakes
+Je voulais que tu vinsses. (to a friend) | Je voulais que tu viennes. | It sounds comic today.
+Reading **fut** and **fût** as the same form | il fut (he was), qu’il fût (that he be) | The circumflex marks the subjunctive.
+il eût aimé = he had liked | il eût aimé = he would have liked | In a main clause it is a literary conditional.
+@exercises
+M "Qu’il eût" today is: | qu’il ait / qu’il a / qu’il aura | 1 | From **avoir**.
+M Which form is subjunctive? | il parla / qu’il parlât / il parlait | 2 | Circumflex + **t**.
+M "Il eût fallu" means: | Il aurait fallu / Il a fallu / Il faudra | 1 | Literary conditional past.
+F Today’s form: Il voulait qu’elle vînt. = Il voulait qu’elle ___. | vienne | Present subjunctive.
+F Today’s form: bien qu’il fût riche = bien qu’il ___ riche | soit | From **être**.
+T He wanted her to come. (everyday) | Il voulait qu’elle vienne. | Present subjunctive.
+T Although he was afraid, he went in. (everyday) | Bien qu’il ait eu peur, il est entré. | Past subjunctive.
+B parle / attendu / il / qu’elle / a | Il a attendu qu’elle parle. | "He waited for her to speak."
+@summary
+- **fût, eût, vînt, parlât**: circumflex + **t**.
+- Only for reading.
+- Today: **soit, ait, vienne, parle**, or the past subjunctive.
+- **il eût aimé** = **il aurait aimé**.
+
+LESSON 70 | Real Conditions | Si + present with present, future or imperative result; ordinary rules against future directly after conditional si.
+@intro
+A real condition says what happens if something is so: **S’il pleut, je reste à la maison.** The main rule: never the future right after **si**.
+@rules
+## Pattern
+D slots Si:si | tu viens:present | , on mangera:result | ensemble:rest
+## Result
+- Present (habit or simple plan), future, or command: **Si tu as faim, mange ! Si tu as faim, on mangera.**
+## Never
+- "Si tu viendras" or "si tu viendrais": wrong for a condition.
+## Past with si
+- **Si tu as fini, tu peux partir** (If you have finished, you can go).
+## Si or quand
+- **si**: perhaps. **quand**: certain, and then future: **Quand tu viendras...**
+## Whether
+- "Whether" can take the future: **Je ne sais pas s’il viendra.**
+## Elision
+- **s’il, s’ils**; but **si elle, si on**.
+## Others
+- **au cas où** + conditional: in case: **au cas où il pleuvrait**. **sinon** otherwise. **à condition que** + subjunctive.
+@tables
+T Real conditions
+If | Result | English
+S’il pleut, | je prends le bus. | If it rains, I take the bus.
+S’il pleut, | je prendrai le bus. | If it rains, I’ll take the bus.
+S’il pleut, | prends le bus ! | If it rains, take the bus!
+@examples
+S’il pleut, je reste à la maison. = If it rains, I stay at home.
+Si tu viens, on ira au cinéma. = If you come, we’ll go to the cinema.
+Si vous avez faim, mangez ! = If you’re hungry, eat!
+Si elle appelle, dis-lui que je suis sorti. = If she calls, tell her I’ve gone out.
+Si tu ne dors pas, tu seras fatigué. = If you don’t sleep, you’ll be tired.
+Si on part maintenant, on arrivera à l’heure. = If we leave now, we’ll arrive on time.
+Si tu as fini, tu peux sortir. = If you’ve finished, you can go out.
+Je viendrai si je peux. = I’ll come if I can.
+Dépêche-toi, sinon on va rater le train. = Hurry up, otherwise we’ll miss the train.
+Je ne sais pas s’il viendra. = I don’t know whether he’ll come.
+Prends un pull au cas où il ferait froid. = Take a jumper in case it’s cold.
+Que feras-tu si tu perds ? = What will you do if you lose?
+@transform
+> Two sentences to a condition
+Tu es malade. Reste au lit ! = You’re ill. Stay in bed!
+Si tu es malade, reste au lit ! = If you’re ill, stay in bed!
+> Perhaps and certainly
+Si Paul arrive, on mangera. = If Paul arrives, we’ll eat.
+Quand Paul arrivera, on mangera. = When Paul arrives, we’ll eat.
+> Changing the order
+Si j’ai le temps, je viendrai. = If I have time, I’ll come.
+Je viendrai si j’ai le temps. = I’ll come if I have time.
+@dialogue
+A: Qu’est-ce qu’on fait s’il pleut demain ? = What do we do if it rains tomorrow?
+B: S’il pleut, on ira au musée. = If it rains, we’ll go to the museum.
+A: Et s’il fait beau ? = And if it’s sunny?
+B: S’il fait beau, on fera un pique-nique ! = If it’s sunny, we’ll have a picnic!
+@mistakes
+Si tu viendras, on mangera. | Si tu viens, on mangera. | Present after **si**.
+Si il pleut | S’il pleut | Elision before **il**.
+Quand tu viens demain, on mangera. | Quand tu viendras demain, on mangera. | **quand** takes the future.
+@exercises
+F Si tu ___ (vouloir), on part. | veux | Present.
+F S’il fait beau, nous ___ (aller) à la plage. (future) | irons | Result.
+F ___ elle téléphone, réponds ! | Si | No elision before **elle**.
+F Si vous êtes prêts, ___ ! (partir, vous) | partez | Command.
+M Which is correct? | Si j’aurai le temps, je viens / Si j’ai le temps, je viendrai / Si j’aurais le temps, je viendrai | 2 | Present, then future.
+M "Je ne sais pas s’il viendra": is the future possible here? | yes / no | 1 | Here **si** is "whether".
+T If it rains, I’ll stay at home. (future) | S’il pleut, je resterai à la maison. | Present + future.
+T I’ll come if I can. | Je viendrai si je peux. | No comma.
+B faim / si / as / mange / tu | Si tu as faim, mange ! | "If you’re hungry, eat!"
+@summary
+- **si** + present, then present, future or command.
+- Never future or conditional right after conditional **si**.
+- **quand** + future; "whether" + any tense.
+- **au cas où** + conditional.
+
+LESSON 71 | Hypothetical Conditions | Si + imparfait with conditional result; present/future counterfactual.
+@intro
+For something imagined, use **si** + imparfait and the conditional: **Si j’avais le temps, je voyagerais** (If I had time, I would travel).
+@rules
+## Pattern
+D slots Si:si | j’avais:imparfait | , je voyagerais:conditional | plus:rest
+- As in English: past form after "if", "would" in the other part.
+## A rhyme for French children
+- "Les si n’aiment pas les -rais": no **-rais** after **si**.
+## Meaning
+- Not true now, or unlikely in the future: **Si je gagnais au loto, j’achèterais une île.**
+## If I were you
+- **Si j’étais toi, ... / À ta place, ...**
+## Order
+- Free: **Je voyagerais si j’avais le temps.**
+## Without a second part
+- Suggestion: **Si on allait danser ?** Wish: **Si seulement j’avais le temps !**
+@tables
+T Real and imagined
+Real | Imagined
+Si j’ai le temps, je viendrai. | Si j’avais le temps, je viendrais.
+S’il fait beau, on sortira. | S’il faisait beau, on sortirait.
+Si tu veux, je t’aiderai. | Si tu voulais, je t’aiderais.
+@examples
+Si j’avais le temps, je le lui donnerais. = If I had time, I would give it to him.
+Si j’étais riche, j’achèterais un bateau. = If I were rich, I’d buy a boat.
+Si tu dormais plus, tu serais moins fatigué. = If you slept more, you’d be less tired.
+Si j’étais toi, je parlerais à Paul. = If I were you, I’d talk to Paul.
+Que ferais-tu si tu gagnais au loto ? = What would you do if you won the lottery?
+S’il faisait beau, on irait à la plage. = If it were sunny, we’d go to the beach.
+Je t’aiderais si je pouvais. = I’d help you if I could.
+Si nous habitions à Paris, nous n’aurions pas de voiture. = If we lived in Paris, we wouldn’t have a car.
+Si elle savait, elle serait furieuse. = If she knew, she’d be furious.
+Si vous parliez plus lentement, je comprendrais mieux. = If you spoke more slowly, I’d understand better.
+Si on sortait ce soir ? = How about going out tonight?
+Ce serait plus simple si tu venais. = It would be simpler if you came.
+@transform
+> Real to imagined
+Si je peux, je viendrai. = If I can, I’ll come.
+Si je pouvais, je viendrais. = If I could, I’d come.
+> From fact to dream
+Je n’ai pas de jardin. = I don’t have a garden.
+Si j’avais un jardin, j’aurais des poules. = If I had a garden, I’d have chickens.
+> The order
+Si je savais, je te le dirais. = If I knew, I’d tell you.
+Je te le dirais si je savais. = I’d tell you if I knew.
+@dialogue
+A: Si tu pouvais vivre n’importe où, tu irais où ? = If you could live anywhere, where would you go?
+B: J’irais au Brésil. Et toi ? = I’d go to Brazil. And you?
+A: Moi, si j’avais assez d’argent, je resterais ici ! = Me, if I had enough money, I’d stay here!
+B: Tu serais le seul ! = You’d be the only one!
+@mistakes
+Si j’aurais le temps, je viendrais. | Si j’avais le temps, je viendrais. | Imparfait after **si**.
+Si j’étais riche, j’achète une île. | Si j’étais riche, j’achèterais une île. | Conditional in the result.
+Si j’étais tu | Si j’étais toi | Stressed pronoun.
+@exercises
+F Si j’___ (avoir) des ailes, je volerais. | avais | Imparfait.
+F S’il pleuvait, nous ___ (rester) ici. | resterions | Conditional.
+F Si tu ___ (être) là, je serais content. | étais | Imparfait.
+F Je ___ (pouvoir) venir si je n’étais pas malade. | pourrais | Conditional.
+M Which is correct? | Si je saurais, je dirais / Si je savais, je dirais / Si je savais, je disais | 2 | Imparfait + conditional.
+M "Si on dansait ?" is: | a suggestion / a condition / a past habit | 1 | "How about dancing?"
+T If I were you, I’d stay. (informal) | Si j’étais toi, je resterais. | **toi**.
+T I’d help you if I could. (informal) | Je t’aiderais si je pouvais. | Order free.
+B riche / voyagerais / j’étais / je / si | Si j’étais riche, je voyagerais. | "If I were rich, I’d travel."
+@summary
+- **si** + imparfait, conditional.
+- Never **-rais** after **si**.
+- **Si j’étais toi / À ta place**.
+- **Si on ...ait ?** suggestion.
+
+LESSON 72 | Unreal Past Conditions | Si + plus-que-parfait with past conditional and mixed cases.
+@intro
+For the past that did not happen, go one step back in both parts: **Si j’avais su, je serais venu** (If I had known, I would have come).
+@rules
+## Pattern
+D slots Si j’avais su:si + plus-que-parfait | , je serais:conditional helper | venu:participle
+## Mixed
+- Past condition, present result: **Si j’avais étudié, je serais médecin aujourd’hui.** Present condition, past result: **Si j’étais plus patient, j’aurais attendu.**
+## All three together
+- Real: present + future. Imagined: imparfait + conditional. Unreal past: plus-que-parfait + past conditional.
+## Without si
+- **Sans toi, j’aurais perdu** (Without you I would have lost).
+@tables
+T The three conditions
+Kind | After si | Result
+real | présent | futur, présent, impératif
+imagined | imparfait | conditionnel présent
+unreal past | plus-que-parfait | conditionnel passé
+@examples
+Si j’avais su, je serais venu. = If I had known, I would have come.
+Si tu m’avais appelé, je t’aurais aidé. = If you had called me, I would have helped you.
+S’il n’avait pas plu, on aurait mangé dehors. = If it hadn’t rained, we would have eaten outside.
+Si nous étions partis plus tôt, nous aurions eu le train. = If we had left earlier, we would have caught the train.
+Elle aurait réussi si elle avait travaillé. = She would have succeeded if she had worked.
+Si j’avais étudié la médecine, je serais médecin. = If I had studied medicine, I’d be a doctor.
+Si tu avais mangé, tu n’aurais pas faim maintenant. = If you had eaten, you wouldn’t be hungry now.
+Si j’étais plus grand, j’aurais joué au basket. = If I were taller, I would have played basketball.
+Qu’est-ce que tu aurais fait si je n’avais pas été là ? = What would you have done if I hadn’t been there?
+Je ne t’aurais pas cru si je ne l’avais pas vu. = I wouldn’t have believed you if I hadn’t seen it.
+Si on avait réservé, on aurait une table. = If we had booked, we’d have a table.
+Sans ton aide, j’aurais abandonné. = Without your help I would have given up.
+@transform
+> Three views of one situation
+Si tu viens, je serai content. = If you come, I’ll be glad.
+Si tu venais, je serais content. = If you came, I’d be glad.
+Si tu étais venu, j’aurais été content. = If you had come, I would have been glad.
+> From fact to unreal
+Il a couru et il est tombé. = He ran and he fell.
+S’il n’avait pas couru, il ne serait pas tombé. = If he hadn’t run, he wouldn’t have fallen.
+> Past or present result
+Si j’avais dormi, j’aurais mieux travaillé. = If I had slept, I would have worked better.
+Si j’avais dormi, je serais en forme. = If I had slept, I’d be feeling fit.
+@dialogue
+A: On a raté le début du film ! = We’ve missed the start of the film!
+B: Si tu n’avais pas pris ta douche, on serait arrivés à l’heure. = If you hadn’t had a shower, we would have arrived on time.
+A: Et si tu avais trouvé une place plus vite... = And if you had found a parking space faster...
+B: D’accord, d’accord. On aurait dû prendre le métro ! = OK, OK. We should have taken the metro!
+@mistakes
+Si j’aurais su, je serais venu. | Si j’avais su, je serais venu. | A famous mistake: no conditional after **si**.
+Si j’avais su, je venais. | Si j’avais su, je serais venu. | Past conditional in the result.
+Si tu avais venu | Si tu étais venu | **venir** takes **être**.
+@exercises
+F Si j’___ su, j’aurais dit non. | avais | Plus-que-parfait.
+F Si tu étais venu, tu ___ vu Paul. | aurais | Past conditional.
+F Si elle était partie plus tôt, elle ___ arrivée à l’heure. | serait | **arriver**: **être**.
+F S’il avait plu, nous serions ___ (rester). | restés | Agreement.
+M "If I had studied, I’d be rich now" ends with: | j’aurais été riche / je serais riche / j’étais riche | 2 | Present result.
+M After "si" you never find: | imparfait / plus-que-parfait / conditionnel | 3 | With a condition.
+T If I had known, I would have come. (a man) | Si j’avais su, je serais venu. | Classic model.
+T If you had called me, I would have helped you. (informal, m.) | Si tu m’avais appelé, je t’aurais aidé. | Two compound forms.
+B toi / j’aurais / sans / perdu | Sans toi, j’aurais perdu. | "Without you I would have lost."
+@summary
+- **si** + plus-que-parfait, past conditional.
+- Mixed: past condition, present result.
+- No conditional after **si**, ever.
+- **sans** + noun can replace the condition.
+
+LESSON 73 | Wishes, Hopes and Regrets | J’aimerais, je voudrais, pourvu que, si seulement; espérer usually with indicative in affirmative statements.
+@intro
+Wishes run from quite possible (**J’espère que tu viendras**) to impossible (**Si seulement tu étais venu !**). Each has its own form.
+@rules
+## I would like
+- **Je voudrais, j’aimerais** + infinitive; other person: **que** + subjunctive: **J’aimerais que tu viennes.**
+## Hope: indicative
+- **J’espère que** + indicative, often future: **J’espère qu’il fera beau.** Same subject: **J’espère venir.**
+## Let’s hope
+- **Pourvu que** + subjunctive: **Pourvu qu’il fasse beau !**
+## If only
+- Now: **Si seulement** + imparfait. Past: **Si seulement** + plus-que-parfait. Also **Si j’avais su !**
+## Regret
+- **Je regrette de** + past infinitive: **Je regrette d’avoir dit ça.** **J’aurais dû...**
+## Good wishes
+- **Bonne chance ! Bon voyage ! Joyeux anniversaire ! Bon appétit !** **Je te souhaite une bonne année.** **Souhaiter que** + subjunctive.
+## Que alone
+- **Que la fête commence !** (Let the party begin!)
+@tables
+T From hope to regret
+French | English | Mood
+J’espère qu’il viendra. | I hope he’ll come. | indicative
+Pourvu qu’il vienne ! | Let’s hope he comes! | subjunctive
+J’aimerais qu’il vienne. | I’d like him to come. | subjunctive
+Si seulement il venait ! | If only he came! | imparfait
+Si seulement il était venu ! | If only he had come! | plus-que-parfait
+@examples
+J’aimerais apprendre le piano. = I’d like to learn the piano.
+Je voudrais que tu restes. = I’d like you to stay.
+J’espère que tu vas bien. = I hope you’re well.
+J’espère qu’il ne pleuvra pas. = I hope it won’t rain.
+Pourvu que le train soit à l’heure ! = Let’s hope the train is on time!
+Si seulement j’avais plus de temps ! = If only I had more time!
+Si seulement je l’avais écouté ! = If only I had listened to him!
+Je regrette d’être parti si tôt. = I regret leaving so early.
+Je regrette que tu sois triste. = I’m sorry you’re sad.
+Bon voyage ! = Have a good trip!
+Je vous souhaite une bonne année. = I wish you a happy new year.
+J’aurais aimé être là. = I would have liked to be there.
+@transform
+> Hope and wish
+J’espère que tu viendras. = I hope you’ll come.
+J’aimerais que tu viennes. = I’d like you to come.
+> Now and past
+Si seulement il était là ! = If only he were here!
+Si seulement il avait été là ! = If only he had been there!
+> Myself, another person
+J’aimerais partir. = I’d like to leave.
+J’aimerais que vous partiez. = I’d like you to leave.
+@dialogue
+A: Demain, j’ai mon examen. Pourvu que ce soit facile ! = I have my exam tomorrow. Let’s hope it’s easy!
+B: J’espère que tu réussiras. Bonne chance ! = I hope you’ll pass. Good luck!
+A: Si seulement j’avais plus travaillé... = If only I had worked more...
+B: Trop tard pour les regrets : va dormir ! = Too late for regrets: go to sleep!
+@mistakes
+J’espère qu’il vienne. | J’espère qu’il viendra. | **espérer**: indicative.
+Je souhaite que tu viendras. | Je souhaite que tu viennes. | **souhaiter**: subjunctive.
+Si seulement j’aurais le temps ! | Si seulement j’avais le temps ! | No conditional after **si**.
+@exercises
+F J’espère que tu ___ (être) content. (future) | seras | Indicative.
+F Pourvu qu’elle ___ (être) là ! | soit | Subjunctive.
+F Si seulement je ___ (pouvoir) dormir ! | pouvais | Imparfait.
+F J’aimerais que tu ___ (faire) la cuisine. | fasses | Subjunctive.
+F Je regrette ___ avoir crié. | d’ | **regretter de**.
+M "If only I had known!" is: | Si seulement je saurais ! / Si seulement j’avais su ! / Pourvu que je sache ! | 2 | Unreal past.
+T Have a good trip! | Bon voyage ! | A set phrase.
+T I hope you’re well. (informal, aller) | J’espère que tu vas bien. | Indicative.
+B restes / voudrais / tu / je / que | Je voudrais que tu restes. | "I’d like you to stay."
+@summary
+- **J’aimerais que** + subjunctive; **J’espère que** + indicative.
+- **Pourvu que** + subjunctive.
+- **Si seulement** + imparfait (now) or plus-que-parfait (past).
+- **Je regrette de / que**.
+
+LESSON 74 | Subjunctive or Indicative After Connectors | Bien que, pour que, avant que, après que and other trigger distinctions; ne explétif for recognition.
+@intro
+Some connectors always take the subjunctive, others never. The logic helps: what is not yet a fact, or is set aside, tends to be subjunctive.
+@rules
+## With the subjunctive
+- Purpose: **pour que, afin que**. Before: **avant que, jusqu’à ce que** (until). Concession: **bien que, quoique**. Condition: **à condition que, pourvu que** (provided). Without: **sans que**. Fear: **de peur que**. Unless: **à moins que**.
+## With the indicative
+- **parce que, puisque, quand, dès que, depuis que, pendant que, après que, alors que, même si, tandis que**.
+## Après que
+- Standard: indicative: **après qu’il est parti**. Many French people say the subjunctive, by analogy with **avant que**; careful writing avoids it.
+## Depends on meaning
+- **de sorte que**: result, indicative; purpose, subjunctive.
+- Relative clause: something you are only looking for: **Je cherche quelqu’un qui sache cuisiner.** Something that exists: **J’ai trouvé quelqu’un qui sait cuisiner.**
+## Ne explétif
+- After **avant que, à moins que, avoir peur que** formal French adds a **ne** that means nothing: **avant qu’il ne parte** (before he leaves). It is optional.
+## Same subject
+- Infinitive: **avant de, pour, sans, à condition de, de peur de**.
+@tables
+T Which mood?
+Subjunctive | Indicative
+avant qu’il parte | après qu’il est parti
+bien qu’il pleuve | même s’il pleut
+pour que tu saches | parce que tu sais
+jusqu’à ce qu’il vienne | depuis qu’il vient
+@examples
+Je t’appelle avant que tu partes. = I’ll call you before you leave.
+Bien qu’il soit tard, elle travaille. = Although it’s late, she’s working.
+Parle plus fort pour que je t’entende. = Speak louder so that I can hear you.
+Reste ici jusqu’à ce que je revienne. = Stay here until I come back.
+Il est sorti sans que je le voie. = He went out without my seeing him.
+On ira à la mer, à moins qu’il pleuve. = We’ll go to the seaside unless it rains.
+Je viens à condition que tu cuisines. = I’ll come provided you cook.
+Après qu’il est parti, j’ai dormi. = After he left, I slept.
+Il est venu parce qu’il avait faim. = He came because he was hungry.
+Je cherche un appartement qui ait un balcon. = I’m looking for a flat that has a balcony.
+J’ai un appartement qui a un balcon. = I have a flat that has a balcony.
+Partons avant qu’il ne soit trop tard. = Let’s leave before it’s too late. (ne has no meaning)
+@transform
+> One subject, two subjects
+Je mange avant de partir. = I eat before leaving.
+Je mange avant que tu partes. = I eat before you leave.
+> Although, even if
+Bien que ce soit cher, je l’achète. = Although it’s expensive, I’m buying it.
+Même si c’est cher, je l’achète. = Even if it’s expensive, I’m buying it.
+> Looking for, having found
+Je cherche un hôtel qui soit calme. = I’m looking for a hotel that is quiet.
+J’ai trouvé un hôtel qui est calme. = I’ve found a hotel that is quiet.
+@dialogue
+A: On part avant qu’il fasse nuit ? = Shall we leave before it gets dark?
+B: Oui, à moins que tu veuilles dormir ici. = Yes, unless you want to sleep here.
+A: Non, bien que ton canapé soit confortable. = No, although your sofa is comfortable.
+B: Alors, en route, pendant qu’il fait encore jour ! = Then let’s go, while it’s still light!
+@mistakes
+avant que tu pars | avant que tu partes | Subjunctive.
+même si ce soit cher | même si c’est cher | **même si**: indicative.
+pour que je dorme mieux, je lis (same subject) | pour mieux dormir, je lis | Same subject: infinitive.
+@exercises
+F Bien qu’il ___ (être) petit, il est fort. | soit | Concession.
+F Pendant qu’il ___ (dormir), je lis. (present) | dort | Fact.
+F Je t’explique pour que tu ___ (comprendre). | comprennes | Purpose.
+F Attends jusqu’à ce qu’elle ___ (venir). | vienne | Until.
+F Même s’il ___ (faire) froid, on sort. | fait | Indicative.
+M In "avant qu’il ne parte", "ne": | makes the verb negative / adds no meaning / means "never" | 2 | Ne explétif.
+M Standard French after "après que": | indicative / subjunctive / infinitive | 1 | Something already done.
+T Speak louder so that I can hear you. (informal) | Parle plus fort pour que je t’entende. | **pour que**.
+T Although it’s late, she’s working. | Bien qu’il soit tard, elle travaille. | **soit**.
+B revienne / ici / je / jusqu’à / reste / ce / que | Reste ici jusqu’à ce que je revienne. | "Stay here until I come back."
+@summary
+- Subjunctive: **avant que, pour que, bien que, jusqu’à ce que, sans que, à moins que, à condition que**.
+- Indicative: **après que, parce que, pendant que, même si, dès que**.
+- **ne explétif** has no meaning.
+- Same subject: infinitive.

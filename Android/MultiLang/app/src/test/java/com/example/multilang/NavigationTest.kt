@@ -85,6 +85,64 @@ class NavigationTest {
         see("Mini Course")
         back()
         see("Korean")
+        see("European Portuguese")
+    }
+
+    @Test
+    fun reviewsInEveryLanguage() {
+        click("Spanish")
+        click("Mini Course")
+        waitFor("Part 1 – Alphabet, Nouns and Simple Sentences")
+        click("Part 1 – Alphabet, Nouns and Simple Sentences")
+        click("4. Basic Sentence Structure")
+        click("Rules")
+        picture("es_slots")
+        click("Exercises")
+        picture("es_exercises")
+        click("Review")
+        picture("es_review")
+        back()
+        click("Part 1 Review")
+        picture("es_part_review")
+    }
+
+    private fun openLesson(language: String, part: String, lesson: String) {
+        click(language)
+        click("Mini Course")
+        waitFor(part)
+        click(part)
+        click(lesson)
+    }
+
+    @Test
+    fun coloursGermanCases() {
+        openLesson("German", "Part 2 – Basic Cases and Present Tense", "16. Dative Case")
+        click("Rules")
+        picture("de_rules")
+        click("Tables")
+        picture("de_tables")
+        click("Examples")
+        picture("de_examples")
+    }
+
+    @Test
+    fun showsFrench() {
+        openLesson("French", "Part 1 – Alphabet, Pronunciation and Fundamentals", "5. Greetings and Basic Expressions")
+        click("Dialogue")
+        picture("fr_dialogue")
+        click("Exercises")
+        picture("fr_exercises")
+    }
+
+    @Test
+    fun showsPortuguese() {
+        openLesson("European Portuguese", "Part 5 – Objects, Pronouns and Reflexive Verbs", "51. Combined Object Pronouns")
+        click("Rules")
+        picture("pt_rules")
+        click("Tables")
+        picture("pt_tables")
+        click("Common Mistakes")
+        picture("pt_mistakes")
     }
 
     @Test
@@ -127,7 +185,7 @@ class NavigationTest {
 
     @Test
     fun otherLanguagesAreNotAvailable() {
-        click("Spanish")
+        click("Yiddish")
         see("Not Available Yet")
         app.onNodeWithText("Back").performClick()
         see("Italian")

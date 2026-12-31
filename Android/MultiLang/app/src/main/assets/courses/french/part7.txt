@@ -1,0 +1,672 @@
+PART 7 | Advanced and Natural French | Upper intermediate
+
+LESSON 75 | Passive Voice | Être + agreeing past participle, par/de agent phrases and passive alternatives with on.
+@intro
+The passive turns the object into the subject: **Le chat mange la souris → La souris est mangée par le chat.** French uses it less than English; everyday speech prefers **on**.
+@rules
+## Formation
+D slots La lettre:subject | est / a été / sera:être in any tense | écrite:participle, agrees | par Anne:agent
+- The tense is in **être**: present **est écrite**, passé composé **a été écrite**, imparfait **était écrite**, future **sera écrite**.
+## The agent
+- Usually **par**. **de** with states and feelings: **aimé de tous, couvert de neige**.
+## Only direct objects
+- "I was told" cannot be passive in French, because it is **dire à**: **On m’a dit.** So also **On m’a donné..., On m’a demandé...**
+## Alternatives
+- **on**: **On parle français ici.** **se**: **Ça se vend bien.** **se faire** + infinitive: **Il s’est fait voler son sac** (He had his bag stolen).
+## State or action?
+- **La porte est fermée** can be "is closed" or "is being closed"; a **par** or a time makes it an action.
+@tables
+T Passive through the tenses
+Tense | French | English
+present | est construit | is built
+passé composé | a été construit | was built
+imparfait | était construit | was built, was being built
+future | sera construit | will be built
+infinitive | doit être construit | must be built
+@examples
+Cette maison a été construite en 1900. = This house was built in 1900.
+Le voleur a été arrêté par la police. = The thief was arrested by the police.
+Les billets sont vendus ici. = The tickets are sold here.
+Le film sera traduit en anglais. = The film will be translated into English.
+La rue était couverte de neige. = The street was covered with snow.
+Elle est aimée de tous. = She’s loved by all.
+On m’a volé mon vélo. = My bike was stolen.
+On m’a dit que tu étais malade. = I was told you were ill.
+Ici, on parle français. = French is spoken here.
+Ce livre se lit facilement. = This book is easy to read.
+La décision doit être prise demain. = The decision must be taken tomorrow.
+Il s’est fait mordre par un chien. = He got bitten by a dog.
+@transform
+> Active to passive
+Paul répare la voiture. = Paul repairs the car.
+La voiture est réparée par Paul. = The car is repaired by Paul.
+La voiture a été réparée par Paul. = The car was repaired by Paul.
+> Passive and on
+Le vin a été bu. = The wine was drunk.
+On a bu le vin. = Someone drank the wine. / We drank the wine.
+> No passive with à
+On a répondu à la lettre. = The letter was answered.
+On m’a répondu. = I was answered.
+@dialogue
+A: C’est un beau château ! Il a été construit quand ? = It’s a beautiful castle! When was it built?
+B: Au quinzième siècle. Il a été détruit deux fois. = In the fifteenth century. It was destroyed twice.
+A: Et on peut le visiter ? = And can it be visited?
+B: Oui, les billets se vendent à l’entrée. = Yes, the tickets are sold at the entrance.
+@mistakes
+J’ai été dit que... | On m’a dit que... | **dire à quelqu’un**: no passive for the person.
+Les lettres ont été écrit. | Les lettres ont été écrites. | Agreement.
+La maison a construit en 1900. | La maison a été construite en 1900. | **être** is needed.
+@exercises
+F Le pain ___ fait ici. (present) | est | Present passive.
+F La lettre a été ___ (envoyer). | envoyée | Feminine.
+F Il a été mordu ___ un chien. | par | Agent.
+F Les routes seront ___ (fermer). | fermées | Feminine plural.
+F ___ m’a donné ce livre. (I was given) | On | No passive possible.
+M "I was asked" is: | J’ai été demandé / On m’a demandé / Je me demande | 2 | **demander à**.
+T This house was built in 1900. | Cette maison a été construite en 1900. | Passé composé.
+T French is spoken here. (with on) | Ici, on parle français. | Or **On parle français ici**.
+B police / arrêté / la / été / a / par / il | Il a été arrêté par la police. | "He was arrested by the police."
+@summary
+- **être** (any tense) + agreeing participle + **par**.
+- **de** with feelings and states.
+- **On m’a dit**: no passive with **à** + person.
+- Everyday: **on**, **se**.
+
+LESSON 76 | Impersonal Structures | Il faut, il semble, il s’agit de, il est possible and generic on.
+@intro
+Some verbs only exist with **il** and nobody behind it: **il faut, il pleut, il s’agit de**. They are common in both speech and formal writing.
+@rules
+## Il faut
+- Infinitive: **Il faut attendre.** Noun: **Il faut du sel. Il me faut un stylo** (I need a pen). **que** + subjunctive.
+- Tenses: **il fallait, il a fallu, il faudra, il faudrait**.
+## Il s’agit de
+- "It is about": **Dans ce livre, il s’agit d’un roi.** The subject is always **il**, never the book.
+## Il semble, il paraît
+- **Il semble que** + subjunctive or indicative: it seems. **Il me semble que** + indicative: I think. **Il paraît que** + indicative: they say, I hear.
+## Il est + adjective
+- **Il est possible de partir. Il est possible qu’il parte.** Everyday: **C’est possible.** **Il est probable que** + indicative.
+## Others
+- **il reste** there is left, **il manque** is missing, **il vaut mieux** it is better, **il suffit de** it is enough to, **il arrive que** it happens that.
+## On
+- "One, people, they, we": **On dit que...** (People say).
+@tables
+T Impersonal verbs
+French | English | Followed by
+il faut | it is necessary | infinitive, noun, que
+il vaut mieux | it is better | infinitive, que
+il suffit de | it is enough to | infinitive
+il reste | there is left | noun
+il s’agit de | it is about | noun, infinitive
+@examples
+Il faut réserver. = It’s necessary to book.
+Il me faut un nouveau manteau. = I need a new coat.
+Il a fallu attendre deux heures. = We had to wait two hours.
+Dans ce film, il s’agit d’un voyage. = This film is about a journey.
+Il paraît qu’il va neiger. = They say it’s going to snow.
+Il me semble que tu as raison. = I think you’re right.
+Il reste deux places. = There are two seats left.
+Il manque une chaise. = There’s a chair missing.
+Il vaut mieux partir tôt. = It’s better to leave early.
+Il suffit d’appuyer ici. = You just have to press here.
+Il est interdit de fumer. = Smoking is forbidden.
+On dit que Paris est cher. = People say Paris is expensive.
+@transform
+> General and personal
+Il faut partir. = It’s necessary to leave.
+Il faut que je parte. = I have to leave.
+> Need a thing
+J’ai besoin d’un sac. = I need a bag.
+Il me faut un sac. = I need a bag.
+> Through the tenses
+Il faut attendre. = We have to wait.
+Il fallait attendre. = We had to wait.
+Il faudra attendre. = We’ll have to wait.
+@dialogue
+A: Il reste du pain ? = Is there any bread left?
+B: Non, il faut en acheter. = No, we need to buy some.
+A: Il me faut aussi du lait. = I need milk too.
+B: Alors, il vaut mieux y aller maintenant : ça ferme à sept heures. = Then it’s better to go now: it closes at seven.
+@mistakes
+Ce livre s’agit d’un roi. | Dans ce livre, il s’agit d’un roi. | Only **il** as subject.
+Je faut partir. | Il faut que je parte. | **falloir** has no other persons.
+Ils restent deux places. | Il reste deux places. | Impersonal singular.
+@exercises
+F Il ___ faut un stylo. (I need) | me | "To me is necessary."
+F Il s’agit ___ une erreur. | d’ | **il s’agit de**.
+F Il ___ mieux attendre. | vaut | "It’s better."
+F Il ___ trois œufs. (are left) | reste | Singular.
+F Il ___ appeler demain. (will be necessary) | faudra | Future.
+M "Il paraît qu’il est riche" means: | He appears rich / I hear he’s rich / He must be rich | 2 | Hearsay.
+T Smoking is forbidden. | Il est interdit de fumer. | **de** + infinitive.
+T People say it’s going to snow. (il paraît) | Il paraît qu’il va neiger. | Indicative.
+B d’appuyer / ici / suffit / il | Il suffit d’appuyer ici. | "You just have to press here."
+@summary
+- **il faut, il vaut mieux, il reste, il manque, il suffit de, il s’agit de**.
+- **il me faut** = I need.
+- **il paraît que** hearsay, **il me semble que** my opinion.
+- **on** for people in general.
+
+LESSON 77 | Causative Structures | Faire + infinitive, laisser + infinitive, objects and pronoun placement.
+@intro
+**Faire** + infinitive means to have or make something happen: **Je fais réparer ma voiture** (I’m having my car repaired). **Laisser** + infinitive means to let it happen.
+@rules
+## Faire + infinitive
+D slots Je:subject | fais:faire | réparer:infinitive | ma voiture:object
+- Nothing stands between **faire** and the infinitive, except pronouns in commands and negatives: **Je ne fais pas réparer...**
+## Who does it?
+- **par** or **à**: **Je fais laver la voiture par mon fils.** One object only: **Je fais rire Marie** (I make Marie laugh).
+## Pronouns: before faire
+- **Je la fais réparer. Je le fais rire.** Two objects: person indirect: **Je lui fais lire le texte.** Command: **Fais-le entrer !**
+## Participle
+- **fait** never agrees here: **Je l’ai fait réparer** (la voiture).
+## Laisser
+- **Je laisse dormir les enfants** or **Je laisse les enfants dormir.** Pronoun: **Je les laisse dormir.**
+## For yourself
+- **se faire** + infinitive: **Je me fais couper les cheveux.**
+## Everyday phrases
+- **faire cuire** cook, **faire voir** show, **faire venir** send for, **laisser tomber** drop, forget it.
+## Not with adjectives
+- "Make happy": **rendre heureux**.
+@tables
+T Make, have, let
+French | English
+Il fait rire les enfants. | He makes the children laugh.
+Il fait construire une maison. | He’s having a house built.
+Il laisse sortir le chat. | He lets the cat out.
+Ça me rend triste. | That makes me sad.
+@examples
+Je fais réparer mon vélo. = I’m having my bike repaired.
+Ce film fait pleurer. = This film makes you cry.
+Il m’a fait attendre une heure. = He made me wait an hour.
+Tu me fais rire ! = You make me laugh!
+Elle s’est fait couper les cheveux. = She had her hair cut.
+Laisse-moi parler ! = Let me speak!
+Nous laissons les enfants jouer. = We let the children play.
+Fais voir ! = Show me!
+Il faut faire cuire les pâtes dix minutes. = You have to cook the pasta for ten minutes.
+J’ai laissé tomber mes clés. = I dropped my keys.
+Cette chanson me rend heureux. = This song makes me happy.
+Je lui ai fait lire ma lettre. = I had him read my letter.
+@transform
+> Do it, have it done
+Je répare la voiture. = I’m repairing the car.
+Je fais réparer la voiture. = I’m having the car repaired.
+Je la fais réparer. = I’m having it repaired.
+> Make and let
+Je fais dormir le bébé. = I get the baby to sleep.
+Je laisse dormir le bébé. = I let the baby sleep.
+> Into the past
+Il me fait rire. = He makes me laugh.
+Il m’a fait rire. = He made me laugh.
+@dialogue
+A: Tu as une nouvelle coiffure ? = Do you have a new haircut?
+B: Oui, je me suis fait couper les cheveux. = Yes, I had my hair cut.
+A: Ça te va bien ! Et ton père, il t’a laissé faire ? = It suits you! And your father, he let you do it?
+B: Ça l’a fait rire. = It made him laugh.
+@mistakes
+Je fais la voiture réparer. | Je fais réparer la voiture. | The two verbs stay together.
+Ça me fait heureux. | Ça me rend heureux. | With an adjective: **rendre**.
+Je l’ai faite réparer. | Je l’ai fait réparer. | **fait** + infinitive is invariable.
+@exercises
+F Tu me ___ rire. | fais | **faire** + infinitive.
+F ___-moi passer ! (let, vous) | Laissez | **laisser**.
+F Ça me ___ triste. (makes) | rend | Adjective.
+F Je me suis ___ couper les cheveux. | fait | Invariable.
+M "I’m having it (la montre) repaired": | Je fais la réparer / Je la fais réparer / Je fais réparer la | 2 | Before **fais**.
+M "J’ai laissé tomber" means: | I let fall, I dropped / I fell / I left | 1 | A fixed phrase.
+T He made me wait. | Il m’a fait attendre. | Pronoun before **a**.
+T Let me speak! (informal) | Laisse-moi parler ! | Command.
+B construire / fait / maison / il / une | Il fait construire une maison. | "He’s having a house built."
+@summary
+- **faire** + infinitive: make, have done; **laisser** + infinitive: let.
+- The verbs stay together; pronouns before **faire**.
+- **fait** never agrees; **se faire couper les cheveux**.
+- **rendre** + adjective.
+
+LESSON 78 | Direct and Indirect Speech | Reporting statements, commands and questions; tense and time-reference shifts.
+@intro
+When you report what somebody said, pronouns, tenses and time words shift, much as in English: **« Je viens demain. » → Il a dit qu’il venait le lendemain.**
+@rules
+## Statements
+- **dire que**, never without **que**.
+## After a past verb the tense moves back
+- Present to imparfait; passé composé to plus-que-parfait; future to conditional. Imparfait and subjunctive stay.
+- If it is still true, the present may stay: **Il a dit que Paris est cher.**
+## Questions
+- Yes / no: **si**: **Il demande si tu viens.** Question word stays; no **est-ce que**, no inversion: **Il demande où tu habites.**
+- **qu’est-ce que** becomes **ce que**, **qu’est-ce qui** becomes **ce qui**.
+## Commands
+- **de** + infinitive: **Il m’a dit de partir.** Negative **de ne pas**.
+## Time words
+- **hier: la veille; aujourd’hui: ce jour-là; demain: le lendemain; maintenant: à ce moment-là; il y a deux jours: deux jours plus tôt**.
+@tables
+T Tenses after a past verb
+Direct | Reported | Shift
+« Je travaille. » | qu’il travaillait | present to imparfait
+« J’ai fini. » | qu’il avait fini | passé composé to plus-que-parfait
+« Je viendrai. » | qu’il viendrait | future to conditional
+« Pars ! » | de partir | command to infinitive
+@examples
+Elle dit qu’elle est fatiguée. = She says she’s tired.
+Elle a dit qu’elle était fatiguée. = She said she was tired.
+Il a dit qu’il avait vendu sa voiture. = He said he had sold his car.
+Paul a promis qu’il viendrait. = Paul promised he would come.
+Il demande si tu as faim. = He’s asking if you’re hungry.
+Elle m’a demandé où j’habitais. = She asked me where I lived.
+Je veux savoir ce que tu fais. = I want to know what you’re doing.
+Le médecin m’a dit de me reposer. = The doctor told me to rest.
+Dis-lui de ne pas s’inquiéter. = Tell him not to worry.
+Il a dit qu’il partait le lendemain. = He said he was leaving the next day.
+On m’a dit que c’était gratuit. = I was told it was free.
+Demande-lui ce qui se passe. = Ask him what’s going on.
+@transform
+> Statement
+« Je suis malade. » = "I’m ill."
+Il dit qu’il est malade. = He says he’s ill.
+Il a dit qu’il était malade. = He said he was ill.
+> Question
+« Est-ce que tu viens ? » = "Are you coming?"
+Il me demande si je viens. = He’s asking me if I’m coming.
+> Command
+« Ferme la porte ! » = "Close the door!"
+Il me dit de fermer la porte. = He tells me to close the door.
+@dialogue
+A: Qu’est-ce que Julie a dit ? = What did Julie say?
+B: Elle a dit qu’elle serait en retard et qu’on pouvait commencer. = She said she’d be late and that we could start.
+A: Tu lui as demandé si elle apportait le gâteau ? = Did you ask her if she was bringing the cake?
+B: Oui, et elle m’a dit de ne pas m’inquiéter ! = Yes, and she told me not to worry!
+@mistakes
+Il a dit il vient. | Il a dit qu’il venait. | **que** is needed.
+Je ne sais pas où est-ce qu’il habite. | Je ne sais pas où il habite. | No question form inside a report.
+Il m’a dit que je pars. (an order) | Il m’a dit de partir. | Command: **de** + infinitive.
+@exercises
+F Il demande ___ tu viens. (whether) | si | Yes/no question.
+F Elle a dit qu’elle ___ (être) malade. | était | Present to imparfait.
+F Il a dit qu’il ___ (venir) demain. (future) | viendrait | Future to conditional.
+F Dis-lui ___ attendre. | d’ | Command.
+F Je me demande ce ___ tu veux. | que | **qu’est-ce que** to **ce que**.
+M "Demain" reported later becomes: | la veille / le lendemain / hier | 2 | "The next day".
+T She asked me where I lived. | Elle m’a demandé où j’habitais. | Statement order.
+T Tell him not to worry. (informal) | Dis-lui de ne pas s’inquiéter. | **de ne pas**.
+B partir / m’a / il / dit / de | Il m’a dit de partir. | "He told me to leave."
+@summary
+- **que, si, où..., ce que, ce qui**; **de** + infinitive for commands.
+- Past verb: present to imparfait, passé composé to plus-que-parfait, future to conditional.
+- **le lendemain, la veille, ce jour-là**.
+
+LESSON 79 | Common Verbal Periphrases | Continuer à/de, arrêter de, se mettre à, finir par, faillir, être sur le point de.
+@intro
+Small verb phrases show the stage of an action: about to begin, starting, going on, stopping, just missed. You already know **aller faire**, **venir de faire** and **être en train de faire**.
+@rules
+## Before
+- **être sur le point de**: be about to. **être prêt à**: be ready to.
+## Start
+- **se mettre à**: start, often suddenly. **commencer à**.
+## Go on
+- **continuer à / de**: both correct. **ne pas arrêter de**: keep on.
+## End
+- **arrêter de, cesser de** (formal) stop. **finir de** finish: **J’ai fini de lire.** **finir par**: end up, finally do: **Il a fini par comprendre.**
+## Almost
+- **faillir** + infinitive, in the passé composé: **J’ai failli tomber** (I almost fell). No link word.
+## Again
+- **re-** : **refaire, relire, recommencer**.
+## Habit
+- **avoir l’habitude de**: be used to.
+## Turn
+- **avoir du mal à** have trouble; **avoir beau** + infinitive: however much: **J’ai beau chercher, je ne trouve pas.**
+@tables
+T Stages of an action
+Phrase | English
+Je suis sur le point de partir. | I’m about to leave.
+Je me mets à travailler. | I start working.
+Je continue à travailler. | I go on working.
+J’arrête de travailler. | I stop working.
+J’ai fini par partir. | I finally left.
+J’ai failli partir. | I almost left.
+@examples
+Le film est sur le point de commencer. = The film is about to start.
+Il s’est mis à pleuvoir. = It started to rain.
+Continuez à parler, je vous écoute. = Go on talking, I’m listening.
+Arrête de crier ! = Stop shouting!
+Elle a fini par accepter. = She finally accepted.
+J’ai failli rater le train. = I almost missed the train.
+Nous avons fini de manger. = We’ve finished eating.
+J’ai du mal à dormir. = I have trouble sleeping.
+Je n’ai pas l’habitude de me lever tôt. = I’m not used to getting up early.
+Il n’arrête pas de parler. = He never stops talking.
+J’ai beau essayer, je n’y arrive pas. = However much I try, I can’t do it.
+Il faut tout recommencer. = We have to start all over again.
+@transform
+> Four stages
+Il va travailler. = He’s going to work.
+Il se met à travailler. = He starts working.
+Il est en train de travailler. = He’s working.
+Il vient de travailler. = He’s just been working.
+> Finish and end up
+J’ai fini de payer. = I’ve finished paying.
+J’ai fini par payer. = I ended up paying.
+> Happened and almost happened
+Je suis tombé. = I fell.
+J’ai failli tomber. = I almost fell.
+@dialogue
+A: Tu as arrêté de fumer ? = Have you stopped smoking?
+B: Oui, j’ai fini par y arriver ! = Yes, I finally managed it!
+A: Moi, j’ai failli arrêter l’an dernier, mais j’ai recommencé. = I almost stopped last year, but I started again.
+B: Continue à essayer ! = Keep trying!
+@mistakes
+J’ai presque de tomber. | J’ai failli tomber. | "Almost" + action: **faillir**.
+J’ai fini à comprendre. | J’ai fini par comprendre. | "End up": **finir par**.
+Arrête à crier ! | Arrête de crier ! | **arrêter de**.
+@exercises
+F Elle s’est mise ___ rire. | à | **se mettre à**.
+F J’ai arrêté ___ travailler. | de | **arrêter de**.
+F Il a fini ___ venir. (in the end) | par | "Ended up".
+F J’ai ___ oublier ! (almost) | failli | + infinitive.
+F Je suis sur le ___ de partir. | point | "About to."
+M "Il n’arrête pas de manger" means: | He doesn’t stop to eat / He keeps eating / He has stopped eating | 2 | Never stops.
+T It started to rain. (se mettre) | Il s’est mis à pleuvoir. | With **être**.
+T I almost missed the train. | J’ai failli rater le train. | **faillir**.
+B crier / de / arrête | Arrête de crier ! | "Stop shouting!"
+@summary
+- **être sur le point de, se mettre à, continuer à, arrêter de**.
+- **finir de** finish, **finir par** end up.
+- **faillir** + infinitive: almost.
+- **avoir du mal à, avoir l’habitude de, avoir beau**.
+
+LESSON 80 | Pronunciation in Connected Speech | Elision, liaison, reduction, schwa, interrogative t and spelling versus sound.
+@intro
+Natural French sounds much shorter than it looks. If you know what disappears, you can understand people who speak at full speed.
+@rules
+## The weak e
+- It drops when it can: **je ne sais pas** becomes "chais pas"; **samedi** "sam’di"; **petit** "p’tit"; **je te dis** "j’te dis". It usually stays when three consonants would meet: **vendredi**. In the south of France it is often kept.
+## Everyday reductions (informal)
+- **tu as: t’as; tu es: t’es; il y a: y a; il: i’; je suis: chuis; parce que: pasque; quelque chose: quequ’chose**. Do not write them, except in messages.
+## Elision is written, reduction is not
+- **j’ai, l’ami, qu’il** are obligatory; **t’as** is informal.
+## Liaison and level
+- Obligatory: **les‿amis**. Optional ones sound formal: **je suis‿allé**. None after **et**.
+## Links at word joins
+- **avec elle, il arrive**: consonant + vowel, one flow.
+## The t in questions
+- **A-t-il fini ? Parle-t-on ?** It has no meaning; it separates two vowels. **Prend-il**: the **d** sounds "t".
+## Melody
+- Voice up at the end of a group that goes on, down at the end.
+@tables
+T Written and heard
+Written | Informal speech | English
+Je ne sais pas. | Chais pas. | I don’t know.
+Tu as vu ? | T’as vu ? | Did you see?
+Il y a du monde. | Y a du monde. | It’s crowded.
+Je suis fatigué. | Chuis fatigué. | I’m tired.
+Il ne vient pas. | I’ vient pas. | He’s not coming.
+@examples
+Je ne sais pas. = I don’t know.
+Chais pas. = Dunno. (informal speech)
+T’as faim ? = Are you hungry? (informal)
+Y a quelqu’un ? = Is anybody there? (informal)
+À samedi ! = See you on Saturday!
+Les enfants arrivent. = The children are coming.
+Comment allez-vous ? = How are you?
+A-t-il compris ? = Did he understand?
+Quand on arrive, il dort. = When we arrive, he’s asleep.
+Neuf heures = nine o’clock
+C’est un petit appartement. = It’s a small flat.
+Je te le dis. = I’m telling you.
+Je suis allé en Italie. = I went to Italy.
+@transform
+> From careful to fast
+Tu ne viens pas ? = Aren’t you coming?
+Tu viens pas ? = Aren’t you coming? (informal)
+> A t between vowels
+Il a une voiture. = He has a car.
+A-t-il une voiture ? = Does he have a car?
+> Full and reduced
+Il y a un problème. = There’s a problem.
+Y a un problème. = There’s a problem. (informal)
+@dialogue
+A: T’as vu mes clés ? = Have you seen my keys? (informal)
+B: Non, chais pas où elles sont. = No, dunno where they are. (informal)
+A: Y en a une sur la table... = There’s one on the table... (informal)
+B: C’est la mienne ! = That’s mine!
+@mistakes
+Writing "chais pas" in an email to the bank | Je ne sais pas | Reductions belong to speech.
+Saying every **e** in **samedi** | sam’di | The weak **e** normally drops.
+"et‿il" with a t sound | et / il | Never a liaison after **et**.
+@exercises
+M "Chuis" stands for: | je suis / chez / je sais | 1 | Fast speech.
+M In "neuf heures" the f sounds like: | f / v / silent | 2 | Also in **neuf ans**.
+M In which one is liaison obligatory? | les amis / et elle / un garçon intelligent | 1 | Article + noun.
+F Parle-___-elle français ? | t | Between vowels.
+F Written form: t’as = tu ___ | as | From **avoir**.
+F Written form: y a = il ___ a | y | From **il y a**.
+T I don’t know. (standard) | Je ne sais pas. | Often said without **ne**.
+T Did he understand? (inversion) | A-t-il compris ? | With **-t-**.
+B samedi / à | À samedi ! | "See you on Saturday!"
+R Je te le dis, il n’y a pas de petits problèmes. | I’m telling you, there are no small problems. | Fast: "J’te l’dis, y a pas d’p’tits problèmes."
+@summary
+- The weak **e** drops: **sam’di, p’tit**.
+- **t’as, y a, chais pas, chuis**: understand them, do not write them.
+- **-t-** in questions separates vowels.
+- Obligatory links always; optional ones are formal.
+
+LESSON 81 | Standard and Colloquial French | On, ça, informal omission of ne, spoken questions, register and vocabulary variation.
+@intro
+Textbook French and the French of a café are the same language in different clothes. Choose by situation: a message to a friend, a job application, a talk with a neighbour.
+@rules
+## Spoken grammar
+- **on** for **nous**; no **ne**; **ça** for **cela**; questions by intonation: **Tu fais quoi ?**
+- Doubling the subject: **Mon frère, il habite à Lille.**
+## Informal vocabulary
+- **une voiture: une bagnole; un travail: un boulot; manger: bouffer; un homme: un mec, un type; une femme: une nana; de l’argent: du fric; des vêtements: des fringues; un livre: un bouquin; fatigué: crevé; un ami: un pote**.
+- **super, génial, sympa, nul, vachement** (very), **truc** (thing).
+## Shortened words
+- **resto, appart, ado, prof, ciné, petit-déj, ordi**.
+## Verlan
+- Syllables turned round: **ouf** (fou, mad), **meuf** (femme), **relou** (lourd, annoying).
+## Formal
+- **nous, ne ... pas**, inversion, **cela, car, Veuillez...**; letters: **Madame, Monsieur, ... Cordialement**.
+## Regions
+- Quebec: **bienvenue** for "you’re welcome", **char** car, **déjeuner / dîner / souper** for the three meals (also Belgium, Switzerland).
+@tables
+T Three levels
+Informal | Neutral | Formal
+On y va ? | On part ? | Partons-nous ?
+C’est quoi, ça ? | Qu’est-ce que c’est ? | De quoi s’agit-il ?
+J’ai pas le temps. | Je n’ai pas le temps. | Je ne dispose pas du temps nécessaire.
+un boulot | un travail | un emploi
+@examples
+On mange quoi ce soir ? = What are we eating tonight? (informal)
+C’est pas grave. = It doesn’t matter. (informal)
+J’ai trouvé un nouveau boulot. = I’ve found a new job. (informal)
+Ce resto est super ! = This restaurant is great! (informal)
+Il est sympa, ton pote. = Your mate’s nice. (informal)
+Je suis crevé. = I’m knackered. (informal)
+C’est quoi, ce truc ? = What’s this thing? (informal)
+Ma sœur, elle travaille à Lyon. = My sister works in Lyon. (spoken)
+Nous vous remercions de votre lettre. = We thank you for your letter. (formal)
+Auriez-vous l’amabilité de m’aider ? = Would you be so kind as to help me? (very formal)
+Veuillez agréer mes salutations distinguées. = Yours faithfully. (end of a formal letter)
+Au Québec, on soupe à six heures. = In Quebec people have dinner at six. (regional)
+@transform
+> Written to spoken
+Nous ne savons pas. = We don’t know.
+On ne sait pas. = We don’t know. (everyday)
+On sait pas. = We don’t know. (informal)
+> A question loosens up
+Que faites-vous ? = What are you doing? (formal)
+Qu’est-ce que tu fais ? = What are you doing?
+Tu fais quoi ? = What are you doing? (informal)
+@dialogue
+A: Salut ! T’as passé un bon week-end ? = Hi! Did you have a good weekend? (informal)
+B: Génial ! On est allés au ciné avec des potes. = Great! We went to the cinema with some mates.
+A: C’était bien, le film ? = Was the film good?
+B: Franchement ? Nul ! = Honestly? Rubbish!
+@mistakes
+Salut, tu peux m’aider ? (to an unknown official) | Bonjour, pourriez-vous m’aider ? | Strangers: **vous** and **bonjour**.
+Je kiffe votre entreprise. (job application) | Votre entreprise m’intéresse beaucoup. | Slang does not fit.
+On allons au resto. | On va au resto. | **on** + **il** form, at every level.
+@exercises
+M "Un bouquin" is: | a bunch of flowers / a book / a boss | 2 | Informal.
+M Which is formal? | Tu fais quoi ? / Que faites-vous ? / Qu’est-ce que tu fais ? | 2 | Inversion and **vous**.
+M In Quebec "le dîner" is usually: | breakfast / lunch / supper | 2 | Also in Belgium and Switzerland.
+F Neutral word: un boulot = un ___ | travail | Job.
+F Full word: un resto = un ___ | restaurant | Shortened.
+F Written: J’ai pas faim. = Je ___ ai pas faim. | n’ | Add **ne**.
+T What are we eating tonight? (informal, with on and quoi) | On mange quoi ce soir ? | Spoken order.
+T We don’t know. (nous, formal) | Nous ne savons pas. | With **ne**.
+B grave / c’est / pas | C’est pas grave. | Informal; written **Ce n’est pas grave**.
+@summary
+- Speech: **on, ça**, no **ne**, intonation questions.
+- Informal words: **boulot, pote, mec, bouquin, crevé**.
+- Formal: **nous, cela**, inversion, **veuillez**.
+- Meals and other words differ in Quebec, Belgium and Switzerland.
+
+LESSON 82 | Discourse Markers and Emphasis | Donc, alors, du coup, pourtant, en fait, c’est…qui/que and topicalization.
+@intro
+Little words steer a conversation: they show a result, a contrast, a pause. And French moves words to the front instead of stressing them with the voice: **C’est Paul qui a gagné.**
+@rules
+## Result
+- **donc, alors** so; **du coup** (spoken) as a result.
+## Contrast
+- **pourtant, cependant** (formal) however; **quand même** all the same; **par contre** on the other hand.
+## Clarifying
+- **en fait** actually; **c’est-à-dire** that is to say; **d’ailleurs** by the way, besides; **bref** in short.
+## Gaining time
+- **euh, ben, enfin, tu vois, tu sais, voilà, quoi**.
+## C’est ... qui / que
+- Picks out one element: subject **qui**: **C’est moi qui ai fait ça** (the verb agrees with **moi**). Everything else **que**: **C’est demain que je pars.**
+## Topic first
+- **Ce livre, je l’adore. Moi, le café, j’aime pas.** The pronoun repeats it.
+## Ce qui ..., c’est ...
+- **Ce que j’aime, c’est le silence** (What I like is silence).
+@tables
+T Emphasis
+Neutral | With focus | English
+Paul a payé. | C’est Paul qui a payé. | It was Paul who paid.
+Je pars demain. | C’est demain que je pars. | It’s tomorrow I’m leaving.
+J’aime ce film. | Ce film, je l’aime. | This film, I love.
+Le bruit me gêne. | Ce qui me gêne, c’est le bruit. | What bothers me is the noise.
+@examples
+Alors, qu’est-ce qu’on fait ? = So, what do we do?
+Il pleuvait, du coup on est restés. = It was raining, so we stayed. (spoken)
+En fait, je ne suis pas français. = Actually, I’m not French.
+Il est malade ; pourtant, il travaille. = He’s ill, yet he’s working.
+C’est cher, mais je l’achète quand même. = It’s expensive, but I’m buying it all the same.
+C’est Marie qui a fait le gâteau. = It was Marie who made the cake.
+C’est à toi que je parle ! = It’s you I’m talking to!
+C’est moi qui suis en retard. = I’m the one who’s late.
+Les épinards, je déteste ça. = Spinach, I hate it.
+Ce que je veux, c’est dormir. = What I want is to sleep.
+Bref, on a perdu. = In short, we lost.
+D’ailleurs, Paul te dit bonjour. = By the way, Paul says hello.
+@transform
+> Which part is important?
+J’ai vu Paul hier. = I saw Paul yesterday.
+C’est Paul que j’ai vu hier. = It was Paul I saw yesterday.
+C’est hier que j’ai vu Paul. = It was yesterday that I saw Paul.
+> The topic first
+Je connais bien cette ville. = I know this city well.
+Cette ville, je la connais bien. = This city, I know well.
+> What I like
+J’aime le calme. = I like the quiet.
+Ce que j’aime, c’est le calme. = What I like is the quiet.
+@dialogue
+A: Alors, c’est toi qui as cassé le vase ? = So, was it you who broke the vase?
+B: Ben, en fait... c’est le chat. = Well, actually... it was the cat.
+A: Mais on n’a pas de chat ! = But we don’t have a cat!
+B: Bon, d’accord. C’est moi. = OK, fine. It was me.
+@mistakes
+C’est moi qui a fait ça. | C’est moi qui ai fait ça. | The verb agrees with **moi**: **je**.
+C’est Paul que a payé. | C’est Paul qui a payé. | Subject: **qui**.
+Ce livre, j’adore. | Ce livre, je l’adore. | The pronoun repeats the topic.
+@exercises
+F C’est Léa ___ a gagné. | qui | Subject.
+F C’est demain ___ je pars. | que | Not the subject.
+F C’est toi qui ___ (avoir) raison. | as | Agrees with **toi**.
+F ___ que je veux, c’est partir. | Ce | "What I want".
+F Il est petit ; ___, il est très fort. (yet) | pourtant | Contrast.
+M "Du coup" in conversation means: | suddenly / so, as a result / at once | 2 | Very frequent in speech.
+T Actually, I’m not French. (a man) | En fait, je ne suis pas français. | **en fait** at the start.
+T It’s you I’m talking to! (informal) | C’est à toi que je parle ! | **à toi**.
+B silence / j’aime / c’est / ce / le / que | Ce que j’aime, c’est le silence. | "What I like is silence."
+@summary
+- **alors, donc, du coup; pourtant, quand même, par contre; en fait, bref, d’ailleurs**.
+- **c’est ... qui** (subject), **c’est ... que** (the rest).
+- Topic first + pronoun: **Ce livre, je l’adore.**
+- **Ce que..., c’est...**
+
+LESSON 83 | Putting Everything Together | Dialogues and narratives combining tenses, clitics, agreement, conditions and natural speech.
+@intro
+Time to put it all together. Follow one idea from a simple noun to two pronouns and a condition; then read a short story and notice which tense does which job.
+@rules
+## Checks for every sentence
+D slots who?:subject and form | what, to whom?:pronouns and order | when?:tense | fact or wish?:mood
+## A short story
+- Hier soir, il **pleuvait** et je **lisais** tranquillement. Soudain, quelqu’un **a frappé**. C’**était** la voisine : elle **avait perdu** ses clés. Je lui **ai dit** d’entrer et je lui **ai fait** un thé. « Si j’**avais** un double, je vous le **donnerais** », a-t-elle dit en riant. Je suis content qu’elle **soit venue** : depuis, on **boit** un thé ensemble tous les jeudis.
+- Imparfait for the scene, passé composé for events, plus-que-parfait for what came before, conditional after **si**, subjunctive after a feeling.
+## Speaking and writing
+- Speaking: **on**, passé composé, intonation questions. Writing: **nous, ne ... pas**, agreement.
+@tables
+T One idea in many forms
+French | English
+Je donne le livre au garçon. | I give the book to the boy.
+Je lui donne le livre. | I give him the book.
+Je le lui donne. | I give it to him.
+Je le lui ai donné. | I gave it to him.
+Je vais le lui donner. | I’m going to give it to him.
+Donne-le-lui ! | Give it to him!
+Il faut que je le lui donne. | I have to give it to him.
+Je le lui aurais donné. | I would have given it to him.
+@examples
+Bonjour ! Je suis étudiant et j’habite à Lyon. = Hello! I’m a student and I live in Lyon.
+Quand je suis arrivée, ils avaient déjà mangé. = When I arrived, they had already eaten.
+Je cherche les clés que tu m’as données. = I’m looking for the keys you gave me.
+Il faut que tu y ailles tout de suite. = You have to go there right away.
+Si vous avez besoin d’aide, appelez-moi. = If you need help, call me.
+Je ne crois pas qu’il en ait parlé à ses parents. = I don’t think he’s told his parents about it.
+En rentrant, j’ai rencontré Paul, que je n’avais pas vu depuis des années. = On the way home I met Paul, whom I hadn’t seen for years.
+Ça fait deux ans que j’apprends le français. = I’ve been learning French for two years.
+Il m’a dit qu’il viendrait, mais il n’est pas venu. = He told me he’d come, but he didn’t.
+Si tu me l’avais demandé, je te l’aurais prêté. = If you had asked me for it, I would have lent it to you.
+C’est la ville où je voudrais vivre. = It’s the city where I’d like to live.
+Avant de partir, n’oublie pas d’éteindre la lumière. = Before leaving, don’t forget to turn off the light.
+@transform
+> From a noun to two pronouns and a condition
+Je vois le garçon. = I see the boy.
+Je le vois. = I see him.
+Je lui donne le livre. = I give him the book.
+Je le lui donne. = I give it to him.
+Je le lui ai donné. = I gave it to him.
+Je le lui donnerais. = I would give it to him.
+Si j’avais le temps, je le lui donnerais. = If I had time, I would give it to him.
+> Fact, opinion, wish
+Il vient. = He’s coming.
+Je pense qu’il vient. = I think he’s coming.
+J’aimerais qu’il vienne. = I’d like him to come.
+@dialogue
+A: Ça fait longtemps ! Qu’est-ce que tu deviens ? = It’s been a long time! What have you been up to?
+B: Je viens de déménager. J’habite à Bordeaux maintenant. = I’ve just moved. I live in Bordeaux now.
+A: Si je l’avais su, je t’aurais aidé ! = If I’d known, I would have helped you!
+B: C’est gentil. Il faut que tu viennes voir l’appart ! = That’s kind. You must come and see the flat!
+A: Avec plaisir. Tu m’envoies l’adresse ? = With pleasure. Will you send me the address?
+B: Je te l’envoie ce soir. = I’ll send it to you tonight.
+@mistakes
+Je lui ai le donné. | Je le lui ai donné. | Both pronouns before the helper.
+Si j’aurais su, je t’aurais aidé. | Si j’avais su, je t’aurais aidé. | No conditional after **si**.
+Je veux que tu viens. | Je veux que tu viennes. | Wish: subjunctive.
+@exercises
+F Hier, il ___ (faire) froid et je suis resté ici. | faisait | Scene.
+F Les photos que j’ai ___ (prendre) sont belles. | prises | Object before.
+F Il faut que nous ___ (partir). | partions | Subjunctive.
+F Tu as besoin de ce livre ? – Oui, j’___ ai besoin. | en | **avoir besoin de**.
+M "I’ve been living here for a year" is: | J’ai habité ici pendant un an / J’habite ici depuis un an / J’habitais ici il y a un an | 2 | Still true.
+M "He told me to come" is: | Il m’a dit que je viens / Il m’a dit de venir / Il m’a dit venir | 2 | Command.
+T I gave it to him yesterday. (le) | Je le lui ai donné hier. | Two pronouns, passé composé.
+T If I had known, I would have helped you. (informal) | Si j’avais su, je t’aurais aidé. | Unreal past.
+T I’m glad you came. (a man speaking to a man, informal) | Je suis content que tu sois venu. | Past subjunctive.
+B donnerais / temps / si / j’avais / lui / le / le / je | Si j’avais le temps, je le lui donnerais. | "If I had time, I would give it to him."
+@summary
+- **Je le lui donne, donnerais, ai donné**: pronouns in a fixed order before the verb.
+- Scene: imparfait; event: passé composé; before that: plus-que-parfait.
+- **si** + imparfait + conditional; **que** + subjunctive after wishes.
+- Keep listening: spoken French is shorter than it looks. Bonne continuation !

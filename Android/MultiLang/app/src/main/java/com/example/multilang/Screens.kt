@@ -5,9 +5,14 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.RowScope
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
@@ -24,6 +29,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
@@ -78,20 +84,27 @@ private fun MenuScreen(
 }
 
 @Composable
-private fun MenuButton(title: String, details: String? = null, onClick: () -> Unit) {
+private fun MenuButton(
+    title: String,
+    details: String? = null,
+    modifier: Modifier = Modifier.fillMaxWidth(),
+    onClick: () -> Unit,
+) {
     Button(
         onClick = onClick,
         shape = MaterialTheme.shapes.large,
-        contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp),
-        modifier = Modifier
-            .fillMaxWidth()
-            .heightIn(min = 56.dp)
+        contentPadding = PaddingValues(horizontal = if (details == null) 8.dp else 20.dp, vertical = 12.dp),
+        modifier = modifier.heightIn(min = 56.dp)
     ) {
         Column(
             modifier = Modifier.fillMaxWidth(),
             horizontalAlignment = if (details == null) Alignment.CenterHorizontally else Alignment.Start,
         ) {
-            Text(inline(title), style = MaterialTheme.typography.titleMedium)
+            Text(
+                inline(title),
+                style = MaterialTheme.typography.titleMedium,
+                textAlign = if (details == null) TextAlign.Center else null,
+            )
             if (details != null) Text(inline(details, highlight = false), style = MaterialTheme.typography.bodySmall)
         }
     }
@@ -100,8 +113,18 @@ private fun MenuButton(title: String, details: String? = null, onClick: () -> Un
 @Composable
 fun HomeScreen(onLanguageClick: (Language) -> Unit) {
     MenuScreen(stringResource(R.string.app_name), onBack = null) {
-        Language.entries.forEach { language ->
-            MenuButton(language.displayName) { onLanguageClick(language) }
+        Language.entries.chunked(2).forEach { pair ->
+            Row(
+                modifier = Modifier.fillMaxWidth().height(IntrinsicSize.Min),
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                pair.forEach { language ->
+                    MenuButton(language.displayName, modifier = Modifier.weight(1f).fillMaxHeight()) {
+                        onLanguageClick(language)
+                    }
+                }
+                if (pair.size == 1) Spacer(Modifier.weight(1f))
+            }
         }
     }
 }
@@ -129,16 +152,14 @@ fun CourseScreen(title: String, course: Course, onPartClick: (CoursePart) -> Uni
 fun PartScreen(
     part: CoursePart,
     onLessonClick: (Lesson) -> Unit,
-    onReviewClick: (() -> Unit)?,
+    onReviewClick: () -> Unit,
     onBack: () -> Unit,
 ) {
     MenuScreen("Part ${part.number} – ${part.title}", onBack) {
         part.lessons.forEach { lesson ->
             MenuButton("${lesson.number}. ${lesson.title}", lesson.topics) { onLessonClick(lesson) }
         }
-        if (onReviewClick != null) {
-            MenuButton("Part ${part.number} Review", "Exercises from all the lessons of this part", onReviewClick)
-        }
+        MenuButton("Part ${part.number} Review", "Exercises from all the lessons of this part", onClick = onReviewClick)
     }
 }
 
@@ -169,5 +190,5 @@ private fun HomeScreenPreview() {
 @Preview(showBackground = true)
 @Composable
 private fun NotAvailableScreenPreview() {
-    MultiLangTheme { NotAvailableScreen(language = Language.SPANISH, onBack = {}) }
+    MultiLangTheme { NotAvailableScreen(language = Language.YIDDISH, onBack = {}) }
 }

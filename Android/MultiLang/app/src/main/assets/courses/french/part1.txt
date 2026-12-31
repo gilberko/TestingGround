@@ -1,0 +1,1047 @@
+PART 1 | Alphabet, Pronunciation and Fundamentals | Beginner
+
+LESSON 1 | French Alphabet and Spelling | Letters, accents (é, è, ê, ë, à, ù, ô, î), ç, œ, capitalization and apostrophes.
+@intro
+French uses the 26 letters of English, plus accents and two joined signs: **ç** and **œ**. Accents are part of the spelling. Some change the sound, others only tell two words apart.
+@rules
+## Accents
+- **é** (accent aigu): a closed "ay" without a glide, [e]: **café**.
+- **è, ê**: an open "e" as in "bed", [ɛ]: **mère, fête**.
+- **à, ù**: same sound as without the accent; they separate words: **a** (has) and **à** (to), **ou** (or) and **où** (where).
+- **â, î, ô, û** (circonflexe): mostly spelling; **ô** is a closed "o": **hôtel**.
+- **ë, ï** (tréma): say the vowel separately: **Noël, naïf**.
+## Signs
+- **ç** is always "s": **français**. **œ** is o + e joined: **sœur, cœur**.
+## Capitals
+- Languages, days and months are small: **le français, lundi, mai**. People from a country are capital: **un Français**, but the adjective is small: **un café français**.
+## Apostrophe
+- It replaces a vowel before another vowel: **l’ami, j’ai**.
+## Punctuation
+- A space goes before **? ! : ;** and inside the quotation marks **« »**.
+@tables
+T Letter names that surprise
+Letter | Name | Sounds like
+e | e | the "u" in "burn", short
+g | gé | "zhay"
+h | ache | "ash"
+i | i | "ee"
+j | ji | "zhee"
+w | double vé | "doo-bluh-vay"
+y | i grec | "ee-grek"
+@examples
+le café = the coffee, the café
+la mère = the mother
+la fête = the party
+Noël = Christmas
+le garçon = the boy
+la sœur = the sister
+où = where
+ou = or
+l’ami = the friend
+Bonjour ! = Hello!/Good morning!
+Je parle français. = I speak French.
+C’est lundi. = It’s Monday.
+@transform
+> An accent changes the word
+Il a un chat. = He has a cat.
+Il est à Paris. = He is in Paris.
+> The cedilla changes the sound
+le Canada = Canada
+ça = that
+> Nationality and language
+un Français = a Frenchman
+le français = French, the French language
+@dialogue
+A: Comment ça s’écrit, « garçon » ? = How do you spell "garçon"?
+B: G, A, R, C cédille, O, N. = G, A, R, C with a cedilla, O, N.
+A: Et « café » ? = And "café"?
+B: C, A, F, E accent aigu. = C, A, F, E with an acute accent.
+@mistakes
+Je parle Français. | Je parle français. | Languages take a small letter.
+ou habites-tu ? | Où habites-tu ? | **ou** is "or"; **où** is "where".
+francais | français | Without the cedilla the **c** would sound like "k" before **a**.
+@exercises
+F le gar___on (the boy) | ç | "S" sound before **o**.
+F ma s___ur (my sister) | œ | One joined sign.
+F Il est ___ Paris. (a / à) | à | "In, to" has an accent.
+M Which accent makes the sound [e]? | è / é / ê | 2 | The accent aigu.
+M Which one is correct? | Lundi, je parle Français / lundi, je parle français / Lundi, je parle français | 3 | Capital only at the start of the sentence.
+T I speak French. | Je parle français. | Small letter.
+T Christmas | Noël | With a tréma: two vowels, two sounds.
+B français / je / parle | Je parle français. | "I speak French."
+R Le garçon et la sœur sont à la fête. | The boy and the sister are at the party. | **ç** is "s", **ê** is open.
+@summary
+- **é** closed; **è, ê** open; **à, ù** tell words apart.
+- **ç** = "s", **œ** in **sœur**.
+- Small letters for languages, days and months.
+- Space before **? ! : ;**.
+
+LESSON 2 | Vowels, Nasal Vowels and Semi-vowels | Oral versus nasal vowels, u/ou, e/é/è, eu/œ and oi; practice sound contrasts.
+@intro
+French vowels are pronounced with tense lips and no glide. Two groups are new to English speakers: the rounded front vowels (**u, eu**) and the nasal vowels (**an, in, on**).
+@rules
+## U and ou
+- **ou** [u]: "oo" as in "food": **vous**. **u** [y]: say "ee" and round your lips: **tu**.
+## Eu and œu
+- [ø] closed: say "ay" with round lips: **deux, bleu**. [œ] open, usually before a pronounced consonant: **heure, sœur**.
+## E, é, è
+- **e** without an accent at the end of a syllable is weak [ə] or silent: **le, petite**. **é** is closed, **è** is open.
+- **ai, ei** usually [ɛ]: **lait, neige**. **au, eau** [o]: **eau, beau**.
+## Oi
+- "Wa": **moi, trois**.
+## Nasal vowels
+- Air goes through the nose; **n** or **m** itself is not pronounced.
+- **an, en, am, em** [ɑ̃]: **enfant**. **on, om** [ɔ̃]: **bon**. **in, ain, ein, un** [ɛ̃]: **vin, pain**. Some speakers keep a separate sound for **un** [œ̃].
+- Before a vowel or a double n, there is no nasal vowel: **bon** but **bonne**.
+## Semi-vowels
+- **ui** as in **nuit**, **oui** "wee", **ie** as in **bien**.
+@tables
+T Nasal vowels
+Spelling | Sound | Example
+an, en, am, em | [ɑ̃] | sans, temps
+on, om | [ɔ̃] | non, nom
+in, im, ain, ein, un | [ɛ̃] | cinq, main, un
+T Pairs to compare
+Sound 1 | Sound 2
+tu (you) | tout (all)
+rue (street) | roue (wheel)
+bon (good, m.) | bonne (good, f.)
+vent (wind) | vin (wine)
+@examples
+tu = you
+vous = you (formal or plural)
+la rue = the street
+la roue = the wheel
+deux = two
+la sœur = the sister
+moi = me
+trois = three
+bon = good
+le vin = the wine
+le vent = the wind
+la nuit = the night
+Le pain est bon. = The bread is good.
+@transform
+> Nasal and not nasal
+Il est bon. = It is good. (masculine)
+Elle est bonne. = It is good. (feminine)
+> Round your lips
+la vie = life
+la vue = the view
+> Forward and back
+au-dessus = above
+au-dessous = below
+@dialogue
+A: Un ou deux pains ? = One loaf or two?
+B: Deux, s’il vous plaît. = Two, please.
+A: Et du vin ? = And wine?
+B: Non, merci. = No, thank you.
+@mistakes
+"too" for **tu** | tu [ty] | With "oo" it sounds like **tout** (all).
+Pronouncing the **n** in **bon** | bon [bɔ̃] | The **n** only shows that the vowel is nasal.
+"oy" for **oi** | moi [mwa] | **oi** is "wa".
+@exercises
+M Which word has the sound of "tu"? | rue / roue / vous | 1 | **u**, not **ou**.
+M Which word has no nasal vowel? | bon / bonne / pain | 2 | Double **n** before a vowel.
+M "Moi" sounds like: | moy / mwa / mo-ee | 2 | **oi** is "wa".
+F B___jour ! (good day) | on | Nasal [ɔ̃].
+F d___x (two) | eu | Round lips.
+T The street | la rue | With **u**.
+T The bread is good. | Le pain est bon. | Two nasal vowels: [ɛ̃], [ɔ̃].
+B bon / est / vin / le | Le vin est bon. | "The wine is good."
+R Tu as vu la rue ? | Did you see the street? | Three times the **u** sound.
+R Un bon vin blanc | A good white wine | Four nasal vowels in a row.
+@summary
+- **u** "ee" with round lips; **ou** "oo".
+- **eu** as in **deux** (closed) and **sœur** (open).
+- Nasal: **an / en, on, in / ain / un**. The **n** is silent.
+- **oi** = "wa"; **au, eau** = "o".
+
+LESSON 3 | Consonants and Silent Letters | French r, ch, gn, ill, c/g, final consonants and spelling patterns; common exceptions.
+@intro
+French writes many consonants it does not pronounce. **Petit** ends in a silent **t**, but **petite** does not. A few patterns tell you which letters to say.
+@rules
+## French r
+- Made at the back of the throat, like a soft gargle: **rue, Paris**.
+## Combinations
+- **ch** "sh": **chat**. **gn** "ny": **montagne**. **ph** "f": **photo**. **th** "t": **thé**. **qu** "k": **qui**.
+- **ill** usually "y": **fille, famille**. Exceptions with "l": **ville, mille, tranquille**.
+## C and g
+- Before **e, i, y** soft: **cinéma** "s", **manger** "zh". Otherwise hard: **café, gâteau**.
+- **ç** and **ge** keep the soft sound: **français, nous mangeons**. **gu** keeps the hard one: **guitare**.
+## S and h
+- **s** between vowels is "z": **maison**; double **ss** is "s": **poisson**. **h** is always silent.
+## Final consonants
+- Usually silent: **petit, trop, Paris, vous**. Often pronounced: **c, r, f, l** (as in "careful"): **avec, mer, neuf, sel**.
+- Exceptions: **-er** in verbs is [e]: **parler**; silent **c** in **blanc**, pronounced **s** in **bus**.
+- Final **-e** is silent but makes the consonant before it sound: **petit – petite**.
+## Verb endings
+- **-ent** of "they" is silent: **ils parlent** sounds like **il parle**.
+@tables
+T Silent or pronounced?
+Word | Final letter | English
+grand | d silent | big (m.)
+grande | d pronounced | big (f.)
+avec | c pronounced | with
+blanc | c silent | white (m.)
+sel | l pronounced | salt
+beaucoup | p silent | a lot
+@examples
+le chat = the cat
+la montagne = the mountain
+la fille = the girl, the daughter
+la ville = the city
+le poisson = the fish
+le poison = the poison
+le thé = the tea
+la photo = the photo
+Paris = Paris
+avec = with
+petit = small (masculine)
+petite = small (feminine)
+Le chat est petit. = The cat is small.
+@transform
+> The feminine makes the consonant heard
+Il est petit. = He is small.
+Elle est petite. = She is small.
+> One s, two s
+un désert = a desert
+un dessert = a dessert
+> You see the plural, but do not hear it
+Il parle. = He speaks.
+Ils parlent. = They speak.
+@dialogue
+A: Vous avez du poisson ? = Do you have fish?
+B: Oui, avec du riz. = Yes, with rice.
+A: Et un petit dessert ? = And a small dessert?
+B: Bien sûr ! = Of course!
+@mistakes
+Saying the **t** in **petit** | petit [pəti] | Final **t** is silent.
+"-ent" said in **ils parlent** | ils parlent [il paʁl] | The verb ending is silent.
+"poizon" for **poisson** | poisson [pwasɔ̃] | Double **s** is "s"; one **s** gives **poison**.
+@exercises
+M Which final consonant is pronounced? | trop / avec / petit | 2 | One of c, r, f, l.
+M "Fille" ends like: | feel / fee-y / fill | 2 | **ill** is "y".
+M In which word is "s" a "z"? | maison / poisson / salade | 1 | One **s** between vowels.
+F la monta___e (the mountain) | gn | "Ny" sound.
+F le ___at (the cat) | ch | "Sh" sound.
+T The city | la ville | Here **ill** is pronounced with "l".
+T The cat is small. | Le chat est petit. | Three silent **t**s in all.
+B petite / elle / est | Elle est petite. | The **t** is now pronounced.
+R Ils parlent avec la fille. | They speak with the girl. | **-ent** silent, **c** pronounced, **ill** "y".
+@summary
+- **ch** "sh", **gn** "ny", **ill** mostly "y", **qu** "k".
+- **c, g** soft before **e, i, y**.
+- Final consonants mostly silent, except often **c, r, f, l**.
+- **-ent** of verbs is silent.
+
+LESSON 4 | Liaison, Enchaînement and Elision | Obligatory, optional and forbidden liaison; linking consonants, l’/j’, mute versus aspirated h and syllable rhythm.
+@intro
+Spoken French runs words together. A silent final consonant can wake up before a vowel, and small words lose their vowel. That is why **les amis** sounds like one word: [lezami].
+@rules
+## Elision
+- **le, la, je, me, te, se, ne, de, que** lose the vowel before a vowel or a silent **h**: **l’ami, l’école, j’ai, d’accord**. **si** only before **il, ils**: **s’il**.
+## Enchaînement
+- A consonant that is pronounced anyway moves to the next word: **avec elle** [a-vɛ-kɛl].
+## Liaison: a silent consonant is heard
+- **s, x, z** sound "z"; **d, t** sound "t"; **n** sounds "n".
+- Obligatory: article or number + noun (**les amis, deux heures**), pronoun + verb (**vous avez**), adjective + noun (**petit ami**), after **en, dans, très, chez** with a pronoun.
+- Optional, more formal: after verb forms: **je suis allé, ils sont ici**.
+- Forbidden: after **et** (**et elle**), after a singular noun (**le chat / est là**), before h aspiré.
+## Two kinds of h
+- Never pronounced. Mute h allows linking: **l’hôtel, les hôtels** [lezotɛl]. H aspiré blocks it: **le héros, les / haricots**. Dictionaries mark it with * or ’.
+## Rhythm
+- Stress falls lightly on the last syllable of a group: **Je vais au ci-né-MA.**
+@tables
+T Liaison
+Written | Heard | English
+les amis | le-za-mi | the friends
+un enfant | œ̃-nɑ̃-fɑ̃ | a child
+deux heures | dø-zœr | two o’clock
+vous avez | vu-za-ve | you have
+un grand homme | grɑ̃-tɔm | a great man
+@examples
+l’ami = the friend
+l’école = the school
+l’hôtel = the hotel
+le héros = the hero
+les amis = the friends
+les haricots = the beans
+deux heures = two o’clock
+Vous avez un chat. = You have a cat.
+Nous aimons Paris. = We love Paris.
+C’est un petit hôtel. = It’s a small hotel.
+Ils ont trois enfants. = They have three children.
+D’accord ! = OK!
+@transform
+> One friend, several friends
+l’ami = the friend
+les amis = the friends
+> One sound makes the difference
+ils sont = they are
+ils ont = they have
+> Mute h and h aspiré
+l’homme = the man
+le hibou = the owl
+@dialogue
+A: Vous avez des enfants ? = Do you have children?
+B: Oui, deux. Et vous ? = Yes, two. And you?
+A: Un enfant et un chat. = One child and a cat.
+B: Ah, j’aime les animaux ! = Ah, I love animals!
+@mistakes
+la école | l’école | The vowel drops before a vowel.
+l’héros | le héros | H aspiré: no elision.
+"et-t-elle" with a **t** sound | et / elle | Never a liaison after **et**.
+@exercises
+F ___hôtel est petit. (the) | L’ | Mute **h**: elision.
+F ___ héros est là. (the) | Le | H aspiré.
+F Je ___aime pas. (n’) | n’ | **ne** before a vowel.
+M "Ils ont" is heard as: | il-zɔ̃ / il-sɔ̃ / il-ɔ̃ | 1 | "Z" is "have"; "s" would be **ils sont**.
+M Where is liaison forbidden? | les amis / et elle / deux heures | 2 | After **et**.
+T The friends | les amis | Say [lezami].
+T You have a cat. (formal) | Vous avez un chat. | Liaison between **vous** and **avez**.
+B enfants / trois / ont / ils | Ils ont trois enfants. | "They have three children."
+R Les enfants ont deux animaux. | The children have two animals. | Links: les‿enfants, deux‿animaux.
+@summary
+- Elision: **l’, j’, d’, n’, qu’** before a vowel.
+- Liaison: **s, x** "z"; **d, t** "t"; **n** "n".
+- Obligatory after articles, numbers and pronouns; forbidden after **et**.
+- H aspiré blocks both: **le héros**.
+
+LESSON 5 | Greetings and Basic Expressions | Introductions, merci, s’il vous plaît, apologies, tu/vous and common greetings.
+@intro
+A French conversation starts with **Bonjour**, even in a shop or on a bus. Leaving it out feels rude. This lesson gives you the phrases for the first minutes.
+@rules
+## Greetings
+- **Bonjour** in the day; **Bonsoir** in the evening; **Salut** to friends (also "bye").
+- Polite: **Bonjour, madame. Bonjour, monsieur.**
+## Tu or vous
+- **tu**: friends, family, children. **vous**: strangers, older people, customers, and always for more than one person.
+- To suggest the change: **On peut se tutoyer ?**
+## How are you?
+- **Ça va ?** informal. **Comment allez-vous ?** formal. Answer: **Ça va bien, merci. Et toi ? / Et vous ?**
+## Introducing yourself
+- **Je m’appelle Léa. Je suis Léa. Enchanté** (a man writes it so), **enchantée** (a woman). Same sound.
+## Please, thanks, sorry
+- **s’il vous plaît / s’il te plaît, merci (beaucoup), de rien, je vous en prie** (formal).
+- **Excusez-moi / Excuse-moi** for attention; **pardon**; **je suis désolé(e)** for a real apology.
+@tables
+T Informal and formal
+Informal | Formal | English
+Salut ! | Bonjour, madame. | Hi! / Good morning.
+Ça va ? | Comment allez-vous ? | How are you?
+Et toi ? | Et vous ? | And you?
+s’il te plaît | s’il vous plaît | please
+Excuse-moi. | Excusez-moi. | Excuse me.
+À plus ! | Au revoir. | See you! / Goodbye.
+@examples
+Bonjour ! = Hello!/Good morning!
+Bonsoir, monsieur. = Good evening, sir.
+Salut, ça va ? = Hi, how are you?
+Ça va bien, merci. = I’m fine, thanks.
+Comment allez-vous ? = How are you? (formal)
+Je m’appelle Hugo. = My name is Hugo.
+Enchantée. = Pleased to meet you. (a woman speaking)
+Un café, s’il vous plaît. = A coffee, please.
+Merci beaucoup. = Thank you very much.
+De rien. = You’re welcome.
+Excusez-moi, madame. = Excuse me, madam.
+Je suis désolé. = I’m sorry. (a man speaking)
+Bonne journée ! = Have a nice day!
+À demain ! = See you tomorrow!
+@transform
+> From friend to stranger
+Comment tu t’appelles ? = What’s your name? (informal)
+Comment vous appelez-vous ? = What’s your name? (formal)
+> Please, to one friend and formally
+Un thé, s’il te plaît. = A tea, please. (informal)
+Un thé, s’il vous plaît. = A tea, please. (formal)
+> Arriving and leaving
+Bonsoir ! = Good evening!
+Bonne soirée ! = Have a nice evening!
+@dialogue
+A: Bonjour, je m’appelle Claire. Et vous ? = Hello, my name is Claire. And you?
+B: Bonjour, je suis Marc. Enchanté. = Hello, I’m Marc. Pleased to meet you.
+A: Enchantée. Vous allez bien ? = Pleased to meet you. Are you well?
+B: Très bien, merci. Et vous ? = Very well, thank you. And you?
+@mistakes
+Un café. (to a waiter) | Bonjour, un café, s’il vous plaît. | Greeting and "please" are expected.
+Je suis Marc. Ça va, monsieur le directeur ? | Comment allez-vous ? | **Ça va** is informal.
+Bonne nuit ! (arriving at a party) | Bonsoir ! | **Bonne nuit** only before sleep.
+@exercises
+F ___ vous plaît | s’il | "Please", formal.
+F Je ___appelle Anna. | m’ | "My name is".
+F Ça va bien, et ___ ? (informal) | toi | Informal "and you".
+M You enter a bakery at 10 a.m. You say: | Salut ! / Bonjour ! / Bonne journée ! | 2 | The polite greeting.
+M A woman writes: | Enchanté / Enchantée / Enchantés | 2 | Extra **-e**.
+T Thank you very much. | Merci beaucoup. | Final **p** is silent.
+T Excuse me, sir. | Excusez-moi, monsieur. | **vous** form.
+B Léa / je / m’appelle | Je m’appelle Léa. | "My name is Léa."
+@summary
+- Always start with **Bonjour**.
+- **tu** for friends, **vous** for strangers and groups.
+- **Ça va ? / Comment allez-vous ?**
+- **s’il vous plaît, merci, de rien, excusez-moi, désolé(e)**.
+
+LESSON 6 | Basic Sentence Structure | Subject–verb–object, word order, required subjects and basic statements.
+@intro
+The basic French sentence has the same order as English: subject, verb, object. The subject can never be left out, unlike in Spanish or Italian.
+@rules
+## The order
+D slots Marie:subject | mange:verb | une pomme:object | à midi:time
+## A subject is required
+- **Il pleut** (It’s raining). **C’est bon** (It’s good).
+## Two differences from English
+- No "do": **Je ne sais pas** (I don’t know), **Tu parles français ?** (Do you speak French?).
+- One present: **je mange** is "I eat" and "I’m eating".
+## Place and time
+- After the verb and object, or first for emphasis: **Aujourd’hui, je travaille.**
+- Unlike English, a short adverb goes after the verb: **Je mange souvent du pain** (I often eat bread).
+## Pronoun objects
+- They go **before** the verb: **Je le vois** (I see him). Lesson 53 explains them.
+@tables
+T Simple sentences
+Subject | Verb | Rest
+Je | mange | une pomme.
+Paul | regarde | la télé.
+Nous | habitons | à Lyon.
+Il | pleut. | –
+@examples
+Je mange une pomme. = I eat an apple. / I’m eating an apple.
+Paul regarde la télé. = Paul is watching TV.
+Nous habitons à Lyon. = We live in Lyon.
+Marie aime le chocolat. = Marie likes chocolate.
+Il pleut. = It’s raining.
+C’est bon. = It’s good.
+Les enfants jouent dans le jardin. = The children are playing in the garden.
+Aujourd’hui, je travaille. = Today I’m working.
+Tu parles français ? = Do you speak French?
+Je vois le garçon. = I see the boy.
+Elle lit souvent le journal. = She often reads the newspaper.
+Vous avez une chambre ? = Do you have a room?
+@transform
+> The sentence grows
+Elle travaille. = She works.
+Elle travaille à Paris. = She works in Paris.
+Elle travaille à Paris le lundi. = She works in Paris on Mondays.
+> Statement, question, negative
+Tu parles français. = You speak French.
+Tu parles français ? = Do you speak French?
+Tu ne parles pas français. = You don’t speak French.
+@dialogue
+A: Tu habites à Paris ? = Do you live in Paris?
+B: Non, j’habite à Lyon. = No, I live in Lyon.
+A: Tu aimes la ville ? = Do you like the city?
+B: Oui, c’est beau ! = Yes, it’s beautiful!
+@mistakes
+Parle français. (for "He speaks French") | Il parle français. | The subject must be said.
+Je souvent mange du pain. | Je mange souvent du pain. | The adverb follows the verb.
+Est bon. | C’est bon. | "It" is needed.
+@exercises
+F ___ pleut. | Il | "It" of the weather.
+F Paul ___ la télé. (watches) | regarde | Verb after the subject.
+F ___ est bon. (It’s) | C’ | Written **C’est**.
+M "I often read" is: | Je souvent lis / Je lis souvent / Souvent lis je | 2 | Adverb after the verb.
+M "Je mange" can mean: | I eat / I’m eating / both | 3 | One present tense.
+T We live in Lyon. | Nous habitons à Lyon. | **à** with cities.
+T Do you speak French? (informal, by intonation) | Tu parles français ? | No "do".
+B jardin / les / jouent / dans / enfants / le | Les enfants jouent dans le jardin. | "The children are playing in the garden."
+@summary
+- Subject + verb + object + place / time.
+- The subject is always said: **Il pleut. C’est bon.**
+- No "do", one present tense.
+- Adverbs like **souvent** after the verb.
+
+LESSON 7 | Subject Pronouns | Je, tu, il, elle, on, nous, vous, ils, elles; on as everyday nous.
+@intro
+Because many verb forms sound the same, the pronoun does the work of showing who. In everyday speech **on** has largely replaced **nous**.
+@rules
+## The pronouns
+- **je** I (**j’** before a vowel), **tu** you, **il** he, it, **elle** she, it, **on** we, one, **nous** we, **vous** you, **ils** they, **elles** they (only females).
+## Tu and vous
+- **vous** for one stranger or for several people of any kind.
+## Il and elle for things
+- **le train: il arrive; la table: elle est grande.**
+## Ils and elles
+- One man in the group is enough for **ils**.
+## On
+- "We" in conversation: **On va au cinéma.** "One, people": **En France, on mange du fromage.** The verb is in the **il** form.
+## Pronunciation
+- **ils** and **il** sound the same before a consonant. In fast speech **il** is often "i" and **tu** before a vowel "t’": **t’as** (informal).
+@tables
+T Subject pronouns
+Singular | English | Plural | English
+je / j’ | I | nous | we
+tu | you | vous | you
+il | he, it | ils | they
+elle | she, it | elles | they (f.)
+on | we, one | – | –
+@examples
+Je travaille. = I work.
+J’aime le thé. = I like tea.
+Tu es ici ? = Are you here?
+Il parle anglais. = He speaks English.
+Elle habite à Nice. = She lives in Nice.
+On mange à midi. = We eat at noon.
+Nous parlons français. = We speak French.
+Vous êtes Paul ? = Are you Paul? (formal)
+Vous êtes amis ? = Are you friends? (several people)
+Ils jouent au foot. = They play football.
+Elles sont sœurs. = They are sisters.
+Le train ? Il arrive. = The train? It’s coming.
+En France, on mange beaucoup de pain. = In France people eat a lot of bread.
+@transform
+> We, formal and everyday
+Nous allons à Paris. = We’re going to Paris.
+On va à Paris. = We’re going to Paris.
+> Names to pronouns
+Anne et Julie travaillent. = Anne and Julie work.
+Elles travaillent. = They work.
+Anne et Paul travaillent. = Anne and Paul work.
+Ils travaillent. = They work.
+> A thing is he or she
+La voiture est rouge. = The car is red.
+Elle est rouge. = It is red.
+@dialogue
+A: Vous parlez anglais ? = Do you speak English?
+B: Moi, non. Mais Julie et Anne, oui : elles habitent à Londres. = I don’t. But Julie and Anne do: they live in London.
+A: Et on mange où ? = And where are we eating?
+B: On mange ici ! = We’re eating here!
+@mistakes
+On allons au cinéma. | On va au cinéma. | **on** takes the **il** form, even for "we".
+La table est petit. Il est rouge. | La table est petite. Elle est rouge. | **table** is feminine.
+Je aime | J’aime | Elision before a vowel.
+@exercises
+F ___ parlons français. (we) | Nous | The **-ons** form.
+F Anne et Marie ? ___ sont ici. | Elles | Only women.
+F Marie et Paul ? ___ sont ici. | Ils | Mixed group.
+F ___’habite à Nantes. (I) | J | **je** before a vowel (mute h).
+M "On mange" in conversation usually means: | we eat / you eat / he eats | 1 | Everyday "we".
+M You talk to two children: | tu / vous / ils | 2 | More than one person.
+T They are sisters. | Elles sont sœurs. | Feminine plural.
+T We speak French. (with nous) | Nous parlons français. | Or **On parle français**.
+B midi / mange / à / on | On mange à midi. | "We eat at noon."
+@summary
+- **je / j’, tu, il, elle, on, nous, vous, ils, elles**.
+- **vous**: polite or plural.
+- **on**: everyday "we" with the **il** form.
+- **ils** for mixed groups; things are **il** or **elle**.
+
+LESSON 8 | To Be – Être | Present conjugation, identity, profession, origin, location and description.
+@intro
+**Être** (to be) is irregular and appears everywhere. You need it for who you are, where you are, and how things are.
+@rules
+## Present
+- **je suis, tu es, il est, nous sommes, vous êtes, ils sont**.
+- **es** and **est** sound the same: [ɛ]. Say the **z** link in **vous‿êtes**.
+## Uses
+- Identity: **Je suis Paul.** Description: **Il est grand.** Origin: **Je suis de Lille.** Place: **Nous sommes à la maison.**
+## Profession: no article
+- **Je suis étudiant. Elle est médecin.**
+## Nationality
+- As an adjective: small letter: **Il est français. Elle est française.**
+## Not être
+- Age, hunger, cold use **avoir**: **J’ai vingt ans** (lesson 15).
+## Negative and question
+- **Je ne suis pas...** **Tu es... ?**
+@tables
+T Être, present
+Person | Form | English
+je | suis | I am
+tu | es | you are
+il / elle / on | est | he, she is; we are
+nous | sommes | we are
+vous | êtes | you are
+ils / elles | sont | they are
+@examples
+Je suis étudiant. = I am a student (male speaker).
+Je suis étudiante. = I am a student (female speaker).
+Tu es fatigué ? = Are you tired?
+Il est médecin. = He’s a doctor.
+Elle est italienne. = She’s Italian.
+On est en retard ! = We’re late!
+Nous sommes à la maison. = We’re at home.
+Vous êtes de Paris ? = Are you from Paris?
+Ils sont contents. = They’re happy.
+Le café est chaud. = The coffee is hot.
+Je ne suis pas malade. = I’m not ill.
+Les clés sont sur la table. = The keys are on the table.
+@transform
+> He and she
+Il est étudiant. = He is a student.
+Elle est étudiante. = She is a student.
+> Yes and no
+Je suis prêt. = I’m ready.
+Je ne suis pas prêt. = I’m not ready.
+> Statement and question
+Vous êtes français. = You’re French.
+Vous êtes français ? = Are you French?
+@dialogue
+A: Vous êtes professeur ? = Are you a teacher?
+B: Non, je suis journaliste. Et vous ? = No, I’m a journalist. And you?
+A: Je suis étudiant. Je suis de Madrid. = I’m a student. I’m from Madrid.
+B: Ah, vous êtes espagnol ! = Ah, you’re Spanish!
+@mistakes
+Je suis un étudiant. (just the job) | Je suis étudiant. | No article with professions after **être**.
+Je suis 20 ans. | J’ai 20 ans. | Age takes **avoir**.
+Il est Français. | Il est français. | The adjective has a small letter.
+@exercises
+F Je ___ anglais. | suis | First person.
+F Vous ___ de Lyon ? | êtes | With a circumflex.
+F Ils ___ à l’école. | sont | Not **ont** (have).
+F Nous ___ prêts. | sommes | "We are."
+M "She’s a doctor" is: | Elle est une médecin / Elle est médecin / Elle a médecin | 2 | No article.
+M "Tu es" and "il est" sound: | the same / different | 1 | Both [ɛ].
+T I’m not ill. | Je ne suis pas malade. | **ne ... pas** around the verb.
+T We’re at home. (with nous) | Nous sommes à la maison. | Place with **être**.
+B la / clés / sont / table / les / sur | Les clés sont sur la table. | "The keys are on the table."
+@summary
+- **suis, es, est, sommes, êtes, sont**.
+- Identity, description, origin, place.
+- No article before a job.
+- Age and hunger use **avoir**.
+
+LESSON 9 | Nouns and Gender | Masculine/feminine, common endings and exceptions; no productive neuter noun gender.
+@intro
+Every French noun is masculine or feminine. There is no neuter. The gender decides the article, the adjective and the pronoun, so learn each noun together with **un** or **une**.
+@rules
+## People
+- Usually natural: **un homme, une femme**. Many feminine forms add **-e**: **un ami, une amie; un étudiant, une étudiante**.
+- **-eur, -euse**: **vendeur, vendeuse**; **-teur, -trice**: **acteur, actrice**; **-ien, -ienne**: **italien, italienne**.
+## Endings that are mostly masculine
+- **-age** (le fromage), **-ment** (le moment), **-eau** (le bureau), **-isme**, **-oir**.
+- Exceptions: **une page, une image, une plage; l’eau, la peau** are feminine.
+## Mostly feminine
+- **-tion, -sion** (la station), **-té** (la liberté), **-ette** (la baguette), **-ie** (la vie), **-ure, -ance, -ence**.
+- Exceptions: **un été, le silence**.
+## A final -e proves nothing
+- **le livre, le musée, le problème** are masculine.
+## Same word, two genders
+- **le livre** book, **la livre** pound; **le tour** tour, **la tour** tower.
+@tables
+T Clues to gender
+Ending | Gender | Example
+-age | masculine | le voyage
+-ment | masculine | l’appartement
+-eau | masculine | le gâteau
+-tion | feminine | la question
+-té | feminine | la beauté
+-ette | feminine | la cigarette
+@examples
+un homme = a man
+une femme = a woman
+un ami = a friend (male)
+une amie = a friend (female)
+un livre = a book
+une table = a table
+le fromage = the cheese
+la plage = the beach
+la question = the question
+le musée = the museum
+C’est une bonne idée. = It’s a good idea.
+Le problème est simple. = The problem is simple.
+@transform
+> Masculine to feminine
+un vendeur = a salesman
+une vendeuse = a saleswoman
+> One word, two genders
+la tour Eiffel = the Eiffel Tower
+le tour du monde = the trip around the world
+> Gender spreads through the sentence
+Le bureau est petit. Il est là. = The desk is small. It’s there.
+La table est petite. Elle est là. = The table is small. It’s there.
+@dialogue
+A: On dit « un » ou « une » image ? = Do you say "un" or "une" image?
+B: Une image. C’est féminin. = Une image. It’s feminine.
+A: Et « musée » ? = And "musée"?
+B: Un musée. C’est masculin ! = Un musée. It’s masculine!
+@mistakes
+la problème | le problème | Words in **-ème** are mostly masculine.
+un plage | une plage | One of the few feminine words in **-age**.
+le table | la table | No reason for it: learn the article with the noun.
+@exercises
+F C’est ___ station. (a) | une | **-tion** is feminine.
+F C’est ___ gâteau. (a) | un | **-eau** is masculine.
+F une ac___ (actress) | trice | **-teur** to **-trice**.
+M Which is feminine? | fromage / liberté / moment | 2 | **-té**.
+M Which is an exception? | le voyage / une image / le garage | 2 | **-age**, but feminine.
+T a friend (female) | une amie | It sounds like **un ami**, except for the article.
+T The problem is simple. | Le problème est simple. | Masculine.
+B idée / bonne / c’est / une | C’est une bonne idée. | "It’s a good idea."
+@summary
+- Masculine or feminine; no neuter.
+- **-age, -ment, -eau** mostly masculine; **-tion, -té, -ette, -ie** mostly feminine.
+- A final **-e** is not a proof.
+- Learn nouns with **un / une**.
+
+LESSON 10 | Singular and Plural | Regular -s, -x plurals, -al patterns and irregular nouns.
+@intro
+The plural is easy to write and mostly impossible to hear: **chat** and **chats** sound the same. Listen to the article: **le chat, les chats**.
+@rules
+## Regular
+- Add a silent **-s**: **un livre, des livres**.
+- No change after **-s, -x, -z**: **le bras, les bras; le prix, les prix**.
+## -x
+- **-eau, -au, -eu**: **gâteaux, tuyaux, jeux**. Exception: **pneus** (tyres).
+- Seven words in **-ou**: **bijoux, genoux, choux...**; others **-s**: **des trous**.
+## -al
+- Usually **-aux**: **cheval, chevaux; journal, journaux**. Exceptions: **festivals, bals, carnavals**.
+- **-ail**: usually **-s**, but **travail, travaux**.
+## Irregular
+- **un œil, des yeux; monsieur, messieurs; madame, mesdames; un œuf, des œufs** (the f is silent in the plural).
+## Always plural
+- **les gens** (people), **les vacances** (holidays).
+## Family names
+- No s: **les Martin**.
+@tables
+T Plural patterns
+Singular | Plural | English
+le livre | les livres | book(s)
+le gâteau | les gâteaux | cake(s)
+le jeu | les jeux | game(s)
+le cheval | les chevaux | horse(s)
+le prix | les prix | price(s)
+l’œil | les yeux | eye(s)
+@examples
+les livres = the books
+des tables = tables
+les gâteaux = the cakes
+les jeux = the games
+les journaux = the newspapers
+trois chevaux = three horses
+des yeux bleus = blue eyes
+Les prix sont bas. = The prices are low.
+Les gens sont gentils. = People are kind.
+Bonnes vacances ! = Have a good holiday!
+J’ai deux enfants. = I have two children.
+Mesdames et messieurs, bonsoir ! = Ladies and gentlemen, good evening!
+@transform
+> The article tells you
+Le chat dort. = The cat is sleeping.
+Les chats dorment. = The cats are sleeping.
+> A plural you can hear
+un animal = an animal
+des animaux = animals
+> Everything agrees
+Le jeu est petit. = The game is small.
+Les jeux sont petits. = The games are small.
+@dialogue
+A: Vous avez des journaux anglais ? = Do you have English newspapers?
+B: Oui, ils sont là, avec les livres. = Yes, they’re there, with the books.
+A: Et les gâteaux, c’est combien ? = And the cakes, how much are they?
+B: Deux euros. = Two euros.
+@mistakes
+les chevals | les chevaux | **-al** becomes **-aux**.
+les gâteaus | les gâteaux | **-eau** takes **-x**.
+La gens est gentille. | Les gens sont gentils. | Always plural.
+@exercises
+F un journal, des ___ | journaux | **-al** to **-aux**.
+F un jeu, des ___ | jeux | **-eu** takes **-x**.
+F un œil, des ___ | yeux | Irregular.
+F un bras, des ___ | bras | No change after **-s**.
+M Which sounds different in the plural? | livre / animal / table | 2 | **animaux**.
+M Plural of "festival": | festivaux / festivals / festival | 2 | An exception.
+T The cakes are small. | Les gâteaux sont petits. | Everything in the plural.
+T I have two children. | J’ai deux enfants. | Liaison: deux‿enfants.
+B chevaux / trois / a / il | Il a trois chevaux. | "He has three horses."
+@summary
+- Add silent **-s**; nothing after **-s, -x, -z**.
+- **-eau, -eu** + **x**; **-al** becomes **-aux**.
+- **œil, yeux; monsieur, messieurs**.
+- You hear the plural in the article: **les, des**.
+
+LESSON 11 | Definite and Indefinite Articles | Le/la/l’/les, un/une/des, gender and number.
+@intro
+French nouns rarely stand alone; nearly always there is an article. English "I like coffee" needs one: **J’aime le café**.
+@rules
+## Definite: the
+- **le** masculine, **la** feminine, **l’** before a vowel or mute h, **les** plural.
+## Indefinite: a, some
+- **un, une**, plural **des**: **un livre, des livres**. English often says nothing: **J’ai des amis** (I have friends).
+## French uses "the" for things in general
+- **J’aime le chocolat. La vie est belle. Les chats dorment beaucoup.**
+- Also with languages, countries and days of habit: **le français, la France, le lundi** (on Mondays).
+## Parts of the body
+- **J’ai mal à la tête** (I have a headache).
+## Negative
+- **un, une, des** become **de / d’**: **Je n’ai pas de voiture.** Not after **être**: **Ce n’est pas un chat.** **Le, la, les** stay: **Je n’aime pas le thé.**
+## Before a plural adjective
+- **des** often becomes **de** in careful French: **de bons amis**.
+@tables
+T Articles
+Kind | masculine | feminine | plural
+the | le livre | la table | les livres
+the, before a vowel | l’ami | l’école | les amis
+a, some | un livre | une table | des tables
+after pas | pas de livre | pas de table | pas de livres
+@examples
+le livre = the book
+la voiture = the car
+l’ami = the friend
+les enfants = the children
+un chat = a cat
+une maison = a house
+des fleurs = flowers, some flowers
+J’aime le chocolat. = I like chocolate.
+La vie est belle. = Life is beautiful.
+Le lundi, je travaille. = On Mondays I work.
+Je n’ai pas de voiture. = I don’t have a car.
+Ce n’est pas un problème. = It’s not a problem.
+Tu aimes les animaux ? = Do you like animals?
+@transform
+> One, several, none
+J’ai un frère. = I have a brother.
+J’ai des frères. = I have brothers.
+Je n’ai pas de frère. = I don’t have a brother.
+> A cat, the cat, cats
+Un chat dort. = A cat is sleeping.
+Le chat dort. = The cat is sleeping.
+J’aime les chats. = I like cats.
+@dialogue
+A: Tu as un animal ? = Do you have a pet?
+B: Oui, j’ai un chat. Et toi ? = Yes, I have a cat. And you?
+A: Je n’ai pas d’animal, mais j’adore les chiens. = I don’t have a pet, but I love dogs.
+B: Moi, je préfère les chats. = I prefer cats.
+@mistakes
+J’aime chocolat. | J’aime le chocolat. | Things in general take **le, la, les**.
+Je n’ai pas une voiture. | Je n’ai pas de voiture. | **un, une, des** become **de** after **pas**.
+la amie | l’amie | Elision; the gender shows in other words.
+@exercises
+F ___ école est grande. (the) | L’ | Before a vowel.
+F J’aime ___ musique. | la | Music in general.
+F J’ai ___ amis à Paris. (some) | des | Plural indefinite.
+F Je n’ai pas ___ frère. | de | After **pas**.
+M "I don’t like tea" is: | Je n’aime pas de thé / Je n’aime pas le thé / Je n’aime pas thé | 2 | **le** stays.
+M "On Mondays" is: | lundi / le lundi / des lundis | 2 | A habit; **lundi** alone is this Monday.
+T I have friends. | J’ai des amis. | **des** cannot be left out.
+T I don’t have a car. | Je n’ai pas de voiture. | **pas de**.
+B chats / dorment / beaucoup / les | Les chats dorment beaucoup. | "Cats sleep a lot."
+@summary
+- **le, la, l’, les**; **un, une, des**.
+- General statements need **le / la / les**.
+- **pas de** for "not a, not any"; **le / la / les** stay.
+
+LESSON 12 | Partitive Articles | Du, de la, de l’, des for unspecified quantities; negation and quantities with de.
+@intro
+For an amount that is not counted, English says "some" or nothing: "I drink water". French has a special article: **Je bois de l’eau.**
+@rules
+## Forms
+- **du** masculine, **de la** feminine, **de l’** before a vowel, **des** plural: **du pain, de la soupe, de l’eau, des pâtes**.
+## Some or in general?
+- Verbs like **aimer, détester, préférer**: in general, so **le**: **J’aime le fromage.**
+- **manger, boire, acheter, vouloir**: an amount, so **du**: **Je mange du fromage.**
+## Negative
+- All become **de / d’**: **Je ne mange pas de viande.**
+## With a quantity
+- Only **de**: **beaucoup de pain, un kilo de pommes, une bouteille d’eau, un peu de lait, trop de sel, assez de temps**.
+## Not only food
+- **avoir de la chance** (be lucky), **du courage, du travail, faire du sport**.
+## Le, un or du
+- **le café**: the coffee, coffee in general. **un café**: one cup. **du café**: some coffee.
+@tables
+T From some to none
+Some | None | Quantity
+du pain | pas de pain | un morceau de pain
+de la viande | pas de viande | un kilo de viande
+de l’eau | pas d’eau | un verre d’eau
+des fruits | pas de fruits | beaucoup de fruits
+@examples
+Je mange du pain. = I’m eating bread.
+Tu veux de la soupe ? = Do you want some soup?
+Elle boit de l’eau. = She drinks water.
+On achète des fruits. = We’re buying fruit.
+Je ne mange pas de viande. = I don’t eat meat.
+Il n’y a pas d’eau. = There’s no water.
+Un kilo de pommes, s’il vous plaît. = A kilo of apples, please.
+J’ai beaucoup de travail. = I have a lot of work.
+Tu as de la chance ! = You’re lucky!
+Nous faisons du sport. = We do sport.
+Un peu de lait ? = A little milk?
+J’aime le café, mais je bois du thé. = I like coffee, but I drink tea.
+@transform
+> In general and an amount
+J’aime la salade. = I like salad.
+Je mange de la salade. = I’m eating salad.
+> Yes, no, how much
+Je bois du lait. = I drink milk.
+Je ne bois pas de lait. = I don’t drink milk.
+Je bois beaucoup de lait. = I drink a lot of milk.
+> The whole, a piece, a cup
+Le café est chaud. = The coffee is hot.
+Un café, s’il vous plaît. = A coffee, please.
+Il y a du café. = There’s some coffee.
+@dialogue
+A: Qu’est-ce que tu veux manger ? = What do you want to eat?
+B: Du poulet avec des frites. = Chicken with chips.
+A: Et à boire ? Du vin ? = And to drink? Wine?
+B: Non, je ne bois pas de vin. De l’eau, s’il te plaît. = No, I don’t drink wine. Water, please.
+@mistakes
+Je mange pain. | Je mange du pain. | "Some" must be said.
+Je ne mange pas de la viande. | Je ne mange pas de viande. | Only **de** after **pas**.
+beaucoup des amis | beaucoup d’amis | Quantity + **de**.
+@exercises
+F Je bois ___ eau. | de l’ | Before a vowel: **de l’eau**.
+F Il mange ___ soupe. | de la | Feminine.
+F Un verre ___ vin | de | After a quantity.
+F Je n’ai pas ___ argent. | d’ | After **pas**, before a vowel.
+F Tu aimes ___ fromage ? | le | In general.
+M "I’m lucky" is: | J’ai la chance / J’ai de la chance / J’ai des chances | 2 | An amount of luck.
+T I don’t eat meat. | Je ne mange pas de viande. | **pas de**.
+T a kilo of apples | un kilo de pommes | Not **des**.
+B travail / j’ai / de / beaucoup | J’ai beaucoup de travail. | "I have a lot of work."
+@summary
+- **du, de la, de l’, des**: some.
+- After **pas** and quantities: **de / d’**.
+- **aimer** + **le**; **manger, boire** + **du**.
+
+LESSON 13 | Adjectives | Gender and number agreement, adjective placement, meaning changes, beau/bel, nouveau/nouvel and vieux/vieil.
+@intro
+Adjectives agree with their noun in gender and number, and most stand **after** it: **une voiture rouge**. A few short, common ones stand before.
+@rules
+## Agreement
+- Feminine **-e**, plural **-s**: **petit, petite, petits, petites**. No change if it already ends in **-e**: **rouge**.
+- Patterns: **heureux, heureuse; actif, active; bon, bonne; italien, italienne; cher, chère; blanc, blanche; long, longue**.
+## After the noun
+- Colours, nationality, shape, most others: **un café noir, un film français**.
+## Before the noun
+- **beau, bon, grand, gros, jeune, joli, mauvais, nouveau, petit, vieux**: beauty, age, goodness, size.
+## Three with a special form
+- Before a masculine vowel: **un bel homme, un nouvel ami, un vieil hôtel**. They sound like the feminine: **belle, nouvelle, vieille**.
+## Position changes the meaning
+- **un ancien hôtel** a former hotel, **un hôtel ancien** an old one; **un pauvre homme** an unfortunate man, **un homme pauvre** a man without money; **ma propre chambre** my own room, **une chambre propre** a clean room.
+@tables
+T Special forms
+Masculine | Before a vowel | Feminine | Plural
+beau | bel | belle | beaux, belles
+nouveau | nouvel | nouvelle | nouveaux, nouvelles
+vieux | vieil | vieille | vieux, vieilles
+@examples
+une voiture rouge = a red car
+un petit chat = a small cat
+une petite maison = a small house
+des yeux bleus = blue eyes
+un film français = a French film
+une bonne idée = a good idea
+un bel homme = a handsome man
+un nouvel ordinateur = a new computer
+une vieille ville = an old city
+Ma sœur est heureuse. = My sister is happy.
+Les fleurs sont belles. = The flowers are beautiful.
+C’est un ancien hôtel. = It’s a former hotel.
+Cette robe est trop chère. = This dress is too expensive.
+@transform
+> Masculine to feminine
+Il est petit et actif. = He is small and active.
+Elle est petite et active. = She is small and active.
+> Singular to plural
+un livre intéressant = an interesting book
+des livres intéressants = interesting books
+> Beau in all its forms
+un beau jardin = a beautiful garden
+un bel appartement = a beautiful flat
+une belle maison = a beautiful house
+@dialogue
+A: Tu as une nouvelle voiture ? = Do you have a new car?
+B: Oui, une petite voiture verte. = Yes, a small green car.
+A: Elle est jolie ! Elle est chère ? = It’s pretty! Is it expensive?
+B: Non, c’est une vieille voiture ! = No, it’s an old car!
+@mistakes
+une rouge voiture | une voiture rouge | Colours follow the noun.
+un beau homme | un bel homme | **bel** before a vowel or mute h.
+Les fleurs sont beau. | Les fleurs sont belles. | Feminine plural.
+@exercises
+F une ___ maison (petit) | petite | Feminine; the **t** is heard.
+F un ___ ami (nouveau) | nouvel | Before a vowel.
+F Elle est très ___. (heureux) | heureuse | **-eux** to **-euse**.
+F des chaussures ___ (blanc) | blanches | Feminine plural.
+M "My own room" is: | ma chambre propre / ma propre chambre / ma propre de chambre | 2 | Before the noun: "own".
+M "A French film" is: | un français film / un film français / un film Français | 2 | After, small letter.
+T a good idea | une bonne idée | Before the noun.
+T blue eyes | des yeux bleus | After the noun, plural.
+B rouge / voiture / une / petite | une petite voiture rouge | "a small red car": size before, colour after.
+@summary
+- Feminine **-e**, plural **-s**; **-eux / -euse, -if / -ive**.
+- Most adjectives follow the noun; short common ones go before.
+- **bel, nouvel, vieil** before a masculine vowel.
+- **ancien, pauvre, propre** change meaning with position.
+
+LESSON 14 | Numbers and Ordinals | Cardinals, ordinals, dates, prices, time and regional number variants.
+@intro
+French numbers are simple up to 69. Then France counts "sixty-ten" and "four-twenties", while Belgium and Switzerland have shorter words.
+@rules
+## 0 to 16
+- **zéro, un / une, deux, trois, quatre, cinq, six, sept, huit, neuf, dix, onze, douze, treize, quatorze, quinze, seize**; then **dix-sept, dix-huit, dix-neuf**.
+## 20 to 69
+- **vingt, trente, quarante, cinquante, soixante**. **vingt et un**, then **vingt-deux**. (The 1990 spelling allows hyphens everywhere: **vingt-et-un**.)
+## 70 to 99
+- **soixante-dix** (60+10), **soixante et onze**, **quatre-vingts** (4×20), **quatre-vingt-un**, **quatre-vingt-dix** (4×20+10).
+- Belgium and Switzerland: **septante, nonante**; parts of Switzerland: **huitante**.
+## 100 and more
+- **cent, deux cents, deux cent dix, mille** (never -s), **un million**.
+## Ordinals
+- **premier / première**, then **-ième**: **deuxième, troisième, cinquième, neuvième**.
+## Dates
+- **le premier mai**, but **le deux mai**. No capital, no "of": **le 14 juillet 1789**.
+## Time
+- **Il est deux heures. Il est deux heures et quart / et demie. Il est trois heures moins le quart. midi, minuit.** Official: **14 h 30** (quatorze heures trente).
+## Prices
+- **3,50 €: trois euros cinquante**.
+@tables
+T Tricky tens
+Number | France | Belgium, Switzerland
+70 | soixante-dix | septante
+75 | soixante-quinze | septante-cinq
+80 | quatre-vingts | quatre-vingts, huitante (parts of Switzerland)
+90 | quatre-vingt-dix | nonante
+99 | quatre-vingt-dix-neuf | nonante-neuf
+@examples
+vingt et un = twenty-one
+soixante-douze = seventy-two
+quatre-vingts = eighty
+quatre-vingt-dix-huit = ninety-eight
+deux cents = two hundred
+mille euros = a thousand euros
+le premier jour = the first day
+la deuxième rue = the second street
+Il est trois heures et demie. = It’s half past three.
+Il est huit heures moins le quart. = It’s a quarter to eight.
+Nous sommes le premier mai. = It’s the first of May.
+C’est le 14 juillet. = It’s the 14th of July.
+Ça coûte douze euros cinquante. = It costs twelve euros fifty.
+@transform
+> Counting past sixty
+soixante-neuf = sixty-nine
+soixante-dix = seventy
+soixante et onze = seventy-one
+> Through the clock
+Il est une heure. = It’s one o’clock.
+Il est une heure et quart. = It’s a quarter past one.
+Il est une heure et demie. = It’s half past one.
+Il est deux heures moins le quart. = It’s a quarter to two.
+> Number and rank
+trois rues = three streets
+la troisième rue = the third street
+@dialogue
+A: Quelle heure est-il ? = What time is it?
+B: Il est cinq heures et quart. = It’s a quarter past five.
+A: Et c’est combien, le café ? = And how much is the coffee?
+B: Un euro quatre-vingts. = One euro eighty.
+@mistakes
+le un mai | le premier mai | The first day takes the ordinal.
+Il est trois. | Il est trois heures. | **heures** cannot be left out.
+deux milles | deux mille | **mille** never takes **-s**.
+@exercises
+F 80: quatre-___ | vingts | Four twenties; **-s** when nothing follows.
+F 71: soixante et ___ | onze | 60 + 11.
+F Il est midi et ___. (12:30) | demi | Masculine after **midi**; also seen as **demie**.
+F le ___ janvier (1st) | premier | Ordinal.
+M 95 in France is: | nonante-cinq / quatre-vingt-quinze / quatre-vingt-dix-cinq | 2 | 80 + 15.
+M "Trois heures moins le quart" is: | 3:15 / 2:45 / 3:45 | 2 | A quarter less.
+T It’s half past three. | Il est trois heures et demie. | **heures** + **et demie**.
+T the second street | la deuxième rue | **-ième**.
+B heures / dix / est / il | Il est dix heures. | "It’s ten o’clock."
+@summary
+- 70 = **soixante-dix**, 80 = **quatre-vingts**, 90 = **quatre-vingt-dix**; **septante, nonante** in Belgium and Switzerland.
+- **premier**, then **-ième**.
+- **le premier mai, le deux mai**.
+- **Il est deux heures et demie / moins le quart**.

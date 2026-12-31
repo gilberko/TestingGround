@@ -1,0 +1,969 @@
+PART 2 | Present Tense and Everyday Grammar | Beginner
+
+LESSON 15 | To Have – Avoir | Possession, age, hunger, thirst, avoir besoin de and common expressions.
+@intro
+**Avoir** (to have) does more work than English "have". You "have" your age, your hunger and your fear: **J’ai faim** (I’m hungry). It also builds the past tense later.
+@rules
+## Present
+- **j’ai, tu as, il a, nous avons, vous avez, ils ont**. Links: **nous‿avons, vous‿avez, ils‿ont** with "z".
+## Possession
+- **J’ai une voiture. Je n’ai pas de voiture.**
+## Age
+- **J’ai trente ans.** The word **ans** is needed.
+## Feelings of the body: no article
+- **avoir faim, soif, froid, chaud, sommeil, peur, mal**: hungry, thirsty, cold, hot, sleepy, afraid, in pain. "Very" is **très**: **J’ai très faim.**
+## More phrases
+- **avoir besoin de** need, **avoir envie de** feel like, **avoir raison / tort** be right / wrong, **avoir l’air** look, seem, **avoir mal à** have a pain in.
+## Weather and things
+- A thing is hot: **La soupe est chaude.** The weather: **Il fait chaud.**
+@tables
+T Avoir, present
+Person | Form | English
+j’ | ai | I have
+tu | as | you have
+il / elle / on | a | he, she has; we have
+nous | avons | we have
+vous | avez | you have
+ils / elles | ont | they have
+@examples
+J’ai un frère et une sœur. = I have a brother and a sister.
+Tu as quel âge ? = How old are you?
+J’ai vingt-cinq ans. = I’m twenty-five.
+Il a faim. = He’s hungry.
+Nous avons soif. = We’re thirsty.
+Vous avez froid ? = Are you cold?
+Les enfants ont sommeil. = The children are sleepy.
+Elle a peur des chiens. = She’s afraid of dogs.
+J’ai besoin d’aide. = I need help.
+Tu as envie d’un café ? = Do you feel like a coffee?
+Tu as raison. = You’re right.
+J’ai mal à la tête. = I have a headache.
+Il n’a pas de travail. = He doesn’t have a job.
+@transform
+> I have, I don’t have
+J’ai une chambre. = I have a room.
+Je n’ai pas de chambre. = I don’t have a room.
+> Person, thing, weather
+J’ai chaud. = I’m hot.
+Le café est chaud. = The coffee is hot.
+Il fait chaud. = It’s hot. (weather)
+> Changing the person
+Elle a dix ans. = She’s ten.
+Ils ont dix ans. = They’re ten.
+@dialogue
+A: Tu as faim ? = Are you hungry?
+B: Non, mais j’ai soif. = No, but I’m thirsty.
+A: Tu as envie d’une limonade ? = Do you feel like a lemonade?
+B: Oui, bonne idée ! = Yes, good idea!
+@mistakes
+Je suis faim. | J’ai faim. | Hunger takes **avoir**.
+J’ai trente. | J’ai trente ans. | Say **ans**.
+Je suis chaud. | J’ai chaud. | With **être** it has a sexual or slang meaning.
+@exercises
+F Ils ___ deux enfants. | ont | Not **sont**.
+F Nous ___ faim. | avons | "We are hungry."
+F Elle a peur ___ chats. (of the) | des | **peur de** + **les**.
+F J’ai besoin ___ toi. | de | **avoir besoin de**.
+M "I’m twenty" is: | Je suis vingt / J’ai vingt ans / Je suis vingt ans | 2 | **avoir** + **ans**.
+M "The soup is hot" is: | La soupe a chaud / La soupe est chaude / La soupe fait chaud | 2 | A thing: **être**.
+T You’re right. (informal) | Tu as raison. | **avoir raison**.
+T I have a headache. | J’ai mal à la tête. | **avoir mal à**.
+B besoin / d’un / j’ai / médecin | J’ai besoin d’un médecin. | "I need a doctor."
+@summary
+- **ai, as, a, avons, avez, ont**.
+- Age: **J’ai ... ans**.
+- **avoir faim, soif, froid, chaud, peur, sommeil, raison**.
+- **avoir besoin de, envie de, mal à**.
+
+LESSON 16 | Present Tense – Regular Verbs | Common -er, regular -ir of finir type and regular -re patterns; spelling adjustments.
+@intro
+Nine out of ten French verbs end in **-er** and follow one pattern. Two smaller groups end in **-ir** and **-re**.
+@rules
+## -er: parler
+- Stem **parl-** + **-e, -es, -e, -ons, -ez, -ent**. Four of the six forms sound the same: **parle, parles, parle, parlent**.
+## -ir with -iss-: finir
+- **je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent**. So: **choisir, réussir, grandir, réfléchir**.
+## -re: vendre
+- **je vends, tu vends, il vend, nous vendons, vous vendez, ils vendent**. So: **attendre, répondre, perdre, entendre, descendre**.
+## Spelling of -er verbs
+- **manger: nous mangeons; commencer: nous commençons** (to keep the soft sound).
+- **acheter: j’achète, nous achetons; préférer: je préfère, nous préférons; appeler: j’appelle, nous appelons; envoyer: j’envoie, nous envoyons**.
+## Meaning
+- **je parle**: I speak, I’m speaking, I do speak.
+@tables
+T Regular verbs
+Person | parler | finir | vendre
+je | parle | finis | vends
+tu | parles | finis | vends
+il / elle / on | parle | finit | vend
+nous | parlons | finissons | vendons
+vous | parlez | finissez | vendez
+ils / elles | parlent | finissent | vendent
+@examples
+Je parle un peu français. = I speak a little French.
+Tu travailles où ? = Where do you work?
+Il cherche ses clés. = He’s looking for his keys.
+Nous mangeons à huit heures. = We eat at eight o’clock.
+Vous finissez à quelle heure ? = What time do you finish?
+Elles choisissent un film. = They’re choosing a film.
+J’attends le bus. = I’m waiting for the bus.
+Elle vend sa voiture. = She’s selling her car.
+J’achète du pain tous les jours. = I buy bread every day.
+Tu préfères le thé ou le café ? = Do you prefer tea or coffee?
+Il ne répond pas. = He’s not answering.
+On écoute la radio. = We’re listening to the radio.
+@transform
+> One verb, all persons
+Je finis. = I finish.
+Nous finissons. = We finish.
+Ils finissent. = They finish.
+> Statement, negative, question
+Tu attends Paul. = You’re waiting for Paul.
+Tu n’attends pas Paul. = You’re not waiting for Paul.
+Tu attends Paul ? = Are you waiting for Paul?
+> The spelling follows the sound
+J’achète un livre. = I’m buying a book.
+Nous achetons un livre. = We’re buying a book.
+@dialogue
+A: Tu cherches quelque chose ? = Are you looking for something?
+B: Oui, j’attends le bus pour la gare. = Yes, I’m waiting for the bus to the station.
+A: Il passe à dix heures. = It comes at ten.
+B: Merci ! Vous habitez ici ? = Thank you! Do you live here?
+@mistakes
+Je suis parler français. | Je parle français. | One verb is enough.
+J’attends pour le bus. | J’attends le bus. | "For" is already in **attendre**; likewise **chercher, écouter, regarder**.
+Nous finons. | Nous finissons. | **-iss-** in the plural.
+@exercises
+F Nous ___ (habiter) à Lille. | habitons | **-ons**.
+F Elle ___ (finir) son travail. | finit | **-it**.
+F Vous ___ (vendre) des fleurs ? | vendez | **-ez**.
+F Nous ___ (commencer) demain. | commençons | Cedilla before **o**.
+F Tu ___ (acheter) du lait ? | achètes | With **è**.
+M Which form sounds different? | parles / parlons / parlent | 2 | The others are [paʁl].
+T I’m waiting for the bus. | J’attends le bus. | No "for".
+T They are choosing a film. (elles) | Elles choisissent un film. | **-issent**.
+B heures / mangeons / à / nous / huit | Nous mangeons à huit heures. | "We eat at eight o’clock."
+@summary
+- **-er**: e, es, e, ons, ez, ent.
+- **-ir**: is, is, it, issons, issez, issent.
+- **-re**: s, s, –, ons, ez, ent.
+- Spelling: **mangeons, commençons, j’achète, je préfère, j’appelle**.
+
+LESSON 17 | Present Tense – Irregular Verbs | Aller, faire, venir, prendre, mettre, savoir, connaître, dire, voir and common patterns.
+@intro
+The most useful verbs are irregular. Many share a pattern: one stem for **nous / vous**, another for the rest: **je viens, nous venons, ils viennent**.
+@rules
+## Two very irregular verbs
+- **aller** (go): **vais, vas, va, allons, allez, vont**. **faire** (do, make): **fais, fais, fait, faisons, faites, font**. Say **faisons** with a weak first vowel: [fəzɔ̃].
+## Two or three stems
+- **venir**: viens, viens, vient, venons, venez, **viennent**. So **tenir, devenir, revenir**.
+- **prendre**: prends, prends, prend, prenons, prenez, **prennent**. So **apprendre, comprendre**.
+- **voir**: vois, vois, voit, voyons, voyez, voient. **boire**: bois, bois, boit, buvons, buvez, boivent.
+- **mettre**: mets, mets, met, mettons, mettez, mettent.
+- **dire**: dis, dis, dit, disons, **dites**, disent.
+- **partir, sortir, dormir**: pars, pars, part, partons, partez, partent.
+## To know: two verbs
+- **savoir** facts and skills: **Je sais où il habite.** sais, sais, sait, savons, savez, savent.
+- **connaître** people and places: **Je connais Paul.** connais, connais, connaît, connaissons, connaissez, connaissent.
+@tables
+T Irregular verbs
+Person | aller | faire | venir
+je | vais | fais | viens
+tu | vas | fais | viens
+il / on | va | fait | vient
+nous | allons | faisons | venons
+vous | allez | faites | venez
+ils | vont | font | viennent
+@examples
+Je vais au travail. = I’m going to work.
+Qu’est-ce que tu fais ? = What are you doing?
+Ils font du bruit. = They’re making noise.
+Elle vient de Belgique. = She comes from Belgium.
+Nous prenons le métro. = We take the metro.
+Tu comprends ? = Do you understand?
+Je ne sais pas. = I don’t know.
+Vous connaissez ce restaurant ? = Do you know this restaurant?
+Je vois la mer. = I can see the sea.
+Qu’est-ce que vous dites ? = What are you saying?
+Il met son manteau. = He’s putting on his coat.
+Les enfants dorment. = The children are sleeping.
+On part à midi. = We’re leaving at noon.
+@transform
+> The stem changes with nous
+Je viens demain. = I’m coming tomorrow.
+Nous venons demain. = We’re coming tomorrow.
+Ils viennent demain. = They’re coming tomorrow.
+> Know a fact, know a person
+Je sais où il habite. = I know where he lives.
+Je connais sa maison. = I know his house.
+> Changing the verb
+Je vais à Paris. = I’m going to Paris.
+Je viens de Paris. = I come from Paris.
+@dialogue
+A: Vous faites quoi dans la vie ? = What do you do for a living?
+B: Je suis cuisinier. Je fais des desserts. = I’m a cook. I make desserts.
+A: Vous connaissez Paul Martin ? = Do you know Paul Martin?
+B: Oui, il vient souvent ici. = Yes, he often comes here.
+@mistakes
+Vous faisez | Vous faites | Irregular, like **vous êtes, vous dites**.
+Je connais que tu es malade. | Je sais que tu es malade. | A fact with **que**: **savoir**.
+Ils vienent. | Ils viennent. | Double **n**, and the vowel is not nasal.
+@exercises
+F Ils ___ (aller) à l’école. | vont | Irregular.
+F Vous ___ (faire) du sport ? | faites | Not "faisez".
+F Nous ___ (prendre) un taxi. | prenons | One **n**, no **d**.
+F Je ne ___ (savoir) pas. | sais | "I don’t know."
+F Ils ___ (venir) ce soir. | viennent | Double **n**.
+M "Do you know Lyon?" is: | Tu sais Lyon ? / Tu connais Lyon ? / Tu connaît Lyon ? | 2 | A place: **connaître**.
+T What are you doing? (informal, with est-ce que) | Qu’est-ce que tu fais ? | Very common.
+T I don’t understand. | Je ne comprends pas. | From **comprendre**.
+B métro / prenons / le / nous | Nous prenons le métro. | "We take the metro."
+@summary
+- **aller, faire**: learn by heart; **vous faites, vous dites**.
+- **viens, venons, viennent; prends, prenons, prennent**.
+- **savoir** facts, **connaître** people and places.
+
+LESSON 18 | Modal and Infinitive Structures | Pouvoir, vouloir, devoir, savoir, il faut and verb + infinitive.
+@intro
+To say "can", "want to" or "must", put a verb in the infinitive after **pouvoir, vouloir** or **devoir**: **Je veux dormir.**
+@rules
+## Pattern
+D slots Je:subject | peux:conjugated | venir:infinitive | demain:rest
+## Forms
+- **pouvoir**: peux, peux, peut, pouvons, pouvez, peuvent. **vouloir**: veux, veux, veut, voulons, voulez, veulent. **devoir**: dois, dois, doit, devons, devez, doivent.
+## Can
+- **pouvoir**: possible or allowed. **savoir**: have learned how: **Je sais nager.**
+## Must
+- **devoir** + infinitive; also "probably": **Il doit être malade** (He must be ill).
+- **il faut** + infinitive: necessary, for anyone: **Il faut partir.**
+## Negative
+- Around the first verb: **Je ne peux pas venir.** **Il ne faut pas...** forbids: "you must not".
+## Politeness
+- **Je voudrais** (I would like) is softer than **je veux**. **Est-ce que je peux... ?**
+## Infinitive right after other verbs
+- **aimer, préférer, espérer, détester**: **J’aime lire.**
+@tables
+T Modal verbs
+Person | pouvoir | vouloir | devoir
+je / tu | peux | veux | dois
+il / on | peut | veut | doit
+nous | pouvons | voulons | devons
+vous | pouvez | voulez | devez
+ils | peuvent | veulent | doivent
+@examples
+Je veux dormir. = I want to sleep.
+Tu peux m’aider ? = Can you help me?
+Elle doit travailler demain. = She has to work tomorrow.
+Je sais nager. = I can swim.
+Il faut partir maintenant. = We have to leave now.
+Il ne faut pas fumer ici. = You mustn’t smoke here.
+Je voudrais un café. = I’d like a coffee.
+Vous pouvez répéter, s’il vous plaît ? = Can you repeat, please?
+On ne peut pas entrer. = We can’t go in.
+J’aime cuisiner. = I like cooking.
+Il doit être fatigué. = He must be tired.
+Ils veulent apprendre le français. = They want to learn French.
+Est-ce que je peux payer par carte ? = Can I pay by card?
+@transform
+> Adding a modal verb
+Je viens. = I’m coming.
+Je veux venir. = I want to come.
+Je peux venir. = I can come.
+Je dois venir. = I have to come.
+> Two kinds of can
+Je sais conduire. = I can drive. (I have learned)
+Je ne peux pas conduire ce soir. = I can’t drive tonight.
+> Necessary and forbidden
+Il faut attendre. = It’s necessary to wait.
+Il ne faut pas attendre. = You must not wait.
+@dialogue
+A: Tu veux aller au cinéma ce soir ? = Do you want to go to the cinema tonight?
+B: Je voudrais bien, mais je ne peux pas. Je dois travailler. = I’d like to, but I can’t. I have to work.
+A: Et demain ? = And tomorrow?
+B: Demain, je peux ! = Tomorrow I can!
+@mistakes
+Je veux de dormir. | Je veux dormir. | No **de** or **à** after modal verbs.
+Je peux nager depuis l’enfance. (skill) | Je sais nager depuis l’enfance. | A learned skill: **savoir**.
+Tu ne dois pas venir. (for "needn’t") | Tu n’es pas obligé de venir. | **ne pas devoir** forbids or advises against.
+@exercises
+F Vous ___ (pouvoir) m’aider ? | pouvez | Polite request.
+F Ils ___ (vouloir) manger. | veulent | Two stems.
+F Je ___ (devoir) partir. | dois | "I have to."
+F Il ___ acheter du lait. (is necessary) | faut | Only with **il**.
+F Tu ___ jouer du piano ? (know how to) | sais | A skill.
+M The most polite order: | Je veux un thé / Je voudrais un thé / Donne un thé | 2 | "I would like".
+M "Il ne faut pas parler" means: | You needn’t talk / You must not talk / He doesn’t talk | 2 | It forbids.
+T I can’t come. | Je ne peux pas venir. | **ne ... pas** around **peux**.
+B travailler / doit / demain / elle | Elle doit travailler demain. | "She has to work tomorrow."
+@summary
+- **peux, veux, dois** + infinitive, no linking word.
+- **savoir** for skills; **il faut** for necessity.
+- **il ne faut pas**: must not.
+- **je voudrais** for polite wishes.
+
+LESSON 19 | Negation | Ne…pas, ne…jamais, ne…plus, ne…rien, ne…personne and colloquial omission of ne.
+@intro
+Written French says "no" with two words around the verb: **Je ne sais pas.** In conversation the first one usually disappears: **Je sais pas.**
+@rules
+## The frame
+D slots Je:subject | ne:ne / n’ | parle:verb | pas:pas | anglais:rest
+- **n’** before a vowel: **Je n’aime pas.**
+## Other second words
+- **jamais** never, **plus** no longer, no more, **rien** nothing, **personne** nobody, **pas encore** not yet, **ne ... que** only (not a real negative).
+## As a subject
+- **Personne ne vient. Rien ne marche.** The **ne** stays, no **pas**.
+## No pas with them
+- **Je ne vois rien**, not "pas rien". But they combine: **Il ne dit plus jamais rien.**
+## Articles
+- **un, une, du, de la, des** become **de**: **Je n’ai plus d’argent.**
+## Before an infinitive
+- Both parts together: **ne pas fumer; Je préfère ne pas sortir.**
+## Everyday speech
+- **ne** is dropped: **C’est pas grave. J’ai rien vu.** Write it in careful texts. **Plus** meaning "no more" has a silent **s**.
+@tables
+T Negative words
+Positive | Negative | English
+toujours | ne ... jamais | always / never
+encore | ne ... plus | still / no longer
+déjà | ne ... pas encore | already / not yet
+quelque chose | ne ... rien | something / nothing
+quelqu’un | ne ... personne | somebody / nobody
+@examples
+Je ne parle pas allemand. = I don’t speak German.
+Elle n’aime pas le froid. = She doesn’t like the cold.
+Il ne boit jamais de vin. = He never drinks wine.
+Je n’habite plus ici. = I don’t live here any more.
+On ne voit rien. = We can’t see anything.
+Je ne connais personne ici. = I don’t know anyone here.
+Personne ne sait. = Nobody knows.
+Rien ne change. = Nothing changes.
+Le train n’est pas encore là. = The train isn’t here yet.
+Il n’y a plus de pain. = There’s no more bread.
+Je n’ai que dix euros. = I only have ten euros.
+C’est pas grave ! = It doesn’t matter! (informal)
+Je préfère ne pas venir. = I prefer not to come.
+@transform
+> Positive to negative
+Je mange du pain. = I eat bread.
+Je ne mange pas de pain. = I don’t eat bread.
+Je ne mange plus de pain. = I don’t eat bread any more.
+Je ne mange jamais de pain. = I never eat bread.
+> Written and spoken
+Je ne sais pas. = I don’t know.
+Je sais pas. = I don’t know. (informal)
+> Object and subject
+Je ne vois personne. = I don’t see anybody.
+Personne ne me voit. = Nobody sees me.
+@dialogue
+A: Tu veux encore du café ? = Do you want more coffee?
+B: Non merci, je ne bois plus de café le soir. = No thanks, I don’t drink coffee in the evening any more.
+A: Tu ne dors pas bien ? = Don’t you sleep well?
+B: Si, si ! Mais je préfère le thé. = Yes, I do! But I prefer tea.
+@mistakes
+Je ne vois pas rien. | Je ne vois rien. | One negative word is enough.
+Je n’ai pas des amis ici. | Je n’ai pas d’amis ici. | **des** becomes **de**.
+Je préfère ne sortir pas. | Je préfère ne pas sortir. | Together before the infinitive.
+@exercises
+F Je ne parle ___ chinois. (not) | pas | Second half.
+F Il ne fume ___. (any more) | plus | The **s** is silent.
+F Elle ___ aime pas les chats. | n’ | Before a vowel.
+F ___ ne répond. (nobody) | Personne | Subject; **ne** stays.
+F Je ne comprends ___. (nothing) | rien | No **pas**.
+M "I only have one brother" is: | Je n’ai pas un frère / Je n’ai qu’un frère / Je n’ai plus un frère | 2 | **ne ... que**.
+M To contradict a negative question you say: | Oui / Si / Non | 2 | "Yes, I do."
+T I never drink wine. | Je ne bois jamais de vin. | **de** after the negative.
+T There’s no more bread. | Il n’y a plus de pain. | **ne ... plus**.
+B encore / n’est / là / il / pas | Il n’est pas encore là. | "He’s not here yet."
+@summary
+- **ne** + verb + **pas / jamais / plus / rien / personne**.
+- **Personne ne..., Rien ne...** as subject.
+- **ne pas** + infinitive.
+- In speech **ne** often drops.
+
+LESSON 20 | Questions and Answers | Intonation, est-ce que, inversion, qui, que/quoi, où, quand, pourquoi, comment, lequel and combien.
+@intro
+There are three ways to ask the same question. They mean the same; they differ in tone: **Tu viens ? – Est-ce que tu viens ? – Viens-tu ?**
+@rules
+## Three forms
+- Intonation: statement with a rising voice. Everyday.
+- **Est-ce que** + statement: neutral, always safe.
+- Inversion, verb-pronoun with a hyphen: formal, writing: **Parlez-vous anglais ?** With two vowels add **-t-**: **A-t-il un chat ?**
+## Question words
+- **qui** who, **que** what, **où** where, **quand** when, **pourquoi** why, **comment** how, **combien (de)** how much, how many, **quel(le)** which, what.
+D slots Où:question word | est-ce que:optional | tu habites:statement
+- Everyday: at the end: **Tu habites où ?**
+## What
+- **Que fais-tu ? Qu’est-ce que tu fais ? Tu fais quoi ?** After a preposition **quoi**: **À quoi tu penses ?** As subject: **Qu’est-ce qui se passe ?**
+## Which
+- **quel** + noun: **Quel train ?** Without the noun: **lequel, laquelle, lesquels, lesquelles**.
+## Answers
+- **Oui. Non.** After a negative question: **Si.**
+@tables
+T One question, three tones
+Everyday | Neutral | Formal
+Tu pars quand ? | Quand est-ce que tu pars ? | Quand pars-tu ?
+Tu fais quoi ? | Qu’est-ce que tu fais ? | Que fais-tu ?
+Il habite où ? | Où est-ce qu’il habite ? | Où habite-t-il ?
+@examples
+Tu viens avec nous ? = Are you coming with us?
+Est-ce que vous parlez anglais ? = Do you speak English?
+Où est la gare ? = Where is the station?
+Qui est-ce ? = Who is it?
+Qu’est-ce que c’est ? = What is it?
+Quand est-ce que le film commence ? = When does the film start?
+Pourquoi tu ris ? = Why are you laughing?
+Comment ça marche ? = How does it work?
+Combien ça coûte ? = How much does it cost?
+Combien de frères avez-vous ? = How many brothers do you have?
+Quelle est votre adresse ? = What’s your address?
+Il y a deux trains. Lequel prends-tu ? = There are two trains. Which one are you taking?
+Avec qui parles-tu ? = Who are you talking to?
+@transform
+> One question in three tones
+Tu aimes le jazz ? = Do you like jazz?
+Est-ce que tu aimes le jazz ? = Do you like jazz?
+Aimes-tu le jazz ? = Do you like jazz? (formal)
+> Asking for one part
+Tu habites à Lyon. = You live in Lyon.
+Où est-ce que tu habites ? = Where do you live?
+> Quel and lequel
+Quel livre veux-tu ? = Which book do you want?
+Lequel veux-tu ? = Which one do you want?
+@dialogue
+A: Pardon, où est-ce qu’il y a une pharmacie ? = Excuse me, where is there a pharmacy?
+B: Laquelle ? Il y en a deux. = Which one? There are two.
+A: La plus proche. C’est loin ? = The nearest one. Is it far?
+B: Non, c’est à cinq minutes à pied. = No, it’s five minutes on foot.
+@mistakes
+Est-ce que parles-tu français ? | Est-ce que tu parles français ? | No inversion after **est-ce que**.
+A il un chat ? | A-t-il un chat ? | **-t-** between two vowels.
+Quoi tu fais ? | Qu’est-ce que tu fais ? | **quoi** does not start a normal question.
+@exercises
+F ___ est-ce que tu habites ? (where) | Où | With an accent.
+F Qu’est-ce ___ tu veux ? | que | "What", object.
+F Parle-___-il anglais ? | t | Between two vowels.
+F ___ heure est-il ? | Quelle | **heure** is feminine.
+F ___ de pommes voulez-vous ? (how many) | Combien | **combien de**.
+M Tu n’aimes pas le fromage ? – ___, j’adore ! | Oui / Si / Non | 2 | Contradicts a negative.
+M "Which one?" (la voiture) is: | Lequel ? / Laquelle ? / Quelle ? | 2 | Feminine.
+T Do you speak English? (formal, with inversion) | Parlez-vous anglais ? | Hyphen.
+T How much does it cost? | Combien ça coûte ? | Also **C’est combien ?**
+B commence / quand / le / est-ce que / film | Quand est-ce que le film commence ? | "When does the film start?"
+@summary
+- Rising voice, **est-ce que**, inversion.
+- **qui, que, où, quand, pourquoi, comment, combien, quel**.
+- **qu’est-ce que** what (object), **qu’est-ce qui** what (subject).
+- **lequel** which one; **si** against a negative.
+
+LESSON 21 | Present Continuous | Être en train de + infinitive for explicit ongoing action; ordinary present often suffices.
+@intro
+French has no special "-ing" tense. **Je mange** covers "I eat" and "I’m eating". When you must stress that something is going on at this very moment, use **être en train de** + infinitive.
+@rules
+## Formation
+D slots Je:subject | suis:être | en train de:fixed | manger:infinitive
+- **d’** before a vowel: **en train d’écrire**.
+## When to use it
+- To explain why you cannot be disturbed, or to insist: **Attends, je suis en train de cuisiner.**
+## When not
+- With states: not with **être, avoir, savoir, aimer**.
+- Not for plans: "I’m leaving tomorrow" is **Je pars demain**.
+- If "now" is clear, the plain present is more natural.
+## No "je suis mangeant"
+- The **-ant** form does not build this tense.
+## Pronouns
+- Before the infinitive: **Je suis en train de le faire.**
+## A trap
+- **en train** without **de** is "by train": **Je voyage en train.**
+@tables
+T English -ing in French
+English | French
+I’m reading (a fact) | Je lis.
+I’m in the middle of reading | Je suis en train de lire.
+I’m leaving tomorrow | Je pars demain.
+I’m going to read | Je vais lire.
+@examples
+Je mange. = I’m eating.
+Je suis en train de manger. = I’m in the middle of eating.
+Il est en train de téléphoner. = He’s on the phone right now.
+Nous sommes en train de travailler. = We’re working at the moment.
+Qu’est-ce que tu es en train de faire ? = What are you doing right now?
+Elle est en train d’écrire un livre. = She’s writing a book.
+Chut ! Le bébé dort. = Shh! The baby is sleeping.
+Je pars demain matin. = I’m leaving tomorrow morning.
+Ils sont en train de réparer la route. = They’re repairing the road.
+Tu es en train de perdre ton temps. = You’re wasting your time.
+Je ne dors pas, je réfléchis. = I’m not sleeping, I’m thinking.
+Je suis en train de le faire ! = I’m doing it right now!
+@transform
+> Plain and stressed
+Je travaille. = I work. / I’m working.
+Je suis en train de travailler. = I’m working right now.
+> Now, soon, every day
+Il est en train de cuisiner. = He’s cooking right now.
+Il va cuisiner. = He’s going to cook.
+Il cuisine tous les jours. = He cooks every day.
+@dialogue
+A: Allô ? Tu fais quoi ? = Hello? What are you doing?
+B: Je suis en train de faire la vaisselle. = I’m doing the dishes.
+A: Je te rappelle plus tard ? = Shall I call you back later?
+B: Oui, dans dix minutes. = Yes, in ten minutes.
+@mistakes
+Je suis mangeant. | Je mange. | No **être** + **-ant**.
+Je suis en train de partir demain. | Je pars demain. | Only for right now.
+Je suis en train d’être fatigué. | Je suis fatigué. | Not with states.
+@exercises
+F Je suis en ___ de lire. | train | Fixed phrase.
+F Il est en train ___ écrire. | d’ | Before a vowel.
+F Nous ___ en train de manger. | sommes | **être** is conjugated.
+M "I’m leaving on Monday" is: | Je suis en train de partir lundi / Je pars lundi / Je suis partant lundi | 2 | A plan: present.
+M "Il voyage en train" means: | He’s travelling right now / He travels by train / He is training | 2 | Without **de**.
+T The baby is sleeping. | Le bébé dort. | The present is enough.
+T What are you doing right now? (informal) | Qu’est-ce que tu es en train de faire ? | Stressed.
+B train / de / elle / en / cuisiner / est | Elle est en train de cuisiner. | "She’s cooking right now."
+@summary
+- The present covers "-ing".
+- **être en train de** + infinitive: right now, in the middle of.
+- Not for plans or states.
+
+LESSON 22 | Adverbs | Time, frequency, degree, manner and -ment; position with simple and compound verbs.
+@intro
+Adverbs say when, how often, how much and how. Many come from an adjective plus **-ment**, like English "-ly".
+@rules
+## Making -ment
+- Feminine + **-ment**: **lente, lentement; heureuse, heureusement**. After a vowel, the masculine: **vrai, vraiment**.
+- **-ant, -ent** become **-amment, -emment** (both sound "-amã"): **constamment, récemment**.
+## Irregular
+- **bon: bien; mauvais: mal; meilleur: mieux; rapide: vite** (or **rapidement**).
+## Frequency
+- **toujours, souvent, parfois, rarement, jamais**.
+## Degree
+- **très** + adjective or adverb; **beaucoup** with verbs: **J’aime beaucoup.** **trop** too, too much, **assez** enough, quite, **un peu** a little.
+## Position
+- After a simple verb: **Il mange vite.** In a compound past, short ones stand between: **Il a bien dormi.** Long ones and time or place follow: **Il a parlé lentement. Il est venu hier.**
+## Time
+- **aujourd’hui, hier, demain, maintenant, tôt, tard, déjà, encore, bientôt**.
+@tables
+T Adjective and adverb
+Adjective | Adverb | English
+lent | lentement | slow, slowly
+facile | facilement | easy, easily
+bon | bien | good, well
+mauvais | mal | bad, badly
+évident | évidemment | obvious, of course
+@examples
+Il parle lentement. = He speaks slowly.
+Elle chante bien. = She sings well.
+Je dors mal. = I sleep badly.
+Tu parles trop vite. = You speak too fast.
+Nous allons souvent au cinéma. = We often go to the cinema.
+J’aime beaucoup ce film. = I like this film a lot.
+C’est très bon. = It’s very good.
+Heureusement, il est là. = Fortunately, he’s here.
+Je me lève tôt. = I get up early.
+Il est déjà parti. = He has already left.
+Elle est vraiment fatiguée. = She’s really tired.
+À bientôt ! = See you soon!
+Tu as bien dormi ? = Did you sleep well?
+@transform
+> Adjective to adverb
+Il est rapide. = He’s fast.
+Il travaille rapidement. = He works fast.
+> Position in the past
+Il mange bien. = He eats well.
+Il a bien mangé. = He ate well.
+> Very and a lot
+Je suis très content. = I’m very happy.
+Je travaille beaucoup. = I work a lot.
+@dialogue
+A: Vous parlez bien français ! = You speak French well!
+B: Merci, mais je parle lentement. = Thank you, but I speak slowly.
+A: Vous venez souvent en France ? = Do you often come to France?
+B: Malheureusement, rarement. = Unfortunately, rarely.
+@mistakes
+Il parle bon français et chante bon. | Il parle bien français et chante bien. | With a verb: **bien**.
+Je très aime ça. | J’aime beaucoup ça. | **très** never goes with a verb.
+très beaucoup | beaucoup | **beaucoup** stands alone.
+@exercises
+F Elle danse ___. (bon) | bien | With a verb.
+F Il conduit ___. (lent) | lentement | Feminine + **-ment**.
+F C’est ___ cher. (too) | trop | Before the adjective.
+F Je vais ___ au marché. (often) | souvent | After the verb.
+M "I like it a lot" is: | J’aime très / J’aime beaucoup / Je beaucoup aime | 2 | After the verb.
+M From "récent": | récentement / récemment / récentment | 2 | **-ent** to **-emment**.
+T He sleeps badly. | Il dort mal. | **mal**.
+T Did you sleep well? (informal) | Tu as bien dormi ? | Between the two verb parts.
+B cinéma / souvent / au / on / va | On va souvent au cinéma. | "We often go to the cinema."
+@summary
+- Feminine + **-ment**; **-amment, -emment**.
+- **bien, mal, mieux, vite**.
+- **très** with adjectives, **beaucoup** with verbs.
+- After the verb; short ones between **avoir** and the participle.
+
+LESSON 23 | Possessives | Mon, ma, mes, ton, ta, son, sa, notre, votre, leur; agreement with the possessed noun and vowel exceptions.
+@intro
+A French possessive agrees with the **thing owned**, not with the owner. **Son livre** can be "his book" or "her book".
+@rules
+## Forms
+- **mon, ma, mes** my; **ton, ta, tes** your; **son, sa, ses** his, her, its; **notre, nos** our; **votre, vos** your; **leur, leurs** their.
+## Feminine before a vowel
+- **mon, ton, son**, to avoid two vowels: **mon amie, ton école, son histoire**. But **ma meilleure amie**.
+## His or her?
+- If needed, add **à lui / à elle**: **son livre à elle**.
+## Leur or leurs
+- One thing: **leur maison**. Several: **leurs enfants**. Same sound.
+## Belonging
+- **C’est à moi** (It’s mine). **C’est le livre de Paul** (It’s Paul’s book): no "’s".
+## Body
+- Usually the article: **Il ferme les yeux.** **J’ai mal au dos.**
+@tables
+T Possessive adjectives
+Owner | masculine | feminine | plural
+je | mon | ma (mon + vowel) | mes
+tu | ton | ta (ton + vowel) | tes
+il / elle / on | son | sa (son + vowel) | ses
+nous | notre | notre | nos
+vous | votre | votre | vos
+ils / elles | leur | leur | leurs
+@examples
+mon père = my father
+ma mère = my mother
+mes parents = my parents
+mon amie Julie = my friend Julie
+Où est ton sac ? = Where’s your bag?
+Paul cherche sa clé. = Paul is looking for his key.
+Marie cherche son chat. = Marie is looking for her cat.
+Notre maison est petite. = Our house is small.
+Votre passeport, s’il vous plaît. = Your passport, please.
+Leurs enfants sont grands. = Their children are tall.
+C’est la voiture de mon frère. = It’s my brother’s car.
+Ce stylo est à toi ? = Is this pen yours?
+Quel est votre nom ? = What’s your name? (formal)
+@transform
+> The thing decides
+le frère de Marie = Marie’s brother
+son frère = her brother
+la sœur de Paul = Paul’s sister
+sa sœur = his sister
+> Before a vowel
+ma voiture = my car
+mon ancienne voiture = my former car
+> One and several
+leur chien = their dog
+leurs chiens = their dogs
+@dialogue
+A: C’est ta famille sur la photo ? = Is that your family in the photo?
+B: Oui, mes parents et ma sœur. = Yes, my parents and my sister.
+A: Et là, c’est son mari ? = And there, is that her husband?
+B: Non, c’est son frère... mon frère aussi ! = No, that’s her brother... and mine too!
+@mistakes
+ma amie | mon amie | **mon** before a feminine vowel.
+Marie aime sa mari. | Marie aime son mari. | It agrees with **mari** (masculine).
+Paul’s voiture | la voiture de Paul | There is no ’s.
+@exercises
+F ___ école est loin. (my) | Mon | Feminine, but before a vowel.
+F Pierre adore ___ fille. (his) | sa | Agrees with **fille**.
+F ___ enfants sont à l’école. (their) | Leurs | Several.
+F Où sont ___ clés ? (your, formal) | vos | Plural.
+M "Son père" means: | his father / her father / either | 3 | It shows only the gender of **père**.
+M "It’s Anne’s bag" is: | C’est Anne sac / C’est le sac d’Anne / C’est son sac Anne | 2 | **de** + name.
+T my friend (female) | mon amie | **mon** before a vowel.
+T Our house is small. | Notre maison est petite. | **notre** for both genders.
+B sont / parents / Nice / mes / à | Mes parents sont à Nice. | "My parents are in Nice."
+@summary
+- Agrees with the thing: **son livre, sa clé, ses amis**.
+- **mon, ton, son** before a feminine vowel.
+- **leur** one, **leurs** several.
+- **le sac de Paul; c’est à moi**.
+
+LESSON 24 | Demonstratives | Ce/cet/cette/ces, celui/celle/ceux/celles; ceci, cela, ça.
+@intro
+**Ce, cette, ces** point at a noun: "this" or "that". **Celui, celle** replace the noun: "this one". **Ça** points at anything without a name.
+@rules
+## With a noun
+- **ce** masculine, **cet** masculine before a vowel, **cette** feminine, **ces** plural. **cet** and **cette** sound the same.
+- This or that: usually not marked. To contrast, add **-ci** (here) or **-là** (there): **ce livre-ci, ce livre-là**.
+## Time
+- **ce matin, ce soir, cette semaine, cet après-midi**: this morning, tonight, this week, this afternoon.
+## Instead of a noun
+- **celui, celle, ceux, celles**. Never alone: with **-ci / -là**, with **de**, or with **qui / que**: **celui-ci, celle de Paul, ceux que j’aime**.
+## Without a noun
+- **ça** (everyday), **cela** (formal), **ceci** (rare): **Ça va. Ça coûte cher. Cela me surprend.**
+- **ce / c’** before **être**: **C’est bien.**
+@tables
+T Demonstratives
+Use | masculine | feminine | plural
+with a noun | ce livre, cet homme | cette table | ces livres, ces tables
+instead of a noun | celui | celle | ceux (m.), celles (f.)
+@examples
+Ce livre est intéressant. = This book is interesting.
+Cet hôtel est cher. = This hotel is expensive.
+Cette robe est jolie. = This dress is pretty.
+Ces enfants sont calmes. = These children are quiet.
+Je travaille ce soir. = I’m working tonight.
+Tu préfères ce sac-ci ou ce sac-là ? = Do you prefer this bag or that one?
+Je prends celui-ci. = I’ll take this one.
+Ma voiture est vieille, celle de Paul est neuve. = My car is old, Paul’s is new.
+Ceux qui veulent peuvent partir. = Those who want to can leave.
+C’est quoi, ça ? = What’s that? (informal)
+Ça marche ! = It works! / OK!
+Je n’aime pas ça. = I don’t like that.
+Cela n’est pas possible. = That is not possible. (formal)
+@transform
+> The noun disappears
+Je veux cette pomme. = I want this apple.
+Je veux celle-ci. = I want this one.
+> Four forms
+ce train = this train
+cet avion = this plane
+cette gare = this station
+ces billets = these tickets
+> Spoken and formal
+Ça dépend. = That depends.
+Cela dépend. = That depends. (formal)
+@dialogue
+A: Bonjour, je cherche des chaussures. = Hello, I’m looking for shoes.
+B: Celles-ci sont très confortables. = These are very comfortable.
+A: Et celles-là, elles coûtent combien ? = And those, how much are they?
+B: Quarante euros. = Forty euros.
+@mistakes
+ce homme | cet homme | Before a vowel or mute h.
+Je veux celui. | Je veux celui-ci. | **celui** never stands alone.
+ces soir | ce soir | **ces** is only plural.
+@exercises
+F ___ femme est médecin. | Cette | Feminine.
+F ___ arbre est vieux. | Cet | Masculine before a vowel.
+F ___ chaussures sont belles. | Ces | Plural.
+F Mon vélo et ___ de Marc | celui | "Marc’s one", masculine.
+F Je n’aime pas ___. (that, everyday) | ça | No noun.
+M "This morning" is: | cette matin / ce matin / cet matin | 2 | **matin** is masculine.
+M "Which cake? – This one!" | Celle-ci ! / Celui-ci ! / Ce-ci ! | 2 | **gâteau** is masculine.
+T This hotel is expensive. | Cet hôtel est cher. | Mute **h**.
+T I’m working tonight. | Je travaille ce soir. | "This evening".
+B jolie / cette / est / robe | Cette robe est jolie. | "This dress is pretty."
+@summary
+- **ce, cet, cette, ces** + noun; **-ci, -là** for contrast.
+- **celui, celle, ceux, celles** + **-ci / de / qui**.
+- **ça** everyday, **cela** formal, **c’** before **est**.
+
+LESSON 25 | Existence and Location | Il y a, être, se trouver and voici/voilà; negative il n’y a pas de.
+@intro
+**Il y a** means both "there is" and "there are". It never changes for number, which makes it one of the easiest and most useful phrases.
+@rules
+## Il y a
+- **Il y a un parc. Il y a des parcs.** Negative: **Il n’y a pas de parc.** Question: **Il y a un parc ? Est-ce qu’il y a... ? Y a-t-il... ?** In speech: **Y a pas de problème.**
+## Existence or position?
+- New, unknown thing: **Il y a un café dans la rue.** Known thing: **Le café est dans la rue.**
+## Se trouver
+- "Be situated": **La gare se trouve au centre.**
+## Voici, voilà
+- Showing or handing over: **Voici mon ami. Voilà votre café.** In practice **voilà** covers both.
+## Places
+- **sur** on, **sous** under, **dans** in, **devant** in front of, **derrière** behind, **entre** between, **à côté de** next to, **en face de** opposite, **près de** near, **loin de** far from.
+## Another il y a
+- With time: "ago": **il y a deux jours** (lesson 46).
+@tables
+T There is, it is, here is
+French | English | Use
+Il y a un chien. | There’s a dog. | existence
+Le chien est là. | The dog is there. | position
+Le parc se trouve à gauche. | The park is on the left. | situation
+Voilà le chien ! | There’s the dog! | pointing
+@examples
+Il y a un problème. = There’s a problem.
+Il y a deux lits dans la chambre. = There are two beds in the room.
+Il n’y a pas de lait. = There’s no milk.
+Est-ce qu’il y a une banque ici ? = Is there a bank here?
+Qu’est-ce qu’il y a ? = What’s the matter?
+La banque est en face de la poste. = The bank is opposite the post office.
+Le musée se trouve près de la gare. = The museum is near the station.
+Voici ma femme. = This is my wife.
+Voilà votre clé. = Here’s your key.
+Le chat est sous la table. = The cat is under the table.
+Les toilettes sont à côté du bar. = The toilets are next to the bar.
+Il y a beaucoup de monde. = There are a lot of people.
+Me voilà ! = Here I am!
+@transform
+> Yes and no
+Il y a du soleil. = It’s sunny.
+Il n’y a pas de soleil. = It’s not sunny.
+> New and known
+Il y a un hôtel dans cette rue. = There’s a hotel in this street.
+L’hôtel est dans cette rue. = The hotel is in this street.
+> Statement to question
+Il y a un bus. = There’s a bus.
+Est-ce qu’il y a un bus ? = Is there a bus?
+Y a-t-il un bus ? = Is there a bus? (formal)
+@dialogue
+A: Pardon, il y a un supermarché près d’ici ? = Excuse me, is there a supermarket near here?
+B: Oui, il y en a un derrière l’église. = Yes, there’s one behind the church.
+A: C’est loin ? = Is it far?
+B: Non, voilà l’église, là-bas. = No, there’s the church, over there.
+@mistakes
+Il y ont deux lits. | Il y a deux lits. | It never changes.
+Il n’y a pas un parking. | Il n’y a pas de parking. | **pas de**.
+Il y a la gare à gauche. (Where is the station?) | La gare est à gauche. | A known thing: **être**.
+@exercises
+F Il ___ un café au coin. | y a | "There is".
+F Il n’y a pas ___ eau. | d’ | After **pas**.
+F Le parc est à côté ___ musée. (of the) | du | **de** + **le**.
+F ___ votre thé, monsieur. (here is) | Voilà | Handing over; **Voici** also works.
+M "There are three rooms" is: | Il y ont trois chambres / Il y a trois chambres / Ils sont trois chambres | 2 | Invariable.
+M "Qu’est-ce qu’il y a ?" means: | What is it? / What’s the matter? / Where is it? | 2 | A common question.
+T Is there a bank here? (with est-ce que) | Est-ce qu’il y a une banque ici ? | **est-ce qu’** before a vowel.
+T The cat is under the table. | Le chat est sous la table. | **sous**, not **sur**.
+B lait / pas / il / de / n’y a | Il n’y a pas de lait. | "There’s no milk."
+@summary
+- **il y a**: there is, there are; **il n’y a pas de**.
+- Known things: **être, se trouver**.
+- **voici, voilà** show or hand over.
+- **à côté de, en face de, près de, loin de**.
+
+LESSON 26 | Comparison and Superlatives | Plus/moins/aussi…que, meilleur/mieux, superlatives and adjective agreement.
+@intro
+To compare, French puts one small word before the adjective: **plus, moins, aussi**. Only "good" and "well" have special forms.
+@rules
+## Comparing
+D slots Paul est:subject, verb | plus / moins / aussi:how | grand:adjective | que Marc:que + second
+- more, less, as: **plus cher que, moins cher que, aussi cher que**. After **que**: stressed pronoun: **plus grand que moi**.
+## Nouns and verbs
+- **plus de, moins de, autant de** + noun: **autant de travail**. Verb: **Il travaille plus / autant que moi.** Here the **s** of **plus** is usually heard.
+## Good and well
+- **bon: meilleur(e)** (adjective). **bien: mieux** (adverb). Never "plus bon". **mauvais: plus mauvais / pire**.
+## The most
+- **le / la / les plus** + adjective: **la plus grande ville de France**. Adjectives that follow the noun: **le film le plus long**.
+- **le meilleur** the best (adjective), **le mieux** the best (adverb).
+## Agreement
+- **Elle est plus petite. Ce sont les meilleures.**
+@tables
+T Special forms
+Basic | More | Most
+bon | meilleur | le meilleur
+bien | mieux | le mieux
+mauvais | pire, plus mauvais | le pire
+beaucoup | plus | le plus
+peu | moins | le moins
+@examples
+Paris est plus grand que Lyon. = Paris is bigger than Lyon.
+Ce livre est moins cher. = This book is less expensive.
+Elle est aussi grande que toi. = She’s as tall as you.
+J’ai plus de temps le week-end. = I have more time at the weekend.
+Il y a moins de bruit ici. = There’s less noise here.
+Le pain est meilleur ici. = The bread is better here.
+Je me sens mieux. = I feel better.
+C’est la meilleure solution. = It’s the best solution.
+C’est la plus belle ville du pays. = It’s the most beautiful city in the country.
+C’est l’hôtel le moins cher. = It’s the cheapest hotel.
+Il parle mieux que moi. = He speaks better than me.
+Tu as autant de livres que Marie. = You have as many books as Marie.
+@transform
+> More, less, as
+Marie est plus jeune que Paul. = Marie is younger than Paul.
+Marie est moins jeune que Paul. = Marie is less young than Paul.
+Marie est aussi jeune que Paul. = Marie is as young as Paul.
+> Good, better, best
+un bon vin = a good wine
+un meilleur vin = a better wine
+le meilleur vin = the best wine
+> Adjective and adverb
+Ce gâteau est meilleur. = This cake is better.
+Elle cuisine mieux. = She cooks better.
+@dialogue
+A: Quel hôtel est le moins cher ? = Which hotel is the cheapest?
+B: Le Central, mais le Royal est plus calme. = The Central, but the Royal is quieter.
+A: Et le petit déjeuner ? = And breakfast?
+B: Il est meilleur au Royal ! = It’s better at the Royal!
+@mistakes
+plus bon | meilleur | Like "gooder".
+Elle chante meilleur que moi. | Elle chante mieux que moi. | With a verb: **mieux**.
+plus grand que je | plus grand que moi | Stressed pronoun after **que**.
+@exercises
+F Lyon est ___ grand que Paris. (less) | moins | Less.
+F Il est aussi grand ___ son père. | que | "As ... as".
+F Cette soupe est ___. (better) | meilleure | Feminine adjective.
+F Tu chantes ___ que moi. (better) | mieux | Adverb.
+F Elle a plus ___ travail que moi. | de | Before a noun.
+M "The best film" is: | le plus bon film / le meilleur film / le mieux film | 2 | Adjective.
+M "The most expensive hotel" is: | le plus hôtel cher / l’hôtel le plus cher / l’hôtel plus cher | 2 | The article is repeated.
+T She’s taller than me. | Elle est plus grande que moi. | Agreement and **moi**.
+T I feel better. | Je me sens mieux. | **mieux**.
+B que / cher / est / hôtel / moins / cet / l’autre | Cet hôtel est moins cher que l’autre. | "This hotel is less expensive than the other."
+@summary
+- **plus, moins, aussi ... que**; with nouns **plus de, autant de**.
+- **bon, meilleur, le meilleur; bien, mieux, le mieux**.
+- **le plus / le moins** + adjective.
+
+LESSON 27 | C’est vs Il/Elle Est | Identification, profession, adjectives and impersonal evaluation; compare present and past forms.
+@intro
+"He is" and "it is" can be **il est** or **c’est**. The choice depends mostly on what comes next: a noun with an article, or an adjective alone.
+@rules
+## C’est + article or name + noun
+- **C’est un ami. C’est mon frère. C’est Paul.** Plural **ce sont** (in speech often **c’est**): **Ce sont mes parents.**
+## Il / elle est + adjective or job without an article
+- **Il est grand. Elle est médecin.** But: **C’est un bon médecin.**
+## C’est + adjective: about a situation
+- **C’est beau ! C’est difficile.** The adjective stays masculine.
+- About a particular thing: **La maison ? Elle est belle.**
+## Before de + infinitive
+- Formal: **Il est difficile de choisir.** Everyday: **C’est difficile de choisir.** Pointing back: **C’est difficile à faire.**
+## Time
+- **Il est deux heures**, but **C’est lundi**.
+## In other tenses
+- **C’était bien** (It was good). **Il était fatigué** (He was tired). **Ce sera facile** (It will be easy).
+@tables
+T Which one?
+What follows | Use | Example
+article + noun | c’est | C’est une actrice.
+name, pronoun | c’est | C’est moi.
+job alone | il / elle est | Elle est actrice.
+adjective, a person or thing | il / elle est | Elle est drôle.
+adjective, a situation | c’est | C’est drôle.
+@examples
+C’est un ami. = He’s a friend.
+C’est ma sœur. = That’s my sister.
+Il est professeur. = He’s a teacher.
+C’est un bon professeur. = He’s a good teacher.
+Elle est espagnole. = She’s Spanish.
+C’est moi ! = It’s me!
+C’est vrai. = It’s true.
+Ce sont mes enfants. = These are my children.
+Il est important de dormir. = It’s important to sleep.
+C’est facile à comprendre. = It’s easy to understand.
+C’était délicieux. = It was delicious.
+Il était malade. = He was ill.
+Le film ? Il est très long. = The film? It’s very long.
+@transform
+> Adding an article
+Elle est avocate. = She’s a lawyer.
+C’est une avocate. = She’s a lawyer.
+C’est une bonne avocate. = She’s a good lawyer.
+> A thing and a situation
+Cette plage est belle. Elle est belle. = This beach is beautiful. It’s beautiful.
+La mer, le soleil... C’est beau ! = The sea, the sun... It’s beautiful!
+> Present and past
+C’est bon. = It’s good.
+C’était bon. = It was good.
+@dialogue
+A: Qui est-ce ? = Who’s that?
+B: C’est Léa. Elle est journaliste. = That’s Léa. She’s a journalist.
+A: Elle est sympa ? = Is she nice?
+B: Oui, c’est une amie d’enfance. = Yes, she’s a childhood friend.
+@mistakes
+Il est un ami. | C’est un ami. | Article + noun: **c’est**.
+C’est médecin. | Il est médecin. | A job alone: **il est**.
+La mer, c’est belle. | La mer, c’est beau. | After **c’est** the adjective is masculine.
+@exercises
+F ___ est mon voisin. | C’ | Before a possessive.
+F ___ est ingénieur. (she) | Elle | Job without an article.
+F ___ sont mes clés. | Ce | Plural.
+F ___ est trois heures. | Il | Clock time.
+F ___ était super ! (it) | C’ | Past of **c’est**.
+M "She’s a great singer" is: | Elle est une grande chanteuse / C’est une grande chanteuse / C’est grande chanteuse | 2 | Article + noun.
+M "It’s true" is: | Il est vrai de / C’est vrai / Elle est vraie | 2 | A situation.
+T He’s a friend. | C’est un ami. | Not **il est**.
+T It was good. | C’était bon. | Imperfect.
+B professeur / bon / c’est / un | C’est un bon professeur. | "He’s a good teacher."
+@summary
+- **c’est** + article + noun, name, pronoun.
+- **il / elle est** + adjective or job without an article.
+- **c’est** + masculine adjective for a situation.
+- Past **c’était**, future **ce sera**.

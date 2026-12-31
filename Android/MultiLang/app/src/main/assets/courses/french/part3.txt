@@ -1,0 +1,1068 @@
+PART 3 | Past, Future and Commands | Lower intermediate
+
+LESSON 28 | Compound Past – Passé Composé | Avoir or être + past participle, completed events and past narration.
+@intro
+The **passé composé** is the everyday past for finished events: **J’ai mangé** can be "I ate" or "I have eaten". It has two parts: **avoir** or **être** in the present, and a past participle.
+@rules
+## Formation
+D slots J’:subject | ai:avoir / être | acheté:participle | un livre:rest
+- **-er: -é** (parlé); **-ir: -i** (fini); **-re: -u** (vendu).
+## Avoir or être
+- Most verbs: **avoir**. A small group of movement verbs and all reflexive verbs: **être**: **Je suis allé** (next lessons).
+## Negative
+- Around the helper: **Je n’ai pas mangé.** **Personne** and **que** come after the participle: **Je n’ai vu personne.**
+## Questions
+- **Tu as mangé ? Est-ce que tu as mangé ? As-tu mangé ?**
+## Short adverbs
+- Between the parts: **J’ai déjà mangé. Il a bien travaillé.**
+## Use
+- One finished event, or a chain of events: **Il est entré, il a pris un café et il est parti.**
+@tables
+T Passé composé
+Person | manger | finir | attendre
+j’ | ai mangé | ai fini | ai attendu
+tu | as mangé | as fini | as attendu
+il / on | a mangé | a fini | a attendu
+nous | avons mangé | avons fini | avons attendu
+vous | avez mangé | avez fini | avez attendu
+ils | ont mangé | ont fini | ont attendu
+@examples
+J’ai mangé une pomme. = I ate an apple.
+Tu as fini ? = Have you finished?
+Il a vendu sa voiture. = He sold his car.
+Nous avons regardé un film hier. = We watched a film yesterday.
+Vous avez bien dormi ? = Did you sleep well?
+Elles ont dansé toute la nuit. = They danced all night.
+Je n’ai pas compris. = I didn’t understand.
+Elle est allée à Rome. = She went to Rome.
+On a déjà payé. = We’ve already paid.
+Je n’ai rien entendu. = I heard nothing.
+As-tu téléphoné à ta mère ? = Did you phone your mother?
+Il est entré, il a pris un café et il est parti. = He came in, had a coffee and left.
+@transform
+> Present to past
+Je travaille. = I’m working.
+J’ai travaillé. = I worked.
+> Statement, negative, question
+Tu as fermé la porte. = You closed the door.
+Tu n’as pas fermé la porte. = You didn’t close the door.
+Est-ce que tu as fermé la porte ? = Did you close the door?
+> Adding an adverb
+Il a mangé. = He ate.
+Il a trop mangé. = He ate too much.
+@dialogue
+A: Qu’est-ce que tu as fait hier soir ? = What did you do last night?
+B: J’ai dîné avec des amis. Et toi ? = I had dinner with friends. And you?
+A: J’ai travaillé, puis j’ai regardé la télé. = I worked, then I watched TV.
+B: Tu n’as pas dormi ? = Didn’t you sleep?
+@mistakes
+J’ai mange. | J’ai mangé. | The participle needs **-é**.
+Je n’ai mangé pas. | Je n’ai pas mangé. | **pas** follows the helper.
+Je suis mangé un croissant. | J’ai mangé un croissant. | **manger** takes **avoir**, like most verbs.
+@exercises
+F J’___ parlé avec Marie. | ai | Helper **avoir**.
+F Nous avons ___ (choisir) un cadeau. | choisi | **-ir** to **-i**.
+F Ils ont ___ (perdre) le match. | perdu | **-re** to **-u**.
+F Je n’ai ___ vu. (nothing) | rien | Between the parts.
+M "I saw nobody" is: | Je n’ai personne vu / Je n’ai vu personne / Je n’ai pas vu personne | 2 | **personne** follows the participle.
+M "J’ai mangé" means: | I ate / I have eaten / both | 3 | One form for both.
+T Did you sleep well? (formal) | Vous avez bien dormi ? | **bien** between.
+T I didn’t understand. | Je n’ai pas compris. | Irregular participle.
+B film / regardé / un / avons / nous | Nous avons regardé un film. | "We watched a film."
+@summary
+- **avoir / être** + participle: **-é, -i, -u**.
+- "I did" and "I have done".
+- **ne** + helper + **pas** + participle.
+- Short adverbs between the parts.
+
+LESSON 29 | Past Participles and Auxiliary Choice | Regular and irregular participles; être verbs, pronominal verbs and verbs with variable auxiliary.
+@intro
+Two things must be learned: the irregular participles, and the short list of verbs that take **être**.
+@rules
+## Irregular participles
+- **-u**: **avoir: eu** [y], **boire: bu, voir: vu, lire: lu, pouvoir: pu, vouloir: voulu, devoir: dû, savoir: su, venir: venu, connaître: connu**.
+- **-is**: **prendre: pris, mettre: mis**. **-it**: **dire: dit, écrire: écrit**. Others: **être: été, faire: fait, ouvrir: ouvert, mourir: mort, naître: né**.
+## Verbs with être
+- **aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, passer, retourner** and those made from them: **revenir, devenir, rentrer**.
+- All reflexive verbs: **Je me suis levé.**
+## Verbs with both
+- With a direct object, **avoir**: **Je suis sorti** (I went out), but **J’ai sorti le chien** (I took the dog out). So also **monter, descendre, passer, rentrer, retourner**.
+## Not on the list
+- **marcher, courir, voyager** move, but take **avoir**.
+@tables
+T Irregular participles
+Verb | Participle | Example
+être | été | J’ai été malade.
+avoir | eu | J’ai eu peur.
+faire | fait | Il a fait froid.
+prendre | pris | J’ai pris le bus.
+écrire | écrit | Elle a écrit.
+ouvrir | ouvert | Il a ouvert.
+@examples
+J’ai pris le train. = I took the train.
+Elle a écrit une lettre. = She wrote a letter.
+Nous avons vu la mer. = We saw the sea.
+Il a fait ses devoirs. = He did his homework.
+Tu as lu ce livre ? = Have you read this book?
+J’ai eu un problème. = I had a problem.
+Je suis né en mai. = I was born in May. (a man)
+Il est mort en 1900. = He died in 1900.
+Je suis resté à la maison. = I stayed at home. (a man)
+J’ai monté les valises. = I took the suitcases up.
+Il est monté au troisième étage. = He went up to the third floor.
+Nous avons beaucoup marché. = We walked a lot.
+Ils ont ouvert un restaurant. = They opened a restaurant.
+@transform
+> Without and with an object
+Je suis sorti. = I went out.
+J’ai sorti la poubelle. = I took the bin out.
+> Two helpers
+Il a voyagé. = He travelled.
+Il est parti. = He left.
+> Present to past
+Je fais un gâteau. = I’m making a cake.
+J’ai fait un gâteau. = I made a cake.
+@dialogue
+A: Vous êtes né où ? = Where were you born?
+B: À Dakar. Je suis venu en France en 2010. = In Dakar. I came to France in 2010.
+A: Vous avez appris le français à l’école ? = Did you learn French at school?
+B: Oui, et j’ai fait mes études à Lille. = Yes, and I studied in Lille.
+@mistakes
+J’ai allé au marché. | Je suis allé au marché. | **aller** takes **être**.
+Je suis marché. | J’ai marché. | **marcher** takes **avoir**.
+J’ai prendu | J’ai pris | Irregular.
+@exercises
+F Il a ___ (boire) un thé. | bu | **-u**.
+F Nous ___ partis à midi. | sommes | **partir** takes **être**.
+F J’ai ___ (mettre) mon manteau. | mis | **-is**.
+F Il ___ descendu les valises. | a | It has an object.
+F Elle a ___ (dire) non. | dit | **-it**.
+M Which verb takes "être"? | courir / arriver / marcher | 2 | On the list.
+M Participle of "avoir": | été / eu / avu | 2 | Pronounced [y].
+T I took the bus. | J’ai pris le bus. | **prendre**.
+T I had a problem. | J’ai eu un problème. | **eu**.
+B maison / resté / la / il / à / est | Il est resté à la maison. | "He stayed at home."
+@summary
+- **eu, été, fait, pris, mis, dit, écrit, vu, lu, bu, ouvert**.
+- **être**: coming, going, staying, being born, dying, and all reflexives.
+- With an object: **avoir**: **J’ai sorti le chien.**
+
+LESSON 30 | Past Participles with Être | Gender and number agreement, including introductory pronominal cases.
+@intro
+With **être**, the past participle behaves like an adjective: it agrees with the subject. **Il est parti, elle est partie, ils sont partis, elles sont parties.**
+@rules
+## Agreement
+- Feminine **-e**, plural **-s**, feminine plural **-es**.
+- Mixed group: masculine: **Paul et Marie sont arrivés.**
+## You mostly cannot hear it
+- **allé, allée, allés, allées** sound the same. You hear it in **mort / morte**.
+## Je, tu, vous
+- It follows the real person: a woman writes **je suis allée**. **vous**: **Vous êtes venu, monsieur ? Vous êtes venue, madame ? Vous êtes venus, les enfants ?**
+## On
+- Meaning "we", it usually agrees: **On est arrivés.**
+## Reflexive verbs
+- Usually the same: **Elle s’est levée.** But no agreement if a direct object follows: **Elle s’est lavé les mains** (lesson 62).
+## Same verb with avoir
+- No agreement with the subject: **Elle a sorti le chien.**
+@tables
+T Agreement with the subject
+Subject | Participle | English
+il | est venu | he came
+elle | est venue | she came
+ils | sont venus | they came
+elles | sont venues | they came (f.)
+on (we) | est venus | we came
+@examples
+Elle est partie hier. = She left yesterday.
+Ils sont arrivés en retard. = They arrived late.
+Mes sœurs sont venues. = My sisters came.
+Paul et Marie sont restés. = Paul and Marie stayed.
+Je suis née à Genève. = I was born in Geneva. (a woman)
+On est allés au restaurant. = We went to the restaurant.
+Elle est tombée dans l’escalier. = She fell on the stairs.
+La lettre est arrivée ce matin. = The letter arrived this morning.
+Marie s’est levée tôt. = Marie got up early.
+Nous nous sommes perdus. = We got lost.
+Elle s’est lavé les mains. = She washed her hands.
+Vous êtes rentrée quand, madame ? = When did you get back, madam?
+@transform
+> One man, one woman, several
+Il est sorti. = He went out.
+Elle est sortie. = She went out.
+Ils sont sortis. = They went out.
+> Two helpers, two rules
+Elle est rentrée. = She came home.
+Elle a rentré la voiture. = She put the car in the garage.
+> I, a man; I, a woman
+Je suis arrivé. = I arrived. (a man)
+Je suis arrivée. = I arrived. (a woman)
+@dialogue
+A: Julie n’est pas là ? = Isn’t Julie here?
+B: Non, elle est partie ce matin. = No, she left this morning.
+A: Et les garçons ? = And the boys?
+B: Ils sont restés ici, ils dorment. = They stayed here, they’re asleep.
+@mistakes
+Elle est allé. | Elle est allée. | Feminine subject.
+Marie et Paul sont arrivées. | Marie et Paul sont arrivés. | Mixed group: masculine.
+Elle a mangée. | Elle a mangé. | No agreement with the subject after **avoir**.
+@exercises
+F Marie est ___ (tomber). | tombée | Feminine.
+F Ils sont ___ (partir). | partis | Plural.
+F Les filles sont ___ (arriver). | arrivées | Feminine plural.
+F Elle a ___ (dormir). | dormi | **avoir**: no agreement.
+M A woman writes: | Je suis né / Je suis née / J’ai née | 2 | Feminine **-e**.
+M In "On est arrivés", the plural shows: | one person / we / people in general | 2 | **on** meaning "we".
+T My sisters came. | Mes sœurs sont venues. | Feminine plural.
+T She got up early. | Elle s’est levée tôt. | Reflexive with **être**.
+B hier / sont / arrivés / ils | Ils sont arrivés hier. | "They arrived yesterday."
+@summary
+- **être** + participle agrees with the subject.
+- **-e, -s, -es**, mostly only written.
+- **vous, je, on**: think of the real people.
+- After **avoir**: no agreement with the subject.
+
+LESSON 31 | Past Participles with Avoir | Default invariable participles and agreement with preceding direct object; distinguish written and sound changes.
+@intro
+With **avoir** the participle normally never changes: **Elle a acheté des fleurs.** It agrees only if the direct object stands **before** it. That sounds strange, but it is a fixed written rule.
+@rules
+## Default: no change
+- **Nous avons mangé. Elles ont fini.**
+## A direct object in front: agree
+- Pronoun: **Les fleurs ? Je les ai achetées.**
+- Relative **que**: **les fleurs que j’ai achetées**.
+- Question: **Quelles fleurs as-tu achetées ?**
+## No agreement
+- With an indirect object: **Je leur ai parlé.** With **en**: **J’en ai acheté.**
+- **fait** before an infinitive never agrees: **Je les ai fait venir.**
+## What you hear
+- Nothing after **-é, -i, -u**. A consonant with **-t, -s**: **La lettre ? Je l’ai écrite. Les photos ? Je les ai prises.**
+## In practice
+- Many French people drop the agreement in speech. In writing it is expected.
+@tables
+T Agree or not?
+Sentence | Agreement | Reason
+J’ai pris les photos. | none | object after
+Je les ai prises. | -es | object before
+les photos que j’ai prises | -es | "que" stands before
+J’en ai pris. | none | en
+Je leur ai écrit. | none | indirect object
+@examples
+Elle a acheté des fleurs. = She bought flowers.
+Les fleurs ? Elle les a achetées hier. = The flowers? She bought them yesterday.
+J’ai écrit la lettre. = I wrote the letter.
+La lettre, je l’ai écrite. = The letter, I wrote it.
+Voilà les photos que j’ai prises. = Here are the photos I took.
+Quelle robe as-tu choisie ? = Which dress did you choose?
+Tes clés, je ne les ai pas vues. = Your keys, I haven’t seen them.
+Marie ? Je l’ai rencontrée au marché. = Marie? I met her at the market.
+Je leur ai téléphoné. = I phoned them.
+Des pommes ? J’en ai acheté. = Apples? I bought some.
+La porte ? Je l’ai ouverte. = The door? I opened it.
+Combien de livres as-tu lus ? = How many books have you read?
+@transform
+> The object moves forward
+J’ai mis les clés sur la table. = I put the keys on the table.
+Je les ai mises sur la table. = I put them on the table.
+> With que
+Nous avons visité la ville. = We visited the town.
+la ville que nous avons visitée = the town we visited
+> Direct and indirect
+Je l’ai vue. = I saw her.
+Je lui ai parlé. = I spoke to her.
+@dialogue
+A: Tu as fait la vaisselle ? = Did you do the dishes?
+B: Oui, je l’ai faite ce matin. = Yes, I did them this morning.
+A: Et mes clés, tu les as trouvées ? = And my keys, did you find them?
+B: Non, je ne les ai pas vues. = No, I haven’t seen them.
+@mistakes
+Elle a achetée une robe. | Elle a acheté une robe. | The object comes after.
+Les photos ? Je les ai pris. | Les photos ? Je les ai prises. | Object before: feminine plural.
+Je leur ai parlés. | Je leur ai parlé. | Indirect: no agreement.
+@exercises
+F La pomme ? Je l’ai ___ (manger). | mangée | Object before, feminine.
+F J’ai ___ (manger) la pomme. | mangé | Object after.
+F Les livres que j’ai ___ (lire) | lus | Masculine plural.
+F La lettre ? Il l’a ___ (écrire). | écrite | You hear the **t**.
+F Je leur ai ___ (répondre). | répondu | Indirect.
+M In which one do you hear the agreement? | je l’ai vue / je l’ai prise / je l’ai mangée | 2 | The **s** sounds "z".
+T The keys? I found them. | Les clés ? Je les ai trouvées. | Feminine plural.
+T Here are the photos I took. | Voilà les photos que j’ai prises. | **que** stands before.
+B vues / les / je / pas / ne / ai | Je ne les ai pas vues. | "I haven’t seen them."
+@summary
+- After **avoir**: no change by default.
+- Direct object before the verb (**les, que, quel**): agree.
+- Not with **lui, leur, en**.
+- Audible only with **pris/prise, mis/mise, écrit/écrite, fait/faite, ouvert/ouverte**.
+
+LESSON 32 | Imperfect Past – Imparfait | Habits, descriptions, age/time, conditions and background actions; formation and être exception.
+@intro
+The **imparfait** paints the past: how things were, what used to happen, what was going on. It has no beginning or end: **Il faisait beau. Nous habitions à la mer.**
+@rules
+## Formation
+- **nous** form of the present without **-ons** + **-ais, -ais, -ait, -ions, -iez, -aient**: **nous finissons: je finissais**.
+- **je, tu, il, ils** sound the same: [ɛ].
+- Only exception: **être: j’étais**. Spelling: **je mangeais, nous mangions; je commençais**.
+## Uses
+- Description: **La maison était grande.** Habit: **On allait à la plage tous les étés.**
+- Age, time, weather, feelings: **J’avais dix ans. Il était midi. Il pleuvait. J’étais content.**
+- Going on when something happened: **Je dormais quand tu as appelé.**
+- After **si** for something unreal: **Si j’avais le temps...** (lesson 71). A suggestion: **Si on sortait ?**
+## English
+- "was doing, used to do, would do" (habit), or plain "did".
+@tables
+T Imparfait
+Person | parler | avoir | être
+je / j’ | parlais | avais | étais
+tu | parlais | avais | étais
+il / on | parlait | avait | était
+nous | parlions | avions | étions
+vous | parliez | aviez | étiez
+ils | parlaient | avaient | étaient
+@examples
+J’étais fatigué. = I was tired.
+Il faisait froid. = It was cold.
+Nous habitions à Marseille. = We lived in Marseille.
+Quand j’étais petit, je jouais au foot. = When I was little, I used to play football.
+Elle avait les cheveux longs. = She had long hair.
+Il était huit heures. = It was eight o’clock.
+Tous les dimanches, on mangeait chez ma grand-mère. = Every Sunday we ate at my grandmother’s.
+Ils ne parlaient pas français. = They didn’t speak French.
+Qu’est-ce que tu faisais ? = What were you doing?
+Je dormais quand tu as appelé. = I was sleeping when you called.
+Il y avait beaucoup de monde. = There were a lot of people.
+Si on allait au cinéma ? = How about going to the cinema?
+@transform
+> Now and then
+Je travaille ici. = I work here.
+Avant, je travaillais ici. = I used to work here.
+> Building the form
+nous prenons = we take
+je prenais = I was taking, I used to take
+> With il y a
+Il y a un arbre. = There’s a tree.
+Il y avait un arbre. = There was a tree.
+@dialogue
+A: Tu habitais où quand tu étais petite ? = Where did you live when you were little?
+B: À la campagne. On avait des poules et un âne ! = In the country. We had chickens and a donkey!
+A: C’était bien ? = Was it nice?
+B: Oui, mais il n’y avait pas de cinéma. = Yes, but there was no cinema.
+@mistakes
+J’ai été petit, je jouais au foot. | Quand j’étais petit, je jouais au foot. | A period of life: imparfait.
+Nous parlons souvent avec elle l’an dernier. | Nous parlions souvent avec elle l’an dernier. | The **i** makes the past.
+Je mangais | Je mangeais | Keep the **e** for the soft **g**.
+@exercises
+F Il ___ (être) tard. | était | Time.
+F Nous ___ (avoir) un chien. | avions | **-ions**.
+F Tous les jours, elle ___ (prendre) le bus. | prenait | Habit.
+F Ils ___ (faire) du bruit. | faisaient | From **faisons**.
+F Je ___ (finir) toujours à six heures. | finissais | With **-iss-**.
+M "Si on dansait ?" is: | a memory / a suggestion / a rule | 2 | "How about dancing?"
+T It was cold. | Il faisait froid. | Weather.
+T When I was ten, I lived in Lyon. | Quand j’avais dix ans, j’habitais à Lyon. | Age with **avoir**.
+B quand / téléphoné / dormais / as / je / tu | Je dormais quand tu as téléphoné. | "I was sleeping when you phoned."
+@summary
+- **nous** stem + **-ais, -ais, -ait, -ions, -iez, -aient**; **être: étais**.
+- Descriptions, habits, age, time, weather, background.
+- **Si on ...ait ?** for suggestions.
+
+LESSON 33 | Passé Composé vs Imparfait | Completed event versus background/habit/ongoing action; contrast meanings in narratives.
+@intro
+Both tenses tell the past, but from different angles. The **imparfait** is the stage; the **passé composé** is what happens on it: **Il pleuvait. Soudain, le téléphone a sonné.**
+@rules
+## Ask yourself
+- What happened next? Passé composé. How was it, what was going on? Imparfait.
+D slots Je lisais:background | quand:when | tu es entré:event
+## Signals
+- Passé composé: **hier, soudain, un jour, puis, deux fois, pendant dix ans** (a counted, closed time).
+- Imparfait: **toujours, souvent, d’habitude, tous les jours, à cette époque**. They are hints, not rules: **J’ai souvent pensé à toi** is possible.
+## Meaning can change
+- **Je savais** I knew; **j’ai su** I found out. **Je connaissais Paul** I knew Paul; **j’ai connu Paul en 2010** I met him. **Je voulais** I wanted; **j’ai voulu** I tried, decided to. **Je pouvais** I was able to; **j’ai pu** I managed to. **J’avais peur** I was afraid; **j’ai eu peur** I got scared.
+@tables
+T Two views
+Imparfait | Passé composé
+Il pleuvait. (It was raining.) | Il a plu deux heures. (It rained for two hours.)
+J’étais malade. (I was ill.) | J’ai été malade une semaine. (I was ill for a week.)
+Je savais. (I knew.) | J’ai su. (I found out.)
+Je devais partir. (I was supposed to leave.) | J’ai dû partir. (I had to leave, and did.)
+@examples
+Je lisais quand tu es entré. = I was reading when you came in.
+Il pleuvait, alors nous sommes restés à la maison. = It was raining, so we stayed at home.
+J’ai vécu à Rome pendant deux ans. = I lived in Rome for two years.
+Quand je vivais à Rome, je mangeais beaucoup de pâtes. = When I lived in Rome, I ate a lot of pasta.
+Soudain, la porte s’est ouverte. = Suddenly the door opened.
+Elle portait une robe rouge ce soir-là. = She was wearing a red dress that evening.
+J’ai voulu l’appeler, mais mon téléphone ne marchait pas. = I tried to call them, but my phone wasn’t working.
+Je ne savais pas que tu étais là. = I didn’t know you were here.
+Hier, j’ai su la vérité. = Yesterday I found out the truth.
+Nous avons connu Paul à l’université. = We met Paul at university.
+D’habitude, il prenait le bus, mais ce jour-là, il a pris un taxi. = He usually took the bus, but that day he took a taxi.
+J’ai eu peur quand le chien a aboyé. = I got scared when the dog barked.
+@transform
+> The stage, then the event
+Je marchais dans la rue. = I was walking in the street.
+Je marchais dans la rue quand j’ai vu Anne. = I was walking in the street when I saw Anne.
+> Habit and single event
+Le samedi, on allait au marché. = On Saturdays we used to go to the market.
+Samedi, on est allés au marché. = On Saturday we went to the market.
+> Open and closed time
+J’habitais à Paris. = I was living in Paris.
+J’ai habité dix ans à Paris. = I lived in Paris for ten years.
+@dialogue
+A: Pourquoi tu n’es pas venue hier ? = Why didn’t you come yesterday?
+B: J’étais fatiguée et il faisait froid. = I was tired and it was cold.
+A: Dommage ! On a bien mangé et on a dansé. = Pity! We ate well and we danced.
+B: Il y avait beaucoup de monde ? = Were there many people?
+@mistakes
+Hier, je mangeais une pizza et je rentrais. (two events) | Hier, j’ai mangé une pizza et je suis rentré. | A chain of events: passé composé.
+Il a fait beau et les oiseaux ont chanté quand je suis arrivé. (scene) | Il faisait beau et les oiseaux chantaient quand je suis arrivé. | The scene is imparfait.
+J’habitais dix ans à Paris. | J’ai habité dix ans à Paris. | A closed, counted time.
+@exercises
+F Il ___ (faire) nuit quand nous sommes arrivés. | faisait | Scene.
+F Soudain, quelqu’un ___ (crier). (two words) | a crié | Event.
+F Je ___ (dormir) quand le téléphone a sonné. | dormais | Going on.
+F Nous ___ (attendre) deux heures. (two words, closed time) | avons attendu | Counted time.
+M "J’ai su" means: | I knew / I found out / I have known for long | 2 | The moment of learning.
+M "On Saturdays we used to dance": | Samedi, on a dansé / Le samedi, on dansait / Le samedi, on a dansé une fois | 2 | A habit.
+T I was reading when you came in. (informal, to a man) | Je lisais quand tu es entré. | Background and event.
+T I didn’t know. | Je ne savais pas. | A state.
+B pleuvait / restés / il / sommes / alors / nous | Il pleuvait, alors nous sommes restés. | "It was raining, so we stayed."
+@summary
+- Event, chain, counted time: passé composé.
+- Scene, habit, state, "was doing": imparfait.
+- **savais / ai su, connaissais / ai connu, pouvais / ai pu**: different meanings.
+
+LESSON 34 | Past Continuous | Imparfait and être en train de in a past tense; no separate obligatory continuous conjugation.
+@intro
+"I was cooking" is simply **je cuisinais**. For extra stress on "in the middle of", put **être en train de** in the imparfait: **J’étais en train de cuisiner.**
+@rules
+## Formation
+D slots J’:subject | étais:être, imparfait | en train de:fixed | cuisiner:infinitive
+## Typical use
+- Interrupted action: **J’étais en train de dormir quand tu as sonné.**
+## Not in the passé composé
+- Only **était en train de**, never "a été en train de".
+## Two actions at once
+- **pendant que** + imparfait in both: **Pendant que je cuisinais, il lisait.**
+- **pendant que** needs a verb; **pendant** a noun: **pendant le dîner**.
+## Not for habits and states
+- **Je travaillais là-bas** (I used to work there). **J’étais malade** (I was ill).
+@tables
+T "Was doing" in French
+English | French
+I was sleeping. | Je dormais.
+I was in the middle of sleeping. | J’étais en train de dormir.
+I was about to sleep. | J’allais dormir.
+I had just slept. | Je venais de dormir.
+@examples
+Je cuisinais. = I was cooking.
+J’étais en train de cuisiner. = I was in the middle of cooking.
+Qu’est-ce que vous étiez en train de faire ? = What were you doing just then?
+Il était en train de partir quand je suis arrivé. = He was just leaving when I arrived.
+Nous étions en train de manger. = We were in the middle of eating.
+Pendant que je travaillais, les enfants jouaient. = While I was working, the children were playing.
+Elle chantait sous la douche. = She was singing in the shower.
+Ils étaient en train de se disputer. = They were having an argument.
+Tu dormais ? = Were you sleeping?
+Je ne dormais pas, je lisais. = I wasn’t sleeping, I was reading.
+On parlait justement de toi ! = We were just talking about you!
+Pendant le film, il a mangé des bonbons. = During the film he ate sweets.
+@transform
+> Present and past
+Je suis en train d’écrire. = I’m writing right now.
+J’étais en train d’écrire. = I was writing just then.
+> Plain and stressed
+Elle travaillait. = She was working.
+Elle était en train de travailler. = She was in the middle of working.
+> Verb or noun
+pendant que nous mangions = while we were eating
+pendant le repas = during the meal
+@dialogue
+A: Je t’ai appelé, tu n’as pas répondu. = I called you, you didn’t answer.
+B: Désolé, j’étais en train de conduire. = Sorry, I was driving.
+A: Et après ? = And afterwards?
+B: Après, je faisais les courses. = Afterwards I was doing the shopping.
+@mistakes
+J’ai été en train de manger. | J’étais en train de manger. | Always imparfait.
+Pendant je dormais | Pendant que je dormais | With a verb: **que**.
+J’étais mangeant. | Je mangeais. | No **-ant** form after **être**.
+@exercises
+F J’___ en train de lire. | étais | Imparfait of **être**.
+F Pendant ___ je travaillais, il dormait. | que | A verb follows.
+F Nous étions en ___ de sortir. | train | Fixed phrase.
+F Elle ___ (parler) au téléphone quand je suis entré. | parlait | Going on.
+M "I was about to leave" is: | J’étais en train de partir déjà / J’allais partir / Je partais hier | 2 | **aller** in the imparfait.
+M Which one is a habit? | J’étais en train de fumer / Je fumais à vingt ans / Il fumait quand je l’ai vu | 2 | "I used to smoke."
+T What were you doing? (informal) | Qu’est-ce que tu faisais ? | Imparfait is enough.
+T We were in the middle of eating. (nous) | Nous étions en train de manger. | Stressed.
+B lisait / pendant / cuisinais / il / que / je | Pendant que je cuisinais, il lisait. | "While I was cooking, he was reading."
+@summary
+- "Was doing": imparfait.
+- Stress: **était en train de** + infinitive.
+- **pendant que** + verb, **pendant** + noun.
+
+LESSON 35 | Past Perfect – Plus-que-parfait | Imperfect of auxiliary + past participle for prior past events.
+@intro
+The **plus-que-parfait** goes one step further back: "had done". **Quand je suis arrivé, le train était parti.**
+@rules
+## Formation
+D slots j’avais:avoir, imparfait | déjà:adverb | mangé:participle
+D slots elle était:être, imparfait | partie:participle, agrees
+- The same choice of helper and the same agreement as in the passé composé.
+## Use
+- The earlier of two past moments, often with **déjà, encore, jamais, avant**.
+- A cause: **J’étais fatigué parce que j’avais mal dormi.**
+- What somebody said: **Il a dit qu’il avait fini.**
+## In French it is less often left out
+- "He found the key he lost": **Il a trouvé la clé qu’il avait perdue.**
+## After si
+- **Si j’avais su !** (If only I had known!)
+@tables
+T One step back
+Passé composé | Plus-que-parfait | English
+j’ai mangé | j’avais mangé | I had eaten
+tu as vu | tu avais vu | you had seen
+elle est partie | elle était partie | she had left
+nous nous sommes levés | nous nous étions levés | we had got up
+@examples
+J’avais déjà mangé. = I had already eaten.
+Quand je suis arrivé, le train était parti. = When I arrived, the train had left.
+Elle avait oublié ses clés. = She had forgotten her keys.
+Il n’avait jamais vu la mer. = He had never seen the sea.
+Nous étions sortis avant la pluie. = We had gone out before the rain.
+J’étais fatigué parce que j’avais mal dormi. = I was tired because I had slept badly.
+Il a dit qu’il avait fini. = He said he had finished.
+Je t’avais prévenu ! = I had warned you!
+Tu avais réservé une table ? = Had you booked a table?
+Ils s’étaient rencontrés à Nice. = They had met in Nice.
+La lettre que j’avais écrite était trop longue. = The letter I had written was too long.
+Si j’avais su ! = If only I had known!
+@transform
+> One step back
+Il est parti. = He left.
+Il était parti. = He had left.
+> Two past events in order
+Il a mangé, puis je suis arrivé. = He ate, then I arrived.
+Quand je suis arrivé, il avait mangé. = When I arrived, he had eaten.
+> Reported words
+« J’ai fini. » = "I have finished."
+Elle a dit qu’elle avait fini. = She said she had finished.
+@dialogue
+A: Pourquoi tu n’as pas mangé avec nous ? = Why didn’t you eat with us?
+B: J’avais déjà mangé au bureau. = I had already eaten at the office.
+A: Tu nous l’avais dit ? = Had you told us?
+B: Oui, je vous avais envoyé un message. = Yes, I had sent you a message.
+@mistakes
+Quand je suis arrivé, il a déjà mangé. | Quand je suis arrivé, il avait déjà mangé. | The earlier event goes one step back.
+J’avais allé | J’étais allé | **aller** takes **être**.
+elle était parti | elle était partie | Agreement as usual.
+@exercises
+F J’___ déjà vu ce film. (had) | avais | Imparfait of **avoir**.
+F Elle ___ déjà partie. (had) | était | Imparfait of **être**.
+F Ils n’avaient pas ___ (comprendre). | compris | Participle.
+F Nous étions ___ (arriver) avant toi. | arrivés | Agreement.
+M Which came first? "Il avait perdu la clé qu’il cherchait." | searching / losing / together | 2 | The plus-que-parfait is earlier.
+M "She said she had finished" is: | Elle a dit qu’elle a fini / Elle a dit qu’elle avait fini / Elle disait qu’elle finit | 2 | One step back.
+T I had forgotten my keys. | J’avais oublié mes clés. | With **avoir**.
+T He had never seen the sea. | Il n’avait jamais vu la mer. | **ne ... jamais** around the helper.
+B dormi / j’avais / mal | J’avais mal dormi. | "I had slept badly."
+@summary
+- **avais / étais** + participle.
+- For what came before another past moment.
+- Common with **déjà, jamais, parce que**, and in reported speech.
+
+LESSON 36 | Passé Simple and Past Anterior | Literary narrative recognition, basic forms and contrast with everyday passé composé; passé antérieur as optional recognition.
+@intro
+In novels, fairy tales and history books you will meet a tense nobody uses in conversation: the **passé simple**. You only need to recognise it: **Il entra et dit bonjour** is the literary form of **Il est entré et a dit bonjour**.
+@rules
+## Recognising it
+- **-er** verbs: **-ai, -as, -a, -âmes, -âtes, -èrent**: **il parla, ils parlèrent**.
+- **-ir, -re** verbs: **-is, -is, -it, -îmes, -îtes, -irent**: **il finit, ils vendirent**.
+- Others with **-u-**: **il voulut, il but, il lut**. **venir, tenir**: **il vint, ils tinrent**.
+- Mostly seen in the **il** and **ils** forms.
+## The most frequent
+- **être: il fut; avoir: il eut; faire: il fit; dire: il dit; voir: il vit; prendre: il prit; aller: il alla**.
+## Contrast
+- It replaces the passé composé, never the imparfait: **Il faisait nuit. Un homme entra.**
+## Passé antérieur
+- Rare: **eut / fut** + participle, after **quand, dès que**: **Dès qu’il eut mangé, il partit** (As soon as he had eaten, he left).
+@tables
+T Literary and everyday
+Passé simple | Passé composé | English
+il fut | il a été | he was
+il eut | il a eu | he had
+il fit | il a fait | he did, made
+il vint | il est venu | he came
+ils parlèrent | ils ont parlé | they spoke
+elle naquit | elle est née | she was born
+@examples
+Il entra dans la pièce. = He entered the room.
+Elle ouvrit la porte. = She opened the door.
+Le roi mourut en 1715. = The king died in 1715.
+Ils partirent à l’aube. = They left at dawn.
+Ce fut un grand jour. = It was a great day.
+Elle eut trois enfants. = She had three children.
+Le loup dit : « Entre ! » = The wolf said, "Come in!"
+Victor Hugo naquit en 1802. = Victor Hugo was born in 1802.
+Ils vécurent heureux et eurent beaucoup d’enfants. = They lived happily and had many children.
+Il faisait froid quand elle arriva. = It was cold when she arrived.
+Il ne répondit pas. = He did not answer.
+Dès qu’il eut fini, il sortit. = As soon as he had finished, he went out.
+@transform
+> From the book to conversation
+Il prit son chapeau et sortit. = He took his hat and went out. (literary)
+Il a pris son chapeau et il est sorti. = He took his hat and went out.
+> The scene stays the same
+Il pleuvait. Un homme arriva. = It was raining. A man arrived. (literary)
+Il pleuvait. Un homme est arrivé. = It was raining. A man arrived.
+@dialogue
+A: Qu’est-ce que ça veut dire, « il fut » ? = What does "il fut" mean?
+B: C’est le passé simple d’« être » : il a été. = It’s the passé simple of "être": il a été.
+A: Tu dis ça, toi ? = Do you say that?
+B: Jamais ! On le lit dans les livres. = Never! You read it in books.
+@mistakes
+Hier, je mangeai une pizza. (to a friend) | Hier, j’ai mangé une pizza. | Never in conversation.
+Reading "il vit" only as "he lives" | il vit: he lives, or he saw | It is also the passé simple of **voir**.
+Il fit beau tous les jours. (background) | Il faisait beau tous les jours. | The scene stays in the imparfait.
+@exercises
+M "Il fut malade" means in everyday French: | Il est malade / Il a été malade / Il sera malade | 2 | From **être**.
+M "Ils firent" comes from: | finir / faire / fuir | 2 | **il fit, ils firent**.
+M Where will you meet the passé simple? | in a novel / in a phone call / in a shop | 1 | Literary narration.
+F Everyday form: elle arriva = elle est ___ | arrivée | Passé composé with agreement.
+F Everyday form: il eut = il a ___ | eu | From **avoir**.
+T He opened the door. (everyday) | Il a ouvert la porte. | Passé composé.
+T They spoke. (ils, everyday) | Ils ont parlé. | Literary: **ils parlèrent**.
+B heureux / longtemps / vécurent / ils | Ils vécurent heureux longtemps. | A fairy-tale ending; **longtemps heureux** also works.
+@summary
+- Written narration only; recognise it, do not use it.
+- **-a, -èrent; -it, -irent; -ut, -urent**; **fut, eut, fit, vint**.
+- In speech: passé composé.
+
+LESSON 37 | Near Future | Aller + infinitive, intentions and future using present context.
+@intro
+The easiest future is **aller** + infinitive, just like "going to": **Je vais partir.** It is the most common future in conversation.
+@rules
+## Formation
+D slots Je:subject | vais:aller, present | acheter:infinitive | du pain:rest
+- **vais, vas, va, allons, allez, vont**.
+## Use
+- Intentions, plans, and things about to happen: **Attention, tu vas tomber !**
+## Negative
+- **Je ne vais pas partir.** **ne ... pas** surrounds **aller**.
+## Pronouns
+- Before the infinitive: **Je vais le faire. Je vais me lever.**
+## The present as future
+- With a time word: **Je pars demain. On mange à huit heures.**
+## In the past
+- **J’allais partir** (I was going to leave).
+## Two meanings
+- **Je vais au marché** real movement; **Je vais acheter** future, or "I’m going to buy" with movement.
+@tables
+T Three ways to the future
+French | English | Feeling
+Je pars demain. | I’m leaving tomorrow. | fixed plan
+Je vais partir. | I’m going to leave. | intention, soon
+Je partirai. | I will leave. | later, promise, formal
+@examples
+Je vais appeler Paul. = I’m going to call Paul.
+Tu vas adorer ce film. = You’re going to love this film.
+Il va pleuvoir. = It’s going to rain.
+Nous allons déménager. = We’re going to move house.
+Vous allez manger où ? = Where are you going to eat?
+Elles vont avoir un bébé. = They’re going to have a baby.
+Je ne vais pas dormir. = I’m not going to sleep.
+Attention, tu vas tomber ! = Careful, you’re going to fall!
+Je vais le faire demain. = I’m going to do it tomorrow.
+On va se voir ce soir. = We’re going to see each other tonight.
+Le train part dans cinq minutes. = The train leaves in five minutes.
+J’allais t’appeler ! = I was just going to call you!
+@transform
+> Present to future
+Je travaille. = I’m working.
+Je vais travailler. = I’m going to work.
+> Statement, negative, question
+Tu vas venir. = You’re going to come.
+Tu ne vas pas venir. = You’re not going to come.
+Est-ce que tu vas venir ? = Are you going to come?
+> Future and past plan
+Je vais sortir. = I’m going to go out.
+J’allais sortir. = I was going to go out.
+@dialogue
+A: Qu’est-ce que tu vas faire ce week-end ? = What are you going to do this weekend?
+B: Je vais aller à la mer. Et toi ? = I’m going to go to the seaside. And you?
+A: Moi, je vais me reposer. = I’m going to rest.
+B: Il va faire beau, viens avec nous ! = It’s going to be sunny, come with us!
+@mistakes
+Je vais à manger. | Je vais manger. | Nothing between **aller** and the infinitive.
+Je vais pas ne partir. | Je ne vais pas partir. | Around **aller**.
+Je le vais faire. | Je vais le faire. | The pronoun goes before the infinitive.
+@exercises
+F Nous ___ manger. | allons | "We’re going to eat."
+F Il va ___ (neiger). | neiger | Infinitive.
+F Tu ne vas ___ tomber. (not) | pas | After **vas**.
+F Je vais ___ lever à six heures. | me | Reflexive before the infinitive.
+M "I’m going to do it" is: | Je le vais faire / Je vais le faire / Je vais faire le | 2 | Before **faire**.
+M "J’allais partir" means: | I’m leaving / I was going to leave / I went and left | 2 | A past plan.
+T It’s going to rain. | Il va pleuvoir. | A sign you can see now.
+T What are you going to do? (informal, with est-ce que) | Qu’est-ce que tu vas faire ? | **aller** + **faire**.
+B adorer / ce / vas / tu / film | Tu vas adorer ce film. | "You’re going to love this film."
+@summary
+- **aller** + infinitive: going to.
+- Pronouns before the infinitive; **ne ... pas** around **aller**.
+- Present + time word is a future too.
+- **J’allais...**: I was going to.
+
+LESSON 38 | Simple Future – Futur Simple | Endings, irregular stems and temporal subordinate clauses.
+@intro
+The **futur simple** is one word: **je parlerai** (I will speak). It is used for predictions, promises and more distant plans, and more in writing than in speech.
+@rules
+## Formation
+- Infinitive + **-ai, -as, -a, -ons, -ez, -ont** (almost like **avoir**): **parlerai, finirai**. **-re** verbs lose the **e**: **vendrai, prendrai**.
+- You always hear an **r** before the ending.
+## Irregular stems
+- **être: ser-; avoir: aur-; aller: ir-; faire: fer-; venir: viendr-; voir: verr-; pouvoir: pourr-; vouloir: voudr-; devoir: devr-; savoir: saur-; envoyer: enverr-**.
+- **acheter: achèterai; appeler: appellerai**. **il faut: il faudra; il pleut: il pleuvra**.
+## After quand
+- Future in **both** parts, unlike English: **Quand tu arriveras, je serai là** (When you arrive, I’ll be there). Also after **dès que, lorsque**.
+- Not after **si**: **Si tu viens...** (lesson 70).
+## Polite and firm
+- **Vous prendrez un dessert ?** **Tu feras tes devoirs !**
+@tables
+T Futur simple
+Person | parler | être | avoir
+je / j’ | parlerai | serai | aurai
+tu | parleras | seras | auras
+il / on | parlera | sera | aura
+nous | parlerons | serons | aurons
+vous | parlerez | serez | aurez
+ils | parleront | seront | auront
+@examples
+Je t’appellerai demain. = I’ll call you tomorrow.
+Il fera beau dimanche. = It’ll be sunny on Sunday.
+Nous serons en vacances. = We’ll be on holiday.
+Tu verras, c’est facile. = You’ll see, it’s easy.
+Elle ne viendra pas. = She won’t come.
+Quand j’aurai le temps, je lirai. = When I have time, I’ll read.
+Vous pourrez entrer à neuf heures. = You’ll be able to go in at nine.
+Dès qu’il arrivera, on mangera. = As soon as he arrives, we’ll eat.
+Un jour, j’irai au Japon. = One day I’ll go to Japan.
+Il faudra attendre. = We’ll have to wait.
+Je ne l’oublierai jamais. = I’ll never forget it.
+Ils prendront le train. = They’ll take the train.
+@transform
+> Going to and will
+Je vais acheter une maison. = I’m going to buy a house.
+Un jour, j’achèterai une maison. = One day I’ll buy a house.
+> When in French
+Quand il vient, on joue. = When he comes, we play. (habit)
+Quand il viendra, on jouera. = When he comes, we’ll play. (future)
+> Changing the person
+Je ferai un gâteau. = I’ll make a cake.
+Nous ferons un gâteau. = We’ll make a cake.
+@dialogue
+A: Tu reviendras ? = Will you come back?
+B: Oui, je reviendrai en été. = Yes, I’ll come back in summer.
+A: Tu m’écriras ? = Will you write to me?
+B: Je t’écrirai dès que j’arriverai. = I’ll write to you as soon as I arrive.
+@mistakes
+Quand tu arrives, je serai là. (future) | Quand tu arriveras, je serai là. | Future in both parts.
+je venirai | je viendrai | Irregular stem.
+je prendrerai | je prendrai | **-re** verbs only lose the **e**.
+@exercises
+F Demain, il ___ (faire) froid. | fera | Stem **fer-**.
+F Nous ___ (être) là à midi. | serons | Stem **ser-**.
+F Je ___ (finir) ce soir. | finirai | Infinitive + **-ai**.
+F Quand tu ___ (avoir) dix-huit ans, tu voteras. | auras | Future after **quand**.
+F Ils ___ (aller) à l’école. | iront | Stem **ir-**.
+M "Je verrai" comes from: | venir / voir / vouloir | 2 | **verr-**.
+T You’ll see. (informal) | Tu verras. | **voir**.
+T I’ll call you tomorrow. (informal) | Je t’appellerai demain. | Double **l**.
+B serai / arriveras / quand / là / je / tu | Quand tu arriveras, je serai là. | "When you arrive, I’ll be there."
+@summary
+- Infinitive + **-ai, -as, -a, -ons, -ez, -ont**.
+- **ser-, aur-, ir-, fer-, viendr-, verr-, pourr-, voudr-, saur-**.
+- After **quand, dès que**: future. After **si**: present.
+
+LESSON 39 | Future Perfect – Futur Antérieur | Future auxiliary + participle; completion and inference.
+@intro
+The **futur antérieur** says that something will already be done: **À midi, j’aurai fini** (By noon I will have finished). It can also be a guess about the past.
+@rules
+## Formation
+D slots j’aurai:avoir, future | déjà:adverb | fini:participle
+D slots elle sera:être, future | partie:participle, agrees
+## Completed first
+- After **quand, dès que, une fois que**: the earlier of two future events: **Quand tu auras fini, tu pourras sortir** (When you have finished, you can go out). English uses the present perfect here.
+## A guess
+- **Il aura oublié** (He has probably forgotten). In everyday speech more often **Il a dû oublier**.
+## Time words
+- **avant midi, d’ici lundi** (by Monday), **dans un an, bientôt**.
+@tables
+T Will do, will have done
+Futur simple | Futur antérieur | English
+je finirai | j’aurai fini | I will have finished
+tu partiras | tu seras parti | you will have left
+elle arrivera | elle sera arrivée | she will have arrived
+ils se lèveront | ils se seront levés | they will have got up
+@examples
+À midi, j’aurai fini. = By noon I’ll have finished.
+Demain à cette heure, nous serons arrivés. = This time tomorrow we’ll have arrived.
+Quand tu auras mangé, tu feras la vaisselle. = When you’ve eaten, you’ll do the dishes.
+Dès qu’il sera parti, je t’appellerai. = As soon as he has left, I’ll call you.
+Dans un an, elle aura terminé ses études. = In a year she’ll have finished her studies.
+D’ici lundi, ils auront réparé la voiture. = By Monday they’ll have repaired the car.
+Il n’est pas là : il aura oublié. = He’s not here: he must have forgotten.
+Elle aura raté son train. = She must have missed her train.
+Tu auras bientôt tout compris. = You’ll soon have understood everything.
+Je n’aurai pas fini avant ce soir. = I won’t have finished before tonight.
+Une fois que vous aurez signé, vous recevrez la clé. = Once you’ve signed, you’ll receive the key.
+Il a dû oublier. = He must have forgotten. (everyday)
+@transform
+> Will and will have
+Je lirai ce livre. = I’ll read this book.
+J’aurai lu ce livre avant vendredi. = I’ll have read this book before Friday.
+> First this, then that
+Tu finiras, puis tu sortiras. = You’ll finish, then you’ll go out.
+Quand tu auras fini, tu sortiras. = When you’ve finished, you’ll go out.
+> Fact and guess
+Elle a manqué le bus. = She missed the bus.
+Elle aura manqué le bus. = She’s probably missed the bus.
+@dialogue
+A: Je peux jouer dehors ? = Can I play outside?
+B: Quand tu auras rangé ta chambre. = When you’ve tidied your room.
+A: Et si je la range après ? = And if I tidy it afterwards?
+B: Non ! Dès que tu auras fini, tu pourras sortir. = No! As soon as you’ve finished, you can go out.
+@mistakes
+Quand tu as fini, tu pourras sortir. (future) | Quand tu auras fini, tu pourras sortir. | Future perfect after **quand**.
+J’aurai parti. | Je serai parti. | **partir** takes **être**.
+Elle sera arrivé. | Elle sera arrivée. | Agreement with **être**.
+@exercises
+F À dix heures, j’___ fini. (will have) | aurai | Future of **avoir**.
+F Ils ___ déjà partis. (will have) | seront | Future of **être**.
+F Quand tu auras ___ (lire) ce livre, donne-le-moi. | lu | Participle.
+F Dès que nous ___ mangé, nous partirons. | aurons | Completed first.
+M "Il aura dormi" as a guess means: | he will sleep / he has probably slept / he slept, for sure | 2 | A guess about the past.
+M After "quand", for a completed future event, French uses: | present / futur antérieur / subjunctive | 2 | Unlike English.
+T By noon I’ll have finished. | À midi, j’aurai fini. | **aurai** + participle.
+T As soon as he has left, I’ll call you. (informal) | Dès qu’il sera parti, je t’appellerai. | Two futures.
+B oublié / aura / il | Il aura oublié. | "He must have forgotten."
+@summary
+- **aurai / serai** + participle.
+- Done by a future point, or before another future event.
+- Needed after **quand, dès que** for the earlier event.
+- Also a guess about the past.
+
+LESSON 40 | Recent Past | Venir de + infinitive, including changes of tense.
+@intro
+For something that happened a moment ago, French says you "come from" doing it: **Je viens de manger** (I have just eaten).
+@rules
+## Formation
+D slots Je:subject | viens:venir, present | de:de / d’ | manger:infinitive
+- **viens, viens, vient, venons, venez, viennent**.
+## In the past
+- **venir** in the imparfait: **Je venais de manger quand il est arrivé** (I had just eaten when he arrived).
+## Pronouns
+- Before the infinitive: **Je viens de le voir.**
+## Not with the passé composé
+- Never "je suis venu de manger" for this meaning.
+## Coming from a place
+- With a noun it is real movement: **Je viens de Lyon.**
+## No negative
+- "I haven’t just eaten" is not normally said this way.
+## Another "just"
+- "Only": **juste, seulement**: **J’ai juste une question.**
+@tables
+T Around the present moment
+French | English
+Je viens de partir. | I’ve just left.
+Je suis en train de partir. | I’m leaving right now.
+Je vais partir. | I’m going to leave.
+Je venais de partir. | I had just left.
+@examples
+Je viens de manger. = I’ve just eaten.
+Il vient d’arriver. = He’s just arrived.
+Nous venons d’acheter une maison. = We’ve just bought a house.
+Tu viens de rater le bus. = You’ve just missed the bus.
+Elle vient de m’appeler. = She’s just called me.
+Ils viennent de se marier. = They’ve just got married.
+Je viens de le voir. = I’ve just seen him.
+Le film vient de commencer. = The film has just started.
+Je venais de m’endormir quand le téléphone a sonné. = I had just fallen asleep when the phone rang.
+On venait de partir. = We had just left.
+Qu’est-ce que tu viens de dire ? = What did you just say?
+Je viens de Québec. = I come from Quebec City.
+@transform
+> Just done, doing, going to do
+Il vient de cuisiner. = He’s just cooked.
+Il est en train de cuisiner. = He’s cooking.
+Il va cuisiner. = He’s going to cook.
+> Present and past
+Elle vient de sortir. = She’s just gone out.
+Elle venait de sortir. = She had just gone out.
+@dialogue
+A: Paul est là ? = Is Paul here?
+B: Non, il vient de partir. = No, he’s just left.
+A: Oh non ! Je venais de lui envoyer un message. = Oh no! I had just sent him a message.
+B: Appelle-le, il est dans la rue. = Call him, he’s in the street.
+@mistakes
+Je suis venu de manger. | Je viens de manger. | **venir** in the present.
+Je viens manger. (just ate) | Je viens de manger. | Without **de** it means "I’m coming to eat".
+Je le viens de voir. | Je viens de le voir. | Pronoun before the infinitive.
+@exercises
+F Je viens ___ finir. | de | The linking word.
+F Elle ___ d’arriver. | vient | "She’s just arrived."
+F Nous ___ de manger quand il a appelé. (had just) | venions | Imparfait.
+F Ils ___ de partir. (have just) | viennent | Plural.
+M "Je viens dîner" means: | I’ve just had dinner / I’m coming to have dinner / I come from dinner | 2 | No **de**.
+M "He had just left" is: | Il est venu de partir / Il venait de partir / Il vient de partir | 2 | Imparfait.
+T She’s just gone out. | Elle vient de sortir. | **venir de**.
+T What did you just say? (informal, with est-ce que) | Qu’est-ce que tu viens de dire ? | **venir de dire**.
+B commencer / film / vient / le / de | Le film vient de commencer. | "The film has just started."
+@summary
+- **venir de** + infinitive: have just done.
+- Past: **venait de**: had just done.
+- **Je viens manger** is "I’m coming to eat".
+
+LESSON 41 | Imperative – Affirmative | Tu, nous, vous forms, -er s omission, être/avoir/savoir/vouloir forms and euphonic s before y/en.
+@intro
+Commands are easy to form: take the **tu, nous** or **vous** form and drop the pronoun: **Viens ! Allons-y ! Attendez !**
+@rules
+## Formation
+- **tu**: **-er** verbs lose the **-s**: **tu parles: Parle ! tu vas: Va !** Others keep it: **Finis ! Prends !** Verbs like **ouvrir**: **Ouvre !**
+- **nous**: "let’s": **Partons !** **vous**: **Entrez !**
+## Irregular
+- **être: sois, soyons, soyez; avoir: aie, ayons, ayez; savoir: sache, sachons, sachez; vouloir: veuillez** (please).
+## The -s comes back before y and en
+- **Vas-y ! Manges-en !** It makes them easier to say.
+## Pronouns follow with a hyphen
+- **Regarde-le ! Appelez-moi !** **me, te** become **moi, toi**: **Lève-toi !**
+## Friendlier
+- Add **s’il te plaît**, or **donc**: **Entre donc !**
+@tables
+T Commands
+Infinitive | tu | nous | vous
+parler | Parle ! | Parlons ! | Parlez !
+finir | Finis ! | Finissons ! | Finissez !
+attendre | Attends ! | Attendons ! | Attendez !
+aller | Va ! | Allons ! | Allez !
+être | Sois ! | Soyons ! | Soyez !
+avoir | Aie ! | Ayons ! | Ayez !
+@examples
+Viens ici ! = Come here!
+Écoute-moi ! = Listen to me!
+Attendez une minute ! = Wait a minute!
+Tournez à gauche. = Turn left.
+Allons-y ! = Let’s go!
+Vas-y ! = Go on!
+Prends ton temps. = Take your time.
+Sois prudent ! = Be careful! (to a man)
+Lève-toi ! = Get up!
+Asseyez-vous, je vous en prie. = Please sit down. (formal)
+Mange ta soupe ! = Eat your soup!
+Ayez confiance. = Have confidence.
+Donne-moi la main. = Give me your hand.
+@transform
+> Statement to command
+Tu fermes la porte. = You close the door.
+Ferme la porte ! = Close the door!
+> One friend, us, several
+Regarde ! = Look!
+Regardons ! = Let’s look!
+Regardez ! = Look! (several people, or formal)
+> The s returns
+Va au marché ! = Go to the market!
+Vas-y ! = Go there!
+@dialogue
+A: Pardon, pour aller à la gare ? = Excuse me, how do I get to the station?
+B: Prenez la première rue à droite, puis continuez tout droit. = Take the first street on the right, then go straight on.
+A: Merci beaucoup ! = Thank you very much!
+B: Dépêchez-vous, il y a un train à midi ! = Hurry up, there’s a train at noon!
+@mistakes
+Parles plus fort ! | Parle plus fort ! | No **-s** with **-er** verbs.
+Me regarde ! | Regarde-moi ! | Pronoun after, with a hyphen.
+Es calme ! | Sois calme ! | Irregular.
+@exercises
+F ___ (fermer, tu) la fenêtre ! | Ferme | No **-s**.
+F ___ (prendre, vous) le bus ! | Prenez | **vous** form.
+F ___ (être, vous) prudents ! | Soyez | Irregular.
+F ___-y ! (aller, tu) | Vas | **-s** before **y**.
+F Lève-___ ! (tu) | toi | After the verb.
+M "Let’s eat!" is: | Mange ! / Mangeons ! / Mangez ! | 2 | **nous** form.
+T Listen to me! (informal) | Écoute-moi ! | Hyphen.
+T Wait! (formal) | Attendez ! | **-ez**.
+B gauche / tournez / à | Tournez à gauche. | "Turn left."
+@summary
+- **tu, nous, vous** forms without the pronoun; **-er** verbs lose **-s**.
+- **sois, aie, sache, veuillez**.
+- **Vas-y ! Manges-en !**
+- Pronouns after, with a hyphen: **Regarde-moi !**
+
+LESSON 42 | Imperative – Negative and Polite Requests | Ne…pas, command strength, veuillez, merci de, could-you formulations and pronoun order.
+@intro
+In a negative command, **ne ... pas** surrounds the verb and the pronouns go back in front: **Regarde-moi ! Ne me regarde pas !** This lesson also shows how to ask without giving orders.
+@rules
+## Negative commands
+D slots Ne:ne | me:pronoun | regarde:verb | pas:pas
+- **toi, moi** become **te, me** again: **Ne te lève pas !**
+- In speech without **ne**: **T’inquiète pas !** (Don’t worry!)
+## On signs
+- Infinitive: **Ne pas fumer. Tirer.**
+## From order to request
+- **Fermez la porte. – Vous pouvez fermer la porte ? – Pourriez-vous fermer la porte, s’il vous plaît ? – Ça vous dérangerait de fermer la porte ?**
+## Formal phrases
+- **Veuillez** + infinitive: **Veuillez patienter.** **Merci de** + infinitive: **Merci de ne pas fumer.** **Prière de ne pas toucher.**
+## Weaker advice
+- **Tu devrais... Il vaudrait mieux...** (you should, it would be better).
+@tables
+T Pronouns in commands
+Positive | Negative | English
+Prends-le ! | Ne le prends pas ! | Take it! / Don’t take it!
+Appelle-moi ! | Ne m’appelle pas ! | Call me! / Don’t call me!
+Lève-toi ! | Ne te lève pas ! | Get up! / Don’t get up!
+Allez-y ! | N’y allez pas ! | Go there! / Don’t go there!
+@examples
+Ne parle pas si fort ! = Don’t talk so loud!
+N’ayez pas peur. = Don’t be afraid.
+Ne t’inquiète pas. = Don’t worry.
+Ne le touche pas ! = Don’t touch it!
+N’oublie pas tes clés ! = Don’t forget your keys!
+Ne sois pas triste. = Don’t be sad.
+Ne partons pas maintenant. = Let’s not leave now.
+Pourriez-vous parler plus lentement ? = Could you speak more slowly?
+Veuillez patienter. = Please wait. (formal)
+Merci de fermer la porte. = Please close the door. (notice)
+Ne pas toucher. = Do not touch. (sign)
+Ça vous dérange si j’ouvre la fenêtre ? = Do you mind if I open the window?
+@transform
+> Positive to negative
+Regarde-moi ! = Look at me!
+Ne me regarde pas ! = Don’t look at me!
+> From order to polite request
+Aide-moi ! = Help me!
+Tu peux m’aider ? = Can you help me?
+Tu pourrais m’aider, s’il te plaît ? = Could you help me, please?
+> Written and spoken
+Ne bouge pas ! = Don’t move!
+Bouge pas ! = Don’t move! (informal)
+@dialogue
+A: Excusez-moi, pourriez-vous baisser la musique ? = Excuse me, could you turn the music down?
+B: Oh, pardon ! Ça vous dérange ? = Oh, sorry! Does it bother you?
+A: Un peu, oui. = A little, yes.
+B: Ne vous inquiétez pas, je l’arrête. = Don’t worry, I’ll stop it.
+@mistakes
+Ne regarde-moi pas ! | Ne me regarde pas ! | In the negative the pronoun goes in front.
+Ne sois pas peur. | N’aie pas peur. | **avoir peur**.
+Veuillez fermez la porte. | Veuillez fermer la porte. | Infinitive after **veuillez**.
+@exercises
+F Ne ___ inquiète pas ! (tu) | t’ | **te** before a vowel.
+F Ne ___ (être, tu) pas en retard ! | sois | Irregular.
+F ___-vous m’aider ? (could, formal) | Pourriez | Conditional of **pouvoir**.
+F Merci de ne pas ___ (fumer). | fumer | Infinitive.
+M "Don’t take it!" is: | Ne prends-le pas ! / Ne le prends pas ! / Ne prends pas le ! | 2 | Before the verb.
+M The most polite: | Fermez la porte / Vous fermez la porte ? / Pourriez-vous fermer la porte ? | 3 | A question in the conditional.
+T Don’t worry. (formal) | Ne vous inquiétez pas. | Reflexive.
+T Don’t forget your keys! (informal) | N’oublie pas tes clés ! | No **-s**.
+B pas / peur / n’ayez | N’ayez pas peur. | "Don’t be afraid."
+@summary
+- **Ne** + pronoun + verb + **pas**.
+- Positive after, negative before: **Prends-le ! Ne le prends pas !**
+- **Pourriez-vous... ? Veuillez... Merci de...**
+- Signs use the infinitive: **Ne pas fumer.**

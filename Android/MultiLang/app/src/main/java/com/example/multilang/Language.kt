@@ -1,19 +1,45 @@
 package com.example.multilang
 
 import com.example.multilang.script.Script
+import java.util.Locale
 
 /**
- * The languages on the main screen, in display order.
+ * The languages on the main screen, in display order (alphabetical).
  *
  * [courseFolder] is the folder under assets/courses with the language's minicourse, or null while
  * there is none; such a language opens the "Not Available Yet" screen.
- * With a [script], lessons add a romanization and a review of earlier lessons.
+ * With a [script], lessons add a romanization.
+ * [voice] is the voice for the Listen buttons, or null where a phone voice would teach the wrong sounds.
  */
-enum class Language(val displayName: String, val courseFolder: String? = null, val script: Script? = null) {
-    SPANISH("Spanish"),
-    ITALIAN("Italian", courseFolder = "italian"),
-    KOREAN("Korean", courseFolder = "korean", script = Script.KOREAN),
-    JAPANESE("Japanese", courseFolder = "japanese", script = Script.JAPANESE),
-    CHINESE("Chinese"),
-    GERMAN("German"),
+enum class Language(
+    val displayName: String,
+    voiceTag: String?,
+    val courseFolder: String? = null,
+    val script: Script? = null,
+) {
+    BULGARIAN("Bulgarian", "bg-BG"),
+    CHINESE("Chinese", "zh-CN"),
+    CZECH("Czech", "cs-CZ"),
+    DANISH("Danish", "da-DK"),
+    EUROPEAN_PORTUGUESE("European Portuguese", "pt-PT", courseFolder = "european_portuguese"),
+    FINNISH("Finnish", "fi-FI"),
+    FRENCH("French", "fr-FR", courseFolder = "french"),
+    GERMAN("German", "de-DE", courseFolder = "german"),
+    GREEK("Greek", "el-GR"),
+    HUNGARIAN("Hungarian", "hu-HU"),
+    ITALIAN("Italian", "it-IT", courseFolder = "italian"),
+    JAPANESE("Japanese", "ja-JP", courseFolder = "japanese", script = Script.JAPANESE),
+    KOREAN("Korean", "ko-KR", courseFolder = "korean", script = Script.KOREAN),
+    MALTESE("Maltese", "mt-MT"),
+    // Phone voices read Standard Arabic, not the Palestinian dialect.
+    PALESTINIAN_ARABIC("Palestinian Arabic", null),
+    POLISH("Polish", "pl-PL"),
+    ROMANIAN("Romanian", "ro-RO"),
+    RUSSIAN("Russian", "ru-RU"),
+    SPANISH("Spanish", "es-ES", courseFolder = "spanish"),
+    SWEDISH("Swedish", "sv-SE"),
+    YIDDISH("Yiddish", "yi"),
+    ;
+
+    val voice: Locale? = voiceTag?.let(Locale::forLanguageTag)
 }

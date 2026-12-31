@@ -1,0 +1,649 @@
+PART 4 | Prepositions and Sentence Links | Lower intermediate
+
+LESSON 39 | Basic Prepositions | A, de, en, con, sin, desde, hasta, entre, hacia, sobre and movement/location.
+@intro
+Prepositions are small, but they rarely match English one to one. Start with the main picture of each: **a** is movement towards, **de** is origin, **en** is position.
+@rules
+## A, de, en
+- **a**: destination, time, distance: **Voy a Lima. A las tres. A dos kilómetros.**
+- **de**: origin, owner, material, topic: **de Perú, de Ana, de lana, un libro de historia**.
+- **en**: in, on, at; also transport: **en la caja, en la mesa, en casa, en tren**.
+## Others
+- **con** (with), **sin** (without), **desde** (from, since), **hasta** (until, as far as), **entre** (between, among), **hacia** (towards), **sobre** (on top of, about).
+## Movement or position
+- **Voy a casa** (going), **Estoy en casa** (being there). Verbs of entering often take **en**: **Entro en la tienda**; in Latin America also **entro a la tienda**.
+## Always before their word
+- They never stay at the end: **la chica con la que hablo**.
+@tables
+T Main prepositions
+Spanish | English | Example
+a | to, at (time) | a la playa
+de | of, from | de Madrid
+en | in, on, at | en el bar
+con / sin | with / without | sin azúcar
+desde / hasta | from / until | desde aquí hasta allí
+entre | between | entre tú y yo
+hacia | towards | hacia el norte
+sobre | on, about | sobre la mesa
+@examples
+Voy a la estación. = I'm going to the station.
+Vengo de la oficina. = I'm coming from the office.
+Estamos en la cocina. = We're in the kitchen.
+Viajo en avión. = I travel by plane.
+Un café con leche, por favor. = A coffee with milk, please.
+Lo quiero sin hielo. = I want it without ice.
+Trabajo desde las ocho hasta las tres. = I work from eight until three.
+El banco está entre el bar y la farmacia. = The bank is between the bar and the pharmacy.
+Caminamos hacia el río. = We walk towards the river.
+Es un libro sobre la guerra. = It's a book about the war.
+El gato duerme sobre la cama. = The cat sleeps on the bed.
+La clase es a las nueve. = The class is at nine.
+@transform
+> Movement and position
+Voy a Barcelona. = I'm going to Barcelona.
+Estoy en Barcelona. = I'm in Barcelona.
+Vengo de Barcelona. = I'm coming from Barcelona.
+> With and without
+Té con limón. = Tea with lemon.
+Té sin limón. = Tea without lemon.
+> Start and end
+Desde el lunes trabajo aquí. = I've been working here since Monday.
+Hasta el lunes trabajo aquí. = I'm working here until Monday.
+@dialogue
+A: ¿Cómo vas al trabajo? = How do you get to work?
+B: Voy en metro hasta el centro. = I take the metro to the centre.
+A: ¿Y desde allí? = And from there?
+B: Desde allí voy a pie. = From there I walk.
+@mistakes
+Estoy a casa. | Estoy en casa. | Position takes **en**.
+Voy en Madrid mañana. | Voy a Madrid mañana. | Destination takes **a**.
+Pienso sobre ti. | Pienso en ti. | Verbs have their own preposition; **pensar** takes **en**.
+@exercises
+F Vivo ___ Bogotá. | en | Position.
+F Voy ___ mercado. | al | **a + el**.
+F Este vino es ___ Chile. | de | Origin.
+F Trabajo de lunes ___ viernes. | a | **De ... a** for days.
+M "By train" is: | por tren / en tren / con tren | 2 | Transport takes **en**; "on foot" is **a pie**.
+T A coffee without sugar | Un café sin azúcar | No article after **sin** here.
+T The bank is between the bar and the hotel. | El banco está entre el bar y el hotel. | **Entre ... y**.
+B río / hacia / caminamos / el | Caminamos hacia el río. | "We walk towards the river."
+@summary
+- **a** destination and time, **de** origin and owner, **en** position and transport.
+- **con, sin, desde, hasta, entre, hacia, sobre**.
+- A preposition always stands before its word.
+
+LESSON 40 | Por vs Para | Purpose, destination, cause, exchange, duration and route.
+@intro
+Both **por** and **para** can be "for". A useful picture: **para** points forward, to a goal; **por** looks back at a cause, or moves through something.
+@rules
+## Para: the goal
+- Purpose: **Estudio para aprobar.** Person who receives: **Es para ti.**
+- Destination: **Salgo para Lima.** Deadline: **Para el lunes.**
+- Opinion: **Para mí, es caro.** Employer: **Trabajo para una editorial.**
+## Por: cause and path
+- Cause: **Lo hago por amor. Gracias por todo.**
+- Route, around a place: **Paseamos por el parque.**
+- Exchange and price: **Lo compré por diez euros.**
+- Means: **por teléfono, por correo**. Part of the day: **por la mañana** (much of America: **en la mañana**).
+- Per: **dos veces por semana**. In place of someone: **Firma por mí.**
+- Agent in the passive: **escrito por Cervantes**.
+## Duration
+- **Viví allí (durante) dos años**: usually no preposition; **por dos años** is common in Latin America.
+## Fixed phrases
+- **por favor, por ejemplo, por fin, por supuesto, por si acaso**; **para siempre**.
+@tables
+T Por or para?
+Meaning | Word | Example
+goal | para | para vivir
+receiver | para | para mi hija
+deadline | para | para mañana
+cause | por | por la lluvia
+route | por | por el túnel
+exchange | por | por cinco euros
+means | por | por correo
+@examples
+Este regalo es para ti. = This present is for you.
+Estudio para ser médico. = I'm studying to become a doctor.
+Necesito el informe para el viernes. = I need the report by Friday.
+Gracias por tu ayuda. = Thank you for your help.
+No salimos por la lluvia. = We didn't go out because of the rain.
+Paseamos por la playa. = We walk along the beach.
+Te cambio mi bici por la tuya. = I'll swap my bike for yours.
+Te llamo por teléfono. = I'll phone you.
+Corro tres veces por semana. = I run three times a week.
+Para mí, es una mala idea. = To me, it's a bad idea.
+La novela fue escrita por una mujer. = The novel was written by a woman.
+El tren para Sevilla sale ahora. = The train to Seville is leaving now.
+Por la mañana tomo café. = In the morning I have coffee.
+@transform
+> Same words, another meaning
+Lo hago para ti. = I do it for you. (you receive it)
+Lo hago por ti. = I do it because of you, for your sake.
+> Destination and route
+Salgo para el centro. = I'm leaving for the centre.
+Paso por el centro. = I go through the centre.
+> Cause and purpose
+Trabajo por dinero. = I work for money. (that is the reason)
+Trabajo para comprar una casa. = I work in order to buy a house.
+@dialogue
+A: ¿Para quién son las flores? = Who are the flowers for?
+B: Para mi madre, por su cumpleaños. = For my mother, for her birthday.
+A: ¿Cuánto pagaste por ellas? = How much did you pay for them?
+B: Veinte euros. = Twenty euros.
+@mistakes
+Gracias para el regalo. | Gracias por el regalo. | You thank for a cause: **por**.
+Estudio por aprender. (goal) | Estudio para aprender. | A purpose takes **para**.
+Lo compré para diez euros. | Lo compré por diez euros. | A price is an exchange.
+@exercises
+F Este café es ___ Ana. | para | The receiver.
+F Gracias ___ venir. | por | The reason for the thanks.
+F Entramos ___ la ventana. | por | The route.
+F Los deberes son ___ mañana. | para | The deadline.
+M "I do it for (because of) love" is: | por amor / para amor / por el amor de | 1 | Cause.
+T I need it by Monday. | Lo necesito para el lunes. | A deadline.
+T We walk through the park. | Paseamos por el parque. | Movement within a place.
+B por / te / teléfono / llamo | Te llamo por teléfono. | "I'll phone you."
+@summary
+- **Para**: goal, receiver, destination, deadline, opinion.
+- **Por**: cause, route, exchange, means, agent, "per".
+- **Gracias por...**, **por la mañana**, **para siempre**.
+
+LESSON 41 | Personal A | Direct objects referring to specific people or personified beings; contrast indirect object a.
+@intro
+When the direct object is a specific person, Spanish puts **a** before it: **Veo a Ana**. English has nothing like it. Things do not take it: **Veo la casa**.
+@rules
+## When you need it
+- A specific person: **Busco a mi hermano.**
+- **Alguien, nadie, quién**: **No veo a nadie. ¿A quién buscas?**
+- Pets and things treated like persons: **Quiero mucho a mi perro.**
+## When you don't
+- Things: **Busco mis llaves.**
+- People who are not specific: **Busco un camarero** (any waiter).
+- Usually after **tener**: **Tengo dos hermanos.**
+## With el
+- **a + el** joins: **Veo al chico.**
+## Not the same as the indirect "a"
+- **Veo a Ana** (direct: **la veo**). **Doy el libro a Ana** (indirect: **le doy el libro**).
+@tables
+T With or without a
+Object | a? | Example
+specific person | yes | Llamo a mi madre.
+nobody, somebody | yes | No llamo a nadie.
+pet | usually | Paseo a mi perro.
+thing | no | Llamo un taxi.
+any person | no | Necesito un médico.
+@examples
+Veo al chico. = I see the boy.
+Conozco a tus padres. = I know your parents.
+¿A quién esperas? = Who are you waiting for?
+No conozco a nadie aquí. = I don't know anyone here.
+Llamo a Marta cada domingo. = I call Marta every Sunday.
+Busco un piso barato. = I'm looking for a cheap flat.
+Buscan a una niña perdida. = They're looking for a lost girl.
+Necesitamos un fontanero. = We need a plumber.
+Tengo tres hijas. = I have three daughters.
+Quiero mucho a mi gata. = I love my cat very much.
+Ayudo a mi abuelo. = I help my grandfather.
+Escucho la radio. = I listen to the radio.
+@transform
+> Thing and person
+Espero el tren. = I'm waiting for the train.
+Espero a mi hija. = I'm waiting for my daughter.
+> Any person, one known person
+Busco un profesor. = I'm looking for a teacher. (any)
+Busco a mi profesor. = I'm looking for my teacher.
+> To a pronoun
+Veo a Luis. = I see Luis.
+Lo veo. = I see him.
+@dialogue
+A: ¿A quién buscas? = Who are you looking for?
+B: Busco a la directora. = I'm looking for the director.
+A: Hoy no he visto a nadie. = I haven't seen anyone today.
+B: Entonces busco un café. = Then I'll look for a café.
+@mistakes
+Veo Ana. | Veo a Ana. | A specific person needs **a**.
+Veo a la casa. | Veo la casa. | Things do not take **a**.
+Tengo a dos hermanos. | Tengo dos hermanos. | Normally no **a** after **tener**.
+@exercises
+F Visito ___ mis tíos. | a | Specific people.
+F ¿___ quién llamas? | A | Also with **quién**.
+F Veo ___ profesor en la calle. (the) | al | **a + el**.
+M Which is correct? | Busco a mis gafas / Busco mis gafas / Busco de mis gafas | 2 | Glasses are a thing.
+M "I need a doctor" (any) is: | Necesito un médico / Necesito a un médico / Necesito al médico | 1 | Nobody in particular.
+T I don't know anyone. | No conozco a nadie. | **A** before **nadie**.
+T I'm waiting for my daughter. | Espero a mi hija. | No word for "for".
+B padres / a / conozco / tus | Conozco a tus padres. | "I know your parents."
+@summary
+- **A** before a specific person as direct object, also **alguien, nadie, quién** and pets.
+- Not before things, unspecified people, or usually after **tener**.
+- **a + el** is **al**.
+
+LESSON 42 | Contractions and Shortened Forms | Al, del, buen, gran, primer, tercer, algún, ningún and context-dependent apocope.
+@intro
+Some words join or lose their ending depending on what follows. The contractions **al** and **del** are obligatory, and a handful of adjectives become shorter before a noun.
+@rules
+## Contractions
+- **a + el: al; de + el: del**. Not with the pronoun **él** (**de él**) and, in writing, not with names: **de El Salvador**.
+## Shortened before a masculine singular noun
+- **bueno: buen; malo: mal; primero: primer; tercero: tercer; alguno: algún; ninguno: ningún; uno: un**.
+- Feminine and plural stay long: **buena idea, buenos amigos**.
+- After the noun, or alone, they stay long: **un día bueno; el primero**.
+## Shortened before both genders
+- **grande: gran**: **un gran día, una gran idea**.
+- **cualquiera: cualquier**: **cualquier persona**.
+- **ciento: cien**: **cien casas, cien mil**.
+## Others
+- **Santo: San** before most male names: **San Pedro**, but **Santo Tomás, Santo Domingo**.
+- **tanto: tan** and **mucho: muy** before adjectives and adverbs.
+@tables
+T Long and short
+Long | Short | Example
+bueno | buen | un buen vino
+malo | mal | un mal día
+primero | primer | el primer piso
+tercero | tercer | el tercer mes
+alguno | algún | algún día
+ninguno | ningún | ningún coche
+grande | gran | una gran ciudad
+@examples
+Es un buen amigo. = He's a good friend.
+Hoy hace mal tiempo. = The weather is bad today.
+Vivo en el primer piso. = I live on the first floor.
+Es la tercera vez. = It's the third time.
+Algún día iré a Perú. = Some day I'll go to Peru.
+No hay ningún hotel abierto. = There's no hotel open.
+Buenos Aires es una gran ciudad. = Buenos Aires is a great city.
+Cualquier día está bien. = Any day is fine.
+Vengo del gimnasio. = I'm coming from the gym.
+El coche es de él. = The car is his.
+Cuesta cien euros. = It costs a hundred euros.
+Vamos al aeropuerto. = We're going to the airport.
+@transform
+> Before and after the noun
+un buen libro = a good book
+un libro bueno = a good book
+> Masculine and feminine
+el primer día = the first day
+la primera noche = the first night
+> Large and great
+una casa grande = a big house
+una gran casa = a great house
+@dialogue
+A: ¿Conoces algún restaurante bueno? = Do you know a good restaurant?
+B: Sí, hay un buen restaurante al lado del cine. = Yes, there's a good restaurant next to the cinema.
+A: ¿Está en el primer piso? = Is it on the first floor?
+B: No, en el tercero. = No, on the third.
+@mistakes
+un bueno hombre | un buen hombre | Short form before a masculine noun.
+una buen idea | una buena idea | The feminine stays long.
+el coche del (his car) | el coche de él | The pronoun **él** does not contract.
+@exercises
+F Es un ___ actor. (bad) | mal | Before a masculine noun.
+F el ___ capítulo (third) | tercer | Without **-o**.
+F una ___ oportunidad (great) | gran | **Gran** for both genders.
+F No tengo ___ libro. (no, any) | ningún | With an accent.
+M Which is correct? | la primer vez / la primera vez / la primero vez | 2 | **Vez** is feminine.
+T Some day | algún día | **Día** is masculine.
+T It's a good idea. | Es una buena idea. | Feminine: long form.
+B gran / es / ciudad / una | Es una gran ciudad. | "It's a great city."
+@summary
+- **al, del**: always with the article **el**, never with **él**.
+- **buen, mal, primer, tercer, algún, ningún** before masculine singular nouns.
+- **gran, cualquier** before both genders.
+
+LESSON 43 | Prepositions of Time and Place | Hace, desde hace, durante, dentro de, antes de, después de and locative phrases.
+@intro
+This lesson collects the expressions you need to place things in time and space: how long ago, since when, in two days, behind the house.
+@rules
+## How long
+- **hace** + time + past: ago: **Llegué hace dos días.**
+- **desde hace** + time + present: for (still going on): **Vivo aquí desde hace un año.** Also **Hace un año que vivo aquí.**
+- **desde** + starting point: **desde 2020, desde el lunes**.
+- **durante**: for a complete stretch: **durante la guerra**.
+## From now
+- **dentro de** + time: **dentro de una hora** (in an hour). **En una hora** also says how long something takes.
+## Before and after
+- **antes de** and **después de** + noun or infinitive: **antes de comer**.
+## Place
+- **delante de, detrás de, al lado de, encima de, debajo de, dentro de, fuera de, cerca de, lejos de, enfrente de**. All take **de**; **junto a** takes **a**.
+@tables
+T Time expressions
+Spanish | English
+hace una semana | a week ago
+desde hace una semana | for a week (until now)
+desde el martes | since Tuesday
+durante el verano | during the summer
+dentro de una semana | in a week's time
+antes de la cena | before dinner
+después de la cena | after dinner
+@examples
+Empecé hace tres meses. = I started three months ago.
+Estudio español desde hace un año. = I've been studying Spanish for a year.
+Hace dos años que no fumo. = I haven't smoked for two years.
+Te espero desde las cinco. = I've been waiting for you since five.
+Dentro de una hora salimos. = We're leaving in an hour.
+Durante la película me dormí. = I fell asleep during the film.
+Lávate las manos antes de comer. = Wash your hands before eating.
+Después de la clase tomamos algo. = After class we have a drink.
+El coche está delante de la casa. = The car is in front of the house.
+El gato está debajo de la mesa. = The cat is under the table.
+Vivo cerca de la estación. = I live near the station.
+El hotel está al lado del museo. = The hotel is next to the museum.
+@transform
+> Ago and for
+Llegué hace un mes. = I arrived a month ago.
+Estoy aquí desde hace un mes. = I've been here for a month.
+> Noun and infinitive
+después del trabajo = after work
+después de trabajar = after working
+> Opposites
+dentro de la caja = inside the box
+fuera de la caja = outside the box
+@dialogue
+A: ¿Desde cuándo vives aquí? = How long have you lived here?
+B: Desde hace seis meses. = For six months.
+A: ¿Y dónde trabajas? = And where do you work?
+B: Cerca de aquí, detrás de la iglesia. = Near here, behind the church.
+@mistakes
+Vivo aquí por un año (still going on). | Vivo aquí desde hace un año. | "For" up to now is **desde hace** + present.
+Llegué dos días hace. | Llegué hace dos días. | **Hace** comes first.
+antes comer | antes de comer | **Antes** needs **de**.
+@exercises
+F Nos conocimos ___ diez años. (ago) | hace | With a past tense.
+F Trabajo aquí ___ 2015. (since) | desde | A starting point.
+F ___ de cenar, vemos la tele. (after) | Después | **Después de** + infinitive.
+M "In two weeks (from now)" is: | hace dos semanas / dentro de dos semanas / durante dos semanas | 2 | From now forward.
+M "I've known Eva for years" is: | Conozco a Eva desde hace años / Conocí a Eva desde años / He conocido a Eva hace años | 1 | Present + **desde hace**.
+T The cat is under the bed. | El gato está debajo de la cama. | **Debajo de**.
+T I arrived a week ago. | Llegué hace una semana. | **Hace** + time.
+B estación / cerca / vivo / la / de | Vivo cerca de la estación. | "I live near the station."
+@summary
+- **hace** + past: ago. **desde hace** + present: for, up to now.
+- **desde** + a point, **durante** + a period, **dentro de** + time ahead.
+- **antes de, después de** + noun or infinitive.
+- Place phrases take **de**.
+
+LESSON 44 | Conjunctions | Y/e, o/u, pero, sino, porque, aunque, mientras, así que.
+@intro
+With conjunctions you can join short sentences into real speech: and, or, but, because, although, while, so.
+@rules
+## And, or
+- **y** becomes **e** before an **i** sound: **Ana e Isabel**. Not before **hie-**: **agua y hielo**.
+- **o** becomes **u** before an **o** sound: **siete u ocho**.
+## But
+- **pero** adds a contrast: **Es caro, pero bueno.**
+- **sino** corrects after a negative: **No es rojo, sino azul.** Before a verb, **sino que**: **No vino, sino que llamó.**
+## Reason and result
+- **porque** (because), **como** at the start (since, as), **así que, por eso** (so, that's why).
+## Contrast
+- **aunque** (although), **sin embargo** (however).
+## Time
+- **mientras** (while), **cuando** (when).
+@tables
+T Conjunctions
+Spanish | English
+y / e | and
+o / u | or
+pero | but
+sino | but rather
+porque | because
+así que | so
+aunque | although
+mientras | while
+@examples
+Padre e hijo son iguales. = Father and son are the same.
+¿Quieres té o café? = Do you want tea or coffee?
+Hay siete u ocho personas. = There are seven or eight people.
+Quiero ir, pero no puedo. = I want to go, but I can't.
+No es médico, sino enfermero. = He isn't a doctor, but a nurse.
+No salí, sino que me quedé en casa. = I didn't go out, but stayed at home.
+No como carne porque no me gusta. = I don't eat meat because I don't like it.
+Como llueve, voy en coche. = As it's raining, I'm going by car.
+Estaba enfermo, así que no fui. = I was ill, so I didn't go.
+Aunque es tarde, no tengo sueño. = Although it's late, I'm not sleepy.
+Mientras cocino, escucho música. = While I cook, I listen to music.
+Es difícil; sin embargo, me gusta. = It's difficult; however, I like it.
+@transform
+> Joining two sentences
+Estoy cansado. Trabajo mucho. = I'm tired. I work a lot.
+Estoy cansado porque trabajo mucho. = I'm tired because I work a lot.
+Trabajo mucho, así que estoy cansado. = I work a lot, so I'm tired.
+> Contrast and correction
+Es pequeño, pero cómodo. = It's small but comfortable.
+No es pequeño, sino enorme. = It isn't small, but enormous.
+@dialogue
+A: ¿Vienes al cine con Ana e Inés? = Are you coming to the cinema with Ana and Inés?
+B: Me gustaría, pero tengo que trabajar. = I'd like to, but I have to work.
+A: ¿El sábado o el domingo? = On Saturday or on Sunday?
+B: No el sábado, sino el domingo. = Not on Saturday, but on Sunday.
+@mistakes
+Ana y Isabel | Ana e Isabel | **y** becomes **e** before an **i** sound.
+No es rojo, pero azul. | No es rojo, sino azul. | A correction after **no** takes **sino**.
+No fui por que estaba enfermo. | No fui porque estaba enfermo. | "Because" is one word.
+@exercises
+F Hablo español ___ inglés. (and) | e | Before an **i** sound.
+F ¿Ayer ___ hoy? (or) | u | Before an **o** sound; **hoy** has a silent H.
+F No es lunes, ___ martes. (but) | sino | A correction.
+F Es tarde, ___ que me voy. | así | "So" is **así que**.
+M "Although it's raining" is: | aunque llueve / porque llueve / mientras que llueve | 1 | **Aunque** is "although".
+T I want to go, but I can't. | Quiero ir, pero no puedo. | A plain contrast.
+T I'm not tired because I slept a lot. | No estoy cansado porque dormí mucho. | A woman says **cansada**.
+B música / mientras / escucho / cocino | Mientras cocino, escucho música. | "While I cook, I listen to music."
+@summary
+- **y** to **e** before **i**; **o** to **u** before **o**.
+- **pero** contrasts, **sino** corrects after a negative.
+- **porque, como** reason; **así que, por eso** result.
+- **aunque, mientras, cuando**.
+
+LESSON 45 | Relative Pronouns | Que, quien, el que, el cual, cuyo and donde; prepositional relatives.
+@intro
+Relative pronouns connect a sentence to a noun: "the book **that** I read". In Spanish **que** does most of the work, for people and for things, and it can never be left out.
+@rules
+## Que
+- **el libro que leo, la chica que canta**. Always say it: "the book I read" is **el libro que leo**.
+## Quien
+- For people, after a preposition or a comma: **el amigo con quien vivo**.
+## With prepositions
+- Preposition + article + **que**: **la casa en la que vivo, los amigos con los que viajo**. The article agrees.
+- **El cual, la cual** is more formal.
+## Donde
+- For places: **el pueblo donde nací**.
+## Cuyo
+- Whose; it agrees with the thing owned and is mostly written: **el autor cuya novela leí**.
+## Without a noun
+- **el que, la que, los que**: the one who: **El que llega tarde no cena.**
+@tables
+T Relative words
+Word | Use | Example
+que | people and things | el tren que sale
+quien | people, after a preposition | la mujer con quien hablo
+el que, la que | after a preposition | la mesa en la que como
+donde | places | el bar donde como
+cuyo | whose | un país cuyas playas...
+@examples
+El libro que leo es interesante. = The book I'm reading is interesting.
+La mujer que canta es mi tía. = The woman who is singing is my aunt.
+Este es el hotel donde trabajo. = This is the hotel where I work.
+Es la casa en la que nací. = It's the house in which I was born.
+El chico con el que hablas es mi primo. = The boy you're talking to is my cousin.
+La persona a quien llamé no contestó. = The person I called didn't answer.
+Mi hermana, que vive en Chile, es médica. = My sister, who lives in Chile, is a doctor.
+Los que quieran café, que levanten la mano. = Those who want coffee, raise your hand.
+Es un escritor cuyos libros me encantan. = He's a writer whose books I love.
+No es el que yo quería. = It isn't the one I wanted.
+La película de la que hablamos es francesa. = The film we're talking about is French.
+Todo lo que dice es verdad. = Everything he or she says is true.
+@transform
+> Joining two sentences
+Tengo un amigo. Vive en Roma. = I have a friend. He lives in Rome.
+Tengo un amigo que vive en Roma. = I have a friend who lives in Rome.
+> With a preposition
+Hablo con la chica. = I'm talking to the girl.
+la chica con la que hablo = the girl I'm talking to
+> Place
+Vivo en una calle tranquila. = I live in a quiet street.
+La calle donde vivo es tranquila. = The street where I live is quiet.
+@dialogue
+A: ¿Quién es el hombre que está en la puerta? = Who is the man at the door?
+B: Es el profesor del que te hablé. = He's the teacher I told you about.
+A: ¿El que vive en tu calle? = The one who lives in your street?
+B: Sí, el mismo. = Yes, the same one.
+@mistakes
+el libro leo | el libro que leo | **Que** cannot be left out.
+la chica quien canta | la chica que canta | Directly after the noun, use **que**.
+la casa que vivo en | la casa en la que vivo | The preposition goes before the relative word.
+@exercises
+F El coche ___ compré es rojo. | que | Things and people alike.
+F El bar ___ comemos es barato. (where) | donde | A place, no accent.
+F La amiga con ___ viajo es italiana. (whom) | quien | **La que** is also possible: **con la que**.
+M "The friends I travel with" is: | los amigos que viajo con / los amigos con los que viajo / los amigos con que los viajo | 2 | Preposition + article + **que**.
+M "A writer whose books..." is: | un escritor cuyo libros / un escritor cuyos libros / un escritor que sus libros | 2 | **Cuyo** agrees with **libros**.
+T The woman who is singing is my aunt. | La mujer que canta es mi tía. | **Que** for people.
+T This is the hotel where I work. | Este es el hotel donde trabajo. | **En el que** is also right.
+B que / verdad / dice / lo / es / todo | Todo lo que dice es verdad. | "Everything he says is true."
+@summary
+- **que** for people and things, never left out.
+- Preposition + **el que / la que / quien**.
+- **donde** for places, **cuyo** for "whose", **el que** for "the one who".
+
+LESSON 46 | Infinitive and Gerund Clauses | Para + infinitive, al + infinitive, seguir + gerundio and limitations.
+@intro
+Spanish often uses an infinitive or a gerund where English has a whole clause: **para vivir** (in order to live), **al llegar** (on arriving), **sigo trabajando** (I'm still working).
+@rules
+## Infinitive after prepositions
+- English "-ing" after a preposition is an infinitive: **antes de salir, sin comer, después de ver**.
+- **para** + infinitive for a purpose, when the subject is the same: **Ahorro para viajar.**
+- **al** + infinitive: at the moment of: **Al entrar, vi a Eva.**
+## Infinitive as a noun
+- **Fumar es malo** (Smoking is bad). Never the gerund here.
+## Gerund
+- How or while: **Aprendo escuchando canciones. Entró corriendo.**
+- **seguir / continuar** + gerund: still, keep on: **Sigo estudiando.**
+## Limits
+- A gerund does not describe a noun: "a box containing books" is **una caja que contiene libros**.
+@tables
+T English -ing in Spanish
+English | Spanish | Form
+before eating | antes de comer | infinitive
+swimming is healthy | nadar es sano | infinitive
+I learn by reading | aprendo leyendo | gerund
+I keep working | sigo trabajando | gerund
+a girl singing | una chica que canta | que + verb
+@examples
+Trabajo para vivir. = I work in order to live.
+Al llegar a casa, me quito los zapatos. = When I get home, I take off my shoes.
+Salió sin decir nada. = He or she left without saying anything.
+Fumar es malo para la salud. = Smoking is bad for your health.
+Aprendí español viendo series. = I learned Spanish by watching series.
+Los niños entraron corriendo. = The children came running in.
+Sigo viviendo en el mismo piso. = I'm still living in the same flat.
+¿Sigues trabajando allí? = Are you still working there?
+Antes de dormir leo un poco. = Before sleeping I read a little.
+Me alegro de verte. = I'm glad to see you.
+Al ver la foto, se rió. = On seeing the photo, he or she laughed.
+Gastan mucho comiendo fuera. = They spend a lot eating out.
+@transform
+> Clause to infinitive
+Cuando salí, cerré la puerta. = When I left, I closed the door.
+Al salir, cerré la puerta. = On leaving, I closed the door.
+> Two sentences to one
+Estudio. Quiero aprobar. = I study. I want to pass.
+Estudio para aprobar. = I study in order to pass.
+> Now and still
+Vivo aquí. = I live here.
+Sigo viviendo aquí. = I still live here.
+@dialogue
+A: ¿Cómo aprendiste a cocinar? = How did you learn to cook?
+B: Mirando a mi abuela. = By watching my grandmother.
+A: ¿Sigue cocinando ella? = Does she still cook?
+B: Sí, cocinar la hace feliz. = Yes, cooking makes her happy.
+@mistakes
+antes de comiendo | antes de comer | After a preposition, use the infinitive.
+Nadando es divertido. | Nadar es divertido. | The subject is an infinitive.
+Sigo a trabajar. | Sigo trabajando. | **Seguir** takes the gerund.
+@exercises
+F Voy al parque para ___ (correr). | correr | A purpose.
+F Sigo ___ (estudiar) japonés. | estudiando | Gerund after **seguir**.
+F ___ salir, vi a Marta. (on) | Al | **Al** + infinitive.
+F ___ (viajar) es caro. | Viajar | An infinitive as subject.
+M "Without eating" is: | sin comiendo / sin comer / sin comido | 2 | Preposition + infinitive.
+T I learn by listening to songs. | Aprendo escuchando canciones. | The gerund tells how.
+T Are you still working? (informal) | ¿Sigues trabajando? | **Todavía trabajas** says the same.
+B nada / decir / salió / sin | Salió sin decir nada. | "He left without saying anything."
+@summary
+- Preposition + **infinitive**: **antes de, sin, para, al**.
+- An infinitive can be the subject: **Fumar es malo**.
+- Gerund: how, while, and after **seguir**.
+- A gerund does not describe a noun.
+
+LESSON 47 | Common Verb–Preposition Combinations | Empezar a, dejar de, pensar en, depender de, tratar de, soñar con.
+@intro
+Many verbs need a fixed preposition before their object or before an infinitive. It seldom matches English, so learn the pair together: **soñar con** (to dream of).
+@rules
+## Verb + a
+- Starting, learning, movement: **empezar a, aprender a, ayudar a, invitar a, ir a**.
+## Verb + de
+- Ending and others: **dejar de** (stop), **acabar de** (have just), **tratar de** (try to; be about), **depender de, acordarse de** (remember), **olvidarse de** (forget), **enamorarse de** (fall in love with).
+## Verb + en
+- **pensar en** (think of), **confiar en** (trust), **insistir en, quedar en** (agree to), **tardar en** (take time).
+## Verb + con
+- **soñar con** (dream of), **casarse con** (marry), **contar con** (count on), **estar de acuerdo con**.
+## Without a preposition
+- **buscar** (look for), **esperar** (wait for), **escuchar** (listen to), **mirar** (look at), **pedir** (ask for).
+@tables
+T Common pairs
+Verb | English | Example
+empezar a | start to | Empiezo a entender.
+dejar de | stop doing | Dejé de fumar.
+pensar en | think of | Pienso en ti.
+depender de | depend on | Depende de ti.
+soñar con | dream of | Sueño con el mar.
+tratar de | try to | Trato de dormir.
+@examples
+Empezó a llover. = It started to rain.
+Dejé de fumar hace un año. = I stopped smoking a year ago.
+¿En qué piensas? = What are you thinking about?
+Todo depende del tiempo. = Everything depends on the weather.
+Trata de descansar. = Try to rest.
+Anoche soñé contigo. = I dreamed about you last night.
+Me acuerdo de tu abuela. = I remember your grandmother.
+Se casó con un argentino. = She married an Argentinian.
+Mi padre me enseñó a nadar. = My father taught me to swim.
+Puedes contar conmigo. = You can count on me.
+El tren tarda en llegar. = The train is taking a while to arrive.
+Espero el autobús. = I'm waiting for the bus.
+@transform
+> Start, continue, stop
+Empiezo a correr. = I start running.
+Sigo corriendo. = I keep running.
+Dejo de correr. = I stop running.
+> The preposition moves with the question
+Piensas en Ana. = You're thinking of Ana.
+¿En quién piensas? = Who are you thinking of?
+> Noun and infinitive
+Sueño con una casa. = I dream of a house.
+Sueño con comprar una casa. = I dream of buying a house.
+@dialogue
+A: ¿Te acuerdas de Javier? = Do you remember Javier?
+B: Claro. ¿Se casó con Rosa? = Of course. Did he marry Rosa?
+A: Sí, y empezaron a trabajar juntos. = Yes, and they started working together.
+B: ¡Siempre soñaban con abrir un bar! = They always dreamed of opening a bar!
+@mistakes
+Pienso de ti. | Pienso en ti. | "Think of" someone is **pensar en**.
+Empiezo trabajar. | Empiezo a trabajar. | **Empezar** needs **a**.
+Se casó a María. | Se casó con María. | You marry **con** someone.
+@exercises
+F Sueño ___ viajar por el mundo. | con | "Dream of".
+F Mi hijo aprende ___ leer. | a | Learning takes **a**.
+F Depende ___ precio. (the) | del | **de + el**.
+F ¿___ qué piensas? | En | The preposition goes first.
+M "I stopped eating meat" is: | Dejé comer carne / Dejé de comer carne / Dejé a comer carne | 2 | **Dejar de** + infinitive; without **de** it means "let".
+T It started to rain. | Empezó a llover. | **Empezar a**.
+T I'm waiting for the bus. | Espero el autobús. | No preposition.
+B conmigo / contar / puedes | Puedes contar conmigo. | "You can count on me."
+@summary
+- **a**: empezar, aprender, enseñar, ayudar, invitar.
+- **de**: dejar, tratar, depender, acordarse, olvidarse.
+- **en**: pensar, confiar, insistir, tardar.
+- **con**: soñar, casarse, contar.
+- No preposition: **buscar, esperar, escuchar, mirar, pedir**.

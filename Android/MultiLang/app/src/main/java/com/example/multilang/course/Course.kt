@@ -68,6 +68,8 @@ enum class DiagramKind(val marker: String) {
     MOUTH("mouth"),
     /** Stroke order of kana. */
     STROKES("strokes"),
+    /** A row of boxes, each a word with a label under it: verb position, stem and endings, steps in time. */
+    SLOTS("slots"),
 }
 
 sealed interface Block {

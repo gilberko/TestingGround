@@ -57,7 +57,7 @@ fun MultiLangApp() {
     BackHandler(enabled = route.parent != null) { goBack() }
 
     var showRomanization by rememberSaveable { mutableStateOf(true) }
-    val speaker = rememberSpeaker(route.language?.script)
+    val speaker = rememberSpeaker(route.language?.voice)
     val scriptStyle = ScriptStyle(
         script = route.language?.script,
         showRomanization = showRomanization,
@@ -95,7 +95,7 @@ fun MultiLangApp() {
                         here.review -> PartReviewScreen(part, onBack = goBack)
                         lesson == null -> PartScreen(
                             part = part,
-                            onReviewClick = if (language.script == null) null else ({ route = here.copy(review = true) }),
+                            onReviewClick = { route = here.copy(review = true) },
                             onLessonClick = { route = here.copy(lesson = it.number) },
                             onBack = goBack,
                         )

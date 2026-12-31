@@ -1,0 +1,797 @@
+PART 5 | Objects, Pronouns and Reflexive Verbs | Intermediate
+
+LESSON 48 | Direct Object Pronouns | Me, te, o, a, nos, vos, os, as; identify direct objects.
+@intro
+In Portugal the object pronoun normally hangs on the **end** of the verb with a hyphen: **Vejo o rapaz → Vejo-o** (I see him). First learn the forms; positions follow in lessons 52 to 56.
+@rules
+## Forms
+- **me** me, **te** you, **o** him, it, **a** her, it, **nos** us, **vos** you (all), **os, as** them.
+D slots Vejo:verb | -:hyphen | o:pronoun
+## Formal you
+- **o, a**: **Vejo-o amanhã, senhor Costa.** Also **os, as**, or **vos** for a group.
+## Direct object
+- The verb has no preposition: **ver, conhecer, comprar, ajudar, chamar, ouvir, amar**.
+## Gender of things
+- **o livro: Li-o. a carta: Li-a.**
+## For a whole idea
+- **Sabias que ela casou? – Sabia.** Usually nothing; "it" is not needed.
+## Brazilian note
+- Brazilian speech says **Eu vi ele**; in Portugal **Vi-o**.
+@tables
+T Direct object pronouns
+Pronoun | English | Example
+me | me | Ele ouve-me.
+te | you | Amo-te.
+o / a | him, her, it | Conheço-o. Conheço-a.
+nos | us | Eles ajudam-nos.
+vos | you (all) | Convido-vos.
+os / as | them | Compro-os. Compro-as.
+@examples
+Vejo-o. = I see him.
+Conheço-a bem. = I know her well.
+Amo-te. = I love you.
+Ouves-me? = Can you hear me?
+Eles convidaram-nos. = They invited us.
+Convido-vos para jantar. = I'm inviting you all to dinner.
+O bolo? Comi-o. = The cake? I ate it.
+As flores? Comprei-as no mercado. = The flowers? I bought them at the market.
+Ajudo-a, minha senhora? = Can I help you, madam?
+Chamaram-te? = Did they call you?
+Encontrei-os na praia. = I met them on the beach.
+Levo-te a casa. = I'll take you home.
+@transform
+> Noun to pronoun
+Vejo o rapaz. = I see the boy.
+Vejo-o. = I see him.
+> Four forms
+Compro o casaco. Compro-o. = I'm buying the coat. I'm buying it.
+Compro a saia. Compro-a. = I'm buying the skirt. I'm buying it.
+Compro os sapatos. Compro-os. = I'm buying the shoes. I'm buying them.
+Compro as botas. Compro-as. = I'm buying the boots. I'm buying them.
+@dialogue
+A: Conheces o Tiago? = Do you know Tiago?
+B: Conheço-o do trabalho. Porquê? = I know him from work. Why?
+A: Convidei-o para a festa. = I invited him to the party.
+B: Boa! E a irmã dele? Convidaste-a? = Good! And his sister? Did you invite her?
+@mistakes
+Vejo ele. (in Portugal) | Vejo-o. | Spoken Brazilian; not standard in Portugal.
+O vejo. | Vejo-o. | In a plain positive sentence the pronoun follows.
+Conheço-lhe. (him) | Conheço-o. | **conhecer** has a direct object.
+@exercises
+F A Rita? Conheço-___ bem. | a | Feminine.
+F Os bilhetes? Comprei-___ ontem. | os | Plural.
+F Amo-___. (you, informal) | te | "I love you."
+F Eles viram-___. (us) | nos | "Us."
+M "I'll take you home" (informal): | Levo-te a casa / Te levo a casa / Levo tu a casa | 1 | After the verb in Portugal.
+M "As chaves? ___" | Perdi-os / Perdi-as / Perdi-a | 2 | Feminine plural.
+T I see him. | Vejo-o. | Hyphen.
+T They invited us. | Eles convidaram-nos. | **nos**.
+B mercado / as / comprei / no / flores | Comprei as flores no mercado. | "I bought the flowers at the market." With a pronoun: **Comprei-as no mercado.**
+@summary
+- **me, te, o, a, nos, vos, os, as**.
+- After the verb with a hyphen: **Vejo-o**.
+- For verbs without a preposition.
+
+LESSON 49 | Indirect Object Pronouns | Me, te, lhe, nos, vos, lhes and recipient structures.
+@intro
+The receiver, "to him, to her, to them", is **lhe** or **lhes**: **Dou-lhe o livro** (I give him the book). There is no difference between man and woman.
+@rules
+## Forms
+- **me, te, lhe, nos, vos, lhes**.
+D slots Dou:verb | -lhe:to him, her | o livro:direct object
+## Formal you
+- **lhe** too: **Posso oferecer-lhe um café?** (Can I offer you a coffee?)
+## Verbs with a receiver
+- **dar, dizer, contar, mostrar, oferecer, pedir, perguntar, responder, escrever, telefonar, agradecer, ensinar**.
+- In English some are direct: **Telefonei-lhe** (I phoned him), **Perguntei-lhe** (I asked her).
+## Clear or double
+- **a ele, a ela** added for contrast: **Dei-lhe a ela, não a ti.**
+## Whose body
+- **Lavo-lhe as mãos** (I wash his hands).
+## Pleasing
+- **Agrada-me** (it pleases me), **Apetece-te?** (do you feel like it?), **Dói-me a cabeça** (my head hurts).
+@tables
+T Direct or indirect
+Direct | Indirect
+Vi-o. (ver alguém) | Dei-lhe um beijo. (dar a alguém)
+Ajudei-a. | Telefonei-lhe.
+Convidei-os. | Escrevi-lhes.
+Ouve-me! | Diz-me!
+@examples
+Dou-lhe o livro. = I give him the book.
+Telefonei-lhe ontem. = I phoned her yesterday.
+Ela contou-me tudo. = She told me everything.
+Escrevemos-lhes uma carta. = We wrote them a letter.
+Posso oferecer-lhe um chá? = Can I offer you a tea? (formal)
+Mostro-te a cidade. = I'll show you the city.
+O professor ensinou-nos uma canção. = The teacher taught us a song.
+Perguntei-lhe as horas. = I asked him the time.
+Agradeço-lhe muito. = Thank you very much. (formal)
+Dói-me a cabeça. = I have a headache.
+Peço-te um favor. = I'm asking you a favour.
+Eles responderam-me logo. = They answered me straight away.
+@transform
+> Noun to pronoun
+Dou o livro ao Rui. = I give Rui the book.
+Dou-lhe o livro. = I give him the book.
+> One, several
+Escrevo-lhe. = I write to her.
+Escrevo-lhes. = I write to them.
+> Friend, stranger
+Digo-te a verdade. = I'm telling you the truth.
+Digo-lhe a verdade. = I'm telling you the truth. (formal)
+@dialogue
+A: Já telefonaste à tua mãe? = Have you phoned your mother yet?
+B: Telefonei-lhe esta manhã. = I phoned her this morning.
+A: E contaste-lhe a novidade? = And did you tell her the news?
+B: Contei. Ela mandou-te um beijinho! = I did. She sends you a kiss!
+@mistakes
+Telefonei-a. | Telefonei-lhe. | **telefonar a**.
+Dou-o o livro. (him) | Dou-lhe o livro. | Receiver: **lhe**.
+Os meus pais? Escrevi-lhe ontem. | Os meus pais? Escrevi-lhes ontem. | Several people: **lhes**.
+@exercises
+F Dei-___ um anel. (her) | lhe | Receiver.
+F Escrevi-___. (them) | lhes | Plural.
+F Ela mostrou-___ a casa. (us) | nos | Same as direct.
+F Dói-___ o pé? (you, informal) | te | "Does your foot hurt?"
+M "I asked him" is: | Perguntei-o / Perguntei-lhe / Perguntei ele | 2 | **perguntar a**.
+M "Posso ajudá-la?" and "Posso oferecer-lhe um café?" are said to: | a friend / a lady, formally / two children | 2 | Formal **you**.
+T I give him the book. | Dou-lhe o livro. | **dar a**.
+T She told me everything. | Ela contou-me tudo. | **contar a**.
+B ontem / telefonei-lhe | Telefonei-lhe ontem. | "I phoned her yesterday."
+@summary
+- **me, te, lhe, nos, vos, lhes**.
+- **lhe**: to him, to her, to you (formal).
+- **telefonar, perguntar, responder, dizer a** + person.
+- **Dói-me, Apetece-me**.
+
+LESSON 50 | Stressed Object Pronouns | Mim, ti, si, comigo, contigo, consigo and prepositional combinations.
+@intro
+After a preposition you need another set: **para mim, sem ti**. With **com** they join: **comigo, contigo**.
+@rules
+## After prepositions
+- **mim, ti, si, ele, ela, nós, vocês / vós, eles, elas**: **para mim, de ti, sem ele**.
+## With com
+- **comigo, contigo, consigo, com ele, com ela, connosco, convosco** (or **com vocês**), **com eles**.
+## Si and consigo
+- In Portugal the polite "you": **Isto é para si** (This is for you). **Posso falar consigo?** Also "himself, herself": **Ele só pensa em si** (mesmo).
+## For contrast
+- **a mim, a ti** next to the short pronoun: **A mim ninguém me disse nada!** (Nobody told **me** anything!)
+## Joined
+- **dele, dela; nele, nela**.
+## With entre, exceto
+- **entre mim e ti**; **exceto eu** (except me).
+@tables
+T After prepositions
+Person | para | com
+eu | para mim | comigo
+tu | para ti | contigo
+o senhor | para si | consigo
+ele / ela | para ele / ela | com ele / ela
+nós | para nós | connosco
+vocês | para vocês | convosco, com vocês
+@examples
+Isto é para mim? = Is this for me?
+Penso em ti. = I'm thinking of you.
+Vens comigo? = Are you coming with me?
+Quero falar contigo. = I want to talk to you.
+Esta carta é para si. = This letter is for you. (formal)
+Posso ir consigo? = Can I go with you? (formal)
+Querem jantar connosco? = Do you want to have dinner with us? (several people)
+Vou convosco. = I'm going with you all.
+Não vivo sem ela. = I can't live without her.
+A mim, parece-me caro. = It seems expensive to me.
+Todos foram, exceto eu. = Everyone went except me.
+Isto fica entre nós. = This stays between us.
+@transform
+> Noun to pronoun
+Vou com a Ana. = I'm going with Ana.
+Vou com ela. = I'm going with her.
+> With me, without me
+Vão comigo. = They're going with me.
+Vão sem mim. = They're going without me.
+> Friend, stranger
+É para ti. = It's for you.
+É para si. = It's for you. (formal)
+@dialogue
+A: Este lugar é para mim? = Is this seat for me?
+B: É para si, sim. O seu marido vem consigo? = It's for you, yes. Is your husband coming with you?
+A: Não, vim com a minha filha. = No, I came with my daughter.
+B: Então ela senta-se ao lado de si. = Then she'll sit next to you.
+@mistakes
+para eu (receiver) | para mim | But **para eu ler**, with a verb.
+com mim | comigo | Joined.
+connosco written "conosco" | connosco | **conosco** is the Brazilian spelling.
+@exercises
+F Este café é para ___. (me) | mim | After a preposition.
+F Queres dançar ___? (with me) | comigo | One word.
+F Gosto muito de ___. (you, informal) | ti | After **de**.
+F Eles vêm ___. (with us) | connosco | Double **n** in Portugal.
+F Tenho uma mensagem para ___. (you, formal) | si | Polite.
+M "Can I talk to you?" to a stranger: | Posso falar contigo? / Posso falar consigo? / Posso falar com tu? | 2 | Formal.
+T I'm thinking of you. (informal) | Penso em ti. | Also **Estou a pensar em ti**.
+T She's going with me. | Ela vai comigo. | **comigo**.
+B ela / sem / vivo / não | Não vivo sem ela. | "I can't live without her."
+@summary
+- **mim, ti, si** after prepositions.
+- **comigo, contigo, consigo, connosco, convosco**.
+- **si, consigo**: polite "you" in Portugal.
+- **a mim, a ti** for contrast.
+
+LESSON 51 | Combined Object Pronouns | Mo, to, lho, no-lo, vo-lo and gender/number variants; give it to him.
+@intro
+Two pronouns melt together: **lhe + o = lho**. So "I give it to him" is one short word: **Dou-lho**. You will hear these forms every day in Portugal; in Brazil they have almost disappeared.
+@rules
+## The combinations
+- **me + o: mo, ma, mos, mas**. **te + o: to, ta, tos, tas**. **lhe / lhes + o: lho, lha, lhos, lhas**. **nos + o: no-lo, no-la**. **vos + o: vo-lo, vo-la**.
+D slots Dou:verb | -lh:to him, her, them | o:it
+## Lho for one or several
+- **Dou-lho**: to him, her, you (formal), or them.
+## Order
+- Receiver first, thing second. The ending shows the gender of the thing: **a carta: Dei-lha. os livros: Dei-lhos.**
+## In everyday speech
+- **no-lo, vo-lo** sound formal; people say **deu-nos o livro**, or **deu-no-lo** rarely.
+## Commands
+- **Dá-mo! Diz-mo! Traz-mas!**
+## With isso
+- Often simply: **Já te disse** (I've already told you), without "it".
+@tables
+T Combined pronouns
+Receiver | o | a | os, as
+me | mo | ma | mos, mas
+te | to | ta | tos, tas
+lhe, lhes | lho | lha | lhos, lhas
+nos | no-lo | no-la | no-los, no-las
+vos | vo-lo | vo-la | vo-los, vo-las
+@examples
+Dou-lho. = I give it to him.
+Dei-lho. = I gave it to him.
+Dá-mo! = Give it to me!
+Ela mostrou-mas. = She showed them to me. (as fotos)
+Trago-to amanhã. = I'll bring it to you tomorrow.
+A carta? Já lha entreguei. = The letter? I've already handed it to her.
+Os bilhetes? Compro-tos eu. = The tickets? I'll buy them for you.
+Quem to disse? = Who told you (it)?
+Não mo dês! = Don't give it to me!
+Emprestaram-no-lo. = They lent it to us. (formal)
+Ele prometeu-mo. = He promised it to me.
+Explico-lho outra vez. = I'll explain it to you again. (formal)
+@transform
+> Step by step
+Dou o livro ao Rui. = I give the book to Rui.
+Dou-lhe o livro. = I give him the book.
+Dou-lho. = I give it to him.
+> The thing decides
+Dou-lhe a chave. Dou-lha. = I give him the key. I give it to him.
+Dou-lhe os copos. Dou-lhos. = I give him the glasses. I give them to him.
+> To me, to you
+Ela deu-mo. = She gave it to me.
+Ela deu-to. = She gave it to you.
+@dialogue
+A: Que lindo colar! Quem to deu? = What a lovely necklace! Who gave it to you?
+B: Deu-mo a minha avó. = My grandma gave it to me.
+A: Emprestas-mo para a festa? = Will you lend it to me for the party?
+B: Empresto-to, mas tens de mo devolver! = I'll lend it to you, but you have to give it back to me!
+@mistakes
+Dou-lhe-o. | Dou-lho. | The two melt together.
+Dou-o-lhe. | Dou-lho. | Receiver first.
+A carta? Dei-lho. | A carta? Dei-lha. | Feminine thing: **-a**.
+@exercises
+F me + o = ___ | mo | "It to me".
+F te + as = ___ | tas | "Them to you".
+F O livro? Dei-___ ontem. (to her) | lho | **lhe + o**.
+F A mala? Trago-___ já. (to you, informal) | ta | **te + a**.
+F As fotos? Mostra-___! (to me) | mas | **me + as**.
+M "Dei-lhos" can refer to: | os sapatos / a camisa / as chaves | 1 | Masculine plural.
+T I give it to him. (o livro) | Dou-lho. | **lhe + o**.
+T Give it to me! (o copo, informal) | Dá-mo! | **me + o**.
+B disse / to / quem | Quem to disse? | "Who told you?" After **quem** the pronoun goes in front.
+@summary
+- **mo, to, lho, no-lo, vo-lo** and their **-a, -os, -as** forms.
+- Receiver first, thing second.
+- **lho** for "to him, her, them, you (formal)".
+- Everyday in Portugal: **Dá-mo! Dou-to.**
+
+LESSON 52 | Enclisis – After the Verb | Default positive finite-clause placement, hyphens, infinitives and affirmative imperatives.
+@intro
+**Enclisis** means "after the verb". It is the default in Portugal: in a plain positive main clause the pronoun follows with a hyphen: **Chamo-me Ana.**
+@rules
+## Where it applies
+- Positive statement: **Ele ajuda-me.** After a noun or pronoun subject too: **O Rui telefonou-te.**
+- Never at the start of a sentence: **Me chamo** is Brazilian speech.
+- Positive tu / você commands: **Senta-te! Sente-se!**
+- After **e, mas, ou**: **Cheguei e sentei-me.**
+- Yes / no question: **Ajudas-me?**
+- Infinitive: **É bom ver-te. Quero ajudar-te.**
+## Always a hyphen
+- **vejo-o, dá-me, falar-lhe**.
+## Small change in nós
+- **Sentamos + nos: Sentamo-nos**: the **s** drops. **Vamo-nos embora.**
+## Coming up
+- Certain words pull the pronoun in front: **não, que, quem, já...** (lesson 53).
+@tables
+T Pronoun after the verb
+Sentence | Example | English
+statement | Vi-te ontem. | I saw you yesterday.
+yes / no question | Viste-me? | Did you see me?
+command | Espera-me! | Wait for me!
+infinitive | Gostei de te ver. / É bom ver-te. | I liked seeing you. / It's good to see you.
+@examples
+Chamo-me Teresa. = My name is Teresa.
+Levanto-me às sete. = I get up at seven.
+O meu irmão ajudou-me. = My brother helped me.
+A Ana deu-lhe um beijo. = Ana gave him a kiss.
+Senta-te! = Sit down!
+Ligas-me logo? = Will you call me later?
+Abri a janela e fechei-a outra vez. = I opened the window and closed it again.
+Quero conhecer-te melhor. = I want to know you better.
+Sentámo-nos à mesa. = We sat down at the table.
+É bom ver-vos. = It's good to see you all.
+Diga-me, por favor. = Tell me, please. (formal)
+Encontramo-nos às oito. = We'll meet at eight.
+@transform
+> Statement, question, command
+Tu ajudas-me. = You help me.
+Ajudas-me? = Will you help me?
+Ajuda-me! = Help me!
+> The s disappears
+Levantamos a mesa. = We clear the table.
+Levantamo-nos cedo. = We get up early.
+> Into the infinitive
+Vejo-te. = I see you.
+Quero ver-te. = I want to see you.
+@dialogue
+A: Boa tarde! Chamo-me Inês Rocha. = Good afternoon! My name is Inês Rocha.
+B: Boa tarde. Sente-se, por favor. = Good afternoon. Please sit down.
+A: Obrigada. Telefonei-lhe ontem. = Thank you. I phoned you yesterday.
+B: Ah, lembro-me bem! = Ah, I remember well!
+@mistakes
+Me chamo Teresa. | Chamo-me Teresa. | Never first in the sentence in Portugal.
+A Ana me deu um livro. | A Ana deu-me um livro. | A noun subject does not pull it forward.
+Levantamos-nos cedo. | Levantamo-nos cedo. | The **s** drops.
+@exercises
+F Chamo-___ Luís. | me | "My name is Luís."
+F Ele viu-___ no café. (you, informal) | te | After the verb.
+F Encontramo-___ amanhã. | nos | **s** already dropped.
+F Quero dizer-___ uma coisa. (to you, formal) | lhe | On the infinitive, with a hyphen.
+M Which is right in Portugal? | Me levanto cedo / Levanto-me cedo / Levanto me cedo | 2 | Hyphen, after the verb.
+M "O Rui ___": he phoned me. | me telefonou / telefonou-me | 2 | Plain statement.
+T Sit down! (informal) | Senta-te! | Command.
+T It's good to see you. (informal) | É bom ver-te. | Infinitive + pronoun.
+B às / levanto-me / sete | Levanto-me às sete. | "I get up at seven."
+@summary
+- Default in Portugal: verb + hyphen + pronoun.
+- Statements, yes / no questions, positive commands, infinitives.
+- Never first in the sentence.
+- **-mos + nos: -mo-nos**.
+
+LESSON 53 | Proclisis – Before the Verb | Negation, relative/subordinate clauses, questions, certain adverbs and other triggers.
+@intro
+Some words act like magnets and pull the pronoun in front of the verb, without a hyphen: **Chamo-me Ana**, but **Não me chamo Ana.** This is called **proclisis**.
+@rules
+## The magnets
+- Negatives: **não, nunca, ninguém, nada, nem**: **Nunca me levanto cedo.**
+- Subordinate clauses: **que, porque, quando, se, embora, enquanto**: **Quando te vi...**
+- Relative words: **o livro que me deste**.
+- Question words: **Quem te disse? Onde o viste? Como se chama?**
+- Some adverbs before the verb: **já, ainda, sempre, também, só, talvez, aqui**: **Já o vi. Também te amo.**
+- **Todos, tudo, alguém, qualquer** before the verb: **Todos me conhecem.**
+- Wishes with **que**: **Deus te ajude! Que te corra bem!**
+D slots Não:magnet | me:pronoun | chamo:verb | Ana:rest
+## Not a magnet
+- A noun subject, **eu, ele**, **e, mas**, a time phrase like **ontem** or **hoje**: **Ontem vi-o.**
+## After prepositions
+- With an infinitive usually before: **para te ver, sem me dizer, de o conhecer**. After **a** (with **o, a**) behind: **começou a chamá-lo**.
+@tables
+T With and without a magnet
+After | Before
+Vejo-o. | Não o vejo.
+Levanto-me cedo. | Nunca me levanto cedo.
+Telefonou-te. | Quem te telefonou?
+Deu-me um livro. | o livro que me deu
+Conheço-a. | Já a conheço.
+@examples
+Não me lembro. = I don't remember.
+Nunca te esqueço. = I never forget you.
+Como se chama? = What's your name? (formal)
+Quem te disse isso? = Who told you that?
+Já o li. = I've already read it.
+Também te amo. = I love you too.
+Acho que a conheço. = I think I know her.
+Quando me viu, sorriu. = When he saw me, he smiled.
+O bolo que me deste era ótimo. = The cake you gave me was excellent.
+Ninguém nos ajudou. = Nobody helped us.
+Se o vires, diz-lhe olá. = If you see him, say hello to him.
+Vim para te ajudar. = I've come to help you.
+Talvez lhe telefone. = Maybe I'll phone him.
+@transform
+> Positive and negative
+Vejo-te amanhã. = I'll see you tomorrow.
+Não te vejo amanhã. = I won't see you tomorrow.
+> Statement and question word
+Ele deu-lhe um anel. = He gave her a ring.
+Quem lhe deu um anel? = Who gave her a ring?
+> Main and subordinate clause
+Ela ajudou-me. = She helped me.
+Sei que ela me ajudou. = I know she helped me.
+@dialogue
+A: Lembras-te da Joana? = Do you remember Joana?
+B: Não me lembro bem. Como se chama o marido dela? = I don't remember well. What's her husband's name?
+A: Chama-se Vasco. Já o conheceste no Natal. = His name is Vasco. You already met him at Christmas.
+B: Ah, sim! Ele também me convidou para o casamento. = Oh yes! He invited me to the wedding too.
+@mistakes
+Não chamo-me Ana. | Não me chamo Ana. | **não** pulls it forward.
+Acho que conheço-a. | Acho que a conheço. | After **que**.
+Já li-o. | Já o li. | After **já**.
+@exercises
+F Não ___ vejo. (him) | o | Before the verb, no hyphen.
+F Quem ___ ajudou? (you, informal) | te | Question word.
+F Sei que ela ___ ama. (me) | me | After **que**.
+F Nunca ___ levanto cedo. | me | After **nunca**.
+M Which is right? | Ontem o vi / Ontem vi-o | 2 | **Ontem** is no magnet.
+M Which is right? | Todos conhecem-me / Todos me conhecem | 2 | **Todos** is one.
+M Which is right? | O Rui telefonou-me / O Rui me telefonou | 1 | A noun subject is no magnet.
+T I don't remember. | Não me lembro. | **lembrar-se**.
+T I love you too. (informal) | Também te amo. | After **também**.
+B disse / te / isso / quem | Quem te disse isso? | "Who told you that?"
+@summary
+- Magnets: negatives, **que, quando, se**, question words, relative words, **já, também, só, sempre, talvez, todos, ninguém**.
+- Before the verb, without a hyphen.
+- No magnet: nouns, **eu, e, mas, ontem, hoje**.
+
+LESSON 54 | Mesoclisis – Future and Conditional | Dar-te-ei, dar-lho-ia, register and common conversational alternatives.
+@intro
+In formal future and conditional forms the pronoun can sit **inside** the verb: **Dar-te-ei** (I will give you). It looks alarming, but you only need to recognise it; everyday speech has easier ways.
+@rules
+## How it is built
+D slots dar:infinitive | -te-:pronoun | ei:ending
+- **darei + te: dar-te-ei; daria + lho: dar-lho-ia; chamarei + o: chamá-lo-ei** (the **r** drops, lesson 55).
+## When
+- Only future and conditional, only where the pronoun would otherwise come after the verb. With a magnet it goes in front: **Não te darei. Quem me ajudará?**
+## Irregular
+- **far-te-ei** (farei), **dir-lhe-ia** (diria), **trá-lo-á** (trará).
+## Register
+- Formal letters, speeches, newspapers, literature.
+## In everyday speech
+- **Dou-te amanhã. Vou dar-te. Dava-te** (for "would").
+@tables
+T Formal and everyday
+Formal | Everyday | English
+Dar-te-ei o livro. | Vou dar-te o livro. | I'll give you the book.
+Dar-lho-ia. | Dava-lho. | I would give it to him.
+Telefonar-lhe-emos. | Telefonamos-lhe. | We'll phone you.
+Dir-me-á a verdade? | Vai dizer-me a verdade? | Will you tell me the truth?
+@examples
+Dar-te-ei uma resposta. = I will give you an answer. (formal)
+Vou dar-te uma resposta. = I'll give you an answer.
+Dar-lho-ia com prazer. = I would give it to him with pleasure. (formal)
+Dava-lho com prazer. = I'd give it to him with pleasure.
+Telefonar-lhe-emos amanhã. = We will phone you tomorrow. (formal)
+O concerto realizar-se-á no sábado. = The concert will take place on Saturday. (formal)
+Dir-se-ia que vai chover. = One would say it's going to rain. (formal)
+Nunca te esquecerei. = I will never forget you.
+Não lhe daria nada. = I wouldn't give him anything.
+Ajudar-nos-ão? = Will they help us? (formal)
+Encontrar-nos-emos em Faro. = We shall meet in Faro. (formal)
+Quem me ajudará? = Who will help me?
+@transform
+> Building the form
+Darei. = I will give.
+Dar-te-ei. = I will give you. (formal)
+> A magnet moves the pronoun
+Dir-lhe-ei a verdade. = I will tell him the truth. (formal)
+Não lhe direi a verdade. = I will not tell him the truth.
+> From formal to everyday
+Mostrar-to-ia. = I would show it to you. (formal)
+Mostrava-to. = I'd show it to you.
+@dialogue
+A: "Informá-lo-emos do resultado." O que quer dizer isto? = "Informá-lo-emos do resultado." What does this mean?
+B: Que te vão informar do resultado. = That they're going to inform you of the result.
+A: As pessoas falam assim? = Do people talk like that?
+B: Não! Só escrevem assim nas cartas formais. = No! They only write like that in formal letters.
+@mistakes
+Darei-te o livro. | Dar-te-ei o livro. / Vou dar-te o livro. | The pronoun never hangs on the end of this form.
+Não dar-te-ei nada. | Não te darei nada. | With a magnet: before.
+Te darei o livro. (in Portugal) | Vou dar-te o livro. | Not first in the sentence.
+@exercises
+M "Dir-lhe-ei" is made of: | direi + lhe / dizer + lhe + sei / disse + lhe | 1 | Future with a pronoun inside.
+M Everyday form of "Dar-te-ei o dinheiro": | Dei-te o dinheiro / Vou dar-te o dinheiro / Dá-te o dinheiro | 2 | **ir** + infinitive.
+M With "nunca" it becomes: | Nunca esquecer-te-ei / Nunca te esquecerei / Nunca esquecerei-te | 2 | Magnet.
+F Telefonar-___-ei amanhã. (you, informal) | te | In the middle.
+F O congresso realizar-___-á em maio. | se | "Will take place."
+F Dava-___ o meu número. (you, informal: everyday "would give") | te | After the verb.
+T I'll give you an answer. (informal, everyday, with ir) | Vou dar-te uma resposta. | Everyday future.
+B prazer / dava-lho / com | Dava-lho com prazer. | "I'd give it to him with pleasure."
+@summary
+- **dar-te-ei, dar-lho-ia**: pronoun between stem and ending.
+- Only future and conditional, formal.
+- After magnets: **Não te darei.**
+- Speech: **Vou dar-te, Dava-te.**
+
+LESSON 55 | Pronoun-induced Word Changes | Lo/la after -r/-s/-z, no/na after nasal endings; accent changes and hyphens.
+@intro
+When **o, a, os, as** follow certain sounds, they change: **ver + o = vê-lo; veem + o = veem-no**. The change makes the words easier to say.
+@rules
+## After -r, -s, -z: lo, la, los, las
+- The consonant drops: **comprar + o: comprá-lo; fazes + a: faze-la; fiz + o: fi-lo**.
+## Accents on infinitives
+- **-ar: á**: **ajudá-la**. **-er: ê**: **vendê-lo**. **-ir**: no accent: **abri-lo**. **pôr: pô-lo**.
+D slots compra(r):r drops | á:accent | -lo:pronoun
+## After -m, -ão, -õe: no, na, nos, nas
+- **compram + o: compram-no; dão + a: dão-na; põe + os: põe-nos**.
+## Only o, a, os, as
+- **me, te, lhe** never change: **ver-te, falar-lhe**.
+## No change before the verb
+- **Não o quero ver.** **para o ver**.
+## Confusing
+- **Viram-nos** can be "they saw them" or "they saw us".
+@tables
+T Changes
+Ending | Pronoun | Example
+-r | lo, la | ver + o: vê-lo
+-s | lo, la | temos + a: temo-la
+-z | lo, la | traz + o: trá-lo
+-m, nasal | no, na | têm + o: têm-no
+other | o, a | vejo + o: vejo-o
+@examples
+Quero vê-lo. = I want to see him.
+Posso ajudá-la? = Can I help you? (formal, to a woman)
+Vou comprá-los amanhã. = I'm going to buy them tomorrow.
+É preciso fazê-lo hoje. = It has to be done today.
+Não consigo abri-la. = I can't open it. (a janela)
+Eles compraram-na. = They bought it. (a casa)
+As crianças adoram-no. = The children love him.
+Fi-lo sozinho. = I did it on my own.
+Põe-na aqui! = Put it here! (a mala)
+Gostava de conhecê-lo. = I'd like to meet you. (formal, to a man)
+Convidaram-nos para jantar. = They invited us to dinner. / They invited them to dinner.
+Tens as chaves? – Tenho-as aqui. = Do you have the keys? – I have them here.
+@transform
+> Infinitive with a pronoun
+Quero ver o filme. = I want to see the film.
+Quero vê-lo. = I want to see it.
+> After a nasal ending
+Eles vendem o carro. = They're selling the car.
+Eles vendem-no. = They're selling it.
+> A magnet undoes the change
+Vou fazê-lo. = I'm going to do it.
+Não o faço. = I don't do it.
+@dialogue
+A: Onde está a carta? Preciso de a ler. = Where's the letter? I need to read it.
+B: Os miúdos levaram-na para o quarto. = The kids took it to their room.
+A: E os selos? = And the stamps?
+B: Vou comprá-los agora. = I'm going to buy them now.
+@mistakes
+Quero ver-o. | Quero vê-lo. | **r** drops, **lo**.
+Eles compraram-a. | Eles compraram-na. | After **-m**: **na**.
+Vou ver-lhe. (see him) | Vou vê-lo. | **ver** is direct.
+@exercises
+F comprar + a: comprá-___ | la | **r** drops.
+F vender + os: vendê-___ | los | With **ê**.
+F Eles têm + o: Eles têm-___ | no | Nasal ending.
+F Posso ajudá-___, senhor? | lo | A man, formal.
+F Dão + as: Dão-___ | nas | Nasal.
+M "I want to open it" (o presente) is: | Quero abrir-o / Quero abri-lo / Quero abrí-lo | 2 | No accent with **-ir**.
+T I want to see her. | Quero vê-la. | **ver + a**.
+T They bought it. (a casa) | Compraram-na. | **-m + a**.
+B amanhã / comprá-los / vou | Vou comprá-los amanhã. | "I'm going to buy them tomorrow."
+@summary
+- After **r, s, z**: the letter drops, **-lo, -la, -los, -las**.
+- **-á-lo, -ê-lo, -i-lo**.
+- After a nasal: **-no, -na, -nos, -nas**.
+- **me, te, lhe** never change.
+
+LESSON 56 | Pronouns with Multiple Verbs | Infinitive chains, auxiliaries, clitic climbing and register; avoid Brazilian defaults.
+@intro
+With two verbs the pronoun can hang on the infinitive, or climb to the first verb: **Quero ver-te** or **Quero-te ver**. In Portugal the pronoun never floats loose in the middle.
+@rules
+## Modal verb + infinitive
+- **Quero vê-lo. Posso ajudar-te? Vou telefonar-lhe.** Climbing also heard: **Vou-lhe telefonar.**
+## With a magnet
+- In front of the first verb, or on the infinitive: **Não te quero ver. / Não quero ver-te.** Both correct.
+## Ter + participle
+- Always on **ter**: **Tenho-o visto. Tinha-me esquecido. Não o tinha visto.** Never on the participle.
+## Estar a, começar a
+- **Estou a vê-lo. Está-me a doer / Está a doer-me.** With a magnet: **Não me está a ouvir.**
+## Verb + preposition + infinitive
+- **Gosto de te ver. Tenho de o fazer** (also **fazê-lo**).
+## Two subjects
+- The pronoun stays with its own verb: **Pedi-lhe para me ajudar.**
+## Brazilian note
+- **Vou te ligar**, without a hyphen, is Brazilian.
+@tables
+T Pronouns with two verbs
+Structure | Example | With não
+querer + infinitive | Quero ver-te. | Não te quero ver.
+ir + infinitive | Vou chamá-lo. | Não o vou chamar.
+ter + participle | Tenho-o visto. | Não o tenho visto.
+estar a + infinitive | Estou a ouvir-te. | Não te estou a ouvir.
+@examples
+Quero dizer-te uma coisa. = I want to tell you something.
+Posso ajudá-lo? = Can I help you? (formal, to a man)
+Vou-me deitar. = I'm going to bed.
+Não te posso ajudar. = I can't help you.
+Tinha-me esquecido! = I had forgotten!
+Ainda não o tinha visto. = I hadn't seen him yet.
+Está a chamar-te. = He's calling you.
+Não me estás a ouvir! = You're not listening to me!
+Gosto de te ouvir. = I like listening to you.
+Tenho de lhe telefonar. = I have to phone her.
+Pode dizer-me as horas? = Can you tell me the time? (formal)
+Pedi-lhe para me ajudar. = I asked him to help me.
+@transform
+> One verb, two verbs
+Telefono-te. = I'll phone you.
+Vou telefonar-te. = I'm going to phone you.
+> With a magnet
+Quero vê-la. = I want to see her.
+Não a quero ver. = I don't want to see her.
+> With ter
+Vi-o. = I saw him.
+Tenho-o visto. = I've been seeing him.
+Não o tenho visto. = I haven't been seeing him.
+@dialogue
+A: Podes levar-me ao aeroporto? = Can you take me to the airport?
+B: Amanhã não te posso levar. = Tomorrow I can't take you.
+A: Então vou pedir ao Rui. = Then I'm going to ask Rui.
+B: Queres que eu lhe telefone? = Do you want me to phone him?
+@mistakes
+Vou te ligar. (in Portugal) | Vou ligar-te. | On a verb, with a hyphen.
+Tenho visto-o. | Tenho-o visto. | Never on the participle.
+Não quero te ver. | Não te quero ver. / Não quero ver-te. | No loose pronoun in the middle.
+@exercises
+F Vou ligar-___ mais logo. (you, informal) | te | On the infinitive.
+F Não ___ quero perder. (you, informal) | te | Before the first verb.
+F Tinha-___ esquecido. (I) | me | On **ter**.
+F Tenho de ___ dizer a verdade. (to her) | lhe | Between **de** and the infinitive.
+M Which is right? | Tenho lido-o / Tenho-o lido / Tenho lido lo | 2 | On **ter**.
+M Which is Brazilian usage? | Vou ajudar-te / Vou te ajudar / Vou-te ajudar | 2 | Loose in the middle.
+T Can I help you? (informal) | Posso ajudar-te? | On the infinitive.
+T I can't help you. (informal) | Não te posso ajudar. | Also **Não posso ajudar-te**.
+B coisa / dizer-te / uma / quero | Quero dizer-te uma coisa. | "I want to tell you something."
+@summary
+- On the infinitive (**quero ver-te**), or on the first verb (**quero-te ver**).
+- With a magnet: **não te quero ver**.
+- **ter**: **tenho-o visto**, never on the participle.
+- **gosto de te ver, tenho de lhe dizer**.
+
+LESSON 57 | Reflexive and Reciprocal Verbs | Lavar-se, queixar-se, encontrar-se, subject agreement and placement.
+@intro
+Reflexive verbs carry a pronoun for the subject itself: **Lavo-me** (I wash myself). Many everyday verbs work this way, some without any idea of "self".
+@rules
+## Forms
+- **me, te, se, nos, se**: **levanto-me, levantas-te, levanta-se, levantamo-nos, levantam-se**.
+## Placement
+- As with other pronouns: **Levanto-me cedo. Não me levanto cedo.**
+## Daily routine
+- **acordar** (not reflexive), **levantar-se, lavar-se, vestir-se, sentar-se, deitar-se, despachar-se** (hurry).
+## Feelings and mind
+- **sentir-se, lembrar-se de, esquecer-se de, queixar-se de** (complain), **preocupar-se com, divertir-se, rir-se de**.
+## Each other
+- With a plural: **Eles amam-se. Vemo-nos amanhã.** Clear: **um ao outro**.
+## Myself
+- **a mim mesmo, sozinho**: **Fiz isso sozinho.**
+## Body
+- **Lavo as mãos** or **Lavo-me**; **Magoei-me no pé** (I hurt my foot).
+@tables
+T Levantar-se
+Person | Present | Past
+eu | levanto-me | levantei-me
+tu | levantas-te | levantaste-te
+ele / ela | levanta-se | levantou-se
+nós | levantamo-nos | levantámo-nos
+vocês / eles | levantam-se | levantaram-se
+@examples
+Levanto-me às sete e meia. = I get up at half past seven.
+Deitas-te tarde? = Do you go to bed late?
+Ela vestiu-se depressa. = She got dressed quickly.
+Despacha-te! = Hurry up!
+Sinto-me bem. = I feel well.
+Não me lembro do nome dele. = I don't remember his name.
+Eles queixam-se do barulho. = They complain about the noise.
+Divertiram-se na festa? = Did you have fun at the party? (several people)
+Conhecemo-nos em 2015. = We met in 2015.
+Os dois irmãos parecem-se muito. = The two brothers look very alike.
+Vou sentar-me aqui. = I'm going to sit here.
+Magoei-me no braço. = I hurt my arm.
+@transform
+> Someone else and yourself
+Lavo o carro. = I wash the car.
+Lavo-me. = I wash myself.
+> Positive and negative
+Deito-me cedo. = I go to bed early.
+Não me deito cedo. = I don't go to bed early.
+> One way, both ways
+O Rui ajuda a Ana. = Rui helps Ana.
+O Rui e a Ana ajudam-se. = Rui and Ana help each other.
+@dialogue
+A: A que horas te levantas? = What time do you get up?
+B: Levanto-me às seis. E deito-me às dez. = I get up at six. And I go to bed at ten.
+A: Não te sentes cansado? = Don't you feel tired?
+B: Não, sinto-me ótimo! = No, I feel great!
+@mistakes
+Levanto às sete. | Levanto-me às sete. | The pronoun belongs to the verb.
+Não lembro-me. | Não me lembro. | Magnet **não**.
+Nós nos vemos amanhã. (in Portugal) | Vemo-nos amanhã. | After the verb, **s** dropped.
+@exercises
+F Ela chama-___ Vera. | se | Third person.
+F Nós deitamo-___ tarde. | nos | **s** dropped.
+F Não ___ esqueças! (tu) | te | Before, after **não**.
+F Eu sinto-___ mal. | me | "I feel ill."
+M "We met in 2015" is: | Conhecemos em 2015 / Conhecemo-nos em 2015 / Conhecemos-nos em 2015 | 2 | Each other.
+T Hurry up! (informal) | Despacha-te! | **despachar-se**.
+T I don't remember. | Não me lembro. | **lembrar-se**.
+B barulho / queixam-se / do / eles | Eles queixam-se do barulho. | "They complain about the noise."
+@summary
+- **me, te, se, nos, se**; placed like other pronouns.
+- Routine, feelings, memory: **levantar-se, sentir-se, lembrar-se**.
+- Plural: each other: **Vemo-nos!**
+
+LESSON 58 | Pronominal and Impersonal Se | Meaning changes and distinction between reflexive, reciprocal, passive and impersonal se.
+@intro
+**Se** has several jobs. Besides "himself" and "each other", it makes general statements: **Fala-se inglês aqui** (English is spoken here).
+@rules
+## Four kinds
+- Reflexive: **Ela vê-se ao espelho** (She sees herself in the mirror).
+- Reciprocal: **Eles veem-se ao domingo** (They see each other on Sundays).
+- Passive: **Vendem-se casas** (Houses for sale).
+- Impersonal: **Come-se bem aqui** (One eats well here).
+## The meaning changes
+- **ir** go, **ir-se embora** leave; **rir** laugh, **rir-se de** laugh at; **lembrar** remind, **lembrar-se** remember; **encontrar** find, meet, **encontrar-se com** meet up with; **chamar** call, **chamar-se** be called; **zangar** (rare), **zangar-se** get angry.
+## Things that happen by themselves
+- **O copo partiu-se** (The glass broke). **A porta abriu-se.**
+## Which is it?
+- Can you add **a si próprio** (himself)? Reflexive. **Um ao outro**? Reciprocal. "By people"? Passive or impersonal.
+@tables
+T With and without se
+Without | English | With | English
+encontrei a chave | I found the key | encontrei-me com ela | I met up with her
+lembra-me! | remind me! | lembro-me | I remember
+parti o copo | I broke the glass | o copo partiu-se | the glass broke
+chamei o Rui | I called Rui | chamo-me Rui | my name is Rui
+@examples
+Ela olha-se ao espelho. = She looks at herself in the mirror.
+Eles cumprimentaram-se. = They greeted each other.
+Aqui fala-se português. = Portuguese is spoken here.
+Come-se bem neste restaurante. = You eat well in this restaurant.
+O copo partiu-se. = The glass broke.
+Vou-me embora. = I'm leaving.
+Encontrei-me com a Rita. = I met up with Rita.
+Não te zangues! = Don't get angry!
+Como se escreve o teu nome? = How is your name spelled?
+Diz-se que ele é rico. = They say he's rich.
+Riram-se de mim. = They laughed at me.
+A janela abriu-se com o vento. = The window blew open.
+@transform
+> I do it, it happens
+Abri a porta. = I opened the door.
+A porta abriu-se. = The door opened.
+> Find and meet up
+Encontrei o meu primo. = I found / ran into my cousin.
+Encontrei-me com o meu primo. = I met up with my cousin.
+> People, one
+As pessoas falam muito aqui. = People talk a lot here.
+Fala-se muito aqui. = There's a lot of talking here.
+@dialogue
+A: O que se passa? = What's going on?
+B: Partiu-se a janela! = The window broke!
+A: Partiu-se ou partiste-a? = It broke, or you broke it?
+B: Bem... Fui eu. Não te zangues! = Well... It was me. Don't get angry!
+@mistakes
+O copo partiu. (broke) | O copo partiu-se. | **partir** alone also means "leave".
+Encontrei-me o livro. | Encontrei o livro. | "Find" a thing: no **se**.
+Vou embora-me. | Vou-me embora. | The pronoun hangs on **vou**.
+@exercises
+M In "Eles beijam-se", "se" means: | themselves alone / each other / people in general | 2 | Reciprocal.
+M In "Vive-se bem aqui", "se" means: | himself / one, people / each other | 2 | Impersonal.
+M "I met up with Ana" is: | Encontrei a Ana perdida / Encontrei-me com a Ana / Encontrei-se a Ana | 2 | **encontrar-se com**.
+F Como ___ diz "table" em português? | se | Impersonal.
+F O elevador avariou-___. | se | "The lift broke down."
+F Vou-___ embora. (I) | me | **ir-se embora**.
+T Don't get angry! (informal) | Não te zangues! | Negative command.
+T The glass broke. | O copo partiu-se. | By itself.
+B português / se / fala / aqui | Aqui se fala português. | After **aqui** both **Aqui fala-se** and **Aqui se fala** are heard.
+@summary
+- Reflexive, reciprocal, passive, impersonal.
+- **ir-se embora, encontrar-se com, lembrar-se, zangar-se, rir-se de**.
+- Things that happen: **partir-se, abrir-se, avariar-se**.

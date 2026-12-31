@@ -1,0 +1,1150 @@
+PART 2 | Basic Cases and Present Tense | Beginner
+
+LESSON 12 | To Have – Haben | Possession and common expressions; contrast sein.
+@intro
+**Haben** (to have) shows possession and appears in many fixed phrases where English uses "to be": hunger, thirst, fear, being right. Later it also builds the past tense.
+@rules
+## Forms
+- **ich habe, du hast, er hat, wir haben, ihr habt, sie haben**. The **b** disappears in **hast** and **hat**.
+## Object
+- What you have is in the accusative: only the masculine changes: **Ich habe** {A:einen Hund}, {A:eine Katze}, {A:ein Auto}.
+## Expressions
+- **Hunger, Durst, Angst, Zeit, Lust, Glück, recht haben**. No article: **Ich habe Hunger.**
+- Negative with **kein**: **Ich habe keinen Hunger, keine Zeit.**
+## Haben or sein?
+- **Ich habe Durst** but **Ich bin müde**. Age takes **sein**: **Ich bin zwanzig (Jahre alt).**
+## Gern haben
+- **Ich habe dich gern** (I'm fond of you). "I like" with activities is **gern** + verb: **Ich lese gern.**
+@tables
+T Haben in the present
+Person | Form | English
+ich | habe | I have
+du | hast | you have
+er / sie / es | hat | he / she / it has
+wir | haben | we have
+ihr | habt | you have (plural)
+sie / Sie | haben | they have, you have (formal)
+T Be in English, have in German
+German | English
+Ich habe Hunger. | I'm hungry.
+Ich habe Durst. | I'm thirsty.
+Ich habe Angst. | I'm afraid.
+Du hast recht. | You're right.
+Wir haben Glück. | We're lucky.
+@examples
+Ich habe einen Bruder. = I have a brother.
+Hast du Zeit? = Do you have time?
+Sie hat eine Katze. = She has a cat.
+Wir haben ein Problem. = We have a problem.
+Habt ihr Hunger? = Are you hungry? (several friends)
+Haben Sie eine Frage? = Do you have a question? (formal)
+Das Kind hat Angst. = The child is afraid.
+Du hast recht. = You're right.
+Ich habe keine Zeit. = I have no time.
+Heute habe ich frei. = I'm off today.
+Ich habe Kopfschmerzen. = I have a headache.
+Hast du Lust auf Kino? = Do you feel like going to the cinema?
+@transform
+> Changing the person
+Ich habe Durst. = I'm thirsty.
+Er hat Durst. = He's thirsty.
+> Have and don't have
+Wir haben Zeit. = We have time.
+Wir haben keine Zeit. = We have no time.
+> Subject and object
+Das ist ein Hund. = That's a dog.
+Ich habe einen Hund. = I have a dog.
+@dialogue
+A: Hast du Hunger? = Are you hungry?
+B: Nein, aber ich habe Durst. = No, but I'm thirsty.
+A: Ich habe Saft und Wasser. = I have juice and water.
+B: Wasser, bitte. = Water, please.
+@mistakes
+Ich bin Hunger. | Ich habe Hunger. | Hunger is a noun you "have".
+Ich habe zwanzig Jahre. | Ich bin zwanzig. | Age takes **sein**.
+Ich habe ein Bruder. | Ich habe einen Bruder. | Masculine object: accusative.
+@exercises
+F Er ___ keine Zeit. | hat | Without **b**.
+F ___ ihr Geschwister? | Habt | **ihr** form: "Do you have brothers and sisters?"
+F Ich habe ___ Hund. (a) | einen | Masculine accusative.
+M "I'm thirty" is: | Ich habe dreißig / Ich bin dreißig / Ich bin dreißig Jahre | 2 | With **Jahre** you also need **alt**.
+M "You're right" is: | Du bist recht / Du hast recht / Du hast richtig | 2 | A fixed phrase.
+T I'm thirsty. | Ich habe Durst. | No article.
+T Do you have a question? (formal) | Haben Sie eine Frage? | **Frage** is feminine.
+B frei / heute / ich / habe | Heute habe ich frei. | "I'm off today."
+@summary
+- **habe, hast, hat, haben, habt, haben**.
+- Object in the accusative: **einen Hund**.
+- **Hunger, Durst, Angst, recht, Glück haben**.
+- Age: **sein**.
+
+LESSON 13 | Present Tense – Regular Verbs | Personal endings, stem changes required by spelling, and nonpast uses.
+@intro
+Regular verbs take the stem of the infinitive and one set of endings. The present covers "I play", "I am playing" and, with a time word, often the future.
+@rules
+## Endings
+- **-e, -st, -t, -en, -t, -en**: **ich spiele, du spielst, er spielt**.
+## An extra e
+- Stem in **-d** or **-t**, or a hard cluster: **du arbeitest, er arbeitet, er öffnet**.
+## Only -t with du
+- Stem in **-s, -ß, -z**: **du heißt, du tanzt, du reist**.
+## Verbs in -eln, -ern
+- **ich sammle** (from **sammeln**), **wir sammeln**.
+## Uses
+- Now: **Ich lerne gerade.** Habit: **Ich spiele jeden Tag.** Future: **Morgen spiele ich.**
+- Still going on: **Ich wohne seit 2020 hier** (I have lived here since 2020).
+@tables
+T Regular verbs
+Person | spielen | arbeiten | heißen
+ich | spiele | arbeite | heiße
+du | spielst | arbeitest | heißt
+er / sie / es | spielt | arbeitet | heißt
+wir | spielen | arbeiten | heißen
+ihr | spielt | arbeitet | heißt
+sie / Sie | spielen | arbeiten | heißen
+@examples
+Ich lerne Deutsch. = I'm learning German.
+Wo wohnst du? = Where do you live?
+Mein Vater arbeitet viel. = My father works a lot.
+Wir spielen Karten. = We're playing cards.
+Was machst du? = What are you doing?
+Er tanzt gern. = He likes dancing.
+Kauft ihr Brot? = Are you buying bread?
+Sie wohnen in Bremen. = They live in Bremen.
+Das kostet zu viel. = That costs too much.
+Ich warte auf den Bus. = I'm waiting for the bus.
+Morgen kochen wir Suppe. = Tomorrow we're making soup.
+Ich wohne seit 2020 hier. = I've lived here since 2020.
+@transform
+> Changing the person
+Ich koche. = I cook.
+Du kochst. = You cook.
+Sie kochen. = They cook.
+> An extra e
+Er sagt nichts. = He says nothing.
+Er antwortet nicht. = He doesn't answer.
+> Today and tomorrow
+Ich arbeite heute. = I'm working today.
+Ich arbeite morgen. = I'll work tomorrow.
+@dialogue
+A: Was machst du beruflich? = What do you do for a living?
+B: Ich arbeite in einer Schule. Und du? = I work in a school. And you?
+A: Ich studiere noch. = I'm still at university.
+B: Was studierst du? = What are you studying?
+@mistakes
+du arbeitst | du arbeitest | An extra **e** after **t**.
+du tanzst | du tanzt | After **z** only **-t**.
+Ich bin lernen Deutsch. | Ich lerne Deutsch. | One verb is enough.
+@exercises
+F Du ___ (kaufen) zu viel. | kaufst | **-st**.
+F Anna ___ (warten) hier. | wartet | Extra **e**.
+F Wie ___ (heißen) du? | heißt | Only **-t** after **ß**.
+F Wir ___ (kochen) heute. | kochen | Same as the infinitive.
+M "ihr" form of "arbeiten": | arbeit / arbeitet / arbeiten | 2 | Extra **e** + **t**.
+T Where do you live? (informal) | Wo wohnst du? | Verb after the question word.
+T I've lived here since 2020. | Ich wohne seit 2020 hier. | Present with **seit**.
+B Karten / wir / spielen / heute | Heute spielen wir Karten. | **Wir spielen heute Karten** is right too.
+@summary
+- **-e, -st, -t, -en, -t, -en**.
+- Extra **e** after **d, t**: **arbeitet**.
+- **du heißt, du tanzt**.
+- The present also covers "-ing", the near future, and "since".
+
+LESSON 14 | Present Tense – Irregular Verbs | Vowel changes in du/er/sie/es, common irregular verbs.
+@intro
+Many common verbs change their vowel, but only in two places: **du** and **er / sie / es**. All the endings stay regular.
+@rules
+## Three changes
+- **a to ä**: **fahren: du fährst, er fährt**; also **schlafen, tragen, laufen (läuft)**.
+- **e to i**: **sprechen: du sprichst, er spricht**; also **essen (isst), geben (gibt), helfen, treffen, nehmen (nimmt)**.
+- **e to ie**: **sehen: du siehst, er sieht**; also **lesen (liest)**.
+## Very irregular
+- **wissen** (know a fact): **ich weiß, du weißt, er weiß, wir wissen**. No ending in **ich** and **er**.
+- **werden** (become): **ich werde, du wirst, er wird**.
+- **tun** (do): **ich tue, du tust, er tut**.
+## Wissen or kennen
+- **wissen** facts: **Ich weiß, wo er wohnt.** **kennen** people, places, things: **Ich kenne Berlin.**
+@tables
+T Vowel changes
+Person | fahren | sprechen | sehen
+ich | fahre | spreche | sehe
+du | fährst | sprichst | siehst
+er / sie / es | fährt | spricht | sieht
+wir | fahren | sprechen | sehen
+ihr | fahrt | sprecht | seht
+sie / Sie | fahren | sprechen | sehen
+T More common verbs
+Infinitive | er / sie | English
+essen | isst | eat
+geben | gibt | give
+nehmen | nimmt | take
+lesen | liest | read
+schlafen | schläft | sleep
+laufen | läuft | run, walk
+@examples
+Er fährt nach München. = He's going to Munich.
+Sprichst du Englisch? = Do you speak English?
+Sie liest die Zeitung. = She's reading the newspaper.
+Ich sehe den Jungen. = I see the boy.
+Das Baby schläft. = The baby is sleeping.
+Was isst du gern? = What do you like to eat?
+Er nimmt den Bus. = He takes the bus.
+Meine Oma läuft jeden Tag. = My grandma walks every day.
+Ich weiß es nicht. = I don't know.
+Kennst du Paul? = Do you know Paul?
+Er hilft immer. = He always helps.
+Es wird kalt. = It's getting cold.
+@transform
+> I, you, he
+Ich esse Fisch. = I eat fish.
+Du isst Fisch. = You eat fish.
+Er isst Fisch. = He eats fish.
+> With and without the change
+Wir lesen viel. = We read a lot.
+Sie liest viel. = She reads a lot.
+> Know a person, know a fact
+Ich kenne ihn. = I know him.
+Ich weiß, wer er ist. = I know who he is.
+@dialogue
+A: Nimmst du die U-Bahn? = Are you taking the underground?
+B: Nein, ich fahre mit dem Rad. = No, I'm going by bike.
+A: Und Tim? = And Tim?
+B: Tim läuft. = Tim is walking.
+@mistakes
+Er sprecht Deutsch. | Er spricht Deutsch. | **e** becomes **i**.
+Ihr fährt nach Hause. | Ihr fahrt nach Hause. | No change with **ihr**.
+Ich weiß Berlin. | Ich kenne Berlin. | Places take **kennen**.
+@exercises
+F Er ___ (fahren) nach Köln. | fährt | **a** to **ä**.
+F ___ (essen) du Fleisch? | Isst | **e** to **i**.
+F Sie ___ (lesen) ein Buch. (she) | liest | **e** to **ie**.
+F Ich ___ (wissen) das nicht. | weiß | Irregular.
+M "Ihr" form of "schlafen": | schläft / schlaft / schlafen | 2 | No umlaut.
+T Do you speak German? (informal) | Sprichst du Deutsch? | **sprichst**.
+T I don't know. | Ich weiß es nicht. | **Das weiß ich nicht** also works.
+B Bus / er / den / nimmt | Er nimmt den Bus. | "He takes the bus."
+@summary
+- The vowel changes only with **du** and **er / sie / es**.
+- **a–ä, e–i, e–ie**.
+- **ich weiß, er weiß; er wird; er nimmt**.
+- **wissen** facts, **kennen** people and places.
+
+LESSON 15 | Accusative Case | Direct objects, article and pronoun changes, and common accusative verbs.
+@intro
+The accusative marks the direct object: the person or thing that the action goes to. Only the masculine article changes, so this case is quick to learn.
+@rules
+## What changes
+- {N:der} becomes {A:den}, {N:ein} becomes {A:einen}. **die, das, eine, ein** stay the same.
+- So: **Ich sehe** {A:den Jungen}. **Ich sehe** {A:die Frau}. **Ich sehe** {A:das Kind}.
+## Why it matters
+- The article shows who does what, not the order: {N:Der Hund} **beißt** {A:den Mann}. {A:Den Mann} **beißt** {N:der Hund}. Both: the dog bites the man.
+## Pronouns
+- **mich, dich, ihn, sie, es, uns, euch, sie, Sie**.
+## Typical verbs
+- **haben, sehen, kaufen, essen, trinken, brauchen, suchen, lieben, kennen**. Also **es gibt** (there is).
+- Never after **sein**: **Das ist** {N:der Mann}.
+## Weak nouns
+- Some masculine nouns add **-n / -en**: **der Junge, den Jungen; der Student, den Studenten; der Herr, den Herrn**.
+@tables
+T Nominative and accusative
+Gender | Nominative | Accusative
+masculine | der, ein | den, einen
+feminine | die, eine | die, eine
+neuter | das, ein | das, ein
+plural | die | die
+T Pronouns
+Nominative | Accusative | English
+ich | mich | me
+du | dich | you
+er | ihn | him, it
+sie | sie | her, it
+wir | uns | us
+ihr | euch | you (plural)
+@examples
+Ich sehe den Jungen. = I see the boy.
+Ich sehe ihn. = I see him.
+Wir kaufen einen Tisch. = We're buying a table.
+Sie trinkt einen Tee. = She's drinking a tea.
+Ich brauche die Schlüssel. = I need the keys.
+Kennst du meinen Bruder? = Do you know my brother?
+Er liebt sie. = He loves her.
+Ich suche das Hotel. = I'm looking for the hotel.
+Es gibt einen Garten. = There is a garden.
+Hörst du mich? = Can you hear me?
+Den Film kenne ich. = That film I know.
+Ich habe keinen Hunger. = I'm not hungry.
+@transform
+> Subject to object
+Der Kaffee ist heiß. = The coffee is hot.
+Ich trinke den Kaffee. = I'm drinking the coffee.
+> Noun to pronoun
+Ich sehe den Mann. = I see the man.
+Ich sehe ihn. = I see him.
+> Three genders
+Ich kaufe einen Rock. = I buy a skirt.
+Ich kaufe eine Hose. = I buy trousers.
+Ich kaufe ein Hemd. = I buy a shirt.
+@dialogue
+A: Was suchst du? = What are you looking for?
+B: Ich suche meinen Schlüssel. = I'm looking for my key.
+A: Ich habe ihn. = I have it.
+B: Danke! Ich brauche ihn jetzt. = Thanks! I need it now.
+@mistakes
+Ich sehe der Mann. | Ich sehe den Mann. | Masculine object: **den**.
+Der Tisch? Ich kaufe es. | Der Tisch? Ich kaufe ihn. | **Tisch** is masculine: **ihn**.
+Das ist den Mann. | Das ist der Mann. | After **sein**: nominative.
+@exercises
+F Ich kaufe ___ Apfel. (an) | einen | Masculine, accusative.
+F Siehst du ___ Frau? (the) | die | Feminine does not change.
+F Ich kenne ___ nicht. (him) | ihn | Pronoun, accusative.
+F Es gibt ___ Supermarkt. (a) | einen | After **es gibt**.
+M "Den Vater liebt das Kind" means: | The father loves the child / The child loves the father / both | 2 | **Den** marks the object.
+M "I'm buying a book" is: | Ich kaufe einen Buch / Ich kaufe ein Buch / Ich kaufe eine Buch | 2 | Neuter does not change.
+T I need the key. | Ich brauche den Schlüssel. | Masculine.
+B kennst / Bruder / du / meinen | Kennst du meinen Bruder? | "Do you know my brother?"
+@summary
+- Accusative: the direct object.
+- Only masculine changes: **den, einen, meinen, keinen**.
+- **mich, dich, ihn, sie, es, uns, euch, sie**.
+- After **sein** the nominative stays.
+
+LESSON 16 | Dative Case | Indirect objects, articles, pronouns and frequent dative-governing verbs.
+@intro
+The dative marks the person who receives something or for whom something happens: "I give **the man** the book". Here all genders change, but the forms are few and repeat often.
+@rules
+## Articles
+- Masculine and neuter {D:dem, einem}; feminine {D:der, einer}; plural {D:den} + **-n** on the noun: {D:den Kindern}.
+## Pronouns
+- **mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen**.
+## Two objects
+D slots Ich:who | gebe:verb | {D:dem Mann}:to whom, dative | {A:das Buch}:what, accusative
+- With two nouns, the person comes first.
+## Verbs that take only the dative
+- **helfen, danken, gefallen, gehören, antworten, folgen, glauben**: **Ich helfe** {D:dir}. **Das gefällt** {D:mir}.
+## Fixed phrases
+- **Wie geht es dir? Es tut mir leid. Mir ist kalt.**
+@tables
+T Three cases
+Gender | Nominative | Accusative | Dative
+masculine | der, ein | den, einen | dem, einem
+feminine | die, eine | die, eine | der, einer
+neuter | das, ein | das, ein | dem, einem
+plural | die | die | den + n
+T Dative pronouns
+Nominative | Dative | English
+ich | mir | (to) me
+du | dir | (to) you
+er / es | ihm | (to) him, it
+sie | ihr | (to) her
+wir | uns | (to) us
+ihr | euch | (to) you
+sie / Sie | ihnen / Ihnen | (to) them / you
+@examples
+Ich gebe dem Mann das Buch. = I give the man the book.
+Ich gebe ihm das Buch. = I give him the book.
+Sie schenkt der Mutter Blumen. = She gives her mother flowers.
+Wir helfen den Kindern. = We help the children.
+Kannst du mir helfen? = Can you help me?
+Das Kleid gefällt mir. = I like the dress.
+Das Auto gehört meinem Bruder. = The car belongs to my brother.
+Ich danke Ihnen. = Thank you. (formal)
+Er zeigt uns die Stadt. = He shows us the city.
+Wie geht es deiner Schwester? = How is your sister?
+Die Suppe schmeckt mir nicht. = I don't like the taste of the soup.
+Es tut mir leid. = I'm sorry.
+@transform
+> Adding the receiver
+Ich kaufe ein Eis. = I buy an ice cream.
+Ich kaufe dem Kind ein Eis. = I buy the child an ice cream.
+> Noun to pronoun
+Ich helfe der Frau. = I help the woman.
+Ich helfe ihr. = I help her.
+> Accusative and dative
+Ich sehe dich. = I see you.
+Ich helfe dir. = I help you.
+@dialogue
+A: Was schenkst du deinem Vater? = What are you giving your father?
+B: Ich schenke ihm ein Buch. = I'm giving him a book.
+A: Und deiner Mutter? = And your mother?
+B: Ihr schenke ich einen Schal. = I'm giving her a scarf.
+@mistakes
+Ich helfe dich. | Ich helfe dir. | **helfen** takes the dative.
+Ich gebe den Mann das Buch. | Ich gebe dem Mann das Buch. | The receiver is dative.
+mit den Kinder | mit den Kindern | Dative plural adds **-n**.
+@exercises
+F Ich gebe ___ Kind einen Apfel. (the) | dem | Neuter dative.
+F Er hilft ___ Frau. (the) | der | Feminine dative.
+F Das Buch gefällt ___. (me) | mir | **gefallen** + dative.
+F Wir danken den ___. (Lehrer, plural) | Lehrern | Plural **-n**.
+M "I help him" is: | Ich helfe ihn / Ich helfe ihm / Ich helfe er | 2 | Dative.
+M In "Sie schreibt ihrem Freund einen Brief", what is dative? | sie / ihrem Freund / einen Brief | 2 | The receiver.
+T Can you help me? (informal) | Kannst du mir helfen? | Dative **mir**.
+T The car belongs to my brother. | Das Auto gehört meinem Bruder. | **gehören** + dative.
+B Stadt / zeigt / die / er / uns | Er zeigt uns die Stadt. | Person first, then thing.
+@summary
+- **dem, der, dem, den + n**.
+- **mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen**.
+- Receiver in the dative, thing in the accusative.
+- **helfen, danken, gefallen, gehören** + dative.
+
+LESSON 17 | Genitive Case | Possession and common formal uses; contrast colloquial von + dative.
+@intro
+The genitive shows belonging: **das Auto des Vaters** (the father's car). It is normal in writing; in conversation many people say **das Auto vom Vater** or **von meinem Vater**.
+@rules
+## Forms
+- Masculine and neuter: {G:des, eines} and **-s / -es** on the noun: {G:des Mannes}, {G:des Kindes}.
+- Feminine and plural: {G:der, einer}, no ending: {G:der Frau}, {G:der Kinder}.
+- **-es** for most one-syllable nouns, **-s** for longer ones: **des Tages, des Computers**. Weak nouns take **-n**: **des Studenten**.
+## Position
+- After the thing owned: **das Ende** {G:des Films}.
+## Names
+- Add **-s** before the thing, without an apostrophe: **Annas Auto, Peters Haus**. After **s, z, x**, only an apostrophe: **Max' Buch**.
+## Spoken: von + dative
+- **das Haus von meinem Onkel, ein Freund von mir**.
+## Question
+- **Wessen Auto ist das?** (formal); in speech **Wem gehört das Auto?**
+@tables
+T The four cases
+Case | masculine | feminine | plural
+Nominative | der Mann | die Frau | die Kinder
+Accusative | den Mann | die Frau | die Kinder
+Dative | dem Mann | der Frau | den Kindern
+Genitive | des Mannes | der Frau | der Kinder
+T The neuter
+Case | the child | a child
+Nominative | das Kind | ein Kind
+Accusative | das Kind | ein Kind
+Dative | dem Kind | einem Kind
+Genitive | des Kindes | eines Kindes
+@examples
+das Auto meines Vaters = my father's car
+die Farbe der Blumen = the colour of the flowers
+am Ende des Films = at the end of the film
+Annas Bruder ist nett. = Anna's brother is nice.
+der Name der Straße = the name of the street
+die Tür des Hauses = the door of the house
+die Hauptstadt der Schweiz = the capital of Switzerland
+das Zimmer der Kinder = the children's room
+Er ist ein Freund von mir. = He's a friend of mine.
+das Haus von meinem Onkel = my uncle's house (spoken)
+die Meinung des Studenten = the student's opinion
+Wessen Schlüssel sind das? = Whose keys are these?
+@transform
+> Spoken to written
+der Hund von meiner Tante = my aunt's dog
+der Hund meiner Tante = my aunt's dog
+> A name and a noun
+Peters Auto = Peter's car
+das Auto des Lehrers = the teacher's car
+> Nominative to genitive
+der Tag = the day
+das Ende des Tages = the end of the day
+@dialogue
+A: Wem gehört das Fahrrad? = Whose is the bicycle?
+B: Das ist Leons Fahrrad. = That's Leon's bicycle.
+A: Und das Motorrad? = And the motorbike?
+B: Das ist das Motorrad seiner Mutter! = That's his mother's motorbike!
+@mistakes
+Anna's Auto | Annas Auto | No apostrophe with names.
+das Auto des Vater | das Auto des Vaters | The noun adds **-s**.
+die Farbe des Blumen | die Farbe der Blumen | Plural genitive: **der**.
+@exercises
+F das Büro ___ Chefs (the) | des | Masculine genitive.
+F die Tasche ___ Frau (the) | der | Feminine genitive.
+F die Tür des ___ (Haus) | Hauses | One syllable: **-es**.
+F ___ Schwester (Paul) | Pauls | A name + **s**.
+M Everyday spoken German for "my uncle's house": | das Haus von meinem Onkel / das Haus von mein Onkel / meinem Onkel Haus | 1 | **von** + dative.
+M "The end of the film" is: | das Ende der Film / das Ende des Films / das Ende dem Film | 2 | Genitive + **-s**.
+T my father's car (written) | das Auto meines Vaters | **meines**, like **des**.
+B Kinder / das / der / Zimmer | das Zimmer der Kinder | "the children's room"
+@summary
+- **des + (e)s** masculine and neuter; **der** feminine and plural.
+- Names: **Annas Auto**, no apostrophe.
+- In speech: **von** + dative.
+
+LESSON 18 | Adjectives as Predicates | Uninflected predicates after sein, werden and bleiben.
+@intro
+When an adjective stands after the verb, it has no ending at all: **Der Mann ist alt. Die Frau ist alt. Die Kinder sind alt.** Endings are needed only in front of a noun, which is the next lesson.
+@rules
+## After sein, werden, bleiben
+- **Das Wetter ist schön. Es wird dunkel. Das Geschäft bleibt offen.**
+- The same with **finden**: **Ich finde das Buch gut.**
+## Making it stronger or weaker
+- **sehr** (very), **ziemlich** (quite), **zu** (too), **nicht so** (not so), **ganz** (quite, completely), **total** (informal).
+## Not
+- **nicht** goes before the adjective: **Das ist nicht teuer.** Often **un-**: **unfreundlich**.
+## Useful opposites
+- See the table.
+## Werden
+- **werden** + adjective is "get, become": **Ich werde müde.** With a noun: **Sie wird Ärztin.**
+@tables
+T Opposites
+German | English | Opposite | English
+groß | big | klein | small
+alt | old | neu, jung | new, young
+gut | good | schlecht | bad
+teuer | expensive | billig | cheap
+warm | warm | kalt | cold
+schnell | fast | langsam | slow
+@examples
+Das Zimmer ist klein. = The room is small.
+Die Schuhe sind teuer. = The shoes are expensive.
+Der Film war sehr lang. = The film was very long.
+Es wird dunkel. = It's getting dark.
+Ich werde müde. = I'm getting tired.
+Bleib ruhig! = Stay calm!
+Die Suppe ist zu heiß. = The soup is too hot.
+Das ist nicht wichtig. = That's not important.
+Ich finde das Kleid schön. = I think the dress is beautiful.
+Der Kellner ist unfreundlich. = The waiter is unfriendly.
+Meine Eltern sind ziemlich jung. = My parents are quite young.
+Der Laden bleibt heute geschlossen. = The shop stays closed today.
+@transform
+> No change with gender or number
+Der Hund ist jung. = The dog is young.
+Die Katze ist jung. = The cat is young.
+Die Tiere sind jung. = The animals are young.
+> Be, become, stay
+Es ist kalt. = It's cold.
+Es wird kalt. = It's getting cold.
+Es bleibt kalt. = It's staying cold.
+> Degrees
+Das ist teuer. = That's expensive.
+Das ist sehr teuer. = That's very expensive.
+Das ist zu teuer. = That's too expensive.
+@dialogue
+A: Wie findest du die Wohnung? = What do you think of the flat?
+B: Sie ist schön, aber ziemlich laut. = It's nice, but quite noisy.
+A: Ist sie teuer? = Is it expensive?
+B: Nein, sie ist nicht so teuer. = No, it's not so expensive.
+@mistakes
+Die Blumen sind schöne. | Die Blumen sind schön. | No ending after **sein**.
+Es bekommt dunkel. | Es wird dunkel. | "Get" + adjective is **werden**.
+Ich bin sehr Hunger. | Ich habe großen Hunger. | A noun needs **haben** and an adjective.
+@exercises
+F Die Häuser sind ___ (groß). | groß | No ending after the verb.
+F Es ___ kalt. (is getting) | wird | From **werden**.
+F Das ist ___ teuer. (too) | zu | "Too" before adjectives.
+M "She is becoming a doctor" is: | Sie bekommt Ärztin / Sie wird Ärztin / Sie bleibt Ärztin | 2 | **bekommen** means "receive".
+M The opposite of "billig" is: | klein / teuer / jung | 2 | "Expensive".
+T I think the book is good. | Ich finde das Buch gut. | **finden** + accusative + adjective.
+T I'm getting tired. | Ich werde müde. | **werden**.
+B nicht / wichtig / das / ist | Das ist nicht wichtig. | "That's not important."
+@summary
+- After **sein, werden, bleiben, finden**: no ending.
+- **sehr, ziemlich, zu, nicht so**.
+- **werden**: get, become.
+
+LESSON 19 | Attributive Adjective Endings | Strong, weak and mixed declension by article, case, gender and number.
+@intro
+In front of a noun the adjective needs an ending. One idea explains the whole system: the information about gender and case must be shown **once**. If the article shows it, the adjective takes a weak ending; if not, the adjective shows it.
+@rules
+## After der, die, das (weak)
+- Only **-e** or **-en**. **-e** in the singular nominative and in the unchanged accusatives (**die, das**): **der alte Mann, die alte Frau, das alte Haus**.
+- **-en** everywhere else: {A:den alten Mann}, {D:dem alten Mann}, **die alten Männer**.
+## After ein, kein, mein (mixed)
+- Where **ein** has no ending, the adjective shows the gender: **ein alter Mann, ein altes Haus**.
+- Otherwise as above: **eine alte Frau**, {A:einen alten Mann}, {D:einem alten Mann}, **meine alten Freunde**.
+## Without an article (strong)
+- The adjective takes the ending of **der, die, das**: **guter Wein, kalte Milch, frisches Brot**, {A:guten Wein}, {D:mit kaltem Wasser}.
+- Plural after numbers and **viele**: **zwei alte Bücher**.
+## Spelling
+- **teuer: ein teures Auto; dunkel: ein dunkles Zimmer; hoch: ein hoher Baum**.
+@tables
+T After der, die, das
+Case | masculine | feminine | neuter
+Nominative | der alte Mann | die alte Frau | das alte Haus
+Accusative | den alten Mann | die alte Frau | das alte Haus
+Dative | dem alten Mann | der alten Frau | dem alten Haus
+Genitive | des alten Mannes | der alten Frau | des alten Hauses
+T After ein, kein, mein
+Case | masculine | feminine | neuter
+Nominative | ein alter Mann | eine alte Frau | ein altes Haus
+Accusative | einen alten Mann | eine alte Frau | ein altes Haus
+Dative | einem alten Mann | einer alten Frau | einem alten Haus
+T Without an article
+Case | masculine | feminine | neuter
+Nominative | guter Wein | kalte Milch | frisches Brot
+Accusative | guten Wein | kalte Milch | frisches Brot
+Dative | gutem Wein | kalter Milch | frischem Brot
+T Plural
+Case | die, meine | no article
+Nominative, Accusative | die alten Bücher | alte Bücher
+Dative | den alten Büchern | alten Büchern
+Genitive | der alten Bücher | alter Bücher
+@examples
+Der kleine Hund schläft. = The little dog is sleeping.
+Das ist ein guter Film. = That's a good film.
+Ich habe ein neues Auto. = I have a new car.
+Sie trägt eine rote Jacke. = She's wearing a red jacket.
+Wir suchen einen großen Tisch. = We're looking for a big table.
+Er wohnt in einem alten Haus. = He lives in an old house.
+Ich trinke gern kaltes Wasser. = I like drinking cold water.
+Die neuen Schuhe sind bequem. = The new shoes are comfortable.
+Hast du zwei saubere Gläser? = Do you have two clean glasses?
+Meine besten Freunde wohnen hier. = My best friends live here.
+Mit frischem Brot schmeckt es besser. = It tastes better with fresh bread.
+Guten Appetit! = Enjoy your meal!
+@transform
+> After the verb and before the noun
+Der Wein ist gut. = The wine is good.
+der gute Wein = the good wine
+ein guter Wein = a good wine
+> Nominative, accusative, dative
+Das ist ein alter Freund. = That's an old friend.
+Ich besuche einen alten Freund. = I'm visiting an old friend.
+Ich helfe einem alten Freund. = I'm helping an old friend.
+> One and several
+das rote Kleid = the red dress
+die roten Kleider = the red dresses
+@dialogue
+A: Ich suche eine warme Jacke. = I'm looking for a warm jacket.
+B: Gefällt Ihnen die blaue Jacke hier? = Do you like the blue jacket here?
+A: Ja, aber haben Sie auch schwarze Jacken? = Yes, but do you have black jackets as well?
+B: Natürlich, hier ist eine schwarze. = Of course, here's a black one.
+@mistakes
+ein alte Mann | ein alter Mann | **ein** does not show the gender, so the adjective does.
+der alter Mann | der alte Mann | **der** already shows it.
+in ein altes Haus wohnen | in einem alten Haus wohnen | Dative: always **-en** after an article.
+@exercises
+F der ___ (jung) Mann | junge | After **der**: **-e**.
+F ein ___ (jung) Mann | junger | After **ein**: **-er**.
+F ein ___ (klein) Kind | kleines | Neuter after **ein**: **-es**.
+F Ich kaufe einen ___ (neu) Computer. | neuen | Accusative masculine: **-en**.
+F die ___ (alt) Bücher | alten | Plural after an article: **-en**.
+M "Cold milk" as a subject is: | kalte Milch / kalter Milch / kalt Milch | 1 | Like **die**.
+M "In an old house" is: | in einem altem Haus / in einem alten Haus / in ein altes Haus sein | 2 | Dative after **ein**: **-en**.
+T I have a new car. | Ich habe ein neues Auto. | Neuter accusative.
+T She's wearing a red jacket. | Sie trägt eine rote Jacke. | Feminine.
+B Film / das / guter / ist / ein | Das ist ein guter Film. | "That's a good film."
+@summary
+- After **der, die, das**: **-e** (basic forms) or **-en**.
+- After **ein, mein**: also **-er** and **-es** where **ein** has no ending.
+- No article: the endings of **der, die, das**.
+- Dative, genitive and plural after an article: always **-en**.
+
+LESSON 20 | Possessives and Demonstratives | Mein, dein, sein, ihr, unser, euer, dieser and declension.
+@intro
+Possessives such as **mein** take the same endings as **ein**. The demonstrative **dieser** takes the endings of **der**. If you know those two patterns, there is nothing new to learn here.
+@rules
+## Possessives
+- **mein** my, **dein** your, **sein** his / its, **ihr** her / their, **unser** our, **euer** your (plural), **Ihr** your (formal).
+- The word depends on the owner, the ending on the thing: **sein Vater, seine Mutter; ihr Vater, ihre Mutter**.
+- Endings like **ein, kein**: {N:mein Bruder}, {A:meinen Bruder}, {D:meinem Bruder}.
+- **euer** loses an e: **eure Mutter**.
+## Alone
+- **Das ist meiner / meine / meins** (That's mine).
+## Dieser, jeder, welcher
+- Endings of **der, die, das**: **dieser Mann, diese Frau, dieses Kind**, {A:diesen Mann}, {D:diesem Mann}.
+- **jeder** (every), **welcher?** (which?).
+## Der as "that one"
+- Stressed **der, die, das**: **Der ist gut!** (That one's good!). **der da** (that one there).
+@tables
+T Possessives
+Owner | masc. / neuter | feminine / plural
+ich | mein | meine
+du | dein | deine
+er / es | sein | seine
+sie (she) | ihr | ihre
+wir | unser | unsere
+ihr | euer | eure
+sie (they) / Sie | ihr / Ihr | ihre / Ihre
+T Dieser
+Case | masculine | feminine | neuter
+Nominative | dieser | diese | dieses
+Accusative | diesen | diese | dieses
+Dative | diesem | dieser | diesem
+@examples
+Mein Bruder heißt Tom. = My brother is called Tom.
+Wo ist deine Tasche? = Where is your bag?
+Er liebt seine Kinder. = He loves his children.
+Sie besucht ihren Vater. = She's visiting her father.
+Unser Haus ist alt. = Our house is old.
+Ist das euer Hund? = Is that your dog? (to several friends)
+Kommt eure Mutter auch? = Is your mother coming too?
+Hier ist Ihr Schlüssel, Frau Koch. = Here is your key, Mrs Koch.
+Dieser Kuchen ist lecker. = This cake is delicious.
+Ich nehme diesen Pullover. = I'll take this jumper.
+Welches Buch liest du? = Which book are you reading?
+Jeder Tag ist anders. = Every day is different.
+Das ist nicht deins, das ist meins. = That's not yours, that's mine.
+@transform
+> His and her
+sein Auto = his car
+ihr Auto = her car
+> Subject, object, receiver
+Das ist mein Freund. = That's my friend.
+Ich treffe meinen Freund. = I'm meeting my friend.
+Ich helfe meinem Freund. = I'm helping my friend.
+> A, this, which
+ein Rock = a skirt
+dieser Rock = this skirt
+Welcher Rock? = Which skirt?
+@dialogue
+A: Ist das dein Fahrrad? = Is that your bicycle?
+B: Nein, meins ist rot. = No, mine is red.
+A: Und wem gehört dieses hier? = And whose is this one?
+B: Das ist das Fahrrad von meiner Schwester. = That's my sister's bicycle.
+@mistakes
+Anna liebt seinen Mann. | Anna liebt ihren Mann. | The owner is a woman: **ihr-**.
+Ich besuche mein Vater. | Ich besuche meinen Vater. | Masculine accusative.
+euere Tochter | eure Tochter | One **e** drops.
+@exercises
+F Paul sucht ___ Schlüssel. (his) | seinen | Masculine accusative.
+F Lisa liebt ___ Katze. (her) | ihre | Feminine.
+F ___ Kind spielt. (our) | Unser | Neuter: no ending.
+F Ich kaufe ___ Mantel. (this) | diesen | Like **den**.
+M "Is that your car, Mr Bauer?" is: | Ist das dein Auto? / Ist das Ihr Auto? / Ist das ihr Auto? | 2 | Formal, with a capital.
+M "Which day?" is: | Welcher Tag? / Welche Tag? / Welches Tag? | 1 | **der Tag**.
+T Where is your bag? (informal) | Wo ist deine Tasche? | Feminine.
+T Every day is different. | Jeder Tag ist anders. | **anders** has no ending here.
+B Vater / sie / ihren / besucht | Sie besucht ihren Vater. | "She's visiting her father."
+@summary
+- **mein, dein, sein, ihr, unser, euer, Ihr**: endings like **ein**.
+- **dieser, jeder, welcher**: endings like **der**.
+- Alone: **meiner, meine, meins**.
+
+LESSON 21 | Negation | Nicht versus kein and the scope of negation.
+@intro
+German has two words for "not": **kein** cancels a noun, **nicht** cancels everything else. Choosing between them is easy once you look at what stands before the noun.
+@rules
+## Kein
+- For nouns with **ein** or no article: **Ich habe ein Auto. – Ich habe kein Auto. Ich trinke Wein. – Ich trinke keinen Wein.**
+- Endings like **ein**; plural **keine**.
+## Nicht
+- For verbs, adjectives, adverbs, names, and nouns with **der, mein, dieser**: **Ich schlafe nicht. Das ist nicht mein Auto.**
+## Where nicht goes
+- At the end, if it cancels the whole sentence: **Ich kenne den Mann nicht.**
+- Before adjectives, prepositional phrases and places: **Er ist nicht krank. Ich komme nicht aus Berlin.**
+- Before the second part of the verb: **Ich kann nicht schwimmen.**
+- Directly before a word you correct: **Nicht Paul, sondern Tom kommt.**
+## Other negatives
+- **nie** never, **nichts** nothing, **niemand** nobody, **noch nicht** not yet, **nicht mehr** no longer, **kein ... mehr** no more. Only one negative per sentence.
+@tables
+T Which one?
+Positive | Negative
+Das ist ein Hund. | Das ist kein Hund.
+Ich habe Zeit. | Ich habe keine Zeit.
+Das ist mein Hund. | Das ist nicht mein Hund.
+Ich arbeite. | Ich arbeite nicht.
+Es ist teuer. | Es ist nicht teuer.
+@examples
+Ich habe kein Geld. = I have no money.
+Sie isst kein Fleisch. = She doesn't eat meat.
+Wir haben keine Kinder. = We have no children.
+Ich verstehe das nicht. = I don't understand that.
+Er kommt heute nicht. = He isn't coming today.
+Das ist nicht richtig. = That's not right.
+Ich wohne nicht in Berlin. = I don't live in Berlin.
+Ich kann nicht schlafen. = I can't sleep.
+Ich trinke nie Bier. = I never drink beer.
+Niemand weiß das. = Nobody knows that.
+Er sagt nichts. = He says nothing.
+Ich rauche nicht mehr. = I don't smoke any more.
+Das Essen ist noch nicht fertig. = The food isn't ready yet.
+@transform
+> With kein
+Ich habe einen Hund. = I have a dog.
+Ich habe keinen Hund. = I don't have a dog.
+> With nicht
+Ich mag den Film. = I like the film.
+Ich mag den Film nicht. = I don't like the film.
+> Moving the focus
+Ich fahre heute nicht. = I'm not going today.
+Ich fahre nicht heute, sondern morgen. = I'm not going today, but tomorrow.
+@dialogue
+A: Möchtest du ein Bier? = Would you like a beer?
+B: Nein danke, ich trinke keinen Alkohol. = No thanks, I don't drink alcohol.
+A: Hast du noch keinen Hunger? = Aren't you hungry yet?
+B: Nein, noch nicht. = No, not yet.
+@mistakes
+Ich habe nicht Auto. | Ich habe kein Auto. | A noun without "the": **kein**.
+Ich nicht verstehe. | Ich verstehe nicht. | **nicht** never goes before the conjugated verb.
+Ich habe nie nichts gesagt. | Ich habe nie etwas gesagt. | Only one negative in standard German.
+@exercises
+F Ich habe ___ Bruder. (no) | keinen | Masculine accusative.
+F Das ist ___ mein Buch. | nicht | Before a possessive.
+F Ich spreche ___ Spanisch. | kein | Languages take **kein**.
+F Er wohnt ___ hier. | nicht | Before a place word.
+M "I don't smoke any more" is: | Ich rauche noch nicht / Ich rauche nicht mehr / Ich nicht rauche mehr | 2 | **noch nicht** is "not yet".
+M "I don't know the woman" is: | Ich kenne nicht die Frau / Ich kenne die Frau nicht / Ich kenne keine Frau die | 2 | **nicht** at the end.
+T I don't have time. | Ich habe keine Zeit. | **Zeit** has no article: **kein**.
+T Nobody knows that. | Niemand weiß das. | One negative only.
+B heute / nicht / kommt / er | Er kommt heute nicht. | "He isn't coming today."
+@summary
+- **kein** for nouns with **ein** or no article; **nicht** for the rest.
+- **nicht**: at the end, or before adjectives, places and infinitives.
+- **nie, nichts, niemand, noch nicht, nicht mehr**.
+- One negative is enough.
+
+LESSON 22 | Questions and Answers | Yes/no verb-first, W-questions, responses with ja/nein/doch.
+@intro
+A yes/no question starts with the verb. A W-question starts with a question word and keeps the verb second. And German has a special word for "yes" after a negative question: **doch**.
+@rules
+## Yes/no
+D slots Kommst:verb | du:subject | heute:rest
+- **Ja. / Nein.**
+## W-questions
+D slots Wann:question word | kommst:verb | du:subject
+- **wer** who, **was** what, **wo** where, **wohin** where to, **woher** where from, **wann** when, **warum** why, **wie** how, **wie viel / wie viele** how much / many, **welcher** which.
+## Wer changes with the case
+- {N:Wer} **kommt?** {A:Wen} **siehst du?** {D:Wem} **hilfst du?** {G:Wessen} **Buch ist das?**
+## Doch
+- **Kommst du nicht? – Doch!** (Yes, I am!) **Nein** would confirm the negative.
+## Prepositions first
+- **Mit wem sprichst du? Aus welchem Land kommst du?**
+@tables
+T Question words
+German | English | Example
+wo | where | Wo wohnst du?
+wohin | where to | Wohin gehst du?
+woher | where from | Woher kommst du?
+wann | when | Wann beginnt es?
+warum | why | Warum lachst du?
+wie viele | how many | Wie viele Kinder?
+@examples
+Hast du Zeit? = Do you have time?
+Ist das Ihr Koffer? = Is that your suitcase? (formal)
+Was machst du am Sonntag? = What are you doing on Sunday?
+Wohin fahrt ihr? = Where are you going? (several friends)
+Wen besuchst du? = Who are you visiting?
+Wem gehört die Jacke? = Whose jacket is this?
+Warum lernst du Deutsch? = Why are you learning German?
+Weil ich in Wien arbeite. = Because I work in Vienna.
+Mit wem sprichst du? = Who are you talking to?
+Wie viel kostet das? = How much does that cost?
+Hast du keinen Hunger? Doch! = Aren't you hungry? Yes, I am!
+Du kommst auch, oder? = You're coming too, aren't you?
+@transform
+> Statement to question
+Du wohnst in Kiel. = You live in Kiel.
+Wohnst du in Kiel? = Do you live in Kiel?
+Wo wohnst du? = Where do you live?
+> The case of "who"
+Wer ist das? = Who is that?
+Wen siehst du? = Who do you see?
+Wem hilfst du? = Who are you helping?
+> Yes to a negative question
+Magst du Käse? Ja. = Do you like cheese? Yes.
+Magst du keinen Käse? Doch. = Don't you like cheese? Yes, I do.
+@dialogue
+A: Wohin gehst du? = Where are you going?
+B: Ins Kino. Kommst du nicht mit? = To the cinema. Aren't you coming along?
+A: Doch! Wann beginnt der Film? = Yes, I am! When does the film start?
+B: Um acht. = At eight.
+@mistakes
+Wer siehst du? | Wen siehst du? | The object is in the accusative.
+Wo gehst du? | Wohin gehst du? | Direction: **wohin**.
+Kommst du nicht? – Ja. | Kommst du nicht? – Doch. | "Yes" against a negative is **doch**.
+@exercises
+F ___ kommst du? – Aus Polen. | Woher | Origin.
+F ___ hilfst du? – Meiner Mutter. | Wem | Dative.
+F ___ kommt heute? – Tim. | Wer | Subject: nominative.
+M "Hast du kein Geld?" You have some. You say: | Ja / Nein / Doch | 3 | Contradicting a negative.
+M "Who are you talking to?" is: | Wem sprichst du mit? / Mit wem sprichst du? / Mit wer sprichst du? | 2 | Preposition first, dative.
+T Why are you learning German? (informal) | Warum lernst du Deutsch? | Also **Wieso** or **Weshalb**.
+T How much does that cost? | Wie viel kostet das? | Or **Was kostet das?**
+B beginnt / Film / wann / der | Wann beginnt der Film? | "When does the film start?"
+@summary
+- Yes/no: verb first. W-question: verb second.
+- **wer, wen, wem, wessen**.
+- **wo** place, **wohin** direction, **woher** origin.
+- **doch**: yes, after a negative.
+
+LESSON 23 | Adverbs and Comparison | Time, manner, frequency; comparative and superlative, adjective versus adverb.
+@intro
+German adverbs are easy: the plain adjective is also the adverb. **Sie ist gut** (She is good), **Sie singt gut** (She sings well). Comparing works almost as in English, with **-er** and **am -sten**.
+@rules
+## Adverbs
+- No ending: **Er fährt schnell.**
+- Time: **jetzt, heute, bald, schon, noch**. Frequency: **immer, oft, manchmal, selten, nie**. Place: **hier, dort, oben, unten**.
+- Order in the sentence: time, manner, place: **Ich fahre morgen mit dem Zug nach Bonn.**
+## Gern
+- **gern** + verb is "like to": **Ich koche gern.** More: **lieber**; most: **am liebsten**.
+## Comparative
+- **-er**, often an umlaut in short words: **klein, kleiner; alt, älter**. Never "mehr klein".
+- Than is **als**: **Er ist älter als ich.** As ... as: **so ... wie**.
+## Superlative
+- After a verb: **am kleinsten**. Before a noun: **der kleinste Hund**. After **t, d, s, z**: **-esten**: **am ältesten**.
+- Before a noun, both take adjective endings: **ein kleineres Auto**.
+@tables
+T Irregular forms
+Basic | Comparative | Superlative | English
+gut | besser | am besten | good
+viel | mehr | am meisten | much
+gern | lieber | am liebsten | gladly
+hoch | höher | am höchsten | high
+nah | näher | am nächsten | near
+groß | größer | am größten | big
+@examples
+Er spricht langsam. = He speaks slowly.
+Sie singt sehr schön. = She sings very beautifully.
+Ich gehe oft ins Kino. = I often go to the cinema.
+Wir reisen gern. = We like travelling.
+Ich trinke lieber Tee. = I prefer drinking tea.
+Am liebsten esse ich Pizza. = Most of all I like eating pizza.
+Mein Bruder ist größer als ich. = My brother is taller than me.
+Heute ist es kälter als gestern. = Today it's colder than yesterday.
+Sie ist so alt wie du. = She's as old as you.
+Der Zug ist am schnellsten. = The train is the fastest.
+Das ist das beste Restaurant der Stadt. = That's the best restaurant in the city.
+Ich brauche ein größeres Zimmer. = I need a bigger room.
+@transform
+> Three steps
+Berlin ist groß. = Berlin is big.
+London ist größer. = London is bigger.
+Tokio ist am größten. = Tokyo is the biggest.
+> Like, prefer, like most
+Ich schwimme gern. = I like swimming.
+Ich laufe lieber. = I prefer running.
+Am liebsten schlafe ich. = Most of all I like sleeping.
+> Adjective and adverb
+Der Fahrer ist gut. = The driver is good.
+Er fährt gut. = He drives well.
+@dialogue
+A: Trinkst du lieber Kaffee oder Tee? = Do you prefer coffee or tea?
+B: Tee. Er schmeckt mir besser. = Tea. I like the taste better.
+A: Ich trinke am liebsten Kakao! = I like cocoa best!
+B: Der ist süßer als Kaffee. = It's sweeter than coffee.
+@mistakes
+mehr schön als | schöner als | Always **-er**, also for long words.
+größer wie ich | größer als ich | "Than" is **als** in standard German; **wie** is heard regionally.
+Ich mag schwimmen gern viel. | Ich schwimme sehr gern. | "Like doing" is verb + **gern**.
+@exercises
+F Das Auto ist schneller ___ das Rad. | als | "Than".
+F Er ist so groß ___ ich. | wie | "As ... as".
+F Mein Kaffee ist gut, deiner ist ___. (better) | besser | Irregular.
+F Im Winter ist es am ___ (kalt). | kältesten | Umlaut and **-esten**.
+M "I like cooking" is: | Ich mag kochen gern sein / Ich koche gern / Ich gern koche | 2 | Verb + **gern**.
+M The right order is: | Ich fahre nach Bonn morgen / Ich fahre morgen nach Bonn / Ich nach Bonn fahre morgen | 2 | Time before place.
+T My sister is older than me. | Meine Schwester ist älter als ich. | Umlaut, **als**.
+T I prefer drinking water. | Ich trinke lieber Wasser. | **lieber**.
+B gestern / ist / als / heute / es / kälter | Heute ist es kälter als gestern. | "Today it's colder than yesterday."
+@summary
+- Adjective and adverb look the same.
+- Verb + **gern, lieber, am liebsten**.
+- **-er als**, **so ... wie**, **am -sten / der -ste**.
+- **gut, besser, am besten; viel, mehr, am meisten**.
+- Time, manner, place.
+
+LESSON 24 | Modal Verbs | Können, müssen, dürfen, sollen, wollen, mögen; infinitive at clause end.
+@intro
+Modal verbs say whether you can, must, may or want to do something. The modal is in second position and the other verb goes to the **very end**, in the infinitive.
+@rules
+## Sentence frame
+D slots Ich:1 | kann:modal | heute:middle | nicht:middle | kommen:infinitive, end
+## Six verbs
+- **können** can; **müssen** must, have to; **dürfen** may, be allowed to; **sollen** should, be supposed to; **wollen** want to; **mögen** like, with **möchte** (would like).
+## Forms
+- **ich** and **er** are the same, without an ending: **ich kann, er kann**. The vowel changes in the singular: **können, kann; müssen, muss; dürfen, darf; wollen, will; mögen, mag**. Not in **sollen**.
+## Be careful
+- **ich will** means "I want", not "I will".
+- **nicht dürfen** is "must not"; **nicht müssen** is "don't have to".
+- **möchte** is polite: **Ich möchte einen Kaffee.**
+## Without a second verb
+- Often with a direction or language: **Ich muss nach Hause. Kannst du Deutsch?**
+@tables
+T Modal verbs
+Person | können | müssen | wollen
+ich / er / sie | kann | muss | will
+du | kannst | musst | willst
+wir / sie / Sie | können | müssen | wollen
+ihr | könnt | müsst | wollt
+T More modal verbs
+Person | dürfen | sollen | möchte
+ich / er / sie | darf | soll | möchte
+du | darfst | sollst | möchtest
+wir / sie / Sie | dürfen | sollen | möchten
+ihr | dürft | sollt | möchtet
+@examples
+Ich kann gut kochen. = I can cook well.
+Kannst du mir helfen? = Can you help me?
+Wir müssen jetzt gehen. = We have to go now.
+Hier darf man nicht rauchen. = You're not allowed to smoke here.
+Darf ich das Fenster öffnen? = May I open the window?
+Du sollst mehr trinken. = You should drink more. (somebody says so)
+Was willst du machen? = What do you want to do?
+Ich möchte bitte zahlen. = I'd like to pay, please.
+Er mag keinen Fisch. = He doesn't like fish.
+Du musst nicht warten. = You don't have to wait.
+Meine Tochter will Ärztin werden. = My daughter wants to become a doctor.
+Könnt ihr morgen kommen? = Can you come tomorrow?
+@transform
+> Adding a modal verb
+Ich arbeite heute. = I'm working today.
+Ich muss heute arbeiten. = I have to work today.
+Ich will heute nicht arbeiten. = I don't want to work today.
+> Two kinds of "not"
+Du darfst nicht kommen. = You must not come.
+Du musst nicht kommen. = You don't have to come.
+> More polite
+Ich will ein Eis. = I want an ice cream.
+Ich möchte ein Eis. = I would like an ice cream.
+@dialogue
+A: Möchtest du mit uns essen? = Would you like to eat with us?
+B: Ich kann leider nicht. Ich muss lernen. = I can't, unfortunately. I have to study.
+A: Schade! Darf ich dir etwas mitbringen? = Pity! May I bring you something?
+B: Ja, gern! = Yes, please!
+@mistakes
+Ich kann sprechen Deutsch. | Ich kann Deutsch sprechen. | The infinitive goes to the end.
+Er kannt schwimmen. | Er kann schwimmen. | No ending in the **er** form.
+Du musst nicht rauchen hier. (forbidden) | Du darfst hier nicht rauchen. | "Must not" is **nicht dürfen**.
+@exercises
+F Ich ___ (müssen) heute lernen. | muss | No umlaut in the singular.
+F ___ (dürfen) ich hier parken? | Darf | Asking permission.
+F Er ___ (wollen) nach Hause. | will | "Wants to go home."
+F Wir ___ (können) nicht kommen. | können | Plural keeps **ö**.
+M "Ich will essen" means: | I will eat / I want to eat / I must eat | 2 | **wollen** is "want".
+M "You don't have to pay" is: | Du darfst nicht zahlen / Du musst nicht zahlen / Du sollst nicht zahlen | 2 | No necessity.
+T Can you help me? (informal) | Kannst du mir helfen? | Infinitive at the end.
+T I would like a coffee. | Ich möchte einen Kaffee. | Accusative.
+B heute / muss / arbeiten / ich / lange | Ich muss heute lange arbeiten. | Infinitive last.
+@summary
+- Modal second, infinitive at the end.
+- **kann, muss, darf, will, mag, soll**: no ending in **ich** and **er**.
+- **ich will**: I want. **möchte**: would like.
+- **nicht dürfen**: must not. **nicht müssen**: don't have to.
+
+LESSON 25 | Separable and Inseparable Verbs | Verb prefixes, sentence brackets and stress.
+@intro
+Many German verbs have a prefix, like English "get up". With **separable** verbs the prefix breaks off and goes to the end: **aufstehen – Ich stehe um sieben auf.**
+@rules
+## Separable
+D slots Ich:1 | stehe:verb | um sieben Uhr:middle | auf:prefix, end
+- Prefixes with their own meaning, stressed: **ab-, an-, auf-, aus-, ein-, mit-, vor-, zu-, zurück-, weg-, fern-**.
+- Together again with a modal verb: **Ich muss früh aufstehen.**
+- Together too at the end of a subordinate clause: **..., weil ich früh aufstehe.**
+## Inseparable
+- **be-, emp-, ent-, er-, ge-, miss-, ver-, zer-**: never stressed, never separated: **Ich verstehe dich.**
+## Both
+- **über-, um-, unter-, durch-, wieder-** can be either; the stress tells: **ÜBERsetzen** (ferry across, separable), **überSETzen** (translate, inseparable).
+## Questions and commands
+- **Wann stehst du auf? Mach die Tür zu!**
+@tables
+T Common separable verbs
+Verb | English | Example
+aufstehen | get up | Ich stehe auf.
+anrufen | call, phone | Er ruft mich an.
+einkaufen | go shopping | Wir kaufen ein.
+mitkommen | come along | Kommst du mit?
+fernsehen | watch TV | Sie sieht fern.
+abfahren | depart | Der Zug fährt ab.
+zumachen | close | Ich mache das Fenster zu.
+@examples
+Ich stehe um sieben Uhr auf. = I get up at seven o'clock.
+Rufst du mich morgen an? = Will you call me tomorrow?
+Wir kaufen am Samstag ein. = We go shopping on Saturday.
+Der Zug kommt um neun an. = The train arrives at nine.
+Kommt ihr mit? = Are you coming along?
+Mach bitte die Tür zu. = Please close the door.
+Abends sehen wir fern. = In the evening we watch TV.
+Ich muss jetzt aufhören. = I have to stop now.
+Ich verstehe die Frage nicht. = I don't understand the question.
+Sie besucht ihre Oma. = She's visiting her grandma.
+Er bezahlt die Rechnung. = He's paying the bill.
+Ich übersetze den Brief. = I'm translating the letter.
+@transform
+> Apart and together
+Ich stehe früh auf. = I get up early.
+Ich muss früh aufstehen. = I have to get up early.
+> Statement, negative, question
+Du rufst an. = You call.
+Du rufst nicht an. = You don't call.
+Rufst du an? = Will you call?
+> Prefixes change the meaning
+kommen = to come
+ankommen = to arrive
+bekommen = to receive
+@dialogue
+A: Wann fängt der Kurs an? = When does the course start?
+B: Um neun. Holst du mich ab? = At nine. Will you pick me up?
+A: Ja, aber steh bitte früh auf! = Yes, but please get up early!
+B: Klar. Ich mache den Wecker an. = Sure. I'll set the alarm.
+@mistakes
+Ich aufstehe um sieben. | Ich stehe um sieben auf. | The prefix goes to the end.
+Ich stehe die Frage ver. | Ich verstehe die Frage. | **ver-** is never separated.
+Ich muss früh stehen auf. | Ich muss früh aufstehen. | With a modal verb the parts are together.
+@exercises
+F Der Bus fährt um zehn ___. (abfahren) | ab | The prefix at the end.
+F Ich ___ meine Mutter an. (anrufen) | rufe | The verb is second.
+F Wir ___ (bezahlen) die Pizza. | bezahlen | Not separable.
+F Kannst du bitte das Licht ___ (ausmachen)? | ausmachen | Together after a modal verb.
+M Which verb is separable? | besuchen / einladen / verkaufen | 2 | **ein-** is separable: **Ich lade dich ein.**
+M "Close the window!" is: | Mach das Fenster zu! / Zumach das Fenster! / Mach zu das Fenster! | 1 | Prefix last.
+T When do you get up? (informal) | Wann stehst du auf? | Prefix at the end.
+T I don't understand the question. | Ich verstehe die Frage nicht. | Inseparable.
+B an / mich / morgen / er / ruft | Er ruft mich morgen an. | "He'll call me tomorrow."
+@summary
+- Stressed prefixes separate: **auf, an, ein, mit, ab, zu**.
+- The prefix goes to the end; with a modal verb the verb is whole.
+- **be-, ent-, er-, ge-, ver-, zer-** never separate.
+
+LESSON 26 | Present Continuous Meanings | Gerade + present, dabei sein zu and regional am-progressive; no obligatory progressive tense.
+@intro
+German has no "-ing" tense. **Ich esse** is both "I eat" and "I am eating". When you want to stress that something is happening right now, there are a few ways to add it.
+@rules
+## Gerade
+- The usual way: **Ich esse gerade** (I'm eating right now).
+- It stands after the verb and pronouns: **Ich rufe ihn gerade an.**
+## Dabei sein, ... zu
+- "In the middle of": **Ich bin dabei, die Küche zu putzen.** Stresses the process.
+## Am + infinitive
+- **Ich bin am Kochen.** Very common in the Rhineland and in Switzerland, now heard in many areas; informal. In writing prefer **gerade**.
+## Beim + infinitive
+- **beim Essen** (while eating): **Er ist beim Essen. Beim Kochen höre ich Musik.**
+## Often nothing
+- A time or the situation is enough: **Was machst du? – Ich lese.**
+- Not for plans: **Ich fahre morgen** (I'm leaving tomorrow).
+@tables
+T Ways to say "I'm working"
+German | Use
+Ich arbeite. | the normal form
+Ich arbeite gerade. | right now
+Ich bin dabei zu arbeiten. | in the middle of it
+Ich bin am Arbeiten. | informal, regional
+@examples
+Ich lese gerade. = I'm reading right now.
+Was machst du gerade? = What are you doing at the moment?
+Er telefoniert gerade. = He's on the phone.
+Wir essen gerade zu Mittag. = We're having lunch.
+Es regnet. = It's raining.
+Sie ist dabei, den Koffer zu packen. = She's in the middle of packing her suitcase.
+Ich bin gerade dabei, dir zu schreiben. = I'm just writing to you.
+Papa ist am Kochen. = Dad is cooking. (informal)
+Beim Frühstück lese ich die Zeitung. = At breakfast I read the newspaper.
+Beim Laufen höre ich Musik. = I listen to music while running.
+Ich warte auf dich! = I'm waiting for you!
+Nächste Woche fliegen wir nach Rom. = Next week we're flying to Rome.
+@transform
+> Habit and right now
+Ich koche jeden Tag. = I cook every day.
+Ich koche gerade. = I'm cooking right now.
+> Stressing the process
+Er repariert das Auto. = He's repairing the car.
+Er ist dabei, das Auto zu reparieren. = He's in the middle of repairing the car.
+> Verb to noun
+Ich esse. = I'm eating.
+Beim Essen spreche ich nicht. = I don't talk while eating.
+@dialogue
+A: Störe ich? = Am I disturbing you?
+B: Ein bisschen, wir essen gerade. = A little, we're eating.
+A: Entschuldigung! Ich rufe später an. = Sorry! I'll call later.
+B: Kein Problem, bis später! = No problem, talk later!
+@mistakes
+Ich bin essen gerade. | Ich esse gerade. | One verb + **gerade**.
+Ich bin kochend. | Ich koche gerade. | The **-end** form is not a tense.
+Ich bin am kochen das Essen. | Ich koche gerade das Essen. | **am** + infinitive does not go well with an object.
+@exercises
+F Ich lerne ___. (right now) | gerade | The usual word.
+F Er ist ___, die Wohnung zu putzen. | dabei | **dabei sein, zu** + infinitive.
+F ___ Essen spricht man nicht. (while) | Beim | **bei dem**.
+M In a formal text you write: | Ich bin am Arbeiten / Ich arbeite gerade / Ich bin arbeitend | 2 | **am** + infinitive is informal.
+M "We're flying to Rome next week" is: | Wir fliegen nächste Woche nach Rom / Wir sind nächste Woche fliegen / Wir fliegen gerade nächste Woche | 1 | The simple present.
+T What are you doing at the moment? (informal) | Was machst du gerade? | **gerade** at the end here.
+T It's raining. | Es regnet. | The simple present is enough.
+B gerade / er / telefoniert | Er telefoniert gerade. | "He's on the phone."
+@summary
+- No progressive tense: **Ich esse** covers both.
+- Right now: **gerade**.
+- **dabei sein, ... zu**: in the middle of.
+- **am Kochen sein**: informal. **beim Kochen**: while cooking.

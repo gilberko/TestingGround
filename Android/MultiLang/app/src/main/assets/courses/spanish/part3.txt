@@ -1,0 +1,883 @@
+PART 3 | Past, Future and Commands | Lower intermediate
+
+LESSON 27 | Introduction to Past – Pretérito Perfecto Compuesto | Haber + participle, irregular participles, no gender agreement; regional uses.
+@intro
+The **pretérito perfecto** is built like English "I have eaten": **He comido**. In most of Spain it is the normal past for today, this week and life experience. In much of Latin America people more often use the simple past, which comes in the next lesson.
+@rules
+## Formation
+D slots He:haber | comido:participle | pan:object
+- **Haber**: **he, has, ha, hemos, habéis, han**.
+- Participle: **-ar: -ado** (**hablado**); **-er, -ir: -ido** (**comido, vivido**).
+- After **a, e, o** the ending has an accent: **leído, traído**.
+## Fixed rules
+- The participle does **not** agree: **Ellas han llegado**.
+- Nothing goes between **haber** and the participle: **No he comido. ¿Has visto a Ana? Lo he visto.**
+## Irregular participles
+- **hecho, dicho, visto, puesto, escrito, abierto, roto, vuelto, muerto**.
+## Use
+- Time not finished: **hoy, esta semana, este año**.
+- Experience: **¿Has estado en Perú?** With **ya** and **todavía no**.
+@tables
+T Haber + participle
+Person | haber | Example
+yo | he | he comido
+tú / vos | has | has comido
+él / ella / usted | ha | ha comido
+nosotros | hemos | hemos comido
+vosotros | habéis | habéis comido
+ellos / ustedes | han | han comido
+T Irregular participles
+Verb | Participle | English
+hacer | hecho | done, made
+decir | dicho | said
+ver | visto | seen
+poner | puesto | put
+escribir | escrito | written
+abrir | abierto | opened
+romper | roto | broken
+volver | vuelto | returned
+@examples
+Hoy he trabajado mucho. = I've worked a lot today.
+¿Has comido ya? = Have you eaten yet?
+Ana ha llamado esta mañana. = Ana has called this morning.
+Hemos visto esa película. = We've seen that film.
+¿Habéis hecho los deberes? = Have you done your homework? (Spain)
+Todavía no han llegado. = They haven't arrived yet.
+Nunca he estado en Cuba. = I've never been to Cuba.
+He perdido las llaves. = I've lost my keys.
+¿Quién ha abierto la ventana? = Who has opened the window?
+Este año hemos viajado poco. = This year we've travelled little.
+No he dicho nada. = I haven't said anything.
+Se ha roto el vaso. = The glass has broken.
+@transform
+> From present to perfect
+Como pescado. = I eat fish.
+He comido pescado. = I've eaten fish.
+> Statement, negative, question
+Has visto a Luis. = You've seen Luis.
+No has visto a Luis. = You haven't seen Luis.
+¿Has visto a Luis? = Have you seen Luis?
+> Already and not yet
+Ya he pagado. = I've already paid.
+Todavía no he pagado. = I haven't paid yet.
+@dialogue
+A: ¿Has estado alguna vez en México? = Have you ever been to Mexico?
+B: Sí, he estado dos veces. ¿Y tú? = Yes, I've been twice. And you?
+A: No, nunca he salido de Europa. = No, I've never left Europe.
+B: ¿Y has probado la comida mexicana? = And have you tried Mexican food?
+@mistakes
+Ella ha llegada. | Ella ha llegado. | With **haber** the participle never changes.
+Tengo comido. | He comido. | The helper is **haber**, not **tener**.
+Ha escribido una carta. | Ha escrito una carta. | An irregular participle.
+@exercises
+F Nosotros ___ terminado. | hemos | "We" form of **haber**.
+F ¿Has ___ (hacer) la cama? | hecho | Irregular.
+F Ellas han ___ (salir). | salido | No agreement.
+M Which order is right? | He ya comido / Ya he comido / He comido no | 2 | Nothing goes between **he** and the participle.
+M Participle of "poner": | ponido / puesto / ponado | 2 | Irregular.
+T I've never been to Peru. | Nunca he estado en Perú. | **Estado**, from **estar**.
+T Have you seen Ana? (informal) | ¿Has visto a Ana? | **A** before a person.
+B llegado / han / todavía / no | Todavía no han llegado. | "They haven't arrived yet."
+@summary
+- **he, has, ha, hemos, habéis, han** + **-ado / -ido**.
+- Irregular: **hecho, dicho, visto, puesto, escrito, abierto, roto, vuelto**.
+- No agreement, nothing in between.
+- Spain: today, this week, experience. Latin America often prefers the simple past.
+
+LESSON 28 | Simple Past – Pretérito Indefinido | Regular -ar/-er/-ir forms, completed events and narrative timeline.
+@intro
+The **indefinido** tells finished events: what you did yesterday, last year, in 1999. It is the main tense for telling a story, one event after another.
+@rules
+## Regular endings
+- **-ar: -é, -aste, -ó, -amos, -asteis, -aron**.
+- **-er, -ir: -í, -iste, -ió, -imos, -isteis, -ieron**.
+- The accents matter: **hablo** (I speak), **habló** (he spoke).
+- The **nosotros** form of **-ar** and **-ir** verbs is the same as the present: **hablamos, vivimos**. The context decides.
+## When
+- With finished time: **ayer, anoche, la semana pasada, en 2010, hace dos días**.
+- Also for a finished period: **Viví tres años en Chile.**
+## A line of events
+D slots Llegué:first | abrí la puerta:then | entré:then
+@tables
+T Regular verbs
+Person | hablar | comer | vivir
+yo | hablé | comí | viví
+tú / vos | hablaste | comiste | viviste
+él / ella / usted | habló | comió | vivió
+nosotros | hablamos | comimos | vivimos
+vosotros | hablasteis | comisteis | vivisteis
+ellos / ustedes | hablaron | comieron | vivieron
+@examples
+Ayer hablé con mi jefe. = Yesterday I spoke with my boss.
+Anoche cenamos tarde. = We had dinner late last night.
+¿Compraste el pan? = Did you buy the bread?
+Mi abuelo nació en 1940. = My grandfather was born in 1940.
+Vivieron diez años en París. = They lived in Paris for ten years.
+El tren salió a las ocho. = The train left at eight.
+No comí nada. = I didn't eat anything.
+La semana pasada vendimos el coche. = Last week we sold the car.
+¿A qué hora volvisteis? = What time did you come back? (Spain)
+Abrió la carta y la leyó. = He or she opened the letter and read it.
+Estudié en Granada. = I studied in Granada.
+La película terminó a medianoche. = The film finished at midnight.
+@transform
+> Present to past
+Trabajo en casa. = I work at home.
+Ayer trabajé en casa. = Yesterday I worked at home.
+> Changing the person
+Comí paella. = I ate paella.
+Comió paella. = He or she ate paella.
+Comieron paella. = They ate paella.
+> Statement, negative, question
+Llamaste a Eva. = You called Eva.
+No llamaste a Eva. = You didn't call Eva.
+¿Llamaste a Eva? = Did you call Eva?
+@dialogue
+A: ¿Qué hiciste ayer? = What did you do yesterday?
+B: Comí con mis padres y después visité un museo. = I had lunch with my parents and then visited a museum.
+A: ¿Te gustó? = Did you like it?
+B: Sí, me gustó mucho. = Yes, I liked it a lot.
+@mistakes
+Ayer yo hablo con Ana. | Ayer hablé con Ana. | A finished past needs the past tense.
+El hablo ayer. | Él habló ayer. | Without the accent, **hablo** is "I speak".
+Ellos comaron. | Ellos comieron. | **-er** verbs take **-ieron**.
+@exercises
+F Ayer yo ___ (comprar) un libro. | compré | **-é** for "I".
+F Ellos ___ (vivir) en Lima. | vivieron | **-ieron**.
+F ¿Tú ___ (beber) mi café? | bebiste | **-iste**.
+F Ana ___ (llegar) a las diez. | llegó | **-ó** with an accent.
+M "Cantó" means: | I sing / he or she sang / they sang | 2 | The accent shows the past.
+T We ate at two. (yesterday) | Comimos a las dos. | **-imos**.
+T They sold the house. | Vendieron la casa. | Finished event.
+B tarde / anoche / cenamos | Anoche cenamos tarde. | "We had dinner late last night."
+@summary
+- **-é, -aste, -ó, -amos, -asteis, -aron**.
+- **-í, -iste, -ió, -imos, -isteis, -ieron**.
+- Finished events with **ayer, anoche, en 2010, hace dos días**.
+- Watch the accents: **hablo / habló**.
+
+LESSON 29 | Indefinido – Irregular Verbs | Ser/ir, tener, estar, hacer, decir, poder, venir and spelling changes.
+@intro
+The most common verbs have irregular past stems, but they share one set of endings without accents. **Ser** and **ir** even have exactly the same forms: only the context tells them apart.
+@rules
+## Strong stems
+- **tener: tuv-, estar: estuv-, poder: pud-, poner: pus-, saber: sup-, venir: vin-, hacer: hic-, querer: quis-**.
+- Endings for all: **-e, -iste, -o, -imos, -isteis, -ieron**. No accents: **tuve, tuvo**.
+- **Hizo** is written with **z**.
+## Stems in j
+- **decir: dij-, traer: traj-, conducir: conduj-**. "They" is **-eron**: **dijeron**.
+## Ser and ir
+- **fui, fuiste, fue, fuimos, fuisteis, fueron**.
+## Dar and ver
+- **di, diste, dio, dimos, disteis, dieron; vi, viste, vio...** No accents.
+## Vowel changes in -ir verbs
+- In "he" and "they": **pidió, pidieron; durmió, durmieron; murió**.
+## Spelling
+- "I" form: **buscar: busqué; llegar: llegué; empezar: empecé**.
+- **i** to **y** between vowels: **leyó, leyeron; oyó**.
+@tables
+T Irregular pasts
+Person | ser / ir | tener | hacer
+yo | fui | tuve | hice
+tú / vos | fuiste | tuviste | hiciste
+él / ella / usted | fue | tuvo | hizo
+nosotros | fuimos | tuvimos | hicimos
+vosotros | fuisteis | tuvisteis | hicisteis
+ellos / ustedes | fueron | tuvieron | hicieron
+T More stems
+Verb | yo | él / ella | ellos
+estar | estuve | estuvo | estuvieron
+poder | pude | pudo | pudieron
+venir | vine | vino | vinieron
+decir | dije | dijo | dijeron
+pedir | pedí | pidió | pidieron
+@examples
+Fui al médico. = I went to the doctor.
+Fue un día perfecto. = It was a perfect day.
+Tuvimos un problema. = We had a problem.
+¿Qué hiciste el sábado? = What did you do on Saturday?
+Estuvieron en Granada. = They were in Granada.
+No pude dormir. = I couldn't sleep.
+Mi tío vino en tren. = My uncle came by train.
+Me dijo la verdad. = He or she told me the truth.
+Se lo di. = I gave it to him.
+Vi a tu hermana ayer. = I saw your sister yesterday.
+Pidieron dos cervezas. = They ordered two beers.
+Llegué tarde y busqué un taxi. = I arrived late and looked for a taxi.
+Lo leyó en una hora. = He or she read it in an hour.
+@transform
+> Present to past
+Hago la cena. = I make dinner.
+Hice la cena. = I made dinner.
+> Two meanings of one form
+Fue profesor. = He was a teacher. (ser)
+Fue a la escuela. = He went to school. (ir)
+> "I" and "they"
+Dije que no. = I said no.
+Dijeron que no. = They said no.
+@dialogue
+A: ¿Adónde fuisteis de vacaciones? = Where did you go on holiday?
+B: Fuimos a Costa Rica. Fue fantástico. = We went to Costa Rica. It was fantastic.
+A: ¿Tuvisteis buen tiempo? = Did you have good weather?
+B: Sí, hizo sol todos los días. = Yes, it was sunny every day.
+@mistakes
+Yo tení un perro. | Yo tuve un perro. | Irregular stem **tuv-**.
+Ellos dijieron. | Ellos dijeron. | After **j** the ending is **-eron**.
+Él hició la cama. | Él hizo la cama. | Irregular, with **z** and no accent.
+@exercises
+F Ayer yo ___ (ir) al cine. | fui | The same form as **ser**.
+F Ella no ___ (poder) venir. | pudo | Stem **pud-**, no accent.
+F Ellos ___ (traer) el vino. | trajeron | **-eron** after **j**.
+F Yo ___ (llegar) a las seis. | llegué | **gu** keeps the hard G.
+M "Fue médico" means: | He went to the doctor / He was a doctor / He is a doctor | 2 | From **ser**. "He went to the doctor" is **Fue al médico**.
+T What did you do yesterday? (informal) | ¿Qué hiciste ayer? | From **hacer**.
+T I gave the book to Ana. | Le di el libro a Ana. | **Le** also stands when Ana is named.
+B sol / días / hizo / todos / los | Hizo sol todos los días. | "It was sunny every day."
+@summary
+- Strong stems + **-e, -iste, -o, -imos, -isteis, -ieron**, without accents.
+- **dijeron, trajeron**: **-eron** after **j**.
+- **ser** and **ir**: **fui, fuiste, fue, fuimos, fuisteis, fueron**.
+- **pidió, durmió; busqué, llegué, empecé; leyó**.
+
+LESSON 30 | Perfecto vs Indefinido | Current relevance and time frames; Spain/Latin America variation.
+@intro
+**He comido** or **comí**? In Spain the choice depends on the time frame: is it still open or already closed? In most of Latin America the simple past covers nearly all finished events, also those of today.
+@rules
+## Spain
+- Open time frame: **hoy, esta semana, este año, en mi vida**: perfecto: **Hoy he visto a Ana.**
+- Closed time frame: **ayer, el lunes, en 2015, hace un mes**: indefinido: **Ayer vi a Ana.**
+- No time named: perfecto if it matters now (**He perdido las llaves**), indefinido when you tell a story.
+## Latin America
+- **Hoy vi a Ana** is normal. The perfecto is kept mostly for experience and for things still going on: **Siempre he vivido aquí**.
+- "Yet": **¿Ya comiste?** (America), **¿Has comido ya?** (Spain).
+## Other regions
+- Galicia, Asturias and the Canary Islands also tend to use the simple past. In parts of Bolivia and Peru the perfecto is very frequent.
+- All of these are standard in their region.
+@tables
+T Time words, usage in most of Spain
+Perfecto | Indefinido
+hoy | ayer
+esta mañana | anoche
+esta semana | la semana pasada
+este año | el año pasado
+alguna vez, nunca | en 2015
+ya, todavía no | hace tres días
+@examples
+Hoy he desayunado tarde. = I had breakfast late today. (Spain)
+Hoy desayuné tarde. = I had breakfast late today. (most of Latin America)
+Ayer desayuné temprano. = Yesterday I had breakfast early.
+Esta semana hemos salido dos veces. = We've been out twice this week.
+La semana pasada salimos dos veces. = We went out twice last week.
+¿Has leído este libro? = Have you read this book?
+Lo leí el verano pasado. = I read it last summer.
+Este año ha llovido mucho. = It has rained a lot this year.
+En 2018 llovió mucho. = It rained a lot in 2018.
+¿Ya comiste? = Have you eaten yet? (Latin America)
+He estado en Chile una vez. = I've been to Chile once.
+Estuve en Chile en 2012. = I was in Chile in 2012.
+@transform
+> Open and closed time
+Esta mañana he hablado con Eva. = I've spoken with Eva this morning.
+Ayer hablé con Eva. = I spoke with Eva yesterday.
+> From experience to details
+He visitado Roma. = I've visited Rome.
+Visité Roma en mayo. = I visited Rome in May.
+> Spain and Latin America
+¿Qué has hecho hoy? = What have you done today? (Spain)
+¿Qué hiciste hoy? = What did you do today? (Latin America)
+@dialogue
+A: ¿Has visto alguna vez el mar Caribe? = Have you ever seen the Caribbean Sea?
+B: Sí, estuve en Cartagena el año pasado. = Yes, I was in Cartagena last year.
+A: ¿Y qué te pareció? = And what did you think of it?
+B: Me encantó. Nunca he visto un mar tan azul. = I loved it. I've never seen such a blue sea.
+@mistakes
+Ayer he ido al cine. | Ayer fui al cine. | In most of Spain and America, **ayer** goes with the simple past.
+He nacido en 1990. | Nací en 1990. | A closed date: simple past.
+¿Fuiste alguna vez en Perú? | ¿Has estado alguna vez en Perú? | "Been to" is **estar en**. In America **¿Estuviste alguna vez en Perú?** is also normal.
+@exercises
+F El lunes ___ (ver, yo) a Marta. | vi | A closed time.
+F Este mes ___ (trabajar, nosotros) mucho. (Spain) | hemos trabajado | An open time.
+F Hace dos años ___ (viajar, ellos) a Cuba. | viajaron | **Hace dos años** is closed.
+M A Mexican friend asks whether you've eaten. Most typical: | ¿Has comido ya? / ¿Ya comiste? / ¿Ya comías? | 2 | The simple past is the everyday choice there.
+M In Madrid, about this morning: | He perdido el autobús / Pierdo el autobús / Había perdido el autobús | 1 | Today is an open time frame.
+T I was born in 1990. | Nací en 1990. | A closed date.
+T I've never seen the sea. | Nunca he visto el mar. | Life experience.
+B libro / leí / pasado / este / verano / el | Leí este libro el verano pasado. | "I read this book last summer."
+@summary
+- Spain: open time frame, perfecto; closed time frame, indefinido.
+- Most of Latin America: indefinido also for today and recent events.
+- **Ayer, en 2015, hace un mes** go with the indefinido.
+- Neither usage is a mistake.
+
+LESSON 31 | Imperfect Past – Imperfecto | Past habits, settings, age/time, repetition and states; irregular ser, ir, ver.
+@intro
+The **imperfecto** paints the past: how things were, what used to happen, what the scene looked like. It does not say when anything started or ended.
+@rules
+## Formation
+- **-ar: -aba, -abas, -aba, -ábamos, -abais, -aban**.
+- **-er, -ir: -ía, -ías, -ía, -íamos, -íais, -ían**.
+- Only three irregular verbs: **ser: era; ir: iba; ver: veía**.
+- "I" and "he/she" look the same; add the pronoun if needed.
+## Uses
+- Habits, "used to": **De niño jugaba en la calle.**
+- Description and states: **La casa era grande. Hacía frío.**
+- Age and time: **Tenía ocho años. Eran las tres.**
+- What was going on: **Mientras cocinaba, escuchaba la radio.**
+- Polite requests: **Quería un café, por favor.**
+@tables
+T Regular verbs
+Person | hablar | comer
+yo | hablaba | comía
+tú / vos | hablabas | comías
+él / ella / usted | hablaba | comía
+nosotros | hablábamos | comíamos
+vosotros | hablabais | comíais
+ellos / ustedes | hablaban | comían
+T The three irregular verbs
+Person | ser | ir | ver
+yo | era | iba | veía
+tú / vos | eras | ibas | veías
+él / ella / usted | era | iba | veía
+nosotros | éramos | íbamos | veíamos
+vosotros | erais | ibais | veíais
+ellos / ustedes | eran | iban | veían
+@examples
+De niño vivía en el campo. = As a child I lived in the country.
+Todos los veranos íbamos a la playa. = Every summer we went to the beach.
+Mi abuela era muy alegre. = My grandmother was very cheerful.
+Eran las diez de la noche. = It was ten at night.
+Tenía veinte años. = I was twenty.
+Antes había un cine aquí. = There used to be a cinema here.
+Hacía mucho frío. = It was very cold.
+Los domingos comíamos juntos. = On Sundays we used to eat together.
+¿Qué hacías a las ocho? = What were you doing at eight?
+No sabía eso. = I didn't know that.
+Ella leía mientras él dormía. = She was reading while he was sleeping.
+Quería reservar una mesa. = I'd like to book a table.
+@transform
+> Now and before
+Vivo en Madrid. = I live in Madrid.
+Antes vivía en Cádiz. = I used to live in Cádiz.
+> Changing the person
+Jugaba al fútbol. = I used to play football.
+Jugábamos al fútbol. = We used to play football.
+> There is, there was
+Hay mucha gente. = There are a lot of people.
+Había mucha gente. = There were a lot of people.
+@dialogue
+A: ¿Dónde vivías de pequeña? = Where did you live when you were little?
+B: En un pueblo. Teníamos gallinas y un burro. = In a village. We had hens and a donkey.
+A: ¿Y cómo ibas a la escuela? = And how did you go to school?
+B: Iba a pie con mis hermanos. = I used to walk with my brothers.
+@mistakes
+Yo era veinte años. | Yo tenía veinte años. | Age takes **tener**, in every tense.
+Habían muchas personas. | Había muchas personas. | "There was/were" is always singular in standard Spanish.
+Nosotros comiamos. | Nosotros comíamos. | The **í** always has an accent.
+@exercises
+F De niña yo ___ (tener) un gato. | tenía | A past state.
+F Nosotros ___ (ir) al parque todos los días. | íbamos | Irregular, with an accent.
+F ___ (ser) las cinco de la tarde. | Eran | Time in the past.
+F Antes ellos ___ (fumar) mucho. | fumaban | A past habit.
+M "There were two hotels" (description) is: | Habían dos hoteles / Había dos hoteles / Eran dos hoteles | 2 | Always singular.
+T When I was a child, I lived in Chile. | Cuando era niño, vivía en Chile. | A girl says **niña**.
+T It was cold. | Hacía frío. | Weather takes **hacer**.
+B playa / veranos / los / a / íbamos / todos / la | Todos los veranos íbamos a la playa. | "Every summer we went to the beach."
+@summary
+- **-aba** for **-ar**, **-ía** for **-er** and **-ir**.
+- Irregular: **era, iba, veía**.
+- Habits, scenery, states, age, time, ongoing actions.
+- **Había** for "there was" and "there were".
+
+LESSON 32 | Indefinido vs Imperfecto | Event versus background, meaning shifts and simultaneous events.
+@intro
+A good story needs both past tenses. The **imperfecto** sets the scene; the **indefinido** makes things happen: **Llovía cuando salí** (It was raining when I went out).
+@rules
+## Scene and event
+D slots Dormía:scene, imperfecto | cuando:when | sonó el teléfono:event, indefinido
+## A test
+- Can you answer "What happened next?" Use the indefinido. "What was it like?" Use the imperfecto.
+- A total time or number of times closes the event: **Viví allí dos años. Fui tres veces.**
+- A routine without limits: **Iba allí a menudo.**
+## Two actions
+- Both in the background: **Yo leía y ella escribía.**
+- One after the other: **Entró, se sentó y pidió un té.**
+## Verbs that change meaning
+- **sabía** (I knew), **supe** (I found out).
+- **conocía** (I knew someone), **conocí** (I met for the first time).
+- **quería** (I wanted), **no quise** (I refused).
+- **podía** (I was able to), **pude** (I managed to).
+@tables
+T Meaning in each tense
+Verb | Imperfecto | Indefinido
+saber | sabía, knew | supe, found out
+conocer | conocía, knew | conocí, met
+querer | no quería, didn't want | no quise, refused
+poder | podía, could | pude, managed
+tener | tenía, had | tuve, got, received
+@examples
+Llovía cuando salí de casa. = It was raining when I left home.
+Dormía cuando sonó el teléfono. = I was sleeping when the phone rang.
+Conocí a mi mujer en Quito. = I met my wife in Quito.
+Yo ya conocía la ciudad. = I already knew the city.
+Vivimos dos años en Berlín. = We lived in Berlin for two years.
+Cuando vivíamos en Berlín, íbamos en bici. = When we lived in Berlin, we went by bike.
+Estaba cansado y me fui a casa. = I was tired and went home.
+Ayer supe la noticia. = I found out the news yesterday.
+No sabía la respuesta. = I didn't know the answer.
+Entró, saludó y se sentó. = He or she came in, said hello and sat down.
+Mientras comíamos, llegó Pedro. = While we were eating, Pedro arrived.
+La fiesta fue divertida. = The party was fun. (as a whole)
+@transform
+> Habit and single event
+Los lunes comía con Ana. = On Mondays I used to have lunch with Ana.
+El lunes comí con Ana. = On Monday I had lunch with Ana.
+> A scene gets an event
+Leía en el sofá. = I was reading on the sofa.
+Leía en el sofá cuando llegaste. = I was reading on the sofa when you arrived.
+> Know and meet
+Conocía a Luis. = I knew Luis.
+Conocí a Luis. = I met Luis.
+@dialogue
+A: ¿Cómo conociste a tu marido? = How did you meet your husband?
+B: Yo trabajaba en un café y él venía cada día. = I was working in a café and he came every day.
+A: ¿Y qué pasó? = And what happened?
+B: Un día me invitó al cine. = One day he invited me to the cinema.
+@mistakes
+Llovió cuando salí (it was already raining). | Llovía cuando salí. | The scene takes the imperfecto.
+Vivía allí tres años y me fui. | Viví allí tres años y me fui. | A closed total takes the indefinido.
+Sabía la noticia ayer (I found out). | Supe la noticia ayer. | Finding out is an event.
+@exercises
+F Cuando ___ (llegar, yo), Ana dormía. | llegué | The event.
+F ___ (ser) las dos cuando volvimos. | Eran | The time is background.
+F Ayer ___ (ir, nosotros) tres veces al mercado. | fuimos | A counted, closed event.
+M "I met him in 2010" is: | Lo conocía en 2010 / Lo conocí en 2010 / Lo supe en 2010 | 2 | The first meeting is an event.
+M "Mientras yo cocinaba, él ___ la mesa" (ongoing) | ponía / puso / pone | 1 | Two actions side by side.
+T It was raining when I went out. | Llovía cuando salí. | Scene and event.
+T We lived in Rome for five years. | Vivimos cinco años en Roma. | A closed total.
+B teléfono / dormía / el / cuando / sonó | Dormía cuando sonó el teléfono. | "I was sleeping when the phone rang."
+@summary
+- Imperfecto: scene, habit, state, ongoing.
+- Indefinido: event, sequence, closed total.
+- **sabía / supe, conocía / conocí, no quería / no quise, podía / pude**.
+
+LESSON 33 | Past Continuous | Estaba/estuve + gerundio; contrast with ordinary imperfect and perfective forms.
+@intro
+**Estaba comiendo** is "I was eating": the action was in progress. Spanish also has **estuve comiendo**, for an activity that filled a finished stretch of time.
+@rules
+## Estaba + gerund
+- In progress at one point: **A las diez estaba trabajando.**
+- Often interrupted by an indefinido: **Estaba duchándome cuando llamaste.**
+- The plain imperfecto says nearly the same: **Trabajaba cuando llamaste.** The continuous form makes the "right then" stronger.
+## Estuve + gerund
+- With a complete duration: **Estuve trabajando toda la noche** (I spent the whole night working).
+## Not possible
+- For habits, use the imperfecto: **De niño jugaba al fútbol**.
+- States such as **ser, tener, saber** normally stay simple: **Tenía hambre**.
+@tables
+T Three ways to look at the past
+Spanish | English | View
+estaba leyendo | I was reading | in the middle
+estuve leyendo dos horas | I read for two hours | finished stretch
+leí el libro | I read the book | complete event
+@examples
+Estaba cocinando cuando llegaste. = I was cooking when you arrived.
+¿Qué estabas haciendo a las nueve? = What were you doing at nine?
+Los niños estaban jugando fuera. = The children were playing outside.
+Estuvimos hablando hasta las tres. = We were talking until three.
+Estuve esperando una hora. = I was waiting for an hour.
+Estaba lloviendo y volví a casa. = It was raining and I went back home.
+No estaba escuchando. = I wasn't listening.
+Ayer estuvo nevando todo el día. = Yesterday it snowed all day.
+Estaban construyendo la casa en 2010. = They were building the house in 2010.
+¿Estabais durmiendo? = Were you sleeping? (Spain)
+Estuve buscando las llaves toda la mañana. = I spent the whole morning looking for the keys.
+Me estaba duchando cuando sonó el timbre. = I was having a shower when the bell rang.
+@transform
+> Now and then
+Estoy leyendo. = I'm reading.
+Estaba leyendo. = I was reading.
+> In progress and complete
+Estaba trabajando. = I was working.
+Estuve trabajando ocho horas. = I worked for eight hours.
+> Adding an event
+Estábamos cenando. = We were having dinner.
+Estábamos cenando cuando se fue la luz. = We were having dinner when the power went out.
+@dialogue
+A: Te llamé anoche. ¿Qué estabas haciendo? = I called you last night. What were you doing?
+B: Estaba viendo una película. = I was watching a film.
+A: ¿Tan tarde? = So late?
+B: Sí, estuvimos viendo películas hasta la una. = Yes, we were watching films until one.
+@mistakes
+Estaba trabajando ocho horas y me fui. | Estuve trabajando ocho horas y me fui. | A finished stretch takes **estuve**.
+De niño estaba jugando al fútbol cada día. | De niño jugaba al fútbol cada día. | A habit takes the plain imperfecto.
+Era durmiendo. | Estaba durmiendo. | The helper is **estar**.
+@exercises
+F Yo ___ duchándome cuando llamaste. | estaba | In progress.
+F Ellos ___ hablando dos horas. (finished) | estuvieron | A complete duration.
+F Estábamos ___ (dormir). | durmiendo | **o** to **u**.
+M "I waited for an hour" (the whole time) is: | Estaba esperando una hora / Estuve esperando una hora / Era esperando una hora | 2 | A closed stretch of time.
+M Which sentence is a habit? | Leía cada noche / Estaba leyendo cuando entró / Estuve leyendo una hora | 1 | **Cada noche** shows the habit.
+T What were you doing? (informal) | ¿Qué estabas haciendo? | **¿Qué hacías?** is also right.
+T It was raining. | Estaba lloviendo. | Or **Llovía**.
+B haciendo / estabas / qué / nueve / a / las | ¿Qué estabas haciendo a las nueve? | "What were you doing at nine?"
+@summary
+- **estaba + gerundio**: in the middle of the action.
+- **estuve + gerundio**: a finished stretch, with a duration.
+- Habits and states: the plain imperfecto.
+
+LESSON 34 | Past Perfect – Pluscuamperfecto | Había + participle for earlier past events.
+@intro
+The **pluscuamperfecto** goes one step further back: something had already happened before another moment in the past. It works like English "had done".
+@rules
+## Formation
+D slots Había:haber, imperfecto | salido:participle
+- **había, habías, había, habíamos, habíais, habían** + participle.
+- Same participles as in the perfecto: **hecho, visto, dicho**. No agreement.
+## Use
+- The earlier of two past moments: **Cuando llegué, el tren ya había salido.**
+- In reported speech: **Dijo que había comido.**
+- "Never before": **Nunca había visto la nieve.**
+## When not
+- If the order is clear, the indefinido is enough: **Comí y después salí.**
+@tables
+T Two past moments
+Earlier | Later
+El tren había salido | cuando llegamos.
+Ya había cenado | cuando me llamaste.
+Nunca había volado | hasta aquel día.
+@examples
+Cuando llegamos, la película ya había empezado. = When we arrived, the film had already started.
+Había olvidado el pasaporte. = I had forgotten my passport.
+Nunca había comido pulpo. = I had never eaten octopus.
+¿Habías estado aquí antes? = Had you been here before?
+Ana dijo que había llamado. = Ana said she had called.
+No habían dormido nada. = They hadn't slept at all.
+La calle estaba mojada porque había llovido. = The street was wet because it had rained.
+Ya habíamos pagado. = We had already paid.
+El perro se había escapado. = The dog had run away.
+Todavía no habían abierto. = They hadn't opened yet.
+Encontré las llaves que había perdido. = I found the keys I had lost.
+Yo ya lo había dicho. = I had already said so.
+@transform
+> Going one step back
+El tren sale. = The train is leaving.
+El tren ha salido. = The train has left.
+El tren había salido. = The train had left.
+> Order of events
+Comí y después llegó Eva. = I ate and then Eva arrived.
+Cuando llegó Eva, yo ya había comido. = When Eva arrived, I had already eaten.
+> From direct to reported
+"He perdido el móvil." = "I've lost my phone."
+Dijo que había perdido el móvil. = He or she said they had lost their phone.
+@dialogue
+A: ¿Por qué no entraste en casa? = Why didn't you go into the house?
+B: Había perdido las llaves. = I had lost my keys.
+A: ¿Y tus padres? = And your parents?
+B: Ya se habían ido a la cama. = They had already gone to bed.
+@mistakes
+Cuando llegué, el tren ya salió. | Cuando llegué, el tren ya había salido. | The earlier event needs **había**.
+Las chicas habían salidas. | Las chicas habían salido. | No agreement with **haber**.
+Había escribido. | Había escrito. | An irregular participle.
+@exercises
+F Cuando llamaste, yo ya ___ salido. | había | One step back in the past.
+F Nosotros nunca habíamos ___ (ver) el mar. | visto | Irregular participle.
+F Ellos ___ comido antes. | habían | "They" form.
+M "She said she had finished": | Dijo que ha terminado / Dijo que había terminado / Dijo que tenía terminar | 2 | Reported past.
+M In "Estaba mojado porque había llovido", what came first? | the rain / being wet / both together | 1 | **Había llovido** is earlier.
+T I had never eaten octopus. | Nunca había comido pulpo. | **Nunca** first, no **no**.
+T The film had already started. | La película ya había empezado. | **Ya** goes before **había**.
+B llovido / porque / estaba / mojada / había / calle / la | La calle estaba mojada porque había llovido. | "The street was wet because it had rained."
+@summary
+- **había, habías, había, habíamos, habíais, habían** + participle.
+- For the earlier of two past moments.
+- Typical with **ya, todavía no, nunca** and in reported speech.
+
+LESSON 35 | Future Plans | Ir a + infinitive and present with future time.
+@intro
+In conversation the most common way to talk about plans is **ir a** + infinitive: **Voy a cenar** (I'm going to have dinner). The simple present is also used for fixed plans.
+@rules
+## Ir a + infinitive
+D slots Voy:ir | a:a | estudiar:infinitive
+- Plans and intentions: **Vamos a comprar una casa.**
+- Predictions with signs you can see: **Va a llover.**
+- Do not forget **a**.
+## Present for the future
+- Schedules and arrangements: **El tren sale a las seis. Mañana trabajo.**
+## Let's
+- **Vamos a** can also be a suggestion: **¡Vamos a comer!** (Let's eat!)
+## Time words
+- **mañana, pasado mañana, esta noche, la semana que viene, el próximo mes, dentro de dos días**.
+@tables
+T Ir a + infinitive
+Person | Spanish | English
+yo | voy a salir | I'm going to go out
+tú / vos | vas a salir | you're going to go out
+él / ella / usted | va a salir | he or she is going to go out
+nosotros | vamos a salir | we're going to go out
+vosotros | vais a salir | you're going to go out
+ellos / ustedes | van a salir | they're going to go out
+@examples
+Voy a llamar a Eva. = I'm going to call Eva.
+¿Qué vas a hacer esta noche? = What are you going to do tonight?
+Va a llover. = It's going to rain.
+Vamos a cenar fuera. = We're going to eat out.
+No voy a decir nada. = I'm not going to say anything.
+Van a tener un hijo. = They're going to have a child.
+El avión sale a las siete. = The plane leaves at seven.
+Mañana no trabajo. = I'm not working tomorrow.
+¿Vais a venir el sábado? = Are you going to come on Saturday? (Spain)
+La semana que viene empiezo un curso. = I'm starting a course next week.
+Dentro de dos días vuelvo a casa. = I'm going back home in two days.
+¡Vamos a bailar! = Let's dance!
+@transform
+> Present to plan
+Compro un coche. = I buy a car.
+Voy a comprar un coche. = I'm going to buy a car.
+> Statement, negative, question
+Vas a venir. = You're going to come.
+No vas a venir. = You're not going to come.
+¿Vas a venir? = Are you going to come?
+> Plan and past plan
+Voy a salir. = I'm going to go out.
+Iba a salir, pero llovía. = I was going to go out, but it was raining.
+@dialogue
+A: ¿Qué vais a hacer en verano? = What are you going to do in the summer?
+B: Vamos a recorrer Portugal en coche. = We're going to drive around Portugal.
+A: ¡Qué bien! ¿Cuándo salís? = How nice! When do you leave?
+B: Salimos el uno de agosto. = We leave on the first of August.
+@mistakes
+Voy comer. | Voy a comer. | **A** is always needed.
+Voy a como. | Voy a comer. | After **a** comes an infinitive.
+Estoy saliendo mañana. | Mañana salgo. | The Spanish continuous form is not for plans.
+@exercises
+F Mañana ___ a visitar a mi abuela. (I) | voy | The verb **ir**.
+F Ellos van ___ estudiar. | a | Never leave it out.
+F La semana que ___ tengo vacaciones. (next) | viene | Literally "the week that comes".
+M Dark clouds. You say: | Llueve ayer / Va a llover / Iba lloviendo | 2 | A prediction from what you see.
+M "Let's eat!" is: | ¡Vamos a comer! / ¡Vamos comer! / ¡Vais a comer! | 1 | **Vamos a** also makes suggestions.
+T What are you going to do tomorrow? (informal) | ¿Qué vas a hacer mañana? | **Vas a** + infinitive.
+T The bus leaves at ten. | El autobús sale a las diez. | A schedule: present.
+B llamar / a / a / voy / Eva | Voy a llamar a Eva. | One **a** for the plan, one for the person.
+@summary
+- **voy, vas, va, vamos, vais, van + a + infinitive**.
+- The present for schedules and fixed plans.
+- **Vamos a...** can mean "let's".
+- **Iba a...**: "I was going to".
+
+LESSON 36 | Simple Future and Future Perfect | Futuro simple, irregular stems, future inference and habrá + participle.
+@intro
+The **futuro simple** is one word: **hablaré** (I will speak). It is used for predictions, promises and formal plans, and, very often, for guesses about the present: **Serán las dos** (It must be about two).
+@rules
+## Formation
+- Infinitive + **-é, -ás, -á, -emos, -éis, -án**, the same for all verbs: **hablaré, comeré, viviré**.
+## Irregular stems, same endings
+- Vowel lost: **poder: podr-, saber: sabr-, haber: habr-, querer: querr-**.
+- D added: **tener: tendr-, venir: vendr-, poner: pondr-, salir: saldr-**.
+- Short: **hacer: har-, decir: dir-**.
+## Uses
+- Prediction, promise: **Mañana lloverá. Te llamaré.**
+- Guess about now: **¿Dónde estará Ana? – Estará en casa.**
+## Future perfect
+- **habré, habrás, habrá, habremos, habréis, habrán** + participle.
+- Finished by a future point: **A las seis habré terminado.**
+- Guess about the recent past: **Habrá perdido el tren** (He's probably missed the train).
+@tables
+T Future of three verbs
+Person | hablar | tener | hacer
+yo | hablaré | tendré | haré
+tú / vos | hablarás | tendrás | harás
+él / ella / usted | hablará | tendrá | hará
+nosotros | hablaremos | tendremos | haremos
+vosotros | hablaréis | tendréis | haréis
+ellos / ustedes | hablarán | tendrán | harán
+@examples
+Mañana hará sol. = It will be sunny tomorrow.
+Te escribiré pronto. = I'll write to you soon.
+¿Vendrás a mi boda? = Will you come to my wedding?
+No diré nada. = I won't say anything.
+Tendremos más tiempo en agosto. = We'll have more time in August.
+Habrá mucha gente. = There will be a lot of people.
+¿Qué hora será? = I wonder what time it is.
+Serán las cinco. = It's probably five o'clock.
+Estará enfermo. = He's probably ill.
+Podréis verlo desde aquí. = You will be able to see it from here. (Spain)
+En junio habré terminado la carrera. = By June I will have finished my degree.
+Se habrán perdido. = They've probably got lost.
+@transform
+> Plan and prediction
+Voy a viajar. = I'm going to travel.
+Algún día viajaré por América. = One day I'll travel around America.
+> Fact and guess
+Está en casa. = He or she is at home.
+Estará en casa. = He or she is probably at home.
+> Future and future perfect
+Terminaré a las seis. = I'll finish at six.
+A las seis ya habré terminado. = By six I'll have finished.
+@dialogue
+A: ¿Dónde estará Carlos? = Where can Carlos be?
+B: Estará en el tráfico. = He's probably in traffic.
+A: ¿Habrá recibido el mensaje? = Do you think he got the message?
+B: Seguro. Llegará en cinco minutos. = Sure. He'll arrive in five minutes.
+@mistakes
+Yo teneré tiempo. | Yo tendré tiempo. | Irregular stem **tendr-**.
+Hacerá frío. | Hará frío. | Irregular stem **har-**.
+Cuando llegaré, te llamo. | Cuando llegue, te llamo. | No future after **cuando**; see the subjunctive lessons.
+@exercises
+F Mañana ___ (venir) mis primos. | vendrán | Stem **vendr-**.
+F Yo te ___ (decir) la verdad. | diré | Stem **dir-**.
+F A las ocho ya ___ terminado. (we) | habremos | Future perfect.
+M "It's probably three o'clock" is: | Son las tres / Serán las tres / Eran las tres | 2 | The future shows a guess.
+M "Habrá salido" can mean: | he has probably gone out / he had gone out / he would go out | 1 | A guess about the recent past.
+T I'll write to you soon. (informal) | Te escribiré pronto. | A promise.
+T It will be cold. | Hará frío. | Weather with **hacer**.
+B mucha / fiesta / gente / en / habrá / la | Habrá mucha gente en la fiesta. | Always singular **habrá**.
+@summary
+- Infinitive + **-é, -ás, -á, -emos, -éis, -án**.
+- Stems: **podr-, sabr-, habr-, querr-, tendr-, vendr-, pondr-, saldr-, har-, dir-**.
+- Predictions, promises, and guesses about now.
+- **habré** + participle: finished by then, or a guess.
+
+LESSON 37 | Imperative – Informal | Affirmative tú/vosotros, common irregular commands and inclusive nosotros.
+@intro
+Commands to friends are short. For **tú**, most verbs simply use the "he/she" form: **¡Come!** (Eat!). They are normal in Spanish and not rude, especially with **por favor**.
+@rules
+## Tú
+- Same as "he/she" in the present: **habla, come, abre, cierra, pide**.
+- Eight irregular ones: **haz, di, pon, sal, ven, ten, ve, sé** (hacer, decir, poner, salir, venir, tener, ir, ser).
+## Vosotros (Spain)
+- Infinitive, but **-r** becomes **-d**: **hablad, comed, abrid**. In speech many people use the infinitive.
+- Reflexive: the **d** is dropped: **sentaos**. Only **idos** keeps it.
+## Pronouns
+- They are attached: **dime, ponlo, siéntate**. Add an accent if the stress would move: **cómpralo**.
+## Nosotros: let's
+- **vamos a** + infinitive, or the subjunctive form: **comamos, hablemos**. "Let's go" is **vamos**.
+## Vos
+- Drop the **-r** and stress the end: **hablá, comé, vení, decí**.
+@tables
+T Affirmative commands
+Verb | tú | vosotros | vos
+hablar | habla | hablad | hablá
+comer | come | comed | comé
+abrir | abre | abrid | abrí
+hacer | haz | haced | hacé
+decir | di | decid | decí
+venir | ven | venid | vení
+@examples
+¡Espera un momento! = Wait a moment!
+Abre la ventana, por favor. = Open the window, please.
+Haz la cama. = Make the bed.
+Dime la verdad. = Tell me the truth.
+Ven aquí. = Come here.
+Pon los platos en la mesa. = Put the plates on the table.
+Ten cuidado. = Be careful.
+Sé amable con él. = Be nice to him.
+Venid todos a comer. = Everyone come and eat. (Spain)
+Siéntate, por favor. = Sit down, please.
+Compremos algo para la cena. = Let's buy something for dinner.
+Vení a mi casa. = Come to my house. (vos)
+@transform
+> Statement to command
+Comes la fruta. = You eat the fruit.
+Come la fruta. = Eat the fruit.
+> With a pronoun
+Compra el pan. = Buy the bread.
+Cómpralo. = Buy it.
+> One friend, several friends
+Escucha. = Listen.
+Escuchad. = Listen, all of you. (Spain)
+Escuchen. = Listen, all of you. (Latin America)
+@dialogue
+A: Pasa, pasa. Siéntate. = Come in, come in. Sit down.
+B: Gracias. ¿Dónde pongo el abrigo? = Thanks. Where do I put my coat?
+A: Ponlo en la silla. ¿Quieres café? = Put it on the chair. Do you want coffee?
+B: Sí, pero hazlo suave, por favor. = Yes, but make it mild, please.
+@mistakes
+Hace la cama. (to a friend) | Haz la cama. | **Hacer** has the short command **haz**.
+Me di la verdad. | Dime la verdad. | Pronouns are attached at the end.
+Sentados (as a command to a group). | Sentaos. | The **d** drops before **os**.
+@exercises
+F ___ (poner, tú) la mesa. | Pon | Irregular and short.
+F ___ (abrir, tú) la puerta. | Abre | Same as the "he/she" form.
+F ___ (venir, vosotros) aquí. | Venid | **-r** to **-d**.
+F ___ (decir, tú) algo. | Di | No accent.
+M "Buy it" (el libro, informal): | Lo compra / Cómpralo / Compralo | 2 | Attached, and with an accent.
+T Be careful. (informal) | Ten cuidado. | Literally "have care".
+T Come here. (informal) | Ven aquí. | Irregular.
+B favor / la / abre / ventana / por | Abre la ventana, por favor. | "Open the window, please."
+@summary
+- **Tú**: the "he/she" form; irregular **haz, di, pon, sal, ven, ten, ve, sé**.
+- **Vosotros**: **-r** to **-d**; **sentaos**.
+- **Vos**: stress at the end: **vení, decí**.
+- Pronouns are attached at the end.
+
+LESSON 38 | Imperative – Formal and Negative | Usted/ustedes, negative commands using subjunctive forms and regional voseo.
+@intro
+Formal commands and all negative commands use the forms of the present subjunctive. The trick is simple: take the "I" form and change to the opposite vowel.
+@rules
+## The opposite vowel
+- **-ar** verbs take **-e**: **hable**. **-er, -ir** verbs take **-a**: **coma, abra**.
+- Start from the "I" form: **tengo: tenga; hago: haga; digo: diga; pongo: ponga**.
+- Irregular: **ir: vaya; ser: sea; estar: esté; dar: dé; saber: sepa**.
+## Usted, ustedes
+- **Pase. Siéntese. Pasen.** In Latin America **ustedes** is the only plural command.
+## Negative, for everyone
+- **tú: no hables; vosotros: no habléis; usted: no hable; ustedes: no hablen**.
+## Pronouns
+- Attached in positive commands: **Dígame**. Before the verb in negative ones: **No me diga**.
+## Vos
+- Negative: **no hables** (general) or **no hablés** (often heard in Argentina, more emphatic).
+@tables
+T Commands
+Verb | usted | ustedes | no + tú
+hablar | hable | hablen | no hables
+comer | coma | coman | no comas
+abrir | abra | abran | no abras
+hacer | haga | hagan | no hagas
+ir | vaya | vayan | no vayas
+ser | sea | sean | no seas
+@examples
+Pase, por favor. = Come in, please. (formal)
+Siéntese aquí. = Sit here. (formal)
+Dígame. = Tell me; also said when answering the phone in Spain.
+Gire a la derecha. = Turn right. (formal)
+Esperen un momento. = Wait a moment. (to several people)
+No hables tan alto. = Don't speak so loudly.
+No comas eso. = Don't eat that.
+No tengas miedo. = Don't be afraid.
+No vayáis solos. = Don't go alone. (Spain, to several)
+No me digas eso. = Don't tell me that.
+No toque el cuadro. = Don't touch the painting. (formal)
+No se preocupe. = Don't worry. (formal)
+@transform
+> Positive to negative, tú
+Come. = Eat.
+No comas. = Don't eat.
+> Informal to formal
+Espera aquí. = Wait here. (informal)
+Espere aquí. = Wait here. (formal)
+> The pronoun moves
+Ponlo ahí. = Put it there.
+No lo pongas ahí. = Don't put it there.
+@dialogue
+A: Perdone, ¿para ir a la catedral? = Excuse me, how do I get to the cathedral?
+B: Siga recto y gire a la izquierda. = Go straight on and turn left.
+A: ¿Puedo entrar ahora? = Can I go in now?
+B: Sí, pero no haga fotos dentro. = Yes, but don't take photos inside.
+@mistakes
+No come eso. (to a friend) | No comas eso. | Negative commands use the subjunctive form.
+No dime. | No me digas. | The pronoun goes before a negative command.
+Habla usted más alto. (as a command) | Hable más alto. | **Usted** takes the form in **-e**.
+@exercises
+F ___ (pasar, usted), por favor. | Pase | **-ar** verb: **-e**.
+F No ___ (abrir, tú) la ventana. | abras | **-ir** verb: **-as**.
+F No ___ (ser, tú) tonto. | seas | Irregular.
+F ___ (venir, ustedes) mañana. | Vengan | From **vengo**.
+M The negative of "Hazlo" is: | No hazlo / No lo haces / No lo hagas | 3 | Pronoun first, subjunctive form.
+T Don't worry. (formal) | No se preocupe. | **Preocuparse** is reflexive.
+T Turn left. (formal) | Gire a la izquierda. | In Latin America also **doble**.
+B miedo / no / tengas | No tengas miedo. | "Don't be afraid."
+@summary
+- Opposite vowel from the "I" form: **hable, coma, tenga, haga**.
+- **vaya, sea, esté, dé, sepa**.
+- All negative commands use these forms.
+- Pronouns: attached when positive, before the verb when negative.

@@ -1,0 +1,953 @@
+PART 1 | Alphabet, Pronunciation and Fundamentals | Beginner
+
+LESSON 1 | Alphabet and Spelling | Letters, accents, ç, syllable stress and spelling; contemporary Portuguese orthography.
+@intro
+Portuguese uses the 26 letters of the English alphabet, plus accents and **ç**. This course teaches the Portuguese of Portugal. Its spelling follows the current orthography, so you will see **ação** and **ótimo**, not the older **acção** and **óptimo**.
+@rules
+## Accents
+- Acute **á, é, í, ó, ú**: stressed, and open for a, e, o: **café**.
+- Circumflex **â, ê, ô**: stressed and closed: **português, avô**.
+- Tilde **ã, õ**: nasal: **pão, irmã**.
+- Grave **à**: only for **a + a**: **à, às**.
+## Ç
+- "S" sound before **a, o, u**: **almoço**. Never at the start of a word.
+## Stress without a written accent
+- Words in **-a, -e, -o** (also with **-s, -m**): next to last: **CAsa, FAlam**.
+- Words in **-l, -r, -z, -i, -u, -im, -um**: last: **hoTEL, faLAR, aQUI**.
+- Every exception has an accent: **caFÉ, FÁcil, MÚsica**.
+## Accents that separate words
+- **avô** grandfather, **avó** grandmother; **pôr** put, **por** by; **e** and, **é** is.
+## Capitals
+- Days, months, languages and nationalities are small: **segunda-feira, maio, português**.
+@tables
+T Accents
+Sign | Sound | Example
+á, é, ó | open and stressed | avó (grandmother)
+â, ê, ô | closed and stressed | avô (grandfather)
+ã, õ | nasal | mãe (mother)
+ç | s | coração (heart)
+@examples
+o café = the coffee, the café
+a avó = the grandmother
+o avô = the grandfather
+a mãe = the mother
+o pão = the bread
+o almoço = the lunch
+a música = the music
+fácil = easy
+o hotel = the hotel
+Bom dia! = Good morning!
+Falo português. = I speak Portuguese.
+Hoje é segunda-feira. = Today is Monday.
+@transform
+> One accent, two people
+o avô = the grandfather
+a avó = the grandmother
+> And, is
+pão e queijo = bread and cheese
+O pão é bom. = The bread is good.
+> Stress makes the difference
+Eu falo. = I speak.
+Ele falou. = He spoke.
+@dialogue
+A: Como se escreve "maçã"? = How do you spell "maçã"?
+B: M, A, C com cedilha, A com til. = M, A, C with a cedilla, A with a tilde.
+A: E "avó"? = And "avó"?
+B: A, V, O com acento agudo. = A, V, O with an acute accent.
+@mistakes
+Falo Português. | Falo português. | Languages take a small letter.
+O pão e bom. | O pão é bom. | **e** is "and"; **é** is "is".
+almoco | almoço | Without the cedilla the **c** would sound like "k".
+@exercises
+M Which word means "grandmother"? | avô / avó / avo | 2 | Open **ó**.
+M Where is the stress in "hotel"? | ho / tel | 2 | Words in **-l**: last syllable.
+F o cora___ão (the heart) | ç | "S" before **ã**.
+F a m___e (the mother) | ã | Nasal.
+F O café ___ bom. (is) | é | With an accent.
+T I speak Portuguese. | Falo português. | No subject needed.
+T The bread is good. | O pão é bom. | **é**.
+B é / segunda-feira / hoje | Hoje é segunda-feira. | "Today is Monday."
+R A avó e o avô tomam café. | The grandmother and the grandfather have coffee. | Open **ó**, closed **ô**.
+@summary
+- **á, é, ó** open; **â, ê, ô** closed; **ã, õ** nasal.
+- **ç** is "s".
+- Default stress: next to last, but last with **-l, -r, -z, -i, -u**.
+- Small letters for days, months, languages.
+
+LESSON 2 | European Portuguese Vowels | Open/closed vowels, unstressed reduction, nasal vowels and diphthongs.
+@intro
+The sound of European Portuguese comes from its vowels: stressed ones are clear, unstressed ones shrink or vanish. **Telefone** sounds like "tlfon". This is the main difference from Brazilian pronunciation.
+@rules
+## Stressed vowels
+- **a** open [a]: **casa**. **e** open [ɛ] **café**, or closed [e] **três**. **o** open [ɔ] **avó**, or closed [o] **avô**. **i** [i], **u** [u].
+## Unstressed vowels shrink
+- **a** becomes [ɐ], like the "a" in "about": the second **a** in **casa**.
+- **o** becomes [u]: **livro** "LEE-vroo".
+- **e** becomes [ɨ], a very short sound, or disappears: **pequeno** "p'KEH-noo", **noite** "noyt".
+- **e** alone or first before a consonant often "i": **e** "ee", **escola** "shkola".
+## Nasal vowels
+- **ã, an, am**: **irmã, banco**. **en, em, in, on, un**: **tempo, sim, bom, um**. No clear **n** or **m** at the end.
+## Nasal diphthongs
+- **ão** "ow" through the nose: **pão, não**. **ãe**: **mãe**. **õe**: **põe**. **-em** at the end [ɐ̃j̃]: **bem**. **-am** at the end sounds like **ão**, without stress: **falam**.
+## Diphthongs
+- **ei** in Lisbon "ay" [ɐj]: **leite**. **ou** "oh": **ouro**. **oi**: **noite**.
+@tables
+T Clear or reduced
+Letter | Stressed | Unstressed
+a | casa [a] | casa [ɐ]
+e | mesa [e] | telefone [ɨ] or silent
+o | bola [ɔ] | livro [u]
+@examples
+a casa = the house
+o livro = the book
+a mesa = the table
+pequeno = small
+a noite = the night
+o telefone = the telephone
+não = no, not
+o pão = the bread
+a mãe = the mother
+bem = well
+sim = yes
+Muito bem! = Very well!
+O leite é bom. = The milk is good.
+@transform
+> The same letter, clear and reduced
+eu moro = I live
+morar = to live
+> With and without the nose
+lá = there
+lã = wool
+> Singular and plural nasal
+o pão = the loaf
+os pães = the loaves
+@dialogue
+A: Quer pão? = Would you like bread?
+B: Não, obrigado. Quero leite. = No, thank you. I want milk.
+A: Bem quente? = Nice and hot?
+B: Sim, por favor. = Yes, please.
+@mistakes
+"LEE-vro" with a full "o" | livro [ˈlivɾu] | Final **o** is "oo".
+"NO-ee-chee" for **noite** | noite [nojt(ɨ)] | "Ch" is Brazilian; in Portugal the final **e** nearly disappears.
+"pow" for **pão** | pão [pɐ̃w̃] | Through the nose; **pau** is a stick.
+@exercises
+M How does the final "o" of "livro" sound? | oh / oo / silent | 2 | Unstressed **o** is [u].
+M Which word has a nasal vowel? | casa / irmã / avó | 2 | Tilde.
+M "Falam" ends like: | am / a soft "ão" / a | 2 | Unstressed nasal diphthong.
+F o p___o (the bread) | ã | **pão**.
+F b___m (well) | e | Sounds "bayn" through the nose.
+T The book | o livro | Final **o** as "oo".
+T The milk is good. | O leite é bom. | Final **e** very weak.
+B bem / muito | Muito bem! | "Very well!"
+R O telefone está na mesa pequena. | The telephone is on the small table. | "tlfon", "p'KEH-na".
+@summary
+- Stressed vowels are clear, unstressed ones shrink: **a** [ɐ], **o** [u], **e** [ɨ] or nothing.
+- **ã, õ, -m, -n**: nasal.
+- **ão, ãe, õe, em**: nasal diphthongs.
+
+LESSON 3 | Consonants and Connected Sounds | S, z, x, ch, nh, lh, r/rr, final s and liaison patterns.
+@intro
+European Portuguese is full of "sh" sounds, because an **s** at the end of a syllable changes. Together with the lost vowels, that gives the language its special sound.
+@rules
+## S
+- Start of a word, **ss, ç, c** before **e, i**: "s": **sol, passo, cinco**.
+- Between vowels: "z": **casa**.
+- At the end of a word or before a voiceless consonant: "sh": **dois, está**. Before a voiced consonant: "zh": **mesmo**.
+## Z, x, ch, j, g
+- **z** at the start "z", at the end "sh": **zero, luz**.
+- **ch** always "sh": **chave**. **x** most often "sh": **peixe**; also "z" **exame**, "ks" **táxi**, "s" **próximo**.
+- **j**, and **g** before **e, i**: "zh": **hoje, gente**. **gu, qu** before **e, i**: usually silent u: **guerra, quero**.
+## Nh, lh
+- **nh** "ny": **vinho**. **lh** "lli" as in "million": **filho**.
+## R
+- **rr**, and **r** at the start: strong, in the throat: **carro, rua**. A single **r**: a light tap: **caro**.
+## Linking
+- Final **s** before a vowel becomes "z": **os amigos** "oozamigoosh".
+## H and l
+- **h** is silent: **hoje**. Final **l** is dark, as in "full": **Portugal**.
+@tables
+T The letter s
+Position | Sound | Example
+start, ss | s | sopa, passar
+between vowels | z | casa
+end of word | sh | dois
+before a vowel in the next word | z | dois amigos
+@examples
+dois = two
+está = is
+a casa = the house
+a chave = the key
+o peixe = the fish
+o vinho = the wine
+o filho = the son
+o carro = the car
+caro = expensive
+a rua = the street
+hoje = today
+os amigos = the friends
+O carro é caro. = The car is expensive.
+@transform
+> One r, two r's
+caro = expensive
+carro = car
+> The final s links
+os livros = the books
+os amigos = the friends
+> One s, two s's
+casa = house
+caça = hunting
+@dialogue
+A: Quanto custa o peixe? = How much is the fish?
+B: Dez euros. = Ten euros.
+A: E o vinho? = And the wine?
+B: O vinho é mais caro: doze euros. = The wine is more expensive: twelve euros.
+@mistakes
+"doys" with an s | dois [dojʃ] | Final **s** is "sh" in Portugal.
+"caro" for a car | carro | A single **r** makes it "expensive".
+"vin-ho" | vinho [ˈviɲu] | **nh** is one sound.
+@exercises
+M Final "s" in "dois" sounds like: | s / sh / z | 2 | End of word.
+M In which word is "s" pronounced "z"? | sopa / casa / passo | 2 | Between vowels.
+M In "os amigos" the first s sounds: | sh / z / s | 2 | Linked to a vowel.
+F o fi___o (the son) | lh | As in "million".
+F o vi___o (the wine) | nh | "Ny".
+F o ca___o (the car) | rr | Strong **r**.
+T The car is expensive. | O carro é caro. | Two different r's.
+T The fish | o peixe | **x** is "sh".
+B amigos / dois / os / estão / aqui | Os dois amigos estão aqui. | "The two friends are here."
+R Hoje os meus filhos estão em casa. | Today my children are at home. | "Zh" in **hoje**, three final "sh" sounds.
+@summary
+- **s**: "s", "z" between vowels, "sh" at the end, "z" when linked.
+- **ch** and usually **x**: "sh"; **j, ge, gi**: "zh".
+- **nh** "ny", **lh** "lli".
+- **rr** and first **r** strong; single **r** a tap.
+
+LESSON 4 | Greetings and Introductions | Formal and informal greetings, politeness, names, thanks and apologies.
+@intro
+Portuguese people greet by the time of day and are careful with forms of address. **Olá** is friendly; **Bom dia** works everywhere.
+@rules
+## By time of day
+- **Bom dia** until lunch, **Boa tarde** until dark, **Boa noite** in the evening, for hello and for goodbye.
+## How are you?
+- Informal: **Tudo bem? Como estás?** Formal: **Como está?** Answer: **Bem, obrigado. E tu? / E o senhor? / E a senhora?**
+## Thank you
+- A man says **obrigado**, a woman **obrigada**. Answer: **De nada.**
+## Names
+- **Chamo-me Rita. Como te chamas?** Formal: **Como se chama?** **Muito prazer.**
+- People use the article with first names: **Sou a Rita. Este é o João.**
+## Please and sorry
+- **por favor, se faz favor** (also to call a waiter). **Desculpe** (formal), **desculpa** (informal). **Com licença** to pass by. **Peço desculpa** is stronger.
+## Goodbye
+- **Adeus, tchau, até logo, até amanhã.**
+@tables
+T Informal and formal
+Informal | Formal | English
+Olá! | Bom dia. | Hi! / Good morning.
+Como estás? | Como está? | How are you?
+Como te chamas? | Como se chama? | What's your name?
+Desculpa! | Desculpe! | Sorry! / Excuse me!
+Tchau! | Adeus. | Bye! / Goodbye.
+@examples
+Bom dia! = Good morning!
+Boa tarde! = Good afternoon!
+Boa noite! = Good evening! / Good night!
+Olá, tudo bem? = Hi, how are things?
+Como está, senhora Silva? = How are you, Mrs Silva?
+Estou bem, obrigada. = I'm fine, thank you. (a woman speaking)
+Obrigado! = Thank you! (a man speaking)
+De nada. = You're welcome.
+Chamo-me Pedro. = My name is Pedro.
+Muito prazer. = Pleased to meet you.
+Um café, se faz favor. = A coffee, please.
+Desculpe, onde é o museu? = Excuse me, where is the museum?
+Até amanhã! = See you tomorrow!
+@transform
+> Friend and stranger
+Como te chamas? = What's your name? (informal)
+Como se chama? = What's your name? (formal)
+> Man and woman
+Obrigado. = Thank you. (a man speaking)
+Obrigada. = Thank you. (a woman speaking)
+> Through the day
+Bom dia! = Good morning!
+Boa tarde! = Good afternoon!
+Boa noite! = Good evening!
+@dialogue
+A: Bom dia! Chamo-me Ana. E o senhor? = Good morning! My name is Ana. And you?
+B: Bom dia! Eu sou o Miguel. Muito prazer. = Good morning! I'm Miguel. Pleased to meet you.
+A: Como está? = How are you?
+B: Bem, obrigado. E a senhora? = Fine, thank you. And you?
+@mistakes
+Obrigado. (a woman speaking) | Obrigada. | It agrees with the speaker.
+Bom tarde! | Boa tarde! | **tarde** and **noite** are feminine.
+Como te chamas? (to an old gentleman) | Como se chama? | Formal with strangers.
+@exercises
+F ___ noite! | Boa | Feminine.
+F ___-me Sofia. | Chamo | "My name is Sofia."
+F Um chá, se faz ___. | favor | "Please", very common in Portugal.
+M A woman says thank you: | Obrigado / Obrigada / Obrigados | 2 | Agrees with her.
+M To a stranger in the street: | Desculpa! / Desculpe! / Tchau! | 2 | Formal.
+T Good morning! | Bom dia! | **dia** is masculine.
+T Pleased to meet you. | Muito prazer. | Also just **Prazer**.
+B está / senhor / como / o | Como está o senhor? | "How are you, sir?"
+@summary
+- **Bom dia, Boa tarde, Boa noite.**
+- **obrigado** (man), **obrigada** (woman).
+- **Chamo-me...; Como te chamas? / Como se chama?**
+- **por favor, se faz favor, desculpe, com licença**.
+
+LESSON 5 | Basic Sentence Structure | Subject, verb, object, subject omission and flexible word order.
+@intro
+The basic order is subject, verb, object, as in English. But the subject is often left out, because the verb ending already shows the person: **Falo português** (I speak Portuguese).
+@rules
+## The order
+D slots A Ana:subject | bebe:verb | um café:object | no bar:place
+## Leaving out the subject
+- **eu, tu, nós** are usually dropped. They return for contrast: **Eu trabalho, tu dormes.** **Ele, ela, você** stay if it is unclear who is meant.
+- "It" is never said: **Chove** (It's raining). **É tarde** (It's late).
+## Subject after the verb
+- Common when something appears or happens: **Chegou o comboio** (The train has arrived).
+## Questions
+- Same order, rising voice: **Falas inglês?** No "do".
+## Negative
+- **não** before the verb: **Não falo alemão.**
+## Object first, for emphasis
+- **Esse filme já vi.** (That film I've already seen.)
+@tables
+T With and without a subject
+Portuguese | English
+Falo inglês. | I speak English.
+Trabalhamos aqui. | We work here.
+Está frio. | It's cold.
+O Rui trabalha aqui. | Rui works here.
+@examples
+A Ana bebe um café. = Ana drinks a coffee.
+Falo um pouco de português. = I speak a little Portuguese.
+Vivemos no Porto. = We live in Porto.
+O Rui lê o jornal. = Rui reads the newspaper.
+Chove muito. = It's raining a lot.
+É tarde. = It's late.
+Vejo o rapaz. = I see the boy.
+Falas inglês? = Do you speak English?
+Não tenho carro. = I don't have a car.
+Eu trabalho e tu dormes! = I work and you sleep!
+Chegou o comboio. = The train has arrived.
+Amanhã vou à praia. = Tomorrow I'm going to the beach.
+@transform
+> The subject disappears
+Eu moro em Lisboa. = I live in Lisbon.
+Moro em Lisboa. = I live in Lisbon.
+> Statement, negative, question
+Gostas de peixe. = You like fish.
+Não gostas de peixe. = You don't like fish.
+Gostas de peixe? = Do you like fish?
+> The sentence grows
+Ela come. = She eats.
+Ela come uma sopa. = She eats a soup.
+Ela come uma sopa em casa. = She eats a soup at home.
+@dialogue
+A: Falas português? = Do you speak Portuguese?
+B: Falo um pouco. E tu? = I speak a little. And you?
+A: Eu sou de Coimbra! = I'm from Coimbra!
+B: Que bom! Moras lá? = How nice! Do you live there?
+@mistakes
+Ele chove. | Chove. | No subject for the weather.
+Falo não alemão. | Não falo alemão. | **não** before the verb.
+Eu moro em Lisboa e eu trabalho num banco e eu tenho um gato. | Moro em Lisboa, trabalho num banco e tenho um gato. | Repeating **eu** sounds heavy.
+@exercises
+F ___ falo francês. (not) | Não | Before the verb.
+F A Ana ___ um café. (drinks) | bebe | **ela** form.
+M "It's late" is: | Ele é tarde / É tarde / Isto tarde | 2 | No "it".
+M In which sentence is the subject "we"? | Falo / Falamos / Falam | 2 | **-mos**.
+M "Do you speak English?" is: | Fazes falar inglês? / Falas inglês? / Inglês fala tu? | 2 | No "do".
+T I live in Lisbon. | Moro em Lisboa. | Also **Vivo em Lisboa**.
+T It's raining. | Está a chover. | Also **Chove**.
+B jornal / lê / o / Rui / o | O Rui lê o jornal. | Article with the name.
+@summary
+- Subject + verb + object; the subject is often left out.
+- Never a word for "it".
+- **não** before the verb; questions by voice.
+
+LESSON 6 | Subject Pronouns and Address | Eu, tu, ele/ela, nós, vocês, eles/elas; você, o senhor/a senhora and vós recognition.
+@intro
+Portugal has several ways to say "you", from close to distant. The verb matters most: with **tu** it ends in **-s**; all polite forms use the **he / she** form.
+@rules
+## The pronouns
+- **eu** I, **tu** you, **ele** he, **ela** she, **nós** we, **vocês** you (plural), **eles, elas** they.
+## You, one person
+- **tu**: family, friends, colleagues, children. Verb: **tu falas**.
+- **o senhor / a senhora**: strangers, older people. Verb: **o senhor fala**.
+- Name or title: **A Ana fala inglês?** said to Ana herself; polite but warm.
+- **você**: use with care. In Portugal the word can sound cold or impolite. Usually just the verb: **Fala inglês?**
+## You, several people
+- **vocês**: **vocês falam**. Formal: **os senhores, as senhoras**.
+- **vós** (vós falais) survives in the north, in church and in old texts. Recognise it only.
+## A gente
+- Informal "we" with the **he** form: **A gente vai.**
+## Brazilian note
+- In much of Brazil **você** is the everyday "you" among friends.
+@tables
+T Who and which verb form
+Person | Pronoun | falar
+1 singular | eu | falo
+2 informal | tu | falas
+2 formal, 3 | o senhor, ele, ela | fala
+1 plural | nós | falamos
+2 and 3 plural | vocês, eles, elas | falam
+@examples
+Eu sou a Marta. = I'm Marta.
+Tu falas muito depressa! = You speak very fast!
+Ele mora em Braga. = He lives in Braga.
+Ela é médica. = She's a doctor.
+Nós vamos ao cinema. = We're going to the cinema.
+Vocês querem café? = Do you want coffee? (several people)
+Elas são irmãs. = They are sisters.
+O senhor é daqui? = Are you from here? (formal, to a man)
+A senhora precisa de ajuda? = Do you need help? (formal, to a woman)
+O Pedro quer um chá? = Would you like a tea, Pedro?
+Fala inglês? = Do you speak English? (formal)
+A gente vê-se amanhã. = We'll see each other tomorrow. (informal)
+@transform
+> The same question, closer and more distant
+Queres café? = Do you want coffee? (informal)
+Quer café? = Would you like coffee? (formal)
+O senhor quer café? = Would you like coffee, sir?
+> One person, several people
+Tu moras aqui? = Do you live here?
+Vocês moram aqui? = Do you live here? (several)
+@dialogue
+A: Boa tarde. A senhora é a doutora Lopes? = Good afternoon. Are you Doctor Lopes?
+B: Sou, sim. E o senhor? = Yes, I am. And you?
+A: Sou o Tiago. A senhora fala inglês? = I'm Tiago. Do you speak English?
+B: Falo. Mas pode tratar-me por tu! = I do. But you can call me "tu"!
+@mistakes
+Você quer café? (to a stranger in Portugal) | O senhor quer café? / Quer café? | **você** can sound rude.
+Tu fala português? | Tu falas português? | **-s** with **tu**.
+Vocês falais | Vocês falam | **-ais** belongs to **vós**.
+@exercises
+F ___ falas espanhol? (you, friend) | Tu | Verb in **-s**.
+F ___ querem sopa? (you, several) | Vocês | Plural.
+F A Ana e a Rita? ___ são amigas. | Elas | Only women.
+M Best to an elderly lady: | Tu queres ajuda? / A senhora quer ajuda? / Vós quereis ajuda? | 2 | Formal.
+M "O Pedro quer um chá?" said to Pedro is: | wrong / a polite "you" / about another Pedro only | 2 | Name instead of a pronoun.
+T Do you speak English? (formal, no pronoun) | Fala inglês? | Just the verb.
+T They are sisters. | Elas são irmãs. | Feminine plural.
+B moras / aqui / tu | Tu moras aqui? | "Do you live here?"
+@summary
+- **tu** + **-s** for friends.
+- **o senhor, a senhora**, a name, or no pronoun: polite, **he / she** form.
+- **você** with care; **vocês** for several people.
+- **vós** only to recognise.
+
+LESSON 7 | To Be – Ser | Identity, profession, origin, time and characteristic descriptions.
+@intro
+Portuguese has two verbs for "to be": **ser** and **estar**. **Ser** says **what** somebody or something is: identity, origin, profession, and what it is like by nature.
+@rules
+## Present
+- **sou, és, é, somos, são** (vocês, eles).
+## Uses
+- Identity: **Sou a Joana.** Profession, no article: **Sou professor.** Origin: **És de Faro?** Nationality: **Somos portugueses.**
+- Characteristics: **Ela é alta. O livro é interessante.**
+- Time and date: **É uma hora. São duas horas. É segunda-feira.**
+- Material, owner: **A mesa é de madeira. O carro é da Rita.**
+- Where a building or event is: **O museu é ali. A festa é em minha casa.**
+## An article comes with a description
+- **É professor**, but **É um bom professor.**
+@tables
+T Ser, present
+Person | Form | English
+eu | sou | I am
+tu | és | you are
+ele / ela / o senhor | é | he, she is; you are
+nós | somos | we are
+vocês / eles / elas | são | you, they are
+@examples
+Sou estudante. = I am a student.
+És de Lisboa? = Are you from Lisbon?
+A Marta é médica. = Marta is a doctor.
+Somos irmãos. = We're brothers. / We're brother and sister.
+Eles são ingleses. = They are English.
+O João é alto e simpático. = João is tall and nice.
+É uma hora. = It's one o'clock.
+São três horas. = It's three o'clock.
+A mesa é de madeira. = The table is made of wood.
+Este casaco é da Ana. = This coat is Ana's.
+O concerto é no sábado. = The concert is on Saturday.
+Não sou português. = I'm not Portuguese.
+@transform
+> With and without a description
+Ele é advogado. = He's a lawyer.
+Ele é um bom advogado. = He's a good lawyer.
+> Statement, negative, question
+És professora. = You're a teacher.
+Não és professora. = You're not a teacher.
+És professora? = Are you a teacher?
+> One o'clock, two o'clock
+É uma hora. = It's one o'clock.
+São duas horas. = It's two o'clock.
+@dialogue
+A: De onde és? = Where are you from?
+B: Sou de Évora. E tu, és inglesa? = I'm from Évora. And you, are you English?
+A: Não, sou irlandesa. Sou enfermeira. = No, I'm Irish. I'm a nurse.
+B: A minha irmã também é enfermeira! = My sister is a nurse too!
+@mistakes
+Sou um professor. (just the job) | Sou professor. | No article for a job.
+É duas horas. | São duas horas. | Plural hours: **são**.
+Estou de Lisboa. | Sou de Lisboa. | Origin: **ser**.
+@exercises
+F Eu ___ enfermeiro. | sou | First person.
+F Tu ___ de onde? | és | With an accent.
+F Nós ___ amigos. | somos | "We are."
+F ___ quatro horas. | São | Plural.
+M "The table is Rita's" is: | A mesa está da Rita / A mesa é da Rita / A mesa é a Rita | 2 | Owner: **ser de**.
+M The verb for origin and profession is: | ser / estar | 1 | What somebody is.
+T I am a student. | Sou estudante. | No article.
+T Are you from Porto? (informal) | És do Porto? | City with an article: **do Porto**.
+B ingleses / são / eles | Eles são ingleses. | "They are English."
+@summary
+- **sou, és, é, somos, são**.
+- Identity, origin, job, nationality, characteristics, time, owner, material.
+- No article before a plain job.
+- **É uma hora, São duas horas.**
+
+LESSON 8 | To Be – Estar | Location, condition, result and contrast with ser without simplistic permanence rules.
+@intro
+**Estar** says **how** or **where** something is at the moment: **Estou cansado** (I'm tired). **Estou em casa** (I'm at home). It is not simply "temporary": a dead person **está morto**, because it is a result.
+@rules
+## Present
+- **estou, estás, está, estamos, estão**. In speech the first syllable drops: **'tou, 'tás, 'tá**.
+## Uses
+- Where people and movable things are: **A chave está na mesa.**
+- Condition: **Estou doente. O café está frio.**
+- Result: **A porta está fechada.**
+- Weather: **Está calor. Está frio. Está sol.**
+- Going on now: **Estou a ler** (lesson 20).
+## Ser or estar?
+- Ask: what is it, or how is it now? **A sopa é boa** (soup is good, or this kind is). **A sopa está boa** (this soup tastes good).
+- **é bonita** she is beautiful; **está bonita** she looks beautiful today.
+## Fixed buildings
+- **O hotel é / fica na praça.** **Ficar** is very common for location.
+## Fixed phrases
+- **estar com fome, com sede, com sono, com pressa**: be hungry, thirsty, sleepy, in a hurry.
+@tables
+T Two verbs, two meanings
+Ser | Estar
+É nervoso. (a nervous person) | Está nervoso. (nervous now)
+É casado. (married) | Está casado há um ano. (has been married a year)
+A maçã é verde. (a green kind) | A maçã está verde. (unripe)
+É aborrecido. (boring) | Está aborrecido. (bored, annoyed)
+@examples
+Estou cansado. = I'm tired. (a man)
+Como estás? = How are you?
+O café está quente. = The coffee is hot.
+As chaves estão na mesa. = The keys are on the table.
+Estamos em casa. = We're at home.
+A loja está fechada. = The shop is closed.
+Hoje está muito frio. = It's very cold today.
+Estás com fome? = Are you hungry?
+A sopa está ótima! = The soup is delicious!
+Eles não estão aqui. = They're not here.
+O hotel fica no centro. = The hotel is in the centre.
+Está bonita hoje! = You look lovely today! (formal)
+@transform
+> What it is, how it is
+O João é calmo. = João is a calm person.
+O João está calmo. = João is calm now.
+> Action and result
+Fecho a porta. = I close the door.
+A porta está fechada. = The door is closed.
+> Statement, negative, question
+Estás doente. = You're ill.
+Não estás doente. = You're not ill.
+Estás doente? = Are you ill?
+@dialogue
+A: Estou! Onde estás? = Hello! Where are you? (on the phone)
+B: Estou no café. Está cheio! = I'm in the café. It's full!
+A: O café é bom? = Is the café good?
+B: É, mas hoje o bolo está seco. = Yes, but today the cake is dry.
+@mistakes
+Sou cansado. | Estou cansado. | A condition: **estar**.
+Sou em casa. | Estou em casa. | Where a person is: **estar**.
+Está professor. | É professor. | A profession: **ser**.
+@exercises
+F Eu ___ doente. | estou | Condition.
+F A porta ___ aberta. | está | Result.
+F Onde ___ as crianças? | estão | Position, plural.
+F O meu pai ___ médico. | é | Profession.
+F A sopa ___ fria. | está | How it is now.
+M "He's bored" is: | Ele é aborrecido / Ele está aborrecido | 2 | With **ser** he is boring.
+M Which is correct? | Ele é morto / Ele está morto | 2 | A result, not "temporary".
+T I'm at home. | Estou em casa. | No article.
+T It's cold today. | Hoje está frio. | Weather: **estar**.
+B mesa / estão / chaves / na / as | As chaves estão na mesa. | "The keys are on the table."
+@summary
+- **estou, estás, está, estamos, estão**.
+- Position, condition, result, weather.
+- **ser**: what it is; **estar**: how and where it is now.
+- Buildings: **ficar** or **ser**.
+
+LESSON 9 | Nouns and Gender | Masculine/feminine, endings and exceptions; neuter demonstratives but no neuter noun class.
+@intro
+Every noun is masculine or feminine. Most show it: **-o** masculine, **-a** feminine. There is no neuter noun, although **isto, isso, aquilo** (this, that) refer to nameless things.
+@rules
+## The basic rule
+- **o livro, a casa**. People: **o amigo, a amiga; o professor, a professora**.
+## Mostly feminine
+- **-ção, -são, -gem, -dade**: **a estação, a viagem, a cidade**.
+## Mostly masculine
+- **-r, -l, -u, -me**: **o mar, o hotel, o chapéu, o nome**. Greek words in **-ma**: **o problema, o sistema, o programa**.
+## Exceptions
+- Masculine: **o dia, o mapa, o planeta**. Feminine: **a mão, a foto, a tribo, a flor, a cor, a colher**.
+## People with one form
+- **o / a estudante, o / a jornalista, o / a colega**.
+## Different words
+- **o homem, a mulher; o pai, a mãe; o rapaz, a rapariga**. In Portugal **rapariga** is the normal word for girl; in Brazil it can be offensive.
+@tables
+T Endings
+Ending | Gender | Example
+-o | masculine | o gato
+-a | feminine | a mesa
+-ção | feminine | a lição
+-gem | feminine | a garagem
+-dade | feminine | a verdade
+-ma (Greek) | masculine | o tema
+@examples
+o livro = the book
+a casa = the house
+o amigo = the friend (male)
+a amiga = the friend (female)
+a viagem = the journey
+a cidade = the city
+o problema = the problem
+o dia = the day
+a mão = the hand
+o rapaz = the boy
+a rapariga = the girl
+A flor é bonita. = The flower is pretty.
+O mapa é antigo. = The map is old.
+@transform
+> Masculine to feminine
+o professor = the teacher (male)
+a professora = the teacher (female)
+> One form for both
+o estudante = the student (male)
+a estudante = the student (female)
+> Everything agrees
+O gato é preto. = The cat is black.
+A gata é preta. = The (female) cat is black.
+@dialogue
+A: Diz-se "o viagem" ou "a viagem"? = Do you say "o viagem" or "a viagem"?
+B: A viagem. É feminino. = A viagem. It's feminine.
+A: E "problema"? = And "problema"?
+B: O problema. É uma exceção! = O problema. It's an exception!
+@mistakes
+a problema | o problema | Greek **-ma** words are masculine.
+o viagem | a viagem | **-gem** is feminine.
+o mão | a mão | Ends in **-ão** but is feminine.
+@exercises
+F ___ cidade (the) | a | **-dade**.
+F ___ dia (the) | o | Exception.
+F ___ mapa (the) | o | Exception.
+F ___ estação (the) | a | **-ção**.
+M Which is feminine? | sistema / foto / mar | 2 | Short for **fotografia**.
+M The feminine of "o rapaz" is: | a rapaza / a rapariga / a homem | 2 | A different word.
+T The flower is pretty. | A flor é bonita. | Feminine.
+T The problem | o problema | Masculine.
+B antigo / mapa / é / o | O mapa é antigo. | "The map is old."
+@summary
+- **-o** masculine, **-a** feminine; learn the exceptions.
+- **-ção, -gem, -dade** feminine; Greek **-ma** masculine.
+- **o dia, o mapa, a mão, a foto**.
+- No neuter nouns.
+
+LESSON 10 | Singular and Plural | Regular plurals, -ão variants, -l and irregular forms.
+@intro
+Plurals end in **-s**, pronounced "sh". Words in **-l** and **-ão** need attention.
+@rules
+## Vowel: -s
+- **casa, casas; livro, livros**.
+## -r, -z, -s
+- Add **-es**: **flor, flores; luz, luzes; português, portugueses**. Words in unstressed **-s** do not change: **o lápis, os lápis**.
+## -m
+- **-ns**: **homem, homens; bom, bons**.
+## -l
+- **-al, -ol, -ul**: **-ais, -óis, -uis**: **animal, animais; espanhol, espanhóis; azul, azuis**.
+- **-el**: stressed **-éis**, unstressed **-eis**: **hotel, hotéis; agradável, agradáveis**. **-il**: stressed **-is**, unstressed **-eis**: **barril, barris; fácil, fáceis**.
+## -ão: three plurals
+- Most: **-ões**: **limão, limões; estação, estações**. Some **-ãos**: **mão, mãos; irmão, irmãos**. Some **-ães**: **pão, pães; cão, cães; alemão, alemães**.
+## A vowel that opens
+- **o ovo** closed, **os ovos** open; also **olho, olhos; novo, novos**.
+@tables
+T Plural patterns
+Singular | Plural | English
+a mesa | as mesas | table(s)
+a flor | as flores | flower(s)
+o homem | os homens | man, men
+o jornal | os jornais | newspaper(s)
+a lição | as lições | lesson(s)
+o pão | os pães | loaf, loaves
+a mão | as mãos | hand(s)
+@examples
+os livros = the books
+as flores = the flowers
+os homens = the men
+os animais = the animals
+dois hotéis = two hotels
+as canções = the songs
+os meus irmãos = my brothers, my siblings
+três pães = three loaves
+Os cães são simpáticos. = The dogs are friendly.
+As lições são fáceis. = The lessons are easy.
+Os olhos dela são azuis. = Her eyes are blue.
+Eles são espanhóis. = They're Spanish.
+@transform
+> Everything in the plural
+O jornal é bom. = The newspaper is good.
+Os jornais são bons. = The newspapers are good.
+> Three plurals of -ão
+o limão, os limões = the lemon, the lemons
+o irmão, os irmãos = the brother, the brothers
+o cão, os cães = the dog, the dogs
+@dialogue
+A: Quantos pães quer? = How many loaves would you like?
+B: Dois pães e quatro limões. = Two loaves and four lemons.
+A: Mais alguma coisa? = Anything else?
+B: Tem jornais ingleses? = Do you have English newspapers?
+@mistakes
+os animales | os animais | **-al** becomes **-ais** (**-ales** is Spanish).
+os pãos | os pães | One of the **-ães** words.
+os homems | os homens | **-m** becomes **-ns**.
+@exercises
+F a flor, as ___ | flores | **-es**.
+F o hotel, os ___ | hotéis | Stressed **-el**.
+F a estação, as ___ | estações | The most common plural.
+F o irmão, os ___ | irmãos | **-ãos**.
+F fácil, plural: ___ | fáceis | Unstressed **-il**.
+M Plural of "cão": | cões / cães / cãos | 2 | Like **pães**.
+T The men are Spanish. | Os homens são espanhóis. | **-ns, -óis**.
+T Two loaves, please. (por favor) | Dois pães, por favor. | **pães**.
+B azuis / são / olhos / os | Os olhos são azuis. | "The eyes are blue."
+@summary
+- **-s**; **-es** after **r, z, s**; **-m: -ns**; **-l: -is**.
+- **-ão: -ões** (most), **-ãos** (irmãos, mãos), **-ães** (pães, cães).
+- Final **-s** sounds "sh".
+
+LESSON 11 | Definite and Indefinite Articles | O/a/os/as, um/uma/uns/umas, omission and noun phrases.
+@intro
+Portuguese uses "the" more than English: with names, with **my**, and with most countries: **a Ana, o meu carro, a França**.
+@rules
+## The
+- **o, a, os, as**.
+## A, some
+- **um, uma**; plural **uns, umas**: some, a few.
+## Where English has none
+- First names in Portugal: **o Pedro, a Ana**. Possessives: **a minha mãe**.
+- Most countries: **o Brasil, a Alemanha**, but **Portugal, Angola, Moçambique, Cabo Verde** have none.
+- Things in general: **Gosto do café** can be "I like the coffee"; in general **Gosto de café**. As a subject: **O café faz mal** (Coffee is bad for you).
+- Titles, when talking about people: **A doutora Lopes está?**
+## Where English has one
+- Jobs: **Sou médica.** Often after **ter**: **Tens carro?** (Do you have a car?)
+## Joined with prepositions
+- **de + o = do; em + a = na** (lesson 40).
+@tables
+T Articles
+Kind | Masculine | Feminine
+the, singular | o livro | a casa
+the, plural | os livros | as casas
+a | um livro | uma casa
+some | uns livros | umas casas
+@examples
+o carro = the car
+a janela = the window
+os amigos = the friends
+um gato = a cat
+uma laranja = an orange
+uns amigos = some friends
+O Pedro é de Braga. = Pedro is from Braga.
+A minha irmã vive em Portugal. = My sister lives in Portugal.
+O Brasil é grande. = Brazil is big.
+Tens carro? = Do you have a car?
+Não tenho irmãos. = I don't have any brothers or sisters.
+As crianças gostam de gelado. = Children like ice cream.
+Uma água, por favor. = A water, please.
+@transform
+> A, the, some
+Vejo um cão. = I see a dog.
+Vejo o cão. = I see the dog.
+Vejo uns cães. = I see some dogs.
+> Country with and without
+Conheço a França. = I know France.
+Conheço Portugal. = I know Portugal.
+> Job and description
+Ela é atriz. = She's an actress.
+Ela é uma atriz famosa. = She's a famous actress.
+@dialogue
+A: A Joana tem filhos? = Does Joana have children?
+B: Tem um filho e uma filha. = She has a son and a daughter.
+A: E tu tens animais? = And do you have pets?
+B: Tenho um cão. O cão chama-se Bobi. = I have a dog. The dog is called Bobi.
+@mistakes
+Pedro é meu amigo. (in Portugal) | O Pedro é meu amigo. | First names take the article in everyday speech.
+Sou uma médica. | Sou médica. | No article for a job.
+o Portugal | Portugal | One of the countries without an article.
+@exercises
+F ___ Ana está em casa. | A | Name of a woman.
+F Quero ___ laranja. (an) | uma | Feminine.
+F ___ amigos do João são simpáticos. (the) | Os | Plural.
+F ___ meu pai é alto. | O | With possessives.
+M "Do you have a car?" is most natural as: | Tens um o carro? / Tens carro? / Tens carros um? | 2 | Often no article after **ter**.
+M Which country has no article? | França / Portugal / Alemanha | 2 | **Portugal**.
+T Pedro is from Braga. | O Pedro é de Braga. | Article with the name.
+T A coffee, please. (por favor) | Um café, por favor. | Masculine.
+B grande / é / Brasil / o | O Brasil é grande. | "Brazil is big."
+@summary
+- **o, a, os, as; um, uma, uns, umas**.
+- Article with first names, possessives and most countries.
+- None with **Portugal**, with plain jobs, often after **ter**.
+
+LESSON 12 | Adjectives | Agreement, position, meaning differences and common exceptions.
+@intro
+Adjectives agree with the noun and usually follow it: **uma casa branca** (a white house). A few change their meaning when they move in front.
+@rules
+## Agreement
+- **-o, -a, -os, -as**: **bonito, bonita, bonitos, bonitas**.
+- **-e, -l, -z, -m**: one form for both genders: **grande, fácil, feliz**. Nationality in **-ês** and words in **-or**: **português, portuguesa; trabalhador, trabalhadora**.
+- **-ão**: **alemão, alemã**. **bom, boa; mau, má**.
+## Position
+- After the noun: colour, nationality, shape, most others. **Bom, mau, grande, pequeno** often before.
+## Meaning changes
+- **um grande homem** a great man, **um homem grande** a big man; **um velho amigo** an old friend (for years), **um amigo velho** an old one in age; **um pobre homem** unfortunate, **um homem pobre** without money.
+## Very
+- **muito** never changes before an adjective: **muito bonita**.
+## Colours that do not change
+- Named after things: **laranja, cor de rosa**: **sapatos cor de rosa**.
+@tables
+T Agreement
+Masculine | Feminine | Plural (m.) | Plural (f.)
+novo | nova | novos | novas
+grande | grande | grandes | grandes
+inglês | inglesa | ingleses | inglesas
+bom | boa | bons | boas
+mau | má | maus | más
+@examples
+uma casa branca = a white house
+um carro novo = a new car
+sapatos pretos = black shoes
+uma boa ideia = a good idea
+um vinho português = a Portuguese wine
+uma cerveja alemã = a German beer
+As ruas são estreitas. = The streets are narrow.
+O exercício é fácil. = The exercise is easy.
+Ela é muito simpática. = She's very nice.
+um grande homem = a great man
+um homem grande = a big man
+Os bolos estão maus. = The cakes are bad.
+@transform
+> Masculine to feminine
+O rapaz é alto. = The boy is tall.
+A rapariga é alta. = The girl is tall.
+> Singular to plural
+o livro interessante = the interesting book
+os livros interessantes = the interesting books
+> Before and after
+um velho amigo = an old friend (a long friendship)
+um amigo velho = an old friend (in age)
+@dialogue
+A: Que bonito vestido! É novo? = What a pretty dress! Is it new?
+B: Não, é velho, mas é muito confortável. = No, it's old, but it's very comfortable.
+A: E os sapatos vermelhos? = And the red shoes?
+B: Esses são novos. = Those are new.
+@mistakes
+uma branca casa | uma casa branca | Colours follow the noun.
+uma ideia bom | uma boa ideia | Feminine **boa**.
+Ela é muita bonita. | Ela é muito bonita. | **muito** is fixed before an adjective.
+@exercises
+F uma camisa ___ (preto) | preta | Feminine.
+F duas ___ ideias (bom) | boas | Feminine plural.
+F uma mulher ___ (inglês) | inglesa | **-esa**, no accent.
+F ruas ___ (grande) | grandes | One form for both genders.
+F Ela é ___ alta. (very) | muito | Never changes.
+M "A poor man" (without money) is: | um pobre homem / um homem pobre | 2 | After the noun: literal.
+T a Portuguese wine | um vinho português | Small letter, after the noun.
+T The streets are narrow. | As ruas são estreitas. | Feminine plural.
+B nova / casa / uma / branca / e | uma casa nova e branca | **uma casa branca e nova** also works.
+@summary
+- Agree in gender and number; most follow the noun.
+- **bom, boa, bons, boas; mau, má**.
+- **grande, velho, pobre** change meaning with position.
+- **muito** + adjective stays the same.
+
+LESSON 13 | Numbers and Ordinals | Cardinals, ordinals, prices, dates and telling time.
+@intro
+Numbers are regular, with two things to watch: **um** and **dois** have a feminine form, and there is an **e** between the parts: **vinte e um**.
+@rules
+## 0 to 20
+- **zero, um / uma, dois / duas, três, quatro, cinco, seis, sete, oito, nove, dez, onze, doze, treze, catorze, quinze, dezasseis, dezassete, dezoito, dezanove, vinte**.
+## Tens
+- **trinta, quarenta, cinquenta, sessenta, setenta, oitenta, noventa**: **trinta e cinco**.
+## Hundreds
+- **cem** exactly 100; **cento e um**; **duzentos, trezentos, quinhentos**, feminine **duzentas**. **mil, dois mil, um milhão de**.
+## Ordinals
+- **primeiro, segundo, terceiro, quarto, quinto, sexto, sétimo, oitavo, nono, décimo**; feminine **primeira**.
+## Days
+- **segunda-feira** (second), **terça, quarta, quinta, sexta-feira, sábado, domingo**. In speech without **-feira**.
+## Dates
+- **1 de maio**: **um de maio** or **o primeiro de maio**. **no dia 5 de junho de 2020**.
+## Time
+- **É uma hora. São duas e meia. São três menos um quarto** or **um quarto para as três. É meio-dia. À uma, às duas** (at).
+@tables
+T Numbers with a feminine
+Number | Masculine | Feminine
+1 | um carro | uma casa
+2 | dois carros | duas casas
+21 | vinte e um carros | vinte e uma casas
+200 | duzentos carros | duzentas casas
+@examples
+vinte e três = twenty-three
+duas cervejas = two beers
+dezasseis anos = sixteen years
+cem euros = a hundred euros
+cento e cinquenta = a hundred and fifty
+duzentas pessoas = two hundred people
+o primeiro dia = the first day
+a segunda rua = the second street
+Custa doze euros e meio. = It costs twelve and a half euros.
+São duas e meia. = It's half past two.
+O filme começa às nove. = The film starts at nine.
+Hoje é sexta-feira. = Today is Friday.
+Faço anos no dia 3 de abril. = My birthday is on the 3rd of April.
+@transform
+> Masculine and feminine
+dois cafés = two coffees
+duas águas = two waters
+> Through the clock
+É uma hora. = It's one o'clock.
+É uma e um quarto. = It's a quarter past one.
+É uma e meia. = It's half past one.
+> Number and rank
+três ruas = three streets
+a terceira rua = the third street
+@dialogue
+A: Que horas são? = What time is it?
+B: São cinco e um quarto. = It's a quarter past five.
+A: A que horas é o comboio? = What time is the train?
+B: Às seis menos dez. = At ten to six.
+@mistakes
+dois casas | duas casas | Feminine **duas**.
+cem e dois | cento e dois | **cem** only for exactly 100.
+É três horas. | São três horas. | Plural.
+@exercises
+F ___ cadeiras (2) | duas | Feminine.
+F dez___ (16) | asseis | **dezasseis** in Portugal; Brazil **dezesseis**.
+F São três e ___. (3:30) | meia | Half an hour.
+F O jantar é ___ oito. (at) | às | **a + as**.
+F ___ e vinte pessoas (120) | cento | Not **cem**.
+M "Terça-feira" is: | Tuesday / Wednesday / Thursday | 1 | The third day, counting from Sunday.
+T It's half past two. | São duas e meia. | **meia**.
+T the first street | a primeira rua | Feminine.
+B nove / começa / às / filme / o | O filme começa às nove. | "The film starts at nine."
+@summary
+- **um, uma; dois, duas; duzentos, duzentas**.
+- **cem**, but **cento e um**; **e** joins the parts.
+- **dezasseis, dezassete, dezanove** in Portugal.
+- **É uma hora, São duas e meia; à uma, às duas.**

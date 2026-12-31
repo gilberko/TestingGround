@@ -1,0 +1,853 @@
+PART 3 | Past, Future and Commands | Lower intermediate
+
+LESSON 27 | Simple Perfect Past – Pretérito Perfeito Simples | Completed events, regular endings and narrative uses.
+@intro
+The **pretérito perfeito simples** tells what happened and is over: **Comprei um livro** (I bought a book). It also covers most cases of English "I have bought".
+@rules
+## Endings
+- **-ar**: **falei, falaste, falou, falámos, falaram**. **-er**: **comi, comeste, comeu, comemos, comeram**. **-ir**: **abri, abriste, abriu, abrimos, abriram**.
+## Falamos, falámos
+- In Portugal the past of **-ar** verbs has an accent and an open vowel: **falámos** (we spoke), **falamos** (we speak). In **-er, -ir** the two are the same.
+## Spelling
+- **ficar: fiquei; chegar: cheguei; começar: comecei**.
+## Use
+- One finished event, or a chain: **Cheguei, comi e dormi.** With **já**: **Já almocei** (I've already had lunch). **Já foste a Sintra?** (Have you ever been to Sintra?)
+## Questions and negatives
+- As always: **Não comi. Comeste?**
+@tables
+T Regular past
+Person | falar | comer | abrir
+eu | falei | comi | abri
+tu | falaste | comeste | abriste
+ele / ela | falou | comeu | abriu
+nós | falámos | comemos | abrimos
+vocês / eles | falaram | comeram | abriram
+@examples
+Comprei um livro. = I bought a book.
+Trabalhaste ontem? = Did you work yesterday?
+O filme acabou às onze. = The film ended at eleven.
+Jantámos fora. = We ate out.
+Eles venderam a casa. = They sold the house.
+Já comi. = I've already eaten.
+Não dormi bem. = I didn't sleep well.
+Cheguei tarde. = I arrived late.
+A Rita abriu a janela. = Rita opened the window.
+Vocês gostaram do concerto? = Did you like the concert?
+Nasci em 1990. = I was born in 1990.
+Vivi dois anos em Paris. = I lived in Paris for two years.
+@transform
+> Present to past
+Falo com o Rui. = I talk to Rui.
+Falei com o Rui. = I talked to Rui.
+> The accent makes the past
+Jantamos às oito. = We have dinner at eight.
+Ontem jantámos às nove. = Yesterday we had dinner at nine.
+> Statement, negative, question
+Gostaste do filme. = You liked the film.
+Não gostaste do filme. = You didn't like the film.
+Gostaste do filme? = Did you like the film?
+@dialogue
+A: O que comeste ao almoço? = What did you have for lunch?
+B: Comi bacalhau. E tu? = I had cod. And you?
+A: Ainda não almocei! = I haven't had lunch yet!
+B: Não almoçaste? São quatro horas! = You haven't had lunch? It's four o'clock!
+@mistakes
+Eu falou com ela. | Eu falei com ela. | **-ei** for "I", **-ou** for "he, she".
+Tenho comido hoje. (I have eaten) | Já comi hoje. | "Have done" is usually this simple past.
+Ontem falamos muito. | Ontem falámos muito. | Past with an accent in Portugal.
+@exercises
+F Eu ___ (comprar) pão. | comprei | **-ei**.
+F Tu ___ (beber) o café? | bebeste | **-este**.
+F Ela ___ (partir) ontem. | partiu | **-iu**.
+F Nós ___ (jantar) em casa. (past) | jantámos | With an accent.
+F Eu ___ (chegar) cedo. | cheguei | **gu** before **e**.
+M "Já comi" means: | I eat now / I've already eaten / I'll eat soon | 2 | English perfect, Portuguese simple past.
+T Did you sleep well? (informal) | Dormiste bem? | **-iste**.
+T They sold the house. (eles) | Eles venderam a casa. | **-eram**.
+B onze / acabou / às / filme / o | O filme acabou às onze. | "The film ended at eleven."
+@summary
+- **-ei, -aste, -ou, -ámos, -aram; -i, -este, -eu, -emos, -eram; -i, -iste, -iu, -imos, -iram**.
+- "I did" and mostly "I have done".
+- **falámos** past, **falamos** present.
+
+LESSON 28 | Irregular Perfect Past | Ser/ir, ter, estar, fazer, dizer, vir, pôr, poder and querer.
+@intro
+The most common verbs have an irregular past. They share a pattern: a new stem, and no stress on the ending in **eu** and **ele**: **fiz, fez; tive, teve**.
+@rules
+## Ser and ir are the same
+- **fui, foste, foi, fomos, foram**: "was" or "went". The context tells: **Fui a Faro. Foi bom.**
+## The main list
+- **ter**: tive, tiveste, teve, tivemos, tiveram. **estar**: estive, estiveste, esteve, estivemos, estiveram.
+- **fazer**: fiz, fizeste, fez, fizemos, fizeram. **dizer**: disse, disseste, disse, dissemos, disseram. **trazer**: trouxe, trouxeste, trouxe...
+- **vir**: vim, vieste, veio, viemos, vieram. **ver**: vi, viste, viu, vimos, viram. **dar**: dei, deste, deu, demos, deram.
+- **pôr**: pus, puseste, pôs, pusemos, puseram. **poder**: pude, pudeste, pôde, pudemos, puderam. **querer**: quis, quiseste, quis... **saber**: soube, soubeste, soube...
+## Meaning
+- **soube** I found out; **não quis** I refused; **houve** there was.
+## Ver and vir
+- **vi** I saw, **vim** I came; **vimos** we saw (and "we come"), **viemos** we came.
+@tables
+T Irregular past
+Person | ser / ir | ter | fazer
+eu | fui | tive | fiz
+tu | foste | tiveste | fizeste
+ele / ela | foi | teve | fez
+nós | fomos | tivemos | fizemos
+vocês / eles | foram | tiveram | fizeram
+T More
+Person | vir | pôr | poder
+eu | vim | pus | pude
+tu | vieste | puseste | pudeste
+ele / ela | veio | pôs | pôde
+nós | viemos | pusemos | pudemos
+vocês / eles | vieram | puseram | puderam
+@examples
+Fui ao mercado. = I went to the market.
+Foi uma festa ótima. = It was a great party.
+Tive um problema. = I had a problem.
+Onde estiveste ontem? = Where were you yesterday?
+Ela fez um bolo. = She made a cake.
+O que disseste? = What did you say?
+Trouxe vinho. = I brought wine.
+Eles vieram de carro. = They came by car.
+Não pude ir. = I couldn't go.
+O bebé não quis comer. = The baby wouldn't eat.
+Pus as chaves na mesa. = I put the keys on the table.
+Soube a notícia ontem. = I found out the news yesterday.
+Vimos um golfinho! = We saw a dolphin!
+@transform
+> Present to past
+Vou à praia. = I'm going to the beach.
+Fui à praia. = I went to the beach.
+> I and she
+Eu fiz o jantar. = I made dinner.
+Ela fez o jantar. = She made dinner.
+> Saw and came
+Ela viu o Rui. = She saw Rui.
+Ela veio com o Rui. = She came with Rui.
+@dialogue
+A: Onde foste nas férias? = Where did you go on holiday?
+B: Fui aos Açores. Foi maravilhoso! = I went to the Azores. It was wonderful!
+A: O que fizeste lá? = What did you do there?
+B: Vi baleias e fiz caminhadas. = I saw whales and went hiking.
+@mistakes
+Eu fazi o jantar. | Eu fiz o jantar. | Irregular.
+Eu fez um bolo. | Eu fiz um bolo. | **fiz** I, **fez** he, she.
+Eles vieram-no. (saw) | Eles viram-no. | **viram** they saw, **vieram** they came.
+@exercises
+F Ontem eu ___ (ir) ao cinema. | fui | Also the past of **ser**.
+F Tu ___ (fazer) os exercícios? | fizeste | **fiz-**.
+F O Rui ___ (ter) sorte. | teve | **teve**, not "tive".
+F Eles não ___ (poder) vir. | puderam | **pud-**.
+F Quem ___ (dizer) isso? | disse | Same for "I" and "he".
+F A Ana ___ (vir) de comboio. | veio | From **vir**.
+M "Foram" can mean: | they were / they went / both | 3 | **ser** and **ir**.
+T I couldn't go. | Não pude ir. | **poder**.
+T What did you say? (informal) | O que disseste? | **dizer**.
+B ótima / foi / festa / uma | Foi uma festa ótima. | "It was a great party."
+@summary
+- **fui, foste, foi, fomos, foram** for **ser** and **ir**.
+- **tive, estive, fiz, disse, trouxe, vim, vi, dei, pus, pude, quis, soube**.
+- **fiz / fez, tive / teve, pus / pôs**: "I" and "he, she".
+
+LESSON 29 | Imperfect Past – Pretérito Imperfeito | Habitual actions, descriptions, background and polite use.
+@intro
+The **imperfeito** describes how things were or used to be: **Quando era pequeno, vivia no campo** (When I was little I lived in the country). In Portugal it is also the everyday way to be polite.
+@rules
+## Endings
+- **-ar**: **falava, falavas, falava, falávamos, falavam**. **-er, -ir**: **comia, comias, comia, comíamos, comiam**.
+## Only four irregular verbs
+- **ser: era, eras, era, éramos, eram**. **ter: tinha, tinhas, tinha, tínhamos, tinham**. **vir: vinha**. **pôr: punha**.
+## Uses
+- Habit: **Íamos à praia todos os verões.** Description: **A casa era branca.** Age, time, weather: **Eram dez horas. Chovia.**
+- Background: **Eu lia e ela cozinhava.**
+## Politeness
+- **Queria um café. Podia ajudar-me? Gostava de falar com o senhor.** (I'd like, could you...)
+## "Would" in speech
+- **Eu comprava essa casa** (I would buy that house), instead of **compraria** (lesson 59).
+@tables
+T Imperfeito
+Person | falar | comer | ser
+eu | falava | comia | era
+tu | falavas | comias | eras
+ele / ela | falava | comia | era
+nós | falávamos | comíamos | éramos
+vocês / eles | falavam | comiam | eram
+@examples
+Quando era pequeno, vivia no campo. = When I was little, I lived in the country.
+Íamos à praia todos os dias. = We used to go to the beach every day.
+A avó fazia bolos aos domingos. = Grandma used to make cakes on Sundays.
+Eram dez horas da noite. = It was ten o'clock at night.
+Estava muito calor. = It was very hot.
+Ela tinha o cabelo comprido. = She had long hair.
+Eu não sabia. = I didn't know.
+Havia um café nesta rua. = There used to be a café in this street.
+Queria um galão, por favor. = I'd like a milky coffee, please.
+Podia repetir? = Could you repeat that?
+Gostava de reservar uma mesa. = I'd like to book a table.
+Tínhamos um cão chamado Tejo. = We had a dog called Tejo.
+@transform
+> Now and then
+Moro em Lisboa. = I live in Lisbon.
+Antes morava em Braga. = I used to live in Braga.
+> Direct and polite
+Quero uma água. = I want a water.
+Queria uma água. = I'd like a water.
+> Description in the past
+A rua é calma. = The street is quiet.
+A rua era calma. = The street was quiet.
+@dialogue
+A: Boa tarde! O que deseja? = Good afternoon! What would you like?
+B: Queria uma sopa e um pão, por favor. = I'd like a soup and a roll, please.
+A: E para beber? = And to drink?
+B: Podia trazer-me uma água sem gás? = Could you bring me a still water?
+@mistakes
+Quando fui criança, gostei de leite. | Quando era criança, gostava de leite. | A period of life: imperfeito.
+nós falavamos | nós falávamos | Accent in the **nós** form.
+Quero um café! (to a waiter) | Queria um café. | Politer.
+@exercises
+F Nós ___ (ter) um barco. | tínhamos | Accent.
+F Eu ___ (ir) à escola a pé. | ia | From **ir**.
+F ___ (ser) seis horas. | Eram | Plural.
+F Ela ___ (trabalhar) sempre muito. | trabalhava | Habit.
+F ___ um chá, por favor. (querer, polite) | Queria | "I'd like."
+M "Podia ajudar-me?" is: | about the past / a polite request | 2 | "Could you help me?"
+T I didn't know. | Não sabia. | A state.
+T When I was little, I lived in Braga. (a man) | Quando era pequeno, vivia em Braga. | Also **morava**.
+B dias / praia / todos / íamos / à / os | Íamos à praia todos os dias. | "We used to go to the beach every day."
+@summary
+- **-ava, -ia**; irregular only **era, tinha, vinha, punha**.
+- Habits, descriptions, age, time, weather, background.
+- Polite: **queria, podia, gostava de**.
+- In speech also "would".
+
+LESSON 30 | Perfeito vs Imperfeito | Events versus background, changes of meaning and overlapping actions.
+@intro
+Two pasts, two views: the **perfeito** says what happened, the **imperfeito** what the scene was like: **Chovia quando saí** (It was raining when I went out).
+@rules
+## Ask
+- What happened next? Perfeito. What was going on, how was it? Imperfeito.
+D slots Eu dormia:background | quando:when | o telefone tocou:event
+## Closed or open time
+- **Vivi dez anos em Faro** (counted, closed). **Vivia em Faro** (open).
+## Meaning changes
+- **sabia** knew, **soube** found out; **conhecia** knew, **conheci** met; **queria** wanted, **quis** tried, **não quis** refused; **podia** was able, allowed, **pude** managed; **tinha** had, **tive** got, had (an event).
+## Two at once
+- Both in the background: **Enquanto eu lia, ela dormia.**
+## Ser and estar in the past
+- **Foi bom** (looking back at the whole). **Era bom** (it used to be good).
+@tables
+T Two views
+Imperfeito | Perfeito
+Chovia. (It was raining.) | Choveu toda a noite. (It rained all night.)
+Conhecia a Ana. (I knew Ana.) | Conheci a Ana em 2010. (I met Ana in 2010.)
+Sabia a resposta. (I knew the answer.) | Soube a resposta. (I found out the answer.)
+Era simpático. (He was a nice man.) | Foi simpático. (He was nice, that time.)
+@examples
+Chovia quando saí. = It was raining when I went out.
+Eu dormia quando o telefone tocou. = I was sleeping when the phone rang.
+Vivi dez anos em Faro. = I lived in Faro for ten years.
+Quando vivia em Faro, ia muito à praia. = When I lived in Faro, I often went to the beach.
+De repente, alguém bateu à porta. = Suddenly someone knocked at the door.
+Ela estava cansada e foi dormir. = She was tired and went to bed.
+Conheci o meu marido na universidade. = I met my husband at university.
+Não sabia que eras médica. = I didn't know you were a doctor.
+Só ontem é que soube. = I only found out yesterday.
+Eles não quiseram jantar. = They refused to have dinner.
+Dantes fumava, mas deixei. = I used to smoke, but I quit.
+Enquanto eu cozinhava, ele punha a mesa. = While I was cooking, he was laying the table.
+@transform
+> The stage, then the event
+Passeava na rua. = I was walking in the street.
+Passeava na rua quando vi a Joana. = I was walking in the street when I saw Joana.
+> Habit, single event
+Aos sábados jantávamos fora. = On Saturdays we used to eat out.
+No sábado jantámos fora. = On Saturday we ate out.
+@dialogue
+A: Porque não vieste à festa? = Why didn't you come to the party?
+B: Estava doente e tinha febre. = I was ill and had a temperature.
+A: Que pena! Dançámos até às três. = What a pity! We danced until three.
+B: Havia muita gente? = Were there many people?
+@mistakes
+Ontem ia ao cinema e via um filme. (two events) | Ontem fui ao cinema e vi um filme. | A chain of events: perfeito.
+Vivia dez anos em Faro. | Vivi dez anos em Faro. | Counted, closed time.
+Conhecia-a em 2010. (met) | Conheci-a em 2010. | The first meeting: **conheci**.
+@exercises
+F ___ (ser) noite quando chegámos. | Era | Scene.
+F De repente, a luz ___ (apagar-se). | apagou-se | Event.
+F Eu ___ (tomar) banho quando ligaste. | tomava | Also **estava a tomar**.
+F Nós ___ (esperar) duas horas. | esperámos | Closed time.
+F Em criança, ele ___ (ter) medo do escuro. | tinha | State.
+M "Soube a verdade" means: | I knew the truth / I found out the truth | 2 | An event.
+T It was raining when I went out. | Chovia quando saí. | Also **Estava a chover**.
+T I met Ana in 2010. | Conheci a Ana em 2010. | **conheci**.
+B dormir / estava / foi / cansada / e / ela | Ela estava cansada e foi dormir. | "She was tired and went to bed."
+@summary
+- Perfeito: events, chains, counted time.
+- Imperfeito: scene, habit, state.
+- **sabia / soube, conhecia / conheci, queria / quis, podia / pude**.
+
+LESSON 31 | Past Continuous | Estava a + infinitive and contrast with ordinary imperfect.
+@intro
+"I was working" is **estava a trabalhar**: **estar** in the imperfeito + **a** + infinitive. The simple imperfeito **trabalhava** can say the same, but also "used to work".
+@rules
+## Formation
+D slots Estava:estar, imperfeito | a:a | trabalhar:infinitive | em casa:rest
+- **estava, estavas, estava, estávamos, estavam**.
+## Use
+- Going on at a moment in the past, usually when something else happened: **Estava a jantar quando chegaste.**
+## Or the simple imperfeito
+- **Eu lia quando ligaste** is right too, more in writing. For habits only the simple form: **Trabalhava lá.**
+## Estive a
+- With a closed time: **Estive a trabalhar toda a manhã** (I spent the whole morning working).
+## Andava a
+- Over a longer period: **Andava a estudar para médica.**
+## Just about to
+- **Ia sair** / **Estava para sair** (I was about to go out).
+@tables
+T Three past forms
+Portuguese | English | View
+Estava a ler. | I was reading. | in progress
+Estive a ler uma hora. | I spent an hour reading. | closed time
+Lia muito. | I used to read a lot. | habit
+@examples
+Estava a trabalhar em casa. = I was working at home.
+O que estavas a fazer às dez? = What were you doing at ten?
+Estávamos a jantar quando chegaste. = We were having dinner when you arrived.
+Estava a chover a cântaros. = It was pouring with rain.
+Eles estavam a falar de ti. = They were talking about you.
+Não estava a dormir, estava a pensar. = I wasn't sleeping, I was thinking.
+Estive a cozinhar toda a tarde. = I spent the whole afternoon cooking.
+Estiveste a chorar? = Have you been crying?
+Enquanto eu estava a trabalhar, eles estavam a brincar. = While I was working, they were playing.
+Andava a poupar para um carro. = I was saving up for a car.
+Ia mesmo telefonar-te! = I was just going to phone you!
+O gato estava a dormir ao sol. = The cat was sleeping in the sun.
+@transform
+> Present to past
+Estou a ler. = I'm reading.
+Estava a ler. = I was reading.
+> Interrupted
+Estava a tomar banho. = I was having a shower.
+Estava a tomar banho quando tocaram à porta. = I was having a shower when the doorbell rang.
+> In progress, closed
+Estava a estudar às oito. = I was studying at eight.
+Estive a estudar até às oito. = I was studying until eight.
+@dialogue
+A: Telefonei-te ontem. Não atendeste. = I phoned you yesterday. You didn't answer.
+B: Desculpa, estava a conduzir. = Sorry, I was driving.
+A: E à noite? = And in the evening?
+B: À noite estive a arrumar a casa. = In the evening I was tidying the house.
+@mistakes
+Estava trabalhando. (standard in Portugal) | Estava a trabalhar. | The gerund form is Brazilian and regional.
+Era a trabalhar. | Estava a trabalhar. | **estar**.
+Estava a trabalhar lá durante dez anos. | Trabalhei lá durante dez anos. | Closed time: perfeito.
+@exercises
+F Eu ___ a ler quando ligaste. | estava | Imperfeito of **estar**.
+F Nós ___ a almoçar. (past) | estávamos | Accent.
+F Eles estavam ___ dormir. | a | The link.
+F ___ a trabalhar toda a manhã. (I, closed time) | Estive | Perfeito of **estar**.
+M "I used to work there" is: | Estava a trabalhar lá / Trabalhava lá / Estive a trabalhar lá | 2 | Habit.
+T What were you doing? (informal) | O que estavas a fazer? | **estavas**.
+T It was raining. | Estava a chover. | Weather in progress.
+B chegaste / a / quando / jantar / estávamos | Estávamos a jantar quando chegaste. | "We were having dinner when you arrived."
+@summary
+- **estava a** + infinitive: was doing.
+- **estive a**: for a closed time.
+- **-ava, -ia**: habits.
+- **ia** + infinitive: was going to.
+
+LESSON 32 | Compound Perfect – Pretérito Perfeito Composto | Ter + participle, repeated or ongoing events up to the present; contrast English present perfect.
+@intro
+**Tenho trabalhado muito** does not mean "I have worked". It means "I've been working a lot lately": something repeated or continuing up to now. This is a classic trap for English speakers.
+@rules
+## Formation
+D slots Tenho:ter, present | trabalhado:participle, fixed | muito:rest
+- The participle never changes after **ter**.
+## Meaning
+- Again and again, or continuously, until now: **Tem chovido** (It's been raining lately). Typical words: **ultimamente, nos últimos dias, este mês, desde...**
+## Not for a single event
+- "I have lost my keys" is **Perdi as chaves**. "Have you seen this film?" is **Já viste este filme?**
+## With since and for
+- A state still going on: present: **Moro aqui há dois anos.**
+## Negative
+- **Não tenho dormido bem** (I haven't been sleeping well).
+@tables
+T English perfect, two translations
+English | Portuguese | Why
+I've eaten. | Já comi. | one event
+I've been eating too much. | Tenho comido demais. | repeated, lately
+She has arrived. | Ela chegou. | one event
+She's been ill. | Ela tem estado doente. | going on, lately
+@examples
+Tenho trabalhado muito. = I've been working a lot.
+Tem chovido todos os dias. = It's been raining every day.
+Tens visto a Marta? = Have you been seeing Marta? / Have you seen Marta lately?
+Não tenho dormido bem. = I haven't been sleeping well.
+Temos ido à praia aos domingos. = We've been going to the beach on Sundays.
+Ela tem estado doente. = She's been ill.
+Ultimamente tenho pensado em ti. = Lately I've been thinking of you.
+Os preços têm subido. = Prices have been rising.
+O que tens feito? = What have you been doing?
+Eles têm-me ajudado muito. = They've been helping me a lot.
+Este ano tem feito muito calor. = It's been very hot this year.
+Já li esse livro. = I've read that book.
+@transform
+> One time, again and again
+Fui ao ginásio. = I went to the gym.
+Tenho ido ao ginásio. = I've been going to the gym.
+> English perfect as an event
+Perdi o telemóvel. = I've lost my mobile phone.
+Tenho perdido muitas coisas. = I've been losing a lot of things.
+> Positive and negative
+Tenho comido bem. = I've been eating well.
+Não tenho comido bem. = I haven't been eating well.
+@dialogue
+A: Olá! O que tens feito? = Hi! What have you been up to?
+B: Tenho estudado muito para os exames. = I've been studying a lot for the exams.
+A: E tens saído? = And have you been going out?
+B: Não. Hoje é a primeira vez! = No. Today is the first time!
+@mistakes
+Tenho comido uma maçã. (one apple) | Comi uma maçã. | One event: simple past.
+Tenho visitado Roma uma vez. | Visitei Roma uma vez. | "Once" never fits here.
+As cartas que tenho escritas | As cartas que tenho escrito | Fixed participle after **ter**.
+@exercises
+F ___ trabalhado muito este mês. (I) | Tenho | **ter** in the present.
+F Tem ___ (chover) muito. | chovido | Participle.
+F Eles ___ estudado pouco. | têm | Plural with a circumflex.
+F Não tenho ___ (dormir) bem. | dormido | Participle.
+M "I've bought a car" is: | Tenho comprado um carro / Comprei um carro / Tinha comprado um carro | 2 | One event.
+M "Tem estado frio" means: | It was cold once / It's been cold lately / It will be cold | 2 | Continuing until now.
+T It's been raining every day. | Tem chovido todos os dias. | Repeated.
+T Have you read this book? (informal, já) | Já leste este livro? | An event.
+B bem / dormido / tenho / não | Não tenho dormido bem. | "I haven't been sleeping well."
+@summary
+- **tenho** + participle: repeatedly or continuously up to now.
+- Not the same as the English perfect.
+- One event: **Já comi. Perdi as chaves.**
+- Participle fixed.
+
+LESSON 33 | Past Perfect – Mais-que-perfeito | Tinha + participle; recognition of synthetic literary forms.
+@intro
+"Had done" is **tinha feito**: the past before the past. **Quando cheguei, o comboio já tinha partido** (When I arrived, the train had already left).
+@rules
+## Formation
+D slots Eu:subject | já:adverb | tinha:ter, imperfeito | saído:participle
+- **tinha, tinhas, tinha, tínhamos, tinham** + fixed participle. Written also **havia saído**.
+## Use
+- The earlier of two past moments; causes; reported speech: **Disse que tinha perdido a carteira.**
+## With já, ainda não, nunca
+- **Nunca tinha visto neve.** (I had never seen snow.)
+## The one-word form
+- **falara, comera, partira, fora**: literary: **Quando ele chegou, ela partira.** Recognise it. It lives on in **Quem me dera!** (I wish!) and **Tomara!** (I hope so!)
+@tables
+T Past and before it
+Before | Then | English
+Eu já tinha comido | quando ele chegou. | I had already eaten when he arrived.
+Ela tinha saído | e não a vi. | She had gone out and I didn't see her.
+Tinha chovido | e a rua estava molhada. | It had rained and the street was wet.
+@examples
+O comboio já tinha partido. = The train had already left.
+Eu ainda não tinha almoçado. = I hadn't had lunch yet.
+Nunca tinha visto neve. = I had never seen snow.
+Ela disse que tinha perdido a carteira. = She said she had lost her wallet.
+Tínhamos reservado uma mesa. = We had booked a table.
+Estava cansado porque tinha dormido mal. = I was tired because I had slept badly.
+Eles já se tinham conhecido em Paris. = They had already met in Paris.
+Tinhas-me dito que vinhas! = You had told me you were coming!
+A rua estava molhada porque tinha chovido. = The street was wet because it had rained.
+Encontrei o livro que tinha perdido. = I found the book I had lost.
+Quem me dera estar na praia! = I wish I were at the beach!
+O rei morrera sem filhos. = The king had died without children. (literary)
+@transform
+> One step back
+O filme começou. = The film started.
+O filme já tinha começado. = The film had already started.
+> Two events in order
+Ele saiu. Depois eu cheguei. = He left. Then I arrived.
+Quando cheguei, ele já tinha saído. = When I arrived, he had already left.
+> Literary and everyday
+Ela partira cedo. = She had left early. (literary)
+Ela tinha partido cedo. = She had left early.
+@dialogue
+A: Porque não entraste no museu? = Why didn't you go into the museum?
+B: Já tinha fechado. = It had already closed.
+A: Não tinhas visto o horário? = Hadn't you looked at the opening times?
+B: Tinha, mas era o horário de verão! = I had, but it was the summer timetable!
+@mistakes
+Quando cheguei, ele já saiu. | Quando cheguei, ele já tinha saído. | The earlier event goes one step back.
+Tinha visto-o. | Tinha-o visto. | The pronoun hangs on **ter**.
+Ela tinha saída. | Ela tinha saído. | Fixed participle.
+@exercises
+F Eu já ___ comido. (had) | tinha | Imperfeito of **ter**.
+F Nós ___ saído. (had) | tínhamos | Accent.
+F Ela nunca tinha ___ (viajar) de avião. | viajado | Participle.
+F Quando liguei, eles já tinham ___ (partir). | partido | Participle.
+M "Ela falara" is: | everyday future / literary "had spoken" / a command | 2 | Recognise it.
+T The film had already started. | O filme já tinha começado. | **já** before **tinha**.
+T I had never seen snow. | Nunca tinha visto neve. | **visto** is irregular.
+B carteira / que / perdido / disse / tinha / a | Disse que tinha perdido a carteira. | "He said he had lost his wallet."
+@summary
+- **tinha** + participle: had done.
+- For what came before another past moment.
+- **-ara, -era, -ira**: literary; **quem me dera, tomara** in speech.
+
+LESSON 34 | Future Plans | Ir + infinitive, present for scheduled events and common intention structures.
+@intro
+The everyday future is **ir** + infinitive: **Vou viajar** (I'm going to travel). There is no word between them. For fixed plans the simple present is enough.
+@rules
+## Formation
+D slots Vou:ir, present | comprar:infinitive | uma bicicleta:rest
+## Present for the future
+- With a time word: **Amanhã trabalho. O comboio parte às seis.** Very common in Portugal.
+## Ir with ir and vir
+- "I'm going to go" is mostly just **vou**: **Vou a Faro amanhã.** **Vou vir** is avoided: **Venho amanhã.**
+## Intention
+- **Estou a pensar em** + infinitive (I'm thinking of), **tenciono** (I intend), **quero, espero** + infinitive.
+## Past plan
+- **Ia telefonar-te, mas esqueci-me** (I was going to phone you, but I forgot).
+## Pronouns
+- **Vou telefonar-lhe. Vou-me embora** (I'm leaving).
+@tables
+T Ways to the future
+Portuguese | English | Feeling
+Parto amanhã. | I'm leaving tomorrow. | fixed plan
+Vou partir. | I'm going to leave. | intention
+Partirei. | I will leave. | formal, or a guess
+Hei de partir. | I'll leave one day. | determination
+@examples
+Vou comprar uma bicicleta. = I'm going to buy a bicycle.
+O que vais fazer amanhã? = What are you going to do tomorrow?
+Vai chover. = It's going to rain.
+Vamos mudar de casa. = We're going to move house.
+Eles vão casar em junho. = They're going to get married in June.
+Amanhã não trabalho. = I'm not working tomorrow.
+O avião parte às sete. = The plane leaves at seven.
+Não vou dizer nada. = I'm not going to say anything.
+Estou a pensar em mudar de emprego. = I'm thinking of changing jobs.
+Ia telefonar-te, mas esqueci-me. = I was going to phone you, but I forgot.
+Vou-me embora. = I'm leaving.
+Espero voltar em breve. = I hope to come back soon.
+@transform
+> Present to future
+Estudo medicina. = I study medicine.
+Vou estudar medicina. = I'm going to study medicine.
+> Statement, negative, question
+Vais ficar em casa. = You're going to stay at home.
+Não vais ficar em casa. = You're not going to stay at home.
+Vais ficar em casa? = Are you going to stay at home?
+> Plan now, plan then
+Vou sair. = I'm going to go out.
+Ia sair. = I was going to go out.
+@dialogue
+A: O que vais fazer no fim de semana? = What are you going to do at the weekend?
+B: Vou visitar os meus pais. E tu? = I'm going to visit my parents. And you?
+A: Fico em casa. Vai chover. = I'm staying at home. It's going to rain.
+B: Então vem comigo! = Then come with me!
+@mistakes
+Vou a comprar pão. | Vou comprar pão. | No **a** in between.
+Vou ir a Faro. | Vou a Faro. | One **ir** is enough.
+Vou vir amanhã. | Venho amanhã. | **ir** + **vir** is avoided.
+@exercises
+F Nós ___ jantar fora. (going to) | vamos | **ir**.
+F Ela vai ___ (cantar). | cantar | Infinitive.
+F ___ chover. (it's going to) | Vai | **ele** form.
+F Eu ___ ligar-te, mas adormeci. (was going to) | ia | Imperfeito of **ir**.
+M "I'm going to Porto tomorrow" is best as: | Vou ir ao Porto amanhã / Vou ao Porto amanhã / Vou a ir ao Porto | 2 | One **ir**.
+M "O comboio parte às seis" can refer to: | only now / the timetable, also tomorrow | 2 | Fixed event.
+T What are you going to do? (informal) | O que vais fazer? | **ir** + **fazer**.
+T I'm not working tomorrow. | Amanhã não trabalho. | Present as future.
+B junho / casar / vão / em / eles | Eles vão casar em junho. | "They're going to get married in June."
+@summary
+- **ir** + infinitive, nothing in between.
+- Present + time word for plans.
+- **Ia** + infinitive: was going to.
+- **estar a pensar em, tencionar, esperar**.
+
+LESSON 35 | Simple Future and Future Perfect | Futuro simples, irregular stems, inference, and futuro composto.
+@intro
+The one-word future, **falarei**, is formal in Portugal. In conversation it is more often a guess: **Que horas serão?** (I wonder what time it is).
+@rules
+## Formation
+- Infinitive + **-ei, -ás, -á, -emos, -ão**: **falarei, comerás, abrirá**.
+- Three short stems: **fazer: farei; dizer: direi; trazer: trarei**.
+## Use
+- Formal texts, promises, forecasts: **O presidente falará às nove.**
+- Guess about now: **Ele estará em casa?** (I wonder if he's at home.) **Serão dez horas** (It must be about ten).
+## Pronouns inside
+- **Dar-te-ei** (lesson 54); in speech **Vou dar-te**.
+## Future perfect
+- **terei** + participle: done by a future moment: **Às seis já terei acabado.** Or a guess about the past: **Ele terá perdido o comboio** (He has probably missed the train). In news: "reportedly".
+@tables
+T Futuro simples
+Person | falar | fazer | ter
+eu | falarei | farei | terei
+tu | falarás | farás | terás
+ele / ela | falará | fará | terá
+nós | falaremos | faremos | teremos
+vocês / eles | falarão | farão | terão
+@examples
+O avião chegará às oito. = The plane will arrive at eight. (formal)
+Nunca te esquecerei. = I'll never forget you.
+Amanhã fará sol no sul. = Tomorrow it will be sunny in the south. (forecast)
+Que horas serão? = I wonder what time it is.
+Onde estará a Rita? = Where can Rita be?
+Ele terá uns quarenta anos. = He must be about forty.
+Será verdade? = Can it be true?
+Direi a verdade. = I will tell the truth.
+Às seis já terei acabado. = By six I'll have finished.
+Quando chegares, já teremos jantado. = When you arrive, we'll have had dinner.
+O ladrão terá fugido de carro. = The thief is said to have escaped by car.
+Havemos de encontrar uma solução. = We'll find a solution. (determination)
+@transform
+> Everyday and formal
+A loja vai abrir às nove. = The shop is going to open at nine.
+A loja abrirá às nove. = The shop will open at nine. (formal)
+> Fact and guess
+São dez horas. = It's ten o'clock.
+Serão dez horas. = It must be about ten.
+> Will do, will have done
+Acabarei o trabalho. = I will finish the work.
+Terei acabado o trabalho. = I will have finished the work.
+@dialogue
+A: Quem será a esta hora? = Who can it be at this hour?
+B: Será o vizinho? = Could it be the neighbour?
+A: Não, ele já estará a dormir. = No, he'll be asleep by now.
+B: Vou ver. = I'll go and see.
+@mistakes
+fazerei | farei | Short stem.
+Falarei contigo logo! (chatting with a friend) | Falo contigo logo! | Not wrong, but stiff in conversation.
+Terei acabada | Terei acabado | Fixed participle.
+@exercises
+F O diretor ___ (falar) às dez. | falará | Formal.
+F Nós ___ (fazer) o possível. | faremos | Stem **far-**.
+F Quem ___ (ser)? (I wonder) | será | Guess.
+F Às oito já ___ saído. (I'll have) | terei | Future of **ter**.
+M "Ele estará doente" in conversation usually means: | He will be ill next week / He's probably ill / He was ill | 2 | A guess.
+M The most natural "I'll call you tomorrow": | Telefonar-te-ei amanhã / Telefono-te amanhã / Terei telefonado amanhã | 2 | Present.
+T I wonder what time it is. | Que horas serão? | Future as a guess.
+T I will tell the truth. (formal) | Direi a verdade. | **dir-**.
+B esquecerei / nunca / te | Nunca te esquecerei. | "I'll never forget you."
+@summary
+- Infinitive + **-ei, -ás, -á, -emos, -ão**; **farei, direi, trarei**.
+- Formal; in speech mostly a guess.
+- **terei feito**: will have done, or "probably did".
+
+LESSON 36 | Past Participle Formation | Regular and irregular participles, active ter and passive ser agreement.
+@intro
+You have used participles with **ter**. This lesson collects the irregular ones and shows when a participle changes: never after **ter**, always after **ser** and **estar**.
+@rules
+## Regular
+- **-ar: -ado; -er, -ir: -ido**: **falado, comido, partido**. **sair: saído, cair: caído**.
+## Irregular
+- **fazer: feito, dizer: dito, ver: visto, vir: vindo, pôr: posto, escrever: escrito, abrir: aberto, cobrir: coberto**.
+## Verbs with two forms
+- Regular with **ter**, short with **ser, estar**: **aceitado / aceite, acendido / aceso, entregado / entregue, matado / morto, prendido / preso, secado / seco**.
+- **ganho, gasto, pago**: the short form is normal everywhere.
+## Agreement
+- **ter**: fixed: **Tenho escrito cartas.** **ser, estar**: agrees: **As cartas foram escritas. A porta está aberta.**
+## As an adjective
+- **um livro usado, janelas abertas**.
+@tables
+T Irregular participles
+Verb | Participle | Example
+fazer | feito | Está feito!
+dizer | dito | Bem dito!
+ver | visto | Nunca tinha visto.
+escrever | escrito | bem escrito
+abrir | aberto | A loja está aberta.
+pôr | posto | A mesa está posta.
+@examples
+A loja está aberta. = The shop is open.
+O jantar está feito. = Dinner is ready.
+Já tinhas visto este filme? = Had you seen this film before?
+A carta foi escrita em inglês. = The letter was written in English.
+A mesa está posta. = The table is laid.
+As luzes estão acesas. = The lights are on.
+Ele tinha acendido a luz. = He had turned on the light.
+A conta já está paga. = The bill is already paid.
+O ladrão foi preso. = The thief was arrested.
+Os convites foram entregues. = The invitations were handed over.
+Comprei um carro usado. = I bought a used car.
+Tenho dito muitas vezes que não. = I've said no many times.
+@transform
+> Fixed and agreeing
+Tinha aberto as janelas. = I had opened the windows.
+As janelas estão abertas. = The windows are open.
+> Two participles of one verb
+Ela tinha aceitado o convite. = She had accepted the invitation.
+O convite foi aceite. = The invitation was accepted.
+> Action and result
+Escrevi a carta. = I wrote the letter.
+A carta está escrita. = The letter is written.
+@dialogue
+A: A roupa já está seca? = Are the clothes dry yet?
+B: Ainda não. Está molhada. = Not yet. They're wet.
+A: E a cama, está feita? = And is the bed made?
+B: Está feita e a mesa está posta! = It's made and the table is laid!
+@mistakes
+Tinha fazido o jantar. | Tinha feito o jantar. | Irregular.
+A porta está aberto. | A porta está aberta. | Agrees after **estar**.
+Tinha abertas as janelas. (had opened) | Tinha aberto as janelas. | Fixed after **ter**.
+@exercises
+F Tenho ___ (escrever) muito. | escrito | Irregular, fixed.
+F As lojas estão ___ (abrir). | abertas | Agrees.
+F O trabalho está ___ (fazer). | feito | Irregular.
+F A conta foi ___ (pagar). | paga | Short form, feminine.
+F Eles tinham ___ (vir) de longe. | vindo | From **vir**.
+M After "ter" the participle: | agrees / never changes | 2 | Fixed.
+T The table is laid. | A mesa está posta. | From **pôr**.
+T Had you seen this film? (informal) | Tinhas visto este filme? | **visto**.
+B inglês / escrita / carta / foi / em / a | A carta foi escrita em inglês. | "The letter was written in English."
+@summary
+- **-ado, -ido; feito, dito, visto, vindo, posto, escrito, aberto**.
+- Two forms: **aceitado / aceite, acendido / aceso**.
+- **ter** + fixed; **ser, estar** + agreeing.
+
+LESSON 37 | Informal Imperatives | Affirmative tu, common irregular commands and inclusive nós.
+@intro
+To tell a friend to do something, use the **he / she** form of the present: **Fala! Come! Abre!** It is the shortest form of the verb.
+@rules
+## Tu, positive
+- Present of **ele**: **ele fala: Fala! ele come: Come! ele dorme: Dorme!**
+## Irregular
+- **ser: Sê! dizer: Diz! fazer: Faz! trazer: Traz! ir: Vai! vir: Vem! pôr: Põe! ter: Tem! estar: Está! ver: Vê! dar: Dá!**
+## Pronouns: after, with a hyphen
+- **Diz-me! Senta-te! Ajuda-me! Dá-mo!**
+## Let's
+- **Vamos** + infinitive: **Vamos comer!** Also the conjuntivo: **Comamos!** (formal). **Vamos embora!** Let's go!
+## Softer
+- **Podes fechar a porta? Fecha a porta, se faz favor. Olha...** (Look...), **Espera lá!** (Wait a moment!)
+## Not for strangers
+- The formal and negative forms come next lesson.
+@tables
+T Tu commands
+Infinitive | Command | English
+esperar | Espera! | Wait!
+comer | Come! | Eat!
+vir | Vem cá! | Come here!
+pôr | Põe a mesa! | Lay the table!
+sentar-se | Senta-te! | Sit down!
+ter | Tem cuidado! | Be careful!
+@examples
+Espera um momento! = Wait a moment!
+Come a sopa! = Eat your soup!
+Abre a janela, por favor. = Open the window, please.
+Vem cá! = Come here!
+Diz-me a verdade. = Tell me the truth.
+Faz os trabalhos de casa! = Do your homework!
+Senta-te aqui. = Sit down here.
+Tem cuidado! = Be careful!
+Vai devagar! = Go slowly!
+Sê paciente. = Be patient.
+Olha! Um esquilo! = Look! A squirrel!
+Vamos embora! = Let's go!
+Põe o casaco, está frio. = Put your coat on, it's cold.
+@transform
+> Statement to command
+Tu fechas a porta. = You close the door.
+Fecha a porta! = Close the door!
+> Softer and softer
+Ajuda-me! = Help me!
+Ajuda-me, por favor. = Help me, please.
+Podes ajudar-me? = Can you help me?
+> You, us
+Come! = Eat!
+Vamos comer! = Let's eat!
+@dialogue
+A: Mãe, onde está a minha mochila? = Mum, where's my backpack?
+B: Procura no teu quarto. E despacha-te! = Look in your room. And hurry up!
+A: Já vou! Espera por mim! = I'm coming! Wait for me!
+B: Traz também o guarda-chuva. = Bring the umbrella too.
+@mistakes
+Falas mais alto! (order) | Fala mais alto! | No **-s** in the command.
+Me ajuda! (in Portugal) | Ajuda-me! | The pronoun goes after; before is Brazilian.
+És paciente! (order) | Sê paciente! | Irregular.
+@exercises
+F ___ (abrir) a porta! | Abre | **ele** form.
+F ___ (vir) comigo! | Vem | Short form of **vir**.
+F ___ (fazer) um chá! | Faz | Without **-e**.
+F Senta-___! | te | Reflexive.
+F ___ comer! (let's) | Vamos | **ir** + infinitive.
+M "Tell me!" is: | Me diz! / Diz-me! / Dizes-me! | 2 | Pronoun after.
+T Wait a moment! (informal) | Espera um momento! | **esperar**.
+T Be careful! (informal) | Tem cuidado! | Literally "have care".
+B casaco / o / põe | Põe o casaco! | "Put your coat on!"
+@summary
+- **Tu** command = present of **ele**: **Fala! Come! Abre!**
+- **Sê, diz, faz, traz, vai, vem, põe, tem**.
+- Pronouns after: **Diz-me!**
+- **Vamos** + infinitive: let's.
+
+LESSON 38 | Formal and Negative Imperatives | Você/o senhor, vocês, negative commands using subjunctive forms; vós recognition.
+@intro
+Formal commands and **all** negative commands use forms of the conjuntivo (subjunctive): **Entre! Não fales!** You swap the vowel: **a** becomes **e**, **e** becomes **a**.
+@rules
+## Formation
+- **eu** form of the present, without **-o**: **falo: fale; como: coma; abro: abra; faço: faça; digo: diga; venho: venha; ponho: ponha**.
+- **o senhor**: **Fale! Coma!** **vocês**: **Falem! Comam!** negative **tu**: **Não fales! Não comas!**
+## Irregular
+- **ser: seja, ir: vá, estar: esteja, dar: dê, saber: saiba, haver: haja**. **tu: não sejas, não vás**.
+## Spelling
+- **ficar: fique; chegar: chegue; começar: comece**.
+## Pronouns
+- Positive: after: **Sente-se! Diga-me!** Negative: before: **Não se sente! Não me digas!**
+## Polite and signs
+- **Faça favor de entrar. Queira sentar-se** (very formal). Signs: **Empurre, Puxe** or the infinitive: **Não fumar**.
+## Vós
+- **Falai! Comei! Ide!** Church, theatre, the north.
+@tables
+T All commands
+tu | tu, negative | o senhor | vocês
+Fala! | Não fales! | Fale! | Falem!
+Come! | Não comas! | Coma! | Comam!
+Abre! | Não abras! | Abra! | Abram!
+Vai! | Não vás! | Vá! | Vão!
+@examples
+Entre, por favor. = Come in, please. (formal)
+Sente-se. = Sit down. (formal)
+Diga-me o seu nome. = Tell me your name. (formal)
+Vire à direita. = Turn right. (formal)
+Não fales tão alto! = Don't talk so loud!
+Não te preocupes. = Don't worry. (informal)
+Não se preocupe. = Don't worry. (formal)
+Venham cá, meninos! = Come here, children!
+Não toquem em nada! = Don't touch anything! (several people)
+Não vás embora! = Don't go away!
+Tenha um bom dia! = Have a good day! (formal)
+Faça favor de entrar. = Please come in. (formal)
+Não sejas parvo! = Don't be silly!
+@transform
+> Friend, stranger, group
+Espera! = Wait!
+Espere! = Wait! (formal)
+Esperem! = Wait! (several people)
+> Positive and negative, tu
+Come isso! = Eat that!
+Não comas isso! = Don't eat that!
+> The pronoun moves
+Senta-te! = Sit down!
+Não te sentes! = Don't sit down!
+@dialogue
+A: Desculpe, onde fica a estação? = Excuse me, where is the station?
+B: Siga em frente e vire à esquerda. Não vá pela ponte! = Go straight on and turn left. Don't go over the bridge!
+A: Obrigada! = Thank you!
+B: De nada. Tenha cuidado com o trânsito. = You're welcome. Mind the traffic.
+@mistakes
+Não fala! (to a friend) | Não fales! | Negative **tu**: conjuntivo + **-s**.
+Espera, senhor! | Espere, por favor! | Formal form.
+Não preocupes-te! | Não te preocupes! | After **não** the pronoun goes before.
+@exercises
+F ___ (abrir, formal) a mala, por favor. | Abra | **a** ending.
+F Não ___ (comer, tu) isso! | comas | Negative.
+F ___ (vir, vocês) connosco! | Venham | From **venho**.
+F Não ___ (ir, tu) sozinho! | vás | Irregular.
+F ___-se! (sentar, formal) | Sente | **e** ending.
+M "Don't worry" (informal): | Não preocupa-te / Não te preocupes / Não se preocupe | 2 | **tu** + before.
+T Turn right. (formal) | Vire à direita. | Directions.
+T Don't talk so loud! (informal) | Não fales tão alto! | **-es**.
+B favor / entre / por | Entre, por favor. | "Come in, please."
+@summary
+- **-ar: -e; -er, -ir: -a**, from the **eu** stem.
+- Formal, plural and all negatives: **Fale! Falem! Não fales!**
+- **seja, vá, esteja, dê**.
+- Pronoun after in the positive, before after **não**.

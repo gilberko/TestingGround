@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.MaterialTheme
@@ -54,11 +55,26 @@ fun DiagramView(diagram: Block.Diagram) {
                 DiagramKind.BLOCKS -> SyllableBlock(item[0])
                 DiagramKind.MOUTH -> Mouth(item[0])
                 DiagramKind.STROKES -> StrokeOrder(item[0])
+                DiagramKind.SLOTS -> Slot(item.substringBeforeLast(":"), item.substringAfterLast(":"))
             }
         }
     }
     if (diagram.kind == DiagramKind.STROKES) {
         Text("Stroke data: KanjiVG, CC BY-SA 3.0", style = MaterialTheme.typography.labelSmall)
+    }
+}
+
+/** One box of a row: a word or part of a word, and what it is. */
+@Composable
+private fun Slot(word: String, label: String) {
+    Column(
+        modifier = Modifier
+            .border(1.dp, MaterialTheme.colorScheme.outline, MaterialTheme.shapes.small)
+            .padding(horizontal = 10.dp, vertical = 6.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        ScriptText(word)
+        Text(inline(label), style = MaterialTheme.typography.bodySmall)
     }
 }
 

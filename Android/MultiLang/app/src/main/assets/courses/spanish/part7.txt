@@ -1,0 +1,579 @@
+PART 7 | Passive, Natural Speech and Integration | Upper intermediate
+
+LESSON 69 | Passive Voice | Ser + agreeing past participle and por agent; contrast estar result state.
+@intro
+The passive puts the thing affected first: **La casa fue construida en 1900** (The house was built in 1900). Spanish has it, but mostly in news, history and formal writing. In conversation people prefer the active or **se** (next lesson).
+@rules
+## Formation
+D slots El puente:subject | fue:ser | destruido:participle | por la guerra:por + agent
+- **ser** in any tense + participle. Here the participle **agrees**: **La carta fue escrita. Las cartas fueron escritas.**
+## The agent
+- With **por**: **escrito por Lorca**. Often left out.
+## Ser or estar
+- **ser** + participle: the event: **La puerta fue abierta a las ocho.**
+- **estar** + participle: the resulting state: **La puerta está abierta.**
+## Limits
+- The receiver cannot be the subject: "I was given a book" is **Me dieron un libro**.
+- "They" form without a subject is the everyday passive: **Me robaron el coche** (My car was stolen).
+@tables
+T Active, passive, result
+Type | Spanish | English
+active | Picasso pintó el cuadro. | Picasso painted the picture.
+passive | El cuadro fue pintado por Picasso. | It was painted by Picasso.
+result | El cuadro está terminado. | The picture is finished.
+@examples
+La novela fue escrita en 1605. = The novel was written in 1605.
+El ladrón fue detenido ayer. = The thief was arrested yesterday.
+Las obras serán terminadas en mayo. = The works will be finished in May.
+El puente ha sido reparado. = The bridge has been repaired.
+América fue colonizada por los europeos. = America was colonised by the Europeans.
+La ley fue aprobada por el Congreso. = The law was passed by Congress.
+La tienda está cerrada. = The shop is closed.
+La tienda fue cerrada por la policía. = The shop was closed by the police.
+Los heridos fueron llevados al hospital. = The injured were taken to hospital.
+Me dieron un premio. = I was given a prize.
+Me han robado la bici. = My bike has been stolen.
+El libro está traducido al inglés. = The book is translated into English.
+@transform
+> Active to passive
+Gaudí diseñó el parque. = Gaudí designed the park.
+El parque fue diseñado por Gaudí. = The park was designed by Gaudí.
+> Event and result
+La ventana fue rota anoche. = The window was broken last night.
+La ventana está rota. = The window is broken.
+> Formal and everyday
+Fui invitada a la boda. = I was invited to the wedding. (a woman)
+Me invitaron a la boda. = They invited me to the wedding.
+@dialogue
+A: ¿Quién construyó este palacio? = Who built this palace?
+B: Fue construido por un rey en el siglo XIV. = It was built by a king in the 14th century.
+A: ¿Está abierto hoy? = Is it open today?
+B: No, está cerrado los lunes. = No, it's closed on Mondays.
+@mistakes
+La carta fue escrito. | La carta fue escrita. | With **ser** the participle agrees.
+La tienda es cerrada hoy. | La tienda está cerrada hoy. | A state takes **estar**.
+Fui dado un libro. | Me dieron un libro. | The receiver cannot be the subject.
+@exercises
+F Los cuadros fueron ___ (robar). | robados | Masculine plural.
+F El libro fue escrito ___ una mujer. | por | The agent.
+F La puerta ___ abierta; entra. | está | A state.
+M "My wallet was stolen" (everyday) is: | Fui robado mi cartera / Me robaron la cartera / Mi cartera está robada por | 2 | "They" form.
+M Which one is an event? | El banco está cerrado / El banco fue cerrado en 2010 / El banco cerrado | 2 | **Ser** + participle.
+T The house was built in 1900. | La casa fue construida en 1900. | Feminine participle.
+T The window is broken. | La ventana está rota. | A resulting state.
+B ayer / detenido / ladrón / fue / el | El ladrón fue detenido ayer. | "The thief was arrested yesterday."
+@summary
+- **ser** + agreeing participle + **por**: an event, formal style.
+- **estar** + participle: the result.
+- Everyday: **Me robaron...**, or **se**.
+
+LESSON 70 | Passive and Impersonal Se | Se venden casas versus se vive bien; agreement.
+@intro
+**Se** is the most natural way to leave out who does something: signs, recipes, rules, general remarks. **Se habla español** (Spanish is spoken here).
+@rules
+## Passive se
+- **se** + verb that **agrees** with the thing: **Se vende casa. Se venden casas.**
+- For things; the agent is not named.
+## Impersonal se
+- **se** + verb always **singular**: people, one, you: **Se vive bien aquí. ¿Se puede entrar?**
+- With people as objects and **a**: **Se busca a los testigos**, singular.
+## Infinitives
+- **Se puede ver el mar. Se pueden ver las montañas**: the plural is usual when a plural thing follows.
+## Other ways
+- **uno / una**: **Uno se cansa** (One gets tired), needed with reflexive verbs.
+- **tú** in general: **Si comes mucho, engordas.** "They": **Dicen que va a nevar.**
+@tables
+T Two kinds of se
+Type | Example | Verb
+passive | Se alquilan bicis. | agrees with bicis
+impersonal | Se come bien aquí. | always singular
+impersonal with a | Se ayuda a los vecinos. | always singular
+@examples
+Se habla español. = Spanish is spoken.
+Se venden casas. = Houses for sale.
+Aquí se come muy bien. = You eat very well here.
+¿Cómo se dice "book" en español? = How do you say "book" in Spanish?
+¿Se puede pagar con tarjeta? = Can one pay by card?
+No se permite fumar. = Smoking is not allowed.
+Se necesitan camareros. = Waiters wanted.
+En España se cena tarde. = In Spain people have dinner late.
+Se cortan las patatas y se fríen. = The potatoes are cut and fried.
+Se dice que es muy rico. = It's said that he is very rich.
+Esta palabra se escribe con hache. = This word is written with an H.
+¿Por dónde se va al centro? = Which way is it to the centre?
+@transform
+> Who, and nobody in particular
+Los españoles cenan tarde. = Spaniards have dinner late.
+En España se cena tarde. = In Spain people have dinner late.
+> One thing, several things
+Se alquila un piso. = Flat for rent.
+Se alquilan pisos. = Flats for rent.
+> From passive with ser
+El puente fue construido en un año. = The bridge was built in a year.
+El puente se construyó en un año. = The bridge was built in a year.
+@dialogue
+A: Perdone, ¿se puede aparcar aquí? = Excuse me, can you park here?
+B: No, aquí no se puede. = No, you can't here.
+A: ¿Y cómo se llega al parking? = And how do you get to the car park?
+B: Se gira a la derecha y ya se ve. = You turn right and you can see it.
+@mistakes
+Se vende casas. | Se venden casas. | The verb agrees with the things.
+Se viven bien aquí. | Se vive bien aquí. | Impersonal **se** is singular.
+Se habla español por la gente. | La gente habla español. | No agent with **se**.
+@exercises
+F Aquí se ___ (hablar) inglés. | habla | One language: singular.
+F Se ___ (vender) coches usados. | venden | Plural subject.
+F ¿Cómo ___ escribe tu nombre? | se | "How is it written?"
+M "One eats well here" is: | Se comen bien aquí / Se come bien aquí / Es comido bien aquí | 2 | No thing to agree with: singular.
+M "Se busca camarero" on a door means: | A waiter is lost / Waiter wanted / The waiter is looking | 2 | A typical notice.
+T How do you say "thanks" in Spanish? | ¿Cómo se dice "thanks" en español? | General **se**.
+T Smoking is not allowed. | No se permite fumar. | Or **Prohibido fumar**.
+B cena / en / tarde / se / España | En España se cena tarde. | "In Spain people have dinner late."
+@summary
+- Passive **se**: verb agrees with the thing: **se venden casas**.
+- Impersonal **se**: singular: **se vive bien**.
+- No agent.
+- Also: **uno**, general **tú**, "they".
+
+LESSON 71 | Causative Structures | Hacer/dejar + infinitive, permitir que and pronoun use.
+@intro
+To say that someone makes, has or lets another person do something, Spanish uses **hacer** or **dejar** + infinitive: **Me hizo reír** (He made me laugh). Both verbs also take **que** + subjunctive.
+@rules
+## Hacer: make
+- **hacer** + infinitive, normally right next to each other: **Hizo llorar al niño.**
+- With a pronoun: **Lo hizo llorar.**
+## Dejar: let
+- **Déjame ver. No me dejan salir.** With **que**: **Deja que hable.**
+- Remember: **dejar de** + infinitive is "stop".
+## Permitir, prohibir, mandar
+- Infinitive or **que** + subjunctive: **No permito que me hables así. Me prohibió fumar.**
+## Having something done
+- Often just the simple verb: **Me corté el pelo** (I had my hair cut, or cut it). Or **Hice reparar el coche; Llevé el coche a reparar.**
+## Lo or le
+- With an object after the infinitive, usually **le**: **Le hice leer la carta.** Without one, **lo / la**: **La hice reír.** Usage varies.
+@tables
+T Make, let, allow
+Spanish | English
+me hace reír | he makes me laugh
+me deja salir | he lets me go out
+me permite entrar | he allows me to go in
+permite que entre | he allows me to go in
+hago que funcione | I make it work
+@examples
+Esta canción me hace llorar. = This song makes me cry.
+El calor me hace sudar. = The heat makes me sweat.
+Mis padres no me dejan salir. = My parents don't let me go out.
+Déjame pensar. = Let me think.
+¿Me dejas ver la foto? = Will you let me see the photo?
+La profesora nos hizo repetir la frase. = The teacher made us repeat the sentence.
+No permitas que te hable así. = Don't let him talk to you like that.
+El médico me prohibió beber. = The doctor forbade me to drink.
+Hizo que todos se sintieran bien. = He or she made everyone feel good.
+Tengo que cortarme el pelo. = I have to get my hair cut.
+Hicimos arreglar el tejado. = We had the roof repaired.
+Deja que los niños jueguen. = Let the children play.
+@transform
+> Doing and making do
+El niño ríe. = The child laughs.
+Hago reír al niño. = I make the child laugh.
+Lo hago reír. = I make him laugh.
+> Two ways to let
+Me deja conducir. = He lets me drive.
+Deja que conduzca. = He lets me drive.
+> Let and stop
+Dejo fumar a Luis. = I let Luis smoke.
+Dejo de fumar. = I stop smoking.
+@dialogue
+A: ¿Tus padres te dejan viajar solo? = Do your parents let you travel alone?
+B: Sí, pero me hacen llamar cada día. = Yes, but they make me call every day.
+A: Los míos no permiten que vaya sin mi hermana. = Mine don't allow me to go without my sister.
+B: ¡Déjame hablar con ellos! = Let me talk to them!
+@mistakes
+Me hace que río. | Me hace reír. | Infinitive, or **hace que ría**.
+Me dejan que salgo. | Me dejan salir. | Or **dejan que salga**, with the subjunctive.
+Déjame de ver. | Déjame ver. | **Dejar de** means "stop".
+@exercises
+F Ella me hace ___ (reír). | reír | Infinitive after **hacer**.
+F Deja que Ana ___ (hablar). | hable | **Que** + subjunctive.
+F ¿Me ___ usar tu móvil? (let, tú) | dejas | **Dejar** without **de**.
+M "Let me see" is: | Déjame ver / Déjame a ver / Déjame de ver | 1 | No preposition.
+M "I got my hair cut" is usually: | Tuve mi pelo cortado / Me corté el pelo / Hice mi pelo | 2 | The simple verb is enough.
+T This song makes me cry. | Esta canción me hace llorar. | **Hacer** + infinitive.
+T My parents don't let me go out. | Mis padres no me dejan salir. | **Me** before **dejan**.
+B repetir / nos / frase / hizo / la | Nos hizo repetir la frase. | "He made us repeat the sentence."
+@summary
+- **hacer** + infinitive: make. **dejar** + infinitive: let.
+- Both also with **que** + subjunctive.
+- **permitir, prohibir** work the same way.
+- **dejar de**: stop.
+
+LESSON 72 | Direct and Indirect Speech | Reporting questions and statements, tense and time-reference shifts.
+@intro
+In indirect speech you pass on what somebody said. If you report in the past, the tenses move back one step, as in English: "I'm tired" becomes **Dijo que estaba cansado**.
+@rules
+## With a present verb nothing moves
+- **"Tengo hambre." – Dice que tiene hambre.** **Que** can never be left out.
+## With a past verb
+- Present: imperfecto. **"Vivo aquí." – Dijo que vivía allí.**
+- Perfecto and indefinido: pluscuamperfecto. **"He comido." – Dijo que había comido.**
+- Future: conditional. **"Iré." – Dijo que iría.**
+- Imperfecto stays.
+- If it is still true, the present is possible: **Dijo que vive en Chile.**
+## Questions
+- Yes/no: **si**. **Me preguntó si tenía hambre.**
+- Question words keep their accent: **Me preguntó dónde vivía.**
+## Commands
+- **que** + subjunctive: **"¡Ven!" – Me dijo que viniera.**
+## Time and place
+- **hoy: aquel día; mañana: al día siguiente; ayer: el día anterior; aquí: allí**.
+@tables
+T Tenses in reported speech
+Direct | After "dijo que"
+present: estoy | estaba
+perfecto: he ido | había ido
+indefinido: fui | había ido
+future: iré | iría
+command: ven | viniera
+@examples
+Dice que está cansada. = She says she's tired.
+Dijo que estaba cansada. = She said she was tired.
+Pedro dijo que había perdido el tren. = Pedro said he had missed the train.
+Me prometió que vendría. = He or she promised me they would come.
+Le pregunté si hablaba inglés. = I asked him or her if they spoke English.
+Me preguntó cómo me llamaba. = He or she asked me what my name was.
+Nos dijo que esperáramos. = He or she told us to wait.
+Mi madre dice que comas más. = My mother says you should eat more.
+No sabía dónde estaba la calle. = I didn't know where the street was.
+Contestó que no lo sabía. = He or she answered that they didn't know.
+Dijeron que llegarían al día siguiente. = They said they would arrive the next day.
+Me pidió que no se lo dijera a nadie. = He or she asked me not to tell anyone.
+@transform
+> A statement
+"Tengo frío." = "I'm cold."
+Dice que tiene frío. = He says he's cold.
+Dijo que tenía frío. = He said he was cold.
+> A question
+"¿Dónde vives?" = "Where do you live?"
+Me preguntó dónde vivía. = He asked me where I lived.
+> A command
+"Cierra la puerta." = "Close the door."
+Me dijo que cerrara la puerta. = He told me to close the door.
+@dialogue
+A: ¿Qué te dijo Carmen? = What did Carmen say to you?
+B: Que no podía venir porque estaba enferma. = That she couldn't come because she was ill.
+A: ¿Le preguntaste si necesitaba algo? = Did you ask her if she needed anything?
+B: Sí, y me pidió que le comprara fruta. = Yes, and she asked me to buy her some fruit.
+@mistakes
+Dijo está cansado. | Dijo que estaba cansado. | **Que** is required.
+Me preguntó si vengo? | Me preguntó si venía. | Tense shift, and no question mark.
+Me dijo a cerrar la puerta. | Me dijo que cerrara la puerta. | An order: **que** + subjunctive.
+@exercises
+F Dijo que ___ (tener) hambre. | tenía | Present moves to imperfecto.
+F Me preguntó ___ quería café. (if) | si | No accent.
+F Prometió que me ___ (llamar). | llamaría | Future moves to conditional.
+F Nos dijo que ___ (sentarse, nosotros). | nos sentáramos | An order in the past.
+M "¿Qué quieres?" reported: | Me preguntó que quería / Me preguntó qué quería / Me preguntó si qué quería | 2 | The accent stays.
+T She said she was ill. | Dijo que estaba enferma. | Feminine adjective.
+T He asked me where I lived. | Me preguntó dónde vivía. | No **si** with a question word.
+B vendría / que / prometió / me | Me prometió que vendría. | "He promised me he would come."
+@summary
+- **que** is never dropped.
+- After a past verb: present to imperfecto, past to pluscuamperfecto, future to conditional.
+- Yes/no questions with **si**; question words keep the accent.
+- Commands: **que** + subjunctive.
+
+LESSON 73 | Verbal Periphrases | Acabar de, volver a, seguir, llevar + gerundio, ponerse a and soler.
+@intro
+Spanish loves pairs of verbs where the first one tells the stage of the action: just finished, again, still, for so long. English mostly uses adverbs for this.
+@rules
+## With an infinitive
+- **acabar de**: have just: **Acabo de llegar.**
+- **volver a**: again: **Volvió a llamar.**
+- **ponerse a**: start suddenly: **Se puso a llover.**
+- **soler**: usually; only present and imperfecto: **Suelo comer a las dos.**
+- **estar a punto de**: be about to: **Estoy a punto de salir.**
+## With a gerund
+- **seguir**: still: **Sigue durmiendo.**
+- **llevar** + time: for so long: **Llevo dos horas esperando.** Negative: **Llevo dos días sin dormir.**
+- **ir**: little by little: **Voy entendiendo.**
+@tables
+T Stages of an action
+Spanish | English
+estoy a punto de comer | I'm about to eat
+me pongo a comer | I start eating
+sigo comiendo | I'm still eating
+llevo una hora comiendo | I've been eating for an hour
+acabo de comer | I've just eaten
+vuelvo a comer | I eat again
+@examples
+Acabo de llegar. = I've just arrived.
+Acababa de salir cuando llamaste. = I had just left when you called.
+Volví a leer la carta. = I read the letter again.
+No vuelvas a hacerlo. = Don't do it again.
+De repente se puso a llorar. = Suddenly he or she started crying.
+Suelo levantarme temprano. = I usually get up early.
+¿Qué soléis hacer los domingos? = What do you usually do on Sundays? (Spain)
+Llevo tres años estudiando español. = I've been studying Spanish for three years.
+¿Cuánto tiempo llevas esperando? = How long have you been waiting?
+Llevo una semana sin fumar. = I haven't smoked for a week.
+El tren está a punto de salir. = The train is about to leave.
+Poco a poco voy aprendiendo. = Little by little I'm learning.
+@transform
+> One action, five stages
+Como. = I eat.
+Estoy a punto de comer. = I'm about to eat.
+Sigo comiendo. = I'm still eating.
+Acabo de comer. = I've just eaten.
+> Two ways to say "for"
+Trabajo aquí desde hace un año. = I've worked here for a year.
+Llevo un año trabajando aquí. = I've been working here for a year.
+> Usually
+Normalmente ceno a las nueve. = I normally have dinner at nine.
+Suelo cenar a las nueve. = I usually have dinner at nine.
+@dialogue
+A: ¿Llevas mucho tiempo esperando? = Have you been waiting long?
+B: No, acabo de llegar. = No, I've just arrived.
+A: Lo siento, el jefe se puso a hablar... = I'm sorry, the boss started talking...
+B: ¿Sigues trabajando con él? = Are you still working with him?
+@mistakes
+He justo llegado. | Acabo de llegar. | "Have just" is **acabar de**.
+Llevo dos horas a esperar. | Llevo dos horas esperando. | A gerund after **llevar**.
+Vuelvo leer el libro. | Vuelvo a leer el libro. | **Volver a**.
+@exercises
+F Acabo ___ comer. | de | "I've just eaten."
+F Llevo un año ___ (vivir) aquí. | viviendo | Gerund.
+F No vuelvas ___ llegar tarde. | a | "Again".
+F Mi abuela ___ (soler) pasear por la tarde. | suele | **o** to **ue**.
+M "I haven't slept for two days" is: | Llevo dos días sin dormir / Llevo dos días no durmiendo / Llevo sin dormir hace dos días | 1 | **Sin** + infinitive.
+T I've just arrived. | Acabo de llegar. | Present of **acabar**.
+T How long have you been waiting? (informal) | ¿Cuánto tiempo llevas esperando? | **Llevar** + gerund.
+B llover / puso / a / se | Se puso a llover. | "It started to rain."
+@summary
+- **acabar de** just, **volver a** again, **ponerse a** start, **soler** usually, **estar a punto de** about to.
+- **seguir** + gerund still, **llevar** + time + gerund for so long, **llevar sin** + infinitive.
+
+LESSON 74 | Stress and Connected Speech | Syllable linking, contractions in everyday speech, accent marks and regional pronunciation.
+@intro
+In natural speech words flow together, so **¿Cómo está usted?** sounds like one long word. Knowing how the links work helps you understand fast speakers.
+@rules
+## Linking
+- A final consonant joins the next vowel: **los amigos** sounds like "lo-sa-MI-gos".
+- Vowels run together: **la amiga** "la-MI-ga"; **de España** "des-PA-ña"; **mi hijo** "MI-jo".
+## Shortened in everyday speech
+- **para: pa'**: **pa' ti**. Past participles in **-ado** often lose the D: **cansao**. **Todo** may become **to'**. Do not write these, except in informal messages.
+## Soft B, D, G
+- Between vowels they are very soft: **lado, haber, lago**.
+## Regional sounds
+- Andalusia, Canary Islands, Caribbean, coasts of America: final **s** becomes an H sound or drops: **los niños** "loh niño".
+- Caribbean and parts of Andalusia: **r** and **l** can sound alike at the end of a syllable.
+- Buenos Aires: **ll / y** as "sh".
+## Accents that separate words
+- **él / el, tú / tu, sí / si, mí / mi, té / te, sé / se, dé / de, más / mas**. **Solo** and **este** normally have none.
+- Question words also in indirect questions: **No sé dónde está.**
+@tables
+T Pairs separated by an accent
+With accent | Without
+él (he) | el (the)
+tú (you) | tu (your)
+sí (yes) | si (if)
+té (tea) | te (you)
+sé (I know) | se (himself)
+más (more) | mas (but, literary)
+@examples
+Los amigos están aquí. = The friends are here.
+Mi hijo está en España. = My son is in Spain.
+¿Cómo está usted? = How are you? (formal)
+Va a hablar con Ana. = He or she is going to talk to Ana.
+Él bebe el té. = He drinks the tea.
+Tú tienes tu libro. = You have your book.
+Sé que se fue. = I know he or she left.
+Si dices que sí, voy. = If you say yes, I'll go.
+No sé cuándo viene. = I don't know when he or she is coming.
+Cuando viene, comemos. = When he or she comes, we eat.
+Estoy cansado de todo esto. = I'm tired of all this.
+Habla más alto. = Speak louder.
+@transform
+> One accent, another meaning
+Te quiero. = I love you.
+Té quiero, no café. = I want tea, not coffee.
+> The stress moves the tense
+Trabajo aquí. = I work here.
+Trabajó aquí. = He or she worked here.
+> Statement and exclamation
+Que vengas. = That you come.
+¡Qué bien que vengas! = How good that you're coming!
+@dialogue
+A: ¿Qué has dicho? Hablas muy rápido. = What did you say? You speak very fast.
+B: Que si quieres té o café. = I asked if you want tea or coffee.
+A: ¡Ah! Té, por favor. = Oh! Tea, please.
+B: Perdona, soy de Cádiz y me como las eses. = Sorry, I'm from Cádiz and I swallow my s's.
+@mistakes
+Pausing between every word: los... amigos | losamigos, in one flow | Link the final consonant to the vowel.
+Tu eres mi amigo. | Tú eres mi amigo. | "You" needs the accent.
+No se nada. | No sé nada. | "I know" is **sé**.
+@exercises
+M Which one means "he"? | el / él | 2 | The accent separates them.
+M A speaker says "loh niño". This is: | a mistake / a regional pronunciation of "los niños" / the singular | 2 | Weak final **s** is normal in many regions.
+F ___ no me gusta el té. (to me: a ...) | A mí | With an accent after a preposition.
+F Si ___ no vienes, no voy. (you) | tú | A subject pronoun.
+T I know that he left. | Sé que se fue. | **Sé** and **se** in one sentence.
+B él / té / el / bebe | Él bebe el té. | "He drinks the tea."
+R Los amigos de Ana están en España. | Ana's friends are in Spain. | Link: lo-sa-MI-gos, es-TÁ-nen-es-PA-ña.
+R Voy a hablar con mi hijo. | I'm going to talk to my son. | The vowels of **voy a hablar** run together.
+@summary
+- Consonant + vowel link; equal vowels merge.
+- **-ado** may lose its D, **para** becomes **pa'** in speech.
+- Final **s** is weak in many regions.
+- Accents separate **él / el, tú / tu, sí / si, sé / se**.
+
+LESSON 75 | Register and Regional Spanish | Tú/usted/vos, vosotros/ustedes, vocabulary and common conversational markers.
+@intro
+Spanish is spoken by hundreds of millions of people in more than twenty countries. Everyone understands everyone, but forms of address, some words and the melody change. None of the varieties is "the correct one".
+@rules
+## Forms of address
+- Spain: **tú / usted, vosotros / ustedes**.
+- Mexico, Peru, Caribbean: **tú / usted, ustedes**.
+- Argentina, Uruguay: **vos / usted, ustedes**. Central America and parts of Colombia and Chile also use **vos**.
+- In parts of Colombia, **usted** is used even with family.
+## Vocabulary
+- The same thing can have different names; see the table.
+- Careful with **coger**: "take" in Spain, but vulgar in Mexico, Argentina and other countries. Say **tomar** or **agarrar**.
+## Conversation markers
+- **bueno** (well), **pues** (well, then), **o sea** (I mean), **a ver** (let's see), **es que** (the thing is), **claro** (of course).
+- **Vale** is typical of Spain for "OK"; America says **dale, listo, ya, está bien**, depending on the country.
+## Register
+- Formal: **¿Sería tan amable de...?** Neutral: **¿Puede...?** Informal: **¿Me pasas...?**
+@tables
+T One thing, several names
+English | Spain | Latin America
+car | coche | carro, auto
+computer | ordenador | computadora
+mobile phone | móvil | celular
+potato | patata | papa
+juice | zumo | jugo
+to drive | conducir | manejar
+bus | autobús | camión (Mexico), colectivo (Argentina)
+@examples
+¿Me pasas la sal? = Will you pass me the salt? (informal)
+¿Podría pasarme la sal? = Could you pass me the salt? (formal)
+¿Vosotros venís en coche? = Are you coming by car? (Spain)
+¿Ustedes vienen en carro? = Are you coming by car? (Latin America)
+¿Vos tenés auto? = Do you have a car? (Argentina)
+Vale, nos vemos luego. = OK, see you later. (Spain)
+Dale, nos vemos. = OK, see you. (Argentina)
+Pues, no sé. = Well, I don't know.
+Es que no tengo tiempo. = The thing is, I don't have time.
+A ver, ¿qué pasa aquí? = Let's see, what's going on here?
+Un zumo de naranja, por favor. = An orange juice, please. (Spain)
+Un jugo de naranja, por favor. = An orange juice, please. (Latin America)
+Claro que sí. = Of course.
+@transform
+> Same question, three countries
+¿Tienes móvil? = Do you have a mobile? (Spain)
+¿Tienes celular? = Do you have a mobile? (Mexico)
+¿Tenés celular? = Do you have a mobile? (Argentina)
+> From informal to very formal
+Cierra la puerta. = Close the door.
+¿Puedes cerrar la puerta? = Can you close the door?
+¿Sería tan amable de cerrar la puerta? = Would you be so kind as to close the door?
+@dialogue
+A: Oye, ¿tomamos un zumo? = Hey, shall we have a juice?
+B: ¿Un jugo? ¡Dale! = A juice? Sure!
+A: Vale, voy a coger el autobús. = OK, I'm going to take the bus.
+B: ¡Cuidado! En Argentina decimos "tomar" el colectivo. = Careful! In Argentina we say "tomar" el colectivo.
+@mistakes
+Vosotros vienen. | Vosotros venís / Ustedes vienen. | Don't mix the two systems.
+Oye, señor director, ¿qué quieres? | Disculpe, señor director, ¿qué desea? | Formal situations need **usted** forms.
+Vos tienes razón. | Vos tenés razón. | In the River Plate area **vos** has its own forms.
+@exercises
+F ¿Ustedes ___ (querer) jugo? | quieren | Third person plural.
+F ¿Vos ___ (hablar) inglés? | hablás | Stress on the end.
+F En España, "computadora" se dice ___. | ordenador | Different word, same thing.
+M In Mexico, to take a bus, avoid saying: | tomar / coger / agarrar | 2 | It is vulgar there.
+M "Es que..." is used to: | begin an explanation / say goodbye / count | 1 | Like "the thing is...".
+T Well, I don't know. | Pues, no sé. | Or **Bueno, no sé**.
+T Will you pass me the salt? (informal) | ¿Me pasas la sal? | The present is a normal request.
+B naranja / de / jugo / favor / un / por | Un jugo de naranja, por favor. | In Spain: **zumo**.
+@summary
+- **vosotros** in Spain, **ustedes** in America, **vos** in several countries.
+- Vocabulary differs: **coche / carro / auto**.
+- Markers: **bueno, pues, o sea, a ver, es que, claro**.
+- Choose the register: **¿Me pasas...? / ¿Podría pasarme...?**
+
+LESSON 76 | Putting Everything Together | Combine tenses, objects, pronouns, conditions, commands and dialogues.
+@intro
+This last lesson brings everything together. Follow one simple idea, giving a book to a friend, through all the forms you have learned, and then read a short story with every tense in its place.
+@rules
+## Choosing the tense
+- Scene or habit: imperfecto. Event: indefinido (or perfecto in Spain for today). Earlier: pluscuamperfecto.
+- Plan: **ir a**. Prediction or guess: future. Imagined: conditional.
+## Choosing the mood
+- You state it: indicative. You want, feel, doubt or evaluate it: subjunctive.
+## Pronouns
+- Person before thing, **le** to **se**, before a conjugated verb, attached to infinitives and positive commands.
+## A check before you speak
+D slots who:ending | when:tense | real?:mood | to whom:pronoun
+## A short story
+- **Era** domingo y **llovía**. Yo **estaba** leyendo cuando **sonó** el teléfono. **Era** Marta, que **había perdido** el tren. Me **pidió** que la **llevara** a Toledo. Si no **hubiera sido** mi mejor amiga, le **habría dicho** que no.
+@tables
+T One idea in many forms
+Spanish | English
+Le doy el libro. | I give him the book.
+Se lo doy. | I give it to him.
+Se lo estoy dando. | I'm giving it to him.
+Se lo he dado. | I've given it to him.
+Se lo daré. | I'll give it to him.
+Dáselo. | Give it to him.
+Quiero que se lo des. | I want you to give it to him.
+@examples
+¡Buenos días! Soy estudiante. = Good morning! I am a student.
+Veo al chico y le doy el libro. = I see the boy and give him the book.
+Cuando llegué, ya se lo habían dado. = When I arrived, they had already given it to him.
+Te lo diría si lo supiera. = I would tell you if I knew.
+Espero que te haya gustado el curso. = I hope you liked the course.
+Mientras cocinaba, se me ocurrió una idea. = While I was cooking, I had an idea.
+No creo que tengamos que esperar mucho. = I don't think we'll have to wait long.
+Llámame cuando salgas del trabajo. = Call me when you leave work.
+Me dijo que vendría si podía. = He or she told me they would come if they could.
+Llevo un año aprendiendo y ya puedo leer novelas. = I've been learning for a year and I can already read novels.
+Lo mejor de aprender un idioma es la gente que conoces. = The best thing about learning a language is the people you meet.
+Si hubiera empezado antes, ahora hablaría mejor. = If I had started earlier, I'd speak better now.
+@transform
+> From a noun to two pronouns, through the tenses
+Veo al chico. = I see the boy.
+Lo veo. = I see him.
+Le doy el libro. = I give him the book.
+Se lo doy. = I give it to him.
+Se lo di. = I gave it to him.
+Se lo daría. = I would give it to him.
+Si tuviera tiempo, se lo daría. = If I had time, I would give it to him.
+> The unreal past
+Si hubiera tenido tiempo, se lo habría dado. = If I had had time, I would have given it to him.
+Ojalá se lo hubiera dado. = I wish I had given it to him.
+@dialogue
+A: ¡Cuánto tiempo! ¿Qué es de tu vida? = It's been so long! What have you been up to?
+B: Pues acabo de volver de Chile. Estuve allí dos años. = Well, I've just come back from Chile. I was there for two years.
+A: ¡No lo sabía! ¿Y qué hacías allí? = I didn't know! And what were you doing there?
+B: Trabajaba en una escuela. Me encantaba. = I was working in a school. I loved it.
+A: Si tuviera menos trabajo, te habría visitado. = If I had less work, I would have visited you.
+B: Pues ven conmigo cuando vuelva en marzo. = Then come with me when I go back in March.
+@mistakes
+Cuando era en Chile, conocí a Ana. | Cuando estaba en Chile, conocí a Ana. | Location: **estar**.
+Espero que le lo das. | Espero que se lo des. | **Le** to **se**, and the subjunctive after **espero que**.
+Si tendría dinero, voy a viajar. | Si tuviera dinero, viajaría. | Imagined: **tuviera** + conditional.
+@exercises
+F Ayer se ___ di a mi hermana. (las llaves) | las | Feminine plural.
+F Cuando ___ (llegar, tú), avísame. | llegues | Future after **cuando**.
+F Si ___ (poder, yo), te ayudaría. | pudiera | Imagined.
+F Mientras ___ (dormir, nosotros), nevó. | dormíamos | Background.
+M "I want you to give it to her" is: | Quiero que se lo das / Quiero que se lo des / Quiero darselo tú | 2 | Subjunctive after **querer que**.
+M "Give it to him!" (informal) is: | ¡Dáselo! / ¡Se lo da! / ¡Dalelo! | 1 | Attached, **le** to **se**, with an accent.
+T If I had time, I would give it to him. (it: el libro) | Si tuviera tiempo, se lo daría. | The full pattern of this course.
+T I've just given it to her. (it: la carta) | Acabo de dársela. | **Se la acabo de dar** is also right.
+T I hope you liked it. (informal) | Espero que te haya gustado. | Finished event after **espero que**.
+B que / pudiera / dijo / vendría / me / si | Me dijo que vendría si pudiera. | "He told me he would come if he could."
+@summary
+- Decide: who, when, real or not, to whom.
+- **Se lo doy, se lo di, se lo daría, si tuviera..., si hubiera tenido...**
+- Indicative states; subjunctive wishes, feels, doubts.
+- Keep reading, listening and speaking: every variety of Spanish is worth hearing.

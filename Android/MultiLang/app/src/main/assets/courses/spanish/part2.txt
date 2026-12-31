@@ -1,0 +1,1020 @@
+PART 2 | Present Tense and Everyday Grammar | Beginner
+
+LESSON 13 | To Have – Tener | Possession, age, hunger, thirst and common tener expressions.
+@intro
+**Tener** means "to have", but it does more than show possession. In Spanish you also **have** years, hunger, cold and fear, where English says "to be".
+@rules
+## Forms
+- **Tengo, tienes, tiene, tenemos, tenéis, tienen**. The **e** becomes **ie** when stressed, and **yo** has its own form. With **vos**: **tenés**.
+## Possession
+- **Tengo un coche** (I have a car). In negatives and with "any", leave out the article: **No tengo coche. ¿Tienes hijos?**
+## Expressions
+- **tener hambre, sed, frío, calor, sueño, miedo, prisa, razón, suerte**. These are nouns, so "very" is **mucho / mucha**: **mucha hambre, mucho frío**.
+- **tener ganas de** + infinitive: to feel like doing something.
+## Age
+- **¿Cuántos años tienes? – Tengo veinte años.**
+@tables
+T Tener in the present
+Person | Form | Meaning
+yo | tengo | I have
+tú (vos) | tienes (tenés) | you have
+él / ella / usted | tiene | he / she has, you have (formal)
+nosotros | tenemos | we have
+vosotros | tenéis | you have (plural, Spain)
+ellos / ustedes | tienen | they have, you have (plural)
+T Literally "to have"
+Spanish | Literally | English
+tengo hambre | I have hunger | I'm hungry
+tengo sed | I have thirst | I'm thirsty
+tengo sueño | I have sleep | I'm sleepy
+tengo prisa | I have hurry | I'm in a hurry
+tengo razón | I have reason | I'm right
+@examples
+Tengo dos hermanas. = I have two sisters.
+¿Tienes tiempo? = Do you have time?
+Ana tiene el pelo largo. = Ana has long hair.
+No tenemos coche. = We don't have a car.
+¿Cuántos años tiene tu abuelo? = How old is your grandfather?
+Tiene ochenta años. = He is eighty.
+Tengo mucha hambre. = I'm very hungry.
+Los niños tienen sueño. = The children are sleepy.
+Tienes razón. = You're right.
+¿Tenéis frío? = Are you cold? (Spain)
+Tengo ganas de dormir. = I feel like sleeping.
+Tenemos mucha suerte. = We are very lucky.
+Tiene miedo de los perros. = He or she is afraid of dogs.
+@transform
+> Statement, negative, question
+Tienes sed. = You're thirsty.
+No tienes sed. = You're not thirsty.
+¿Tienes sed? = Are you thirsty?
+> Adding "very"
+Tengo frío. = I'm cold.
+Tengo mucho frío. = I'm very cold.
+> From a thing to an action
+Tengo ganas de un helado. = I feel like an ice cream.
+Tengo ganas de comer un helado. = I feel like eating an ice cream.
+@dialogue
+A: ¿Tienes hambre? = Are you hungry?
+B: No, pero tengo mucha sed. = No, but I'm very thirsty.
+A: Tengo agua. = I have water.
+B: ¡Perfecto, gracias! = Perfect, thanks!
+@mistakes
+Soy veinte años. | Tengo veinte años. | Age takes **tener**.
+Estoy hambre. | Tengo hambre. | Hunger is a noun that you "have".
+Tengo muy frío. | Tengo mucho frío. | Before a noun, "very" is **mucho**.
+@exercises
+F Nosotros ___ una casa pequeña. | tenemos | No **ie**: the stress is on the ending.
+F Mis hijos ___ sed. | tienen | "They" form.
+F ¿Cuántos ___ tienes? (years) | años | Age is counted in years you have.
+M "I'm very sleepy" is: | Tengo muy sueño / Tengo mucho sueño / Estoy mucho sueño | 2 | **Sueño** is a masculine noun.
+M "You're right" is: | Eres razón / Estás razón / Tienes razón | 3 | Literally "you have reason".
+T I don't have time. | No tengo tiempo. | No article and no "do".
+T I feel like eating. | Tengo ganas de comer. | **De** + infinitive.
+B tiene / hermana / mi / años / treinta | Mi hermana tiene treinta años. | "My sister is thirty."
+@summary
+- **tengo, tienes, tiene, tenemos, tenéis, tienen**.
+- Age, hunger, thirst, cold, sleep, fear, hurry, luck, being right: **tener**.
+- "Very" is **mucho / mucha** here.
+- **Tener ganas de** + infinitive.
+
+LESSON 14 | Present Tense – Regular Verbs | Ar, er and ir conjugation and person endings.
+@intro
+Every Spanish verb ends in **-ar, -er** or **-ir** in the dictionary. Learn one model of each and you can use thousands of verbs. The present covers "I speak", "I'm speaking" and often the near future.
+@rules
+## How to form it
+- Take off **-ar, -er, -ir** and add the ending of the person.
+- **-er** and **-ir** verbs differ only in the **nosotros** and **vosotros** forms: **comemos, vivimos**.
+- With **vos**, the ending carries the stress: **hablás, comés, vivís**.
+## Uses
+- Habits: **Como a las dos.**
+- Now: **¿Qué lees?** (What are you reading?)
+- Near future: **Mañana trabajo.**
+- Time until now: **Vivo aquí desde 2020** (I've lived here since 2020).
+@tables
+T The three models
+Person | hablar | comer | vivir
+yo | hablo | como | vivo
+tú | hablas | comes | vives
+él / ella / usted | habla | come | vive
+nosotros | hablamos | comemos | vivimos
+vosotros | habláis | coméis | vivís
+ellos / ustedes | hablan | comen | viven
+@examples
+Hablo un poco de español. = I speak a little Spanish.
+¿Dónde trabajas? = Where do you work?
+Marta estudia medicina. = Marta studies medicine.
+Comemos a las dos. = We have lunch at two.
+¿Bebéis vino? = Do you drink wine? (Spain)
+Mis tíos viven en México. = My aunt and uncle live in Mexico.
+Leo el periódico. = I read the newspaper.
+Escribe muchos correos. = He or she writes many emails.
+No comprendo la pregunta. = I don't understand the question.
+Abren a las nueve. = They open at nine.
+Mañana viajamos a Lima. = Tomorrow we're travelling to Lima.
+Vivo aquí desde 2020. = I've lived here since 2020.
+@transform
+> Changing the person
+Trabajo mucho. = I work a lot.
+Trabaja mucho. = He or she works a lot.
+Trabajan mucho. = They work a lot.
+> Er and ir in the "we" form
+Bebemos agua. = We drink water.
+Abrimos la puerta. = We open the door.
+> From today to tomorrow
+Hoy estudio en casa. = I'm studying at home today.
+Mañana estudio en casa. = I'm studying at home tomorrow.
+@dialogue
+A: ¿Qué estudias? = What do you study?
+B: Estudio historia. ¿Y tú? = I study history. And you?
+A: Yo trabajo en un banco. = I work in a bank.
+B: ¿Vives en el centro? = Do you live in the centre?
+@mistakes
+Yo habla español. | Yo hablo español. | "I" always ends in **-o** with regular verbs.
+Nosotros vivemos aquí. | Nosotros vivimos aquí. | **-ir** verbs take **-imos**.
+Ellos comen y habla. | Ellos comen y hablan. | Both verbs need the "they" ending **-n**.
+@exercises
+F Nosotros ___ (escribir) un correo. | escribimos | **-ir** verb: **-imos**.
+F ¿Tú ___ (beber) café? | bebes | **-es** for **-er** verbs.
+F Ellos ___ (comprar) fruta. | compran | **-an** for **-ar** verbs.
+F Vosotros ___ (hablar) muy rápido. | habláis | With an accent.
+M "Vivís" is the form for: | nosotros / vosotros / ustedes | 2 | Also used with **vos** in some countries.
+T We eat at two. | Comemos a las dos. | **Comer** also means "to have lunch".
+T Where do you work? (informal) | ¿Dónde trabajas? | No word for "do".
+B viven / padres / Chile / mis / en | Mis padres viven en Chile. | "My parents live in Chile."
+@summary
+- **-ar**: o, as, a, amos, áis, an.
+- **-er**: o, es, e, emos, éis, en.
+- **-ir**: o, es, e, imos, ís, en.
+- The present also covers "now", near plans, and "since".
+
+LESSON 15 | Present Tense – Stem Changes | E→ie, o→ue, e→i and spelling changes.
+@intro
+Many common verbs change their stem vowel when it is stressed. The endings stay regular. Because the change skips **nosotros** and **vosotros**, the changed forms make the shape of a boot in the table.
+@rules
+## Three changes
+- **e to ie**: **pensar, querer, empezar, entender, cerrar, preferir**: **pienso**.
+- **o to ue**: **poder, dormir, volver, encontrar, costar, contar**: **puedo**. Also **u to ue** in **jugar**: **juego**.
+- **e to i**, only **-ir** verbs: **pedir, servir, repetir, seguir, vestir**: **pido**.
+## Where
+- In **yo, tú, él, ellos**. Not in **nosotros, vosotros**: **pienso**, but **pensamos**. The **vos** form does not change either: **vos pensás, vos podés**.
+## Spelling
+- **seguir: sigo, sigues** (no U before **o**).
+- **elegir: elijo, eliges**. **coger: cojo, coges**.
+@tables
+T The three patterns
+Person | pensar | dormir | pedir
+yo | pienso | duermo | pido
+tú | piensas | duermes | pides
+él / ella / usted | piensa | duerme | pide
+nosotros | pensamos | dormimos | pedimos
+vosotros | pensáis | dormís | pedís
+ellos / ustedes | piensan | duermen | piden
+@examples
+Pienso en ti. = I'm thinking of you.
+¿Entiendes la pregunta? = Do you understand the question?
+La clase empieza a las nueve. = The class starts at nine.
+Prefiero el té. = I prefer tea.
+No puedo salir hoy. = I can't go out today.
+Los niños duermen. = The children are sleeping.
+¿Cuánto cuesta este libro? = How much does this book cost?
+Volvemos mañana. = We're coming back tomorrow.
+Juego al tenis los domingos. = I play tennis on Sundays.
+Siempre pide pescado. = He or she always orders fish.
+¿Me repites tu nombre? = Can you repeat your name for me?
+Sigo las instrucciones. = I follow the instructions.
+Cerramos a las ocho. = We close at eight.
+@transform
+> With and without the change
+Quiero un café. = I want a coffee.
+Queremos un café. = We want a coffee.
+> One person, several people
+Duermo ocho horas. = I sleep eight hours.
+Dormimos ocho horas. = We sleep eight hours.
+Duermen ocho horas. = They sleep eight hours.
+> Statement and question
+Puedes venir. = You can come.
+¿Puedes venir? = Can you come?
+@dialogue
+A: ¿A qué hora empieza la película? = What time does the film start?
+B: Empieza a las diez. = It starts at ten.
+A: No puedo. Mañana juego al fútbol. = I can't. I'm playing football tomorrow.
+B: Entiendo. ¿Prefieres ir el sábado? = I understand. Would you rather go on Saturday?
+@mistakes
+Yo quero agua. | Yo quiero agua. | The stressed **e** becomes **ie**.
+Nosotros puedemos. | Nosotros podemos. | No change in the "we" form.
+Yo peido pan. | Yo pido pan. | **Pedir** changes **e** to **i**.
+@exercises
+F Yo no ___ (entender) nada. | entiendo | **e** to **ie**.
+F ¿Tú ___ (poder) venir? | puedes | **o** to **ue**.
+F Nosotros ___ (dormir) mucho. | dormimos | No change with **nosotros**.
+F Ella ___ (pedir) un té. | pide | **e** to **i**.
+M "Yo" form of "seguir": | seguo / sigo / siguo | 2 | **e** to **i**, and no **u** before **o**.
+T How much does it cost? | ¿Cuánto cuesta? | **Costar** changes to **ue**.
+T We prefer the tea. | Preferimos el té. | No change with **nosotros**.
+B tenis / al / los / juego / domingos | Juego al tenis los domingos. | **Jugar al** + sport is usual in Spain; America often says **jugar tenis**.
+@summary
+- **e–ie, o–ue, e–i** when the stem is stressed.
+- Not with **nosotros, vosotros** or **vos**.
+- **jugar** is the only **u–ue** verb.
+- **sigo, elijo, cojo**: spelling keeps the sound.
+
+LESSON 16 | Present Tense – Common Irregular Verbs | Ir, hacer, decir, venir, poner, salir, saber, conocer, dar and ver.
+@intro
+The most used verbs are often irregular. Many are irregular **only in the "I" form**, so there is less to learn than it seems.
+@rules
+## Only "yo" is irregular
+- **hacer: hago; poner: pongo; salir: salgo; traer: traigo; saber: sé; conocer: conozco; dar: doy; ver: veo**.
+## "Yo" plus a stem change
+- **decir: digo, dices; venir: vengo, vienes; tener: tengo, tienes**.
+## Fully irregular
+- **ir: voy, vas, va, vamos, vais, van**.
+## Saber or conocer
+- **Saber**: facts and skills: **Sé la respuesta. Sé nadar.**
+- **Conocer**: people and places: **Conozco a Ana. Conozco Lima.**
+## Useful expressions
+- **hacer la compra** (do the shopping), **hace calor** (it's hot), **dar un paseo** (go for a walk).
+@tables
+T Go, say, come
+Person | ir | decir | venir
+yo | voy | digo | vengo
+tú | vas | dices | vienes
+él / ella / usted | va | dice | viene
+nosotros | vamos | decimos | venimos
+vosotros | vais | decís | venís
+ellos / ustedes | van | dicen | vienen
+T Irregular in "I"
+Verb | yo | tú | English
+hacer | hago | haces | do, make
+poner | pongo | pones | put
+salir | salgo | sales | go out, leave
+saber | sé | sabes | know (facts)
+conocer | conozco | conoces | know (people, places)
+dar | doy | das | give
+ver | veo | ves | see
+@examples
+Voy al trabajo en metro. = I go to work by metro.
+¿Qué haces? = What are you doing?
+Hago la compra los viernes. = I do the shopping on Fridays.
+Siempre digo la verdad. = I always tell the truth.
+¿Vienes a la fiesta? = Are you coming to the party?
+Pongo la mesa. = I lay the table.
+Salgo de casa a las siete. = I leave home at seven.
+No sé la respuesta. = I don't know the answer.
+Conozco un buen restaurante. = I know a good restaurant.
+Le doy el libro. = I give him the book.
+Veo al chico. = I see the boy.
+Hoy hace mucho calor. = It's very hot today.
+@transform
+> Changing the person
+Voy a casa. = I'm going home.
+Vamos a casa. = We're going home.
+> Knowing facts and knowing people
+Sé dónde vive Ana. = I know where Ana lives.
+Conozco a Ana. = I know Ana.
+> Only "yo" is irregular
+Salgo temprano. = I leave early.
+Sales temprano. = You leave early.
+@dialogue
+A: ¿Adónde vas? = Where are you going?
+B: Voy al cine. ¿Vienes? = I'm going to the cinema. Are you coming?
+A: No sé... ¿Conoces la película? = I don't know... Do you know the film?
+B: No, pero todos dicen que es buena. = No, but everyone says it's good.
+@mistakes
+Yo sabo nadar. | Yo sé nadar. | **Saber** has the short form **sé**.
+Sé a Marta. | Conozco a Marta. | People take **conocer**.
+Yo hazo la cena. | Yo hago la cena. | **Hacer** has **-go** in "I".
+@exercises
+F Yo ___ (poner) la mesa. | pongo | **-go** in "I".
+F Nosotros ___ (ir) a la playa. | vamos | Fully irregular.
+F Yo no ___ (saber) la respuesta. | sé | With an accent.
+F ¿Tú ___ (venir) mañana? | vienes | **e** to **ie**.
+M "Do you know Madrid?" is: | ¿Sabes Madrid? / ¿Conoces Madrid? / ¿Conozco Madrid? | 2 | Places take **conocer**.
+T I leave home at eight. | Salgo de casa a las ocho. | **Salir de** a place.
+T What are you doing? (informal) | ¿Qué haces? | The simple present covers "now".
+B verdad / digo / la / siempre | Siempre digo la verdad. | "I always tell the truth."
+@summary
+- **-go**: hago, pongo, salgo, traigo, digo, vengo, tengo.
+- **doy, voy, sé, veo, conozco**.
+- **ir**: voy, vas, va, vamos, vais, van.
+- **Saber** facts and skills; **conocer** people and places.
+
+LESSON 17 | Modal and Infinitive Structures | Poder, querer, deber, tener que, hay que, saber + infinitive.
+@intro
+To say you can, want or have to do something, use a first verb in the right person and a second verb in the **infinitive**. The second verb never changes.
+@rules
+## The pattern
+D slots Quiero:conjugated verb | comer:infinitive | pan:object
+- No word between them for **poder, querer, deber, saber**.
+## Meanings
+- **poder**: be able to, be allowed to: **¿Puedo entrar?**
+- **querer**: want to: **Quiero dormir.**
+- **deber**: should, must (duty): **Debes estudiar.**
+- **tener que**: have to: **Tengo que trabajar.**
+- **hay que**: one has to, for no one in particular; it never changes: **Hay que esperar.**
+- **saber**: know how to: **Sé cocinar.**
+## Poder or saber
+- **No sé nadar** (I never learned). **No puedo nadar hoy** (something stops me today).
+## Deber de
+- **Deber de** + infinitive expresses a guess: **Debe de estar en casa** (He must be at home). In speech **debe estar** is common too.
+@tables
+T Strength of obligation
+Spanish | English | Use
+hay que ir | one must go | general
+tengo que ir | I have to go | personal, strong
+debo ir | I should go | duty, advice
+puedo ir | I can go | possibility
+@examples
+Quiero aprender español. = I want to learn Spanish.
+¿Puedo pagar con tarjeta? = Can I pay by card?
+No podemos entrar. = We can't go in.
+Debes descansar. = You should rest.
+Tengo que llamar a mi madre. = I have to call my mother.
+Hay que reservar mesa. = You have to book a table. (in general)
+Mi hija sabe leer. = My daughter can read.
+No sé conducir. = I can't drive. (Latin America: manejar)
+¿Quieres venir con nosotros? = Do you want to come with us?
+Tenemos que salir ahora. = We have to leave now.
+No hay que pagar. = There's no need to pay.
+Debe de ser tarde. = It must be late.
+@transform
+> Adding a modal verb
+Trabajo hoy. = I work today.
+Tengo que trabajar hoy. = I have to work today.
+Quiero trabajar hoy. = I want to work today.
+> From personal to general
+Tienes que esperar. = You have to wait.
+Hay que esperar. = One has to wait.
+> Skill and possibility
+Sé tocar la guitarra. = I can play the guitar. (I learned)
+Hoy no puedo tocar la guitarra. = I can't play the guitar today.
+@dialogue
+A: ¿Quieres cenar con nosotros? = Do you want to have dinner with us?
+B: Hoy no puedo, tengo que estudiar. = I can't today, I have to study.
+A: ¿Y mañana? = And tomorrow?
+B: Mañana sí. ¿Hay que reservar? = Tomorrow, yes. Do we need to book?
+@mistakes
+Quiero como pan. | Quiero comer pan. | The second verb is an infinitive.
+Tengo estudiar. | Tengo que estudiar. | **Tener que** needs **que**.
+Puedo nadar, aprendí de niño. | Sé nadar, aprendí de niño. | A learned skill takes **saber**.
+@exercises
+F Tengo ___ trabajar. | que | "Have to" is **tener que**.
+F ___ que comprar leche. (one must) | Hay | Impersonal, never changes.
+F ¿Tú ___ (querer) venir? | quieres | Stem change **e** to **ie**.
+M "No hay que pagar" means: | You must not pay / There is no need to pay / I can't pay | 2 | **No hay que** usually means it is not necessary.
+M "Can you swim?" (skill) is: | ¿Puedes nadar? / ¿Sabes nadar? / ¿Debes nadar? | 2 | Skill: **saber**.
+T Can I come in? | ¿Puedo entrar? | A request for permission.
+T We have to leave now. | Tenemos que salir ahora. | Only the first verb changes.
+B español / quiero / hablar / bien | Quiero hablar bien español. | "I want to speak Spanish well."
+@summary
+- Conjugated verb + infinitive.
+- **poder, querer, deber, saber** directly; **tener que, hay que** with **que**.
+- **Hay que** is for everybody and never changes.
+- **Saber** for skills, **poder** for possibility.
+
+LESSON 18 | Negation | No, nunca, nada, nadie, tampoco; negative concord.
+@intro
+To make a sentence negative, put **no** before the verb. Unlike in standard English, Spanish uses two negatives together: **No veo nada** (literally "I don't see nothing").
+@rules
+## The basic rule
+- **No** goes right before the verb, or before a pronoun that belongs to it: **No lo veo**.
+## Negative words
+- **nada** (nothing), **nadie** (nobody), **nunca / jamás** (never), **ninguno** (none), **tampoco** (neither), **ni... ni** (neither... nor).
+## One or two negatives
+- Negative word **after** the verb: **no** is needed: **No viene nadie.**
+- Negative word **before** the verb: no **no**: **Nadie viene.**
+## Ningún
+- Before a masculine noun: **ningún problema**; feminine **ninguna idea**. Normally singular.
+## Also and neither
+- **también** agrees with a positive, **tampoco** with a negative: **Yo también. / Yo tampoco.**
+## No more
+- **ya no** is "no longer": **Ya no fumo**.
+@tables
+T Opposites
+Positive | Negative | English
+algo | nada | something, nothing
+alguien | nadie | someone, nobody
+siempre | nunca | always, never
+alguno | ninguno | some, none
+también | tampoco | also, neither
+@examples
+No tengo hambre. = I'm not hungry.
+No veo nada. = I don't see anything.
+Nadie contesta. = Nobody answers.
+No contesta nadie. = Nobody answers.
+Nunca bebo alcohol. = I never drink alcohol.
+No bebo alcohol nunca. = I never drink alcohol, ever.
+No hay ningún problema. = There's no problem.
+No tengo ninguna duda. = I have no doubts.
+Yo tampoco voy. = I'm not going either.
+No como ni carne ni pescado. = I eat neither meat nor fish.
+Ya no vivo allí. = I don't live there any more.
+No dice nada a nadie. = He or she says nothing to anybody.
+@transform
+> From positive to negative
+Veo algo. = I see something.
+No veo nada. = I don't see anything.
+> Moving the negative word
+No viene nadie. = Nobody is coming.
+Nadie viene. = Nobody is coming.
+> Also and neither
+Yo también quiero café. = I want coffee too.
+Yo tampoco quiero café. = I don't want coffee either.
+@dialogue
+A: ¿Quieres algo? = Do you want anything?
+B: No, no quiero nada, gracias. = No, I don't want anything, thanks.
+A: Yo tampoco. = Me neither.
+B: Nunca tenemos hambre por la mañana. = We're never hungry in the morning.
+@mistakes
+Veo nada. | No veo nada. | **Nada** after the verb needs **no** before it.
+Nadie no viene. | Nadie viene. | With the negative word first, there is no **no**.
+Yo también no voy. | Yo tampoco voy. | "Not either" is **tampoco**.
+@exercises
+F No conozco a ___ aquí. (anybody) | nadie | With **a**, because it is a person.
+F No tengo ___ problema. | ningún | Short form before a masculine noun.
+F Yo no fumo. – Yo ___. (me neither) | tampoco | Agreeing with a negative.
+M Which is correct? | No nunca como carne / Nunca como carne / Como nunca carne | 2 | **Nunca** first, so no **no**.
+M "Ya no trabajo aquí" means: | I don't work here yet / I no longer work here / I never work here | 2 | **Ya no** is "no longer"; "not yet" is **todavía no**.
+T I don't see anything. | No veo nada. | Two negatives.
+T Nobody is coming. | No viene nadie. | **Nadie viene** is also right.
+B nada / no / dice / Pedro | Pedro no dice nada. | "Pedro says nothing."
+@summary
+- **No** + verb.
+- After the verb: **no ... nada / nadie / nunca**. Before the verb: the word alone.
+- **ningún, ninguna** + singular noun.
+- **tampoco** is "neither", **ya no** is "no longer".
+
+LESSON 19 | Questions and Answers | Question words, inverted punctuation, word order, sí/no responses.
+@intro
+Yes/no questions keep the words of a statement and change only the intonation. Other questions start with a question word, which always has a written accent.
+@rules
+## Punctuation
+- **¿** opens and **?** closes the question. It can open in the middle: **Y tú, ¿qué quieres?**
+## Yes/no questions
+- **¿Vives aquí?** – **Sí, vivo aquí. / No, no vivo aquí.**
+- The first **no** answers, the second makes the verb negative.
+## Question words
+- **qué, quién / quiénes, dónde, adónde, cuándo, cómo, por qué, cuál / cuáles, cuánto / cuánta / cuántos / cuántas**.
+- The verb follows directly: **¿Dónde vive Ana?**
+- Prepositions go first: **¿Con quién vives? ¿De dónde eres?**
+## Qué or cuál
+- **Qué** asks for a definition, and goes before nouns: **¿Qué es esto? ¿Qué libro lees?**
+- **Cuál** chooses, also with **ser**: **¿Cuál es tu número?** (What is your number?)
+## Por qué and porque
+- Question **¿por qué?** (two words, accent); answer **porque** (one word).
+@tables
+T Question words
+Spanish | English | Example
+qué | what | ¿Qué comes?
+quién | who | ¿Quién es?
+dónde | where | ¿Dónde estás?
+cuándo | when | ¿Cuándo llegas?
+cómo | how | ¿Cómo estás?
+cuál | which, what | ¿Cuál prefieres?
+cuánto | how much | ¿Cuánto es?
+@examples
+¿Hablas inglés? = Do you speak English?
+¿Qué quieres beber? = What do you want to drink?
+¿Quiénes son esas chicas? = Who are those girls?
+¿Dónde está la estación? = Where is the station?
+¿Adónde vais? = Where are you going? (Spain)
+¿Cuándo llega el tren? = When does the train arrive?
+¿Por qué estudias español? = Why do you study Spanish?
+Porque trabajo en Chile. = Because I work in Chile.
+¿Cuál es tu dirección? = What is your address?
+¿Cuántas personas vienen? = How many people are coming?
+¿Con quién hablas? = Who are you talking to?
+Vienes mañana, ¿no? = You're coming tomorrow, aren't you?
+@transform
+> Statement to question
+Ana vive en Quito. = Ana lives in Quito.
+¿Ana vive en Quito? = Does Ana live in Quito?
+¿Dónde vive Ana? = Where does Ana live?
+> With a preposition
+¿Quién viene? = Who is coming?
+¿Con quién vienes? = Who are you coming with?
+> A tag at the end
+Es tarde. = It's late.
+Es tarde, ¿verdad? = It's late, isn't it?
+@dialogue
+A: ¿Cuál es tu número de teléfono? = What's your phone number?
+B: Es el seis, siete, ocho... ¿Por qué? = It's six, seven, eight... Why?
+A: Porque quiero invitarte a cenar. = Because I want to invite you to dinner.
+B: ¿Cuándo? = When?
+@mistakes
+¿Qué es tu nombre? | ¿Cuál es tu nombre? | To ask for one piece of information with **ser**, use **cuál**.
+¿Quién vives con? | ¿Con quién vives? | A preposition never stays at the end.
+¿Donde vives? | ¿Dónde vives? | Question words have an accent.
+@exercises
+F ¿___ años tienes? | Cuántos | Agrees with **años**.
+F ¿De ___ eres? | dónde | "Where from".
+F Estudio ___ quiero viajar. | porque | The answer: one word.
+M "What is the capital of Peru?" is: | ¿Qué es la capital de Perú? / ¿Cuál es la capital de Perú? / ¿Quién es la capital de Perú? | 2 | One among many: **cuál**.
+M "Who are you talking to?" is: | ¿Quién hablas con? / ¿Con quién hablas? / ¿Con qué hablas quién? | 2 | The preposition goes first.
+T Where is the bathroom? | ¿Dónde está el baño? | **Estar** for location.
+T What do you want to eat? | ¿Qué quieres comer? | No "do".
+B llega / cuándo / tren / el | ¿Cuándo llega el tren? | Verb before the subject.
+@summary
+- **¿ ... ?** and rising intonation.
+- Question words have an accent and the verb follows them.
+- Prepositions come first.
+- **Qué** + noun or definition; **cuál** for a choice.
+- **¿Por qué? – Porque...**
+
+LESSON 20 | Present Continuous | Estar + gerundio, forms in -ando/-iendo, irregular gerunds and usage.
+@intro
+To say what is happening at this moment, Spanish has **estar + gerundio**: **Estoy comiendo** (I'm eating). It is used less than English "-ing", because the simple present can do the same job.
+@rules
+## Forming the gerund
+- **-ar: -ando**: **hablando**. **-er, -ir: -iendo**: **comiendo, viviendo**.
+- After a vowel, **-yendo**: **leyendo, oyendo, cayendo**; **ir** is **yendo**.
+- **-ir** verbs with a stem change use **i** or **u**: **pidiendo, diciendo, durmiendo**.
+- The gerund never agrees: **ellas están comiendo**.
+## Use
+- An action going on now, or in this period: **Estoy leyendo un libro muy bueno.**
+- **Not for the future**: "I'm leaving tomorrow" is **Salgo mañana**.
+- **Not for position or clothes**: **Está sentada** (She is sitting), **Lleva un sombrero** (She is wearing a hat).
+- Not after prepositions: "before eating" is **antes de comer**.
+@tables
+T Gerunds
+Infinitive | Gerund | Type
+hablar | hablando | regular
+beber | bebiendo | regular
+leer | leyendo | y between vowels
+dormir | durmiendo | o to u
+pedir | pidiendo | e to i
+@examples
+Estoy trabajando. = I'm working.
+¿Qué estás haciendo? = What are you doing?
+Los niños están durmiendo. = The children are sleeping.
+Está lloviendo. = It's raining.
+Estamos esperando el autobús. = We're waiting for the bus.
+Ana está leyendo. = Ana is reading.
+No estoy diciendo eso. = I'm not saying that.
+¿Estáis comiendo? = Are you eating? (Spain)
+Estoy aprendiendo a cocinar. = I'm learning to cook.
+Están construyendo un hotel. = They're building a hotel.
+Salgo mañana. = I'm leaving tomorrow.
+Está sentado en el sofá. = He is sitting on the sofa.
+@transform
+> From habit to now
+Trabajo en casa. = I work at home.
+Estoy trabajando en casa. = I'm working at home (right now).
+> Statement, negative, question
+Está durmiendo. = He or she is sleeping.
+No está durmiendo. = He or she isn't sleeping.
+¿Está durmiendo? = Is he or she sleeping?
+> Now and tomorrow
+Estoy comiendo con Ana. = I'm having lunch with Ana. (now)
+Mañana como con Ana. = I'm having lunch with Ana tomorrow.
+@dialogue
+A: ¿Qué estás haciendo? = What are you doing?
+B: Estoy preparando la cena. = I'm making dinner.
+A: ¿Y los niños? = And the children?
+B: Están jugando en el jardín. = They're playing in the garden.
+@mistakes
+Estoy saliendo mañana. | Salgo mañana. | The future does not take **estar + gerundio**.
+Ellas están comiendas. | Ellas están comiendo. | The gerund never changes.
+Está dormiendo. | Está durmiendo. | **Dormir** has **u** in the gerund.
+@exercises
+F Estoy ___ (leer) el periódico. | leyendo | **y** between vowels.
+F Los niños están ___ (dormir). | durmiendo | **o** to **u**.
+F ¿Qué ___ haciendo tú? | estás | The helper is **estar**.
+M "I'm leaving on Monday" is: | Estoy saliendo el lunes / Salgo el lunes / Soy saliendo el lunes | 2 | A plan: simple present.
+M Gerund of "decir": | deciendo / diciendo / dicendo | 2 | **e** to **i**.
+T It's raining. | Está lloviendo. | **Llueve** is also possible.
+T We are waiting for the bus. | Estamos esperando el autobús. | No word for "for".
+B cocinar / aprendiendo / estoy / a | Estoy aprendiendo a cocinar. | "I'm learning to cook."
+@summary
+- **estar** + **-ando / -iendo**.
+- **leyendo, durmiendo, pidiendo, diciendo, yendo**.
+- Only for something going on, not for plans.
+- The gerund never agrees.
+
+LESSON 21 | Adverbs | Manner, time, frequency, degree and -mente.
+@intro
+Adverbs tell how, when, how often and how much. They never change for gender or number. Many are made from adjectives with **-mente**, the equivalent of "-ly".
+@rules
+## -mente
+- Feminine adjective + **-mente**: **lento, lentamente; fácil, fácilmente**. A written accent stays.
+- With two in a row, only the last takes it: **lenta y claramente**.
+## Without -mente
+- **bien, mal, rápido, despacio, mejor, peor**.
+## Time and place
+- **hoy, ayer, mañana, ahora, luego, pronto, tarde, ya, todavía; aquí, ahí, allí, cerca, lejos**.
+- **Ya** is "already"; **todavía** or **aún** is "still"; **todavía no** is "not yet".
+## Frequency
+- **siempre, casi siempre, a menudo, a veces, casi nunca, nunca**.
+## Degree
+- **muy** before adjectives and adverbs: **muy bien**. **mucho** after verbs: **trabaja mucho**. Also **bastante, demasiado, poco, un poco**.
+@tables
+T Adjective and adverb
+Adjective | Adverb | English
+lento | lentamente | slowly
+claro | claramente | clearly
+fácil | fácilmente | easily
+bueno | bien | well
+malo | mal | badly
+@examples
+Hablas muy bien. = You speak very well.
+Conduce lentamente. = He or she drives slowly.
+Trabajo mucho. = I work a lot.
+Es bastante caro. = It's quite expensive.
+Siempre desayuno en casa. = I always have breakfast at home.
+A veces vamos al teatro. = Sometimes we go to the theatre.
+Ya sé la respuesta. = I already know the answer.
+Todavía estoy en la oficina. = I'm still at the office.
+Todavía no tengo las llaves. = I don't have the keys yet.
+La farmacia está cerca. = The pharmacy is near.
+Habla despacio, por favor. = Speak slowly, please.
+Comes demasiado rápido. = You eat too fast.
+@transform
+> Adjective to adverb
+Es un trabajo fácil. = It's an easy job.
+Lo hago fácilmente. = I do it easily.
+> Muy and mucho
+Es muy trabajador. = He's very hard-working.
+Trabaja mucho. = He works a lot.
+> Still and not yet
+Todavía llueve. = It's still raining.
+Todavía no llueve. = It isn't raining yet.
+@dialogue
+A: ¿Vas a menudo al gimnasio? = Do you often go to the gym?
+B: Casi nunca. ¿Y tú? = Almost never. And you?
+A: Yo voy bastante. Está muy cerca. = I go quite a lot. It's very near.
+B: Yo siempre llego tarde a casa. = I always get home late.
+@mistakes
+Hablo español muy bueno. | Hablo español muy bien. | With a verb you need the adverb **bien**.
+Trabaja muy. | Trabaja mucho. | **Muy** cannot stand after a verb.
+Ella está muy cansadamente. | Ella está muy cansada. | After **estar**, use an adjective.
+@exercises
+F Canta muy ___. (well) | bien | The adverb of **bueno**.
+F Estudio ___. (a lot) | mucho | After a verb.
+F Es ___ tarde. (very) | muy | Before an adverb.
+M The adverb of "rápido" is: | rápidomente / rápidamente / rapidamente | 2 | Feminine form, and the accent stays.
+M "Todavía no" means: | not yet / no longer / never | 1 | "No longer" is **ya no**.
+T I always have breakfast at home. | Siempre desayuno en casa. | Frequency words often come first.
+T Speak slowly, please. (informal) | Habla despacio, por favor. | **Más despacio** is "more slowly".
+B veces / teatro / a / al / voy | A veces voy al teatro. | "Sometimes I go to the theatre."
+@summary
+- Feminine adjective + **-mente**.
+- **bien, mal** go with verbs.
+- **muy** + adjective or adverb; verb + **mucho**.
+- **ya** (already), **todavía** (still), **todavía no** (not yet).
+
+LESSON 22 | Possessives | Mi, tu, su, nuestro, vuestro and stressed possessive forms.
+@intro
+Possessives such as "my" agree with the thing owned, not with the owner. Spanish has a short form before the noun and a long, stressed form after it.
+@rules
+## Short forms, before the noun
+- **mi, tu, su** only change for the plural: **mi libro, mis libros**.
+- **nuestro, vuestro** have four forms: **nuestra casa, nuestros hijos**.
+- No article: **mi coche**, never "el mi coche".
+## Su
+- **Su** can be his, her, its, your (formal) or their. To be clear: **el coche de él, la casa de ellos**.
+- In Latin America "your" to a group is **su** as well, because **vosotros** is not used.
+## Long forms
+- **mío, tuyo, suyo, nuestro, vuestro** with **-o, -a, -os, -as**.
+- After a noun: **un amigo mío** (a friend of mine). After **ser**: **Es mío** (It's mine).
+- With an article they replace the noun: **el mío** (mine).
+## The body and clothes
+- Usually just the article: **Me duele la cabeza** (My head hurts).
+@tables
+T Possessives
+Owner | Short | Long
+yo | mi, mis | mío, mía, míos, mías
+tú | tu, tus | tuyo, tuya, tuyos, tuyas
+él, ella, usted, ellos | su, sus | suyo, suya, suyos, suyas
+nosotros | nuestro, -a, -os, -as | nuestro, -a, -os, -as
+vosotros | vuestro, -a, -os, -as | vuestro, -a, -os, -as
+@examples
+Mi hermano vive en Bilbao. = My brother lives in Bilbao.
+¿Dónde están tus llaves? = Where are your keys?
+Su casa es muy grande. = His, her or their house is very big.
+Nuestra hija tiene dos años. = Our daughter is two.
+¿Es vuestro coche? = Is it your car? (Spain, to several people)
+Sus padres son de Cuba. = His or her parents are from Cuba.
+Es una amiga mía. = She's a friend of mine.
+Este abrigo es tuyo. = This coat is yours.
+Mi café está frío. ¿Y el tuyo? = My coffee is cold. And yours?
+La casa de ellos es azul. = Their house is blue.
+Me duele la espalda. = My back hurts.
+¿De quién es esta mochila? Es mía. = Whose backpack is this? It's mine.
+@transform
+> One and several
+mi primo = my cousin
+mis primos = my cousins
+> From short to long
+Es mi libro. = It's my book.
+El libro es mío. = The book is mine.
+> Making "su" clear
+Es su hermano. = He is his, her or their brother.
+Es el hermano de ella. = He is her brother.
+@dialogue
+A: ¿Este paraguas es tuyo? = Is this umbrella yours?
+B: No, el mío es negro. = No, mine is black.
+A: ¿Es de Laura? = Is it Laura's?
+B: Sí, creo que es suyo. = Yes, I think it's hers.
+@mistakes
+Ella ama a sus marido. | Ella ama a su marido. | **Su** is singular for one thing or person, whoever the owner is.
+nuestro casa | nuestra casa | **Nuestro** agrees with the noun.
+Es un amigo de mí. | Es un amigo mío. | Use the long form.
+@exercises
+F ___ padres viven aquí. (my) | Mis | Plural noun.
+F ___ casa es pequeña. (our) | Nuestra | Feminine singular.
+F Este libro es ___. (yours, informal) | tuyo | Long form after **ser**.
+M "Pedro and his sisters": | Pedro y su hermanas / Pedro y sus hermanas / Pedro y suyas hermanas | 2 | Several sisters: **sus**.
+M "A friend of mine": | un mi amigo / un amigo mío / un amigo mi | 2 | The long form follows the noun.
+T Where are your keys? (informal) | ¿Dónde están tus llaves? | **Tus**, without an accent.
+T My head hurts. | Me duele la cabeza. | An article with parts of the body.
+B hija / años / nuestra / dos / tiene | Nuestra hija tiene dos años. | "Our daughter is two."
+@summary
+- **mi, tu, su, nuestro, vuestro** agree with what is owned.
+- **su** has several meanings; **de él, de ella** makes it clear.
+- **mío, tuyo, suyo** after the noun, after **ser**, or with an article.
+
+LESSON 23 | Demonstratives | Este, ese, aquel; neutral esto, eso, aquello.
+@intro
+English has "this" and "that". Spanish has three steps: **este** (near me), **ese** (near you, or not far), **aquel** (far from both of us).
+@rules
+## Forms
+- They agree with the noun: **este libro, esta casa, estos libros, estas casas**.
+- The masculine singular ends in **-e** or **-l**, not **-o**: **este, ese, aquel**.
+## Three distances
+- They match **aquí** (here), **ahí** (there), **allí** (over there).
+- In much of Latin America, **ese** often covers "far" as well.
+## Without a noun
+- **Este es mi hermano** (This is my brother). **Prefiero ese** (I prefer that one).
+- The older spelling with an accent (**éste**) is no longer needed.
+## Esto, eso, aquello
+- For something unnamed, or an idea: **¿Qué es esto? Eso es verdad.** Never before a noun.
+## Time
+- **este año** (this year), **ese día** (that day), **en aquella época** (in those days).
+@tables
+T Demonstratives
+Form | near me | near you | far
+masculine | este | ese | aquel
+feminine | esta | esa | aquella
+masculine plural | estos | esos | aquellos
+feminine plural | estas | esas | aquellas
+neuter | esto | eso | aquello
+@examples
+Este café está frío. = This coffee is cold.
+Esta es mi hermana. = This is my sister.
+¿Cuánto cuestan estos zapatos? = How much are these shoes?
+Esa silla está libre. = That chair is free.
+¿Me das ese libro? = Can you give me that book?
+Aquel edificio es un hospital. = That building over there is a hospital.
+Aquellas montañas son altísimas. = Those mountains over there are very high.
+¿Qué es esto? = What is this?
+Eso no es verdad. = That isn't true.
+Quiero este, no ese. = I want this one, not that one.
+Este fin de semana trabajo. = I'm working this weekend.
+Por eso no viene. = That's why he or she isn't coming.
+@transform
+> Three distances
+este árbol = this tree
+ese árbol = that tree
+aquel árbol = that tree over there
+> With and without the noun
+Prefiero esta camisa. = I prefer this shirt.
+Prefiero esta. = I prefer this one.
+> A thing without a name
+¿Qué es este objeto? = What is this object?
+¿Qué es esto? = What is this?
+@dialogue
+A: ¿Cuánto cuesta esta camisa? = How much is this shirt?
+B: ¿Esa? Veinte euros. = That one? Twenty euros.
+A: ¿Y aquella roja? = And that red one over there?
+B: Aquella cuesta treinta. = That one is thirty.
+@mistakes
+esto libro | este libro | **Esto** never stands before a noun.
+este mesa | esta mesa | It agrees with the noun.
+¿Qué es este? (unknown thing) | ¿Qué es esto? | Something without a name is neuter.
+@exercises
+F ___ casa es mía. (this) | Esta | Feminine singular.
+F ___ zapatos son caros. (those, near you) | Esos | Masculine plural.
+F ¿Qué es ___? (that, near you, unknown) | eso | Neuter.
+M A mountain far from both of us: | esta montaña / esa montaña / aquella montaña | 3 | Far away: **aquel, aquella**.
+M "This problem" is: | esta problema / este problema / esto problema | 2 | **Problema** is masculine.
+T This is my brother. | Este es mi hermano. | Agrees with **hermano**.
+T That isn't true. | Eso no es verdad. | An idea: neuter.
+B silla / está / esa / libre | Esa silla está libre. | "That chair is free."
+@summary
+- **este** near me, **ese** near you, **aquel** far away.
+- They agree with the noun; masculine singular is **este**, not "esto".
+- **esto, eso, aquello**: ideas and unnamed things.
+
+LESSON 24 | Existence and Location | Hay, estar, ser; indefinite versus identified referents.
+@intro
+"There is" and "it is" use different verbs. **Hay** introduces something new; **estar** locates something we already know; **ser** identifies it, or places an event.
+@rules
+## Hay
+- One form for singular and plural: **Hay un banco. Hay dos bancos.**
+- Followed by **un / una**, a number, a quantity, or a plain noun: **Hay leche. Hay muchos turistas.**
+- Not with **el, la, mi, este** or names.
+## Estar
+- For a known, identified thing: **El banco está en la plaza. Mi coche está aquí.**
+## Ser
+- Identifies: **Es un banco** (It is a bank). Places events: **La boda es en Toledo.**
+## The usual order
+- First **hay**, then **estar**: **Hay una farmacia cerca. Está en la calle Mayor.**
+@tables
+T Which verb?
+Situation | Verb | Example
+something new exists | hay | Hay un parque.
+a known thing is located | estar | El parque está cerca.
+what it is | ser | Es un parque grande.
+where an event happens | ser | El concierto es aquí.
+@examples
+Hay un gato en el jardín. = There is a cat in the garden.
+Hay muchas tiendas en esta calle. = There are many shops in this street.
+¿Hay un cajero por aquí? = Is there a cash machine around here?
+No hay leche. = There's no milk.
+El cajero está en la esquina. = The cash machine is on the corner.
+Mis amigos están en el bar. = My friends are in the bar.
+¿Dónde está Correos? = Where is the post office?
+Hay tres habitaciones. = There are three bedrooms.
+Es una habitación muy tranquila. = It's a very quiet room.
+La reunión es en la sala dos. = The meeting is in room two.
+¿Qué hay para cenar? = What's for dinner?
+No hay nadie en casa. = There's nobody at home.
+@transform
+> New, then known
+Hay una farmacia en la plaza. = There is a pharmacy in the square.
+La farmacia está en la plaza. = The pharmacy is in the square.
+> One and many
+Hay un hotel. = There is a hotel.
+Hay dos hoteles. = There are two hotels.
+> Statement, negative, question
+Hay pan. = There is bread.
+No hay pan. = There is no bread.
+¿Hay pan? = Is there any bread?
+@dialogue
+A: Perdona, ¿hay un supermercado cerca? = Excuse me, is there a supermarket nearby?
+B: Sí, hay uno en la calle Goya. = Yes, there's one in Goya Street.
+A: ¿Y dónde está la calle Goya? = And where is Goya Street?
+B: Está detrás del parque. = It's behind the park.
+@mistakes
+Hay el banco en la plaza. | El banco está en la plaza. | **Hay** does not go with "the".
+Está un gato en el jardín. | Hay un gato en el jardín. | Something new takes **hay**.
+Hayn dos hoteles. | Hay dos hoteles. | **Hay** never changes.
+@exercises
+F ¿___ un baño aquí? | Hay | Asking whether one exists.
+F El baño ___ a la derecha. | está | A known thing is located.
+F La fiesta ___ en casa de Ana. | es | Where an event happens.
+M Which is correct? | Hay mi coche en la calle / Mi coche está en la calle / Está un coche en la calle | 2 | **Mi** makes it identified.
+M "There are no eggs" is: | No están huevos / No hay huevos / No son huevos | 2 | Existence: **hay**.
+T There are many people. | Hay mucha gente. | **Gente** is singular in Spanish.
+T The keys are on the table. | Las llaves están en la mesa. | Known things: **estar**.
+B tiendas / calle / hay / esta / en / muchas | Hay muchas tiendas en esta calle. | "There are many shops in this street."
+@summary
+- **Hay** + un, number, quantity or plain noun: something new exists.
+- **El, mi, this, a name** + **estar**: where it is.
+- **Ser**: what it is, or where an event takes place.
+
+LESSON 25 | Comparatives and Superlatives | Más/menos…que, tan…como, mejor/peor, el más and -ísimo.
+@intro
+To compare, Spanish puts **más** (more) or **menos** (less) before the adjective, for long and short words alike: there is no "-er". Only four adjectives have their own form.
+@rules
+## More and less
+- **más / menos** + adjective + **que**: **Ana es más alta que Luis.**
+- Before a number, **de**: **más de veinte euros**.
+## As... as
+- **tan** + adjective or adverb + **como**: **tan alto como tú**.
+- **tanto, -a, -os, -as** + noun + **como**: **tantos libros como tú**. Verb + **tanto como**: **Trabajo tanto como tú.**
+## Irregular
+- **bueno: mejor; malo: peor; grande: mayor** (older); **pequeño: menor** (younger).
+- For physical size you can say **más grande, más pequeño**.
+## The most
+- **el / la más** + adjective + **de**: **la ciudad más grande de España**. The noun goes in between.
+- **-ísimo** means "extremely": **carísimo, facilísimo, riquísimo**.
+@tables
+T Irregular comparatives
+Adjective | Comparative | English
+bueno | mejor | better
+malo | peor | worse
+grande / viejo | mayor | older, greater
+pequeño / joven | menor | younger, smaller
+@examples
+Madrid es más grande que Sevilla. = Madrid is bigger than Seville.
+Este hotel es menos caro que el otro. = This hotel is less expensive than the other one.
+Soy tan alto como mi padre. = I'm as tall as my father.
+Tengo tantos problemas como tú. = I have as many problems as you.
+Tu idea es mejor que la mía. = Your idea is better than mine.
+Mi hermana mayor vive en Roma. = My older sister lives in Rome.
+Cuesta más de cien euros. = It costs more than a hundred euros.
+Es la ciudad más bonita del país. = It's the prettiest city in the country.
+Es el peor día de la semana. = It's the worst day of the week.
+La sopa está riquísima. = The soup is absolutely delicious.
+Ella corre más rápido que yo. = She runs faster than me.
+No duermo tanto como antes. = I don't sleep as much as before.
+@transform
+> More, less, equal
+Es más barato que el tren. = It's cheaper than the train.
+Es menos barato que el tren. = It's less cheap than the train.
+Es tan barato como el tren. = It's as cheap as the train.
+> Up to the top
+una playa bonita = a pretty beach
+una playa más bonita = a prettier beach
+la playa más bonita de la isla = the prettiest beach on the island
+> Very and extremely
+Es muy fácil. = It's very easy.
+Es facilísimo. = It's extremely easy.
+@dialogue
+A: ¿Quién es mayor, tú o tu hermano? = Who is older, you or your brother?
+B: Yo soy mayor, pero él es más alto. = I'm older, but he's taller.
+A: ¿Y quién cocina mejor? = And who cooks better?
+B: ¡Mi hermano cocina mejor que nadie! = My brother cooks better than anyone!
+@mistakes
+más bueno que | mejor que | "Better" is **mejor**.
+más alto de mí | más alto que yo | Compare with **que**, and use the subject pronoun.
+la ciudad más grande en el país | la ciudad más grande del país | "In" after a superlative is **de**.
+@exercises
+F Pablo es más alto ___ Juan. | que | "Than".
+F Soy ___ rápida como tú. | tan | "As ... as" with an adjective.
+F Hay más ___ mil personas. | de | Before a number.
+M "The best restaurant in the city": | el más bueno restaurante en la ciudad / el mejor restaurante de la ciudad / el restaurante mejor que la ciudad | 2 | **Mejor** goes before the noun, then **de**.
+M "I have as many books as you": | Tengo tan libros como tú / Tengo tantos libros como tú / Tengo tantos libros que tú | 2 | **Tanto** agrees with the noun.
+T My sister is younger than me. | Mi hermana es menor que yo. | **Más joven que yo** also works.
+T The soup is worse today. | La sopa está peor hoy. | **Estar**, because it's how you find it.
+B que / caro / más / tren / el / avión / es / el | El avión es más caro que el tren. | "The plane is more expensive than the train." The other order is also grammatical.
+@summary
+- **más / menos ... que**; before numbers **de**.
+- **tan ... como, tanto ... como**.
+- **mejor, peor, mayor, menor**.
+- **el más ... de**; **-ísimo**.
+
+LESSON 26 | Gustar-type Verbs | Gustar, encantar, interesar, faltar and indirect-object structure.
+@intro
+**Me gusta el café** means "I like coffee", but word for word it says "Coffee pleases me". The thing you like is the subject, and you are the person it pleases.
+@rules
+## The structure
+D slots Me:to me | gusta:pleases | el café:subject
+- One thing or an action: **gusta**. Several things: **gustan**.
+- **Me gusta leer. Me gusta leer y viajar.** Actions are always singular.
+## Who likes it
+- **me, te, le, nos, os, les** go before the verb.
+- To stress or make clear, add **a** + person: **A mí me gusta. A Ana le gusta.** The small pronoun stays.
+## Similar verbs
+- **encantar** (love), **interesar** (interest), **faltar** (be missing), **doler** (hurt), **parecer** (seem), **quedar** (be left).
+- **Encantar** never takes **mucho**.
+## Agreeing
+- **A mí también. / A mí tampoco.** Disagreeing: **A mí sí. / A mí no.**
+@tables
+T Gustar
+Person | One thing | Several things
+a mí | me gusta | me gustan
+a ti | te gusta | te gustan
+a él / ella / usted | le gusta | le gustan
+a nosotros | nos gusta | nos gustan
+a vosotros | os gusta | os gustan
+a ellos / ustedes | les gusta | les gustan
+@examples
+Me gusta el chocolate. = I like chocolate.
+Me gustan los gatos. = I like cats.
+¿Te gusta bailar? = Do you like dancing?
+A Pedro le gusta el fútbol. = Pedro likes football.
+No nos gusta el ruido. = We don't like noise.
+A mis padres les gustan las plantas. = My parents like plants.
+Me encanta esta canción. = I love this song.
+¿Os interesa la historia? = Are you interested in history? (Spain)
+Me duelen los pies. = My feet hurt.
+Falta una silla. = There's a chair missing.
+Me faltan dos euros. = I'm two euros short.
+¿Qué te parece? = What do you think of it?
+A mí no me gusta. ¿Y a ti? = I don't like it. And you?
+@transform
+> One thing, several things
+Me gusta la película. = I like the film.
+Me gustan las películas. = I like films.
+> Changing the person
+Me gusta el té. = I like tea.
+Le gusta el té. = He or she likes tea.
+Nos gusta el té. = We like tea.
+> Adding emphasis
+Me gusta. = I like it.
+A mí me gusta mucho. = I really like it.
+@dialogue
+A: ¿Te gusta la comida japonesa? = Do you like Japanese food?
+B: Me encanta. ¿Y a ti? = I love it. And you?
+A: A mí también, pero no me gusta el wasabi. = Me too, but I don't like wasabi.
+B: A mí tampoco. = Me neither.
+@mistakes
+Yo gusto el café. | Me gusta el café. | You are not the subject; coffee is.
+Me gusta los perros. | Me gustan los perros. | Several things: **gustan**.
+Ana le gusta leer. | A Ana le gusta leer. | The person needs **a**.
+@exercises
+F Me ___ (gustar) las flores. | gustan | Plural subject.
+F ¿A ti ___ gusta el mar? | te | Matches **a ti**.
+F A mis hijos ___ encanta la pizza. | les | Matches "to them".
+M "We like to travel" is: | Nos gusta viajar / Nos gustamos viajar / Nosotros gustamos viajar | 1 | An action is singular: **gusta**.
+M "I don't like meat." – "Me neither." | A mí también / A mí tampoco / Yo no | 2 | Agreeing with a negative, with **a mí**.
+T Do you like dancing? (informal) | ¿Te gusta bailar? | Infinitive for the action.
+T My feet hurt. | Me duelen los pies. | **Doler** works like **gustar**.
+B fútbol / gusta / Pedro / le / a / el | A Pedro le gusta el fútbol. | The person comes with **a** and **le**.
+@summary
+- **me, te, le, nos, os, les** + **gusta / gustan**.
+- The thing liked decides singular or plural; actions are singular.
+- **A** + person for clarity or emphasis.
+- Same pattern: **encantar, interesar, doler, faltar, parecer**.
