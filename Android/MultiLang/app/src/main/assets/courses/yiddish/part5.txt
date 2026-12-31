@@ -1,0 +1,832 @@
+PART 5 | Prepositions, Pronouns and Connected Sentences | Upper intermediate
+
+LESSON 43 | Basic Prepositions | In, oyf, tsu, fun, mit, far, bay, nokh, unter, iber and meanings.
+@intro
+In, on, to, from, with, for: ten little words that hold a sentence together.
+@rules
+## The main ones
+- **אין** in, **אויף** on (also for languages: **אויף ייִדיש**), **צו** to, **פֿון** from, of, **מיט** with, **פֿאַר** for, before, **בייַ** at, at somebody's, **נאָך** after, **אונטער** under, behind, **איבער** over, about.
+D slots בייַ:at | דער באָבען:Grandma's
+## More
+- **אָן** without, **קעגן** against, **צווישן** between, **אַרום** around, **דורך** through, **לעבן** beside, **וועגן** about.
+## Towns and countries: keyn
+- to: **איך פֿאָר קיין וואַרשע《Varshe》**.
+## oyf: say it like af
+- As a preposition many people say "af". The spelling is the same.
+@tables
+T Where?
+Yiddish | English
+אויפֿן טיש | on the table
+אונטערן טיש | under the table
+לעבן טיש | beside the table
+בייַ מיר | at my place
+צווישן די הייַזער | between the houses
+@examples
+דאָס בוך ליגט אויפֿן טיש. = The book is on the table.
+איך גיי צום דאָקטער. = I'm going to the doctor.
+דער בריוו איז פֿון דער מאַמען. = The letter is from Mum.
+טיי מיט צוקער = tea with sugar
+די מתּנה《matone》 איז פֿאַר דיר. = The present is for you.
+מיר עסן בייַ דער באָבען. = We eat at Grandma's.
+נאָכן עסן גייען מיר שפּאַצירן. = After the meal we go for a walk.
+דער הונט שלאָפֿט אונטערן בעט. = The dog sleeps under the bed.
+אַ בוך וועגן ייִדיש = a book about Yiddish
+איך פֿאָר קיין וואַרשע《Varshe》. = I'm going to Warsaw.
+קאַווע אָן מילך = coffee without milk
+זי זיצט צווישן די קינדער. = She's sitting between the children.
+@transform
+> To, at, from
+איך גיי צו דער באָבען. = I'm going to Grandma's.
+איך בין בייַ דער באָבען. = I'm at Grandma's.
+איך קום פֿון דער באָבען. = I'm coming from Grandma's.
+> With, without
+קאַווע מיט מילך = coffee with milk
+קאַווע אָן מילך = coffee without milk
+@dialogue
+A: וווּ איז די קאַץ? = Where's the cat?
+B: אונטערן בעט. = Under the bed.
+A: און דער הונט? = And the dog?
+B: אויפֿן בעט! = On the bed!
+@mistakes
+איך פֿאָר צו וואַרשע《Varshe》. | איך פֿאָר קיין וואַרשע《Varshe》. | Towns: **קיין**.
+מיט די מאַמע | מיט דער מאַמען | Dative.
+אין ייִדיש | אויף ייִדיש | Languages: **אויף**.
+@exercises
+F די מתּנה《matone》 איז ___ דיר. | פֿאַר | For.
+F קאַווע ___ מילך (without) | אָן | Lacking.
+F איך פֿאָר ___ וואַרשע《Varshe》. | קיין | Towns.
+F מיר עסן ___ דער באָבען. (at) | בייַ | At somebody's.
+F אַ בוך ___ ייִדיש (about) | וועגן | Or **איבער**.
+M "How do you say that in Yiddish?" uses: | אויף ייִדיש / בייַ ייִדיש | 1 | Languages.
+M "under the bed": | איבער דעם בעט / אונטערן בעט | 2 | Below.
+T The letter is from Mum. | דער בריוו איז פֿון דער מאַמען. | Dative.
+T tea with sugar | טיי מיט צוקער | **מיט**.
+B הונט / דער / אונטערן / טיש / שלאָפֿט | דער הונט שלאָפֿט אונטערן טיש. | "The dog sleeps under the table."
+@summary
+- **אין, אויף, צו, פֿון, מיט, פֿאַר, בייַ, נאָך, אונטער, איבער**.
+- **קיין** to a town; **בייַ** at somebody's; **אויף ייִדיש**.
+
+LESSON 44 | Preposition and Case | Accusative/dative government, fixed usages and case variation.
+@intro
+The easiest rule in this course: after a preposition comes the dative. Always.
+@rules
+## One case for all
+- No "movement or position" question, as in German: **איך גיי אין דער שטוב, איך בין אין דער שטוב**.
+D slots אין:in | דער שטוב:the room, dative
+## Joined with dem
+- **אין + דעם: אינעם, אויף: אויפֿן, פֿון: פֿונעם, מיט: מיטן, צו: צום, בייַ: בייַם, פֿאַר: פֿאַרן, נאָך: נאָכן, אונטער: אונטערן, איבער: איבערן**.
+## Not joined
+- with **דער** and **די**: **מיט דער פֿרוי**.
+## No article at all
+- **אין שול, אין בעט, אין קראָם, אין שטאָט, לעבן טיש**.
+## Not prepositions
+- **ווי** and **איידער** take the subject form in comparisons: **אַזוי אַלט ווי איך**.
+@tables
+T Joined forms
+Preposition | + dem | Example
+אין | אינעם | אינעם הויז (in the house)
+אויף | אויפֿן | אויפֿן דאַך (on the roof)
+מיט | מיטן | מיטן חבֿר《khaver》 (with the friend)
+צו | צום | צום לערער (to the teacher)
+פֿון | פֿונעם | פֿונעם בוך (from the book)
+@examples
+ער שטייט אויפֿן דאַך. = He's standing on the roof.
+זי רעדט מיטן לערער. = She's talking to the teacher.
+מיר גייען אין דער קראָם. = We're going into the shop.
+מיר זייַנען אין דער קראָם. = We're in the shop.
+די קינדער שפּילן זיך אינעם הויף. = The children are playing in the yard.
+ער קומט פֿונעם דאָקטער. = He's coming from the doctor.
+איך וווין בייַ די עלטערן. = I live with my parents.
+פֿאַרן שלאָפֿן לייען איך. = Before sleeping I read.
+מיט דער טאָכטער = with the daughter
+אין די גרויסע שטעט = in the big cities
+דאָס קינד איז אין בעט. = The child is in bed.
+ער איז אַזוי גרויס ווי איך. = He's as tall as me.
+@transform
+> Position and movement: same case
+איך בין אין דער שול. = I'm in the school.
+איך גיי אין דער שול. = I'm going to the school.
+> Apart and together
+מיט דעם חבֿר《khaver》 = with the friend
+מיטן חבֿר《khaver》 = with the friend
+@dialogue
+A: וווּ שטייט דער פֿידלער? = Where's the fiddler standing?
+B: אויפֿן דאַך. = On the roof.
+A: פֿאַרוואָס אויפֿן דאַך? = Why on the roof?
+B: ווייַל אין דער שטוב שלאָפֿט דאָס קינד! = Because the child is asleep indoors!
+@mistakes
+אין די שטוב for "in the room" | אין דער שטוב | Always dative.
+מיטן פֿרוי | מיט דער פֿרוי | **-n** is **דעם**.
+אויף דער דאַך | אויפֿן דאַך | Masculine.
+@exercises
+F ער שטייט אויפֿ___ דאַך. | ן | **אויף דעם**.
+F מיר גייען אין ___ קראָם. | דער | Feminine dative.
+F זי רעדט מיט___ לערער. | ן | **מיט דעם**.
+F צ___ דאָקטער (to the) | ום | **צו דעם**.
+F איך וווין בייַ ___ עלטערן. | די | Several.
+M "We're going into the shop": | מיר גייען אין די קראָם. / מיר גייען אין דער קראָם. | 2 | Always dative.
+M אינעם is: | אין + דעם / אין + אַ | 1 | Joined.
+T with the friend (a man) | מיטן חבֿר《khaver》 | Or **מיט דעם חבֿר《khaver》**.
+T He's coming from the doctor. | ער קומט פֿונעם דאָקטער. | Or **פֿון דאָקטער**.
+B קינדער / הויף / זיך / די / אינעם / שפּילן | די קינדער שפּילן זיך אינעם הויף. | "The children are playing in the yard."
+@summary
+- Every preposition + dative; position or movement alike.
+- **אינעם, אויפֿן, מיטן, צום, פֿונעם, בייַם**.
+- **אין שול, אין בעט**: no article.
+
+LESSON 45 | Time and Place Expressions | Directional versus locative phrases, from/until, duration and since.
+@intro
+There and back, from and until, ago and since.
+@rules
+## here or to here?
+- **דאָ / אַהער, דאָרטן / אַהין, אין דער היים / אַהיים, אינעווייניק / אַרייַן, אין דרויסן / אַרויס**.
+## From, until
+- **פֿון מאָנטיק ביז פֿרייַטיק**.
+D slots פֿון:from | אַכט:eight | ביז:until | צען:ten
+## Ago
+- **מיט אַ יאָר צוריק** a year ago; also **אַ יאָר צוריק**.
+## In (from now)
+- **אין אַ יאָר אַרום**.
+## Since, for
+- **זינט נעכטן; שוין אַ יאָר** for a year now.
+## On, at, in
+- **זונטיק** on Sunday; **אין זומער; פֿאַר נאַכט** towards evening; **בייַ טאָג** by day, **בייַ נאַכט** at night. **דעם נייַנטן מייַ** on the ninth of May.
+@tables
+T Time words
+Yiddish | English
+מיט אַ יאָר צוריק | a year ago
+אין אַ יאָר אַרום | in a year
+זינט נעכטן | since yesterday
+שוין אַ שעה《sho》 | for an hour now
+ביז מאָרגן | until tomorrow
+@examples
+איך גיי אַהיים. = I'm going home.
+איך בין אין דער היים. = I'm at home.
+די קראָם איז אָפֿן פֿון נייַן ביז זעקס. = The shop is open from nine to six.
+זי איז געקומען מיט אַ יאָר צוריק. = She came a year ago.
+אין אַ וואָך אַרום פֿאָרן מיר אַוועק. = In a week we're leaving.
+ער איז קראַנק זינט נעכטן. = He's been ill since yesterday.
+איך וואַרט שוין אַ שעה《sho》. = I've been waiting for an hour.
+בייַ נאַכט איז דאָ שטיל. = At night it's quiet here.
+אין זומער וווינען מיר בייַם ים《yam》. = In summer we live by the sea.
+גיי אַרויס! = Go out!
+די קינדער זייַנען אין דרויסן. = The children are outside.
+ביז מאָרגן! = See you tomorrow!
+@transform
+> Place and direction
+ער איז דאָרטן. = He's there.
+ער גייט אַהין. = He's going there.
+> Back and ahead
+מיט אַ יאָר צוריק = a year ago
+אין אַ יאָר אַרום = in a year
+@dialogue
+A: ווען ביסטו געקומען? = When did you come?
+B: מיט אַ שעה《sho》 צוריק. = An hour ago.
+A: און ווען גייסטו אַוועק? = And when are you leaving?
+B: אין אַ יאָר אַרום! = In a year!
+@mistakes
+איך גיי אין דער היים. | איך גיי אַהיים. | Direction.
+פֿאַר אַ יאָר for "a year ago" | מיט אַ יאָר צוריק | Fixed.
+איך האָב געוואַרט שוין אַ שעה《sho》. if you still wait | איך וואַרט שוין אַ שעה《sho》. | Present.
+@exercises
+F איך גיי ___. (home) | אַהיים | Direction.
+F פֿון נייַן ___ זעקס | ביז | Until.
+F מיט אַ יאָר ___ (ago) | צוריק | Back.
+F אין אַ וואָך ___ (from now) | אַרום | Ahead.
+F ער איז קראַנק ___ נעכטן. | זינט | Since.
+M "The children are outside": | די קינדער זייַנען אין דרויסן. / די קינדער זייַנען אַרויס גיין. | 1 | Place.
+M "at night": | בייַ נאַכט / אויף נאַכט ביז | 1 | Fixed.
+T I'm at home. | איך בין אין דער היים. | Place.
+T She came a week ago. | זי איז געקומען מיט אַ וואָך צוריק. | **צוריק**.
+B בייַם / אין / מיר / וווינען / ים《yam》 / זומער | אין זומער וווינען מיר בייַם ים《yam》. | "In summer we live by the sea."
+@summary
+- **אַהיים / אין דער היים, אַהין / דאָרטן, אַרויס / אין דרויסן**.
+- **פֿון … ביז; מיט … צוריק; אין … אַרום; זינט**.
+- **בייַ טאָג, בייַ נאַכט, אין זומער**.
+
+LESSON 46 | Conjunctions | Un, oder, ober, nor, vayl, az, ven, oyb and coordination/subordination.
+@intro
+And, or, but, because, that, if, when: joining sentences without moving much.
+@rules
+## Place zero
+- **און, אָדער, אָבער, נאָר, ווייַל** leave the order alone.
+D slots איך קום ניט,:clause one | ווייַל:because | איך בין קראַנק:normal order
+## ober and nor
+- **אָבער** but; **נאָר** but rather, only: **ניט הייַנט, נאָר מאָרגן**.
+## az: that, when
+- **איך ווייס, אַז ער קומט**; also "when, if": **אַז מע שלאָפֿט, חלומט《kholemt》 זיך** when one sleeps, one dreams.
+## if and when
+- **ווען** when; **אויב** if; **צי** whether.
+## Others
+- **כאָטש** although, **כּדי《kedey》** in order to, **ביז, איידער, ווי נאָר** as soon as; **דעריבער** therefore (place one, then verb).
+## Pairs
+- **סייַ … סייַ** both … and, **אָדער … אָדער** either … or.
+@tables
+T Links
+Yiddish | English
+ווייַל | because
+אַז | that, when
+אויב | if
+צי | whether, or
+כאָטש | although
+דעריבער | therefore
+@examples
+איך קום ניט, ווייַל איך בין קראַנק. = I'm not coming because I'm ill.
+ער איז אָרעם, אָבער פֿריילעך. = He's poor but cheerful.
+ניט הייַנט, נאָר מאָרגן. = Not today but tomorrow.
+איך ווייס, אַז ער קומט. = I know that he's coming.
+אויב דו ווילסט, קענען מיר גיין. = If you like, we can go.
+ווען ער קומט, עסן מיר. = When he comes, we eat.
+איך ווייס ניט, צי ער קומט. = I don't know whether he's coming.
+כאָטש עס רעגנט, גייען מיר אַרויס. = Although it's raining, we're going out.
+איך בין מיד, דעריבער גיי איך שלאָפֿן. = I'm tired, therefore I'm going to sleep.
+זי רעדט סייַ ייִדיש סייַ ענגליש. = She speaks both Yiddish and English.
+טרינקסטו טיי אָדער קאַווע? = Do you drink tea or coffee?
+אַז מע עסט, ווערט מען זאַט. = When you eat, you get full.
+@transform
+> Two sentences, one
+איך בין קראַנק. איך בלייַב אין דער היים. = I'm ill. I'm staying at home.
+איך בלייַב אין דער היים, ווייַל איך בין קראַנק. = I'm staying at home because I'm ill.
+> because and therefore
+איך שלאָף, ווייַל איך בין מיד. = I'm sleeping because I'm tired.
+איך בין מיד, דעריבער שלאָף איך. = I'm tired, therefore I'm sleeping.
+@dialogue
+A: פֿאַרוואָס עסטו ניט? = Why aren't you eating?
+B: ווייַל איך בין ניט הונגעריק. = Because I'm not hungry.
+A: און אַז איך גיב דיר קיכלעך? = And if I give you biscuits?
+B: אויב עס זייַנען דאָ קיכלעך, בין איך הונגעריק! = If there are biscuits, I'm hungry!
+@mistakes
+ווייַל איך קראַנק בין | ווייַל איך בין קראַנק | Not like German.
+ניט הייַנט, אָבער מאָרגן | ניט הייַנט, נאָר מאָרגן | Correcting: **נאָר**.
+דעריבער איך גיי | דעריבער גיי איך | Verb second.
+@exercises
+F איך קום ניט, ___ איך בין קראַנק. | ווייַל | Reason.
+F איך ווייס, ___ ער קומט. | אַז | That.
+F ___ דו ווילסט, קענען מיר גיין. (if) | אויב | Condition.
+F איך ווייס ניט, ___ ער קומט. (whether) | צי | Yes or no.
+F ניט הייַנט, ___ מאָרגן | נאָר | But rather.
+M "because he's ill": | ווייַל ער איז קראַנק / ווייַל ער קראַנק איז | 1 | Normal order.
+M "either … or": | סייַ … סייַ / אָדער … אָדער | 2 | **סייַ**: both.
+T When he comes, we eat. | ווען ער קומט, עסן מיר. | Verb after the clause.
+T He's poor but cheerful. | ער איז אָרעם, אָבער פֿריילעך. | **אָבער**.
+B אַרויס / גייען / עס / כאָטש / מיר / רעגנט | מיר גייען אַרויס, כאָטש עס רעגנט. | "We're going out although it's raining."
+@summary
+- **און, אָדער, אָבער, נאָר, ווייַל**: no change of order.
+- **אַז, אויב, ווען, צי, כאָטש, ביז**.
+- **דעריבער** + verb.
+
+LESSON 47 | Word Order in Complex Sentences | Verb-second main-clause patterns and subordinate clause patterns; avoid assuming German verb-final rules.
+@intro
+German sends the verb to the end. Yiddish doesn't. But the verb stays second, and a clause in front counts as one.
+@rules
+## In the clause: normal order
+D slots אַז:that | ער:he | האָט:has | געקויפֿט:bought | אַ הויז:a house
+## Clause first
+D slots ווען ער קומט,:1 clause | עסן:2 verb | מיר:3 subject
+## Even inside, second place holds
+- **איך ווייס, אַז מאָרגן וועט ער קומען** I know that tomorrow he'll come.
+## New subjects: es
+- **איך ווייס, אַז עס איז דאָ ברויט**.
+## Question word as subject: es
+- **איך ווייס ניט, ווער עס קומט** I don't know who's coming; **וואָס עס איז געשען** what happened.
+## nit
+- as always after the verb: **אַז ער קומט ניט**.
+## Comma
+- before nearly every clause.
+@tables
+T Yiddish and German
+Language | Order
+Yiddish | אַז ער האָט געקויפֿט אַ הויז
+German | that he a house bought has
+English | that he has bought a house
+@examples
+איך ווייס, אַז ער האָט געקויפֿט אַ הויז. = I know that he's bought a house.
+ווען ער קומט, עסן מיר. = When he comes, we eat.
+זי זאָגט, אַז זי קומט ניט. = She says she isn't coming.
+איך מיין, אַז מאָרגן וועט ער קומען. = I think that tomorrow he'll come.
+איך ווייס ניט, ווער עס קומט. = I don't know who's coming.
+ווייסטו, וואָס עס איז געשען? = Do you know what happened?
+איך ווייס ניט, וווּ ער וווינט. = I don't know where he lives.
+אויב עס רעגנט, בלייַבן מיר אין דער היים. = If it rains, we stay at home.
+ווייַל איך האָב ניט געהאַט קיין צייַט, בין איך ניט געקומען. = Because I had no time, I didn't come.
+ער פֿרעגט, צי מיר האָבן געגעסן. = He asks whether we've eaten.
+אַז דו וועסט קומען, וועל איך דיר ווייַזן. = When you come, I'll show you.
+איך האָף, אַז דו ביסט געזונט. = I hope you're well.
+@transform
+> Main clause, that-clause
+ער קומט ניט. = He isn't coming.
+איך ווייס, אַז ער קומט ניט. = I know he isn't coming.
+> Clause last, clause first
+מיר עסן, ווען ער קומט. = We eat when he comes.
+ווען ער קומט, עסן מיר. = When he comes, we eat.
+@dialogue
+A: ווייסטו, ווער עס קומט הייַנט? = Do you know who's coming today?
+B: ניין, ווער? = No, who?
+A: איך ווייס אויך ניט. דעריבער פֿרעג איך! = I don't know either. That's why I'm asking!
+B: טאָ וועלן מיר זען. = Then we'll see.
+@mistakes
+אַז ער אַ הויז געקויפֿט האָט | אַז ער האָט געקויפֿט אַ הויז | No verb at the end.
+ווען ער קומט, מיר עסן. | ווען ער קומט, עסן מיר. | Verb second.
+איך ווייס ניט, ווער קומט. | איך ווייס ניט, ווער עס קומט. | With **עס**.
+@exercises
+F ווען ער קומט, ___ מיר. (eat) | עסן | Second place.
+F איך ווייס ניט, ווער ___ קומט. | עס | Subject question.
+F איך ווייס, אַז ער ___ געקויפֿט אַ הויז. | האָט | Not at the end.
+F זי זאָגט, אַז זי קומט ___. (not) | ניט | After the verb.
+M "I don't know where he lives": | איך ווייס ניט, וווּ ער וווינט. / איך ווייס ניט, וווּ וווינט ער. | 1 | Subject, verb.
+M In a Yiddish clause the verb stands: | at the end / after the subject | 2 | Unlike German.
+T I know that she's ill. | איך ווייס, אַז זי איז קראַנק. | Normal order.
+T If it rains, we stay at home. | אויב עס רעגנט, בלייַבן מיר אין דער היים. | Verb after the clause.
+B זאָגט / ניט / צייַט / קיין / זי / האָט / זי / אַז | זי זאָגט, אַז זי האָט ניט קיין צייַט. | "She says she has no time."
+@summary
+- Clause: subject + verb + rest.
+- Clause first: then the verb.
+- **ווער עס, וואָס עס** when the question word is the subject.
+
+LESSON 48 | Relative Clauses | Vos, relative constructions, resumptive forms where natural and noun referents.
+@intro
+One word for who, which, that: **וואָס**. And a little echo inside the clause.
+@rules
+## vos for everything
+D slots דער מאַן,:the man | וואָס:who | וווינט דאָ:lives here
+## Object
+- **דאָס בוך, וואָס איך לייען**. Never left out!
+## Echo
+- With prepositions, "whose", and often objects, a pronoun shows the role: **די פֿרוי, וואָס איך האָב מיט איר גערעדט** the woman I talked with; **דער ייִנגל, וואָס זייַן מאַמע איז קראַנק** the boy whose mother is ill.
+## A more bookish way
+- **וועלכער, וועלכע, וועלכעס, מיט וועמען, וועמענס**: **דער מאַן, מיט וועמען איך רעד**.
+## where, what
+- **די שטאָט, וווּ איך וווין; אַלעס, וואָס איך האָב; דער, וואָס …** he who.
+## Comma
+- before **וואָס**.
+@tables
+T Roles
+Role | Example
+subject | דער מאַן, וואָס זינגט
+object | דאָס ליד, וואָס ער זינגט
+with | די פֿרוי, וואָס איך רעד מיט איר
+whose | דאָס קינד, וואָס זייַן טאַטע איז דאָ
+place | דאָס הויז, וווּ איך וווין
+@examples
+דער מאַן, וואָס וווינט דאָ, איז אַ דאָקטער. = The man who lives here is a doctor.
+דאָס בוך, וואָס איך לייען, איז גוט. = The book I'm reading is good.
+איך האָב אַ חבֿר《khaver》, וואָס רעדט פֿינף שפּראַכן. = I have a friend who speaks five languages.
+די פֿרוי, וואָס איך האָב מיט איר גערעדט, איז מייַן לערערין. = The woman I talked with is my teacher.
+די שטאָט, וווּ איך וווין, איז קליין. = The town where I live is small.
+דאָס איז אַלעס, וואָס איך האָב. = That's all I have.
+דער ייִנגל, וואָס זייַן מאַמע איז קראַנק, וויינט. = The boy whose mother is ill is crying.
+דאָס קלייד, וואָס זי האָט געקויפֿט, איז רויט. = The dress she bought is red.
+דער, וואָס לאַכט, איז מייַן ברודער. = The one who's laughing is my brother.
+די מענטשן, וואָס אַרבעטן דאָ, זייַנען גוט. = The people who work here are kind.
+איז דאָ עמעצער, וואָס קען מיר העלפֿן? = Is there anybody who can help me?
+דער מאַן, מיט וועמען איך רעד, איז מייַן פֿעטער. = The man I'm talking with is my uncle.
+@transform
+> Two sentences, one
+איך האָב אַ חבֿר《khaver》. ער וווינט אין פּאַריז《Pariz》. = I have a friend. He lives in Paris.
+איך האָב אַ חבֿר《khaver》, וואָס וווינט אין פּאַריז《Pariz》. = I have a friend who lives in Paris.
+> Echo and bookish
+דער מאַן, וואָס איך רעד מיט אים = the man I'm talking with
+דער מאַן, מיט וועמען איך רעד = the man with whom I'm talking
+@dialogue
+A: ווער איז דער מאַן, וואָס זיצט דאָרט? = Who's the man sitting there?
+B: דאָס איז דער, וואָס האָט געגעסן מייַן זופּ. = That's the one who ate my soup.
+A: און די פֿרוי? = And the woman?
+B: דאָס איז די, וואָס האָט זי געקאָכט! = That's the one who cooked it!
+@mistakes
+דאָס בוך איך לייען | דאָס בוך, וואָס איך לייען | **וואָס** is needed.
+דער מאַן, ווער וווינט דאָ | דער מאַן, וואָס וווינט דאָ | Persons too: **וואָס**.
+די פֿרוי, וואָס איך רעד מיט | די פֿרוי, וואָס איך רעד מיט איר | The echo.
+@exercises
+F דער מאַן, ___ וווינט דאָ | וואָס | Who.
+F די פֿרוי, וואָס איך רעד מיט ___ | איר | Echo, dative.
+F די שטאָט, ___ איך וווין | וווּ | Place.
+F דאָס קינד, וואָס ___ טאַטע איז דאָ (his) | זייַן | Whose.
+F אַלעס, ___ איך האָב | וואָס | That.
+M "the book I'm reading": | דאָס בוך איך לייען / דאָס בוך, וואָס איך לייען | 2 | Never left out.
+M וועלכער is: | more bookish / wrong | 1 | **וואָס** is usual.
+T the woman who sings | די פֿרוי, וואָס זינגט | Subject.
+T That's all I have. | דאָס איז אַלעס, וואָס איך האָב. | **וואָס**.
+B וווינט / לאָנדאָן《London》 / חבֿר《khaver》 / אַ / וואָס / האָב / איך / אין | איך האָב אַ חבֿר《khaver》, וואָס וווינט אין לאָנדאָן《London》. | "I have a friend who lives in London."
+@summary
+- **וואָס** for people and things, always said.
+- Echo pronoun: **וואָס … מיט איר, וואָס זייַן …**.
+- **וווּ** for places; **וועלכער, מיט וועמען** bookish.
+
+LESSON 49 | Direct Object Pronouns | Mikh, dikh, im, zi, es, undz, aykh, zey; avoid repeated nouns.
+@intro
+Me, you, him, her, it, us, them: right behind the verb.
+@rules
+## Forms
+- **מיך, דיך, אים, זי, עס, אונדז, אייַך, זיי**.
+D slots איך:I | זע:see | אים:him
+## Place
+- after the helper, before the participle: **איך האָב אים געזען**. Before **ניט**: **איך זע אים ניט**.
+## Things have gender
+- **דער טיש: אים, די לאַמפּ: זי, דאָס בוך: עס**.
+## her = zi
+- same as "she". Dative is **איר**.
+## zey
+- they and them.
+## one as object
+- **איינעם**: **עס מאַכט איינעם מיד** it makes one tired.
+@tables
+T Subject and object
+Subject | Object
+איך | מיך
+דו | דיך
+ער | אים
+זי | זי
+מיר | אונדז
+איר | אייַך
+זיי | זיי
+@examples
+איך זע אים. = I see him.
+ער האָט מיך ליב. = He loves me.
+קענסטו זי? = Do you know her?
+מיר הערן אייַך. = We hear you. (polite or several)
+זי האָט אונדז געזען. = She saw us.
+איך זע אים ניט. = I don't see him.
+וווּ זייַנען די קינדער? איך זע זיי ניט. = Where are the children? I don't see them.
+דער שליסל? איך האָב אים פֿאַרלוירן. = The key? I've lost it.
+די זופּ? איך האָב זי געגעסן. = The soup? I've eaten it.
+דאָס בוך? איך לייען עס. = The book? I'm reading it.
+איך פֿאַרשטיי דיך. = I understand you.
+רוף מיך אָן! = Ring me!
+@transform
+> Noun and pronoun
+איך זע דעם ייִנגל. = I see the boy.
+איך זע אים. = I see him.
+> Present and past
+איך זע זי. = I see her.
+איך האָב זי געזען. = I saw her.
+@dialogue
+A: האָסטו מיך ליב? = Do you love me?
+B: אַוודאי《avade》 האָב איך דיך ליב. = Of course I love you.
+A: און די מאַמע? = And Mum?
+B: זי האָב איך אויך ליב! = I love her too!
+@mistakes
+איך זע איר. | איך זע זי. | Object: **זי**.
+דער שליסל? איך זע עס. | איך זע אים. | Masculine.
+איך האָב געזען אים. as the normal order | איך האָב אים געזען. | Short words first.
+@exercises
+F ער האָט ___ ליב. (me) | מיך | Object.
+F איך זע ___. (him) | אים | Object.
+F די זופּ? איך האָב ___ געגעסן. | זי | Feminine.
+F זי האָט ___ געזען. (us) | אונדז | Object.
+F דאָס בוך? איך לייען ___. | עס | Neuter.
+M "Do you know her?": | קענסטו זי? / קענסטו איר? | 1 | Object.
+M "The key? I've lost it": | איך האָב עס פֿאַרלוירן. / איך האָב אים פֿאַרלוירן. | 2 | Masculine.
+T I don't see them. | איך זע זיי ניט. | Before **ניט**.
+T I saw him. | איך האָב אים געזען. | After the helper.
+B געהערט / מיר / האָבן / אייַך / ניט | מיר האָבן אייַך ניט געהערט. | "We didn't hear you." (polite)
+@summary
+- **מיך דיך אים זי עס אונדז אייַך זיי**.
+- After the finite verb, before **ניט** and the participle.
+- Things: **אים, זי, עס**.
+
+LESSON 50 | Indirect Object Pronouns | Mir, dir, im, ir, undz, aykh, zey; case contrasts and syncretism.
+@intro
+To me, to you, to him. Also for "I'm cold" and "I like it".
+@rules
+## Forms
+- **מיר, דיר, אים, איר, אים, אונדז, אייַך, זיי**.
+D slots זי:she | העלפֿט:helps | מיר:me, dative
+## Different or same?
+- **מיך / מיר, דיך / דיר, זי / איר** differ. **אים, אונדז, אייַך, זיי** are the same in both.
+## How I feel
+- **מיר איז קאַלט, מיר איז גוט, מיר איז לאַנגווייַליק** I'm bored.
+## Like
+- **עס געפֿעלט מיר**.
+## Verbs
+- **געבן, ווייַזן, זאָגן, העלפֿן, דאַנקען, גלויבן, דערציילן**.
+## Regions
+- Litvish often uses one form for both: **מיר** or **מיך**.
+@tables
+T Object and dative
+Person | Object | Dative
+I | מיך | מיר
+you | דיך | דיר
+he | אים | אים
+she | זי | איר
+we | אונדז | אונדז
+you all | אייַך | אייַך
+they | זיי | זיי
+@examples
+זי העלפֿט מיר. = She helps me.
+איך דאַנק אייַך. = I thank you. (polite)
+זאָג איר גאָרניט! = Tell her nothing!
+מיר איז קאַלט. = I'm cold.
+געפֿעלט דיר דער פֿילם? = Do you like the film?
+ער האָט אונדז געהאָלפֿן. = He helped us.
+ווייַז מיר! = Show me!
+איך וועל דיר דערציילן אַ מעשׂה《mayse》. = I'll tell you a story.
+וואָס פֿעלט דיר? = What's wrong with you? What do you need?
+אים איז שלעכט. = He feels bad.
+איך גלויב איר ניט. = I don't believe her.
+גיב זיי צייַט! = Give them time!
+@transform
+> Object and dative
+איך זע זי. = I see her.
+איך העלף איר. = I help her.
+> Same form
+איך זע אים. = I see him.
+איך העלף אים. = I help him.
+@dialogue
+A: מיר איז קאַלט. = I'm cold.
+B: טו אָן אַ סוועטער! = Put on a jumper!
+A: מיר איז ניט אַזוי קאַלט. = I'm not that cold.
+B: דער מאַמען איז קאַלט, טו אָן אַ סוועטער! = Mum is cold, so put on a jumper!
+@mistakes
+זי העלפֿט מיך. | זי העלפֿט מיר. | Dative.
+איך בין קאַלט. | מיר איז קאַלט. | "To me".
+איך גלויב זי ניט. | איך גלויב איר ניט. | Dative.
+@exercises
+F זי העלפֿט ___. (me) | מיר | Dative.
+F ___ איז קאַלט. (he's cold) | אים | To him.
+F איך גלויב ___ ניט. (her) | איר | Dative.
+F איך דאַנק ___. (you, a friend) | דיר | Dative.
+F געפֿעלט ___ דער פֿילם? (you, polite) | אייַך | Same as object.
+M "I see her": | איך זע איר. / איך זע זי. | 2 | Object.
+M Which pair is the same? | אים and אים / מיך and מיר | 1 | He: one form.
+T I'm cold. | מיר איז קאַלט. | To me.
+T Show us! (a friend) | ווייַז אונדז! | **אונדז**.
+B אַ / דערציילן / מעשׂה《mayse》 / איך / דיר / וועל | איך וועל דיר דערציילן אַ מעשׂה《mayse》. | "I'll tell you a story."
+@summary
+- **מיר דיר אים איר אונדז אייַך זיי**.
+- **מיך / מיר, דיך / דיר, זי / איר** differ; the rest don't.
+- **מיר איז קאַלט, עס געפֿעלט מיר**.
+
+LESSON 51 | Two Objects and Pronoun Order | Giving something to someone; compare full noun phrases and pronouns.
+@intro
+I give him the book. I give it to him. Who first, what second.
+@rules
+## Two nouns
+D slots איך גיב:I give | דעם ייִנגל:to the boy | דאָס בוך:the book
+## Person as pronoun
+- **איך גיב אים דאָס בוך**.
+## Both pronouns
+- **איך גיב אים עס**; you will also hear **איך גיב עס אים**. With **דער**-things, where both would be **אים**, people repeat the noun.
+## Thing as pronoun, person as noun
+- **איך גיב עס דעם ייִנגל**.
+## With "to": far, tsu
+- **איך קויף אַ בוך פֿאַר אים** for him; **איך שיק אַ בריוו צו אים**.
+## In the past
+- short words after the helper: **איך האָב אים עס געגעבן**.
+@tables
+T From nouns to pronouns
+Yiddish | English
+איך גיב דעם ייִנגל דאָס בוך | the boy the book
+איך גיב אים דאָס בוך | him the book
+איך גיב עס דעם ייִנגל | it to the boy
+איך גיב אים עס | it to him
+@examples
+איך גיב דעם ייִנגל דאָס בוך. = I give the boy the book.
+איך גיב אים דאָס בוך. = I give him the book.
+איך גיב אים עס. = I give it to him.
+איך גיב עס דעם ייִנגל. = I give it to the boy.
+ווייַז מיר דאָס בילד! = Show me the picture!
+זי האָט אונדז געשיקט אַ בריוו. = She sent us a letter.
+ער האָט מיר עס געזאָגט. = He told me so.
+איך קויף אַ מתּנה《matone》 פֿאַר דער מאַמען. = I'm buying a present for Mum.
+לייַ מיר אַ דאָלאַר! = Lend me a dollar!
+גיב זיי ניט קיין געלט! = Don't give them any money!
+איך וועל עס דיר ווייַזן. = I'll show it to you.
+די באָבע האָט אים געגעבן אַן עפּל. = Grandma gave him an apple.
+@transform
+> Step by step
+איך גיב דעם ייִנגל דאָס בוך. = I give the boy the book.
+איך גיב אים דאָס בוך. = I give him the book.
+איך גיב אים עס. = I give it to him.
+> Past, future
+איך האָב אים דאָס בוך געגעבן. = I gave him the book.
+איך וועל אים דאָס בוך געבן. = I will give him the book.
+@dialogue
+A: האָסטו דאָווידן《Dovidn》 געגעבן דאָס בוך? = Have you given David the book?
+B: יאָ, איך האָב אים עס געגעבן נעכטן. = Yes, I gave it to him yesterday.
+A: ער זאָגט, אַז ער האָט עס ניט. = He says he doesn't have it.
+B: ער לייענט ניט, ער האָט עס פֿאַרגעסן! = He doesn't read, he's forgotten it!
+@mistakes
+איך גיב דאָס בוך אים. as the normal order | איך גיב אים דאָס בוך. | Pronoun first.
+איך גיב צו אים דאָס בוך. | איך גיב אים דאָס בוך. | No "to".
+איך גיב ער דאָס בוך. | איך גיב אים דאָס בוך. | Dative.
+@exercises
+F איך גיב ___ דאָס בוך. (him) | אים | Person first.
+F איך גיב אים ___. (it, the book) | עס | Neuter.
+F איך גיב ___ דעם ייִנגל. (it, the book) | עס | Pronoun first.
+F איך קויף אַ מתּנה《matone》 ___ דער מאַמען. | פֿאַר | For.
+F זי האָט ___ געשיקט אַ בריוו. (us) | אונדז | After the helper.
+M "She sent us a letter": | זי האָט אַ בריוו אונדז געשיקט. / זי האָט אונדז געשיקט אַ בריוו. | 2 | Pronoun near the helper.
+M "I give the boy the book": | איך גיב דעם ייִנגל דאָס בוך. / איך גיב דער ייִנגל דאָס בוך. | 1 | Dative.
+T Show me the picture! (a friend) | ווייַז מיר דאָס בילד! | Person, thing.
+T I'll give him the book. | איך וועל אים דאָס בוך געבן. | After the helper.
+B די / באָבע / געגעבן / אים / האָט / עפּל / אַן | די באָבע האָט אים געגעבן אַן עפּל. | "Grandma gave him an apple."
+@summary
+- Person before thing; pronouns before nouns.
+- **איך גיב אים עס** (also **עס אים**).
+- For: **פֿאַר**.
+
+LESSON 52 | Stressed Pronouns and Prepositional Objects | Emphatic pronouns, case after prepositions and context.
+@intro
+With me, for you, and ME he loves!
+@rules
+## After prepositions: dative
+- **מיט מיר, פֿאַר דיר, פֿון אים, צו איר, אָן אונדז, בייַ אייַך, צווישן זיי**.
+D slots קום:come | מיט:with | מיר:me
+## For weight: first place
+- **מיך האָט ער ליב, ניט דיך** It's me he loves, not you.
+## It's me
+- **דאָס בין איך**. **איך בין עס**.
+## Things
+- instead of "with it": **דערמיט**, about it **דערוועגן**, for it **דערפֿאַר**, after that **דערנאָך**, from it **דערפֿון**.
+## alone, self
+- **איך אַליין** I myself; also "alone".
+## A word for "of all things"
+- **דווקא《davke》** exactly, on purpose, of all things.
+@tables
+T Preposition and pronoun
+Yiddish | English
+מיט מיר | with me
+פֿאַר דיר | for you
+פֿון איר | from her
+אָן זיי | without them
+דערפֿון | from it, about it
+@examples
+קום מיט מיר! = Come with me!
+די מתּנה《matone》 איז פֿאַר דיר. = The present is for you.
+איך טראַכט פֿון איר. = I'm thinking of her.
+מיך האָט ער ליב. = It's me he loves.
+ווער איז דאָרט? דאָס בין איך. = Who's there? It's me.
+מיר גייען אָן זיי. = We're going without them.
+וואָס טוסטו דערמיט? = What are you doing with it?
+איך האָב עס אַליין געמאַכט. = I made it myself.
+ער וווינט בייַ אונדז. = He lives at our place.
+דווקא《davke》 איצט רעגנט עס! = Now of all times it's raining!
+רעד ניט פֿון דעם! = Don't talk about that!
+צווישן אונדז = between ourselves
+@transform
+> Neutral, stressed
+ער האָט מיך ליב. = He loves me.
+מיך האָט ער ליב! = It's me he loves!
+> Person and thing
+איך טראַכט פֿון אים. = I'm thinking of him.
+איך טראַכט דערפֿון. = I'm thinking of it.
+@dialogue
+A: פֿאַר וועמען איז די מתּנה《matone》? = Who's the present for?
+B: פֿאַר דיר. = For you.
+A: פֿאַר מיר? וואָס טו איך דערמיט? = For me? What do I do with it?
+B: עס איז אַ בוך. מע לייענט עס! = It's a book. You read it!
+@mistakes
+מיט מיך | מיט מיר | Dative.
+פֿאַר זי | פֿאַר איר | Dative.
+דאָס בין מיך. | דאָס בין איך. | Subject form.
+@exercises
+F קום מיט ___! (me) | מיר | Dative.
+F פֿאַר ___ (her) | איר | Dative.
+F וואָס טוסטו דער___? (with it) | מיט | One word.
+F ווער איז דאָרט? דאָס ___ איך. | בין | I am.
+F איך האָב עס ___ געמאַכט. (myself) | אַליין | Without help.
+M "It's me he loves": | ער ליב האָט מיך. / מיך האָט ער ליב. | 2 | First place.
+M "without them": | אָן זיי / אָן זייער | 1 | **זייער**: their, very.
+T The present is for you. (a friend) | די מתּנה《matone》 איז פֿאַר דיר. | Dative.
+T He lives at our place. | ער וווינט בייַ אונדז. | **בייַ**.
+B אָן / זיי / מיר / קינאָ / אין / גייען | מיר גייען אָן זיי אין קינאָ. | "We're going to the cinema without them."
+@summary
+- Preposition + **מיר, דיר, אים, איר, אונדז, אייַך, זיי**.
+- Stress: put it first.
+- Things: **דערמיט, דערפֿון, דערפֿאַר**.
+
+LESSON 53 | Reflexive Verbs | Zikh, common reflexive expressions and distinction from English oneself.
+@intro
+Good news: one word for myself, yourself, himself: **זיך**.
+@rules
+## Same for everybody
+- **איך וואַש זיך, דו וואַשסט זיך, מיר וואַשן זיך**.
+D slots זעץ:sit | זיך:yourself
+## Place
+- right after the finite verb: **איך האָב זיך געוואַשן**.
+## Common ones
+- **זיך אָנטאָן** get dressed, **זיך זעצן** sit down, **זיך לייגן** lie down, **זיך לערנען** learn, **זיך שפּילן** play, **זיך פֿרייען** be glad, **זיך שעמען** be ashamed, **זיך אייַלען** hurry, **זיך דערמאָנען** remember, **זיך פֿילן** feel.
+## Where English has nothing
+- **דער פֿילם הייבט זיך אָן, עס דאַכט זיך מיר** it seems to me
+## Helper
+- **האָבן**: **איך האָב זיך געזעצט**.
+@tables
+T zikh freyen
+Person | Present | Past
+איך | פֿריי זיך | האָב זיך געפֿרייט
+דו | פֿרייסט זיך | האָסט זיך געפֿרייט
+ער | פֿרייט זיך | האָט זיך געפֿרייט
+מיר | פֿרייען זיך | האָבן זיך געפֿרייט
+@examples
+איך וואַש זיך. = I'm washing.
+זעץ זיך! = Sit down!
+די קינדער שפּילן זיך. = The children are playing.
+איך פֿריי זיך זייער. = I'm very glad.
+אייַל זיך! = Hurry up!
+ער האָט זיך אָנגעטאָן. = He's got dressed.
+מיר לערנען זיך ייִדיש. = We're learning Yiddish.
+ווי פֿילסטו זיך? = How do you feel?
+שעם זיך! = Shame on you!
+עס דאַכט זיך מיר, אַז עס רעגנט. = It seems to me that it's raining.
+איך קען זיך ניט דערמאָנען. = I can't remember.
+לייג זיך שלאָפֿן! = Go to bed!
+@transform
+> Another person, oneself
+זי וואַשט דאָס קינד. = She's washing the child.
+זי וואַשט זיך. = She's washing.
+> Present, past
+ער זעצט זיך. = He's sitting down.
+ער האָט זיך געזעצט. = He sat down.
+@dialogue
+A: ווי פֿילסטו זיך? = How do you feel?
+B: ניט גוט. = Not well.
+A: לייג זיך שלאָפֿן! = Go to bed!
+B: איך בין שוין אין בעט! = I'm already in bed!
+@mistakes
+איך וואַש מיך. | איך וואַש זיך. | One word for all.
+איך בין זיך געזעצט. | איך האָב זיך געזעצט. | With **האָבן**.
+איך האָב געפֿרייט זיך. | איך האָב זיך געפֿרייט. | After the helper.
+@exercises
+F איך וואַש ___. | זיך | For all persons.
+F אייַל ___! | זיך | Hurry.
+F ער ___ זיך אָנגעטאָן. | האָט | Helper.
+F ווי פֿיל___ זיך? (do you feel) | סטו | Joined on.
+F איך פֿריי ___ זייער. | זיך | Be glad.
+M "We're washing": | מיר וואַשן אונדז. / מיר וואַשן זיך. | 2 | One word.
+M "He sat down": | ער האָט זיך געזעצט. / ער איז זיך געזעצט. | 1 | **האָבן**.
+T Sit down! (polite) | זעצט זיך! | With **-t**.
+T The children are playing. | די קינדער שפּילן זיך. | **זיך**.
+B איך / ניט / זיך / דערמאָנען / קען | איך קען זיך ניט דערמאָנען. | "I can't remember."
+@summary
+- **זיך** for every person, after the finite verb.
+- Past with **האָבן**.
+- **זיך פֿרייען, שפּילן, לערנען, פֿילן, אייַלען**.
+
+LESSON 54 | Reciprocal Expressions | Eynander and constructions meaning each other.
+@intro
+Each other: **איינער דעם אַנדערן**, **איינאַנדער**, or simply **זיך**. With a review of Part 5.
+@rules
+## Three ways
+- **זיי האָבן זיך ליב**: they love each other (or themselves; the context helps).
+- **זיי האָבן ליב איינער דעם אַנדערן**: clear.
+D slots איינער:one, subject | דעם אַנדערן:the other, object
+- **איינאַנדער**: more bookish: **זיי העלפֿן איינאַנדער**.
+## With prepositions
+- **איינער מיטן אַנדערן, צווישן זיך**.
+## Two women
+- **איינע די אַנדערע**, dative **איינע דער אַנדערער**.
+## Together
+- **צוזאַמען, ביידע** both.
+## See you!
+- **מיר וועלן זיך זען, מע זעט זיך!**
+@tables
+T Each other
+Yiddish | English
+זיי קושן זיך | they kiss
+זיי העלפֿן איינער דעם אַנדערן | they help each other
+זיי רעדן איינער מיטן אַנדערן | they talk to each other
+זיי קענען איינאַנדער | they know each other
+@examples
+זיי האָבן זיך ליב. = They love each other.
+מיר העלפֿן איינער דעם אַנדערן. = We help each other.
+זיי רעדן ניט איינער מיטן אַנדערן. = They don't talk to each other.
+מיר קענען זיך פֿון חדר《kheyder》. = We know each other from cheder.
+זיי שרייַבן זיך בריוו. = They write letters to each other.
+וווּ האָט איר זיך באַקענט? = Where did you meet? (several)
+די קינדער קריגן זיך. = The children are quarrelling.
+מיר וועלן זיך זען מאָרגן. = We'll see each other tomorrow.
+זיי זייַנען ביידע דאָ. = They're both here.
+מיר עסן צוזאַמען. = We eat together.
+די שוועסטער העלפֿן איינע דער אַנדערער. = The sisters help each other.
+זיי פֿאַרשטייען איינאַנדער. = They understand each other.
+@transform
+> One way, both ways
+דוד《Dovid》 העלפֿט שׂרהן《Soren》. = David helps Sarah.
+דוד《Dovid》 און שׂרה《Sore》 העלפֿן איינער דעם אַנדערן. = David and Sarah help each other.
+> Review: relative
+די חבֿרים《khaveyrim》 קענען זיך. = The friends know each other.
+די חבֿרים《khaveyrim》, וואָס קענען זיך, לאַכן. = The friends who know each other are laughing.
+@dialogue
+A: וווּ האָט איר זיך באַקענט? = Where did you meet?
+B: אויף אַ חתונה《khasene》. = At a wedding.
+A: וועמענס חתונה《khasene》? = Whose wedding?
+B: אונדזערע! = Ours!
+@mistakes
+זיי העלפֿן איינער דער אַנדער. | זיי העלפֿן איינער דעם אַנדערן. | Dative.
+מיר קענען אונדז. | מיר קענען זיך. | **זיך**.
+זיי רעדן מיט זיך for "to each other" | זיי רעדן איינער מיטן אַנדערן | Otherwise: to themselves.
+@exercises
+F זיי האָבן ___ ליב. | זיך | Each other.
+F מיר העלפֿן איינער ___ אַנדערן. | דעם | Dative.
+F זיי רעדן איינער מיט___ אַנדערן. | ן | **מיט דעם**.
+F ווייַל איך ___ קראַנק | בין | Review: normal order.
+M Review, "I give it to him": | איך גיב אים עס. / איך גיב ער עס. | 1 | Dative.
+M Review, "the woman I talk with": | די פֿרוי איך רעד מיט / די פֿרוי, וואָס איך רעד מיט איר | 2 | Echo.
+T They love each other. (with **זיך**) | זיי האָבן זיך ליב. | After the verb.
+T Review: Come with me! (a friend) | קום מיט מיר! | Dative.
+T Review: When he comes, we eat. | ווען ער קומט, עסן מיר. | Verb second.
+B זיך / אין / וועלן / שול / זען / מיר / מאָרגן | מיר וועלן זיך זען מאָרגן אין שול. | "We'll see each other at school tomorrow."
+@summary
+- **זיך, איינער דעם אַנדערן, איינאַנדער**.
+- With prepositions: **איינער מיטן אַנדערן**.
+- Part 5: prepositions + dative, no verb at the end, **וואָס** with an echo.

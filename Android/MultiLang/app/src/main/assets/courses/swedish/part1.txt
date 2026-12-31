@@ -1,0 +1,949 @@
+PART 1 | Alphabet, Pronunciation and Fundamentals | Beginner
+
+LESSON 1 | Swedish Alphabet and Spelling | Latin alphabet, å, ä, ö, borrowed letters and capitalization.
+@intro
+Swedish has our letters plus **å, ä, ö** at the end. If you can read English, you're ready. First look at the page; the sounds follow in lesson 2.
+@rules
+## 29 letters
+- a–z, then **å, ä, ö**. In a dictionary **öl** (beer) is near the very end.
+## Real letters, not decoration
+- **har** has, **hår** hair, **här** here: three words.
+## Rare letters
+- **q, w, z** mainly in names and foreign words: **zon, webb**. **c** mostly in **ck** and foreign words: **tack, cykel**.
+## Small letters
+- Nouns, days, months, languages: **måndag, maj, svenska**. **jag** (I) is small too.
+## Names keep old spellings
+- **Lindqvist, Wallin**: read as with **kv, v**.
+@tables
+T The three letters
+Letter | Sounds roughly like | Word
+å | the vowel in "law" (long), "hot" (short) | år (year)
+ä | the vowel in "bed", longer | äta (eat)
+ö | the vowel in French "peu" | öl (beer)
+@examples
+år = year
+äpple = apple
+öl = beer
+hår = hair
+här = here
+ö = island
+å = small river
+tack = thanks
+måndag = Monday
+cykel = bicycle
+Jag talar svenska. = I speak Swedish.
+Var är Åsa? = Where is Åsa?
+@transform
+> Dots and rings change the word
+har = has
+hår = hair
+här = here
+> Again
+får = sheep
+för = for
+@dialogue
+A: Var bor du? = Where do you live?
+B: Jag bor på en ö. = I live on an island.
+A: Vad heter den? = What's it called?
+B: Den heter Öland! = It's called Öland!
+@mistakes
+har for "hair" | hår | The ring matters.
+Jag talar Svenska. | Jag talar svenska. | Languages are small.
+Looking for **öl** under o | after z | å, ä, ö come last.
+@exercises
+F h___r (hair) | å | With a ring.
+F h___r (here) | ä | With two dots.
+F ___l (beer) | ö | Rounded lips.
+M The last letter of the Swedish alphabet: | z / ö | 2 | å, ä, ö come after z.
+M "Monday" is written: | Måndag / måndag | 2 | Small letter inside a sentence.
+T year | år | With **å**.
+T here | här | With **ä**.
+B lite / svenska / talar / jag | Jag talar lite svenska. | "I speak a little Swedish."
+@summary
+- 29 letters: **å, ä, ö** at the end.
+- **har, hår, här**: three words.
+- Days, months, languages with a small letter.
+
+LESSON 2 | Vowels and Sound Duration | Long versus short vowels, y/u/o contrasts, consonant length and common spelling patterns.
+@intro
+**Tak** is a roof, **tack** is thanks. The only difference: a long or a short vowel. This is the most important rule of Swedish sound.
+@rules
+## Long or short
+- Long before one consonant, short before two: **glas** glass, **glass** ice cream.
+D slots a:long vowel | k:short consonant | tak:roof
+D slots a:short vowel | ck:long consonant | tack:thanks
+## Hold the consonant
+- After a short vowel the consonant is long: **tack** with a held k.
+## y, u, o
+- **y**: "ee" with rounded lips: **ny** new. **u**: lips pushed almost closed: **hus** house. **o** is often like "oo": **bok, sol**; sometimes like **å**: **sova**.
+## ä and ö before r
+- open up: **här, för**.
+## m and n
+- Often only one letter at the end after a short vowel: **hem** is long, **man, rum** are short.
+@tables
+T Long and short
+Long | Short
+tak roof | tack thanks
+glas glass | glass ice cream
+ful ugly | full full, drunk
+vit white | vitt white (ett-word)
+@examples
+tak = roof
+tack = thanks
+glas = glass
+glass = ice cream
+ful = ugly
+full = full
+ny = new
+hus = house
+bok = book
+sol = sun
+Taket är rött. = The roof is red.
+Tack för glassen! = Thanks for the ice cream!
+@transform
+> Short vowel, long consonant
+tak = roof
+tack = thanks
+> Again
+vila = to rest
+villa = house, villa
+> Round your lips
+vi = we
+vy = view
+@dialogue
+A: Vill du ha ett glas? = Would you like a glass?
+B: Nej, jag vill ha glass! = No, I want ice cream!
+A: Glass i ett glas? = Ice cream in a glass?
+B: Ja, tack! = Yes, please!
+@mistakes
+**tak** and **tack** alike | long and short | Roof and thanks.
+**ny** like "nee" | with round lips | New.
+**hus** like English "hoose" | lips nearly closed, tongue in front | House.
+@exercises
+F ta___ (thanks) | ck | Short vowel, long consonant.
+F gla___ (ice cream) | ss | Short vowel.
+F n___ (new) | y | Round lips.
+M In **glas** the vowel is: | long / short | 1 | One consonant follows.
+M The **o** in **bok** sounds like: | "oh" / "oo" | 2 | Often so.
+T house | hus | Lips almost closed.
+T Thanks! | Tack! | Held consonant.
+B en / vill / ha / jag / glass | Jag vill ha en glass. | "I want an ice cream."
+@summary
+- Long vowel + short consonant, or short vowel + long consonant.
+- **y** and **u** with rounded lips; **o** often "oo".
+- **tak / tack, glas / glass**.
+
+LESSON 3 | Consonants and Clusters | Sj-, tj-, sk-, kj-, soft g/k, retroflex clusters and pronunciation variation.
+@intro
+How do seven, **sju**, and twenty, **tjugo**, sound? Swedish has two famous hissing sounds and softens **g** and **k** before some vowels.
+@rules
+## Soft vowels: e, i, y, ä, ö
+- Before them **k** becomes the **tj**-sound: **köpa**; **g** becomes y: **göra**; **sk** becomes the **sj**-sound: **sked**. Before **a, o, u, å** they stay hard: **katt, gata, sko**.
+## tj-sound
+- Like "sh" with the tongue flat behind the lower teeth: **tjugo, kjol, köpa**.
+D mouth tongue tip:down behind the lower teeth | middle of the tongue:close to the palate | air:a thin hiss
+## sj-sound
+- Written **sj, skj, stj, sk**: **sju, skjorta, stjärna, sked**. Many say it far back, like blowing out a candle; in the north more like "sh". Both are fine.
+## y-sound
+- **j, dj, hj, lj, gj**: **djur, hjälp, ljus, gjorde**.
+## r + consonant
+- **rs, rt, rd, rn, rl** melt into one sound with the tongue curled back: **kort, barn, fors**. In the south, with an r from the throat, they don't.
+## Finland-Swedish
+- **tj** often begins like "ch" in "church".
+@tables
+T Hard and soft
+Hard | Soft
+katt cat | köpa buy
+gata street | göra do
+sko shoe | sked spoon
+@examples
+sju = seven
+tjugo = twenty
+köpa = to buy
+katt = cat
+göra = to do
+gata = street
+sked = spoon
+sko = shoe
+hjälp = help
+barn = child
+kort = short, card
+Jag köper en kjol. = I'm buying a skirt.
+@transform
+> Hard and soft k
+kall = cold
+källa = spring, source
+> Two hisses
+sju = seven
+tjugo = twenty
+@dialogue
+A: Vad köper du? = What are you buying?
+B: En skjorta och en kjol. = A shirt and a skirt.
+A: Hur mycket kostar kjolen? = How much is the skirt?
+B: Sjuhundrasjuttiosju kronor! = Seven hundred and seventy-seven kronor!
+@mistakes
+**köpa** with a hard k | tj-sound | Soft before **ö**.
+**sko** with the sj-sound | hard sk | Before **o**.
+**hjälp** with h | starts with y | **hj**.
+@exercises
+F ___ugo (twenty) | tj | Hiss in front.
+F ___u (seven) | sj | Hiss at the back.
+F ___älp (help) | hj | The h is silent.
+F s___ed (spoon) | k | **sk** before **e**.
+M **k** is soft in: | katt / köpa | 2 | Before **ö**.
+M **g** is hard in: | göra / gata | 2 | Before **a**.
+T cat | katt | Hard k.
+T child | barn | **rn** in one sound.
+B jag / en / skjorta / köper / ny | Jag köper en ny skjorta. | "I'm buying a new shirt."
+@summary
+- Soft before **e i y ä ö**: **k** tj, **g** y, **sk** sj.
+- **tj** in front, **sj** further back; it varies by region.
+- **dj hj lj gj** like y; **rs rt rd rn rl** melt.
+
+LESSON 4 | Stress and Pitch Accent | Word stress, accent 1/2, sentence melody, compound stress and regional differences.
+@intro
+Swedish sings. Two words with the same letters can have two melodies: **anden**, the duck, and **anden**, the spirit.
+@rules
+## Two melodies
+- Accent 1: one fall, simple: **anden** the duck (from **and**). Accent 2: two peaks, it falls, then rises again: **anden** the spirit (from **ande**).
+D slots an:falls | den:rises again, accent 2
+## When accent 2?
+- Most words of two or more syllables: **flicka, gata, tala**; and compounds: **sommarhus**. Accent 1: one-syllable words, also with "the" added: **boken**; the present in **-er**: **köper**.
+## Stress
+- Mostly the first syllable; later in many foreign words, **student, restaurang**, and after **be-, för-**: **betala, förstå**.
+## Compounds
+- Strong first part, second strong beat on the last: **SOMmarHUS**.
+## Regions
+- The tune differs from Skåne to Stockholm to Dalarna. In Finland-Swedish the two melodies are usually not told apart. You'll always be understood.
+@tables
+T Same letters, two melodies
+Accent 1 | Accent 2
+anden the duck | anden the spirit
+tomten the plot of land | tomten Santa Claus
+@examples
+anden = the duck (accent 1)
+anden i flaskan = the spirit in the bottle (accent 2)
+tomten = the plot of land (accent 1)
+tomten på julafton = Santa Claus on Christmas Eve (accent 2)
+flicka = girl
+boken = the book
+sommarhus = summer house
+student = student (stress at the end)
+betala = to pay (stress on "ta")
+förstå = to understand (stress on "stå")
+restaurang = restaurant (stress at the end)
+Flickan läser boken. = The girl is reading the book.
+@transform
+> One syllable, then "the"
+bok = book
+boken = the book
+> Two words, one tune
+sommar = summer
+hus = house
+sommarhus = summer house
+@dialogue
+A: Förstår du? = Do you understand?
+B: Ja, men du sjunger! = Yes, but you're singing!
+A: Jag sjunger inte, jag talar svenska. = I'm not singing, I'm speaking Swedish.
+B: Det låter vackert! = It sounds beautiful!
+@mistakes
+**student** stressed at the start | at the end | Foreign word.
+**betala** stressed on be- | on **ta** | **be-** is weak.
+Worrying about every melody | context helps | Nobody mixes up the duck and the spirit.
+@exercises
+F be___la (to pay) | ta | Stressed syllable.
+F för___ (to understand) | stå | Stressed at the end.
+F sommar___ (summer house) | hus | Compound.
+M Compounds have: | accent 1 / accent 2 | 2 | Two strong beats.
+M In Finland-Swedish the two melodies are: | usually the same / stronger | 1 | A normal variant.
+T girl | flicka | Accent 2.
+T I understand. | Jag förstår. | Stress at the end.
+B läser / flickan / en / bok | Flickan läser en bok. | "The girl is reading a book."
+@summary
+- Accent 1: one fall; accent 2: two peaks.
+- Stress first, but **student, betala, förstå**.
+- Tunes differ by region; all are right.
+
+LESSON 5 | Greetings and Introductions | Hej, god morgon, tack, ursäkta, introducing oneself, du and polite expressions.
+@intro
+**Hej!** opens every door in Sweden, from the baker to the prime minister.
+@rules
+## Hello, goodbye
+- **Hej! Hallå! Tjena!** (chummy). **God morgon, god kväll**. **Hej då!** bye. **Vi ses!** See you.
+## Thank you
+- **Tack. Tack så mycket. Varsågod** you're welcome, here you are. For "please" use **tack**: **En kaffe, tack.**
+## Sorry
+- **Ursäkta** excuse me, **Förlåt** I'm sorry.
+## My name
+D slots Jag:I | heter:am called | Erik:Erik
+## du
+- Since about 1970 everybody says **du**. **ni** is for several people. To one person **ni** sounds cool to many; in Finland-Swedish it can be a normal polite form.
+@tables
+T First words
+Swedish | English
+Vad heter du? | What's your name?
+Hur mår du? | How are you?
+Hur är läget? | How's things? (informal)
+Var kommer du ifrån? | Where are you from?
+Trevligt att träffas! | Nice to meet you!
+@examples
+God morgon! = Good morning!
+Hej! Jag heter Anna. = Hi! My name is Anna.
+Vad heter du? = What's your name?
+Hur mår du? = How are you?
+Bra, tack! = Fine, thanks!
+Jag kommer från England. = I'm from England.
+Trevligt att träffas! = Nice to meet you!
+Tack så mycket! = Thank you very much!
+Varsågod! = You're welcome!
+Ursäkta! = Excuse me!
+En kaffe, tack. = A coffee, please.
+Hej då! = Bye!
+@transform
+> Question, answer
+Vad heter du? = What's your name?
+Jag heter Lena. = My name is Lena.
+> One and several
+Hur mår du? = How are you? (one)
+Hur mår ni? = How are you? (several)
+@dialogue
+A: Hej, jag heter Sofia. = Hi, my name is Sofia.
+B: Hej! Jag heter Tom. Trevligt att träffas! = Hi! I'm Tom. Nice to meet you!
+A: Var kommer du ifrån? = Where are you from?
+B: Från London. Hej hej! = From London. Hello there!
+A: Du menar hej då? = You mean bye?
+B: Nej, jag stannar! = No, I'm staying!
+@mistakes
+Jag är heter Anna. | Jag heter Anna. | One verb.
+Hur är du? for "How are you?" | Hur mår du? | **må**: feel.
+En kaffe, snälla. to a waiter | En kaffe, tack. | **snälla** begs.
+@exercises
+F Jag ___ Anna. | heter | Am called.
+F Hur ___ du? | mår | How are you.
+F Tack så ___! | mycket | Very much.
+F Jag kommer ___ England. | från | From.
+M To your new boss you say: | du / ni | 1 | Everybody is **du**.
+M Answer to **Tack!**: | Varsågod! / Ursäkta! | 1 | You're welcome.
+T Good morning! | God morgon! | Two words.
+T What's your name? (one person) | Vad heter du? | "What are you called".
+B kommer / liten / jag / stad / en / från | Jag kommer från en liten stad. | "I come from a small town."
+@summary
+- **Hej, hej då, tack, varsågod, ursäkta, förlåt**.
+- **Jag heter … Hur mår du?**
+- **du** for everyone, **ni** for several.
+
+LESSON 6 | Basic Sentence Structure | Subject–verb–object, mandatory finite verbs, subject requirements and introductory verb-second rule.
+@intro
+Who, does, what: like English. But the verb insists on being number two.
+@rules
+## Normal order
+D slots Jag:1 subject | dricker:2 verb | kaffe:3 object
+## Something else first
+D slots Nu:1 now | dricker:2 verb | jag:3 subject | kaffe:4 object
+## Always a subject
+- **Det regnar.** It's raining.
+## Always a verb
+- **Hon är trött.** never "Hon trött".
+## No "do", no "-ing"
+- **Jag dricker** = I drink, I'm drinking.
+## Not
+- **inte** after the verb: **Jag dricker inte kaffe.**
+@tables
+T The verb stays second
+1 | 2 | 3 | 4
+Jag | äter | nu. | –
+Nu | äter | jag. | –
+I dag | regnar | det | inte.
+@examples
+Jag dricker kaffe. = I drink coffee.
+Nu dricker jag kaffe. = Now I'm drinking coffee.
+Anna läser en bok. = Anna is reading a book.
+Det regnar. = It's raining.
+I dag regnar det. = It's raining today.
+Jag dricker inte te. = I don't drink tea.
+Vi bor i Uppsala. = We live in Uppsala.
+Här bor vi. = We live here.
+Erik äter ett äpple. = Erik is eating an apple.
+Dricker du kaffe? = Do you drink coffee?
+I morgon kommer Anna. = Anna is coming tomorrow.
+Jag förstår inte. = I don't understand.
+@transform
+> Something else first
+Vi äter nu. = We're eating now.
+Nu äter vi. = Now we're eating.
+> Statement, negative, question
+Du dricker te. = You drink tea.
+Du dricker inte te. = You don't drink tea.
+Dricker du te? = Do you drink tea?
+@dialogue
+A: Regnar det? = Is it raining?
+B: Nej, nu regnar det inte. = No, it isn't raining now.
+A: Då går vi! = Then let's go!
+B: Oj. Nu snöar det! = Oops. Now it's snowing!
+@mistakes
+Nu jag äter. | Nu äter jag. | Verb second.
+Regnar i dag. | Det regnar i dag. | Subject needed.
+Jag inte dricker te. | Jag dricker inte te. | **inte** after the verb.
+@exercises
+F Nu ___ jag kaffe. (drink) | dricker | Second place.
+F ___ regnar. | Det | It.
+F Jag dricker ___ te. (not) | inte | After the verb.
+M "Today I'm reading": | I dag jag läser. / I dag läser jag. | 2 | Verb second.
+M "I'm drinking": | Jag är dricker. / Jag dricker. | 2 | One verb.
+T We live in Uppsala. | Vi bor i Uppsala. | Normal order.
+T Now it's raining. | Nu regnar det. | **det** after the verb.
+B bok / anna / en / läser | Anna läser en bok. | "Anna is reading a book."
+@summary
+- The verb is second, whatever comes first.
+- Always a subject, always a verb.
+- **inte** after the verb.
+
+LESSON 7 | Subject Pronouns | Jag, du, han, hon, hen, den, det, vi, ni, de; spoken dom and contextual usage.
+@intro
+I, you, he, she, and **hen**, which leaves the gender open.
+@rules
+## The list
+- **jag, du, han, hon, hen, den / det, vi, ni, de**.
+## Sound
+- **jag** is usually "ya". **de** is said **dom**, and in relaxed writing also written **dom**.
+## den and det
+- **den** for **en**-words, **det** for **ett**-words.
+D slots Boken:the book | är:is | ny:new | Den är bra:it is good
+## hen
+- For a person whose gender is unknown or not important, or who prefers it. In dictionaries since 2015.
+## man
+- one, people: **Man säger tack.**
+## det for people
+- **Det är Anna.** It's Anna.
+@tables
+T Subject pronouns
+One | Several
+jag I | vi we
+du you | ni you
+han he, hon she, hen they (one person) | de they
+den, det it | de they
+@examples
+Jag är trött. = I'm tired.
+Du är snäll. = You're kind.
+Han är lång. = He's tall.
+Hon bor här. = She lives here.
+Vi har tid. = We have time.
+Kommer ni? = Are you coming? (several)
+De är hemma. = They're at home.
+Boken? Den är bra. = The book? It's good.
+Huset? Det är stort. = The house? It's big.
+Någon ringde, men hen sa inget namn. = Somebody rang, but they didn't give a name.
+Man får inte röka här. = You can't smoke here.
+Det är jag. = It's me.
+@transform
+> One and several
+Kommer du? = Are you coming? (one)
+Kommer ni? = Are you coming? (several)
+> Noun and pronoun
+Bilen är ny. = The car is new.
+Den är ny. = It's new.
+@dialogue
+A: Var är ni? = Where are you?
+B: Vi är i bilen. = We're in the car.
+A: Och var är bilen? = And where's the car?
+B: Den är på verkstaden. Den är trasig! = It's at the garage. It's broken!
+@mistakes
+Boken? Det är bra. | Boken? Den är bra. | **en bok: den**.
+Saying **de** as "dee" | dom | Written **de**.
+Mig är trött. | Jag är trött. | Subject form.
+@exercises
+F ___ är trött. (I) | Jag | Small inside a sentence.
+F Kommer ___? (you, several) | ni | Several.
+F Huset? ___ är stort. | Det | **ett hus**.
+F Bilen? ___ är ny. | Den | **en bil**.
+M **de** is pronounced: | dom / dee | 1 | Everywhere in normal speech.
+M **hen** refers to: | a person / a chicken | 1 | Any gender.
+T She lives here. | Hon bor här. | **hon**.
+T They are at home. | De är hemma. | **de**.
+B dag / i / inte / har / tid / vi | Vi har inte tid i dag. | "We don't have time today."
+@summary
+- **jag du han hon hen den det vi ni de**.
+- **de** sounds like **dom**.
+- **den** en-words, **det** ett-words; **man** people.
+
+LESSON 8 | To Be – Vara | Är, basic identity, status, profession and location; no person conjugation.
+@intro
+**Är**: am, are, is. One form for everybody.
+@rules
+## One form
+D slots Jag:any person | är:always är | trött:tired
+- In speech just "e".
+## Jobs without "a"
+- **Jag är student. Hon är läkare.** With an adjective: **en bra läkare**.
+## Feelings
+- **Jag är hungrig, törstig, trött.** But "I'm cold": **Jag fryser.** Age: **Jag är tjugo år.**
+## Place
+- **Vi är hemma.** Buildings and towns: **ligger** (lesson 27).
+## Answers
+- **Ja, det är jag.** Yes, I am. After a negative question: **Jo!**
+@tables
+T Four jobs of är
+Job | Example | English
+identity | Det är Anna. | That's Anna.
+occupation | Han är lärare. | He's a teacher.
+state | Vi är trötta. | We're tired.
+place | Hon är i Lund. | She's in Lund.
+@examples
+Jag är student. = I am a student.
+Hon är läkare. = She's a doctor.
+Hon är en bra läkare. = She's a good doctor.
+Jag är hungrig. = I'm hungry.
+Är du trött? = Are you tired?
+Nej, jag är inte trött. = No, I'm not tired.
+Var är Erik? = Where's Erik?
+Han är hemma. = He's at home.
+Vi är från Norge. = We're from Norway.
+Jag är tjugo år. = I'm twenty.
+Är du inte trött? Jo! = Aren't you tired? Yes, I am!
+Det är min bror. = That's my brother.
+@transform
+> Statement, negative, question
+Du är trött. = You're tired.
+Du är inte trött. = You're not tired.
+Är du trött? = Are you tired?
+> Plain, with an adjective
+Hon är lärare. = She's a teacher.
+Hon är en bra lärare. = She's a good teacher.
+@dialogue
+A: Är du läkare? = Are you a doctor?
+B: Nej, jag är student. = No, I'm a student.
+A: Är du inte trött? = Aren't you tired?
+B: Jo. Alltid! = Yes. Always!
+@mistakes
+Jag är en student. as a plain job | Jag är student. | No article.
+Är du inte trött? Ja! | Jo! | After a negative question.
+Jag är kall. for "I feel cold" | Jag fryser. | **kall** describes things.
+@exercises
+F Vi ___ hemma. | är | Always **är**.
+F ___ du trött? | Är | Verb first.
+F Jag är ___ trött. (not) | inte | After **är**.
+F Är du inte hungrig? ___! (yes, I am) | Jo | After a negative.
+M "He's a teacher": | Han är en lärare. / Han är lärare. | 2 | No article.
+M "I'm cold": | Jag fryser. / Jag är kall. | 1 | A feeling.
+T I am a student. | Jag är student. | No article.
+T We are from Sweden. | Vi är från Sverige. | **från**.
+B en / mycket / läkare / är / bra / hon | Hon är en mycket bra läkare. | "She's a very good doctor."
+@summary
+- **är** for everybody.
+- Jobs without **en**.
+- **ja, nej, jo**.
+
+LESSON 9 | Nouns and Gender | Common gender en and neuter ett; grammatical versus natural gender and exceptions.
+@intro
+Every noun is an **en**-word or an **ett**-word. About three quarters are **en**.
+@rules
+## Two genders
+- **en**: **en bil, en man, en kvinna**. **ett**: **ett hus, ett barn, ett äpple**.
+D slots ett:article | stort:big, with t | hus:house
+## A little help
+- People and animals mostly **en**, but **ett barn** a child, **ett djur** an animal. **-a** words: **en flicka**. **-ing, -het, -else, -tion**: **en**. **-ande, -um**: **ett**.
+## Why it matters
+- "the", adjectives, **den / det** all follow it.
+## Learn together
+- "ett hus", never just "hus".
+## one = en, ett
+- **en bil** a car, one car.
+@tables
+T Learn with the article
+en | ett
+en bil car | ett hus house
+en bok book | ett bord table
+en stol chair | ett äpple apple
+en dag day | ett år year
+en stad town | ett land country
+@examples
+en bil = a car
+ett hus = a house
+en bok = a book
+ett bord = a table
+en kvinna = a woman
+ett barn = a child
+en stad = a town
+ett land = a country
+Jag har en bil. = I have a car.
+Vi har ett barn. = We have a child.
+Är det en katt? = Is that a cat?
+Det är ett museum. = That's a museum.
+@transform
+> en becomes den, ett becomes det
+Jag har en bil. Den är ny. = I have a car. It's new.
+Jag har ett hus. Det är nytt. = I have a house. It's new.
+> Statement and question
+Det är en bok. = That's a book.
+Är det en bok? = Is that a book?
+@dialogue
+A: Vad är det? = What's that?
+B: Det är ett äpple. = It's an apple.
+A: Och det? = And that?
+B: Det är en telefon med ett äpple! = That's a phone with an apple!
+@mistakes
+en hus | ett hus | Neuter.
+en barn | ett barn | A person, but **ett**.
+ett stad | en stad | Common.
+@exercises
+F ___ hus | ett | Neuter.
+F ___ bil | en | Common.
+F ___ barn | ett | Learn by heart.
+F Jag har ___ bok. | en | Common.
+M Most Swedish nouns are: | ett-words / en-words | 2 | About three in four.
+M Words in **-ing** are: | en / ett | 1 | **en tidning**, a newspaper.
+T a child | ett barn | Neuter.
+T I have an apple. | Jag har ett äpple. | Neuter.
+B ett / stort / hus / vi / har | Vi har ett stort hus. | "We have a big house."
+@summary
+- **en** or **ett**: learn it with the noun.
+- It decides "the", adjectives and **den / det**.
+
+LESSON 10 | Singular and Plural | Regular plural groups -or/-ar/-er/-n/zero and irregular stem changes.
+@intro
+Girls, boys, parties, apples, houses: five plural patterns, and the gender helps you choose.
+@rules
+## en-words
+- **-a: -or**: **flicka: flickor**. **-e** and many short ones: **-ar**: **pojke: pojkar, bil: bilar**. Many others, foreign words: **-er**: **fest: fester, student: studenter**.
+## ett-words
+- Vowel at the end: **-n**: **äpple: äpplen**. Consonant: nothing: **hus: hus, barn: barn**.
+D slots en flicka:one | två flickor:two
+## New vowel
+- **man: män, bok: böcker, stad: städer, hand: händer, natt: nätter, fot: fötter, tand: tänder, son: söner, bror: bröder, mor: mödrar**.
+## -are
+- no ending: **en lärare: två lärare**.
+@tables
+T Five patterns
+Ending | One | Several
+-or | en flicka | flickor
+-ar | en bil | bilar
+-er | en fest | fester
+-n | ett äpple | äpplen
+none | ett hus | hus
+@examples
+två flickor = two girls
+tre bilar = three cars
+många fester = many parties
+fem äpplen = five apples
+fyra hus = four houses
+två barn = two children
+kvinnor och män = women and men
+många böcker = many books
+Jag har två bröder. = I have two brothers.
+Var är mina skor? = Where are my shoes?
+Mina händer är kalla. = My hands are cold.
+sju dagar = seven days
+@transform
+> One and two
+en flicka = a girl
+två flickor = two girls
+> No ending
+ett år = one year
+två år = two years
+> New vowel
+en bok = a book
+två böcker = two books
+@dialogue
+A: Har ni barn? = Do you have children?
+B: Ja, två pojkar och en flicka. = Yes, two boys and a girl.
+A: Och husdjur? = And pets?
+B: Tre katter, två hundar och åtta fiskar! = Three cats, two dogs and eight fish!
+@mistakes
+två huser | två hus | No ending.
+två boker | två böcker | New vowel.
+två flickar | två flickor | **-a: -or**.
+@exercises
+F två flick___ | or | **-a: -or**.
+F tre bil___ | ar | **-ar**.
+F fem äpple___ | n | **ett**, vowel.
+F två b___cker (books) | ö | New vowel.
+F många fest___ | er | **-er**.
+M "two children": | två barn / två barnar | 1 | No ending.
+M "men": | manar / män | 2 | New vowel.
+T three houses | tre hus | No ending.
+T two teachers | två lärare | **-are** stays.
+B har / små / jag / två / barn | Jag har två små barn. | "I have two small children."
+@summary
+- **en**: **-or, -ar, -er**; **ett**: **-n** or nothing.
+- **män, böcker, städer, händer**.
+- Learn: **en bok, böcker**.
+
+LESSON 11 | Definite and Indefinite Articles | En/ett, suffix -en/-et, plural definite suffixes and article omission.
+@intro
+Swedish puts "the" at the end: **en bil, bilen; ett hus, huset**.
+@rules
+## One
+- **en**-words **-en**, after a vowel **-n**: **bilen, flickan**. **ett**-words **-et**, after a vowel **-t**: **huset, äpplet**.
+D slots en bil:a car | bilen:the car
+## Several
+- After **-or, -ar, -er**: **-na**: **flickorna, bilarna, festerna**. After **-n**: **-a**: **äpplena**. No plural ending: **-en**: **husen, barnen**; **-are**: **lärarna**.
+## Careful
+- **husen** = the houses, **huset** = the house.
+## No article
+- **Hon är läkare. Han spelar gitarr. Jag gillar kaffe.**
+## With "the" where English has none
+- **Livet är kort.** Life is short.
+@tables
+T Four forms
+a | the | several | the (several)
+en flicka | flickan | flickor | flickorna
+en bil | bilen | bilar | bilarna
+en fest | festen | fester | festerna
+ett äpple | äpplet | äpplen | äpplena
+ett hus | huset | hus | husen
+@examples
+Jag ser pojken. = I see the boy.
+Bilen är röd. = The car is red.
+Huset är gammalt. = The house is old.
+Barnen leker. = The children are playing.
+Var är böckerna? = Where are the books?
+Kaffet är varmt. = The coffee is hot.
+Stäng dörren! = Close the door!
+Katten sover. = The cat is asleep.
+Han spelar gitarr. = He plays the guitar.
+Livet är kort. = Life is short.
+Solen skiner. = The sun is shining.
+Flickorna sjunger. = The girls are singing.
+@transform
+> a and the
+en pojke = a boy
+pojken = the boy
+> Four forms
+ett hus = a house
+huset = the house
+två hus = two houses
+husen = the houses
+@dialogue
+A: Var är nyckeln? = Where's the key?
+B: Vilken nyckel? = Which key?
+A: Nyckeln till bilen! = The key to the car!
+B: Den ligger i bilen. Och dörren är låst! = It's in the car. And the door is locked!
+@mistakes
+den bil for "the car" | bilen | Tail.
+en bilen | bilen | Either **en** or **-en**.
+husen for "the house" | huset | **husen**: the houses.
+@exercises
+F bil___ (the car) | en | **en bil**.
+F hus___ (the house) | et | **ett hus**.
+F flick___ (the girl) | an | After a vowel only **-n**.
+F bilar___ (the cars) | na | Several.
+F barn___ (the children) | en | No plural ending before.
+M "the apple": | äpplen / äpplet | 2 | **ett**, vowel: **-t**.
+M "He plays the guitar": | Han spelar gitarren. / Han spelar gitarr. | 2 | No article.
+T I see the boy. | Jag ser pojken. | After **-e**: **-n**.
+T The books are old. | Böckerna är gamla. | **-na**.
+B trädgården / barnen / leker / i | Barnen leker i trädgården. | "The children are playing in the garden."
+@summary
+- **-en / -n, -et / -t**; several **-na, -a, -en**.
+- **huset** the house, **husen** the houses.
+- No article: jobs, instruments, things in general.
+
+LESSON 12 | Adjectives | En-form, ett-form, plural -a, predicative agreement and common irregulars.
+@intro
+**Stor, stort, stora**: big in three sizes.
+@rules
+## Three forms
+- **en stor bil, ett stort hus, stora bilar**.
+D slots ett:neuter | stort:adjective + t | hus:noun
+## After är too
+- **Huset är stort. Bilarna är stora.**
+## Small changes
+- **ny: nytt, vit: vitt, röd: rött, god: gott, bra: bra, bra**. **-en, -el, -er** lose e: **vacker: vackra, gammal: gamla**.
+## No -t
+- **ett rosa hus** (never changes), **svart: svart, trött: trött**.
+## liten
+- **en liten bil, ett litet hus, små bilar**; "the small": **lilla**.
+@tables
+T Forms
+en | ett | several
+stor | stort | stora
+ny | nytt | nya
+röd | rött | röda
+vacker | vackert | vackra
+liten | litet | små
+bra | bra | bra
+@examples
+en stor bil = a big car
+ett stort hus = a big house
+stora hus = big houses
+Kaffet är varmt. = The coffee is hot.
+Vattnet är kallt. = The water is cold.
+De är trötta. = They're tired.
+en gammal man = an old man
+gamla böcker = old books
+ett litet barn = a small child
+små barn = small children
+en vacker stad = a beautiful town
+ett svenskt namn = a Swedish name
+@transform
+> One adjective, three nouns
+en bra bok = a good book
+ett bra råd = a piece of good advice
+bra vänner = good friends
+> Before the noun, after är
+ett kallt land = a cold country
+Landet är kallt. = The country is cold.
+@dialogue
+A: Är huset nytt? = Is the house new?
+B: Nej, det är gammalt. Men det är vackert! = No, it's old. But it's beautiful!
+A: Och rummen? = And the rooms?
+B: Små. Mycket små! = Small. Very small!
+@mistakes
+ett stor hus | ett stort hus | Neuter.
+De är trött. | De är trötta. | Several.
+litna barn | små barn | Several: **små**.
+@exercises
+F ett stor___ hus | t | Neuter.
+F stor___ bilar | a | Several.
+F Huset är ny___. | tt | Double **t**.
+F två ___ barn (small) | små | Several of **liten**.
+F vack___ blommor (beautiful) | ra | Loses e.
+M "a red house": | ett rödt hus / ett rött hus | 2 | **röd: rött**.
+M "They are happy": | De är glada. / De är glad. | 1 | Several.
+T a red car | en röd bil | Common.
+T The water is cold. | Vattnet är kallt. | **vatten** is neuter.
+B hus / vi / gammalt / ett / i / bor | Vi bor i ett gammalt hus. | "We live in an old house."
+@summary
+- **stor, stort, stora**, before the noun and after **är**.
+- **nytt, rött, vitt**; **bra** never changes.
+- **liten, litet, små**.
+
+LESSON 13 | Double Definiteness | Den/det/de + adjective + definite noun, e.g., den stora boken; possessive contrast.
+@intro
+**Den stora boken**: "the big book-the". Swedish says "the" twice, and it's right.
+@rules
+## The pattern
+D slots den:the | stora:big, -a | boken:book with a tail
+- **det stora huset, de stora bilarna**.
+## Adjective in -a
+- always; about a male person also **-e**: **den gamle mannen**. "Small": **den lilla flickan, de små barnen**.
+## After possessives: no tail
+- **min nya bil, Annas gamla hus**.
+D slots min:my | nya:new, -a | bil:no tail
+## Without den
+- Some names and fixed phrases: **Röda korset, hela dagen, förra veckan**.
+## Compare
+- Danish says "the" only once: "den store bog".
+@tables
+T One "the" or two
+Plain | With adjective | With my
+bilen | den nya bilen | min nya bil
+huset | det nya huset | mitt nya hus
+bilarna | de nya bilarna | mina nya bilar
+@examples
+den röda bilen = the red car
+det gamla huset = the old house
+de små barnen = the small children
+den lilla flickan = the little girl
+Jag tar den blå. = I'll take the blue one.
+min nya cykel = my new bike
+Annas gamla bil = Anna's old car
+hela dagen = all day
+den första dagen = the first day
+det stora problemet = the big problem
+Ser du den vita katten? = Do you see the white cat?
+De nya grannarna är trevliga. = The new neighbours are nice.
+@transform
+> Add an adjective
+boken = the book
+den stora boken = the big book
+> the and my
+den nya bilen = the new car
+min nya bil = my new car
+> a and the
+ett gammalt hus = an old house
+det gamla huset = the old house
+@dialogue
+A: Vilken cykel är din? = Which bike is yours?
+B: Den röda. = The red one.
+A: Den nya eller den gamla? = The new one or the old one?
+B: Den utan hjul! = The one without wheels!
+@mistakes
+den röda bil | den röda bilen | Two "the".
+min nya bilen | min nya bil | No tail after **min**.
+det gammalt huset | det gamla huset | Always **-a**.
+@exercises
+F den röda bil___ | en | Tail.
+F ___ gamla huset | det | Neuter.
+F ___ nya böckerna | de | Several.
+F den stor___ boken | a | After "the".
+F den ___ flickan (little) | lilla | One.
+M "my new car": | min nya bil / min nya bilen | 1 | No tail.
+M "the big house": | det stora hus / det stora huset | 2 | Two "the".
+T the small children | de små barnen | **små**, tail.
+T I'll take the red one. (a car) | Jag tar den röda. | No noun needed.
+B den / vita / sover / katten | Den vita katten sover. | "The white cat is asleep."
+@summary
+- **den / det / de** + **-a** + noun with tail.
+- After **min, Annas**: **-a**, no tail.
+- **hela dagen, förra veckan** without **den**.
+
+LESSON 14 | Numbers and Ordinals | Cardinals, ordinals, prices, dates, time and forms such as en/ett, första and andra.
+@intro
+One to a thousand, prices, the clock and dates. Then a review of Part 1.
+@rules
+## 0–20
+- **noll, ett / en, två, tre, fyra, fem, sex, sju, åtta, nio, tio, elva, tolv, tretton, fjorton, femton, sexton, sjutton, arton, nitton, tjugo**.
+## Tens
+- **trettio, fyrtio, femtio, sextio, sjuttio, åttio, nittio, hundra, tusen**. As in English: **tjugofem** 25. In speech **-io** is often just **-i**.
+D slots tjugo:twenty | fem:five | tjugofem:twenty-five
+## Which one?
+- **första, andra, tredje, fjärde, femte, sjätte, sjunde, åttonde, nionde, tionde**.
+## Clock
+- **Klockan är tre. halv tre** = 2:30! **kvart över tre, kvart i tre**.
+## Dates
+- **den femte maj**. Year: **nittonhundranittio** 1990, **tjugohundratjugo** 2020.
+@tables
+T The clock
+Time | Swedish
+3:00 | klockan tre
+3:15 | kvart över tre
+3:30 | halv fyra
+3:45 | kvart i fyra
+@examples
+tjugofem = twenty-five
+femtio kronor = fifty kronor
+sextiosju = sixty-seven
+hundratio = a hundred and ten
+Vad är klockan? = What time is it?
+Klockan är halv tre. = It's half past two.
+Klockan är kvart i åtta. = It's a quarter to eight.
+Vad kostar det? = How much is it?
+Det kostar nittiofem kronor. = It's ninety-five kronor.
+den tredje dagen = the third day
+Jag fyller år den femte maj. = My birthday is on the fifth of May.
+en krona och ett äpple = one krona and one apple
+@transform
+> Clock: look ahead
+Klockan är två. = It's two o'clock.
+Klockan är halv tre. = It's half past two.
+> Review: a, the, the + adjective
+ett hus = a house
+huset = the house
+det röda huset = the red house
+@dialogue
+A: Vad kostar äpplena? = How much are the apples?
+B: Fyra kronor styck. = Four kronor each.
+A: Jag tar tio. = I'll take ten.
+B: Det blir fyrtio kronor. = That's forty kronor.
+A: Här är femtio! = Here's fifty!
+@mistakes
+halv tre for 3:30 | halv fyra | Half on the way to four.
+femochtjugo | tjugofem | As in English.
+en äpple | ett äpple | One: by gender.
+@exercises
+F tjugo___ (25) | fem | Tens first.
+F Klockan är ___ tre. (2:30) | halv | Half of the third hour.
+F den tred___ dagen | je | Third.
+F Klockan är kvart ___ åtta. (7:45) | i | To.
+M 18 is: | arton / åttio | 1 | **åttio** is 80.
+M "It's half past three": | halv tre / halv fyra | 2 | Look ahead.
+T seventy-two | sjuttiotvå | One word.
+T Review: the old car | den gamla bilen | Two "the".
+T Review: I don't drink coffee. | Jag dricker inte kaffe. | **inte** after the verb.
+B femte / maj / dag / den / är / i / det | I dag är det den femte maj. | "Today is the fifth of May."
+@summary
+- **tjugofem, sextiosju**: tens first.
+- **halv tre** = 2:30.
+- **första, andra, tredje; den femte maj**.
+- Part 1: verb second, **en / ett**, tails, **den stora boken**.

@@ -1,0 +1,884 @@
+PART 3 | Past, Future and Commands | Lower intermediate
+
+LESSON 31 | Compound Perfect – Perfectul Compus | Am/ai/a/am/ați/au + participle as the common completed past.
+@intro
+**Am mâncat.** I ate, I have eaten. One past for most of daily life, built with a short "have".
+@rules
+## The form
+D slots am:have | mâncat:eaten
+- **am, ai, a, am, ați, au** + participle. Careful: **a** (not **are**), **am** also for "we" (not **avem**), **ați** (not **aveți**).
+## The participle never changes
+- **Maria a plecat. Ei au plecat.**
+## Not
+- **n-am mâncat, n-ai văzut, n-a venit**.
+## Question
+- Voice only: **Ai mâncat?**
+## I ate or I have eaten
+- Both: **Ieri am mâncat pește. Am mâncat deja.**
+## With all verbs
+- Also movement: **Am venit.** Never "to be".
+@tables
+T The past
+Person | Yes | No
+eu | am venit | n-am venit
+tu | ai venit | n-ai venit
+el, ea | a venit | n-a venit
+noi | am venit | n-am venit
+voi, dvs. | ați venit | n-ați venit
+ei, ele | au venit | n-au venit
+@examples
+Am mâncat. = I've eaten.
+Ieri am lucrat. = I worked yesterday.
+Maria a plecat. = Maria has left.
+Am fost la mare. = I was at the seaside.
+Ai văzut filmul? = Have you seen the film?
+N-am înțeles. = I didn't understand.
+Ce ai spus? = What did you say?
+Au venit cu trenul. = They came by train.
+Am cumpărat pâine. = I bought some bread.
+Unde ați fost? = Where have you been?
+El a uitat cheia. = He forgot the key.
+Am băut deja cafea. = I've already had coffee.
+@transform
+> Today and yesterday
+Azi lucrez. = I'm working today.
+Ieri am lucrat. = I worked yesterday.
+> Statement, negative, question
+Ai mâncat. = You've eaten.
+N-ai mâncat. = You haven't eaten.
+Ai mâncat? = Have you eaten?
+@dialogue
+A: Ce ai făcut ieri? = What did you do yesterday?
+B: M-am trezit devreme și am mers la birou. = I woke up early and went to the office.
+A: Ieri a fost duminică! = Yesterday was Sunday!
+B: Da. Am aflat acolo. = Yes. I found out there.
+@mistakes
+Maria are plecat. | Maria a plecat. | Short **a**.
+Noi avem mâncat. | Noi am mâncat. | Short **am**.
+Sunt venit. | Am venit. | Always "have".
+@exercises
+F Eu ___ mâncat. | am | I.
+F Ea ___ plecat. | a | Not **are**.
+F Voi ___ venit târziu. | ați | You.
+F Ei ___ cumpărat o casă. | au | They.
+F N-___ înțeles. (I) | am | Negative.
+M "We ate": | Avem mâncat. / Am mâncat. | 2 | Short form.
+T I saw the film. | Am văzut filmul. | **văzut**.
+T Did you understand? (friendly) | Ai înțeles? | Voice.
+B cumpărat / ieri / am / bilete / două | Ieri am cumpărat două bilete. | "Yesterday I bought two tickets."
+@summary
+- **am ai a am ați au** + participle, unchanged, for all verbs.
+- Negative **n-am, n-ai, n-a…**
+- "I did" and "I have done".
+
+LESSON 32 | Past Participles | Forms across conjugation groups, frequent irregulars, fixed active perfect participle and passive agreement.
+@intro
+**-at, -ut, -it, -s**: the participle is the key to the past, the passive and more.
+@rules
+## By group
+- **-a: -at**: **lucrat, cântat, mâncat**. **-ea: -ut**: **văzut** (a vedea), **putut, vrut, avut**. **-i: -it**: **dormit, vorbit, venit**. **-î: -ât**: **hotărât** decided, **coborât**.
+## Verbs in -e: two ways
+D slots mers:gone, from a merge | făcut:done, from a face
+- **-ut**: **făcut, cerut, crezut, început, cunoscut, băut** (a bea). **-s**: **mers, scris, zis, spus, pus, închis, deschis, ales, râs**. **-t**: **rupt, copt, fript, fiert**.
+## Irregular
+- **fost** (a fi), **dat, luat, stat, știut**.
+## With "have": fixed
+- **Ea a scris.**
+## With "be": agrees
+- **Ușa e închisă. Magazinele sunt închise.**
+@tables
+T Participles to know
+Verb | Participle | English
+a fi | fost | been
+a face | făcut | done
+a merge | mers | gone
+a scrie | scris | written
+a spune | spus | said
+a vedea | văzut | seen
+a lua | luat | taken
+@examples
+Am scris o scrisoare. = I've written a letter.
+Ce ai făcut? = What have you done?
+Am luat trenul. = I took the train.
+Unde ai pus cheile? = Where did you put the keys?
+Am crezut că ești acasă. = I thought you were at home.
+Ușa e închisă. = The door is closed.
+Magazinul e deschis. = The shop is open.
+Magazinele sunt închise. = The shops are closed.
+Filmul a început. = The film has started.
+Ne-am cunoscut la Iași. = We met in Iași.
+Am hotărât să plecăm. = We decided to leave.
+N-am putut dormi. = I couldn't sleep.
+@transform
+> Action and state
+Am închis ușa. = I closed the door.
+Ușa e închisă. = The door is closed.
+> Agreement only with "be"
+Maria a închis magazinul. = Maria closed the shop.
+Magazinele sunt închise. = The shops are closed.
+@dialogue
+A: Ai închis ușa? = Did you close the door?
+B: Am închis-o. = I closed it.
+A: Și geamurile? = And the windows?
+B: Sunt închise. Dar cheia e înăuntru! = They're closed. But the key is inside!
+@mistakes
+am merget | am mers | **a merge: mers**.
+Maria a plecată. | Maria a plecat. | With "have" no agreement.
+Ușa e închis. | Ușa e închisă. | With "be" it agrees.
+@exercises
+F a scrie: am ___ | scris | **-s**.
+F a face: am ___ | făcut | **-ut**.
+F a dormi: am dorm___ | it | **-i**.
+F a lucra: am lucr___ | at | **-a**.
+F Ușa e închis___. | ă | Agrees.
+M The participle of **a fi**: | fit / fost | 2 | Irregular.
+T I took the bus. | Am luat autobuzul. | **a lua**.
+T The shop is closed. | Magazinul e închis. | Neuter.
+B filmul / crezut / am / a / început / că | Am crezut că filmul a început. | "I thought the film had started."
+@summary
+- **-at, -ut, -it, -ât; -s, -t**.
+- **fost, făcut, mers, scris, spus, pus, văzut, luat, dat**.
+- Fixed with **a avea**, agreeing with **a fi**.
+
+LESSON 33 | Imperfect Past – Imperfectul | Habitual action, background, description and ongoing situations; conjugation and stem changes.
+@intro
+**Mergeam, lucram, dormeam**: the past as a scene or a habit.
+@rules
+## Endings
+D slots mergea:stem | m:I, we
+- **-m, -i, -, -m, -ți, -u**: verbs in **-a**: **lucram, lucrai, lucra, lucram, lucrați, lucrau**; the others with **-ea-**: **mergeam, mergeai, mergea, mergeam, mergeați, mergeau**. Verbs like **a ști, a scrie**: **știam, scriam**.
+## Same form
+- I = we: **lucram**.
+## Irregular: only a fi
+- **eram, erai, era, eram, erați, erau**. Also **a da: dădeam, a sta: stăteam, a vrea: voiam** (also **vream**).
+## Use
+- Scene: **Ploua.** It was raining. Habit: **În fiecare vară mergeam la mare.** State: **Eram obosit.** Going on: **Dormeam când ai sunat.**
+@tables
+T Imperfect
+Person | a lucra | a merge | a fi
+eu | lucram | mergeam | eram
+tu | lucrai | mergeai | erai
+el, ea | lucra | mergea | era
+noi | lucram | mergeam | eram
+voi | lucrați | mergeați | erați
+ei, ele | lucrau | mergeau | erau
+@examples
+Ploua. = It was raining.
+Eram obosită. = I was tired. (a woman)
+În fiecare vară mergeam la mare. = Every summer we used to go to the seaside.
+Dormeam când ai sunat. = I was asleep when you rang.
+Locuiam în Cluj. = I used to live in Cluj.
+Ce făceai? = What were you doing?
+Copiii se jucau afară. = The children were playing outside.
+Bunica făcea pâine. = Grandma used to make bread.
+Voiam să te întreb ceva. = I wanted to ask you something.
+Nu știam asta. = I didn't know that.
+Avea douăzeci de ani. = She was twenty.
+Era frig și erau puțini oameni. = It was cold and there were few people.
+@transform
+> Now and then
+Locuiesc în Cluj. = I live in Cluj.
+Locuiam în Cluj. = I used to live in Cluj.
+> Statement, negative, question
+Dormeai. = You were asleep.
+Nu dormeai. = You weren't asleep.
+Dormeai? = Were you asleep?
+@dialogue
+A: Ce făceai la opt? = What were you doing at eight?
+B: Mă uitam la televizor. = I was watching TV.
+A: Și eu te așteptam la cinema! = And I was waiting for you at the cinema!
+B: Vai! Credeam că e mâine. = Oh no! I thought it was tomorrow.
+@mistakes
+Eu lucra. | Eu lucram. | I: **-m**.
+Ei era acasă. | Ei erau acasă. | They: **-u**.
+A plouat când am ieșit. for the scene | Ploua când am ieșit. | Background.
+@exercises
+F Eu dorme___. | am | I.
+F Ei lucra___. | u | They.
+F Tu ___ acasă? (were) | erai | **a fi**.
+F Ea ___ douăzeci de ani. | avea | State.
+F Noi merge___ la mare. | am | Like "I".
+M **lucram** can be: | I and we / I and they | 1 | Same form.
+T It was cold. | Era frig. | State.
+T I didn't know. | Nu știam. | State.
+B făcea / în / fiecare / bunica / pâine / zi | Bunica făcea pâine în fiecare zi. | "Grandma used to make bread every day."
+@summary
+- **-am, -ai, -a, -am, -ați, -au; -eam, -eai, -ea…**
+- **eram, erai, era, eram, erați, erau; voiam, dădeam, stăteam**.
+- Scene, habit, state, going on.
+
+LESSON 34 | Perfect Compus vs Imperfect | Completed events versus habits/background and context-dependent meaning.
+@intro
+The film and the photo: imperfect for what was going on, perfect for what happened.
+@rules
+## Together
+D slots Dormeam:scene, imperfect | când:when | ai sunat:event, perfect
+## A chain of events
+- Perfect, perfect: **A deschis ușa și a intrat.**
+## How long, how many times
+- Finished stretch: perfect: **Am locuit acolo doi ani. Am sunat de trei ori.** Habit without number: imperfect: **Sunam des.**
+## Meaning changes
+- **știam** I knew, **am știut** I knew (the answer); **voiam** I wanted, **am vrut** I wanted (and tried); **puteam** I could, was able; **am putut** I managed; **aveam** I had, **am avut** I had, got.
+## Polite wanted
+- **Voiam să vă întreb…** I wanted to ask you: softer than **vreau**.
+@tables
+T Scene or event?
+Question | Tense | Example
+What was it like? | imperfect | Era târziu.
+What was going on? | imperfect | Ploua.
+What happened? | perfect | Am căzut.
+How long in all? | perfect | Am așteptat o oră.
+@examples
+Dormeam când ai sunat. = I was asleep when you rang.
+Am dormit opt ore. = I slept for eight hours.
+A deschis ușa și a intrat. = He opened the door and came in.
+Era târziu, așa că am plecat. = It was late, so I left.
+Am locuit acolo doi ani. = I lived there for two years.
+Când eram mic, locuiam la țară. = When I was little, I lived in the country. (a man)
+Voiam să plec, dar a început să plouă. = I wanted to leave, but it started raining.
+Am sunat de trei ori. = I rang three times.
+În timp ce găteam, a sunat telefonul. = While I was cooking, the phone rang.
+N-am putut să vin. = I couldn't come.
+Nu știam că ești aici. = I didn't know you were here.
+Am aflat ieri. = I found out yesterday.
+@transform
+> From scene to event
+Maria gătea. = Maria was cooking.
+Maria gătea când a venit Ion. = Maria was cooking when Ion came.
+Maria a gătit. = Maria cooked.
+> Habit and once
+Mergeam des la mare. = I often used to go to the seaside.
+Anul trecut am mers la mare. = Last year I went to the seaside.
+@dialogue
+A: Ce s-a întâmplat? = What happened?
+B: Mergeam pe stradă și cineva mi-a furat geanta. = I was walking down the street and somebody stole my bag.
+A: L-ați văzut? = Did you see him?
+B: Da. Purta o căciulă roșie și a fugit spre metrou. = Yes. He was wearing a red hat and ran off towards the underground.
+@mistakes
+Locuiam acolo doi ani. for the finished stretch | Am locuit acolo doi ani. | How long in all.
+În timp ce am gătit, suna telefonul. for one ring | În timp ce găteam, a sunat telefonul. | Scene, event.
+Când am fost mic, am locuit la țară. | Când eram mic, locuiam la țară. | State.
+@exercises
+F Dorm___ când ai sunat. (I) | eam | Scene.
+F A deschis ușa și ___ intrat. | a | Event.
+F ___ târziu. (it was) | Era | State.
+F Am sunat de trei ___. | ori | Number: perfect.
+M "I waited for an hour": | Așteptam o oră. / Am așteptat o oră. | 2 | Finished stretch.
+M **În timp ce** usually goes with the: | imperfect / perfect | 1 | Scene.
+T It was raining when we left. | Ploua când am plecat. | Scene + event.
+T I didn't know you were ill. (to a man) | Nu știam că ești bolnav. | State; Romanian keeps the present.
+B la / eram / locuiam / țară / când / mică | Când eram mică, locuiam la țară. | "When I was little, I lived in the country." (a woman)
+@summary
+- Imperfect: scene, habit, state. Perfect: events, stretches, counted times.
+- **În timp ce** + imperfect.
+- **voiam** polite; **am putut** managed.
+
+LESSON 35 | Present and Past Continuous Meanings | Simple present or imperfect; acum, chiar atunci and constructions such as în timp ce; no obligatory separate progressive conjugation.
+@intro
+"I am reading" and "I read": **citesc**. For "right now" add a word.
+@rules
+## Now
+D slots Acum:now | citesc:I'm reading
+- **acum**, **chiar acum** right now, **tocmai**: **Tocmai mănânc.** I'm just eating; with the past "just now": **Tocmai a plecat.** He's just left.
+## Then
+- Imperfect + **atunci, tocmai, în timp ce**: **Tocmai mâncam când…**
+## For some time: de
+- Present + **de**: **Locuiesc aici de doi ani.** I've been living here for two years. **Învăț română din ianuarie.** Since January.
+## How long?
+- **De când? De cât timp?**
+## Still
+- **încă, tot**: **Încă plouă. Tot aici ești?**
+## Busy
+- **Sunt pe cale să plec.** I'm about to leave.
+@tables
+T One form, several Englishes
+English | Romanian
+I read a lot. | Citesc mult.
+I'm reading now. | Acum citesc.
+I've been reading for an hour. | Citesc de o oră.
+I was reading. | Citeam.
+@examples
+Acum mănânc. = I'm eating now.
+Locuiesc aici de doi ani. = I've been living here for two years.
+De când înveți română? = How long have you been learning Romanian?
+Învăț română din ianuarie. = I've been learning Romanian since January.
+Încă plouă. = It's still raining.
+Tocmai a plecat. = He's just left.
+La opt mă uitam la un film. = At eight I was watching a film.
+Așteptăm de o oră. = We've been waiting for an hour.
+Tocmai ieșeam când ai sunat. = I was just going out when you rang.
+Ne cunoaștem de zece ani. = We've known each other for ten years.
+Ce faci acolo? = What are you doing there?
+Mâine plec la Iași. = I'm leaving for Iași tomorrow.
+@transform
+> General, now, for some time
+Învăț română. = I'm learning Romanian.
+Acum învăț română. = I'm learning Romanian now.
+Învăț română de un an. = I've been learning Romanian for a year.
+> Now and then
+Gătesc. = I'm cooking.
+Găteam. = I was cooking.
+@dialogue
+A: Bună, te deranjez? = Hi, am I disturbing you?
+B: Puțin. Tocmai gătesc. = A little. I'm just cooking.
+A: De când gătești? = How long have you been cooking?
+B: De două ore. Și încă nu e gata! = For two hours. And it still isn't ready!
+@mistakes
+Sunt citesc. | Citesc. | No "am".
+Am locuit aici de doi ani. if you still do | Locuiesc aici de doi ani. | Present.
+Învăț română pentru un an. | Învăț română de un an. | **de**.
+@exercises
+F Locuiesc aici ___ doi ani. | de | Still true.
+F Învăț română ___ ianuarie. (since) | din | Starting month.
+F ___ plouă. (still) | Încă | Or **tot**.
+F ___ a plecat. (just) | Tocmai | A moment ago.
+M "I've been waiting for an hour": | Am așteptat o oră. / Aștept de o oră. | 2 | Present + **de**.
+T What are you doing now? (friendly) | Ce faci acum? | Present.
+T We've been living here for ten years. | Locuim aici de zece ani. | **de**.
+B de / română / înveți / când | De când înveți română? | "How long have you been learning Romanian?"
+@summary
+- One present; **acum, tocmai** make it "right now".
+- **de** for, **din** since: with the present.
+- Past: imperfect.
+
+LESSON 36 | Simple Perfect – Perfectul Simplu | Conjugation and narrative usage; literary and regional conversational use, especially in parts of Oltenia.
+@intro
+**Făcui, venii**: a past you'll meet in novels and in the south-west of the country. Learn to recognise it.
+@rules
+## Where?
+- Written stories: third person **zise** he said, **plecă** he left. Spoken: in parts of **Oltenia**, for things done today.
+## Forms
+D slots merse:stem | i:I
+- **-i, -și, -, -răm, -răți, -ră**: **a lucra: lucrai, lucrași, lucră, lucrarăm, lucrarăți, lucrară**; **a face: făcui, făcuși, făcu, făcurăm…**; **a merge: mersei, merseși, merse, merserăm…**
+## Instead
+- Everywhere: **am făcut, a zis, a plecat**.
+## Trap
+- **lucrai**: simple perfect "I worked", but also imperfect "you were working". **lucră** he worked, **lucra** he was working.
+@tables
+T In a novel and in speech
+In a novel | In speech | English
+zise | a zis | he said
+plecă | a plecat | he left
+făcu | a făcut | he did
+merse | a mers | he went
+văzu | a văzut | he saw
+fură | au fost | they were
+@examples
+„Vino!“, zise ea. = "Come!" she said. (written)
+Ion se ridică și plecă. = Ion got up and left. (written)
+Fata deschise ușa. = The girl opened the door. (written)
+A zis „vino“. = She said "come". (spoken)
+Văzu o lumină. = He saw a light. (written)
+Mâncași? = Have you eaten? (Oltenia, said of today)
+Venii acum. = I've just come. (Oltenia)
+Se făcu noapte. = Night fell. (written)
+Au intrat în casă. = They went into the house.
+Intrară în casă. = They went into the house. (written)
+Regele muri, iar fiul lui deveni rege. = The king died and his son became king. (written)
+Nu răspunse nimeni. = Nobody answered. (written)
+@transform
+> Novel and speech
+Ion plecă. = Ion left. (written)
+Ion a plecat. = Ion left.
+> Several
+Copiii plecară. = The children left. (written)
+Copiii au plecat. = The children left.
+@dialogue
+A: Ce citești? = What are you reading?
+B: O poveste: „Și prințul plecă în lume.“ = A story: "And the prince went out into the world."
+A: Plecă? = He leaves?
+B: A plecat! Așa se scrie în povești. = He left! That's how they write in stories.
+@mistakes
+Using **plecai** in Bucharest | am plecat | Normal everywhere.
+plecă read as "he leaves" | he left | The present is **pleacă**.
+lucră taken for **lucra** | he worked, he was working | Stress and **ă**.
+@exercises
+M **zise** means: | he said / he says | 1 | Written past.
+M In spoken standard Romanian you say: | plecă / a plecat | 2 | Compound perfect.
+M The spoken use lives on in: | Oltenia / Maramureș | 1 | South-west.
+F El făc___ = a făcut | u | Third person.
+F Ei pleca___ = au plecat | ră | They.
+F zise = a ___ | zis | Participle.
+T He left. (spoken) | A plecat. | Compound.
+T They went into the house. (spoken) | Au intrat în casă. | Compound.
+B și / repede / plecă / se / ion / ridică | Ion se ridică și plecă repede. | "Ion got up and quickly left." (written)
+@summary
+- Stories: **zise, plecă, făcu, văzu, intrară**; speech in Oltenia for today.
+- You say: **a zis, a plecat**.
+- **lucră** worked, **lucra** was working.
+
+LESSON 37 | Pluperfect – Mai-mult-ca-perfectul | Synthetic pluperfect forms such as dădusem and earlier past events.
+@intro
+**Plecase**: he had left. In one single word, unlike most of its sisters.
+@rules
+## The form
+D slots pleca:stem | se:had | m:I
+- **-sem, -seși, -se, -serăm, -serăți, -seră**: **plecasem, plecaseși, plecase, plecaserăm, plecaserăți, plecaseră**.
+## From the participle stem
+- **făcut: făcusem; văzut: văzusem; venit: venisem; mers: mersesem; scris: scrisesem; dat: dădusem** (also **dasem**); **fost: fusesem; avut: avusesem; stat: stătusem**.
+## Use
+- Before another past event: **Când am ajuns, trenul plecase deja.**
+## In speech
+- Often simply the compound perfect: **Trenul a plecat deja când am ajuns.**
+## Not and question
+- **nu plecasem; Plecase?**
+@tables
+T Pluperfect
+Person | a pleca | a face | a fi
+eu | plecasem | făcusem | fusesem
+tu | plecaseși | făcuseși | fuseseși
+el, ea | plecase | făcuse | fusese
+noi | plecaserăm | făcuserăm | fuseserăm
+voi | plecaserăți | făcuserăți | fuseserăți
+ei, ele | plecaseră | făcuseră | fuseseră
+@examples
+Când am ajuns, trenul plecase. = When I arrived, the train had left.
+Nu mâncasem toată ziua. = I hadn't eaten all day.
+Uitaserăm cheile. = We had forgotten the keys.
+Îi dădusem numărul meu. = I had given him my number.
+Nu văzuseră niciodată marea. = They had never seen the sea.
+Filmul începuse deja. = The film had already started.
+Îți spusesem! = I had told you!
+Plouase toată noaptea. = It had rained all night.
+Mai fuseseși aici? = Had you been here before?
+Locuiserăm înainte la Iași. = Before that we had lived in Iași.
+Adormise în tren. = He had fallen asleep on the train.
+Nu terminasem încă. = I hadn't finished yet.
+@transform
+> Two events, then the order
+Trenul a plecat. Am ajuns. = The train left. I arrived.
+Când am ajuns, trenul plecase. = When I arrived, the train had left.
+> Have, had
+Am uitat cheia. = I've forgotten the key.
+Uitasem cheia. = I had forgotten the key.
+@dialogue
+A: De ce n-ați intrat în hotel? = Why didn't you go into the hotel?
+B: Uitaserăm cheia. = We had forgotten the key.
+A: Și recepția? = And reception?
+B: Omul adormise! = The man had fallen asleep!
+@mistakes
+Aveam plecat. | Plecasem. | One word.
+Când am ajuns, trenul pleacă. | Când am ajuns, trenul plecase. | Before the past.
+noi plecasem | noi plecaserăm | **-serăm**.
+@exercises
+F Trenul pleca___ deja. | se | He, it.
+F Eu uita___ cheia. | sem | I.
+F Noi uita___ cheia. | serăm | We.
+F Ei nu văzu___ marea. | seră | They.
+M "I had been": | fusesem / eram | 1 | Pluperfect of **a fi**.
+M In speech the pluperfect is often replaced by the: | compound perfect / future | 1 | Simpler.
+T The film had started. | Filmul începuse. | One word.
+T I had told you! (friendly) | Îți spusesem! | **-sem**.
+B ajuns / am / deja / plecase / când / trenul | Când am ajuns, trenul plecase deja. | "When I arrived, the train had already left."
+@summary
+- **-sem, -seși, -se, -serăm, -serăți, -seră** in one word.
+- **fusesem, făcusem, văzusem, dădusem, mersesem**.
+- Before another past event.
+
+LESSON 38 | Future – Viitorul | Voi/vei/va/vom/veți/vor + infinitive, plans and prediction.
+@intro
+**Voi pleca.** I will leave. The careful future of news, letters and promises.
+@rules
+## The form
+D slots voi:will, I | pleca:leave, infinitive without a
+- **voi, vei, va, vom, veți, vor** + infinitive without **a**.
+## Not
+- **nu voi pleca, nu va veni**.
+## Use
+- Written and careful language, forecasts, promises: **Mâine va ploua.** In speech rather **o să plec** (next lesson).
+## Don't confuse
+- **voi pleca** I'll leave; **voi** you (all); **vor** they want / they will: **Ei vor pleca.** They'll leave. **Ei vor să plece.** They want to leave.
+## Pronouns in front
+- **Îl voi suna. Te voi aștepta.** I'll wait for you.
+## to be, to have
+- **va fi, va avea**: **Va fi frumos.**
+@tables
+T Future
+Person | a pleca | a fi
+eu | voi pleca | voi fi
+tu | vei pleca | vei fi
+el, ea | va pleca | va fi
+noi | vom pleca | vom fi
+voi | veți pleca | veți fi
+ei, ele | vor pleca | vor fi
+@examples
+Voi pleca mâine. = I'll leave tomorrow.
+Mâine va ploua. = It will rain tomorrow.
+Vom fi acolo la opt. = We'll be there at eight.
+Nu voi uita niciodată. = I'll never forget.
+Te voi aștepta. = I'll wait for you.
+Trenul va ajunge la timp. = The train will arrive on time.
+Vor veni și copiii. = The children will come too.
+Când veți termina? = When will you finish?
+Va fi un an bun. = It'll be a good year.
+Îl voi suna mâine. = I'll ring him tomorrow.
+Vei avea succes. = You'll be successful.
+Magazinul nu va fi deschis. = The shop won't be open.
+@transform
+> Today, tomorrow
+Azi plouă. = It's raining today.
+Mâine va ploua. = It will rain tomorrow.
+Mâine nu va ploua. = It won't rain tomorrow.
+> Will and want
+Ei vor pleca. = They'll leave.
+Ei vor să plece. = They want to leave.
+@dialogue
+A: Cum va fi vremea? = What will the weather be like?
+B: La mare va fi soare. = There'll be sunshine at the seaside.
+A: Și la noi? = And here?
+B: Aici va ploua toată săptămâna. = Here it will rain all week.
+@mistakes
+Voi a pleca. | Voi pleca. | Without **a**.
+Voi plec. | Voi pleca. | Infinitive.
+Ei vor plece. for "they'll leave" | Ei vor pleca. | Infinitive.
+@exercises
+F Eu ___ pleca mâine. | voi | I.
+F El ___ veni. | va | He.
+F Noi ___ fi acasă. | vom | We.
+F Ei ___ pleca. | vor | They.
+F Mâine va plou___. | a | Infinitive.
+M **Ei vor să plece** means: | they will leave / they want to leave | 2 | **vor să**.
+T It will be cold. | Va fi frig. | **va fi**.
+T I'll wait for you. (friendly) | Te voi aștepta. | Pronoun first.
+B ajunge / trenul / timp / va / la / nu | Trenul nu va ajunge la timp. | "The train won't arrive on time."
+@summary
+- **voi vei va vom veți vor** + infinitive without **a**.
+- Careful, written, forecasts; pronoun in front: **Îl voi suna**.
+
+LESSON 39 | Colloquial Future Forms | O să + subjunctive and am să/ai să etc.; present for planned actions and register.
+@intro
+**O să plec.** That's how people really talk about the future.
+@rules
+## o să: the easiest
+D slots o:fixed | să plec:that I leave
+- **o** never changes: **o să plec, o să pleci, o să plece, o să plecăm…**
+## am să
+- **am să, ai să, are să, avem să, aveți să, au să** + verb: a bit more decided; **am să** and **ai să** are the usual ones.
+## Third person
+- As after **să**: **o să plece, o să vină, o să fie**.
+## Not
+- **n-o să plec, n-am să plec**; also **nu o să**.
+## Plans: the present
+- **Mâine plec.** With a time word that's enough.
+## Which one?
+- Friends: **o să**. News, letters: **voi**. Popular **oi, îi, om** + infinitive: understand only.
+@tables
+T Four futures
+Form | Example | Register
+o să | O să plec. | spoken, everywhere
+am să | Am să plec. | spoken
+voi | Voi pleca. | written, careful
+present | Mâine plec. | plans
+@examples
+O să plec mâine. = I'll leave tomorrow.
+O să plouă. = It's going to rain.
+Ce o să faci? = What are you going to do?
+O să fie bine. = It'll be fine.
+N-o să uit. = I won't forget.
+Am să te sun. = I'll ring you.
+O să vină și Maria. = Maria will come too.
+Mâine merg la doctor. = I'm going to the doctor's tomorrow.
+O să mergem la mare. = We're going to go to the seaside.
+Ai să vezi! = You'll see!
+O să-ți placă. = You'll like it.
+N-o să am timp. = I won't have time.
+@transform
+> Careful and spoken
+Voi veni mâine. = I'll come tomorrow. (careful)
+O să vin mâine. = I'll come tomorrow.
+> Statement, negative, question
+O să vii. = You'll come.
+N-o să vii. = You won't come.
+O să vii? = Will you come?
+@dialogue
+A: Ce o să faci diseară? = What are you going to do tonight?
+B: O să mă uit la meci. = I'm going to watch the match.
+A: N-o să vii la concert? = Won't you come to the concert?
+B: O să vin dacă pierdem! = I'll come if we lose!
+@mistakes
+O să pleacă. | O să plece. | Third person after **să**.
+Voi să plec. | O să plec. | **voi** + infinitive, **o** + **să**.
+O să pleca. | O să plec. | Personal form.
+@exercises
+F ___ să plec mâine. | O | Fixed.
+F O ___ fie bine. | să | Link.
+F O să ple___. (he leaves) | ce | Third person.
+F N-___ să uit. | o | Negative.
+F Am ___ te sun. | să | Decided.
+M With friends you say: | O să vin. / Voi veni. | 1 | Spoken.
+T It's going to rain. | O să plouă. | **să plouă**.
+T We'll see. | O să vedem. | Or **Vom vedea**.
+B sâmbătă / ce / să / faceți / o | Ce o să faceți sâmbătă? | "What are you going to do on Saturday?"
+@summary
+- **o să** + personal form (he: **plece, fie, vină**), negative **n-o să**.
+- **am să** decided; present for plans; **voi** careful.
+
+LESSON 40 | Future Perfect – Viitorul Anterior | Voi fi + participle, prior future actions and recognition of less frequent use.
+@intro
+**Voi fi terminat.** I will have finished: rare, mostly written, but logical.
+@rules
+## The form
+D slots voi:will | fi:be | terminat:finished
+- **voi fi, vei fi, va fi…** + participle, unchanged. Here "be", not "have".
+## Use
+- Done before a point in the future: **Până la cinci voi fi terminat.**
+## In speech
+- Simple future or perfect: **Până la cinci termin. / o să termin.** With **o să**: **O să fi terminat.** By five I'll have finished.
+## A guess
+- **Va fi uitat.** He'll have forgotten. Much more common: **O fi uitat.** (lesson 74)
+## Don't confuse
+- **va fi închis** can be passive: "will be closed".
+@tables
+T Finish
+Form | Example | English
+future | voi termina | I'll finish
+future perfect | voi fi terminat | I'll have finished
+spoken | o să fi terminat | I'll have finished
+past | am terminat | I've finished
+@examples
+Până la cinci voi fi terminat. = By five I'll have finished.
+Până mâine vom fi ajuns. = We'll have arrived by tomorrow.
+Până vii tu, o să termin. = By the time you come, I'll be finished.
+Trenul va fi plecat deja. = The train will already have left.
+Până la vară vom fi învățat multe. = By summer we'll have learned a lot.
+O fi uitat. = He may have forgotten.
+Până atunci va fi citit cartea. = By then she'll have read the book.
+Termin până vineri. = I'll finish by Friday.
+Magazinul va fi închis mâine. = The shop will be closed tomorrow.
+Vor fi terminat până la opt. = They'll have finished by eight.
+O să fi mâncat deja. = They'll have eaten already.
+După ce voi fi terminat, te sun. = Once I've finished, I'll ring you. (careful)
+@transform
+> Finish, have finished
+Voi termina la cinci. = I'll finish at five.
+Până la cinci voi fi terminat. = By five I'll have finished.
+> Written and spoken
+După ce voi fi ajuns, voi suna. = Once I've arrived, I'll ring. (written)
+După ce ajung, sun. = When I've arrived, I'll ring.
+@dialogue
+A: Să-l sun pe Ion? = Shall I ring Ion?
+B: E târziu, o fi adormit. = It's late, he may have fallen asleep.
+A: Și mâine dimineață? = And tomorrow morning?
+B: Până te trezești tu, va fi plecat! = By the time you wake up, he'll have left!
+@mistakes
+Voi avea terminat. | Voi fi terminat. | "Be".
+Ea va fi plecată. for "will have left" | Ea va fi plecat. | Unchanged; with **-ă** it means "she'll be away".
+la cinci for "by five" | până la cinci | By: **până la**.
+@exercises
+F Voi ___ terminat. | fi | Be.
+F Până ___ cinci voi fi terminat. | la | By.
+F Noi ___ fi ajuns. | vom | We.
+F Trenul va fi plec___. | at | Participle.
+M In everyday speech rather: | Până la cinci termin. / Până la cinci voi fi terminat. | 1 | Simple.
+T I'll finish by Friday. (simple) | Termin până vineri. | Present.
+T They'll have left. | Vor fi plecat. | **vor fi**.
+B vom / fi / până / vară / terminat / casa / la | Până la vară vom fi terminat casa. | "By summer we'll have finished the house."
+@summary
+- **voi fi** + unchanged participle; **până la** by.
+- Speech: present, **o să termin**, **o să fi terminat**.
+
+LESSON 41 | Imperative – Affirmative | Second-person singular/plural, irregular forms such as vino, fă, zi, du and polite plurals.
+@intro
+Come! Look! Give me! To one person often the he-form, to several always the you-form.
+@rules
+## Several, polite: easy
+- As in the present: **Veniți! Așteptați! Luați loc!**
+## One: with object, he-form
+D slots Cântă:sing | un cântec:a song
+- **-a** verbs and many others: **Cântă! Ascultă! Lucrează! Scrie!** Verbs without object often the you-form: **Mergi! Dormi! Vezi!** **-esc** verbs: **Vorbește! Citește!**
+## Irregular
+- **vino** come, **fă** do, **zi** say, **du** take, carry, **dă** give, **ia** take, **stai** stay, wait, **fii** be, **adu** bring, **du-te** go.
+## Pronouns after, with a hyphen
+- **Dă-mi! Spune-mi! Ajută-mă! Du-te!**
+## Softer
+- **te rog / vă rog**.
+@tables
+T Commands
+Verb | tu | voi, dumneavoastră
+a asculta | ascultă! | ascultați!
+a merge | mergi! | mergeți!
+a citi | citește! | citiți!
+a veni | vino! | veniți!
+a face | fă! | faceți!
+a da | dă! | dați!
+a fi | fii! | fiți!
+@examples
+Vino aici! = Come here!
+Așteaptă! = Wait!
+Dă-mi apa, te rog. = Give me the water, please.
+Spune-mi! = Tell me!
+Luați loc, vă rog. = Please sit down.
+Vorbiți mai rar, vă rog. = Speak more slowly, please.
+Fii atent! = Be careful! (to a man)
+Ia o umbrelă! = Take an umbrella!
+Citește cartea! = Read the book!
+Du-te la medic! = Go to the doctor!
+Ajutați-mă! = Help me! (several, or polite)
+Închide ușa! = Close the door!
+@transform
+> One, several
+Vino! = Come!
+Veniți! = Come! (several, or polite)
+> From statement to command
+Mănânci supa. = You're eating the soup.
+Mănâncă supa! = Eat the soup!
+@dialogue
+A: Veniți, luați loc! = Come, sit down!
+B: Mulțumesc. = Thank you.
+A: Luați niște plăcintă! = Have some pie!
+B: Nu mai pot! = I can't eat any more!
+A: Mâncați, mâncați! = Eat, eat!
+@mistakes
+Vii aici! | Vino aici! | Irregular.
+Face asta! | Fă asta! | Irregular.
+Îmi dă apa! as a command | Dă-mi apa! | Pronoun after.
+@exercises
+F V___ aici! (friendly) | ino | **a veni**.
+F D___-mi cheia! | ă | **a da**.
+F Vorb___ mai rar, vă rog! | iți | Polite.
+F ___ atent! (be) | Fii | Two i's.
+F Aștep___ aici! (several) | tați | You-form.
+M "Do it!" starts with: | Fă / Faci | 1 | Irregular.
+T Close the door! (friendly) | Închide ușa! | He-form.
+T Sit down, please. (polite) | Luați loc, vă rog. | Fixed.
+B unde / locuiești / spune-mi | Spune-mi unde locuiești! | "Tell me where you live!"
+@summary
+- Several, polite: present you-form. One: often he-form.
+- **vino, fă, zi, du, dă, ia, stai, fii, adu**.
+- Pronoun after with hyphen: **Dă-mi!**
+
+LESSON 42 | Imperative – Negative | Nu + infinitive for singular and negative imperative forms for plural; pronoun position and politeness.
+@intro
+Don't! To one person: **nu** + infinitive. To several: **nu** + the normal form.
+@rules
+## One
+D slots Nu:don't | pleca:leave, infinitive without a
+- **Nu pleca! Nu face asta! Nu fi trist! Nu uita!**
+## Several, polite
+- **Nu plecați! Nu faceți asta! Nu fiți triști!**
+## Pronouns move in front
+- **Dă-mi! Nu-mi da! Spune-i! Nu-i spune! Du-te! Nu te duce!**
+## Friendly warning: să nu
+- **Să nu uiți!** Mind you don't forget. **Să nu întârzii!**
+## Signs
+- **Nu fumați! Fumatul interzis. Nu atingeți!** Do not touch.
+@tables
+T Do and don't
+Do | Don't
+Vino! | Nu veni!
+Fă asta! | Nu face asta!
+Spune-mi! | Nu-mi spune!
+Du-te! | Nu te duce!
+Plecați! | Nu plecați!
+@examples
+Nu pleca! = Don't leave!
+Nu uita cheia! = Don't forget the key!
+Nu face asta! = Don't do that!
+Nu fi trist! = Don't be sad! (to a man)
+Nu fumați aici, vă rog. = Please don't smoke here.
+Nu-mi spune! = Don't tell me!
+Nu te supăra! = Don't be cross!
+Să nu întârzii! = Mind you're not late!
+Nu vă faceți griji! = Don't worry! (polite)
+Nu atinge, e fierbinte! = Don't touch, it's hot!
+Nu cumpăra asta! = Don't buy that!
+Nu vorbi așa de repede! = Don't speak so fast!
+@transform
+> Do, don't
+Deschide ușa! = Open the door!
+Nu deschide ușa! = Don't open the door!
+> The pronoun moves
+Spune-i! = Tell him!
+Nu-i spune! = Don't tell him!
+@dialogue
+A: Să-i spun? = Shall I tell him?
+B: Nu, nu-i spune! = No, don't tell him!
+A: De ce? = Why?
+B: E o surpriză. Și nu râde! = It's a surprise. And don't laugh!
+@mistakes
+Nu vino! | Nu veni! | Infinitive.
+Nu fă asta! | Nu face asta! | Infinitive.
+Nu spune-mi! | Nu-mi spune! | Pronoun first.
+@exercises
+F Nu plec___! (friendly) | a | Infinitive.
+F Nu ___ asta! (do) | face | Infinitive.
+F Nu fuma___ aici! (polite) | ți | Several.
+F Nu-___ spune! (him) | i | In front.
+F Să ___ uiți! | nu | Warning.
+M "Don't come!" to a friend: | Nu vino! / Nu veni! | 2 | Infinitive.
+T Don't worry! (polite) | Nu vă faceți griji! | Fixed.
+T Don't forget! (friendly) | Nu uita! | Infinitive.
+B tare / nu / vorbi / de / așa | Nu vorbi așa de tare! | "Don't speak so loudly!"
+@summary
+- One: **nu** + infinitive; several: **nu** + you-form.
+- Pronouns in front: **Nu-mi spune!**
+- **Să nu…!** friendly warning.
+
+LESSON 43 | Requests and Suggestions | Te rog/vă rog, hai să/haideți să, a putea, conditional politeness and everyday directions.
+@intro
+Let's go! Could you help me? How to ask, suggest and give directions.
+@rules
+## Let's
+D slots Hai:come on | să mergem:let's go
+- **Hai să mergem! Să mergem!** To several, polite: **Haideți să mergem!** **Hai!** alone: Come on!
+## Shall I?
+- **Să deschid geamul?**
+## Can you, could you
+- **Poți să mă ajuți? Puteți să mă ajutați?** politer **Ați putea să mă ajutați?**
+## I'd like
+- **Aș vrea o cafea. Aș dori…** (more formal).
+## Please
+- **te rog, vă rog**: **Vă rog să așteptați.** Please wait.
+## Directions
+- **Mergeți drept înainte** straight on, **la stânga** left, **la dreapta** right, **până la semafor** to the traffic lights, **a doua stradă** the second street.
+@tables
+T From direct to polite
+Romanian | English
+Ajută-mă! | Help me!
+Poți să mă ajuți? | Can you help me?
+Puteți să mă ajutați? | Can you help me? (polite)
+Ați putea să mă ajutați? | Could you help me? (polite)
+@examples
+Hai să mergem la film! = Let's go to the cinema!
+Să plecăm! = Let's go!
+Haideți la masă! = Come and eat! (several)
+Să deschid geamul? = Shall I open the window?
+Ați putea să repetați? = Could you repeat that?
+Aș vrea o cafea, vă rog. = I'd like a coffee, please.
+Vă rog să așteptați. = Please wait.
+Mergeți drept înainte. = Go straight on.
+Prima la stânga, apoi la dreapta. = First left, then right.
+Poți să-mi dai sarea? = Can you pass me the salt?
+Nota, vă rog! = The bill, please!
+Cum ajung la gară? = How do I get to the station?
+@transform
+> More and more polite
+Închide geamul! = Close the window!
+Poți să închizi geamul? = Can you close the window?
+Ați putea să închideți geamul? = Could you close the window?
+> Statement and offer
+Fac o cafea. = I'm making coffee.
+Să fac o cafea? = Shall I make some coffee?
+@dialogue
+A: Scuzați-mă, cum ajung la muzeu? = Excuse me, how do I get to the museum?
+B: Mergeți drept înainte, apoi la stânga. = Go straight on, then left.
+A: E departe? = Is it far?
+B: Nu, zece minute. Hai, vă arăt! = No, ten minutes. Come on, I'll show you!
+@mistakes
+Hai mergem! | Hai să mergem! | **să**.
+Vreau nota! to a waiter | Nota, vă rog! | Politer.
+Mergeți la drept. for "straight on" | Mergeți drept înainte. | **la dreapta** is right.
+@exercises
+F ___ să mergem! | Hai | Let's.
+F ___ deschid ușa? (shall I) | Să | Offer.
+F Aș ___ o cafea. | vrea | I'd like.
+F Mergeți la ___. (left) | stânga | Direction.
+F Vă rog ___ așteptați. | să | Request.
+M Most polite: | Poți să mă ajuți? / Ați putea să mă ajutați? | 2 | Conditional.
+T Let's eat! | Hai să mâncăm! | **hai să**.
+T Go straight on. (polite) | Mergeți drept înainte. | Direction.
+B putea / să / repetați / vă / ați / rog | Ați putea să repetați, vă rog? | "Could you repeat that, please?"
+@summary
+- **Hai să, Haideți să, Să…?**
+- **Poți / Puteți / Ați putea să…? Aș vrea…, vă rog**.
+- **drept înainte, la stânga, la dreapta**.

@@ -1,0 +1,749 @@
+PART 3 | Past, Future and Commands | Lower intermediate
+
+LESSON 30 | Simple Past – Præteritum | Weak endings -ede/-te and common verb groups.
+@intro
+Yesterday I worked: **arbejdede**. I bought: **købte**. Two endings cover most verbs, for all persons.
+@rules
+## Group 1: -ede
+- **arbejde: arbejdede, lave: lavede, vente: ventede, snakke: snakkede, bo: boede**.
+## Group 2: -te
+- **spise: spiste, købe: købte, læse: læste, høre: hørte, tale: talte, rejse: rejste, køre: kørte**.
+D slots spis:stem | te:past | spiste:ate
+## Which group?
+- Most verbs take **-ede**; many with one consonant after a long vowel take **-te**. Learn it with the verb.
+## Not, question
+- **Jeg arbejdede ikke. Arbejdede du?** No "did".
+## Listen
+- In **-ede** the d is soft, and often only a hint of the ending is heard.
+@tables
+T Two groups
+Present | Past | English
+arbejder | arbejdede | worked
+venter | ventede | waited
+spiser | spiste | ate
+køber | købte | bought
+taler | talte | spoke
+@examples
+Jeg arbejdede i går. = I worked yesterday.
+Vi spiste kl. syv. = We ate at seven.
+Hun købte en ny cykel. = She bought a new bike.
+De boede i Aarhus. = They lived in Aarhus.
+Jeg ventede en time. = I waited for an hour.
+Hvad lavede du i går? = What did you do yesterday?
+Vi talte om dig. = We talked about you.
+Han hørte musik. = He listened to music.
+Jeg læste avisen. = I read the paper.
+Børnene legede ude. = The children played outside.
+Vi rejste til Norge sidste år. = We went to Norway last year.
+Det regnede ikke. = It didn't rain.
+@transform
+> Now and yesterday
+Jeg køber brød. = I'm buying bread.
+Jeg købte brød. = I bought bread.
+> Statement, negative, question
+Du arbejdede. = You worked.
+Du arbejdede ikke. = You didn't work.
+Arbejdede du? = Did you work?
+@dialogue
+A: Hvad lavede du i weekenden? = What did you do at the weekend?
+B: Jeg malede køkkenet. = I painted the kitchen.
+A: Hele weekenden? = All weekend?
+B: Nej, jeg malede fem minutter og hvilede to dage. = No, I painted for five minutes and rested for two days.
+@mistakes
+Jeg spisede. | Jeg spiste. | **-te**.
+Gjorde du arbejde? | Arbejdede du? | No "did".
+Jeg arbejde i går. | Jeg arbejdede i går. | Written with **-ede**.
+@exercises
+F Jeg arbejd___ i går. | ede | Group 1.
+F Vi spis___ kl. syv. | te | Group 2.
+F Hun køb___ en cykel. | te | Group 2.
+F De bo___ i Aarhus. | ede | Group 1.
+M "I waited": | Jeg ventede. / Jeg ventte. | 1 | Group 1.
+M "Did you hear it?": | Gjorde du høre det? / Hørte du det? | 2 | Verb first.
+T We talked about you. (one person) | Vi talte om dig. | **-te**.
+T It didn't rain. | Det regnede ikke. | **-ede**.
+B år / Norge / til / sidste / vi / rejste | Vi rejste til Norge sidste år. | "We went to Norway last year."
+@summary
+- **-ede** (most), **-te** (many long vowels).
+- Same for all persons; no "did".
+- **i går, sidste år**.
+
+LESSON 31 | Strong and Irregular Past Verbs | Vowel changes, frequent forms and paired stem practice.
+@intro
+Went, saw, took, wrote. Danish and English strong verbs are cousins: **drikke, drak** and drink, drank.
+@rules
+## No ending, new vowel
+D slots drikker:drink | drak:drank | drukket:drunk
+## The most useful
+- **var** was, **havde** had, **gik** went, **kom** came, **så** saw, **fik** got, **tog** took, **gav** gave, **sagde** said, **gjorde** did, **vidste** knew, **blev** became.
+## Families
+- i–e: **skrive: skrev, blive: blev**. i–a: **drikke: drak, finde: fandt, synge: sang, sidde: sad**. a–o: **tage: tog**.
+## Modals
+- **kunne** could, **ville** wanted to, **skulle** had to, was to, **måtte** had to, was allowed to.
+## Lie, stand
+- **ligge: lå, stå: stod**.
+@tables
+T Learn in threes
+Present | Past | Perfect with har, er
+går | gik | gået
+ser | så | set
+finder | fandt | fundet
+skriver | skrev | skrevet
+tager | tog | taget
+siger | sagde | sagt
+@examples
+Jeg var træt. = I was tired.
+Vi havde ikke tid. = We didn't have time.
+Hun gik hjem. = She went home.
+Han kom for sent. = He came too late.
+Jeg så en god film. = I saw a good film.
+De drak kaffe. = They drank coffee.
+Hun skrev et brev. = She wrote a letter.
+Hvad sagde du? = What did you say?
+Jeg fandt mine nøgler. = I found my keys.
+Vi tog toget. = We took the train.
+Jeg kunne ikke sove. = I couldn't sleep.
+Det blev sent. = It got late.
+@transform
+> Now and then
+Jeg går hjem. = I'm going home.
+Jeg gik hjem. = I went home.
+> Give, gave
+Jeg giver ham en gave. = I give him a present.
+Jeg gav ham en gave. = I gave him a present.
+@dialogue
+A: Så du kampen i går? = Did you see the match yesterday?
+B: Nej, jeg faldt i søvn. = No, I fell asleep.
+A: Vi vandt! = We won!
+B: Fordi jeg ikke så den! = Because I didn't watch it!
+@mistakes
+Jeg gåede. | Jeg gik. | Strong.
+Han tagede. | Han tog. | Strong.
+Jeg sagte. | Jeg sagde. | Written with **d**.
+@exercises
+F Jeg ___ træt i går. (was) | var | **være**.
+F Hun ___ hjem. (went) | gik | **gå**.
+F De ___ kaffe. (drank) | drak | i–a.
+F Vi ___ toget. (took) | tog | a–o.
+F Jeg ___ en film. (saw) | så | **se**.
+M "wrote": | skrev / skrivede | 1 | Strong.
+M "could": | kan / kunne | 2 | Past.
+T What did you say? (one person) | Hvad sagde du? | **sige**.
+T I found my keys. | Jeg fandt mine nøgler. | **finde**.
+B ikke / i / vi / går / tid / havde | Vi havde ikke tid i går. | "We didn't have time yesterday."
+@summary
+- New vowel, no ending: **drak, gik, tog, skrev**.
+- **var, havde, sagde, gjorde, vidste**.
+- **kunne, ville, skulle, måtte**.
+
+LESSON 32 | Perfect – Førnutid | Har/er + past participle, auxiliary choice and completed/relevant events.
+@intro
+I have eaten, I have gone. Danish uses **har** for most verbs and **er** for going and changing.
+@rules
+## Form
+D slots Jeg:I | har:have | spist:eaten
+- Group 1 **-et**: **arbejdet**. Group 2 **-t**: **spist, købt**. Strong mostly **-et**: **skrevet, fundet**.
+## er: movement to a goal, change
+- **Hun er gået. Han er kommet. De er rejst. Det er blevet sent.**
+## har with the same verb
+- The activity: **Jeg har gået hele dagen.** I've been walking all day.
+## Not
+- **Jeg har ikke spist.**
+## Useful words
+- **allerede** already, **lige** just, **endnu** yet, **nogensinde** ever.
+## Sound
+- **-et** ends in a soft d.
+@tables
+T har or er?
+har | er
+Jeg har spist. | Hun er gået.
+Vi har købt det. | Toget er kørt.
+Han har skrevet. | De er blevet gift.
+@examples
+Jeg har spist. = I've eaten.
+Hun er gået. = She's gone.
+Har du set filmen? = Have you seen the film?
+Vi har ikke købt mælk. = We haven't bought any milk.
+Toget er kørt. = The train has left.
+Han er lige kommet. = He's just come.
+Har du nogensinde været i Norge? = Have you ever been to Norway?
+Det er blevet mørkt. = It's got dark.
+Jeg har allerede betalt. = I've already paid.
+Jeg har gået hele dagen. = I've been walking all day.
+De er flyttet til Odense. = They've moved to Odense.
+Hvad har du lavet? = What have you done?
+@transform
+> Now, past, perfect
+Jeg skriver. = I'm writing.
+Jeg skrev. = I wrote.
+Jeg har skrevet. = I've written.
+> Activity and goal
+Vi har kørt hele natten. = We've been driving all night.
+Vi er kørt hjem. = We've driven home. (and are gone)
+@dialogue
+A: Er Anna gået? = Has Anna gone?
+B: Ja, hun er lige gået. = Yes, she's just gone.
+A: Har hun taget sin paraply? = Has she taken her umbrella?
+B: Nej, hun har taget din! = No, she's taken yours!
+@mistakes
+Hun har gået. for "she's left" | Hun er gået. | Goal, departure.
+Jeg er spist. | Jeg har spist. | Most verbs: **har**.
+Jeg har spiste. | Jeg har spist. | Participle.
+@exercises
+F Jeg ___ spist. | har | Most verbs.
+F Toget ___ kørt. | er | It has gone.
+F Jeg har arbejd___. | et | Group 1.
+F Vi har køb___ det. | t | Group 2.
+F Det er bl___ sent. | evet | **blive**.
+M "They've moved": | De er flyttet. / De er flyttede. | 1 | The usual form.
+M "I've been walking all day": | Jeg er gået hele dagen. / Jeg har gået hele dagen. | 2 | Activity.
+T Have you eaten? (one person) | Har du spist? | **har**.
+T He's just come. | Han er lige kommet. | **er**.
+B været / Danmark / har / du / nogensinde / i | Har du nogensinde været i Danmark? | "Have you ever been to Denmark?"
+@summary
+- **har** + participle; **er** with going, coming, becoming.
+- **-et, -t**; strong ones by heart.
+- **allerede, lige, endnu, nogensinde**.
+
+LESSON 33 | Past vs Perfect | Præteritum versus førnutid, time expressions, present relevance and narrative.
+@intro
+**Jeg så ham i går**, but **Jeg har set ham**. The choice is nearly as in English.
+@rules
+## Past: at a time that's over
+D slots I går:yesterday, time given | så:saw | jeg:I | ham:him
+- **i går, i 2010, for to år siden, da jeg var barn**. Stories.
+## Perfect: matters now, no time
+- **Jeg har mistet min nøgle.** (It's still gone.)
+## Since, for: perfect
+- **Jeg har boet her i to år.** I've lived here for two years. **siden 2020**.
+## When?
+- **Hvornår kom du?** past.
+## Little differences
+- **Hvor er du født?** Where were you born? **Jeg er født i Odense.** State, with **er**.
+## Compliments
+- **Det var hyggeligt!** That was nice! **Det var godt, du kom.**
+@tables
+T Which tense?
+Past | Perfect
+i går | allerede
+for en uge siden | endnu ikke
+i 2010 | nogensinde
+hvornår? | i to år (still)
+@examples
+Jeg så ham i går. = I saw him yesterday.
+Jeg har set ham før. = I've seen him before.
+Jeg har mistet min nøgle. = I've lost my key.
+Jeg mistede den i mandags. = I lost it on Monday.
+Jeg har boet her i to år. = I've lived here for two years.
+Jeg boede der i to år. = I lived there for two years. (not now)
+Hvornår kom du? = When did you come?
+Har du spist? = Have you eaten?
+Ja, jeg spiste kl. tolv. = Yes, I ate at twelve.
+Jeg er født i Odense. = I was born in Odense.
+Vi har kendt hinanden siden 2015. = We've known each other since 2015.
+Det var hyggeligt! = That was nice!
+@transform
+> No time, with time
+Jeg har læst bogen. = I've read the book.
+Jeg læste bogen sidste år. = I read the book last year.
+> Still here, no longer
+Hun har arbejdet her i ti år. = She's worked here for ten years.
+Hun arbejdede her i ti år. = She worked here for ten years.
+@dialogue
+A: Har du været i Skagen? = Have you been to Skagen?
+B: Ja, jeg var der i sommer. = Yes, I was there last summer.
+A: Hvordan var det? = How was it?
+B: Det blæste! = It was windy!
+@mistakes
+Jeg har set ham i går. | Jeg så ham i går. | Finished time.
+Jeg bor her i to år. for "I've lived" | Jeg har boet her i to år. | Up to now: perfect.
+Jeg har født i 1990. | Jeg er født i 1990. | **har født** means "has given birth".
+@exercises
+F Jeg ___ ham i går. (saw) | så | Time given.
+F Jeg ___ set ham før. | har | No time.
+F Jeg har ___ her i to år. (lived) | boet | Still.
+F Hvornår ___ du? (came) | kom | When: past.
+F Jeg ___ født i Odense. | er | State.
+M "I've lost my key" (still gone): | Jeg mistede min nøgle. / Jeg har mistet min nøgle. | 2 | Matters now.
+M With **for en uge siden**: | past / perfect | 1 | Finished time.
+T I've already eaten. | Jeg har allerede spist. | No time.
+T I ate at one o'clock. | Jeg spiste klokken et. | Time given.
+B boet / år / her / siden / jeg / sidste / har | Jeg har boet her siden sidste år. | "I've lived here since last year."
+@summary
+- Past: finished, dated. Perfect: matters now, undated.
+- **i to år, siden** and still true: perfect.
+- **Jeg er født i …**
+
+LESSON 34 | Past Perfect – Førdatid | Havde/var + past participle, earlier past and auxiliary choice.
+@intro
+When I arrived, the train had left: the past before the past.
+@rules
+## Form
+D slots Toget:the train | var:had | kørt:left
+- **havde** + participle; **var** with the **er**-verbs.
+## Use
+- Two pasts, the earlier one: **Da jeg kom, var hun gået.**
+## With after
+- **Efter at vi havde spist, gik vi.** After we had eaten, we left.
+## Not
+- **Jeg havde ikke set den før.**
+## In speech
+- The simple past is often enough when the order is clear: **Vi spiste, og så gik vi.**
+## If only
+- Also in unreal sentences, lesson 60.
+@tables
+T Perfect and past perfect
+Perfect | Past perfect
+har spist have eaten | havde spist had eaten
+er gået has gone | var gået had gone
+er blevet has become | var blevet had become
+@examples
+Da jeg kom, var toget kørt. = When I arrived, the train had left.
+Jeg havde allerede spist. = I had already eaten.
+Hun var gået hjem. = She had gone home.
+Vi havde ikke set filmen. = We hadn't seen the film.
+Efter at vi havde spist, gik vi en tur. = After we had eaten, we went for a walk.
+Han havde glemt sin pung. = He had forgotten his wallet.
+Det var blevet mørkt. = It had got dark.
+Havde du mødt ham før? = Had you met him before?
+De var lige kommet hjem. = They had just come home.
+Jeg havde aldrig været i Danmark. = I had never been to Denmark.
+Hun var træt, for hun havde arbejdet hele dagen. = She was tired, because she had worked all day.
+Jeg troede, du var rejst. = I thought you had left.
+@transform
+> One step back
+Jeg har spist. = I've eaten.
+Jeg havde spist. = I had eaten.
+> Two sentences, one
+Toget kørte. Så kom jeg. = The train left. Then I came.
+Da jeg kom, var toget kørt. = When I came, the train had left.
+@dialogue
+A: Kom du til tiden? = Did you arrive on time?
+B: Nej, filmen var begyndt. = No, the film had started.
+A: Og din veninde? = And your friend?
+B: Hun havde spist alle popcornene! = She had eaten all the popcorn!
+@mistakes
+Toget havde kørt, da jeg kom. for "had left" | Toget var kørt, da jeg kom. | Departure: **var**.
+Jeg havde spiste. | Jeg havde spist. | Participle.
+Da jeg kom, hun var gået. | Da jeg kom, var hun gået. | Verb second.
+@exercises
+F Jeg ___ allerede spist. | havde | Most verbs.
+F Toget ___ kørt. | var | Departure.
+F Han havde ___ sin pung. (forgotten) | glemt | Participle.
+F Da jeg kom, var hun ___. (gone) | gået | Participle.
+M "She had gone home": | Hun var gået hjem. / Hun havde gået hjem. | 1 | Goal.
+M The earlier event takes: | the past / the past perfect | 2 | One step back.
+T We had already eaten. | Vi havde allerede spist. | **havde**.
+T I hadn't seen her. | Jeg havde ikke set hende. | **ikke** after **havde**.
+B aldrig / Danmark / i / jeg / havde / været | Jeg havde aldrig været i Danmark. | "I had never been to Denmark."
+@summary
+- **havde / var** + participle: earlier than another past.
+- **efter at vi havde …, da jeg kom …**
+- In speech often the simple past.
+
+LESSON 35 | Past Habits and Ongoing Actions | Plejede at, var ved at, ordinary preterite and time context.
+@intro
+I used to, I was just doing: old habits and unfinished actions.
+@rules
+## Used to: plejede at
+D slots Vi:we | plejede at:used to | cykle:cycle
+- Present **plejer at**: usually do: **Jeg plejer at stå op kl. syv.**
+## Was doing
+- **var ved at**, **sad og læste**, or simply the past: **Jeg læste, da telefonen ringede.**
+## Every ...
+- Past + **hver dag, tit, altid**.
+## før i tiden, dengang
+- in the old days, back then.
+## Interrupted
+- **Jeg sov, da du ringede.**
+## Was about to
+- **Jeg var lige ved at falde.** I nearly fell.
+@tables
+T In the past
+Danish | English
+Jeg plejede at ryge. | I used to smoke.
+Jeg var ved at spise. | I was in the middle of eating.
+Jeg sad og læste. | I was sitting reading.
+Jeg var lige ved at falde. | I nearly fell.
+@examples
+Vi plejede at bo på landet. = We used to live in the country.
+Jeg plejer at stå op kl. syv. = I usually get up at seven.
+Hun var ved at lave mad, da jeg kom. = She was cooking when I came.
+Jeg sad og læste. = I was sitting reading.
+Jeg sov, da du ringede. = I was asleep when you rang.
+Vi cyklede i skole hver dag. = We cycled to school every day.
+Som barn boede jeg i Ribe. = As a child I lived in Ribe.
+Jeg var lige ved at falde. = I nearly fell.
+Dengang havde vi ikke telefon. = Back then we had no telephone.
+Hvad plejer du at spise til frokost? = What do you usually have for lunch?
+Mens han sov, gik jeg ud. = While he was asleep, I went out.
+Han plejede ikke at ryge. = He didn't use to smoke.
+@transform
+> Now and in the past
+Jeg plejer at cykle. = I usually cycle.
+Jeg plejede at cykle. = I used to cycle.
+> Neutral and vivid
+Jeg læste, da du kom. = I was reading when you came.
+Jeg sad og læste, da du kom. = I was sitting reading when you came.
+@dialogue
+A: Plejede I at rejse meget? = Did you use to travel a lot?
+B: Ja, hver sommer. = Yes, every summer.
+A: Og nu? = And now?
+B: Nu har vi en hund. Den plejer at bestemme! = Now we have a dog. It usually decides!
+@mistakes
+Jeg brugte at cykle. | Jeg plejede at cykle. | "Used to": **pleje**.
+Jeg sad og læser. | Jeg sad og læste. | Both past.
+Jeg var læse. | Jeg læste. | No "was -ing".
+@exercises
+F Vi ___ at bo på landet. (used to) | plejede | Past habit.
+F Jeg ___ at stå op kl. syv. (usually) | plejer | Present habit.
+F Jeg sad og læs___. | te | Both past.
+F Hun var ___ at lave mad. | ved | In the middle of.
+F Jeg sov, ___ du ringede. (when) | da | Once, past.
+M **Jeg var lige ved at falde**: | I nearly fell / I fell at once | 1 | It didn't happen.
+M "I was sleeping": | Jeg var sover. / Jeg sov. | 2 | Simple past.
+T I used to smoke. | Jeg plejede at ryge. | **plejede at**.
+T I was eating when you rang. (one person) | Jeg spiste, da du ringede. | Simple past.
+B spise / plejede / at / seks / klokken / vi | Vi plejede at spise klokken seks. | "We used to eat at six o'clock."
+@summary
+- **plejer at** usually, **plejede at** used to.
+- **sad og læste, var ved at**: in progress.
+- **var lige ved at**: nearly.
+
+LESSON 36 | Future Plans and Predictions | Vil, skal, present with future time, kommer til at and intent/prediction distinction.
+@intro
+Tomorrow: Danish has no future tense, but four ways to talk about it.
+@rules
+## Present + time
+- **Jeg rejser i morgen.** The most common.
+## skal: plan, arrangement
+D slots Vi:we | skal:are going to, agreed | til Norge:to Norway
+- **Hvad skal du lave i aften?**
+## vil: will, wish, promise, forecast in writing
+- **Jeg vil altid elske dig.** But often "want to": **Han vil være læge.**
+## kommer til at: it will turn out
+- Not planned: **Du kommer til at fryse.** You'll be cold.
+## bliver
+- "Will be": **Det bliver godt vejr i morgen.**
+## skal nok
+- Promise: **Jeg skal nok hjælpe.** I'll help, don't worry.
+@tables
+T Which one?
+Danish | Idea | English
+Jeg rejser i morgen. | fixed | I'm leaving tomorrow.
+Jeg skal rejse i morgen. | plan | I'm going to leave tomorrow.
+Jeg vil rejse. | wish | I want to leave.
+Du kommer til at rejse meget. | prediction | You'll travel a lot.
+@examples
+Vi ses i morgen. = See you tomorrow.
+Jeg kommer på mandag. = I'm coming on Monday.
+Hvad skal du lave i aften? = What are you doing tonight?
+Vi skal giftes til sommer. = We're getting married this summer.
+Du kommer til at fryse. = You'll be cold.
+Det bliver regnvejr. = It's going to rain.
+Jeg skal nok ringe. = I'll ring, don't worry.
+Han vil være læge. = He wants to be a doctor.
+Jeg vil altid huske det. = I'll always remember it.
+Hvornår kommer du tilbage? = When will you be back?
+Det bliver ikke let. = It won't be easy.
+Jeg er hjemme klokken fem. = I'll be home at five.
+@transform
+> Plan, prediction, wish
+Jeg skal arbejde i morgen. = I'm working tomorrow. (planned)
+Jeg kommer til at arbejde meget. = I'll be working a lot. (it'll turn out so)
+Jeg vil arbejde. = I want to work.
+> Today and tomorrow
+Det er koldt. = It's cold.
+Det bliver koldt. = It'll be cold.
+@dialogue
+A: Hvad skal I lave på lørdag? = What are you doing on Saturday?
+B: Vi skal flytte. = We're moving house.
+A: Jeg skal nok hjælpe! = I'll help!
+B: Du kommer til at fortryde det. Vi har et klaver! = You'll regret it. We have a piano!
+@mistakes
+Du vil fryse. for "you'll be cold" | Du kommer til at fryse. | **vil** sounds like wanting.
+Det vil være koldt i morgen. in speech | Det bliver koldt i morgen. | **bliver**.
+Jeg skal at rejse. | Jeg skal rejse. | No **at**.
+@exercises
+F Vi ___ til Norge i juli. (plan) | skal | Arranged.
+F Du ___ til at fryse. | kommer | Prediction.
+F Det ___ koldt i morgen. | bliver | Will be.
+F Jeg skal ___ hjælpe. (promise) | nok | Don't worry.
+M **Han vil være læge**: | he wants to be a doctor / he will surely be one | 1 | A wish.
+M "I'm leaving tomorrow": | Jeg er rejser i morgen. / Jeg rejser i morgen. | 2 | Present.
+T What are you doing tonight? (one person, plan) | Hvad skal du lave i aften? | **skal**.
+T It won't be easy. | Det bliver ikke let. | **bliver**.
+B morgen / skal / jeg / arbejde / hele / i / dagen | Jeg skal arbejde hele dagen i morgen. | "I'm working all day tomorrow."
+@summary
+- Present + time; **skal** plan; **vil** wish; **kommer til at** prediction; **bliver** will be.
+- **skal nok**: a promise.
+
+LESSON 37 | Future Perfect | Vil have/være + participle and completed future meanings.
+@intro
+By Friday I'll have finished. Danes usually say it with a simple perfect.
+@rules
+## Everyday
+D slots På fredag:on Friday | har:have | jeg:I | læst den:read it
+- Perfect + a future time.
+## Full form
+- **vil have** + participle: **Inden fredag vil jeg have læst den.** With going and becoming **vil være**: **Inden da vil hun være rejst.** Formal.
+## By
+- **inden** by, before; **til den tid** by then; **om et år** in a year.
+## A guess about the past
+- **Han har nok glemt det.** He'll have forgotten it. **De må være kommet hjem.** They must have got home.
+@tables
+T Finished by then
+Everyday | Formal
+Om en time har jeg spist. | Om en time vil jeg have spist.
+Inden da er hun rejst. | Inden da vil hun være rejst.
+@examples
+På fredag har jeg læst bogen. = By Friday I'll have read the book.
+Om en time er vi kommet hjem. = In an hour we'll have got home.
+Når du kommer, har vi spist. = By the time you come, we'll have eaten.
+Inden sommer vil de have bygget huset. = By summer they will have built the house. (formal)
+Inden da vil hun være rejst. = By then she will have left. (formal)
+Er du færdig inden mandag? = Will you be finished by Monday?
+Han har nok glemt det. = He'll have forgotten it.
+De må være kommet hjem nu. = They must be home by now.
+Om et år har jeg lært dansk. = In a year I'll have learned Danish.
+Til den tid er jeg blevet gammel. = By then I'll be old.
+I morgen har vi kendt hinanden i ti år. = Tomorrow we'll have known each other for ten years.
+Jeg er færdig om lidt. = I'll be finished in a moment.
+@transform
+> Will do, will have done
+Jeg læser bogen i morgen. = I'll read the book tomorrow.
+I morgen har jeg læst bogen. = By tomorrow I'll have read the book.
+> Everyday and formal
+Så er hun rejst. = She'll have left then.
+Da vil hun være rejst. = She will have left then. (formal)
+@dialogue
+A: Er maden færdig? = Is the food ready?
+B: Om ti minutter er den færdig. = It'll be ready in ten minutes.
+A: Om ti minutter er jeg død af sult! = In ten minutes I'll have died of hunger!
+B: Så er der mere til mig. = Then there's more for me.
+@mistakes
+Inden fredag jeg har læst den. | Inden fredag har jeg læst den. | Verb second.
+Hun vil have rejst. | Hun vil være rejst. | Going: **være**.
+I en time er jeg færdig. | Om en time er jeg færdig. | In (from now): **om**.
+@exercises
+F På fredag ___ jeg læst bogen. | har | Perfect.
+F Om en time ___ vi kommet hjem. | er | **komme** with **er**.
+F ___ et år har jeg lært dansk. (in) | Om | From now.
+F Han har ___ glemt det. (probably) | nok | A guess.
+M Everyday style: | Så har jeg spist. / Så vil jeg have spist. | 1 | Simple perfect.
+M With **rejse**: | vil have rejst / vil være rejst | 2 | Departure.
+T When you come, we'll have eaten. (one person) | Når du kommer, har vi spist. | Perfect.
+T I'll be finished in an hour. | Jeg er færdig om en time. | **om**.
+B jeg / et / har / om / dansk / år / lært | Om et år har jeg lært dansk. | "In a year I'll have learned Danish."
+@summary
+- Future time + perfect: **På fredag har jeg læst den.**
+- Formal **vil have / vil være** + participle.
+- **om** in, **inden** by.
+
+LESSON 38 | Future in the Past | Ville, skulle and reported plans or contextual expectations.
+@intro
+He said he would come. She was going to leave the next day.
+@rules
+## Would, was going to
+D slots Han sagde:he said | han ville:he would | komme:come
+- **vil: ville, skal: skulle, kommer til at: kom til at**, present: past.
+## skulle: plan, fate
+- **Vi skulle rejse dagen efter.** We were to leave the next day.
+## ville: wish, prediction
+- **Jeg troede, det ville regne.**
+## It didn't happen
+- **Jeg skulle lige til at ringe.** I was just about to ring. **Jeg ville ringe, men …**
+## kom til at: by accident!
+- **Jeg kom til at tabe glasset.** I dropped the glass by accident.
+## Rumours
+- **Han skulle være rig.** He's said to be rich. Also **skal være**.
+@tables
+T Seen from then
+Then he said | Reported
+"Jeg kommer." | Han sagde, at han kom / ville komme.
+"Jeg skal rejse." | Han sagde, at han skulle rejse.
+"Det bliver koldt." | Han sagde, at det ville blive koldt.
+@examples
+Han sagde, at han ville komme. = He said he would come.
+Vi skulle rejse dagen efter. = We were to leave the next day.
+Jeg troede, det ville regne. = I thought it would rain.
+Jeg skulle lige til at ringe til dig. = I was just about to ring you.
+Jeg ville ringe, men jeg glemte det. = I was going to ring, but I forgot.
+Jeg kom til at tabe glasset. = I dropped the glass by accident.
+Hun vidste ikke, at det ville blive så svært. = She didn't know it would be so hard.
+Vi skulle mødes klokken otte. = We were supposed to meet at eight.
+Han skulle være meget rig. = He's said to be very rich.
+Hun lovede, at hun ville hjælpe. = She promised she would help.
+Hvad skulle jeg sige? = What was I supposed to say?
+De skulle aldrig se hinanden igen. = They were never to see each other again.
+@transform
+> Now and then
+Han siger, at han vil komme. = He says he will come.
+Han sagde, at han ville komme. = He said he would come.
+> Plan, missed plan
+Jeg skal ringe. = I'm going to ring.
+Jeg skulle ringe, men jeg glemte det. = I was supposed to ring, but I forgot.
+@dialogue
+A: Du skulle ringe i går! = You were supposed to ring yesterday!
+B: Jeg skulle lige til at ringe. = I was just about to ring.
+A: Og så? = And then?
+B: Så kom jeg til at falde i søvn. = Then I accidentally fell asleep.
+@mistakes
+Han sagde, han vil kom. | Han sagde, at han ville komme. | **ville** + infinitive.
+Jeg kom til at tabe glasset med vilje. | Jeg tabte glasset med vilje. | **kom til at** is by accident, **med vilje** on purpose.
+Vi skullede rejse. | Vi skulle rejse. | Past: **skulle**.
+@exercises
+F Han sagde, at han ___ komme. | ville | Would.
+F Vi ___ rejse dagen efter. | skulle | Plan.
+F Jeg skulle lige ___ at ringe. | til | About to.
+F Jeg ___ til at tabe glasset. | kom | By accident.
+M **Jeg kom til at tabe glasset**: | on purpose / by accident | 2 | Not meant.
+M "He's said to be rich": | Han skulle være rig. / Han ville være rig. | 1 | Rumour.
+T I thought it would rain. | Jeg troede, det ville regne. | **ville**.
+T I was just about to leave. (use **gå**) | Jeg skulle lige til at gå. | **skulle lige til at**.
+B hun / hjælpe / hun / at / lovede / ville | Hun lovede, at hun ville hjælpe. | "She promised that she would help."
+@summary
+- **ville** would, **skulle** was to, was supposed to.
+- **skulle lige til at** just about to.
+- **kom til at** by accident.
+
+LESSON 39 | Imperative | Bare stems, irregular/common commands, politeness and negative commands with ikke.
+@intro
+Wait! Come! Look! Take off the **-e** and you have a command.
+@rules
+## Stem
+- **vente: Vent! komme: Kom! spise: Spis! gå: Gå!**
+D slots vente:infinitive | Vent!:drop the e
+- Double consonant becomes single: **lukke: Luk! sætte: Sæt!**
+## To anybody
+- One form for one or several.
+## Friendlier
+- **Vent lige lidt! Kom nu! Sæt dig bare!** The little words **lige, bare, nu** soften.
+## Don't
+- **Gå ikke!** is correct, but people prefer **Du må ikke gå!** or **Lad være med at gå!**
+## Special
+- **Vær stille! Hav det godt!** Take care! **Se her! Pas på!** Look out!
+## Please
+- **Vær så venlig at vente.** Please wait. **Vær så god!** Here you are.
+@tables
+T From infinitive to command
+Infinitive | Command | English
+vente | Vent! | Wait!
+komme | Kom! | Come!
+lukke | Luk døren! | Close the door!
+være | Vær stille! | Be quiet!
+se | Se her! | Look here!
+@examples
+Vent lidt! = Wait a moment!
+Kom ind! = Come in!
+Luk døren, tak. = Close the door, please.
+Sæt dig ned! = Sit down!
+Vær stille! = Be quiet!
+Pas på! = Look out!
+Gå ikke! = Don't go!
+Lad være med at råbe! = Stop shouting!
+Du må ikke røre den! = Don't touch it!
+Hav en god dag! = Have a nice day!
+Vær så god! = Here you are!
+Ring til mig i morgen! = Ring me tomorrow!
+@transform
+> Do, don't
+Rør den! = Touch it!
+Lad være med at røre den! = Don't touch it!
+> Hard, softer
+Kom her! = Come here!
+Kom lige her! = Come here a sec!
+@dialogue
+A: Kom ind og sæt dig! = Come in and sit down!
+B: Tak. Må jeg tage en kage? = Thanks. May I take a cake?
+A: Ja, tag bare to! = Yes, just take two!
+B: Lad være med at friste mig! = Don't tempt me!
+@mistakes
+Vente! | Vent! | Drop the **-e**.
+Ikke gå! | Gå ikke! | Or **Lad være med at gå!**
+Komm! | Kom! | One m at the end.
+@exercises
+F ___ lidt! (wait) | Vent | Stem.
+F ___ ind! (come) | Kom | One m.
+F ___ stille! (be) | Vær | **være**.
+F Lad ___ med at råbe! | være | Stop, don't.
+F ___ på! (look out) | Pas | **passe**.
+M "Don't go!" | Gå ikke! / Ikke gå! | 1 | **ikke** behind.
+M Softer: | Vent! / Vent lige lidt! | 2 | **lige lidt**.
+T Close the door! | Luk døren! | One k.
+T Have a nice day! | Hav en god dag! | **have**.
+B til / ring / i / mig / morgen | Ring til mig i morgen! | "Ring me tomorrow!"
+@summary
+- Infinitive minus **-e**; one consonant at the end.
+- Don't: **… ikke!, Lad være med at …, Du må ikke …**
+- **lige, bare, nu** make it kinder.
+
+LESSON 40 | Requests and Suggestions | Kan du, vil du, kunne du, må jeg, skal vi and lad os.
+@intro
+Asking nicely without a word for "please", and suggesting things. With a review of Part 3.
+@rules
+## Requests
+- **Kan du …? Vil du …?** neutral; **Kunne du …? Ville du have noget imod at …?** politer. Little helpers: **lige, tak**.
+D slots Kunne:could | du:you | hjælpe:help | mig:me
+## May I?
+- **Må jeg …? Må jeg få regningen?** May I have the bill?
+## Let's
+- **Skal vi gå? Lad os gå! Hvad med en kop kaffe?**
+## I'd like
+- **Jeg vil gerne … Jeg ville gerne …** even politer.
+## Answers
+- **Ja, selvfølgelig. Gerne. Ja tak / Nej tak. Desværre ikke.**
+@tables
+T Steps of politeness
+Danish | English
+Hjælp mig! | Help me!
+Kan du hjælpe mig? | Can you help me?
+Vil du ikke lige hjælpe mig? | Would you just help me?
+Kunne du hjælpe mig? | Could you help me?
+@examples
+Kan du lige hjælpe mig? = Can you just help me?
+Vil du række mig saltet? = Will you pass me the salt?
+Kunne du tale lidt langsommere? = Could you speak a little more slowly?
+Må jeg få regningen? = May I have the bill?
+Skal vi gå? = Shall we go?
+Lad os spise ude! = Let's eat out!
+Hvad med en kop kaffe? = How about a cup of coffee?
+Jeg vil gerne bestille et bord. = I'd like to book a table.
+Vil du med i biografen? = Would you like to come to the cinema?
+Ja tak, meget gerne. = Yes please, I'd love to.
+Nej tak, ikke i dag. = No thanks, not today.
+Desværre, jeg kan ikke. = I'm afraid I can't.
+@transform
+> Order, request, polite request
+Luk vinduet! = Close the window!
+Kan du lukke vinduet? = Can you close the window?
+Kunne du lukke vinduet? = Could you close the window?
+> Review: now, past, perfect
+Hun går. = She's leaving.
+Hun gik. = She left.
+Hun er gået. = She's gone.
+@dialogue
+A: Skal vi gå en tur? = Shall we go for a walk?
+B: Det regner. = It's raining.
+A: Hvad med en film? = How about a film?
+B: Ja tak! Og kunne du lave kaffe? = Yes please! And could you make coffee?
+@mistakes
+Kan du at hjælpe mig? | Kan du hjælpe mig? | No **at**.
+Lad os går! | Lad os gå! | Infinitive.
+Må jeg få regning? | Må jeg få regningen? | The bill: tail.
+@exercises
+F ___ du hjælpe mig? (could) | Kunne | Politer.
+F ___ jeg få regningen? | Må | Permission.
+F ___ vi gå? (shall) | Skal | Suggestion.
+F ___ os spise ude! | Lad | Let's.
+F Hvad ___ en kop kaffe? | med | How about.
+M Accepting: | Ja tak! / Selv tak! | 1 | **Selv tak**: you're welcome.
+M Review, "I saw him yesterday": | Jeg har set ham i går. / Jeg så ham i går. | 2 | Finished time.
+T Shall we eat? | Skal vi spise? | **Skal vi**.
+T Review: The train has left. | Toget er kørt. | **er**.
+T Review: I used to live here. | Jeg plejede at bo her. | **plejede at**.
+B du / kunne / langsommere / tale / lidt | Kunne du tale lidt langsommere? | "Could you speak a little more slowly?"
+@summary
+- **Kan du, Vil du, Kunne du … (lige)**; **Må jeg få …**
+- **Skal vi? Lad os! Hvad med …?**
+- Part 3: **-ede / -te**, **er gået**, **plejede at**, **kommer til at**.

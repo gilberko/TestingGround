@@ -1,0 +1,690 @@
+PART 4 | Prepositions and Sentence Connections | Intermediate
+
+LESSON 44 | Basic Prepositions | La, în, pe, de, din, cu, fără, către, spre, pentru, prin and common meanings.
+@intro
+At, in, on, from, with: the ten prepositions that do most of the work. And remember: no "the" after them.
+@rules
+## The main ones
+- **la** at, to; **în** in, into; **pe** on; **de** of, from, by; **din** from, out of, made of; **cu** with, by; **fără** without; **pentru** for; **prin** through; **despre** about; **spre, către** towards.
+D slots pe:on | masă:table, no article
+## The article comes back
+- With **cu**: **cu trenul**. With adjective, possessive, "of": **pe masa mare, în casa mea, la ușa casei**.
+## de
+- Joins nouns: **o carte de română** a Romanian book, **un pahar de vin** a glass of wine, **cameră de zi**.
+## in the, in a
+- **într-un, într-o; dintr-un, dintr-o; printr-un**: **într-o casă**.
+## Pronouns after
+- **cu mine, pentru tine, fără el**.
+@tables
+T Prepositions
+Preposition | Main meaning | Example
+la | at, to | la gară
+în | in, into | în oraș
+pe | on | pe masă
+din | from, out of | din România
+cu | with, by | cu trenul
+pentru | for | pentru tine
+@examples
+Cafea cu lapte, vă rog. = Coffee with milk, please.
+Ceai fără zahăr. = Tea without sugar.
+Sunt la gară. = I'm at the station.
+Locuim în oraș. = We live in town.
+Cartea e pe masă. = The book is on the table.
+Sunt din Irlanda. = I'm from Ireland.
+Vorbim despre film. = We're talking about the film.
+Asta e pentru tine. = This is for you.
+Mergem prin parc. = We're walking through the park.
+un pahar de apă = a glass of water
+Locuiesc într-un sat. = I live in a village.
+o masă din lemn = a wooden table
+@transform
+> With and without
+cafea cu zahăr = coffee with sugar
+cafea fără zahăr = coffee without sugar
+> The article comes back
+în casă = in the house
+în casa mea = in my house
+@dialogue
+A: Cafeaua cu lapte? = Coffee with milk?
+B: Fără lapte, dar cu zahăr. = Without milk, but with sugar.
+A: Cât zahăr? = How much sugar?
+B: Trei lingurițe. De mâine țin dietă. = Three spoons. I'm on a diet from tomorrow.
+@mistakes
+pe masa for "on the table" | pe masă | No article.
+în un sat | într-un sat | **într-un**.
+cu tren | cu trenul | **cu** keeps the article.
+@exercises
+F cafea ___ lapte (with) | cu | With.
+F Cartea e ___ masă. | pe | On.
+F Locuiesc ___-un sat. | într | In a.
+F Asta e ___ tine. (for) | pentru | For.
+F un pahar ___ vin | de | Of.
+M "in my house": | în casă mea / în casa mea | 2 | Article returns.
+T I'm at the station. | Sunt la gară. | No article.
+T We're going by train. | Mergem cu trenul. | With article.
+B vorbim / România / un / din / despre / film | Vorbim despre un film din România. | "We're talking about a film from Romania."
+@summary
+- **la în pe de din cu fără pentru prin despre spre**.
+- No article after them, except **cu**, or when more follows.
+- **într-un, dintr-o**.
+
+LESSON 45 | Location and Direction | La, în, pe, lângă, sub, peste, printre; motion, destination and origin.
+@intro
+Where is it, where are you going, where are you coming from?
+@rules
+## la or în?
+- **la**: at, to a point or an activity: **la gară, la școală, la Cluj, la mare, la doctor**. **în**: inside, countries: **în cameră, în România**. Towns: **la București** or **în București**.
+## Same for being and going
+D slots Merg:I'm going | la:to | mare:the seaside
+- **Sunt la mare. Merg la mare.**
+## From
+- **de la** from (a point, a person): **de la gară, de la Maria**; **din** out of: **din cameră, din România**.
+## Position
+- **lângă** next to, **sub** under, **peste, deasupra** over, **între** between, **printre** among, **în spatele** behind, **în fața** in front of (lesson 47).
+## up, down
+- **sus, jos, înăuntru** inside, **afară** outside.
+## home
+- **acasă** at home, home; **de acasă** from home.
+@tables
+T Being, going, coming
+At, in | To | From
+la gară | la gară | de la gară
+în cameră | în cameră | din cameră
+la Maria | la Maria | de la Maria
+acasă | acasă | de acasă
+@examples
+Pisica e sub masă. = The cat is under the table.
+Mergem la mare. = We're going to the seaside.
+Copiii sunt la școală. = The children are at school.
+Vin de la gară. = I'm coming from the station.
+Vin din România. = I come from Romania.
+Am fost la doctor. = I was at the doctor's.
+Banca e între poștă și farmacie. = The bank is between the post office and the chemist's.
+Trenul de la Iași a sosit. = The train from Iași has arrived.
+Stai lângă mine! = Sit next to me!
+Lampa e deasupra mesei. = The lamp is above the table.
+Ne plimbăm prin oraș. = We're strolling around the town.
+Plec de acasă la opt. = I leave home at eight.
+@transform
+> Being, going, coming
+Sunt la școală. = I'm at school.
+Merg la școală. = I'm going to school.
+Vin de la școală. = I'm coming from school.
+> Inside
+Cheia e în geantă. = The key is in the bag.
+Scot cheia din geantă. = I take the key out of the bag.
+@dialogue
+A: Unde sunt ochelarii mei? = Where are my glasses?
+B: Lângă televizor? = Next to the TV?
+A: Nu. Nici sub ziar nu sunt. = No. They're not under the newspaper either.
+B: Sunt pe nasul tău! = They're on your nose!
+@mistakes
+Merg în mare. for the seaside | Merg la mare. | **în mare** is into the water.
+Vin din gară. for "from the station" as a point | Vin de la gară. | **de la**.
+Merg la România. | Merg în România. | Country: **în**.
+@exercises
+F Mergem ___ mare. | la | Place, activity.
+F Locuiesc ___ România. | în | Country.
+F Vin ___ la gară. | de | From.
+F Pisica e ___ masă. (under) | sub | Position.
+F Vin ___ România. (from) | din | Out of.
+M "at Maria's": | la Maria / în Maria | 1 | People: **la**.
+T I'm going home. | Merg acasă. | No preposition.
+T The car is next to the house. | Mașina e lângă casă. | No article.
+B banca / și / hotel / poștă / între / e | Banca e între hotel și poștă. | "The bank is between the hotel and the post office."
+@summary
+- **la** points, activities, people; **în** inside, countries; same for going.
+- **de la, din** from.
+- **lângă, sub, deasupra, între, printre, prin**.
+
+LESSON 46 | Time and Duration | De, din, până la, după, înainte de, peste, timp de and de când.
+@intro
+At five, on Monday, in May, two days ago, in an hour, for a week.
+@rules
+## No preposition
+- Days: **luni** on Monday, **lunea** on Mondays; **dimineața, seara** in the morning, in the evening.
+## la, în
+- Hour: **la cinci**. Month, year, season: **în mai, în 2026**; but **vara, iarna** in summer, in winter.
+## Ago, in
+D slots acum:ago | două zile:two days
+- **acum două zile** two days ago; **peste două zile** in two days.
+## From, to, by
+- **de la cinci până la șapte; până vineri** until, by Friday.
+## Before, after
+- **înainte de cină, după cină**.
+## How long?
+- **două ore; timp de două ore** for two hours; needed: **în două ore**; still going on: **de două ore**.
+## in the course of
+- **în timpul filmului** during the film.
+@tables
+T Time
+Romanian | English
+luni | on Monday
+lunea | on Mondays
+în mai | in May
+acum o săptămână | a week ago
+peste o săptămână | in a week
+de o săptămână | for a week now
+până vineri | until, by Friday
+@examples
+Începem la nouă. = We start at nine.
+Vara mergem la mare. = In summer we go to the seaside.
+Am ajuns acum două zile. = I arrived two days ago.
+Mă întorc peste o oră. = I'll be back in an hour.
+Am așteptat două ore. = I waited for two hours.
+Lucrez de la nouă până la cinci. = I work from nine to five.
+Trebuie să termin până vineri. = I have to finish by Friday.
+După cină mă plimb. = After dinner I go for a walk.
+Luni nu lucrez. = I'm not working on Monday.
+M-am născut în mai. = I was born in May.
+A adormit în timpul filmului. = He fell asleep during the film.
+de trei ori pe zi = three times a day
+@transform
+> Back and forward
+acum un an = a year ago
+peste un an = in a year
+> One Monday, every Monday
+Luni merg la piscină. = On Monday I'm going to the pool.
+Lunea merg la piscină. = On Mondays I go to the pool.
+@dialogue
+A: Când începe filmul? = When does the film start?
+B: La opt. Ne vedem peste o jumătate de oră? = At eight. Shall we meet in half an hour?
+A: Vin după cină. = I'll come after dinner.
+B: Dar până la opt, da? = But by eight, okay?
+@mistakes
+pe luni for "on Monday" | luni | No preposition.
+două zile acum for "two days ago" | acum două zile | **acum** first.
+Mă întorc în o oră. | Mă întorc peste o oră. | From now: **peste**.
+@exercises
+F ___ două zile (ago) | acum | Back.
+F Mă întorc ___ o oră. (in) | peste | Forward.
+F Lucrez de la nouă ___ la cinci. | până | To.
+F ___ cinci (at) | la | Hour.
+F ___ mai (in) | în | Month.
+M "every Monday": | luni / lunea | 2 | With article.
+T by Friday | până vineri | Limit.
+T after dinner | după cină | No article.
+B la / ajuns / acum / zile / am / Iași / două | Am ajuns acum două zile la Iași. | "I arrived in Iași two days ago."
+@summary
+- Days without preposition; **la** hours, **în** months, years.
+- **acum** ago, **peste** in, **până** until, by, **de** for (still), **înainte de, după**.
+
+LESSON 47 | Prepositions Requiring Genitive or Dative | Asupra, împotriva, în fața, din cauza, datorită, mulțumită and conform; case selection and possessive structures.
+@intro
+In front of the house: **în fața casei**. Some prepositions want the "of" form, a few the "to" form.
+@rules
+## With "of"
+- **în fața** in front of, **în spatele** behind, **deasupra** above, **în jurul** around, **în timpul** during, **împotriva** against, **asupra** on, about, **din cauza** because of, **în mijlocul** in the middle of.
+D slots în fața:in front | casei:of the house
+## With "to": good causes
+- **datorită** thanks to, **mulțumită** thanks to, **conform, potrivit** according to: **datorită prietenilor, conform planului**.
+## din cauza or datorită?
+- Bad: **din cauza ploii**; good: **datorită ție**.
+## With "my"
+- They behave like nouns: **în fața mea** in front of me, **în spatele meu** behind me, **în jurul nostru, împotriva mea**.
+## în fața, în fața la
+- Spoken **în față la magazin**: understand it.
+@tables
+T Prepositions with a case
+Preposition | With a noun | With a person
+în fața | în fața hotelului | în fața mea
+în spatele | în spatele casei | în spatele meu
+din cauza | din cauza ploii | din cauza ta
+datorită (to) | datorită mamei | datorită ție
+@examples
+Te aștept în fața hotelului. = I'm waiting for you in front of the hotel.
+Parcarea e în spatele casei. = The car park is behind the house.
+Am rămas acasă din cauza ploii. = We stayed at home because of the rain.
+Am reușit datorită ție. = I managed thanks to you.
+Lampa e deasupra mesei. = The lamp is above the table.
+în jurul orașului = around the town
+în timpul zilei = during the day
+Conform planului, plecăm la opt. = According to plan, we leave at eight.
+Cine e în spatele tău? = Who's behind you?
+Jucăm împotriva lor. = We're playing against them.
+în mijlocul nopții = in the middle of the night
+E din cauza mea. = It's because of me.
+@transform
+> The case and the pronoun
+în fața casei = in front of the house
+în fața mea = in front of me
+> Bad and good causes
+din cauza vremii = because of the weather
+datorită vremii frumoase = thanks to the beautiful weather
+@dialogue
+A: Unde ești? = Where are you?
+B: În fața cinematografului. = In front of the cinema.
+A: Și eu! Nu te văd. = Me too! I can't see you.
+B: Întoarce-te! Sunt în spatele tău. = Turn round! I'm behind you.
+@mistakes
+în fața casa | în fața casei | "Of" form.
+în spatele mine | în spatele meu | Possessive.
+datorită ploii for a bad cause | din cauza ploii | **datorită** is for good things.
+@exercises
+F în fața hotel___ | ului | "Of".
+F în spatele cas___ | ei | Feminine.
+F în fața ___ (me) | mea | **fața** is feminine.
+F în spatele ___ (you, friendly) | tău | **spatele** is masculine, neuter.
+F ___ cauza ploii | din | Bad cause.
+M "thanks to Maria": | datorită Mariei / datorită Maria | 1 | "To" form.
+T behind the house | în spatele casei | "Of".
+T during the night | în timpul nopții | **nopți** + **i**.
+B muzeului / fața / te / în / aștept | Te aștept în fața muzeului. | "I'm waiting for you in front of the museum."
+@summary
+- "Of": **în fața, în spatele, deasupra, în jurul, în timpul, din cauza, împotriva**; with persons **mea, meu**.
+- "To": **datorită, mulțumită, conform**.
+
+LESSON 48 | Verb–Preposition Combinations | A se gândi la, a depinde de, a vorbi despre/cu, a renunța la, a avea nevoie de.
+@intro
+Think of, depend on, talk to: verbs and their fixed partners.
+@rules
+## la
+D slots Mă gândesc:I'm thinking | la:about | tine:you
+- **a se gândi la** think about, **a se uita la** look at, **a renunța la** give up, **a ține la** care for, **a participa la** take part in.
+## de
+- **a depinde de** depend on, **a avea nevoie de** need, **a se teme de** fear, **a râde de** laugh at, **a se îndrăgosti de** fall in love with, **a se ocupa de** look after.
+## cu, despre, pe
+- **a vorbi cu** talk to, **a vorbi despre** about, **a se întâlni cu** meet; **a conta pe, a se baza pe** count on.
+## No preposition
+- **a aștepta** wait for, **a căuta** look for, **a asculta** listen to: **Aștept autobuzul.**
+## Question
+- Preposition first: **La ce te gândești? De ce depinde?**
+@tables
+T Verb and preposition
+Verb | Romanian | English
+a se gândi | la | think about
+a depinde | de | depend on
+a vorbi | cu, despre | talk to, about
+a conta | pe | count on
+a aștepta | – | wait for
+@examples
+Mă gândesc la tine. = I'm thinking of you.
+La ce te gândești? = What are you thinking about?
+Depinde de vreme. = It depends on the weather.
+Am nevoie de tine. = I need you.
+Vorbesc cu Ion despre muncă. = I'm talking to Ion about work.
+Uită-te la mine! = Look at me!
+Am renunțat la zahăr. = I've given up sugar.
+Aștept autobuzul. = I'm waiting for the bus.
+Caut cheile. = I'm looking for the keys.
+Pot conta pe tine? = Can I count on you?
+Ne-am întâlnit cu Maria. = We met Maria.
+Mi-e frică de câini. = I'm afraid of dogs.
+@transform
+> Statement and question
+Mă gândesc la mare. = I'm thinking about the sea.
+La ce te gândești? = What are you thinking about?
+La cine te gândești? = Who are you thinking about?
+> With and about
+Vorbesc cu Ana. = I'm talking to Ana.
+Vorbesc despre Ana. = I'm talking about Ana.
+@dialogue
+A: La ce te gândești? = What are you thinking about?
+B: La vacanță. = The holiday.
+A: Unde mergi? = Where are you going?
+B: Depinde de bani! = It depends on the money!
+@mistakes
+Aștept pentru autobuz. | Aștept autobuzul. | No preposition.
+Mă gândesc despre tine. | Mă gândesc la tine. | **la**.
+Depinde pe vreme. | Depinde de vreme. | **de**.
+@exercises
+F Mă gândesc ___ tine. | la | Think about.
+F Depinde ___ vreme. | de | Depend.
+F Vorbesc ___ Ion. (to) | cu | With.
+F Pot conta ___ tine? | pe | Count on.
+F Am nevoie ___ ajutor. | de | Need.
+M "I'm looking for my key": | Caut cheia mea. / Caut pentru cheia mea. | 1 | No preposition.
+T Look at me! (friendly) | Uită-te la mine! | **la**.
+T I'm afraid of the dog. | Mi-e frică de câine. | **de**, no article.
+B ce / te / acum / la / gândești | La ce te gândești acum? | "What are you thinking about now?"
+@summary
+- **la**: gândi, uita, renunța; **de**: depinde, nevoie, teme; **cu, despre**: vorbi; **pe**: conta.
+- None: **aștepta, căuta, asculta**.
+
+LESSON 49 | Coordinating Conjunctions | Și, sau, ori, dar, iar, însă, ci, deci and contrast.
+@intro
+**Și, sau, dar, iar, însă, ci**: and, or, and four ways of saying "but".
+@rules
+## and
+- **și**: adds. **iar**: contrasts two subjects: **Eu lucrez, iar el doarme.**
+## but
+- **dar** the normal one; **însă** a little more formal, may come second: **El însă n-a venit.** **ci**: only after a negative: "but rather".
+D slots Nu ceai:not tea | ci:but | cafea:coffee
+## or
+- **sau, ori; fie… fie…, ori… ori…** either... or.
+## so
+- **deci, așa că, de aceea**: **Plouă, așa că rămân acasă.**
+## both, neither
+- **și… și…; atât… cât și…; nici… nici…; nu numai… ci și…** not only... but also.
+## Comma
+- Before **dar, iar, ci, însă, deci**; not before a single **și, sau**.
+@tables
+T Linkers
+Romanian | English
+și | and
+iar | and, while (contrast)
+dar | but
+însă | however
+ci | but (after not)
+sau | or
+deci, așa că | so
+@examples
+Am un frate și o soră. = I have a brother and a sister.
+Eu gătesc, iar el spală vasele. = I cook and he washes the dishes.
+E scump, dar frumos. = It's expensive but nice.
+Nu ceai, ci cafea. = Not tea but coffee.
+Ceai sau cafea? = Tea or coffee?
+Plouă, așa că rămânem acasă. = It's raining, so we're staying at home.
+Vorbesc nu numai engleză, ci și germană. = I speak not only English but also German.
+Nu mănânc nici carne, nici pește. = I eat neither meat nor fish.
+El însă n-a venit. = He, however, didn't come.
+Și Ion, și Maria sunt aici. = Both Ion and Maria are here.
+Ori vii, ori rămâi! = Either you come or you stay!
+Gândesc, deci exist. = I think, therefore I am.
+@transform
+> Adding, contrasting
+Ion și Maria lucrează. = Ion and Maria are working.
+Ion lucrează, iar Maria doarme. = Ion is working and Maria is asleep.
+> But and but
+E mic, dar bun. = It's small but good.
+Nu e mic, ci mare. = It isn't small but big.
+@dialogue
+A: Supă sau salată? = Soup or salad?
+B: Și supă, și salată! = Both soup and salad!
+A: Iar pentru Maria? = And for Maria?
+B: Ei nu-i e foame, dar o să mănânce din farfuria mea! = She isn't hungry, but she'll eat from my plate!
+@mistakes
+Nu ceai, dar cafea. | Nu ceai, ci cafea. | Correction: **ci**.
+E mic, ci bun. | E mic, dar bun. | No "not" before.
+Eu lucrez și el doarme. for contrast | Eu lucrez, iar el doarme. | **iar**.
+@exercises
+F Ion ___ Maria sunt aici. (and) | și | Adding.
+F Eu lucrez, ___ el doarme. | iar | Contrast.
+F Nu ceai, ___ cafea. | ci | After not.
+F E scump, ___ frumos. | dar | But.
+F Plouă, așa ___ rămân acasă. | că | So.
+M **ci** needs before it: | a negative / a question | 1 | Not... but.
+T Tea or coffee? | Ceai sau cafea? | **sau**.
+T I'm tired, but I'm working. (a man) | Sunt obosit, dar lucrez. | Comma.
+B ci / vreau / nu / salată / supă | Nu vreau supă, ci salată. | "I don't want soup but salad."
+@summary
+- **și** adds, **iar** contrasts; **dar, însă** but; **ci** after a negative.
+- **sau, ori; deci, așa că; nu numai… ci și**.
+
+LESSON 50 | Subordinating Conjunctions | Că, dacă, fiindcă, deoarece, când, deși, în timp ce, până când and fiindcă clauses.
+@intro
+That, because, when, while, although, if: joining whole clauses.
+@rules
+## că: that
+D slots Știu:I know | că:that | ești aici:you're here
+- Never left out: **Cred că vine.**
+## because
+- **pentru că, fiindcă, deoarece** (more formal), **căci** (bookish). At the start also **cum, întrucât**.
+## when, while, until
+- **când; în timp ce; până când, până** until, by the time; **de când** since; **imediat ce** as soon as; **după ce** after.
+## if, whether
+- **dacă** for both.
+## although
+- **deși, cu toate că**.
+## Tense
+- After **când** the future is possible and normal: **Când o să vii, vorbim.** or the present: **Când vii, vorbim.**
+@tables
+T Linkers
+Romanian | English
+că | that
+pentru că, fiindcă | because
+când | when
+în timp ce | while
+dacă | if, whether
+deși | although
+până când | until
+@examples
+Știu că ești aici. = I know you're here.
+N-a venit, pentru că era bolnav. = He didn't come because he was ill.
+Când eram mic, locuiam la țară. = When I was little, I lived in the country. (a man)
+În timp ce gătesc, ascult radioul. = While I cook, I listen to the radio.
+Deși plouă, ieșim. = Although it's raining, we're going out.
+Dacă vrei, vino! = If you like, come!
+Cred că o să plouă. = I think it's going to rain.
+Sună-mă imediat ce ajungi. = Call me as soon as you arrive.
+Nu știu dacă vine. = I don't know whether he's coming.
+Aștept până când vii. = I'll wait until you come.
+Mă bucur că ești bine. = I'm glad you're well.
+Fiindcă n-am mașină, merg cu autobuzul. = Because I have no car, I go by bus.
+@transform
+> Two sentences, one
+Era bolnav. N-a venit. = He was ill. He didn't come.
+N-a venit, pentru că era bolnav. = He didn't come because he was ill.
+> Because, although
+Plouă, așa că nu ies. = It's raining, so I'm not going out.
+Deși plouă, ies. = Although it's raining, I'm going out.
+@dialogue
+A: De ce n-ai venit ieri? = Why didn't you come yesterday?
+B: Pentru că nu știam când începe. = Because I didn't know when it started.
+A: Credeam că ți-a spus Ion. = I thought Ion had told you.
+B: Nu mi-a spus. Când îl văd… = He didn't. When I see him...
+@mistakes
+Cred vine. | Cred că vine. | **că** never dropped.
+N-a venit, de ce era bolnav. | N-a venit, pentru că era bolnav. | **de ce** is the question.
+Știu dacă ești aici. for "that" | Știu că ești aici. | That: **că**.
+@exercises
+F Cred ___ vine. | că | That.
+F N-a venit, pentru ___ era bolnav. | că | Because.
+F ___ plouă, ieșim. (although) | Deși | Contrast.
+F Nu știu ___ vine. (whether) | dacă | If, whether.
+F În timp ___ gătesc, ascult muzică. | ce | While.
+M "until": | până când / de când | 1 | **de când** is since.
+T I think he's at home. | Cred că e acasă. | **că**.
+T Call me when you arrive. (friendly) | Sună-mă când ajungi. | Present is fine.
+B bucur / mă / că / bine / ești | Mă bucur că ești bine. | "I'm glad you're well."
+@summary
+- **că, pentru că / fiindcă, când, în timp ce, până când, imediat ce, deși, dacă**.
+- **că** is never dropped.
+
+LESSON 51 | Relative Pronouns | Care, pe care, căruia/căreia, al cărui/al cărei; agreement, case and clitic reinforcement.
+@intro
+**Care**: who, which, that. One word for everybody, plus **pe** and a pronoun when it is the object.
+@rules
+## Subject
+D slots omul:the man | care:who | lucrează aici:works here
+- **omul care, fata care, cărțile care**.
+## Object: pe care + pronoun
+- **cartea pe care o citesc** the book (that) I'm reading: **pe care** and again **o**. **omul pe care îl văd, cărțile pe care le-am cumpărat**.
+## With prepositions
+- **prietenul cu care vorbesc, casa în care locuiesc**.
+## Of, to
+- **căruia, căreia, cărora**: **omul căruia îi scriu** the man I write to. Whose: **al cărui, a cărei, ale căror**: **scriitorul ale cărui cărți…**: the first word agrees with the thing, the second with the owner.
+## Never dropped
+## ce, ceea ce, unde
+- **tot ce** all that; **ceea ce** what; **locul unde** the place where; **cine** he who.
+@tables
+T care
+Job | Form | Example
+subject | care | fata care cântă
+object | pe care + o, îl | cartea pe care o citesc
+preposition | cu care | omul cu care vorbesc
+to whom | căruia, căreia | omul căruia îi scriu
+whose | al cărui, a cărei | fata al cărei frate
+@examples
+Femeia care lucrează aici e din Iași. = The woman who works here is from Iași.
+Cartea pe care o citesc e interesantă. = The book I'm reading is interesting.
+Omul cu care vorbesc e șeful meu. = The man I'm talking to is my boss.
+Asta e casa în care locuiesc. = This is the house I live in.
+Filmul pe care l-am văzut a fost lung. = The film we saw was long.
+locul unde ne-am întâlnit = the place where we met
+Asta e tot ce știu. = That's all I know.
+Prietenul căruia îi scriu e în Italia. = The friend I'm writing to is in Italy.
+o scriitoare ale cărei cărți îmi plac = a writer whose books I like
+Fă ceea ce vrei! = Do what you want!
+Cine caută găsește. = He who seeks finds.
+Oamenii care așteaptă sunt obosiți. = The people who are waiting are tired.
+@transform
+> Subject and object
+Fata cântă. = The girl is singing.
+fata care cântă = the girl who's singing
+O văd pe fată. = I see the girl.
+fata pe care o văd = the girl I see
+> With a preposition
+Locuiesc în această casă. = I live in this house.
+casa în care locuiesc = the house I live in
+@dialogue
+A: Cine e femeia care stă la geam? = Who's the woman standing at the window?
+B: Maria, cu care am studiat. = Maria, I studied with her.
+A: Și bărbatul pe care îl ține de mână? = And the man whose hand she's holding?
+B: Pe el nu-l știu! = Him I don't know!
+@mistakes
+cartea care o citesc | cartea pe care o citesc | Object: **pe care**. A very common slip.
+cartea pe care citesc | cartea pe care o citesc | And the pronoun.
+casa care locuiesc în | casa în care locuiesc | Preposition first.
+@exercises
+F omul ___ lucrează aici | care | Subject.
+F cartea ___ care o citesc | pe | Object.
+F filmul pe care ___-am văzut | l | Him, it.
+F casa ___ care locuiesc | în | Preposition.
+F tot ___ știu | ce | All that.
+M "the girl I see": | fata care văd / fata pe care o văd | 2 | Object.
+T the friend I'm talking to (a man) | prietenul cu care vorbesc | **cu care**.
+T That's all I want. | Asta e tot ce vreau. | **tot ce**.
+B care / cartea / bună / citesc / o / pe / foarte / e | Cartea pe care o citesc e foarte bună. | "The book I'm reading is very good."
+@summary
+- **care** subject, **pe care** + pronoun object, preposition + **care**.
+- **căruia, căreia** to whom, **al cărui, a cărei** whose.
+- **tot ce, ceea ce, unde, cine**.
+
+LESSON 52 | Purpose and Infinitive Clauses | Pentru a, ca să, fără a, înainte de a; subject differences and alternatives with să.
+@intro
+In order to, without, before: with **pentru a** + infinitive, or with **ca să** in everyday speech.
+@rules
+## Purpose
+D slots Învăț:I study | ca să:in order to | înțeleg:I understand
+- Spoken: **ca să** or just **să**: **Am venit să te văd.** Written: **pentru a** + infinitive: **pentru a înțelege**.
+## Two different people
+- Only with **ca să**: **Vorbesc rar, ca să înțelegi.**
+## Without
+- **fără a** + infinitive / **fără să** + verb: **A plecat fără să spună nimic.**
+## Before
+- **înainte de a** + infinitive / **înainte să** + verb: **înainte de a pleca, înainte să plec**.
+## Instead of
+- **în loc să, în loc de a**.
+## Negative purpose
+- **ca să nu**: **Mă grăbesc, ca să nu întârzii.**
+@tables
+T Written and spoken
+Written | Spoken | English
+pentru a învăța | ca să învăț | in order to learn
+fără a vorbi | fără să vorbesc | without speaking
+înainte de a pleca | înainte să plec | before leaving
+în loc de a dormi | în loc să dorm | instead of sleeping
+@examples
+Învăț română ca să vorbesc cu soacra mea. = I'm learning Romanian to talk to my mother-in-law.
+Am venit să te ajut. = I've come to help you.
+A plecat fără să spună nimic. = He left without saying anything.
+Închide geamul înainte să pleci. = Close the window before you leave.
+Vorbesc rar, ca să înțelegi. = I speak slowly so that you understand.
+În loc să învețe, doarme. = Instead of studying, he's asleep.
+Economisim pentru a cumpăra o casă. = We're saving in order to buy a house. (careful)
+Mă grăbesc ca să nu întârzii. = I'm hurrying so as not to be late.
+Merg să cumpăr pâine. = I'm going to buy bread.
+Înainte de a semna, citiți contractul. = Before signing, read the contract.
+Nu poți trăi fără a visa. = You can't live without dreaming. (careful)
+E nevoie de timp pentru a învăța. = It takes time to learn. (careful)
+@transform
+> Two sentences, one
+Învăț. Vreau să lucrez aici. = I study. I want to work here.
+Învăț ca să lucrez aici. = I study in order to work here.
+Învăț pentru a lucra aici. = I study in order to work here. (careful)
+> One person, two people
+Vorbesc rar ca să mă înțelegi. = I speak slowly so that you understand me.
+Vorbesc rar ca să nu greșesc. = I speak slowly so that I don't make mistakes.
+@dialogue
+A: De ce înveți română? = Why are you learning Romanian?
+B: Ca să-mi înțeleg soacra. = To understand my mother-in-law.
+A: Și o înțelegi? = And do you understand her?
+B: Da. Acum învăț ca să-i răspund! = Yes. Now I'm learning in order to answer her!
+@mistakes
+pentru învăț | ca să învăț | Or **pentru a învăța**.
+fără spune | fără să spună | **fără să**.
+înainte plec | înainte să plec | **înainte să**.
+@exercises
+F Învăț ca ___ vorbesc cu tine. | să | Purpose.
+F pentru ___ învăța | a | Infinitive.
+F A plecat fără ___ spună nimic. | să | Without.
+F înainte ___ a pleca | de | Written.
+F În ___ să învețe, doarme. | loc | Instead.
+M For two different people you need: | ca să / pentru a | 1 | Personal form.
+T I've come to see you. (friendly) | Am venit să te văd. | **să**.
+T without speaking (spoken, I) | fără să vorbesc | **fără să**.
+B închide / să / geamul / pleci / înainte | Închide geamul înainte să pleci. | "Close the window before you leave."
+@summary
+- Spoken: **ca să, fără să, înainte să, în loc să**.
+- Written: **pentru a, fără a, înainte de a** + infinitive.
+
+LESSON 53 | The Demonstrative/Adjectival Article Cel and Related Forms | Cel/cea/cei/cele in superlatives, nominalized adjectives and relevant noun phrases; distinguish from genitival al.
+@intro
+**Cel, cea, cei, cele**: "the one". It points at a quality: **cel mare** the big one.
+@rules
+## The one that is
+D slots cel:the one | mare:big
+- **cel mic** the little one, **cea roșie** the red one, **cei bătrâni** old people, **cele două fete** the two girls.
+## With numbers
+- **cei trei frați** the three brothers, **cele două cărți**.
+## Superlative
+- **cel mai mare** (lesson 28).
+## Names
+- **Ștefan cel Mare** Stephen the Great.
+## The one of, who
+- **cel de acolo** the one there, **cel care** the one who: **Cei care știu, să spună!**
+## Cases
+- **celui, celei, celor**: **mama celui mic**.
+## cel or al?
+- **cel** + quality or number; **al** + owner: **cel nou** the new one, **al meu** mine.
+@tables
+T cel and al
+Meaning | masculine | feminine
+the new one | cel nou | cea nouă
+mine | al meu | a mea
+the two | cei doi | cele două
+the ones who | cei care | cele care
+@examples
+Care geantă? Cea roșie. = Which bag? The red one.
+Cel mic doarme. = The little one is asleep.
+Cei trei frați locuiesc împreună. = The three brothers live together.
+Cele două fete sunt surori. = The two girls are sisters.
+Ștefan cel Mare = Stephen the Great
+Cel de acolo e Ion. = The one over there is Ion.
+Cei care vor să vină să ridice mâna! = Those who want to come, put your hand up!
+Îl vreau pe cel mare. = I want the big one.
+Cea mai bună prietenă a mea. = My best friend. (a woman)
+E pentru cei bolnavi. = It's for the ill.
+Cartea nouă e a mea, cea veche e a ta. = The new book is mine, the old one is yours.
+Dă-i celui mic o bomboană! = Give the little one a sweet!
+@transform
+> With and without the noun
+rochia verde = the green dress
+cea verde = the green one
+> Quality and owner
+cel nou = the new one
+al meu = mine
+@dialogue
+A: Care e fratele tău? Cel înalt? = Which one is your brother? The tall one?
+B: Nu, cel cu ochelari. = No, the one with glasses.
+A: Și cele două fete? = And the two girls?
+B: Cea blondă e sora mea, cealaltă e șefa! = The blonde one is my sister, the other one is the boss!
+@mistakes
+al nou for "the new one" | cel nou | Quality: **cel**.
+cel meu | al meu | Owner: **al**.
+trei frații | cei trei frați | Number: **cei**.
+@exercises
+F Care rochie? ___ verde. | Cea | Feminine.
+F ___ doi băieți | cei | Masculine plural.
+F ___ două fete | cele | Feminine plural.
+F ___ meu (mine) | al | Owner.
+F Ștefan ___ Mare | cel | The Great.
+M "the ones who know": | cei care știu / ai care știu | 1 | **cei care**.
+T I want the small one. (thing, masculine) | Îl vreau pe cel mic. | **pe cel**.
+T The three girls are here. | Cele trei fete sunt aici. | **cele**.
+B acolo / de / cel / e / fratele / meu | Cel de acolo e fratele meu. | "The one over there is my brother."
+@summary
+- **cel, cea, cei, cele** + quality, number, **care, de**.
+- **al, a, ai, ale** + owner.
+- **celui, celei, celor** of, to.

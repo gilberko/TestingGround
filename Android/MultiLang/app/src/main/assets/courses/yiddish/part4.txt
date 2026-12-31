@@ -1,0 +1,629 @@
+PART 4 | Past, Future and Commands | Intermediate
+
+LESSON 34 | Past Tense – Compound Past | Hobn/zayn + past participle as the usual spoken and written past.
+@intro
+One past tense for everything: have or be + participle. I ate, I've eaten, I was eating: **איך האָב געגעסן**.
+@rules
+## Build it
+D slots איך:I | האָב:have, 2nd | אים:him | דאָס בוך:the book | געגעבן:given
+## Where does the participle go?
+- Often after the short words and the object, as above; or right after the helper: **איך האָב געקויפֿט אַ בוך**. Both are good.
+## With zayn
+- movement, being: **איך בין געגאַנגען** (lesson 36).
+## Not and questions
+- **איך האָב ניט געגעסן, האָסטו געגעסן?**
+## was, had
+- **איך בין געווען, איך האָב געהאַט**.
+## No simple past
+- There's no "I went" in one word.
+@tables
+T Present and past
+Present | Past | English
+איך עס | איך האָב געגעסן | I ate
+איך גיי | איך בין געגאַנגען | I went
+איך בין | איך בין געווען | I was
+איך האָב | איך האָב געהאַט | I had
+@examples
+איך האָב געגעסן. = I ate. I've eaten.
+איך האָב אים דאָס בוך געגעבן. = I gave him the book.
+זי האָט געקויפֿט אַ קלייד. = She bought a dress.
+מיר האָבן געזען אַ פֿילם. = We saw a film.
+איך בין געווען קראַנק. = I was ill.
+ער האָט געהאַט אַ הונט. = He had a dog.
+זיי זייַנען געגאַנגען אַהיים. = They went home.
+האָסטו געשלאָפֿן גוט? = Did you sleep well?
+איך האָב ניט פֿאַרשטאַנען. = I didn't understand.
+וואָס האָט ער געזאָגט? = What did he say?
+נעכטן האָבן מיר געאַרבעט. = Yesterday we worked.
+דער טאַטע האָט דערציילט אַ מעשׂה《mayse》. = Dad told a story.
+@transform
+> Present, past
+איך גיב אים דאָס בוך. = I give him the book.
+איך האָב אים דאָס בוך געגעבן. = I gave him the book.
+> Statement, negative, question
+דו האָסט געגעסן. = You've eaten.
+דו האָסט ניט געגעסן. = You haven't eaten.
+האָסטו געגעסן? = Have you eaten?
+@dialogue
+A: האָסטו געגעסן? = Have you eaten?
+B: יאָ, איך האָב שוין געגעסן. = Yes, I've already eaten.
+A: וואָס האָסטו געגעסן? = What did you eat?
+B: אַלעס, וואָס איז געווען אין קיך! = Everything there was in the kitchen!
+@mistakes
+איך האָב געגעסט. | איך האָב געגעסן. | Learn this one.
+איך האָב געווען קראַנק. | איך בין געווען קראַנק. | Be with "be".
+נעכטן איך האָב געאַרבעט. | נעכטן האָב איך געאַרבעט. | Verb second.
+@exercises
+F איך ___ געגעסן. | האָב | Have.
+F איך ___ געווען קראַנק. | בין | Be.
+F ער האָט ___ אַ הונט. (had) | געהאַט | Participle of have.
+F נעכטן ___ מיר געאַרבעט. | האָבן | Second place.
+F וואָס ___ ער געזאָגט? | האָט | He.
+M "I didn't understand": | איך האָב ניט פֿאַרשטאַנען. / איך ניט פֿאַרשטאַנען. | 1 | With the helper.
+M איך האָב געגעסן means: | only "I have eaten" / "I ate" and "I have eaten" | 2 | One past.
+T She bought a dress. | זי האָט געקויפֿט אַ קלייד. | Or **אַ קלייד געקויפֿט**.
+T We were ill. | מיר זייַנען געווען קראַנק. | **געווען**.
+B געזען / אַ / פֿילם / מיר / נעכטן / האָבן | נעכטן האָבן מיר געזען אַ פֿילם. | "Yesterday we saw a film."
+@summary
+- **האָבן / זייַן** + participle: the only everyday past.
+- **איך בין געווען, איך האָב געהאַט**.
+- Helper in second place, participle after it.
+
+LESSON 35 | Past Participles | Ge- patterns, strong participles, inseparable prefixes and irregular verbs.
+@intro
+**ge-** in front, **-t** or **-n** behind. And a list worth singing.
+@rules
+## Regular: ge- … -t
+- **מאַכן: געמאַכט, קויפֿן: געקויפֿט, וווינען: געוווינט, הערן: געהערט**.
+## Strong: ge- … -n, often a new vowel
+- **עסן: געגעסן, טרינקען: געטרונקען, שרייַבן: געשריבן, נעמען: גענומען, זען: געזען**.
+D blocks גע:ge- | שריב:shrib, new vowel | ן:-n
+## Without ge-
+- **be-, der-, far-, tse-**, and foreign verbs in **-irn**: **פֿאַרשטאַנען, באַקומען, דערציילט, טעלעפֿאָנירט**.
+## Front parts
+- ge in between: **אויפֿגעשטאַנען, אַרויסגעגאַנגען**.
+## Special
+- **טאָן: געטאָן, וויסן: געוווּסט, ברענגען: געבראַכט, געבן: געגעבן, האָבן: געהאַט**.
+@tables
+T Strong verbs
+Infinitive | Participle | English
+שרייַבן | געשריבן | write
+טרינקען | געטרונקען | drink
+זינגען | געזונגען | sing
+העלפֿן | געהאָלפֿן | help
+נעמען | גענומען | take
+געפֿינען | געפֿונען | find
+פֿאַרלירן | פֿאַרלוירן | lose
+@examples
+איך האָב געשריבן אַ בריוו. = I wrote a letter.
+ער האָט געטרונקען צו פֿיל. = He drank too much.
+זי האָט שיין געזונגען. = She sang beautifully.
+ווער האָט גענומען מייַן סטול? = Who took my chair?
+איך האָב פֿאַרלוירן דעם שליסל. = I've lost the key.
+מיר האָבן געפֿונען אַ דירה《dire》. = We've found a flat.
+ער האָט מיר געהאָלפֿן. = He helped me.
+איך האָב עס ניט געוווּסט. = I didn't know that.
+זי האָט טעלעפֿאָנירט. = She rang.
+וואָס האָסטו געטאָן? = What have you done?
+איך האָב אויפֿגעמאַכט די טיר. = I opened the door.
+זיי האָבן געבראַכט ווייַן. = They brought wine.
+@transform
+> Regular and strong
+איך קויף אַ בוך. = I'm buying a book.
+איך האָב געקויפֿט אַ בוך. = I bought a book.
+איך שרייַב אַ בוך. = I'm writing a book.
+איך האָב געשריבן אַ בוך. = I wrote a book.
+> Front part
+איך מאַך צו די טיר. = I close the door.
+איך האָב צוגעמאַכט די טיר. = I closed the door.
+@dialogue
+A: האָסטו געפֿונען דעם שליסל? = Have you found the key?
+B: יאָ, און פֿאַרלוירן די ברילן. = Yes, and lost my glasses.
+A: ווי אַזוי האָסטו געפֿונען דעם שליסל אָן ברילן? = How did you find the key without glasses?
+B: איך בין אויף אים געזעסן! = I was sitting on it!
+@mistakes
+געפֿאַרשטאַנען | פֿאַרשטאַנען | No **ge-**.
+געטרינקט | געטרונקען | Strong.
+געטעלעפֿאָנירט | טעלעפֿאָנירט | **-irn**: no **ge-**.
+@exercises
+F איך האָב גע___ אַ בריוו. (written) | שריבן | New vowel.
+F ער האָט גע___ אַ בוך. (bought) | קויפֿט | Regular.
+F איך האָב ___ דעם שליסל. (lost) | פֿאַרלוירן | No **ge-**.
+F זי האָט שיין גע___. (sung) | זונגען | New vowel.
+F איך האָב אויפֿ___מאַכט די טיר. | גע | In between.
+M Participle of וויסן: | געוווּסט / געוויסן | 1 | Special.
+M "She rang": | זי האָט געטעלעפֿאָנירט. / זי האָט טעלעפֿאָנירט. | 2 | **-irn**.
+T We've found a flat. | מיר האָבן געפֿונען אַ דירה《dire》. | **געפֿינען**.
+T What have you done? (a friend) | וואָס האָסטו געטאָן? | **געטאָן**.
+B סטול / האָט / מייַן / גענומען / ווער | ווער האָט גענומען מייַן סטול? | "Who took my chair?"
+@summary
+- **ge- … -t**, or **ge- … -n** with a new vowel.
+- No **ge-** after **be-, der-, far-, tse-**, nor with **-irn**.
+- **אויפֿגעמאַכט**: ge in the middle.
+
+LESSON 36 | Choosing Hobn or Zayn | Common auxiliary selection, motion/change of state and lexical exceptions.
+@intro
+Went, came, fell: with **זייַן**. And, to a German's surprise, slept and sat too.
+@rules
+## Going from A to B
+- **איך בין געגאַנגען, געקומען, געפֿאָרן** (gone by vehicle), **געפֿלאָגן, געלאָפֿן, געפֿאַלן**.
+## Changing
+- **געוואָרן** become, **געשטאָרבן** died, **געוואַקסן** grown.
+## Being and staying
+- **געווען, געבליבן** stayed.
+## Body positions
+- **געזעסן** sat, **געשטאַנען** stood, **געלעגן** lain, **געשלאָפֿן** slept, **געהאַנגען** hung.
+D slots איך:I | בין:am | געשלאָפֿן:slept
+## All the others: hobn
+- **איך האָב געגעסן, געאַרבעט, געלאַכט**.
+## Regions
+- Some dialects use **האָבן** more often, for example "ikh hob geshlofn".
+@tables
+T Which helper?
+זייַן | האָבן
+איך בין געקומען (came) | איך האָב געזען (saw)
+איך בין געבליבן (stayed) | איך האָב געוואַרט (waited)
+איך בין געשלאָפֿן (slept) | איך האָב געחלומט《gekholemt》 (dreamed)
+איך בין געזעסן (sat) | איך האָב געשפּילט (played)
+@examples
+זי איז געקומען שפּעט. = She came late.
+מיר זייַנען געפֿאָרן קיין ישׂראל《Yisroel》. = We went to Israel.
+ער איז געפֿאַלן. = He fell.
+דאָס קינד איז געשלאָפֿן. = The child was asleep.
+איך בין געבליבן אין דער היים. = I stayed at home.
+דער זיידע איז געשטאָרבן. = Grandpa has died.
+ביסטו געווען אין ניו《Nyu》־יאָרק? = Have you been to New York?
+זיי זייַנען געזעסן אין פּאַרק. = They sat in the park.
+דו ביסט געוואָרן גרויס! = You've grown big!
+מיר האָבן געלאַכט. = We laughed.
+איך בין געלאָפֿן אַהיים. = I ran home.
+דער צוג איז אַוועקגעפֿאָרן. = The train has left.
+@transform
+> hobn and zayn
+איך האָב געוואַרט. = I waited.
+איך בין געגאַנגען. = I went.
+> Present, past
+זי זיצט. = She's sitting.
+זי איז געזעסן. = She was sitting.
+@dialogue
+A: ווען ביסטו געקומען אַהיים? = When did you come home?
+B: צוויי אַ זייגער. = At two.
+A: און וווּ ביסטו געווען? = And where were you?
+B: איך בין געזעסן אויף די טרעפּ. איך האָב פֿאַרלוירן דעם שליסל! = I was sitting on the stairs. I'd lost the key!
+@mistakes
+איך האָב געגאַנגען. | איך בין געגאַנגען. | Movement.
+ער האָט געווען דאָ. | ער איז געווען דאָ. | Be.
+איך בין געלאַכט. | איך האָב געלאַכט. | No movement, no change.
+@exercises
+F זי ___ געקומען שפּעט. | איז | Movement.
+F מיר ___ געלאַכט. | האָבן | No movement.
+F איך ___ געשלאָפֿן. | בין | Body position.
+F ער ___ געפֿאַלן. | איז | From up to down.
+F זיי ___ געאַרבעט. | האָבן | Activity.
+M "I stayed at home": | איך האָב געבליבן אין דער היים. / איך בין געבליבן אין דער היים. | 2 | Staying.
+M "She has slept" in the standard: | זי איז געשלאָפֿן / זי ווערט געשלאָפֿן | 1 | With **זייַן**.
+T We went home. | מיר זייַנען געגאַנגען אַהיים. | Movement.
+T The train has left. | דער צוג איז אַוועקגעפֿאָרן. | Movement, ge inside.
+B געווען / מאָל / לאָנדאָן《London》 / אין / ביסטו / אַ | ביסטו אַ מאָל געווען אין לאָנדאָן《London》? | "Have you ever been to London?"
+@summary
+- **זייַן**: movement, change, **זייַן, בלייַבן**, and sit, stand, lie, sleep.
+- **האָבן**: the rest.
+- Some dialects differ.
+
+LESSON 37 | Past Background and Duration | Use compound past plus temporal context, habits, descriptions and simultaneous actions.
+@intro
+I used to, I was just, while: the same past plus a little word, and the handy **פֿלעג**.
+@rules
+## Used to: fleg
+D slots איך:I | פֿלעג:used to | שפּילן:play, bare infinitive | פֿידל:the violin
+- **דו פֿלעגסט, ער פֿלעגט, מיר פֿלעגן, איר פֿלעגט, זיי פֿלעגן**.
+## Description
+- **עס איז געווען קאַלט, ער האָט געהאַט בלויע אויגן**.
+## While
+- **בעת《beys》** during. When: **ווען**: **ווען איך בין געווען יונג** when I was young.
+## Just then
+- **איך האָב גראָד געגעסן, ווען ער איז געקומען**.
+## For how long
+- **איך האָב דאָרט געוווינט דרייַ יאָר** and it's over. **דרייַ יאָר לאַנג** three years long.
+## All the time
+- **ער האָט געהאַלטן אין איין רעדן** he kept on talking.
+@tables
+T Past and its helpers
+Yiddish | English
+איך פֿלעג גיין | I used to go
+איך האָב גראָד געגעסן | I was just eating
+אַ גאַנצן טאָג | all day
+ער האָט געהאַלטן אין איין רעדן | he kept on talking
+@examples
+איך פֿלעג שפּילן פֿידל. = I used to play the violin.
+דער זיידע פֿלעג דערציילן מעשׂיות《mayses》. = Grandpa used to tell stories.
+מיר פֿלעגן וווינען אין אַ דאָרף. = We used to live in a village.
+עס איז געווען קאַלט און פֿינצטער. = It was cold and dark.
+איך האָב גראָד געגעסן, ווען ער איז געקומען. = I was just eating when he came.
+ווען איך בין געווען יונג, האָב איך געטאַנצט. = When I was young, I danced.
+ער האָט געאַרבעט אַ גאַנצן טאָג. = He worked all day.
+זי האָט געלאַכט די גאַנצע צייַט. = She laughed the whole time.
+איך האָב דאָרט געוווינט דרייַ יאָר. = I lived there for three years.
+די שטאָט איז געווען שיין. = The town was beautiful.
+בעת《beys》 דער מלחמה《milkhome》 האָבן זיי געוווינט אין לאָנדאָן《London》. = During the war they lived in London.
+פֿלעגסטו גיין אין חדר《kheyder》? = Did you use to go to cheder?
+@transform
+> Once, always
+נעכטן האָב איך געטרונקען קאַווע. = Yesterday I drank coffee.
+אַ מאָל פֿלעג איך טרינקען קאַווע. = I used to drink coffee.
+> Then and now
+אַ מאָל פֿלעג ער רייכערן. = He used to smoke.
+איצט רייכערט ער ניט. = Now he doesn't smoke.
+@dialogue
+A: ווי איז געווען אַ מאָל? = What was it like in the old days?
+B: מיר פֿלעגן רעדן מיט די שכנים《shkheynim》. = We used to talk to the neighbours.
+A: און איצט? = And now?
+B: איצט האָבן מיר טעלעפֿאָנען! = Now we have telephones!
+@mistakes
+איך פֿלעג צו שפּילן. | איך פֿלעג שפּילן. | Bare infinitive.
+איך פֿלעג געשפּילט. | איך פֿלעג שפּילן. | Not a participle.
+ווען איך בין געווען יונג, איך האָב געטאַנצט. | ווען איך בין געווען יונג, האָב איך געטאַנצט. | Verb after the clause.
+@exercises
+F איך ___ שפּילן פֿידל. (used to) | פֿלעג | Habit.
+F דו פֿלעג___ גיין. | סט | You.
+F איך האָב ___ געגעסן. (just) | גראָד | Just then.
+F ער האָט געאַרבעט אַ ___ טאָג. (whole) | גאַנצן | Masculine.
+F מיר פֿלעג___ וווינען דאָ. | ן | We.
+M After פֿלעג: | the infinitive / the participle | 1 | **פֿלעג גיין**.
+M "It was cold": | עס האָט געווען קאַלט. / עס איז געווען קאַלט. | 2 | **זייַן**.
+T We used to live in London. | מיר פֿלעגן וווינען אין לאָנדאָן《London》. | Habit.
+T She worked all day. | זי האָט געאַרבעט אַ גאַנצן טאָג. | Past.
+B אונדז / פֿלעג / דער / מעשׂיות《mayses》 / זיידע / דערציילן | דער זיידע פֿלעג אונדז דערציילן מעשׂיות《mayses》. | "Grandpa used to tell us stories."
+@summary
+- **פֿלעג** + infinitive: used to.
+- **ווען, בעת《beys》, גראָד, אַ גאַנצן טאָג** set the scene.
+- One past tense for the rest.
+
+LESSON 38 | Earlier Past | Express anterior events with adverbs and clauses; do not invent a mandatory productive pluperfect.
+@intro
+Had eaten before he came. Yiddish mostly needs no extra tense: **שוין, פֿריער, נאָך דעם** do the job.
+@rules
+## Words do it
+- **שוין** already: **ווען ער איז געקומען, האָב איך שוין געגעסן**.
+## Before, after
+- **איידער** before, **נאָך דעם ווי** after: **נאָך דעם ווי מיר האָבן געגעסן, זייַנען מיר געגאַנגען**.
+D slots נאָך דעם ווי:after | מיר האָבן געגעסן:we had eaten | זייַנען:verb | מיר געגאַנגען:we went
+## First, then
+- **פֿריער, דערנאָך**.
+## A form for it exists
+- **איך האָב געהאַט געגעסן** I had eaten: correct, mostly in books, never required.
+## Until, since
+- **ביז, זינט**.
+@tables
+T Before and after
+Yiddish | English
+שוין | already
+פֿריער | earlier, first
+דערנאָך | after that
+איידער | before
+נאָך דעם ווי | after
+@examples
+ווען ער איז געקומען, האָב איך שוין געגעסן. = When he came, I had already eaten.
+נאָך דעם ווי מיר האָבן געגעסן, זייַנען מיר געגאַנגען אַהיים. = After we had eaten, we went home.
+איידער זי איז אַוועקגעפֿאָרן, האָט זי אונדז טעלעפֿאָנירט. = Before she left, she rang us.
+פֿריער האָב איך געאַרבעט, דערנאָך האָב איך געגעסן. = First I worked, after that I ate.
+דער צוג איז שוין געווען אַוועק. = The train had already gone.
+איך האָב עס פֿריער ניט געוווּסט. = I hadn't known that before.
+מיר האָבן געוואַרט, ביז ער איז געקומען. = We waited until he came.
+זינט ער איז דאָ, לאַכן מיר אַ סך《sakh》. = Since he's been here, we laugh a lot.
+ער האָט מיר געזאָגט, אַז ער האָט עס פֿאַרקויפֿט. = He told me that he had sold it.
+איך האָב נאָך ניט געגעסן, ווען זי איז געקומען. = I hadn't eaten yet when she came.
+נאָכן עסן איז ער געשלאָפֿן. = After the meal he slept.
+פֿאַרן עסן וואַשט מען די הענט. = Before the meal one washes one's hands.
+@transform
+> Two events, one sentence
+איך האָב געגעסן. דערנאָך איז ער געקומען. = I ate. Then he came.
+ווען ער איז געקומען, האָב איך שוין געגעסן. = When he came, I had already eaten.
+> Noun or clause
+נאָכן עסן = after the meal
+נאָך דעם ווי מיר האָבן געגעסן = after we had eaten
+@dialogue
+A: האָסטו געזען דעם פֿילם? = Did you see the film?
+B: ניין. ווען איך בין געקומען, איז ער שוין געווען אויס. = No. When I came, it was already over.
+A: ווען ביסטו געקומען? = When did you come?
+B: הייַנט. דער פֿילם איז געווען נעכטן! = Today. The film was yesterday!
+@mistakes
+Forcing **איך האָב געהאַט …** into every story | the normal past + **שוין** | Not required.
+נאָך מיר האָבן געגעסן | נאָך דעם ווי מיר האָבן געגעסן | Before a clause.
+איידער זי איז אַוועקגעפֿאָרן, זי האָט | איידער זי איז אַוועקגעפֿאָרן, האָט זי | Verb after the clause.
+@exercises
+F ווען ער איז געקומען, האָב איך ___ געגעסן. (already) | שוין | Earlier.
+F נאָך ___ ווי מיר האָבן געגעסן | דעם | Three words.
+F ___ זי איז אַוועקגעפֿאָרן, האָט זי טעלעפֿאָנירט. (before) | איידער | Earlier.
+F פֿריער האָב איך געאַרבעט, ___ האָב איך געגעסן. (after that) | דערנאָך | Later.
+M The special "had" form איך האָב געהאַט געגעסן is: | always needed / optional | 2 | Mostly in books.
+M "after the meal": | נאָכן עסן / נאָך דעם ווי עסן | 1 | Before a noun.
+T When I came, she had already gone. | ווען איך בין געקומען, איז זי שוין אַוועקגעגאַנגען. | **שוין**.
+T First I worked, after that I slept. | פֿריער האָב איך געאַרבעט, דערנאָך בין איך געשלאָפֿן. | Two helpers.
+B האָבן / מיר / איז / געוואַרט / ער / געקומען / ביז | מיר האָבן געוואַרט, ביז ער איז געקומען. | "We waited until he came."
+@summary
+- Normal past + **שוין, פֿריער, דערנאָך**.
+- **איידער** before, **נאָך דעם ווי** after.
+- **האָב געהאַט געגעסן** exists, but is optional.
+
+LESSON 39 | Future with Veln | Conjugated veln + infinitive; intention, prediction and future time.
+@intro
+I will: **איך וועל**. Six short forms and an infinitive.
+@rules
+## Forms
+- **איך וועל, דו וועסט, ער וועט, מיר וועלן, איר וועט, זיי וועלן**.
+D slots איך:I | וועל:will | אים:him | דאָס בוך:the book | געבן:give
+## Place of the infinitive
+- after short pronouns; before or after the object.
+## Not
+- **איך וועל ניט קומען**.
+## vel or vil?
+- **איך וועל** I will; **איך וויל** I want. One letter!
+## Guessing
+- **ער וועט שוין זייַן אין דער היים** he'll be home by now.
+## Joined
+- **וועסטו קומען?**
+@tables
+T will and want
+Person | will | want
+איך | וועל | וויל
+דו | וועסט | ווילסט
+ער | וועט | וויל
+מיר, זיי | וועלן | ווילן
+איר | וועט | ווילט
+@examples
+איך וועל אים דאָס בוך געבן. = I will give him the book.
+מאָרגן וועט רעגענען. = It'll rain tomorrow.
+וועסטו קומען? = Will you come?
+איך וועל ניט פֿאַרגעסן. = I won't forget.
+מיר וועלן עסן אַכט אַ זייגער. = We'll eat at eight.
+זיי וועלן פֿאָרן מיט דער באַן. = They'll go by train.
+אַלעס וועט זייַן גוט. = Everything will be fine.
+ער וועט שוין זייַן אין דער היים. = He'll be home by now.
+ווען וועט איר קומען? = When will you come? (polite)
+איך וועל דיר העלפֿן. = I'll help you.
+מע וועט זען. = We'll see.
+קומענדיקן זומער וועלן מיר פֿאָרן קיין פּאַריז《Pariz》. = Next summer we'll go to Paris.
+@transform
+> Past, present, future
+איך האָב אים דאָס בוך געגעבן. = I gave him the book.
+איך גיב אים דאָס בוך. = I give him the book.
+איך וועל אים דאָס בוך געבן. = I will give him the book.
+> Want and will
+איך וויל גיין. = I want to go.
+איך וועל גיין. = I'll go.
+@dialogue
+A: וועט רעגענען מאָרגן? = Will it rain tomorrow?
+B: מע וועט זען. = We'll see.
+A: וועסטו נעמען אַ שירעם? = Will you take an umbrella?
+B: טאָ וועט זיכער ניט רעגענען! = Then it surely won't rain!
+@mistakes
+איך וויל קומען מאָרגן for a promise | איך וועל קומען מאָרגן | Will: **וועל**.
+ער וועלט | ער וועט | He: **וועט**.
+איך וועל צו העלפֿן | איך וועל העלפֿן | Bare infinitive.
+@exercises
+F איך ___ דיר העלפֿן. | וועל | I will.
+F ___ דו קומען? (will) | וועסט | You.
+F ער ___ זייַן אין דער היים. | וועט | He.
+F מיר ___ עסן אַכט אַ זייגער. | וועלן | We.
+F אַלעס וועט ___ גוט. (be) | זייַן | Infinitive.
+M "I want to sleep": | איך וועל שלאָפֿן. / איך וויל שלאָפֿן. | 2 | Want.
+M "It'll rain": | עס וועט רעגענען. / עס ווערט רעגענען. | 1 | Will.
+T I won't forget. | איך וועל ניט פֿאַרגעסן. | **ניט** after the helper.
+T We'll see. (use **מע**) | מע וועט זען. | Fixed.
+B וועלן / קיין / מאָרגן / מיר / פֿאָרן / לאָנדאָן《London》 | מאָרגן וועלן מיר פֿאָרן קיין לאָנדאָן《London》. | "Tomorrow we'll go to London."
+@summary
+- **וועל, וועסט, וועט, וועלן, וועט, וועלן** + infinitive.
+- **וויל** want, **וועל** will.
+- Also for guesses.
+
+LESSON 40 | Other Future Meanings | Present with future time, modal zoln and planned actions.
+@intro
+The present for tomorrow, "going to", "supposed to".
+@rules
+## Present + time word
+- **מאָרגן פֿאָר איך קיין לאָנדאָן《London》**.
+D slots מאָרגן:tomorrow | פֿאָר:go, present | איך:I | קיין לאָנדאָן《London》:to London
+## Going to: geyn
+- **איך גיי קויפֿן ברויט** I'm off to buy bread.
+## zoln: supposed to
+- **דער צוג זאָל קומען דרייַ אַ זייגער**. "Shall I?": **זאָל איך אויפֿמאַכן דאָס פֿענצטער?**
+## Hearsay
+- **ער זאָל זייַן זייער רייַך** he's said to be very rich.
+## Plans
+- **איך קלייַב זיך …, איך האָב אין זינען …** I'm planning to; **איך קלער …** I'm thinking of.
+## About to
+- **אָט־אָט**: **ער קומט אָט־אָט** any moment.
+@tables
+T Four ways ahead
+Yiddish | English
+איך פֿאָר מאָרגן | I'm leaving tomorrow
+איך וועל פֿאָרן | I'll go
+איך זאָל פֿאָרן | I'm supposed to go
+איך קלייַב זיך פֿאָרן | I'm planning to go
+@examples
+מאָרגן פֿאָר איך קיין לאָנדאָן《London》. = I'm going to London tomorrow.
+איך גיי קויפֿן ברויט. = I'm going to buy bread.
+דער צוג זאָל קומען דרייַ אַ זייגער. = The train is due at three.
+זאָל איך אויפֿמאַכן דאָס פֿענצטער? = Shall I open the window?
+ער זאָל זייַן זייער רייַך. = He's said to be very rich.
+מיר קלייַבן זיך פֿאָרן קיין ישׂראל《Yisroel》. = We're planning to go to Israel.
+די געסט קומען אָט־אָט. = The guests will be here any moment.
+אין אָוונט גייען מיר אין טעאַטער. = In the evening we're going to the theatre.
+וואָס טוסטו מאָרגן? = What are you doing tomorrow?
+די חתונה《khasene》 איז זונטיק. = The wedding is on Sunday.
+איך רוף דיך אָן שפּעטער. = I'll ring you later.
+זיי האָבן חתונה《khasene》 אין מייַ. = They're getting married in May.
+@transform
+> Two futures
+איך פֿאָר מאָרגן. = I'm leaving tomorrow.
+איך וועל מאָרגן פֿאָרן. = I'll leave tomorrow.
+> Shall, will
+זאָל איך קומען? = Shall I come?
+וועסטו קומען? = Will you come?
+@dialogue
+A: וואָס טוסטו זונטיק? = What are you doing on Sunday?
+B: איך גיי אויף אַ חתונה《khasene》. = I'm going to a wedding.
+A: ווער האָט חתונה《khasene》? = Who's getting married?
+B: איך! = I am!
+@mistakes
+מאָרגן איך פֿאָר. | מאָרגן פֿאָר איך. | Verb second.
+איך גיי צו קויפֿן ברויט. | איך גיי קויפֿן ברויט. | No "to".
+וועל איך אויפֿמאַכן דאָס פֿענצטער? for "shall I" | זאָל איך אויפֿמאַכן דאָס פֿענצטער? | **זאָלן**.
+@exercises
+F מאָרגן ___ איך קיין לאָנדאָן《London》. (go) | פֿאָר | Present.
+F ___ איך קומען? (shall) | זאָל | Offer.
+F מיר קלייַבן ___ פֿאָרן. | זיך | Planning.
+F איך ___ קויפֿן ברויט. (going to) | גיי | Off to.
+F די חתונה《khasene》 ___ זונטיק. | איז | Present.
+M ער זאָל זייַן רייַך means: | he will be rich / he's said to be rich | 2 | Hearsay.
+M "The train is due at three": | דער צוג זאָל קומען דרייַ אַ זייגער. / דער צוג וויל קומען דרייַ אַ זייגער. | 1 | Supposed to.
+T What are you doing tomorrow? (a friend) | וואָס טוסטו מאָרגן? | Present.
+T We're planning to go to Paris. | מיר קלייַבן זיך פֿאָרן קיין פּאַריז《Pariz》. | **קלייַבן זיך**.
+B מיר / אין / גייען / אין / אָוונט / טעאַטער | אין אָוונט גייען מיר אין טעאַטער. | "In the evening we're going to the theatre."
+@summary
+- Present + time word is enough.
+- **זאָל**: shall, supposed to, said to.
+- **איך גיי קויפֿן, קלייַבן זיך, אָט־אָט**.
+
+LESSON 41 | Imperative | Singular/plural forms, irregular zay and kum, negation with nit.
+@intro
+Come! Sit! Eat! In a Yiddish kitchen you'll need this at once.
+@rules
+## To a friend: the stem
+- **קום!, עס!, שרייַב!**
+## Polite or several: -t
+- **קומט!, עסט!, שרייַבט!**
+D slots קומט:come, polite | אַרייַן:in | זייַט אַזוי גוט:please
+## Special
+- **זייַ! זייַט!** be; **גיב! גיט!** give; **זע! זעט!** see; **גיי! גייט!**
+## Not
+- **גיי ניט!, רעד ניט!**
+## Front parts off
+- **שטיי אויף! מאַכט צו!**
+## With zikh
+- **זעץ זיך!, זעצט זיך!** sit down.
+## Let him!
+- **זאָל ער קומען!**
+@tables
+T Command
+Verb | To a friend | Polite, several
+קומען | קום! | קומט!
+זייַן | זייַ! | זייַט!
+געבן | גיב! | גיט!
+עסן | עס! | עסט!
+אויפֿשטיין | שטיי אויף! | שטייט אויף!
+@examples
+קום אַהער! = Come here!
+עס, עס, מייַן קינד! = Eat, eat, my child!
+זעץ זיך! = Sit down!
+גיט מיר אַ גלאָז וואַסער. = Give me a glass of water. (polite)
+שרייַט ניט! = Don't shout! (several)
+זייַ געזונט! = Be well! Goodbye!
+גיי שלאָפֿן! = Go to sleep!
+מאַכט אויף די ביכער! = Open your books! (several)
+זאָג מיר דעם אמת《emes》! = Tell me the truth!
+זאָל ער קומען! = Let him come!
+וואַרט אַ מינוט! = Wait a minute!
+זאָרגט זיך ניט! = Don't worry! (polite)
+@transform
+> One, several
+קום אַרייַן! = Come in! (a friend)
+קומט אַרייַן! = Come in! (polite or several)
+> Do, don't
+רעד! = Talk!
+רעד ניט! = Don't talk!
+@dialogue
+A: עס עפּעס! = Eat something!
+B: איך בין ניט הונגעריק. = I'm not hungry.
+A: טאָ עס אָן הונגער! = Then eat without hunger!
+B: גיט מיר אַ קליין שטיקל. = Give me a small piece.
+@mistakes
+ביסט גוט! for "be good" | זייַ גוט! | Be: **זייַ**.
+ניט רעד! | רעד ניט! | **ניט** after the verb.
+געבט מיר! | גיט מיר! | **גיט**.
+@exercises
+F ___ אַהער! (come, a friend) | קום | Bare stem.
+F קומ___ אַרייַן! (polite) | ט | **-t**.
+F ___ געזונט! (be, a friend) | זייַ | Special.
+F רעד ___! (don't) | ניט | After the verb.
+F ___ ער קומען! (let him) | זאָל | **זאָלן**.
+M To your grandparents: | זעץ זיך! / זעצט זיך! | 2 | Several.
+M "Give me!" (polite): | גיט מיר! / גיבט מיר! | 1 | Short form.
+T Don't shout! (a friend) | שרייַ ניט! | Verb, **ניט**.
+T Tell me the truth! (a friend) | זאָג מיר דעם אמת《emes》! | Masculine object.
+B גלאָז / קאַלט / אַ / גיב / וואַסער / מיר | גיב מיר אַ גלאָז קאַלט וואַסער! | "Give me a glass of cold water!"
+@summary
+- Friend: stem; polite and several: **-t**.
+- **זייַ / זייַט, גיב / גיט**; **ניט** after the verb.
+- **זאָל ער קומען!** let him come.
+
+LESSON 42 | Requests and Suggestions | Please, polite modal constructions, lomir and stronger versus softer commands.
+@intro
+Soft and hard: could you, let's, would you be so good. And a review of Part 4.
+@rules
+## Please
+- **זייַ אַזוי גוט, זייַט אַזוי גוט** be so good; **איך בעט דיך / אייַך** I ask you.
+## Can, could
+- **קענסטו מיר העלפֿן?, וואָלט איר מיר געקענט העלפֿן?**
+## Let's: lomir
+D slots לאָמיר:let's | גיין:go | אַהיים:home
+- **לאָמיר ניט פֿאַרגעסן** let's not forget.
+## Suggestions
+- **אפֿשר《efsher》 זאָלן מיר עסן?** shall we perhaps eat? **וואָס זאָגסטו צו אַ גלאָז טיי?** what about a glass of tea?
+## Stronger
+- **דו מוזט, גיי שוין!** go already! **שוין!** now!
+## Offering
+- **עסט געזונטערהייט!** enjoy your meal, eat in good health.
+@tables
+T From hard to soft
+Yiddish | English
+מאַך צו די טיר! | Close the door!
+זייַ אַזוי גוט, מאַך צו די טיר | Please close the door
+קענסטו צומאַכן די טיר? | Can you close the door?
+וואָלסטו געקענט צומאַכן די טיר? | Could you close the door?
+@examples
+זייַט אַזוי גוט, גיט מיר די זאַלץ. = Please give me the salt.
+קענסטו מיר העלפֿן? = Can you help me?
+לאָמיר גיין! = Let's go!
+לאָמיר ניט פֿאַרגעסן. = Let's not forget.
+אפֿשר《efsher》 זאָלן מיר עסן? = Shall we eat, perhaps?
+איך בעט אייַך, זאָגט מיר דעם אמת《emes》. = I beg you, tell me the truth.
+וואָלט איר מיר געקענט העלפֿן? = Could you help me? (polite)
+גיי שוין! = Go already!
+וואָס זאָגסטו צו אַ גלאָז טיי? = What do you say to a glass of tea?
+לאָמיר טרינקען לחיים《lekhayim》! = Let's drink a toast!
+עסט געזונטערהייט! = Enjoy your meal!
+מעג איך פֿרעגן עפּעס? = May I ask something?
+@transform
+> Hard, soft
+גיב מיר וואַסער! = Give me water!
+זייַ אַזוי גוט, גיב מיר וואַסער. = Please give me some water.
+> Review: past and future
+מיר האָבן געגעסן. = We ate.
+מיר וועלן עסן. = We'll eat.
+לאָמיר עסן! = Let's eat!
+@dialogue
+A: לאָמיר גיין אין קינאָ! = Let's go to the cinema!
+B: איך בין מיד. לאָמיר גיין שלאָפֿן. = I'm tired. Let's go to sleep.
+A: אין קינאָ קענסטו אויך שלאָפֿן! = You can sleep in the cinema too!
+B: אמת《emes》. לאָמיר גיין! = True. Let's go!
+@mistakes
+לאָמיר צו גיין | לאָמיר גיין | Bare infinitive.
+לאָמיר מיר גיין | לאָמיר גיין | "We" is inside.
+זייַ אַזוי גוט to a stranger | זייַט אַזוי גוט | Polite.
+@exercises
+F ___ גיין! (let's) | לאָמיר | Suggestion.
+F ___ אַזוי גוט! (please, polite) | זייַט | Be so good.
+F ___סטו מיר העלפֿן? | קענ | Can you.
+F ___ איך פֿרעגן? (may) | מעג | Permission.
+M Review, "I slept" (standard): | איך בין געשלאָפֿן / איך בין שלאָפֿן | 1 | Participle.
+M Review, "I used to go": | איך בין געגאַנגען / איך פֿלעג גיין | 2 | Habit.
+T Let's eat! | לאָמיר עסן! | Infinitive.
+T Review: I will help you. (a friend) | איך וועל דיר העלפֿן. | Dative.
+T Review: She has already eaten. | זי האָט שוין געגעסן. | **האָבן**.
+B זייַט / מיר / אמת《emes》 / דעם / זאָגט / גוט / אַזוי | זייַט אַזוי גוט, זאָגט מיר דעם אמת《emes》. | "Please tell me the truth."
+@summary
+- **זייַ / זייַט אַזוי גוט, קענסטו, וואָלט איר געקענט**.
+- **לאָמיר** + infinitive: let's.
+- Part 4: **האָב / בין** + participle, **פֿלעג**, **וועל**, commands.

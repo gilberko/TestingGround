@@ -1,0 +1,1029 @@
+PART 4 | Word Order, Prepositions and Clause Linking | Intermediate
+
+LESSON 41 | Verb-second Main Clauses | Finite verb in second constituent, fronting, inversion and direct object placement.
+@intro
+The law of Danish: in a main clause the verb stands second. Not second word: second *place*.
+@rules
+## Second place
+D slots I går aftes:1 one whole phrase | spiste:2 verb | vi:3 subject | fisk:4 object
+- Place one can be long: **Den gamle mand på hjørnet sover.**
+## What can go first?
+- Time, place, object, a whole clause: **Når det regner, bliver vi hjemme.**
+## Object first
+- For contrast: **Kaffe drikker jeg ikke.** Coffee I don't drink.
+## Two verbs
+- Only the first is second: **I dag vil jeg sove.**
+## Middle words
+- Subject + **ikke, altid, jo**: **I dag kommer han ikke.**
+## Not counted
+- **og, men, eller, for, så** (lesson 47); **ja, nej**.
+@tables
+T The four places
+1 | 2 verb | 3 subject | rest
+I dag | kommer | han | ikke.
+Den bog | har | jeg | læst.
+Her | må | man | ikke ryge.
+Når jeg kommer, | spiser | vi. | –
+@examples
+I går spiste vi fisk. = Yesterday we ate fish.
+Den bog har jeg læst. = That book I've read.
+Kaffe drikker jeg ikke. = Coffee I don't drink.
+Her må man ikke ryge. = You can't smoke here.
+Når det regner, bliver vi hjemme. = When it rains, we stay at home.
+I dag vil jeg sove længe. = Today I want to sleep in.
+Heldigvis kom han. = Luckily he came.
+Det ved jeg ikke. = I don't know that.
+Efter maden gik vi en tur. = After the meal we went for a walk.
+Hvis du vil, kan vi gå. = If you like, we can go.
+Måske kommer hun i morgen. = Maybe she's coming tomorrow.
+Den gamle mand på hjørnet er min onkel. = The old man on the corner is my uncle.
+@transform
+> One sentence, three starts
+Jeg læser avisen om morgenen. = I read the paper in the morning.
+Om morgenen læser jeg avisen. = In the morning I read the paper.
+Avisen læser jeg om morgenen. = The paper I read in the morning.
+> A clause in first place
+Vi går, når han kommer. = We'll leave when he comes.
+Når han kommer, går vi. = When he comes, we'll leave.
+@dialogue
+A: Drikker du kaffe? = Do you drink coffee?
+B: Om morgenen drikker jeg kaffe. = In the morning I drink coffee.
+A: Og te? = And tea?
+B: Te drikker jeg kun, når jeg er syg. = Tea I drink only when I'm ill.
+@mistakes
+I går vi spiste fisk. | I går spiste vi fisk. | Verb second.
+Når det regner, vi bliver hjemme. | Når det regner, bliver vi hjemme. | The clause is place one.
+I dag jeg vil sove. | I dag vil jeg sove. | First verb second.
+@exercises
+F I går ___ vi fisk. (ate) | spiste | Second place.
+F Når han kommer, ___ vi. (leave) | går | After the clause.
+F Den bog har ___ læst. (I) | jeg | Subject third.
+F Her ___ man ikke ryge. | må | Second.
+M Which is right? | Måske hun kommer i morgen. / Måske kommer hun i morgen. | 2 | Verb second is always safe.
+M In **I dag vil jeg sove** the second place is: | vil / sove | 1 | The finite verb.
+T Today I'm not working. (start with **I dag**) | I dag arbejder jeg ikke. | Verb, subject, **ikke**.
+T I don't know that. (start with **Det**) | Det ved jeg ikke. | Object first.
+B tur / gik / efter / en / maden / vi | Efter maden gik vi en tur. | "After the meal we went for a walk."
+@summary
+- One phrase, then the verb, then the subject.
+- A clause in front counts as place one.
+- With two verbs only the first moves.
+
+LESSON 42 | Subordinate Word Order | Subject and sentence adverbs before finite verb, compare at jeg ikke kommer with jeg kommer ikke.
+@intro
+**Jeg kommer ikke**, but **at jeg ikke kommer**. In subordinate clauses **ikke** jumps in front of the verb.
+@rules
+## Main clause
+D slots Jeg:subject | kommer:verb | ikke:not
+## Subordinate clause
+D slots at:that | jeg:subject | ikke:not | kommer:verb
+## Which words jump?
+- **ikke, aldrig, altid, ofte, også, kun, nok, måske**.
+## Subject straight after the link word
+- No verb second here: **fordi vi i dag arbejder**, better **fordi vi arbejder i dag**.
+## Yes-no in "whether"
+- **Jeg ved ikke, om han kommer.**
+## Comma
+- We write a comma before the clause here; Danish rules also allow leaving it out in front.
+@tables
+T Compare
+Main clause | Subordinate clause
+Han kommer ikke. | … fordi han ikke kommer.
+Hun ryger aldrig. | … at hun aldrig ryger.
+Vi har ikke spist. | … da vi ikke har spist.
+Jeg kan ikke sove. | … når jeg ikke kan sove.
+@examples
+Han siger, at han ikke kommer. = He says he isn't coming.
+Jeg er træt, fordi jeg ikke har sovet. = I'm tired because I haven't slept.
+Hvis du ikke spiser, bliver du sulten. = If you don't eat, you'll get hungry.
+Jeg ved, at hun aldrig ryger. = I know she never smokes.
+Det er godt, at I også er her. = It's good that you're here too.
+Jeg læser, når jeg ikke kan sove. = I read when I can't sleep.
+Han spurgte, om jeg altid drak te. = He asked whether I always drank tea.
+Jeg håber, at det ikke regner. = I hope it doesn't rain.
+Vi går nu, så vi ikke kommer for sent. = We're leaving now so that we aren't late.
+Bogen, som jeg ikke har læst, ligger der. = The book I haven't read is lying there.
+Hun er sur, fordi han ikke ringer. = She's cross because he doesn't ring.
+Selv om det ikke er sent, er jeg træt. = Although it isn't late, I'm tired.
+@transform
+> Main clause into clause
+Jeg kommer ikke. = I'm not coming.
+Jeg siger, at jeg ikke kommer. = I'm saying I'm not coming.
+> Two verbs
+Han har ikke betalt. = He hasn't paid.
+Jeg tror, at han ikke har betalt. = I think he hasn't paid.
+@dialogue
+A: Hvorfor spiser du ikke? = Why aren't you eating?
+B: Fordi jeg ikke er sulten. = Because I'm not hungry.
+A: Er det, fordi du ikke kan lide det? = Is it because you don't like it?
+B: Det er, fordi jeg allerede har spist kagen! = It's because I've already eaten the cake!
+@mistakes
+fordi jeg kan ikke sove in writing | fordi jeg ikke kan sove | **ikke** before the verb.
+Jeg ved, at kommer han. | Jeg ved, at han kommer. | Subject first.
+Hvis du ikke spiser, du bliver sulten. | Hvis du ikke spiser, bliver du sulten. | Main clause: verb second.
+@exercises
+F Han siger, at han ___ kommer. | ikke | Before the verb.
+F Jeg ved, at hun ___ ryger. (never) | aldrig | Before the verb.
+F fordi jeg ikke ___ sovet | har | After **ikke**.
+F Jeg ved ikke, ___ han kommer. (whether) | om | Yes-no.
+M Which is right? | … fordi han ikke har tid. / … fordi han har ikke tid. | 1 | Subordinate order.
+M Which is right? | Han ikke har tid. / Han har ikke tid. | 2 | Main clause.
+T I hope it doesn't rain. (with **at**) | Jeg håber, at det ikke regner. | **ikke** before **regner**.
+T because I'm not hungry | fordi jeg ikke er sulten | **ikke** before **er**.
+B er / hun / har / ikke / sovet / træt / fordi / hun | Hun er træt, fordi hun ikke har sovet. | "She's tired because she hasn't slept."
+@summary
+- Main: verb + **ikke**. Subordinate: **ikke** + verb.
+- Same for **aldrig, altid, også, kun**.
+- Link word, subject, **ikke**, verb.
+
+LESSON 43 | Prepositions of Place and Movement | I, på, til, fra, hos, ved, over, under, bag, foran and lexical usage.
+@intro
+In, on, at, to: some are logical, some must be learned with the noun.
+@rules
+## In and on
+- **i**: inside, towns, countries: **i huset, i Odense, i Danmark**. **på**: on top, islands, many places of work or service: **på bordet, på Fyn, på arbejde, på hotel, på universitetet**.
+D slots på:on, at | arbejde:work
+## To, from
+- **til, fra**: **til Danmark, fra Norge**. With persons **hen til, hos** (at somebody's): **hos lægen**.
+## At, by
+- **ved**: near, at: **ved vinduet, ved havet**.
+## Others
+- **over** above, **under** under, **bag** behind, **foran** in front of, **mellem** between, **ved siden af** next to, **gennem** through.
+## School, bed
+- **i skole** to, at school, **i seng** to bed, **i biografen**, **til læge**.
+@tables
+T Where and where to
+Where to | Where
+til Danmark | i Danmark
+til lægen | hos lægen
+i skole | i skole
+på arbejde | på arbejde
+hjem | hjemme
+@examples
+Vi bor i Danmark. = We live in Denmark.
+Hun er på arbejde. = She's at work.
+De rejser til Bornholm. = They're going to Bornholm.
+Jeg bor på Fyn. = I live on Funen.
+Nøglen ligger under måtten. = The key is under the mat.
+Bilen holder foran huset. = The car is parked in front of the house.
+Jeg er hos lægen. = I'm at the doctor's.
+Huset ligger ved havet. = The house is by the sea.
+Katten sidder bag døren. = The cat is behind the door.
+Lampen hænger over bordet. = The lamp hangs over the table.
+Banken ligger mellem posthuset og kirken. = The bank is between the post office and the church.
+Børnene går i skole. = The children go to school.
+@transform
+> To and in
+Jeg rejser til Norge. = I'm travelling to Norway.
+Jeg er i Norge. = I'm in Norway.
+> Person: to and at
+Jeg går til lægen. = I'm going to the doctor.
+Jeg er hos lægen. = I'm at the doctor's.
+@dialogue
+A: Hvor er du? = Where are you?
+B: Jeg står foran biografen. = I'm standing in front of the cinema.
+A: Jeg sidder i biografen! = I'm sitting in the cinema!
+B: Hvorfor venter du ikke på mig? = Why aren't you waiting for me?
+@mistakes
+i arbejde for "at work" | på arbejde | **på**.
+i Fyn | på Fyn | Islands: **på**.
+ved lægen for "at the doctor's" | hos lægen | Persons: **hos**.
+@exercises
+F Hun er ___ arbejde. | på | At work.
+F Vi bor ___ Danmark. | i | Country.
+F Jeg er ___ lægen. | hos | Person.
+F De rejser ___ Norge. | til | Goal.
+F Huset ligger ___ havet. | ved | Near.
+M "in front of the house": | bag huset / foran huset | 2 | **bag**: behind.
+M "on Bornholm": | på Bornholm / i Bornholm | 1 | Island.
+T The key is on the table. | Nøglen ligger på bordet. | Flat things lie.
+T The children are at school. | Børnene er i skole. | Fixed.
+B ligger / banken / ved / kirken / af / siden | Banken ligger ved siden af kirken. | "The bank is next to the church."
+@summary
+- **i** inside, towns, countries; **på** surfaces, islands, work.
+- **til / fra; hos** people; **ved** near.
+- **i skole, i seng, på arbejde**.
+
+LESSON 44 | Time and Duration Prepositions | I, på, om, for…siden, siden, under, indtil and time contrasts.
+@intro
+For two years, two years ago, in two years: three little words, three meanings.
+@rules
+## Length: i
+D slots i:for | to år:two years
+- **Jeg har boet her i to år.**
+## Ago: for … siden
+- **for to år siden**.
+## From now: om
+- **om to år** in two years' time.
+## Since: siden
+- **siden mandag, siden 2010**.
+## Within: på
+- finished in: **Jeg læste bogen på to dage.**
+## Clock, days, seasons
+- **klokken otte, på mandag** (coming), **i mandags** (last), **om morgenen, om sommeren** (in general), **i sommer** (this, last summer), **i maj, i 2024, i dag, i aften**.
+## Until, during
+- **indtil, til** until; **under** during: **under krigen**.
+@tables
+T Time words
+Danish | English
+i en time | for an hour
+for en time siden | an hour ago
+om en time | in an hour
+på en time | (done) in an hour
+i mandags / på mandag | last / this coming Monday
+@examples
+Jeg har ventet i en time. = I've been waiting for an hour.
+Hun rejste for en uge siden. = She left a week ago.
+Vi kommer om ti minutter. = We'll be there in ten minutes.
+Jeg har boet her siden 2010. = I've lived here since 2010.
+Han lavede det på en time. = He did it in an hour.
+Vi ses på fredag. = See you on Friday.
+Jeg så hende i fredags. = I saw her last Friday.
+Om sommeren er det lyst længe. = In summer it stays light for a long time.
+I sommer var vi i Norge. = Last summer we were in Norway.
+Butikken har åbent til klokken otte. = The shop is open until eight.
+Under mødet sov han. = He slept during the meeting.
+Hvad laver du om aftenen? = What do you do in the evening?
+@transform
+> Ago, for, in
+for et år siden = a year ago
+i et år = for a year
+om et år = in a year
+> Last and next
+i mandags = last Monday
+på mandag = this coming Monday
+@dialogue
+A: Hvor længe har du ventet? = How long have you been waiting?
+B: I en time! = For an hour!
+A: Jeg sagde: om en time. = I said: in an hour.
+B: Og jeg hørte: for en time siden. = And I heard: an hour ago.
+@mistakes
+for to år for "for two years" | i to år | Length: **i**.
+i ti minutter for "in ten minutes' time" | om ti minutter | From now: **om**.
+to år siden | for to år siden | With **for**.
+@exercises
+F Jeg har boet her ___ to år. | i | Length.
+F ___ to år siden | for | Ago.
+F Vi kommer ___ ti minutter. (from now) | om | From now.
+F Jeg har boet her ___ 2010. | siden | Since.
+F Vi ses ___ mandag. | på | Coming Monday.
+M "last Friday": | på fredag / i fredags | 2 | **i …s**.
+M "He did it in an hour": | på en time / om en time | 1 | Time needed.
+T I waited for an hour. | Jeg ventede i en time. | **i**.
+T a week ago | for en uge siden | **for … siden**.
+B hende / to / så / for / siden / dage / jeg | Jeg så hende for to dage siden. | "I saw her two days ago."
+@summary
+- **i** for, **for … siden** ago, **om** in (from now), **på** within, **siden** since.
+- **i mandags** last, **på mandag** next; **om morgenen**.
+- **til, indtil** until; **under** during.
+
+LESSON 45 | Verb–Preposition Combinations | Vente på, tænke på, lytte til, stole på, afhænge af and common expressions.
+@intro
+Wait *for* is wait *on* in Danish. Learn the verb and its preposition as one word.
+@rules
+## With på
+- **vente på** wait for, **tænke på** think of, **tro på** believe in, **stole på** trust, **se på** look at, **svare på** answer.
+D slots vente:wait | på:"on" | bussen:the bus
+## With til
+- **ringe til** ring, **lytte til** listen to, **skrive til, høre til** belong to, **glæde sig til** look forward to.
+## With af
+- **afhænge af** depend on, **bestå af** consist of, **være glad for** (!) be fond of.
+## With om, med, efter
+- **tale om, spørge om, handle om** be about; **tale med, begynde med; lede efter** look for.
+## Questions
+- Preposition at the end: **Hvad venter du på?**
+## In front of a clause
+- **Jeg glæder mig til, at du kommer.**
+@tables
+T English and Danish
+English | Danish
+wait for | vente på
+look for | lede efter
+depend on | afhænge af
+listen to | lytte til
+ask for | bede om
+@examples
+Jeg venter på bussen. = I'm waiting for the bus.
+Hvad tænker du på? = What are you thinking about?
+Du kan stole på mig. = You can trust me.
+Hun lytter til musik. = She's listening to music.
+Det afhænger af vejret. = It depends on the weather.
+Jeg leder efter mine briller. = I'm looking for my glasses.
+Filmen handler om en konge. = The film is about a king.
+Jeg glæder mig til ferien. = I'm looking forward to the holiday.
+Må jeg bede om regningen? = May I ask for the bill?
+Ring til mig! = Ring me!
+Jeg er glad for min cykel. = I'm fond of my bike.
+Hvem venter du på? = Who are you waiting for?
+@transform
+> Statement and question
+Jeg venter på Anna. = I'm waiting for Anna.
+Hvem venter du på? = Who are you waiting for?
+> Look at, look for
+Jeg ser på billedet. = I'm looking at the picture.
+Jeg leder efter billedet. = I'm looking for the picture.
+@dialogue
+A: Hvad leder du efter? = What are you looking for?
+B: Mine briller. = My glasses.
+A: Prøv at tænke på, hvor du havde dem. = Try to think where you had them.
+B: På næsen! Der er de! = On my nose! There they are!
+@mistakes
+Jeg venter for bussen. | Jeg venter på bussen. | **på**.
+Det afhænger på vejret. | Det afhænger af vejret. | **af**.
+På hvad venter du? in speech | Hvad venter du på? | At the end.
+@exercises
+F Jeg venter ___ bussen. | på | Wait for.
+F Hun lytter ___ musik. | til | Listen to.
+F Det afhænger ___ vejret. | af | Depend on.
+F Jeg leder ___ min nøgle. | efter | Look for.
+F Filmen handler ___ en konge. | om | Be about.
+M "ask for the bill": | spørge regningen / bede om regningen | 2 | Request.
+M "Ring me!": | Ring til mig! / Ring mig på! | 1 | **til**.
+T You can trust me. (one person) | Du kan stole på mig. | **på**.
+T What are you thinking about? (one person) | Hvad tænker du på? | At the end.
+B mig / jeg / glæder / ferien / til | Jeg glæder mig til ferien. | "I'm looking forward to the holiday."
+@summary
+- **vente på, tænke på, stole på; lytte til, ringe til; afhænge af; lede efter; handle om**.
+- In questions the preposition stays at the end.
+
+LESSON 46 | Verb Particles | Gå ud, tage af, lukke op; stress, pronoun placement and idiomatic meanings.
+@intro
+Go out, take off, turn on: Danish has the same kind of verb, with the stress on the little word.
+@rules
+## The pattern
+D slots Han:he | tager:takes | jakken:the jacket | af:off, stressed
+- The object stands **between** verb and particle, long or short: **tager jakken af, tager den af**.
+## Common ones
+- **gå ud** go out, **stå op** get up, **komme ind** come in, **lukke op** open, **lukke i** close, **tage på** put on, **tænde for** turn on, **slukke for** turn off, **finde ud af** find out, **rydde op** tidy, **holde op** stop, **give op** give up.
+## Stress tells
+- **stå OP** get up; **stå på BORdet**: ordinary preposition.
+## ikke
+- **Han tager ikke jakken af.** But **Han tager den ikke af.**
+## Joined forms
+- **udgå, optage**: more formal, or another meaning: **optage** record.
+@tables
+T Verb and particle
+Danish | English
+stå op | get up
+tage tøj på / af | put on, take off clothes
+rydde op | tidy up
+holde op med at | stop doing
+finde ud af | find out
+@examples
+Jeg står op klokken syv. = I get up at seven.
+Han tager jakken af. = He takes off his jacket.
+Tag den på! = Put it on!
+Vil du lukke op? = Will you open the door?
+Vi går ud i aften. = We're going out tonight.
+Ryd lige op! = Tidy up, will you!
+Hold op! = Stop it!
+Hun er holdt op med at ryge. = She's given up smoking.
+Jeg fandt ud af det. = I found out about it.
+Tænd for lyset! = Turn on the light!
+Han giver aldrig op. = He never gives up.
+Kom ind! = Come in!
+@transform
+> Noun and pronoun
+Tag skoene af! = Take off your shoes!
+Tag dem af! = Take them off!
+> Not
+Han tager jakken af. = He takes off his jacket.
+Han tager ikke jakken af. = He doesn't take off his jacket.
+Han tager den ikke af. = He doesn't take it off.
+@dialogue
+A: Stå op! Klokken er ti! = Get up! It's ten o'clock!
+B: Hold op, det er søndag. = Stop it, it's Sunday.
+A: Nej, det er mandag. = No, it's Monday.
+B: Så tager jeg tøj på nu! = Then I'm getting dressed now!
+@mistakes
+Han tager af jakken. | Han tager jakken af. | Object in between.
+Tag af dem! | Tag dem af! | In between.
+Hun holdt op at ryge. | Hun holdt op med at ryge. | **med at**.
+@exercises
+F Jeg står ___ klokken syv. | op | Get up.
+F Tag jakken ___! (off) | af | At the end.
+F Hold op ___ at råbe! | med | Stop doing.
+F Jeg fandt ___ af det. | ud | Find out.
+F Tag ___ på! (the shoes) | dem | In between.
+M "Turn on the light!": | Tænd for lyset! / Sluk for lyset! | 1 | **slukke**: off.
+M "He doesn't take it off": | Han tager ikke den af. / Han tager den ikke af. | 2 | Pronoun before **ikke**.
+T We're going out tonight. | Vi går ud i aften. | **gå ud**.
+T She never gets up early. | Hun står aldrig tidligt op. | Particle last.
+B tager / af / skoene / altid / han | Han tager altid skoene af. | "He always takes his shoes off."
+@summary
+- Verb + object + particle: **tager jakken af**.
+- Stress on the particle.
+- **stå op, lukke op, holde op med at, finde ud af**.
+
+LESSON 47 | Coordinating Conjunctions | Og, eller, men, for, så and main-clause patterns.
+@intro
+And, but, or, so: words that link two main clauses and don't count as place one.
+@rules
+## og, men, eller
+D slots Jeg læser,:clause one | men:but, place zero | hun:1 subject | sover:2 verb
+## for and så
+- **for**: because, giving a reason, with main order: **Jeg går, for jeg er træt.** **så**: so: **Jeg var træt, så jeg gik.**
+## så = then
+- counts as place one: **Så gik jeg.** Then I left.
+## Both, either, neither
+- **både … og, enten … eller, hverken … eller**, **ikke … men**.
+## Leaving out
+- Same subject: **Han kom og satte sig.**
+## og or at?
+- They sound the same. "To" + infinitive: **at**. Two actions: **og**: **Gå ud og leg!**
+@tables
+T Links between equals
+Danish | English
+både … og | both … and
+enten … eller | either … or
+hverken … eller | neither … nor
+ikke … men | not … but
+@examples
+Jeg læser, og hun sover. = I'm reading and she's asleep.
+Han er rig, men han er ikke glad. = He's rich, but he isn't happy.
+Vil du have te eller kaffe? = Would you like tea or coffee?
+Jeg går hjem, for jeg er træt. = I'm going home, because I'm tired.
+Det regnede, så vi blev hjemme. = It was raining, so we stayed at home.
+Så gik vi hjem. = Then we went home.
+Hun taler både dansk og tysk. = She speaks both Danish and German.
+Enten kommer du nu, eller også går jeg. = Either you come now, or I'll leave.
+Jeg spiser hverken kød eller fisk. = I eat neither meat nor fish.
+Det er ikke min bil, men min fars. = It's not my car but my father's.
+Gå ud og leg! = Go out and play!
+Han kom ind og satte sig. = He came in and sat down.
+@transform
+> Two sentences, one
+Jeg er træt. Jeg går i seng. = I'm tired. I'm going to bed.
+Jeg er træt, så jeg går i seng. = I'm tired, so I'm going to bed.
+> so and then
+Jeg var træt, så jeg gik. = I was tired, so I left.
+Så gik jeg. = Then I left.
+@dialogue
+A: Vil du have vin eller vand? = Would you like wine or water?
+B: Hverken vin eller vand, tak. = Neither wine nor water, thanks.
+A: Hvad så? = What then?
+B: Både øl og snaps! = Both beer and schnapps!
+@mistakes
+Det regnede, så blev vi hjemme. for "so" | Det regnede, så vi blev hjemme. | So: normal order.
+Så vi gik hjem. for "then" | Så gik vi hjem. | Then: place one.
+Jeg prøver og sove. | Jeg prøver at sove. | "To": **at**.
+@exercises
+F Han er rig, ___ ikke glad. (but) | men | Contrast.
+F Hun taler ___ dansk og tysk. | både | Both.
+F Jeg spiser ___ kød eller fisk. | hverken | Neither.
+F Jeg går hjem, ___ jeg er træt. (because, main order) | for | Reason.
+F Gå ud ___ leg! | og | Two actions.
+M "Then I went home": | Så gik jeg hjem. / Så jeg gik hjem. | 1 | Place one.
+M After **men** comes: | normal main order / **ikke** before the verb | 1 | Place zero.
+T I was tired, so I went home. | Jeg var træt, så jeg gik hjem. | So.
+T Would you like tea or coffee? (one person) | Vil du have te eller kaffe? | **eller**.
+B hjemme / vi / det / blev / så / regnede | Det regnede, så vi blev hjemme. | "It was raining, so we stayed at home."
+@summary
+- **og, men, eller, for, så** (so): place zero.
+- **så** (then): place one, verb follows.
+- **både … og, enten … eller, hverken … eller**.
+
+LESSON 48 | Subordinating Conjunctions | At, hvis, når, da, fordi, selv om, mens, inden and subordinate order.
+@intro
+That, if, when, because, although: they open a subordinate clause.
+@rules
+## Order again
+D slots fordi:because | hun:subject | ikke:not | kan:verb
+## when: når or da?
+- **da**: once, in the past: **Da jeg var barn…** **når**: repeated, or future: **Når jeg kommer hjem…**
+## The list
+- **at** that (often left out), **hvis** if, **om** whether, **fordi** because, **selv om** although, **mens** while, **inden / før** before, **efter at** after, **så (at)** so that, **indtil** until, **siden** since, as.
+## Clause first
+- Then the verb: **Hvis du vil, kan vi gå.**
+## fordi and for
+- **fordi**: subordinate order; **for**: main order.
+@tables
+T Small words, big jobs
+Danish | English | Example
+da | when (once, past) | Da han kom, …
+når | when(ever) | Når han kommer, …
+hvis | if | Hvis han kommer, …
+om | whether | Jeg ved ikke, om …
+selv om | although | Selv om det regner, …
+@examples
+Da jeg var barn, boede vi i Ribe. = When I was a child, we lived in Ribe.
+Når jeg kommer hjem, laver jeg mad. = When I get home, I'll cook.
+Hvis du vil, kan vi gå. = If you like, we can go.
+Jeg tror, at han kommer. = I think he's coming.
+Hun er hjemme, fordi hun er syg. = She's at home because she's ill.
+Selv om det regnede, gik vi ud. = Although it was raining, we went out.
+Mens du sover, arbejder jeg. = While you're asleep, I work.
+Ring, inden du kommer! = Ring before you come!
+Vent, indtil jeg er færdig! = Wait until I'm finished!
+Jeg ved ikke, om det er rigtigt. = I don't know whether it's right.
+Hver gang han kommer, spiser han alt. = Every time he comes, he eats everything.
+Tal højt, så alle kan høre dig! = Speak up so that everybody can hear you!
+@transform
+> Once, often
+Da han kom, lo vi. = When he came, we laughed. (once)
+Når han kommer, ler vi. = When he comes, we laugh. (each time)
+> Clause last, clause first
+Vi går, hvis du vil. = We'll go if you like.
+Hvis du vil, går vi. = If you like, we'll go.
+@dialogue
+A: Ringer du, når du er hjemme? = Will you ring when you're home?
+B: Hvis jeg ikke glemmer det. = If I don't forget.
+A: Da du var i Paris, glemte du det. = When you were in Paris, you forgot.
+B: Fordi jeg var i Paris! = Because I was in Paris!
+@mistakes
+Når jeg var barn, | Da jeg var barn, | Once, past: **da**.
+Jeg ved ikke, hvis han kommer. | Jeg ved ikke, om han kommer. | Whether: **om**.
+Hvis du vil, vi kan gå. | Hvis du vil, kan vi gå. | Verb after the clause.
+@exercises
+F ___ jeg var barn, boede vi i Ribe. | Da | Once, past.
+F ___ jeg kommer hjem, laver jeg mad. | Når | Future.
+F Jeg ved ikke, ___ han kommer. | om | Whether.
+F ___ det regnede, gik vi ud. (although, two words) | Selv om | Although.
+F Ring, ___ du kommer! (before) | inden | Or **før**.
+M "Every time he came, we laughed": | Hver gang han kom, lo vi. / Hver gang han kom, vi lo. | 1 | Verb after the clause.
+M "if": | om / hvis | 2 | Condition: **hvis**.
+T When I was in Norway, it rained. | Da jeg var i Norge, regnede det. | **da**, then the verb.
+T because he isn't here | fordi han ikke er her | **ikke** before **er**.
+B du / hvis / nu / vi / kan / vil / gå | Hvis du vil, kan vi gå nu. | "If you like, we can go now."
+@summary
+- **da** once in the past; **når** repeated, future; **hvis** if; **om** whether.
+- **fordi, selv om, mens, inden, efter at, indtil**.
+- Clause first: verb next.
+
+LESSON 49 | Relative Clauses | Som/der as subjects, som/zero as objects where possible, hvis possessive and hvor.
+@intro
+The man who lives here, the book I read: **som, der**, or nothing at all.
+@rules
+## who, which as subject: der or som
+D slots manden,:the man | der:who | bor her:lives here
+## as object: som, or nothing
+- **bogen, (som) jeg læser**. Never **der** here.
+## Whose
+- **hvis**: **en mand, hvis kone er læge**. (Also means "if"!)
+## Where, when
+- **byen, hvor jeg bor; dagen, da vi mødtes**.
+## With a preposition
+- At the end: **manden, jeg talte med**.
+## A whole sentence
+- **hvad der / hvilket**: **Han kom ikke, hvilket var trist.** …which was sad.
+## Order
+- Subordinate: **bogen, som jeg ikke har læst**.
+@tables
+T Which word?
+Job | Word | Example
+subject | der, som | kvinden, der synger
+object | som, – | sangen, hun synger
+whose | hvis | drengen, hvis cykel er væk
+place | hvor | huset, hvor jeg bor
+@examples
+Manden, der bor her, er læge. = The man who lives here is a doctor.
+Bogen, jeg læser, er god. = The book I'm reading is good.
+Jeg kender en pige, som taler ti sprog. = I know a girl who speaks ten languages.
+Det er kvinden, jeg talte med. = That's the woman I talked to.
+Byen, hvor jeg bor, er lille. = The town where I live is small.
+Drengen, hvis cykel er væk, græder. = The boy whose bike is gone is crying.
+Den film, vi så i går, var kedelig. = The film we saw yesterday was boring.
+Dem, der vil med, må komme nu. = Those who want to come must come now.
+Alt, hvad du siger, er rigtigt. = Everything you say is right.
+Han kom ikke, hvilket var trist. = He didn't come, which was sad.
+Er der nogen, der kan hjælpe? = Is there anybody who can help?
+Det er en bog, som jeg ikke har læst. = That's a book I haven't read.
+@transform
+> Two sentences, one
+Jeg har en ven. Han bor i Oslo. = I have a friend. He lives in Oslo.
+Jeg har en ven, der bor i Oslo. = I have a friend who lives in Oslo.
+> With and without som
+kagen, som du lavede = the cake that you made
+kagen, du lavede = the cake you made
+@dialogue
+A: Hvem er manden, der står derovre? = Who's the man standing over there?
+B: Det er ham, jeg fortalte dig om. = It's the one I told you about.
+A: Ham, der stjal din cykel? = The one who stole your bike?
+B: Nej, ham, der fandt den! = No, the one who found it!
+@mistakes
+bogen, der jeg læser | bogen, som jeg læser | Object: **som** or nothing.
+Manden, bor her, er læge. | Manden, der bor her, er læge. | Subject: needed.
+manden, med jeg talte | manden, jeg talte med | Preposition at the end.
+@exercises
+F Manden, ___ bor her, er læge. | der | Subject (or **som**).
+F Byen, ___ jeg bor, er lille. | hvor | Place.
+F Drengen, ___ cykel er væk, græder. | hvis | Whose.
+F Det er kvinden, jeg talte ___. | med | At the end.
+M Where may the word be left out? | bogen, (som) jeg læser / manden, (der) bor her | 1 | Object.
+M "the film I haven't seen": | filmen, jeg har ikke set / filmen, jeg ikke har set | 2 | Subordinate order.
+T the book I'm reading | bogen, jeg læser | Or with **som**.
+T I have a friend who lives in Oslo. | Jeg har en ven, der bor i Oslo. | Subject.
+B læser / er / god / jeg / bogen / meget | Bogen, jeg læser, er meget god. | "The book I'm reading is very good."
+@summary
+- Subject **der / som**; object **som** or nothing.
+- **hvis** whose, **hvor** where.
+- Preposition at the end; **ikke** before the verb.
+
+LESSON 50 | Infinitive Clauses | At, for at, uden at, ved at and when infinitives omit at.
+@intro
+To read, in order to read, without reading: **at** and its friends.
+@rules
+## at + infinitive
+- **Jeg elsker at læse. Det er svært at forstå.** Also as subject: **At rejse er at leve.** (H.C. Andersen)
+## In order to: for at
+D slots Jeg:I | ringer:am ringing | for at:in order to | sige tak:say thanks
+## Without, by, instead of
+- **uden at spise** without eating, **ved at øve sig** by practising, **i stedet for at sove**, **efter at have spist** after having eaten.
+## No at
+- After modals; after **se, høre, lade, bede … om at** (with): **Jeg hører ham synge.**
+## prøve, begynde, glemme
+- with **at**: **Prøv at vente!**
+## Different subject
+- a clause: **uden at han så det** without his seeing it.
+@tables
+T With at, without at
+at | no at
+Jeg prøver at sove. | Jeg kan sove.
+Hun glemte at ringe. | Hun skal ringe.
+for at spise | Lad os spise!
+@examples
+Jeg elsker at læse. = I love reading.
+At rejse er at leve. = To travel is to live.
+Jeg ringer for at sige tak. = I'm ringing to say thank you.
+Han gik uden at sige farvel. = He left without saying goodbye.
+Man lærer ved at øve sig. = You learn by practising.
+Hun glemte at låse døren. = She forgot to lock the door.
+Jeg så ham komme. = I saw him come.
+Det er rart at være hjemme. = It's nice to be home.
+Hvad med at gå i biografen? = How about going to the cinema?
+I stedet for at arbejde sov han. = Instead of working, he slept.
+Efter at have spist gik vi en tur. = After eating we went for a walk.
+Jeg har ikke tid til at vente. = I don't have time to wait.
+@transform
+> Two sentences, a purpose
+Jeg går ud. Jeg vil købe brød. = I'm going out. I want to buy bread.
+Jeg går ud for at købe brød. = I'm going out to buy bread.
+> With and without
+Han gik og sagde farvel. = He left and said goodbye.
+Han gik uden at sige farvel. = He left without saying goodbye.
+@dialogue
+A: Hvorfor lærer du dansk? = Why are you learning Danish?
+B: For at tale med min svigermor. = To talk to my mother-in-law.
+A: Og er det svært? = And is it hard?
+B: Ja. Dansk er lettere! = Yes. Danish is easier!
+@mistakes
+Jeg ringer at sige tak. | Jeg ringer for at sige tak. | Purpose: **for at**.
+uden sige farvel | uden at sige farvel | With **at**.
+Jeg kan at læse. | Jeg kan læse. | Modal: no **at**.
+@exercises
+F Jeg elsker ___ læse. | at | To.
+F Jeg ringer ___ at sige tak. | for | Purpose.
+F Han gik ___ at sige farvel. | uden | Without.
+F Man lærer ___ at øve sig. | ved | By.
+F Jeg så ham kom___. | me | No **at** after **se**.
+M "I can swim": | Jeg kan svømme. / Jeg kan at svømme. | 1 | Modal.
+M "I have no time to wait": | Jeg har ikke tid at vente. / Jeg har ikke tid til at vente. | 2 | **tid til at**.
+T I'm going out to buy bread. | Jeg går ud for at købe brød. | **for at**.
+T She forgot to ring. | Hun glemte at ringe. | **at**.
+B være / at / igen / er / rart / hjemme / det | Det er rart at være hjemme igen. | "It's nice to be home again."
+@summary
+- **at** + infinitive; **for at** purpose; **uden at, ved at, i stedet for at, efter at have**.
+- No **at** after modals, **se, høre, lade**.
+
+LESSON 51 | Direct Object Pronouns | Mig, dig, ham, hende, den, det, os, jer, dem; subject/object distinction.
+@intro
+Me, you, him, her: object forms, as in English.
+@rules
+## The forms
+- **mig, dig, ham, hende, den / det, os, jer, dem**. Formal **Dem**.
+D slots Jeg:subject | ser:see | ham:him, object
+## After prepositions
+- the same: **med mig, til hende**.
+## Written and heard
+- **mig, dig** rhyme with English "my"; **hende** with silent d.
+## Where?
+- After the verb, before **ikke** (lesson 53).
+## It is me
+- **Det er mig.** **Hvem er det? Det er os.**
+## Than me
+- **større end mig**.
+@tables
+T Subject and object
+Subject | Object
+jeg | mig
+du | dig
+han, hun | ham, hende
+den, det | den, det
+vi | os
+I | jer
+de | dem
+@examples
+Jeg ser ham. = I see him.
+Hun elsker mig. = She loves me.
+Kender du hende? = Do you know her?
+Vi hjælper jer. = We'll help you. (several)
+Kan du høre os? = Can you hear us?
+Jeg har købt den. = I've bought it. (en-word)
+Hvor er børnene? Jeg kan ikke se dem. = Where are the children? I can't see them.
+Kom med mig! = Come with me!
+Det er til dig. = It's for you.
+Han er ældre end mig. = He's older than me.
+Hvem er det? Det er mig. = Who's that? It's me.
+Jeg savner dig. = I miss you.
+@transform
+> Noun and pronoun
+Jeg ser drengen. = I see the boy.
+Jeg ser ham. = I see him.
+> Who sees whom?
+Jeg ser hende. = I see her.
+Hun ser mig. = She sees me.
+@dialogue
+A: Kan du høre mig? = Can you hear me?
+B: Ja, men jeg kan ikke se dig. = Yes, but I can't see you.
+A: Jeg står lige bag dig! = I'm standing right behind you!
+B: Du forskrækkede mig! = You scared me!
+@mistakes
+Jeg ser han. | Jeg ser ham. | Object form.
+Kom med jeg! | Kom med mig! | After a preposition.
+Mig ser ham. | Jeg ser ham. | Subject: **jeg**.
+@exercises
+F Jeg ser ___. (him) | ham | Object.
+F Hun elsker ___. (me) | mig | Object.
+F Kan du høre ___? (us) | os | Object.
+F Jeg kan ikke se ___. (them) | dem | Object.
+F Bogen? Jeg har læst ___. | den | **en bog**.
+M "with her": | med hende / med hun | 1 | Object form.
+M To several people "you" as object: | dig / jer | 2 | Several.
+T I miss you. (one person) | Jeg savner dig. | **dig**.
+T Do they know us? | Kender de os? | Verb first.
+B derovre / kan / du / dem / se | Kan du se dem derovre? | "Can you see them over there?"
+@summary
+- **mig dig ham hende den det os jer dem**.
+- After verbs and prepositions, and in **Det er mig**.
+
+LESSON 52 | Indirect Objects and Giving | Giv drengen bogen → giv ham den; double objects and til-phrases.
+@intro
+Give the boy the book, give him it: two objects, person first.
+@rules
+## Person, then thing
+D slots Jeg:I | giver:give | drengen:the boy | bogen:the book
+- **Jeg giver ham bogen. Jeg giver ham den.**
+## With til
+- **Jeg giver bogen til drengen.** Then the thing comes first.
+## Two pronouns
+- Usual: **ham den**, **mig det**: **Giv mig det!** Or **Giv det til mig!**
+## Verbs
+- **give, sende, vise, fortælle, købe, låne** lend, borrow, **love** promise, **ønske**.
+## Needs til or for
+- **sige det til ham, forklare det for ham, åbne døren for hende**.
+## Different from "for"
+- **Jeg købte den til dig.** I bought it for you (as a present).
+@tables
+T From noun to pronoun
+Person | Thing | English
+Jeg giver drengen | bogen. | the boy the book
+Jeg giver ham | bogen. | him the book
+Jeg giver ham | den. | it to him
+Jeg giver den | til ham. | it to him
+@examples
+Jeg giver drengen bogen. = I give the boy the book.
+Jeg giver ham bogen. = I give him the book.
+Jeg giver ham den. = I give it to him.
+Jeg gav ham den. = I gave it to him.
+Vis mig billedet! = Show me the picture!
+Kan du låne mig en krone? = Can you lend me a krone?
+Hun sendte os et kort. = She sent us a card.
+Fortæl mig en historie! = Tell me a story!
+Giv det til Anna! = Give it to Anna!
+Sig det til ham! = Tell him!
+Jeg lover dig det. = I promise you that.
+Vi købte dem et ur. = We bought them a watch.
+@transform
+> Step by step
+Jeg giver drengen bogen. = I give the boy the book.
+Jeg giver ham bogen. = I give him the book.
+Jeg giver ham den. = I give it to him.
+Jeg gav ham den. = I gave it to him.
+> Two ways
+Send mig brevet! = Send me the letter!
+Send brevet til mig! = Send the letter to me!
+@dialogue
+A: Har du givet Peter nøglen? = Have you given Peter the key?
+B: Ja, jeg gav ham den i går. = Yes, I gave it to him yesterday.
+A: Han siger, at du ikke har givet ham den. = He says you haven't given it to him.
+B: Så har han tabt den igen! = Then he's lost it again!
+@mistakes
+Jeg giver bogen drengen. | Jeg giver drengen bogen. | Person first.
+Jeg giver til ham bogen. | Jeg giver ham bogen. | No **til** when the person is first.
+Sig ham det til! | Sig det til ham! | **sige noget til nogen**.
+@exercises
+F Jeg giver ___ bogen. (him) | ham | Person first.
+F Jeg giver ham ___. (the book) | den | **en bog**.
+F Giv brevet ___ Anna! | til | Thing first.
+F Vis ___ billedet! (me) | mig | Person first.
+M Which is right? | Jeg gav hende blomsterne. / Jeg gav blomsterne hende. | 1 | Person first.
+M "Tell him!": | Sig ham! / Sig det til ham! | 2 | With **til**.
+T I gave it to her. (the book; no **til**) | Jeg gav hende den. | Person, thing.
+T She sent me a letter. | Hun sendte mig et brev. | Person first.
+B låne / du / cykel / kan / mig / din | Kan du låne mig din cykel? | "Can you lend me your bike?"
+@summary
+- Person before thing: **giver ham den**.
+- Or thing + **til** + person.
+- **sige det til, forklare det for**.
+
+LESSON 53 | Object Pronoun Placement | Object shift with simple finite verbs, particles, negative adverbs and compound verb contrasts.
+@intro
+**Jeg så ham ikke**, but **Jeg har ikke set ham**. When does the pronoun jump over **ikke**?
+@rules
+## One verb: pronoun before ikke
+D slots Jeg:I | så:saw | ham:him | ikke:not
+## Two verbs: pronoun after the second
+D slots Jeg:I | har:have | ikke:not | set:seen | ham:him
+## Nouns never jump
+- **Jeg så ikke Peter.**
+## Two pronouns
+- **Jeg gav ham den ikke.** / **Jeg har ikke givet ham den.**
+## With stress it stays
+- **Jeg så ikke HAM, men hende.**
+## In clauses: normal place
+- **… at jeg ikke så ham.**
+## Particles and prepositions
+- **Han tog den ikke af. Jeg ventede ikke på ham.** After a preposition no jump.
+@tables
+T Where is the pronoun?
+Sentence | Order
+Jeg ser ham ikke. | pronoun, ikke
+Jeg ser ikke Peter. | ikke, noun
+Jeg har ikke set ham. | ikke, verb, pronoun
+… at jeg ikke ser ham. | ikke, verb, pronoun
+@examples
+Jeg så ham ikke. = I didn't see him.
+Jeg har ikke set ham. = I haven't seen him.
+Jeg så ikke Peter. = I didn't see Peter.
+Hun elsker mig ikke. = She doesn't love me.
+Jeg kender dem ikke. = I don't know them.
+Jeg kan ikke høre dig. = I can't hear you.
+Jeg gav ham den ikke. = I didn't give it to him.
+Jeg har ikke givet ham den. = I haven't given it to him.
+Vi venter ikke på dig. = We aren't waiting for you.
+Han tog den ikke af. = He didn't take it off.
+Hun siger, at hun ikke kender ham. = She says she doesn't know him.
+Jeg så det aldrig. = I never saw it.
+@transform
+> One verb, two verbs
+Jeg forstår det ikke. = I don't understand it.
+Jeg har ikke forstået det. = I haven't understood it.
+> Noun and pronoun
+Jeg kender ikke Anna. = I don't know Anna.
+Jeg kender hende ikke. = I don't know her.
+@dialogue
+A: Så du Peter? = Did you see Peter?
+B: Nej, jeg så ham ikke. = No, I didn't see him.
+A: Han vinkede til dig! = He waved at you!
+B: Jeg har ikke set nogen. Jeg har ikke mine briller på! = I haven't seen anybody. I'm not wearing my glasses!
+@mistakes
+Jeg så ikke ham. unstressed | Jeg så ham ikke. | Pronoun jumps.
+Jeg har ham ikke set. | Jeg har ikke set ham. | Two verbs: no jump.
+Jeg så Peter ikke. | Jeg så ikke Peter. | Nouns stay.
+@exercises
+F Jeg så ham ___. | ikke | After the pronoun.
+F Jeg har ___ set ham. | ikke | Two verbs.
+F Jeg kender ___ ikke. (her) | hende | Before **ikke**.
+F Vi venter ikke ___ dig. | på | Preposition: no jump.
+M Which is right? | Jeg forstår ikke det. / Jeg forstår det ikke. | 2 | Weak pronoun.
+M Which is right? | Jeg kender ikke Anna. / Jeg kender Anna ikke. | 1 | Noun.
+T I don't know him. | Jeg kender ham ikke. | One verb.
+T I can't see her. | Jeg kan ikke se hende. | Two verbs.
+T She doesn't love me. | Hun elsker mig ikke. | One verb.
+B har / ikke / jeg / i / dag / dem / set | Jeg har ikke set dem i dag. | "I haven't seen them today."
+@summary
+- One verb: pronoun + **ikke**. Two verbs or a clause: **ikke** + verb + pronoun.
+- Nouns and stressed pronouns stay behind **ikke**.
+
+LESSON 54 | Reflexive Verbs | Vaske sig, sætte sig, føle sig and person-dependent reflexive forms.
+@intro
+I wash myself, I sit down, I hurry: verbs with **mig, dig, sig**.
+@rules
+## Forms
+- **jeg … mig, du … dig, han / hun / den / det / de … sig, vi … os, I … jer**.
+D slots Hun:she | sætter:sets | sig:herself, sits down
+## Common ones
+- **vaske sig** wash, **sætte sig** sit down, **lægge sig** lie down, **føle sig** feel, **skynde sig** hurry, **more sig** have fun, **glæde sig til, kede sig** be bored, **gifte sig** marry, **forestille sig** imagine, **barbere sig** shave.
+## Not the same: movement, position
+- **Han sætter sig.** He sits down. **Han sidder.** He's sitting.
+## selv
+- "myself, without help": **Jeg gjorde det selv.** For real "oneself": **sig selv**: **Han taler med sig selv.**
+## Command
+- **Sæt dig! Skynd jer!**
+@tables
+T skynde sig
+Person | Present | Past
+jeg | skynder mig | skyndte mig
+du | skynder dig | skyndte dig
+han, hun | skynder sig | skyndte sig
+vi | skynder os | skyndte os
+I | skynder jer | skyndte jer
+de | skynder sig | skyndte sig
+@examples
+Hun vasker sig. = She's washing.
+Sæt dig! = Sit down!
+Jeg føler mig træt. = I feel tired.
+Skynd dig! = Hurry up!
+Vi morede os. = We had fun.
+Jeg glæder mig! = I'm looking forward to it!
+Børnene keder sig. = The children are bored.
+De giftede sig i maj. = They got married in May.
+Jeg har lavet det selv. = I made it myself.
+Han taler med sig selv. = He's talking to himself.
+Jeg kan ikke forestille mig det. = I can't imagine it.
+Læg dig ned! = Lie down!
+@transform
+> Movement and position
+Jeg sætter mig. = I sit down.
+Jeg sidder. = I'm sitting.
+> Another person, oneself
+Hun vasker barnet. = She's washing the child.
+Hun vasker sig. = She's washing (herself).
+@dialogue
+A: Keder du dig? = Are you bored?
+B: Nej, jeg morer mig! = No, I'm having fun!
+A: Men du laver jo ingenting! = But you're not doing anything!
+B: Netop! = Exactly!
+@mistakes
+Jeg vasker sig. | Jeg vasker mig. | I: **mig**.
+Han sætter. for "he sits down" | Han sætter sig. | With **sig**.
+De giftede dem. | De giftede sig. | They: **sig**.
+@exercises
+F Jeg føler ___ træt. | mig | I.
+F Sæt ___! (one person) | dig | You.
+F Børnene keder ___. | sig | They.
+F Vi morede ___. | os | We.
+F Skynd ___! (several) | jer | You all.
+M "I made it myself": | Jeg har lavet det mig. / Jeg har lavet det selv. | 2 | Without help.
+M "He's sitting": | Han sidder. / Han sætter sig. | 1 | Position.
+T Hurry up! (one person) | Skynd dig! | Stem.
+T She feels tired. | Hun føler sig træt. | **sig**.
+B vi / glæder / os / sommeren / til | Vi glæder os til sommeren. | "We're looking forward to the summer."
+@summary
+- **mig dig sig os jer sig**.
+- **sætte sig** sit down, **sidde** sit.
+- **selv**: by oneself, without help.
+
+LESSON 55 | Reciprocal Expressions | Hinanden, reciprocal -s verbs and possessive constructions.
+@intro
+Each other: **hinanden**. And short verbs in **-s**: **vi ses!** Then a review of Part 4.
+@rules
+## hinanden
+D slots De:they | elsker:love | hinanden:each other
+- With prepositions: **med hinanden, på hinanden**. Each other's: **hinandens**.
+## -s verbs
+- **ses** see each other, **mødes** meet, **skændes** quarrel, **slås** fight, **følges ad** go together, **enes** agree, get on.
+## Forms
+- Present and infinitive the same: **vi mødes, vi skal mødes**; past **mødtes, sås, skændtes, sloges**.
+## Not every -s is "each other"
+- **synes** think, **findes** exist, **lykkes** succeed (lesson 63).
+@tables
+T Two ways
+With hinanden | With -s
+Vi ser hinanden tit. | Vi ses tit.
+De mødte hinanden i går. | De mødtes i går.
+@examples
+De elsker hinanden. = They love each other.
+Vi ses på mandag! = See you on Monday!
+Hvor skal vi mødes? = Where shall we meet?
+De skændes altid. = They're always quarrelling.
+Vi hjælper hinanden. = We help each other.
+De mødtes på et kursus. = They met on a course.
+Drengene slås. = The boys are fighting.
+Vi kender hinandens børn. = We know each other's children.
+Skal vi følges ad? = Shall we go together?
+De taler ikke med hinanden. = They aren't speaking to each other.
+Vi har kendt hinanden længe. = We've known each other for a long time.
+Vi snakkes ved! = Talk to you later!
+@transform
+> One way, both ways
+Peter hjælper Anna. = Peter helps Anna.
+Peter og Anna hjælper hinanden. = Peter and Anna help each other.
+> Review: main and subordinate
+De ses ikke mere. = They no longer see each other.
+Han siger, at de ikke ses mere. = He says they no longer see each other.
+@dialogue
+A: Hvor mødtes I? = Where did you meet?
+B: Til en fest. Vi skændtes! = At a party. We quarrelled!
+A: Og nu? = And now?
+B: Nu er vi gift, og vi skændes stadig! = Now we're married and we still quarrel!
+@mistakes
+De elsker sig. for "each other" | De elsker hinanden. | **sig**: themselves.
+Vi mødes i går. | Vi mødtes i går. | Past.
+Skal vi mødeser? | Skal vi mødes? | Same form.
+@exercises
+F De elsker ___. | hinanden | Each other.
+F Vi s___ på mandag! | es | See each other.
+F De mødt___ i går. | es | Past.
+F Vi kender hinanden___ børn. | s | Each other's.
+F De skænd___ altid. | es | Quarrel.
+M Review, "I didn't see him": | Jeg så ham ikke. / Jeg så ikke ham. | 1 | Weak pronoun.
+M Review, "two years ago": | i to år / for to år siden | 2 | **for … siden**.
+T Where shall we meet? | Hvor skal vi mødes? | **mødes**.
+T Review: because he isn't coming | fordi han ikke kommer | **ikke** before the verb.
+T Review: When it rains, I stay at home. | Når det regner, bliver jeg hjemme. | Verb after the clause.
+B de / i / har / hinanden / kendt / ti / år | De har kendt hinanden i ti år. | "They've known each other for ten years."
+@summary
+- **hinanden, hinandens**; **ses, mødes, skændes, slås**.
+- Past **mødtes, skændtes**.
+- Part 4: verb second; **ikke** before the verb in clauses; **så ham ikke / har ikke set ham**.

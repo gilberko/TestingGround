@@ -1,0 +1,689 @@
+PART 2 | Basic Sentences and Nouns | Beginner
+
+LESSON 10 | Greetings and Introductions | Hello, good morning, goodbye, thanks, apologies and respectful forms of address.
+@intro
+Yiddish greetings come with an answer that turns the words around. Peace be with you: with you be peace.
+@rules
+## The classic
+- **שלום־עליכם《sholem-aleykhem》!** and back: **עליכם־שלום《aleykhem-sholem》!**
+## Through the day
+- **אַ גוטן מאָרגן, אַ גוטן טאָג, אַ גוטן אָוונט, אַ גוטע נאַכט**. The answer is often **אַ גוט יאָר!** a good year.
+## How are you?
+- **וואָס מאַכסטו?** to a friend, **וואָס מאַכט איר?** polite or several. **ווי גייט עס?** How's it going?
+D slots וואָס:what | מאַכסט:make | דו:you, joined on
+## Thanks, sorry
+- **אַ דאַנק, אַ שיינעם דאַנק**. Answer **ניטאָ פֿאַר וואָס**. **זייַ מוחל《moykhl》, זייַט מוחל《moykhl》** excuse me, please. **אַנטשולדיק, אַנטשולדיקט** sorry.
+## Names
+- **ווי הייסטו?, איך הייס …**
+## Goodbye
+- **זייַ געזונט, זייַט געזונט** be well.
+## דו or איר?
+- **איר** for strangers, older people and groups.
+@tables
+T Friend and stranger
+To a friend | Polite, or several | English
+וואָס מאַכסטו? | וואָס מאַכט איר? | How are you?
+ווי הייסטו? | ווי הייסט איר? | What's your name?
+זייַ געזונט! | זייַט געזונט! | Goodbye!
+@examples
+אַ גוטן מאָרגן! = Good morning!
+שלום־עליכם《sholem-aleykhem》! = Hello! Peace be with you!
+עליכם־שלום《aleykhem-sholem》! = Hello! (the answer)
+וואָס מאַכסטו? = How are you?
+גאַנץ גוט, אַ דאַנק. = Quite well, thanks.
+ווי הייסט איר? = What's your name? (polite)
+איך הייס שׂרה《Sore》. = My name is Sarah.
+זייער אָנגענעם. = Pleased to meet you.
+אַ שיינעם דאַנק! = Thank you very much!
+ניטאָ פֿאַר וואָס. = You're welcome.
+זייַט מוחל《moykhl》! = Excuse me! (polite)
+זייַ געזונט! = Goodbye! (to a friend)
+@transform
+> Friend, polite
+וואָס מאַכסטו? = How are you? (a friend)
+וואָס מאַכט איר? = How are you? (polite)
+> Greeting and answer
+אַ גוטן אָוונט! = Good evening!
+אַ גוט יאָר! = Good evening! (the answer)
+@dialogue
+A: שלום־עליכם《sholem-aleykhem》! איך הייס דוד《Dovid》. = Hello! My name is David.
+B: עליכם־שלום《aleykhem-sholem》! איך הייס רחל《Rokhl》. = Hello! My name is Rachel.
+A: וואָס מאַכט איר? = How are you?
+B: אַ דאַנק, מע לעבט! = Thanks, one lives!
+A: איז דאָס גוט אָדער שלעכט? = Is that good or bad?
+B: פֿרעגט מיך מאָרגן! = Ask me tomorrow!
+@mistakes
+Answering **שלום־עליכם《sholem-aleykhem》** with the same words | עליכם־שלום《aleykhem-sholem》 | Turn it around.
+דו to an old stranger | איר | Polite.
+ווי ביסטו? for "How are you?" | וואָס מאַכסטו? | "What do you make?"
+@exercises
+F איך ___ שׂרה《Sore》. | הייס | Am called.
+F אַ שיינעם ___! | דאַנק | Thanks.
+F ___ געזונט! (to a friend) | זייַ | Be well.
+M To an old gentleman: | וואָס מאַכסטו? / וואָס מאַכט איר? | 2 | Polite.
+M You hear שלום־עליכם《sholem-aleykhem》. You say: | עליכם־שלום《aleykhem-sholem》 / ניטאָ פֿאַר וואָס | 1 | Turned around.
+T Good morning! | אַ גוטן מאָרגן! | **גוטן** with n.
+T What's your name? (a friend) | ווי הייסטו? | **הייסן**.
+B איר / וואָס / הייַנט / מאַכט | וואָס מאַכט איר הייַנט? | "How are you today?" (polite)
+@summary
+- **שלום־עליכם《sholem-aleykhem》 / עליכם־שלום《aleykhem-sholem》, אַ גוטן מאָרגן / אַ גוט יאָר**.
+- **וואָס מאַכסטו?, איך הייס, אַ דאַנק, זייַ געזונט**.
+- **דו** friends, **איר** polite and several.
+
+LESSON 11 | Sentence Structure | Subject–verb–object, verb-second tendencies and basic statements.
+@intro
+Who, does, what: like English. But the verb holds on to second place, as in German.
+@rules
+## Normal order
+D slots איך:1 subject | טרינק:2 verb | טיי:3 object
+## Something else first
+D slots הייַנט:1 today | טרינק:2 verb | איך:3 subject | טיי:4 object
+## Not and questions
+- **ניט** after the verb; the question starts with the verb: **טרינקסטו טיי?**
+## No "do", no "-ing"
+- **איך טרינק**: I drink, I'm drinking.
+## es
+- For weather and new things: **עס רעגנט**.
+## Verb first in stories
+- **קומט אַ ייִד צום רבין《rebn》 …** A Jew comes to the rebbe … The typical start of a joke.
+@tables
+T Second place
+1 | 2 | 3
+מיר | וווינען | דאָ.
+דאָ | וווינען | מיר.
+מאָרגן | קומט | דוד《Dovid》.
+@examples
+איך טרינק טיי. = I'm drinking tea.
+הייַנט טרינק איך קאַווע. = Today I'm drinking coffee.
+מיר וווינען דאָ. = We live here.
+דאָ וווינען מיר. = We live here.
+שׂרה《Sore》 לייענט אַ בוך. = Sarah is reading a book.
+עס רעגנט. = It's raining.
+מאָרגן קומט דוד《Dovid》. = David is coming tomorrow.
+איך טרינק ניט קיין קאַווע. = I don't drink coffee.
+טרינקסטו טיי? = Do you drink tea?
+די קינדער שפּילן זיך. = The children are playing.
+ייִדיש איז אַ שיינע שפּראַך. = Yiddish is a beautiful language.
+איצט עסן מיר. = Now we're eating.
+@transform
+> Something else first
+מיר עסן איצט. = We're eating now.
+איצט עסן מיר. = Now we're eating.
+> Statement, negative, question
+דו קומסט. = You're coming.
+דו קומסט ניט. = You aren't coming.
+קומסטו? = Are you coming?
+@dialogue
+A: רעגנט עס? = Is it raining?
+B: ניין, איצט רעגנט עס ניט. = No, it isn't raining now.
+A: טאָ גייען מיר! = Then let's go!
+B: וואַרט! איצט רעגנט עס ווידער. = Wait! Now it's raining again.
+@mistakes
+הייַנט איך טרינק טיי. | הייַנט טרינק איך טיי. | Verb second.
+איך ניט קום. | איך קום ניט. | **ניט** after the verb.
+טוסטו טרינקען טיי? | טרינקסטו טיי? | No "do".
+@exercises
+F הייַנט ___ איך קאַווע. (drink) | טרינק | Second place.
+F עס ___. (it's raining) | רעגנט | Weather.
+F איך קום ___. (not) | ניט | After the verb.
+M "Tomorrow David is coming": | מאָרגן קומט דוד《Dovid》. / מאָרגן דוד《Dovid》 קומט. | 1 | Verb second.
+M "Are you drinking tea?": | טוסט דו טרינקען טיי? / טרינקסטו טיי? | 2 | Verb first.
+T We live here. | מיר וווינען דאָ. | Or **דאָ וווינען מיר**.
+T Now we're eating. | איצט עסן מיר. | Verb second.
+B לייענט / שׂרה《Sore》 / הייַנט / בוך / אַ | הייַנט לייענט שׂרה《Sore》 אַ בוך. | "Today Sarah is reading a book."
+@summary
+- Verb in second place.
+- **ניט** after it; questions with the verb first.
+- Jokes start with the verb: **קומט אַ ייִד …**
+
+LESSON 12 | Subject Pronouns | איך, דו, ער, זי, עס, מיר, איר, זיי; respectful/plural איר.
+@intro
+I, you, he, she, it, we, they. After the verb, "you" melts into it: **ביסטו**.
+@rules
+## The list
+- **איך, דו, ער, זי, עס, מיר, איר, זיי**.
+## mir = we
+- **מיר** also means "to me" (lesson 50). The place in the sentence tells you.
+## ir
+- You all, or polite to one person. Also "her" as possessive: **איר בוך**.
+## Joined on
+D slots קומסט:come | דו:you | קומסטו:do you come
+## es
+- for **דאָס**-words and "it"; other things are **ער** or **זי**: **דער טיש: ער איז אַלט**.
+## men, me
+- one, people: **מע רעדט ייִדיש**.
+@tables
+T Subject pronouns
+One | Several
+איך (I) | מיר (we)
+דו (you) | איר (you)
+ער (he), זי (she), עס (it) | זיי (they)
+@examples
+איך בין מיד. = I'm tired.
+דו ביסט יונג. = You're young.
+ער אַרבעט. = He's working.
+זי זינגט. = She's singing.
+מיר לערנען. = We're studying.
+איר רעדט גוט! = You speak well! (polite or several)
+זיי וווינען אין ניו《Nyu》־יאָרק. = They live in New York.
+דער טיש? ער איז אַלט. = The table? It's old.
+די לאַמפּ? זי איז נייַ. = The lamp? It's new.
+דאָס בוך? עס איז גוט. = The book? It's good.
+מע רעדט ייִדיש. = Yiddish is spoken.
+קומסטו? = Are you coming?
+@transform
+> Noun and pronoun
+די מאַמע זינגט. = Mum is singing.
+זי זינגט. = She's singing.
+> One, polite
+קומסטו? = Are you coming? (a friend)
+קומט איר? = Are you coming? (polite or several)
+@dialogue
+A: ווער איז דאָס? = Who's that?
+B: דאָס איז חיה《Khaye》. זי זינגט. = That's Khaye. She sings.
+A: און ער? = And him?
+B: ער? ער שלאָפֿט! = Him? He's asleep!
+@mistakes
+דער טיש? עס איז אַלט. | ער איז אַלט. | **דער טיש**: he.
+מיך בין מיד. | איך בין מיד. | Subject form.
+Writing "kumst du" apart in a question | קומסטו | Usually one word.
+@exercises
+F ___ בין מיד. (I) | איך | Subject.
+F ___ זינגט. (she) | זי | Subject.
+F די לאַמפּ? ___ איז נייַ. | זי | **די**: she.
+F ___ וווינען דאָ. (we) | מיר | Subject.
+M Polite "you" is: | איר / זיי | 1 | Not "they", as in German.
+M "One says": | מען זאָגט / מאַן זאָגט | 1 | **דער מאַן**: the man.
+T They are working. | זיי אַרבעטן. | **זיי**.
+T Are you coming? (a friend) | קומסטו? | One word.
+B ייִדיש / מע / דאָ / רעדט | מע רעדט דאָ ייִדיש. | "Yiddish is spoken here."
+@summary
+- **איך דו ער זי עס מיר איר זיי**, and **מען**.
+- Things are he, she or it, by gender.
+- **קומסטו, ביסטו**: joined on.
+
+LESSON 13 | To Be – Zayn | Present forms bin, bist, iz, zaynen and zayt; identity, state and description.
+@intro
+To be: **זייַן**. Six persons, five forms, needed every minute.
+@rules
+## Forms
+- **איך בין, דו ביסט, ער איז, מיר זייַנען, איר זייַט, זיי זייַנען**.
+D slots איך:I | בין:am | אַ סטודענט:a student
+## a before jobs
+- As in English: **זי איז אַ לערערין**.
+## State
+- **איך בין מיד, ער איז קראַנק**. Cold, warm: "to me": **מיר איז קאַלט**.
+## Joined
+- **ס'איז** it is; **ביסטו, זייַט איר**.
+## Another form
+- **זענען** beside **זייַנען**: both are heard and written.
+## Not
+- **איך בין ניט מיד**.
+@tables
+T zayn
+Person | Form | Not
+איך | בין | בין ניט
+דו | ביסט | ביסט ניט
+ער, זי, עס | איז | איז ניט
+מיר, זיי | זייַנען | זייַנען ניט
+איר | זייַט | זייַט ניט
+@examples
+איך בין אַ סטודענט. = I am a student.
+דו ביסט מייַן חבֿר《khaver》. = You're my friend.
+ער איז קראַנק. = He's ill.
+מיר זייַנען דאָ. = We're here.
+איר זייַט זייער גוט. = You're very kind. (polite)
+זיי זייַנען ייִדן. = They're Jews.
+זי איז אַ לערערין. = She's a teacher.
+ביסטו מיד? = Are you tired?
+איך בין ניט מיד. = I'm not tired.
+מיר איז קאַלט. = I'm cold.
+ס'איז שפּעט. = It's late.
+וווּ זייַנען די קינדער? = Where are the children?
+@transform
+> Statement, negative, question
+דו ביסט מיד. = You're tired.
+דו ביסט ניט מיד. = You're not tired.
+ביסטו מיד? = Are you tired?
+> One and several
+ער איז דאָ. = He's here.
+זיי זייַנען דאָ. = They're here.
+@dialogue
+A: ביסטו אַ לערער? = Are you a teacher?
+B: ניין, איך בין אַ סטודענט. = No, I'm a student.
+A: ביסטו מיד? = Are you tired?
+B: אַ סטודענט איז תּמיד《tomid》 מיד! = A student is always tired!
+@mistakes
+מיר איז דאָ. for "we're here" | מיר זייַנען דאָ. | **מיר איז**: to me it is.
+איך בין קאַלט. | מיר איז קאַלט. | "To me it is cold".
+איר זייַנען | איר זייַט | You all: **זייַט**.
+@exercises
+F איך ___ אַ סטודענט. | בין | I.
+F זיי ___ דאָ. | זייַנען | They.
+F איר ___ זייער גוט. | זייַט | Polite you.
+F ___ מיד? (are you, one word) | ביסטו | Joined on.
+F ___ איז קאַלט. (I'm cold) | מיר | To me.
+M "It's late": | ס'איז שפּעט. / ס'בין שפּעט. | 1 | It is.
+M "We are here": | מיר איז דאָ. / מיר זייַנען דאָ. | 2 | We.
+T He's not ill. | ער איז ניט קראַנק. | **ניט**.
+T I am a student. | איך בין אַ סטודענט. | With **אַ**.
+B די / קינדער / זייַנען / וווּ | וווּ זייַנען די קינדער? | "Where are the children?"
+@summary
+- **בין, ביסט, איז, זייַנען, זייַט, זייַנען**.
+- **מיר איז קאַלט / וואַרעם**: I'm cold, warm.
+- **ס'איז, ביסטו**.
+
+LESSON 14 | Nouns and Gender | Masculine, feminine and neuter; learn each noun with its article.
+@intro
+Every noun is **דער**, **די** or **דאָס**. Learn it as if the article were its first syllable.
+@rules
+## Three genders
+- **דער מאַן** the man, **די פֿרוי** the woman, **דאָס קינד** the child.
+## Help from meaning
+- Men **דער**, women **די**. Little ones in **-l, -ele**: **דאָס**: **דאָס מיידל** girl, **דאָס ייִנגל** boy.
+## Help from endings
+- **-e** often **די**: **די משפּחה《mishpokhe》**. Others you just learn: **די גאַס** street, **די שטוב** room. **-ung, -keyt, -shaft**: **די**. **-er** for people: **דער**. **-n** as a verb noun: **דאָס עסן**.
+D slots דאָס:neuter | בוך:book
+## Why it matters
+- Articles and adjectives change with gender and case.
+## Regions
+- Litvish has only **דער** and **די**; dictionaries give the standard gender.
+@tables
+T Learn with the article
+דער | די | דאָס
+דער טיש (table) | די פֿרוי (woman) | דאָס בוך (book)
+דער טאָג (day) | די גאַס (street) | דאָס הויז (house)
+דער שליסל (key) | די שטאָט (town) | דאָס קינד (child)
+@examples
+דער מאַן = the man
+די פֿרוי = the woman
+דאָס קינד = the child
+דער טיש = the table
+די טיר = the door
+דאָס פֿענצטער = the window
+דאָס מיידל = the girl
+דער חבֿר《khaver》 = the friend
+די משפּחה《mishpokhe》 = the family
+די צייַטונג = the newspaper
+דאָס בוך איז גוט. = The book is good.
+די שטאָט איז גרויס. = The town is big.
+@transform
+> Big and little
+דער טיש = the table
+דאָס טישל = the little table
+> Man and woman
+דער לערער = the teacher
+די לערערין = the teacher (a woman)
+@dialogue
+A: וווּ איז דער שליסל? = Where's the key?
+B: אויפֿן טיש. = On the table.
+A: און וווּ איז דער טיש? = And where's the table?
+B: אונטער די ביכער! = Under the books!
+@mistakes
+די מיידל | דאָס מיידל | Little ones: **דאָס**.
+דער שטאָט | די שטאָט | Learn it.
+דאָס טיש | דער טיש | Learn it.
+@exercises
+F ___ מאַן | דער | Man.
+F ___ פֿרוי | די | Woman.
+F ___ קינד | דאָס | Child.
+F ___ צייַטונג | די | **-ung**.
+F ___ טישל (little table) | דאָס | **-l**.
+M Words with the little ending **-l** are: | דאָס / די | 1 | Always neuter.
+M משפּחה《mishpokhe》 is: | דער / די | 2 | Ends in **-e**.
+T the town | די שטאָט | Learn it.
+T The book is good. | דאָס בוך איז גוט. | Neuter.
+B גרויס / זייער / איז / שטאָט / די | די שטאָט איז זייער גרויס. | "The town is very big."
+@summary
+- **דער, די, דאָס**: learn it with the word.
+- Little ones **דאָס**; **-ung, -keyt, -shaft די**.
+- Regions differ.
+
+LESSON 15 | Singular and Plural | Regular and irregular plural patterns, umlaut, -(e)s, -n/-en and Hebrew-origin plurals.
+@intro
+Many ways to be many: **-n, -s, -er, -ekh**, a new vowel, or **-im** from Hebrew.
+@rules
+## -n, -en
+- **טיש: טישן, פֿרוי: פֿרויען, מענטש: מענטשן**.
+## -s
+- after weak **-e, -er, -n**: **מאַמע: מאַמעס, פֿאָטער: פֿאָטערס, לערער: לערערס**.
+## -er and new vowel
+- **קינד: קינדער, בוך: ביכער, הויז: הייַזער, מאַן: מענער**.
+## New vowel only
+- **טאָג: טעג, שטאָט: שטעט, האַנט: הענט**.
+D slots בוך:one | ביכער:several, new vowel
+## -ekh for little ones
+- **ייִנגל: ייִנגלעך, מיידל: מיידלעך**.
+## Hebrew -im, -es
+- **חבֿר《khaver》: חבֿרים《khaveyrim》, ספֿר《seyfer》: ספֿרים《sforim》; משפּחה《mishpokhe》: משפּחות《mishpokhes》**.
+## No change
+- **דער פֿיש: די פֿיש**. After a number: **צוויי יאָר**.
+@tables
+T Six patterns
+Ending | One | Several
+-n | טיש (table) | טישן
+-s | מאַמע (mother) | מאַמעס
+-er | קינד (child) | קינדער
+vowel | טאָג (day) | טעג
+-ekh | מיידל (girl) | מיידלעך
+-im | חבֿר《khaver》 (friend) | חבֿרים《khaveyrim》
+@examples
+צוויי טישן = two tables
+דרייַ קינדער = three children
+פֿיל ביכער = many books
+די מאַמעס = the mothers
+פֿינף טעג = five days
+ייִנגלעך און מיידלעך = boys and girls
+אַלע מענטשן = all people
+מייַנע חבֿרים《khaveyrim》 = my friends
+גרויסע הייַזער = big houses
+צוויי יאָר = two years
+די הענט זייַנען קאַלט. = The hands are cold.
+ספֿרים《sforim》 און ביכער = holy books and ordinary books
+@transform
+> One and several
+אַ בוך = a book
+ביכער = books
+> Hebrew plural
+אַ חבֿר《khaver》 = a friend
+חבֿרים《khaveyrim》 = friends
+> The: always di
+דער טאָג = the day
+די טעג = the days
+@dialogue
+A: וויפֿל קינדער האָט איר? = How many children do you have?
+B: צוויי ייִנגלעך און אַ מיידל. = Two boys and a girl.
+A: און ביכער? = And books?
+B: אַזוי פֿיל, אַז די קינדער שלאָפֿן אויף ביכער! = So many that the children sleep on books!
+@mistakes
+בוכן | ביכער | New vowel.
+כאַווערס | חבֿרים《khaveyrim》 | Hebrew plural.
+דאָס קינדער | די קינדער | Several: always **די**.
+@exercises
+F צוויי טיש___ | ן | **-n**.
+F דרייַ קינד___ | ער | **-er**.
+F די מאַמע___ | ס | After **-e**.
+F פֿיל ב___כער (books) | י | New vowel.
+F מיידל___ (girls) | עך | Little ones.
+M "friends": | כאַווערס / חבֿרים《khaveyrim》 | 2 | From Hebrew.
+M "The" with several: | always די / דער, די, דאָס | 1 | One form.
+T five days | פֿינף טעג | New vowel.
+T big houses | גרויסע הייַזער | New vowel and **-er**.
+B קינדער / האָבן / אַלע / חבֿרים《khaveyrim》 | אַלע קינדער האָבן חבֿרים《khaveyrim》. | "All children have friends."
+@summary
+- **-n, -s, -er, -ekh**, vowel change, Hebrew **-im / -es**.
+- Article always **די**.
+- Learn: **דאָס בוך, די ביכער**.
+
+LESSON 16 | Definite and Indefinite Articles | Der, di, dos; a/an and nominative gender patterns.
+@intro
+"A" is wonderfully simple. "The" has three faces, for now.
+@rules
+## a, an
+- For all genders: **אַ מאַן, אַ פֿרוי, אַ קינד**. Before a vowel **אַן**: **אַן עפּל**.
+D slots אַ:any gender | בוך:book
+## der, di, dos
+- Subject form. Several: **די**. No "a" in the plural: **ביכער**.
+## Joined with prepositions
+- **אין + דעם: אינעם, אויף + דעם: אויפֿן, מיט + דעם: מיטן, צו + דעם: צום** (lesson 44).
+## No article
+- **אין שול** at school, **אין שטוב** at home. But **אויף דער גאַס** in the street. Languages, materials: **איך טרינק טיי**.
+## dos as "this, that"
+- **דאָס איז אַ בוך**.
+## Jobs
+- with **אַ**.
+@tables
+T a and the
+a | the | several
+אַ מאַן | דער מאַן | די מענער
+אַ פֿרוי | די פֿרוי | די פֿרויען
+אַ קינד | דאָס קינד | די קינדער
+@examples
+אַ מאַן און אַ פֿרוי = a man and a woman
+דער מאַן איז אַלט. = The man is old.
+אַ פֿרוי זינגט. = A woman is singing.
+די פֿרוי זינגט שיין. = The woman sings beautifully.
+אַ קינד וויינט. = A child is crying.
+דאָס קינד איז הונגעריק. = The child is hungry.
+אַן עפּל און אַן איי = an apple and an egg
+די עפּל זייַנען רויט. = The apples are red.
+איך טרינק וואַסער. = I'm drinking water.
+מיר זייַנען אין שטוב. = We're at home.
+דאָס איז אַ טעלעפֿאָן. = This is a telephone.
+די קינדער שלאָפֿן. = The children are asleep.
+@transform
+> a, the, several
+אַ בוך = a book
+דאָס בוך = the book
+די ביכער = the books
+> New, then known
+דאָ איז אַ הונט. דער הונט איז שוואַרץ. = Here's a dog. The dog is black.
+דאָ איז אַ קאַץ. די קאַץ איז ווייַס. = Here's a cat. The cat is white.
+@dialogue
+A: וואָס איז דאָס? = What's this?
+B: דאָס איז אַן עפּל. = It's an apple.
+A: איז דער עפּל זיס? = Is the apple sweet?
+B: דער עפּל איז פֿון פּלאַסטיק! = The apple is made of plastic!
+@mistakes
+אַ עפּל | אַן עפּל | Before a vowel.
+איינע פֿרוי for "a woman" | אַ פֿרוי | One form.
+אַ ביכער | ביכער | No "a" with several.
+@exercises
+F איך האָב ___ עפּל. (an) | אַן | Before a vowel.
+F ___ פֿרוי זינגט. (the) | די | Feminine.
+F ___ קינד וויינט. (the) | דאָס | Neuter.
+F ___ ביכער (the) | די | Several.
+M "a child": | אַ קינד / אַן קינד | 1 | Before a consonant.
+M "at home": | אין דער שטוב only / אין שטוב | 2 | Without article.
+T The dog is black. | דער הונט איז שוואַרץ. | Masculine.
+T This is a book. | דאָס איז אַ בוך. | **דאָס**: this.
+B שיין / פֿרוי / זייער / זינגט / די | די פֿרוי זינגט זייער שיין. | "The woman sings very beautifully."
+@summary
+- **אַ / אַן** for every gender; nothing with several.
+- **דער, די, דאָס**, several **די**.
+- **דאָס איז …** this is.
+
+LESSON 17 | Adjectives | Predicative versus attributive adjectives; basic agreement and inflection.
+@intro
+The table is **גרויס**, but it's **אַ גרויסער טיש**. An adjective before a noun puts on an ending.
+@rules
+## After "is": no ending
+- **דער טיש איז גרויס, די שטאָט איז גרויס, די קינדער זייַנען גרויס**.
+## Before the noun
+- **דער גרויסער טיש, די גרויסע שטאָט, דאָס גרויסע הויז, די גרויסע הייַזער**.
+D slots אַ:a | גרויסער:masculine -er | טיש:table
+## With a and dos-words: no ending
+- **אַ גרויס הויז, אַ קליין קינד**, but **דאָס קליינע קינד**.
+## After "is" with a noun feel
+- **ער איז אַ גוטער** he's a good one.
+## Never changes
+- **וואַרשעווער《Varshever》, ניו《Nyu》־יאָרקער**: town names in **-er**.
+@tables
+T Endings (subject)
+Gender | with a | with the
+masculine | אַ גוטער מאַן | דער גוטער מאַן
+feminine | אַ גוטע פֿרוי | די גוטע פֿרוי
+neuter | אַ גוט קינד | דאָס גוטע קינד
+several | גוטע מענטשן | די גוטע מענטשן
+@examples
+דער טיש איז גרויס. = The table is big.
+אַ גרויסער טיש = a big table
+אַ שיינע פֿרוי = a beautiful woman
+אַ קליין קינד = a small child
+דאָס קליינע קינד = the small child
+גוטע חבֿרים《khaveyrim》 = good friends
+דאָס וואַסער איז קאַלט. = The water is cold.
+די אַלטע שטאָט = the old town
+אַ נייַ בוך = a new book
+דער נייַער לערער = the new teacher
+ניו《Nyu》־יאָרקער ייִדן = New York Jews
+אַ גוטער חבֿר《khaver》 = a good friend
+@transform
+> After "is", before the noun
+דער הונט איז אַלט. = The dog is old.
+אַן אַלטער הונט = an old dog
+> a and dos
+אַ גוט קינד = a good child
+דאָס גוטע קינד = the good child
+@dialogue
+A: איז דאָס הויז גרויס? = Is the house big?
+B: ניין, ס'איז אַ קליין הויז. = No, it's a small house.
+A: אָבער אַ שיין הויז! = But a beautiful house!
+B: יאָ, און אַ טייַער הויז! = Yes, and an expensive house!
+@mistakes
+דער טיש איז גרויסער. for "is big" | דער טיש איז גרויס. | No ending after "is".
+אַ גרויסע הויז | אַ גרויס הויז | Neuter with **אַ**.
+דער גוטע מאַן | דער גוטער מאַן | Masculine **-er**, unlike German.
+@exercises
+F אַ גוטער חבֿר《khaver》, אַ גוט___ פֿרוי | ע | Feminine.
+F דער גרויס___ טיש | ער | Masculine.
+F דאָס קליינ___ קינד | ע | With "the".
+F די שטאָט איז ___. (big) | גרויס | No ending.
+F גוט___ מענטשן | ע | Several.
+M "a new book": | אַ נייַ בוך / אַ נייַע בוך | 1 | Neuter with **אַ**.
+M "the old man": | דער אַלטע מאַן / דער אַלטער מאַן | 2 | **-er**.
+T a small child | אַ קליין קינד | Neuter with **אַ**.
+T The water is cold. | דאָס וואַסער איז קאַלט. | After "is".
+B מיד / איז / קינד / קליינע / דאָס | דאָס קליינע קינד איז מיד. | "The small child is tired."
+@summary
+- After "is": bare.
+- Masculine **-er**, feminine **-e**, neuter **-e** with "the", bare with **אַ**; several **-e**.
+
+LESSON 18 | Numbers and Ordinals | Cardinals, ordinals, money, dates and telling time.
+@intro
+One to a million, prices, days and the clock.
+@rules
+## 0–12
+- **נול, איינס, צוויי, דרייַ, פֿיר, פֿינף, זעקס, זיבן, אַכט, נייַן, צען, עלף, צוועלף**. Before a noun: **איין בוך**.
+## 13–99
+- **דרייַצן, פֿערצן, פֿופֿצן, זעכצן, זיבעצן, אַכצן, נייַנצן, צוואַנציק, דרייַסיק, פֿערציק, פֿופֿציק, זעכציק, זיבעציק, אַכציק, נייַנציק, הונדערט, טויזנט**.
+D slots פֿינף:five | און:and | צוואַנציק:twenty
+## Which one?
+- **ערשטער, צווייטער, דריטער, פֿערטער, פֿינפֿטער, זעקסטער, זיבעטער, אַכטער, נייַנטער, צענטער, צוואַנציקסטער**, endings like adjectives.
+## The clock
+- **וויפֿל איז דער זייגער? עס איז דרייַ אַ זייגער, האַלב פֿיר** 3:30, **אַ פֿערטל נאָך דרייַ, אַ פֿערטל צו פֿיר**.
+## Days
+- **זונטיק, מאָנטיק, דינסטיק, מיטוואָך, דאָנערשטיק, פֿרייַטיק, שבת《shabes》**.
+@tables
+T The clock
+Time | Yiddish
+3:00 | דרייַ אַ זייגער
+3:15 | אַ פֿערטל נאָך דרייַ
+3:30 | האַלב פֿיר
+3:45 | אַ פֿערטל צו פֿיר
+@examples
+פֿינף און צוואַנציק = twenty-five
+הונדערט און צען = a hundred and ten
+וויפֿל קאָסט עס? = How much is it?
+עס קאָסט צוואַנציק דאָלאַר. = It costs twenty dollars.
+וויפֿל איז דער זייגער? = What time is it?
+עס איז דרייַ אַ זייגער. = It's three o'clock.
+עס איז האַלב פֿיר. = It's half past three.
+דער ערשטער טאָג = the first day
+הייַנט איז דאָנערשטיק. = Today is Thursday.
+איין קינד און צוויי הינט = one child and two dogs
+דער דריטער מייַ = the third of May
+ביז הונדערט און צוואַנציק! = Until a hundred and twenty! (a wish for long life)
+@transform
+> Count and count things
+איינס, צוויי, דרייַ = one, two, three
+איין בוך, צוויי ביכער = one book, two books
+> The clock looks ahead
+עס איז דרייַ אַ זייגער. = It's three o'clock.
+עס איז האַלב פֿיר. = It's half past three.
+@dialogue
+A: וויפֿל קאָסן די עפּל? = How much are the apples?
+B: דרייַ דאָלאַר אַ פֿונט. = Three dollars a pound.
+A: טייַער! איך גיב אייַך צוויי. = Expensive! I'll give you two.
+B: פֿאַר צוויי דאָלאַר קענט איר זיי אָנקוקן! = For two dollars you can look at them!
+@mistakes
+צוואַנציק פֿינף | פֿינף און צוואַנציק | Units first.
+האַלב דרייַ for 3:30 | האַלב פֿיר | Half of the fourth hour.
+איינס בוך | איין בוך | Before a noun **איין**.
+@exercises
+F פֿינף ___ צוואַנציק | און | And.
+F עס איז האַלב ___. (3:30) | פֿיר | Looks ahead.
+F ___ בוך (one) | איין | Before a noun.
+F דער ערשט___ טאָג | ער | Like an adjective.
+M 14 is: | פֿערצן / פֿערציק | 1 | **-sik**: tens.
+M "How much is it?": | וויפֿל קאָסט עס? / ווער קאָסט עס? | 1 | **ווער**: who.
+T thirty-two | צוויי און דרייַסיק | Units first.
+T Today is Sunday. | הייַנט איז זונטיק. | A day.
+B וויפֿל / איצט / זייגער / דער / איז | וויפֿל איז איצט דער זייגער? | "What time is it now?"
+@summary
+- **פֿינף און צוואַנציק**: units first; teens **-tsn**, tens **-tsik**.
+- **האַלב פֿיר**: half past three.
+- **ערשטער, צווייטער, דריטער**; days **זונטיק** to **שבת《shabes》**.
+
+LESSON 19 | To Have – Hobn | Present conjugation, possession, age and common expressions.
+@intro
+To have: **האָבן**. Possession, health and a lot of idioms. Then a review of Part 2.
+@rules
+## Forms
+- **איך האָב, דו האָסט, ער האָט, מיר האָבן, איר האָט, זיי האָבן**.
+D slots איך:I | האָב:have | אַ הונט:a dog
+## I have no …
+- **איך האָב ניט קיין צייַט**: two negatives, as is right (lesson 27).
+## Age
+- with **אַלט**: **איך בין צוואַנציק יאָר אַלט**.
+## Expressions
+- **האָבן ליב** love, like: **איך האָב דיך ליב**. **האָבן פֿייַנט** hate. **האָבן אַ קאָפּווייטיק** have a headache.
+## Hungry, thirsty
+- **איך בין הונגעריק, דאָרשטיק**.
+## Joined
+- **האָסטו?**
+@tables
+T hobn
+Person | Form | Example
+איך | האָב | איך האָב צייַט (I have time)
+דו | האָסט | האָסטו געלט? (do you have money?)
+ער, זי | האָט | זי האָט אַ הונט (she has a dog)
+מיר, זיי | האָבן | מיר האָבן אַ הויז (we have a house)
+איר | האָט | איר האָט מזל《mazl》 (you're lucky)
+@examples
+איך האָב אַ הונט. = I have a dog.
+האָסטו צייַט? = Do you have time?
+איך האָב ניט קיין צייַט. = I have no time.
+זי האָט צוויי שוועסטער. = She has two sisters.
+מיר האָבן אַ גרויסע משפּחה《mishpokhe》. = We have a big family.
+איך האָב דיך ליב. = I love you.
+איך האָב ליב טיי. = I like tea.
+ער האָט אַ קאָפּווייטיק. = He has a headache.
+איר האָט מזל《mazl》! = You're lucky! (polite)
+איך בין צוואַנציק יאָר אַלט. = I'm twenty years old.
+זיי האָבן ניט קיין געלט. = They have no money.
+האָט איר קינדער? = Do you have children? (polite)
+@transform
+> Statement, negative, question
+דו האָסט צייַט. = You have time.
+דו האָסט ניט קיין צייַט. = You have no time.
+האָסטו צייַט? = Do you have time?
+> Review: a and the
+אַ גרויס הויז = a big house
+דאָס גרויסע הויז = the big house
+@dialogue
+A: האָסטו ליב פֿיש? = Do you like fish?
+B: יאָ, זייער. = Yes, very much.
+A: איך האָב אַ פֿיש אין שטוב. = I have a fish at home.
+B: אַ געבראָטענעם? = A fried one?
+A: ניין, ער הייסט דזשעק《Dzhek》! = No, his name is Jack!
+@mistakes
+איך האָב צוואַנציק יאָר. | איך בין צוואַנציק יאָר אַלט. | Age with "be".
+איך האָב קיין צייַט. | איך האָב ניט קיין צייַט. | Both **ניט** and **קיין**.
+ער האָב | ער האָט | He: **האָט**.
+@exercises
+F איך ___ אַ הונט. | האָב | I.
+F זי ___ צוויי שוועסטער. | האָט | She.
+F איך האָב ניט ___ צייַט. | קיין | No.
+F איך האָב דיך ___. (love) | ליב | Fixed.
+F מיר ___ אַ הויז. | האָבן | We.
+M "I'm twenty": | איך בין צוואַנציק יאָר אַלט. / איך האָב צוואַנציק יאָר אַלט. | 1 | With "be".
+M Review, "the good man": | דער גוטע מאַן / דער גוטער מאַן | 2 | **-er**.
+T Do you have a dog? (a friend) | האָסטו אַ הונט? | Joined on.
+T Review: Today I'm drinking tea. | הייַנט טרינק איך טיי. | Verb second.
+T Review: three books | דרייַ ביכער | New vowel.
+B האָבן / הויז / אַ / מיר / קליין | מיר האָבן אַ קליין הויז. | "We have a small house."
+@summary
+- **האָב, האָסט, האָט, האָבן, האָט, האָבן**.
+- **האָבן ליב** love, like; **ניט קיין** no.
+- Part 2: verb second, three genders, plurals, endings of adjectives.

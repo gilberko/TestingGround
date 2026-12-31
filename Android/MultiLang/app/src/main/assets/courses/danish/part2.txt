@@ -1,0 +1,966 @@
+PART 2 | Present and Everyday Grammar | Beginner
+
+LESSON 16 | To Have – Have | Har and common possession and state expressions.
+@intro
+**Har** is have and has. You know **er**; this is the second verb you'll use every minute.
+@rules
+## One form
+- **jeg har, du har, han har, vi har…**
+D slots Jeg:I | har:have | en hund:a dog
+## Things and people
+- **Vi har to børn. Har du en kuglepen?**
+## States
+- **have travlt** be busy, **have ret** be right, **have lyst til** feel like, **have brug for** need, **have ondt i** have a pain in, **have det godt** be well.
+## How are you?
+- **Hvordan har du det? Jeg har det godt.**
+## With clothes
+- **have … på** wear: **Hun har en rød kjole på.**
+@tables
+T Phrases with har
+Danish | English
+Jeg har travlt. | I'm busy.
+Du har ret. | You're right.
+Jeg har brug for hjælp. | I need help.
+Jeg har ondt i hovedet. | I have a headache.
+@examples
+Jeg har en hund. = I have a dog.
+Har du tid? = Do you have time?
+Vi har ikke penge. = We don't have any money.
+Hun har to brødre. = She has two brothers.
+Jeg har travlt. = I'm busy.
+Du har ret. = You're right.
+Har du lyst til kaffe? = Do you feel like coffee?
+Jeg har brug for hjælp. = I need help.
+Jeg har ondt i hovedet. = I have a headache.
+Hvordan har du det? = How are you?
+Han har en blå jakke på. = He's wearing a blue jacket.
+Jeg har det godt. = I'm well.
+@transform
+> Statement, negative, question
+Du har en bil. = You have a car.
+Du har ikke en bil. = You don't have a car.
+Har du en bil? = Do you have a car?
+> er and har
+Jeg er træt. = I'm tired.
+Jeg har travlt. = I'm busy.
+@dialogue
+A: Hvordan har du det? = How are you?
+B: Jeg har ondt i hovedet. = I have a headache.
+A: Har du brug for en pille? = Do you need a pill?
+B: Nej, jeg har brug for en ferie! = No, I need a holiday!
+@mistakes
+Jeg er travlt. | Jeg har travlt. | "I have busy".
+Du er ret. | Du har ret. | "You have right".
+Jeg har brug hjælp. | Jeg har brug for hjælp. | With **for**.
+@exercises
+F Jeg ___ to katte. | har | Have.
+F Jeg har ___ for hjælp. | brug | Need.
+F Har du lyst ___ kaffe? | til | Feel like.
+F Jeg har ondt ___ hovedet. | i | In the head.
+M "I'm busy": | Jeg har travlt. / Jeg er travl. | 1 | The usual way.
+M "You're right": | Du har ret. / Du er ret. | 1 | With **har**.
+T Do you have time? (one person) | Har du tid? | Verb first.
+T She has a red car. | Hun har en rød bil. | Common gender.
+B ikke / dag / i / vi / tid / har | Vi har ikke tid i dag. | "We don't have time today."
+@summary
+- **har** for everybody.
+- **travlt, ret, lyst til, brug for, ondt i, det godt**.
+- **have … på**: wear.
+
+LESSON 17 | Infinitives and Present Tense | At + infinitive, regular -r and irregular present forms; no person endings.
+@intro
+The verb in the dictionary: **at tale**, to speak. Add **-r** and you have the present for everybody.
+@rules
+## Present = infinitive + r
+- **tale: taler, spise: spiser, bo: bor**.
+D slots tale:infinitive | r:ending | taler:for every person
+## Without e
+- Short verbs: **gå: går, se: ser, få: får**.
+## at
+- "to": **at tale**. Dictionary form ends in **-e** or a stressed vowel.
+## Irregular
+- **være: er, have: har, vide: ved, gøre: gør, spørge: spørger**. Modals: **kan, vil, skal, må**.
+## Meaning
+- **Jeg taler** = I speak, I'm speaking, I'll speak (soon).
+## Pronunciation trap
+- **lære** and **lærer** (learns, teacher) sound the same: write with care.
+@tables
+T Infinitive and present
+Infinitive | Present | English
+at tale | taler | speak
+at arbejde | arbejder | work
+at bo | bor | live
+at forstå | forstår | understand
+at vide | ved | know
+@examples
+Jeg taler dansk. = I speak Danish.
+Hun arbejder i en bank. = She works in a bank.
+Vi bor i Odense. = We live in Odense.
+De spiser morgenmad. = They're having breakfast.
+Forstår du? = Do you understand?
+Jeg elsker at læse. = I love reading.
+Han lærer dansk. = He's learning Danish.
+Jeg ved det. = I know.
+Hvad laver du? = What are you doing?
+Vi rejser i morgen. = We're leaving tomorrow.
+Det er svært at forstå. = It's hard to understand.
+Bussen kører nu. = The bus is leaving now.
+@transform
+> Infinitive to present
+at spise = to eat
+Jeg spiser. = I'm eating.
+> Statement, negative, question
+Hun arbejder. = She works.
+Hun arbejder ikke. = She doesn't work.
+Arbejder hun? = Does she work?
+@dialogue
+A: Hvad laver du? = What are you doing?
+B: Jeg lærer dansk. = I'm learning Danish.
+A: Forstår du det hele? = Do you understand everything?
+B: Jeg forstår, at jeg ikke forstår! = I understand that I don't understand!
+@mistakes
+Hun arbejde. | Hun arbejder. | **-r** in the present.
+Jeg elsker at læser. | Jeg elsker at læse. | After **at**: infinitive.
+Jeg vider det. | Jeg ved det. | Irregular.
+@exercises
+F Jeg tale___ dansk. | r | Present.
+F Jeg elsker ___ læse. | at | To.
+F Vi bo___ i Odense. | r | Short verb.
+F Han lære___ dansk. | r | Heard the same, written **-r**.
+F Jeg ___ det. (know) | ved | Irregular.
+M After **at**: | spise / spiser | 1 | Infinitive.
+M "They work": | De arbejder. / De arbejdere. | 1 | Same for all persons.
+T What are you doing? (one person) | Hvad laver du? | **lave**: do.
+T It's hard to understand. | Det er svært at forstå. | **at** + infinitive.
+B bank / stor / arbejder / i / en / hun | Hun arbejder i en stor bank. | "She works in a big bank."
+@summary
+- Present: infinitive + **-r**, no personal endings.
+- **at** + infinitive without **-r**.
+- Irregular: **er, har, ved, gør**.
+
+LESSON 18 | Frequent Irregular Verbs | Være, gå, komme, gøre, sige, vide, se, få, tage, give and blive.
+@intro
+Eleven small verbs that carry half of every conversation.
+@rules
+## Go and come
+- **gå** walk, leave; **komme** come. By bus or car: **tage** or **køre**, not **gå**.
+## Do and say
+- **gøre: gør** do, **sige: siger** say, **vide: ved** know (a fact); knowing people: **kende**.
+## See, get, take, give
+- **se: ser, få: får, tage: tager, give: giver**.
+D slots Jeg:I | får:get | en gave:a present
+## blive
+- become, stay: **Det bliver koldt.** It's getting cold. **Jeg bliver hjemme.** I'm staying at home.
+## Listen
+- **siger, tager, giver** are spoken much shorter; the g and v melt.
+@tables
+T Present forms
+Infinitive | Present | English
+gå | går | walk, leave
+komme | kommer | come
+gøre | gør | do
+sige | siger | say
+vide | ved | know
+få | får | get
+tage | tager | take
+give | giver | give
+blive | bliver | become, stay
+@examples
+Jeg går nu. = I'm leaving now.
+Kommer du? = Are you coming?
+Hvad gør vi? = What do we do?
+Hun siger nej. = She says no.
+Jeg ved det ikke. = I don't know.
+Jeg kender ham. = I know him.
+Vi tager bussen. = We're taking the bus.
+Han får et brev. = He's getting a letter.
+Jeg giver dig bogen. = I'll give you the book.
+Det bliver sent. = It's getting late.
+Vi bliver hjemme. = We're staying at home.
+Ser du huset? = Do you see the house?
+@transform
+> Walk and ride
+Jeg går i skole. = I go to school.
+Jeg tager bussen til skolen. = I take the bus to school.
+> Facts and people
+Jeg ved, hvor han bor. = I know where he lives.
+Jeg kender ham godt. = I know him well.
+@dialogue
+A: Går du? = Are you leaving?
+B: Ja, det bliver sent. = Yes, it's getting late.
+A: Tager du toget? = Are you taking the train?
+B: Nej, jeg går. Jeg bor lige her! = No, I'm walking. I live right here!
+@mistakes
+Jeg går til London. by plane | Jeg rejser til London. | **gå** is on foot.
+Jeg ved Peter. | Jeg kender Peter. | People: **kende**.
+Det er sent nu, as a change | Det bliver sent. | **blive** for getting.
+@exercises
+F Vi ___ bussen. (take) | tager | By bus.
+F Jeg ___ det ikke. (know) | ved | A fact.
+F Jeg ___ ham godt. (know) | kender | A person.
+F Det ___ koldt. (is getting) | bliver | A change.
+F Hun ___ nej. (says) | siger | Say.
+M **Jeg går nu** means: | I'm driving now / I'm leaving now | 2 | On foot, off I go.
+M "He gets a letter": | Han får et brev. / Han tager et brev. | 1 | Receive: **få**.
+T We're staying at home. | Vi bliver hjemme. | Stay: **blive**.
+T What does she say? | Hvad siger hun? | **siger**.
+B jeg / ved / hvad / ikke / siger / han | Jeg ved ikke, hvad han siger. | "I don't know what he's saying."
+@summary
+- **gå, komme, gøre, sige, vide, se, få, tage, give, blive**.
+- **vide** facts, **kende** people.
+- **blive**: become, stay.
+
+LESSON 19 | Modal Verbs | Kan, vil, skal, må, bør, tør; bare infinitives, permission, prohibition and obligations.
+@intro
+Can, want to, must, may: **kan, vil, skal, må**. They take a second verb without **at**.
+@rules
+## Pattern
+D slots Jeg:I | kan:can | svømme:swim, no at
+## Meanings
+- **kan** can. **vil** want to, will. **skal** must, am going to, shall. **må** may; **må ikke** must not. **bør** ought to. **tør** dare.
+## vil gerne
+- Polite "would like": **Jeg vil gerne have en kaffe.**
+## må and skal
+- **Må jeg komme ind?** May I? **Du skal vente.** You have to wait. **Du må ikke ryge.** Don't smoke. **Du behøver ikke vente.** You needn't.
+## Alone, with a direction
+- **Jeg skal hjem.** I have to go home. **Vil du med?** Do you want to come?
+@tables
+T Six modals
+Danish | English
+kan | can, be able to
+vil | want to, will
+skal | have to, be going to
+må | may, be allowed to
+bør | ought to
+tør | dare
+@examples
+Jeg kan svømme. = I can swim.
+Kan du hjælpe mig? = Can you help me?
+Vi vil spise nu. = We want to eat now.
+Jeg vil gerne have en kaffe. = I'd like a coffee.
+Du skal vente her. = You have to wait here.
+Må jeg komme ind? = May I come in?
+Du må ikke ryge her. = You mustn't smoke here.
+Jeg skal hjem. = I have to go home.
+Du bør sove mere. = You ought to sleep more.
+Jeg tør ikke springe. = I don't dare to jump.
+Vil du med? = Do you want to come along?
+Han kan tale fire sprog. = He can speak four languages.
+@transform
+> Add a modal
+Jeg svømmer. = I'm swimming.
+Jeg kan svømme. = I can swim.
+> Permission, prohibition
+Du må parkere her. = You may park here.
+Du må ikke parkere her. = You mustn't park here.
+@dialogue
+A: Må jeg låne din bil? = May I borrow your car?
+B: Kan du køre? = Can you drive?
+A: Ja, jeg kan godt! = Yes, I can!
+B: Så skal du bare finde nøglen. = Then you just have to find the key.
+@mistakes
+Jeg kan at svømme. | Jeg kan svømme. | No **at**.
+Jeg vil en kaffe. | Jeg vil gerne have en kaffe. | With **have**.
+Du skal ikke vente. for "you needn't" | Du behøver ikke vente. | **skal ikke**: are not to.
+@exercises
+F Jeg ___ svømme. (can) | kan | Ability.
+F ___ jeg komme ind? | Må | Permission.
+F Jeg vil ___ have en kaffe. | gerne | Polite.
+F Du ___ ikke ryge her. (mustn't) | må | Forbidden.
+F Jeg ___ hjem. (have to go) | skal | No second verb needed.
+M After a modal comes: | at svømme / svømme | 2 | Bare infinitive.
+M "You ought to sleep": | Du bør sove. / Du tør sove. | 1 | Advice.
+T Can you help me? (one person) | Kan du hjælpe mig? | Verb first.
+T We have to wait. | Vi skal vente. | Obligation.
+B gerne / jeg / te / kop / have / en / vil | Jeg vil gerne have en kop te. | "I'd like a cup of tea."
+@summary
+- **kan, vil, skal, må, bør, tør** + infinitive without **at**.
+- **vil gerne have**: would like.
+- **må ikke** must not; **behøver ikke** needn't.
+
+LESSON 20 | Negation | Ikke, aldrig, ingen/intet/ingen, ingenting and negative scope.
+@intro
+Not, never, no, nothing. Where does **ikke** go?
+@rules
+## ikke
+- After the verb: **Jeg ryger ikke.** With two verbs, after the first: **Jeg kan ikke komme.**
+D slots Jeg:I | kan:first verb | ikke:not | komme:second verb
+## After a small pronoun
+- **Jeg ser ham ikke. Jeg forstår det ikke.**
+## Before a noun
+- **Jeg drikker ikke kaffe.**
+## Never, no longer
+- **aldrig** never, **ikke længere** no longer, **ikke endnu** not yet, **heller ikke** not either: same place.
+## No, none
+- **ingen** + en-word or several, **intet** + et-word (a bit formal): **Jeg har ingen penge.** Everyday: **ikke nogen**.
+## Nothing
+- **ingenting** or **ikke noget**. No double negative.
+@tables
+T Negative words
+Danish | English | Example
+ikke | not | Jeg ved det ikke.
+aldrig | never | Hun ryger aldrig.
+ingen | no, nobody | Ingen kommer.
+ingenting | nothing | Jeg ser ingenting.
+@examples
+Jeg ryger ikke. = I don't smoke.
+Jeg kan ikke komme. = I can't come.
+Jeg forstår det ikke. = I don't understand it.
+Hun drikker aldrig kaffe. = She never drinks coffee.
+Jeg har ingen penge. = I have no money.
+Der er ingen hjemme. = There's nobody at home.
+Jeg har ikke nogen søskende. = I don't have any brothers or sisters.
+Vi har ikke noget brød. = We don't have any bread.
+Han siger ingenting. = He says nothing.
+Jeg er ikke færdig endnu. = I'm not finished yet.
+Det gør jeg heller ikke. = I don't either.
+Hun bor ikke her længere. = She no longer lives here.
+@transform
+> Yes and no
+Jeg kan svømme. = I can swim.
+Jeg kan ikke svømme. = I can't swim.
+> Two ways to say it
+Jeg har ingen tid. = I have no time.
+Jeg har ikke nogen bil. = I don't have a car.
+@dialogue
+A: Er der nogen hjemme? = Is anybody home?
+B: Nej, der er ingen. = No, there's nobody.
+A: Men du svarer jo! = But you're answering!
+B: Jeg siger ingenting. = I'm saying nothing.
+@mistakes
+Jeg ikke ryger. | Jeg ryger ikke. | After the verb.
+Jeg har ikke ingen penge. | Jeg har ingen penge. | One negative.
+Jeg forstår ikke det. as neutral | Jeg forstår det ikke. | Pronoun first.
+@exercises
+F Jeg kan ___ komme. | ikke | After the first verb.
+F Hun drikker ___ kaffe. (never) | aldrig | Never.
+F Jeg har ___ penge. (no) | ingen | No, none.
+F Han siger ___. (nothing) | ingenting | Nothing.
+F Jeg er ikke færdig ___. (yet) | endnu | Not yet.
+M "I don't know him": | Jeg kender ikke ham. / Jeg kender ham ikke. | 2 | Weak pronoun before **ikke**.
+M "Nobody is coming": | Ingen kommer. / Ingen kommer ikke. | 1 | One negative.
+T I don't smoke. | Jeg ryger ikke. | After the verb.
+T I don't understand it. | Jeg forstår det ikke. | **det** before **ikke**.
+B kan / i / morgen / ikke / jeg / komme | Jeg kan ikke komme i morgen. | "I can't come tomorrow."
+@summary
+- **ikke** after the first verb, but after a small pronoun: **ser ham ikke**.
+- **aldrig, ingen, ingenting, ikke nogen, ikke noget**.
+- Only one negative per sentence.
+
+LESSON 21 | Questions and Answers | Yes/no verb-first, hvem, hvad, hvor, hvornår, hvorfor, hvordan, hvilken and hvor meget.
+@intro
+Questions need no "do": move the verb to the front, or start with a question word.
+@rules
+## Yes or no
+D slots Taler:verb first | du:subject | dansk:Danish
+## Question word first, verb second
+D slots Hvor:where | bor:live | du:you
+## The words
+- **hvem** who, **hvad** what, **hvor** where, **hvornår** when, **hvorfor** why, **hvordan** how, **hvilken / hvilket / hvilke** which, **hvis** whose.
+## How + ...
+- **hvor meget** how much, **hvor mange** how many, **hvor gammel, hvor længe, hvor ofte**.
+## What kind
+- **Hvad for en bil?** Which car, what sort of car?
+## Short answers
+- **Ja, det gør jeg.** Yes, I do. **Ja, det er jeg.** Yes, I am. **Nej, det kan jeg ikke.**
+@tables
+T Question words
+Danish | English | Example
+hvem | who | Hvem er det?
+hvad | what | Hvad vil du?
+hvor | where | Hvor bor du?
+hvornår | when | Hvornår kommer du?
+hvorfor | why | Hvorfor ler du?
+hvordan | how | Hvordan staver man det?
+@examples
+Taler du dansk? = Do you speak Danish?
+Hvor bor du? = Where do you live?
+Hvem er det? = Who's that?
+Hvornår kommer toget? = When does the train come?
+Hvorfor griner du? = Why are you laughing?
+Hvad koster det? = How much does it cost?
+Hvor mange børn har I? = How many children do you have?
+Hvor meget vil du have? = How much do you want?
+Hvilken bog læser du? = Which book are you reading?
+Hvor gammel er du? = How old are you?
+Hvis taske er det? = Whose bag is that?
+Ja, det gør jeg. = Yes, I do.
+@transform
+> Statement to question
+Du kommer i morgen. = You're coming tomorrow.
+Kommer du i morgen? = Are you coming tomorrow?
+Hvornår kommer du? = When are you coming?
+> Short answers
+Er du træt? Ja, det er jeg. = Are you tired? Yes, I am.
+Ryger du? Nej, det gør jeg ikke. = Do you smoke? No, I don't.
+@dialogue
+A: Hvor skal du hen? = Where are you going?
+B: Hjem. = Home.
+A: Hvorfor? = Why?
+B: Fordi du spørger så meget! = Because you ask so many questions!
+@mistakes
+Hvor du bor? | Hvor bor du? | Verb second.
+Gør du taler dansk? | Taler du dansk? | No "do".
+Hvor meget børn? | Hvor mange børn? | Countable: **mange**.
+@exercises
+F ___ bor du? | Hvor | Where.
+F ___ er det? (who) | Hvem | Person.
+F Hvor ___ børn har I? | mange | Countable.
+F Hvilke___ hus er dit? | t | Neuter.
+F Ja, det ___ jeg. (Yes, I do.) | gør | Short answer.
+M "When does he come?": | Hvornår kommer han? / Hvornår han kommer? | 1 | Verb second.
+M "Why": | hvordan / hvorfor | 2 | "What for".
+T Do you speak Danish? (one person) | Taler du dansk? | Verb first.
+T How old are you? (one person) | Hvor gammel er du? | **hvor** + adjective.
+B dag / i / hvornår / du / kommer / hjem | Hvornår kommer du hjem i dag? | "When are you coming home today?"
+@summary
+- Yes-no: verb first. Question word: verb second.
+- **hvem hvad hvor hvornår hvorfor hvordan hvilken**.
+- Answers **Ja, det gør jeg.**
+
+LESSON 22 | Present Continuous Meanings | Ordinary present, er ved at and positional verb coordination where suitable; no separate obligatory progressive.
+@intro
+Danish has no "-ing" form you must use. But it has friendly ways to stress that something is going on.
+@rules
+## Usually the present
+- **Jeg læser** = I read, I'm reading. **lige nu** makes it clear.
+## er ved at
+D slots Jeg:I | er ved at:am in the middle of | lave mad:cooking
+- In the middle of it, or about to: **Jeg er ved at falde i søvn.**
+## Sit, stand, lie, walk + og
+- **Jeg sidder og læser.** I'm (sitting) reading. **Hun står og venter. De ligger og sover. Han går og synger.** Very natural.
+## Both verbs same tense
+- **sidder og læser**; past **sad og læste**.
+## i gang med
+- **Jeg er i gang med at rydde op.** I'm busy tidying.
+@tables
+T Four ways
+Danish | Idea
+Jeg læser. | neutral
+Jeg sidder og læser. | sitting there reading
+Jeg er ved at læse. | in the middle of it
+Jeg er i gang med at læse. | busy with it
+@examples
+Jeg læser lige nu. = I'm reading right now.
+Jeg sidder og læser. = I'm sitting reading.
+Hun står og venter. = She's standing waiting.
+De ligger og sover. = They're asleep.
+Jeg er ved at lave mad. = I'm cooking.
+Vi er ved at spise. = We're in the middle of eating.
+Han er i gang med at arbejde. = He's busy working.
+Hvad laver du? = What are you doing?
+Bussen er ved at køre. = The bus is about to leave.
+Hvad går du og tænker på? = What are you thinking about?
+Det regner. = It's raining.
+Er du ved at være færdig? = Are you nearly finished?
+@transform
+> Neutral, then more vivid
+Hun venter. = She's waiting.
+Hun står og venter. = She's standing waiting.
+> Neutral, in the middle of it
+Jeg laver mad. = I cook. / I'm cooking.
+Jeg er ved at lave mad. = I'm in the middle of cooking.
+@dialogue
+A: Forstyrrer jeg? = Am I disturbing you?
+B: Vi er ved at spise. = We're in the middle of eating.
+A: Undskyld! Hvad spiser I? = Sorry! What are you eating?
+B: Kom ind og sæt dig! = Come in and sit down!
+@mistakes
+Jeg er læser. | Jeg læser. | No **er** + present.
+Jeg sidder og læse. | Jeg sidder og læser. | Both in the present.
+Jeg er ved læse. | Jeg er ved at læse. | With **at**.
+@exercises
+F Jeg sidder ___ læser. | og | And.
+F Jeg er ved ___ lave mad. | at | Infinitive follows.
+F Hun står og vente___. | r | Both present.
+F De ___ og sover. (lie) | ligger | In bed.
+M "It's raining": | Det regner. / Det er regner. | 1 | Simple present.
+M **Bussen er ved at køre** means: | it is parked / it is about to leave | 2 | On the point of.
+T We're eating. (neutral) | Vi spiser. | Simple present.
+T He's standing waiting. | Han står og venter. | **står og**.
+B jeg / og / avisen / sidder / læser | Jeg sidder og læser avisen. | "I'm sitting reading the paper."
+@summary
+- Ordinary present is enough.
+- **sidder / står / ligger / går og** + same tense.
+- **er ved at** in the middle of, about to.
+
+LESSON 23 | Adverbs | Time, frequency, manner, degree, adjective-derived -t and placement.
+@intro
+Often, here, quickly, very: adverbs and where to park them.
+@rules
+## Adjective + t
+- **hurtig: hurtigt, god: godt, smuk: smukt**: **Hun synger smukt.**
+## Time and frequency
+- **nu, snart** soon, **ofte, altid, aldrig, tit** often, **sommetider** sometimes, **i dag, i morgen, i går**.
+D slots Jeg:I | drikker:verb | altid:always | te:tea
+## Place: two forms
+- Movement: **hjem, ind, ud, op, ned**. Standing still: **hjemme, inde, ude, oppe, nede**.
+## Degree
+- **meget** very, **ret** rather, **for** too, **lidt** a little, **næsten** almost, **virkelig** really.
+## Something first
+- **Tit går jeg en tur.** Verb second!
+@tables
+T Movement and place
+Going there | Being there
+Jeg går hjem. | Jeg er hjemme.
+Han går ud. | Han er ude.
+Hun går op. | Hun er oppe.
+Kom ind! | De er inde.
+@examples
+Hun synger smukt. = She sings beautifully.
+Han kører hurtigt. = He drives fast.
+Jeg drikker altid te. = I always drink tea.
+Vi ses snart! = See you soon!
+Det er meget dyrt. = It's very expensive.
+Det er for varmt. = It's too hot.
+Jeg går hjem nu. = I'm going home now.
+Er du hjemme? = Are you at home?
+Børnene er ude. = The children are outside.
+Sommetider går jeg en tur. = Sometimes I go for a walk.
+Du taler godt dansk. = You speak good Danish.
+Jeg er næsten færdig. = I'm almost finished.
+@transform
+> Adjective and adverb
+Bilen er hurtig. = The car is fast.
+Den kører hurtigt. = It goes fast.
+> There and at
+Jeg går hjem. = I'm going home.
+Jeg er hjemme. = I'm at home.
+@dialogue
+A: Er Peter hjemme? = Is Peter at home?
+B: Nej, han er ude. = No, he's out.
+A: Kommer han snart hjem? = Is he coming home soon?
+B: Han kommer altid hjem til aftensmad! = He always comes home for dinner!
+@mistakes
+Hun synger smuk. | Hun synger smukt. | How: **-t**.
+Jeg er hjem. | Jeg er hjemme. | Place: **-me**.
+Jeg altid drikker te. | Jeg drikker altid te. | After the verb.
+@exercises
+F Han kører hurtig___. | t | How he drives.
+F Jeg er hjem___. (at home) | me | Place.
+F Jeg drikker ___ te. (always) | altid | After the verb.
+F Det er ___ varmt. (too) | for | Too much.
+F Børnene er ud___. (outside) | e | Place.
+M "I'm going home": | Jeg går hjem. / Jeg går hjemme. | 1 | Movement: short form.
+M "often": | snart / tit | 2 | **snart**: soon.
+T She sings beautifully. | Hun synger smukt. | **-t**.
+T He's never at home. | Han er aldrig hjemme. | **aldrig** after **er**.
+B går / jeg / sommetider / tur / en | Sommetider går jeg en tur. | "Sometimes I go for a walk."
+@summary
+- Adverbs from adjectives: **-t**.
+- After the verb: **drikker altid**.
+- **hjem / hjemme, ud / ude, ind / inde, op / oppe, ned / nede**.
+
+LESSON 24 | Possessives | Min/mit/mine, din, hans, hendes, vores, jeres, deres; noun definiteness after possessives.
+@intro
+My, your, his: some change with the noun, some never do.
+@rules
+## Changing
+- **min** (en), **mit** (et), **mine** (several); **din, dit, dine**.
+D slots mit:my, neuter | hus:house, no tail
+## Never changing
+- **hans** his, **hendes** her, **dens / dets** its, **vores** our, **jeres** your (several), **deres** their. Formal **Deres**.
+## Noun without a tail
+- **min bil**, never "min bilen". Adjective in **-e**: **min nye bil**.
+## Names
+- **-s** without an apostrophe: **Annas bil, Peters hus**. After -s: **Jens' bil** (also **Jens's**).
+## Body, clothes
+- Often just "the": **Jeg vasker hænder.**
+## Mine alone
+- **Den er min.** It's mine.
+@tables
+T Possessives
+en | et | several
+min bil | mit hus | mine børn
+din bil | dit hus | dine børn
+vores bil | vores hus | vores børn
+hans, hendes | hans, hendes | hans, hendes
+@examples
+min bil = my car
+mit hus = my house
+mine børn = my children
+Hvor er din telefon? = Where's your phone?
+Det er hendes bog. = That's her book.
+Vores lejlighed er lille. = Our flat is small.
+Er det jeres hund? = Is that your dog? (several owners)
+Annas bror bor her. = Anna's brother lives here.
+Den er min. = It's mine.
+Deres have er stor. = Their garden is big.
+min gamle cykel = my old bike
+Hvad er dit navn? = What's your name?
+@transform
+> One owner, three nouns
+min søn = my son
+mit barn = my child
+mine sønner = my sons
+> Noun with name, with pronoun
+Peters bil = Peter's car
+hans bil = his car
+@dialogue
+A: Er det din paraply? = Is that your umbrella?
+B: Nej, min er rød. = No, mine is red.
+A: Er det så Annas? = Is it Anna's then?
+B: Ja, hendes er altid våd! = Yes, hers is always wet!
+@mistakes
+min bilen | min bil | No tail.
+min hus | mit hus | Neuter.
+Anna's bil | Annas bil | No apostrophe.
+@exercises
+F ___ hus (my) | mit | Neuter.
+F ___ børn (my) | mine | Several.
+F ___ bil (your, one owner) | din | Common.
+F Anna___ bil | s | No apostrophe.
+F Det er ___ bog. (her) | hendes | Never changes.
+M "our children": | vores børn / vore børnene | 1 | No tail.
+M "my new house": | mit nyt hus / mit nye hus | 2 | Adjective in **-e**.
+T my old bike | min gamle cykel | **-e**.
+T Where's their car? | Hvor er deres bil? | **deres**.
+B vores / hus / stort / er / nye / meget | Vores nye hus er meget stort. | "Our new house is very big."
+@summary
+- **min mit mine, din dit dine** change; **hans hendes vores jeres deres** don't.
+- No tail on the noun.
+- **Annas bil**, no apostrophe.
+
+LESSON 25 | Reflexive Possessives | Sin/sit/sine versus hans/hendes/deres and subject reference.
+@intro
+"He loves his wife." Whose wife? Danish tells you: **sin** is his own, **hans** is another man's.
+@rules
+## sin, sit, sine
+- Belonging to the subject **han, hun, den, det** or a name: **Han elsker sin kone.** his own.
+D slots Peter:subject | vasker:washes | sin:his own | bil:car
+## hans, hendes
+- Somebody else's: **Han elsker hans kone.** Another man's wife!
+## Several: deres
+- With **de** always **deres**: **De vasker deres bil.** Either meaning.
+## Never in the subject
+- **Hans kone er læge.** not "sin kone".
+## Not for jeg, du
+- **Jeg vasker min bil.**
+@tables
+T Own or not
+Danish | Whose?
+Hun ringer til sin mor. | her own mother
+Hun ringer til hendes mor. | another woman's mother
+De ringer til deres mor. | theirs, own or not
+@examples
+Han elsker sin kone. = He loves his wife.
+Hun ringer til sin mor. = She's ringing her mum.
+Peter vasker sin bil. = Peter is washing his car.
+Anna sælger sit hus. = Anna is selling her house.
+Hun leger med sine børn. = She's playing with her children.
+Hans kone er læge. = His wife is a doctor.
+De elsker deres børn. = They love their children.
+Han låner hans cykel. = He borrows his bike. (another man's)
+Jeg vasker min bil. = I'm washing my car.
+Barnet leder efter sin bamse. = The child is looking for its teddy.
+Hun har glemt sin nøgle. = She has forgotten her key.
+Man skal passe på sine ting. = You have to look after your things.
+@transform
+> Own and another's
+Ole tager sin jakke. = Ole takes his (own) jacket.
+Ole tager hans jakke. = Ole takes his (somebody else's) jacket.
+> Subject and object
+Hans hund er stor. = His dog is big.
+Han elsker sin hund. = He loves his dog.
+@dialogue
+A: Per kysser sin kone. = Per is kissing his wife.
+B: Det er da sødt! = That's sweet!
+A: Og Ole kysser hans kone. = And Ole is kissing his wife.
+B: Sin kone eller Pers kone? = His own wife or Per's wife?
+@mistakes
+Sin kone er læge. | Hans kone er læge. | Not in the subject.
+De elsker sine børn. | De elsker deres børn. | Several: **deres**.
+Jeg vasker sin bil. for "my car" | Jeg vasker min bil. | Only he, she, it.
+@exercises
+F Han elsker ___ kone. (own) | sin | Common.
+F Anna sælger ___ hus. (own) | sit | Neuter.
+F Hun leger med ___ børn. (own) | sine | Several.
+F ___ kone er læge. (his) | Hans | Subject.
+F De elsker ___ børn. | deres | Several owners.
+M Peter takes another man's coat: | Peter tager hans frakke. / Peter tager sin frakke. | 1 | Not his own.
+M "They're washing their car": | De vasker sin bil. / De vasker deres bil. | 2 | **de: deres**.
+T She's ringing her mum. (own) | Hun ringer til sin mor. | **sin**.
+T His dog is big. | Hans hund er stor. | Subject.
+B leder / efter / briller / sine / hun | Hun leder efter sine briller. | "She's looking for her glasses."
+@summary
+- **sin, sit, sine**: owned by the subject he, she, it.
+- **hans, hendes**: somebody else's, or in the subject.
+- **de** always **deres**.
+
+LESSON 26 | Demonstratives | Den/det/de her/der, denne/dette/disse and ordinary noun patterns.
+@intro
+This and that: speech prefers **den her** and **den der**.
+@rules
+## This, that
+- **den her** this, **den der** that; **det her, det der**; **de her, de der**.
+D slots den:the one | her:here | bil:car, no tail
+## Written: denne, dette, disse
+- this (en), this (et), these: letters, news: **i denne uge** this week.
+## Written "that"
+- **den, det, de** with stress: **DEN bog**.
+## Pointing at a situation
+- **Det er godt. Det her er min bror.** This is my brother.
+## With adjectives
+- **den her nye bil, disse gamle huse**.
+## Not nice
+- **den der Peter** can sound sneering.
+@tables
+T This and that
+en | et | several
+den her bil this | det her hus this | de her bøger these
+den der bil that | det der hus that | de der bøger those
+denne bil (written) | dette hus (written) | disse bøger (written)
+@examples
+den her bil = this car
+det der hus = that house
+de her sko = these shoes
+Hvad er det her? = What's this?
+Det her er min søster. = This is my sister.
+Jeg tager den der. = I'll take that one.
+Denne bog er spændende. = This book is exciting.
+dette år = this year (written)
+Disse regler er vigtige. = These rules are important.
+Kan du lide de her sko? = Do you like these shoes?
+Hvem er ham der? = Who's that man there?
+den her gamle stol = this old chair
+@transform
+> Near and far
+den her kop = this cup
+den der kop = that cup
+> Spoken and written
+det her problem = this problem (spoken)
+dette problem = this problem (written)
+@dialogue
+A: Vil du have den her? = Do you want this one?
+B: Nej, den der. = No, that one.
+A: Den er større! = That one's bigger!
+B: Netop! = Exactly!
+@mistakes
+den her bilen | den her bil | No tail.
+denne hus | dette hus | Neuter.
+Dette er min bror. in relaxed speech | Det her er min bror. | **dette** is stiff.
+@exercises
+F den ___ bil (this) | her | Here.
+F det ___ hus (that) | der | There.
+F ___ her sko (these) | de | Several.
+F ___ bog (this, written) | denne | Common.
+F ___ år (this, written) | dette | Neuter.
+M "these books" in speech: | de her bøger / disse her bøgerne | 1 | No tail.
+M **denne** belongs mostly to: | chat / writing | 2 | Speech: **den her**.
+T What's this? | Hvad er det her? | **det her**.
+T I'll take that one. (a cup) | Jeg tager den der. | **den der**.
+B kan / farve / lide / den / du / her | Kan du lide den her farve? | "Do you like this colour?"
+@summary
+- Speech: **den her, det her, de her / der**.
+- Writing: **denne, dette, disse**.
+- Noun without a tail.
+
+LESSON 27 | Existence and Location | Der er, der findes, står, ligger, sidder and other location verbs.
+@intro
+There is a cup on the table. Danish often says how it is: standing, lying, sitting, hanging.
+@rules
+## der er
+D slots Der:there | er:is | en kop:a cup | på bordet:on the table
+- Also **Er der…? Der er ikke…** With other verbs: **Der bor en mand her.**
+## der findes
+- exists, is to be had: **Der findes mange sprog.**
+## Standing, lying, sitting, hanging
+- Upright or on a base: **står**: glass, car, plate. Flat, or a place on the map: **ligger**: book, town, house. Fixed: **sidder**. **hænger** hangs.
+## Known things
+- No **der**: **Bogen ligger på bordet.**
+## there = der, up there = deroppe
+- **Han er der.** He's there.
+@tables
+T Which verb?
+Verb | For | Example
+står | upright, text | Koppen står på bordet.
+ligger | flat, places | Byen ligger ved havet.
+sidder | stuck on | Der sidder en knap.
+hænger | hanging | Jakken hænger her.
+@examples
+Der er en kop på bordet. = There's a cup on the table.
+Er der mælk i køleskabet? = Is there milk in the fridge?
+Der er ikke tid. = There's no time.
+Koppen står på bordet. = The cup is on the table.
+Bogen ligger på stolen. = The book is on the chair.
+Odense ligger på Fyn. = Odense is on Funen.
+Jakken hænger i skabet. = The jacket is in the wardrobe.
+Der findes mange sprog. = There are many languages.
+Bilen står i garagen. = The car is in the garage.
+Hvor ligger banegården? = Where's the station?
+Der står en mand ved døren. = There's a man standing at the door.
+Det står i avisen. = It says so in the paper.
+@transform
+> New and known
+Der ligger en bog på bordet. = There's a book on the table.
+Bogen ligger på bordet. = The book is on the table.
+> Statement, negative, question
+Der er mælk. = There's milk.
+Der er ikke mælk. = There's no milk.
+Er der mælk? = Is there any milk?
+@dialogue
+A: Hvor er mine nøgler? = Where are my keys?
+B: De ligger på bordet. = They're on the table.
+A: Der ligger ingenting! = There's nothing there!
+B: Så sidder de i døren. = Then they're in the door.
+@mistakes
+Det er en kop på bordet. for "there is" | Der er en kop på bordet. | **der**.
+Odense står på Fyn. | Odense ligger på Fyn. | Places lie.
+Der er bogen på bordet. | Bogen ligger på bordet. | Known: no **der**.
+@exercises
+F ___ er en kop på bordet. | Der | There.
+F Koppen ___ på bordet. | står | Upright.
+F Bogen ___ på bordet. | ligger | Flat.
+F Jakken ___ i skabet. | hænger | On a hanger.
+F Hvor ___ banegården? | ligger | A place.
+M "There's a man here": | Der er en mand her. / Det er en mand her. | 1 | Existence: **der**.
+M "It says so in the paper": | Det ligger i avisen. / Det står i avisen. | 2 | Text stands.
+T Is there any coffee? | Er der kaffe? | Verb first.
+T The car is in the garage. | Bilen står i garagen. | On wheels: stands.
+B er / mere / der / ikke / mælk | Der er ikke mere mælk. | "There's no more milk."
+@summary
+- **der er / der findes** for new things.
+- **står, ligger, sidder, hænger**: how a thing is.
+- Places **ligger**; texts **står**.
+
+LESSON 28 | Comparison and Superlatives | -ere/-est, mere/mest, bedre/bedst, lille/mindre/mindst.
+@intro
+Bigger, biggest: **større, størst**. Cheaper: **billigere**.
+@rules
+## Regular
+- **-ere, -est**: **billig, billigere, billigst; varm, varmere, varmest**. Words in **-ig, -lig, -som**: **-st**.
+D slots billig:cheap | ere:more | end:than
+## than, as … as
+- **end**: **større end mig**. **lige så … som**: **lige så stor som**.
+## Long words
+- **mere, mest**: **mere interessant, mest praktisk**.
+## Irregular
+- **god bedre bedst, dårlig værre værst, stor større størst, lille mindre mindst, gammel ældre ældst, ung yngre yngst, lang længere længst, mange flere flest, meget mere mest, få færre færrest**.
+## The biggest
+- **den største by, det bedste hus**.
+## Ever more
+- **bedre og bedre**; **jo mere, jo bedre** the more the better.
+@tables
+T Irregular
+Basic | More | Most
+god good | bedre | bedst
+stor big | større | størst
+lille small | mindre | mindst
+gammel old | ældre | ældst
+mange many | flere | flest
+meget much | mere | mest
+@examples
+Min bil er billigere. = My car is cheaper.
+Hun er ældre end mig. = She's older than me.
+Han er lige så høj som dig. = He's as tall as you.
+Det er bedre nu. = It's better now.
+den største by = the biggest town
+Det er mere interessant. = It's more interesting.
+Hvem er yngst? = Who's the youngest?
+Jeg vil gerne have mere kaffe. = I'd like some more coffee.
+Der er flere cykler end biler. = There are more bikes than cars.
+Det bliver koldere og koldere. = It's getting colder and colder.
+Jo mere, jo bedre! = The more the better!
+min bedste ven = my best friend
+@transform
+> Three steps
+Huset er stort. = The house is big.
+Huset er større. = The house is bigger.
+Det er det største hus. = It's the biggest house.
+> Different and equal
+Jeg er ældre end dig. = I'm older than you.
+Jeg er lige så gammel som dig. = I'm as old as you.
+@dialogue
+A: Min kaffe er bedre end din! = My coffee is better than yours!
+B: Min er billigere. = Mine is cheaper.
+A: Hvad koster den? = How much is it?
+B: Ingenting. Det er din! = Nothing. It's yours!
+@mistakes
+mere stor | større | Irregular.
+større som mig | større end mig | Than: **end**.
+mere biler | flere biler | Countable: **flere**.
+@exercises
+F billig___ (cheaper) | ere | Regular.
+F Hun er ældre ___ mig. | end | Than.
+F lige så stor ___ dig | som | As.
+F god, ___, bedst | bedre | Irregular.
+F ___ biler (more) | flere | Countable.
+M "the best house": | det bedste hus / det bedst huset | 1 | **-e**, no tail.
+M "more interesting": | interessantere / mere interessant | 2 | Long word.
+T My car is bigger. | Min bil er større. | Irregular.
+T He's my best friend. | Han er min bedste ven. | **bedste**.
+B hun / mig / er / høj / lige / så / som | Hun er lige så høj som mig. | "She's as tall as me."
+@summary
+- **-ere, -est / -st**; long words **mere, mest**.
+- **end** than; **lige så … som** as … as.
+- **bedre, større, mindre, ældre, flere**.
+
+LESSON 29 | Indefinite Pronouns and Quantifiers | Nogen/nogle, noget, ingen, hver, alle, mange, meget, få and lidt.
+@intro
+Some, any, all, every, many, a few. And a review of Part 2.
+@rules
+## nogen, nogle, noget
+- **nogen** somebody, anybody; any (questions, negatives). **nogle** some, a few. **noget** something, some (uncountable, neuter). **nogen** and **nogle** usually sound the same.
+D slots Har du:have you | nogen:any | børn:children
+## Everybody, everything
+- **alle** all, everybody; **alt** everything; **hele** the whole: **hele dagen**; **hver / hvert** each: **hver dag, hvert år**.
+## Many, much, few, little
+- **mange** and **få** countable; **meget** and **lidt** uncountable. **et par** a couple of.
+## None
+- **ingen, intet, ingenting**.
+## another, other
+- **en anden, et andet, andre**; **en kaffe til** one more coffee.
+@tables
+T Countable and not
+Countable | Uncountable
+mange bøger | meget vand
+få venner | lidt mælk
+nogle æbler | noget brød
+flere | mere
+@examples
+Er der nogen? = Is anybody there?
+Jeg har nogle venner i Aarhus. = I have some friends in Aarhus.
+Vil du have noget at drikke? = Would you like something to drink?
+Alle er her. = Everybody is here.
+Alt er godt. = Everything is fine.
+Jeg læser hver dag. = I read every day.
+Jeg sover hele dagen. = I sleep all day.
+Mange danskere cykler. = Many Danes cycle.
+Lidt mælk, tak. = A little milk, please.
+Jeg kender kun få mennesker her. = I know only a few people here.
+En kaffe til, tak. = One more coffee, please.
+Har du en anden farve? = Do you have another colour?
+@transform
+> Some, any, none
+Jeg har nogle penge. = I have some money.
+Har du nogen penge? = Do you have any money?
+Jeg har ingen penge. = I have no money.
+> Review: own and not own
+Hun elsker sine børn. = She loves her children.
+Hendes børn er små. = Her children are small.
+@dialogue
+A: Er der noget kaffe? = Is there any coffee?
+B: Lidt. = A little.
+A: Og nogle kager? = And some cakes?
+B: Der er ingen kager. Du har spist dem alle! = There are no cakes. You've eaten them all!
+@mistakes
+meget børn | mange børn | Countable.
+Jeg har nogen venner i Aarhus. for "some" | nogle venner | Some, a few: **nogle**.
+hver år | hvert år | Neuter.
+@exercises
+F ___ børn (many) | mange | Countable.
+F ___ vand (much) | meget | Uncountable.
+F ___ dag (every) | hver | Common.
+F ___ er her. (everybody) | Alle | All.
+F Er der ___? (anybody) | nogen | A question.
+M "something to eat": | nogen at spise / noget at spise | 2 | A thing.
+M Review, "He loves his (own) son": | Han elsker sin søn. / Han elsker hans søn. | 1 | **sin**.
+T Would you like some bread? (one person) | Vil du have noget brød? | Neuter, uncountable.
+T Review: I can't swim. | Jeg kan ikke svømme. | No **at**.
+T Review: My house is bigger than yours. (one person) | Mit hus er større end dit. | **mit, dit**.
+B jeg / cykler / dag / på / arbejde / hver | Jeg cykler på arbejde hver dag. | "I cycle to work every day."
+@summary
+- **nogen** any, **nogle** some, **noget** something.
+- **mange, få** count; **meget, lidt** don't.
+- **alle, alt, hele, hver**; **en anden**, **en … til**.
+- Part 2: modals without **at**, **ikke** after the first verb, **sin**.

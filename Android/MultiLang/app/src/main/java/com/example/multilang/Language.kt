@@ -20,7 +20,7 @@ enum class Language(
     BULGARIAN("Bulgarian", "bg-BG", courseFolder = "bulgarian", script = Script.BULGARIAN),
     CHINESE("Chinese", "zh-CN", courseFolder = "chinese", script = Script.CHINESE),
     CZECH("Czech", "cs-CZ", courseFolder = "czech"),
-    DANISH("Danish", "da-DK"),
+    DANISH("Danish", "da-DK", courseFolder = "danish"),
     EUROPEAN_PORTUGUESE("European Portuguese", "pt-PT", courseFolder = "european_portuguese"),
     FINNISH("Finnish", "fi-FI"),
     FRENCH("French", "fr-FR", courseFolder = "french"),
@@ -34,11 +34,11 @@ enum class Language(
     // Phone voices read Standard Arabic, not the Palestinian dialect.
     PALESTINIAN_ARABIC("Palestinian Arabic", null, courseFolder = "palestinian_arabic", script = Script.ARABIC),
     POLISH("Polish", "pl-PL", courseFolder = "polish"),
-    ROMANIAN("Romanian", "ro-RO"),
+    ROMANIAN("Romanian", "ro-RO", courseFolder = "romanian"),
     RUSSIAN("Russian", "ru-RU", courseFolder = "russian", script = Script.RUSSIAN),
     SPANISH("Spanish", "es-ES", courseFolder = "spanish"),
-    SWEDISH("Swedish", "sv-SE"),
-    YIDDISH("Yiddish", "yi"),
+    SWEDISH("Swedish", "sv-SE", courseFolder = "swedish"),
+    YIDDISH("Yiddish", "yi", courseFolder = "yiddish", script = Script.YIDDISH),
     ;
 
     val voice: Locale? = voiceTag?.let(Locale::forLanguageTag)

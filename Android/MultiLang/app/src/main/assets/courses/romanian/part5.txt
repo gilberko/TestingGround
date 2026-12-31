@@ -1,0 +1,752 @@
+PART 5 | Object Pronouns, Reflexives and Word Changes | Intermediate
+
+LESSON 54 | Direct Object Clitics | Mă, te, îl, o, ne, vă, îi, le; replace nouns and distinguish gender/number.
+@intro
+Me, you, him, her as objects: **mă, te, îl, o, ne, vă, îi, le**. Small, unstressed and always near the verb.
+@rules
+## The forms
+- **mă** me, **te** you, **îl** him, it (m, n), **o** her, it (f), **ne** us, **vă** you, **îi** them (m), **le** them (f, n).
+D slots Îl:him, it | văd:I see
+## Before the verb
+- **Îl văd. Nu te aud.** The Î is hardly heard: "l văd".
+## Things too
+- **Cartea? O citesc. Trenul? Îl văd. Cheile? Le caut.**
+## Hyphen
+- With **nu**: **nu-l văd**. With "have": **l-am văzut** (lesson 61).
+## Polite
+- **vă**: **Vă aștept, domnule Popescu.**
+@tables
+T Direct object
+Person | One | Several
+me, us | mă | ne
+you | te | vă
+him, it / them (m) | îl | îi
+her, it / them (f, n) | o | le
+@examples
+Îl văd. = I see him.
+O cunosc. = I know her.
+Te iubesc. = I love you.
+Mă auzi? = Can you hear me?
+Nu te înțeleg. = I don't understand you.
+Unde sunt cheile? Le caut. = Where are the keys? I'm looking for them.
+Ne așteaptă. = He's waiting for us.
+Cafeaua e caldă. O vrei? = The coffee is hot. Do you want it?
+Vă ajut eu. = I'll help you. (polite, or several)
+Îi invităm sâmbătă. = We're inviting them on Saturday.
+Nu-l cunosc. = I don't know him.
+Vreau s-o cumpăr. = I want to buy it.
+@transform
+> Noun and pronoun
+Îl văd pe băiat. = I see the boy.
+Îl văd. = I see him.
+> Statement, negative, question
+O cunoști. = You know her.
+N-o cunoști. = You don't know her.
+O cunoști? = Do you know her?
+@dialogue
+A: Unde e cartea mea? = Where's my book?
+B: N-o văd. = I can't see it.
+A: Și ochelarii mei? = And my glasses?
+B: Nici pe ei nu-i văd. Dar sunt fără ochelari! = I can't see them either. But I haven't got my glasses on!
+@mistakes
+Văd îl. | Îl văd. | Before the verb.
+Cartea? Îl citesc. | Cartea? O citesc. | **cartea** is feminine.
+Trenurile? Îi văd. | Trenurile? Le văd. | Neuter plural: **le**.
+@exercises
+F ___ văd. (him) | Îl | Masculine.
+F ___ iubesc. (you) | Te | Friendly.
+F Cartea? ___ citesc. | O | Feminine.
+F Cheile? ___ caut. | Le | Feminine plural.
+F Copiii? ___ aștept. | Îi | Masculine plural.
+M "I see her": | O văd. / Îl văd. | 1 | Feminine.
+T I don't know her. | N-o cunosc. | Or **Nu o cunosc**.
+T Can you hear us? (friendly) | Ne auzi? | **ne**.
+B gară / maria / ne / așteaptă / la | Maria ne așteaptă la gară. | "Maria is waiting for us at the station."
+@summary
+- **mă te îl o ne vă îi le** before the verb.
+- By gender: **îl** m n, **o** f, **îi** m, **le** f n.
+- **nu-l, n-o, s-o**.
+
+LESSON 55 | Indirect Object Clitics | Îmi, îți, îi, ne, vă, le; recipient/experiencer and person contrasts.
+@intro
+To me, to you, to him: **îmi, îți, îi, ne, vă, le**. You need them for giving, telling and liking.
+@rules
+## The forms
+- **îmi, îți, îi** (him and her!), **ne, vă, le**.
+D slots Îi:to him, to her | dau:I give | cartea:the book
+## Verbs
+- **a da** give, **a spune** tell, **a scrie** write, **a trimite** send, **a arăta** show. But **a ajuta** help is direct: **îl ajut**.
+## Feelings
+- **îmi place** I like it, several **îmi plac**; **îmi trebuie** I need; **îmi pare rău** I'm sorry; **mi-e foame**.
+## Short forms
+- **mi, ți, i** after or before a vowel: **mi-e, i-am dat, nu-mi place**.
+## Which îi?
+- **Îi văd** I see them (direct); **Îi scriu** I write to him, her. The verb decides.
+@tables
+T Receiver
+Person | Full | Joined
+me | îmi | mi-, -mi
+you | îți | ți-, -ți
+him, her | îi | i-, -i
+us | ne | ne-, ni-
+you | vă | v-, vi-
+them | le | le-, li-
+@examples
+Îi dau cartea. = I give him the book.
+Îmi place cafeaua. = I like coffee.
+Îmi plac florile. = I like flowers.
+Îți scriu mâine. = I'll write to you tomorrow.
+Îmi pare rău. = I'm sorry.
+Ce ți-a spus? = What did he tell you?
+Le trimit o poză. = I'm sending them a photo.
+Îmi trebuie un creion. = I need a pencil.
+Nu-mi place vinul. = I don't like wine.
+Vă arăt camera. = I'll show you the room. (polite)
+Mi-e sete. = I'm thirsty.
+Ne spune totul. = She tells us everything.
+@transform
+> Noun and pronoun
+Îi scriu Mariei. = I'm writing to Maria.
+Îi scriu. = I'm writing to her.
+> One like, several likes
+Îmi place filmul. = I like the film.
+Îmi plac filmele. = I like the films.
+@dialogue
+A: Îți place supa? = Do you like the soup?
+B: Îmi place foarte mult! = I like it very much!
+A: Să-ți mai dau? = Shall I give you some more?
+B: Nu, mulțumesc, mă doare burta. = No, thank you, my stomach hurts.
+@mistakes
+Eu plac cafeaua. | Îmi place cafeaua. | "To me it pleases".
+Îmi place florile. | Îmi plac florile. | Several: **plac**.
+O scriu Mariei. | Îi scriu Mariei. | Receiver: **îi** for women too.
+@exercises
+F ___ dau cartea. (to him) | Îi | Receiver.
+F ___ place cafeaua. (I like) | Îmi | To me.
+F Îmi pla___ florile. | c | Several.
+F ___ scriu mâine. (to you) | Îți | Friendly.
+F ___ trimit o poză. (to them) | Le | Several.
+M "I help him": | Îl ajut. / Îi ajut. | 1 | Direct; **îi ajut** is "I help them".
+T I don't like tea. | Nu-mi place ceaiul. | With article.
+T I'm sorry. | Îmi pare rău. | Fixed.
+B ciocolata / îți / lapte / cu / place | Îți place ciocolata cu lapte? | "Do you like milk chocolate?"
+@summary
+- **îmi îți îi ne vă le**; joined **mi-, ți-, i-**.
+- **îmi place / plac, îmi trebuie, îmi pare rău**.
+- **îi** = to him, to her, but also "them" (direct).
+
+LESSON 56 | Stressed Object Pronouns | Mine, tine, el, ea, noi, voi, ei, ele; mie, ție, lui, ei, nouă, vouă, lor and prepositions.
+@intro
+Long pronouns for the spotlight and after prepositions: **pe mine, cu tine, mie**.
+@rules
+## Direct and after prepositions
+- **mine, tine, el, ea, noi, voi, ei, ele, dumneavoastră**: **pentru mine, cu el, pe tine**.
+## Receiver
+- **mie, ție, lui, ei, nouă, vouă, lor**: **Mie îmi place.** I (for one) like it.
+## Long and short together
+D slots Pe mine:ME | mă:me, repeated | caută:he's looking for
+- **Pe mine mă caută. Mie îmi place, ție nu.**
+## Alone
+- **Pe cine? Pe mine. Cui? Mie.**
+## Comparing
+- **ca mine, decât tine**.
+## He, him
+- **el, ea** don't change after prepositions: **cu el**.
+@tables
+T Long pronouns
+Person | pe, cu, pentru… | to
+I | mine | mie
+you | tine | ție
+he | el | lui
+she | ea | ei
+we | noi | nouă
+you (several) | voi | vouă
+they | ei, ele | lor
+@examples
+Asta e pentru tine. = This is for you.
+Vino cu mine! = Come with me!
+Mie îmi place. = I (for one) like it.
+Pe mine mă caută? = Is it me he's looking for?
+E mai înalt decât mine. = He's taller than me.
+Cui îi scrii? Lui? = Who are you writing to? Him?
+Nu plec fără tine. = I'm not leaving without you.
+Ție ți-e ușor! = It's easy for you!
+Și nouă ne e frig. = We're cold too.
+Vorbesc despre ei. = I'm talking about them.
+Pe tine te iubesc, nu pe el! = It's you I love, not him!
+Ce mai faceți? Și soțul dumneavoastră? = How are you? And your husband?
+@transform
+> Neutral, stressed
+Îmi place. = I like it.
+Mie îmi place. = I (for one) like it.
+> Direct
+Te caută. = He's looking for you.
+Pe tine te caută. = It's you he's looking for.
+@dialogue
+A: Mie mi-e frig. Ție? = I'm cold. And you?
+B: Mie mi-e cald. = I'm warm.
+A: Atunci dă-mi haina ta! = Then give me your coat!
+B: Acum mi-e frig și mie! = Now I'm cold too!
+@mistakes
+pentru eu | pentru mine | After a preposition.
+Mie place. | Mie îmi place. | Repeat the short one.
+decât eu, in standard style after a comparison with a person | decât mine | Both occur; **decât mine** is always safe.
+@exercises
+F Vino cu ___! (me) | mine | Preposition.
+F ___ îmi place. (I for one) | Mie | Receiver.
+F Pe tine ___ caută. | te | Repeated.
+F E mai înalt decât ___. (you) | tine | Comparing.
+F ___ ți-e ușor! | Ție | Receiver.
+M After **pentru**: | tu / tine | 2 | Long form.
+T This is for her. | Asta e pentru ea. | Unchanged.
+T I'm not leaving without him. | Nu plec fără el. | Unchanged.
+B caută / mine / pe / cineva / mă | Pe mine mă caută cineva? | "Is somebody looking for me?"
+@summary
+- **mine, tine, el, ea, noi, voi, ei, ele** after prepositions and **pe**.
+- **mie, ție, lui, ei, nouă, vouă, lor** for "to", stressed.
+- With the short one: **Pe mine mă…, Mie îmi…**
+
+LESSON 57 | Direct Object Marker and Doubling | Pe and optional/required clitic doubling according to phrase type and context: îl văd pe băiat.
+@intro
+**Îl văd pe Ion**: "I see him, Ion". Doubling is normal Romanian, not a slip. But when exactly?
+@rules
+## Must double
+- Names and known persons with **pe**: **O aștept pe Ana.** Long pronouns: **Pe el îl știu.** Known object in front: **Cartea o citesc eu.** With **pe care**: **filmul pe care l-am văzut**.
+D slots Cartea:the book, first | o:it | citesc:I'm reading
+## Must not
+- Things in the normal place: **Citesc cartea.** New persons: **Caut un medic.** **Pe cine cauți? Nu văd pe nimeni.**
+## Can
+- With "a certain" person: **(O) caut pe o prietenă.** Both are heard.
+## Things with pe
+- **pe acesta, pe al meu, pe cel mare, pe amândouă**: pronoun-like: **Îl vreau pe acesta.**
+@tables
+T Doubling
+Object | Doubled? | Example
+name, known person + pe | yes | Îl văd pe Ion.
+thing, normal place | no | Văd trenul.
+known thing in front | yes | Trenul îl văd.
+new person | no | Caut un medic.
+cine, nimeni | no | Nu văd pe nimeni.
+@examples
+Îl văd pe băiat. = I see the boy.
+O aștept pe Ana. = I'm waiting for Ana.
+Citesc cartea. = I'm reading the book.
+Cartea o citesc eu. = The book, I'm reading it.
+Filmul l-am văzut. = The film I've seen.
+Nu văd pe nimeni. = I can't see anybody.
+Pe Maria o cunosc bine. = Maria I know well.
+Îl vreau pe acesta. = I want this one.
+Caut un medic bun. = I'm looking for a good doctor.
+I-am invitat pe toți. = I've invited everybody.
+Pe el nu-l cunosc. = Him I don't know.
+Florile le-am cumpărat eu. = It was me who bought the flowers.
+@transform
+> Normal place, in front
+Am citit cartea. = I've read the book.
+Cartea am citit-o. = The book I've read.
+> Known and new person
+O caut pe Ana. = I'm looking for Ana.
+Caut o secretară. = I'm looking for a secretary.
+@dialogue
+A: Ai văzut-o pe Maria? = Have you seen Maria?
+B: Pe Maria nu, dar pe Ion l-am văzut. = Not Maria, but Ion I have seen.
+A: Și tortul? = And the cake?
+B: Tortul l-a mâncat Ion. De aceea l-am văzut! = It was Ion who ate the cake. That's why I saw him!
+@mistakes
+Văd pe Ion. in today's standard | Îl văd pe Ion. | Double it.
+O citesc cartea. | Citesc cartea. | Thing in its normal place.
+Cartea citesc. | Cartea o citesc. | In front: double.
+@exercises
+F ___ văd pe Ion. | Îl | Known person.
+F Cartea ___ citesc eu. | o | In front.
+F O aștept ___ Ana. | pe | Person.
+F Florile ___-am cumpărat eu. | le | Feminine plural.
+F Pe el ___ cunosc. | îl | Long pronoun.
+M Which is right? | O citesc cartea. / Citesc cartea. | 2 | No doubling.
+M Which is right? | Îl caut pe Andrei. / Caut Andrei. | 1 | A name.
+T I'm waiting for Maria. | O aștept pe Maria. | **o … pe**.
+B Maria / o / pe / cunosc / bine / foarte | Pe Maria o cunosc foarte bine. | "Maria I know very well."
+@summary
+- Double: persons with **pe**, objects in front, **pe care**, long pronouns.
+- Don't: things in the normal place, new persons, **pe cine, pe nimeni**.
+
+LESSON 58 | Indirect Object Doubling | Îi dau băiatului cartea; lexical noun phrase, clitic and dative role.
+@intro
+**Îi dau băiatului cartea.** To him, to the boy: the receiver is doubled even more happily than the object.
+@rules
+## The normal sentence
+D slots Îi:to him | dau:I give | băiatului:to the boy | cartea:the book
+- With a noun in the "to" form, the short pronoun is usual: **Îi scriu Mariei. Le spun copiilor.** It can be left out in careful style with a noun after the verb.
+## Must double
+- Receiver in front: **Mariei îi scriu eu.** Long pronoun: **Mie îmi spune tot.** With feelings: **Lui Ion îi place cafeaua. Copiilor le e frig.**
+## Which form?
+- **îi** one, man or woman; **le** several.
+## Who?
+- **Cui îi scrii? Nimănui nu-i spun.**
+@tables
+T Doubling the receiver
+Receiver | Short | Example
+to Ion | îi | Îi scriu lui Ion.
+to Maria | îi | Îi scriu Mariei.
+to the children | le | Le scriu copiilor.
+to me, stressed | îmi | Mie îmi scrie.
+@examples
+Îi dau băiatului cartea. = I give the boy the book.
+Îi scriu Mariei. = I'm writing to Maria.
+Le spun copiilor o poveste. = I'm telling the children a story.
+Lui Ion îi place cafeaua. = Ion likes coffee.
+Mariei îi e frig. = Maria is cold.
+Cui îi dai florile? = Who are you giving the flowers to?
+Nu-i spune nimănui! = Don't tell anybody!
+Le-am trimis părinților o scrisoare. = I sent my parents a letter.
+Îi cumpăr mamei un cadou. = I'm buying Mum a present.
+Copiilor le plac poveștile. = Children like stories.
+Spune-i lui Ion! = Tell Ion!
+Bunicii îi telefonez duminica. = I phone grandma on Sundays.
+@transform
+> Pronoun, pronoun and noun
+Îi scriu. = I'm writing to him.
+Îi scriu lui Ion. = I'm writing to Ion.
+> The receiver in front
+Îi place vinul. = He likes wine.
+Lui Ion îi place vinul. = Ion likes wine.
+@dialogue
+A: Cui îi cumperi florile? = Who are you buying the flowers for?
+B: Soacrei mele. = My mother-in-law.
+A: Îi plac florile? = Does she like flowers?
+B: Nu, dar îi plac cadourile! = No, but she likes presents!
+@mistakes
+Ion place cafeaua. | Lui Ion îi place cafeaua. | To Ion.
+Le scriu Mariei. | Îi scriu Mariei. | One: **îi**.
+Copiilor îi plac poveștile. | Copiilor le plac poveștile. | Several: **le**.
+@exercises
+F ___ scriu Mariei. | Îi | One.
+F ___ spun copiilor. | Le | Several.
+F Lui Ion ___ place vinul. | îi | Doubled.
+F Îi dau fet___ cartea. | ei | To the girl.
+F ___ îi scrii? (to whom) | Cui | Question.
+M "Maria is cold": | Maria e frig. / Mariei îi e frig. | 2 | To Maria.
+T I'm writing to Ion. | Îi scriu lui Ion. | **îi … lui**.
+T The children like the film. | Copiilor le place filmul. | One film: **place**.
+B cumpăr / un / mamei / îi / cadou | Îi cumpăr mamei un cadou. | "I'm buying Mum a present."
+@summary
+- **Îi** (one), **le** (several) + noun in **-lui, -ei, -lor**.
+- Required in front and with **place, e frig, e foame**.
+
+LESSON 59 | Combined Object Pronouns | Mi-l, ți-o, i-l, i-o, ni-l, vi-l, li-l and plural variants; give it to him.
+@intro
+**I-o dau.** I give it to him. Two pronouns, one breath: first to whom, then what.
+@rules
+## Order and hyphen
+D slots i:to him | o:it (f) | dau:I give
+- **mi-l, ți-l, i-l, ni-l, vi-l, li-l** + verb. **o** and **le** the same: **mi-o, ți-o, i-o; mi le, ți le, i le**.
+## Changes
+- **îmi: mi, îți: ți, îi: i, ne: ni, vă: vi, le: li**; **îl: -l, îi: -i**: **mi-i** them to me.
+## With le: no hyphen
+- **mi le dai, i le trimit, ni le arată**.
+## Which "it"?
+- **cartea: o; biletul: l; cheile: le; banii: i**.
+## Not two persons
+- **Te prezint lui.** I'll introduce you to him: long form.
+@tables
+T Pairs
+To | it (m n) | it (f) | them (m / f n)
+me | mi-l | mi-o | mi-i / mi le
+you | ți-l | ți-o | ți-i / ți le
+him, her | i-l | i-o | i-i / i le
+us | ni-l | ne-o | ni-i / ni le
+you (several) | vi-l | v-o | vi-i / vi le
+them | li-l | le-o | li-i / li le
+@examples
+I-o dau. = I give it to him.
+Mi-l dai? = Will you give it to me?
+Ți-o trimit mâine. = I'll send it to you tomorrow.
+Ni-l arată. = He's showing it to us.
+I le cumpăr. = I'm buying them for her.
+Nu ți-l dau! = I won't give it to you!
+Vi-l aduc imediat. = I'll bring it to you right away. (polite)
+Cheile? Mi le dai? = The keys? Will you give them to me?
+Cine ți-o spune? = Who tells you that?
+Banii? Ți-i dau luni. = The money? I'll give it to you on Monday.
+Li-l explic. = I'm explaining it to them.
+Ne-o recomandă. = She recommends it to us.
+@transform
+> Step by step
+Îi dau cartea. = I give him the book.
+I-o dau. = I give it to him.
+> Another thing
+Îi dau biletul. = I give him the ticket.
+I-l dau. = I give it to him.
+Îi dau cheile. = I give him the keys.
+I le dau. = I give them to him.
+@dialogue
+A: Unde e mașina ta? = Where's your car?
+B: La fratele meu. I-o dau în fiecare vineri. = At my brother's. I give it to him every Friday.
+A: Și ți-o aduce înapoi? = And does he bring it back to you?
+B: Mi-o aduce. Fără benzină! = He brings it back. Without petrol!
+@mistakes
+Îi o dau. | I-o dau. | Short **i**.
+O i dau. | I-o dau. | Whom first.
+I-l dau. about the book | I-o dau. | Feminine.
+@exercises
+F Cartea? I-___ dau. | o | Feminine.
+F Biletul? Mi-___ dai? | l | Neuter.
+F Cheile? Ți ___ dau. | le | No hyphen.
+F Vinul? ___-l aduc. (to you, polite) | Vi | **vă: vi**.
+F Cartea? ___-o trimit. (to you, friendly) | Ți | Receiver first.
+M "I give it to them" (the ticket): | Li-l dau. / Le-l dau. | 1 | **le: li**.
+T Will you give it to me? (the book, friendly) | Mi-o dai? | **mi-o**.
+T I'll show it to you. (the ticket, friendly) | Ți-l arăt. | **ți-l**.
+B ți-o / astăzi / dau / nu | Nu ți-o dau astăzi! | "I won't give it to you today!"
+@summary
+- To whom, then what: **mi-l, ți-o, i-o, ni-l, vi-l, li-l**; **i le** apart.
+- **îmi: mi, îi: i, ne: ni, vă: vi, le: li**.
+
+LESSON 60 | Pronoun Placement with Finite Verbs | Proclitic order, negatives, conjunctions and forms with auxiliary.
+@intro
+Where do the small words live? Before the verb, glued to whatever is next to them.
+@rules
+## The order
+D slots nu:not | i-l:to him it | dau:I give
+- **nu** + to whom + what + verb. Between them only **mai, tot, cam, prea, și**: **Nu-l mai văd.**
+## They may stand first
+- **Te văd. Îmi place.** Romanian has no "never first" rule.
+## With să, că, dacă
+- **să-l văd, să mi-o dai, că-l știu**.
+## With will
+- **Îl voi suna. O să-l sun.** With **o să** after **să**.
+## With can
+- **Pot să-l văd.** or **Îl pot vedea.**
+## With would
+- **L-aș vedea.** But **o** behind: **Aș vedea-o.**
+## With "have"
+- Next lesson.
+@tables
+T Place of the pronoun
+Structure | him | her
+present | îl văd | o văd
+negative | nu-l văd | n-o văd
+să | să-l văd | s-o văd
+voi | îl voi vedea | o voi vedea
+aș | l-aș vedea | aș vedea-o
+@examples
+Nu-l văd. = I can't see him.
+Vreau să-l văd. = I want to see him.
+Vreau s-o văd. = I want to see her.
+Nu i-l dau. = I'm not giving it to him.
+Îl voi suna mâine. = I'll ring him tomorrow.
+O să te sun. = I'll ring you.
+Pot să te ajut? = Can I help you?
+Nu te mai văd. = I can't see you any more.
+Trebuie să mi-o arăți. = You have to show it to me.
+Cred că-l cunosc. = I think I know him.
+Îmi poți spune ora? = Can you tell me the time?
+Aș cumpăra-o. = I'd buy it.
+@transform
+> The pronoun travels
+Îl sun. = I'm ringing him.
+Nu-l sun. = I'm not ringing him.
+Vreau să-l sun. = I want to ring him.
+Îl voi suna. = I'll ring him.
+> He and she
+Să-l întreb? = Shall I ask him?
+S-o întreb? = Shall I ask her?
+@dialogue
+A: O suni pe Maria? = Are you ringing Maria?
+B: Nu pot s-o sun, n-am numărul. = I can't ring her, I haven't got the number.
+A: Ți-l dau eu. = I'll give it to you.
+B: De ce nu mi l-ai dat ieri? = Why didn't you give it to me yesterday?
+@mistakes
+Vreau să văd îl. | Vreau să-l văd. | Before the verb.
+O aș vedea. | Aș vedea-o. | **o** goes behind.
+Nu mai îl văd. | Nu-l mai văd. | **mai** next to the verb.
+@exercises
+F Nu-___ văd. (him) | l | Hyphen.
+F Vreau ___-o văd. | s | **să + o**.
+F Vreau să-___ dau cartea. (him, receiver) | i | Receiver.
+F Nu te ___ văd. (any more) | mai | Next to the verb.
+F ___ voi suna. (him) | Îl | Before **voi**.
+M "I want to see them (the girls)": | Vreau să le văd. / Vreau să-i văd. | 1 | Feminine.
+T Can I help you? (friendly) | Pot să te ajut? | Or **Te pot ajuta?**
+T I want to buy it. (the book) | Vreau s-o cumpăr. | Feminine.
+B trebuie / arăți / mâine / să / mi-o | Trebuie să mi-o arăți mâine. | "You have to show it to me tomorrow."
+@summary
+- **nu** + whom + what + (**mai**) + verb.
+- **să-l, s-o, nu-l, n-o, că-l**.
+- **voi**: before; **o să**: after **să**; **aș**: **l-aș**, but **…-o** behind.
+
+LESSON 61 | Pronouns in Compound Past and Imperatives | L-am văzut, am văzut-o, i-am dat-o, dă-mi, dă-i-o; affirmative/negative command contrast.
+@intro
+**L-am văzut, am văzut-o.** Him before, her behind. And in commands everything goes to the end.
+@rules
+## Past: before "have"
+- **m-am, te-am, l-am, ne-am, v-am, i-am, le-am** + participle; **mi-am, ți-am, i-am** receivers.
+## o: behind the participle
+D slots am:I have | văzut:seen | o:her
+- **am văzut-o, am cumpărat-o**.
+## Two pronouns
+- **I l-am dat.** I gave it to him (ticket). **I-am dat-o.** (book). **I le-am dat.** (keys). **Mi l-ai spus.**
+## Commands: behind
+- **Dă-mi! Dă-mi-o! Dă-i-l! Spune-ne! Ajută-l!** Several: **Dați-mi-o!**
+## Negative commands: in front
+- **Nu-mi da! Nu mi-o da! Nu i-l da!**
+@tables
+T Him and her in every place
+Structure | him, it | her, it
+past | l-am văzut | am văzut-o
+past, to him | i l-am dat | i-am dat-o
+command | dă-i-l! | dă-i-o!
+negative command | nu i-l da! | nu i-o da!
+@examples
+L-am văzut ieri. = I saw him yesterday.
+Am văzut-o ieri. = I saw her yesterday.
+I-am dat-o. = I gave it to him.
+Mi-a spus tot. = She told me everything.
+Dă-mi-o! = Give it to me!
+Dă-i-o! = Give it to him!
+Nu i-o da! = Don't give it to him!
+Ți-am scris. = I've written to you.
+I le-am trimis. = I sent them to her.
+Ne-a invitat la cină. = He invited us to dinner.
+Ajutați-mă, vă rog! = Help me, please! (polite)
+Nu mi l-a arătat. = He didn't show it to me.
+@transform
+> Now and past
+I-o dau. = I give it to him.
+I-am dat-o. = I gave it to him.
+> Do and don't
+Spune-i! = Tell him!
+Nu-i spune! = Don't tell him!
+> Him and her
+L-am sunat. = I rang him.
+Am sunat-o. = I rang her.
+@dialogue
+A: I-ai dat cheia lui Ion? = Did you give Ion the key?
+B: I-am dat-o ieri. = I gave it to him yesterday.
+A: Și n-a pierdut-o? = And he hasn't lost it?
+B: Ba da. Mi-a cerut-o și azi! = Yes, he has. He asked me for it again today!
+@mistakes
+O am văzut. | Am văzut-o. | **o** behind.
+Am văzut-l. | L-am văzut. | **l** in front.
+Mi-o dă! as a command | Dă-mi-o! | Behind.
+@exercises
+F ___-am văzut. (him) | L | In front.
+F Am văzut-___. (her) | o | Behind.
+F I-am dat-___. (the book) | o | Behind.
+F Dă-___-o! (to me) | mi | Command.
+F Nu ___-o da! (to him) | i | Negative: in front.
+M "I bought it" (the house): | Am cumpărat-o. / O am cumpărat. | 1 | Behind.
+T I rang you yesterday. (friendly) | Te-am sunat ieri. | In front.
+T Tell me! (friendly) | Spune-mi! | Behind.
+B l-am / zile / văzut / două / de / nu | Nu l-am văzut de două zile. | "I haven't seen him for two days."
+@summary
+- Past: **m-am, te-am, l-am, i-am, ne-am, v-am, le-am**; **o** behind: **am văzut-o**.
+- Two: **i l-am dat, i-am dat-o, i le-am dat**.
+- Command behind, negative command in front.
+
+LESSON 62 | Reflexive Verbs | Mă trezesc, se spală, își amintește; direct versus dative reflexive clitics and person conjugation.
+@intro
+**Mă trezesc, îmi amintesc**: verbs that come back to the subject, directly or "to oneself".
+@rules
+## Direct: mă, te, se
+D slots Mă:myself | trezesc:I wake
+- **mă trezesc, te trezești, se trezește, ne trezim, vă treziți, se trezesc**.
+## Receiver: îmi, îți, își
+- **îmi amintesc, îți amintești, își amintește, ne amintim, vă amintiți, își amintesc**: remember. **a-și lua** take, buy oneself; **a-și face griji** worry.
+## Everyday
+- **a se spăla** wash, **a se îmbrăca** dress, **a se culca** go to bed, **a se plimba** walk, **a se numi** be called, **a se simți** feel, **a se uita** look, **a se grăbi** hurry.
+## Own body: receiver
+- **Îmi spăl mâinile.** I wash my hands. **Mă spăl pe mâini / pe dinți.** also common.
+## Past
+- **m-am trezit, te-ai trezit, s-a trezit, ne-am, v-ați, s-au**; **mi-am amintit, și-a amintit**.
+@tables
+T Two kinds
+Person | a se trezi | a-și aminti
+eu | mă trezesc | îmi amintesc
+tu | te trezești | îți amintești
+el, ea | se trezește | își amintește
+noi | ne trezim | ne amintim
+voi | vă treziți | vă amintiți
+ei, ele | se trezesc | își amintesc
+@examples
+Mă trezesc la șapte. = I wake up at seven.
+Cum te simți? = How do you feel?
+Nu-mi amintesc numele lui. = I don't remember his name.
+Copiii se spală. = The children are washing.
+Ne plimbăm prin parc. = We're walking in the park.
+S-a culcat târziu. = He went to bed late.
+M-am îmbrăcat repede. = I got dressed quickly.
+Grăbește-te! = Hurry up!
+Își ia o cafea. = She's getting herself a coffee.
+Nu-ți face griji! = Don't worry!
+Mă spăl pe dinți. = I'm brushing my teeth.
+Vă uitați la televizor? = Are you watching TV?
+@transform
+> Me and myself
+Mă trezește. = He wakes me up.
+Mă trezesc. = I wake up.
+> Now and past
+Se culcă devreme. = She goes to bed early.
+S-a culcat devreme. = She went to bed early.
+@dialogue
+A: Îți amintești de mine? = Do you remember me?
+B: Sigur! Dar nu-mi amintesc numele. = Of course! But I don't remember the name.
+A: Mă numesc Petru. Ne-am cunoscut ieri! = I'm Petru. We met yesterday!
+B: Mă bucur să te cunosc din nou! = Nice to meet you again!
+@mistakes
+Eu se trezesc. | Mă trezesc. | It changes with the person.
+Mă amintesc numele. | Îmi amintesc numele. | Receiver type.
+Am mă trezit. | M-am trezit. | Before "have".
+@exercises
+F ___ trezesc la opt. | Mă | I.
+F Cum ___ simți? | te | You.
+F Ea ___ culcă târziu. | se | She.
+F Nu-___ amintesc. (I) | mi | Receiver.
+F ___-am trezit târziu. (I) | M | Past.
+M "He remembers": | Se amintește. / Își amintește. | 2 | **a-și aminti**.
+T Hurry up! (friendly) | Grăbește-te! | Behind.
+T We went to bed early. | Ne-am culcat devreme. | **ne-am**.
+B mă / trezesc / șase / la / în / fiecare / zi | Mă trezesc în fiecare zi la șase. | "I wake up at six every day."
+@summary
+- **mă te se ne vă se**: wake, wash, dress, feel.
+- **îmi îți își ne vă își**: remember, one's own things.
+- Past **m-am, s-a, mi-am, și-a**.
+
+LESSON 63 | Reciprocal and Pronominal Verbs | Se ajută, își scriu, unul pe altul, a se gândi and lexical reflexives.
+@intro
+Each other: **se ajută**; and verbs that simply always come with **se**.
+@rules
+## Each other
+D slots Se:each other | ajută:they help
+- Direct: **se iubesc, ne vedem, vă cunoașteți**. Receiver: **își scriu, ne telefonăm**.
+## Clearer
+- **unul pe altul** (direct), **unul altuia** (receiver); women **una pe alta**: **Se ajută unul pe altul.**
+## Always with se
+- **a se gândi** think, **a se teme** fear, **a se bucura** be glad, **a se întâmpla** happen, **a se căsători** marry, **a se juca** play.
+## New meaning
+- **a uita** forget / **a se uita** look; **a duce** take / **a se duce** go; **a face** do / **a se face** become; **a întoarce** turn / **a se întoarce** come back; **a juca** play (a game) / **a se juca** play (of children).
+## What happened?
+- **Ce s-a întâmplat?**
+@tables
+T With and without se
+Without | With
+a uita forget | a se uita look at
+a duce take, carry | a se duce go
+a trezi wake somebody | a se trezi wake up
+a întâlni meet, run into | a se întâlni meet (each other)
+@examples
+Se ajută unul pe altul. = They help each other.
+Își scriu des. = They often write to each other.
+Ne vedem mâine! = See you tomorrow!
+Se iubesc foarte mult. = They love each other very much.
+Mă gândesc la vacanță. = I'm thinking about the holiday.
+Ce s-a întâmplat? = What's happened?
+Mă bucur! = I'm glad!
+S-au căsătorit în mai. = They got married in May.
+Copiii se joacă. = The children are playing.
+Mă duc la piață. = I'm going to the market.
+S-a făcut târziu. = It's got late.
+Ne cunoaștem din școală. = We know each other from school.
+@transform
+> One way, both ways
+Ion o iubește pe Maria. = Ion loves Maria.
+Ion și Maria se iubesc. = Ion and Maria love each other.
+> Forget and look
+Am uitat cheia. = I forgot the key.
+M-am uitat la cheie. = I looked at the key.
+@dialogue
+A: Vă cunoașteți? = Do you know each other?
+B: Da, ne-am întâlnit la un curs. = Yes, we met on a course.
+A: Și acum vă scrieți? = And now you write to each other?
+B: Nu, acum suntem căsătoriți! = No, now we're married!
+@mistakes
+Ne scriem unul pe altul. | Ne scriem unul altuia. | Receiver.
+Mă uit cheia. for "I forget" | Uit cheia. | **a uita** without **se**.
+Ei iubesc unul pe altul. | Ei se iubesc. | **se**.
+@exercises
+F Ion și Ana ___ iubesc. | se | Each other.
+F Ei ___ scriu des. (to each other) | își | Receiver.
+F Ne vede___ mâine! | m | We.
+F Se ajută unul pe ___. | altul | Direct.
+F Ce s-a ___? | întâmplat | Happen.
+M **Mă uit la tine** means: | I forget you / I'm looking at you | 2 | **a se uita la**.
+T See you on Monday! | Ne vedem luni! | "We see each other".
+T I'm glad you're here. (friendly) | Mă bucur că ești aici. | **a se bucura**.
+B la / anul / s-au / căsătorit / Brașov / trecut | S-au căsătorit anul trecut la Brașov. | "They got married in Brașov last year."
+@summary
+- Each other: **se, ne, vă**; to each other **își, ne, vă**; **unul pe altul, unul altuia**.
+- **a uita / a se uita, a duce / a se duce**.
+- **Ce s-a întâmplat? Ne vedem!**
+
+LESSON 64 | Elision, Hyphens and Word Changes | N-am, n-ai, s-a, și-a, m-am, ți-am, mi-a, într-un, dintr-o; pronunciation and written spelling.
+@intro
+The little hyphen: a complete guide to **n-am, s-a, și-a, m-am, într-un**, with a short review of the pronouns.
+@rules
+## With "have"
+D slots nu am:careful | n-am:joined | văzut:seen
+- **n-am, n-ai, n-a**; **m-am, te-ai, s-a, ne-am, v-ați, s-au**; **mi-am, ți-ai, și-a, și-au**.
+## s-a or sa?
+- **s-a** (se + a): **S-a dus.** He's gone. **sa**: his own: **casa sa**. Also **s-au** / **sau** (or): **S-au dus.**
+## mi-a, i-a, ia
+- **mi-a dat** he gave me; **i-a dat** gave him; **ia** he takes, take!
+## ne-am, neam
+- **neam**: relative, people. **la, l-a**: **l-a văzut** he saw him, **la gară**.
+## With prepositions
+- **într-un, dintr-o, printr-un, de-a**.
+## With "is"
+- **Nu-i nimic. Ce-i asta? Unde-i Ion?**
+## Must or may?
+- **s-a, l-am, i-o** must; **nu am / n-am, nu e / nu-i** as you like.
+@tables
+T With and without a hyphen
+With | Without
+s-a dus he's gone | casa sa his house
+s-au dus they've gone | ceai sau cafea tea or coffee
+l-a văzut he saw him | la gară at the station
+i-a dat he gave him | ia trenul he takes the train
+ne-am dus we went | neam relative
+@examples
+S-a dus acasă. = He's gone home.
+S-au dus sau nu? = Have they gone or not?
+L-a văzut la gară. = She saw him at the station.
+N-ai dreptate. = You're not right.
+Și-a uitat umbrela. = He's forgotten his umbrella.
+M-am trezit devreme. = I woke up early.
+Ți-am spus! = I told you!
+Mi-a scris ieri. = She wrote to me yesterday.
+Locuim într-un oraș mic. = We live in a small town.
+A ieșit dintr-o casă veche. = He came out of an old house.
+Nu-i nimic. = Never mind.
+Unde-i cheia? = Where's the key?
+@transform
+> Apart and together
+Nu am timp. = I don't have time. (careful)
+N-am timp. = I don't have time.
+> Review: from noun to pair
+I-am dat Mariei cartea. = I gave Maria the book.
+I-am dat cartea. = I gave her the book.
+I-am dat-o. = I gave it to her.
+@dialogue
+A: S-a dus Ion la gară? = Has Ion gone to the station?
+B: S-a dus, dar și-a uitat biletul. = He has, but he's forgotten his ticket.
+A: Și l-ai sunat? = And did you ring him?
+B: Și-a uitat și telefonul! = He's forgotten his phone as well!
+@mistakes
+sa dus | s-a dus | **se + a**.
+Ea la văzut. | Ea l-a văzut. | **îl + a**.
+Mia dat o carte. | Mi-a dat o carte. | **îmi + a**.
+@exercises
+F S-___ dus acasă. (he) | a | **se + a**.
+F Ceai ___ cafea? | sau | Or.
+F ___-a dat o carte. (to me) | Mi | **îmi + a**.
+F Locuim într-___ sat. | un | In a.
+F Nu-___ nimic. (is) | i | Never mind.
+M "They've gone": | Sau dus. / S-au dus. | 2 | **se + au**.
+M "He saw him": | L-a văzut. / La văzut. | 1 | **îl + a**.
+T I gave it to her. (the book) | I-am dat-o. | Review: **o** behind.
+T I haven't seen him. | Nu l-am văzut. | Review.
+B uitat / umbrela / și-a / birou / la | Și-a uitat umbrela la birou. | "He's forgotten his umbrella at the office."
+@summary
+- **s-a, s-au, l-a, i-a, mi-a, ne-am**: always with hyphen when "have" follows.
+- **sa, sau, la, ia, neam** are other words.
+- Review: **Îi dau, I-o dau, I-am dat-o, Dă-i-o!, Nu i-o da!**

@@ -1,0 +1,1025 @@
+PART 4 | Word Order, Prepositions and Connections | Intermediate
+
+LESSON 41 | Main Clause Verb-second (V2) | Finite verb in second constituent, inversion after fronted time/place/topic and sentence adverb placement.
+@intro
+V2: the finite verb is the second *part* of a main clause, however long the first part is.
+@rules
+## Second place
+D slots I går kväll:1 one whole phrase | åt:2 verb | vi:3 subject | fisk:4 object
+## What can go first?
+- Time, place, object, a clause: **När det regnar, stannar vi hemma.**
+## Object first
+- Contrast: **Kaffe dricker jag inte.**
+## Two verbs
+- Only the finite one: **I dag vill jag sova.**
+## The middle
+- subject + **inte, alltid, ju**: **I dag kommer han inte.** A pronoun subject comes before **inte**; a noun may follow it: **I dag kommer inte Erik.**
+## kanske
+- may break the rule: **Kanske han kommer.** or **Kanske kommer han.**
+@tables
+T The places
+1 | 2 verb | 3 subject | rest
+I dag | kommer | han | inte.
+Den boken | har | jag | läst.
+Här | får | man | inte röka.
+När jag kommer, | äter | vi. | –
+@examples
+I går åt vi fisk. = Yesterday we ate fish.
+Den boken har jag läst. = That book I've read.
+Kaffe dricker jag inte. = Coffee I don't drink.
+Här får man inte röka. = You can't smoke here.
+När det regnar, stannar vi hemma. = When it rains, we stay at home.
+I dag vill jag sova länge. = Today I want to sleep in.
+Som tur var kom han. = Luckily he came.
+Det vet jag inte. = I don't know that.
+Efter maten gick vi ut. = After the meal we went out.
+Om du vill, kan vi gå. = If you like, we can go.
+Kanske kommer hon i morgon. = Maybe she's coming tomorrow.
+Den gamla mannen på hörnet är min morbror. = The old man on the corner is my uncle.
+@transform
+> One sentence, three starts
+Jag läser tidningen på morgonen. = I read the paper in the morning.
+På morgonen läser jag tidningen. = In the morning I read the paper.
+Tidningen läser jag på morgonen. = The paper I read in the morning.
+> A clause in first place
+Vi går när han kommer. = We'll leave when he comes.
+När han kommer, går vi. = When he comes, we'll leave.
+@dialogue
+A: Dricker du kaffe? = Do you drink coffee?
+B: På morgonen dricker jag kaffe. = In the morning I drink coffee.
+A: Och te? = And tea?
+B: Te dricker jag bara när jag är sjuk. = Tea I drink only when I'm ill.
+@mistakes
+I går vi åt fisk. | I går åt vi fisk. | Verb second.
+När det regnar, vi stannar hemma. | När det regnar, stannar vi hemma. | The clause is place one.
+I dag jag vill sova. | I dag vill jag sova. | Finite verb second.
+@exercises
+F I går ___ vi fisk. (ate) | åt | Second place.
+F När han kommer, ___ vi. (leave) | går | After the clause.
+F Den boken har ___ läst. (I) | jag | Subject third.
+F Här ___ man inte röka. | får | Second.
+M Which is right? | Efter maten vi gick ut. / Efter maten gick vi ut. | 2 | Verb second.
+M In **I dag vill jag sova** the second place is: | vill / sova | 1 | The finite verb.
+T Today I'm not working. (start with **I dag**) | I dag arbetar jag inte. | Verb, subject, **inte**.
+T I don't know that. (start with **Det**) | Det vet jag inte. | Object first.
+B en / efter / promenad / vi / maten / gick | Efter maten gick vi en promenad. | "After the meal we went for a walk."
+@summary
+- One phrase, the finite verb, then the subject.
+- A clause in front counts as place one.
+- Middle: subject + **inte**.
+
+LESSON 42 | Subordinate Clauses (BIFF) | Inte before finite verb in ordinary subordinate clauses; introduce BISATS–INTE–FÖRE–FINIT verb mnemonic and contrast main clauses.
+@intro
+BIFF: in a subordinate clause, **inte** comes before the finite verb. **I bisats kommer inte före det finita verbet.**
+@rules
+## Main clause
+D slots Jag:subject | kommer:verb | inte:not
+## Subordinate clause
+D slots att:that | jag:subject | inte:not | kommer:verb
+## Which words?
+- **inte, aldrig, alltid, ofta, också, bara, kanske, nog**.
+## Two verbs
+- **… att han inte har kommit; … att jag inte kan sova**.
+## No V2 inside
+- link word, subject, middle word, verb.
+## Exception in speech
+- After "say, think" you may hear main order: **Han sa att han kommer inte.** In writing use BIFF.
+@tables
+T Compare
+Main clause | Subordinate clause
+Han kommer inte. | … eftersom han inte kommer.
+Hon röker aldrig. | … att hon aldrig röker.
+Vi har inte ätit. | … om vi inte har ätit.
+Jag kan inte sova. | … när jag inte kan sova.
+@examples
+Han säger att han inte kommer. = He says he isn't coming.
+Jag är trött eftersom jag inte har sovit. = I'm tired because I haven't slept.
+Om du inte äter, blir du hungrig. = If you don't eat, you'll get hungry.
+Jag vet att hon aldrig röker. = I know she never smokes.
+Det är bra att ni också är här. = It's good that you're here too.
+Jag läser när jag inte kan sova. = I read when I can't sleep.
+Han frågade om jag alltid drack te. = He asked whether I always drank tea.
+Jag hoppas att det inte regnar. = I hope it doesn't rain.
+Vi går nu så att vi inte kommer för sent. = We're leaving now so that we aren't late.
+Boken som jag inte har läst ligger där. = The book I haven't read is lying there.
+Hon är arg för att han inte ringer. = She's angry because he doesn't ring.
+Trots att det inte är sent är jag trött. = Although it isn't late, I'm tired.
+@transform
+> Main clause into clause
+Jag kommer inte. = I'm not coming.
+Jag säger att jag inte kommer. = I'm saying I'm not coming.
+> Two verbs
+Han har inte betalat. = He hasn't paid.
+Jag tror att han inte har betalat. = I think he hasn't paid.
+@dialogue
+A: Varför äter du inte? = Why aren't you eating?
+B: För att jag inte är hungrig. = Because I'm not hungry.
+A: Är det för att du inte gillar det? = Is it because you don't like it?
+B: Det är för att jag redan har ätit upp kakan! = It's because I've already eaten the cake!
+@mistakes
+eftersom jag kan inte sova | eftersom jag inte kan sova | BIFF.
+Jag vet att kommer han. | Jag vet att han kommer. | Subject first.
+Om du inte äter, du blir hungrig. | Om du inte äter, blir du hungrig. | Main clause: V2.
+@exercises
+F Han säger att han ___ kommer. | inte | Before the verb.
+F Jag vet att hon ___ röker. (never) | aldrig | Before the verb.
+F eftersom jag inte ___ sovit | har | After **inte**.
+F Jag hoppas att det inte ___. (rains) | regnar | Verb after **inte**.
+M Which is right? | … eftersom han inte har tid. / … eftersom han har inte tid. | 1 | BIFF.
+M Which is right? | Han inte har tid. / Han har inte tid. | 2 | Main clause.
+T I know that he isn't coming. | Jag vet att han inte kommer. | **inte** before **kommer**.
+T because I'm not hungry (use **eftersom**) | eftersom jag inte är hungrig | **inte** before **är**.
+B hon / hon / sovit / eftersom / inte / har / trött / är | Hon är trött eftersom hon inte har sovit. | "She's tired because she hasn't slept."
+@summary
+- Main: verb + **inte**. Subordinate: **inte** + verb.
+- Same for **aldrig, alltid, också, bara**.
+
+LESSON 43 | Prepositions of Place and Movement | I, på, till, från, hos, vid, över, under, bakom, framför and common fixed uses.
+@intro
+In, on, to, at: some logical, some only habit.
+@rules
+## i and på
+- **i**: inside, towns, countries: **i huset, i Lund, i Sverige, i skolan**. **på**: surfaces, islands, many places you visit: **på bordet, på Gotland, på jobbet, på bio, på restaurang, på sjukhuset**.
+D slots på:at | jobbet:work
+## till, från
+- **till Sverige, från Norge, till läkaren**.
+## hos: at somebody's
+- **hos läkaren, hos Anna**.
+## vid
+- at, by: **vid fönstret, vid havet**.
+## Others
+- **över, under, bakom** behind, **framför** in front of, **mellan** between, **bredvid** next to, **genom** through.
+## Going: på or till?
+- **gå på bio, gå till jobbet, gå i skolan** (be a pupil).
+@tables
+T Where to and where
+Where to | Where
+till Sverige | i Sverige
+till läkaren | hos läkaren
+till jobbet | på jobbet
+på bio | på bio
+hem | hemma
+@examples
+Vi bor i Sverige. = We live in Sweden.
+Hon är på jobbet. = She's at work.
+De åker till Gotland. = They're going to Gotland.
+Jag bor på Öland. = I live on Öland.
+Nyckeln ligger under mattan. = The key is under the mat.
+Bilen står framför huset. = The car is in front of the house.
+Jag är hos läkaren. = I'm at the doctor's.
+Huset ligger vid havet. = The house is by the sea.
+Katten sitter bakom dörren. = The cat is behind the door.
+Lampan hänger över bordet. = The lamp hangs over the table.
+Banken ligger mellan posten och kyrkan. = The bank is between the post office and the church.
+Vi går på bio i kväll. = We're going to the cinema tonight.
+@transform
+> To and in
+Jag åker till Norge. = I'm going to Norway.
+Jag är i Norge. = I'm in Norway.
+> Person: to and at
+Jag går till läkaren. = I'm going to the doctor.
+Jag är hos läkaren. = I'm at the doctor's.
+@dialogue
+A: Var är du? = Where are you?
+B: Jag står framför bion. = I'm standing in front of the cinema.
+A: Jag sitter i bion! = I'm sitting in the cinema!
+B: Varför väntar du inte på mig? = Why aren't you waiting for me?
+@mistakes
+i jobbet for "at work" | på jobbet | **på**.
+i Gotland | på Gotland | Islands: **på**.
+vid läkaren | hos läkaren | Persons: **hos**.
+@exercises
+F Hon är ___ jobbet. | på | At work.
+F Vi bor ___ Sverige. | i | Country.
+F Jag är ___ läkaren. | hos | Person.
+F De åker ___ Norge. | till | Goal.
+F Huset ligger ___ havet. | vid | Near.
+M "in front of the house": | bakom huset / framför huset | 2 | **bakom**: behind.
+M "on Gotland": | på Gotland / i Gotland | 1 | Island.
+T The key is on the table. | Nyckeln ligger på bordet. | Flat things lie.
+T We're going to the cinema. | Vi går på bio. | Fixed.
+B bredvid / kyrkan / ligger / banken | Banken ligger bredvid kyrkan. | "The bank is next to the church."
+@summary
+- **i** inside, towns, countries; **på** surfaces, islands, places you visit.
+- **till / från; hos** people; **vid** near.
+- **på jobbet, på bio, i skolan**.
+
+LESSON 44 | Time and Duration Prepositions | I, på, om, för…sedan, sedan, under, till and time contrasts.
+@intro
+For two years, two years ago, in two years.
+@rules
+## Length: i
+D slots i:for | två år:two years
+- With "not": **på**: **Jag har inte sett henne på två år.**
+## Ago: för … sedan
+- **för två år sedan**.
+## From now: om
+- **om två år**.
+## Since: sedan
+- **sedan 2010, sedan i måndags**.
+## Within: på
+- **Jag läste boken på två dagar.**
+## Days and seasons
+- **på måndag** (coming), **i måndags** (last), **på måndagar** (every). **i sommar** this summer, **i somras** last summer, **på sommaren** in summer. **i morse** this morning (past), **i kväll** tonight.
+## Clock
+- **klockan åtta**, **vid åtta** around. **till** until, **under** during.
+@tables
+T Time words
+Swedish | English
+i en timme | for an hour
+för en timme sedan | an hour ago
+om en timme | in an hour
+på en timme | (done) in an hour
+i måndags / på måndag | last / this coming Monday
+@examples
+Jag har väntat i en timme. = I've been waiting for an hour.
+Hon åkte för en vecka sedan. = She left a week ago.
+Vi kommer om tio minuter. = We'll be there in ten minutes.
+Jag har bott här sedan 2010. = I've lived here since 2010.
+Han gjorde det på en timme. = He did it in an hour.
+Jag har inte sett henne på två år. = I haven't seen her for two years.
+Vi ses på fredag. = See you on Friday.
+Jag såg henne i fredags. = I saw her last Friday.
+På sommaren är det ljust länge. = In summer it stays light for a long time.
+I somras var vi i Norge. = Last summer we were in Norway.
+Affären är öppen till åtta. = The shop is open until eight.
+Under mötet sov han. = During the meeting he slept.
+@transform
+> Ago, for, in
+för ett år sedan = a year ago
+i ett år = for a year
+om ett år = in a year
+> Last, next, every
+i måndags = last Monday
+på måndag = this coming Monday
+på måndagar = on Mondays
+@dialogue
+A: Hur länge har du väntat? = How long have you been waiting?
+B: I en timme! = For an hour!
+A: Jag sa: om en timme. = I said: in an hour.
+B: Och jag hörde: för en timme sedan. = And I heard: an hour ago.
+@mistakes
+för två år for "for two years" | i två år | Length: **i**.
+i tio minuter for "in ten minutes' time" | om tio minuter | From now: **om**.
+två år sedan | för två år sedan | With **för**.
+@exercises
+F Jag har bott här ___ två år. | i | Length.
+F ___ två år sedan | för | Ago.
+F Vi kommer ___ tio minuter. (from now) | om | From now.
+F Jag har bott här ___ 2010. | sedan | Since.
+F Jag har inte sett henne ___ två år. | på | With "not".
+M "last Friday": | på fredag / i fredags | 2 | **i …s**.
+M "last summer": | i somras / i sommar | 1 | **i sommar**: this summer.
+T I waited for an hour. | Jag väntade i en timme. | **i**.
+T a week ago | för en vecka sedan | **för … sedan**.
+B två / såg / henne / för / sedan / jag / dagar | Jag såg henne för två dagar sedan. | "I saw her two days ago."
+@summary
+- **i** for, **för … sedan** ago, **om** in, **på** within and with "not".
+- **i måndags, på måndag, på måndagar; i somras, i sommar, på sommaren**.
+
+LESSON 45 | Verb–Preposition Combinations | Tycka om, vänta på, tänka på, lita på, bero på and lexical patterns.
+@intro
+Wait on, think on, depend on: Swedish loves **på**.
+@rules
+## With på
+- **vänta på** wait for, **tänka på** think about, **lita på** trust, **tro på** believe in, **titta på** look at, **bero på** depend on, **lyssna på** listen to, **svara på** answer.
+D slots vänta:wait | på:"on" | bussen:the bus
+## Others
+- **leta efter** look for, **längta efter** long for, **prata om / med** talk about, with, **handla om** be about, **be om** ask for, **vara rädd för** be afraid of, **vara intresserad av**.
+## tycka
+- **tycka om** (stress on om) like; **tycka** think: **Jag tycker att filmen är bra.**
+## Questions
+- At the end: **Vad väntar du på?**
+## Clauses
+- **Det beror på att …**
+@tables
+T English and Swedish
+English | Swedish
+wait for | vänta på
+look for | leta efter
+depend on | bero på
+listen to | lyssna på
+ask for | be om
+@examples
+Jag väntar på bussen. = I'm waiting for the bus.
+Vad tänker du på? = What are you thinking about?
+Du kan lita på mig. = You can trust me.
+Hon lyssnar på musik. = She's listening to music.
+Det beror på vädret. = It depends on the weather.
+Jag letar efter mina glasögon. = I'm looking for my glasses.
+Filmen handlar om en kung. = The film is about a king.
+Jag längtar efter sommaren. = I'm longing for summer.
+Får jag be om notan? = May I ask for the bill?
+Jag tycker om dig. = I like you.
+Hon är rädd för hundar. = She's afraid of dogs.
+Vem väntar du på? = Who are you waiting for?
+@transform
+> Statement and question
+Jag väntar på Anna. = I'm waiting for Anna.
+Vem väntar du på? = Who are you waiting for?
+> Look at, look for
+Jag tittar på bilden. = I'm looking at the picture.
+Jag letar efter bilden. = I'm looking for the picture.
+@dialogue
+A: Vad letar du efter? = What are you looking for?
+B: Mina glasögon. = My glasses.
+A: Var hade du dem? = Where did you have them?
+B: På näsan! Där är de! = On my nose! There they are!
+@mistakes
+Jag väntar för bussen. | Jag väntar på bussen. | **på**.
+Jag lyssnar till radion. in everyday speech | Jag lyssnar på radion. | **på**.
+Jag tänker om dig. | Jag tänker på dig. | **på**.
+@exercises
+F Jag väntar ___ bussen. | på | Wait for.
+F Hon lyssnar ___ musik. | på | Listen to.
+F Det beror ___ vädret. | på | Depend on.
+F Jag letar ___ min nyckel. | efter | Look for.
+F Filmen handlar ___ en kung. | om | Be about.
+M "I like you": | Jag tycker dig. / Jag tycker om dig. | 2 | With **om**.
+M "ask for the bill": | be om notan / fråga notan | 1 | Request.
+T You can trust me. (one person) | Du kan lita på mig. | **på**.
+T What are you thinking about? (one person) | Vad tänker du på? | At the end.
+B sommaren / längtar / efter / jag | Jag längtar efter sommaren. | "I'm longing for summer."
+@summary
+- **vänta, tänka, lita, titta, lyssna, bero** + **på**.
+- **leta efter, handla om, be om, tycka om**.
+- In questions the preposition stays at the end.
+
+LESSON 46 | Particles and Particle Verbs | Tycka om, stänga av, gå ut, sätta på; stress, position and meaning contrasts.
+@intro
+**Stänga AV**: turn off. The little word is stressed, and in Swedish it stands *before* the object.
+@rules
+## Pattern
+D slots Stäng:turn | av:off, stressed | radion:the radio
+- Pronouns too: **Stäng av den!** (Danish puts them in between.)
+## Common ones
+- **sätta på** turn on, **stänga av** turn off, **gå ut** go out, **gå upp** get up, **komma ihåg** remember, **hålla på** go on, **tycka om** like, **ta av sig / på sig** take off, put on, **slå upp** look up, **ge upp** give up, **ta med** take along.
+## Stress changes the meaning
+- **hälsa PÅ** visit; **HÄLsa på** say hello to.
+## Middle words before the particle
+- **Jag tycker inte om fisk. Stäng inte av!**
+## With "myself"
+- **Ta av dig skorna! Han tog på sig jackan.**
+@tables
+T Verb and particle
+Swedish | English
+sätta på / stänga av | turn on, turn off
+gå upp | get up
+komma ihåg | remember
+ta med | take along
+hälsa på | visit
+@examples
+Stäng av radion! = Turn off the radio!
+Sätt på den igen! = Turn it on again!
+Jag går upp klockan sju. = I get up at seven.
+Jag tycker om fisk. = I like fish.
+Jag tycker inte om fisk. = I don't like fish.
+Ta av dig skorna! = Take off your shoes!
+Kommer du ihåg mig? = Do you remember me?
+Vi hälsar på mormor på söndag. = We're visiting grandma on Sunday.
+Glöm inte att ta med en jacka! = Don't forget to take a jacket!
+Han ger aldrig upp. = He never gives up.
+Slå upp ordet! = Look up the word!
+Vi går ut i kväll. = We're going out tonight.
+@transform
+> Noun and pronoun: same place
+Stäng av lampan! = Turn off the lamp!
+Stäng av den! = Turn it off!
+> Not
+Jag kommer ihåg det. = I remember it.
+Jag kommer inte ihåg det. = I don't remember it.
+@dialogue
+A: Gå upp! Klockan är tio! = Get up! It's ten o'clock!
+B: Lägg av, det är söndag. = Stop it, it's Sunday.
+A: Nej, det är måndag. = No, it's Monday.
+B: Sätt på kaffet! = Put the coffee on!
+@mistakes
+Stäng radion av! | Stäng av radion! | Particle first.
+Jag tycker om inte fisk. | Jag tycker inte om fisk. | **inte** before **om**.
+Ta av skorna! to a person | Ta av dig skorna! | With **dig**.
+@exercises
+F Stäng ___ radion! (off) | av | Particle.
+F Jag går ___ klockan sju. | upp | Get up.
+F Jag tycker ___ om fisk. (not) | inte | Before the particle.
+F Kommer du ___ mig? (remember) | ihåg | Fixed.
+F Ta av ___ skorna! (one person) | dig | Yourself.
+M "Turn it on!": | Sätt på den! / Sätt den på! | 1 | Particle first.
+M **hälsa PÅ** (stress on på) means: | greet / visit | 2 | Stress decides.
+T Turn off the lamp! | Stäng av lampan! | **stänga av**.
+T I like coffee. (use **tycka om**) | Jag tycker om kaffe. | **om**.
+B hälsar / på / vi / söndag / på / mormor | Vi hälsar på mormor på söndag. | "We're visiting grandma on Sunday."
+@summary
+- Verb + (**inte**) + particle + object.
+- The particle is stressed.
+- **sätta på, stänga av, gå upp, komma ihåg, tycka om**.
+
+LESSON 47 | Coordinating Conjunctions | Och, eller, men, utan, för, så and main-clause order.
+@intro
+And, or, but, so: links that leave the main order alone. And two words for "but".
+@rules
+## Place zero
+D slots Jag läser,:clause one | men:but, place zero | hon:1 subject | sover:2 verb
+- **och, eller, men, för, så**.
+## men and utan
+- **utan** after a "not", correcting: **Inte te utan kaffe.** Not tea but coffee.
+## för and så
+- **för** because (main order): **Jag går, för jag är trött.** **så** so: **Jag var trött, så jag gick.**
+## så or sedan = then
+- place one: **Sedan gick jag.**
+## Pairs
+- **både … och, antingen … eller, varken … eller, inte bara … utan också**.
+@tables
+T Links between equals
+Swedish | English
+både … och | both … and
+antingen … eller | either … or
+varken … eller | neither … nor
+inte … utan | not … but
+@examples
+Jag läser och hon sover. = I'm reading and she's asleep.
+Han är rik men inte lycklig. = He's rich but not happy.
+Inte te utan kaffe, tack. = Not tea but coffee, please.
+Vill du ha te eller kaffe? = Would you like tea or coffee?
+Jag går hem, för jag är trött. = I'm going home, because I'm tired.
+Det regnade, så vi stannade hemma. = It was raining, so we stayed at home.
+Sedan gick vi hem. = Then we went home.
+Hon talar både svenska och finska. = She speaks both Swedish and Finnish.
+Jag äter varken kött eller fisk. = I eat neither meat nor fish.
+Antingen kommer du nu, eller så går jag. = Either you come now, or I'll leave.
+Det är inte min bil utan min pappas. = It's not my car but my dad's.
+Han kom in och satte sig. = He came in and sat down.
+@transform
+> Two sentences, one
+Jag är trött. Jag går och lägger mig. = I'm tired. I'm going to bed.
+Jag är trött, så jag går och lägger mig. = I'm tired, so I'm going to bed.
+> but and but
+Det är dyrt men bra. = It's expensive but good.
+Det är inte dyrt utan billigt. = It's not expensive but cheap.
+@dialogue
+A: Vill du ha vin eller vatten? = Would you like wine or water?
+B: Varken vin eller vatten, tack. = Neither wine nor water, thanks.
+A: Vad vill du ha då? = What would you like then?
+B: Både öl och snaps! = Both beer and schnapps!
+@mistakes
+Inte te men kaffe. | Inte te utan kaffe. | Correcting: **utan**.
+Det regnade, så stannade vi hemma. for "so" | Det regnade, så vi stannade hemma. | So: main order.
+Sedan vi gick hem. for "then" | Sedan gick vi hem. | Then: place one.
+@exercises
+F Han är rik ___ inte lycklig. | men | Contrast.
+F Inte te ___ kaffe. | utan | Correcting.
+F Hon talar ___ svenska och finska. | både | Both.
+F Jag äter ___ kött eller fisk. | varken | Neither.
+F Jag går hem, ___ jag är trött. (because, main order) | för | Reason.
+M "Then I went home": | Sedan gick jag hem. / Sedan jag gick hem. | 1 | Place one.
+M "It's not red but blue": | Det är inte rött men blått. / Det är inte rött utan blått. | 2 | After "not".
+T I was tired, so I went home. | Jag var trött, så jag gick hem. | So.
+T Would you like tea or coffee? (one person) | Vill du ha te eller kaffe? | **eller**.
+B hemma / så / det / vi / regnade / stannade | Det regnade, så vi stannade hemma. | "It was raining, so we stayed at home."
+@summary
+- **och, eller, men, för, så**: place zero.
+- **utan** after "not".
+- **sedan** (then): place one.
+
+LESSON 48 | Subordinating Conjunctions | Att, eftersom, när, medan, innan, trots att, om and subclause order.
+@intro
+Because, when, while, although: link words that switch on BIFF.
+@rules
+## Order
+D slots eftersom:because | hon:subject | inte:not | kan:verb
+## The list
+- **att** that (often left out), **om** if, whether, **när** when, **då** when (formal), **eftersom / för att / därför att** because, **trots att / fast** although, **medan** while, **innan** before, **efter att** after, **så att** so that, **tills** until, **sedan** since.
+## when
+- **när** for once and often, past and future: easier than Danish or German.
+## därför or därför att?
+- **därför** therefore (V2): **Därför gick jag.** **därför att** because.
+## Clause first
+- Then the verb: **Om du vill, kan vi gå.**
+@tables
+T Small words, big jobs
+Swedish | English | Example
+när | when | När han kom, …
+om | if, whether | Om han kommer, …
+eftersom | because, since | Eftersom det regnar, …
+trots att | although | Trots att det regnar, …
+innan | before | Innan du går, …
+@examples
+När jag var barn bodde vi i Falun. = When I was a child, we lived in Falun.
+När jag kommer hem lagar jag mat. = When I get home, I'll cook.
+Om du vill, kan vi gå. = If you like, we can go.
+Jag tror att han kommer. = I think he's coming.
+Hon är hemma eftersom hon är sjuk. = She's at home because she's ill.
+Trots att det regnade gick vi ut. = Although it was raining, we went out.
+Medan du sover arbetar jag. = While you're asleep, I work.
+Ring innan du kommer! = Ring before you come!
+Vänta tills jag är klar! = Wait until I'm finished!
+Jag vet inte om det är sant. = I don't know whether it's true.
+Varje gång han kommer äter han upp allt. = Every time he comes, he eats everything.
+Tala högre så att alla hör dig! = Speak louder so that everybody can hear you!
+@transform
+> because and therefore
+Jag gick för att jag var trött. = I left because I was tired.
+Jag var trött. Därför gick jag. = I was tired. Therefore I left.
+> Clause last, clause first
+Vi går om du vill. = We'll go if you like.
+Om du vill, går vi. = If you like, we'll go.
+@dialogue
+A: Ringer du när du är hemma? = Will you ring when you're home?
+B: Om jag inte glömmer det. = If I don't forget.
+A: När du var i Paris glömde du det. = When you were in Paris, you forgot.
+B: För att jag var i Paris! = Because I was in Paris!
+@mistakes
+Därför jag gick. | Därför gick jag. | Therefore: V2.
+Om du vill, vi kan gå. | Om du vill, kan vi gå. | Verb after the clause.
+eftersom han är inte här | eftersom han inte är här | BIFF.
+@exercises
+F ___ jag var barn bodde vi i Falun. | När | When.
+F Jag vet inte ___ han kommer. (whether) | om | Whether.
+F ___ det regnade gick vi ut. (although, two words) | Trots att | Although.
+F Ring ___ du kommer! (before) | innan | Before.
+F Vänta ___ jag är klar! (until) | tills | Until.
+M "Therefore I left": | Därför gick jag. / Därför att jag gick. | 1 | Therefore, not because.
+M "Every time he came, we laughed": | Varje gång han kom vi skrattade. / Varje gång han kom skrattade vi. | 2 | Verb after the clause.
+T When I was in Norway, it rained. | När jag var i Norge regnade det. | Then the verb.
+T because he isn't here (use **eftersom**) | eftersom han inte är här | BIFF.
+B nu / vill / gå / om / du / vi / kan | Om du vill, kan vi gå nu. | "If you like, we can go now."
+@summary
+- **när, om, eftersom, trots att, medan, innan, tills, så att** + BIFF.
+- **därför** therefore + V2.
+- Clause first: verb next.
+
+LESSON 49 | Relative Clauses | Som, vilken/vilket/vilka, vars, där and object relative omission in appropriate contexts.
+@intro
+**Som** does almost everything: who, which, that.
+@rules
+## Subject: som, never dropped
+D slots mannen:the man | som:who | bor här:lives here
+## Object: som or nothing
+- **boken (som) jag läser**.
+## Prepositions at the end
+- **mannen som jag pratade med**.
+## Whose, where
+- **vars**: **en man vars fru är läkare** (formal). **där**: **staden där jag bor**; where to: **dit**.
+## Written: vilken, vilket, vilka
+- after a preposition: **huset i vilket han bor**. **vilket** for a whole sentence: **Han kom inte, vilket var synd.**
+## "the one who"
+- **den som, det som, de som**. The noun may drop its tail: **den bok som jag läser**.
+## BIFF
+- **boken som jag inte har läst**.
+@tables
+T Which word?
+Job | Word | Example
+subject | som | kvinnan som sjunger
+object | som, – | sången hon sjunger
+whose | vars | pojken vars cykel är borta
+place | där | huset där jag bor
+@examples
+Mannen som bor här är läkare. = The man who lives here is a doctor.
+Boken jag läser är bra. = The book I'm reading is good.
+Jag känner en tjej som talar tio språk. = I know a girl who speaks ten languages.
+Det är kvinnan som jag pratade med. = That's the woman I talked to.
+Staden där jag bor är liten. = The town where I live is small.
+Pojken vars cykel är borta gråter. = The boy whose bike is gone is crying.
+Filmen vi såg i går var tråkig. = The film we saw yesterday was boring.
+De som vill följa med måste komma nu. = Those who want to come must come now.
+Allt du säger är sant. = Everything you say is true.
+Han kom inte, vilket var synd. = He didn't come, which was a pity.
+Finns det någon som kan hjälpa till? = Is there anybody who can help?
+Det är en bok som jag inte har läst. = That's a book I haven't read.
+@transform
+> Two sentences, one
+Jag har en vän. Hon bor i Oslo. = I have a friend. She lives in Oslo.
+Jag har en vän som bor i Oslo. = I have a friend who lives in Oslo.
+> With and without som
+kakan som du bakade = the cake that you baked
+kakan du bakade = the cake you baked
+@dialogue
+A: Vem är mannen som står där borta? = Who's the man standing over there?
+B: Det är han som jag berättade om. = It's the one I told you about.
+A: Han som stal din cykel? = The one who stole your bike?
+B: Nej, han som hittade den! = No, the one who found it!
+@mistakes
+Mannen bor här är läkare. | Mannen som bor här är läkare. | Subject: needed.
+mannen med som jag pratade | mannen som jag pratade med | At the end.
+boken som jag har inte läst | boken som jag inte har läst | BIFF.
+@exercises
+F Mannen ___ bor här är läkare. | som | Subject.
+F Staden ___ jag bor är liten. | där | Place.
+F Pojken ___ cykel är borta gråter. | vars | Whose.
+F Det är kvinnan som jag pratade ___. | med | At the end.
+M Where may **som** be left out? | boken (som) jag läser / mannen (som) bor här | 1 | Object.
+M "the film I haven't seen": | filmen jag har inte sett / filmen jag inte har sett | 2 | BIFF.
+T the book I'm reading | boken jag läser | Or with **som**.
+T I have a friend who lives in Oslo. | Jag har en vän som bor i Oslo. | Subject.
+B boken / bra / mycket / är / jag / läser / som | Boken som jag läser är mycket bra. | "The book that I'm reading is very good."
+@summary
+- **som** subject (needed), object (optional).
+- **där** where, **vars** whose, **vilket** a whole sentence.
+- Preposition at the end; BIFF inside.
+
+LESSON 50 | Infinitive Clauses and Purpose | Att, för att, utan att, genom att; subject reference and modal exceptions.
+@intro
+To read, in order to read, without reading.
+@rules
+## att + infinitive
+- **Det är roligt att läsa.** Many verbs drop **att**: **försöka, börja, sluta, behöva, brukar, hoppas, tänka**: **Jag försöker (att) sova.**
+## In order to: för att
+D slots Jag:I | ringer:am ringing | för att:in order to | tacka:say thanks
+## Without, by, instead of
+- **utan att säga hej då, genom att öva** by practising, **i stället för att arbeta, efter att ha ätit**.
+## No att
+- after modals, and **höra, se, låta**: **Jag hörde honom sjunga.**
+## Said like "å"
+- Written **att**; not **och**.
+## Another subject
+- a clause: **Jag vill att du kommer.** I want you to come.
+@tables
+T With att, without att
+att | no att
+Det är roligt att simma. | Jag kan simma.
+Hon glömde att ringa. | Hon ska ringa.
+för att äta | Ska vi äta?
+@examples
+Jag älskar att läsa. = I love reading.
+Att resa är att leva. = To travel is to live.
+Jag ringer för att tacka. = I'm ringing to say thank you.
+Han gick utan att säga hej då. = He left without saying goodbye.
+Man lär sig genom att öva. = You learn by practising.
+Hon glömde att låsa dörren. = She forgot to lock the door.
+Jag såg honom komma. = I saw him come.
+Jag vill att du kommer. = I want you to come.
+Det är skönt att vara hemma. = It's nice to be home.
+I stället för att arbeta sov han. = Instead of working, he slept.
+Jag försöker sova. = I'm trying to sleep.
+Jag har inte tid att vänta. = I don't have time to wait.
+@transform
+> Two sentences, a purpose
+Jag går ut. Jag vill köpa bröd. = I'm going out. I want to buy bread.
+Jag går ut för att köpa bröd. = I'm going out to buy bread.
+> I want to, I want you to
+Jag vill komma. = I want to come.
+Jag vill att du kommer. = I want you to come.
+@dialogue
+A: Varför lär du dig svenska? = Why are you learning Swedish?
+B: För att prata med min svärmor. = To talk to my mother-in-law.
+A: Och är det svårt? = And is it hard?
+B: Ja. Svenskan är lättare! = Yes. The Swedish is easier!
+@mistakes
+Jag vill du kommer. | Jag vill att du kommer. | **att** + clause.
+Jag ringer att tacka. | Jag ringer för att tacka. | Purpose.
+Jag kan att läsa. | Jag kan läsa. | Modal.
+@exercises
+F Jag älskar ___ läsa. | att | To.
+F Jag ringer ___ att tacka. | för | Purpose.
+F Han gick ___ att säga hej då. | utan | Without.
+F Man lär sig ___ att öva. | genom | By.
+F Jag såg honom kom___. | ma | No **att** after **se**.
+M "I want you to come": | Jag vill dig att komma. / Jag vill att du kommer. | 2 | Clause.
+M "I can swim": | Jag kan simma. / Jag kan att simma. | 1 | Modal.
+T I'm going out to buy bread. | Jag går ut för att köpa bröd. | **för att**.
+T She forgot to ring. | Hon glömde att ringa. | **att** may be dropped.
+B det / igen / hemma / att / vara / är / skönt | Det är skönt att vara hemma igen. | "It's nice to be home again."
+@summary
+- **att** + infinitive; often dropped after **försöka, börja, sluta**.
+- **för att, utan att, genom att, i stället för att**.
+- **Jag vill att du …**
+
+LESSON 51 | Object Pronouns | Mig, dig, honom, henne, hen, den, det, oss, er, dem; contrast subject forms.
+@intro
+Me, you, him, her, them.
+@rules
+## The forms
+- **mig, dig, honom, henne, hen (henom), den / det, oss, er, dem**.
+D slots Jag:subject | ser:see | honom:him, object
+## Sound
+- **mig, dig, sig** = "mej, dej, sej" (also written so informally). **dem** = **dom**, like **de**.
+## de or dem?
+- Swap in "I / me": where "me" fits, write **dem**: **Jag ser dem.**
+## After prepositions
+- **med mig, till henne**.
+## It's me
+- **Det är jag.** Subject form! (Danish: "mig".)
+## Than me
+- **äldre än jag / mig**: both are fine.
+@tables
+T Subject and object
+Subject | Object
+jag | mig
+du | dig
+han, hon, hen | honom, henne, hen
+den, det | den, det
+vi | oss
+ni | er
+de | dem
+@examples
+Jag ser honom. = I see him.
+Hon älskar mig. = She loves me.
+Känner du henne? = Do you know her?
+Vi hjälper er. = We'll help you. (several)
+Kan du höra oss? = Can you hear us?
+Jag har köpt den. = I've bought it. (en-word)
+Var är barnen? Jag ser dem inte. = Where are the children? I can't see them.
+Kom med mig! = Come with me!
+Det är till dig. = It's for you.
+Vem är det? Det är jag. = Who's that? It's me.
+Jag saknar dig. = I miss you.
+Jag träffade hen i går. = I met them yesterday. (one person)
+@transform
+> Noun and pronoun
+Jag ser pojken. = I see the boy.
+Jag ser honom. = I see him.
+> Who sees whom?
+Jag ser henne. = I see her.
+Hon ser mig. = She sees me.
+@dialogue
+A: Kan du höra mig? = Can you hear me?
+B: Ja, men jag ser dig inte. = Yes, but I can't see you.
+A: Jag står precis bakom dig! = I'm standing right behind you!
+B: Du skrämde mig! = You scared me!
+@mistakes
+Jag ser han. in writing | Jag ser honom. | Object form.
+Jag ser de. | Jag ser dem. | Me: **dem**.
+Det är mig. for "it's me" | Det är jag. | Subject form.
+@exercises
+F Jag ser ___. (him) | honom | Object.
+F Hon älskar ___. (me) | mig | Object.
+F Kan du höra ___? (us) | oss | Object.
+F Jag ser ___ inte. (them) | dem | Object.
+F Boken? Jag har läst ___. | den | **en bok**.
+M "with her": | med hon / med henne | 2 | Object form.
+M To several people "you" as object: | er / dig | 1 | Several.
+T I miss you. (one person) | Jag saknar dig. | **dig**.
+T Do they know us? | Känner de oss? | Verb first.
+B du / se / dem / där / borta / kan | Kan du se dem där borta? | "Can you see them over there?"
+@summary
+- **mig dig honom henne hen den det oss er dem**.
+- **de** subject, **dem** object, both said **dom**.
+- **Det är jag.**
+
+LESSON 52 | Indirect Objects and Repetition | Ge pojken boken → ge honom den; two objects and till-phrases.
+@intro
+Give the boy the book, give it to him. Person first, or thing + **till**.
+@rules
+## Person, then thing
+D slots Jag:I | ger:give | pojken:the boy | boken:the book
+- **Jag ger honom boken. Jag ger honom den.**
+## With till
+- **Jag ger boken till pojken. Jag ger den till honom.**
+## Two pronouns
+- **Ge mig den!** or **Ge den till mig!**
+## Verbs
+- **ge, skicka** send, **visa** show, **berätta (för)** tell, **köpa (till / åt)**, **låna** borrow, **låna ut (till)** lend, **lova** promise.
+## for: åt, för, till
+- on somebody's behalf **åt**: **Jag öppnar åt dig.** a present **till**; explain **för**: **Förklara det för mig!**
+@tables
+T From noun to pronoun
+Person | Thing | English
+Jag ger pojken | boken. | the boy the book
+Jag ger honom | boken. | him the book
+Jag ger honom | den. | it to him
+Jag ger den | till honom. | it to him
+@examples
+Jag ger pojken boken. = I give the boy the book.
+Jag ger honom boken. = I give him the book.
+Jag ger honom den. = I give it to him.
+Jag gav honom den. = I gave it to him.
+Visa mig bilden! = Show me the picture!
+Kan du låna mig en krona? = Can you lend me a krona? (everyday speech)
+Hon skickade oss ett kort. = She sent us a card.
+Berätta en saga för mig! = Tell me a story!
+Ge den till Anna! = Give it to Anna!
+Säg det till honom! = Tell him!
+Jag lovar dig det. = I promise you that.
+Jag köpte den till dig. = I bought it for you.
+@transform
+> Step by step
+Jag ger pojken boken. = I give the boy the book.
+Jag ger honom boken. = I give him the book.
+Jag ger honom den. = I give it to him.
+Jag gav honom den. = I gave it to him.
+> Two ways
+Skicka mig brevet! = Send me the letter!
+Skicka brevet till mig! = Send the letter to me!
+@dialogue
+A: Har du gett Erik nyckeln? = Have you given Erik the key?
+B: Ja, jag gav honom den i går. = Yes, I gave it to him yesterday.
+A: Han säger att du inte har gett honom den. = He says you haven't given it to him.
+B: Då har han tappat den igen! = Then he's lost it again!
+@mistakes
+Jag ger boken pojken. | Jag ger pojken boken. | Person first.
+Jag ger till honom boken. | Jag ger honom boken. | No **till** when the person is first.
+Berätta mig! | Berätta för mig! | With **för**.
+@exercises
+F Jag ger ___ boken. (him) | honom | Person first.
+F Jag ger honom ___. (the book) | den | **en bok**.
+F Ge brevet ___ Anna! | till | Thing first.
+F Berätta det ___ mig! | för | Tell.
+M Which is right? | Jag gav henne blommorna. / Jag gav blommorna henne. | 1 | Person first.
+M "Tell him!" (a fact): | Säg honom det till! / Säg det till honom! | 2 | With **till**.
+T I gave it to her. (the book; no **till**) | Jag gav henne den. | Person, thing.
+T She sent me a letter. | Hon skickade mig ett brev. | Person first.
+B kan / du / visa / vägen / mig | Kan du visa mig vägen? | "Can you show me the way?"
+@summary
+- Person before thing: **ger honom den**.
+- Or thing + **till**.
+- **berätta för, säga till, åt** on behalf of.
+
+LESSON 53 | Object Position and Pronoun Shift | Pronoun position relative to particles and sentence adverbs in simple versus compound clauses.
+@intro
+**Jag såg honom inte.** or **Jag såg inte honom.** Swedish lets you choose, but not always.
+@rules
+## One verb: usually before inte
+D slots Jag:I | såg:saw | honom:him | inte:not
+- After **inte** it's also possible, often with weight: **Jag såg inte honom.**
+## Two verbs: after the second
+D slots Jag:I | har:have | inte:not | sett:seen | honom:him
+## Nouns stay behind
+- **Jag såg inte Erik.**
+## Clauses
+- **… att jag inte såg honom.**
+## Particles
+- after the particle, so after **inte**: **Jag stängde inte av den.**
+## After prepositions
+- never moves: **Jag väntar inte på dig.**
+@tables
+T Where is the pronoun?
+Sentence | Order
+Jag ser honom inte. | pronoun, inte (weak)
+Jag ser inte Erik. | inte, noun
+Jag har inte sett honom. | inte, verb, pronoun
+… att jag inte ser honom. | inte, verb, pronoun
+@examples
+Jag såg honom inte. = I didn't see him.
+Jag har inte sett honom. = I haven't seen him.
+Jag såg inte Erik. = I didn't see Erik.
+Hon älskar mig inte. = She doesn't love me.
+Jag känner dem inte. = I don't know them.
+Jag kan inte höra dig. = I can't hear you.
+Jag gav honom den inte. = I didn't give it to him.
+Jag har inte gett honom den. = I haven't given it to him.
+Vi väntar inte på dig. = We aren't waiting for you.
+Han stängde inte av den. = He didn't turn it off.
+Hon säger att hon inte känner honom. = She says she doesn't know him.
+Jag såg det aldrig. = I never saw it.
+@transform
+> One verb, two verbs
+Jag förstår det inte. = I don't understand it.
+Jag har inte förstått det. = I haven't understood it.
+> Noun and pronoun
+Jag känner inte Anna. = I don't know Anna.
+Jag känner henne inte. = I don't know her.
+@dialogue
+A: Såg du Erik? = Did you see Erik?
+B: Nej, jag såg honom inte. = No, I didn't see him.
+A: Han vinkade till dig! = He waved at you!
+B: Jag har inte sett någon. Jag har inte mina glasögon på mig! = I haven't seen anybody. I'm not wearing my glasses!
+@mistakes
+Jag har honom inte sett. | Jag har inte sett honom. | Two verbs.
+Jag såg Erik inte. | Jag såg inte Erik. | Nouns stay.
+Jag stängde den inte av. | Jag stängde inte av den. | After the particle.
+@exercises
+F Jag såg honom ___. | inte | After the weak pronoun.
+F Jag har ___ sett honom. | inte | Two verbs.
+F Jag känner ___ inte. (her) | henne | Before **inte**.
+F Vi väntar inte ___ dig. | på | Preposition: no move.
+M Which is right? | Jag känner Anna inte. / Jag känner inte Anna. | 2 | Noun.
+M Which is right? | Jag har inte läst den. / Jag har den inte läst. | 1 | Two verbs.
+T I don't know him. (pronoun before **inte**) | Jag känner honom inte. | One verb.
+T I can't see her. | Jag kan inte se henne. | Two verbs.
+T She doesn't love me. (pronoun before **inte**) | Hon älskar mig inte. | One verb.
+B dem / jag / inte / sett / dag / har / i | Jag har inte sett dem i dag. | "I haven't seen them today."
+@summary
+- One verb: weak pronoun usually before **inte**, but both work.
+- Two verbs, clauses, particles: after them.
+- Nouns always after **inte**.
+
+LESSON 54 | Reflexive Verbs | Mig, dig, sig, oss, er, sig; tvätta sig, känna sig, sätta sig.
+@intro
+Sit yourself, hurry yourself, learn yourself: verbs with **mig, dig, sig**.
+@rules
+## Forms
+- **mig, dig, sig, oss, er, sig**.
+D slots Hon:she | sätter:sets | sig:herself, sits down
+## Common ones
+- **tvätta sig** wash, **klä på sig** get dressed, **sätta sig** sit down, **lägga sig** go to bed, **känna sig** feel, **skynda sig** hurry, **lära sig** learn, **bry sig om** care, **gifta sig** marry, **bestämma sig** decide, **ångra sig** change one's mind, regret, **akta sig** be careful.
+## Movement, position
+- **sätta sig** / **sitta; lägga sig** / **ligga; ställa sig** / **stå**.
+## själv
+- alone, without help: **Jag gjorde det själv.** **sig själv** oneself.
+## lära sig or lära?
+- **lära sig** learn; **lära ut** teach.
+@tables
+T skynda sig
+Person | Present | Past
+jag | skyndar mig | skyndade mig
+du | skyndar dig | skyndade dig
+han, hon | skyndar sig | skyndade sig
+vi | skyndar oss | skyndade oss
+ni | skyndar er | skyndade er
+de | skyndar sig | skyndade sig
+@examples
+Hon tvättar sig. = She's washing.
+Sätt dig! = Sit down!
+Jag känner mig trött. = I feel tired.
+Skynda dig! = Hurry up!
+Vi lär oss svenska. = We're learning Swedish.
+De gifte sig i maj. = They got married in May.
+Jag gjorde det själv. = I did it myself.
+Han pratar med sig själv. = He's talking to himself.
+Jag bryr mig inte. = I don't care.
+Har du bestämt dig? = Have you decided?
+Barnen klär på sig. = The children are getting dressed.
+Hon har lagt sig. = She's gone to bed.
+@transform
+> Movement and position
+Jag sätter mig. = I sit down.
+Jag sitter. = I'm sitting.
+> Another person, oneself
+Hon tvättar barnet. = She's washing the child.
+Hon tvättar sig. = She's washing (herself).
+@dialogue
+A: Skynda dig! = Hurry up!
+B: Jag klär på mig. = I'm getting dressed.
+A: Det sa du för en timme sedan! = You said that an hour ago!
+B: Jag kan inte bestämma mig! = I can't make up my mind!
+@mistakes
+Jag tvättar sig. | Jag tvättar mig. | I: **mig**.
+Jag lär svenska. for "I'm learning" | Jag lär mig svenska. | With **mig**.
+De gifte dem. | De gifte sig. | They: **sig**.
+@exercises
+F Jag känner ___ trött. | mig | I.
+F Sätt ___! (one person) | dig | You.
+F Barnen klär på ___. | sig | They.
+F Vi lär ___ svenska. | oss | We.
+F Skynda ___! (several) | er | You all.
+M "I did it myself": | Jag gjorde det mig. / Jag gjorde det själv. | 2 | Without help.
+M "He's sitting": | Han sitter. / Han sätter sig. | 1 | Position.
+T Hurry up! (one person) | Skynda dig! | Group 1.
+T She feels tired. | Hon känner sig trött. | **sig**.
+B måste / nu / vi / oss / skynda | Vi måste skynda oss nu. | "We have to hurry now."
+@summary
+- **mig dig sig oss er sig**.
+- **sätta sig / sitta, lägga sig / ligga**.
+- **lära sig** learn; **själv** without help.
+
+LESSON 55 | Reciprocal Expressions | Varandra, compound reciprocal verbs and subject-dependent possessives.
+@intro
+Each other: **varandra**, and short **-s** verbs: **Vi ses!** With a review of Part 4.
+@rules
+## varandra
+D slots De:they | älskar:love | varandra:each other
+- **med varandra, varandras barn**.
+## -s verbs
+- **ses** see each other, **träffas / mötas** meet, **kramas** hug, **kyssas** kiss, **slåss** fight, **höras** be in touch, **skiljas** divorce.
+## Forms
+- **vi ses, vi sågs, vi har setts; träffas, träffades, träffats**.
+## sin or varandras?
+- **De älskar sina barn.** their own. **De älskar varandras barn.** each other's.
+@tables
+T Two ways
+With varandra | With -s
+Vi ser varandra ofta. | Vi ses ofta.
+De träffade varandra i går. | De träffades i går.
+De kramar varandra. | De kramas.
+@examples
+De älskar varandra. = They love each other.
+Vi ses på måndag! = See you on Monday!
+Var ska vi träffas? = Where shall we meet?
+De bråkar alltid med varandra. = They're always quarrelling with each other.
+Vi hjälper varandra. = We help each other.
+De träffades på en kurs. = They met on a course.
+Pojkarna slåss. = The boys are fighting.
+Vi känner varandras barn. = We know each other's children.
+Vi hörs! = Talk to you soon!
+De ska skiljas. = They're getting divorced.
+Vi har känt varandra länge. = We've known each other for a long time.
+De pratar inte med varandra. = They aren't speaking to each other.
+@transform
+> One way, both ways
+Erik hjälper Anna. = Erik helps Anna.
+Erik och Anna hjälper varandra. = Erik and Anna help each other.
+> Review: main and subordinate
+De ses inte längre. = They no longer see each other.
+Han säger att de inte ses längre. = He says they no longer see each other.
+@dialogue
+A: Var träffades ni? = Where did you meet?
+B: På en fest. Vi bråkade! = At a party. We quarrelled!
+A: Och nu? = And now?
+B: Nu är vi gifta, och vi bråkar fortfarande! = Now we're married and we still quarrel!
+@mistakes
+De älskar sig. for "each other" | De älskar varandra. | **sig**: themselves.
+Vi träffas i går. | Vi träffades i går. | Past.
+Vi ser på måndag! | Vi ses på måndag! | With **-s**.
+@exercises
+F De älskar ___. | varandra | Each other.
+F Vi s___ på måndag! | es | See each other.
+F De träffade___ i går. | s | Past.
+F Vi känner varandra___ barn. | s | Each other's.
+M Review, "turn it off": | Stäng av den! / Stäng den av! | 1 | Particle first.
+M Review, "two years ago": | i två år / för två år sedan | 2 | **för … sedan**.
+T Where shall we meet? | Var ska vi träffas? | **träffas**.
+T Review: because he isn't coming (use **eftersom**) | eftersom han inte kommer | BIFF.
+T Review: When it rains, I stay at home. | När det regnar stannar jag hemma. | Verb after the clause.
+B har / år / i / de / känt / varandra / tio | De har känt varandra i tio år. | "They've known each other for ten years."
+@summary
+- **varandra, varandras**; **ses, träffas, kramas, slåss, hörs**.
+- Part 4: V2 in main clauses, BIFF in the others; particle before object; **för … sedan**.

@@ -1,0 +1,832 @@
+PART 6 | Conditions, Wishes and Advanced Structures | Upper intermediate
+
+LESSON 55 | Conditional with Voltn | Volt/voltn + participle; hypothetical actions and polite preferences.
+@intro
+I would: **איך וואָלט** + participle. Not an infinitive, as you might expect!
+@rules
+## Forms
+- **איך וואָלט, דו וואָלצט, ער וואָלט, מיר וואָלטן, איר וואָלט, זיי וואָלטן**.
+D slots איך:I | וואָלט:would | אים:him | דאָס בוך:the book | געגעבן:given, participle
+## Now or then?
+- **איך וואָלט געקומען**: I'd come, or I'd have come. The context decides.
+## Never zayn
+- Even movement verbs take **וואָלט**: **איך וואָלט געגאַנגען**.
+## Polite
+- **איך וואָלט געוואָלט …** I'd like; **וואָלט איר געקענט …?** could you.
+## I'd rather
+- **איך וואָלט בעסער געבליבן**.
+## Should
+- **דו וואָלצט געדאַרפֿט …** you ought to.
+@tables
+T would
+Person | Form | Example
+איך | וואָלט | וואָלט געקומען
+דו | וואָלצט | וואָלצט געקומען
+ער | וואָלט | וואָלט געקומען
+מיר, זיי | וואָלטן | וואָלטן געקומען
+איר | וואָלט | וואָלט געקומען
+@examples
+איך וואָלט אים דאָס בוך געגעבן. = I would give him the book.
+איך וואָלט געוואָלט אַ גלאָז טיי. = I'd like a glass of tea.
+וואָלט איר מיר געקענט העלפֿן? = Could you help me? (polite)
+וואָס וואָלצטו געטאָן? = What would you do?
+זי וואָלט קיין מאָל ניט געלאַכט. = She would never laugh.
+מיר וואָלטן גערן געקומען. = We'd gladly come.
+דאָס וואָלט געווען שיין! = That would be lovely!
+איך וואָלט בעסער געבליבן אין דער היים. = I'd rather stay at home.
+דו וואָלצט געדאַרפֿט שלאָפֿן. = You ought to sleep.
+ער וואָלט עס ניט געזאָגט. = He wouldn't say that.
+זיי וואָלטן געוואָלט זען די שטאָט. = They'd like to see the city.
+וואָלצטו מיט מיר געגאַנגען? = Would you go with me?
+@transform
+> Will, would
+איך וועל אים דאָס בוך געבן. = I will give him the book.
+איך וואָלט אים דאָס בוך געגעבן. = I would give him the book.
+> Want, would like
+איך וויל אַ גלאָז טיי. = I want a glass of tea.
+איך וואָלט געוואָלט אַ גלאָז טיי. = I'd like a glass of tea.
+@dialogue
+A: וואָס וואָלצטו געטאָן מיט אַ מיליאָן דאָלאַר? = What would you do with a million dollars?
+B: איך וואָלט געשלאָפֿן. = I'd sleep.
+A: דאָס טוסטו איצט אויך! = You do that now too!
+B: אָבער אין אַ בעסער בעט! = But in a better bed!
+@mistakes
+איך וואָלט קומען. | איך וואָלט געקומען. | Participle.
+איך בין וואָלט געגאַנגען. | איך וואָלט געגאַנגען. | Only **וואָלט**.
+איך וואָלט ווילן | איך וואָלט געוואָלט | Participle of **ווילן**.
+@exercises
+F איך ___ געוואָלט אַ גלאָז טיי. | וואָלט | Would.
+F איך וואָלט גע___. (come) | קומען | Participle.
+F מיר וואָלט___ גערן געקומען. | ן | We.
+F דאָס וואָלט ___ שיין! (be) | געווען | Participle of **זייַן**.
+F וואָס ___סטו געטאָן? | וואָלט | You.
+M After וואָלט comes: | the participle / the infinitive | 1 | **געגעבן**.
+M "Could you help me?" (polite): | וואָלט איר מיר העלפֿן? / וואָלט איר מיר געקענט העלפֿן? | 2 | **געקענט** + infinitive.
+T That would be lovely! | דאָס וואָלט געווען שיין! | **געווען**.
+T What would you do? (a friend) | וואָס וואָלצטו געטאָן? | **געטאָן**.
+B איך / געקומען / מאָרגן / גערן / וואָלט | איך וואָלט גערן געקומען מאָרגן. | "I'd gladly come tomorrow."
+@summary
+- **וואָלט, וואָלצט, וואָלט, וואָלטן, וואָלט, וואָלטן** + participle.
+- Now and past look the same.
+- **איך וואָלט געוואָלט, וואָלט איר געקענט**.
+
+LESSON 56 | Real Conditional Sentences | Oyb/ven with ordinary indicative constructions.
+@intro
+If it rains, if you want, if you come: real conditions, plain present or future.
+@rules
+## if = oyb
+D slots אויב עס רעגנט,:if it rains | בלייַבן:stay | מיר:we | אין דער היים:at home
+- **ווען** and **אַז** can do the job too, especially in speech.
+## Future: both halves
+- **אויב דו וועסט קומען, וועל איך קאָכן**; the present is fine as well.
+## Result first
+- **מיר בלייַבן אין דער היים, אויב עס רעגנט**.
+## Then
+- **טאָ, דאַן**: **אויב אַזוי, טאָ גיי איך**. In that case I'm off.
+## Without if
+- **ווילסטו, קענען מיר גיין**: verb first.
+## Unless, or else
+- **סייַדן** unless, **אַניט, אויב ניט** or else.
+@tables
+T Real conditions
+Condition | Result
+אויב דו ווילסט, | קענען מיר גיין.
+אויב ער קומט ניט, | גיי איך אַליין.
+אויב עס וועט רעגענען, | וועלן מיר בלייַבן.
+@examples
+אויב עס רעגנט, בלייַבן מיר אין דער היים. = If it rains, we stay at home.
+אויב דו ווילסט, קענען מיר גיין. = If you like, we can go.
+אויב דו וועסט קומען, וועל איך קאָכן. = If you come, I'll cook.
+איך גיי ניט, אויב ער קומט. = I'm not going if he comes.
+אויב אַזוי, גיי איך אַהיים. = In that case I'm going home.
+אייַל זיך, אַניט וועלן מיר פֿאַרשפּעטיקן! = Hurry, or else we'll be late!
+אויב ער קומט ניט, גיי איך אַליין. = If he doesn't come, I'll go alone.
+מיר גייען אַרויס, סייַדן עס רעגנט. = We're going out unless it rains.
+אַז דו וועסט לערנען, וועסטו וויסן. = If you study, you'll know.
+ווילסטו, קענען מיר עסן. = If you like, we can eat.
+אויב דו האָסט צייַט, רוף מיך אָן. = If you have time, ring me.
+וואָס טוען מיר, אויב די קראָם איז פֿאַרמאַכט? = What do we do if the shop is closed?
+@transform
+> Two sentences, one
+אפֿשר《efsher》 וועט רעגענען. מיר וועלן בלייַבן. = Maybe it'll rain. We'll stay.
+אויב עס וועט רעגענען, וועלן מיר בלייַבן. = If it rains, we'll stay.
+> Yes and no
+אויב ער קומט, עסן מיר. = If he comes, we eat.
+אויב ער קומט ניט, עסן מיר אויך! = If he doesn't come, we eat too!
+@dialogue
+A: אויב עס וועט רעגענען, גייען מיר ניט. = If it rains, we're not going.
+B: און אויב עס וועט ניט רעגענען? = And if it doesn't rain?
+A: טאָ איז צו הייס! = Then it's too hot!
+B: אויב אַזוי, גיי איך אַליין. = In that case I'll go alone.
+@mistakes
+אויב עס רעגנט, מיר בלייַבן. | אויב עס רעגנט, בלייַבן מיר. | Verb second.
+אויב דו קומסט וועסט | אויב דו וועסט קומען | No verb at the end.
+צי דו ווילסט, קענען מיר גיין. | אויב דו ווילסט, קענען מיר גיין. | **צי**: whether.
+@exercises
+F ___ עס רעגנט, בלייַבן מיר. | אויב | If.
+F אויב דו ווילסט, ___ מיר גיין. (can) | קענען | Second place.
+F אייַל זיך, ___ וועלן מיר פֿאַרשפּעטיקן! | אַניט | Or else.
+F אויב דו ___ קומען, וועל איך קאָכן. (will) | וועסט | Future in both halves.
+M "If he comes, I'll cook": | אויב ער וועט קומען, וועל איך קאָכן. / אויב ער וועט קומען, איך וועל קאָכן. | 1 | Verb second.
+M "unless it rains": | אויב עס רעגנט / סייַדן עס רעגנט | 2 | Exception.
+T If you have time, come! (a friend) | אויב דו האָסט צייַט, קום! | Command.
+T If she doesn't come, we'll eat. (present in the condition) | אויב זי קומט ניט, עסן מיר. | Verb second.
+B היים / אין / רעגנט / מיר / עס / בלייַבן / אויב / דער | אויב עס רעגנט, בלייַבן מיר אין דער היים. | "If it rains, we stay at home."
+@summary
+- **אויב** + present or future, then verb + subject.
+- **אויב אַזוי, אַניט, סייַדן**.
+- **צי** is only "whether".
+
+LESSON 57 | Hypotheticals and Unreal Past | Conditional clauses with voltn and context; distinguish present and past counterfactual meaning.
+@intro
+If I had time … If I had known … One form, two times.
+@rules
+## volt in both halves
+D slots ווען איך וואָלט געהאַט צייַט,:if I had time | וואָלט:would | איך:I | געקומען:come
+## Or the past after ven
+- **ווען איך האָב געהאַט צייַט, וואָלט איך געקומען**. Both are good.
+## Now or then?
+- Words tell: **איצט, מאָרגן** or **נעכטן, דעמאָלט** then.
+## To be clear about the past
+- **איך וואָלט געווען געקומען** I would have come: possible, bookish.
+## ven or oyb?
+- unreal: mostly **ווען**.
+## Without ven
+- **וואָלט איך געהאַט צייַט, וואָלט איך געקומען**.
+## If I were you
+- **אויף דייַן אָרט וואָלט איך …** in your place.
+@tables
+T Real and unreal
+Kind | Yiddish
+real | אויב איך האָב צייַט, קום איך.
+unreal | ווען איך וואָלט געהאַט צייַט, וואָלט איך געקומען.
+@examples
+ווען איך וואָלט געהאַט צייַט, וואָלט איך געקומען. = If I had time, I'd come.
+ווען איך וואָלט נעכטן געוווּסט, וואָלט איך געקומען. = If I had known yesterday, I'd have come.
+ווען איך וואָלט געווען רייַך, וואָלט איך געקויפֿט אַ הויז. = If I were rich, I'd buy a house.
+אויף דייַן אָרט וואָלט איך געוואַרט. = In your place I'd wait.
+ווען דו וואָלצט געפֿרעגט, וואָלט איך דיר געהאָלפֿן. = If you had asked, I'd have helped you.
+ווען עס וואָלט ניט גערעגנט, וואָלטן מיר געגאַנגען. = If it weren't raining, we'd go.
+וואָס וואָלצטו געטאָן, ווען דו וואָלצט געוווּנען? = What would you do if you won?
+ווען די באָבע וואָלט געהאַט רעדער, וואָלט זי געווען אַ וואָגן. = If Grandma had wheels, she'd be a wagon. (a saying)
+אָן דיר וואָלט איך געווען פֿאַרלוירן. = Without you I'd be lost.
+ווען איך האָב געהאַט געלט, וואָלט איך געפֿאָרן. = If I had money, I'd travel.
+וואָלט איך געוווּסט, וואָלט איך ניט געפֿרעגט. = If I knew, I wouldn't ask.
+ווען ער וואָלט דעמאָלט געקומען, וואָלט אַלעס געווען אַנדערש. = If he had come then, everything would have been different.
+@transform
+> Real, unreal
+אויב איך האָב צייַט, קום איך. = If I have time, I'll come.
+ווען איך וואָלט געהאַט צייַט, וואָלט איך געקומען. = If I had time, I'd come.
+> Now, yesterday
+ווען דו וואָלצט איצט געקומען, וואָלטן מיר געגעסן. = If you came now, we'd eat.
+ווען דו וואָלצט נעכטן געקומען, וואָלטן מיר געגעסן. = If you had come yesterday, we'd have eaten.
+@dialogue
+A: ווען איך וואָלט געווען רייַך, וואָלט איך ניט געאַרבעט. = If I were rich, I wouldn't work.
+B: דו אַרבעצט איצט אויך ניט! = You don't work now either!
+A: אמת《emes》, אָבער איך וואָלט ניט געאַרבעט רייַך! = True, but I'd be not working rich!
+B: ווען, ווען … = If, if …
+@mistakes
+ווען איך וואָלט האָבן צייַט | ווען איך וואָלט געהאַט צייַט | Participle.
+ווען איך וואָלט געוווּסט, איך וואָלט געקומען. | ווען איך וואָלט געוווּסט, וואָלט איך געקומען. | Verb second.
+אויב איך בין רייַך, וואָלט איך … | ווען איך וואָלט געווען רייַך, וואָלט איך … | Unreal.
+@exercises
+F ווען איך וואָלט ___ צייַט, וואָלט איך געקומען. (had) | געהאַט | Participle.
+F ווען איך וואָלט געווען רייַך, ___ איך געקויפֿט אַ הויז. | וואָלט | Second place.
+F אויף דייַן ___ וואָלט איך געוואַרט. | אָרט | In your place.
+F ווען דו ___ געפֿרעגט, וואָלט איך דיר געהאָלפֿן. | וואָלצט | You.
+M "If I had known yesterday" is shown by: | the word נעכטן / a different verb form | 1 | Context.
+M In unreal conditions "if" is mostly: | אויב / ווען | 2 | **אויב**: real.
+T If I were rich, I'd travel. | ווען איך וואָלט געווען רייַך, וואָלט איך געפֿאָרן. | **וואָלט** twice.
+T In your place I'd wait. (a friend) | אויף דייַן אָרט וואָלט איך געוואַרט. | Verb second.
+B איך / וואָלצט / דיר / געהאָלפֿן / דו / וואָלט / געפֿרעגט / ווען | ווען דו וואָלצט געפֿרעגט, וואָלט איך דיר געהאָלפֿן. | "If you had asked, I'd have helped you."
+@summary
+- **ווען … וואָלט** + participle, **וואָלט** + subject + participle.
+- Time comes from the context: **איצט, נעכטן**.
+- **אויף דייַן אָרט …**
+
+LESSON 58 | Wishes, Hopes and Regrets | Zol, halvey, ikh hof and idiomatic wish constructions.
+@intro
+May you live to a hundred and twenty! Yiddish is rich in wishes, kind ones and others.
+@rules
+## May: zol, zolst
+D slots זאָלסט:may you | זייַן:be | געזונט:healthy
+- **אַ געזונט אויף דייַן קאָפּ!** good health to you!
+## If only: halevay
+- **הלוואַי《halevay》 וואָלט איך געוווּסט!** if only I had known. **הלוואַי《halevay》 זאָל ער קומען!** may he come!
+## I hope
+- **איך האָף, אַז …, אם־ירצה־השם《im-yirtse-hashem》** God willing.
+## Regret
+- **אַ שאָד!** a pity, **עס טוט מיר לייַד, עס טוט מיר באַנג** I'm sorry, **איך האָב חרטה《kharote》** I regret it.
+## Against bad luck
+- **חלילה《kholile》** God forbid, **קיין עין־הרע《eyn-hore》** no evil eye.
+## Curses, for understanding only
+- Built the same way: **זאָלסט וואַקסן ווי אַ ציבעלע, מיטן קאָפּ אין דר'ערד!** may you grow like an onion, head in the ground!
+@tables
+T Wishes
+Yiddish | English
+זאָלסט זייַן געזונט! | May you be well!
+הלוואַי《halevay》! | If only!
+מזל־טובֿ《mazl-tov》! | Congratulations!
+אַ שאָד! | A pity!
+@examples
+זאָלסט זייַן געזונט! = May you be well!
+זאָלסט לעבן ביז הונדערט און צוואַנציק! = May you live to be a hundred and twenty!
+איך האָף, אַז דו ביסט געזונט. = I hope you're well.
+הלוואַי《halevay》 וואָלט איך געוווּסט! = If only I had known!
+הלוואַי《halevay》 זאָל ער קומען! = May he come!
+אַ שאָד, אַז דו קענסט ניט קומען. = A pity you can't come.
+עס טוט מיר זייער לייַד. = I'm very sorry.
+מזל־טובֿ《mazl-tov》! = Congratulations!
+זאָל זייַן מיט מזל《mazl》! = May it bring luck!
+די קינדער זייַנען געזונט, קיין עין־הרע《eyn-hore》. = The children are healthy, touch wood.
+חלילה《kholile》! = God forbid!
+איך האָב חרטה《kharote》. = I regret it.
+@transform
+> Fact, wish
+דו ביסט געזונט. = You're healthy.
+זאָלסט זייַן געזונט! = May you be well!
+> Hope, wish
+איך האָף, אַז ער קומט. = I hope he's coming.
+הלוואַי《halevay》 וואָלט ער געקומען! = If only he would come!
+@dialogue
+A: זאָלסט לעבן ביז הונדערט און צוואַנציק! = May you live to be a hundred and twenty!
+B: אַ דאַנק. און דו? = Thanks. And you?
+A: איך? ביז הונדערט און איין און צוואַנציק. = Me? To a hundred and twenty-one.
+B: פֿאַרוואָס? = Why?
+A: עמעצער מוז קומען צו דייַן לוויה《levaye》! = Somebody has to come to your funeral!
+@mistakes
+הלוואַי《halevay》 איך ווייס! for "if only I had known" | הלוואַי《halevay》 וואָלט איך געוווּסט! | Unreal.
+איך האָף צו דו קומסט. | איך האָף, אַז דו קומסט. | **אַז**.
+איך בין לייַד. | עס טוט מיר לייַד. | "It does me sorrow".
+@exercises
+F ___ זייַן געזונט! (may you) | זאָלסט | Wish.
+F איך ___, אַז דו ביסט געזונט. | האָף | Hope.
+F עס טוט ___ לייַד. | מיר | To me.
+F אַ ___, אַז דו קענסט ניט קומען. (pity) | שאָד | Regret.
+M At a wedding you call: | מזל־טובֿ《mazl-tov》! / חלילה《kholile》! | 1 | Luck.
+M קיין עין־הרע《eyn-hore》 is said: | to protect good things / to say sorry | 1 | No evil eye.
+M "If only he were here!": | ער איז דאָ, הלוואַי《halevay》 ניט! / הלוואַי《halevay》 וואָלט ער געווען דאָ! | 2 | Unreal.
+T I'm sorry. | עס טוט מיר לייַד. | Or **באַנג**.
+T I hope she's coming. | איך האָף, אַז זי קומט. | **אַז**.
+B לעבן / זאָלסט / הונדערט / און / צוואַנציק / ביז | זאָלסט לעבן ביז הונדערט און צוואַנציק! | "May you live to be a hundred and twenty!"
+@summary
+- **זאָלסט / זאָל …!**, **הלוואַי《halevay》**.
+- **איך האָף, אַז; אַ שאָד; עס טוט מיר לייַד**.
+- **מזל־טובֿ《mazl-tov》, חלילה《kholile》, קיין עין־הרע《eyn-hore》**.
+
+LESSON 59 | Passive Voice | Vern + past participle, passive-like state with zayn and alternatives with men.
+@intro
+The house is being built, is built; or simply: they build it. Yiddish prefers the last.
+@rules
+## vern + participle
+D slots דאָס הויז:the house | ווערט:is being | געבויט:built
+- Past: **איז געבויט געוואָרן**; future: **וועט געבויט ווערן**.
+## By: fun
+- **געשריבן פֿון אַ פֿרוי**; also **דורך**.
+## State: zayn
+- **די טיר איז פֿאַרמאַכט** the door is closed.
+## men, the everyday way
+- **מען בויט אַ הויז** a house is being built.
+## With zikh
+- **דאָס בוך פֿאַרקויפֿט זיך גוט** the book sells well. **דאָס פֿאַרשטייט זיך** that goes without saying.
+## Before a noun
+- it takes endings: **אַ פֿאַרמאַכטע טיר, אַ געשריבענער בריוו**.
+@tables
+T vern
+Time | Passive | English
+present | ווערט געבויט | is being built
+past | איז געבויט געוואָרן | was built
+future | וועט געבויט ווערן | will be built
+state | איז געבויט | is built
+@examples
+דאָס הויז ווערט געבויט. = The house is being built.
+דאָס הויז איז געבויט געוואָרן מיט הונדערט יאָר צוריק. = The house was built a hundred years ago.
+דאָס בוך איז געשריבן געוואָרן פֿון אַ פֿרוי. = The book was written by a woman.
+די טיר איז פֿאַרמאַכט. = The door is closed.
+מען בויט אַ נייַע שול. = A new school is being built.
+דאָ רעדט מען ייִדיש. = Yiddish is spoken here.
+דאָס בוך פֿאַרקויפֿט זיך גוט. = The book sells well.
+ער איז געבוירן געוואָרן אין ווילנע《Vilne》. = He was born in Vilnius.
+די אַרבעט וועט געמאַכט ווערן. = The work will be done.
+מע האָט מיר געזאָגט. = I was told.
+אַ געקאָכט איי = a boiled egg
+דאָס פֿאַרשטייט זיך! = That goes without saying!
+@transform
+> Active, passive, men
+אַ פֿרוי האָט געשריבן דאָס בוך. = A woman wrote the book.
+דאָס בוך איז געשריבן געוואָרן פֿון אַ פֿרוי. = The book was written by a woman.
+> Event, state
+די טיר ווערט פֿאַרמאַכט. = The door is being closed.
+די טיר איז פֿאַרמאַכט. = The door is closed.
+@dialogue
+A: איז די קראָם אָפֿן? = Is the shop open?
+B: ניין, זי איז פֿאַרמאַכט. = No, it's closed.
+A: ווען ווערט זי געעפֿנט? = When does it open?
+B: זי איז פֿאַרקויפֿט געוואָרן! = It's been sold!
+@mistakes
+דאָס הויז איז געבויט געווערן | דאָס הויז איז געבויט געוואָרן | Participle of **ווערן**.
+געשריבן בייַ אַ פֿרוי | געשריבן פֿון אַ פֿרוי | By: **פֿון**.
+דאָס הויז ווערט בויען | דאָס הויז ווערט געבויט | Participle.
+@exercises
+F דאָס הויז ___ געבויט. (is being) | ווערט | Event.
+F דאָס בוך איז געשריבן ___. | געוואָרן | Past.
+F געשריבן ___ אַ פֿרוי | פֿון | By.
+F די טיר ___ פֿאַרמאַכט. (state) | איז | Result.
+F דאָ רעדט ___ ייִדיש. | מען | One.
+M "I was told", everyday way: | מע האָט מיר געזאָגט. / איך בין געזאָגט געוואָרן. | 1 | With **מע**.
+M "The door is closed" (state): | די טיר ווערט פֿאַרמאַכט. / די טיר איז פֿאַרמאַכט. | 2 | State.
+T He was born in London. | ער איז געבוירן געוואָרן אין לאָנדאָן《London》. | **געוואָרן**.
+T Yiddish is spoken here. (with **מען**) | דאָ רעדט מען ייִדיש. | Verb second.
+B דאָס / פֿון / בוך / געשריבן / פֿרוי / איז / געוואָרן / אַ | דאָס בוך איז געשריבן געוואָרן פֿון אַ פֿרוי. | "The book was written by a woman."
+@summary
+- **ווערט** + participle; past **איז … געוואָרן**; by **פֿון**.
+- State: **איז פֿאַרמאַכט**.
+- In speech: **מען**.
+
+LESSON 60 | Causative and Infinitive Structures | Lozn or makhn constructions, tsu infinitives and fixed verb patterns.
+@intro
+Let me go, make me laugh, begin to sing, in order to live.
+@rules
+## lozn
+- let: **לאָז מיך גיין!**; have something done: **איך לאָז מיר נייען אַ קלייד** I'm having a dress sewn.
+D slots לאָז:let | מיך:me | שלאָפֿן:sleep
+## makhn
+- **ער מאַכט מיך לאַכן** he makes me laugh.
+## tsu + infinitive
+- after many verbs and adjectives: **עס איז שווער צו פֿאַרשטיין**, **איך האָב אַ סך《sakh》 צו טאָן**. With front part: **אויפֿצושטיין**.
+## Purpose
+- **כּדי《kedey》 צו …** in order to; or **צו** alone.
+## Bare infinitive
+- after modals, **לאָזן, העלפֿן, לערנען, גיין, הערן, זען**, often also **אָנהייבן**: **זי הייבט אָן זינגען**.
+## Without -ing
+- **אָן צו זאָגן אַ וואָרט** without saying a word; **אָנשטאָט צו אַרבעטן** instead of working.
+@tables
+T With tsu, without tsu
+צו | bare
+עס איז צייַט צו גיין | איך מוז גיין
+כּדי《kedey》 צו לעבן | לאָז מיך לעבן
+אַ סך《sakh》 צו טאָן | איך גיי עסן
+@examples
+לאָז מיך גיין! = Let me go!
+ער מאַכט מיך לאַכן. = He makes me laugh.
+עס איז שווער צו פֿאַרשטיין. = It's hard to understand.
+איך האָב אַ סך《sakh》 צו טאָן. = I have a lot to do.
+עס איז צייַט צו גיין שלאָפֿן. = It's time to go to sleep.
+מע עסט, כּדי《kedey》 צו לעבן. = One eats in order to live.
+ער איז אַוועק אָן צו זאָגן אַ וואָרט. = He left without saying a word.
+זי הייבט אָן זינגען. = She's starting to sing.
+העלף מיר טראָגן! = Help me carry!
+לאָז מיר אַ שטיקל! = Leave me a piece!
+אָנשטאָט צו אַרבעטן שלאָפֿט ער. = Instead of working he sleeps.
+איך הער זי זינגען. = I hear her sing.
+@transform
+> Modal and tsu
+איך מוז גיין. = I have to go.
+עס איז צייַט צו גיין. = It's time to go.
+> Laugh, make laugh
+איך לאַך. = I'm laughing.
+ער מאַכט מיך לאַכן. = He makes me laugh.
+@dialogue
+A: לאָז מיך שלאָפֿן! = Let me sleep!
+B: עס איז צייַט אויפֿצושטיין. = It's time to get up.
+A: פֿאַרוואָס? = Why?
+B: כּדי《kedey》 צו עסן! = To eat!
+A: איך שטיי שוין אויף! = I'm getting up already!
+@mistakes
+לאָז מיך צו גיין! | לאָז מיך גיין! | Bare.
+עס איז שווער פֿאַרשטיין. | עס איז שווער צו פֿאַרשטיין. | With **צו**.
+צו אויפֿשטיין | אויפֿצושטיין | Inside.
+@exercises
+F ___ מיך גיין! | לאָז | Let.
+F עס איז שווער ___ פֿאַרשטיין. | צו | After an adjective.
+F מע עסט, ___ צו לעבן. | כּדי《kedey》 | Purpose.
+F ער מאַכט מיך ___. (laugh) | לאַכן | Bare.
+F אויפֿ___שטיין (to get up, with to) | צו | Inside.
+M "without saying": | אָן צו זאָגן / אָן זאָגן צו | 1 | **צו** before the verb.
+M "I hear her sing": | איך הער זי צו זינגען. / איך הער זי זינגען. | 2 | Bare.
+T Let me sleep! (a friend) | לאָז מיך שלאָפֿן! | Bare.
+T I have a lot to do. | איך האָב אַ סך《sakh》 צו טאָן. | **צו טאָן**.
+B צייַט / עס / איז / גיין / צו / אַהיים | עס איז צייַט צו גיין אַהיים. | "It's time to go home."
+@summary
+- **לאָזן, מאַכן** + bare infinitive.
+- **צו** after nouns and adjectives; **כּדי《kedey》 צו, אָן צו, אָנשטאָט צו**.
+- **אויפֿצושטיין**: tsu inside.
+
+LESSON 61 | Direct and Indirect Speech | Az clauses, reported questions and maintaining appropriate time perspective.
+@intro
+He says that, she asked whether. And the tense stays as it was spoken.
+@rules
+## Statement: az
+D slots ער האָט געזאָגט,:he said | אַז:that | ער איז קראַנק:he's ill, present!
+- No step back: "He said that he is ill" for "was".
+## Yes-no: tsi
+- **זי האָט געפֿרעגט, צי איך קום**.
+## Question word
+- **איך ווייס ניט, וווּ ער וווינט**. Subject: **ווער עס**.
+## Orders: zoln
+- **זי האָט מיר געזאָגט, אַז איך זאָל וואַרטן** she told me to wait. **ער האָט געבעטן, מע זאָל קומען**.
+## Direct speech
+- in stories: **זאָגט ער, זאָג איך** "says he, says I".
+## They say
+- **מע זאָגט, אַז …**
+@tables
+T Direct and reported
+Direct | Reported
+"I'm ill." | ער זאָגט, אַז ער איז קראַנק.
+"Are you coming?" | זי פֿרעגט, צי איך קום.
+"Where do you live?" | זי פֿרעגט, וווּ איך וווין.
+"Wait!" | זי זאָגט, אַז איך זאָל וואַרטן.
+@examples
+ער זאָגט, אַז ער איז קראַנק. = He says he's ill.
+ער האָט געזאָגט, אַז ער איז קראַנק. = He said he was ill.
+זי האָט געפֿרעגט, צי איך קום. = She asked whether I was coming.
+איך ווייס ניט, וווּ ער וווינט. = I don't know where he lives.
+ווייסטו, וויפֿל איז דער זייגער? = Do you know what time it is?
+זי האָט מיר געזאָגט, אַז איך זאָל וואַרטן. = She told me to wait.
+ער האָט דערציילט, אַז ער האָט געקויפֿט אַ הויז. = He told us he had bought a house.
+מע זאָגט, אַז עס וועט רעגענען. = They say it's going to rain.
+איך ווייס ניט, ווער עס האָט טעלעפֿאָנירט. = I don't know who rang.
+דער דאָקטער האָט געזאָגט, אַז איך זאָל מער שלאָפֿן. = The doctor said I should sleep more.
+"קום אַרייַן!" זאָגט זי. = "Come in!" she says.
+ער האָט צוגעזאָגט, אַז ער וועט קומען. = He promised he would come.
+@transform
+> Question into clause
+וווּ וווינט ער? = Where does he live?
+איך ווייס ניט, וווּ ער וווינט. = I don't know where he lives.
+> Now and reported later
+"איך בין מיד." = "I'm tired."
+זי האָט געזאָגט, אַז זי איז מיד. = She said she was tired.
+@dialogue
+A: וואָס האָט דער דאָקטער געזאָגט? = What did the doctor say?
+B: אַז איך זאָל ניט רייכערן. = That I shouldn't smoke.
+A: און וואָס האָסטו געזאָגט? = And what did you say?
+B: אַז ער זאָל מיר געבן אַן אַנדער דאָקטער! = That he should give me another doctor!
+@mistakes
+ער האָט געזאָגט, אַז ער איז געווען קראַנק. for "he said he was ill (then)" | ער האָט געזאָגט, אַז ער איז קראַנק. | No step back.
+זי פֿרעגט, אויב איך קום. in careful style | זי פֿרעגט, צי איך קום. | Whether.
+איך ווייס ניט, וווּ וווינט ער. | איך ווייס ניט, וווּ ער וווינט. | Subject first.
+@exercises
+F ער זאָגט, ___ ער איז קראַנק. | אַז | That.
+F זי פֿרעגט, ___ איך קום. | צי | Whether.
+F זי האָט מיר געזאָגט, אַז איך ___ וואַרטן. | זאָל | Order.
+F איך ווייס ניט, ווער ___ האָט טעלעפֿאָנירט. | עס | Subject question.
+M "She said she was tired": | זי האָט געזאָגט, אַז זי איז מיד. / זי האָט געזאָגט, אַז זי מיד איז. | 1 | Present, normal order.
+M "They say it will rain": | זיי זאָגן רעגענען. / מע זאָגט, אַז עס וועט רעגענען. | 2 | **מע**.
+T I don't know where she lives. | איך ווייס ניט, וווּ זי וווינט. | Subject, verb.
+T He asked whether we had eaten. | ער האָט געפֿרעגט, צי מיר האָבן געגעסן. | **צי**.
+B קומען / אַז / וועט / ער / געזאָגט / האָט / ער | ער האָט געזאָגט, אַז ער וועט קומען. | "He said he would come."
+@summary
+- **אַז, צי**, question word + normal order.
+- Tense as in the original words.
+- Orders: **אַז … זאָל**.
+
+LESSON 62 | Impersonal Expressions | Men, es and indefinite subjects; colloquial conversational structures.
+@intro
+One does, it rains, it feels sad to me: sentences without a real "who".
+@rules
+## men, me
+D slots מע:one | דאַרף:must | עסן:eat
+- **מען** or **מע**; after the verb only **מען**: **דאָ עסט מען**.
+## es
+- **עס רעגנט, עס איז שפּעט, עס קלאַפּט** there's a knock.
+## es brings a new subject
+- **עס קומט אַ גאַסט** a guest is coming; **עס איז געווען אַ מאָל אַ רבי《rebe》**.
+## es drops when something else is first
+- **הייַנט איז קאַלט, מיר איז קאַלט**. But rain keeps it: **הייַנט רעגנט עס**.
+## zikh without a person
+- **עס חלומט《kholemt》 זיך מיר** I'm dreaming; **עס ווילט זיך מיר עסן** I feel like eating.
+## Somebody, something
+- **עמעצער, עפּעס**. **עפּעס אַ מענטש** some person or other.
+@tables
+T Without a "who"
+Yiddish | English
+מע זאָגט | people say
+עס ווילט זיך מיר | I feel like
+עס קומט אַ גאַסט | a guest is coming
+עס איז אַ שאָד | it's a pity
+@examples
+מע דאַרף עסן. = One has to eat.
+דאָ עסט מען גוט. = The food is good here.
+עס רעגנט. = It's raining.
+עס קלאַפּט אין טיר. = There's a knock at the door.
+עס קומט אַ גאַסט. = A guest is coming.
+הייַנט איז קאַלט. = It's cold today.
+עס ווילט זיך מיר שלאָפֿן. = I feel like sleeping.
+ווי זאָגט מען דאָס? = How do you say that?
+עס איז געווען אַ מאָל אַ רבי《rebe》. = Once there was a rebbe.
+עמעצער האָט טעלעפֿאָנירט. = Somebody rang.
+מע קען קיין מאָל ניט וויסן. = You never know.
+עס מאַכט ניט אויס. = It doesn't matter.
+@transform
+> I and "to me"
+איך וויל עסן. = I want to eat.
+עס ווילט זיך מיר עסן. = I feel like eating.
+> Known and new
+דער גאַסט קומט. = The guest is coming.
+עס קומט אַ גאַסט. = A guest is coming.
+@dialogue
+A: עס קלאַפּט אין טיר. = There's a knock at the door.
+B: ווער איז דאָרט? = Who's there?
+A: מע ווייסט ניט. = Nobody knows.
+B: טאָ עפֿן די טיר, וועט מען וויסן! = Then open the door and we'll know!
+@mistakes
+דער מאַן זאָגט for "people say" | מען זאָגט | **דער מאַן**: the man.
+איך וויל זיך שלאָפֿן. | עס ווילט זיך מיר שלאָפֿן. | "To me".
+הייַנט עס איז קאַלט | הייַנט איז קאַלט | **עס** drops.
+@exercises
+F ___ זאָגט, אַז עס וועט רעגענען. (people) | מע | Or **מען**.
+F עס ווילט זיך ___ שלאָפֿן. (I) | מיר | To me.
+F ___ קומט אַ גאַסט. | עס | New subject.
+F ___ האָט טעלעפֿאָנירט. (somebody) | עמעצער | Person.
+F דאָ עסט ___ גוט. | מען | After the verb.
+M "It's cold today": | הייַנט איז קאַלט. / הייַנט קאַלט איז עס. | 1 | **עס** drops.
+M "How do you say that?": | ווי זאָגסטו מען דאָס? / ווי זאָגט מען דאָס? | 2 | One.
+T There's a knock at the door. | עס קלאַפּט אין טיר. | **עס**.
+T You never know. (use **מע**) | מע קען קיין מאָל ניט וויסן. | Double negative.
+B ווילט / טיי / טרינקען / מיר / עס / זיך | עס ווילט זיך מיר טרינקען טיי. | "I feel like drinking tea."
+@summary
+- **מען / מע** one; **עס** for weather and new subjects.
+- **עס ווילט זיך מיר** I feel like.
+- **עמעצער, עפּעס**.
+
+LESSON 63 | Word Formation | Diminutives, compound words, common prefixes and suffixes; gender and plural.
+@intro
+**הויז, הייַזל, הייַזעלע**: house, little house, dear tiny house. How words grow.
+@rules
+## Little: -l, dearer: -ele
+- With a new vowel: **הויז: הייַזל: הייַזעלע, האַנט: הענטל: הענטעלע, בוך: ביכל**. All **דאָס**, several **-ekh**: **ביכלעך**.
+D slots הויז:house | הייַזל:little house | הייַזעלע:tiny, dear
+## Names
+- **משהלע《Moyshele》, רחלע《Rokhele》**.
+## People
+- **-er, -in, -nik, -ke**: **לערער, לערערין, נודניק** a bore, **שנייַדער** tailor.
+## Abstract
+- **-keyt, -hayt, -shaft, -ung, -izm**: all **די**: **שיינקייט** beauty, **חבֿרשאַפֿט《khavershaft》** friendship.
+## Adjectives
+- **-ik, -ish, -lekh, -dik**: **מזלדיק《mazldik》** lucky, **לעבעדיק** lively.
+## Compounds
+- The last part gives the gender: **דער טיש + דאָס טוך: דאָס טישטוך** tablecloth.
+## Opposite, twice, playful
+- **um-**: **אומגליקלעך** unhappy. **shm-**: **ביכער־שמיכער!** books, schmooks!
+@tables
+T Growing words
+Part | Example | English
+-l | טישל | little table
+-ele | קינדעלע | dear little child
+-nik | נודניק | bore
+-keyt | שיינקייט | beauty
+um- | אומגליקלעך | unhappy
+@examples
+אַ הייַזל = a little house
+אַ קליין הייַזעלע = a tiny little house
+דאָס קינדעלע שלאָפֿט. = The dear little child is asleep.
+אַ ביכל מיט לידער = a little book of poems
+ער איז אַ נודניק. = He's a bore.
+דאָס טישטוך = the tablecloth
+דער ביכערשראַנק = the bookcase
+זי איז אומגליקלעך. = She's unhappy.
+אַ מזלדיקער《mazldiker》 טאָג = a lucky day
+געלט־שמעלט! = Money, who cares!
+אונדזער חבֿרשאַפֿט《khavershaft》 = our friendship
+ייִנגלעך און מיידלעך = boys and girls
+@transform
+> Smaller and smaller
+אַ הויז = a house
+אַ הייַזל = a little house
+אַ הייַזעלע = a tiny little house
+> Opposites
+גליקלעך = happy
+אומגליקלעך = unhappy
+@dialogue
+A: דאָס איז אַ שיין הייַזל! = That's a pretty little house!
+B: דאָס איז ניט קיין הייַזל, דאָס איז אַ הויז! = That's not a little house, that's a house!
+A: הויז־שמויז, די הויפּטזאַך, מע איז געזונט! = House, schmouse, the main thing is one's health!
+B: דאָס איז אמת《emes》. = That's true.
+@mistakes
+די הייַזל | דאָס הייַזל | Little ones: **דאָס**.
+דער טישטוך | דאָס טישטוך | Last part decides.
+הייַזלס | הייַזלעך | Several: **-ekh**.
+@exercises
+F אַ הייַז___ (little house) | ל | Little.
+F ___גליקלעך (unhappy) | אומ | Opposite.
+F ביכל___ (little books) | עך | Several.
+F ער איז אַ נוד___. | ניק | Bore.
+F שיינ___ (beauty) | קייט | Abstract.
+M דאָס טוך + דער טיש: | דאָס טישטוך / דער טישטוך | 1 | Last part.
+M געלט־שמעלט means: | a lot of money / money doesn't matter | 2 | Playful.
+T the little table | דאָס טישל | **-l**.
+T She's unhappy. | זי איז אומגליקלעך. | **um-**.
+B דאָס / אַ / בעטל / קינדעלע / אין / קליין / שלאָפֿט | דאָס קינדעלע שלאָפֿט אין אַ קליין בעטל. | "The little child is asleep in a small bed."
+@summary
+- **-l, -ele**: small, dear, **דאָס**, several **-ekh**.
+- **-er, -in, -nik; -keyt, -shaft, -ung; um-**.
+- Last part gives the gender; **shm-** plays.
+
+LESSON 64 | Contractions and Orthography | Common connected forms, vowel/digraph distinctions, historical spelling and standard writing.
+@intro
+Short forms, look-alike letters, and spelling in real life.
+@rules
+## Short forms
+- **ס'איז** it is, **כ'האָב** I have, **כ'וועל** I will, **מ'דאַרף** one must, **אינעם, אויפֿן**. Fine in songs and letters.
+D slots כ':ikh, I | האָב:have
+## Watch the pairs
+- **ey / ay**: **ווייס** I know, **ווייַס** white.
+## Old spelling
+- Hebrew words stay as they are. Yiddish words by sound.
+## Older and other spelling
+- Extra letters in old books, as in German: silent h, double e. Hasidic books often leave out dots and lines. All readable after a day or two.
+## In letters
+- **מייַן טייַערער חבֿר《khaver》**, end **מיט אַ האַרציקן גרוס**.
+## Final forms
+- never forget ם ן ך ף ץ.
+@tables
+T Look-alikes
+One | Other
+ווייס (I know) | ווייַס (white)
+צייל (I count) | צייַט (time)
+טאָג (day) | טעג (days)
+אייער (eggs) | אייַער (your)
+@examples
+ס'איז קאַלט. = It's cold.
+כ'האָב דיך ליב. = I love you. (song style)
+כ'וועל קומען. = I'll come. (informal)
+מ'דאַרף אַרבעטן. = One has to work. (informal)
+דער שניי איז ווייַס. = The snow is white.
+איך ווייס. = I know.
+אייַער הויז = your house (polite)
+פֿינף אייער = five eggs
+מייַן טייַערע חבֿרטע《khaverte》! = My dear friend! (letter to a woman)
+מיט אַ האַרציקן גרוס = with warm greetings
+וואָס הערט זיך? = What's new?
+שרייַב מיר אויף ייִדיש! = Write to me in Yiddish!
+@transform
+> Full and short
+איך האָב דיך ליב. = I love you.
+כ'האָב דיך ליב. = I love you. (song style)
+> ey and ay
+ווייס = I know
+ווייַס = white
+@dialogue
+A: ווי אַזוי שרייַבט מען "שבת《shabes》"? = How do you write "shabes"?
+B: מיט דרייַ אותיות《oysyes》. = With three letters.
+A: נאָר דרייַ? = Only three?
+B: שבת《shabes》 רוען די אַנדערע! = On Sabbath the others rest!
+@mistakes
+Spelling **שבת《shabes》** by sound | its old spelling | Hebrew words.
+איך ווייַס | איך ווייס | No line: ey.
+Writing **כ'האָב** in an official letter | איך האָב | Informal.
+@exercises
+F ס'___ קאַלט. | איז | It is.
+F ___'האָב דיך ליב. | ך | I, shortened.
+F איך וו___ס. (I know) | יי | Without the line.
+F דער שניי איז וו___ס. (white) | ייַ | With the line.
+M אייַער means: | your / eggs | 1 | With the line: ay.
+M The last letter of "man" is: | נ / ן | 2 | Final form.
+T five eggs | פֿינף אייער | **ey**.
+T It's cold. (short form) | ס'איז קאַלט. | **עס איז**.
+B שרייַב / ייִדיש / בריוו / אויף / אַ / מיר | שרייַב מיר אַ בריוו אויף ייִדיש! | "Write me a letter in Yiddish!"
+@summary
+- **ס'איז, כ'האָב, מ'דאַרף**: speech and songs.
+- One line changes ey to ay.
+- Older and Hasidic print look a bit different, same language.
+
+LESSON 65 | Practical Dialogues and Reading | Home, food, family, shopping, travel, stories and different registers.
+@intro
+Food, family, shopping, travel, stories: short scenes to read aloud.
+@rules
+## In the kitchen
+- **עסט, עסט! נעמט נאָך אַ ביסל!** Eat! Take a little more! Food: **ברויט, זופּ, פֿלייש, קאַרטאָפֿל, קניש, לאָקשן, חלה《khale》** Sabbath bread.
+## In the shop
+- **וויפֿל קאָסט עס? וואָס דאַרפֿט איר? גיט מיר אַ פֿונט …**
+## On the way
+- **וווּ איז די סטאַנציע? רעכץ, לינקס, גלייַך**.
+D slots גייט:go | גלייַך:straight | און דערנאָך:and then | לינקס:left
+## Family
+- **באָבע, זיידע, ברודער, שוועסטער, פֿעטער, מומע, מחותּנים《makhetonim》** the in-laws of your child.
+## Register
+- Books: **דער דאָזיקער**; home: **אָט דער**. Polite **איר**, friend **דו**.
+## Telling a story
+- verb first: **קומט אַ ייִד צום רבין《rebn》 און זאָגט …**
+@tables
+T Three places
+Place | Sentence | English
+kitchen | נעמט נאָך אַ ביסל! | Take a little more!
+shop | וואָס דאַרפֿט איר? | What do you need?
+street | גייט גלייַך! | Go straight on!
+@examples
+נעמט נאָך אַ ביסל זופּ! = Have a little more soup!
+די חלה《khale》 איז פֿריש. = The challah is fresh.
+גיט מיר אַ פֿונט קאַרטאָפֿל. = Give me a pound of potatoes.
+וווּ איז די סטאַנציע? = Where's the station?
+גייט גלייַך און דערנאָך לינקס. = Go straight on and then left.
+מייַן מומע וווינט אין ניו《Nyu》־יאָרק. = My aunt lives in New York.
+די מחותּנים《makhetonim》 קומען שבת《shabes》. = The in-laws are coming on Saturday.
+אַ בילעט קיין ווילנע《Vilne》, זייַט אַזוי גוט. = A ticket to Vilnius, please.
+קומט אַ ייִד צום רבין《rebn》 און זאָגט … = A Jew comes to the rebbe and says …
+ס'איז צו טייַער! = It's too expensive!
+דער רבי《rebe》 הערט און שווייַגט. = The rebbe listens and says nothing.
+און אָט דאָס איז די גאַנצע מעשׂה《mayse》. = And that's the whole story.
+@transform
+> Report and story
+אַ ייִד איז געקומען צום רבין《rebn》. = A Jew came to the rebbe.
+קומט אַ ייִד צום רבין《rebn》. = So a Jew comes to the rebbe.
+> Friend and stranger
+נעם נאָך אַ ביסל! = Take a little more! (a friend)
+נעמט נאָך אַ ביסל! = Take a little more! (polite)
+@dialogue
+A: רבי《rebe》, מייַן שטוב איז צו קליין! = Rebbe, my home is too small!
+B: נעם אַרייַן די ציג. = Take the goat in.
+A: רבי《rebe》, איצט איז נאָך ערגער! = Rebbe, now it's even worse!
+B: נעם אַרויס די ציג. = Take the goat out.
+A: אַ דאַנק, רבי《rebe》! איצט איז דאָ אַזוי פֿיל אָרט! = Thank you, Rebbe! Now there's so much room!
+@mistakes
+גיב מיר אַ פֿונט to a shopkeeper you don't know | גיט מיר אַ פֿונט | Polite.
+אַ ייִד קומט is fine, but a joke starts | קומט אַ ייִד | Verb first.
+אַ בילעט צו ווילנע《Vilne》 | אַ בילעט קיין ווילנע《Vilne》 | Towns.
+@exercises
+F נעמט ___ אַ ביסל! (more) | נאָך | Still more.
+F גייט ___! (straight) | גלייַך | Way.
+F אַ בילעט ___ ווילנע《Vilne》 | קיין | Towns.
+F ___ אַ ייִד צום רבין《rebn》 … (comes) | קומט | Verb first.
+M In a shop you hear: | וואָס דאַרפֿט איר? / וואָס האָסטו געחלומט《gekholemt》? | 1 | What do you need?
+M מומע is: | an aunt / a mother | 1 | **מאַמע**: mother.
+M The sentence אָט דער מאַן is: | very bookish / everyday | 2 | Bookish: **דער דאָזיקער**.
+T Where's the station? | וווּ איז די סטאַנציע? | **די**.
+T It's too expensive. | עס איז צו טייַער. | Or **ס'איז**.
+B רעכץ / און / גייט / גלייַך / דערנאָך | גייט גלייַך און דערנאָך רעכץ. | "Go straight on and then right."
+R קומט אַ ייִד צום רבין《rebn》. זאָגט ער: מייַן שטוב איז צו קליין. דער רבי《rebe》 טראַכט אַ ביסל און זאָגט: נעם אַרייַן די ציג! | A Jew comes to the rebbe. He says: my home is too small. The rebbe thinks a little and says: take the goat in! | The start of a famous tale.
+@summary
+- Kitchen: **עסט, נעמט נאָך**; shop: **וויפֿל קאָסט, גיט מיר**; way: **גלייַך, לינקס, רעכץ**.
+- Stories: verb first.
+- **איר** for strangers.
+
+LESSON 66 | Putting Everything Together | Use case, pronouns, modal verbs, past, conditional and clauses in natural conversation.
+@intro
+Cases, endings, past, would, **וואָס**: the whole course in one conversation.
+@rules
+## Check list
+- 1. Verb second, never at the end. 2. **דעם מאַן, דער פֿרוי**. 3. **אַ גוטער, דעם גוטן**. 4. **ניט קיין**. 5. **האָב / בין** + participle. 6. **וואָלט** + participle. 7. **וואָס** with its echo. 8. **זיך** for all. 9. every preposition + dative.
+## A sentence grows
+D slots ווען איך וואָלט געהאַט צייַט,:condition | וואָלט:verb | איך:subject | אים געגעבן דאָס בוך:the rest
+## Next
+- Songs, stories by Sholem Aleichem, the Yiddish news online, and a table with people around it.
+## A last word
+- **אַ שיינעם דאַנק און זייַט געזונט!**
+@tables
+T One idea, many forms
+Form | Yiddish
+present | איך גיב אים עס.
+negative | איך גיב אים עס ניט.
+past | איך האָב אים עס געגעבן.
+future | איך וועל אים עס געבן.
+would | איך וואָלט אים עס געגעבן.
+command | גיב אים עס!
+@examples
+ווען איך וואָלט געוווּסט, אַז דו קומסט, וואָלט איך געבאַקן אַ לעקעך. = If I had known you were coming, I'd have baked a cake.
+דער אַלטער מאַן, וואָס וווינט דאָ, איז מייַן זיידע. = The old man who lives here is my grandfather.
+ווען מיר זייַנען געקומען, האָבן זיי שוין געגעסן. = When we came, they had already eaten.
+איך האָב אים נאָך ניט געזען. = I haven't seen him yet.
+זי האָט געזאָגט, אַז זי האָט ניט קיין צייַט. = She said she had no time.
+מיר פֿלעגן רעדן ייִדיש מיט דער באָבען. = We used to speak Yiddish with Grandma.
+כאָטש עס האָט גערעגנט, איז ער געקומען. = Although it was raining, he came.
+וואָלט איר מיר געקענט העלפֿן? = Could you help me? (polite)
+קיינער האָט מיר גאָרניט געזאָגט. = Nobody told me anything.
+לאָמיר טרינקען אַ גלאָז טיי! = Let's have a glass of tea!
+דאָס בוך, וואָס דו האָסט מיר געגעבן, איז זייער גוט. = The book you gave me is very good.
+איצט רעדסטו שוין ייִדיש! = Now you do speak Yiddish!
+@transform
+> The whole journey
+איך זע דעם ייִנגל. = I see the boy.
+איך גיב אים דאָס בוך. = I give him the book.
+איך גיב אים עס. = I give it to him.
+איך האָב אים דאָס בוך געגעבן. = I gave him the book.
+איך וועל אים דאָס בוך געבן. = I will give him the book.
+איך וואָלט אים דאָס בוך געגעבן. = I would give him the book.
+> Main, clause
+ער קומט ניט. = He isn't coming.
+זי ווייסט, אַז ער קומט ניט. = She knows he isn't coming.
+@dialogue
+A: שלום־עליכם《sholem-aleykhem》! איך האָב געהערט, אַז איר האָט געקויפֿט אַ הויז. = Hello! I heard you've bought a house.
+B: עליכם־שלום《aleykhem-sholem》! יאָ, אַ קליין הייַזל בייַם ים《yam》. איר זאָלט קומען צו גאַסט! = Hello! Yes, a little house by the sea. You should come and visit!
+A: ווען איך וואָלט געהאַט צייַט, וואָלט איך מאָרגן געקומען. = If I had time, I'd come tomorrow.
+B: טאָ קומט שבת《shabes》! מע וועט עסן און זינגען. = Then come on Saturday! We'll eat and sing.
+A: אַ שיינעם דאַנק! = Thank you very much!
+@mistakes
+ווען איך בין געקומען, זי האָט געגעסן. | ווען איך בין געקומען, האָט זי געגעסן. | Verb second.
+איך האָב קיין געלט. | איך האָב ניט קיין געלט. | Both parts.
+מיט די אַלטע פֿרוי | מיט דער אַלטער פֿרוי | Dative.
+@exercises
+F דער מאַן, ___ וווינט דאָ, איז מייַן זיידע. | וואָס | Who.
+F איך האָב ___ קיין געלט. | ניט | Both parts.
+F איך רעד מיט ___ אַלטער פֿרוי. | דער | Dative.
+F ווען איך וואָלט ___ צייַט, וואָלט איך געקומען. | געהאַט | Participle.
+F זי ___ געקומען שפּעט. | איז | Movement.
+M Which is right? | איך ווייס, אַז ער קראַנק איז. / איך ווייס, אַז ער איז קראַנק. | 2 | No verb at the end.
+M "I used to sing": | איך פֿלעג זינגען. / איך וואָלט זינגען. | 1 | Habit.
+T I haven't seen her yet. | איך האָב זי נאָך ניט געזען. | Pronoun after the helper.
+T Let's drink tea! | לאָמיר טרינקען טיי! | **לאָמיר**.
+B מיר / דער / מיט / באָבען / ייִדיש / רעדן / פֿלעגן | מיר פֿלעגן רעדן ייִדיש מיט דער באָבען. | "We used to speak Yiddish with Grandma."
+R איך וווין אין אַ קליינער שטאָט בייַם ים《yam》. אין דער פֿרי טרינק איך טיי און לייען אַ בוך. אויב איר וועט קומען, וועלן מיר רעדן ייִדיש. זייַט געזונט! | I live in a small town by the sea. In the morning I drink tea and read a book. If you come, we'll speak Yiddish. Be well! | Everything together. Mazl-tov!
+@summary
+- Verb second, dative after every preposition, **ניט קיין**, **וואָלט** + participle.
+- Now read, sing and talk. **זייַ געזונט און שטאַרק!** Be healthy and strong!

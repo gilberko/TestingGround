@@ -1,0 +1,1005 @@
+PART 5 | Conditionals, Wishes and Advanced Grammar | Upper intermediate
+
+LESSON 56 | Conditional Present | Ville/skulle + infinitive, polite hypothetical requests and context.
+@intro
+I would, I could, I should: Danish uses the past of the modals.
+@rules
+## Would: ville
+D slots Jeg:I | ville:would | gå:go
+- **Jeg ville gerne hjælpe.** I'd like to help. **Det ville være dejligt.** That would be lovely.
+## Could, should
+- **Du kunne spørge Anna. Du burde sove. Du skulle prøve det!** You should try it!
+## Would you?
+- **Ville du gøre det?**
+## If I were you
+- **Hvis jeg var dig, ville jeg vente.**
+## Polite
+- **Jeg ville høre, om …** I wanted to ask whether … **Kunne man få en kop kaffe?**
+## Same form as the past
+- **Han ville ikke.** He didn't want to. The context decides.
+@tables
+T Real and imagined
+Real | Imagined
+Jeg vil hjælpe. I want to help. | Jeg ville hjælpe. I would help.
+Du kan ringe. You can ring. | Du kunne ringe. You could ring.
+Du skal prøve. You have to try. | Du skulle prøve. You should try.
+@examples
+Jeg ville gerne hjælpe. = I'd like to help.
+Det ville være dejligt. = That would be lovely.
+Hvad ville du gøre? = What would you do?
+Jeg ville give ham den. = I would give it to him.
+Du burde sove mere. = You ought to sleep more.
+Du skulle prøve det! = You should try it!
+Vi kunne tage toget. = We could take the train.
+Det ville jeg aldrig gøre. = I would never do that.
+Jeg ville høre, om I har et ledigt bord. = I wanted to ask whether you have a free table.
+Hvis jeg var dig, ville jeg vente. = If I were you, I'd wait.
+Hun ville ikke synes om det. = She wouldn't like it.
+Kunne man få en kop kaffe? = Could one have a cup of coffee?
+@transform
+> Give, would give
+Jeg giver ham den. = I give it to him.
+Jeg ville give ham den. = I would give it to him.
+> Real and imagined
+Vi kan tage toget. = We can take the train.
+Vi kunne tage toget. = We could take the train.
+@dialogue
+A: Hvad ville du gøre med en million? = What would you do with a million?
+B: Jeg ville købe et sommerhus. = I'd buy a summer house.
+A: Ville du invitere mig? = Would you invite me?
+B: Du kunne slå græsset! = You could mow the lawn!
+@mistakes
+Jeg ville at hjælpe. | Jeg ville hjælpe. | No **at**.
+Jeg vil hjælpe, hvis jeg kunne. | Jeg ville hjælpe, hvis jeg kunne. | Imagined: **ville**.
+Du burdede sove. | Du burde sove. | **bør: burde**.
+@exercises
+F Jeg ___ gerne hjælpe. (would) | ville | Past form.
+F Du ___ sove mere. (ought to) | burde | Advice.
+F Vi ___ tage toget. (could) | kunne | Possibility.
+F Hvad ville du ___? (do) | gøre | Infinitive.
+M "I would never do that": | Det vil jeg aldrig gøre. / Det ville jeg aldrig gøre. | 2 | Imagined.
+M "You should try it!" (a tip): | Du skulle prøve det! / Du skal prøvet det! | 1 | **skulle**.
+T That would be nice. (use **rart**) | Det ville være rart. | **ville være**.
+T What would you do? (one person) | Hvad ville du gøre? | **ville**.
+B bestille / gerne / et / jeg / bord / ville | Jeg ville gerne bestille et bord. | "I'd like to book a table."
+@summary
+- **ville, kunne, skulle, burde** + infinitive.
+- Same form as the past: look at the context.
+- **Hvis jeg var dig, ville jeg …**
+
+LESSON 57 | Conditional Past | Ville/skulle have/være + participle and unrealized past.
+@intro
+I would have come: **ville have** or **ville være** plus a participle.
+@rules
+## Form
+D slots Jeg:I | ville:would | have:have | gjort:done | det:it
+- Going, becoming: **ville være kommet, ville være blevet**.
+## Could have, should have
+- **Du kunne have ringet! Du skulle have sagt det! Jeg burde have vidst det.**
+## Not
+- **Jeg ville ikke have gjort det.**
+## Spoken shortcut
+- **havde** alone: **Så havde jeg gjort det anderledes.** I'd have done it differently.
+## Heard
+- **have** shrinks to a weak "ha"; in writing always **have**.
+@tables
+T Would and would have
+Would | Would have
+ville sige | ville have sagt
+ville komme | ville være kommet
+kunne ringe | kunne have ringet
+skulle vente | skulle have ventet
+@examples
+Jeg ville have hjulpet dig. = I would have helped you.
+Hun ville være kommet. = She would have come.
+Du kunne have ringet! = You could have rung!
+Du skulle have sagt det! = You should have said so!
+Jeg burde have vidst det. = I ought to have known.
+Det ville have været bedre. = It would have been better.
+Vi ville ikke have fundet det uden dig. = We wouldn't have found it without you.
+Hvad ville du have gjort? = What would you have done?
+Jeg skulle ikke have spist så meget. = I shouldn't have eaten so much.
+Det kunne være gået galt! = It could have gone wrong!
+Hun ville gerne have været læge. = She'd have liked to be a doctor.
+De ville have elsket det. = They'd have loved it.
+@transform
+> Would, would have
+Jeg ville hjælpe. = I would help.
+Jeg ville have hjulpet. = I would have helped.
+> Tip, reproach
+Du skulle ringe til ham. = You should ring him.
+Du skulle have ringet til ham. = You should have rung him.
+@dialogue
+A: Du skulle have set hans ansigt! = You should have seen his face!
+B: Hvad sagde han? = What did he say?
+A: Ingenting. Han kunne have sagt tak! = Nothing. He could have said thank you!
+B: For en sten? = For a stone?
+@mistakes
+Du skulle haft sagt det. | Du skulle have sagt det. | **have** + participle.
+Hun ville have kommet. | Hun ville være kommet. | **komme**: **være**.
+Jeg ville har gjort det. | Jeg ville have gjort det. | Infinitive after **ville**.
+@exercises
+F Jeg ville ___ hjulpet dig. | have | Infinitive.
+F Hun ville ___ kommet. | være | **komme**.
+F Du skulle have s___ det! (said) | agt | Participle.
+F Du ___ have ringet! (could) | kunne | Reproach.
+M "It would have been better": | Det ville have været bedre. / Det ville været bedre. | 1 | With **have**.
+M "I shouldn't have said it": | Jeg skulle ikke sige det. / Jeg skulle ikke have sagt det. | 2 | Past.
+T I ought to have known. | Jeg burde have vidst det. | **burde have**.
+T You should have rung! (one person) | Du skulle have ringet! | **skulle have**.
+B huset / aldrig / vi / have / ville / fundet | Vi ville aldrig have fundet huset. | "We would never have found the house."
+@summary
+- **ville / kunne / skulle / burde have** + participle; **være** with going and becoming.
+- Spoken: **så havde jeg …**
+
+LESSON 58 | Real Conditionals | Hvis + present and future/ordinary consequences.
+@intro
+If it rains, we'll stay at home. Real conditions with **hvis**.
+@rules
+## Pattern
+D slots Hvis det regner,:if it rains | bliver:stay | vi:we | hjemme:at home
+- Present in both parts. No **vil** after **hvis**, unless "want": **Hvis du vil…**
+## Result first
+- **Vi bliver hjemme, hvis det regner.**
+## Not
+- **Hvis du ikke skynder dig, …** subordinate order.
+## Without hvis
+- Verb first: **Regner det, bliver vi hjemme.** Written style.
+## Others
+- **medmindre** unless, **ellers** or else, **i tilfælde af at** in case, **så længe** as long as, **bare** provided: **Bare du er glad.**
+## så
+- May pick up the result: **Hvis du vil, så kan vi gå.**
+@tables
+T Condition and result
+Condition | Result
+Hvis du vil, | kan vi gå.
+Hvis han ringer, | så sig det!
+Hvis ikke du kommer, | går jeg alene.
+@examples
+Hvis det regner, bliver vi hjemme. = If it rains, we'll stay at home.
+Kom, hvis du har lyst! = Come if you feel like it!
+Hvis du ikke skynder dig, kommer vi for sent. = If you don't hurry, we'll be late.
+Skynd dig, ellers går jeg! = Hurry up, or else I'll go!
+Hvis du ser Anna, så hils! = If you see Anna, say hello!
+Vi går en tur, medmindre det regner. = We'll go for a walk unless it rains.
+Regner det, bliver vi hjemme. = Should it rain, we'll stay at home. (written)
+Hvad gør vi, hvis han ikke kommer? = What do we do if he doesn't come?
+Hvis jeg drikker kaffe om aftenen, kan jeg ikke sove. = If I drink coffee in the evening, I can't sleep.
+Du må gerne låne den, bare du passer på den. = You may borrow it as long as you look after it.
+Hvis du spørger mig, er det for dyrt. = If you ask me, it's too expensive.
+Tag en jakke med, hvis det bliver koldt. = Take a jacket in case it gets cold.
+@transform
+> Two sentences, one
+Måske regner det. Så bliver vi hjemme. = Maybe it'll rain. Then we'll stay at home.
+Hvis det regner, bliver vi hjemme. = If it rains, we'll stay at home.
+> Yes and no
+Hvis du kommer, laver jeg mad. = If you come, I'll cook.
+Hvis du ikke kommer, bestiller jeg pizza. = If you don't come, I'll order pizza.
+@dialogue
+A: Hvis det bliver godt vejr, tager vi til stranden. = If the weather's good, we'll go to the beach.
+B: Og hvis det regner? = And if it rains?
+A: Så tager vi også til stranden. Vi bor i Danmark! = Then we'll go to the beach as well. We live in Denmark!
+B: Jeg tager en paraply med. = I'll take an umbrella.
+@mistakes
+Hvis det vil regne, | Hvis det regner, | Present.
+Hvis det regner, vi bliver hjemme. | Hvis det regner, bliver vi hjemme. | Verb second.
+Hvis du skynder dig ikke, | Hvis du ikke skynder dig, | **ikke** before the verb.
+@exercises
+F ___ det regner, bliver vi hjemme. | Hvis | If.
+F Skynd dig, ___ går jeg! | ellers | Or else.
+F Vi går en tur, ___ det regner. (unless) | medmindre | Except if.
+F Hvis han kommer, ___ vi. (eat) | spiser | Verb after the clause.
+M "if you want to": | hvis du vil / hvis du ville have | 1 | Wanting: **vil** is fine.
+M Which is right? | Hvis han kommer ikke, … / Hvis han ikke kommer, … | 2 | Subordinate order.
+T If you're tired, go home! (one person) | Hvis du er træt, så gå hjem! | **så** is optional.
+T If it doesn't rain, we'll go for a walk. | Hvis det ikke regner, går vi en tur. | **ikke** before **regner**.
+B så / hils / Anna / hvis / du / hende / ser | Hvis du ser Anna, så hils hende! | "If you see Anna, say hello to her!"
+@summary
+- **hvis** + present, result with the verb first.
+- **ellers, medmindre, bare, så længe**.
+- **ikke** before the verb after **hvis**.
+
+LESSON 59 | Hypothetical Conditions | Hvis + past, ville + infinitive, and contextual nonreal situations.
+@intro
+If I had time, I would: past plus **ville**, just as in English.
+@rules
+## Pattern
+D slots Hvis jeg havde tid,:if I had time | ville:would | jeg:I | komme:come
+## Past, not would, after hvis
+- **Hvis jeg var rig**, never "hvis jeg ville være rig".
+## var for everybody
+- **hvis jeg var dig, hvis han var her**.
+## Without hvis
+- **Havde jeg tid, ville jeg komme.** (written)
+## Other modals
+- **Hvis du ville, kunne du.** If you wanted to, you could.
+## Suppose
+- **Tænk, hvis …!** Imagine if …! **Hvad nu hvis …?** What if …?
+@tables
+T Real and imagined
+Real | Imagined
+Hvis jeg har tid, kommer jeg. | Hvis jeg havde tid, ville jeg komme.
+Hvis hun er her, spørger jeg. | Hvis hun var her, ville jeg spørge.
+@examples
+Hvis jeg havde tid, ville jeg give ham den. = If I had time, I would give it to him.
+Hvis jeg var rig, ville jeg rejse. = If I were rich, I'd travel.
+Hvis jeg var dig, ville jeg vente. = If I were you, I'd wait.
+Hvad ville du gøre, hvis du vandt? = What would you do if you won?
+Hvis jeg vidste det, ville jeg sige det. = If I knew, I'd say so.
+Hvis du boede her, kunne vi ses hver dag. = If you lived here, we could see each other every day.
+Vi ville være glade, hvis du kom. = We'd be glad if you came.
+Havde jeg en bil, ville jeg køre dig hjem. = If I had a car, I'd drive you home. (written)
+Tænk, hvis det var sandt! = Imagine if it were true!
+Hvad nu hvis han ikke kommer? = What if he doesn't come?
+Hvis det ikke regnede, ville vi gå en tur. = If it weren't raining, we'd go for a walk.
+Hvis du spurgte ham, ville han hjælpe. = If you asked him, he'd help.
+@transform
+> Real, imagined
+Hvis jeg har tid, giver jeg ham den. = If I have time, I'll give it to him.
+Hvis jeg havde tid, ville jeg give ham den. = If I had time, I would give it to him.
+> Fact, dream
+Jeg har ingen bil. = I have no car.
+Hvis jeg havde en bil, ville jeg rejse. = If I had a car, I'd travel.
+@dialogue
+A: Hvis du kunne bo hvor som helst, hvor ville du så bo? = If you could live anywhere, where would you live?
+B: På en lille ø. = On a small island.
+A: Hvad ville du savne? = What would you miss?
+B: Internettet! = The internet!
+@mistakes
+Hvis jeg ville have tid, … for "if I had" | Hvis jeg havde tid, … | Past after **hvis**.
+Hvis jeg havde tid, jeg ville komme. | Hvis jeg havde tid, ville jeg komme. | Verb second.
+Hvis jeg er dig, | Hvis jeg var dig, | Imagined: past.
+@exercises
+F Hvis jeg ___ rig, ville jeg rejse. | var | Past.
+F Hvis jeg havde tid, ___ jeg komme. | ville | Would.
+F Hvis du b___ her, kunne vi ses. (lived) | oede | Past.
+F Hvad ville du gøre, hvis du v___? (won) | andt | **vinde: vandt**.
+M After **hvis** (imagined): | the past / **ville** | 1 | As in English.
+M "If I knew": | Hvis jeg ved det / Hvis jeg vidste det | 2 | Past.
+T If I were you, I'd wait. (one person) | Hvis jeg var dig, ville jeg vente. | **var dig**.
+T If she were here, I'd ask. | Hvis hun var her, ville jeg spørge. | Past, **ville**.
+B ville / hvis / jeg / tomater / en / dyrke / havde / jeg / have | Hvis jeg havde en have, ville jeg dyrke tomater. | "If I had a garden, I'd grow tomatoes."
+@summary
+- **hvis** + past, **ville** + subject + infinitive.
+- **Hvis jeg var dig …**
+- Written: **Havde jeg tid, …**
+
+LESSON 60 | Unreal Past Conditions | Hvis + past perfect and ville have/være + participle; mixed conditions.
+@intro
+If I had known, I would have come: too late now.
+@rules
+## Pattern
+D slots Hvis jeg havde vidst det,:if I had known | ville:would | jeg:I | være kommet:have come
+## Spoken: havde twice
+- **Hvis jeg havde vidst det, havde jeg ringet.** Very common.
+## Mixed
+- Past cause, result now: **Hvis jeg havde sovet, ville jeg ikke være træt nu.**
+## Without hvis
+- **Havde jeg vidst det, …**
+## But for
+- **Uden dig var det aldrig gået.** Without you it would never have worked.
+## Nearly
+- **Jeg havde nær glemt det!** I almost forgot!
+@tables
+T Three levels
+Level | Condition | Result
+real | Hvis jeg har tid, | kommer jeg.
+imagined | Hvis jeg havde tid, | ville jeg komme.
+too late | Hvis jeg havde haft tid, | ville jeg være kommet.
+@examples
+Hvis jeg havde vidst det, ville jeg være kommet. = If I had known, I'd have come.
+Hvis jeg havde vidst det, havde jeg ringet. = If I had known, I'd have rung. (spoken)
+Hvis vi var gået før, havde vi nået toget. = If we had left earlier, we'd have caught the train.
+Hvis du havde spurgt, ville jeg have hjulpet. = If you had asked, I'd have helped.
+Hvis jeg havde sovet, ville jeg ikke være træt nu. = If I had slept, I wouldn't be tired now.
+Havde jeg haft penge, ville jeg have købt den. = Had I had money, I'd have bought it.
+Uden dig var det aldrig gået. = Without you it would never have worked.
+Jeg havde nær glemt det! = I almost forgot!
+Hvis det ikke havde regnet, var vi gået en tur. = If it hadn't rained, we'd have gone for a walk.
+Hvad ville du have sagt, hvis han havde spurgt? = What would you have said if he had asked?
+Hvis hun ikke var flyttet, ville vi stadig være naboer. = If she hadn't moved, we'd still be neighbours.
+Det var ikke sket, hvis du havde hørt efter. = It wouldn't have happened if you had listened.
+@transform
+> Fact, unreal
+Jeg vidste det ikke, så jeg kom ikke. = I didn't know, so I didn't come.
+Hvis jeg havde vidst det, ville jeg være kommet. = If I had known, I'd have come.
+> Now, too late
+Hvis jeg havde tid, ville jeg komme. = If I had time, I'd come.
+Hvis jeg havde haft tid, ville jeg være kommet. = If I had had time, I'd have come.
+@dialogue
+A: Hvorfor sagde du ikke, at du var syg? = Why didn't you say you were ill?
+B: Hvis jeg havde sagt det, var du kommet. = If I had, you'd have come.
+A: Selvfølgelig! Med suppe! = Of course! With soup!
+B: Netop. Du kan ikke lave mad! = Exactly. You can't cook!
+@mistakes
+Hvis jeg vidste det, for a finished past | Hvis jeg havde vidst det, | Past perfect.
+Hvis jeg ville have vidst det, | Hvis jeg havde vidst det, | No **ville** after **hvis**.
+ville jeg have kommet | ville jeg være kommet | **komme**: **være**.
+@exercises
+F Hvis jeg ___ vidst det, … | havde | Past perfect.
+F … ville jeg ___ kommet. | være | **komme**.
+F Hvis du havde s___, ville jeg have hjulpet. (asked) | purgt | Participle.
+F Jeg havde ___ glemt det! (almost) | nær | Nearly.
+M Spoken Danish often says: | … havde jeg ringet. / … ville jeg har ringet. | 1 | **havde** twice.
+M "If I had slept, I wouldn't be tired now" is: | a mixed condition / a real condition | 1 | Past cause, result now.
+T If you had asked, I'd have come. (one person) | Hvis du havde spurgt, ville jeg være kommet. | **være kommet**.
+T If it hadn't rained, we'd have gone home. | Hvis det ikke havde regnet, var vi gået hjem. | Or **ville vi være gået hjem**.
+B haft / havde / jeg / hvis / den / havde / købt / penge / jeg | Hvis jeg havde haft penge, havde jeg købt den. | "If I'd had money, I'd have bought it."
+@summary
+- **hvis** + **havde / var** + participle; **ville have / være** + participle.
+- Spoken **havde … havde**.
+- Mixed: **… ville jeg ikke være træt nu**.
+
+LESSON 61 | Wishes, Hopes and Regrets | Jeg ville ønske, jeg håber, gid, hvis bare and gerne.
+@intro
+I hope, I wish, if only. And the friendly word **gerne**.
+@rules
+## Hope
+- **Jeg håber, (at) du kommer. Forhåbentlig** hopefully.
+## Wish: past
+D slots Jeg ville ønske,:I wish | (at) jeg:that I | havde:had | tid:time
+- **Gid jeg havde tid! Bare jeg havde tid!** If only!
+## Too late
+- **Gid jeg havde vidst det! Bare jeg ikke havde sagt det!**
+## Regret
+- **Jeg fortryder, at … Det er synd, at …** it's a pity. **Desværre** unfortunately.
+## gerne
+- Willingly: **Jeg vil gerne**, **Ja, gerne!** **Jeg læser gerne.** I like reading. Prefer: **hellere, helst**: **Jeg vil hellere have te.**
+## Good wishes
+- **Tillykke!** congratulations. **God bedring! God tur! God weekend! Held og lykke!** good luck.
+@tables
+T Possible or not?
+Kind | Danish | English
+possible | Jeg håber, han kommer. | I hope he comes.
+not now | Bare han var her! | If only he were here!
+too late | Gid han var kommet! | If only he had come!
+@examples
+Jeg håber, du får det bedre. = I hope you feel better.
+Forhåbentlig regner det ikke. = Hopefully it won't rain.
+Jeg ville ønske, at jeg kunne synge. = I wish I could sing.
+Bare det var fredag! = If only it were Friday!
+Gid jeg havde vidst det! = If only I had known!
+Det er synd, at du ikke kan komme. = It's a pity you can't come.
+Jeg fortryder, at jeg solgte bilen. = I regret selling the car.
+Jeg vil hellere have te. = I'd rather have tea.
+Helst i dag. = Preferably today.
+Tillykke med fødselsdagen! = Happy birthday!
+God bedring! = Get well soon!
+Held og lykke! = Good luck!
+@transform
+> Fact, wish
+Jeg har ikke tid. = I don't have time.
+Bare jeg havde tid! = If only I had time!
+> Hope, wish, regret
+Jeg håber, hun kommer. = I hope she comes.
+Bare hun kom! = If only she would come!
+Gid hun var kommet! = If only she had come!
+@dialogue
+A: Bare det var sommer! = If only it were summer!
+B: Det ER sommer. = It IS summer.
+A: Jeg ville ønske, at det var varmt. = I wish it were warm.
+B: Så skal du flytte! = Then you'll have to move!
+@mistakes
+Jeg ville ønske, jeg har tid. | Jeg ville ønske, jeg havde tid. | Wish: past.
+Jeg gerne læser. | Jeg læser gerne. | After the verb.
+Jeg vil mere gerne have te. | Jeg vil hellere have te. | **gerne, hellere, helst**.
+@exercises
+F Jeg ___, du kommer. (hope) | håber | Possible.
+F Bare jeg ___ tid! (had) | havde | Past.
+F Jeg vil ___ have te. (rather) | hellere | More gladly.
+F ___ med fødselsdagen! | Tillykke | Congratulations.
+F Det er ___, at du ikke kan komme. | synd | A pity.
+M "I wish I could sing": | Jeg ville ønske, jeg kunne synge. / Jeg håber, jeg kan sang. | 1 | Wish: past.
+M "If only I had known!": | Gid jeg vidste det! / Gid jeg havde vidst det! | 2 | Too late.
+T I hope it doesn't rain. | Jeg håber, det ikke regner. | **at** may go.
+T I'd rather have coffee. | Jeg vil hellere have kaffe. | **hellere**.
+B ville / jeg / var / ønske / du / at / her | Jeg ville ønske, at du var her. | "I wish you were here."
+@summary
+- **Jeg håber …; Jeg ville ønske / Bare / Gid** + past.
+- Too late: **havde** + participle.
+- **gerne, hellere, helst; Tillykke! God bedring!**
+
+LESSON 62 | Passive Voice with Blive | Blive forms + participle, agent with af and tense formation.
+@intro
+The house was built, the letter is being sent: the passive with **blive**.
+@rules
+## Form
+D slots Huset:the house | blev:was | bygget:built | af:by | min far:my father
+- **bliver** (present), **blev** (past), **er blevet** (perfect), after modals mostly the **-s** form of the next lesson.
+## By: af
+- **Bogen blev skrevet af en kvinde.**
+## When?
+- A single event: **Han blev kørt på hospitalet.**
+## Active is shorter
+- **Nogen har stjålet min cykel. / Min cykel er blevet stjålet.**
+## Different: blive = become
+- **Han blev læge.**
+## Born, made
+- **Jeg er født i Ribe.** The state uses **er** (lesson 64).
+@tables
+T Tenses of the passive
+Time | Danish | English
+present | Huset bliver malet. | The house is being painted.
+past | Huset blev malet. | The house was painted.
+perfect | Huset er blevet malet. | The house has been painted.
+@examples
+Huset blev bygget i 1900. = The house was built in 1900.
+Bogen blev skrevet af en kvinde. = The book was written by a woman.
+Min cykel er blevet stjålet. = My bike has been stolen.
+Han blev kørt på hospitalet. = He was driven to hospital.
+Vi bliver hentet klokken otte. = We're being picked up at eight.
+Blev du inviteret? = Were you invited?
+Hun blev valgt. = She was elected.
+Døren blev ikke lukket. = The door wasn't closed.
+Filmen er blevet set af mange. = The film has been seen by many.
+Jeg blev spurgt om vej. = I was asked for directions.
+Bilen bliver repareret i dag. = The car is being repaired today.
+Tyven blev fanget. = The thief was caught.
+@transform
+> Active, passive
+Min far byggede huset. = My father built the house.
+Huset blev bygget af min far. = The house was built by my father.
+> Present, past, perfect
+Det bliver gjort. = It's being done.
+Det blev gjort. = It was done.
+Det er blevet gjort. = It has been done.
+@dialogue
+A: Hvor er din cykel? = Where's your bike?
+B: Den er blevet stjålet. = It's been stolen.
+A: Igen? = Again?
+B: Ja, og den nye blev købt i går! = Yes, and the new one was bought yesterday!
+@mistakes
+Huset var bygget i 1900. for the event | Huset blev bygget i 1900. | Event: **blev**.
+skrevet ved en kvinde | skrevet af en kvinde | By: **af**.
+Min cykel har blevet stjålet. | Min cykel er blevet stjålet. | **blive** with **er**.
+@exercises
+F Huset ___ bygget i 1900. | blev | Event, past.
+F Bogen blev skrevet ___ en kvinde. | af | By.
+F Min cykel ___ blevet stjålet. | er | Perfect.
+F Vi ___ hentet klokken otte. (present) | bliver | Present.
+M "He became a doctor": | Han blev læge. / Han blev lægt. | 1 | Become.
+M "The car is being repaired": | Bilen er repareret. / Bilen bliver repareret. | 2 | Going on.
+T The thief was caught. | Tyven blev fanget. | Event.
+T Were you invited? (one person) | Blev du inviteret? | Verb first.
+B bygget / af / min / huset / blev / farfar | Huset blev bygget af min farfar. | "The house was built by my grandfather."
+@summary
+- **bliver, blev, er blevet** + participle; **af** by.
+- For single events.
+- **blive** alone: become, stay.
+
+LESSON 63 | S-passive and Lexical -s | Bygges, sælges, modal/passive contexts and reciprocal/deponent forms such as mødes and synes.
+@intro
+**Sælges!** For sale. The short passive is just an **-s** on the verb.
+@rules
+## Form
+- Infinitive or present: **-s** instead of **-r**: **bygge: bygges, sælge: sælges**. Past **-edes, -tes** mostly in writing: **solgtes**.
+D slots Her:here | tales:is spoken | dansk:Danish
+## Use
+- Signs, rules, recipes, habits: **Døren lukkes automatisk.** After modals: **Det skal gøres. Det kan købes her.**
+## bliver or -s?
+- One event: **blev solgt**. General: **sælges**.
+## Verbs that only have -s
+- **synes** think, find; **findes** exist; **lykkes** succeed; **trives** thrive; **mødes, ses**.
+## synes, tro, tænke
+- **synes**: opinion: **Jeg synes, den er god.** **tro**: believe, not sure: **Jeg tror, han kommer.** **tænke**: use your head.
+@tables
+T Two passives
+-s | blive
+Her sælges is. | Huset blev solgt i går.
+Det skal gøres nu. | Det blev gjort.
+rules, general | one event
+@examples
+Her tales dansk. = Danish is spoken here.
+Hus sælges. = House for sale.
+Det skal gøres i dag. = It has to be done today.
+Billetter kan købes i kiosken. = Tickets can be bought at the kiosk.
+Døren lukkes automatisk. = The door is closed automatically.
+Kartoflerne koges i tyve minutter. = The potatoes are boiled for twenty minutes.
+Jeg synes, filmen er god. = I think the film is good.
+Jeg tror, han er hjemme. = I think he's at home.
+Det lykkedes! = It worked!
+Der findes mange slags ost. = There are many kinds of cheese.
+Det må ikke glemmes. = It mustn't be forgotten.
+Hvad synes du? = What do you think?
+@transform
+> People, passive
+Man taler dansk her. = People speak Danish here.
+Her tales dansk. = Danish is spoken here.
+> Event and rule
+Bilen blev vasket. = The car was washed.
+Bilen skal vaskes. = The car has to be washed.
+@dialogue
+A: Hvad synes du om suppen? = What do you think of the soup?
+B: Jeg synes, den mangler salt. = I think it needs salt.
+A: Jeg tror, der er salt i skabet. = I think there's salt in the cupboard.
+B: Og suppen skal koges lidt mere! = And the soup needs to be cooked a bit more!
+@mistakes
+Jeg tror, filmen er god. after seeing it | Jeg synes, filmen er god. | Opinion: **synes**.
+Det skal gør. | Det skal gøres. | Passive: **-s**.
+Her talers dansk. | Her tales dansk. | **-s** instead of **-r**.
+@exercises
+F Her tale___ dansk. | s | Passive.
+F Det skal gør___ i dag. | es | After a modal.
+F Jeg ___, filmen er god. (opinion) | synes | I've seen it.
+F Jeg ___, han er hjemme. (not sure) | tror | Believe.
+F Der find___ mange sprog. | es | Exist.
+M On a sign: | Hus blev solgt / Hus sælges | 2 | General: **-s**.
+M "It worked!": | Det lykkedes! / Det lykkede! | 1 | Always with **-s**.
+T What do you think? (opinion, one person) | Hvad synes du? | **synes**.
+T Tickets can be bought here. | Billetter kan købes her. | After **kan**.
+B jeg / synes / at / et / sprog / er / dansk / smukt | Jeg synes, at dansk er et smukt sprog. | "I think Danish is a beautiful language."
+@summary
+- **-s** passive: rules, signs, after modals. **blive**: single events.
+- Only **-s**: **synes, findes, lykkes, mødes**.
+- **synes** opinion, **tro** belief.
+
+LESSON 64 | State and Result Expressions | Være + participle, agreement and distinctions from dynamic passive.
+@intro
+The door is closed: is somebody closing it, or is it just shut?
+@rules
+## State: være
+D slots Døren:the door | er:is | lukket:shut, a state
+## Event: blive
+- **Døren bliver lukket.** Somebody is closing it.
+## Agreement
+- In a state the participle mostly stays as it is: **Dørene er lukket**. Before a noun: **-ede, -te, -ne**: **den lukkede dør, den kogte fisk, de skrevne ord**.
+## Adjective-like
+- **gift** married, **født** born, **kendt** known, **vant til** used to, **forkølet** having a cold: **de er gifte / gift**.
+## Goal: er gået
+- **Hun er gået** is a perfect, not a passive.
+@tables
+T State and event
+State | Event
+Butikken er lukket. | Butikken bliver lukket.
+Maden er lavet. | Maden bliver lavet.
+Bordet er dækket. | Bordet bliver dækket.
+@examples
+Butikken er lukket. = The shop is closed.
+Butikken bliver lukket klokken otte. = The shop is being closed at eight.
+Bordet er dækket. = The table is laid.
+Alt er betalt. = Everything is paid for.
+Er du gift? = Are you married?
+Jeg er forkølet. = I have a cold.
+Hun er vant til kulden. = She's used to the cold.
+et lukket vindue = a closed window
+den lukkede dør = the closed door
+kogte kartofler = boiled potatoes
+Billetterne er udsolgt. = The tickets are sold out.
+Brevet var skrevet på dansk. = The letter was written in Danish.
+@transform
+> Event, state
+Døren bliver låst. = The door is being locked.
+Døren er låst. = The door is locked.
+> Verb and adjective
+Vinduet er lukket. = The window is closed.
+det lukkede vindue = the closed window
+@dialogue
+A: Er butikken lukket? = Is the shop closed?
+B: Ja, den blev lukket i går. = Yes, it was closed down yesterday.
+A: For altid? = For ever?
+B: Den er solgt. = It's sold.
+@mistakes
+Døren bliver lukket. for "is shut" | Døren er lukket. | State: **er**.
+den lukket dør | den lukkede dør | Before the noun: **-ede**.
+Jeg er vant til at står tidligt op. | Jeg er vant til at stå tidligt op. | Infinitive.
+@exercises
+F Butikken ___ lukket. (it is shut) | er | State.
+F den lukk___ dør | ede | Before the noun.
+F kog___ kartofler | te | Boiled.
+F Hun er ___ til kulden. (used) | vant | Fixed.
+M "The door is being closed": | Døren er lukket. / Døren bliver lukket. | 2 | Event.
+M "a closed window": | et lukket vindue / et lukkede vindue | 1 | After **et**: **-et**.
+T Is she married? | Er hun gift? | State.
+T Everything is paid for. | Alt er betalt. | State.
+B vant / tidligt / at / til / op / jeg / er / stå | Jeg er vant til at stå tidligt op. | "I'm used to getting up early."
+@summary
+- **er** + participle: state; **bliver**: event.
+- Before nouns **den lukkede dør, kogte kartofler**.
+- **gift, født, vant til, forkølet**.
+
+LESSON 65 | Reported Speech and Embedded Questions | At, om, questions, subordinate order and context-based shifts.
+@intro
+He says that, she asked whether: reporting without mixing up the order.
+@rules
+## Statement: at
+D slots Han siger,:he says | at han:that he | ikke:not | kommer:comes
+## Yes-no question: om
+- **Hun spurgte, om jeg var træt.**
+## Question word
+- Subject before the verb: **Jeg ved ikke, hvor han bor.** Subject question: **hvem der / hvad der**: **Jeg ved ikke, hvem der kommer.**
+## Tense
+- After a past verb usually one step back: **er: var, har: havde, vil: ville**. Still true: present is possible.
+## Command
+- **Hun sagde, at jeg skulle vente.** / **Hun bad mig (om at) vente.**
+## Words that shift
+- **i dag: den dag, i morgen: dagen efter, her: der**.
+@tables
+T Direct and reported
+Direct | Reported
+"Jeg er træt." | Han sagde, at han var træt.
+"Kommer du?" | Hun spurgte, om jeg kom.
+"Hvor bor du?" | Hun spurgte, hvor jeg boede.
+"Vent!" | Hun sagde, at jeg skulle vente.
+@examples
+Han siger, at han er træt. = He says he's tired.
+Han sagde, at han var træt. = He said he was tired.
+Hun spurgte, om jeg ville have kaffe. = She asked whether I wanted coffee.
+Jeg ved ikke, hvor han bor. = I don't know where he lives.
+Ved du, hvad klokken er? = Do you know what time it is?
+Jeg ved ikke, hvem der ringede. = I don't know who rang.
+Hun bad mig om at vente. = She asked me to wait.
+Lægen sagde, at jeg skulle sove mere. = The doctor said I should sleep more.
+Kan du sige mig, hvor banegården ligger? = Can you tell me where the station is?
+Han fortalte, at han var flyttet. = He told us he had moved.
+De spurgte, hvorfor vi ikke kom. = They asked why we didn't come.
+Jeg spekulerer på, om det er sandt. = I wonder whether it's true.
+@transform
+> Question into clause
+Hvor bor han? = Where does he live?
+Jeg ved ikke, hvor han bor. = I don't know where he lives.
+> Yes-no
+Er hun hjemme? = Is she at home?
+Han spørger, om hun er hjemme. = He's asking whether she's at home.
+@dialogue
+A: Hvad sagde lægen? = What did the doctor say?
+B: Han spurgte, om jeg røg. = He asked whether I smoked.
+A: Og hvad sagde du? = And what did you say?
+B: At jeg ikke røg. Så spurgte han, hvad der lugtede! = That I didn't. Then he asked what smelled!
+@mistakes
+Jeg ved ikke, hvor bor han. | Jeg ved ikke, hvor han bor. | Subject first.
+Hun spurgte, hvis jeg kom. | Hun spurgte, om jeg kom. | Whether: **om**.
+Jeg ved ikke, hvem ringede. | Jeg ved ikke, hvem der ringede. | Subject: **der**.
+@exercises
+F Han siger, ___ han er træt. | at | Statement.
+F Hun spurgte, ___ jeg var træt. | om | Yes-no.
+F Jeg ved ikke, hvem ___ ringede. | der | Subject.
+F Hun bad mig ___ at vente. | om | **bede om at**.
+F Lægen sagde, at jeg ___ sove mere. | skulle | Command.
+M Which is right? | Ved du, hvad klokken er? / Ved du, hvad er klokken? | 1 | Subject first.
+M "I'm coming" after **Han sagde, at**: | han kommer han / han kom | 2 | One step back.
+T I don't know where she lives. | Jeg ved ikke, hvor hun bor. | Subject, verb.
+T He asked whether I was hungry. | Han spurgte, om jeg var sulten. | **om**, past.
+B mig / kan / er / sige / hvor / du / toilettet | Kan du sige mig, hvor toilettet er? | "Can you tell me where the toilet is?"
+@summary
+- **at** statements, **om** yes-no, question word + subject + verb.
+- Subject question: **hvem der, hvad der**.
+- After the past: one step back.
+
+LESSON 66 | Impersonal and Dummy Subjects | Det regner, der er, det er vigtigt, der-kommer constructions and extraposition.
+@intro
+It's raining, there's somebody at the door, it's important that…: **det** and **der** fill the first place.
+@rules
+## det: weather, time, distance
+- **Det regner. Det er sent. Det er langt.**
+## det … at: moving the heavy part back
+D slots Det er vigtigt,:it is important | at du:that you | kommer:come
+- **Det er svært at sige.**
+## der: new subjects, any verb
+- **Der kommer en bus. Der ringer nogen. Der sker noget.** In the passive: **Der blev danset hele natten.** There was dancing all night.
+## det for emphasis
+- **Det er Anna, der har nøglen.** It's Anna who has the key.
+## Place
+- Something else first: **I dag er det koldt. På hjørnet ligger der en café.**
+@tables
+T det or der?
+det | der
+Det er koldt. | Der er is på søen.
+Det regner. | Der kommer regn.
+Det er Anna. | Der er nogen.
+@examples
+Det sner. = It's snowing.
+Det er vigtigt, at du kommer. = It's important that you come.
+Det er svært at sige. = It's hard to say.
+Der kommer en bus. = There's a bus coming.
+Der ringer nogen på døren. = Somebody's ringing the doorbell.
+Der er sket noget. = Something has happened.
+Der blev danset hele natten. = There was dancing all night.
+Det er Anna, der har nøglen. = It's Anna who has the key.
+På hjørnet ligger der en café. = There's a café on the corner.
+Det gør ondt. = It hurts.
+Er det langt? = Is it far?
+Det ser ud til, at han er syg. = It looks as if he's ill.
+@transform
+> Heavy subject to the back
+At ryge er farligt. = Smoking is dangerous.
+Det er farligt at ryge. = It's dangerous to smoke.
+> New and known
+Der kommer en bus. = There's a bus coming.
+Bussen kommer. = The bus is coming.
+@dialogue
+A: Der er nogen ved døren. = There's somebody at the door.
+B: Er det Peter? = Is it Peter?
+A: Nej, det er en mand med blomster. = No, it's a man with flowers.
+B: Så er det ikke Peter! = Then it isn't Peter!
+@mistakes
+Det er nogen ved døren. for "there is" | Der er nogen ved døren. | **der**.
+Er vigtigt at sove. | Det er vigtigt at sove. | A subject is needed.
+I dag er koldt. | I dag er det koldt. | **det** after the verb.
+@exercises
+F ___ sner. | Det | Weather.
+F ___ kommer en bus. | Der | New subject.
+F Det er vigtigt, ___ du kommer. | at | That.
+F I dag er ___ koldt. | det | Never left out.
+F Det er Anna, ___ har nøglen. | der | Subject.
+M "Something has happened": | Der er sket noget. / Det er sket noget. | 1 | New: **der**.
+M "It's hard to understand": | Der er svært at forstå. / Det er svært at forstå. | 2 | **det … at**.
+T It's late. | Det er sent. | Time.
+T Somebody is coming. (start with **Der**) | Der kommer nogen. | New subject.
+B er / du / ringer / mig / at / det / til / vigtigt | Det er vigtigt, at du ringer til mig. | "It's important that you ring me."
+@summary
+- **det**: weather, time, "it is … that / to", emphasis.
+- **der**: new things and people, with any verb.
+- Neither can be left out.
+
+LESSON 67 | Word Formation and Compounds | Compound nouns, linking sounds, gender of head noun, derivation and spelling.
+@intro
+Danish builds long words like trains. The last wagon decides what it is, and whether it's **en** or **et**.
+@rules
+## One word
+D slots køkken:kitchen | bord:table, neuter | et køkkenbord:a kitchen table
+- Written together: **køleskab, sommerferie**. A gap changes the sense or is simply wrong.
+## Linking sounds
+- **-s-**: **arbejdsdag**; **-e-**: **julegave, hundehus**; none: **husdør**. Learn by reading.
+## Stress
+- On the first part: **KØKkenbord**.
+## New words from old
+- People **-er**: **lærer, bager**. Nouns **-hed, -ing / -ning, -else**: **frihed, løsning, oplevelse**. Adjectives **-lig, -ig, -som, -løs**: **venlig, hjælpsom, arbejdsløs**. Opposites **u-**: **ulykkelig, umulig**.
+## Famous
+- **speciallægepraksisplanlægningsstabiliseringsperiode**: a joke word, but correct!
+@tables
+T Take it apart
+Word | Parts | English
+en fødselsdag | fødsel + s + dag | birthday
+et køleskab | køle + skab | fridge
+en tandlæge | tand + læge | dentist
+et sommerhus | sommer + hus | summer house
+@examples
+en tandlæge = a dentist
+et køkkenbord = a kitchen table
+en regnjakke = a rain jacket
+sommerferien = the summer holiday
+Tillykke med fødselsdagen! = Happy birthday!
+Det er umuligt. = It's impossible.
+Han er arbejdsløs. = He's unemployed.
+Hun er meget venlig. = She's very kind.
+en god oplevelse = a good experience
+Jeg skal til tandlægen. = I have to go to the dentist.
+en flaskeåbner = a bottle opener
+Hvor er tandbørsten? = Where's the toothbrush?
+@transform
+> Build it
+en tand = a tooth
+en læge = a doctor
+en tandlæge = a dentist
+> Opposites
+lykkelig = happy
+ulykkelig = unhappy
+@dialogue
+A: Hvad er en skildpadde? = What's a "skildpadde"?
+B: Skild er skjold, og en padde er et krybdyr. = "Skild" is shield and a "padde" is a creeping animal.
+A: Et krybdyr med skjold? = A creeping animal with a shield?
+B: Ja, en skildpadde! = Yes, a tortoise!
+@mistakes
+en køkken bord | et køkkenbord | One word, gender of **bord**.
+en sommerhus | et sommerhus | **et hus**.
+uarbejde for "unemployed" | arbejdsløs | **-løs**: without.
+@exercises
+F tand___ (dentist) | læge | Doctor.
+F arbejd___dag | s | Linking **-s-**.
+F ___mulig (impossible) | u | Opposite.
+F fri___ (freedom) | hed | Noun.
+F arbejds___ (unemployed) | løs | Without.
+M **sommerhus** is: | en / et | 2 | The last part decides.
+M Stress in **køkkenbord**: | the first part / the last part | 1 | Compounds.
+T a kitchen table | et køkkenbord | One word.
+T It's impossible. | Det er umuligt. | Neuter **-t**.
+B har / nyt / sommerhus / vi / købt / et | Vi har købt et nyt sommerhus. | "We've bought a new summer house."
+@summary
+- Compounds in one word; the last part gives the gender, the first the stress.
+- Links **-s-, -e-**.
+- **-er, -hed, -ning, -lig, -løs, u-**.
+
+LESSON 68 | Contractions and Colloquial Speech | Common spoken reductions, jeg/det/ikke forms, stød variation and pronunciation clues.
+@intro
+How real Danish sounds. Not new words, just the ones you know in a hurry.
+@rules
+## Words that shrink
+- **jeg, mig, dig**: like "yai, mai, dai". **det**: "de". **ikke**: often one short beat, "ig". **skal, vil, kan**: the end disappears. **have**: "ha". **noget, meget**: a long vowel and a soft d.
+D slots Det:hear de | ved jeg:joined | ikke:very short
+## Accepted in writing
+- **ha'** for **have**, **hva'** for **hvad**, **sku'** in chat and song texts. Everything else in full.
+## Fillers
+- **øh, altså, ikke også?** (often heard as "ikk'") = isn't it?
+## Regions
+- In West Jutland some say "the" in front: **æ hus**; in Copenhagen vowels are flat and fast; in Funen the tune rises and falls. Dialects, not mistakes.
+## Training
+- Listen to one sentence three times, then read it.
+@tables
+T Written and heard
+Written | What to expect
+Det ved jeg ikke. | three beats, not five
+Hvad skal du? | hardly any d or l
+Har du set det? | the t's vanish
+Jeg har ikke noget. | long vowel, soft d in **noget**
+@examples
+Det ved jeg ikke. = I don't know.
+Hvad skal du lave? = What are you going to do?
+Har du set det? = Have you seen it?
+Det er dejligt, ikke? = It's lovely, isn't it?
+Hva' så? = What's up? (informal)
+Vi skal ha' det sjovt! = We're going to have fun! (informal)
+Jeg har ikke noget imod det. = I don't mind.
+Kan du ikke lige vente? = Can't you just wait a moment?
+Hvad siger du? = What are you saying?
+Det kan jeg godt lide. = I like that.
+Skal vi ikke gå? = Shouldn't we go?
+Det gør ikke noget. = It doesn't matter.
+@transform
+> Written in full, chat style
+Hvad laver du? = What are you doing?
+Hva' laver du? = What are you doing? (informal)
+> Slow, natural
+Det er meget godt. = It's very good.
+Det er godt, ikke også? = It's good, isn't it?
+@dialogue
+A: Hva' så? = What's up?
+B: Ikke noget. Hva' med dig? = Nothing. What about you?
+A: Jeg lærer dansk. Jeg forstår alt, når jeg læser! = I'm learning Danish. I understand everything when I read!
+B: Og når du hører det? = And when you hear it?
+A: Hvad siger du? = What are you saying?
+@mistakes
+Writing **ig** for **ikke** | ikke | Only pronunciation.
+**hva'** in a job application | hvad | Informal.
+Correcting **æ hus** | a West Jutland dialect | Not standard, not wrong.
+@exercises
+F Det ved jeg ik___. | ke | Written in full.
+F Hva___ siger du? (standard) | d | Silent, but written.
+F Det er dejligt, ___? (isn't it) | ikke | Tag.
+F Det gør ikke ___. (it doesn't matter) | noget | Fixed.
+M **hva'** belongs in: | chat / a letter to the bank | 1 | Informal.
+M The spoken form of **jeg** rhymes roughly with: | "bee" / "my" | 2 | Written differently.
+T I like that. (start with **Det**) | Det kan jeg godt lide. | **godt lide**.
+T It doesn't matter. | Det gør ikke noget. | Fixed.
+B har / imod / noget / det / ikke / jeg | Jeg har ikke noget imod det. | "I don't mind it."
+@summary
+- Expect shrinking: **det, ikke, meget, skal**.
+- Write in full, except **ha', hva'** in chat.
+- Dialects differ in tune, stød and article.
+
+LESSON 69 | Conversational Particles and Nuance | Jo, da, nok, vel, altså, lige and natural requests.
+@intro
+**Jo, da, nok, vel, lige**: tiny words that show what you feel. Leave them out and you sound stern.
+@rules
+## jo: as we both know
+- **Du ved jo, at …** You know, of course …
+## da: surprise, reassurance
+- **Det er da løgn!** You're kidding! **Kom da ind!** Do come in!
+## nok: probably; vel: I suppose, right?
+D slots Han:he | kommer:comes | nok:probably | i morgen:tomorrow
+- **Han kommer nok. Du er vel ikke syg?** You aren't ill, are you?
+## altså: well, I mean, really
+- **Altså, jeg synes … Det er altså rigtigt.**
+## lige: just, a tick
+- **Vent lige! Må jeg lige …?**
+## Place
+- Where **ikke** stands, usually before it: **Det er jo ikke sandt.** Unstressed. They can pile up: **Det er da vel ikke …**
+@tables
+T What they say
+Word | Hidden message | Example
+jo | we both know | Han er jo læge.
+da | really! come on | Det ved du da!
+nok | probably | Det går nok.
+vel | I hope, I suppose | Du kommer vel?
+lige | it's only a small thing | Kom lige her!
+@examples
+Du kender ham jo. = You know him, after all.
+Det er da dejligt! = That's really lovely!
+Det går nok. = It'll be all right.
+Du er vel ikke sur? = You're not cross, are you?
+Må jeg lige spørge om noget? = May I just ask something?
+Altså, jeg er ikke sikker. = Well, I'm not sure.
+Vi skal jo hjem nu. = We have to go home now, you know.
+Kom da ind! = Do come in!
+Hun er nok på arbejde. = She's probably at work.
+Det kan jeg da ikke gøre for! = That's not my fault, is it!
+Gider du lige lukke døren? = Would you mind closing the door?
+Det er altså for dyrt. = It really is too expensive.
+@transform
+> Neutral, then with feeling
+Han er læge. = He's a doctor.
+Han er jo læge. = He's a doctor, as you know.
+Han er nok læge. = He's probably a doctor.
+> Request
+Vent! = Wait!
+Vent lige lidt! = Just wait a moment!
+@dialogue
+A: Du kommer vel til festen? = You're coming to the party, aren't you?
+B: Jeg skal jo arbejde. = I'm working, you know.
+A: Det kan du da ikke mene! = You can't be serious!
+B: Jeg kan nok komme lidt senere. = I can probably come a bit later.
+@mistakes
+Jo, du ved … at the start for "as you know" | Du ved jo … | In the middle.
+Han kommer nok. as "surely" | probably | For a promise: **skal nok**.
+Kom her! to a friend | Kom lige her! | **lige** softens.
+@exercises
+F Han er ___ læge. (as you know) | jo | Shared knowledge.
+F Hun er ___ på arbejde. (probably) | nok | A guess.
+F Vent ___ lidt! (just) | lige | Softens.
+F Du er ___ ikke sur? (I hope) | vel | Checking.
+M **Det er da dejligt!** shows: | feeling / doubt | 1 | **da**.
+M **jo** and **ikke** together: | ikke jo / jo ikke | 2 | **jo** first.
+T He's probably at home. | Han er nok hjemme. | **nok**.
+T Just wait a moment! (one person) | Vent lige lidt! | **lige**.
+B jo / du / er / ved / at / godt / han / syg | Du ved jo godt, at han er syg. | "You know perfectly well that he's ill."
+@summary
+- **jo** shared, **da** feeling, **nok** probably, **vel** checking, **lige** softening, **altså** well, really.
+- In the place of **ikke**, unstressed.
+
+LESSON 70 | Putting Everything Together | Dialogues and narratives combining noun phrases, word order, tenses, pronouns, conditions and spoken Danish.
+@intro
+Nouns with tails, verbs in second place, small pronouns and little words. All of it in one lesson.
+@rules
+## Check list
+- 1. **en / et**, tail **-en / -et**, but **den røde bil**. 2. Verb second. 3. Clause: **ikke** before the verb. 4. **så ham ikke / har ikke set ham**. 5. **sin** or **hans**. 6. **har** or **er**. 7. **da** or **når**. 8. **hvis** + past, **ville**. 9. **bliver** or **-s**.
+## A sentence grows
+D slots Hvis jeg havde tid,:condition | ville:verb | jeg:subject | give ham den:the rest
+## Keep the ear busy
+- Radio, series with Danish subtitles, children's songs. Read aloud what you hear.
+@tables
+T One idea, many forms
+Form | Danish
+present | Jeg giver ham den.
+negative | Jeg giver ham den ikke.
+past | Jeg gav ham den.
+perfect | Jeg har givet ham den.
+would | Jeg ville give ham den.
+would have | Jeg ville have givet ham den.
+command | Giv ham den!
+@examples
+Hvis jeg havde vidst, at du kom, ville jeg have bagt en kage. = If I had known you were coming, I'd have baked a cake.
+Den gamle mand, der bor ovenpå, er min farfar. = The old man who lives upstairs is my grandfather.
+Da vi kom hjem, var de gået. = When we got home, they had left.
+Hun siger, at hun ikke kan huske det. = She says she can't remember it.
+Jeg har ikke givet ham den endnu. = I haven't given it to him yet.
+I morgen skal vi mødes med hans bror. = Tomorrow we're meeting his brother.
+Må jeg lige låne din telefon? = May I just borrow your phone?
+Huset blev solgt, fordi ingen ville bo der. = The house was sold because nobody wanted to live there.
+Selv om det regnede, cyklede han på arbejde. = Although it was raining, he cycled to work.
+Jeg glæder mig til at se dig. = I'm looking forward to seeing you.
+Det var synd, at du ikke kunne komme. = It was a pity you couldn't come.
+Du taler jo dansk nu! = You do speak Danish now!
+@transform
+> The whole journey
+Jeg ser drengen. = I see the boy.
+Jeg giver ham bogen. = I give him the book.
+Jeg giver ham den. = I give it to him.
+Jeg ville give ham den. = I would give it to him.
+Hvis jeg havde tid, ville jeg give ham den. = If I had time, I would give it to him.
+> Main, clause
+Jeg kommer ikke. = I'm not coming.
+Hun ved godt, at jeg ikke kommer. = She knows I'm not coming.
+@dialogue
+A: Hej! Jeg har hørt, at I er flyttet. = Hi! I've heard you've moved.
+B: Ja, til et lille hus ved havet. Du skulle komme og se det! = Yes, to a little house by the sea. You should come and see it!
+A: Hvis jeg havde tid, ville jeg komme i morgen. = If I had time, I'd come tomorrow.
+B: Så kom på lørdag! Du kan jo sove her. = Then come on Saturday! You can sleep here, you know.
+A: Gerne! Jeg glæder mig. = I'd love to! I'm looking forward to it.
+@mistakes
+Da jeg kom hjem, jeg lavede mad. | Da jeg kom hjem, lavede jeg mad. | Verb second.
+den røde bilen | den røde bil | "The" once.
+Jeg har ikke ham set. | Jeg har ikke set ham. | After the second verb.
+@exercises
+F Den gamle mand, ___ bor her, er min farfar. | der | Subject (or **som**).
+F Hun siger, at hun ___ kan komme. | ikke | Before the verb.
+F Hvis jeg ___ tid, ville jeg komme. | havde | Past.
+F Toget ___ kørt. | er | Gone.
+F Han elsker ___ kone. (his own) | sin | Own.
+M Which is right? | Jeg gav ham den ikke. / Jeg gav ikke ham den. | 1 | Weak pronouns first.
+M "When I was small": | Når jeg var lille / Da jeg var lille | 2 | Once, past.
+T I haven't seen it yet. (the film) | Jeg har ikke set den endnu. | **en film**.
+T If I were you, I'd stay at home. (one person) | Hvis jeg var dig, ville jeg blive hjemme. | **blive**.
+B har / i / hun / boet / år / Danmark / i / tre | Hun har boet i Danmark i tre år. | "She's lived in Denmark for three years."
+R Jeg bor i en lille by ved havet. Om morgenen drikker jeg kaffe og læser. Hvis du kommer, viser jeg dig stranden. | I live in a small town by the sea. In the morning I drink coffee and read. If you come, I'll show you the beach. | Everything together. Tillykke!
+@summary
+- Verb second, "the" as a tail, **ikke** in the right place: the heart of Danish.
+- The rest is listening. **Held og lykke!**

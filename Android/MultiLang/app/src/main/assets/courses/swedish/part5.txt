@@ -1,0 +1,1005 @@
+PART 5 | Conditionals, Wishes and Advanced Structures | Upper intermediate
+
+LESSON 56 | Present Conditional | Skulle + infinitive, polite requests and counterfactual situations.
+@intro
+I would, I could: **skulle** and friends.
+@rules
+## Would
+D slots Jag:I | skulle:would | vänta:wait
+## Would like
+- **Jag skulle vilja …** The infinitive of **vill** is **vilja**, of **kan** **kunna**.
+## Could, should
+- **Vi kunde / skulle kunna ta tåget. Du borde sova.**
+## What would you do?
+- **Vad skulle du göra?**
+## If I were you
+- **Om jag var / vore du skulle jag vänta.**
+## Polite
+- **Skulle du kunna …? Jag skulle vilja veta …**
+@tables
+T Real and imagined
+Real | Imagined
+Jag vill resa. I want to travel. | Jag skulle vilja resa. I'd like to travel.
+Vi kan ta tåget. We can. | Vi skulle kunna ta tåget. We could.
+Du måste sova. You have to. | Du borde sova. You should.
+@examples
+Jag skulle gärna hjälpa dig. = I'd gladly help you.
+Det skulle vara underbart. = That would be wonderful.
+Vad skulle du göra? = What would you do?
+Jag skulle ge honom den. = I would give it to him.
+Du borde sova mer. = You ought to sleep more.
+Jag skulle vilja resa till Island. = I'd like to travel to Iceland.
+Vi skulle kunna ta tåget. = We could take the train.
+Det skulle jag aldrig göra. = I would never do that.
+Skulle du kunna öppna fönstret? = Could you open the window?
+Om jag vore du skulle jag vänta. = If I were you, I'd wait.
+Hon skulle inte gilla det. = She wouldn't like it.
+Jag skulle vilja veta vad det kostar. = I'd like to know what it costs.
+@transform
+> Give, would give
+Jag ger honom den. = I give it to him.
+Jag skulle ge honom den. = I would give it to him.
+> Want, would like
+Jag vill boka ett bord. = I want to book a table.
+Jag skulle vilja boka ett bord. = I'd like to book a table.
+@dialogue
+A: Vad skulle du göra med en miljon? = What would you do with a million?
+B: Jag skulle köpa en stuga. = I'd buy a cottage.
+A: Skulle du bjuda in mig? = Would you invite me?
+B: Du skulle kunna klippa gräset! = You could mow the lawn!
+@mistakes
+Jag skulle vill resa. | Jag skulle vilja resa. | Infinitive.
+Jag skulle att hjälpa. | Jag skulle hjälpa. | No **att**.
+Jag vill hjälpa om jag kunde. | Jag skulle hjälpa om jag kunde. | Imagined: **skulle**.
+@exercises
+F Jag ___ gärna hjälpa dig. | skulle | Would.
+F Jag skulle ___ resa. (like to) | vilja | Infinitive.
+F Du ___ sova mer. (ought to) | borde | Advice.
+F Vad skulle du ___? (do) | göra | Infinitive.
+M "We could take the train": | Vi skulle kan ta tåget. / Vi skulle kunna ta tåget. | 2 | Infinitive.
+M "I would never do that": | Det skulle jag aldrig göra. / Det ska jag aldrig gjorde. | 1 | **skulle** + infinitive.
+T That would be nice. (use **trevligt**) | Det skulle vara trevligt. | **skulle vara**.
+T What would you do? (one person) | Vad skulle du göra? | **skulle**.
+B ett / vilja / skulle / jag / boka / bord | Jag skulle vilja boka ett bord. | "I'd like to book a table."
+@summary
+- **skulle** + infinitive; **skulle vilja, skulle kunna, borde**.
+- **Om jag vore du …**
+
+LESSON 57 | Past Conditional | Skulle ha + supine, unrealized events and earlier hypothetical actions.
+@intro
+I would have come: **skulle ha kommit**.
+@rules
+## Form
+D slots Jag:I | skulle:would | ha:have | kommit:come, supine
+- Always **ha**, for all verbs. It may be dropped: **skulle kommit**, common in speech.
+## Could have, should have
+- **Du kunde ha ringt! Du borde ha sagt det! Du skulle ha sett det!**
+## Not
+- **Jag skulle inte ha gjort det.**
+## Had to have
+- **Det måste ha varit svårt.** It must have been hard.
+## Spoken shortcut
+- **hade**: **Det hade varit bättre.** That would have been better. Very common.
+@tables
+T Would and would have
+Would | Would have
+skulle säga | skulle ha sagt
+skulle komma | skulle ha kommit
+kunde ringa | kunde ha ringt
+borde vänta | borde ha väntat
+@examples
+Jag skulle ha hjälpt dig. = I would have helped you.
+Hon skulle ha kommit. = She would have come.
+Du kunde ha ringt! = You could have rung!
+Du borde ha sagt det! = You should have said so!
+Det skulle ha varit bättre. = It would have been better.
+Det hade varit bättre. = It would have been better. (common in speech)
+Vi skulle inte ha hittat utan dig. = We wouldn't have found the way without you.
+Vad skulle du ha gjort? = What would you have done?
+Jag borde inte ha ätit så mycket. = I shouldn't have eaten so much.
+Det kunde ha gått illa! = It could have gone badly!
+Du skulle ha sett hans ansikte! = You should have seen his face!
+Det måste ha varit svårt. = It must have been hard.
+@transform
+> Would, would have
+Jag skulle hjälpa dig. = I would help you.
+Jag skulle ha hjälpt dig. = I would have helped you.
+> Tip, reproach
+Du borde ringa honom. = You ought to ring him.
+Du borde ha ringt honom. = You should have rung him.
+@dialogue
+A: Du skulle ha sett hans ansikte! = You should have seen his face!
+B: Vad sa han? = What did he say?
+A: Ingenting. Han kunde ha sagt tack! = Nothing. He could have said thank you!
+B: För en sten? = For a stone?
+@mistakes
+Jag skulle har kommit. | Jag skulle ha kommit. | Infinitive **ha**.
+Hon skulle vara kommit. | Hon skulle ha kommit. | Always **ha**.
+Du borde har ringt. | Du borde ha ringt. | **ha**.
+@exercises
+F Jag skulle ___ hjälpt dig. | ha | Have.
+F Du ___ ha ringt! (could) | kunde | Reproach.
+F Du borde ha s___ det! (said) | agt | Supine.
+F Det ___ ha varit svårt. (must) | måste | A conclusion.
+M "She would have come": | Hon skulle ha kommit. / Hon skulle vara kommit. | 1 | **ha**.
+M Spoken "That would have been nice": | Det har varit trevligt. / Det hade varit trevligt. | 2 | **hade**.
+T I shouldn't have said it. | Jag borde inte ha sagt det. | **borde inte ha**.
+T What would you have done? (one person) | Vad skulle du ha gjort? | **skulle ha**.
+B skulle / hittat / vi / ha / aldrig / huset | Vi skulle aldrig ha hittat huset. | "We would never have found the house."
+@summary
+- **skulle / kunde / borde / måste ha** + supine.
+- Spoken **hade** + supine: **Det hade varit bättre.**
+
+LESSON 58 | Real Conditionals | Om + present with present/future consequences.
+@intro
+If it rains, we'll stay at home: **om** + present.
+@rules
+## Pattern
+D slots Om det regnar,:if it rains | stannar:stay | vi:we | hemma:at home
+- Present in the condition; result: present, **ska**, command.
+## Result first
+- **Vi stannar hemma om det regnar.**
+## Not
+- BIFF: **Om du inte skyndar dig …**
+## Without om
+- **Regnar det, stannar vi hemma.**
+## Others
+- **annars** or else, **om … inte** / **såvida inte** unless, **ifall** in case, **så länge** as long as, **bara** if only.
+## så
+- **Om du vill så kan vi gå.** Common in speech.
+@tables
+T Condition and result
+Condition | Result
+Om du vill, | kan vi gå.
+Om han ringer, | säg det!
+Om hon inte kommer, | går jag ensam.
+@examples
+Om det regnar, stannar vi hemma. = If it rains, we'll stay at home.
+Kom om du har lust! = Come if you feel like it!
+Om du inte skyndar dig, kommer vi för sent. = If you don't hurry, we'll be late.
+Skynda dig, annars går jag! = Hurry up, or else I'll go!
+Om du ser Anna, hälsa henne! = If you see Anna, say hello to her!
+Vi går ut såvida det inte regnar. = We'll go out unless it rains.
+Regnar det, stannar vi hemma. = Should it rain, we'll stay at home.
+Vad gör vi om han inte kommer? = What do we do if he doesn't come?
+Om jag dricker kaffe på kvällen kan jag inte sova. = If I drink coffee in the evening, I can't sleep.
+Du får låna den bara du är försiktig. = You may borrow it as long as you're careful.
+Om du frågar mig är det för dyrt. = If you ask me, it's too expensive.
+Ta med en jacka ifall det blir kallt. = Take a jacket in case it gets cold.
+@transform
+> Two sentences, one
+Kanske regnar det. Då stannar vi hemma. = Maybe it'll rain. Then we'll stay at home.
+Om det regnar, stannar vi hemma. = If it rains, we'll stay at home.
+> Yes and no
+Om du kommer, lagar jag mat. = If you come, I'll cook.
+Om du inte kommer, beställer jag pizza. = If you don't come, I'll order pizza.
+@dialogue
+A: Om det blir fint väder åker vi till sjön. = If the weather's good, we'll go to the lake.
+B: Och om det regnar? = And if it rains?
+A: Då åker vi också till sjön. Vattnet är ändå blött! = Then we'll go to the lake as well. The water's wet anyway!
+B: Jag tar med ett paraply. = I'll take an umbrella.
+@mistakes
+Om det ska regna, | Om det regnar, | Present.
+Om det regnar, vi stannar hemma. | Om det regnar, stannar vi hemma. | Verb second.
+Om du skyndar dig inte, | Om du inte skyndar dig, | BIFF.
+@exercises
+F ___ det regnar, stannar vi hemma. | Om | If.
+F Skynda dig, ___ går jag! | annars | Or else.
+F Om han kommer, ___ vi. (eat) | äter | Verb after the clause.
+F Om du ___ kommer, går jag. (not) | inte | BIFF.
+M Which is right? | Om han kommer inte, … / Om han inte kommer, … | 2 | BIFF.
+M "in case it gets cold": | ifall det blir kallt / annars det blir kallt | 1 | **annars**: or else.
+T If you're tired, go home! (one person) | Om du är trött, gå hem! | Command.
+T If it doesn't rain, we'll go out. | Om det inte regnar, går vi ut. | BIFF, then V2.
+B ser / hälsa / om / Anna / du / henne | Om du ser Anna, hälsa henne! | "If you see Anna, say hello to her!"
+@summary
+- **om** + present, then verb + subject.
+- **annars, såvida … inte, ifall, så länge**.
+- BIFF after **om**.
+
+LESSON 59 | Hypothetical Conditions | Om + preteritum, skulle + infinitive and contextual unreal situations.
+@intro
+If I had time, I would: past + **skulle**.
+@rules
+## Pattern
+D slots Om jag hade tid,:if I had time | skulle:would | jag:I | komma:come
+## Past after om
+- **Om jag var rik**, not "om jag skulle vara rik" (that means "if I should ever be").
+## vore
+- An old form of "were", still alive: **om jag vore du, det vore bra** that would be good.
+## Other modals
+- **Om du ville kunde du.** If you wanted to, you could.
+## Without om
+- **Hade jag tid skulle jag komma.** Common.
+## Imagine
+- **Tänk om …!** What if …!
+@tables
+T Real and imagined
+Real | Imagined
+Om jag har tid, kommer jag. | Om jag hade tid, skulle jag komma.
+Om hon är här, frågar jag. | Om hon var här, skulle jag fråga.
+@examples
+Om jag hade tid, skulle jag ge honom den. = If I had time, I would give it to him.
+Om jag var rik, skulle jag resa. = If I were rich, I'd travel.
+Om jag vore du, skulle jag vänta. = If I were you, I'd wait.
+Vad skulle du göra om du vann? = What would you do if you won?
+Om jag visste det, skulle jag säga det. = If I knew, I'd say so.
+Om du bodde här, kunde vi ses varje dag. = If you lived here, we could see each other every day.
+Det vore trevligt om du kom. = It would be nice if you came.
+Hade jag en bil, skulle jag köra dig hem. = If I had a car, I'd drive you home.
+Tänk om det var sant! = Imagine if it were true!
+Om det inte regnade, skulle vi gå ut. = If it weren't raining, we'd go out.
+Om du frågade honom, skulle han hjälpa till. = If you asked him, he'd help.
+Skulle du flytta om du kunde? = Would you move if you could?
+@transform
+> Real, imagined
+Om jag har tid, ger jag honom den. = If I have time, I'll give it to him.
+Om jag hade tid, skulle jag ge honom den. = If I had time, I would give it to him.
+> Fact, dream
+Jag har ingen bil. = I have no car.
+Om jag hade en bil, skulle jag resa. = If I had a car, I'd travel.
+@dialogue
+A: Om du kunde bo var som helst, var skulle du bo? = If you could live anywhere, where would you live?
+B: På en liten ö. = On a small island.
+A: Vad skulle du sakna? = What would you miss?
+B: Internet! = The internet!
+@mistakes
+Om jag skulle ha tid, for "if I had" | Om jag hade tid, | Past.
+Om jag hade tid, jag skulle komma. | Om jag hade tid, skulle jag komma. | Verb second.
+Om jag är du, | Om jag vore du, | Imagined.
+@exercises
+F Om jag ___ rik, skulle jag resa. | var | Or **vore**.
+F Om jag hade tid, ___ jag komma. | skulle | Would.
+F Om du b___ här, kunde vi ses. (lived) | odde | Past.
+F Vad skulle du göra om du v___? (won) | ann | **vinna: vann**.
+M After **om** (imagined): | past / **skulle** | 1 | As in English.
+M "If I knew": | Om jag vet det / Om jag visste det | 2 | Past.
+T If I were you, I'd wait. (one person) | Om jag vore du, skulle jag vänta. | Or **var**.
+T If she were here, I'd ask. | Om hon var här, skulle jag fråga. | Past, **skulle**.
+B skulle / odla / trädgård / jag / tomater / om / en / jag / hade | Om jag hade en trädgård, skulle jag odla tomater. | "If I had a garden, I'd grow tomatoes."
+@summary
+- **om** + past, **skulle** + subject + infinitive.
+- **vore**: were; **Det vore bra.**
+- **Hade jag tid, …** without **om**.
+
+LESSON 60 | Unreal Past Conditions | Om jag hade…, skulle jag ha… and mixed conditions.
+@intro
+If I had known, I would have come: too late.
+@rules
+## Pattern
+D slots Om jag hade vetat,:if I had known | skulle:would | jag:I | ha kommit:have come
+## Spoken: hade twice
+- **Om jag hade vetat hade jag kommit.** Very common.
+## Mixed
+- **Om jag hade sovit skulle jag inte vara trött nu.**
+## Without om
+- **Hade jag vetat …**
+## But for
+- **Utan dig hade det aldrig gått.** Without you it would never have worked.
+## Nearly
+- **Jag höll på att glömma det!**
+@tables
+T Three levels
+Level | Condition | Result
+real | Om jag har tid, | kommer jag.
+imagined | Om jag hade tid, | skulle jag komma.
+too late | Om jag hade haft tid, | skulle jag ha kommit.
+@examples
+Om jag hade vetat, skulle jag ha kommit. = If I had known, I'd have come.
+Om jag hade vetat, hade jag ringt. = If I had known, I'd have rung. (common)
+Om vi hade gått tidigare, hade vi hunnit med tåget. = If we had left earlier, we'd have caught the train.
+Om du hade frågat, skulle jag ha hjälpt dig. = If you had asked, I'd have helped you.
+Om jag hade sovit, skulle jag inte vara trött nu. = If I had slept, I wouldn't be tired now.
+Hade jag haft pengar, hade jag köpt den. = Had I had money, I'd have bought it.
+Utan dig hade det aldrig gått. = Without you it would never have worked.
+Om det inte hade regnat, hade vi gått ut. = If it hadn't rained, we'd have gone out.
+Vad skulle du ha sagt om han hade frågat? = What would you have said if he had asked?
+Om hon inte hade flyttat, skulle vi fortfarande vara grannar. = If she hadn't moved, we'd still be neighbours.
+Det hade inte hänt om du hade lyssnat. = It wouldn't have happened if you had listened.
+Jag höll på att glömma det! = I almost forgot!
+@transform
+> Fact, unreal
+Jag visste inte, så jag kom inte. = I didn't know, so I didn't come.
+Om jag hade vetat, skulle jag ha kommit. = If I had known, I'd have come.
+> Now, too late
+Om jag hade tid, skulle jag komma. = If I had time, I'd come.
+Om jag hade haft tid, skulle jag ha kommit. = If I had had time, I'd have come.
+@dialogue
+A: Varför sa du inte att du var sjuk? = Why didn't you say you were ill?
+B: Om jag hade sagt det, hade du kommit. = If I had, you'd have come.
+A: Självklart! Med soppa! = Of course! With soup!
+B: Precis. Du kan inte laga mat! = Exactly. You can't cook!
+@mistakes
+Om jag skulle ha vetat, | Om jag hade vetat, | No **skulle** after **om**.
+Om jag visste, for a finished past | Om jag hade vetat, | Past perfect.
+skulle jag har kommit | skulle jag ha kommit | **ha**.
+@exercises
+F Om jag ___ vetat, … | hade | Past perfect.
+F … skulle jag ___ kommit. | ha | Have.
+F Om du hade fråg___, skulle jag ha hjälpt dig. | at | Supine.
+F Om jag hade haft tid, ___ jag kommit. (spoken) | hade | **hade** twice.
+M "If I had slept, I wouldn't be tired now" is: | a mixed condition / a real condition | 1 | Past cause, result now.
+M "Without you it would never have worked": | Utan dig har det aldrig gått. / Utan dig hade det aldrig gått. | 2 | **hade**.
+T If you had asked, I'd have come. (one person, **skulle**) | Om du hade frågat, skulle jag ha kommit. | **skulle ha**.
+T If it hadn't rained, we'd have gone home. (with **hade** twice) | Om det inte hade regnat, hade vi gått hem. | BIFF.
+B haft / hade / pengar / köpt / om / jag / jag / den / hade | Om jag hade haft pengar, hade jag köpt den. | "If I'd had money, I'd have bought it."
+@summary
+- **om** + **hade** + supine; **skulle ha** + supine.
+- Spoken **hade … hade**.
+- Mixed: **… skulle jag inte vara trött nu**.
+
+LESSON 61 | Wishes, Hopes and Regrets | Jag önskar, hoppas att, om ändå, tänk om, jag skulle vilja and vore for recognition/use.
+@intro
+Hoping, wishing, regretting. And the lovely **vore**.
+@rules
+## Hope
+- **Jag hoppas att du kommer. Förhoppningsvis** hopefully.
+## Wish: past
+D slots Jag önskar att:I wish | jag:I | hade:had | tid:time
+- **Om jag ändå hade tid! Om det ändå vore sommar!** If only!
+## Too late
+- **Om jag ändå hade vetat!**
+## Regret
+- **Jag ångrar att … Det är synd att …** it's a pity. **Tyvärr** unfortunately.
+## I'd like, I'd rather
+- **Jag skulle vilja …, gärna, hellre, helst**: **Jag tar hellre te.**
+## Good wishes
+- **Grattis!** congratulations. **Krya på dig!** get well. **Lycka till!** good luck. **Trevlig resa! Trevlig helg!**
+@tables
+T Possible or not?
+Kind | Swedish | English
+possible | Jag hoppas att han kommer. | I hope he comes.
+not now | Om han ändå var här! | If only he were here!
+too late | Om han ändå hade kommit! | If only he had come!
+@examples
+Jag hoppas att du mår bättre. = I hope you feel better.
+Förhoppningsvis regnar det inte. = Hopefully it won't rain.
+Jag önskar att jag kunde sjunga. = I wish I could sing.
+Om det ändå vore fredag! = If only it were Friday!
+Om jag ändå hade vetat! = If only I had known!
+Det är synd att du inte kan komma. = It's a pity you can't come.
+Jag ångrar att jag sålde bilen. = I regret selling the car.
+Jag tar hellre te. = I'd rather have tea.
+Det vore roligt! = That would be fun!
+Grattis på födelsedagen! = Happy birthday!
+Krya på dig! = Get well soon!
+Lycka till! = Good luck!
+@transform
+> Fact, wish
+Jag har inte tid. = I don't have time.
+Om jag ändå hade tid! = If only I had time!
+> Hope, wish, regret
+Jag hoppas att hon kommer. = I hope she comes.
+Om hon ändå kom! = If only she would come!
+Om hon ändå hade kommit! = If only she had come!
+@dialogue
+A: Om det ändå vore sommar! = If only it were summer!
+B: Det ÄR sommar. = It IS summer.
+A: Jag önskar att det var varmt. = I wish it were warm.
+B: Då måste du flytta! = Then you'll have to move!
+@mistakes
+Jag önskar att jag har tid. | Jag önskar att jag hade tid. | Wish: past.
+Jag gärna läser. | Jag läser gärna. | After the verb.
+Jag tar mer gärna te. | Jag tar hellre te. | **gärna, hellre, helst**.
+@exercises
+F Jag ___ att du kommer. (hope) | hoppas | Possible.
+F Om jag ändå ___ tid! (had) | hade | Past.
+F Jag tar ___ te. (rather) | hellre | More gladly.
+F ___ på födelsedagen! | Grattis | Congratulations.
+F Det är ___ att du inte kan komma. | synd | A pity.
+M "I wish I could sing": | Jag önskar att jag kunde sjunga. / Jag hoppas att jag kunde sjungit. | 1 | Wish: past.
+M "That would be fun!": | Det var roligt! / Det vore roligt! | 2 | **vore**.
+T I hope it doesn't rain. | Jag hoppas att det inte regnar. | BIFF.
+T I wish you were here. (one person) | Jag önskar att du var här. | Or **vore**.
+B det / du / att / synd / kan / komma / är / inte | Det är synd att du inte kan komma. | "It's a pity that you can't come."
+@summary
+- **hoppas att; önskar att** + past; **Om … ändå …!**
+- **gärna, hellre, helst; Det vore …**
+- **Grattis! Krya på dig! Lycka till!**
+
+LESSON 62 | Bli-passive and S-passive | Bli + past participle, -s forms, agent with av and difference from state passive.
+@intro
+Swedish has two passives: a handy **-s**, and **bli** plus a participle.
+@rules
+## -s passive
+- Any form + **-s**: **säljas, säljs, såldes, har sålts**. Present: **-r** drops: **öppnar: öppnas**; **-er: -s** or **-es**: **säljs, läses**.
+D slots Huset:the house | byggdes:was built | av:by | min farfar:my grandfather
+## bli passive
+- **blir, blev, har blivit** + participle that agrees: **Han blev vald. Huset blev sålt. De blev valda.** One event, often with a result or surprise.
+## Which one?
+- **-s**: neutral, written, rules, signs: **Dörren öppnas automatiskt.** Speech: often **man** or **de**.
+## By: av
+## After modals
+- **Det måste göras. Det kan köpas här.**
+@tables
+T Two passives
+Time | -s | bli
+present | säljs | blir såld
+past | såldes | blev såld
+perfect | har sålts | har blivit såld
+infinitive | säljas | bli såld
+@examples
+Huset byggdes 1900. = The house was built in 1900.
+Boken skrevs av en kvinna. = The book was written by a woman.
+Han blev vald. = He was elected.
+Min cykel har blivit stulen. = My bike has been stolen.
+Dörren öppnas automatiskt. = The door opens automatically.
+Det måste göras i dag. = It has to be done today.
+Biljetter kan köpas här. = Tickets can be bought here.
+Hon blev bjuden på middag. = She was invited to dinner.
+Bilen lagas i dag. = The car is being repaired today.
+Tjuven greps av polisen. = The thief was arrested by the police.
+Potatisen kokas i tjugo minuter. = The potatoes are boiled for twenty minutes.
+Svenska talas i Finland också. = Swedish is spoken in Finland too.
+@transform
+> Active, passive
+Min farfar byggde huset. = My grandfather built the house.
+Huset byggdes av min farfar. = The house was built by my grandfather.
+> -s and bli
+De valdes i går. = They were elected yesterday.
+De blev valda i går. = They were elected yesterday. (event in focus)
+@dialogue
+A: Var är din cykel? = Where's your bike?
+B: Den har blivit stulen. = It's been stolen.
+A: Igen? = Again?
+B: Ja, och den nya köptes i går! = Yes, and the new one was bought yesterday!
+@mistakes
+Huset byggs 1900. | Huset byggdes 1900. | Past **-des**.
+Min cykel har blivit stulit. | Min cykel har blivit stulen. | Participle, not supine.
+skrevs med en kvinna | skrevs av en kvinna | By: **av**.
+@exercises
+F Huset bygg___ 1900. | des | Past, **-s**.
+F Boken skrevs ___ en kvinna. | av | By.
+F Han ___ vald. (was) | blev | Event.
+F Det måste gör___ i dag. | as | Infinitive passive.
+F Svenska tala___ i Finland. | s | Present passive.
+M "They were elected": | De blev valt. / De blev valda. | 2 | Agreement.
+M On a sign: | Lägenhet säljs / Lägenhet blev såld | 1 | General: **-s**.
+T Tickets can be bought here. | Biljetter kan köpas här. | After **kan**.
+T The thief was arrested by the police. | Tjuven greps av polisen. | Or **blev gripen**.
+B klockan / åtta / öppnas / automatiskt / dörren | Dörren öppnas automatiskt klockan åtta. | "The door opens automatically at eight o'clock."
+@summary
+- **-s**: neutral, rules, after modals. **bli** + agreeing participle: events.
+- **av** by.
+- Not to be mixed with the supine: **stulen**, not **stulit**.
+
+LESSON 63 | State Passive and Participles | Vara + past participle, agreement, present participles and adjectival participles.
+@intro
+The door is closed, a boiled egg, a barking dog: participles as adjectives.
+@rules
+## State: vara + participle
+D slots Dörren:the door | är:is | stängd:closed, a state
+## Agreement
+- Group 1: **målad, målat, målade**. 2: **stängd, stängt, stängda; köpt, köpt, köpta**. 3: **klädd, klätt, klädda**. 4: **skriven, skrivet, skrivna**.
+## State and event
+- **Dörren är stängd.** It's shut. **Dörren stängs / blir stängd.** It's being shut.
+## Before nouns
+- **ett kokt ägg, den stängda dörren, de skrivna breven**.
+## Present participle
+- **-ande, -ende**: **en skällande hund, ett leende barn**; never changes. Not for "is doing", but: **Han kom springande.** He came running.
+@tables
+T Participle and supine
+Group | en | ett | several
+1 | målad | målat | målade
+2 | stängd | stängt | stängda
+4 | skriven | skrivet | skrivna
+supine | har skrivit | har skrivit | har skrivit
+@examples
+Dörren är stängd. = The door is closed.
+Fönstret är stängt. = The window is closed.
+Affärerna är stängda. = The shops are closed.
+Brevet är skrivet på svenska. = The letter is written in Swedish.
+ett kokt ägg = a boiled egg
+nymålade väggar = freshly painted walls
+Är du gift? = Are you married?
+Jag är förkyld. = I have a cold.
+en skällande hund = a barking dog
+Han kom springande. = He came running.
+Allt är betalt. = Everything is paid for.
+de stulna cyklarna = the stolen bikes
+@transform
+> Supine, participle
+Jag har skrivit breven. = I've written the letters.
+Breven är skrivna. = The letters are written.
+> Event, state
+Dörren stängs. = The door is being closed.
+Dörren är stängd. = The door is closed.
+@dialogue
+A: Är affären stängd? = Is the shop closed?
+B: Ja, den stängdes i går. = Yes, it was closed down yesterday.
+A: För alltid? = For ever?
+B: Den är såld. = It's sold.
+@mistakes
+Breven är skrivit. | Breven är skrivna. | Participle.
+Jag är skrivande ett brev. | Jag skriver ett brev. | Not for "am -ing".
+Fönstret är stängd. | Fönstret är stängt. | Neuter.
+@exercises
+F Dörren är stäng___. | d | Common.
+F Fönstret är stäng___. | t | Neuter.
+F Affärerna är stäng___. | da | Several.
+F Breven är skriv___. | na | Group 4, several.
+F en skäll___ hund | ande | Barking.
+M After **har**: | skrivit / skriven | 1 | Supine.
+M "The door is closed" (state): | Dörren stängs. / Dörren är stängd. | 2 | State.
+T Is she married? | Är hon gift? | State.
+T a boiled egg | ett kokt ägg | Neuter.
+B affärer / dag / i / alla / är / stängda | Alla affärer är stängda i dag. | "All the shops are closed today."
+@summary
+- **är** + participle: state; it agrees: **-d / -t / -da, -en / -et / -na**.
+- **har** + supine never changes.
+- **-ande / -ende**: barking, smiling.
+
+LESSON 64 | Deponent and Reciprocal -s Verbs | Hoppas, trivas, minnas, träffas and distinction from passive.
+@intro
+Verbs that wear an **-s** without being passive: **hoppas, trivas, minnas**.
+@rules
+## Only with -s
+- **hoppas** hope, **trivas** feel at home, **minnas** remember, **andas** breathe, **lyckas** succeed, **finnas** exist, **svettas** sweat, **låtsas** pretend, **envisas** insist.
+D slots Jag:I | trivs:feel at home | här:here
+## Forms
+- **hoppas, hoppades, hoppats; trivs, trivdes, trivts; minns, mindes, mints; finns, fanns, funnits**.
+## Each other
+- **ses, träffas, kramas** (lesson 55).
+## Habit of things and animals
+- **Hunden bits.** The dog bites. **Nässlor bränns.** Nettles sting.
+## Three kinds of -s
+- **Vi hoppas.** (only -s) **Vi träffas.** (each other) **Huset säljs.** (passive)
+## kännas, synas, höras
+- **Det känns bra.** It feels good. **Det syns inte.** It doesn't show. **Hur låter det?** (no -s)
+@tables
+T One -s, three jobs
+Job | Example | English
+own verb | Jag minns dig. | I remember you.
+each other | Vi kramas. | We hug.
+passive | Brevet skrivs. | The letter is being written.
+@examples
+Jag hoppas det. = I hope so.
+Vi trivs i Sverige. = We're happy in Sweden.
+Minns du mig? = Do you remember me?
+Andas lugnt! = Breathe calmly!
+Vi lyckades! = We succeeded!
+Det fanns ingen mat. = There was no food.
+Hunden bits inte. = The dog doesn't bite.
+Det känns bra. = It feels good.
+Han låtsas sova. = He's pretending to be asleep.
+Trivdes du där? = Did you like it there?
+Fläcken syns inte. = The stain doesn't show.
+Jag har aldrig lyckats. = I've never succeeded.
+@transform
+> Now and then
+Jag trivs här. = I'm happy here.
+Jag trivdes där. = I was happy there.
+Jag har alltid trivts. = I've always been happy (there).
+> Feel, feel oneself
+Det känns konstigt. = It feels strange.
+Jag känner mig konstig. = I feel strange.
+@dialogue
+A: Trivs du på jobbet? = Do you like it at work?
+B: Ja, jag trivs jättebra! = Yes, I like it very much!
+A: Bits chefen? = Does the boss bite?
+B: Bara på måndagar! = Only on Mondays!
+@mistakes
+Jag hoppar att du kommer. | Jag hoppas att du kommer. | **hoppa**: jump!
+Jag trivar här. | Jag trivs här. | With **-s**.
+Det känner bra. | Det känns bra. | Things: **känns**.
+@exercises
+F Jag hoppa___ det. | s | Hope.
+F Vi triv___ här. | s | Feel at home.
+F ___ du mig? (remember) | Minns | **minnas**.
+F Det kän___ bra. | ns | It feels.
+F Vi lycka___! (past) | des | Succeeded.
+M **Jag hoppar** means: | I hope / I jump | 2 | Mind the **-s**.
+M In **Vi träffas** the -s means: | each other / passive | 1 | Reciprocal.
+T Did you like it there? (one person, **trivas**) | Trivdes du där? | Past.
+T I don't remember. (**minnas**) | Jag minns inte. | **minns**.
+B vi / bra / mycket / i / trivs / Sverige | Vi trivs mycket bra i Sverige. | "We're very happy in Sweden."
+@summary
+- Own **-s**: **hoppas, trivas, minnas, lyckas, finnas, andas**.
+- Each other: **ses, träffas**. Passive: **säljs**.
+- **Det känns / syns / hörs.**
+
+LESSON 65 | Reported Speech and Embedded Questions | Att, om, embedded question words, subordinate word order and contextual tense changes.
+@intro
+He says that, she asked whether, I don't know where.
+@rules
+## Statement: att
+D slots Han säger att:he says that | han:he | inte:not | kommer:comes
+## Yes-no: om
+- **Hon frågade om jag var trött.**
+## Question word: subject first
+- **Jag vet inte var han bor.** Subject question: **vem som, vad som**: **Jag vet inte vem som kommer.**
+## Tense
+- After the past usually one step back: **är: var, har: hade, ska: skulle**. Still true: present is fine.
+## Commands
+- **Hon sa att jag skulle vänta. / Hon bad mig (att) vänta.**
+## Shifting words
+- **i dag: den dagen, i morgon: dagen efter**.
+@tables
+T Direct and reported
+Direct | Reported
+"Jag är trött." | Han sa att han var trött.
+"Kommer du?" | Hon frågade om jag kom.
+"Var bor du?" | Hon frågade var jag bodde.
+"Vänta!" | Hon sa att jag skulle vänta.
+@examples
+Han säger att han är trött. = He says he's tired.
+Han sa att han var trött. = He said he was tired.
+Hon frågade om jag ville ha kaffe. = She asked whether I wanted coffee.
+Jag vet inte var han bor. = I don't know where he lives.
+Vet du vad klockan är? = Do you know what time it is?
+Jag vet inte vem som ringde. = I don't know who rang.
+Hon bad mig vänta. = She asked me to wait.
+Läkaren sa att jag skulle sova mer. = The doctor said I should sleep more.
+Kan du säga mig var stationen ligger? = Can you tell me where the station is?
+Han berättade att han hade flyttat. = He told us he had moved.
+De frågade varför vi inte kom. = They asked why we didn't come.
+Jag undrar om det är sant. = I wonder whether it's true.
+@transform
+> Question into clause
+Var bor han? = Where does he live?
+Jag vet inte var han bor. = I don't know where he lives.
+> Yes-no
+Är hon hemma? = Is she at home?
+Han frågar om hon är hemma. = He's asking whether she's at home.
+@dialogue
+A: Vad sa läkaren? = What did the doctor say?
+B: Han frågade om jag rökte. = He asked whether I smoked.
+A: Och vad sa du? = And what did you say?
+B: Att jag inte rökte. Då frågade han vad det var som luktade! = That I didn't. Then he asked what it was that smelled!
+@mistakes
+Jag vet inte var bor han. | Jag vet inte var han bor. | Subject first.
+Jag vet inte vem ringde. | Jag vet inte vem som ringde. | Subject: **som**.
+Hon frågade att jag var trött. | Hon frågade om jag var trött. | Whether: **om**.
+@exercises
+F Han säger ___ han är trött. | att | Statement.
+F Hon frågade ___ jag var trött. | om | Yes-no.
+F Jag vet inte vem ___ ringde. | som | Subject.
+F Läkaren sa att jag ___ sova mer. | skulle | Command.
+M Which is right? | Vet du vad klockan är? / Vet du vad är klockan? | 1 | Subject first.
+M "I'm coming" after **Han sa att**: | han ska kom / han skulle komma | 2 | One step back.
+T I don't know where she lives. | Jag vet inte var hon bor. | Subject, verb.
+T He asked whether I was hungry. | Han frågade om jag var hungrig. | **om**, past.
+B kan / mig / toaletten / du / var / säga / är | Kan du säga mig var toaletten är? | "Can you tell me where the toilet is?"
+@summary
+- **att, om**, question word + subject + verb; BIFF.
+- Subject question: **vem som, vad som**.
+- After the past: one step back.
+
+LESSON 66 | Impersonal and Placeholder Subjects | Det regnar, det finns, det är viktigt att and extraposition.
+@intro
+It rains, it's important that, there comes a bus: **det** holds the place.
+@rules
+## Weather, time, distance
+- **Det regnar. Det är sent. Det är långt.**
+## det … att: heavy part last
+D slots Det är viktigt att:it is important that | du:you | kommer:come
+- **Det är svårt att säga.**
+## New subjects: det + verb
+- **Det kommer en buss. Det sitter en katt på taket. Det finns …** (Danish uses "der".) Also **Det var en gång …** Once upon a time.
+## Emphasis
+- **Det är Anna som har nyckeln.**
+## In second place too
+- **I dag är det kallt. På hörnet ligger det ett kafé.**
+## det for a whole thought
+- **Det vet jag. Det tror jag inte.**
+@tables
+T Jobs of det
+Job | Example | English
+weather | Det snöar. | It's snowing.
+new subject | Det kommer någon. | Somebody's coming.
+heavy subject | Det är kul att dansa. | It's fun to dance.
+emphasis | Det är du som bestämmer. | It's you who decides.
+@examples
+Det snöar. = It's snowing.
+Det är viktigt att du kommer. = It's important that you come.
+Det är svårt att säga. = It's hard to say.
+Det kommer en buss. = There's a bus coming.
+Det ringer på dörren. = Somebody's ringing the doorbell.
+Det har hänt något. = Something has happened.
+Det är Anna som har nyckeln. = It's Anna who has the key.
+På hörnet ligger det ett kafé. = There's a café on the corner.
+Det gör ont. = It hurts.
+Är det långt? = Is it far?
+Det var en gång en prins. = Once upon a time there was a prince.
+Det verkar som om han är sjuk. = It seems as if he's ill.
+@transform
+> Heavy subject to the back
+Att röka är farligt. = Smoking is dangerous.
+Det är farligt att röka. = It's dangerous to smoke.
+> New and known
+Det kommer en buss. = There's a bus coming.
+Bussen kommer. = The bus is coming.
+@dialogue
+A: Det är någon vid dörren. = There's somebody at the door.
+B: Är det Erik? = Is it Erik?
+A: Nej, det är en man med blommor. = No, it's a man with flowers.
+B: Då är det inte Erik! = Then it isn't Erik!
+@mistakes
+Är viktigt att sova. | Det är viktigt att sova. | Subject needed.
+I dag är kallt. | I dag är det kallt. | **det** after the verb.
+Där kommer en buss. for a new thing in general | Det kommer en buss. | **där**: there, pointing.
+@exercises
+F ___ snöar. | Det | Weather.
+F Det är viktigt ___ du kommer. | att | That.
+F I dag är ___ kallt. | det | Never left out.
+F Det är Anna ___ har nyckeln. | som | Emphasis.
+M "Something has happened": | Där har hänt något. / Det har hänt något. | 2 | **det**.
+M "It's hard to understand": | Det är svårt att förstå. / Svårt är att det förstå. | 1 | **det … att**.
+T It's late. | Det är sent. | Time.
+T Somebody is coming. (start with **Det**) | Det kommer någon. | New subject.
+B ringer / det / viktigt / att / är / mig / du | Det är viktigt att du ringer mig. | "It's important that you ring me."
+@summary
+- **det**: weather, new subjects, "it is … to / that", emphasis.
+- Never left out: **I dag är det kallt.**
+
+LESSON 67 | Compounds and Word Formation | Compound nouns, linking -s, suffixes and dictionary head noun determines gender.
+@intro
+**Sjuksköterska, barnvagn, sommarstuga**: build and take apart long words.
+@rules
+## One word, last part rules
+D slots sommar:summer | stuga:cottage, en | en sommarstuga:a summer cottage
+- A gap is wrong and sometimes funny: **en kassa personal** ("rotten staff") for **kassapersonal** (checkout staff).
+## Linking -s-
+- **arbetsdag, födelsedag**; sometimes a vowel changes: **skola: skolbarn, flicka: flickskola**. Learn by reading.
+## Endings
+- People **-are, -ist, -ska**: **lärare, sjuksköterska**. Nouns **-het, -ning, -else, -skap, -dom**: **frihet, lösning, vänskap**. Adjectives **-ig, -lig, -bar, -lös, -sam**: **vänlig, drickbar, arbetslös**. Verbs **-era**: **fotografera**.
+## Opposites
+- **o-**: **olycklig, omöjlig, ovanlig**.
+## Extra strength
+- **jättebra, superkul, svinkallt** (slang).
+@tables
+T Take it apart
+Word | Parts | English
+en födelsedag | födelse + dag | birthday
+ett kylskåp | kyl + skåp | fridge
+en tandläkare | tand + läkare | dentist
+ett sommarlov | sommar + lov | summer holiday
+@examples
+en tandläkare = a dentist
+ett köksbord = a kitchen table
+en regnjacka = a rain jacket
+sommarlovet = the summer holiday
+Grattis på femtioårsdagen! = Happy fiftieth birthday!
+Det är omöjligt. = It's impossible.
+Han är arbetslös. = He's unemployed.
+Hon är mycket vänlig. = She's very friendly.
+Det var jättegott! = It was really delicious!
+en flasköppnare = a bottle opener
+Jag måste gå till tandläkaren. = I have to go to the dentist.
+Vänskap är viktigt. = Friendship is important.
+@transform
+> Build it
+ett kök = a kitchen
+ett bord = a table
+ett köksbord = a kitchen table
+> Opposites
+lycklig = happy
+olycklig = unhappy
+@dialogue
+A: Vad är en sköldpadda? = What's a "sköldpadda"?
+B: En sköld skyddar, och en padda är ett litet djur. = A "sköld" protects, and a "padda" is a little animal, a toad.
+A: En padda med sköld? = A toad with a shield?
+B: Ja, en sköldpadda! = Yes, a tortoise!
+@mistakes
+en kök bord | ett köksbord | One word, gender of **bord**.
+en sommarlov | ett sommarlov | **ett lov**.
+inmöjlig | omöjlig | Opposite: **o-**.
+@exercises
+F tand___ (dentist) | läkare | Doctor.
+F arbet___dag | s | Linking **-s-**.
+F ___möjlig (impossible) | o | Opposite.
+F fri___ (freedom) | het | Noun.
+F arbets___ (unemployed) | lös | Without.
+M **sommarlov** is: | en / ett | 2 | The last part decides.
+M **jättebra** means: | really good / big and good | 1 | Strengthens.
+T a kitchen table | ett köksbord | One word.
+T It's impossible. | Det är omöjligt. | Neuter **-t**.
+B en / köpt / liten / vi / sommarstuga / har | Vi har köpt en liten sommarstuga. | "We've bought a small summer cottage."
+@summary
+- Compounds in one word; the last part gives the gender.
+- Often **-s-** in between.
+- **-are, -het, -ning, -skap, -lös, o-, jätte-**.
+
+LESSON 68 | Connected Speech and Contractions | Spoken ja, dom, nån, nåt, sån and verb reductions; differences from written standards.
+@intro
+The Swedish you hear: **dom, nån, nåt, sån**, and vanishing endings.
+@rules
+## Little words
+- **jag**: "ja"; **och**: "å"; **att** before a verb: "å"; **är**: "e"; **det**: "de"; **mig, dig**: **mej, dej**; **de, dem**: **dom**.
+D slots Vad:hear only va | är:hear e | det:hear de
+## Accepted informal spellings
+- **dom, nån, nåt, nåra, sån, sånt, mej, dej, sen** (sedan), **sa** (sade), **ska** (skall). In formal texts: **de / dem, någon, något, sådan, mig**.
+## Endings
+- Group 1 past often without **-de**: **jag prata(de)**. **-t** in **huset** is often silent. **trettio**: "tretti".
+## Regions
+- **Skåne**: throat r, sliding vowels. **Norrland**: a short breath in, "schwup", for yes. **Finland-Swedish**: clear, every letter heard, no melody contrast. All are Swedish.
+@tables
+T Written and heard
+Formal | Informal, heard
+någon | nån
+något | nåt
+sådan | sån
+de, dem | dom
+sedan | sen
+@examples
+Vad är det? = What's that?
+Har du nåt kaffe? = Do you have any coffee? (informal)
+Dom kommer sen. = They're coming later. (informal)
+Är det nån där? = Is anybody there? (informal)
+En sån vill jag också ha! = I want one of those too! (informal)
+Jag vet inte. = I don't know.
+Ja, ja, det är okej. = Yes, yes, it's okay.
+Ses vi sen? = Shall we see each other later? (informal)
+Hur är läget? = How's things? (informal)
+Det är bra att du kom. = It's good that you came.
+Jag pratade med dem i går. = I talked to them yesterday.
+Visst! = Sure!
+@transform
+> Formal and informal
+Har du sett någon? = Have you seen anybody?
+Har du sett nån? = Have you seen anybody? (informal)
+> Again
+De kommer sedan. = They're coming later.
+Dom kommer sen. = They're coming later. (informal)
+@dialogue
+A: Hej, hur är läget? = Hi, how's things?
+B: Bara bra! Ska vi ta nåt att äta? = Just fine! Shall we get something to eat?
+A: Ja, sen. Jag måste skriva ett brev till banken. = Yes, later. I have to write a letter to the bank.
+B: Skriv inte "dom" då! = Don't write "dom" then!
+@mistakes
+**nåt** in a job application | något | Informal.
+Writing **å** for **och** | och | Only pronunciation.
+Jag hoppas och du kommer. | Jag hoppas att du kommer. | Same sound, two words.
+@exercises
+F Formal for **nån**: nå___ | gon | Somebody.
+F Formal for **sen** (later): se___ | dan | Later, then.
+F Subject "they", formal: ___ | de | Heard as **dom**.
+F Object "them", formal: ___ | dem | Heard as **dom**.
+M **sån** belongs in: | chat / a contract | 1 | Informal.
+M In "Det är kul att dansa" **att** sounds like: | "att" with a strong t / "å" | 2 | Before a verb.
+T Do you have any coffee? (one person, informal) | Har du nåt kaffe? | **nåt**.
+T I talked to them. (formal spelling) | Jag pratade med dem. | Object.
+B hoppas / jag / morgon / kommer / i / att / de | Jag hoppas att de kommer i morgon. | "I hope they're coming tomorrow."
+@summary
+- Hear **ja, å, e, de, dom**; write **jag, och / att, är, det, de / dem**.
+- **nån, nåt, sån, sen, mej**: chat, not contracts.
+- Every region has its own sound.
+
+LESSON 69 | Discourse Markers and Natural Conversation | Ju, väl, nog, faktiskt, liksom, alltså, kanske and placement/nuance.
+@intro
+**Ju, väl, nog, alltså**: four small words that make you sound Swedish.
+@rules
+## ju: as we both know
+- **Du vet ju att …**
+## väl: isn't it, I hope
+- **Du kommer väl?** You're coming, aren't you?
+## nog: probably
+D slots Han:he | kommer:comes | nog:probably | i morgon:tomorrow
+## alltså, faktiskt, liksom, typ
+- **alltså** so, I mean; **faktiskt** actually; **liksom** sort of, like; **typ** like, about (young).
+## kanske, visst
+- **kanske** maybe, **visst** I believe, sure: **Han är visst sjuk.** I hear he's ill.
+## Place
+- where **inte** stands, before it: **Det är ju inte sant.**
+## Reactions
+- **Jaså? Vad kul! Oj! Va? Precis! Usch!** and **Mm.**
+@tables
+T What they say
+Word | Hidden message | Example
+ju | we both know | Han är ju läkare.
+väl | I hope, right? | Du kommer väl?
+nog | probably | Det går nog bra.
+visst | so I hear | Hon har visst flyttat.
+faktiskt | in fact | Det är faktiskt gott!
+@examples
+Du känner ju honom. = You know him, after all.
+Det går nog bra. = It'll probably be fine.
+Du är väl inte arg? = You're not cross, are you?
+Det är faktiskt riktigt gott! = It's actually really good!
+Alltså, jag är inte säker. = Well, I'm not sure.
+Vi måste ju hem nu. = We have to go home now, you know.
+Hon är nog på jobbet. = She's probably at work.
+Han har visst flyttat. = I hear he's moved.
+Det var liksom konstigt. = It was sort of strange.
+Kanske det. = Maybe so.
+Jaså, är du här? = Oh, you're here?
+Vad kul att se dig! = How nice to see you!
+@transform
+> Neutral, then with feeling
+Han är läkare. = He's a doctor.
+Han är ju läkare. = He's a doctor, as you know.
+Han är nog läkare. = He's probably a doctor.
+> Checking
+Du kommer. = You're coming.
+Du kommer väl? = You're coming, aren't you?
+@dialogue
+A: Du kommer väl på festen? = You're coming to the party, aren't you?
+B: Jag ska ju arbeta. = I'm working, you know.
+A: Men det är faktiskt min födelsedag! = But it's actually my birthday!
+B: Oj! Då kommer jag nog lite senare. = Oh! Then I'll probably come a bit later.
+@mistakes
+Han kommer nog. as "enough" | probably | "Enough" is also **nog**: **stor nog**.
+Det är inte ju sant. | Det är ju inte sant. | **ju** before **inte**.
+Ju du vet … | Du vet ju … | Never first.
+@exercises
+F Han är ___ läkare. (as you know) | ju | Shared knowledge.
+F Hon är ___ på jobbet. (probably) | nog | A guess.
+F Du kommer ___? (I hope) | väl | Checking.
+F Det är ___ gott! (actually) | faktiskt | In fact.
+M **Han är visst sjuk** means: | he's certainly ill / I hear he's ill | 2 | Hearsay.
+M Order: | ju inte / inte ju | 1 | **ju** first.
+T He's probably at home. | Han är nog hemma. | **nog**.
+T You're not tired, are you? (one person, **väl**) | Du är väl inte trött? | **väl inte**.
+B att / vet / är / han / ju / sjuk / du | Du vet ju att han är sjuk. | "You know perfectly well that he's ill."
+@summary
+- **ju** shared, **väl** checking, **nog** probably, **visst** I hear, **faktiskt** actually.
+- In the place of **inte**, before it.
+
+LESSON 70 | Putting Everything Together | Dialogues and narratives combining definiteness, V2, BIFF, pronouns, tense, conditions and passives.
+@intro
+Double "the", V2, BIFF, supine and little words: the whole course in one lesson.
+@rules
+## Check list
+- 1. **den stora boken**, but **min stora bok**. 2. V2. 3. BIFF. 4. **har** + supine; **är** + participle. 5. **sin** or **hans**. 6. **Stäng av den!** 7. **för … sedan, om, i, på**. 8. **om** + past, **skulle**. 9. **-s** or **bli**.
+## A sentence grows
+D slots Om jag hade tid,:condition | skulle:verb | jag:subject | ge honom den:the rest
+## Next
+- Radio, series with Swedish subtitles, songs. And find somebody to **fika** with.
+@tables
+T One idea, many forms
+Form | Swedish
+present | Jag ger honom den.
+negative | Jag ger honom den inte.
+past | Jag gav honom den.
+perfect | Jag har gett honom den.
+would | Jag skulle ge honom den.
+would have | Jag skulle ha gett honom den.
+command | Ge honom den!
+@examples
+Om jag hade vetat att du kom, hade jag bakat en kaka. = If I had known you were coming, I'd have baked a cake.
+Den gamla mannen som bor ovanpå är min farfar. = The old man who lives upstairs is my grandfather.
+När vi kom hem hade de gått. = When we got home, they had left.
+Hon säger att hon inte minns det. = She says she doesn't remember it.
+Jag har inte gett honom den än. = I haven't given it to him yet.
+Kan jag få låna din telefon? = Could I borrow your phone?
+Huset såldes eftersom ingen ville bo där. = The house was sold because nobody wanted to live there.
+Trots att det regnade cyklade han till jobbet. = Although it was raining, he cycled to work.
+Det ska bli kul att träffa dig. = I'm looking forward to meeting you.
+Det var synd att du inte kunde komma. = It was a pity you couldn't come.
+De har sålt sin röda bil. = They've sold their red car.
+Du talar ju svenska nu! = You do speak Swedish now!
+@transform
+> The whole journey
+Jag ser pojken. = I see the boy.
+Jag ger honom boken. = I give him the book.
+Jag ger honom den. = I give it to him.
+Jag skulle ge honom den. = I would give it to him.
+Om jag hade tid, skulle jag ge honom den. = If I had time, I would give it to him.
+> Main, clause
+Jag kommer inte. = I'm not coming.
+Hon vet att jag inte kommer. = She knows I'm not coming.
+@dialogue
+A: Hej! Jag hörde att ni har flyttat. = Hi! I heard you've moved.
+B: Ja, till ett litet hus vid havet. Du borde komma och hälsa på! = Yes, to a little house by the sea. You should come and visit!
+A: Om jag hade tid, skulle jag komma i morgon. = If I had time, I'd come tomorrow.
+B: Kom på lördag då! Du kan ju sova här. = Come on Saturday then! You can sleep here, you know.
+A: Gärna! Vad kul! = I'd love to! How nice!
+@mistakes
+När jag kom hem, jag lagade mat. | När jag kom hem lagade jag mat. | V2.
+den röda bil | den röda bilen | Double "the".
+Jag har skriven brevet. | Jag har skrivit brevet. | Supine.
+@exercises
+F Mannen ___ bor här är min farfar. | som | Subject.
+F Hon säger att hon ___ kan komma. | inte | BIFF.
+F Om jag ___ tid, skulle jag komma. | hade | Past.
+F den gamla mann___ | en | Tail.
+F De älskar ___ barn. (their own) | sina | **sin** with **de**.
+M Which is right? | Jag har sett honom inte. / Jag har inte sett honom. | 2 | Two verbs.
+M "The letters are written": | Breven är skrivna. / Breven är skrivit. | 1 | Participle.
+T I haven't seen it yet. (the film) | Jag har inte sett den än. | **en film**.
+T If I were you, I'd stay at home. (one person) | Om jag vore du, skulle jag stanna hemma. | Or **var**.
+B hon / Sverige / i / bott / har / i / tre / år | Hon har bott i Sverige i tre år. | "She's lived in Sweden for three years."
+R Jag bor i en liten stad vid havet. På morgonen dricker jag kaffe och läser. Om du kommer visar jag dig stranden. | I live in a small town by the sea. In the morning I drink coffee and read. If you come, I'll show you the beach. | Everything together. Grattis!
+@summary
+- Double "the", verb second, BIFF: the heart of Swedish.
+- Now go and talk. **Lycka till!**

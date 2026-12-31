@@ -29,6 +29,14 @@ class RomanizerTest {
     ).forEach { (text, latin) -> assertEquals(latin, Script.BULGARIAN.romanize(text)) }
 
     @Test
+    fun yiddishLetters() = listOf(
+        "אַ גוטן מאָרגן!" to "A gutn morgn!", "ייִנגל" to "yingl", "יאָר" to "yor", "איר" to "ir", "נייַע" to "naye",
+        "צוויי" to "tsvey", "וווּ" to "vu", "וווינען" to "voynen", "װאָס" to "vos", "אױף" to "oyf", "אײַך" to "aykh",
+        "מענטש" to "mentsh", "אויפֿשטיין" to "oyfshteyn", "ס'איז שבת《shabes》." to "S'iz shabes.", "גייען" to "geyen",
+        "משה《Moyshe》 קומט" to "Moyshe kumt", "רויִק" to "ruik", "טוען" to "tuen", "מיליאָן" to "milyon",
+    ).forEach { (text, latin) -> assertEquals(latin, Script.YIDDISH.romanize(text)) }
+
+    @Test
     fun chinesePinyin() = listOf(
         "你好！" to "Nǐ hǎo!", "我是学生。" to "Wǒ shì xuésheng.", "我喝过这种茶。" to "Wǒ hēguo zhè zhǒng chá.",
         "如果有时间，我就喝茶。" to "Rúguǒ yǒu shíjiān, wǒ jiù hē chá.", "你有时间吗？" to "Nǐ yǒu shíjiān ma?",

@@ -190,6 +190,42 @@ class NavigationTest {
     }
 
     @Test
+    fun showsRomanian() {
+        openLesson("Romanian", "Part 2 – Present Tense, Cases and Everyday Grammar", "23. Demonstratives")
+        click("Rules")
+        picture("ro_rules")
+    }
+
+    @Test
+    fun showsDanish() {
+        openLesson("Danish", "Part 4 – Word Order, Prepositions and Clause Linking", "42. Subordinate Word Order")
+        click("Rules")
+        picture("da_rules")
+    }
+
+    @Test
+    fun showsSwedish() {
+        openLesson("Swedish", "Part 4 – Word Order, Prepositions and Connections", "42. Subordinate Clauses (BIFF)")
+        click("Rules")
+        picture("sv_rules")
+    }
+
+    @Test
+    fun showsYiddish() {
+        openLesson("Yiddish", "Part 2 – Basic Sentences and Nouns", "10. Greetings and Introductions")
+        click("Rules")
+        picture("yi_rules")
+        click("Tables")
+        picture("yi_tables")
+        click("Dialogue")
+        picture("yi_dialogue")
+        click("Common Mistakes")
+        picture("yi_mistakes")
+        click("Exercises")
+        picture("yi_exercises")
+    }
+
+    @Test
     fun showsGreek() {
         openLesson("Greek", "Part 1 – Alphabet, Pronunciation and Fundamentals", "3. Vowel and Consonant Combinations")
         click("Rules")
@@ -258,7 +294,7 @@ class NavigationTest {
 
     @Test
     fun otherLanguagesAreNotAvailable() {
-        click("Yiddish")
+        click("Finnish")
         see("Not Available Yet")
         app.onNodeWithText("Back").performClick()
         see("Italian")

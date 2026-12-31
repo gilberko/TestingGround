@@ -1,0 +1,959 @@
+PART 1 | Alphabet, Pronunciation and Fundamentals | Beginner
+
+LESSON 1 | Romanian Alphabet and Diacritics | Latin alphabet, ă, â, î, ș, ț; current spelling, â versus î rules and foreign letters.
+@intro
+Romanian is a Romance language, a cousin of Italian and French, written in the Latin alphabet with five extra letters: **ă, â, î, ș, ț**.
+@rules
+## The five special letters
+- **ă**: like the "a" in "about": **casă** house. **â** and **î**: one and the same sound, a dark "ih" made far back in the mouth: **pâine** bread, **înot** I swim. **ș**: "sh": **școală** school. **ț**: "ts": **țară** country.
+## How to find â / î
+- Say "ee", keep your lips spread, and pull your tongue back.
+## â or î?
+D slots î:start and end | n:- | â:in the middle
+- **î** at the start and the end of a word: **în** in, **a coborî** to go down. **â** in the middle: **mână** hand. After a prefix **î** stays: **neînțeles**. Older books and some writers use **î** everywhere.
+## Comma, not hook
+- **ș, ț** have a comma below, not the Turkish cedilla.
+## Foreign letters
+- **k, q, w, y**: only in foreign words: **weekend**.
+## They matter
+- **fata** the girl, **fată** girl; **pește** fish, **peste** over.
+@tables
+T Special letters
+Letter | Sound | Example
+ă | a in "about" | casă (house)
+â / î | dark "ih" | pâine (bread), în (in)
+ș | sh | școală (school)
+ț | ts | țară (country)
+@examples
+casă = house
+pâine = bread
+școală = school
+țară = country
+în = in
+mână = hand
+apă = water
+România = Romania
+pește = fish
+ușă = door
+brânză = cheese
+Aceasta este o casă. = This is a house.
+@transform
+> One small mark, another word
+peste = over
+pește = fish
+> With and without ă
+fată = girl
+fata = the girl
+@dialogue
+A: Ce este aceasta? = What is this?
+B: Pâine. = Bread.
+A: Și aceasta? = And this?
+B: Brânză. = Cheese.
+@mistakes
+casa for "house" | casă | **casa** is "the house".
+romînia | România | Middle of the word: **â**.
+scoala said "skwala" | școală, "shkwala" | **ș** is sh.
+@exercises
+M **ț** sounds like: | ts / th | 1 | **țară**: "tsara".
+M At the start of a word you write: | â / î | 2 | **în, înot**.
+M **â** and **î** are: | the same sound / two sounds | 1 | Only the place differs.
+F p___ine (bread) | â | Middle.
+F ___coală (school) | ș | sh.
+F cas___ (house) | ă | "a" in "about".
+T water | apă | Ends in **-ă**.
+T fish | pește | With **ș**.
+B este / aceasta / casă / o | Aceasta este o casă. | "This is a house."
+@summary
+- **ă** as in "about"; **â / î** one sound; **ș** sh; **ț** ts.
+- **î** at the start and end, **â** in the middle.
+- The marks change the meaning: **fată, fata**.
+
+LESSON 2 | Vowels, Diphthongs and Stress | Vowel contrasts, diphthongs/triphthongs, stress patterns, hiatus and final i as a sound or palatalization marker.
+@intro
+Seven vowels, many of them travelling in pairs. And a final **-i** that you hardly hear.
+@rules
+## Vowels
+- **a** father, **e** bed, **i** see, **o** pot, **u** boot, **ă** about, **â/î** dark.
+## Pairs
+- **ea** "ya" gliding: **seară** evening; **oa** "wa": **noapte** night; **ai, ei, oi, ui**: **mai** more, **trei** three, **doi** two; **au, ou**: **au** they have, **nou** new; **ie**: **miere** honey; **ia**: **iarnă** winter.
+## Three in a row
+- **vreau** I want, **aceea** that one, **ei** they (said "yey").
+## Final -i
+D slots lup:wolf | i:a whisper, "lupy"
+- After a consonant it only softens: **lupi** wolves, **ani** years, **buni** good. After consonant + l or r it is a full "ee": **codri** forests, **negri**. **-ii** is a clear "ee": **lupii** the wolves.
+## el, ea, ei, este, eu
+- Said with a "y": "yel, ya, yey, yeste, yeu". Only these pronouns and forms of "to be".
+## Stress
+- Usually on the last or the last but one syllable; not written: **masă, telefon, prieten** (e). It can change the meaning: **copii** children (co-PII), **copii** copies (CO-pii).
+@tables
+T Pairs of vowels
+Spelling | Like | Example
+ea | ya, gliding | seară (evening)
+oa | wa | noapte (night)
+ie | ye | miere (honey)
+ou | oh-oo | nou (new)
+ai | eye | mai (more)
+@examples
+seară = evening
+noapte = night
+trei = three
+nou = new
+iarnă = winter
+miere = honey
+lupi = wolves
+ani = years
+floare = flower
+soare = sun
+vreau = I want
+Este noapte. = It is night.
+@transform
+> The final -i whispers
+an = year
+ani = years
+> One i, two i
+lupi = wolves
+lupii = the wolves
+@dialogue
+A: Doi ani? = Two years?
+B: Nu, trei ani. = No, three years.
+A: Și este nou? = And is it new?
+B: Da, este nou! = Yes, it's new!
+@mistakes
+ani as "a-nee" | "any" with a whispered y | Final **-i** isn't a syllable.
+noapte as "no-ap-te" | "nwap-te" | **oa** glides.
+el as "ell" | "yel" | The pronouns have a "y".
+@exercises
+M **ani** has: | one syllable / two syllables | 1 | Whispered **-i**.
+M **oa** in **soare** sounds like: | wa / oh | 1 | "swa-re".
+M **eu** (I) is said: | "eh-oo" / "yeh-oo" | 2 | Like **el, ea**.
+F s___ră (evening) | ea | Gliding.
+F n___pte (night) | oa | "wa".
+F lup___ (the wolves) | ii | A clear "ee".
+T three years | trei ani | **-i** whispered.
+T sun | soare | **oa**.
+B iarnă / este / este / noapte / și | Este noapte și este iarnă. | "It is night and it is winter."
+@summary
+- **ea, oa, ie, ia** glide; **ai, ei, ou, au** as written.
+- Final **-i** whispers, **-ii** is a clear "ee".
+- **eu, el, ea, ei, este** begin with a "y" sound.
+
+LESSON 3 | Consonants and Sound Combinations | Ce/ci, ge/gi, che/chi, ghe/ghi, ș, ț, r and common spelling-to-sound patterns.
+@intro
+**C** and **g** change before **e** and **i**, exactly as in Italian. The rest is easy.
+@rules
+## c and g
+D slots ce, ci:che, chee | che, chi:ke, kee
+- **ce, ci** "ch": **cinci** five; **che, chi** "k": **chitară** guitar; **ge, gi** "j": **ger** frost; **ghe, ghi** hard g: **ghid** guide.
+## cea, cio, gea
+- The **e, i** only shows the sound: **ceai** tea "chai", **cioban** shepherd.
+## ș, j, ț, z
+- **ș** sh, **j** "s" in "pleasure": **joi** Thursday, **ț** ts, **z** z.
+## r, h
+- **r** rolled with the tongue tip. **h** always heard, light: **hotel**.
+## x
+- "ks": **taxi**; "gz" in **exemplu, examen**.
+## Double letters
+- Rare, both said: **înnorat** cloudy; **accident** "ak-chident".
+@tables
+T c and g
+Spelling | Sound | Example
+ca, co, cu | k | cafea (coffee)
+ce, ci | ch | cinci (five)
+che, chi | k | chitară (guitar)
+ge, gi | j | geantă (bag)
+ghe, ghi | g in "go" | gheață (ice)
+@examples
+cinci = five
+ceai = tea
+chitară = guitar
+cheie = key
+geantă = bag
+gheață = ice
+joi = Thursday
+ger = frost
+hotel = hotel
+taxi = taxi
+unghie = nail
+Un ceai cu gheață. = A tea with ice.
+@transform
+> With and without h
+ce = what
+chei = keys
+> Hard and soft
+gara = the station
+geanta = the bag
+@dialogue
+A: Ceai sau cafea? = Tea or coffee?
+B: Ceai cu gheață. = Tea with ice.
+A: Cu gheață? Afară este ger! = With ice? It's freezing outside!
+B: Da, cu gheață! = Yes, with ice!
+@mistakes
+ceai as "se-ai" | "chai" | **ce** is ch.
+chitară with "ch" | "kitara" | **chi** is "kee".
+hotel as "otel" | "hotel" | **h** is heard; **oțel** is steel.
+@exercises
+M **cheie** starts with: | ch / k | 2 | **che** is "ke".
+M **ge** sounds like: | je / ge in "get" | 1 | **geantă**.
+M **j** in **joi** is like: | "j" in "jam" / "s" in "pleasure" | 2 | Softer than English j.
+F ___nci (five) | ci | ch.
+F ___tară (guitar) | chi | k.
+F ___ață (ice) | ghe | Hard g.
+T tea | ceai | "chai".
+T key | cheie | "ke-ye".
+B mulțumesc / un / gheață / ceai / cu | Un ceai cu gheață, mulțumesc. | "A tea with ice, thank you."
+@summary
+- **ce, ci** ch; **che, chi** k; **ge, gi** j; **ghe, ghi** hard g.
+- **ș** sh, **j** as in "pleasure", **ț** ts, **r** rolled, **h** heard.
+
+LESSON 4 | Reading and Connected Speech | Word stress, shortened forms, hyphens and reading signs, names and everyday words.
+@intro
+Little words melt together in Romanian, and the hyphen shows it: **n-am** I haven't, **într-un** in a.
+@rules
+## The hyphen: one breath
+D slots nu am:careful | n-am:normal
+- **n-am** = **nu am**; **s-a** has (oneself); **într-un oraș** in a town; **dă-mi** give me.
+## The hyphen also for longer words
+- **prim-ministru** prime minister; foreign word + ending: **show-ul** the show.
+## Signs
+- **INTRARE** entrance, **IEȘIRE** exit, **DESCHIS** open, **ÎNCHIS** closed, **ÎMPINGE** push, **TRAGE** pull, **ATENȚIE** attention, **TOALETĂ** toilet.
+## Names
+- **București** Bucharest, **Cluj, Iași, Brașov, Timișoara**. First names: **Ion, Andrei, Maria, Ioana**.
+## Stress in everyday words
+- **mașină** (ma-ȘI-nă) car, **telefon** (-FON), **număr** (NU-măr), **oameni** (OA-meni) people.
+## Without diacritics
+- Text messages often drop them: **maine** for **mâine** tomorrow. You will understand; write them yourself.
+@tables
+T Signs
+Sign | English
+INTRARE | ENTRANCE
+IEȘIRE | EXIT
+DESCHIS | OPEN
+ÎNCHIS | CLOSED
+ÎMPINGE | PUSH
+TRAGE | PULL
+@examples
+intrare = entrance
+ieșire = exit
+deschis = open
+închis = closed
+gară = railway station
+aeroport = airport
+farmacie = chemist's
+număr = number
+mașină = car
+oameni = people
+Unde este gara? = Where is the station?
+N-am bilet. = I don't have a ticket.
+@transform
+> Careful and normal
+Nu am timp. = I don't have time. (careful)
+N-am timp. = I don't have time.
+> Open and closed
+Este deschis. = It's open.
+Este închis. = It's closed.
+@dialogue
+A: Unde este farmacia? = Where is the chemist's?
+B: Lângă gară. = Next to the station.
+A: E deschis? = Is it open?
+B: Nu, e închis. = No, it's closed.
+@mistakes
+nam timp | n-am timp | With a hyphen.
+ÎMPINGE and then pulling | push! | **TRAGE** is pull.
+maine in a letter | mâine | Write the marks.
+@exercises
+M **IEȘIRE** means: | entrance / exit | 2 | **INTRARE** is entrance.
+M **n-am** is short for: | nu am / un am | 1 | **nu** loses its u.
+M **ÎNCHIS** on a shop: | open / closed | 2 | Come back later.
+F ___-am timp. | n | From **nu**.
+F DES___IS (open) | CH | "k" sound.
+F g___ră (station) | a | Easy.
+T Where is the station? | Unde este gara? | **unde** where.
+T It's closed. | Este închis. | Or **E închis**.
+B farmacia / este / unde | Unde este farmacia? | "Where is the chemist's?"
+R HOTEL, RESTAURANT, MUZEU, POȘTĂ, POLIȚIE | hotel, restaurant, museum, post office, police | International words are good practice.
+@summary
+- Hyphen: words said together: **n-am, într-un, dă-mi**.
+- Signs: **intrare, ieșire, deschis, închis, împinge, trage**.
+- Write the diacritics, even if friends don't.
+
+LESSON 5 | Greetings and Introductions | Bună, salut, polite greetings, thanks, apologies, tu and dumneavoastră.
+@intro
+Hello, please, thanks. And three ways of saying "you": **tu**, **dumneata** and **dumneavoastră**.
+@rules
+## Hello
+- Friends **Salut! Bună!** Polite **Bună ziua!**, morning **Bună dimineața!**, evening **Bună seara!**
+## Goodbye
+- **La revedere!**, friends **Pa!** Night: **Noapte bună!**
+## Please, thanks, sorry
+- **te rog** (friend), **vă rog** (polite) please; **mulțumesc** thank you, also **mersi**; **cu plăcere** you're welcome; **scuze** sorry, **scuzați-mă** excuse me, **îmi pare rău** I'm sorry.
+## Name
+D slots Mă cheamă:I'm called | Ana:Ana
+- **Cum te cheamă?** friend, **Cum vă numiți?** polite. Also **Numele meu este…**
+## How are you?
+- **Ce mai faci? Ce mai faceți?** **Bine, mulțumesc.**
+## Three degrees
+- **tu** friends, family, children; **dumneavoastră** (short **dvs.**) strangers, officials, with the "you all" form of the verb; **dumneata** between them, older people, now rarer.
+@tables
+T Friend or stranger
+Situation | tu | dumneavoastră
+hello | Salut! Bună! | Bună ziua!
+How are you? | Ce mai faci? | Ce mai faceți?
+What's your name? | Cum te cheamă? | Cum vă numiți?
+please | te rog | vă rog
+@examples
+Bună dimineața! = Good morning!
+Bună ziua! = Good day! Hello!
+Salut! = Hi!
+Mă cheamă Ana. = My name is Ana.
+Cum vă numiți? = What's your name? (polite)
+Îmi pare bine. = Pleased to meet you.
+Mulțumesc! = Thank you!
+Cu plăcere! = You're welcome!
+Scuzați-mă! = Excuse me!
+Ce mai faci? = How are you?
+Bine, mulțumesc. Și tu? = Fine, thanks. And you?
+La revedere! = Goodbye!
+@transform
+> Friend and stranger
+Ce mai faci? = How are you?
+Ce mai faceți? = How are you? (polite)
+> Question and answer
+Cum te cheamă? = What's your name?
+Mă cheamă Andrei. = My name is Andrei.
+@dialogue
+A: Bună ziua! Mă numesc Ion Popescu. = Hello! My name is Ion Popescu.
+B: Îmi pare bine. Maria Ionescu. = Pleased to meet you. Maria Ionescu.
+A: Ce mai faceți? = How are you?
+B: Bine, mulțumesc! = Fine, thank you!
+@mistakes
+Pa! to a clerk | La revedere! | Polite.
+Te rog! to a stranger | Vă rog! | **vă** is polite.
+Bun ziua! | Bună ziua! | **ziua** is feminine.
+@exercises
+F ___ ziua! | Bună | Good day.
+F Cum ___ cheamă? (friendly) | te | You.
+F Mă ___ Maria. | cheamă | I'm called.
+F La ___! | revedere | Goodbye.
+M To a stranger: | Ce mai faci? / Ce mai faceți? | 2 | Polite plural.
+M **cu plăcere** answers: | mulțumesc / la revedere | 1 | You're welcome.
+T Good evening! | Bună seara! | **seara**: feminine.
+T Excuse me! (polite) | Scuzați-mă! | Hyphen.
+B sunt / mulțumesc / foarte / bine | Mulțumesc, sunt foarte bine. | "Thank you, I'm very well."
+@summary
+- **Bună ziua, Salut, La revedere, Pa**.
+- **te rog / vă rog, mulțumesc, cu plăcere, scuzați-mă**.
+- **tu, dumneata, dumneavoastră**: the last with the plural verb.
+
+LESSON 6 | Basic Sentence Structure | Subject–verb–object, flexible word order and omitted subjects.
+@intro
+Subject, verb, object, as in English. But the subject can stay at home, because the verb says who.
+@rules
+## Order
+D slots Maria:subject | bea:verb | cafea:object
+## Without subject
+- **Beau cafea.** I drink coffee: **beau** can only be "I" (or "they": context).
+## Not
+- **nu** before the verb: **Maria nu bea cafea.**
+## Question
+- Same words, voice up: **Maria bea cafea?** or verb first: **Bea Maria cafea?**
+## Flexible
+- **Vine trenul.** The train's coming. News last. **Cafea vreau, nu ceai!** Emphasis first.
+## Adjectives after the noun
+- **o casă mare** a big house.
+@tables
+T One sentence, three ways
+Kind | Romanian | English
+statement | Maria bea cafea. | Maria drinks coffee.
+negative | Maria nu bea cafea. | Maria doesn't drink coffee.
+question | Maria bea cafea? | Does Maria drink coffee?
+@examples
+Maria bea cafea. = Maria drinks coffee.
+Beau ceai. = I'm drinking tea.
+Andrei citește o carte. = Andrei is reading a book.
+Locuiesc în București. = I live in Bucharest.
+Nu înțeleg. = I don't understand.
+Vorbiți engleză? = Do you speak English?
+Avem un câine. = We have a dog.
+Copilul doarme. = The child is asleep.
+Azi lucrez. = I'm working today.
+Vine trenul. = The train is coming.
+Unde locuiești? = Where do you live?
+O casă mare. = A big house.
+@transform
+> Statement, negative, question
+Andrei lucrează. = Andrei is working.
+Andrei nu lucrează. = Andrei isn't working.
+Andrei lucrează? = Is Andrei working?
+> With and without subject
+Eu beau ceai. = I drink tea. (I, not somebody else)
+Beau ceai. = I'm drinking tea.
+@dialogue
+A: Andrei doarme? = Is Andrei asleep?
+B: Nu, citește o carte. = No, he's reading a book.
+A: Și Maria? = And Maria?
+B: Maria lucrează. = Maria's working.
+@mistakes
+Maria bea nu cafea. | Maria nu bea cafea. | **nu** before the verb.
+Eu beau, eu citesc, eu dorm | Beau, citesc, dorm | Forms are enough.
+o mare casă as the normal order | o casă mare | Adjective after.
+@exercises
+F Maria ___ bea cafea. (not) | nu | Before the verb.
+F Maria bea ___. (coffee) | cafea | Object.
+F O casă ___. (big) | mare | After the noun.
+M "I'm drinking tea": | Beau ceai. / Bea ceai. | 1 | **bea** is he, she.
+M A question can be made: | with the voice alone / only with a special word | 1 | Voice up.
+T I don't understand. | Nu înțeleg. | **nu** + verb.
+T Andrei is reading a book. | Andrei citește o carte. | Same order.
+B cafea / nu / Maria / bea | Maria nu bea cafea. | "Maria doesn't drink coffee."
+@summary
+- Subject, verb, object; subject pronoun usually dropped.
+- **nu** before the verb; question by voice.
+- Adjective after the noun.
+
+LESSON 7 | Subject Pronouns | Eu, tu, el, ea, noi, voi, ei, ele; polite pronouns and plural verb agreement.
+@intro
+I, you, he, she... mostly left out, but good for contrast. Two words for "they".
+@rules
+## The pronouns
+- **eu, tu, el, ea, noi, voi, ei, ele**.
+D slots Eu lucrez:I work | iar:and, while | el doarme:he sleeps
+## ei and ele
+- **ei** men or a mixed group, **ele** only women (and neuter things).
+## it
+- No special word: things are **el** or **ea**, usually nothing: **Unde e cartea? E aici.**
+## Polite you
+- **dumneavoastră** + plural verb: **Dumneavoastră sunteți domnul Popescu?** For one or several.
+## Polite he, she
+- **dânsul, dânsa**, **dumnealui, dumneaei**: respectful.
+## Pronunciation
+- "yeu, yel, ya, yey, yele".
+@tables
+T Pronouns
+Person | One | Several
+I, we | eu | noi
+you | tu | voi
+he, they | el | ei
+she, they (women) | ea | ele
+polite you | dumneavoastră | dumneavoastră
+@examples
+Eu lucrez, iar el doarme. = I'm working and he's asleep.
+Ea este din Cluj. = She's from Cluj.
+Ei sunt acasă. = They're at home.
+Ele sunt surori. = They're sisters.
+Dumneavoastră sunteți domnul Popescu? = Are you Mr Popescu?
+Noi plecăm, și voi? = We're leaving, and you?
+Tu știi. = You know.
+El e medic. = He's a doctor.
+Unde e cartea? E aici. = Where's the book? It's here.
+De unde sunteți? = Where are you from? (polite)
+Cine? Eu? = Who? Me?
+Și eu! = Me too!
+@transform
+> Friend and stranger
+Tu vorbești română. = You speak Romanian.
+Dumneavoastră vorbiți română. = You speak Romanian. (polite)
+> Noun and pronoun
+Maria și Ana sunt aici. = Maria and Ana are here.
+Ele sunt aici. = They're here.
+@dialogue
+A: Dumneavoastră sunteți doamna Ionescu? = Are you Mrs Ionescu?
+B: Da, eu sunt. Și dumneavoastră? = Yes, I am. And you?
+A: Eu sunt Ion Popescu. = I'm Ion Popescu.
+B: Îmi pare bine! = Pleased to meet you!
+@mistakes
+Dumneavoastră ești | Dumneavoastră sunteți | Plural verb.
+ele for Ion and Maria | ei | A man in the group.
+El este o casă. for "It's a house" | Este o casă. | No "it".
+@exercises
+F ___ sunt Ion. (I) | Eu | Contrast.
+F Maria? ___ e acasă. | Ea | She.
+F Ion și Ana? ___ sunt aici. | Ei | Mixed.
+F Ana și Maria? ___ sunt aici. | Ele | Women.
+F ___ sunteți medic? (polite) | Dumneavoastră | Plural verb.
+M To a stranger: | De unde ești? / De unde sunteți? | 2 | Plural.
+T I'm working and he's asleep. | Eu lucrez, iar el doarme. | Contrast: **iar**.
+T Me too! | Și eu! | **și** also.
+B iar / aici / suntem / noi / acasă / ei / sunt | Ei sunt acasă, iar noi suntem aici. | "They're at home, and we're here."
+@summary
+- **eu tu el ea noi voi ei ele**, for contrast.
+- **ei** men or mixed, **ele** women.
+- **dumneavoastră** + plural verb.
+
+LESSON 8 | To Be – A Fi | Present forms, identity, nationality, profession, states and location.
+@intro
+**Sunt, ești, este**: to be. Small, irregular, used every minute.
+@rules
+## Forms
+- **sunt, ești, este, suntem, sunteți, sunt**. "I am" and "they are" are the same: **sunt**.
+## este or e
+- **este**, short **e** or joined **-i**: **E bine. Nu-i nimic.** It's nothing.
+## Uses
+D slots Sunt:I am | student:a student, no article
+- Job without article: **Sunt medic.** Nationality: **Sunt englez**, woman **englezoaică**. State: **Sunt obosit** (man), **obosită** (woman). Place: **Sunt acasă.** From: **din**: **Sunt din Anglia.**
+## Not
+- **nu sunt, nu ești, nu este / nu e**.
+## It's
+- **E frig.** It's cold. **E târziu.** It's late.
+@tables
+T a fi
+Person | Yes | No
+eu | sunt | nu sunt
+tu | ești | nu ești
+el, ea | este / e | nu este / nu e
+noi | suntem | nu suntem
+voi, dvs. | sunteți | nu sunteți
+ei, ele | sunt | nu sunt
+@examples
+Sunt student. = I am a student (male speaker).
+Sunt studentă. = I am a student (female speaker).
+Ești obosit? = Are you tired? (to a man)
+Maria este medic. = Maria is a doctor.
+Suntem acasă. = We're at home.
+Sunt din Anglia. = I'm from England.
+Ei sunt români. = They're Romanians.
+Nu sunt gata. = I'm not ready.
+Sunteți domnul Popescu? = Are you Mr Popescu?
+Unde ești? = Where are you?
+E frig. = It's cold.
+El e fratele meu. = He's my brother.
+@transform
+> Statement, negative, question
+Ești student. = You're a student.
+Nu ești student. = You're not a student.
+Ești student? = Are you a student?
+> Long and short
+Este târziu. = It's late.
+E târziu. = It's late.
+@dialogue
+A: Ești studentă? = Are you a student?
+B: Nu, sunt medic. Și tu? = No, I'm a doctor. And you?
+A: Eu sunt student. Și sunt bolnav! = I'm a student. And I'm ill!
+B: Ce bine că sunt aici! = Good thing I'm here!
+@mistakes
+Sunt un student. for the job | Sunt student. | No article.
+Maria e obosit. | Maria e obosită. | Feminine **-ă**.
+Ei este acasă. | Ei sunt acasă. | They: **sunt**.
+@exercises
+F Eu ___ student. | sunt | I.
+F Tu ___ acasă? | ești | You.
+F Noi ___ din Cluj. | suntem | We.
+F Ana ___ medic. | este | Or **e**.
+M **sunt** can mean: | I am and they are / only they are | 1 | Two persons.
+M A woman says "I'm tired": | Sunt obosit. / Sunt obosită. | 2 | **-ă**.
+T It's late. | E târziu. | Or **Este târziu**.
+T Where are you? (friendly) | Unde ești? | **ești**.
+B suntem / din / locuim / dar / Cluj / în / Anglia | Suntem din Anglia, dar locuim în Cluj. | "We're from England, but we live in Cluj."
+@summary
+- **sunt ești este/e suntem sunteți sunt**.
+- No article with jobs; **din** from; adjectives agree.
+
+LESSON 9 | Nouns and Gender | Masculine, feminine and neuter (typically masculine agreement singular, feminine plural); common endings and exceptions.
+@intro
+Three genders, but the third is a mix: neuter nouns behave like men in the singular and like women in the plural.
+@rules
+## Masculine and neuter: consonant, -u
+- **băiat** boy, **oraș** town, **tablou** picture.
+## Feminine: -ă, -e, -a, -ie
+- **fată** girl, **carte** book, **cafea** coffee, **familie** family.
+## Neuter: change of sides
+D slots un oraș:one, like masculine | două orașe:two, like feminine
+- Things are often neuter, people and animals almost never.
+## -e: both
+- **carte** f, **frate** brother m, **pâine** f, **munte** mountain m. Learn with **un / o**.
+## Exceptions
+- Men in **-ă, -a**: **tată** father, **popă** priest.
+## Test
+- **un, doi**: masculine; **o, două**: feminine; **un, două**: neuter.
+@tables
+T The test
+Gender | One | Two
+masculine | un băiat | doi băieți
+feminine | o fată | două fete
+neuter | un oraș | două orașe
+@examples
+un băiat bun = a good boy
+o fată bună = a good girl
+un oraș frumos = a beautiful town
+două orașe frumoase = two beautiful towns
+o carte nouă = a new book
+un frate mare = a big brother
+o familie mare = a big family
+un tren rapid = a fast train
+o cafea bună = a good coffee
+un scaun = a chair
+o zi frumoasă = a beautiful day
+un tată bun = a good father
+@transform
+> Three genders, one and two
+un băiat, doi băieți = one boy, two boys
+o fată, două fete = one girl, two girls
+un tren, două trenuri = one train, two trains
+> Man and woman
+student = student (man)
+studentă = student (woman)
+@dialogue
+A: Acesta e câinele tău? = Is this your dog?
+B: Nu, eu am o pisică. = No, I have a cat.
+A: O pisică? E foarte mare! = A cat? She's very big!
+B: Și foarte leneșă. = And very lazy.
+@mistakes
+doi orașe | două orașe | Neuter plural is like feminine.
+o tată | un tată | A man.
+un carte | o carte | **-e** here feminine.
+@exercises
+M **oraș** is: | masculine / neuter | 2 | un oraș, două orașe.
+M **tată** is: | masculine / feminine | 1 | A father.
+F ___ fată | o | Feminine.
+F ___ scaun | un | Neuter, singular.
+F ___ trenuri (two) | două | Neuter plural.
+F ___ băieți (two) | doi | Masculine.
+T a good coffee | o cafea bună | Feminine.
+T a beautiful town | un oraș frumos | Singular like masculine.
+B două / un / băiat / și / avem / fete | Avem un băiat și două fete. | "We have a boy and two girls."
+@summary
+- Masculine **un, doi**; feminine **o, două**; neuter **un, două**.
+- Consonant, **-u**: masculine or neuter; **-ă, -a, -ie**: feminine; **-e**: learn.
+
+LESSON 10 | Singular and Plural | Plural patterns, stem consonant/vowel changes, neuter plurals and irregular nouns.
+@intro
+The plural changes not only the end but often the middle: **fată, fete; băiat, băieți**.
+@rules
+## Masculine: -i
+- **student: studenți, prieten: prieteni, copac: copaci** trees. The consonant before it softens: **t: ț** (**frate: frați**), **d: z** (**brad: brazi**), **s: ș** (**urs: urși**).
+## Feminine: -e or -i
+- **casă: case, fată: fete; carte: cărți, seară: seri**. **-ea: -ele**: **cafea: cafele**. **-ie: -ii**: **familie: familii**.
+## Neuter: -uri or -e
+- **tren: trenuri, loc: locuri** places; **oraș: orașe, scaun: scaune**.
+## Vowels change
+D slots fată:a | fete:e
+- **a: e** or **ă**: **masă: mese, carte: cărți**; **oa: o**: **floare: flori, școală: școli**; **ea: e**: **seară: seri**.
+## Irregular
+- **om: oameni** people, **soră: surori, noră: nurori, mână: mâini, cap: capete, ou: ouă** eggs.
+## Only plural
+- **bani** money (usually), **ochelari** glasses, **pantaloni** trousers.
+@tables
+T Plural
+Kind | One | Several
+masculine | student | studenți
+feminine -ă | casă | case
+feminine -e | carte | cărți
+neuter | tren | trenuri
+neuter | oraș | orașe
+irregular | om | oameni
+@examples
+doi studenți = two students
+trei case = three houses
+multe cărți = many books
+două trenuri = two trains
+flori frumoase = beautiful flowers
+frați și surori = brothers and sisters
+Oamenii așteaptă. = The people are waiting.
+Avem trei copii. = We have three children.
+N-am bani. = I have no money.
+Două cafele, vă rog. = Two coffees, please.
+patru ouă = four eggs
+Mâinile sunt curate. = The hands are clean.
+@transform
+> One and several
+o masă = a table
+două mese = two tables
+> The consonant changes
+un frate = a brother
+doi frați = two brothers
+> Irregular
+un om = a person
+doi oameni = two people
+@dialogue
+A: Câți copii aveți? = How many children do you have?
+B: Doi băieți și trei fete. = Two boys and three girls.
+A: Cinci copii! Și câini? = Five children! And dogs?
+B: Câini nu, pisici! = Not dogs, cats!
+@mistakes
+studenti | studenți | **t: ț**.
+două masă | două mese | Plural, and **a: e**.
+omi | oameni | Irregular.
+@exercises
+F un student, doi studen___ | ți | **t: ț**.
+F o casă, două cas___ | e | Feminine.
+F un tren, două tren___ | uri | Neuter.
+F o carte, două c___rți | ă | Vowel change.
+F o floare, două fl___ri | o | **oa: o**.
+M The plural of **om**: | omi / oameni | 2 | Irregular.
+M The plural of **fată**: | fate / fete | 2 | **a: e**.
+T two coffees | două cafele | **-ele**.
+T three brothers | trei frați | **t: ț**.
+B trenuri / două / așteaptă / oamenii | Oamenii așteaptă două trenuri. | "The people are waiting for two trains."
+@summary
+- Masculine **-i** (t: ț, d: z, s: ș); feminine **-e, -i, -le**; neuter **-uri, -e**.
+- Vowels change: **masă: mese, carte: cărți, floare: flori**.
+- **oameni, surori, mâini, ouă**.
+
+LESSON 11 | Indefinite Articles | Un, o, niște, gender and number, and omission.
+@intro
+**Un, o, niște**: a, a, some. Easy, except for when to leave them out.
+@rules
+## Forms
+- **un** masculine and neuter, **o** feminine, **niște** several and quantities: **niște cărți, niște apă**.
+D slots Am:I have | o:a | idee:idea
+## One, too
+- **un, o** also mean "one"; to stress it: **unul, una** alone: **Una, vă rog.** One, please.
+## Leave it out
+- Jobs: **Sunt medic.** Without quantity: **Beau cafea.** With **a avea** for general things: **Ai mașină?** Do you have a car? After **fără, ca**: **fără zahăr**.
+## With an adjective
+- It comes back: **Este un medic bun.** He's a good doctor.
+## Some people
+- **unii, unele** some (and not others): **Unii știu, alții nu.**
+@tables
+T A and some
+Gender | One | Several
+masculine | un băiat | niște băieți
+feminine | o fată | niște fete
+neuter | un oraș | niște orașe
+@examples
+Am o idee. = I have an idea.
+Vreau un ceai. = I want a tea.
+Cumpăr niște pâine. = I'm buying some bread.
+Sunt niște oameni la ușă. = There are some people at the door.
+E medic. = He's a doctor.
+E un medic bun. = He's a good doctor.
+Ai mașină? = Do you have a car?
+Caut un hotel. = I'm looking for a hotel.
+Cafea fără zahăr, vă rog. = Coffee without sugar, please.
+Unii beau ceai, alții cafea. = Some drink tea, others coffee.
+Una, vă rog. = One, please.
+Am un frate și o soră. = I have a brother and a sister.
+@transform
+> One and some
+o carte = a book
+niște cărți = some books
+> Job, and job with adjective
+Maria e profesoară. = Maria is a teacher.
+Maria e o profesoară bună. = Maria is a good teacher.
+@dialogue
+A: Vrei un ceai? = Do you want a tea?
+B: Da, cu niște lapte. = Yes, with some milk.
+A: N-am lapte. Am o idee: lămâie! = I have no milk. I have an idea: lemon!
+B: Bine. Fără zahăr. = Fine. No sugar.
+@mistakes
+Sunt un medic. | Sunt medic. | Job.
+Niște cafea bună e… for "a good coffee" | O cafea bună | One: **o**.
+E medic bun. for "a good doctor" | E un medic bun. | With an adjective: **un**.
+@exercises
+F Am ___ idee. | o | Feminine.
+F Caut ___ hotel. | un | Neuter.
+F Cumpăr ___ mere. (some) | niște | Plural.
+F Cafea fără ___. (sugar) | zahăr | No article.
+M "I'm a teacher" (man): | Sunt profesor. / Sunt un profesor. | 1 | No article.
+M "a good teacher" (man): | E profesor bun. / E un profesor bun. | 2 | With adjective.
+T Do you have a car? (friendly) | Ai mașină? | No article.
+T I have a brother. | Am un frate. | **un**.
+B pâine / un / ceai / cumpăr / și / niște | Cumpăr niște pâine și un ceai. | "I'm buying some bread and a tea."
+@summary
+- **un** (m, n), **o** (f), **niște** some.
+- Not with jobs, in general "have a car", after **fără**.
+- With an adjective it returns.
+
+LESSON 12 | Definite Articles – Postposed Forms | Băiatul, fata, băieții, fetele; attach the definite article to nouns in ordinary noun phrases.
+@intro
+"The" is stuck to the end of the word: **băiat** boy, **băiatul** the boy. The heart of Romanian.
+@rules
+## One
+D slots băiat:boy | ul:the
+- Consonant: **-ul**: **băiatul, trenul**. **-u**: **-l**: **taxiul, tabloul**. Masculine **-e**: **-le**: **fratele, câinele**. **-ă: -a**: **fata, casa**. **-e: -ea**: **cartea**. **-ie: -ia**: **familia**. **-ea, -a: -ua**: **cafeaua, ziua**.
+## Several
+- Masculine **-i: -ii**: **băieții, studenții**. Feminine and neuter: **-le**: **fetele, casele, trenurile, cărțile**.
+## Speech
+- The **-l** is often silent: **băiatu', trenu'**. Write it.
+## After a preposition: no article!
+- **în casă** in the house, **la gară** at the station, **pe masă** on the table. But with an adjective or a "my" it comes back: **în casa mea**. And always with **cu**: **cu trenul** by train.
+## tată
+- **tata** Dad, **tatăl** the father.
+@tables
+T Definite article
+Kind | A | The | The (several)
+masculine | un băiat | băiatul | băieții
+masculine -e | un frate | fratele | frații
+feminine -ă | o fată | fata | fetele
+feminine -e | o carte | cartea | cărțile
+neuter | un tren | trenul | trenurile
+@examples
+Băiatul doarme. = The boy is asleep.
+Fata citește. = The girl is reading.
+Cartea este nouă. = The book is new.
+Trenul vine. = The train is coming.
+Câinele e afară. = The dog is outside.
+Cafeaua e rece. = The coffee is cold.
+Băieții joacă fotbal. = The boys are playing football.
+Fetele sunt aici. = The girls are here.
+Copiii dorm. = The children are asleep.
+Cheile sunt pe masă. = The keys are on the table.
+Sunt în casă. = I'm in the house.
+Merg cu trenul. = I'm going by train.
+@transform
+> A and the
+o casă = a house
+casa = the house
+> Several
+băieți = boys
+băieții = the boys
+> After a preposition
+masa = the table
+pe masă = on the table
+@dialogue
+A: Unde sunt cheile? = Where are the keys?
+B: Pe masă. = On the table.
+A: Și telefonul? = And the phone?
+B: Telefonul e în geantă. Și geanta e în mașină! = The phone is in the bag. And the bag's in the car!
+@mistakes
+Sunt în casa. | Sunt în casă. | After a preposition no article.
+fratul | fratele | **-e: -le**.
+cartele for "the books" | cărțile | Plural **cărți** + **le**.
+@exercises
+F băiat___ (the) | ul | Consonant.
+F frate___ (the) | le | **-e**.
+F fat___ (the girl) | a | **-ă: -a**.
+F fete___ (the) | le | Plural.
+F băieți___ (the) | i | **-ii**.
+M "in the house": | în casa / în casă | 2 | Preposition.
+M "by train": | cu trenul / cu tren | 1 | **cu** keeps it.
+T The coffee is cold. | Cafeaua e rece. | **-ua**.
+T The children are asleep. | Copiii dorm. | Three i's!
+B cartea / aici / e / iar / pe / sunt / masă / cheile | Cheile sunt pe masă, iar cartea e aici. | "The keys are on the table and the book is here."
+@summary
+- **-ul, -l, -le; -a, -ea, -ia, -ua**; plural **-i, -le**.
+- After most prepositions no article (**în casă**), with **cu** yes (**cu trenul**).
+
+LESSON 13 | Adjectives | Gender/number agreement, typical post-noun position, pre-noun placement and relocation of the definite article when relevant.
+@intro
+Adjectives follow the noun and agree with it. If they go first, they take "the" with them.
+@rules
+## Four forms
+- **bun, bună, buni, bune**; **frumos, frumoasă, frumoși, frumoase**; **alb, albă, albi, albe**.
+D slots o casă:a house | frumoasă:beautiful
+## Fewer forms
+- **mare, mari** big; **verde, verzi** green; **mic, mică, mici** small; **nou, nouă, noi**; **gri, roz** never change.
+## Neuter
+- One: like masculine: **un oraș frumos**. Several: like feminine: **orașe frumoase**.
+## The article stays on the noun
+- **casa frumoasă** the beautiful house, **băiatul bun**.
+## Before the noun: feeling
+- Then the adjective gets the article: **frumoasa casă, bunul meu prieten** my good friend. Usual before: **primul** the first, **ultimul** the last, **alt** other.
+## Very
+- **foarte**: **foarte frumos**.
+@tables
+T bun
+Noun | One | Several
+masculine | un băiat bun | băieți buni
+feminine | o fată bună | fete bune
+neuter | un tren bun | trenuri bune
+@examples
+o casă frumoasă = a beautiful house
+casa frumoasă = the beautiful house
+un băiat bun = a good boy
+trenuri noi = new trains
+Cafeaua e bună. = The coffee is good.
+Copiii sunt obosiți. = The children are tired.
+vin roșu = red wine
+Rochia verde e scumpă. = The green dress is expensive.
+Bunul meu prieten Andrei. = My good friend Andrei.
+prima zi = the first day
+Mașina mea e mică. = My car is small.
+Orașul vechi e frumos. = The old town is beautiful.
+@transform
+> A and the
+o carte bună = a good book
+cartea bună = the good book
+> The article moves
+prietenul bun = the good friend
+bunul prieten = the good friend (with feeling)
+@dialogue
+A: Care geantă e a ta? = Which bag is yours?
+B: Geanta mică, roșie. = The small red bag.
+A: Și geanta mare, neagră? = And the big black bag?
+B: E a fratelui meu. = It's my brother's.
+@mistakes
+o frumoasă casă as the normal order | o casă frumoasă | After the noun.
+casa frumoasa | casa frumoasă | The article only once.
+trenuri noi buni | trenuri bune | Neuter plural: feminine form.
+@exercises
+F o fată bun___ | ă | Feminine.
+F băieți bun___ | i | Masculine plural.
+F fete bun___ | e | Feminine plural.
+F orașe frumoas___ | e | Neuter plural.
+F un oraș frumo___ | s | Like masculine.
+M "the good book": | cartea bună / carte buna | 1 | Article on the noun.
+T The coffee is very good. | Cafeaua e foarte bună. | Feminine.
+T red wine | vin roșu | Neuter.
+B rochia / e / verde / scumpă / foarte | Rochia verde e foarte scumpă. | "The green dress is very expensive."
+@summary
+- After the noun, agreeing: **bun, bună, buni, bune**.
+- Article on the first of the two: **casa frumoasă, frumoasa casă**.
+- Neuter: **-, -e**.
+
+LESSON 14 | Numbers and Ordinals | Cardinals, ordinals, gendered forms, de with many larger numbers, dates, prices and clock time.
+@intro
+Numbers, prices, the clock. From twenty on, a little **de** slips in.
+@rules
+## 1 to 10
+- **unu, doi (două), trei, patru, cinci, șase, șapte, opt, nouă, zece**.
+## 11 to 19: on ten
+- **unsprezece, doisprezece (douăsprezece), treisprezece, paisprezece, cincisprezece, șaisprezece, șaptesprezece, optsprezece, nouăsprezece**. In speech **unșpe, doișpe**.
+## Tens, hundreds
+- **douăzeci, treizeci, patruzeci, cincizeci, șaizeci…; o sută, două sute; o mie, două mii**. 25: **douăzeci și cinci**.
+## de from 20 on
+D slots douăzeci:twenty | de:of | lei:lei
+- **cinci lei**, but **douăzeci de lei, o sută de lei**; **101: o sută unu lei**.
+## First, second
+- **primul, prima; al doilea, a doua; al treilea, a treia**.
+## Clock, date
+- **Cât e ceasul? E ora trei.** At: **la trei**. **trei și jumătate, trei și un sfert, patru fără zece** ten to four. Date: **întâi mai** first of May, **doi mai**. Year: **în 2026**.
+@tables
+T Clock
+Time | Romanian
+3:00 | ora trei
+3:15 | trei și un sfert
+3:30 | trei și jumătate
+3:50 | patru fără zece
+@examples
+unu, doi, trei = one, two, three
+Cât costă? = How much is it?
+Costă douăzeci de lei. = It costs twenty lei.
+cinci lei = five lei
+două cafele = two coffees
+Cât e ceasul? = What time is it?
+E ora opt. = It's eight o'clock.
+la trei și jumătate = at half past three
+patru fără zece = ten to four
+Locuiesc la etajul al treilea. = I live on the third floor.
+întâi mai = the first of May
+prima dată = the first time
+@transform
+> Below and above twenty
+nouăsprezece lei = nineteen lei
+douăzeci de lei = twenty lei
+> Clock
+E ora șapte. = It's seven o'clock.
+Filmul e la șapte. = The film is at seven.
+@dialogue
+A: Cât costă cafeaua? = How much is the coffee?
+B: Zece lei. = Ten lei.
+A: Două cafele, vă rog. = Two coffees, please.
+B: Douăzeci de lei. = Twenty lei.
+@mistakes
+douăzeci lei | douăzeci de lei | From 20: **de**.
+doi cafele | două cafele | Feminine.
+la doilea etaj | la al doilea etaj | **al doilea**.
+@exercises
+F douăzeci ___ lei | de | From 20.
+F ___ fete (two) | două | Feminine.
+F douăzeci ___ cinci | și | 25.
+F patru ___ zece (3:50) | fără | Minus.
+F ___ zi (first) | prima | Feminine.
+M "nineteen lei": | nouăsprezece lei / nouăsprezece de lei | 1 | Under 20.
+T What time is it? | Cât e ceasul? | Fixed.
+T fifty lei | cincizeci de lei | **de**.
+B cafele / douăzeci / de / două / lei / costă | Două cafele costă douăzeci de lei. | "Two coffees cost twenty lei."
+@summary
+- **-sprezece** teens, **-zeci** tens, **și** before the unit.
+- From 20 **de**; **doi / două, doisprezece / douăsprezece**.
+- **E ora…, la trei și jumătate, patru fără zece**; **primul, al doilea**.

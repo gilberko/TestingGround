@@ -1,0 +1,740 @@
+PART 6 | Subjunctive, Conditional and Wishes | Upper intermediate
+
+LESSON 65 | Present Subjunctive – Conjunctivul Prezent | Să + verb, person forms, different third-person endings and frequent irregulars.
+@intro
+**Să**, the most Romanian of words. The verb after it is the one you know, except for he, she and they.
+@rules
+## I, you, we: as in the present
+- **să lucrez, să lucrezi, să lucrăm, să lucrați**.
+## He, she, they: change
+D slots el merge:he goes | să meargă:that he goes
+- **-ă** becomes **-e**: **cântă: să cânte, lucrează: să lucreze**. **-e** becomes **-ă**: **merge: să meargă, vede: să vadă, vorbește: să vorbească**. He and they are the same.
+## Irregular
+- **a fi: să fiu, să fii, să fie, să fim, să fiți, să fie**. **a avea: să am, să ai, să aibă**. **să ia, să dea, să stea, să știe, să vrea, să vină, să facă, să poată, să bea**.
+## Alone
+- Let him: **Să vină!** Shall I: **Să vin?** Wish: **Să fie sănătos!**
+@tables
+T Third person
+Present | After să | Verb
+cântă | să cânte | sing
+merge | să meargă | go
+vorbește | să vorbească | speak
+face | să facă | do
+vine | să vină | come
+are | să aibă | have
+este | să fie | be
+@examples
+Vreau să fie bine. = I want it to be good.
+Trebuie să meargă la medic. = He has to go to the doctor.
+Vreau să vină și Maria. = I want Maria to come too.
+Poate să vorbească românește. = She can speak Romanian.
+Să intre! = Let him come in!
+Sper să ai timp. = I hope you have time.
+Ei vor să cumpere o casă. = They want to buy a house.
+Să fim serioși! = Let's be serious!
+Copiii vor să se joace. = The children want to play.
+E bine să știi asta. = It's good to know that.
+Trebuie să aibă răbdare. = He has to have patience.
+O să facă o cafea. = She's going to make some coffee.
+@transform
+> I and he
+Vreau să merg. = I want to go.
+Vrea să meargă. = He wants to go.
+> Fact and wish
+Maria cântă. = Maria is singing.
+Vreau ca Maria să cânte. = I want Maria to sing.
+@dialogue
+A: Ce vrea Ion? = What does Ion want?
+B: Vrea să vină cu noi. = He wants to come with us.
+A: Să vină! Dar să nu cânte! = Let him come! But he mustn't sing!
+B: O să-i spun. = I'll tell him.
+@mistakes
+Vrea să merge. | Vrea să meargă. | Third person changes.
+Trebuie să cântă. | Trebuie să cânte. | **-ă: -e**.
+Să are timp. | Să aibă timp. | Irregular.
+@exercises
+F Vrea să cânt___. | e | **-ă: -e**.
+F Vrea să mearg___. | ă | **-e: -ă**.
+F Vreau să ___ bine. (be, it) | fie | **a fi**.
+F Trebuie să ___ răbdare. (he has) | aibă | **a avea**.
+F Vor să vin___. | ă | They = he.
+M "She wants to speak": | Vrea să vorbește. / Vrea să vorbească. | 2 | Changes.
+T Let him wait! | Să aștepte! | **-ă: -e**.
+T I want you to be here. (friendly) | Vreau să fii aici. | **să fii**.
+B afară / copiii / se / să / vor / joace | Copiii vor să se joace afară. | "The children want to play outside."
+@summary
+- Only he, she, they change: **-ă: -e**, **-e: -ă**.
+- **să fie, să aibă, să ia, să dea, să stea, să vină, să facă**.
+- Alone: **Să vină! Să vin?**
+
+LESSON 66 | Subjunctive and Infinitive Complements | Vreau să, trebuie să, pot să, ca să; same versus different subjects and Romanian preference for finite complements.
+@intro
+"I want to", "I want you to": Romanian says both with **să**. And **ca** steps in when somebody comes between.
+@rules
+## Same person
+- **Vreau să plec. Trebuie să plec. Pot să plec.**
+## Another person
+- **Vreau să pleci.** Named person: after the verb or before with **ca**: **Vreau să plece Maria.** / **Vreau ca Maria să plece.**
+D slots Vreau:I want | ca:that | Maria:Maria | să plece:leave
+## ca … să: the person stands between
+- **ca Maria să**, never **ca să Maria**. For purpose **ca să** stays together (lesson 52).
+## Verbs that take să
+- **a vrea, a dori, a spera, a încerca** try, **a începe** begin, **a continua, a uita, a prefera, a reuși** manage, **a ruga** ask.
+## Short infinitive
+- After **a putea**: **pot veni**; in careful style after nouns: **dorința de a pleca** the wish to leave.
+## să or că?
+- Fact: **că**. Not yet a fact: **să**. **Știu că vine. Vreau să vină.**
+@tables
+T Who does it?
+Romanian | English
+Vreau să plec. | I want to leave.
+Vreau să pleci. | I want you to leave.
+Vreau ca Ion să plece. | I want Ion to leave.
+Știu că Ion pleacă. | I know Ion is leaving.
+@examples
+Vreau să înveți. = I want you to study.
+Vreau ca toți să fie fericiți. = I want everybody to be happy.
+Încerc să dorm. = I'm trying to sleep.
+Am uitat să te sun. = I forgot to ring you.
+A început să plouă. = It's started to rain.
+Prefer să rămân acasă. = I prefer to stay at home.
+Te rog să mă ajuți. = I'm asking you to help me.
+Am reușit să termin. = I managed to finish.
+Știu că vine. = I know he's coming.
+Pot veni și eu? = Can I come too?
+Mama vrea ca eu să fiu medic. = Mum wants me to be a doctor.
+Nu e nevoie să aștepți. = You don't need to wait.
+@transform
+> Same, other, named
+Vreau să cânt. = I want to sing.
+Vreau să cânți. = I want you to sing.
+Vreau ca Ana să cânte. = I want Ana to sing.
+> Fact and wish
+Știu că e fericit. = I know he's happy.
+Vreau să fie fericit. = I want him to be happy.
+@dialogue
+A: Mama vrea să vii la cină. = Mum wants you to come to dinner.
+B: Și tu ce vrei? = And what do you want?
+A: Eu vreau să aduci desertul! = I want you to bring the dessert!
+B: Încerc să nu uit. = I'll try not to forget.
+@mistakes
+Vreau că vii. | Vreau să vii. | Wish: **să**.
+Vreau Maria să vină. | Vreau ca Maria să vină. | **ca**.
+Știu să vine. for a fact | Știu că vine. | Fact: **că**.
+@exercises
+F Vreau ___ pleci. | să | Wish.
+F Știu ___ vine. | că | Fact.
+F Vreau ___ Ion să plece. | ca | Named person.
+F Încerc să d___rm. (I) | o | Like the present.
+F A început să plou___. | ă | Same as present here.
+M "I forgot to ring": | Am uitat că sun. / Am uitat să sun. | 2 | Not a fact.
+T I want Maria to wait. | Vreau ca Maria să aștepte. | Or **Vreau să aștepte Maria**.
+T I'm trying to understand. | Încerc să înțeleg. | **să**.
+B să / rog / te / ajuți / puțin / mă | Te rog să mă ajuți puțin. | "I'm asking you to help me a little."
+@summary
+- **să** for the same and for another person; named: **ca … să**.
+- **că** facts, **să** wishes, tries, needs.
+
+LESSON 67 | Perfect Subjunctive – Conjunctivul Perfect | Să fi + participle; earlier or hypothetical past actions, common in regrets and wishes.
+@intro
+**Să fi știut!** If only I had known! The past of **să**: one form for everybody.
+@rules
+## The form
+D slots să fi:to have | știut:known
+- **să fi** + participle, the same for all persons: **să fi plecat**. The person comes from the context.
+## Use
+- Should have: **Trebuia să fi plecat mai devreme.** (also simply **Trebuia să pleci mai devreme.**) Regret: **Să fi știut!** Might have: **Poate să fi uitat.** He may have forgotten. Than: **Mai bine să fi rămas acasă.** Better to have stayed at home.
+## If
+- **Să fi știut, veneam.** Had I known, I'd have come.
+## Not
+- **să nu fi plecat**.
+## Pronouns
+- **să-l fi văzut, să mi-o fi spus**.
+@tables
+T Now and then
+Now, future | Past
+să plec | să fi plecat
+Poate să vină. He may come. | Poate să fi venit. He may have come.
+Trebuie să știe. He must know. | Trebuie să fi știut. He must have known.
+@examples
+Să fi știut! = If only I had known!
+Poate să fi uitat. = He may have forgotten.
+Trebuie să fi plecat deja. = They must have left already.
+Mai bine să fi rămas acasă. = It would have been better to stay at home.
+Să nu fi plouat, mergeam la mare. = If it hadn't rained, we'd have gone to the seaside.
+E posibil să fi greșit. = I may have made a mistake.
+Să-l fi văzut cum dansa! = You should have seen him dance!
+Pare să fi înțeles. = She seems to have understood.
+Trebuia să-mi spui! = You should have told me!
+Nu cred să fi fost el. = I don't think it was him.
+E imposibil să fi văzut filmul. = He can't possibly have seen the film.
+Ar fi trebuit să suni. = You should have rung.
+@transform
+> May, may have
+Poate să doarmă. = He may be asleep.
+Poate să fi adormit. = He may have fallen asleep.
+> Must, must have
+Trebuie să fie acasă. = He must be at home.
+Trebuie să fi fost acasă. = He must have been at home.
+@dialogue
+A: Unde e Ion? = Where's Ion?
+B: Poate să fi pierdut trenul. = He may have missed the train.
+A: Să fi sunat măcar! = He could at least have rung!
+B: Trebuie să-și fi uitat telefonul. = He must have forgotten his phone.
+@mistakes
+să am știut | să fi știut | Always **fi**.
+să fie știut | să fi știut | **fi**, not **fie**.
+să fi știută (a woman) | să fi știut | Unchanged.
+@exercises
+F Să ___ știut! | fi | Fixed.
+F Poate să fi uit___. | at | Participle.
+F Trebuie să fi plec___ deja. | at | Must have.
+F Mai bine ___ fi rămas acasă. | să | Better.
+M "He may have come": | Poate să vină. / Poate să fi venit. | 2 | Past.
+M **să fi plecat** can mean: | only "I" / any person | 2 | One form.
+T If only I had known! | Să fi știut! | Regret.
+T You should have told me! (friendly, with **trebuia**) | Trebuia să-mi spui! | Very common.
+B trebuie / să / fi / acasă / uitat / cheia | Trebuie să fi uitat cheia acasă. | "He must have left the key at home."
+@summary
+- **să fi** + participle for all persons.
+- **Poate să fi…** may have, **Trebuie să fi…** must have, **Să fi știut!**
+- "Should have": **trebuia să** + present form.
+
+LESSON 68 | Conditional Optative – Present | Aș, ai, ar, am, ați, ar + infinitive; would/could/should and wishes.
+@intro
+**Aș vrea**: I would like. A tiny helper and the short infinitive.
+@rules
+## The form
+D slots aș:would, I | merge:go
+- **aș, ai, ar, am, ați, ar** + infinitive without **a**: **aș merge, ai merge, ar merge, am merge, ați merge, ar merge**.
+## Not
+- **n-aș merge, n-ar fi**.
+## Use
+- Wish: **Aș vrea o cafea. Mi-ar plăcea să…** Request: **Ați putea…?** Advice: **Ar trebui să…** should. Imagined: **Aș cumpăra o casă.**
+## Pronouns
+- **l-aș vedea, ți-aș spune, m-aș duce**; **o** behind: **aș lua-o**; two: **i-aș da-o**.
+## Don't mix
+- **ai** you have, you would; **am** I have, we would: **am mers** (participle) / **am merge** (infinitive).
+@tables
+T Conditional
+Person | a merge | a fi
+eu | aș merge | aș fi
+tu | ai merge | ai fi
+el, ea | ar merge | ar fi
+noi | am merge | am fi
+voi | ați merge | ați fi
+ei, ele | ar merge | ar fi
+@examples
+Aș vrea o cafea. = I'd like a coffee.
+Mi-ar plăcea să călătoresc. = I'd like to travel.
+Ai putea să mă ajuți? = Could you help me?
+Ar trebui să dormi. = You should sleep.
+Ar fi frumos! = That would be nice!
+I-aș da-o. = I would give it to him.
+N-aș spune asta. = I wouldn't say that.
+Ce ai face tu? = What would you do?
+Am merge la munte. = We'd go to the mountains.
+Aș mânca ceva. = I could eat something.
+Te-aș ajuta, dar n-am timp. = I'd help you, but I have no time.
+Ați dori și un desert? = Would you like a dessert too? (polite)
+@transform
+> From wish to polite wish
+Vreau o cafea. = I want a coffee.
+Aș vrea o cafea. = I'd like a coffee.
+> Give, would give
+I-o dau. = I give it to him.
+I-aș da-o. = I would give it to him.
+@dialogue
+A: Mi-ai împrumuta o sută de lei? = Would you lend me a hundred lei?
+B: Ți-aș împrumuta, dar n-am. = I would, but I haven't got it.
+A: Și cincizeci? = And fifty?
+B: Ți-aș împrumuta și cincizeci! = I'd lend you fifty too!
+@mistakes
+Aș merg. | Aș merge. | Infinitive.
+O aș lua. | Aș lua-o. | **o** behind.
+Aș a merge. | Aș merge. | Without **a**.
+@exercises
+F Eu ___ vrea un ceai. | aș | I.
+F El ___ veni. | ar | He.
+F Noi ___ merge la mare. | am | We.
+F Ar ___ să dormi. (should) | trebui | Advice.
+F Aș lua-___. (the bag) | o | Behind.
+M **am merge** means: | we went / we would go | 2 | Infinitive: would.
+T I'd like to sleep. | Aș vrea să dorm. | **aș vrea să**.
+T It would be better. | Ar fi mai bine. | **ar fi**.
+B locuiesc / plăcea / să / mare / la / mi-ar | Mi-ar plăcea să locuiesc la mare. | "I'd like to live by the sea."
+@summary
+- **aș ai ar am ați ar** + short infinitive.
+- **aș vrea, mi-ar plăcea, ar trebui să, ați putea**.
+- **l-aș, i-aș da-o**.
+
+LESSON 69 | Conditional Optative – Perfect | Aș fi + participle; hypothetical past, unfulfilled intentions and polite inference.
+@intro
+**Aș fi venit.** I would have come. Add **fi** and a participle.
+@rules
+## The form
+D slots aș:would | fi:have | venit:come
+- **aș fi, ai fi, ar fi, am fi, ați fi, ar fi** + participle, unchanged.
+## Not
+- **n-aș fi venit**.
+## Use
+- It didn't happen: **Aș fi venit, dar eram bolnav.** Should have: **Ar fi trebuit să…** Could have: **Ai fi putut să mă suni!**
+## Pronouns
+- **l-aș fi văzut, i-aș fi spus**; **o** behind: **aș fi văzut-o**.
+## News style
+- **Ar fi plecat ieri.** He is said to have left yesterday.
+## Fashion in speech
+- The imperfect: **Veneam, dar eram bolnav.** (lesson 72)
+@tables
+T Would, would have
+Would | Would have
+aș veni | aș fi venit
+ar trebui să | ar fi trebuit să
+ai putea să | ai fi putut să
+aș lua-o | aș fi luat-o
+@examples
+Aș fi venit, dar eram bolnav. = I'd have come, but I was ill. (a man)
+Ai fi putut să mă suni! = You could have rung me!
+Ar fi trebuit să plecăm mai devreme. = We should have left earlier.
+N-aș fi crezut! = I wouldn't have believed it!
+Ce ai fi făcut tu? = What would you have done?
+Mi-ar fi plăcut să te văd. = I'd have liked to see you.
+I-aș fi spus, dar n-a întrebat. = I'd have told him, but he didn't ask.
+Am fi rămas mai mult. = We'd have stayed longer.
+Ar fi fost frumos. = It would have been nice.
+Ministrul ar fi demisionat. = The minister is said to have resigned. (news)
+Aș fi cumpărat-o. = I'd have bought it.
+Nu l-aș fi recunoscut. = I wouldn't have recognised him.
+@transform
+> Would, would have
+Aș veni. = I'd come.
+Aș fi venit. = I'd have come.
+> Should, should have
+Ar trebui să suni. = You should ring.
+Ar fi trebuit să suni. = You should have rung.
+@dialogue
+A: De ce nu m-ai sunat? = Why didn't you ring me?
+B: Te-aș fi sunat, dar mi-am pierdut telefonul. = I would have, but I lost my phone.
+A: Ai fi putut să-mi scrii! = You could have written to me!
+B: Și adresa ta era în telefon! = Your address was in the phone too!
+@mistakes
+Aș am venit. | Aș fi venit. | **fi**.
+Aș fi venită. (a woman) | Aș fi venit. | Unchanged.
+O aș fi luat. | Aș fi luat-o. | **o** behind.
+@exercises
+F Aș ___ venit. | fi | Have.
+F Ar fi treb___ să plecăm. | uit | Should have.
+F ___-aș fi crezut! | N | Not.
+F Noi ___ fi rămas. | am | We.
+F Ai fi put___ să suni! | ut | Could have.
+M In the news **ar fi plecat** means: | he is said to have left / he will leave | 1 | Not confirmed.
+T It would have been nice. | Ar fi fost frumos. | **ar fi fost**.
+T I'd have told you. (friendly) | Ți-aș fi spus. | **ți-aș fi**.
+B devreme / ar / mai / trebuit / plecăm / fi / să | Ar fi trebuit să plecăm mai devreme. | "We should have left earlier."
+@summary
+- **aș fi, ai fi, ar fi…** + unchanged participle.
+- **ar fi trebuit să, ai fi putut să**.
+- News: "is said to have".
+
+LESSON 70 | Real Conditions | Dacă with indicative and ordinary present/future consequences.
+@intro
+If it rains, we'll stay: a real possibility with **dacă**.
+@rules
+## Pattern
+D slots Dacă plouă:if it rains | rămânem:we stay, present
+- **dacă** + present, result: present, future or command.
+## Future after dacă
+- Allowed: **Dacă o să plouă, rămânem acasă.** With **voi** too: **Dacă va ploua…**
+## If not
+- **dacă nu**; or else **altfel**.
+## Conditions with să
+- **Să știi că…** you should know. **Să vii, că ne supărăm!** Come, or we'll be cross.
+## In case, provided, unless
+- **în caz că** in case, **cu condiția să** provided, **numai dacă** only if, **doar dacă nu** unless.
+## Whenever
+- **Dacă beau cafea seara, nu dorm.**
+@tables
+T Real conditions
+Condition | Result
+Dacă plouă, | rămânem acasă.
+Dacă ai timp, | vino!
+Dacă pleci acum, | o să ajungi la timp.
+Dacă nu mănânci, | o să-ți fie foame.
+@examples
+Dacă plouă, rămânem acasă. = If it rains, we'll stay at home.
+Dacă vrei, vino! = Come if you like!
+Dacă ai timp, sună-mă. = If you have time, ring me.
+O să întârziem dacă nu te grăbești. = We'll be late if you don't hurry.
+Grăbește-te, altfel întârziem! = Hurry up, or else we'll be late!
+Dacă nu știi, întreabă! = If you don't know, ask!
+Dacă o vezi pe Maria, spune-i. = If you see Maria, tell her.
+Dacă beau cafea seara, nu dorm. = If I drink coffee in the evening, I don't sleep.
+Ia o umbrelă în caz că plouă. = Take an umbrella in case it rains.
+Vin cu condiția să conduci tu. = I'll come provided you drive.
+Ce facem dacă pierdem? = What do we do if we lose?
+Dacă o să am bani, o să călătoresc. = If I have money, I'll travel.
+@transform
+> Two sentences, one condition
+Poate plouă. Rămânem acasă. = Maybe it'll rain. We'll stay at home.
+Dacă plouă, rămânem acasă. = If it rains, we'll stay at home.
+> Yes and no
+Dacă vii, mâncăm. = If you come, we'll eat.
+Dacă nu vii, nu mâncăm. = If you don't come, we won't eat.
+@dialogue
+A: Dacă e vreme bună, mergem la munte. = If the weather's nice, we'll go to the mountains.
+B: Și dacă plouă? = And if it rains?
+A: Atunci mergem la film. = Then we'll go to the cinema.
+B: Sper să plouă! = I hope it rains!
+@mistakes
+Dacă ar ploua, rămânem. for the real case | Dacă plouă, rămânem. | Real: present.
+Când plouă for "if" | Dacă plouă | **când** is when.
+Dacă nu grăbești, | Dacă nu te grăbești, | **a se grăbi**.
+@exercises
+F ___ plouă, rămânem acasă. | Dacă | If.
+F Dacă vrei, ___! (come) | vino | Command.
+F Grăbește-te, ___ întârziem! | altfel | Or else.
+F Dacă ___ vii, nu mâncăm. | nu | If not.
+M After **dacă** the future is: | possible / always wrong | 1 | **dacă o să am**.
+M "unless": | în caz că / doar dacă nu | 2 | Except if.
+T If you see Ion, tell him. (friendly) | Dacă îl vezi pe Ion, spune-i. | Command.
+T If you don't know, ask! (friendly) | Dacă nu știi, întreabă! | He-form.
+B întârziem / acum / plecăm / nu / o / dacă / să | O să întârziem dacă nu plecăm acum. | "We'll be late if we don't leave now."
+@summary
+- **dacă** + present or future; result present, future, command.
+- **altfel, în caz că, cu condiția să, doar dacă nu**.
+
+LESSON 71 | Hypothetical Conditions | Dacă + conditional forms in Romanian, ordinary imperfect alternatives, conditional result.
+@intro
+If I had time, I would give it to him: **aș** in both halves.
+@rules
+## Pattern
+D slots Dacă aș avea:if I had | aș veni:I would come
+- Conditional + conditional. English uses a past in the first half; Romanian doesn't.
+## In speech: two imperfects
+- **Dacă aveam timp, veneam.** Common; also for the past (lesson 72).
+## If I were you
+- **Dacă aș fi în locul tău, aș aștepta.** or **În locul tău, aș aștepta.**
+## With să
+- **Să am bani, aș pleca mâine.**
+## Pronouns
+- **dacă l-aș vedea, i-aș spune; dacă aș vedea-o**.
+@tables
+T Real and imagined
+Condition | Result | Meaning
+Dacă am timp, | vin. | perhaps
+Dacă aș avea timp, | aș veni. | but I haven't
+Dacă aveam timp, | veneam. | spoken: hadn't, haven't
+@examples
+Dacă aș avea timp, i-aș da-o. = If I had time, I would give it to him.
+Dacă aș avea bani, aș cumpăra o casă. = If I had money, I'd buy a house.
+Dacă aș fi în locul tău, aș aștepta. = If I were you, I'd wait.
+Ce ai face dacă ai câștiga un milion? = What would you do if you won a million?
+Dacă aș ști, ți-aș spune. = If I knew, I'd tell you.
+Dacă ar fi aici, am râde. = If he were here, we'd be laughing.
+Dacă aș putea, te-aș ajuta. = If I could, I'd help you.
+Dacă n-ar ploua, am ieși. = If it weren't raining, we'd go out.
+N-aș întreba dacă aș ști. = I wouldn't ask if I knew.
+Dacă am avea mașină, am călători mai mult. = If we had a car, we'd travel more.
+Dacă aveam timp, veneam. = If I had time, I'd come. (spoken)
+Dacă ai vorbi mai rar, te-aș înțelege. = If you spoke more slowly, I'd understand you.
+@transform
+> Real, imagined
+Dacă am timp, i-o dau. = If I have time, I'll give it to him.
+Dacă aș avea timp, i-aș da-o. = If I had time, I would give it to him.
+> Fact and dream
+N-am bani, așa că nu călătoresc. = I have no money, so I don't travel.
+Dacă aș avea bani, aș călători. = If I had money, I'd travel.
+@dialogue
+A: Ce ai face dacă ai avea un milion? = What would you do if you had a million?
+B: Mi-aș cumpăra o insulă. = I'd buy myself an island.
+A: Și eu aș veni în vizită! = And I'd come and visit!
+B: Atunci mi-aș cumpăra două insule. = Then I'd buy two islands.
+@mistakes
+Dacă aveam timp, aș veni. as careful style | Dacă aș avea timp, aș veni. | Both halves alike.
+Dacă aș am timp | Dacă aș avea timp | Infinitive.
+Dacă sunt în locul tău, aș aștepta. | Dacă aș fi în locul tău, aș aștepta. | Imagined.
+@exercises
+F Dacă ___ avea timp, aș veni. | aș | I.
+F Dacă aș avea bani, aș cumpăr___ o casă. | a | Infinitive.
+F Dacă aș ___ în locul tău… | fi | Be.
+F Dacă ___ fi aici, am râde. (he) | ar | He.
+F ___-aș întreba dacă aș ști. | N | Not.
+M After "if", careful Romanian uses: | the conditional / the past as in English | 1 | **dacă aș**.
+T If I knew, I'd tell you. (friendly) | Dacă aș ști, ți-aș spune. | Two **aș**.
+T If we had a car, we'd travel. | Dacă am avea mașină, am călători. | **am** + infinitive.
+B te-aș / imediat / dacă / ajuta / putea / aș | Dacă aș putea, te-aș ajuta imediat. | "If I could, I'd help you right away."
+@summary
+- **Dacă aș…, aș…** in both halves.
+- Spoken: imperfect in both.
+- **Dacă aș fi în locul tău…**
+
+LESSON 72 | Unreal Past Conditions | Dacă aș fi + participle, aș fi + participle; mixed time and regrets.
+@intro
+If I had known, I would have come: **aș fi** in both halves, or two short imperfects.
+@rules
+## Careful
+D slots Dacă aș fi știut:if I had known | aș fi venit:I would have come
+## Spoken
+- Two imperfects: **Dacă știam, veneam.** Very common, elegant and short. Also **Să fi știut, veneam.**
+## Mixed
+- Past cause, present result: **Dacă aș fi învățat, acum aș fi medic.**
+## Regret and reproach
+- **Trebuia să-mi spui! Puteai să suni!** You could have rung!
+## Nearly
+- **Era să cad!** I nearly fell! **era să** + verb.
+## But for
+- **Fără tine n-aș fi reușit.**
+@tables
+T Three levels
+Level | Condition | Result
+real | Dacă știu, | vin.
+imagined now | Dacă aș ști, | aș veni.
+too late | Dacă aș fi știut, | aș fi venit.
+too late, spoken | Dacă știam, | veneam.
+@examples
+Dacă aș fi știut, aș fi venit. = If I had known, I'd have come.
+Dacă știam, veneam. = If I had known, I'd have come. (spoken)
+Dacă mi-ai fi spus, te-aș fi ajutat. = If you had told me, I'd have helped you.
+Dacă plecam mai devreme, nu pierdeam trenul. = If we had left earlier, we wouldn't have missed the train. (spoken)
+Dacă aș fi învățat, acum aș fi medic. = If I had studied, I'd be a doctor now.
+Trebuia să-mi spui! = You should have told me!
+Puteai să suni! = You could have rung!
+Era să cad! = I nearly fell!
+Fără tine n-aș fi reușit. = Without you I wouldn't have managed.
+Dacă n-ar fi plouat, am fi ieșit. = If it hadn't rained, we'd have gone out.
+Dacă n-aș fi mâncat atât, nu m-ar durea burta. = If I hadn't eaten so much, my stomach wouldn't hurt.
+Ce s-ar fi întâmplat dacă nu veneați? = What would have happened if you hadn't come?
+@transform
+> Fact, regret
+N-am știut, așa că n-am venit. = I didn't know, so I didn't come.
+Dacă aș fi știut, aș fi venit. = If I had known, I'd have come.
+> Careful and spoken
+Dacă m-ai fi sunat, aș fi venit. = If you had rung me, I'd have come. (careful)
+Dacă mă sunai, veneam. = If you had rung me, I'd have come. (spoken)
+@dialogue
+A: De ce nu mi-ai spus că ești bolnav? = Why didn't you tell me you were ill?
+B: Dacă ți-aș fi spus, ai fi venit. = If I had told you, you'd have come.
+A: Bineînțeles! Cu supă! = Of course! With soup!
+B: Exact. De aceea nu ți-am spus. = Exactly. That's why I didn't tell you.
+@mistakes
+Dacă am știut, aș fi venit. | Dacă aș fi știut, aș fi venit. | Or **Dacă știam, veneam**.
+Dacă aș fi știut, veneam. in careful writing | aș fi venit | Don't mix in writing.
+Trebuie să-mi spui! for "should have" | Trebuia să-mi spui! | Past.
+@exercises
+F Dacă aș ___ știut, aș fi venit. | fi | Have.
+F Dacă știam, vene___. (I) | am | Spoken.
+F Trebui___ să-mi spui! | a | Should have.
+F ___ să cad! | Era | Nearly.
+F Fără tine n-aș fi reuș___. | it | Participle.
+M **Dacă aș fi învățat, acum aș fi medic** is about: | past cause, present result / two future events | 1 | Mixed.
+T You could have rung! (friendly) | Puteai să suni! | Imperfect.
+T If it hadn't rained, we'd have come. (careful) | Dacă n-ar fi plouat, am fi venit. | **ar fi, am fi**.
+B fi / avut / aș / fi / bani / aș / cumpărat-o / dacă | Dacă aș fi avut bani, aș fi cumpărat-o. | "If I'd had money, I'd have bought it."
+@summary
+- **Dacă aș fi…, aș fi…**; spoken **Dacă știam, veneam**.
+- Mixed: **… acum aș fi**.
+- **trebuia să, puteai să, era să**.
+
+LESSON 73 | Wishes, Hopes and Regrets | Aș vrea, mi-ar plăcea, sper să/că, să fie, de-aș, dacă numai and regret expressions.
+@intro
+I hope, I'd love to, if only, what a pity.
+@rules
+## Hope
+D slots Sper:I hope | să:that, hope | vii:you come
+- **Sper să vii.** or **Sper că vii.** (surer). **Să sperăm!**
+## Wish
+- **Aș vrea să…, Mi-ar plăcea să…, Abia aștept să…** I can't wait to.
+## For others
+- **Să fii sănătos!** Be healthy! **Să trăiți! La mulți ani!** Happy birthday, Happy New Year. **Noroc!** cheers, good luck. **Drum bun!** Have a good trip. **Poftă bună!**
+## If only
+- **De-aș avea timp! Măcar de-ar veni! Ce bine ar fi să…!** too late: **De-aș fi știut!**
+## Regret
+- **Îmi pare rău că…**, **Păcat că…** it's a pity, **regret că** formal.
+## Let it be
+- **Să fie!**
+@tables
+T Possible or not?
+Kind | Example | English
+possible | Sper să vină! | I hope he comes!
+now, not true | De-ar fi aici! | If only he were here!
+too late | De-aș fi știut! | If only I had known!
+@examples
+Sper să nu plouă! = I hope it doesn't rain!
+Sper că ești bine. = I hope you're well.
+Abia aștept să te văd! = I can't wait to see you!
+Mi-ar plăcea să locuiesc la mare. = I'd love to live by the sea.
+De-aș avea timp! = If only I had time!
+De-aș fi știut! = If only I had known!
+Îmi pare rău că am întârziat. = I'm sorry I'm late.
+Păcat că n-ai venit. = It's a pity you didn't come.
+La mulți ani! = Happy birthday! / Happy New Year!
+Drum bun! = Have a good trip!
+Poftă bună! = Enjoy your meal!
+Dacă aș putea zbura! = If only I could fly!
+@transform
+> Hope, unreal wish, regret
+Sper să vină. = I hope he comes.
+De-ar veni! = If only he would come!
+Păcat că n-a venit. = It's a pity he didn't come.
+> Fact and wish
+N-am timp. = I have no time.
+De-aș avea timp! = If only I had time!
+@dialogue
+A: Mâine am examen. = I have an exam tomorrow.
+B: Sper să fie ușor! Succes! = I hope it's easy! Good luck!
+A: De-aș fi învățat mai mult… = If only I had studied more...
+B: Mai ai o noapte! = You still have one night!
+@mistakes
+Sper vii. | Sper să vii. | **să** or **că**.
+Îmi pare rău să am întârziat. | Îmi pare rău că am întârziat. | A fact: **că**.
+La mulți ani! only for birthdays | also at New Year and name days | "To many years".
+@exercises
+F Sper ___ nu plouă! | să | Hope.
+F Îmi pare rău ___ am întârziat. | că | Fact.
+F De-___ avea timp! (I) | aș | Unreal.
+F ___ că n-ai venit. (pity) | Păcat | Regret.
+F Abia ___ să te văd! | aștept | Can't wait.
+M **La mulți ani!** is said: | on birthdays and at New Year / before a meal | 1 | Before a meal: **Poftă bună!**
+T I hope you come. (friendly) | Sper să vii. | Or **Sper că vii**.
+T If only I had known! | De-aș fi știut! | Or **Să fi știut!**
+B la / să / aștept / mare / abia / ajungem | Abia aștept să ajungem la mare! | "I can't wait for us to get to the seaside!"
+@summary
+- **Sper să / că; Aș vrea să; Abia aștept să**.
+- **De-aș…! De-aș fi…!**
+- **Îmi pare rău că, Păcat că; La mulți ani! Drum bun!**
+
+LESSON 74 | Presumptive Mood | O fi, or fi, voi fi etc. with appropriate constructions, inference/probability and recognition of forms.
+@intro
+**O fi acasă.** He may be at home. Romanian has a special mood for guessing.
+@rules
+## Now: o fi, or fi
+D slots O:may | fi:be | acasă:at home
+- He, she: **o fi**; they: **or fi**; I, you: **oi fi, îi fi / oi fi**. For being: **O fi bolnav.**
+## For actions
+- **o fi** + **-nd** form: **O fi dormind.** He's probably asleep. In speech more simply **O dormi. Poate doarme.**
+## Past
+- **o fi** + participle: **O fi plecat.** He's probably left.
+## Written
+- **va fi, vor fi**: **Va fi plecat.**
+## Questions to oneself
+- **Cine o fi?** Who can that be? **Cât o fi ceasul?** I wonder what time it is.
+## O fi, dar…
+- "That may be, but...": **O fi, dar nu cred.**
+## Everyday neighbours
+- **poate, probabil, cred că, trebuie să fie**.
+@tables
+T Guessing
+Romanian | English
+O fi acasă. | He may be at home.
+O fi dormind. | He's probably asleep.
+O fi plecat. | He's probably left.
+Or fi plecat. | They've probably left.
+@examples
+O fi acasă. = He may be at home.
+Cine o fi la ușă? = Who can that be at the door?
+Cât o fi ceasul? = I wonder what time it is.
+O fi uitat. = He's probably forgotten.
+Or fi plecat deja. = They've probably left already.
+O fi dormind. = She's probably asleep.
+O fi, dar nu cred. = That may be, but I don't think so.
+Probabil e bolnav. = He's probably ill.
+Poate vine mai târziu. = Maybe he'll come later.
+Trebuie să fie ora opt. = It must be eight o'clock.
+Unde or fi cheile? = Where can the keys be?
+O fi costat mult! = It must have cost a lot!
+@transform
+> Fact and guess
+E acasă. = He's at home.
+O fi acasă. = He may be at home.
+> Past
+A plecat. = He's left.
+O fi plecat. = He's probably left.
+@dialogue
+A: Sună cineva. Cine o fi? = Somebody's ringing. Who can it be?
+B: O fi poștașul. = It may be the postman.
+A: Duminica? = On a Sunday?
+B: Atunci o fi soacra mea. Nu suntem acasă! = Then it may be my mother-in-law. We're not at home!
+@mistakes
+O fie acasă. | O fi acasă. | **fi**.
+O fi plecată. for "she's probably left" as an action | O fi plecat. | With **-ă** it means "she may be away".
+Ei o fi acasă. | Ei or fi acasă. | They: **or fi**.
+@exercises
+F O ___ acasă. | fi | Be.
+F Cine ___ fi? | o | He, she.
+F Ei ___ fi plecat. | or | They.
+F O fi uit___. | at | Past.
+F O fi dorm___. (asleep) | ind | **-ind**.
+M **O fi, dar…** means: | yes, certainly / that may be, but | 2 | Doubt.
+T Where can he be? | Unde o fi? | Question to oneself.
+T He's probably forgotten. (with **o fi**) | O fi uitat. | Past.
+B acum / fi / ceasul / cât / o | Cât o fi ceasul acum? | "I wonder what time it is now."
+@summary
+- **o fi, or fi**: may be; + participle: has probably; + **-nd**: is probably doing.
+- **Cine o fi? Cât o fi ceasul?**
+- Also **poate, probabil, trebuie să fie**.
+
+LESSON 75 | Conjunctions with Subjunctive | Ca să, până să, fără să, înainte să and mood/meaning contrasts.
+@intro
+So that, until, without, before: the small words that call for **să**. And the ones that call for a plain fact.
+@rules
+## With să
+D slots fără:without | să:that | știu:I know
+- **ca să** in order to, **fără să** without, **înainte să** before, **până să** by the time, **în loc să** instead of, **chiar dacă** even if takes a fact.
+## With a fact
+- **pentru că, fiindcă, după ce, când, până când, deși, imediat ce**.
+## before and after
+- **înainte să plec** (not yet a fact), **după ce am plecat** (a fact).
+## until: two words
+- **până când vii** until you come; **până să vii, eu termin** by the time you come, I'll be done.
+## so that: two meanings
+- Purpose **ca să**; result **așa că, încât**: **atât de obosit, încât am adormit** so tired that I fell asleep.
+@tables
+T să or a fact?
+With să | With a fact
+înainte să plec before I leave | după ce plec after I leave
+ca să înțeleg in order to understand | pentru că înțeleg because I understand
+fără să știu without my knowing | deși știu although I know
+până să vii by the time you come | până când vii until you come
+@examples
+Închide geamul înainte să pleci. = Close the window before you leave.
+După ce mănânc, dorm. = After I eat, I sleep.
+A plecat fără să ne spună. = He left without telling us.
+Până să vii tu, am terminat. = By the time you came, I had finished.
+Aștept până când vii. = I'll wait until you come.
+Vorbește tare, ca să te aud. = Speak loudly so that I can hear you.
+Eram atât de obosit, încât am adormit. = I was so tired that I fell asleep. (a man)
+În loc să ajute, se uită. = Instead of helping, he watches.
+Deși e târziu, mai stau. = Although it's late, I'm staying a bit.
+Imediat ce ajung, te sun. = As soon as I arrive, I'll ring you.
+Nu plec fără să-mi iau rămas-bun. = I won't leave without saying goodbye.
+E târziu, așa că plec. = It's late, so I'm leaving.
+@transform
+> Before and after
+Plec după ce mănânc. = I'll leave after I eat.
+Mănânc înainte să plec. = I'll eat before I leave.
+> Cause and purpose
+Învăț pentru că îmi place. = I study because I like it.
+Învăț ca să lucrez aici. = I study in order to work here.
+@dialogue
+A: Suni înainte să vii? = Will you ring before you come?
+B: Da, imediat ce plec de acasă. = Yes, as soon as I leave home.
+A: Nu veni fără să suni! = Don't come without ringing!
+B: Sunt deja la ușă! = I'm already at the door!
+@mistakes
+înainte că plec | înainte să plec | **să**.
+după să mănânc | după ce mănânc | **după ce** + fact.
+atât de obosit că am adormit in careful style | încât am adormit | **încât**; **că** is spoken.
+@exercises
+F înainte ___ plec | să | Not yet.
+F după ___ plec | ce | Fact.
+F fără ___ știu | să | Without.
+F atât de obosit, ___ am adormit | încât | Result.
+F Aștept până ___ vii. | când | Until.
+M Purpose: | ca să / pentru că | 1 | In order to.
+T before you leave (friendly) | înainte să pleci | **să**.
+T After I ate, I slept. | După ce am mâncat, am dormit. | Fact.
+B să / spună / revedere / fără / plecat / a / la | A plecat fără să spună la revedere. | "He left without saying goodbye."
+@summary
+- **să**: **ca, fără, înainte, până, în loc**.
+- Fact: **după ce, pentru că, până când, deși, imediat ce**.
+- Result: **așa că, încât**.

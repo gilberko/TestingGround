@@ -1,0 +1,1014 @@
+PART 1 | Alphabet, Pronunciation and Fundamentals | Beginner
+
+LESSON 1 | Danish Alphabet and Spelling | Latin alphabet, æ, ø, å, historical aa in names and spelling conventions.
+@intro
+Danish uses our alphabet plus three letters at the very end: **æ, ø, å**. You only need to know how to read English for this lesson. We start with what you see on the page; the sound comes in the next lessons.
+@rules
+## 29 letters
+- a–z, then **æ, ø, å**. In a dictionary **ål** (eel) stands at the very end.
+## æ, ø, å are letters
+- Not decorated a's and o's: **har** has, **hår** hair; **for** for, **før** before.
+## Old aa
+- Until 1948 **å** was written **aa**. It lives on in names: **Aarhus, Kierkegaard**. It is read and sorted like **å**.
+## Rare letters
+- **c, q, w, x, z** mostly in foreign words: **camping, pizza, weekend**.
+## Small letters
+- Nouns, days, months and languages are small: **mandag, dansk**. Capital: **I** (you, several).
+@tables
+T The three letters
+Letter | Name sounds roughly like | Word
+æ | the e in "bed", longer | æble (apple)
+ø | the vowel in French "peu" | øl (beer)
+å | the vowel in "law" | år (year)
+@examples
+æble = apple
+øl = beer
+år = year
+hår = hair
+ø = island
+å = small river
+smørrebrød = open sandwich
+København = Copenhagen
+Aarhus = Aarhus (also written Århus)
+mandag = Monday
+Jeg taler dansk. = I speak Danish.
+rødgrød = red berry pudding
+@transform
+> One letter, another word
+har = has
+hår = hair
+> Again
+for = for
+før = before
+@dialogue
+A: Hvor bor du? = Where do you live?
+B: Jeg bor på en ø. = I live on an island.
+A: Hvad hedder den? = What's it called?
+B: Den hedder Ærø. = It's called Ærø.
+@mistakes
+har for "hair" | hår | **å** is its own letter.
+Jeg taler Dansk. | Jeg taler dansk. | Languages are small.
+Looking for **øl** under o | It stands near the end | After z: æ, ø, å.
+@exercises
+F h___r (hair) | å | Long, like "law".
+F ___ble (apple) | æ | Like "bed".
+F sm___rrebr___d (one letter, twice) | ø | Open sandwich.
+M Last letter of the Danish alphabet: | z / å | 2 | æ, ø, å come after z.
+M **Aarhus** is read as if written: | Århus / Arhus | 1 | **aa** is old **å**.
+T year | år | With **å**.
+T island | ø | A one-letter word!
+B taler / dansk / jeg / lidt | Jeg taler lidt dansk. | "I speak a little Danish."
+@summary
+- 29 letters: **æ, ø, å** at the end.
+- **aa** = **å** in names.
+- Nouns, days and languages with a small letter.
+
+LESSON 2 | Vowel Contrasts | Danish vowel inventory, long/short vowels, rounded vowels and consonant-conditioned changes.
+@intro
+Danish has a great many vowels. The good news: you'll be understood if you get long and short right, and keep your lips round for **y** and **ø**.
+@rules
+## Round lips
+- **y**: say "ee" with lips for "oo": **by** (town). **ø**: say "ay" with round lips: **ø** (island).
+D mouth lips:rounded and pushed forward | tongue:high at the front, as for "ee" | voice:on = y
+## Long or short
+- Short before a double consonant, often long before a single one: **læse** read (long), **læsse** load (short).
+## The letter is not the whole sound
+- **a** is light in **mand**, darker near **r**: **far**. **i** in **ikke** sounds almost like **e**. **u** in **sukker** is close to **o**.
+## After r
+- **e** and **æ** open up: **ret** sounds as if it had an **a**.
+## Listening first
+- Use **Listen** often. Written hints here only point the way.
+@tables
+T Long and short
+Long | Short
+læse read | læsse load
+hvile rest | ville wanted to
+kane sleigh | kande jug
+@examples
+by = town
+ny = new
+sø = lake
+læse = read
+læsse = load
+hvile = to rest
+ville = wanted to
+far = dad
+mand = man
+sukker = sugar
+ikke = not
+Byen er ny. = The town is new.
+@transform
+> Only the length changes
+læse = read
+læsse = load
+> Round your lips
+i = in
+y = the letter y
+> Tongue the same, lips round
+se = see
+sø = lake
+@dialogue
+A: Er byen ny? = Is the town new?
+B: Nej, den er gammel. = No, it's old.
+A: Er der en sø? = Is there a lake?
+B: Ja, og en ø! = Yes, and an island!
+@mistakes
+**by** like English "by" | "ee" with round lips | It means town.
+**læse** and **læsse** alike | long and short | Two words.
+**ø** like "oh" | "ay" with round lips | Tongue in front.
+@exercises
+F b___ (town) | y | Round lips.
+F s___ (lake) | ø | Round lips.
+F læ___e (to load) | ss | Short vowel: double consonant.
+M For **y** your lips are: | round / wide | 1 | Tongue as for "ee".
+M A double consonant usually tells you the vowel is: | long / short | 2 | **læsse, ville**.
+T new | ny | Same vowel as **by**.
+T dad | far | Dark **a**.
+B byen / har / sø / en | Byen har en sø. | "The town has a lake."
+@summary
+- **y** and **ø**: tongue in front, lips round.
+- Short vowel before a double consonant.
+- Neighbours, above all **r**, change a vowel.
+
+LESSON 3 | Consonant Sounds | Soft d, r, g, b/d/g after vowels and common silent letters or reduced consonants.
+@intro
+Danish consonants are strong at the start of a word and melt away inside it. The most famous: the soft **d**.
+@rules
+## Soft d
+- After a vowel: a bit like "th" in "this", but the tongue tip stays down behind the lower teeth. To many it sounds like l: **mad** (food), **gade** (street), **rød** (red). The ending **-et** has it too: **huset**.
+D mouth tongue tip:down, behind the lower teeth | tongue body:raised a little | voice:on, no friction
+## Silent d
+- In **-nd, -ld, -rd**: **mand, kold, bord**.
+## Silent h
+- **hv-, hj-**: **hvad, hjem**.
+## g and v
+- **g** after a vowel often vanishes or becomes a glide: **dag, kage, jeg, bog**. **v** after a vowel is like English w: **hav**.
+## p, t, k inside
+- Like b, d, g: **ikke, hoppe**.
+## r
+- At the start from the throat; after a vowel it melts: **mor, far**.
+@tables
+T Written and heard
+Letters | What happens | Word
+d after a vowel | soft d | mad, rød
+nd, ld | d silent | mand, kold
+hv, hj | h silent | hvad, hjem
+g after a vowel | silent or a glide | dag, jeg
+v after a vowel | like w | hav
+r after a vowel | like a vowel | mor
+@examples
+mad = food
+gade = street
+rød = red
+mand = man
+kold = cold
+hvad = what
+hjem = home
+dag = day
+bog = book
+hav = sea
+mor = mum
+Maden er kold. = The food is cold.
+@transform
+> d at the start, d inside
+dag = day
+gade = street
+> d heard, d silent
+mad = food
+mand = man
+@dialogue
+A: Hvad er det? = What's that?
+B: Det er mad. = It's food.
+A: Er maden kold? = Is the food cold?
+B: Ja. Det er is! = Yes. It's ice cream!
+@mistakes
+**mand** with a clear d | d silent | **nd**.
+**hvad** with h | starts with v | **hv**.
+Soft **d** as a hard d | tongue tip down, no contact | **mad**.
+@exercises
+F ma___ (food) | d | Soft d.
+F man___ (man) | d | Written, not heard.
+F ___vad (what) | h | Written, not heard.
+F da___ (day) | g | Not heard as g.
+M Soft d is in: | dag / gade | 2 | After a vowel.
+M In **ikke** the k sounds like: | g / a strong k | 1 | Weak inside a word.
+T red | rød | Soft d.
+T The street is cold. | Gaden er kold. | One soft, one silent d.
+B maden / er / kold / ikke | Maden er ikke kold. | "The food isn't cold."
+@summary
+- Soft **d** after a vowel, silent in **nd, ld, rd**.
+- **hv, hj**: no h. **g** and **v** melt after vowels.
+- **p, t, k** are weak inside words; **r** melts after vowels.
+
+LESSON 4 | Stød, Stress and Syllables | Laryngeal stød, word stress, syllable structure and frequent contrasts; dialect differences.
+@intro
+**Stød** is a tiny catch or creak in the voice, like the break in "uh-oh". It can be the only difference between two words.
+@rules
+## What it is
+- The voice is squeezed for an instant in a stressed syllable. Spelling doesn't show it.
+## Pairs
+- **hun** she, no stød; **hund** dog, with stød. **mor** mum, without; **mord** murder, with.
+D mouth voice:normal | throat:squeeze for an instant | voice again:or it simply ends
+## Where
+- Only with a long vowel, or a short one plus **l, m, n, r** and the like. Many one-syllable words have it.
+## Stress
+- Usually the first syllable: **ARbejde**. Later in many foreign words, **telefon**, and after **be-, for-**: **betale, forstå**.
+## Dialects
+- In the far south of Denmark and on Bornholm people speak without stød. You will be understood without it too.
+@tables
+T Same sounds, stød or not
+Without | With
+hun she | hund dog
+mor mum | mord murder
+man one, people | mand man
+læser reader | læser reads
+@examples
+hun = she (no stød)
+hund = dog (stød)
+mor = mum (no stød)
+mord = murder (stød)
+man = one, people (no stød)
+mand = man (stød)
+hus = house (stød)
+telefon = telephone (stress at the end)
+betale = to pay (stress on "ta")
+forstå = to understand (stress on "stå")
+Hun har en hund. = She has a dog.
+En læser læser. = A reader is reading.
+@transform
+> Add stød, change the word
+hun = she
+hund = dog
+> Again
+man = one, people
+mand = man
+@dialogue
+A: Hvem er hun? = Who is she?
+B: Det er min mor. = That's my mum.
+A: Og hvem er det? = And who's that?
+B: Det er min hund! = That's my dog!
+@mistakes
+A full stop in the middle of the word | a short squeeze | The word stays whole.
+**telefon** stressed at the start | stress at the end | Foreign word.
+**betale** stressed on be- | on **ta** | **be-** is weak.
+@exercises
+F hun___ (dog) | d | Heard only as stød.
+F ma___ (people, one) | n | Without stød.
+F be___ale (to pay) | t | Stress after **be-**.
+M Stød is: | a squeeze of the voice / a high tone | 1 | Like the catch in "uh-oh".
+M Which has stød? | hun / hund | 2 | The dog.
+T She has a dog. | Hun har en hund. | Hear the pair.
+T to understand | forstå | Stress on the end.
+B stor / har / hun / hund / en | Hun har en stor hund. | "She has a big dog."
+@summary
+- **Stød**: a short squeeze in the voice; never written.
+- **hun / hund, mor / mord, man / mand**.
+- Stress mostly first, but **telefon, betale, forstå**.
+
+LESSON 5 | Connected Speech and Listening | Schwa reduction, syllabic consonants, common contractions, word linking and spelling vs pronunciation.
+@intro
+Why does spoken Danish sound shorter than it looks? Because weak vowels disappear. The spelling stays complete; only the ear has to learn.
+@rules
+## The weak e
+- The **e** in weak syllables is short and often swallowed: **kommer, huse, gaden**. In **-en, -el** the **n** or **l** carries the syllable.
+## Little words shrink
+- **det**: the t is silent. **og**: usually just the vowel. **at** before a verb sounds the same as **og**. **jeg, mig, dig**: like "yai, mai, dai".
+## Words join
+D slots Hvad:hear only va | er:one weak sound | det:hear only de
+## Written always in full
+- These are ways of saying the words, not other spellings.
+## How to listen
+- Catch the stressed words: they carry the message.
+@tables
+T Written and heard
+Written | In normal speech
+det | no t
+og | only the vowel
+at gå | "at" sounds like "og"
+meget | the g vanishes, soft d at the end
+gaden | weak e almost gone
+@examples
+Hvad er det? = What is that?
+Det er godt. = That's good.
+Det ved jeg ikke. = I don't know.
+Jeg kommer nu. = I'm coming now.
+kaffe og te = coffee and tea
+Mange tak! = Many thanks!
+Det er meget koldt. = It's very cold.
+Kan du høre mig? = Can you hear me?
+Hvad hedder du? = What's your name?
+Jeg skal hjem. = I have to go home.
+Hvad siger du? = What are you saying?
+Sig det igen, tak. = Say that again, please.
+@transform
+> Say it slowly, then fast
+Hvad er det? = What is that?
+Hvad er det for en? = What kind is that?
+> Which words are strong?
+Jeg kommer. = I'm coming.
+Jeg kommer i morgen. = I'm coming tomorrow.
+@dialogue
+A: Undskyld, hvad siger du? = Sorry, what are you saying?
+B: Jeg siger, det er koldt. = I'm saying it's cold.
+A: Kan du sige det langsomt? = Can you say it slowly?
+B: Det … er … koldt! = It ... is ... cold!
+@mistakes
+Writing **de er godt** for "that's good" | Det er godt. | Not heard, but written.
+Writing **og gå** for "to go" | at gå | Same sound, two words.
+Saying every e clearly | weak e is short | Otherwise it sounds stiff.
+@exercises
+F De___ er godt. | t | Written, silent.
+F kaffe o___ te | g | Only the vowel is heard.
+F Hva___ siger du? | d | Silent.
+M **at** before a verb sounds like: | og / af | 1 | Watch out in writing.
+M The spoken short forms are: | another spelling / only pronunciation | 2 | Write in full.
+T I don't know. | Det ved jeg ikke. | "That know I not".
+T What are you saying? (one person) | Hvad siger du? | **hvad**.
+B kan / du / mig / høre | Kan du høre mig? | "Can you hear me?"
+@summary
+- Weak **e** almost disappears; little words shrink.
+- **det, og, at** are written in full.
+- Listen for the stressed words.
+
+LESSON 6 | Greetings and Introductions | Hej, godmorgen, tak, undskyld and introducing oneself; du/De and contemporary register.
+@intro
+Hello, thanks, sorry and "I'm called …". Danes say **du** to nearly everybody.
+@rules
+## Hello and goodbye
+- **Hej!** hi. **Hej hej!** bye. **Godmorgen, goddag, godaften**. **Farvel**, **Vi ses!** See you!
+## Thank you
+- **Tak. Mange tak. Selv tak.** You're welcome. There is no word for "please": use **tak** or a kind question.
+## Sorry
+- **Undskyld** excuse me, sorry. **Beklager** I regret.
+## My name
+D slots Jeg:I | hedder:am called | Anna:Anna
+## du or De?
+- **du** for one person, also strangers, teachers and doctors. **De** (capital) is very formal and rare: letters, elderly people, royalty.
+@tables
+T First words
+Danish | English
+Hvad hedder du? | What's your name?
+Hvordan går det? | How are you?
+Det går godt. | I'm fine.
+Hvor kommer du fra? | Where are you from?
+@examples
+Godmorgen! = Good morning!
+Hej! Jeg hedder Anna. = Hi! My name is Anna.
+Hvad hedder du? = What's your name?
+Hvordan går det? = How are you?
+Det går fint, tak. = I'm fine, thanks.
+Jeg kommer fra England. = I'm from England.
+Undskyld! = Sorry!
+Mange tak! = Many thanks!
+Selv tak! = You're welcome!
+En kaffe, tak. = A coffee, please.
+Vi ses! = See you!
+Hej hej! = Bye!
+@transform
+> Question and answer
+Hvad hedder du? = What's your name?
+Jeg hedder Peter. = My name is Peter.
+> Neutral and very formal
+Hvor kommer du fra? = Where are you from?
+Hvor kommer De fra? = Where are you from? (formal, rare)
+@dialogue
+A: Hej, jeg hedder Mette. = Hi, my name is Mette.
+B: Hej Mette, jeg hedder Tom. = Hi Mette, my name is Tom.
+A: Hvor kommer du fra? = Where are you from?
+B: Fra London. Hej hej! = From London. Bye!
+A: Går du allerede? = Are you leaving already?
+B: Nej, undskyld! = No, sorry!
+@mistakes
+Jeg er hedder Anna. | Jeg hedder Anna. | One verb.
+**hej hej** as a loud hello | It's goodbye | Hello: **hej**.
+Hvordan er du? for "How are you?" | Hvordan går det? | "How goes it?"
+@exercises
+F Jeg ___ Anna. | hedder | Am called.
+F Hvordan ___ det? | går | "How goes it?"
+F En kaffe, ___. | tak | Please.
+F Hvor kommer du ___? | fra | From.
+M To a shop assistant you say: | du / De | 1 | **du** is normal.
+M "You're welcome": | Selv tak! / Mange tak! | 1 | Answer to **tak**.
+T Good morning! | Godmorgen! | One word.
+T See you! | Vi ses! | "We are seen".
+B en / jeg / fra / lille / kommer / by | Jeg kommer fra en lille by. | "I come from a small town."
+@summary
+- **Hej, hej hej, tak, selv tak, undskyld**.
+- **Jeg hedder … Hvordan går det?**
+- **du** for everyone; **De** rare and formal.
+
+LESSON 7 | Basic Sentence Structure | Subject–verb–object, required subjects, verb-second introduction and simple statements.
+@intro
+Danish sentences start like English ones: who, does, what. Then comes one golden rule: the verb is always number two.
+@rules
+## Normal order
+D slots Jeg:1 subject | drikker:2 verb | kaffe:3 object
+## Verb second
+- Put something else first and the subject moves behind the verb.
+D slots Nu:1 now | drikker:2 verb | jeg:3 subject | kaffe:4 object
+## Always a subject
+- **Det regner.** It's raining. You can't leave **det** out.
+## No "do", no "-ing"
+- **Jeg drikker** = I drink, I'm drinking.
+## Not
+- **ikke** after the verb: **Jeg drikker ikke kaffe.**
+@tables
+T The verb stays second
+1 | 2 | 3 | 4
+Jeg | spiser | nu. | –
+Nu | spiser | jeg. | –
+I dag | regner | det | ikke.
+@examples
+Jeg drikker kaffe. = I drink coffee.
+Nu drikker jeg kaffe. = Now I'm drinking coffee.
+Anna læser en bog. = Anna is reading a book.
+Det regner. = It's raining.
+I dag regner det. = It's raining today.
+Jeg drikker ikke te. = I don't drink tea.
+Vi bor i Odense. = We live in Odense.
+Her bor vi. = We live here.
+Peter spiser et æble. = Peter is eating an apple.
+Drikker du kaffe? = Do you drink coffee?
+I morgen kommer Anna. = Anna is coming tomorrow.
+Jeg forstår det ikke. = I don't understand it.
+@transform
+> Something else first
+Vi spiser nu. = We're eating now.
+Nu spiser vi. = Now we're eating.
+> Statement, negative, question
+Du drikker te. = You drink tea.
+Du drikker ikke te. = You don't drink tea.
+Drikker du te? = Do you drink tea?
+@dialogue
+A: Regner det? = Is it raining?
+B: Nej, nu regner det ikke. = No, it isn't raining now.
+A: Så går vi! = Then let's go!
+B: Åh nej. Nu regner det igen. = Oh no. Now it's raining again.
+@mistakes
+Nu jeg spiser. | Nu spiser jeg. | Verb second.
+Regner i dag. | Det regner i dag. | Subject needed.
+Jeg ikke drikker te. | Jeg drikker ikke te. | **ikke** after the verb.
+@exercises
+F Nu ___ jeg kaffe. (drink) | drikker | Second place.
+F ___ regner. | Det | It.
+F Jeg drikker ___ te. (not) | ikke | After the verb.
+M "Today I'm reading": | I dag jeg læser. / I dag læser jeg. | 2 | Verb second.
+M "I'm drinking": | Jeg drikker. / Jeg er drikker. | 1 | One verb.
+T We live in Odense. | Vi bor i Odense. | Normal order.
+T Now it's raining. | Nu regner det. | **det** after the verb.
+B bog / læser / en / anna | Anna læser en bog. | "Anna is reading a book."
+@summary
+- The verb is second, whatever comes first.
+- Always a subject: **det regner**.
+- **ikke** after the verb in simple sentences.
+
+LESSON 8 | Subject Pronouns | Jeg, du, han, hun, den, det, vi, I, de; respectful De for recognition and colloquial differences.
+@intro
+I, you, he, she, it, we, you, they. Danish has two words for "it" and a capital **I** that doesn't mean I.
+@rules
+## The list
+- **jeg** I, **du** you, **han** he, **hun** she, **den / det** it, **vi** we, **I** you all, **de** they.
+## den and det
+- **den** for **en**-words, **det** for **et**-words: **bogen: den, huset: det**.
+D slots Bogen:the book | er:is | ny:new | Den er god:it is good
+## I
+- Capital **I** = you, several. **i** small = in.
+## de and De
+- **de** they; **De** formal you. Both are pronounced like "dee".
+## man
+- **man** = one, people: **Man siger tak.**
+@tables
+T Subject pronouns
+One | Several
+jeg I | vi we
+du you | I you
+han he, hun she | de they
+den, det it | de they
+@examples
+Jeg er træt. = I'm tired.
+Du er sød. = You're sweet.
+Han er høj. = He's tall.
+Hun bor her. = She lives here.
+Vi har tid. = We have time.
+I er sene! = You're late! (to several)
+De er hjemme. = They're at home.
+Bogen? Den er god. = The book? It's good.
+Huset? Det er stort. = The house? It's big.
+Kommer I? = Are you coming? (to several)
+Man må ikke ryge her. = You can't smoke here.
+Det er mig. = It's me.
+@transform
+> One and several
+Kommer du? = Are you coming? (one)
+Kommer I? = Are you coming? (several)
+> Noun and pronoun
+Bilen er ny. = The car is new.
+Den er ny. = It's new.
+@dialogue
+A: Hvor er I? = Where are you?
+B: Vi er i bilen. = We're in the car.
+A: Og hvor er bilen? = And where's the car?
+B: Den er i garagen. Den er i stykker! = It's in the garage. It's broken!
+@mistakes
+Bogen? Det er god. | Bogen? Den er god. | **en bog: den**.
+Kommer i? | Kommer I? | Capital for "you".
+I er træt. for "I am tired" | Jeg er træt. | **I** is "you all".
+@exercises
+F ___ er træt. (I) | Jeg | I.
+F Kommer ___? (you, several) | I | Capital.
+F Huset? ___ er stort. | Det | **et hus**.
+F Bilen? ___ er ny. | Den | **en bil**.
+M **man** means: | people, one / the man | 1 | The man: **manden**.
+M **De** with a capital inside a sentence is: | they / formal you | 2 | Rare.
+T She lives here. | Hun bor her. | **hun**.
+T They are at home. | De er hjemme. | **hjemme**.
+B har / tid / vi / ikke | Vi har ikke tid. | "We don't have time."
+@summary
+- **jeg du han hun den det vi I de**.
+- **den** for en-words, **det** for et-words.
+- **I** you all, **i** in; **man** people.
+
+LESSON 9 | To Be – Være | Er and identity, role, condition and location; no person conjugation.
+@intro
+**Er** is am, are and is, all in one. You'll never conjugate a Danish verb by person.
+@rules
+## One form
+- **jeg er, du er, han er, vi er, I er, de er**.
+D slots Jeg:any person | er:always er | træt:tired
+## Jobs without "a"
+- **Jeg er studerende. Hun er læge.** With an adjective: **Hun er en god læge.**
+## Condition and place
+- **Jeg er træt. Vi er hjemme.**
+## Different from English
+- **Jeg er sulten** I'm hungry. But age: **Jeg er tyve år.** Cold: **Jeg fryser.** I'm cold.
+## Not, question
+- **Jeg er ikke træt. Er du træt?** Answers: **Ja. Nej. Jo** (yes, to a negative question).
+@tables
+T Four jobs of er
+Job | Example | English
+identity | Det er Anna. | That's Anna.
+occupation | Han er lærer. | He's a teacher.
+state | Vi er trætte. | We're tired.
+place | Hun er i Aarhus. | She's in Aarhus.
+@examples
+Jeg er studerende. = I am a student.
+Hun er læge. = She's a doctor.
+Hun er en god læge. = She's a good doctor.
+Jeg er træt. = I'm tired.
+Er du sulten? = Are you hungry?
+Nej, jeg er ikke sulten. = No, I'm not hungry.
+Hvor er Peter? = Where's Peter?
+Han er hjemme. = He's at home.
+Vi er fra Norge. = We're from Norway.
+Jeg er tyve år. = I'm twenty.
+Er du ikke træt? Jo! = Aren't you tired? Yes, I am!
+Det er min bror. = That's my brother.
+@transform
+> Statement, negative, question
+Du er træt. = You're tired.
+Du er ikke træt. = You're not tired.
+Er du træt? = Are you tired?
+> Plain and with an adjective
+Hun er lærer. = She's a teacher.
+Hun er en god lærer. = She's a good teacher.
+@dialogue
+A: Er du læge? = Are you a doctor?
+B: Nej, jeg er studerende. = No, I'm a student.
+A: Er du ikke træt? = Aren't you tired?
+B: Jo. Altid! = Yes. Always!
+@mistakes
+Jeg er en studerende. as a plain job | Jeg er studerende. | No article.
+Er du ikke træt? Ja! | Jo! | After a negative question: **jo**.
+Jeg er kold. for "I feel cold" | Jeg fryser. | **kold** describes things.
+@exercises
+F Vi ___ hjemme. | er | Always **er**.
+F ___ du sulten? | Er | Verb first.
+F Jeg er ___ træt. (not) | ikke | After **er**.
+F Er du ikke sulten? ___! (yes, I am) | Jo | After a negative.
+M "He's a teacher": | Han er lærer. / Han er en lærer. | 1 | Occupation without article.
+M "I'm hungry": | Jeg har sult. / Jeg er sulten. | 2 | As in English.
+T I am a student. | Jeg er studerende. | No article.
+T We are from Denmark. | Vi er fra Danmark. | **fra**.
+B er / en / hun / læge / god | Hun er en god læge. | "She's a good doctor."
+@summary
+- **er** for every person.
+- Jobs without **en**, unless there's an adjective.
+- **ja**, **nej**, and **jo** after a negative question.
+
+LESSON 10 | Nouns and Gender | Common en and neuter et, learn each noun with article and exceptions.
+@intro
+Every Danish noun is an **en**-word or an **et**-word. About three out of four are **en**, so learn the **et**-words with special care.
+@rules
+## Two genders
+- Common **en**: **en bil, en mand, en kvinde**. Neuter **et**: **et hus, et barn, et æble**.
+## Little help from meaning
+- People and animals are mostly **en**, but **et barn** child, **et menneske** human being.
+## Endings that help
+- **-hed, -ing, -else, -dom, -tion**: mostly **en**. **-um, -ment, -eri**: mostly **et**: **et museum**.
+## Why it matters
+D slots et:article | stort:big, with t | hus:house
+- The gender shows in **en / et**, in the ending "the", in adjectives and in **den / det**.
+## Learn them together
+- Not "hus" but "et hus".
+@tables
+T Learn with the article
+en | et
+en bil car | et hus house
+en bog book | et bord table
+en stol chair | et æble apple
+en dag day | et år year
+en by town | et land country
+@examples
+en bil = a car
+et hus = a house
+en bog = a book
+et bord = a table
+en kvinde = a woman
+et barn = a child
+en by = a town
+et land = a country
+Jeg har en bil. = I have a car.
+Vi har et barn. = We have a child.
+Det er et museum. = That's a museum.
+Er det en kat? = Is that a cat?
+@transform
+> en becomes den, et becomes det
+Jeg har en bil. Den er ny. = I have a car. It's new.
+Jeg har et hus. Det er nyt. = I have a house. It's new.
+> Statement and question
+Det er en bog. = That's a book.
+Er det en bog? = Is that a book?
+@dialogue
+A: Hvad er det? = What's that?
+B: Det er et æble. = It's an apple.
+A: Og det? = And that?
+B: Det er en telefon med et æble! = That's a phone with an apple!
+@mistakes
+en hus | et hus | Neuter.
+en barn | et barn | A person, but **et**.
+et by | en by | Common.
+@exercises
+F ___ hus | et | Neuter.
+F ___ bil | en | Common.
+F ___ barn | et | Learn it by heart.
+F Jeg har ___ bog. | en | Common.
+M Most Danish nouns are: | en-words / et-words | 1 | About three in four.
+M Words in **-hed** are usually: | et / en | 2 | **en nyhed**, a piece of news.
+T a child | et barn | Neuter.
+T I have an apple. | Jeg har et æble. | Neuter.
+B stort / et / vi / har / hus | Vi har et stort hus. | "We have a big house."
+@summary
+- **en** or **et**: learn it with the noun.
+- About three quarters are **en**.
+- It decides endings, adjectives and **den / det**.
+
+LESSON 11 | Singular and Plural | Plural -er/-e/zero, vowel changes and common irregular nouns.
+@intro
+One car, two cars: **bil, biler**. Danish has three plural patterns and a few words that change their vowel.
+@rules
+## -er or -r
+- Most common: **bil: biler, by: byer**; after **-e** just **-r**: **kvinde: kvinder**.
+## -e
+- Many short words: **hus: huse, bord: borde, dag: dage, hund: hunde**.
+## No ending
+- Many **et**-words: **et år: to år, et æg: to æg, et dyr: to dyr**; also **sko, fisk**.
+## New vowel
+D slots mand:man | mænd:men
+- **bog: bøger, nat: nætter, hånd: hænder, tand: tænder, fod: fødder, far: fædre, mor: mødre, bror: brødre, barn: børn**.
+## Doubling
+- Short vowel: **kat: katte, bus: busser**.
+@tables
+T Plural patterns
+Pattern | One | Several
+-er | en bil | biler
+-e | et hus | huse
+none | et år | år
+vowel | en bog | bøger
+special | et barn | børn
+@examples
+to biler = two cars
+tre huse = three houses
+fem år = five years
+mange bøger = many books
+to børn = two children
+kvinder og mænd = women and men
+katte og hunde = cats and dogs
+Jeg har to brødre. = I have two brothers.
+Vi køber æg. = We're buying eggs.
+Hvor er mine sko? = Where are my shoes?
+Mine hænder er kolde. = My hands are cold.
+syv dage = seven days
+@transform
+> One and two
+en bil = a car
+to biler = two cars
+> New vowel
+en mand = a man
+to mænd = two men
+> No ending
+et år = one year
+to år = two years
+@dialogue
+A: Har I børn? = Do you have children?
+B: Ja, to drenge og en pige. = Yes, two boys and a girl.
+A: Og kæledyr? = And pets?
+B: Tre katte, to hunde og otte fisk! = Three cats, two dogs and eight fish!
+@mistakes
+to barner | to børn | Special.
+to huser | to huse | **-e**.
+fem åre | fem år | No ending.
+@exercises
+F to bil___ | er | Most common.
+F tre hus___ | e | Short word.
+F to b___rn (children) | ø | New vowel.
+F mange b___ger (books) | ø | New vowel.
+F fem ___ (years) | år | No ending.
+M "two cats": | to kater / to katte | 2 | Double **t** and **-e**.
+M "two men": | to mænd / to mande | 1 | New vowel.
+T three days | tre dage | **-e**.
+T I have two children. | Jeg har to børn. | Special.
+B små / har / jeg / børn / to | Jeg har to små børn. | "I have two small children."
+@summary
+- **-er, -e** or nothing: learn the plural with the noun.
+- New vowel: **mænd, bøger, hænder, børn**.
+- Short vowel: double the consonant, **katte**.
+
+LESSON 12 | Articles and Suffix Definiteness | En/et and noun endings -en/-et, definite plurals -ne/-ene and article omission.
+@intro
+"The" is not a word in front, but a tail: **bil, bilen**. A house: **et hus**. The house: **huset**.
+@rules
+## One
+- Move the article to the end: **en bil: bilen, et hus: huset**. After **-e** only **-n, -t**: **kvinden, æblet**.
+D slots en bil:a car | bilen:the car
+## Several
+- **-ne**: **biler: bilerne, huse: husene**; no plural ending: **-ene**: **år: årene, børn: børnene**.
+## Double letters
+- **bus: bussen, kat: katten**.
+## Listen
+- The **t** in **huset** is a soft d.
+## Leave it out
+- Jobs, play, general things: **Hun er læge. Han spiller guitar. Jeg kan lide kaffe.**
+@tables
+T A, the, some, the (several)
+a | the | several | the (several)
+en bil | bilen | biler | bilerne
+en dag | dagen | dage | dagene
+et hus | huset | huse | husene
+et år | året | år | årene
+et barn | barnet | børn | børnene
+@examples
+Jeg ser drengen. = I see the boy.
+Bilen er rød. = The car is red.
+Huset er gammelt. = The house is old.
+Børnene leger. = The children are playing.
+Hvor er bøgerne? = Where are the books?
+Kaffen er varm. = The coffee is hot.
+Æblet er sødt. = The apple is sweet.
+Luk døren! = Close the door!
+Katten sover. = The cat is asleep.
+Han spiller guitar. = He plays the guitar.
+Livet er kort. = Life is short.
+Solen skinner. = The sun is shining.
+@transform
+> A and the
+en dreng = a boy
+drengen = the boy
+> Four forms
+et hus = a house
+huset = the house
+huse = houses
+husene = the houses
+@dialogue
+A: Hvor er nøglen? = Where's the key?
+B: Hvilken nøgle? = Which key?
+A: Nøglen til bilen! = The key to the car!
+B: Den er i bilen. Og døren er låst! = It's in the car. And the door is locked!
+@mistakes
+den bil for "the car" in general | bilen | Tail, unless an adjective comes.
+en bilen | bilen | Either **en** or **-en**.
+husen | huset | **et hus**.
+@exercises
+F bil___ (the car) | en | **en bil**.
+F hus___ (the house) | et | **et hus**.
+F biler___ (the cars) | ne | Several.
+F børn___ (the children) | ene | No plural ending before.
+F kvinde___ (the woman) | n | After **-e**.
+M "the cat": | katen / katten | 2 | Double **t**.
+M "She plays the guitar": | Hun spiller guitar. / Hun spiller guitaren. | 1 | No article for playing.
+T I see the boy. | Jeg ser drengen. | Tail **-en**.
+T The books are old. | Bøgerne er gamle. | **-ne**.
+B haven / leger / børnene / i | Børnene leger i haven. | "The children are playing in the garden."
+@summary
+- **-en, -et**; after **-e**: **-n, -t**.
+- Several: **-ne, -ene**.
+- No article: jobs, instruments, things in general.
+
+LESSON 13 | Adjectives | Common gender, neuter -t, plural/definite -e, predicative agreement and exceptions.
+@intro
+A big car, a big house, big cars: **stor, stort, store**. Three forms and the endings **-t** and **-e**.
+@rules
+## Three forms
+- **en stor bil, et stort hus, store biler**.
+D slots et:neuter | stort:adjective + t | hus:noun
+## After er too
+- **Bilen er stor. Huset er stort. Bilerne er store.**
+## No -t
+- **-sk** for nationality: **et dansk hus**; **-t** already: **let, sort**; many in **-d**: **glad**; in **-e**: **stille**. **blå, grå**: **blåt, gråt**.
+## Shorter
+- **-el, -en, -er** lose the e: **gammel: gamle, sulten: sultne**. Doubling: **smuk: smukke**.
+## lille
+- **en lille, et lille**, several **små**.
+@tables
+T Forms
+en | et | several
+stor | stort | store
+ny | nyt | nye
+rød | rødt | røde
+gammel | gammelt | gamle
+dansk | dansk | danske
+lille | lille | små
+@examples
+en stor bil = a big car
+et stort hus = a big house
+store huse = big houses
+Kaffen er varm. = The coffee is hot.
+Vandet er koldt. = The water is cold.
+De er trætte. = They're tired.
+en gammel mand = an old man
+gamle bøger = old books
+et lille barn = a small child
+små børn = small children
+Himlen er blå. = The sky is blue.
+et dansk navn = a Danish name
+@transform
+> One adjective, three nouns
+en god bog = a good book
+et godt råd = a piece of good advice
+gode venner = good friends
+> Before the noun, after er
+et koldt land = a cold country
+Landet er koldt. = The country is cold.
+@dialogue
+A: Er huset nyt? = Is the house new?
+B: Nej, det er gammelt. Men det er smukt! = No, it's old. But it's beautiful!
+A: Og værelserne? = And the rooms?
+B: Små. Meget små! = Small. Very small!
+@mistakes
+et stor hus | et stort hus | Neuter **-t**.
+De er træt. | De er trætte. | Several, also after **er**.
+lille børn | små børn | Several: **små**.
+@exercises
+F et stor___ hus | t | Neuter.
+F stor___ biler | e | Several.
+F Huset er ny___. | t | Neuter after **er** too.
+F to ___ børn (small) | små | Several of **lille**.
+F gam___ bøger (old) | le | Loses e.
+M "a Danish name": | et danskt navn / et dansk navn | 2 | Nationality in **-sk**: no **-t**.
+M "They are happy": | De er glade. / De er glad. | 1 | Several.
+T a red car | en rød bil | Common.
+T The water is cold. | Vandet er koldt. | **vand** is neuter.
+B vi / gammelt / hus / et / bor / i | Vi bor i et gammelt hus. | "We live in an old house."
+@summary
+- **stor, stort, store**, before the noun and after **er**.
+- No **-t**: **dansk, glad, sort**. **lille: små**.
+- **gammel: gamle**, **smuk: smukke**.
+
+LESSON 14 | Adjectives with Definite Nouns | Den/det/de + adjective + indefinite noun form in the usual standard construction; contrast Swedish double definiteness.
+@intro
+**Bilen**, but **den røde bil**. With an adjective the tail disappears and a word in front takes over.
+@rules
+## Pattern
+D slots den:the | røde:adjective in -e | bil:noun without a tail
+- **den** for **en**-words, **det** for **et**-words, **de** for several. Adjective always **-e**.
+## Never both
+- Danish: **den røde bil**. Swedish says "den röda bilen" with a double "the"; Danish doesn't.
+## lille
+- **den lille pige, det lille hus, de små børn**.
+## After min, Peters, denne
+- Also **-e**, noun bare: **min nye bil, Peters gamle hus**.
+## Names and fixed phrases
+- **Det Kongelige Teater**, **den danske dronning**.
+@tables
+T With and without adjective
+Plain | With adjective | English
+bilen | den nye bil | the (new) car
+huset | det nye hus | the (new) house
+bilerne | de nye biler | the (new) cars
+@examples
+den røde bil = the red car
+det gamle hus = the old house
+de små børn = the small children
+den lille pige = the little girl
+Jeg tager den blå. = I'll take the blue one.
+min nye cykel = my new bike
+Peters gamle bil = Peter's old car
+Hvor er de andre? = Where are the others?
+den første dag = the first day
+det store spørgsmål = the big question
+Kan du se den hvide kat? = Can you see the white cat?
+De nye naboer er søde. = The new neighbours are nice.
+@transform
+> Add an adjective
+huset = the house
+det gamle hus = the old house
+> a and the
+en rød bil = a red car
+den røde bil = the red car
+> Several
+bøgerne = the books
+de nye bøger = the new books
+@dialogue
+A: Hvilken cykel er din? = Which bike is yours?
+B: Den røde. = The red one.
+A: Den nye eller den gamle? = The new one or the old one?
+B: Den uden hjul! = The one without wheels!
+@mistakes
+den røde bilen | den røde bil | No tail in Danish.
+det gammelt hus | det gamle hus | Always **-e**.
+de lille børn | de små børn | Several: **små**.
+@exercises
+F ___ røde bil | den | Common.
+F ___ gamle hus | det | Neuter.
+F ___ nye bøger | de | Several.
+F det stor___ hus | e | After "the".
+F den ___ pige (little) | lille | One.
+M "the old car": | den gamle bilen / den gamle bil | 2 | "The" only once.
+M "my new house": | mit nye hus / mit nyt hus | 1 | **-e** after **mit**.
+T the small children | de små børn | **små**.
+T I'll take the red one. (a car) | Jeg tager den røde. | No noun needed.
+B hvide / kat / sover / den | Den hvide kat sover. | "The white cat is asleep."
+@summary
+- **den / det / de** + adjective in **-e** + bare noun.
+- "The" only once.
+- **min nye bil** works the same way.
+
+LESSON 15 | Numbers and Ordinals | Cardinals, vigesimal decades such as halvtreds and tres, ordinals, prices, time and dates.
+@intro
+Numbers, with the famous Danish tens: fifty is **halvtreds**. Then prices, the clock, dates, and a review of Part 1.
+@rules
+## 0–20
+- **nul, en / et, to, tre, fire, fem, seks, syv, otte, ni, ti, elleve, tolv, tretten, fjorten, femten, seksten, sytten, atten, nitten, tyve**.
+## Units first
+D slots fem:five | og:and | tyve:twenty
+- **femogtyve** 25, in one word.
+## The tens
+- **tredive** 30, **fyrre** 40, **halvtreds** 50, **tres** 60, **halvfjerds** 70, **firs** 80, **halvfems** 90. They count in twenties: **tres** is three twenties, **halvtreds** is two and a half twenties. **hundrede, tusind**.
+## Which one?
+- **første, anden, tredje, fjerde, femte, sjette, syvende, ottende, niende, tiende**. Dates: **den femte maj**.
+## Clock
+- **Klokken er tre. halv tre** = 2:30! **kvart over tre, kvart i tre**.
+@tables
+T The tens
+Number | Danish | Hidden idea
+50 | halvtreds | half of the third twenty
+60 | tres | three twenties
+70 | halvfjerds | half of the fourth twenty
+80 | firs | four twenties
+90 | halvfems | half of the fifth twenty
+@examples
+femogtyve = twenty-five
+halvtreds kroner = fifty kroner
+syvogtres = sixty-seven
+toogfirs = eighty-two
+hundrede og ti = a hundred and ten
+Klokken er halv tre. = It's half past two.
+Klokken er kvart i otte. = It's a quarter to eight.
+Hvad koster det? = How much is it?
+Det koster femoghalvfems kroner. = That's ninety-five kroner.
+den tredje dag = the third day
+Jeg har fødselsdag den femte maj. = My birthday is on the fifth of May.
+Hvad er klokken? = What time is it?
+@transform
+> Clock: look ahead
+Klokken er to. = It's two o'clock.
+Klokken er halv tre. = It's half past two.
+> Review: a, the, the + adjective
+et hus = a house
+huset = the house
+det røde hus = the red house
+@dialogue
+A: Hvad koster æblerne? = How much are the apples?
+B: Fire kroner stykket. = Four kroner each.
+A: Jeg tager ti. = I'll take ten.
+B: Det bliver fyrre kroner. = That's forty kroner.
+A: Her er halvtreds! = Here's fifty!
+@mistakes
+halv tre for 3:30 | halv fire | Half on the way to four.
+tyvefem | femogtyve | Units first.
+halvtreds for 60 | tres | 50 is **halvtreds**.
+@exercises
+F fem___tyve (25) | og | And.
+F Klokken er ___ tre. (2:30) | halv | Half of the third hour.
+F den tre___ dag | dje | Third.
+F Klokken er kvart ___ otte. (7:45) | i | To.
+M 70 is: | halvfems / halvfjerds | 2 | Half of the fourth twenty.
+M **toogtres** is: | 26 / 62 | 2 | Two and sixty.
+T It's half past three. | Klokken er halv fire. | Look ahead.
+T Review: the old car | den gamle bil | No tail.
+T Review: I don't drink coffee. | Jeg drikker ikke kaffe. | **ikke** after the verb.
+B i / den / er / dag / det / femte / maj | I dag er det den femte maj. | "Today is the fifth of May."
+@summary
+- Units first: **femogtyve**.
+- **halvtreds** 50, **tres** 60, **halvfjerds** 70, **firs** 80, **halvfems** 90.
+- **halv tre** = 2:30; dates **den femte maj**.
+- Part 1: verb second, **en / et**, "the" as a tail, **den røde bil**.

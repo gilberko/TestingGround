@@ -1,0 +1,1130 @@
+PART 2 | Present Tense, Cases and Everyday Grammar | Beginner
+
+LESSON 15 | To Have – A Avea | Possession, age, hunger, thirst and fixed expressions.
+@intro
+**Am, ai, are**: to have. You also need it for age and, soon, for the past.
+@rules
+## Forms
+- **am, ai, are, avem, aveți, au**.
+D slots Am:I have | treizeci de ani:thirty years
+## Age
+- **Câți ani ai? Am treizeci de ani.**
+## Fixed
+- **am timp** time, **am nevoie de** I need, **ai dreptate** you're right, **am grijă de** I look after, **am febră** I have a temperature, **are loc** takes place.
+## Hungry, thirsty, cold: not "have"
+- **Mi-e foame, mi-e sete, mi-e frig, mi-e somn, mi-e frică**: "to me is hunger". Next: **ți-e foame?** are you hungry?
+## Not
+- **n-am / nu am, n-ai, n-are**.
+## General things without article
+- **Am mașină.**
+@tables
+T a avea
+Person | Yes | No
+eu | am | n-am
+tu | ai | n-ai
+el, ea | are | n-are
+noi | avem | n-avem
+voi, dvs. | aveți | n-aveți
+ei, ele | au | n-au
+@examples
+Am un frate și o soră. = I have a brother and a sister.
+Ai timp? = Do you have time?
+N-am bani. = I have no money.
+Câți ani ai? = How old are you?
+Am treizeci de ani. = I'm thirty.
+Ai dreptate. = You're right.
+Maria are doi copii. = Maria has two children.
+Mi-e foame. = I'm hungry.
+Ți-e sete? = Are you thirsty?
+Am nevoie de ajutor. = I need help.
+Aveți o cameră liberă? = Do you have a free room?
+N-are importanță. = It doesn't matter.
+@transform
+> Statement, negative, question
+Ai mașină. = You have a car.
+N-ai mașină. = You don't have a car.
+Ai mașină? = Do you have a car?
+> Have or be?
+Am douăzeci de ani. = I'm twenty.
+Mi-e frig. = I'm cold.
+@dialogue
+A: Ai timp de o cafea? = Do you have time for a coffee?
+B: Timp am, dar n-am bani. = Time I have, but no money.
+A: Nu-i nimic, am eu. = Never mind, I have some.
+B: Atunci am mult timp! = Then I have lots of time!
+@mistakes
+Sunt treizeci de ani. | Am treizeci de ani. | Age: have.
+Am foame. | Mi-e foame. | "To me is hunger".
+Sunt frig. | Mi-e frig. | The same.
+@exercises
+F Eu ___ un câine. | am | I.
+F Ea ___ doi copii. | are | She.
+F Ei ___ o casă. | au | They.
+F ___-e foame. (I'm hungry) | Mi | To me.
+F Am ___ de ajutor. | nevoie | Need.
+M "I'm twenty": | Sunt douăzeci de ani. / Am douăzeci de ani. | 2 | Have.
+T You're right. (friendly) | Ai dreptate. | Have.
+T We don't have time. | N-avem timp. | Or **nu avem**.
+B cameră / aveți / liberă / două / nopți / pentru / o | Aveți o cameră liberă pentru două nopți? | "Do you have a free room for two nights?"
+@summary
+- **am ai are avem aveți au**; **n-am**.
+- Age **am … ani**; **am nevoie de, ai dreptate**.
+- **Mi-e foame, sete, frig, somn**.
+
+LESSON 16 | Present Tense – Verb Groups | Infinitives in -a, -ea, -e, -i/-î; conjugation groups and personal endings.
+@intro
+Four families of verbs: **-a, -ea, -e, -i**. Learn the I-form and the he-form of each new verb.
+@rules
+## Group 1: -a
+- **a cânta** sing: **cânt, cânți, cântă, cântăm, cântați, cântă**.
+## Groups 2 and 3: -ea, -e
+- **a vedea** see: **văd, vezi, vede, vedem, vedeți, văd**. **a merge** go: **merg, mergi, merge, mergem, mergeți, merg**.
+## Group 4: -i, -î
+- **a dormi** sleep: **dorm, dormi, doarme, dormim, dormiți, dorm**.
+D slots merg:stem | em:we
+## Who equals whom?
+- Group 1: he = they (**cântă**). The others: I = they (**merg, dorm**).
+## Stress
+- We, you: on the ending; the others on the stem.
+## One present
+- **Citesc.** I read, I'm reading.
+@tables
+T Three families
+Person | a cânta | a merge | a dormi
+eu | cânt | merg | dorm
+tu | cânți | mergi | dormi
+el, ea | cântă | merge | doarme
+noi | cântăm | mergem | dormim
+voi | cântați | mergeți | dormiți
+ei, ele | cântă | merg | dorm
+@examples
+Merg acasă. = I'm going home.
+Copiii dorm. = The children are asleep.
+Maria cântă frumos. = Maria sings beautifully.
+Vezi trenul? = Do you see the train?
+Mergem la mare. = We're going to the seaside.
+Ce faci? = What are you doing?
+Nu văd nimic. = I can't see anything.
+Ascultăm muzică. = We're listening to music.
+Așteptați autobuzul? = Are you waiting for the bus?
+Ei merg cu trenul. = They go by train.
+Întreabă profesorul! = Ask the teacher!
+Dormi? = Are you asleep?
+@transform
+> Persons
+Merg la gară. = I'm going to the station.
+Mergi la gară. = You're going to the station.
+Ei merg la gară. = They're going to the station.
+> Statement, negative, question
+Maria doarme. = Maria is asleep.
+Maria nu doarme. = Maria isn't asleep.
+Maria doarme? = Is Maria asleep?
+@dialogue
+A: Ce faci? = What are you doing?
+B: Ascult muzică. = I'm listening to music.
+A: Și copiii? = And the children?
+B: Dorm. Cânt eu, nu radioul! = They're asleep. It's me singing, not the radio!
+@mistakes
+Ei cânt. | Ei cântă. | Group 1: he = they.
+Ei merge. | Ei merg. | Others: I = they.
+Sunt merg. | Merg. | No "am" for the present.
+@exercises
+F Noi merg___ acasă. | em | We.
+F Tu cân___ frumos. | ți | **t: ț**.
+F Copiii d___rm. | o | They.
+F El d___rme. | oa | **o: oa**.
+F Voi cânt___? | ați | You.
+M In group 1 "they" is the same as: | I / he, she | 2 | **cântă**.
+T I'm going home. | Merg acasă. | **a merge**.
+T Do you see the house? (friendly) | Vezi casa? | **d: z**.
+B mare / la / trenul / mergem / cu | Mergem la mare cu trenul. | "We're going to the seaside by train."
+@summary
+- **-, -i, -ă / -e, -m, -ți, -ă / -**.
+- Group 1: he = they; the others: I = they.
+- One present for "do" and "am doing".
+
+LESSON 17 | Present Tense – Stem Changes and Irregular Verbs | Ez/esc extensions and changes; a vrea, a putea, a da, a lua, a face, a merge, a ști and a veni.
+@intro
+Many verbs slip in **-ez-** or **-esc-**: **lucrez** I work, **vorbesc** I speak. And eight irregular friends.
+@rules
+## -ez: many verbs in -a
+- **a lucra: lucrez, lucrezi, lucrează, lucrăm, lucrați, lucrează**.
+## -esc: many verbs in -i
+- **a vorbi: vorbesc, vorbești, vorbește, vorbim, vorbiți, vorbesc**. New and foreign verbs join these: **a parca: parchez**.
+D slots lucr:stem | ez:extra piece | i:you
+## No extra piece with we and you
+- **lucrăm, vorbim**.
+## Irregular
+- **a vrea: vreau, vrei, vrea, vrem, vreți, vor**; **a putea: pot, poți, poate, putem, puteți, pot**; **a ști: știu, știi, știe, știm, știți, știu**; **a da: dau, dai, dă, dăm, dați, dau**; **a lua: iau, iei, ia, luăm, luați, iau**; **a veni: vin, vii, vine, venim, veniți, vin**; **a face: fac, faci, face, facem, faceți, fac**.
+## Consonants
+- **d: z** (**văd, vezi**), **t: ț** (**pot, poți**), **sc: șt** (**vorbesc, vorbești**).
+@tables
+T With an extra piece, and a vrea
+Person | a lucra | a vorbi | a vrea
+eu | lucrez | vorbesc | vreau
+tu | lucrezi | vorbești | vrei
+el, ea | lucrează | vorbește | vrea
+noi | lucrăm | vorbim | vrem
+voi | lucrați | vorbiți | vreți
+ei, ele | lucrează | vorbesc | vor
+@examples
+Lucrez în București. = I work in Bucharest.
+Vorbești română? = Do you speak Romanian?
+Vreau un ceai. = I want a tea.
+Nu știu. = I don't know.
+Poți să mă ajuți? = Can you help me?
+Vin imediat. = I'm coming right away.
+Ce faceți? = What are you doing?
+Iau autobuzul. = I'm taking the bus.
+Citim ziarul. = We're reading the newspaper.
+Locuiesc aici. = I live here.
+Îi dau cartea. = I give him the book.
+Ei vor înghețată. = They want ice cream.
+@transform
+> Persons
+Vorbesc română. = I speak Romanian.
+Vorbim română. = We speak Romanian.
+Ei vorbesc română. = They speak Romanian.
+> Statement, negative, question
+Știi. = You know.
+Nu știi. = You don't know.
+Știi? = Do you know?
+@dialogue
+A: Unde lucrezi? = Where do you work?
+B: Lucrez acasă. = I work from home.
+A: Și ce faci? = And what do you do?
+B: Citesc, scriu, dorm… = I read, I write, I sleep...
+@mistakes
+Eu vorb română. | Eu vorbesc română. | **-esc**.
+Noi vorbescim. | Noi vorbim. | No piece with "we".
+Ei vrea. | Ei vor. | Irregular.
+@exercises
+F Eu lucr___ aici. | ez | Extra piece.
+F Tu vorb___ română? | ești | **sc: șt**.
+F Noi lucr___ mult. | ăm | Without the piece.
+F Ei ___ cafea. (want) | vor | Irregular.
+F Eu ___ autobuzul. (take) | iau | **a lua**.
+M "He knows": | știe / știu | 1 | **știu** is I, they.
+T I speak a little Romanian. | Vorbesc puțină română. | **-esc**.
+T We're coming. | Venim. | **a veni**.
+B unde / lucrează / nu / știu / Maria | Nu știu unde lucrează Maria. | "I don't know where Maria works."
+@summary
+- **-ez, -ezi, -ează**; **-esc, -ești, -ește**; not with we, you.
+- **vreau, pot, știu, dau, iau, vin, fac**.
+- **t: ț, d: z, sc: șt** before **-i**.
+
+LESSON 18 | Modal and Infinitive Structures | A putea, a trebui, a vrea, a ști, a avea de; intro to să complements and optional omission of a after some verbs.
+@intro
+"I want to go" is **Vreau să merg**: "I want that I go". Only **a putea** can take a short infinitive.
+@rules
+## să + personal form
+D slots Vreau:I want | să:that | merg:I go
+- Each verb takes its person: **Vrei să mergi? Vrem să mergem.** The third person is special: **Vrea să meargă** (lesson 65).
+## a putea: two ways
+- **Pot să vin.** or **Pot veni.** I can come: here the infinitive without **a**.
+## trebuie: never changes
+- **Trebuie să plec.** I have to leave. **Trebuie să pleci.** You have to leave.
+## a ști
+- **Știu să înot.** I can swim (know how).
+## a avea de
+- **Am de lucru.** I have work to do. **N-am ce face.** I can't help it.
+## Dictionary form
+- **a merge**: with **a** as "to".
+@tables
+T Two verbs
+Start | Second verb | English
+vreau | să plec | I want to leave
+pot | să plec / pleca | I can leave
+trebuie | să plec | I have to leave
+știu | să înot | I can swim
+@examples
+Vreau să beau apă. = I want to drink water.
+Vrei să mergem? = Do you want us to go?
+Pot să intru? = May I come in?
+Trebuie să plec. = I have to leave.
+Trebuie să mâncăm. = We have to eat.
+Știi să înoți? = Can you swim?
+Nu pot veni mâine. = I can't come tomorrow.
+Vreau să vii. = I want you to come.
+Nu trebuie să aștepți. = You don't have to wait.
+Am de lucru. = I have work to do.
+Vrem să învățăm română. = We want to learn Romanian.
+Poți să repeți? = Can you repeat that?
+@transform
+> Different starts
+Plec. = I'm leaving.
+Vreau să plec. = I want to leave.
+Trebuie să plec. = I have to leave.
+Pot să plec. = I can leave.
+> Who does it?
+Vreau să vin. = I want to come.
+Vreau să vii. = I want you to come.
+@dialogue
+A: Vrei să mergem la film? = Do you want to go to the cinema?
+B: Vreau, dar trebuie să învăț. = I do, but I have to study.
+A: Poți să înveți mâine. = You can study tomorrow.
+B: Mâine vreau să dorm! = Tomorrow I want to sleep!
+@mistakes
+Vreau a merge. | Vreau să merg. | **să**.
+Trebui să plec. | Trebuie să plec. | One form.
+Pot a veni. | Pot veni. | Without **a**.
+@exercises
+F Vreau ___ dorm. | să | Link.
+F Vrei să mer___? (you) | gi | Your form.
+F ___ să plec. (I must) | Trebuie | One form.
+F Pot ___ mâine. (come, infinitive) | veni | Short.
+M "I want you to wait": | Vreau să aștept. / Vreau să aștepți. | 2 | You wait.
+M **Nu trebuie să aștepți**: | you don't have to wait / you must not wait | 1 | Usually no necessity.
+T I have to work. | Trebuie să lucrez. | **să**.
+T Can you swim? (friendly) | Știi să înoți? | Skill.
+B română / vrem / învățăm / să | Vrem să învățăm română. | "We want to learn Romanian."
+@summary
+- **să** + personal form; **trebuie să** never changes.
+- **pot să vin / pot veni**.
+- **știu să** know how, **am de** have to do.
+
+LESSON 19 | Nominative and Accusative | Subject and direct object; shared noun forms, direct object marker pe with specific human referents and other relevant contexts.
+@intro
+Subject and object look the same: **băiatul**. But for people Romanian adds the little word **pe**.
+@rules
+## Things: no change
+- **Văd casa.** I see the house.
+## People: pe
+D slots Îl:him | văd:I see | pe:marker | băiat:the boy
+- **pe** before names and definite persons, and with it usually a small pronoun: **O văd pe Maria.** **Îl văd pe băiat.**
+## Without article after pe
+- **pe băiat**, but with adjective or possessive: **pe băiatul mic, pe fratele meu**.
+## No pe
+- Things: **Citesc cartea.** Unknown persons: **Caut un medic.**
+## Also with pronouns
+- **pe mine, pe cine?** whom: **Pe cine cauți?**; **pe acesta** this one.
+## Small pronouns
+- **îl** him, **o** her, **îi** them (m), **le** them (f). More in part 5.
+@tables
+T With or without pe
+Object | Example
+thing | Văd casa.
+unknown person | Caut un medic.
+name | O văd pe Maria.
+known person | Îl văd pe băiat.
+who? | Pe cine vezi?
+@examples
+Îl văd pe băiat. = I see the boy.
+O văd pe Maria. = I see Maria.
+Văd casa. = I see the house.
+Citesc cartea. = I'm reading the book.
+Caut un medic. = I'm looking for a doctor.
+Pe cine aștepți? = Who are you waiting for?
+O aștept pe mama. = I'm waiting for Mum.
+Îl cunosc pe fratele tău. = I know your brother.
+Cumpăr pâine. = I'm buying bread.
+Îi văd pe copii. = I see the children.
+Îl iubește pe Andrei. = She loves Andrei.
+Îl vreau pe acesta. = I want this one.
+@transform
+> Thing and person
+Văd trenul. = I see the train.
+Îl văd pe Ion. = I see Ion.
+> Noun and pronoun
+Îl văd pe băiat. = I see the boy.
+Îl văd. = I see him.
+@dialogue
+A: Pe cine cauți? = Who are you looking for?
+B: Pe Maria. O vezi? = Maria. Can you see her?
+A: Nu, dar îl văd pe Andrei. = No, but I can see Andrei.
+B: Perfect! El știe tot. = Perfect! He knows everything.
+@mistakes
+Văd Maria. | O văd pe Maria. | A name.
+Citesc pe cartea. | Citesc cartea. | A thing.
+Îl văd pe băiatul. | Îl văd pe băiat. | After **pe** no article (without further words).
+@exercises
+F O văd ___ Maria. | pe | Person.
+F ___ văd pe Ion. | Îl | Him.
+F Citesc ___. (the book) | cartea | No **pe**.
+F Pe ___ aștepți? | cine | Whom.
+F ___ aștept pe mama. | O | Her.
+M "I'm looking for a doctor": | Caut un medic. / Îl caut pe un medic. | 1 | Unknown.
+T I see the boy. | Îl văd pe băiat. | Pronoun and **pe**.
+T I know Ana. | O cunosc pe Ana. | **o … pe**.
+B cine / pe / aștepți / la / gară | Pe cine aștepți la gară? | "Who are you waiting for at the station?"
+@summary
+- Things without, known persons and names with **pe** and a small pronoun: **Îl văd pe Ion**.
+- After **pe** no article, unless more follows.
+
+LESSON 20 | Genitive and Dative | Shared morphology for possession, recipients and experiencers; definite and indefinite forms and feminine singular changes.
+@intro
+"Of" and "to" share one form: **băiatului** of the boy, to the boy; **fetei** of the girl, to the girl.
+@rules
+## Definite, one
+D slots cartea:the book | băiatului:of the boy
+- Masculine, neuter: **-lui**: **băiatului, trenului, fratelui**. Feminine: plural form + **-i**: **fete: fetei, cărți: cărții, case: casei, familii: familiei**.
+## Definite, several
+- **-lor**: **băieților, fetelor, copiilor**.
+## A, some
+- **unui băiat, unei fete, unor copii**.
+## Feminine with a: plural form
+- **o fată**, but **unei fete**.
+## Names
+- **lui Ion** before men's names; women **Mariei, Anei**; in speech also **lui Maria** (not standard).
+## Jobs
+- Of: **casa fratelui** the brother's house. To: **Îi dau băiatului o carte.** I give the boy a book (with the small **îi**).
+@tables
+T The, and of / to the
+Kind | the | of / to the | of / to a
+masculine | băiatul | băiatului | unui băiat
+feminine | fata | fetei | unei fete
+feminine -e | cartea | cărții | unei cărți
+neuter | trenul | trenului | unui tren
+several | băieții | băieților | unor băieți
+@examples
+casa băiatului = the boy's house
+numele fetei = the girl's name
+cartea lui Ion = Ion's book
+mașina Mariei = Maria's car
+centrul orașului = the centre of the town
+Îi dau băiatului o carte. = I give the boy a book.
+Îi spun Mariei. = I'm telling Maria.
+camera copiilor = the children's room
+Capitala României este București. = The capital of Romania is Bucharest.
+mama unui prieten = a friend's mother
+părinții fetelor = the girls' parents
+Le scriu prietenilor. = I'm writing to my friends.
+@transform
+> The boy, the boy's
+băiatul = the boy
+numele băiatului = the boy's name
+> The girl, the girl's
+fata = the girl
+numele fetei = the girl's name
+> The and a
+casa fetei = the girl's house
+casa unei fete = a girl's house
+@dialogue
+A: A cui e mașina? = Whose car is it?
+B: A fratelui meu. = My brother's.
+A: Și casa? = And the house?
+B: Casa e a băncii! = The house is the bank's!
+@mistakes
+numele fatei | numele fetei | From the plural **fete**.
+casa Ion | casa lui Ion | Name: **lui**.
+Dau cartea la băiat. | Îi dau băiatului cartea. | Colloquial **la**; standard: the form in **-lui**.
+@exercises
+F casa băiat___ | ului | Of the boy.
+F numele fet___ | ei | Of the girl.
+F cartea ___ Ion | lui | Man's name.
+F camera copii___ | lor | Several.
+F mama un___ prieten | ui | Of a friend.
+M "of the book": | cartei / cărții | 2 | Plural **cărți** + **i**.
+T Maria's house | casa Mariei | **-ei**.
+T the centre of the town | centrul orașului | **-lui**.
+B carte / fetei / o / îi / dau | Îi dau fetei o carte. | "I give the girl a book."
+@summary
+- Of and to: **-lui, -ei / -ii, -lor**; **unui, unei, unor**.
+- Feminine from the plural: **fete: fetei, cărți: cărții**.
+- **lui Ion, Mariei**.
+
+LESSON 21 | Vocative Case | Direct address, common names and titles; vocative endings and use of nominative alternatives.
+@intro
+Calling people: **Ioane! Domnule! Mamă!** Some old endings are alive, others only charming.
+@rules
+## Titles
+- **domnule!** sir, **doamnă!** madam, **domnișoară!** miss; with a name: **domnule Popescu, doamnă Ionescu**. **Domnule doctor!**
+## Men
+D slots Ion:name | e:calling
+- **-e**: **Ioane! Radule!** (**-ule**), **băiete! prietene!** The plain name is always fine: **Ion! Andrei!**
+## Women
+- **-o**: **Ano! Mario!** sounds rough or rural; plain **Ana! Maria!** Family: **mamă! bunico! soro!** (familiar).
+## Several
+- **-lor**: **Doamnelor și domnilor!** Ladies and gentlemen! **Copii!** **Fraților!**
+## Letters
+- **Dragă Maria, Dragă Ion,** Dear; **Stimate domnule Popescu, Stimată doamnă Ionescu,** formal.
+## Strangers
+- **Scuzați-mă!** is best.
+@tables
+T Calling
+Word | Calling | Use
+domnul | domnule! | normal
+doamna | doamnă! | normal
+Ion | Ioane! / Ion! | both
+Maria | Maria! | plain form
+copii | copii! | normal
+@examples
+Domnule, scuzați-mă! = Excuse me, sir!
+Bună ziua, doamnă Ionescu! = Hello, Mrs Ionescu!
+Mamă, unde ești? = Mum, where are you?
+Ioane, vino aici! = Ion, come here!
+Domnule doctor, mă doare capul. = Doctor, I have a headache.
+Doamnelor și domnilor! = Ladies and gentlemen!
+Dragă Maria, … = Dear Maria, ...
+Stimate domnule Popescu, … = Dear Mr Popescu, ...
+Copii, la masă! = Children, dinner's ready!
+Ce faci, prietene? = How are you, my friend?
+Bunico, mi-e foame! = Grandma, I'm hungry!
+Măi băiete, ai grijă! = Hey boy, be careful! (familiar)
+@transform
+> About him, to him
+Domnul Popescu e aici. = Mr Popescu is here.
+Bună ziua, domnule Popescu! = Hello, Mr Popescu!
+> Friend and office
+Dragă Ana, … = Dear Ana, ...
+Stimată doamnă Marin, … = Dear Mrs Marin, ...
+@dialogue
+A: Domnule, e câinele dumneavoastră? = Sir, is this your dog?
+B: Nu, doamnă. = No, madam.
+A: Dar vă cunoaște! = But he knows you!
+B: Toți câinii mă cunosc. Sunt poștaș. = All dogs know me. I'm a postman.
+@mistakes
+Domnul, scuzați-mă! | Domnule, scuzați-mă! | Calling form.
+Mario! to a colleague called Maria | Maria! | **-o** sounds rough.
+Dragă domnule Popescu to an office | Stimate domnule Popescu | Formal.
+@exercises
+F Domn___, scuzați-mă! | ule | Sir.
+F Doamnelor și domni___! | lor | Several.
+F ___ Maria, (Dear, to a friend) | Dragă | Letter.
+F Stimat___ doamnă Ionescu, | ă | Feminine.
+M Best to a stranger: | Scuzați-mă! / Măi! | 1 | Polite.
+M **Ano!** sounds: | elegant / rough or rural | 2 | Say **Ana!**
+T Hello, Mr Popescu! | Bună ziua, domnule Popescu! | **-ule**.
+T Mum, I'm hungry! | Mamă, mi-e foame! | Calling form.
+B doctor / mă / doare / capul / domnule | Domnule doctor, mă doare capul. | "Doctor, I have a headache."
+@summary
+- **domnule, doamnă, domnișoară, mamă, prietene**; names plain or **Ioane**.
+- **Doamnelor și domnilor!**
+- Letters **Dragă…, Stimate / Stimată…**
+
+LESSON 22 | Genitival Article and Possessives | Al, a, ai, ale; meu, tău, său, nostru, vostru, lui/ei/lor and agreement with possessed noun.
+@intro
+My book: **cartea mea**. A book of mine: **o carte a mea**. The small word **al, a, ai, ale** links the owner.
+@rules
+## Possessives after the noun
+- **meu, mea, mei, mele; tău, ta, tăi, tale; nostru, noastră, noștri, noastre; vostru, voastră…**
+D slots cartea:the book | mea:my, feminine
+- They agree with the thing owned. The noun has the article: **fratele meu, casa mea, prietenii mei**.
+## his, her, their
+- **lui, ei, lor**: never change: **casa lui, casa ei, casa lor**. Own: **său, sa, săi, sale** (bookish).
+## al, a, ai, ale
+- When the noun has no definite article right before: **un prieten al meu, o carte a lui Ion**; after an adjective: **cartea nouă a Mariei**; alone: **A cui e? E a mea.** It's mine.
+- It agrees with the thing: **al** m n, **a** f, **ai** m plural, **ale** f n plural.
+## Family, short
+- **mama, tata; soră-mea, frate-meu** familiar.
+## Polite
+- **casa dumneavoastră**.
+@tables
+T Possessives
+Owner | masculine | feminine | plural (m / f)
+I | meu | mea | mei / mele
+you | tău | ta | tăi / tale
+he / she | lui / ei | lui / ei | lui / ei
+we | nostru | noastră | noștri / noastre
+you | vostru | voastră | voștri / voastre
+they | lor | lor | lor
+@examples
+cartea mea = my book
+fratele meu = my brother
+Unde sunt cheile mele? = Where are my keys?
+Casa lor e mare. = Their house is big.
+E mașina ta? = Is this your car?
+un prieten al meu = a friend of mine
+Cartea e a mea. = The book is mine.
+A cui e geanta? = Whose bag is it?
+Mașina e a lui Ion. = The car is Ion's.
+Copiii noștri sunt la școală. = Our children are at school.
+Soțul ei e medic. = Her husband is a doctor.
+cartea nouă a Mariei = Maria's new book
+@transform
+> My, a ... of mine, mine
+prietenul meu = my friend
+un prieten al meu = a friend of mine
+E al meu. = It's mine. (masculine or neuter)
+> The adjective pushes in
+casa Mariei = Maria's house
+casa mică a Mariei = Maria's small house
+@dialogue
+A: A cui e geanta asta? = Whose bag is this?
+B: A mea e neagră. = Mine is black.
+A: Deci nu e a ta? = So it isn't yours?
+B: Nu. Dar e mai frumoasă decât a mea! = No. But it's nicer than mine!
+@mistakes
+casa meu | casa mea | Agrees with **casa**.
+un prieten meu | un prieten al meu | After **un**: **al**.
+Cartea e mea. | Cartea e a mea. | Alone: **a mea**.
+@exercises
+F fratele ___ (my) | meu | Masculine.
+F casa ___ (our) | noastră | Feminine.
+F un prieten ___ meu | al | Link.
+F Cartea e ___ mea. | a | Feminine.
+F prietenii ___ (your, friendly) | tăi | Masculine plural.
+M "his house": | casa lui / casa ei | 1 | **ei** is her.
+T Where's my book? | Unde e cartea mea? | Feminine.
+T It's Ion's car. | E mașina lui Ion. | **lui**.
+B meu / un / prieten / al / Cluj / în / locuiește | Un prieten al meu locuiește în Cluj. | "A friend of mine lives in Cluj."
+@summary
+- Noun with article + **meu, tău, lui, ei, nostru, vostru, lor**.
+- **al, a, ai, ale**: after "a…", after an adjective, alone.
+- **A cui e? E a mea.**
+
+LESSON 23 | Demonstratives | Acest/această, acel/acea, acesta/aceasta, acela/aceea and position/agreement.
+@intro
+This and that: before the noun one form, after it another, and in speech a third.
+@rules
+## Before the noun: no article
+- **acest, această, acești, aceste**: **acest băiat, această casă**. That: **acel, acea, acei, acele**.
+## After the noun: noun with article
+D slots băiatul:the boy | acesta:this
+- **acesta, aceasta, aceștia, acestea**: **casa aceasta**. That: **acela, aceea, aceia, acelea**.
+## In speech
+- **ăsta, asta, ăștia, astea; ăla, aia, ăia, alea**: after the noun: **băiatul ăsta**. Very common; not in formal writing.
+## Alone
+- **Acesta e fratele meu. Asta e bine.** "This" in general: **asta, aceasta**: **Ce-i asta?** What's this?
+## The same, the other
+- **același, aceeași** same; **celălalt, cealaltă** the other.
+@tables
+T This
+Gender | before | after | spoken
+masculine | acest băiat | băiatul acesta | băiatul ăsta
+feminine | această fată | fata aceasta | fata asta
+several, m | acești băieți | băieții aceștia | băieții ăștia
+several, f n | aceste fete | fetele acestea | fetele astea
+@examples
+Această carte este a mea. = This book is mine.
+Cartea aceasta este a mea. = This book is mine.
+Cartea asta e a mea. = This book is mine. (spoken)
+Ce-i asta? = What's this?
+Acest tren merge la Cluj. = This train goes to Cluj.
+Casa aceea e veche. = That house is old.
+Aceștia sunt copiii mei. = These are my children.
+Îl vreau pe acesta. = I want this one.
+Cine e omul ăla? = Who's that man? (spoken)
+Locuim pe aceeași stradă. = We live in the same street.
+Unde e cealaltă cheie? = Where's the other key?
+Asta e tot. = That's all.
+@transform
+> The, this
+fata = the girl
+această fată = this girl
+fata aceasta = this girl
+> Near and far
+Hotelul acesta e scump. = This hotel is expensive.
+Hotelul acela e ieftin. = That hotel is cheap.
+@dialogue
+A: Care tort îl doriți? Pe acesta? = Which cake would you like? This one?
+B: Nu, pe acela cu căpșuni. = No, that one with strawberries.
+A: Altceva? = Anything else?
+B: Da: acesta, acesta și acesta. = Yes: this, this and this.
+@mistakes
+acesta băiat | acest băiat | Before: short form.
+băiat acesta | băiatul acesta | After: with article.
+această casa | această casă | Before: no article.
+@exercises
+F ___ carte (this, before) | această | Feminine.
+F cartea ___ (this, after) | aceasta | Spoken **asta**.
+F ___ băiat (this, before) | acest | Masculine.
+F casa ___ (that, after) | aceea | Feminine.
+M **ăsta** is: | spoken / very formal | 1 | Everyday.
+M Which is right? | trenul acesta / tren acesta | 1 | With article.
+T What's this? | Ce-i asta? | Or **Ce este aceasta?**
+T This hotel is expensive. | Hotelul acesta e scump. | Or **Acest hotel…**
+B Brașov / la / acest / merge / tren | Acest tren merge la Brașov. | "This train goes to Brașov."
+@summary
+- Before: **acest, această** + noun without article; after: noun with article + **acesta, aceasta**.
+- Spoken **ăsta, asta, ăla, aia**.
+- **același** same, **celălalt** other.
+
+LESSON 24 | Negation | Nu, nici, nimic, nimeni, niciodată; negative concord and placement.
+@intro
+**Nu** before the verb, and it stays even with nobody, nothing and never.
+@rules
+## nu, n-
+- **Nu știu. N-am. N-are.** Before **a-** and **o** often **n-**.
+## Double negative
+D slots Nimeni:nobody | nu:not | știe:knows
+- **nimeni** nobody, **nimic** nothing, **niciodată** never, **nicăieri** nowhere, **niciun, nicio** no, not any.
+## nici
+- **nici eu** me neither; **nici… nici…** neither... nor; **nici măcar** not even.
+## Not yet, no more
+- **încă nu** not yet, **nu mai** no more: **Nu mai fumez.**
+## Only
+- **numai, doar**: **Am doar zece lei.** **nu… decât**: **N-am decât zece lei.** I've got only ten lei.
+## Answer
+- **Nu.** No. **Nu, mulțumesc.** **Ba da!** Yes, I do! (against a no).
+@tables
+T Pairs
+Some | None
+cineva somebody | nimeni nobody
+ceva something | nimic nothing
+uneori sometimes | niciodată never
+undeva somewhere | nicăieri nowhere
+un, o a | niciun, nicio no
+@examples
+Nimeni nu știe. = Nobody knows.
+Nu văd nimic. = I can't see anything.
+Nu beau niciodată cafea. = I never drink coffee.
+N-am niciun ban. = I have no money at all.
+Nu mai fumez. = I don't smoke any more.
+Încă nu sunt gata. = I'm not ready yet.
+Nici eu! = Me neither!
+Nu beau nici ceai, nici cafea. = I drink neither tea nor coffee.
+Nu cunosc pe nimeni aici. = I don't know anybody here.
+N-am decât zece lei. = I only have ten lei.
+Nu merge. = It doesn't work.
+Nu-ți place? Ba da! = Don't you like it? Yes, I do!
+@transform
+> Some and none
+Cineva bate la ușă. = Somebody is knocking at the door.
+Nimeni nu bate la ușă. = Nobody is knocking at the door.
+> More and more negative
+Nu spune. = He doesn't say.
+Nu spune nimic. = He says nothing.
+Nu spune niciodată nimic. = He never says anything.
+@dialogue
+A: E cineva acasă? = Is anybody at home?
+B: Nu e nimeni! = There's nobody!
+A: Și cine vorbește? = And who's speaking?
+B: Nimeni nu vorbește! = Nobody's speaking!
+@mistakes
+Nimeni știe. | Nimeni nu știe. | **nu** too.
+Văd nimic. | Nu văd nimic. | **nu** too.
+Nu fumez mai. | Nu mai fumez. | **mai** before the verb.
+@exercises
+F Nimeni ___ știe. | nu | Double.
+F Nu văd ___. | nimic | Nothing.
+F Nu ___ fumez. (any more) | mai | No more.
+F ___ nu sunt gata. (yet) | Încă | Not yet.
+F Nu beau nici ceai, ___ cafea. | nici | Nor.
+M "Me neither!": | Nici eu! / Și eu! | 1 | **și eu** is "me too".
+T I never drink coffee. | Nu beau niciodată cafea. | **nu** too.
+T I don't know anybody. | Nu cunosc pe nimeni. | **pe**.
+B timp / avem / nu / mai | Nu mai avem timp. | "We have no more time."
+@summary
+- **nu / n-** before the verb, also with **nimeni, nimic, niciodată, nicăieri, niciun**.
+- **nu mai** no more, **încă nu** not yet, **nu… decât** only.
+- **Ba da!** contradicts a no.
+
+LESSON 25 | Questions and Answers | Cine, ce, unde, când, de ce, cum, care, cât and question intonation.
+@intro
+Who, what, where, when: the question words. And the preposition always comes first.
+@rules
+## Yes-or-no
+- Voice up: **Vii?** Are you coming?
+## Question words
+- **cine** who, **ce** what, **unde** where, **când** when, **de ce** why, **cum** how, **cât, câtă, câți, câte** how much, how many.
+D slots De unde:from where | ești:are you
+## care or ce
+- **care** which one (of these): **Care e a ta?** **ce** + noun what, which: **Ce tren? Ce fel de** what kind of.
+## With prepositions
+- **Cu cine vorbești? Despre ce? De unde ești? Pentru cine?**
+## People as object
+- **Pe cine cauți?** To whom: **Cui îi scrii?** Whose: **A cui e?**
+## Why? Because
+- **De ce? Pentru că…**
+## Isn't it?
+- **nu-i așa?**
+@tables
+T Question words
+Romanian | English
+cine, pe cine, cui | who, whom, to whom
+ce | what
+unde, de unde | where, where from
+când | when
+de ce | why
+cât, câți | how much, how many
+@examples
+Cine e? = Who is it?
+Ce faci? = What are you doing?
+Unde locuiți? = Where do you live?
+Când pleci? = When are you leaving?
+De ce râzi? = Why are you laughing?
+Cum se numește? = What's it called?
+Cât costă? = How much is it?
+Câți copii ai? = How many children do you have?
+Cu cine vorbești? = Who are you talking to?
+Care tren merge la Iași? = Which train goes to Iași?
+De unde sunteți? = Where are you from?
+Vii, nu-i așa? = You're coming, aren't you?
+@transform
+> From statement to question
+Maria locuiește în Cluj. = Maria lives in Cluj.
+Maria locuiește în Cluj? = Does Maria live in Cluj?
+Unde locuiește Maria? = Where does Maria live?
+> Preposition first
+Vorbesc cu Ana. = I'm talking to Ana.
+Cu cine vorbești? = Who are you talking to?
+@dialogue
+A: Unde mergi? = Where are you going?
+B: De ce întrebi? = Why do you ask?
+A: Cu cine mergi? = Who are you going with?
+B: Ești de la poliție? = Are you from the police?
+@mistakes
+Cine vorbești cu? | Cu cine vorbești? | Preposition first.
+Unde ești? for "Where are you from?" | De unde ești? | **de unde**.
+Cât copii? | Câți copii? | It agrees.
+@exercises
+F ___ locuiești? | Unde | Where.
+F ___ costă? | Cât | Price.
+F Cu ___ vorbești? | cine | Whom.
+F ___ copii ai? | Câți | Masculine plural.
+F ___ ce râzi? | De | Why.
+M To choose from a list: | Care e al tău? / Ce e al tău? | 1 | Which one.
+T Where are you from? (friendly) | De unde ești? | **de unde**.
+T Why aren't you eating? (friendly) | De ce nu mănânci? | **nu** before the verb.
+B Iași / când / trenul / pleacă / spre | Când pleacă trenul spre Iași? | "When does the train to Iași leave?"
+@summary
+- **cine ce unde când de ce cum cât care**.
+- Preposition first; **pe cine, cui, a cui**.
+- **Pentru că** because; **nu-i așa?**
+
+LESSON 26 | Adverbs | Time, manner, frequency, degree; adjective-like adverbs and placement.
+@intro
+Well, slowly, often, here: words that tell how, how often and where. Most are free of charge: they look like the adjective.
+@rules
+## From adjectives: masculine form
+D slots El vorbește:he speaks | încet:slowly
+- **frumos** beautiful(ly), **repede** fast, **încet** slowly, **tare** loud(ly), **greu** hard. They never change: **Ea cântă frumos.** But **bun: bine** well.
+## -ește, -mente
+- **românește** in Romanian, **prietenește** in a friendly way.
+## Time
+- **acum** now, **azi / astăzi** today, **mâine** tomorrow, **ieri** yesterday, **devreme** early, **târziu** late, **apoi** then.
+## How often
+- **mereu, întotdeauna** always, **des** often, **uneori** sometimes, **rar** seldom, **niciodată** never.
+## Place
+- **aici** here, **acolo** there, **sus** up, **jos** down, **afară** outside, **acasă** at home, home.
+## How much
+- **foarte** very, **prea** too, **mult** a lot, **puțin** a little, **destul de** quite, **cam** rather, about.
+## și, tot, mai
+- Short ones go between: **Mai vreau.** I want more. **Tot aici ești?** Are you still here?
+@tables
+T Adjective and adverb
+Adjective | Adverb | English
+bun | bine | good, well
+frumos | frumos | beautiful, beautifully
+rău | rău, prost | bad, badly
+rapid | repede | fast
+@examples
+Vorbiți mai rar, vă rog. = Speak more slowly, please.
+Vorbești bine românește. = You speak Romanian well.
+Merg des la teatru. = I often go to the theatre.
+E foarte frig. = It's very cold.
+Uneori lucrez acasă. = Sometimes I work at home.
+E târziu. = It's late.
+Copiii se joacă afară. = The children are playing outside.
+Mă trezesc devreme. = I wake up early.
+E prea scump. = It's too expensive.
+Mai vreau cafea. = I want more coffee.
+Sunt cam obosită. = I'm rather tired. (a woman)
+Acum nu pot. = I can't now.
+@transform
+> Adjective to adverb
+Ana e bună. = Ana is good.
+Ana cântă bine. = Ana sings well.
+> How often?
+Beau mereu cafea. = I always drink coffee.
+Beau rar cafea. = I seldom drink coffee.
+Nu beau niciodată cafea. = I never drink coffee.
+@dialogue
+A: Veniți des aici? = Do you come here often?
+B: Aproape în fiecare zi. = Nearly every day.
+A: Cafeaua e bună? = Is the coffee good?
+B: Nu, dar e foarte caldă. = No, but it's very hot.
+@mistakes
+Vorbești bun românește. | Vorbești bine românește. | How: **bine**.
+Ea cântă frumoasă. | Ea cântă frumos. | Adverb never changes.
+Beau niciodată cafea. | Nu beau niciodată cafea. | **nu**.
+@exercises
+F Vorbești ___ românește. (well) | bine | From **bun**.
+F Ea cântă ___. (beautifully) | frumos | Masculine form.
+F E ___ frig. (very) | foarte | Degree.
+F E ___ scump. (too) | prea | Degree.
+F ___ vreau pâine. (more) | Mai | Before the verb.
+M **des** means: | often / seldom | 1 | **rar** is seldom.
+T I can't now. | Acum nu pot. | Time first.
+T I often work at home. | Lucrez des acasă. | Or **Des lucrez acasă**.
+B devreme / uneori / trezesc / mă / foarte | Uneori mă trezesc foarte devreme. | "Sometimes I wake up very early."
+@summary
+- Adverb = masculine adjective, unchanged; **bine** well.
+- **acum, azi, mâine, ieri; mereu, des, uneori, rar**.
+- **foarte, prea, cam, destul de; mai** more.
+
+LESSON 27 | Existence and Location | Este/sunt, se află, există, a avea and location phrases.
+@intro
+There is, it is, it is located: Romanian uses **este** for nearly everything.
+@rules
+## There is
+D slots Pe masă:on the table | este:there is | o carte:a book
+- **este / e**, several **sunt**. Not **a avea**! Often with **există** for "exists".
+## Where is it?
+- The known thing: **Cartea este pe masă.**
+## se află, se găsește
+- Is located, a little formal: **Hotelul se află în centru.**
+## In a shop
+- **Aveți lapte?** Do you have milk?
+## Not
+- **nu e, nu sunt**: **Nu e lapte.** There's no milk.
+## Where?
+- **lângă** next to, **în fața** in front of, **aproape de** near, **vizavi de** opposite, **departe** far.
+## Impersonal
+- **E voie?** Is it allowed? **E nevoie de…** is needed.
+@tables
+T Which one?
+Question | Romanian
+Is there a...? | Este o farmacie aici?
+Where is the...? | Unde este farmacia?
+Where is it located? | Unde se află muzeul?
+Do you have...? | Aveți aspirină?
+Does it exist? | Există o soluție?
+@examples
+Este o farmacie aproape? = Is there a chemist's nearby?
+Unde este farmacia? = Where's the chemist's?
+Farmacia este lângă poștă. = The chemist's is next to the post office.
+Hotelul se află în centru. = The hotel is in the centre.
+Nu sunt locuri. = There are no seats.
+Pe stradă sunt mulți oameni. = There are many people in the street.
+Unde se află muzeul? = Where is the museum located?
+În frigider nu e lapte. = There's no milk in the fridge.
+Există viață pe Marte? = Is there life on Mars?
+Banca e vizavi de hotel. = The bank is opposite the hotel.
+Sunt două scaune libere. = There are two free chairs.
+E cineva? = Is anybody there?
+@transform
+> Is there one? Where is it?
+Este o bancă aici? = Is there a bank here?
+Unde este banca? = Where's the bank?
+> There is, there isn't
+E pâine. = There's bread.
+Nu e pâine. = There's no bread.
+@dialogue
+A: Scuzați-mă, este un bancomat aici? = Excuse me, is there a cash machine here?
+B: Da, lângă poștă. = Yes, next to the post office.
+A: Și unde este poșta? = And where's the post office?
+B: Lângă bancomat! = Next to the cash machine!
+@mistakes
+Are o carte pe masă. for "there is" | Este o carte pe masă. | **este**.
+Este mulți oameni. | Sunt mulți oameni. | Several: **sunt**.
+Farmacia are lângă poștă. | Farmacia este lângă poștă. | Place: **este**.
+@exercises
+F Pe masă ___ o carte. | este | Or **e**.
+F Pe stradă ___ mulți oameni. | sunt | Several.
+F Hotelul se ___ în centru. | află | Located.
+F ___ e lapte. (there's no) | Nu | Negative.
+M "Is there a bank here?": | Are o bancă aici? / Este o bancă aici? | 2 | **este**.
+M In a shop you ask: | Aveți pâine? / Există pâine? | 1 | Do you have.
+T There are no seats. | Nu sunt locuri. | Several.
+T Where's the hotel? | Unde este hotelul? | Known: article.
+B află / se / poștă / lângă / banca | Banca se află lângă poștă. | "The bank is next to the post office."
+@summary
+- **este / sunt** there is, there are; also the place of known things.
+- **se află** is located, **există** exists, **aveți** in shops.
+
+LESSON 28 | Comparison and Superlatives | Mai/mai puțin…decât, la fel de…ca, cel mai, foarte and irregular bun/bine contrasts.
+@intro
+**Mai mare, cel mai mare**: bigger, the biggest. Nothing irregular, except **bine** needs care.
+@rules
+## More, less
+D slots mai:more | mare:big | decât:than
+- **mai… decât**: **Ion e mai înalt decât Ana.** Less: **mai puțin**.
+## The most
+- **cel, cea, cei, cele mai**: **cel mai mare oraș**, or after the noun: **orașul cel mai mare**.
+## Adverbs
+- **mai bine** better, **cel mai bine** best; never changes: **cel**.
+## Good, well
+- **bun: mai bun** (adjective), **bine: mai bine** (adverb).
+## Equal
+- **la fel de… ca (și)**: **E la fel de înalt ca tine.** Or **tot atât de… ca**.
+## Than me
+- **decât mine, ca mine**: long pronoun.
+## Very
+- **foarte**; absolute: **extrem de**.
+## Rather
+- **mai degrabă**; **Prefer ceaiul.** I prefer tea.
+@tables
+T Comparison
+Basic | More | Most
+mare | mai mare | cel mai mare
+bun | mai bun | cel mai bun
+bună | mai bună | cea mai bună
+bine | mai bine | cel mai bine
+mult | mai mult | cel mai mult
+@examples
+Ion e mai înalt decât Ana. = Ion is taller than Ana.
+Acesta e cel mai bun restaurant. = This is the best restaurant.
+Azi e mai cald decât ieri. = It's warmer today than yesterday.
+Vreau o cameră mai mare. = I want a bigger room.
+Sunt mai tânăr decât tine. = I'm younger than you. (a man)
+Vorbiți mai rar, vă rog. = Speak more slowly, please.
+Moldoveanu e cel mai înalt munte din România. = Moldoveanu is the highest mountain in Romania.
+E la fel de frumoasă ca mama ei. = She's as beautiful as her mother.
+Mai bine mai târziu decât niciodată. = Better late than never.
+Trenul e mai puțin scump. = The train is less expensive.
+Cea mai mică e Ana. = The smallest is Ana.
+Vara e mai cald. = It's warmer in summer.
+@transform
+> Up the scale
+Hotelul e bun. = The hotel is good.
+Hotelul e mai bun. = The hotel is better.
+Hotelul e cel mai bun. = The hotel is the best.
+> More and equal
+Ana e mai înaltă decât mine. = Ana is taller than me.
+Ana e la fel de înaltă ca mine. = Ana is as tall as me.
+@dialogue
+A: Care rochie e mai frumoasă? = Which dress is nicer?
+B: Cea roșie, dar e mai scumpă. = The red one, but it's more expensive.
+A: Și cea mai ieftină? = And the cheapest?
+B: E și cea mai urâtă. = That's also the ugliest.
+@mistakes
+Vorbești mai bun. | Vorbești mai bine. | Adverb.
+cel mai bună cafea | cea mai bună cafea | Agrees.
+mai mare de Ion | mai mare decât Ion | Than: **decât**.
+@exercises
+F Ion e ___ înalt decât Ana. | mai | More.
+F Ion e mai înalt ___ Ana. | decât | Than.
+F ___ mai bună cafea | cea | Feminine.
+F E la ___ de înalt ca mine. | fel | As... as.
+F ___ mai mari orașe (the biggest) | cele | Neuter plural.
+M "You sing better": | Cânți mai bun. / Cânți mai bine. | 2 | Adverb.
+T I want a smaller bag. | Vreau o geantă mai mică. | **mai**.
+T This is the best wine. | Acesta e cel mai bun vin. | **cel mai**.
+B decât / mai / trenul / rapid / autobuzul / e | Trenul e mai rapid decât autobuzul. | "The train is faster than the bus."
+@summary
+- **mai… decât, mai puțin, la fel de… ca**.
+- **cel / cea / cei / cele mai**.
+- **mai bun** (what), **mai bine** (how).
+
+LESSON 29 | Case Agreement and Determiners | Noun, definite article, adjective and demonstrative forms; genitive/dative singular/plural and proper names with lui.
+@intro
+What happens to "of the good girl", "of this boy"? Only the first word carries the case, and feminine adjectives look plural.
+@rules
+## Masculine and neuter: adjective stays
+D slots băiatului:of the boy | bun:good, no change
+- **casa băiatului bun; numele unui oraș frumos**.
+## Feminine singular: plural form
+- **casa fetei bune, numele unei fete frumoase, ușa casei mari**. As if it were "bune fete".
+## Several: adjective stays plural
+- **părinții copiilor mici, fetelor bune**.
+## Adjective first
+- It carries the ending: **bunului prieten, frumoasei fete**.
+## This and that
+- **acestui băiat, acestei fete, acestor copii**; after the noun **băiatului acestuia, fetei acesteia**.
+## Names
+- **lui Ion**, **lui Carmen** (names not in **-a**), **Mariei**; **domnului Popescu, doamnei Ionescu**; **mamei, tatălui**; **mamei mele, fratelui meu**.
+@tables
+T Of the good...
+Kind | Basic | Of / to
+masculine | băiatul bun | băiatului bun
+feminine | fata bună | fetei bune
+several | copiii buni | copiilor buni
+this (m) | acest băiat | acestui băiat
+this (f) | această fată | acestei fete
+@examples
+casa fetei frumoase = the beautiful girl's house
+numele acestui hotel = the name of this hotel
+mașina fratelui meu = my brother's car
+geanta mamei mele = my mother's bag
+Îi scriu domnului Popescu. = I'm writing to Mr Popescu.
+ușa casei mari = the door of the big house
+părinții acestor copii = these children's parents
+la începutul acestei săptămâni = at the beginning of this week
+centrul unui oraș mic = the centre of a small town
+Îi dau doamnei Ionescu cheia. = I'm giving Mrs Ionescu the key.
+sfârșitul lunii = the end of the month
+apartamentul lui Carmen = Carmen's flat
+@transform
+> Good boy, good girl
+băiatul bun = the good boy
+numele băiatului bun = the good boy's name
+fata bună = the good girl
+numele fetei bune = the good girl's name
+> This
+această carte = this book
+autorul acestei cărți = the author of this book
+@dialogue
+A: Care e numele acestei străzi? = What's the name of this street?
+B: Strada Florilor. = Flower Street.
+A: Și casa fratelui tău? = And your brother's house?
+B: E la sfârșitul străzii mari. = It's at the end of the big street.
+@mistakes
+casa fetei bună | casa fetei bune | Feminine: plural form.
+numele acestei hotel | numele acestui hotel | Masculine, neuter.
+geanta mamei mea | geanta mamei mele | **mele** too.
+@exercises
+F casa fetei bun___ | e | Plural form.
+F numele acest___ hotel | ui | Neuter.
+F autorul acest___ cărți | ei | Feminine.
+F mașina ___ meu (of the brother) | fratelui | **-lui**.
+F geanta mamei ___ (my) | mele | Feminine.
+M "at the end of the month": | la sfârșitul luna / la sfârșitul lunii | 2 | **luni** + **i**.
+T this girl's name | numele acestei fete | **-ei**.
+T my sister's house | casa surorii mele | **surori** + **i**.
+B meu / fratelui / îi / scriu | Îi scriu fratelui meu. | "I'm writing to my brother."
+@summary
+- First word carries the case: **-lui, -ei, -lor; acestui, acestei, acestor**.
+- Feminine adjective and possessive in the plural form: **fetei bune, mamei mele**.
+
+LESSON 30 | Indefinite and Quantifying Expressions | Tot, fiecare, orice, cineva, ceva, mult, puțin, câțiva and negative counterparts.
+@intro
+All, every, some, much, few: the words for quantities.
+@rules
+## all
+- **tot, toată, toți, toate** + noun with article: **toată ziua** all day, **toți copiii**. **tot** alone: everything.
+## every, each
+D slots fiecare:every | zi:day, no article
+- **fiecare; în fiecare zi** every day. **oricare, orice** any, **oricine** anybody, **oricând** any time.
+## some
+- **cineva** somebody, **ceva** something, **câțiva, câteva** a few, **vreun, vreo** some, any; **unii, unele** some of them.
+## much, many
+- **mult, multă, mulți, multe; puțin, puțină, puțini, puține; destul** enough; **câțiva** a few.
+## Both
+- **amândoi, amândouă**.
+## None
+- **niciun, nicio, nimeni, nimic** + **nu**.
+## Quantity of the
+- **o parte din, majoritatea** + genitive: **majoritatea oamenilor**.
+@tables
+T Four forms
+Gender | much, many | a little, few | all
+masculine | mult | puțin | tot
+feminine | multă | puțină | toată
+several, m | mulți | puțini | toți
+several, f n | multe | puține | toate
+@examples
+Lucrez toată ziua. = I work all day.
+Toți copiii dorm. = All the children are asleep.
+în fiecare zi = every day
+Vrei ceva? = Do you want something?
+Am câțiva prieteni aici. = I have a few friends here.
+Orice e posibil. = Anything is possible.
+Mulți oameni așteaptă. = Many people are waiting.
+Am puțin timp. = I have little time.
+Multă apă, puțină sare. = Lots of water, little salt.
+Amândoi sunt medici. = They're both doctors.
+Majoritatea oamenilor lucrează azi. = Most people work today.
+Ai vreo idee? = Do you have any idea?
+@transform
+> Some, all, none
+Câțiva studenți știu. = A few students know.
+Toți studenții știu. = All the students know.
+Niciun student nu știe. = No student knows.
+> Every and all
+în fiecare zi = every day
+toată ziua = all day
+@dialogue
+A: Știe cineva răspunsul? = Does anybody know the answer?
+B: Nimeni. Întrebarea e grea. = Nobody. The question is hard.
+A: Ați citit toți cartea? = Have you all read the book?
+B: Câțiva. Ceilalți au văzut filmul! = A few. The others saw the film!
+@mistakes
+toți copii | toți copiii | With article.
+fiecare ziua | fiecare zi | Without article.
+mult oameni | mulți oameni | It agrees.
+@exercises
+F ___ ziua (all) | toată | Feminine.
+F ___ copiii (all) | toți | Masculine plural.
+F în ___ zi | fiecare | Every.
+F mul___ oameni | ți | Masculine plural.
+F Vrei ___? (something) | ceva | Some.
+M "a few books": | câțiva cărți / câteva cărți | 2 | Feminine.
+T I have a lot of time. | Am mult timp. | Neuter.
+T All the girls are here. | Toate fetele sunt aici. | **toate** + article.
+B lucrez / fiecare / în / aproape / zi | Lucrez aproape în fiecare zi. | "I work nearly every day."
+@summary
+- **tot, toată, toți, toate** + article; **fiecare** without.
+- **mult, puțin** agree; **câțiva, câteva** a few.
+- **orice, oricine; amândoi; niciun … nu**.

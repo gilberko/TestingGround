@@ -1,0 +1,741 @@
+PART 3 | Past, Future and Commands | Lower intermediate
+
+LESSON 30 | Simple Past – Preteritum | Regular verb groups and past suffixes, past-time framing.
+@intro
+Yesterday: **talade, ringde, köpte, bodde**. Three groups, four endings.
+@rules
+## Group 1: -ade
+- **talade, arbetade, väntade**. In speech often just **-a**: "tala".
+## Group 2: -de or -te
+- After k, p, s, t, x **-te**: **köpte, läste, åkte**. Otherwise **-de**: **ringde, hörde, körde**.
+D slots köp:stem | te:past | köpte:bought
+## Group 3: -dde
+- **bodde, trodde, mådde**.
+## Not, question
+- **Jag arbetade inte. Arbetade du?**
+## When?
+- **i går, i förrgår, förra veckan, för två år sedan, i lördags**.
+@tables
+T Past by group
+Group | Present | Past
+1 | talar | talade
+2 | ringer | ringde
+2 | köper | köpte
+3 | bor | bodde
+@examples
+Jag arbetade i går. = I worked yesterday.
+Vi köpte en ny cykel. = We bought a new bike.
+Hon ringde i morse. = She rang this morning.
+De bodde i Lund. = They lived in Lund.
+Jag väntade en timme. = I waited for an hour.
+Vad gjorde du i går? = What did you do yesterday?
+Han läste tidningen. = He read the paper.
+Vi pratade om dig. = We talked about you.
+Jag trodde det. = I thought so.
+Barnen lekte ute. = The children played outside.
+Vi reste till Norge förra året. = We went to Norway last year.
+Det regnade inte. = It didn't rain.
+@transform
+> Now and yesterday
+Jag köper bröd. = I'm buying bread.
+Jag köpte bröd. = I bought bread.
+> Statement, negative, question
+Du arbetade. = You worked.
+Du arbetade inte. = You didn't work.
+Arbetade du? = Did you work?
+@dialogue
+A: Vad gjorde du i helgen? = What did you do at the weekend?
+B: Jag målade köket. = I painted the kitchen.
+A: Hela helgen? = All weekend?
+B: Nej, jag målade i fem minuter och vilade i två dagar. = No, I painted for five minutes and rested for two days.
+@mistakes
+Jag köpde. | Jag köpte. | After p: **-te**.
+Gjorde du arbeta? | Arbetade du? | No "did".
+De bode i Lund. | De bodde i Lund. | **-dde**.
+@exercises
+F Jag arbet___ i går. | ade | Group 1.
+F Vi köp___ en cykel. | te | After p.
+F Hon ring___ i morse. | de | Group 2.
+F De bo___ i Lund. | dde | Group 3.
+M "read" (past): | läste / läsde | 1 | After s.
+M "Did you hear it?": | Gjorde du höra det? / Hörde du det? | 2 | Verb first.
+T We talked about you. (one person) | Vi pratade om dig. | Group 1.
+T It didn't rain. | Det regnade inte. | **-ade**.
+B reste / året / förra / Norge / vi / till | Vi reste till Norge förra året. | "We went to Norway last year."
+@summary
+- **-ade, -de, -te, -dde**.
+- **-te** after k p s t x.
+- One form for all persons.
+
+LESSON 31 | Strong and Irregular Past Verbs | Vowel changes, high-frequency forms and paired stem practice.
+@intro
+Strong verbs change their vowel: **dricka, drack**. Learn them in families.
+@rules
+## No ending
+D slots dricker:drink | drack:drank | druckit:drunk
+## Families
+- i–e: **skriva: skrev, bli: blev**. i–a: **dricka: drack, vinna: vann, sitta: satt**. y / ju–ö: **flyga: flög, bjuda: bjöd, sjunga: sjöng**. a–o: **ta: tog, fara: for**.
+## Musts
+- **var** was, **hade** had, **gick** went, **kom** came, **såg** saw, **fick** got, **gav** gave, **sa** said, **gjorde** did, **visste** knew, **åt** ate, **sov** slept, **stod** stood, **låg** lay.
+## Modals
+- **kunde, ville, skulle, måste** (no change!), **fick**.
+@tables
+T Learn in threes
+Present | Past | Supine (with har)
+går | gick | gått
+ser | såg | sett
+skriver | skrev | skrivit
+tar | tog | tagit
+äter | åt | ätit
+säger | sa | sagt
+@examples
+Jag var trött. = I was tired.
+Vi hade inte tid. = We didn't have time.
+Hon gick hem. = She went home.
+Han kom för sent. = He came too late.
+Jag såg en bra film. = I saw a good film.
+De drack kaffe. = They drank coffee.
+Hon skrev ett brev. = She wrote a letter.
+Vad sa du? = What did you say?
+Vi tog tåget. = We took the train.
+Jag kunde inte sova. = I couldn't sleep.
+Det blev sent. = It got late.
+Vi åt fisk i går. = We ate fish yesterday.
+@transform
+> Now and then
+Jag går hem. = I'm going home.
+Jag gick hem. = I went home.
+> Give, gave
+Jag ger honom en present. = I give him a present.
+Jag gav honom en present. = I gave him a present.
+@dialogue
+A: Såg du matchen i går? = Did you see the match yesterday?
+B: Nej, jag somnade. = No, I fell asleep.
+A: Vi vann! = We won!
+B: För att jag inte såg den! = Because I didn't watch it!
+@mistakes
+Jag gådde. | Jag gick. | Strong.
+Han tagde. | Han tog. | Strong.
+Jag måstade gå. | Jag måste gå. | Past = present.
+@exercises
+F Jag ___ trött i går. (was) | var | **vara**.
+F Hon ___ hem. (went) | gick | **gå**.
+F De ___ kaffe. (drank) | drack | i–a.
+F Vi ___ tåget. (took) | tog | a–o.
+F Jag ___ en film. (saw) | såg | **se**.
+M "wrote": | skrivde / skrev | 2 | Strong.
+M "I had to go" (past): | Jag måste gå. / Jag måstade gå. | 1 | Same form.
+T What did you say? (one person) | Vad sa du? | Written also **sade**.
+T We ate fish. | Vi åt fisk. | **äta: åt**.
+B hade / vi / går / tid / i / inte | Vi hade inte tid i går. | "We didn't have time yesterday."
+@summary
+- New vowel, no ending: **drack, skrev, tog, flög**.
+- **var, hade, gick, såg, fick, sa, gjorde, visste**.
+- **måste** is present and past.
+
+LESSON 32 | Supine and Perfect – Perfekt | Har + supine; distinguish supine from agreeing past participle.
+@intro
+"I have written": **jag har skrivit**. Swedish has a special form just for this, the supine.
+@rules
+## har + supine
+D slots Jag:I | har:have | skrivit:written, supine
+- Always **har**, also with going: **Hon har gått.**
+## Forms
+- 1 **-at**: **talat**. 2 **-t**: **köpt, ringt**. 3 **-tt**: **bott**. 4 **-it**: **skrivit, druckit**. Others: **varit, haft, gjort, sagt, gått, sett, fått, ätit**.
+## Supine is not the participle
+- After **har**: **skrivit** (never changes). After **är, bli** and before nouns: **skriven, skrivet, skrivna** (lesson 63).
+## Useful words
+- **redan** already, **just** just, **än** yet, **någonsin** ever.
+## har left out
+- In clauses, writing may drop it: **Jag tror att han (har) gått.**
+@tables
+T Supine
+Group | Infinitive | Supine
+1 | tala | talat
+2 | köpa | köpt
+3 | bo | bott
+4 | skriva | skrivit
+irregular | göra | gjort
+@examples
+Jag har ätit. = I've eaten.
+Hon har gått. = She's gone.
+Har du sett filmen? = Have you seen the film?
+Vi har inte köpt mjölk. = We haven't bought any milk.
+Tåget har gått. = The train has left.
+Har du någonsin varit i Norge? = Have you ever been to Norway?
+Det har blivit mörkt. = It's got dark.
+Jag har redan betalat. = I've already paid.
+Han har just kommit. = He's just come.
+De har flyttat till Lund. = They've moved to Lund.
+Jag har skrivit ett brev. = I've written a letter.
+Vad har du gjort? = What have you done?
+@transform
+> Now, past, perfect
+Jag skriver. = I'm writing.
+Jag skrev. = I wrote.
+Jag har skrivit. = I've written.
+> Supine and participle
+Jag har skrivit brevet. = I've written the letter.
+Brevet är skrivet. = The letter is written.
+@dialogue
+A: Har Anna gått? = Has Anna left?
+B: Ja, hon har just gått. = Yes, she's just left.
+A: Har hon tagit sitt paraply? = Has she taken her umbrella?
+B: Nej, hon har tagit ditt! = No, she's taken yours!
+@mistakes
+Hon är gått. | Hon har gått. | Always **har**.
+Jag har skrivet. | Jag har skrivit. | Supine: **-it**.
+Jag har åt. | Jag har ätit. | Supine.
+@exercises
+F Jag ___ ätit. | har | Always **har**.
+F Jag har skriv___. | it | Group 4.
+F Vi har köp___ mjölk. | t | Group 2.
+F De har bo___ här. | tt | Group 3.
+F Jag har tal___ med henne. | at | Group 1.
+M "The train has left": | Tåget är gått. / Tåget har gått. | 2 | **har**.
+M After **har**: | skrivit / skriven | 1 | Supine.
+T Have you eaten? (one person) | Har du ätit? | **ätit**.
+T I've already paid. | Jag har redan betalat. | **-at**.
+B någonsin / varit / du / i / har / Sverige | Har du någonsin varit i Sverige? | "Have you ever been to Sweden?"
+@summary
+- **har** + supine, for all verbs.
+- **-at, -t, -tt, -it**.
+- Supine **skrivit**, participle **skriven**.
+
+LESSON 33 | Past vs Perfect | Preteritum versus perfekt, specified time and present relevance.
+@intro
+**Jag såg honom i går**, but **Jag har sett honom**. Finished time or not?
+@rules
+## Past: finished time
+D slots I går:yesterday, time given | såg:saw | jag:I | honom:him
+- **i går, 2010, för två år sedan, när?**
+## Perfect: no time, matters now
+- **Jag har tappat min nyckel.**
+## Since, for: perfect
+- **Jag har bott här i två år. … sedan 2020.**
+## Today, this week
+- Either: **Jag har inte sett honom i dag.**
+## Born
+- **Jag är född 1990.** Dead people: **Han föddes 1849.**
+## Reactions
+- **Vad gott det var!** That was delicious! Often said while still eating: **Det var gott!**
+@tables
+T Which tense?
+Past | Perfect
+i går | redan
+för en vecka sedan | inte än
+2010 | någonsin
+när? | i två år (still)
+@examples
+Jag såg honom i går. = I saw him yesterday.
+Jag har sett honom förut. = I've seen him before.
+Jag har tappat min nyckel. = I've lost my key.
+Jag tappade den i måndags. = I lost it on Monday.
+Jag har bott här i två år. = I've lived here for two years.
+Jag bodde där i två år. = I lived there for two years. (not now)
+När kom du? = When did you come?
+Har du ätit? = Have you eaten?
+Ja, jag åt klockan tolv. = Yes, I ate at twelve.
+Jag är född i Lund. = I was born in Lund.
+Vi har känt varandra sedan 2015. = We've known each other since 2015.
+Vad gott det var! = That was delicious!
+@transform
+> No time, with time
+Jag har läst boken. = I've read the book.
+Jag läste boken förra året. = I read the book last year.
+> Still, no longer
+Hon har arbetat här i tio år. = She's worked here for ten years.
+Hon arbetade här i tio år. = She worked here for ten years.
+@dialogue
+A: Har du varit i Kiruna? = Have you been to Kiruna?
+B: Ja, jag var där i vintras. = Yes, I was there last winter.
+A: Hur var det? = How was it?
+B: Mörkt! = Dark!
+@mistakes
+Jag har sett honom i går. | Jag såg honom i går. | Finished time.
+Jag bor här i två år. for "I've lived" | Jag har bott här i två år. | Up to now.
+Jag var född 1990. about yourself | Jag är född 1990. | Living: **är född**.
+@exercises
+F Jag ___ honom i går. (saw) | såg | Time given.
+F Jag har ___ honom förut. (seen) | sett | No time.
+F Jag har ___ här i två år. (lived) | bott | Still.
+F När ___ du? (came) | kom | When: past.
+F Jag ___ född i Lund. | är | Living person.
+M "I've lost my key" (still gone): | Jag tappade min nyckel. / Jag har tappat min nyckel. | 2 | Matters now.
+M With **för en vecka sedan**: | past / perfect | 1 | Finished.
+T I've already eaten. | Jag har redan ätit. | No time.
+T I ate at one o'clock. | Jag åt klockan ett. | Time given.
+B bott / här / sedan / förra / året / jag / har | Jag har bott här sedan förra året. | "I've lived here since last year."
+@summary
+- Past: dated. Perfect: undated, still true.
+- **i två år, sedan 2020** + perfect.
+- **är född** (living), **föddes** (dead).
+
+LESSON 34 | Past Perfect – Pluskvamperfekt | Hade + supine for events prior to a past reference point.
+@intro
+The train had already left: **hade gått**.
+@rules
+## hade + supine
+D slots Tåget:the train | hade:had | gått:left
+## Use
+- The earlier of two pasts: **När jag kom, hade hon gått.**
+## After
+- **När vi hade ätit, gick vi.** / **Efter att ha ätit gick vi.**
+## Not
+- **Jag hade inte sett den.**
+## Left out
+- In clauses: **… att han (hade) gått.**
+## Dreams
+- **Om jag hade vetat …** lesson 60.
+@tables
+T Perfect and past perfect
+Perfect | Past perfect
+har ätit have eaten | hade ätit had eaten
+har gått has gone | hade gått had gone
+har blivit has become | hade blivit had become
+@examples
+När jag kom, hade tåget gått. = When I arrived, the train had left.
+Jag hade redan ätit. = I had already eaten.
+Hon hade gått hem. = She had gone home.
+Vi hade inte sett filmen. = We hadn't seen the film.
+När vi hade ätit, gick vi en promenad. = After we had eaten, we went for a walk.
+Han hade glömt sin plånbok. = He had forgotten his wallet.
+Det hade blivit mörkt. = It had got dark.
+Hade du träffat honom förut? = Had you met him before?
+De hade just kommit hem. = They had just come home.
+Jag hade aldrig varit i Sverige. = I had never been to Sweden.
+Hon var trött, för hon hade arbetat hela dagen. = She was tired, because she had worked all day.
+Jag trodde att du hade åkt. = I thought you had left.
+@transform
+> One step back
+Jag har ätit. = I've eaten.
+Jag hade ätit. = I had eaten.
+> Two sentences, one
+Tåget gick. Sedan kom jag. = The train left. Then I came.
+När jag kom, hade tåget gått. = When I came, the train had left.
+@dialogue
+A: Kom du i tid? = Did you arrive on time?
+B: Nej, filmen hade börjat. = No, the film had started.
+A: Och din kompis? = And your friend?
+B: Hen hade ätit upp alla popcornen! = They had eaten all the popcorn!
+@mistakes
+Tåget var gått. | Tåget hade gått. | Always **hade**.
+Jag hade ätat. | Jag hade ätit. | Supine.
+När jag kom, tåget hade gått. | När jag kom, hade tåget gått. | Verb second.
+@exercises
+F Jag ___ redan ätit. | hade | Had.
+F Tåget hade ___. (left) | gått | Supine.
+F Han hade ___ sin plånbok. (forgotten) | glömt | Supine.
+F När jag kom, ___ hon gått. | hade | Verb after the clause.
+M "She had gone home": | Hon var gått hem. / Hon hade gått hem. | 2 | **hade**.
+M The earlier event takes: | the past perfect / the past | 1 | One step back.
+T We had already eaten. | Vi hade redan ätit. | **hade ätit**.
+T I hadn't seen her. | Jag hade inte sett henne. | **inte** after **hade**.
+B hade / jag / varit / i / aldrig / Sverige | Jag hade aldrig varit i Sverige. | "I had never been to Sweden."
+@summary
+- **hade** + supine: earlier than another past.
+- **När jag kom, hade …**
+- May be left out in clauses in writing.
+
+LESSON 35 | Ongoing Past and Past Habits | Ordinary preteritum and höll på att, brukade; contextual continuous meaning.
+@intro
+I used to, I was just doing: **brukade** and friends.
+@rules
+## brukade: used to
+D slots Vi:we | brukade:used to, no att | cykla:cycle
+- Present: **Jag brukar vakna klockan sju.** I usually wake up at seven.
+## Was doing
+- Simple past: **Jag läste när telefonen ringde.** More vivid: **Jag satt och läste. Jag höll på att laga mat.**
+## Nearly
+- **Jag höll på att ramla.** I nearly fell.
+## Back then
+- **på den tiden, förr i tiden, när jag var liten**.
+## While
+- **medan**.
+@tables
+T In the past
+Swedish | English
+Jag brukade röka. | I used to smoke.
+Jag satt och läste. | I was sitting reading.
+Jag höll på att äta. | I was in the middle of eating.
+Jag höll på att ramla. | I nearly fell.
+@examples
+Vi brukade bo på landet. = We used to live in the country.
+Jag brukar gå upp klockan sju. = I usually get up at seven.
+Hon höll på att laga mat när jag kom. = She was cooking when I came.
+Jag satt och läste. = I was sitting reading.
+Jag sov när du ringde. = I was asleep when you rang.
+Vi cyklade till skolan varje dag. = We cycled to school every day.
+När jag var liten bodde vi i Falun. = When I was little we lived in Falun.
+Jag höll på att ramla. = I nearly fell.
+På den tiden hade vi ingen telefon. = Back then we had no telephone.
+Vad brukar du äta till lunch? = What do you usually have for lunch?
+Medan han sov gick jag ut. = While he was asleep, I went out.
+Han brukade inte röka. = He didn't use to smoke.
+@transform
+> Now and in the past
+Jag brukar cykla. = I usually cycle.
+Jag brukade cykla. = I used to cycle.
+> Neutral, vivid
+Jag läste när du kom. = I was reading when you came.
+Jag satt och läste när du kom. = I was sitting reading when you came.
+@dialogue
+A: Brukade ni resa mycket? = Did you use to travel a lot?
+B: Ja, varje sommar. = Yes, every summer.
+A: Och nu? = And now?
+B: Nu har vi en hund. Den brukar bestämma! = Now we have a dog. It usually decides!
+@mistakes
+Jag brukade att cykla. | Jag brukade cykla. | No **att**.
+Jag satt och läser. | Jag satt och läste. | Both past.
+Jag var läsande. | Jag läste. | Simple past.
+@exercises
+F Vi ___ bo på landet. (used to) | brukade | Past habit.
+F Jag ___ gå upp klockan sju. (usually) | brukar | Present habit.
+F Jag satt och läs___. | te | Both past.
+F Jag höll på ___ ramla. | att | Nearly.
+F Jag sov ___ du ringde. (when) | när | When.
+M **Jag höll på att ramla**: | I nearly fell / I kept falling | 1 | It didn't happen.
+M "I was sleeping": | Jag var sova. / Jag sov. | 2 | Simple past.
+T I used to smoke. | Jag brukade röka. | No **att**.
+T I was eating when you rang. (one person) | Jag åt när du ringde. | Simple past.
+B sex / äta / brukade / klockan / vi | Vi brukade äta klockan sex. | "We used to eat at six o'clock."
+@summary
+- **brukar** usually, **brukade** used to, without **att**.
+- **satt och läste, höll på att**.
+- **höll på att** + accident: nearly.
+
+LESSON 36 | Future Plans and Predictions | Ska, tänker, kommer att and present + future time; nuance of intent versus prediction.
+@intro
+**Ska**, **kommer att**, **tänker**, or simply the present: four futures.
+@rules
+## Present + time
+- **Jag åker i morgon.**
+## ska: decided, plan
+D slots Vi:we | ska:are going to | gifta oss:get married
+- Also what others want: **Du ska göra läxorna!**
+## tänker: intend
+- **Jag tänker sluta röka.**
+## kommer att: it will turn out so
+- No one's decision: **Det kommer att regna. Du kommer att bli trött.** In speech **att** is often dropped.
+## blir
+- **Det blir fint väder.**
+## vill = want
+- never "will".
+@tables
+T Which one?
+Swedish | Idea | English
+Jag åker i morgon. | fixed | I'm leaving tomorrow.
+Jag ska åka. | decided | I'm going to leave.
+Jag tänker åka. | intention | I intend to leave.
+Det kommer att snöa. | prediction | It's going to snow.
+@examples
+Vi ses i morgon. = See you tomorrow.
+Jag kommer på måndag. = I'm coming on Monday.
+Vad ska du göra i kväll? = What are you doing tonight?
+Vi ska gifta oss i sommar. = We're getting married this summer.
+Det kommer att regna. = It's going to rain.
+Du kommer att frysa. = You'll be cold.
+Jag tänker sluta röka. = I intend to give up smoking.
+Det blir fint väder i morgon. = The weather will be nice tomorrow.
+Jag ska ringa dig. = I'll ring you.
+Det kommer inte att bli lätt. = It won't be easy.
+När är du tillbaka? = When will you be back?
+Jag kommer alltid att minnas det. = I'll always remember it.
+@transform
+> Plan and prediction
+Jag ska arbeta i morgon. = I'm working tomorrow. (planned)
+Jag kommer att arbeta mycket. = I'll be working a lot. (it'll turn out so)
+> Today and tomorrow
+Det är kallt. = It's cold.
+Det blir kallt. = It'll be cold.
+@dialogue
+A: Vad ska ni göra på lördag? = What are you doing on Saturday?
+B: Vi ska flytta. = We're moving house.
+A: Jag kan hjälpa er! = I can help you!
+B: Du kommer att ångra dig. Vi har ett piano! = You'll regret it. We have a piano!
+@mistakes
+Jag vill resa i morgon. for "I will" | Jag ska resa i morgon. | **vill**: want.
+Det ska regna. for your own guess | Det kommer att regna. | **ska**: I've heard, or planned.
+Jag ska att resa. | Jag ska resa. | No **att** after **ska**.
+@exercises
+F Vi ___ gifta oss i juni. (plan) | ska | Decided.
+F Det kommer ___ regna. | att | Prediction.
+F Det ___ kallt i morgon. (will be) | blir | Will be.
+F Jag ___ sluta röka. (intend) | tänker | Intention.
+M "It's going to rain" (clouds): | Det kommer att regna. / Det vill regna. | 1 | Prediction.
+M **Jag vill resa** means: | I will travel / I want to travel | 2 | Want.
+T What are you doing tonight? (one person, plan) | Vad ska du göra i kväll? | **ska**.
+T I'm leaving tomorrow. (use **åka**) | Jag åker i morgon. | Present.
+B arbeta / jag / morgon / ska / i / dagen / hela | Jag ska arbeta hela dagen i morgon. | "I'm working all day tomorrow."
+@summary
+- Present + time; **ska** plan; **tänker** intention; **kommer att** prediction; **blir**.
+- **vill** = want, never "will".
+
+LESSON 37 | Future Perfect | Ska/kommer att ha + supine for earlier future completion.
+@intro
+By Friday I'll have finished it. Usually a plain perfect does the job.
+@rules
+## Everyday
+D slots På fredag:on Friday | har:have | jag:I | läst den:read it
+## Full form
+- **ska ha** or **kommer att ha** + supine: **På fredag kommer jag att ha läst den.**
+## By
+- **till / senast** by: **senast på fredag**; **innan dess** by then; **om ett år** in a year.
+## Deadline
+- **Du ska ha gjort det innan jag kommer.**
+## A guess
+- **Han har nog glömt det.** He'll have forgotten it. **De måste ha kommit hem.** They must have got home.
+@tables
+T Finished by then
+Everyday | Full form
+Om en timme har jag ätit. | Om en timme kommer jag att ha ätit.
+Innan dess har hon åkt. | Innan dess kommer hon att ha åkt.
+@examples
+På fredag har jag läst boken. = By Friday I'll have read the book.
+Om en timme har vi kommit hem. = In an hour we'll have got home.
+När du kommer har vi ätit. = By the time you come, we'll have eaten.
+I sommar kommer de att ha byggt huset. = By summer they will have built the house.
+Innan dess kommer hon att ha åkt. = By then she will have left.
+Är du klar till måndag? = Will you be finished by Monday?
+Han har nog glömt det. = He'll have forgotten it.
+De måste ha kommit hem nu. = They must be home by now.
+Om ett år har jag lärt mig svenska. = In a year I'll have learned Swedish.
+Du ska ha städat innan jag kommer. = You are to have tidied up before I come.
+I morgon har vi känt varandra i tio år. = Tomorrow we'll have known each other for ten years.
+Jag är klar strax. = I'll be finished in a moment.
+@transform
+> Will do, will have done
+Jag läser boken i morgon. = I'll read the book tomorrow.
+I morgon har jag läst boken. = By tomorrow I'll have read the book.
+> Everyday and full form
+Då har hon åkt. = She'll have left then.
+Då kommer hon att ha åkt. = She will have left then.
+@dialogue
+A: Är maten klar? = Is the food ready?
+B: Om tio minuter. = In ten minutes.
+A: Om tio minuter har jag dött av hunger! = In ten minutes I'll have died of hunger!
+B: Då blir det mer till mig. = Then there'll be more for me.
+@mistakes
+På fredag jag har läst den. | På fredag har jag läst den. | Verb second.
+Hon kommer att har åkt. | Hon kommer att ha åkt. | Infinitive **ha**.
+I en timme är jag klar. | Om en timme är jag klar. | From now: **om**.
+@exercises
+F På fredag ___ jag läst boken. | har | Perfect.
+F Hon kommer att ___ åkt. | ha | Infinitive.
+F ___ ett år har jag lärt mig svenska. (in) | Om | From now.
+F Han har ___ glömt det. (probably) | nog | A guess.
+M Everyday style: | Då har jag ätit. / Då ska jag kommer ätit. | 1 | Simple perfect.
+M "They must have come": | De måste har kommit. / De måste ha kommit. | 2 | **ha**.
+T When you come, we'll have eaten. (one person) | När du kommer har vi ätit. | Perfect.
+T I'll be finished in an hour. | Jag är klar om en timme. | **om**.
+B jag / har / om / svenska / ett / år / lärt / mig | Om ett år har jag lärt mig svenska. | "In a year I'll have learned Swedish."
+@summary
+- Future time + perfect.
+- **kommer att ha / ska ha** + supine.
+- **om** in, **innan dess** by then, **till** by.
+
+LESSON 38 | Future in the Past | Skulle, tänkte and contextual reported plans.
+@intro
+He said he would come. We were going to leave the next day.
+@rules
+## skulle: past of ska
+D slots Han sa:he said | att han:that he | skulle:would | komma:come
+## Plans that failed
+- **Jag skulle ringa, men jag glömde.** **Jag tänkte ringa, men …** I was going to.
+## Just about to
+- **Jag skulle just gå.**
+## Would (prediction)
+- **Jag trodde att det skulle regna.**
+## Hearsay
+- **Han ska vara rik. / Han skulle visst vara rik.** He's said to be rich.
+## By accident
+- **Jag råkade tappa glaset.** I happened to drop the glass.
+@tables
+T Seen from then
+Then he said | Reported
+"Jag ska komma." | Han sa att han skulle komma.
+"Det kommer att regna." | Han sa att det skulle regna.
+"Jag tänker flytta." | Han sa att han tänkte flytta.
+@examples
+Han sa att han skulle komma. = He said he would come.
+Vi skulle åka dagen efter. = We were to leave the next day.
+Jag trodde att det skulle regna. = I thought it would rain.
+Jag skulle just ringa dig. = I was just about to ring you.
+Jag tänkte ringa, men jag glömde det. = I was going to ring, but I forgot.
+Jag råkade tappa glaset. = I dropped the glass by accident.
+Hon visste inte att det skulle bli så svårt. = She didn't know it would be so hard.
+Vi skulle träffas klockan åtta. = We were supposed to meet at eight.
+Han ska vara mycket rik. = He's said to be very rich.
+Hon lovade att hjälpa till. = She promised to help.
+Vad skulle jag säga? = What was I supposed to say?
+De skulle aldrig ses igen. = They were never to see each other again.
+@transform
+> Now and then
+Han säger att han ska komma. = He says he'll come.
+Han sa att han skulle komma. = He said he'd come.
+> Plan, missed plan
+Jag ska ringa. = I'm going to ring.
+Jag skulle ringa, men jag glömde. = I was supposed to ring, but I forgot.
+@dialogue
+A: Du skulle ringa i går! = You were supposed to ring yesterday!
+B: Jag skulle just ringa. = I was just about to ring.
+A: Och sedan? = And then?
+B: Sedan råkade jag somna. = Then I happened to fall asleep.
+@mistakes
+Han sa att han skulle kom. | Han sa att han skulle komma. | Infinitive.
+Jag råkade att tappa glaset. | Jag råkade tappa glaset. | No **att**.
+Jag ville ringa for "I was going to" | Jag tänkte ringa | **ville**: wanted.
+@exercises
+F Han sa att han ___ komma. | skulle | Would.
+F Jag ___ ringa, men jag glömde. (intended) | tänkte | Intention.
+F Jag skulle ___ gå. (just) | just | About to.
+F Jag ___ tappa glaset. (by accident) | råkade | Not meant.
+M "I thought it would rain": | Jag trodde att det skulle regna. / Jag trodde att det ska regnade. | 1 | **skulle**.
+M "He's said to be rich": | Han vill vara rik. / Han ska vara rik. | 2 | Hearsay.
+T We were to leave the next day. (use **åka**) | Vi skulle åka dagen efter. | **skulle**.
+T I was just about to leave. (use **gå**) | Jag skulle just gå. | **skulle just**.
+B mig / hon / skulle / att / hon / hjälpa / lovade | Hon lovade att hon skulle hjälpa mig. | "She promised that she would help me."
+@summary
+- **skulle** would, was to, was supposed to.
+- **tänkte** was going to; **skulle just** about to.
+- **råkade** by accident.
+
+LESSON 39 | Imperative | Verb-stem commands, common irregular forms and negative commands with inte.
+@intro
+Wait! Come! Read! The command is the bare stem.
+@rules
+## By group
+- 1: = infinitive: **Vänta! Titta!** 2 and 4: without **-a**: **Läs! Ring! Skriv! Kom!** 3: **Gå! Tro mig!**
+D slots skriva:infinitive | Skriv!:stem
+## Special
+- **vara: Var tyst! göra: Gör det! säga: Säg! ge: Ge mig … ta: Ta det!**
+## Don't
+- **Gå inte! Rör inte!** Also **Låt bli att …** stop, don't.
+## Softer
+- **Vänta lite! Kom hit, är du snäll!** … please.
+## One or several
+- the same form.
+## Fixed
+- **Ha det så bra!** Take care! **Se upp!** Look out! **Var så god!** Here you are.
+@tables
+T From infinitive to command
+Infinitive | Command | English
+vänta | Vänta! | Wait!
+läsa | Läs! | Read!
+komma | Kom! | Come!
+gå | Gå! | Go!
+vara | Var tyst! | Be quiet!
+@examples
+Vänta lite! = Wait a moment!
+Kom in! = Come in!
+Stäng dörren, är du snäll! = Close the door, please!
+Sätt dig! = Sit down!
+Var tyst! = Be quiet!
+Se upp! = Look out!
+Gå inte! = Don't go!
+Låt bli att skrika! = Stop shouting!
+Rör den inte! = Don't touch it!
+Ha det så bra! = Take care!
+Ring mig i morgon! = Ring me tomorrow!
+Ta det lugnt! = Take it easy!
+@transform
+> Do, don't
+Titta! = Look!
+Titta inte! = Don't look!
+> Hard, softer
+Kom hit! = Come here!
+Kom hit, är du snäll! = Come here, please!
+@dialogue
+A: Kom in och sätt dig! = Come in and sit down!
+B: Tack. Får jag ta en kaka? = Thanks. May I take a biscuit?
+A: Ja, ta två! = Yes, take two!
+B: Fresta mig inte! = Don't tempt me!
+@mistakes
+Komma! | Kom! | Stem.
+Vänt! | Vänta! | Group 1 keeps **-a**.
+Inte gå! | Gå inte! | **inte** behind.
+@exercises
+F ___ lite! (wait) | Vänta | Group 1.
+F ___ in! (come) | Kom | One m.
+F ___ tyst! (be) | Var | **vara**.
+F Gå ___! (don't) | inte | Behind.
+F ___ boken! (read) | Läs | Without **-a**.
+M "Don't look!" | Inte titta! / Titta inte! | 2 | **inte** behind.
+M "Write!" | Skriv! / Skriva! | 1 | Stem.
+T Close the door! | Stäng dörren! | **stänga**.
+T Take it easy! | Ta det lugnt! | Fixed.
+B mig / morgon / i / kväll / ring | Ring mig i morgon kväll! | "Ring me tomorrow evening!"
+@summary
+- Group 1 **-a**; others the bare stem.
+- **Gå inte! Låt bli att …!**
+- **är du snäll** please.
+
+LESSON 40 | Requests, Offers and Suggestions | Kan du, skulle du kunna, varsågod, får jag, ska vi, låt oss and politeness.
+@intro
+Asking, offering and suggesting, nicely. Then a review of Part 3.
+@rules
+## Requests
+- **Kan du …? Skulle du kunna …?** could you. **Vill du … är du snäll?**
+D slots Skulle:would | du:you | kunna:be able to | hjälpa mig:help me
+## May I, can I have
+- **Får jag …? Kan jag få …? Jag skulle vilja ha …**
+## Offers
+- **Vill du ha …? Ska jag hjälpa dig? Varsågod!** Here you are.
+## Suggestions
+- **Ska vi gå? Låt oss börja!** (a bit formal). **Vi kan väl ta en fika!** Let's have a coffee break.
+## Answers
+- **Ja, gärna! Ja, absolut. Nej tack. Tyvärr.**
+@tables
+T Steps of politeness
+Swedish | English
+Hjälp mig! | Help me!
+Kan du hjälpa mig? | Can you help me?
+Skulle du kunna hjälpa mig? | Could you help me?
+Skulle du vilja vara så snäll …? | Would you be so kind …?
+@examples
+Kan du hjälpa mig? = Can you help me?
+Skulle du kunna tala lite långsammare? = Could you speak a little more slowly?
+Kan jag få notan? = Can I have the bill?
+Får jag låna din penna? = May I borrow your pen?
+Ska vi gå? = Shall we go?
+Ska vi ta en fika? = Shall we have a coffee break?
+Vill du ha lite mer kaffe? = Would you like some more coffee?
+Ja, gärna! = Yes, please!
+Nej tack, det är bra. = No thanks, I'm fine.
+Tyvärr, jag kan inte. = I'm afraid I can't.
+Jag skulle vilja boka ett bord. = I'd like to book a table.
+Varsågod! = Here you are!
+@transform
+> Order, request, polite request
+Stäng fönstret! = Close the window!
+Kan du stänga fönstret? = Can you close the window?
+Skulle du kunna stänga fönstret? = Could you close the window?
+> Review: now, past, perfect
+Hon går. = She's leaving.
+Hon gick. = She left.
+Hon har gått. = She's gone.
+@dialogue
+A: Ska vi ta en promenad? = Shall we go for a walk?
+B: Det regnar. = It's raining.
+A: Ska vi ta en fika då? = Shall we have a coffee break then?
+B: Ja, gärna! Skulle du kunna betala? = Yes, please! Could you pay?
+@mistakes
+Kan du att hjälpa mig? | Kan du hjälpa mig? | No **att**.
+Skulle du kan hjälpa mig? | Skulle du kunna hjälpa mig? | Infinitive **kunna**.
+Ja, snälla! to an offer | Ja, tack! | Accepting: **tack, gärna**.
+@exercises
+F Skulle du ___ hjälpa mig? | kunna | Could.
+F Kan jag ___ notan? | få | Have.
+F ___ vi gå? (shall) | Ska | Suggestion.
+F Vill du ___ kaffe? | ha | A thing.
+F Ja, ___! (I'd love to) | gärna | Accepting.
+M "I'd like to book a table": | Jag skulle vilja boka ett bord. / Jag skulle vill boka ett bord. | 1 | Infinitive **vilja**.
+M Review, "I saw him yesterday": | Jag har sett honom i går. / Jag såg honom i går. | 2 | Finished time.
+T Shall we eat? | Ska vi äta? | **Ska vi**.
+T Review: The train has left. | Tåget har gått. | **har**.
+T Review: I used to live here. | Jag brukade bo här. | No **att**.
+B skulle / lite / tala / långsammare / du / kunna | Skulle du kunna tala lite långsammare? | "Could you speak a little more slowly?"
+@summary
+- **Kan du, Skulle du kunna, Kan jag få, Får jag**.
+- **Ska vi …? Vill du ha …? Ja, gärna!**
+- Part 3: **-ade / -de / -te / -dde**, **har** + supine, **brukade**, **kommer att**.

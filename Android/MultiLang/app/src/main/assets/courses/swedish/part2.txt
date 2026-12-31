@@ -1,0 +1,1033 @@
+PART 2 | Present Tense and Everyday Grammar | Beginner
+
+LESSON 15 | To Have – Ha | Har, possession and expressions of need, age and experiences.
+@intro
+**Har**: have and has. You know **är**; this is the other everyday verb.
+@rules
+## One form
+D slots Jag:I | har:have | en hund:a dog
+## States
+- **ha bråttom** be in a hurry, **ha rätt** be right, **ha fel** be wrong, **ha ont i** have a pain in, **ha tur** be lucky, **ha tråkigt** be bored, **ha roligt** have fun.
+## How are you?
+- **Hur har du det? Jag har det bra.**
+## Need, want
+- **behöva** need: **Jag behöver hjälp.** **vill ha** want (a thing): **Jag vill ha kaffe.**
+## Clothes
+- **ha … på sig**: **Hon har en röd klänning på sig.**
+## Age uses är
+- **Jag är tjugo.**
+@tables
+T Phrases with har
+Swedish | English
+Jag har bråttom. | I'm in a hurry.
+Du har rätt. | You're right.
+Jag har ont i huvudet. | I have a headache.
+Vilken tur du har! | How lucky you are!
+@examples
+Jag har en hund. = I have a dog.
+Har du tid? = Do you have time?
+Vi har inte pengar. = We don't have any money.
+Hon har två bröder. = She has two brothers.
+Jag har bråttom. = I'm in a hurry.
+Du har rätt. = You're right.
+Jag vill ha en kopp kaffe. = I want a cup of coffee.
+Jag behöver hjälp. = I need help.
+Jag har ont i huvudet. = I have a headache.
+Hur har du det? = How are you getting on?
+Han har en blå jacka på sig. = He's wearing a blue jacket.
+Vi har roligt! = We're having fun!
+@transform
+> Statement, negative, question
+Du har en bil. = You have a car.
+Du har ingen bil. = You don't have a car.
+Har du en bil? = Do you have a car?
+> är and har
+Jag är trött. = I'm tired.
+Jag har bråttom. = I'm in a hurry.
+@dialogue
+A: Hur mår du? = How are you?
+B: Jag har ont i huvudet. = I have a headache.
+A: Behöver du en tablett? = Do you need a pill?
+B: Nej, jag behöver semester! = No, I need a holiday!
+@mistakes
+Jag är bråttom. | Jag har bråttom. | "I have hurry".
+Du är rätt. | Du har rätt. | "You have right".
+Jag vill kaffe. | Jag vill ha kaffe. | A thing: with **ha**.
+@exercises
+F Jag ___ två katter. | har | Have.
+F Du har ___. (right) | rätt | Fixed.
+F Jag vill ___ kaffe. | ha | Want a thing.
+F Jag har ont ___ huvudet. | i | In the head.
+M "I'm in a hurry": | Jag är bråttom. / Jag har bråttom. | 2 | With **har**.
+M "I need help": | Jag behöver hjälp. / Jag har behov hjälp. | 1 | **behöva**.
+T Do you have time? (one person) | Har du tid? | Verb first.
+T She has a red car. | Hon har en röd bil. | Common.
+B dag / i / inte / har / tid / vi | Vi har inte tid i dag. | "We don't have time today."
+@summary
+- **har** for everybody.
+- **bråttom, rätt, fel, ont i, tur, roligt**.
+- **vill ha** + thing, **behöver**.
+
+LESSON 16 | Infinitives and Verb Groups | Att + infinitive, verb groups 1–4, stems and irregular high-frequency verbs.
+@intro
+**Att tala**, to speak. Four verb groups tell you how the present and past will look.
+@rules
+## Infinitive
+D slots att:to | tala:speak
+- Most end in **-a**; short ones in another vowel: **bo, se, gå**.
+## Group 1: -ar
+- **tala: talar, arbeta: arbetar**. The biggest group; new words join it: **googla**.
+## Group 2: -er
+- **läsa: läser, köpa: köper, ringa: ringer**. After r nothing: **köra: kör, höra: hör**.
+## Group 3: -r
+- **bo: bor, tro: tror, må: mår**.
+## Group 4: -er, vowel changes in the past
+- **skriva: skriver, dricka: dricker**.
+## Stem
+- Group 1 stem = infinitive (**tala**); others without **-a** (**läs, köp**).
+## Dictionaries give
+- **läsa, läser, läste, läst**. Learn the four forms.
+@tables
+T Four groups
+Group | Infinitive | Present | Past
+1 | tala | talar | talade
+2 | ringa / köpa | ringer / köper | ringde / köpte
+3 | bo | bor | bodde
+4 | skriva | skriver | skrev
+@examples
+att tala = to speak
+att läsa = to read
+att bo = to live
+att skriva = to write
+Jag talar svenska. = I speak Swedish.
+Hon läser en bok. = She's reading a book.
+Vi bor i Malmö. = We live in Malmö.
+Han skriver ett brev. = He's writing a letter.
+Jag älskar att läsa. = I love reading.
+Det är svårt att förstå. = It's hard to understand.
+De arbetar här. = They work here.
+Jag kör bil. = I drive a car.
+@transform
+> Infinitive to present
+att köpa = to buy
+Jag köper bröd. = I'm buying bread.
+> Four groups
+Jag talar. = I speak.
+Jag läser. = I read.
+Jag bor. = I live.
+Jag skriver. = I write.
+@dialogue
+A: Vad gillar du att göra? = What do you like doing?
+B: Jag älskar att laga mat. = I love cooking.
+A: Och att diska? = And washing up?
+B: Det älskar min man! = My husband loves that!
+@mistakes
+Jag läsar. | Jag läser. | Group 2.
+Jag älskar att läser. | Jag älskar att läsa. | After **att**: infinitive.
+Jag körer. | Jag kör. | After r no ending.
+@exercises
+F Jag tal___ svenska. | ar | Group 1.
+F Hon läs___ en bok. | er | Group 2.
+F Vi bo___ i Malmö. | r | Group 3.
+F Jag älskar ___ läsa. | att | To.
+F Jag ___ bil. (drive) | kör | No ending.
+M New verbs like **googla** join: | group 1 / group 4 | 1 | **-ar**.
+M After **att**: | skriver / skriva | 2 | Infinitive.
+T I live here. | Jag bor här. | Group 3.
+T It's hard to say. | Det är svårt att säga. | **att** + infinitive.
+B bank / arbetar / i / stor / de / en | De arbetar i en stor bank. | "They work in a big bank."
+@summary
+- Groups: **talar, läser, bor, skriver**.
+- **att** + infinitive.
+- Learn four forms: **läsa, läser, läste, läst**.
+
+LESSON 17 | Present Tense | Regular and irregular present forms, no person/number conjugation, scheduled future with present.
+@intro
+The present in full: one form for all persons, and it also does for "-ing" and the near future.
+@rules
+## No personal endings
+D slots jag, du, vi:anybody | arbetar:one form
+## Uses
+- Habit: **Jag dricker te.** Now: **Jag dricker te just nu.** Future with a time: **Jag åker i morgon.** But "I've lived here for a year" needs the perfect (lesson 33).
+## Irregular
+- **är, har, vet** know, **gör** do, **vill, kan, ska**.
+## Not, question
+- **Han arbetar inte. Arbetar han?**
+## Travel words
+- **gå** walk, **åka** go (by transport), **köra** drive, **resa** travel.
+@tables
+T Present
+Infinitive | Present | English
+arbeta | arbetar | work
+äta | äter | eat
+veta | vet | know
+göra | gör | do
+åka | åker | go, travel
+@examples
+Hon arbetar på ett sjukhus. = She works in a hospital.
+Vad gör du? = What are you doing?
+Jag vet inte. = I don't know.
+De äter frukost. = They're having breakfast.
+Vi åker i morgon. = We're leaving tomorrow.
+Förstår du? = Do you understand?
+Jag lär mig svenska. = I'm learning Swedish.
+Bussen går klockan tio. = The bus leaves at ten.
+Han kör för fort. = He drives too fast.
+Jag dricker aldrig kaffe. = I never drink coffee.
+På söndag spelar vi. = We're playing on Sunday.
+Det snöar. = It's snowing.
+@transform
+> Now and tomorrow
+Jag åker nu. = I'm leaving now.
+Jag åker i morgon. = I'm leaving tomorrow.
+> Statement, negative, question
+Han arbetar. = He works.
+Han arbetar inte. = He doesn't work.
+Arbetar han? = Does he work?
+@dialogue
+A: Vad gör du? = What are you doing?
+B: Jag lär mig svenska. = I'm learning Swedish.
+A: Förstår du allt? = Do you understand everything?
+B: Jag förstår att jag inte förstår! = I understand that I don't understand!
+@mistakes
+Hon arbeta. | Hon arbetar. | Ending needed.
+Jag vetar inte. | Jag vet inte. | Irregular.
+Jag går till London. by plane | Jag åker till London. | **gå**: on foot.
+@exercises
+F Vad ___ du? (do) | gör | Irregular.
+F Jag ___ inte. (know) | vet | Irregular.
+F Vi åk___ i morgon. | er | Present for future.
+F Hon arbet___ här. | ar | Group 1.
+M "I'm learning Swedish": | Jag lär mig svenska. / Jag är lär svenska. | 1 | Simple present.
+M By train you: | går / åker | 2 | **gå** is on foot.
+T It's snowing. | Det snöar. | **det**.
+T We're leaving tomorrow. (use **åka**) | Vi åker i morgon. | Present.
+B går / bussen / tio / klockan | Bussen går klockan tio. | "The bus leaves at ten."
+@summary
+- One form for all; now, always, soon.
+- **vet, gör, är, har**.
+- **gå** on foot, **åka** by transport, **köra** drive.
+
+LESSON 18 | Common Irregular Verbs | Gå, komma, göra, säga, vara, bli, veta, se, få, ta, ge and their stems.
+@intro
+Eleven tiny verbs you can't live without.
+@rules
+## Movement
+- **gå: går, komma: kommer**.
+## Do, say, know
+- **göra: gör, säga: säger, veta: vet** (facts), **känna** (people), **kunna** (skills, languages).
+## See, get, take, give
+- **se: ser, få: får, ta: tar, ge: ger**.
+D slots Jag:I | får:get | en present:a present
+## bli: become, be (future)
+- **Det blir kallt.** It's getting cold, it will be cold. "Stay" is **stanna**: **Jag stannar hemma.**
+## Speech
+- **säger** sounds like "säjer", **är** like "e".
+@tables
+T Present and past at a glance
+Infinitive | Present | Past
+gå | går | gick
+komma | kommer | kom
+göra | gör | gjorde
+säga | säger | sa (sade)
+se | ser | såg
+få | får | fick
+bli | blir | blev
+@examples
+Jag går nu. = I'm leaving now.
+Kommer du? = Are you coming?
+Vad gör vi? = What do we do?
+Hon säger nej. = She says no.
+Jag vet inte. = I don't know.
+Jag känner honom. = I know him.
+Vi tar bussen. = We're taking the bus.
+Han får ett brev. = He's getting a letter.
+Jag ger dig boken. = I'll give you the book.
+Det blir sent. = It's getting late.
+Vi stannar hemma. = We're staying at home.
+Kan du svenska? = Do you know Swedish?
+@transform
+> Fact, person, skill
+Jag vet det. = I know that.
+Jag känner Anna. = I know Anna.
+Jag kan svenska. = I know Swedish.
+> is, is getting
+Det är kallt. = It's cold.
+Det blir kallt. = It's getting cold.
+@dialogue
+A: Går du redan? = Are you leaving already?
+B: Ja, det blir sent. = Yes, it's getting late.
+A: Tar du tåget? = Are you taking the train?
+B: Nej, jag går. Jag bor här bredvid! = No, I'm walking. I live next door!
+@mistakes
+Jag vet Erik. | Jag känner Erik. | People: **känna**.
+Jag blir hemma. for "stay" | Jag stannar hemma. | **bli** is become.
+Det är sent nu, for a change | Det blir sent. | **bli**.
+@exercises
+F Vi ___ bussen. (take) | tar | By bus.
+F Jag ___ inte. (know, a fact) | vet | Fact.
+F Jag ___ honom. (know) | känner | Person.
+F Det ___ kallt. (is getting) | blir | A change.
+F Hon ___ nej. (says) | säger | Say.
+M "We're staying at home": | Vi blir hemma. / Vi stannar hemma. | 2 | Stay: **stanna**.
+M "Do you know Swedish?" | Kan du svenska? / Vet du svenska? | 1 | A skill.
+T He's getting a letter. | Han får ett brev. | Receive.
+T What does she say? | Vad säger hon? | **säger**.
+B jag / säger / vet / inte / vad / han | Jag vet inte vad han säger. | "I don't know what he's saying."
+@summary
+- **gå, komma, göra, säga, se, få, ta, ge, bli**.
+- **veta** facts, **känna** people, **kunna** skills.
+- **bli** become, **stanna** stay.
+
+LESSON 19 | Modal Verbs | Kan, vill, ska, måste, bör, får and their bare infinitives; differences in obligation and permission.
+@intro
+Can, want, shall, must, may: **kan, vill, ska, måste, får**, and a bare verb.
+@rules
+## Pattern
+D slots Jag:I | kan:can | simma:swim, no att
+## Meanings
+- **kan** can. **vill** want to. **ska** am going to, shall. **måste** have to. **bör / borde** ought to. **får** may; **får inte** must not. **behöver inte** needn't.
+## Careful
+- **måste inte** is unclear; say **behöver inte** (needn't) or **får inte** (mustn't).
+## I'd like
+- **Jag skulle vilja ha …**, **Jag vill gärna …**
+## May I?
+- **Får jag …? Kan jag få …?**
+@tables
+T Modals
+Swedish | English
+kan | can
+vill | want to
+ska | be going to, shall
+måste | have to
+får | may
+bör, borde | ought to
+@examples
+Jag kan simma. = I can swim.
+Kan du hjälpa mig? = Can you help me?
+Vi vill äta nu. = We want to eat now.
+Jag ska resa i morgon. = I'm going to travel tomorrow.
+Du måste vänta. = You have to wait.
+Får jag komma in? = May I come in?
+Du får inte röka här. = You mustn't smoke here.
+Du behöver inte vänta. = You don't need to wait.
+Du borde sova mer. = You ought to sleep more.
+Jag måste hem. = I have to go home.
+Jag skulle vilja ha en kaffe. = I'd like a coffee.
+Hon kan tala fyra språk. = She can speak four languages.
+@transform
+> Add a modal
+Jag simmar. = I'm swimming.
+Jag kan simma. = I can swim.
+> May, mustn't, needn't
+Du får gå. = You may go.
+Du får inte gå. = You mustn't go.
+Du behöver inte gå. = You needn't go.
+@dialogue
+A: Får jag låna din bil? = May I borrow your car?
+B: Kan du köra? = Can you drive?
+A: Ja, det kan jag! = Yes, I can!
+B: Då måste du bara hitta nyckeln. = Then you just have to find the key.
+@mistakes
+Jag kan att simma. | Jag kan simma. | No **att**.
+Du måste inte röka här. for "mustn't" | Du får inte röka här. | Forbidden: **får inte**.
+Jag vill en kaffe. | Jag vill ha en kaffe. | With **ha**.
+@exercises
+F Jag ___ simma. (can) | kan | Ability.
+F ___ jag komma in? | Får | Permission.
+F Du ___ vänta. (have to) | måste | Obligation.
+F Du ___ inte vänta. (needn't) | behöver | No need.
+F Du ___ inte röka här. (mustn't) | får | Forbidden.
+M After a modal comes: | att simma / simma | 2 | Bare infinitive.
+M "I'm going to travel": | Jag ska resa. / Jag vill resa. | 1 | Plan; **vill**: want.
+T Can you help me? (one person) | Kan du hjälpa mig? | Verb first.
+T I have to work. | Jag måste arbeta. | **måste**.
+B en / skulle / vilja / jag / kopp / ha / te | Jag skulle vilja ha en kopp te. | "I'd like a cup of tea."
+@summary
+- **kan, vill, ska, måste, får, bör** + infinitive without **att**.
+- **får inte** mustn't, **behöver inte** needn't.
+- **Jag skulle vilja ha …**
+
+LESSON 20 | Negation | Inte, aldrig, ingen/inget/inga, ingenting; position and negation scope.
+@intro
+Not, never, no, nothing, and the place of **inte**.
+@rules
+## inte
+- After the verb; with two verbs after the first.
+D slots Jag:I | kan:first verb | inte:not | komma:second verb
+## Never, no longer, not yet
+- **aldrig, inte längre, inte än**. **inte heller** not either.
+## No: ingen, inget, inga
+- **ingen bil, inget hus, inga pengar**. Everyday also **inte någon, inte något, inte några**.
+## With two verbs
+- only **inte någon**: **Jag har inte köpt något.** never "har köpt inget" in the usual order.
+## Nothing, nobody
+- **ingenting / inget, ingen**.
+## One negative
+- **Jag ser ingen.** or **Jag ser inte någon.**
+@tables
+T No with nouns
+en | ett | several
+ingen bil | inget hus | inga pengar
+inte någon bil | inte något hus | inte några pengar
+@examples
+Jag röker inte. = I don't smoke.
+Jag kan inte komma. = I can't come.
+Hon dricker aldrig kaffe. = She never drinks coffee.
+Jag har inga pengar. = I have no money.
+Det är ingen hemma. = There's nobody at home.
+Vi har inget bröd. = We have no bread.
+Jag har inte några syskon. = I don't have any brothers or sisters.
+Han säger ingenting. = He says nothing.
+Jag är inte klar än. = I'm not finished yet.
+Inte jag heller. = Me neither.
+Hon bor inte här längre. = She no longer lives here.
+Jag har inte köpt något. = I haven't bought anything.
+@transform
+> Yes and no
+Jag kan simma. = I can swim.
+Jag kan inte simma. = I can't swim.
+> One verb, two verbs
+Jag ser ingen. = I see nobody.
+Jag har inte sett någon. = I haven't seen anybody.
+@dialogue
+A: Är någon hemma? = Is anybody home?
+B: Nej, ingen. = No, nobody.
+A: Men du svarar ju! = But you're answering!
+B: Jag säger ingenting. = I'm saying nothing.
+@mistakes
+Jag inte röker. | Jag röker inte. | After the verb.
+Jag har inte inga pengar. | Jag har inga pengar. | One negative.
+Jag har köpt inget. | Jag har inte köpt något. | Two verbs: **inte något**.
+@exercises
+F Jag kan ___ komma. | inte | After the first verb.
+F Hon dricker ___ kaffe. (never) | aldrig | Never.
+F Jag har ___ pengar. (no) | inga | Several.
+F Vi har ___ bröd. (no) | inget | Neuter.
+F Jag är inte klar ___. (yet) | än | Not yet.
+M "I haven't seen anybody": | Jag har inte sett någon. / Jag har sett ingen. | 1 | Two verbs.
+M "no car": | inget bil / ingen bil | 2 | Common.
+T I don't smoke. | Jag röker inte. | After the verb.
+T He says nothing. | Han säger ingenting. | Or **inget**.
+B i / jag / inte / morgon / komma / kan | Jag kan inte komma i morgon. | "I can't come tomorrow."
+@summary
+- **inte** after the first verb.
+- **ingen, inget, inga**; with two verbs **inte … någon, något, några**.
+- One negative is enough.
+
+LESSON 21 | Questions and Answers | Verb-first yes/no, vem, vad, var, vart, när, varför, hur, vilken and hur mycket.
+@intro
+Ask: verb first, or question word first and the verb second.
+@rules
+## Yes or no
+D slots Talar:verb first | du:subject | svenska:Swedish
+## With a question word
+D slots Var:where | bor:live | du:you
+## The words
+- **vem** who, **vad** what, **var** where, **vart** where to, **när** when, **varför** why, **hur** how, **vilken / vilket / vilka** which, **vems** whose.
+## var or vart?
+- **Var bor du? Vart ska du?** Where are you going?
+## How + …
+- **hur mycket, hur många, hur gammal, hur länge, hur ofta**.
+## Answers
+- **Ja, det gör jag. Ja, det är jag. Nej, det kan jag inte.**
+@tables
+T Question words
+Swedish | English | Example
+vem | who | Vem är det?
+vad | what | Vad vill du?
+var | where | Var är du?
+vart | where to | Vart går du?
+när | when | När kommer du?
+varför | why | Varför skrattar du?
+hur | how | Hur stavar man det?
+@examples
+Talar du svenska? = Do you speak Swedish?
+Var bor du? = Where do you live?
+Vart ska du? = Where are you going?
+Vem är det? = Who's that?
+När går tåget? = When does the train leave?
+Varför skrattar du? = Why are you laughing?
+Vad kostar det? = How much does it cost?
+Hur många barn har ni? = How many children do you have?
+Vilken bok läser du? = Which book are you reading?
+Hur gammal är du? = How old are you?
+Vems väska är det? = Whose bag is that?
+Ja, det gör jag. = Yes, I do.
+@transform
+> Statement to question
+Du kommer i morgon. = You're coming tomorrow.
+Kommer du i morgon? = Are you coming tomorrow?
+När kommer du? = When are you coming?
+> Being there, going there
+Var är du? = Where are you?
+Vart går du? = Where are you going?
+@dialogue
+A: Vart ska du? = Where are you going?
+B: Hem. = Home.
+A: Varför? = Why?
+B: För att du frågar så mycket! = Because you ask so many questions!
+@mistakes
+Var du bor? | Var bor du? | Verb second.
+Var ska du? for "Where to?" | Vart ska du? | Direction; **var** is heard, but not standard.
+Hur mycket barn? | Hur många barn? | Countable.
+@exercises
+F ___ bor du? | Var | Where.
+F ___ ska du? (where to) | Vart | Direction.
+F ___ är det? (who) | Vem | Person.
+F Hur ___ barn har ni? | många | Countable.
+F Vilke___ hus är ditt? | t | Neuter: **vilket**.
+M "When does he come?": | När han kommer? / När kommer han? | 2 | Verb second.
+M "Yes, I do" (Do you speak…?): | Ja, det gör jag. / Ja, jag gör. | 1 | With **det**.
+T Do you speak Swedish? (one person) | Talar du svenska? | Verb first.
+T How old are you? (one person) | Hur gammal är du? | **hur** + adjective.
+B hem / i / när / kommer / du / dag | När kommer du hem i dag? | "When are you coming home today?"
+@summary
+- Verb first, or word + verb + subject.
+- **var** where, **vart** where to.
+- **Ja, det gör jag.**
+
+LESSON 22 | Present Continuous Meanings | Simple present and constructions such as håller på att, sitter och/ står och; no obligatory progressive tense.
+@intro
+"I'm reading" is just **jag läser**. But a sitting Swede will say **jag sitter och läser**.
+@rules
+## The present is enough
+- **Jag läser (just nu).**
+## Sit, stand, lie, walk + och
+D slots Jag:I | sitter:sit | och:and | läser:read
+- **Hon står och väntar. De ligger och sover. Han går och tänker.** Both verbs in the same tense.
+## håller på att / håller på och
+- In the middle of: **Jag håller på att laga mat.** Alone: **Vad håller du på med?** What are you up to?
+## Also: nearly
+- **Jag höll på att ramla!** I nearly fell!
+## Speech
+- **och** and **att** both often sound like "å". In writing keep them apart.
+@tables
+T Three ways
+Swedish | Idea
+Jag läser. | neutral
+Jag sitter och läser. | sitting there reading
+Jag håller på att läsa. | in the middle of it
+@examples
+Jag läser just nu. = I'm reading right now.
+Jag sitter och läser. = I'm sitting reading.
+Hon står och väntar. = She's standing waiting.
+De ligger och sover. = They're asleep.
+Jag håller på att laga mat. = I'm in the middle of cooking.
+Vad håller du på med? = What are you up to?
+Vi håller på och målar. = We're busy painting.
+Han går och tänker. = He's walking around thinking.
+Det regnar. = It's raining.
+Vad gör du? = What are you doing?
+Sitter du och sover? = Are you sleeping there?
+Jag väntar på bussen. = I'm waiting for the bus.
+@transform
+> Neutral, more vivid
+Hon väntar. = She's waiting.
+Hon står och väntar. = She's standing waiting.
+> In the middle of it
+Jag lagar mat. = I cook. / I'm cooking.
+Jag håller på att laga mat. = I'm in the middle of cooking.
+@dialogue
+A: Stör jag? = Am I disturbing you?
+B: Vi sitter och äter. = We're sitting eating.
+A: Förlåt! Vad äter ni? = Sorry! What are you eating?
+B: Kom in och sätt dig! = Come in and sit down!
+@mistakes
+Jag är läser. | Jag läser. | No **är** + present.
+Jag sitter och läsa. | Jag sitter och läser. | Both present.
+Jag sitter att läsa. | Jag sitter och läser. | **och**.
+@exercises
+F Jag sitter ___ läser. | och | And.
+F Hon står och vänt___. | ar | Both present.
+F Jag håller på ___ laga mat. | att | Infinitive follows.
+F Vad håller du på ___? | med | Up to.
+M "It's raining": | Det regnar. / Det är regnar. | 1 | Simple present.
+M "They're asleep" (in bed): | De ligger och sover. / De är sova. | 1 | **ligger och**.
+T We're eating. (neutral) | Vi äter. | Simple present.
+T He's standing waiting. | Han står och väntar. | **står och**.
+B och / jag / tidningen / läser / sitter | Jag sitter och läser tidningen. | "I'm sitting reading the paper."
+@summary
+- The present is enough.
+- **sitter / står / ligger / går och** + same tense.
+- **håller på att** in the middle of; past also "nearly".
+
+LESSON 23 | Adverbs | Time, frequency, manner, degree and adjective-derived -t.
+@intro
+Fast, often, here, really: adverbs, and the pairs **hem / hemma**.
+@rules
+## Adjective + t
+- **snabb: snabbt, vacker: vackert**: **Hon sjunger vackert.** **bra** is good and well.
+## Frequency
+- **alltid, ofta, ibland, sällan, aldrig**: after the verb.
+D slots Jag:I | dricker:verb | alltid:always | te:tea
+## To a place, at a place
+- **hem / hemma, ut / ute, in / inne, upp / uppe, ner / nere, hit / här, dit / där, bort / borta**.
+## Degree
+- **mycket** very, **ganska** rather, **för** too, **lite** a little, **nästan** almost, **verkligen** really.
+## First place
+- **Ibland går jag på bio.** Verb second!
+@tables
+T Movement and place
+Going there | Being there
+Jag går hem. | Jag är hemma.
+Han går ut. | Han är ute.
+Kom hit! | Jag är här.
+Vi åker dit. | Vi bor där.
+@examples
+Hon sjunger vackert. = She sings beautifully.
+Han kör fort. = He drives fast.
+Jag dricker alltid te. = I always drink tea.
+Vi ses snart! = See you soon!
+Det är mycket dyrt. = It's very expensive.
+Det är för varmt. = It's too hot.
+Jag går hem nu. = I'm going home now.
+Är du hemma? = Are you at home?
+Barnen är ute. = The children are outside.
+Ibland går jag på bio. = Sometimes I go to the cinema.
+Du talar bra svenska. = You speak good Swedish.
+Kom hit! = Come here!
+@transform
+> Adjective and adverb
+Bilen är snabb. = The car is fast.
+Den går snabbt. = It goes fast.
+> There and at
+Jag går hem. = I'm going home.
+Jag är hemma. = I'm at home.
+@dialogue
+A: Är Erik hemma? = Is Erik at home?
+B: Nej, han är ute. = No, he's out.
+A: Kommer han hem snart? = Is he coming home soon?
+B: Han kommer alltid hem till middagen! = He always comes home for dinner!
+@mistakes
+Hon sjunger vacker. | Hon sjunger vackert. | How: **-t**.
+Jag är hem. | Jag är hemma. | Place.
+Jag alltid dricker te. | Jag dricker alltid te. | After the verb.
+@exercises
+F Hon sjunger vacker___. | t | How.
+F Jag är hem___. (at home) | ma | Place.
+F Jag dricker ___ te. (always) | alltid | After the verb.
+F Det är ___ varmt. (too) | för | Too much.
+F Kom ___! (here) | hit | Movement.
+M "I'm going home": | Jag går hem. / Jag går hemma. | 1 | Movement.
+M "The children are outside": | Barnen är ut. / Barnen är ute. | 2 | Place.
+T She sings beautifully. | Hon sjunger vackert. | **-t**.
+T He's never at home. | Han är aldrig hemma. | **aldrig** after **är**.
+B på / går / bio / ibland / jag | Ibland går jag på bio. | "Sometimes I go to the cinema."
+@summary
+- Adverb: **-t**; **bra** stays.
+- **hem / hemma, ut / ute, hit / här, dit / där**.
+- **alltid, ofta, ibland** after the verb, or first with the verb second.
+
+LESSON 24 | Possessives | Min/mitt/mina, din, hans, hennes, vår, er, deras; noun definiteness after possessive.
+@intro
+My, your, our: with **en**, **ett** or several. His, her, their: never change.
+@rules
+## Changing
+- **min, mitt, mina; din, ditt, dina; vår, vårt, våra; er, ert, era** (your, several).
+D slots mitt:my, neuter | hus:house, no tail
+## Not changing
+- **hans** his, **hennes** her, **hens**, **dess** its, **deras** their.
+## No tail on the noun
+- **min bil**, never "min bilen". Adjective in **-a**: **min nya bil**.
+## Names
+- **Annas bil, Lars bil** (after -s nothing added). No apostrophe.
+## Family in speech
+- **mamma min** is warm and regional; standard **min mamma**.
+## Mine
+- **Den är min.**
+@tables
+T Possessives
+en | ett | several
+min bil | mitt hus | mina barn
+din bil | ditt hus | dina barn
+vår bil | vårt hus | våra barn
+er bil | ert hus | era barn
+hans, hennes | hans, hennes | hans, hennes
+@examples
+min bil = my car
+mitt hus = my house
+mina barn = my children
+Var är din telefon? = Where's your phone?
+Det är hennes bok. = That's her book.
+Vår lägenhet är liten. = Our flat is small.
+Är det er hund? = Is that your dog? (several owners)
+Annas bror bor här. = Anna's brother lives here.
+Den är min. = It's mine.
+Deras trädgård är stor. = Their garden is big.
+min gamla cykel = my old bike
+Vad är ditt namn? = What's your name?
+@transform
+> One owner, three nouns
+min son = my son
+mitt barn = my child
+mina söner = my sons
+> the and my
+bilen = the car
+min bil = my car
+@dialogue
+A: Är det ditt paraply? = Is that your umbrella?
+B: Nej, mitt är rött. = No, mine is red.
+A: Är det Annas då? = Is it Anna's then?
+B: Ja, hennes är alltid blött! = Yes, hers is always wet!
+@mistakes
+min bilen | min bil | No tail.
+min hus | mitt hus | Neuter.
+Anna's bil | Annas bil | No apostrophe.
+@exercises
+F ___ hus (my) | mitt | Neuter.
+F ___ barn (my, several) | mina | Several.
+F ___ bil (our) | vår | Common.
+F Anna___ bil | s | No apostrophe.
+F Det är ___ bok. (her) | hennes | Never changes.
+M "our children": | våra barn / våra barnen | 1 | No tail.
+M "my new house": | mitt nytt hus / mitt nya hus | 2 | **-a**.
+T my old bike | min gamla cykel | **-a**.
+T Where's their car? | Var är deras bil? | **deras**.
+B nya / vårt / är / stort / hus / mycket | Vårt nya hus är mycket stort. | "Our new house is very big."
+@summary
+- **min mitt mina, din ditt dina, vår vårt våra, er ert era**.
+- **hans, hennes, hens, deras** don't change.
+- No tail, adjective in **-a**.
+
+LESSON 25 | Reflexive Possessives | Sin/sitt/sina versus hans/hennes/deras; subject reference.
+@intro
+**Sin** saves marriages: **Han älskar sin fru**, his own wife. **Hans fru** is somebody else's.
+@rules
+## sin, sitt, sina
+- What belongs to the subject **han, hon, hen, den, de**: also for several!
+D slots Erik:subject | tvättar:washes | sin:his own | bil:car
+## De too
+- **De älskar sina barn.** They love their (own) children. (Danish: "deres".)
+## hans, hennes, deras
+- Somebody else's: **De älskar deras barn.** other people's.
+## Never in the subject
+- **Hans fru är läkare.**
+## Not for jag, du, vi, ni
+- **Jag tvättar min bil.**
+@tables
+T Own or not
+Swedish | Whose?
+Hon ringer sin mamma. | her own mother
+Hon ringer hennes mamma. | another woman's mother
+De säljer sitt hus. | their own house
+De säljer deras hus. | other people's house
+@examples
+Han älskar sin fru. = He loves his wife.
+Hon ringer sin mamma. = She's ringing her mum.
+Erik tvättar sin bil. = Erik is washing his car.
+Anna säljer sitt hus. = Anna is selling her house.
+De älskar sina barn. = They love their children.
+Hans fru är läkare. = His wife is a doctor.
+Hon leker med sina barn. = She's playing with her children.
+Han lånar hans cykel. = He borrows his bike. (another man's)
+Jag tvättar min bil. = I'm washing my car.
+Barnet letar efter sin nalle. = The child is looking for its teddy.
+Hon har glömt sin nyckel. = She has forgotten her key.
+Man ska ta hand om sina saker. = You should look after your things.
+@transform
+> Own and another's
+Olle tar sin jacka. = Olle takes his (own) jacket.
+Olle tar hans jacka. = Olle takes his (somebody else's) jacket.
+> Subject and object
+Hans hund är stor. = His dog is big.
+Han älskar sin hund. = He loves his dog.
+@dialogue
+A: Per kysser sin fru. = Per is kissing his wife.
+B: Vad gulligt! = How sweet!
+A: Och Olle kysser hans fru. = And Olle is kissing his wife.
+B: Sin egen fru eller Pers? = His own wife or Per's?
+@mistakes
+Sin fru är läkare. | Hans fru är läkare. | Not in the subject.
+De älskar deras barn. for their own | De älskar sina barn. | **de** uses **sin** too.
+Jag tvättar sin bil. | Jag tvättar min bil. | Not for **jag**.
+@exercises
+F Han älskar ___ fru. (own) | sin | Common.
+F Anna säljer ___ hus. (own) | sitt | Neuter.
+F De älskar ___ barn. (own, several) | sina | Several.
+F ___ fru är läkare. (his) | Hans | Subject.
+F Jag tvättar ___ bil. | min | I.
+M Erik takes another man's coat: | Erik tar hans rock. / Erik tar sin rock. | 1 | Not his own.
+M "They're selling their (own) car": | De säljer deras bil. / De säljer sin bil. | 2 | **sin** with **de** too.
+T She's ringing her mum. (own) | Hon ringer sin mamma. | **sin**.
+T His dog is big. | Hans hund är stor. | Subject.
+B sina / letar / efter / hon / glasögon | Hon letar efter sina glasögon. | "She's looking for her glasses."
+@summary
+- **sin, sitt, sina**: owned by the subject he, she, it, they.
+- Never in the subject.
+- **hans, hennes, deras**: somebody else's.
+
+LESSON 26 | Demonstratives | Den här, det här, de här; den där, det där, de där; denna/detta/dessa and noun form.
+@intro
+This and that: **den här, den där**, and the bookish **denna**.
+@rules
+## This, that, with a tail
+D slots den:the | här:here | bilen:car, with a tail
+- **det här huset, de här böckerna; den där bilen, det där huset, de där böckerna**.
+## denna, detta, dessa: no tail
+- Written, formal: **denna bil, detta hus, dessa böcker**. (In the west and south people say **denna bilen** too: regional.)
+## Without a noun
+- **Vad är det här? Den där är min.**
+## With adjectives
+- **den här nya bilen; denna nya bil**.
+## People
+- **Det här är min bror.**
+@tables
+T This and that
+en | ett | several
+den här bilen this | det här huset this | de här böckerna these
+den där bilen that | det där huset that | de där böckerna those
+denna bil (written) | detta hus (written) | dessa böcker (written)
+@examples
+den här bilen = this car
+det där huset = that house
+de här skorna = these shoes
+Vad är det här? = What's this?
+Det här är min syster. = This is my sister.
+Jag tar den där. = I'll take that one.
+Denna bok är spännande. = This book is exciting. (written)
+detta år = this year (written)
+Dessa regler är viktiga. = These rules are important. (written)
+Gillar du de här skorna? = Do you like these shoes?
+Vem är den där mannen? = Who's that man?
+den här gamla stolen = this old chair
+@transform
+> Near and far
+den här koppen = this cup
+den där koppen = that cup
+> Spoken and written
+det här problemet = this problem
+detta problem = this problem (written)
+@dialogue
+A: Vill du ha den här? = Do you want this one?
+B: Nej, den där. = No, that one.
+A: Den är större! = That one's bigger!
+B: Precis! = Exactly!
+@mistakes
+den här bil | den här bilen | With a tail.
+detta huset in standard writing | detta hus | **detta**: no tail.
+denna hus | detta hus | Neuter.
+@exercises
+F den ___ bilen (this) | här | Here.
+F det ___ huset (that) | där | There.
+F de här sko___ | rna | Tail.
+F ___ bok (this, written) | denna | Common.
+F ___ år (this, written) | detta | Neuter.
+M Which is right? | den här bil / den här bilen | 2 | Tail with **den här**.
+M Which is right in standard writing? | denna bil / denna bilen | 1 | No tail.
+T What's this? | Vad är det här? | **det här**.
+T I'll take that one. (a cup) | Jag tar den där. | **den där**.
+B du / här / färgen / gillar / den | Gillar du den här färgen? | "Do you like this colour?"
+@summary
+- **den här / den där** + noun with tail.
+- **denna, detta, dessa** + noun without tail: writing.
+
+LESSON 27 | Existence and Location | Det finns, det är, ligger, står, sitter and positions of people and objects.
+@intro
+There is, there are: **det finns**. And where things are: they stand, lie or sit.
+@rules
+## det finns
+D slots Det:there | finns:is, exists | mjölk:milk | i kylen:in the fridge
+- One or several: always **finns**. **Finns det kaffe?**
+## det är
+- For weather, people around, events: **Det är många här. Det är någon vid dörren.** With a posture: **Det står en man där.**
+## står, ligger, sitter, hänger
+- **Koppen står på bordet. Boken ligger på bordet. Uppsala ligger norr om Stockholm. Lappen sitter på dörren.**
+## Known things
+- No **det**: **Boken ligger på bordet.**
+## Putting there
+- **ställa** (upright), **lägga** (flat), **sätta** (fix, set).
+@tables
+T Put and be
+Put | Be there
+ställa koppen | koppen står
+lägga boken | boken ligger
+sätta upp lappen | lappen sitter
+hänga upp jackan | jackan hänger
+@examples
+Det finns mjölk i kylen. = There's milk in the fridge.
+Finns det kaffe? = Is there any coffee?
+Det finns inte tid. = There's no time.
+Koppen står på bordet. = The cup is on the table.
+Boken ligger på stolen. = The book is on the chair.
+Var ligger stationen? = Where's the station?
+Jackan hänger i hallen. = The jacket is in the hall.
+Det finns många språk. = There are many languages.
+Bilen står i garaget. = The car is in the garage.
+Det är någon vid dörren. = There's somebody at the door.
+Lägg boken på bordet! = Put the book on the table!
+Det står i tidningen. = It says so in the paper.
+@transform
+> New and known
+Det ligger en bok på bordet. = There's a book on the table.
+Boken ligger på bordet. = The book is on the table.
+> Put and be
+Jag ställer koppen där. = I put the cup there.
+Koppen står där. = The cup is there.
+@dialogue
+A: Var är mina nycklar? = Where are my keys?
+B: De ligger på bordet. = They're on the table.
+A: Det ligger inget där! = There's nothing there!
+B: Då sitter de i dörren. = Then they're in the door.
+@mistakes
+Där är mjölk i kylen. for "there is" | Det finns mjölk i kylen. | **det finns**.
+Uppsala står i Sverige. | Uppsala ligger i Sverige. | Places lie.
+Det finns boken på bordet. | Boken ligger på bordet. | Known: no **det**.
+@exercises
+F Det ___ mjölk i kylen. | finns | Exist.
+F Koppen ___ på bordet. | står | Upright.
+F Boken ___ på bordet. | ligger | Flat.
+F Jackan ___ i hallen. | hänger | On a hook.
+F Var ___ stationen? | ligger | A place.
+M "Put the book on the table!" | Ligg boken på bordet! / Lägg boken på bordet! | 2 | Put flat: **lägga**.
+M "Is there any bread?" | Finns det bröd? / Är där bröd? | 1 | **finns det**.
+T There's no milk. | Det finns ingen mjölk. | Common.
+T The car is in the garage. | Bilen står i garaget. | On wheels: stands.
+B många / i / det / sjöar / finns / Sverige | Det finns många sjöar i Sverige. | "There are many lakes in Sweden."
+@summary
+- **det finns** exists; **det är** weather, people.
+- **står, ligger, sitter, hänger**.
+- **ställa, lägga, sätta** put.
+
+LESSON 28 | Comparatives and Superlatives | -are/-ast, mer/mest, bättre/bäst and agreement in definite superlatives.
+@intro
+Cheap, cheaper, cheapest: **billig, billigare, billigast**.
+@rules
+## Regular
+- **-are, -ast**: **billigare, billigast; varmare, varmast**. **vacker: vackrare**.
+D slots billig:cheap | are:more | än:than
+## Never changes
+- **-are** has one form: **ett billigare hus**.
+## than, as … as
+- **än**; **lika stor som**.
+## Long words, participles
+- **mer, mest**: **mer intressant, mest praktisk**.
+## Irregular
+- **bra bättre bäst, dålig sämre sämst, stor större störst, liten mindre minst, gammal äldre äldst, ung yngre yngst, lång längre längst, många fler flest, mycket mer mest**.
+## The biggest
+- **den största staden** (irregular **-a**), **den billigaste bilen** (regular **-e**).
+## Ever more
+- **bättre och bättre; ju mer, desto bättre**.
+@tables
+T Irregular
+Basic | More | Most
+bra good | bättre | bäst
+stor big | större | störst
+liten small | mindre | minst
+gammal old | äldre | äldst
+många many | fler | flest
+mycket much | mer | mest
+@examples
+Min bil är billigare. = My car is cheaper.
+Hon är äldre än jag. = She's older than me.
+Han är lika lång som du. = He's as tall as you.
+Det är bättre nu. = It's better now.
+den största staden = the biggest town
+den billigaste bilen = the cheapest car
+Det är mer intressant. = It's more interesting.
+Vem är yngst? = Who's the youngest?
+Jag vill ha mer kaffe. = I want more coffee.
+Det finns fler cyklar än bilar. = There are more bikes than cars.
+Ju mer, desto bättre! = The more the better!
+min bästa vän = my best friend
+@transform
+> Three steps
+Huset är stort. = The house is big.
+Huset är större. = The house is bigger.
+Det är det största huset. = It's the biggest house.
+> Different and equal
+Jag är äldre än du. = I'm older than you.
+Jag är lika gammal som du. = I'm as old as you.
+@dialogue
+A: Mitt kaffe är bättre än ditt! = My coffee is better than yours!
+B: Mitt är billigare. = Mine is cheaper.
+A: Vad kostar det? = How much is it?
+B: Ingenting. Det är ditt! = Nothing. It's yours!
+@mistakes
+mer stor | större | Irregular.
+större som jag | större än jag | Than: **än**.
+mer bilar | fler bilar | Countable: **fler**.
+@exercises
+F billig___ (cheaper) | are | Regular.
+F Hon är äldre ___ jag. | än | Than.
+F lika stor ___ du | som | As.
+F bra, ___, bäst | bättre | Irregular.
+F ___ bilar (more) | fler | Countable.
+M "the cheapest car": | den billigaste bilen / den billigasta bilen | 1 | Regular: **-e**.
+M "the best book": | den bäste bok / den bästa boken | 2 | Irregular **-a**, tail.
+T My car is bigger. | Min bil är större. | Irregular.
+T He's my best friend. | Han är min bästa vän. | No tail after **min**.
+B lång / som / lika / är / hon / jag | Hon är lika lång som jag. | "She's as tall as me."
+@summary
+- **-are, -ast**; **mer, mest**; **än** than; **lika … som**.
+- **bättre, större, mindre, äldre, fler**.
+- **den största, den billigaste** + tail.
+
+LESSON 29 | Indefinite Pronouns and Quantifiers | Någon, något, några, ingen, all, varje, många, mycket, få and lite.
+@intro
+Some, any, all, every, many, few. With a review of Part 2.
+@rules
+## någon, något, några
+- **någon** somebody, a, any; **något** something, any (ett); **några** some, a few, any. Speech: **nån, nåt, nåra**.
+D slots Har du:have you | några:any | syskon:brothers and sisters
+## All, every
+- **all, allt, alla**: **alla** everybody; **allt** everything. **varje dag, varje år** every. **hela dagen** the whole day.
+## Much, many
+- **mycket** and **lite** uncountable; **många** and **få** countable. **ett par** a couple of.
+## Another
+- **en annan, ett annat, andra**; one more: **en kaffe till**.
+## Both
+- **båda**: **båda barnen**.
+@tables
+T Countable and not
+Countable | Uncountable
+många böcker | mycket vatten
+få vänner | lite mjölk
+några äpplen | lite bröd
+fler | mer
+@examples
+Är någon hemma? = Is anybody home?
+Jag har några vänner i Lund. = I have some friends in Lund.
+Vill du ha något att dricka? = Would you like something to drink?
+Alla är här. = Everybody is here.
+Allt är bra. = Everything is fine.
+Jag läser varje dag. = I read every day.
+Jag sover hela dagen. = I sleep all day.
+Många svenskar cyklar. = Many Swedes cycle.
+Lite mjölk, tack. = A little milk, please.
+En kaffe till, tack. = One more coffee, please.
+Har du en annan färg? = Do you have another colour?
+Båda barnen sover. = Both children are asleep.
+@transform
+> Some, any, none
+Jag har några frågor. = I have some questions.
+Har du några frågor? = Do you have any questions?
+Jag har inga frågor. = I have no questions.
+> Review: own and not own
+Hon älskar sina barn. = She loves her children.
+Hennes barn är små. = Her children are small.
+@dialogue
+A: Finns det något kaffe? = Is there any coffee?
+B: Lite. = A little.
+A: Och några kakor? = And any biscuits?
+B: Det finns inga kakor. Du har ätit upp alla! = There are no biscuits. You've eaten them all!
+@mistakes
+mycket barn | många barn | Countable.
+varje dagen | varje dag | No tail.
+hela dag | hela dagen | Tail.
+@exercises
+F ___ barn (many) | många | Countable.
+F ___ vatten (much) | mycket | Uncountable.
+F ___ dag (every) | varje | No tail.
+F ___ är här. (everybody) | Alla | All.
+F Vill du ha ___ att dricka? | något | Something.
+M "all day": | hela dagen / varje dagen | 1 | The whole day.
+M Review, "They love their (own) dog": | De älskar deras hund. / De älskar sin hund. | 2 | **sin**.
+T a few friends | några vänner | Several.
+T Review: I can't swim. | Jag kan inte simma. | No **att**.
+T Review: my new car | min nya bil | No tail.
+B varje / jobbet / cyklar / till / jag / dag | Jag cyklar till jobbet varje dag. | "I cycle to work every day."
+@summary
+- **någon, något, några; all, allt, alla; varje; hela**.
+- **många, få** count; **mycket, lite** don't.
+- Part 2: modals without **att**, **inte** after the first verb, **sin**, **den här bilen**.

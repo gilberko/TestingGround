@@ -121,7 +121,7 @@ class CourseTest(private val language: Language) {
         val problems = files.flatMap { file ->
             file.readLines().filter { script.appearsIn(it) }.flatMap { line ->
                 script.stretches(line).map { line.substring(it) }
-                    .filterNot { it.all { c -> c in "っッーъЪьЬ /" || script == Script.JAPANESE && c in '一'..'龯' } || script == Script.ARABIC && BARE.matches(it) }
+                    .filterNot { it.all { c -> c in "っッーъЪьЬא /" || script == Script.JAPANESE && c in '一'..'龯' } || script == Script.ARABIC && BARE.matches(it) }
                     .filter { script.appearsIn(script.romanize(it)) || script.romanize(it).none(Char::isLetter) }
                     .map { "${file.name}: $it -> ${script.romanize(it)}" }
             }

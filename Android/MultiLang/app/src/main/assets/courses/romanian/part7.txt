@@ -1,0 +1,620 @@
+PART 7 | Advanced Grammar and Natural Speech | Upper intermediate
+
+LESSON 76 | Passive Voice | A fi + agreeing participle, agent with de/de către and tense formation.
+@intro
+The house was built in 1900: **a fi** plus a participle that agrees.
+@rules
+## The form
+D slots Casa:the house | a fost:was | construită:built, feminine
+- **este, era, a fost, va fi** + participle with four endings: **construit, construită, construiți, construite**.
+## By whom
+- **de** or, longer, **de către**: **Cartea a fost scrisă de Eminescu.**
+## State or event?
+- **Ușa e închisă.** state; **Ușa a fost închisă de Ion.** event.
+## In speech
+- Better active, "they": **Mi-au furat geanta.** My bag was stolen. Or **se** (lesson 77).
+## As an adjective
+- **ușa închisă** the closed door.
+@tables
+T Passive
+Time | One | Several
+present | e construită | sunt construite
+past | a fost construită | au fost construite
+future | va fi construită | vor fi construite
+să | să fie construită | să fie construite
+@examples
+Casa a fost construită în 1900. = The house was built in 1900.
+Cartea a fost scrisă de Eminescu. = The book was written by Eminescu.
+Ușa e închisă. = The door is closed.
+Mi-au furat geanta. = My bag was stolen.
+Totul e plătit. = Everything is paid for.
+Masa e rezervată. = The table is reserved.
+Fumatul este interzis. = Smoking is forbidden.
+Invitațiile au fost trimise. = The invitations have been sent.
+Mașina va fi reparată mâine. = The car will be repaired tomorrow.
+Sunt invitată la nuntă. = I'm invited to the wedding. (a woman)
+Podul trebuie să fie reparat. = The bridge has to be repaired.
+Scaunul stricat e afară. = The broken chair is outside.
+@transform
+> Active and passive
+Ion a închis ușa. = Ion closed the door.
+Ușa a fost închisă de Ion. = The door was closed by Ion.
+> Event and state
+A fost rezervată ieri. = It was reserved yesterday.
+E rezervată. = It's reserved.
+@dialogue
+A: Masa asta e liberă? = Is this table free?
+B: Nu, e rezervată. = No, it's reserved.
+A: Și aceea? = And that one?
+B: Aceea e stricată! = That one's broken!
+@mistakes
+Cartea a fost scris. | Cartea a fost scrisă. | Agreement.
+scrisă prin Eminescu | scrisă de Eminescu | By: **de**.
+Casa a construit în 1900. | Casa a fost construită în 1900. | **a fost**.
+@exercises
+F Cartea a fost scris___. | ă | Feminine.
+F Casa a ___ construită în 1900. | fost | Was.
+F Cartea e scrisă ___ Ion. | de | By.
+F Invitațiile au fost trimis___. | e | Feminine plural.
+F Mi-au ___ geanta. (stolen) | furat | "They".
+M In speech "My bag was stolen": | Mi-au furat geanta. / Geanta mea a fost furată de cineva. | 1 | Active.
+T The table is reserved. | Masa e rezervată. | Feminine.
+T The house was built by my father. | Casa a fost construită de tata. | **de**.
+B reparată / până / fi / mașina / va / vineri | Mașina va fi reparată până vineri. | "The car will be repaired by Friday."
+@summary
+- **a fi** + agreeing participle; **de (către)** by.
+- State **e închisă**, event **a fost închisă**.
+- Speech: **Mi-au furat…**
+
+LESSON 77 | Reflexive Passive and Impersonal Se | Se vând case, se vorbește românește; collective/passive agreement and generic subjects.
+@intro
+**Aici se vorbește românește.** Romanian spoken here. The little **se** does without a doer.
+@rules
+## Things: the verb agrees
+D slots Se:passive | vând:are sold | bilete:tickets
+- **Se vinde o casă. Se vând case.**
+## One, people
+- Third person singular: **Se spune că…** They say that. **Aici nu se fumează. Se poate?** May I? Is it possible? **Se pare că** it seems.
+## Past and future
+- **S-a construit un pod. S-au vândut toate biletele. O să se vadă.** We'll see.
+## Other ways to say "one"
+- You: **Nu știi niciodată.** They: **Zic că plouă mâine.** **omul, lumea**: **Lumea vorbește.** People talk.
+## No "by"
+## With a person: mi se
+- **Mi se pare** it seems to me, **mi s-a spus** I was told, **mi s-a făcut foame** I got hungry.
+@tables
+T Without a doer
+Way | Example | English
+se | Aici se vorbește engleză. | English is spoken here.
+they | Zic că e scump. | They say it's expensive.
+you | Nu știi niciodată. | You never know.
+mi se | Mi s-a spus. | I was told.
+@examples
+Aici se vorbește românește. = Romanian is spoken here.
+Se vând case. = Houses for sale.
+Cum se face mămăliga? = How is mămăliga made?
+Nu se fumează aici. = No smoking here.
+Se spune că e bogat. = They say he's rich.
+Cum se scrie numele tău? = How is your name spelled?
+S-au vândut toate biletele. = All the tickets have been sold.
+Mi se pare scump. = It seems expensive to me.
+Mi s-a spus să aștept. = I was told to wait.
+Se poate? = May I?
+De închiriat. = To let.
+Magazinul se deschide la nouă. = The shop opens at nine.
+@transform
+> One and several
+Se vinde o mașină. = A car for sale.
+Se vând mașini. = Cars for sale.
+> People, passive
+Aici oamenii vorbesc engleză. = People speak English here.
+Aici se vorbește engleză. = English is spoken here.
+@dialogue
+A: Cum se mănâncă asta? = How do you eat this?
+B: Se mănâncă cu mâna. = You eat it with your hand.
+A: Și asta? = And this?
+B: Asta nu se mănâncă. E un șervețel! = You don't eat that. It's a napkin!
+@mistakes
+Se vinde case. | Se vând case. | Agreement.
+Am fost spus să aștept. | Mi s-a spus să aștept. | "To me was said".
+Se vând case de Ion. | Ion vinde case. | A doer: active.
+@exercises
+F Aici ___ vorbește engleză. | se | One.
+F Se vân___ mașini. | d | Agreement.
+F Cum se scri___ numele tău? | e | One.
+F ___ s-a spus să aștept. (I was told) | Mi | To me.
+F S-___ vândut toate biletele. | au | Several.
+M "It seems to me": | mi se pare / eu mă par | 1 | **mi se**.
+T How is this said in Romanian? | Cum se spune asta în română? | **se**.
+T No smoking here. | Aici nu se fumează. | One.
+B e / un / că / se / spune / frumos / oraș | Se spune că e un oraș frumos. | "They say it's a beautiful town."
+@summary
+- **se** + agreeing verb: **Se vând case**; one: **se spune, se poate**.
+- **mi se pare, mi s-a spus**.
+
+LESSON 78 | Causative Structures | A face pe cineva să, a lăsa pe cineva să and a pune pe cineva să; difference from ordinary infinitive structures.
+@intro
+To make somebody do, to let, to have something done.
+@rules
+## Make: a face, a pune
+D slots Mă:me | face:he makes | să râd:laugh
+- **a face pe cineva să**: feeling, reaction: **Mă face să râd.** **a pune pe cineva să**: order: **M-a pus să aștept.**
+## Let: a lăsa
+- **Lasă-mă să dorm! Părinții nu-l lasă să iasă.**
+## Allow, forbid, ask: receiver
+- **Îi permit să…, Îi interzic să…**, but **Îl rog să…, Îl ajut să…** (direct).
+## Always să
+- And the second verb has its own person: **Îl pun să lucreze.**
+## Have it done
+- Active: **M-am tuns.** I had my hair cut. **Mi-am reparat mașina.** I had my car repaired. Or **am dat mașina la reparat**.
+@tables
+T Who is what?
+Verb | Person | Example
+a face | direct | Mă face să râd.
+a pune | direct | Îl pun să lucreze.
+a lăsa | direct | O las să doarmă.
+a permite | receiver | Îi permit să iasă.
+a ruga | direct | Îl rog să vină.
+@examples
+Mă faci să râd! = You make me laugh!
+Mama mă pune să învăț. = Mum makes me study.
+Lasă-mă să dorm! = Let me sleep!
+Nu-l lasă să iasă. = They don't let him go out.
+Permiteți-mi să mă prezint. = Allow me to introduce myself. (formal)
+M-a făcut să plâng. = He made me cry.
+M-am tuns. = I've had my hair cut.
+Am dat mașina la reparat. = I've taken the car to be repaired.
+Ajută-mă să deschid ușa! = Help me open the door!
+Medicul mi-a interzis cafeaua. = The doctor forbade me coffee.
+Te rog să mă lași să termin. = Please let me finish.
+Ne-a pus să așteptăm o oră. = He made us wait for an hour.
+@transform
+> Doing, making, letting
+Ion învață. = Ion is studying.
+Maria îl pune pe Ion să învețe. = Maria makes Ion study.
+Maria îl lasă pe Ion să doarmă. = Maria lets Ion sleep.
+> Direct and receiver
+Îl las să iasă. = I let him go out.
+Îi permit să iasă. = I allow him to go out.
+@dialogue
+A: Mamă, mă lași să ies? = Mum, will you let me go out?
+B: Mai întâi fă-ți ordine în cameră. = First tidy your room.
+A: Tata m-a lăsat ieri! = Dad let me yesterday!
+B: Și eu l-am pus pe tata să-ți facă ordine în cameră! = And I made Dad tidy your room!
+@mistakes
+Mă face râd. | Mă face să râd. | **să**.
+Îi las să iasă. for one boy | Îl las să iasă. | Direct.
+Îl pun să lucrează. | Îl pun să lucreze. | Third person after **să**.
+@exercises
+F Mă faci ___ râd! | să | Link.
+F Lasă-___ să dorm! (me) | mă | Direct.
+F ___ pun să lucreze. (him) | Îl | Direct.
+F ___ permit să iasă. (him) | Îi | Receiver.
+F Îl las să doarm___. | ă | Third person.
+M An order: | Îl fac să aștepte. / Îl pun să aștepte. | 2 | **a pune**.
+T You make me cry. (friendly) | Mă faci să plâng. | **a face**.
+T Let him speak! (friendly) | Lasă-l să vorbească! | Third person.
+B mă / fiecare / zi / mama / pune / să / în / învăț | Mama mă pune să învăț în fiecare zi. | "Mum makes me study every day."
+@summary
+- **a face** (reaction), **a pune** (order), **a lăsa** (let) + direct + **să**.
+- **a permite, a interzice** + receiver.
+- **M-am tuns**: I had my hair cut.
+
+LESSON 79 | Gerund and Participles | Mergând, făcând, and participles as agreeing adjectives; attached pronouns and usage.
+@intro
+**Mergând**: walking, while walking. One form that never changes, and pronouns hang on behind.
+@rules
+## The form
+- **-ând**: **mergând, făcând, având, lucrând**; **-ind** for verbs in **-i** and some more: **vorbind, venind, fiind** being, **știind, scriind**.
+D slots mergând:walking | spre casă:home
+## Use
+- While, by, because: **Mergând spre casă, l-am văzut pe Ion. Fiind bolnav, a rămas acasă.** After "see, hear": **Am auzit-o cântând.** I heard her singing.
+## Not for "I am walking"
+- That is **merg**.
+## Not: ne-
+- **neștiind** not knowing.
+## Pronouns behind, with -u-
+- **văzându-l** seeing him, **uitându-se** looking, **dându-mi**; but **văzând-o**.
+## Participles as adjectives
+- **obosit, deschis, copt**: agree: **o ușă deschisă**.
+@tables
+T The -nd form
+Verb | Form | English
+a merge | mergând | walking
+a face | făcând | doing
+a vorbi | vorbind | speaking
+a fi | fiind | being
+a ști | știind | knowing
+@examples
+Mergând spre casă, l-am văzut pe Ion. = Walking home, I saw Ion.
+Am auzit-o cântând. = I heard her singing.
+Fiind bolnav, a rămas acasă. = Being ill, he stayed at home.
+A plecat plângând. = She left crying.
+Neștiind răspunsul, a tăcut. = Not knowing the answer, he kept quiet.
+Văzându-l, a zâmbit. = Seeing him, she smiled.
+Învăț ascultând muzică. = I learn by listening to music.
+Uitându-mă la film, am adormit. = Watching the film, I fell asleep.
+pâine proaspăt coaptă = freshly baked bread
+Vorbind serios, ce facem? = Seriously speaking, what do we do?
+o fereastră deschisă = an open window
+Văzând-o, am uitat tot. = Seeing her, I forgot everything.
+@transform
+> Two sentences, one
+Mergeam spre casă. L-am văzut pe Ion. = I was walking home. I saw Ion.
+Mergând spre casă, l-am văzut pe Ion. = Walking home, I saw Ion.
+> Him and her
+văzându-l = seeing him
+văzând-o = seeing her
+@dialogue
+A: Cum ai învățat româna? = How did you learn Romanian?
+B: Vorbind cu vecinii. = By talking to the neighbours.
+A: Și gramatica? = And the grammar?
+B: Greșind și râzând! = By making mistakes and laughing!
+@mistakes
+Sunt mergând. | Merg. | Not for "I am going".
+vorbând | vorbind | **-i** verbs: **-ind**.
+văzând-l | văzându-l | With **-u-**.
+@exercises
+F merg___ | ând | Going.
+F vorb___ | ind | Speaking.
+F văzându-___ (him) | l | Behind.
+F văzând-___ (her) | o | No **-u-**.
+F ___știind răspunsul (not knowing) | ne | Negative.
+M "I'm reading": | Citesc. / Sunt citind. | 1 | Present.
+T Being ill (a man), he stayed at home. | Fiind bolnav, a rămas acasă. | **fiind**.
+T I heard him singing. | L-am auzit cântând. | After "hear".
+B învăț / română / muzică / ascultând | Învăț română ascultând muzică. | "I learn Romanian by listening to music."
+@summary
+- **-ând, -ind**, unchanged: while, by, because; after see and hear.
+- Behind: **văzându-l, văzând-o, uitându-se**; negative **ne-**.
+- Never "I am doing".
+
+LESSON 80 | The Supine | De făcut, de citit, de mâncat; purpose, necessity and common expressions.
+@intro
+**De făcut, de citit**: to do, to read. A form Latin left to Romanian alone: the supine.
+@rules
+## The form
+D slots de:to | făcut:do, looks like the participle
+- **de** + participle form, never changing.
+## To be done
+- **Am multe de făcut.** I have a lot to do. **ceva de mâncat** something to eat, **o carte de citit**. **E de văzut!** It must be seen!
+## Purpose of things
+- **mașină de spălat** washing machine, **fier de călcat** iron, **apă de băut** drinking water.
+## Easy, hard
+- **ușor de înțeles** easy to understand, **greu de spus**.
+## After verbs
+- **a termina de, a se opri din**: **Am terminat de citit.** I've finished reading. **Mă duc la cumpărat / la pescuit.**
+## As a noun
+- **fumatul** smoking, **cititul** reading, **mersul** walking.
+@tables
+T Jobs of the supine
+Job | Example | English
+to do | Am de lucrat. | I have work to do.
+purpose | mașină de scris | typewriter
+easy, hard | greu de crezut | hard to believe
+finish | Am terminat de mâncat. | I've finished eating.
+noun | fumatul | smoking
+@examples
+Am multe de făcut. = I have a lot to do.
+Vrei ceva de băut? = Do you want something to drink?
+Mașina de spălat e stricată. = The washing machine is broken.
+E ușor de înțeles. = It's easy to understand.
+E greu de crezut. = It's hard to believe.
+Am terminat de citit. = I've finished reading.
+Fumatul interzis! = No smoking!
+Nu e nimic de văzut. = There's nothing to see.
+Mergem la cules de mere. = We're going apple picking.
+Asta e de neuitat! = That's unforgettable!
+Ce e de făcut? = What's to be done?
+apartament de vânzare = flat for sale
+@transform
+> Two ways to say it
+Trebuie să fac multe lucruri. = I have to do many things.
+Am multe de făcut. = I have a lot to do.
+> Verb, noun
+Fumez. = I smoke.
+Fumatul e scump. = Smoking is expensive.
+@dialogue
+A: Vii cu noi la mare? = Are you coming to the seaside with us?
+B: Nu pot, am multe de făcut. = I can't, I have a lot to do.
+A: Ce ai de făcut? = What do you have to do?
+B: Rufe de spălat, cărți de citit și… un film de văzut! = Washing to do, books to read and... a film to watch!
+@mistakes
+ceva a mânca | ceva de mâncat | **de** + supine.
+greu a spune | greu de spus | **de spus**.
+o carte de citită | o carte de citit | Never changes.
+@exercises
+F Am multe de făcu___. | t | Supine.
+F ceva ___ băut | de | To drink.
+F mașină de spăl___ | at | Washing machine.
+F ușor de înțele___ | s | Easy to understand.
+F fumat___ (the smoking) | ul | Noun.
+M "I've finished eating": | Am terminat a mânca. / Am terminat de mâncat. | 2 | Supine.
+T I have a lot to read. | Am multe de citit. | **de citit**.
+T It's hard to say. | E greu de spus. | **de spus**.
+B ceva / băut / de / vrei / de / mâncat / sau | Vrei ceva de mâncat sau de băut? | "Do you want something to eat or drink?"
+@summary
+- **de** + participle form: to do, purpose, easy and hard, finish.
+- **am de lucrat, mașină de spălat, greu de crezut**.
+- With article a noun: **fumatul**.
+
+LESSON 81 | Direct and Indirect Speech | Că, dacă, question words, reported commands with să and contextual tense reference.
+@intro
+He said that he was tired: in Romanian "that he is tired". The tense stays as it was spoken.
+@rules
+## Statements: că
+D slots A spus:he said | că:that | e obosit:he is tired
+- **„Sunt obosit“**: **A spus că e obosit.** **„O să vin“**: **A spus că o să vină** / **va veni**.
+## Questions: dacă, or the question word
+- **M-a întrebat dacă vin. M-a întrebat unde locuiesc.** What: **ce**.
+## Commands: să
+- **„Așteaptă!“**: **Mi-a spus să aștept.**
+## Person, time, place
+- by sense: **eu: el; mâine: a doua zi; aici: acolo**.
+## Verbs
+- **a spune, a zice** (spoken), **a întreba** ask, **a răspunde** answer, **a ruga** ask for a favour, **a promite**.
+## a întreba, a cere, a ruga
+- **a întreba** a question, **a cere** a thing, **a ruga** a favour.
+@tables
+T From direct to reported
+Direct | Reported
+„Sunt obosit.“ | A spus că e obosit.
+„O să vin.“ | A spus că o să vină.
+„Unde ești?“ | M-a întrebat unde sunt.
+„Ți-e foame?“ | M-a întrebat dacă mi-e foame.
+„Așteaptă!“ | Mi-a spus să aștept.
+@examples
+A spus că e obosit. = He said he was tired.
+A spus că o să vină. = He said he'd come.
+M-a întrebat unde locuiesc. = He asked me where I lived.
+M-a întrebat dacă mi-e foame. = She asked me whether I was hungry.
+Mi-a spus să aștept. = He told me to wait.
+Maria zice că e bine. = Maria says she's fine.
+Nu știu dacă e deschis. = I don't know whether it's open.
+A promis că sună. = He promised to ring.
+Am întrebat-o cum o cheamă. = I asked her what her name was.
+M-a rugat să-l ajut. = He asked me to help him.
+A răspuns că nu știe. = She answered that she didn't know.
+Întreabă când pleacă trenul! = Ask when the train leaves!
+@transform
+> Statement
+„O să întârzii.“ = "I'll be late."
+A spus că o să întârzie. = He said he'd be late.
+> Question
+„Vrei ceai?“ = "Do you want tea?"
+M-a întrebat dacă vreau ceai. = He asked me whether I wanted tea.
+> Command
+„Stai jos!“ = "Sit down!"
+Mi-a spus să stau jos. = He told me to sit down.
+@dialogue
+A: Ce a spus medicul? = What did the doctor say?
+B: A spus că sunt sănătos. = He said I was healthy.
+A: Și te-a întrebat dacă fumezi? = And did he ask you whether you smoke?
+B: M-a întrebat. Și mi-a spus să mă las. = He did. And he told me to give it up.
+@mistakes
+A spus că era obosit. for "I'm tired" | A spus că e obosit. | The tense stays.
+M-a întrebat că vin. | M-a întrebat dacă vin. | Whether: **dacă**.
+A întrebat o cafea. | A cerut o cafea. | A thing: **a cere**.
+@exercises
+F A spus ___ e obosit. | că | Statement.
+F M-a întrebat ___ mi-e foame. | dacă | Yes-or-no.
+F Mi-a spus ___ aștept. | să | Command.
+F M-a întrebat ___ locuiesc. (where) | unde | Question word.
+F M-a ___ să-l ajut. (asked a favour) | rugat | **a ruga**.
+M „Vin“ becomes: | A spus că vine. / A spus că venise. | 1 | Same tense.
+T I don't know whether he's at home. | Nu știu dacă e acasă. | **dacă**.
+T She told me to come. | Mi-a spus să vin. | **să**.
+B m-a / vreau / cafea / o / întrebat / dacă | M-a întrebat dacă vreau o cafea. | "He asked me whether I wanted a coffee."
+@summary
+- **că** statements, **dacă** or question word, **să** commands; the tense stays.
+- **a întreba** question, **a cere** thing, **a ruga** favour.
+
+LESSON 82 | Common Conversational Structures | Îmi place, îmi trebuie, mi-e foame, mi se pare, am de gând, tocmai and a apuca să.
+@intro
+The phrases that hold a conversation together, most of them with a little pronoun at the front.
+@rules
+## I like, I need, I feel
+- **îmi place, îmi trebuie, mi-e foame / dor de tine** I miss you, **mi se pare** it seems to me, **îmi vine să râd** I feel like laughing.
+D slots Mi:to me | e:is | dor:longing | de tine:for you
+## Plans
+- **am de gând să** I intend to, **am chef de** I fancy, **urmează să** be about to.
+## Just, manage
+- **tocmai am ajuns** I've just arrived, **am apucat să** I got the chance to, **abia** hardly, only just.
+## Fillers
+- **păi** well, **deci** so, **adică** I mean, **gata** done, **bine** all right, **hai** come on, **lasă** never mind, **măi** hey (familiar).
+## Reactions
+- **Serios? Sigur! Desigur! Ce păcat! Ce bine! Nu se poate! Poftim?** Pardon? **Poftim!** Here you are.
+@tables
+T Phrases with a pronoun
+Romanian | Word for word | English
+Mi-e dor de tine. | to me is longing for you | I miss you.
+Îmi vine să plâng. | to me comes to cry | I feel like crying.
+Mi se pare bun. | to me it seems good | I think it's good.
+Mă doare capul. | me hurts the head | I have a headache.
+@examples
+Mi-e dor de tine. = I miss you.
+Îmi trebuie ajutor. = I need help.
+Am de gând să plec. = I intend to leave.
+Ai chef de o plimbare? = Do you fancy a walk?
+Tocmai am ajuns. = I've just arrived.
+N-am apucat să mănânc. = I haven't had the chance to eat.
+Mi se pare interesant. = I find it interesting.
+Îmi vine să râd. = I feel like laughing.
+Păi, nu știu… = Well, I don't know...
+Poftim? N-am auzit. = Pardon? I didn't hear.
+Abia te aud. = I can hardly hear you.
+Nu se poate! = That's impossible!
+@transform
+> Plain and lively
+Plec. = I'm leaving.
+Am de gând să plec. = I intend to leave.
+Hai, gata, plec! = Right, that's it, I'm off!
+> Hunger and longing
+Mi-e foame. = I'm hungry.
+Mi-e dor de casă. = I'm homesick.
+@dialogue
+A: Ai chef de un film? = Do you fancy a film?
+B: Păi… tocmai am ajuns acasă. = Well... I've just got home.
+A: Hai, te rog! Mi-e dor de tine! = Come on, please! I miss you!
+B: Bine, gata, vin! = All right, okay, I'm coming!
+@mistakes
+Te dor. for "I miss you" | Mi-e dor de tine. | "To me is longing".
+Mă place muzica. | Îmi place muzica. | Receiver.
+Eu par interesant for "I find it interesting" | Mi se pare interesant. | **mi se pare**.
+@exercises
+F Mi-e ___ de tine. | dor | I miss you.
+F Am de ___ să plec. | gând | Intend.
+F ___ am ajuns. (just) | Tocmai | A moment ago.
+F Mi ___ pare interesant. | se | Seems.
+F Ai ___ de o plimbare? | chef | Fancy.
+M **Poftim?** with a question voice means: | Pardon? / Goodbye | 1 | I didn't hear.
+T I need a pen. (use **pix**) | Îmi trebuie un pix. | To me.
+T Do you miss me? (friendly) | Ți-e dor de mine? | **dor de**.
+B cartea / citesc / n-am / să / apucat | N-am apucat să citesc cartea. | "I haven't had the chance to read the book."
+@summary
+- **mi-e dor, îmi trebuie, îmi vine să, mi se pare**.
+- **am de gând să, am chef de, tocmai, am apucat să**.
+- **păi, hai, gata, poftim**.
+
+LESSON 83 | Word Formation and Register | Diminutives, productive suffixes, colloquial variants and clear distinction between standard and dialect forms.
+@intro
+Little houses, big men and town words against village words: how Romanian builds and colours its words.
+@rules
+## Small and dear
+- **-uț, -uță, -el, -ică, -ișor**: **căsuță** little house, **băiețel** little boy, **cafeluță** a nice coffee, **puțintel** a tiny bit. Very common, also in shops.
+## Big
+- **-oi, -oaică**: **căsoi** huge house.
+## People, women
+D slots profesor:teacher | oară:woman
+- **-ar, -tor, -ist**: **brutar** baker, **vânzător** salesman. Women **-ă, -iță, -oare, -easă**: **studentă, vânzătoare, profesoară**.
+## Abstract
+- **-ie, -ețe, -re, -tate**: **prietenie** friendship, **tinerețe** youth, **plecare** departure (long infinitive), **libertate**.
+## Opposites
+- **ne-, in-**: **nefericit** unhappy, **incorect**.
+## Register
+- Standard **acesta, am să**, spoken **ăsta, o să**, chat **ms** (mersi), **vb** (vorbim). Regional, not wrong: Moldova **"ghini"** for **bine**, Transylvania **servus!** hello, **fain** nice; Oltenia **făcui**.
+@tables
+T Families
+Root | Family
+prieten | prietenă, prietenie, prietenos (friendly)
+a scrie | scriitor (writer), scrisoare (letter), scris
+casă | căsuță, căsnicie (marriage), acasă
+bun | bunic (grandfather), bunătate (kindness)
+@examples
+O cafeluță? = A nice coffee?
+Locuiesc într-o căsuță. = They live in a little house.
+Băiețelul doarme. = The little boy is asleep.
+Bunicuța face plăcintă. = Granny is making pie.
+Servus! = Hi! (Transylvania)
+Ce fain! = How nice! (Transylvania, now everywhere)
+Prietenia e importantă. = Friendship is important.
+Plecarea e la șapte. = Departure is at seven.
+E un om nefericit. = He's an unhappy man.
+Vânzătoarea e foarte prietenoasă. = The shop assistant is very friendly. (a woman)
+Mai stai un picuț! = Stay a tiny bit longer!
+Tinerețea trece repede. = Youth passes quickly.
+@transform
+> Plain and dear
+casă = house
+căsuță = little house
+> Verb and noun
+Plecăm la șapte. = We leave at seven.
+Plecarea e la șapte. = Departure is at seven.
+> Man and woman
+vânzător = salesman
+vânzătoare = saleswoman
+@dialogue
+A: Doriți o cafeluță? = Would you like a nice coffee?
+B: Cu plăcere! = With pleasure!
+A: Și o prăjiturică? = And a little cake?
+B: Nu mică. Mare! = Not a little one. A big one!
+@mistakes
+Using **ăsta** in an official letter | acesta | Register.
+negfericit | nefericit | **ne-**.
+Correcting **servus** | fine in Transylvania | Regional, not wrong.
+@exercises
+F căs___ (little house) | uță | Small.
+F ___fericit (unhappy) | ne | Opposite.
+F prieten___ (friendship) | ie | Abstract.
+F profes___ (woman teacher) | oară | Woman.
+M **o cafeluță** is: | a tiny coffee only / a coffee, said warmly | 2 | Friendly tone.
+M **Servus!** you hear mostly in: | Transylvania / Oltenia | 1 | Regional.
+T friendship | prietenie | **-ie**.
+T an unhappy man | un om nefericit | **ne-**.
+B o / cu / face / bunica / plăcintă / mere | Bunica face o plăcintă cu mere. | "Grandma is making an apple pie."
+@summary
+- Small **-uț, -uță, -el, -ică**, friendly tone; people **-ar, -tor, -ist**; women **-ă, -oare, -oară**.
+- Nouns **-re, -ie, -tate**; opposites **ne-**.
+- Spoken, written, regional: all have their place.
+
+LESSON 84 | Putting Everything Together | Practical dialogues and narratives combining cases, postposed articles, clitics, tenses and subjunctive.
+@intro
+Articles, cases, little pronouns, **să** and all the tenses in one lesson.
+@rules
+## Your check list
+- 1. "The" at the end: **cartea**; not after a preposition: **pe masă**. 2. Of, to: **băiatului, fetei**. 3. People: **îl … pe**. 4. Two pronouns: whom, what: **i-o**. 5. Second verb: **să** (he: **meargă**). 6. Past **am dat**, scene **dădeam**. 7. **o să** or **voi**. 8. **aș … aș**. 9. **tu** or **dumneavoastră**.
+## One sentence grows
+D slots I:to him | aș:would, I | da:give | o:it
+## Register
+- Speech: **o să, ăsta, n-am**. Writing: **voi, acesta, pentru a**.
+## What next?
+- Songs, films, news in easy Romanian. Speak: Romanians will help you kindly.
+@tables
+T One idea, all the forms
+Form | Romanian
+present | I-o dau.
+past | I-am dat-o.
+future | I-o voi da. / O să i-o dau.
+să | Vreau să i-o dau.
+would | I-aș da-o.
+would have | I-aș fi dat-o.
+command | Dă-i-o!
+negative command | Nu i-o da!
+@examples
+Dacă îl vezi, dă-i-o. = If you see him, give it to him.
+I-am spus că o să i-o dau. = I told him I'd give it to him.
+Vreau să-ți spun ceva. = I want to tell you something.
+Cartea pe care o citesc e a Mariei. = The book I'm reading is Maria's.
+În timp ce așteptam, am citit tot ziarul. = While I was waiting, I read the whole newspaper.
+Ați putea să mă ajutați, vă rog? = Could you help me, please?
+Dacă știam, te sunam. = If I had known, I'd have rung you. (spoken)
+O fi acasă, dar nu răspunde. = He may be at home, but he isn't answering.
+Nu l-am mai văzut de când s-a mutat. = I haven't seen him since he moved.
+Casa în care locuiesc e veche. = The house I live in is old.
+Nu-l cumpăra, e mai ieftin la piață. = Don't buy it, it's cheaper at the market.
+Mă bucur că am învățat atâtea! = I'm glad I've learned so much!
+@transform
+> The whole journey
+Îi dau cartea. = I give him the book.
+I-o dau. = I give it to him.
+I-am dat-o. = I gave it to him.
+I-aș da-o. = I would give it to him.
+Dacă aș avea timp, i-aș da-o. = If I had time, I would give it to him.
+> Friend and stranger
+Mă ajuți? = Will you help me?
+Ați putea să mă ajutați? = Could you help me? (polite)
+@dialogue
+A: Bună! Am auzit că te-ai mutat. = Hi! I heard you've moved.
+B: Da, într-o căsuță lângă mare. Vino s-o vezi! = Yes, to a little house by the sea. Come and see it!
+A: Dacă aș avea timp, aș veni chiar mâine. = If I had time, I'd come tomorrow.
+B: Îți dau cheia. Stai cât vrei. = I'll give you the key. Stay as long as you like.
+A: Serios? Dă-mi-o repede! = Seriously? Give it to me quickly!
+@mistakes
+Vreau dau cartea lui Ion. | Vreau să-i dau cartea lui Ion. | **să**, and doubling.
+Dacă am timp, aș da-o i. | Dacă aș avea timp, i-aș da-o. | Two halves, order.
+pe masa e cartea | pe masă e cartea | Preposition without article.
+@exercises
+F Dacă îl vezi, dă-i-___. (the book) | o | Feminine.
+F Vreau ___-ți spun ceva. | să | Two verbs.
+F Dacă ___ avea timp, aș veni. | aș | Both halves.
+F Casa în ___ locuiesc e veche. | care | Relative.
+F Îl văd ___ Ion. | pe | Person.
+M "Don't give it to her!" (the key): | Nu i-o da! / Nu dă-i-o! | 1 | In front.
+M "He wants to come": | Vrea să vine. / Vrea să vină. | 2 | Third person.
+T I'm glad you came. (friendly) | Mă bucur că ai venit. | Fact: **că**.
+T I'd like a coffee, please. | Aș vrea o cafea, vă rog. | Polite.
+B fratelui / citesc / care / e / a / cartea / pe / meu / o | Cartea pe care o citesc e a fratelui meu. | "The book I'm reading is my brother's."
+R Locuiesc într-un oraș mic, lângă mare. Dimineața beau cafea și citesc. Dacă vii, o să-ți arăt plaja. | I live in a small town by the sea. In the morning I drink coffee and read. If you come, I'll show you the beach. | Everything together. Felicitări! (Congratulations!)
+@summary
+- Article at the end, cases, **pe** and doubling, **i-o**, **să**, **aș**: you know them all.
+- Listen and talk. **Succes!** Good luck!

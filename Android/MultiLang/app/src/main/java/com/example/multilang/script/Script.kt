@@ -13,10 +13,11 @@ enum class Script(val locale: Locale, val romanizationName: String, private val 
     BULGARIAN(Locale.forLanguageTag("bg-BG"), "transcription", BulgarianRomanizer),
     GREEK(Locale.forLanguageTag("el-GR"), "transcription", GreekRomanizer),
     ARABIC(Locale.forLanguageTag("ar-PS"), "Arabizi", ArabicReader),
-    CHINESE(Locale.SIMPLIFIED_CHINESE, "Pinyin", ChineseRomanizer);
+    CHINESE(Locale.SIMPLIFIED_CHINESE, "Pinyin", ChineseRomanizer),
+    YIDDISH(Locale.forLanguageTag("yi"), "transliteration", YiddishRomanizer);
 
     /** Written from right to left. */
-    val rightToLeft get() = this == ARABIC
+    val rightToLeft get() = this == ARABIC || this == YIDDISH
 
     /** Characters that may stand inside a stretch of script, between two of its letters. */
     private val joints = " /,.~～()（）?!？！…·_-、。，：；“”「」^+'’$STRESS"
@@ -28,6 +29,7 @@ enum class Script(val locale: Locale, val romanizationName: String, private val 
         JAPANESE -> JapaneseRomanizer.display(text)
         ARABIC -> ArabicReader.display(text)
         CHINESE -> ChineseRomanizer.display(text)
+        YIDDISH -> YiddishRomanizer.display(text)
         else -> text
     }
 
@@ -59,8 +61,8 @@ enum class Script(val locale: Locale, val romanizationName: String, private val 
             var end = i
             var j = i
             while (j < text.length && (romanizer.isScript(text[j]) || text[j] in joints) && !endsClause(text, j)) {
-                // The Pinyin in 还《huán》 belongs to the character.
-                if (this == CHINESE && text[j] == '《') j = text.indexOf('》', j)
+                // The reading in 还《huán》 belongs to the word.
+                if ((this == CHINESE || this == YIDDISH) && text[j] == '《') j = text.indexOf('》', j)
                 if (romanizer.isScript(text[j]) || text[j] == STRESS) end = j
                 j++
             }

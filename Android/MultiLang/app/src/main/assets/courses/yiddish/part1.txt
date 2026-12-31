@@ -1,0 +1,608 @@
+PART 1 | Alphabet, Reading and Pronunciation | Beginner
+
+LESSON 1 | The Yiddish Writing System | Right-to-left writing, Hebrew-derived alphabet, vowel notation, and Yiddish versus Hebrew.
+@intro
+Yiddish grew up among Jews in the German lands and Eastern Europe. It is related to German, is full of Hebrew and Slavic words, and is written with Hebrew letters from right to left. In this lesson you only look and get a feel for the page.
+@rules
+## Right to left
+- Begin at the right edge. Books open on the "other" side too. Numbers still run left to right.
+## The vowels are written
+- Hebrew leaves most vowels out. Yiddish made vowels out of spare letters: **אַ**, **אָ**, **ע**, **אי**, **או**. So you can nearly always read what you see.
+## Two groups of words
+- Most words are spelled by sound: **בוך** book. Words from Hebrew and Aramaic keep their old spelling and must be learned: **שבת《shabes》** Sabbath (lesson 7).
+## If you know Hebrew
+- ע is the vowel e here, not a throat sound; א alone is silent.
+## The line in Latin letters
+- It follows YIVO, the best known standard. **kh** is the sound in "Bach", **ay** as in "my", **ey** as in "they".
+@tables
+T The same letters, two languages
+Letter | In Yiddish | In Hebrew
+ע | the vowel e | a consonant
+אָ | the vowel o | a carrier
+וו | v | rarely doubled
+@examples
+בוך = book
+ברויט = bread
+טיש = table
+האַנט = hand
+טאָג = day
+נאַכט = night
+איך = I
+דו = you
+ייִדיש = Yiddish
+שבת《shabes》 = Sabbath
+אַ גוטן טאָג! = Good day!
+@transform
+> Letter by letter, from the right
+טאָ = so, then
+טאָג = day
+> Change one letter
+האַנט = hand
+הונט = dog
+@dialogue
+A: אַ גוטן טאָג! = Good day!
+B: אַ גוטן טאָג! רעדסטו ייִדיש? = Good day! Do you speak Yiddish?
+A: אַ ביסל. = A little.
+B: אַ ביסל איז אויך גוט! = A little is good too!
+@mistakes
+Reading from the left | from the right | Start at the right edge.
+Reading ע as silent | e | In Yiddish it is a vowel.
+Calling every word Hebrew | mostly Germanic words in Hebrew letters | The alphabet isn't the language.
+@exercises
+M You start reading: | on the right / on the left | 1 | Like Hebrew.
+M In Yiddish, vowels are: | mostly written / mostly left out | 1 | Unlike Hebrew.
+F טאָ___ (day) | ג | Three letters.
+F ה___נט (dog) | ו | One vowel makes the difference.
+T book | בוך | The last letter is kh.
+T I | איך | Silent first letter, then i.
+B גוטן / טאָג / אַ | אַ גוטן טאָג! | "Good day!"
+@summary
+- Right to left; vowels are written.
+- Two groups: spelled by sound, and Hebrew-Aramaic words with old spelling.
+- The YIVO line helps you; hide it when you feel ready.
+
+LESSON 2 | Consonant Letters | Basic letters, final forms ך ם ן ף ץ, and common consonant readings.
+@intro
+Now the consonants. Many sound just as in English. Five letters have a special shape at the end of a word.
+@rules
+## As in English
+- **ב** b, **ג** g, **ד** d, **ה** h, **ז** z, **ט** t, **ל** l, **ם** m, **ן** n, **ס** s, **ק** k, **ר** r (rolled or in the throat).
+## With a dot or bar
+- **פּ** has a dot, **ף** has a bar on top: **פּוטער** butter, **פֿיש** fish.
+## Final forms
+- At the end of a word: מ becomes ם, נ becomes ן, כ becomes ך, פֿ becomes ף, צ becomes ץ.
+D blocks קומ:kum- | ען:-en, final n | קומען:kumen, to come
+## Look-alikes
+- ד and ר: d has a sharp corner. ס and ם: s is round, final m is square. ה and ח: h has a gap. ו, ז and ן: short, short with a hat, long.
+@tables
+T Final forms
+Inside | At the end | Example
+מ | ם | היים (home)
+נ | ן | מאַן (man)
+כ | ך | בוך (book)
+פֿ | ף | בריף (letter)
+צ | ץ | האַרץ (heart)
+@examples
+מאַן = man
+היים = home
+בריף = letter
+האַרץ = heart
+מילך = milk
+פֿיש = fish
+פּוטער = butter
+קאָפּ = head
+לאַנד = country
+געלט = money
+קומען = to come
+האַרצן = hearts
+@transform
+> Inside and at the end
+האַרץ = heart
+האַרצן = hearts
+> Again
+בריף = letter
+בריוול = little letter, note
+> d and r
+דער = the (masculine)
+רעד! = talk!
+@dialogue
+A: וואָס איז דאָס? = What's this?
+B: אַ פֿיש. = A fish.
+A: און דאָס? = And this?
+B: ברויט מיט פּוטער! = Bread and butter!
+@mistakes
+ד read as r | d | Sharp corner.
+ם read as s | m | Square: final m.
+ן read as v or u | n | Long: final n.
+@exercises
+F מאַ___ (man) | ן | Final n.
+F היי___ (home) | ם | Final m.
+F האַר___ (heart) | ץ | Final ts.
+M Final f is: | ף / ך | 1 | The other one is kh.
+M Which letter has a gap? | ח / ה | 2 | h.
+T money | געלט | g, e, l, t.
+T head | קאָפּ | p at the end keeps its dot.
+B ברויט / פּוטער / מיט | ברויט מיט פּוטער | "bread and butter"
+@summary
+- Consonants mostly as in English.
+- Final forms: ם ן ך ף ץ.
+- Watch ד / ר, ס / ם, ה / ח.
+
+LESSON 3 | Vowel Letters and Diacritics | אַ, אָ, ע, י, ו, distinction of sound and letter, and syllable practice.
+@intro
+Yiddish did something clever: letters that Hebrew no longer needed became vowels. There are only five.
+@rules
+## a and o
+- Alef with a line under it: **אַ**, as in "father". Alef with a small T under it: **אָ**, as in "for".
+## e, i, u
+- ע is e as in "bed". י is i as in "sit" or "machine". ו is u as in "put".
+## Silent alef
+- No word begins with bare י or ו as a vowel; a silent א goes first: **איך** I, **און** and, **אין** in.
+D blocks א:silent | י:i | ך:final kh
+## y
+- Before a vowel, י is the consonant y: **יאָר** year.
+## Dots that separate
+- With a dot under it, י is always i: **ייִדיש**, where y and i meet.
+## In real life
+- Newspapers and signs often leave out the lines and dots. Our lessons always write them.
+@tables
+T Five vowels
+Letter | Sound | Example
+אַ | a | מאַן (man)
+אָ | o | יאָר (year)
+ע | e | בעטן (ask)
+י | i | טיש (table)
+ו | u | הונט (dog)
+@examples
+מאַן = man
+יאָר = year
+בעט = bed
+טיש = table
+הונט = dog
+איך = I
+אין = in
+און = and
+אַלט = old
+אָפֿן = open
+עסן = to eat
+יונג און אַלט = young and old
+@transform
+> Change the vowel
+בעט = bed
+באָד = bath
+> Silent alef
+ניט = not
+אין = in
+> More vowels, more words
+לאַנד = country
+לענדער = countries
+@dialogue
+A: ביסטו יונג? = Are you young?
+B: ניין, איך בין אַלט! = No, I'm old!
+A: ווי אַלט? = How old?
+B: פֿינף יאָר! = Five!
+@mistakes
+Reading silent א as a | silent | Only with a line under it is it a.
+אָ read as long a | o | The small T means o.
+Starting **איך** with י | איך with silent alef | A word can't start with vowel י.
+@exercises
+F י___ר (year) | אָ | With the small T.
+F ב___ט (bed) | ע | The letter ע.
+F ט___ש (table) | י | The letter י.
+M A silent letter is: | א / ע | 1 | Bare alef.
+M In יאָר the first letter is: | a vowel / a consonant | 2 | y before a vowel.
+T and | און | Silent alef first.
+T old | אַלט | a with its line.
+B אַלט / יונג / און | יונג און אַלט | "young and old"
+@summary
+- אַ a, אָ o, ע e, י i, ו u.
+- Bare א is silent; it stands before י and ו at the start.
+- י before a vowel is y.
+
+LESSON 4 | Digraphs and Diphthongs | ײ, ײַ, ױ, װ and their YIVO transliterations ey, ay, oy, v.
+@intro
+Pairs of letters make the sounds v, oy, ey and ay. Once you know these four, almost every word opens up.
+@rules
+## v
+- Two vovs: **וו**: **וואַסער** water, **וואָס** what.
+## oy
+- vov and yud: **אוי**: **ברויט** bread, **הויז** house.
+## ey and ay
+- Two yuds: **איי** as in "they": **שיין** beautiful. With a line under them: **אייַ** as in "my": **מייַן** my, **הייַנט** today.
+D blocks ש:sh | יי:ey | ן:final n
+## At the start: silent alef
+- **אויג** eye, **איי** egg, **אייַז** ice.
+## Three vovs?
+- v and then u: the u gets a dot: **וווּ** where.
+## One key or two
+- The pairs also exist as ready-made letters (װ ױ ײ). They mean the same.
+@tables
+T Four pairs
+Letters | Sound | Example
+וו | v | ווייַן (wine)
+וי | oy | הויז (house)
+יי | ey | טיי (tea)
+ייַ | ay | ווייַן (wine)
+@examples
+וואַסער = water
+וואָס = what
+וווּ = where
+ברויט = bread
+הויז = house
+טיי = tea
+שיין = beautiful
+מייַן = my
+הייַנט = today
+ווייַן = wine
+צוויי = two
+דרייַ = three
+@transform
+> ey and ay
+וויין! = cry!
+ווייַן = wine
+> One line changes the sound
+איין = one
+אייַן = in (as in "in here", part of a verb)
+> Number and thing
+הויז = house
+צוויי הייַזער = two houses
+@dialogue
+A: וווּ איז דער ווייַן? = Where's the wine?
+B: דאָ איז טיי. = Here's tea.
+A: און דער ווייַן? = And the wine?
+B: הייַנט איז נאָר דאָ וואַסער! = Today there's only water!
+@mistakes
+וו read as u-u | v | One consonant.
+יי read as y-y | ey | One vowel.
+ייַ read as ey | ay | The line makes it "my".
+@exercises
+F ___אַסער (water) | וו | Two vovs.
+F בר___ט (bread) | וי | vov, yud.
+F ש___ן (beautiful) | יי | No line.
+F מ___ן (my) | ייַ | With a line.
+M ווייַן is: | wine / cry! | 1 | **ay** as in "my".
+M וווּ means: | what / where | 2 | v and u.
+T house | הויז | oy.
+T today | הייַנט | ay.
+B מייַן / איז / וווּ / טיי | וווּ איז מייַן טיי? | "Where's my tea?"
+@summary
+- וו v, וי oy, יי ey, ייַ ay.
+- At the start a silent alef goes in front.
+- וווּ: the u has a dot.
+
+LESSON 5 | More Consonant Sounds | כ/ך, ח, ש, צ, טש, דזש, זש and פ/פֿ; compare kh, sh, ts, tsh, dzh, zh.
+@intro
+The hissing and scraping sounds: kh, sh, ts, tsh, zh, dzh. English has all but the first.
+@rules
+## kh: כ and ח
+- As in "Bach": **בוך**, **לאַכן** laugh. The letter ח has the same sound, but only in Hebrew words: **חבֿר《khaver》** friend.
+D mouth back of the tongue:raised | air:scrapes through | voice:off
+## sh, ts
+- **ש**: **שול** school, synagogue. **ץ**: **צייַט** time, also at the start of a word!
+## Built from two or three letters
+- **טש** as in "church": **מענטש** person. **זש** as in "pleasure": **זשורנאַל** magazine. **דזש** as in "jazz": **דזשעז**.
+## p and f
+- Same letter: dot = p, bar = f.
+## ng
+- **זינגען** sing, **לאַנג** long: as in English "finger, long".
+@tables
+T Sounds and letters
+Sound | Letters | Example
+kh | כ ך | נאַכט (night)
+sh | ש | שוין (already)
+ts | צ ץ | צען (ten)
+tsh | טש | טשייַניק (teapot)
+zh | זש | זשורנאַל (magazine)
+dzh | דזש | דזשעז (jazz)
+@examples
+לאַכן = to laugh
+נאַכט = night
+חבֿר《khaver》 = friend
+שול = school, synagogue
+צייַט = time
+צען = ten
+מענטש = person, decent human being
+טשייַניק = teapot
+זשורנאַל = magazine
+דזשעז = jazz
+פֿיש = fish
+אַ מענטש לאַכט. = A person laughs.
+@transform
+> s, sh, ts
+זאָל = shall
+שוין = already
+צאָל! = pay!
+> p and f
+פּוטער = butter
+פֿוטער = fur
+@dialogue
+A: האָסט צייַט? = Do you have time?
+B: פֿאַר וואָס? = What for?
+A: פֿאַר אַ גלאָז טיי. = For a glass of tea.
+B: פֿאַר טיי האָב איך תּמיד《tomid》 צייַט! = For tea I always have time!
+@mistakes
+kh like k | scrape at the back | **בוך**, not "buk".
+**צען** like "sen" | ts | As in "cats".
+ח in a German-type word | כ | ח only in Hebrew words.
+@exercises
+F נאַ___ט (night) | כ | As in "Bach".
+F ___ייַט (time) | צ | One letter.
+F מענ___ (person) | טש | Two letters.
+F ___ול (school) | ש | One letter.
+M ח appears in: | words from Hebrew / all words | 1 | Elsewhere כ.
+M פּוטער with a bar instead of a dot becomes: | fur / water | 1 | f.
+T ten | צען | ts at the start.
+T friend | חבֿר《khaver》 | From Hebrew.
+B צייַט / האָסט / פֿאַר / טיי | האָסט צייַט פֿאַר טיי? | "Do you have time for tea?"
+@summary
+- kh כ / ח, sh ש, ts צ.
+- tsh, zh, dzh are written with two or three letters.
+- Dot p, bar f.
+
+LESSON 6 | Stress and Syllables | Stress position, reduced vowels and pronunciation of frequent words.
+@intro
+Where is the beat? In homely words near the start, in Hebrew words on the last syllable but one.
+@rules
+## Usual words
+- The root carries the stress: **אַרבעט** work: AR-bet; **קומען**: KU-men.
+## Weak beginnings
+- **ge-, be-, far-, der-, tse-, ant-** are never stressed: **געקומען**: ge-KU-men, **פֿאַרשטיין**: far-SHTEYN.
+## Little words in front of verbs are stressed
+- **אויפֿשטיין** get up: OYF-shteyn (lesson 32).
+## Hebrew words
+- Last but one: **חבֿר《khaver》**: KHA-ver; the plural moves: **חבֿרים《khaveyrim》**: kha-VEY-rim. In Israel the end is stressed; in Yiddish it isn't.
+D blocks חבֿ:kha- | רים:vey-rim, plural
+## Weak e
+- In endings it is short: **מאַמע**. In **-n, -l** there's hardly a vowel: **לערנען, עפּל**.
+## International words
+- Often near the end: **סטודענט**: stu-DENT.
+@tables
+T Where is the beat?
+Kind | Example | Stress
+usual | אַרבעטער (worker) | first
+weak beginning | פֿאַרשטיין (understand) | second
+Hebrew | משפּחה《mishpokhe》 (family) | last but one
+international | טעלעפֿאָן (telephone) | last
+@examples
+אַרבעט = work
+קומען = to come
+געקומען = come (past)
+פֿאַרשטיין = to understand
+מאַמע = mother
+עפּל = apple
+חבֿר《khaver》 = friend
+חבֿרים《khaveyrim》 = friends
+משפּחה《mishpokhe》 = family
+סטודענט = student
+טעלעפֿאָן = telephone
+איך פֿאַרשטיי. = I understand.
+@transform
+> The beat stays on the root
+קומען = to come
+געקומען = come (past)
+> In Hebrew words it moves
+חבֿר《khaver》 = friend
+חבֿרים《khaveyrim》 = friends
+@dialogue
+A: פֿאַרשטייסטו? = Do you understand?
+B: איך פֿאַרשטיי אַ ביסל. = I understand a little.
+A: ווער איז דאָס? = Who's that?
+B: מייַן משפּחה《mishpokhe》. זיי רעדן אַלע צוזאַמען! = My family. They all talk at once!
+@mistakes
+**שבת《shabes》** stressed at the end | SHA-bes | Yiddish, not Israeli Hebrew.
+**פֿאַרשטיין** stressed on far- | on shteyn | Weak beginning.
+**מאַמע** with a long final e | short | Weak ending.
+@exercises
+F ___קומען (come, past) | גע | Weak beginning.
+F פֿאַר___ (to understand) | שטיין | The stressed part.
+M In חבֿר《khaver》 the stress is on: | the first syllable / the last syllable | 1 | Last but one.
+M Which beginning is never stressed? | far- / oyf- | 1 | **oyf-** is stressed.
+T apple | עפּל | No vowel before l.
+T I understand. | איך פֿאַרשטיי. | **far-** is weak.
+B איך / ייִדיש / פֿאַרשטיי / ביסל / אַ | איך פֿאַרשטיי אַ ביסל ייִדיש. | "I understand a little Yiddish."
+@summary
+- Beat on the root; **ge-, be-, far-, der-, tse-** are weak.
+- Hebrew words: last but one.
+- Endings are short.
+
+LESSON 7 | Hebrew-Aramaic-origin Words | Historical spellings, learned readings, common vocabulary and irregularities.
+@intro
+Perhaps one word in ten or more comes from Hebrew or Aramaic: friend, family, truth, luck, maybe. They look different from how they sound, so each one gets its reading here.
+@rules
+## No vowels written
+- **אמת《emes》** truth is written with three letters. Learn picture and sound together.
+## Letters you see mainly here
+- ח kh, כּ k, ת s, תּ t, שׂ s, בֿ v: **תּורה《toyre》** Torah, **שׂמחה《simkhe》** joy, **גנבֿ《ganef》** thief.
+## Not only holy words
+- **אפֿשר《efsher》** maybe, **תּמיד《tomid》** always, **משפּחה《mishpokhe》** family, **חוצפּה《khutspe》** cheek, **מעשׂה《mayse》** story.
+D blocks משפּחה:written m-sh-p-kh-h | mishpokhe:spoken
+## Yiddish sound, not Israeli
+- **שבת《shabes》**, not "shabbat"; **תּורה《toyre》**, not "tora".
+## Yiddish endings
+- They join in: **חבֿרטע《khaverte》** girl friend, a **-te** on a Hebrew root.
+## Spelling in the Soviet Union
+- Books printed there spelled these words by sound too. You may meet them.
+@tables
+T Everyday Hebrew words
+Yiddish | English
+אמת《emes》 | truth
+מזל《mazl》 | luck
+חבֿר《khaver》 | friend
+אפֿשר《efsher》 | maybe
+תּמיד《tomid》 | always
+שׂמחה《simkhe》 | joy, celebration
+@examples
+שבת《shabes》 = Sabbath
+יום־טובֿ《yontev》 = holiday
+אמת《emes》 = truth
+מזל־טובֿ《mazl-tov》! = Congratulations!
+משפּחה《mishpokhe》 = family
+חבֿר《khaver》 = friend
+חבֿרטע《khaverte》 = friend (a woman)
+מעשׂה《mayse》 = story
+אפֿשר《efsher》 מאָרגן = maybe tomorrow
+דאָס איז אמת《emes》. = That's true.
+חוצפּה《khutspe》 = cheek, nerve
+אַ גוטער חבֿר《khaver》 = a good friend
+@transform
+> Statement and question
+דאָס איז אמת《emes》. = That's true.
+איז דאָס אמת《emes》? = Is that true?
+> Add a Yiddish ending
+חבֿר《khaver》 = friend
+חבֿרטע《khaverte》 = friend (a woman)
+@dialogue
+A: איז דאָס אמת《emes》? = Is that true?
+B: אפֿשר《efsher》. = Maybe.
+A: עס איז אַ שיינע מעשׂה《mayse》! = It's a nice story!
+B: אַ מעשׂה《mayse》 איז ניט תּמיד《tomid》 אמת《emes》. = A story isn't always true.
+@mistakes
+Reading שבת letter by letter | שבת《shabes》 | Learn it whole.
+"shabbat" in Yiddish | שבת《shabes》 | Yiddish sound.
+Spelling **תּמיד《tomid》** by ear | its old spelling | Hebrew words keep it.
+@exercises
+M The word אמת is read: | emes / amt | 1 | Truth.
+M ת without a dot sounds like: | t / s | 2 | **שבת《shabes》**.
+M מזל《mazl》 means: | luck / table | 1 | As in **מזל־טובֿ《mazl-tov》**.
+F ___ מאָרגן (maybe tomorrow) | אפֿשר《efsher》 | From Hebrew.
+T truth | אמת《emes》 | Three letters.
+T family | משפּחה《mishpokhe》 | Last but one stressed.
+B איז / מעשׂה《mayse》 / דאָס / אַ / שיינע | דאָס איז אַ שיינע מעשׂה《mayse》. | "That's a nice story."
+@summary
+- Hebrew-Aramaic words keep their old spelling: learn picture and sound.
+- ת s, תּ t, ח kh, שׂ s, בֿ v.
+- Yiddish pronunciation: **שבת《shabes》, תּורה《toyre》**.
+
+LESSON 8 | Standard and Regional Pronunciation | YIVO standard as a reference; Litvish, Poylish/Galitsyaner and contemporary Hasidic differences.
+@intro
+Ask two speakers for bread and you may hear two vowels. The spelling is shared; the music is not.
+@rules
+## The standard here
+- YIVO pronunciation, used in courses. Nobody's grandmother spoke exactly like that, and that's fine.
+## Litvish (Lithuania, Belarus, Latvia)
+- **oy** in Hebrew and many other words becomes **ey**: **תּורה《toyre》** sounds "teyre". Many speakers use no neuter gender.
+## Poylish and Galitsyaner (Poland, Galicia, Hungary)
+- **u** becomes **i**: **גוט** sounds "git". **ey** becomes **ay**: **שיין** sounds "shayn". **o** often becomes **u**: **טאָג** sounds "tug".
+D slots גוט:written | gut:standard, Litvish | git:Poylish
+## Hasidic Yiddish today
+- The largest group of speakers, in New York, London, Antwerp, Israel. Mostly close to the Poylish sound, with English or Hebrew loans and simpler case endings.
+## All of them are Yiddish
+- Choose one for speaking, understand them all.
+@tables
+T One word, three sounds
+Written | Standard | Litvish | Poylish
+גוט (good) | gut | gut | git
+שיין (beautiful) | sheyn | sheyn | shayn
+תּורה《toyre》 (Torah) | toyre | teyre | toyre
+טאָג (day) | tog | tog | tug
+@examples
+גוט = good (standard gut, Poylish "git")
+שיין = beautiful (Poylish "shayn")
+תּורה《toyre》 = Torah (Litvish "teyre")
+טאָג = day (Poylish "tug")
+מייַן = my (Poylish has a long "a")
+ברויט = bread (Litvish "breyt")
+דו = you (Poylish "di")
+וווּ וווינסטו? = Where do you live?
+איך קום פֿון ווילנע《Vilne》. = I come from Vilnius.
+זי קומט פֿון וואַרשע《Varshe》. = She comes from Warsaw.
+אַלע רעדן ייִדיש. = They all speak Yiddish.
+@transform
+> One spelling, listen for the vowel
+אַ גוטן טאָג! = Good day!
+אַ גוט יאָר! = A good year! (answer to a greeting)
+> Where from?
+איך קום פֿון ווילנע《Vilne》. = I come from Vilnius.
+פֿון וואַנען קומסטו? = Where do you come from?
+@dialogue
+A: פֿון וואַנען קומסטו? = Where do you come from?
+B: פֿון וואַרשע《Varshe》. און דו? = From Warsaw. And you?
+A: פֿון ווילנע《Vilne》. = From Vilnius.
+B: אַהאַ! מיר שרייַבן די זעלבע ווערטער, אָבער מיר זאָגן זיי אַנדערש. = Aha! We write the same words but say them differently.
+@mistakes
+"git" is wrong | it's Poylish | Regional, not a mistake.
+Only YIVO is real Yiddish | one standard among living varieties | Good for learning.
+Mixing all sounds in one sentence | choose one accent | Easier to follow.
+@exercises
+M גוט pronounced "git" is: | a mistake / Poylish | 2 | A large region.
+M תּורה《toyre》 pronounced "teyre" is: | Litvish / Hasidic only | 1 | The north.
+M Most speakers today are: | Hasidic / Litvish professors | 1 | Big communities.
+F פֿון וואַנען ___? (do you come) | קומסטו | Verb and "you" in one word.
+T I come from London. | איך קום פֿון לאָנדאָן《London》. | **פֿון**.
+T beautiful | שיין | Poylish "shayn".
+B פֿון / פּוילן《Poyln》 / קומט / אין / אַ / זי / שטאָט | זי קומט פֿון אַ שטאָט אין פּוילן《Poyln》. | "She comes from a town in Poland."
+@summary
+- One spelling, several sounds.
+- Litvish **oy** to **ey**; Poylish **u** to **i**, **ey** to **ay**.
+- Hasidic Yiddish is the most spoken today.
+
+LESSON 9 | Reading and Writing Practice | Frequent words, short sentences, handwritten/printed forms and RTL typing.
+@intro
+Time to read real sentences. Cover the Latin letters, read aloud, then check. A short look at handwriting and typing, and a review of Part 1.
+@rules
+## Little words you will see everywhere
+- **און** and, **איז** is, **דאָס** this, the, **ניט** not, **אין** in, **מיט** with, **פֿאַר** for, **אַ** a, **אַן** an (before a vowel).
+## Read in blocks
+D blocks איך:ikh, I | בין:bin, am | אַ:a | סטודענט:student
+## Handwriting
+- Written letters look different from print: alef is like a c with a line, sh like a loop. Learn print first.
+## Typing
+- Phones have a Yiddish or Hebrew keyboard; keep a finger on a letter for the version with lines and dots. The text flows from the right by itself, and the cursor moves left.
+## Punctuation
+- Same signs as English. Speech marks often start low: „…“, and the closing ones stand high.
+## Review
+- Final forms, five vowels, four pairs, Hebrew words.
+@tables
+T Little words
+Yiddish | English
+און | and
+איז | is
+ניט | not
+מיט | with
+פֿאַר | for
+אויך | also
+@examples
+דאָס איז אַ בוך. = This is a book.
+דער טיש איז אַלט. = The table is old.
+איך טרינק טיי. = I'm drinking tea.
+די מאַמע איז אין שטוב. = Mum is at home.
+דאָס ברויט איז פֿריש. = The bread is fresh.
+וווּ איז דער שליסל? = Where's the key?
+דער חבֿר《khaver》 קומט הייַנט. = The friend is coming today.
+מיר לערנען ייִדיש. = We're learning Yiddish.
+עס איז שפּעט. = It's late.
+גוט שבת《shabes》! = Good Sabbath!
+די נאַכט איז לאַנג. = The night is long.
+איך האָב אַן עפּל. = I have an apple.
+@transform
+> Build a sentence
+טיי = tea
+טיי מיט מילך = tea with milk
+איך טרינק טיי מיט מילך. = I'm drinking tea with milk.
+> Not
+עס איז שפּעט. = It's late.
+עס איז ניט שפּעט. = It isn't late.
+@dialogue
+A: וואָס לייענסטו? = What are you reading?
+B: אַ בוך אויף ייִדיש. = A book in Yiddish.
+A: פֿאַרשטייסטו אַלעס? = Do you understand everything?
+B: ניין, אָבער די בילדער זייַנען שיין! = No, but the pictures are beautiful!
+@mistakes
+אַ עפּל | אַן עפּל | Before a vowel **אַן**.
+Final letters in the middle of a word | only at the end | ם ן ך ף ץ.
+Reading word by word from the left | from the right | Also in short lines.
+@exercises
+F דאָס ___ אַ בוך. | איז | Is.
+F איך טרינק טיי ___ מילך. | מיט | With.
+F איך האָב ___ עפּל. | אַן | Before a vowel.
+M ייַ sounds like: | ay / ey | 1 | With the line.
+M Final m is: | ס / ם | 2 | Square.
+M שבת is read: | shabes / shbt | 1 | A Hebrew word.
+T The table is old. | דער טיש איז אַלט. | Four words.
+T It isn't late. | עס איז ניט שפּעט. | **ניט** after the verb.
+B אין / שטוב / די / מאַמע / איז | די מאַמע איז אין שטוב. | "Mum is at home."
+R איך הייס דינע《Dine》. איך וווין אין אַ גרויסער שטאָט. איך לערן ייִדיש און איך טרינק טיי. | My name is Dina. I live in a big city. I'm learning Yiddish and drinking tea. | Everything you can read by now.
+@summary
+- Read aloud, from the right, a little every day.
+- Little words: **און איז ניט מיט פֿאַר אויך**.
+- Review: final forms, vowels, pairs, Hebrew words.
