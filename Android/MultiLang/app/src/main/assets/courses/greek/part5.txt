@@ -1,0 +1,645 @@
+PART 5 | Objects, Clitics and Reflexives | Intermediate
+
+LESSON 57 | Direct Object Clitics | Με, σε, τον, τη(ν), το, μας, σας, τους, τις, τα; noun replacement and gender agreement.
+@intro
+**Το βλέπω** (I see it): short object pronouns, called clitics, stand right before the verb. They never carry stress.
+@rules
+## The forms
+- **με** me, **σε** you, **τον** him, **τη(ν)** her, **το** it, **μας** us, **σας** you, **τους** them (men), **τις** them (women), **τα** them (neuter).
+D slots Τον:object | βλέπω:verb
+## Gender of things
+- **ο καφές: τον πίνω; η πόρτα: την ανοίγω; το βιβλίο: το διαβάζω**.
+## Position
+- Before the verb, after **δεν, θα, να**: **Δεν τον ξέρω. Θα το πάρω. Θέλω να σε δω.** With the perfect before **έχω**: **Το έχω δει.** After commands: **Πάρε το!** (lesson 61)
+## People and places
+- "There" and "it" with a verb of place: nothing or **εκεί**.
+## They in speech
+- **τις** or **τες** after a command: **πάρ' τες**.
+@tables
+T Object pronouns
+Person | Singular | Plural
+1st | με | μας
+2nd | σε | σας
+3rd masculine | τον | τους
+3rd feminine | τη(ν) | τις
+3rd neuter | το | τα
+@examples
+Το βλέπω. = I see him. (the boy, a neuter word)
+Τον ξέρω καλά. = I know him well.
+Σε αγαπάω. = I love you.
+Με ακούς; = Can you hear me?
+Την περιμένω. = I'm waiting for her.
+Τα κλειδιά; Δεν τα έχω. = The keys? I don't have them.
+Θα το πάρω. = I'll take it.
+Θέλω να σας γνωρίσω. = I'd like to get to know you. (formal)
+Δεν τους θυμάμαι. = I don't remember them.
+Την ταινία την έχω δει. = I've seen that film.
+Μας κάλεσαν στο πάρτι. = They invited us to the party.
+Τις ελιές τις αγόρασα στην αγορά. = I bought the olives at the market.
+@transform
+> Noun to pronoun
+Διαβάζω το βιβλίο. = I'm reading the book.
+Το διαβάζω. = I'm reading it.
+> Through the tenses
+Τον βλέπω. = I see him.
+Τον είδα. = I saw him.
+Θα τον δω. = I'll see him.
+Θέλω να τον δω. = I want to see him.
+> Negative, question
+Με θυμάσαι. = You remember me.
+Δεν με θυμάσαι. = You don't remember me.
+Με θυμάσαι; = Do you remember me?
+@dialogue
+A: Είδες τη Μαρία; = Have you seen Maria?
+B: Ναι, την είδα το πρωί. = Yes, I saw her this morning.
+A: Και τον Νίκο; = And Nikos?
+B: Δεν τον είδα, αλλά με πήρε τηλέφωνο. = I haven't seen him, but he phoned me.
+@mistakes
+Βλέπω τον. | Τον βλέπω. | Before the verb.
+Τον καφέ; Το πίνω. | Τον καφέ; Τον πίνω. | **ο καφές** is "he".
+Θα πάρω το. | Θα το πάρω. | Between **θα** and the verb.
+@exercises
+F Το τρένο; ___ βλέπω! | Το | Neuter.
+F Τη Μαρία ___ ξέρω. | την | Before **ξ** with **ν**.
+F Τους φίλους μου ___ αγαπάω. | τους | Masculine plural.
+F ___ ακούς; (me) | Με | First person.
+F Θα ___ πάρω αύριο. (you, informal) | σε | "I'll call you."
+M "Την ανοίγω" can refer to: | το παράθυρο / η πόρτα / ο φάκελος | 2 | Feminine.
+T I know him. | Τον ξέρω. | Before the verb.
+T I'll take it. (neuter) | Θα το πάρω. | After **θα**.
+B ξέρω / δεν / τους | Δεν τους ξέρω. | "I don't know them."
+@summary
+- **με, σε, τον, τη(ν), το, μας, σας, τους, τις, τα**.
+- Right before the verb, after **δεν, θα, να**.
+- Gender of the noun decides: **τον πίνω** (coffee).
+
+LESSON 58 | Indirect Object Clitics | Μου, σου, του, της, μας, σας, τους; genitive forms and alternative σε-phrases.
+@intro
+"To me, to him": **μου, του**. They look like the possessives and stand before the verb: **Μου δίνει** (she gives me).
+@rules
+## The forms
+- **μου, σου, του, της, του, μας, σας, τους**.
+D slots Του:to him | δίνω:I give | το βιβλίο:thing
+## Verbs with a receiver
+- **δίνω** give, **λέω** tell, **γράφω** write, **στέλνω** send, **δείχνω** show, **φέρνω** bring, **αγοράζω** buy, **τηλεφωνώ** phone.
+## With a noun: σε
+- **Δίνω το βιβλίο στον Νίκο. Του δίνω το βιβλίο.** In careful style also genitive: **Δίνω του Νίκου το βιβλίο** (above all with **του... του Νίκου** together, lesson 62).
+## Like
+- **Μου αρέσει** (it pleases me): **Σου αρέσει η Ελλάδα; Μου αρέσουν τα νησιά** (plural).
+## Feelings and body
+- **Μου λείπεις** I miss you, **Μου φαίνεται** it seems to me, **Με πονάει το κεφάλι** (accusative!) or **Πονάει το κεφάλι μου**.
+## Northern Greece
+- In Thessaloniki you hear **με δίνει, σε λέω** for **μου, σου**. Regional, not wrong there.
+@tables
+T Indirect pronouns
+Person | Singular | Plural
+1st | μου | μας
+2nd | σου | σας
+3rd masculine, neuter | του | τους
+3rd feminine | της | τους
+@examples
+Του δίνω το βιβλίο. = I give him the book.
+Μου δίνεις το αλάτι; = Can you pass me the salt?
+Της έγραψα ένα γράμμα. = I wrote her a letter.
+Τι σου είπε; = What did he tell you?
+Μου αρέσει η μουσική. = I like music.
+Μας αρέσουν τα νησιά. = We like the islands.
+Μου λείπεις. = I miss you.
+Θα σας δείξω το δωμάτιο. = I'll show you the room. (formal)
+Τους έστειλα φωτογραφίες. = I sent them photos.
+Δεν μου είπες τίποτα. = You didn't tell me anything.
+Έδωσα τα κλειδιά στη Μαρία. = I gave the keys to Maria.
+Σου αγόρασα κάτι. = I bought you something.
+@transform
+> Noun to pronoun
+Δίνω το βιβλίο στον Νίκο. = I give the book to Nikos.
+Του δίνω το βιβλίο. = I give him the book.
+> One thing, several things
+Μου αρέσει το νησί. = I like the island.
+Μου αρέσουν τα νησιά. = I like the islands.
+> Love and like
+Αγαπάω τη θάλασσα. = I love the sea.
+Μου αρέσει η θάλασσα. = I like the sea.
+@dialogue
+A: Σου αρέσει το φαγητό; = Do you like the food?
+B: Μου αρέσει πάρα πολύ! = I like it very much!
+A: Να σου φέρω κι άλλο; = Shall I bring you some more?
+B: Ναι! Και μου δίνεις λίγο ψωμί; = Yes! And can you pass me some bread?
+@mistakes
+Αρέσω τη μουσική. | Μου αρέσει η μουσική. | The music is the subject.
+Τον δίνω το βιβλίο. | Του δίνω το βιβλίο. | Receiver: **του** (in the standard language).
+Μου αρέσει τα νησιά. | Μου αρέσουν τα νησιά. | Plural.
+@exercises
+F ___ δίνω ένα δώρο. (her) | Της | Feminine.
+F ___ αρέσει η Αθήνα; (you, informal) | Σου | It pleases you.
+F ___ έστειλα ένα μήνυμα. (them) | Τους | Plural.
+F Μου αρέσ___ τα γλυκά. | ουν | Plural subject.
+F Έδωσα το βιβλίο ___ Νίκο. | στον | With a noun: **σε**.
+M "Μου λείπεις" means: | you miss me / I miss you / you leave me | 2 | "You are missing to me."
+T I like music. | Μου αρέσει η μουσική. | With article.
+T I wrote him a letter. | Του έγραψα ένα γράμμα. | **του**.
+B τίποτα / δεν / είπες / μου | Δεν μου είπες τίποτα. | "You didn't tell me anything."
+@summary
+- **μου, σου, του, της, μας, σας, τους** before the verb.
+- With a noun: **σε**: **στον Νίκο**.
+- **Μου αρέσει / αρέσουν; μου λείπεις; μου φαίνεται**.
+
+LESSON 59 | Stressed Object Pronouns | Εμένα, εσένα, αυτόν/αυτήν/αυτό, εμάς, εσάς; emphatic and prepositional use.
+@intro
+After a preposition, alone, or with stress, you need the strong forms: **για μένα, εσένα θέλω**.
+@rules
+## The forms
+- **(ε)μένα** me, **(ε)σένα** you, **αυτόν, αυτή(ν), αυτό, εμάς, εσάς, αυτούς, αυτές, αυτά**.
+## After prepositions
+- **για μένα, με σένα, από αυτόν, χωρίς εμάς, σε μένα**.
+## Alone
+- **Ποιον θέλεις; – Εσένα!**
+## For emphasis: both forms
+- **Εμένα με λένε Άννα** (MY name is Anna). **Εσένα σου αρέσει;** (Do YOU like it?) The short pronoun stays.
+## With μαζί
+- **μαζί μου** or **μαζί με μένα**.
+## Than me
+- **πιο ψηλός από μένα**.
+@tables
+T Strong and weak
+Strong | Weak, object | Weak, "to"
+εμένα | με | μου
+εσένα | σε | σου
+αυτόν | τον | του
+αυτήν | την | της
+εμάς | μας | μας
+εσάς | σας | σας
+αυτούς | τους | τους
+@examples
+Αυτό είναι για σένα. = This is for you.
+Εμένα με λένε Νίκο. = My name is Nikos. (and yours?)
+Εσένα σου αρέσει; = Do YOU like it?
+Δεν πάω χωρίς αυτήν. = I'm not going without her.
+Είναι πιο ψηλός από μένα. = He's taller than me.
+Εσένα θέλει, όχι εμένα. = It's you he wants, not me.
+Έλα με εμάς! = Come with us!
+Μίλησε σε μένα! = Talk to me!
+Και σε σας! = And to you too! (reply to a wish, formal)
+Ποιον ψάχνεις; Αυτόν! = Who are you looking for? Him!
+Για αυτούς όλα είναι εύκολα. = For them everything is easy.
+Εμάς δεν μας κάλεσαν. = WE weren't invited.
+@transform
+> Plain and emphatic
+Μου αρέσει. = I like it.
+Εμένα μου αρέσει. = I do like it. / As for me, I like it.
+> After a preposition
+Σε περιμένω. = I'm waiting for you.
+Ήρθα για σένα. = I came for you.
+> Contrast
+Τον ξέρω. = I know him.
+Αυτόν τον ξέρω, αυτήν όχι. = I know him, but not her.
+@dialogue
+A: Εμένα μου αρέσει το βουνό. Εσένα; = I like the mountains. And you?
+B: Εμένα η θάλασσα! = I like the sea!
+A: Και του άντρα σου; = And your husband?
+B: Αυτού του αρέσει ο καναπές! = He likes the sofa!
+@mistakes
+για με | για μένα | After a preposition: strong form.
+Εμένα λένε Άννα. | Εμένα με λένε Άννα. | The short form stays.
+με εγώ | με μένα | Not the subject form.
+@exercises
+F Το δώρο είναι για ___. (me) | μένα | Strong.
+F Εσένα πώς ___ λένε; | σε | Both forms.
+F Δεν μπορώ χωρίς ___. (you, informal) | εσένα | Or **σένα**.
+F Είναι μικρότερη από ___. (him) | αυτόν | After **από**.
+F Εμάς ___ αρέσει ο χορός. | μας | Both forms.
+M "Εσένα θέλω!" means: | I want you! / you want me! / I want it! | 1 | Stressed object.
+T This is for you. (formal) | Αυτό είναι για εσάς. | Or **για σας**.
+T He's taller than me. | Είναι πιο ψηλός από μένα. | Strong form.
+B Νίκο / με / εμένα / λένε | Εμένα με λένε Νίκο. | "My name is Nikos."
+@summary
+- **εμένα, εσένα, αυτόν, αυτήν, εμάς, εσάς, αυτούς**.
+- After prepositions, alone, for contrast.
+- Emphasis: strong **and** short form: **Εμένα μου αρέσει.**
+
+LESSON 60 | Combined Object Pronouns | Του το, μου το, της τα, σου τη; genitive before accusative in standard preverbal clusters.
+@intro
+Two pronouns together: first the person, then the thing: **Του το δίνω** (I give it to him).
+@rules
+## Order
+D slots Του:to him | το:it | δίνω:I give
+- Person (**μου, σου, του, της, μας, σας, τους**) + thing (**τον, τη(ν), το, τους, τις, τα**).
+## With δεν, θα, να, έχω
+- **Δεν του το δίνω. Θα σου το πω. Θέλω να της τα δείξω. Σου το έχω πει.**
+## The thing is always "he, she, it, they"
+- With **με, σε** as a direct object use a strong form: **Με σύστησε σε αυτόν** (He introduced me to him).
+## After a command
+- **Δώσε μού το! Πες του το!** The first pronoun gets an accent if two follow a word stressed on the second syllable from the end.
+## Short forms in speech
+- **σου το: σ' το; δώσ' μου το**.
+@tables
+T Pairs
+Person | it (το) | them (τα)
+to me | μου το | μου τα
+to you | σου το | σου τα
+to him | του το | του τα
+to her | της το | της τα
+to us | μας το | μας τα
+to them | τους το | τους τα
+@examples
+Του το δίνω. = I give it to him.
+Μου το είπε η Άννα. = Anna told me.
+Θα σου το εξηγήσω. = I'll explain it to you.
+Δεν μας το είπαν. = They didn't tell us.
+Της τα έδειξα. = I showed them to her.
+Σας το στέλνω σήμερα. = I'll send it to you today. (formal)
+Δώσε μού το! = Give it to me!
+Τους το έχουμε πει. = We've told them.
+Μου τη σύστησε ο Νίκος. = Nikos introduced her to me.
+Θέλω να σου το χαρίσω. = I want to give it to you as a present.
+Ποιος σου το έδωσε; = Who gave it to you?
+Θα του το δώσω. = I will give it to him.
+@transform
+> Step by step
+Δίνω το βιβλίο στον Νίκο. = I give the book to Nikos.
+Του δίνω το βιβλίο. = I give him the book.
+Του το δίνω. = I give it to him.
+> Through the tenses
+Του το δίνω. = I give it to him.
+Του το έδωσα. = I gave it to him.
+Θα του το δώσω. = I will give it to him.
+> Not
+Σου το είπα. = I told you.
+Δεν σου το είπα. = I didn't tell you.
+@dialogue
+A: Έδωσες στη Μαρία τα κλειδιά; = Did you give Maria the keys?
+B: Ναι, της τα έδωσα χθες. = Yes, I gave them to her yesterday.
+A: Και το μήνυμα; = And the message?
+B: Θα της το πω απόψε. = I'll tell her tonight.
+@mistakes
+Το του δίνω. | Του το δίνω. | Person first.
+Του δίνω το. | Του το δίνω. | Both before the verb.
+Θα πω σου το. | Θα σου το πω. | After **θα**.
+@exercises
+F Το βιβλίο; ___ το έδωσα. (to her) | Της | Person first.
+F Τα λεφτά; Σου ___ έδωσα. | τα | Neuter plural.
+F Θα ___ το πω. (to you, informal) | σου | Before the thing.
+F Την αλήθεια; Δεν μου ___ είπε. | την | Feminine.
+F Δώσε μου ___! (it) | το | After the command.
+M "Μας το είπαν" means: | we told them / they told us | 2 | **μας** "to us".
+T I gave it to him. (neuter) | Του το έδωσα. | Aorist.
+T I'll explain it to you. (informal) | Θα σου το εξηγήσω. | **θα** + both.
+B είπε / μου / Άννα / το / η | Μου το είπε η Άννα. | "Anna told me."
+@summary
+- Person + thing + verb: **του το δίνω**.
+- After **δεν, θα, να**; before **έχω**.
+- Commands: **δώσε μού το**.
+
+LESSON 61 | Clitic Placement | Before finite verb, after affirmative imperative and relevant nonfinite/participle constructions; negative commands differ.
+@intro
+Before or after? One rule covers nearly everything: with a verb that has a person, before; with a command or an **-οντας** form, after.
+@rules
+## Before
+- Present, past, future, after **να, ας, μην**: **Το ξέρω. Θα το κάνω. Να το κάνεις! Μην το κάνεις!**
+## After
+- Command: **Κάν' το! Πες μου! Άνοιξέ την!** **-οντας**: **βλέποντάς τον** (seeing him).
+D slots Μην το:pronoun before | πάρεις:"don't take it"
+D slots Πάρ':command | το:pronoun after
+## A second accent
+- If the verb is stressed on the third syllable from the end: **άνοιξέ το, κοίταξέ με**.
+## Nothing in between
+- The pronoun touches the verb: not **Το εγώ ξέρω**.
+## Two verbs
+- With the verb it belongs to: **Θέλω να το δω** (not **Το θέλω να δω**).
+## Στο + pronoun
+- **Να το!** There it is! **Να τη!** There she is!
+@tables
+T Do it, don't do it
+Command | Negative | English
+Πάρ' το! | Μην το πάρεις! | take it
+Πες μου! | Μη μου πεις! | tell me
+Κοίταξέ με! | Μη με κοιτάς! | look at me
+Δώσε της το! | Μην της το δώσεις! | give it to her
+@examples
+Άνοιξέ το! = Open it!
+Μην το ανοίγεις! = Don't open it!
+Πες μου κάτι. = Tell me something.
+Μη μου πεις! = You don't say!
+Θέλω να τον γνωρίσω. = I want to meet him.
+Ας το δοκιμάσουμε. = Let's try it.
+Περίμενέ με! = Wait for me!
+Φέρτε μας δύο μπίρες. = Bring us two beers. (formal)
+Βλέποντάς τον, γέλασα. = Seeing him, I laughed.
+Να τος ο Γιώργος! = There's Yorgos!
+Πρέπει να σας το πω. = I must tell you. (formal)
+Μην τους ξυπνήσεις. = Don't wake them.
+@transform
+> Statement, command, prohibition
+Το παίρνεις. = You take it.
+Πάρ' το! = Take it!
+Μην το πάρεις! = Don't take it!
+> With να
+Τη βλέπω. = I see her.
+Θέλω να τη δω. = I want to see her.
+> Two pronouns
+Μου το δείχνεις. = You show it to me.
+Δείξε μού το! = Show it to me!
+Μη μου το δείξεις! = Don't show it to me!
+@dialogue
+A: Να ανοίξω το δώρο; = Shall I open the present?
+B: Άνοιξέ το! = Open it!
+A: Τι είναι; Πες μου! = What is it? Tell me!
+B: Μην το κουνάς, θα σπάσει! = Don't shake it, it'll break!
+@mistakes
+Το πάρε! | Πάρε το! | After the command.
+Μην πάρε το! | Μην το πάρεις! | "Don't": before.
+Το θέλω να δω. (want to see it) | Θέλω να το δω. | With its own verb.
+@exercises
+F Πες ___! (me) | μου | After.
+F Μην ___ πεις! (it) | το | Before.
+F Θέλω να ___ δω. (them, women) | τις | Before **δω**.
+F Περίμενέ ___! (us) | μας | After.
+F Ας ___ φάμε! (it) | το | After **ας**.
+M Which is correct? | Δώσε το μου / Δώσε μού το / Μου το δώσε | 2 | Person, then thing.
+M With "μην" the pronoun stands: | before the verb / after the verb | 1 | No longer a command form.
+T Open it! (neuter, informal) | Άνοιξέ το! | Two accents.
+T Don't open it! (informal) | Μην το ανοίγεις! | Before; also **Μην το ανοίξεις!**
+B να / τον / θέλω / γνωρίσω | Θέλω να τον γνωρίσω. | "I want to meet him."
+@summary
+- Before: all forms with a person, also after **να, θα, ας, μην**.
+- After: commands and **-οντας**.
+- **άνοιξέ το, δώσε μού το**: extra accent.
+
+LESSON 62 | Clitic Doubling and Topicalization | Τον Γιάννη τον είδα, του είπα του Γιάννη; information structure and natural use.
+@intro
+Greeks often say an object twice: **Τον Γιάννη τον είδα χθες.** Not a slip: it marks Yannis as the topic we already have in mind.
+@rules
+## Object first: double it
+D slots Τον Γιάννη:topic | τον:pronoun | είδα:verb
+- **Το βιβλίο το διάβασα** (The book, I've read it).
+## Object last, known
+- **Τον είδα τον Γιάννη** (I did see him, Yannis). Everyday speech.
+## Receiver
+- **Του είπα του Γιάννη / στον Γιάννη να έρθει.**
+## When not
+- New or contrasted things: **Βιβλία διαβάζω, όχι περιοδικά** (It's books I read). **Διάβασα ένα βιβλίο** (a new one). Questions with **τι**: **Τι διάβασες;** But **ποιον** may double in speech.
+## All and me
+- **Τα ξέρω όλα** (I know everything): **όλα** goes with **τα**. **Εμένα με ρώτησες;**
+@tables
+T Topic and news
+Sentence | What it stresses
+Διάβασα το βιβλίο. | neutral
+Το βιβλίο το διάβασα. | as for the book
+Το διάβασα το βιβλίο. | I did read it
+ΤΟ ΒΙΒΛΙΟ διάβασα. | the book, not the paper
+@examples
+Τον Γιάννη τον είδα χθες. = Yannis, I saw him yesterday.
+Το βιβλίο το διάβασα. = I've read the book.
+Τις ελιές δεν τις τρώω. = Olives I don't eat.
+Του είπα του Γιάννη να έρθει. = I told Yannis to come.
+Τον ξέρεις τον αδελφό μου; = Do you know my brother?
+Τα ξέρω όλα. = I know everything.
+Την Αθήνα την αγαπάω. = Athens I love.
+Καφέ θέλω, όχι τσάι. = It's coffee I want, not tea.
+Το αυτοκίνητο το πήρε η Μαρία. = Maria took the car.
+Της Ελένης της αρέσει ο χορός. = Eleni likes dancing.
+Αυτό το ξέρω. = That I know.
+Τα παιδιά τα πήγα στο σχολείο. = I took the children to school.
+@transform
+> The topic moves to the front
+Είδα τον Γιάννη. = I saw Yannis.
+Τον Γιάννη τον είδα. = Yannis, I saw him.
+> New, then known
+Αγόρασα ένα ποδήλατο. = I bought a bicycle.
+Το ποδήλατο το αγόρασα στην Πάτρα. = The bicycle I bought in Patras.
+> The receiver
+Έδωσα στη Μαρία το κλειδί. = I gave Maria the key.
+Της Μαρίας της έδωσα το κλειδί. = To Maria I gave the key.
+@dialogue
+A: Τον πλήρωσες τον λογαριασμό; = Did you pay the bill?
+B: Τον λογαριασμό τον πλήρωσε ο Κώστας. = Kostas paid the bill.
+A: Και το κρασί; = And the wine?
+B: Το κρασί το ήπιες εσύ! = The wine, you drank it!
+@mistakes
+Τον Γιάννη είδα χθες. (Yannis as topic) | Τον Γιάννη τον είδα χθες. | Topic in front: double.
+Το διάβασα ένα βιβλίο. | Διάβασα ένα βιβλίο. | Something new is not doubled.
+Ξέρω όλα. | Τα ξέρω όλα. | "Everything" as an object: with **τα**.
+@exercises
+F Τη Μαρία ___ ξέρω. | την | Double.
+F Τα παιδιά ___ αγαπάω. | τα | Neuter plural.
+F ___ είδες τον Νίκο; | Τον | Known object last.
+F Του Κώστα ___ αρέσει η μπίρα. | του | Receiver doubled.
+M "Καφέ θέλω, όχι τσάι" has no doubling because: | it is a contrast / it is a question | 1 | News, not topic.
+M Which one needs no pronoun? | Τον Γιάννη ... είδα / Είδα ... έναν φίλο | 2 | New: "a friend".
+T I know everything. | Τα ξέρω όλα. | **τα... όλα**.
+T Olives I don't eat. | Τις ελιές δεν τις τρώω. | Topic, doubled.
+B Γιάννη / χθες / τον / τον / είδα | Τον Γιάννη τον είδα χθες. | "Yannis, I saw him yesterday." With **χθες** first it works too.
+@summary
+- Known object in front: add the pronoun.
+- New or contrasted object: no pronoun.
+- **Τα ξέρω όλα; της Μαρίας της αρέσει**.
+
+LESSON 63 | Reflexive Expressions | Τον εαυτό μου/σου/του and middle/passive-form verbs such as πλένομαι.
+@intro
+"Myself" is **ο εαυτός μου**, literally "the self of mine". But for washing and dressing, Greek uses verbs in **-μαι** instead.
+@rules
+## Ο εαυτός μου
+- **τον εαυτό μου, σου, του, της, μας, σας, τους**: **Βλέπω τον εαυτό μου στον καθρέφτη. Πρόσεχε τον εαυτό σου!** (Take care of yourself!)
+- It always stays masculine.
+## Verbs in -μαι
+- **πλένομαι** wash, **ντύνομαι** get dressed, **χτενίζομαι** comb one's hair, **ξυρίζομαι** shave, **ετοιμάζομαι** get ready, **σηκώνομαι** get up.
+## By myself
+- **μόνος μου, μόνη μου**: alone, by myself: **Το έφτιαξα μόνος μου.**
+## Myself, in person
+- **ο ίδιος, η ίδια**: **Μίλησα με τον ίδιο τον διευθυντή** (the director himself).
+## Expressions
+- **με τον εαυτό μου** with myself, **εκτός εαυτού** beside oneself.
+@tables
+T Myself
+Person | Form | English
+εγώ | τον εαυτό μου | myself
+εσύ | τον εαυτό σου | yourself
+αυτός | τον εαυτό του | himself
+αυτή | τον εαυτό της | herself
+εμείς | τον εαυτό μας | ourselves
+αυτοί | τον εαυτό τους | themselves
+@examples
+Πρόσεχε τον εαυτό σου! = Take care of yourself!
+Πλένομαι και ντύνομαι. = I wash and get dressed.
+Το έφτιαξα μόνη μου. = I made it myself. (a woman)
+Μιλάει στον εαυτό του. = He talks to himself.
+Η Άννα ετοιμάζεται. = Anna is getting ready.
+Μένω μόνος μου. = I live alone. (a man)
+Αγάπα τον εαυτό σου. = Love yourself.
+Σηκώνομαι στις επτά. = I get up at seven.
+Μίλησα με την ίδια. = I talked to her in person.
+Ξυρίζεται κάθε πρωί. = He shaves every morning.
+Σκέφτεται μόνο τον εαυτό της. = She only thinks of herself.
+Τα παιδιά ντύνονται μόνα τους. = The children get dressed by themselves.
+@transform
+> Someone else, yourself
+Πλένω το παιδί. = I'm washing the child.
+Πλένομαι. = I'm washing (myself).
+> Alone
+Το έκανα. = I did it.
+Το έκανα μόνος μου. = I did it by myself. (a man)
+> Someone in the mirror
+Βλέπω τον Νίκο στον καθρέφτη. = I see Nikos in the mirror.
+Βλέπω τον εαυτό μου στον καθρέφτη. = I see myself in the mirror.
+@dialogue
+A: Είσαι έτοιμη; = Are you ready?
+B: Ντύνομαι! Πέντε λεπτά. = I'm getting dressed! Five minutes.
+A: Θα πάω μόνος μου! = I'll go by myself!
+B: Περίμενε, χτενίζομαι και έρχομαι. = Wait, I'll comb my hair and I'm coming.
+@mistakes
+Πλένω. (wash myself) | Πλένομαι. | Yourself: **-μαι**.
+τον εαυτή μου | τον εαυτό μου | Always masculine.
+Το έκανα από τον εαυτό μου. | Το έκανα μόνος μου. | "By myself": **μόνος μου**.
+@exercises
+F Πρόσεχε τον εαυτό ___! (your) | σου | Informal.
+F Το πρωί ντύν___ γρήγορα. (I) | ομαι | **-μαι** verb.
+F Το έφτιαξε ___ της. (by herself) | μόνη | Feminine.
+F Σκέφτεται τον ___ του. | εαυτό | Himself.
+M "Πλένω το αυτοκίνητο" and "πλένομαι": who gets wet in the second? | the car / I | 2 | Reflexive.
+M "Μένει μόνη της" means: | she lives alone / she stays with her mother | 1 | **μόνη της**.
+T Take care of yourself! (informal) | Πρόσεχε τον εαυτό σου! | A friendly goodbye.
+T I get up at seven. | Σηκώνομαι στις επτά. | **-μαι**.
+B καθρέφτη / εαυτό / βλέπω / στον / μου / τον | Βλέπω τον εαυτό μου στον καθρέφτη. | "I see myself in the mirror."
+@summary
+- **ο εαυτός μου, σου, του...**, always masculine.
+- Body care: **πλένομαι, ντύνομαι, ετοιμάζομαι**.
+- **μόνος μου** by myself, **ο ίδιος** in person.
+
+LESSON 64 | Reciprocal Expressions | Ο ένας τον άλλο, αλληλο- verbs, and reciprocal middle constructions.
+@intro
+"Each other" is **ο ένας τον άλλο(ν)**, "the one the other". Often a plural verb in **-μαι** says it alone: **Αγαπιούνται.**
+@rules
+## The one the other
+- Men or mixed: **ο ένας τον άλλον**; women: **η μία την άλλη**; neuter: **το ένα το άλλο**.
+- With a preposition: **ο ένας με τον άλλον, ο ένας για τον άλλον**. Receiver: **ο ένας στον άλλον, ο ένας του άλλου**.
+D slots ο ένας:nominative | με:preposition | τον άλλον:accusative
+## Between us
+- **μεταξύ μας** among ourselves: **Μιλάμε μεταξύ μας ελληνικά.**
+## Verbs in -μαι, plural
+- **βλεπόμαστε** we see each other, **γνωριζόμαστε** we know each other, **αγαπιούνται** they love each other, **συναντιόμαστε** we meet, **τα λέμε** we'll talk.
+## αλληλο-
+- **αλληλοβοηθιούνται** they help each other, **αλληλογραφώ** correspond. Careful style.
+@tables
+T Each other
+Group | Form | Example
+men, mixed | ο ένας τον άλλον | Βοηθούν ο ένας τον άλλον.
+women | η μία την άλλη | Ξέρουν η μία την άλλη.
+with a preposition | ο ένας για τον άλλον | Ζουν ο ένας για τον άλλον.
+short | -μαι, plural | Βλέπονται συχνά.
+@examples
+Αγαπούν ο ένας τον άλλον. = They love each other.
+Αγαπιούνται πολύ. = They love each other very much.
+Οι αδελφές βοηθούν η μία την άλλη. = The sisters help each other.
+Βλεπόμαστε κάθε Σάββατο. = We see each other every Saturday.
+Γνωριζόμαστε από παιδιά. = We've known each other since we were children.
+Μιλάμε μεταξύ μας ελληνικά. = We speak Greek among ourselves.
+Κάθονται ο ένας δίπλα στον άλλον. = They're sitting next to each other.
+Συναντιόμαστε στην πλατεία. = We meet in the square.
+Μιλούν συνέχεια ο ένας για τον άλλον. = They're always talking about each other.
+Φιλήθηκαν. = They kissed.
+Τα λέμε! = Talk to you later! See you!
+Μην τσακώνεστε! = Don't quarrel! (several people)
+@transform
+> One way, both ways
+Ο Νίκος αγαπάει την Άννα. = Nikos loves Anna.
+Ο Νίκος και η Άννα αγαπιούνται. = Nikos and Anna love each other.
+> Long and short
+Βλέπουμε ο ένας τον άλλον συχνά. = We often see each other.
+Βλεπόμαστε συχνά. = We often see each other.
+> With a preposition
+Μιλάω με τον Νίκο. = I talk to Nikos.
+Μιλάμε ο ένας με τον άλλον. = We talk to each other.
+@dialogue
+A: Από πού γνωρίζεστε; = How do you know each other?
+B: Γνωριζόμαστε από το σχολείο. = We know each other from school.
+A: Και βλέπεστε συχνά; = And do you see each other often?
+B: Κάθε μέρα! Μένουμε ο ένας δίπλα στον άλλον. = Every day! We live next door to each other.
+@mistakes
+Αγαπούν τον εαυτό τους. (each other) | Αγαπούν ο ένας τον άλλον. | That would be "themselves".
+Μιλάμε με ο ένας τον άλλον. | Μιλάμε ο ένας με τον άλλον. | Preposition in the middle.
+Οι αδελφές αγαπούν ο ένας τον άλλον. | Οι αδελφές αγαπούν η μία την άλλη. | Women.
+@exercises
+F Βοηθούν ο ένας ___ άλλον. | τον | Accusative.
+F Οι φίλες ξέρουν η μία την ___. | άλλη | Feminine.
+F Μιλάνε ο ένας ___ τον άλλον. (with) | με | In the middle.
+F Μιλάμε ___ μας αγγλικά. (among) | μεταξύ | Set phrase.
+M "Βλεπόμαστε" means: | we look at ourselves only / we see each other | 2 | Plural **-μαι**.
+M "Τα λέμε!" is a way to say: | goodbye / thank you / sorry | 1 | "We'll talk."
+T They love each other. (αγαπιούνται) | Αγαπιούνται. | One word.
+T We see each other every day. | Βλεπόμαστε κάθε μέρα. | **-όμαστε**.
+B πλατεία / στην / συναντιόμαστε | Συναντιόμαστε στην πλατεία. | "We meet in the square."
+@summary
+- **ο ένας τον άλλον, η μία την άλλη**; preposition in the middle.
+- Plural **-μαι** verbs: **βλεπόμαστε, αγαπιούνται, γνωριζόμαστε**.
+- **μεταξύ μας**.
+
+LESSON 65 | Middle and Passive Verb Forms – Present | Common -μαι conjugations, deponent verbs, lexical versus passive meaning.
+@intro
+Verbs in **-μαι** form the second big family. Some mean "oneself", some are passive, and many simply look that way: **έρχομαι, κοιμάμαι, σκέφτομαι**.
+@rules
+## Endings: type -ομαι
+- **ντύνομαι, ντύνεσαι, ντύνεται, ντυνόμαστε, ντύνεστε, ντύνονται**. The accent moves in the "we" form.
+## Type -άμαι
+- **κοιμάμαι, κοιμάσαι, κοιμάται, κοιμόμαστε, κοιμάστε, κοιμούνται**. So **θυμάμαι** remember, **φοβάμαι** fear, **λυπάμαι** be sorry.
+## Type -ιέμαι
+- **βαριέμαι, βαριέσαι, βαριέται, βαριόμαστε, βαριέστε, βαριούνται** (be bored).
+## Only in -μαι
+- **έρχομαι, εργάζομαι** work, **σκέφτομαι, κάθομαι, εύχομαι** wish, **χρειάζομαι** need, **αισθάνομαι** feel, **γίνομαι** become, **δέχομαι** accept. They can have an object: **Χρειάζομαι βοήθεια.**
+## Passive
+- **Το σπίτι πουλιέται / πωλείται** (is for sale), **Πώς γράφεται;** (How is it spelled?)
+@tables
+T Three types
+Person | -ομαι | -άμαι | -ιέμαι
+εγώ | έρχομαι | κοιμάμαι | βαριέμαι
+εσύ | έρχεσαι | κοιμάσαι | βαριέσαι
+αυτός | έρχεται | κοιμάται | βαριέται
+εμείς | ερχόμαστε | κοιμόμαστε | βαριόμαστε
+εσείς | έρχεστε | κοιμάστε | βαριέστε
+αυτοί | έρχονται | κοιμούνται | βαριούνται
+@examples
+Έρχομαι αμέσως! = I'm coming right away!
+Τι σκέφτεσαι; = What are you thinking?
+Τα παιδιά κοιμούνται. = The children are asleep.
+Δεν θυμάμαι το όνομά του. = I don't remember his name.
+Χρειάζομαι βοήθεια. = I need help.
+Βαριέμαι! = I'm bored!
+Εργαζόμαστε στο ίδιο γραφείο. = We work in the same office.
+Πού κάθεστε; = Where are you sitting? (formal)
+Πώς γράφεται; = How is it spelled?
+Λυπάμαι πολύ. = I'm very sorry.
+Φοβάσαι τα σκυλιά; = Are you afraid of dogs?
+Αισθάνεται καλύτερα. = She feels better.
+@transform
+> Through the persons
+Θυμάμαι. = I remember.
+Θυμάσαι; = Do you remember?
+Δεν θυμόμαστε. = We don't remember.
+> Active and -μαι
+Γράφω το όνομά μου. = I write my name.
+Πώς γράφεται το όνομά σου; = How is your name spelled?
+> I and they
+Κάθομαι εδώ. = I'm sitting here.
+Κάθονται εδώ. = They're sitting here.
+@dialogue
+A: Κοιμάσαι; = Are you asleep?
+B: Όχι, σκέφτομαι. = No, I'm thinking.
+A: Χρειάζεσαι κάτι; = Do you need anything?
+B: Ησυχία! = Some quiet!
+@mistakes
+Έρχω. | Έρχομαι. | No active form.
+Εγώ θυμάται. | Εγώ θυμάμαι. | I: **-μαι**.
+κοιμαόμαστε | κοιμόμαστε | We: **-όμαστε**.
+@exercises
+F Εσύ τι σκέφτ___; | εσαι | You.
+F Ο Νίκος κοιμ___. | άται | Type **-άμαι**.
+F Εμείς ερχ___ αύριο. | όμαστε | Accent moves.
+F Τα παιδιά φοβ___ το σκοτάδι. | ούνται | They.
+F Εσείς τι χρειάζ___; | εστε | You, formal.
+M "Έρχομαι" is: | passive / a normal verb that just looks passive | 2 | "I come."
+M "Πωλείται" on a house means: | sold / for sale / forbidden | 2 | Passive.
+T I need help. | Χρειάζομαι βοήθεια. | With an object.
+T I don't remember. | Δεν θυμάμαι. | **-άμαι**.
+B γραφείο / ίδιο / στο / εργαζόμαστε | Εργαζόμαστε στο ίδιο γραφείο. | "We work in the same office."
+@summary
+- **-ομαι, -εσαι, -εται, -όμαστε, -εστε, -ονται**; **-άμαι; -ιέμαι**.
+- Oneself, each other, passive, or simply so: **έρχομαι, χρειάζομαι, σκέφτομαι**.

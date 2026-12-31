@@ -6,6 +6,7 @@ import com.example.multilang.course.CourseParser
 import com.example.multilang.course.DiagramKind
 import com.example.multilang.course.ExerciseKind
 import com.example.multilang.course.SectionKind
+import com.example.multilang.script.Script
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Assume.assumeTrue
@@ -105,8 +106,11 @@ class CourseTest(private val language: Language) {
 
     /** A build exercise and its answer have the same words, or for other scripts at least the same letters. */
     private fun pieces(text: String): List<String> =
-        if (script != null) text.filter { it.isLetter() }.map { it.toString() }.sorted()
+        if (script != null) script.display(text).lowercase().filter { it.isLetter() }.map { it.toString() }.sorted()
         else text.lowercase().split(Regex("[^\\p{L}\\p{M}\\d]+")).filter { it.isNotEmpty() }.sorted()
+
+    /** Arabic that a lesson shows without its sound: single letters and signs, and spellings that can be read in two ways. */
+    private val BARE = Regex("((^| )ـ?(\\p{L}|ال|لا)[\\p{M}ـ]*)+|ـ?\\p{L}ـ?|\\p{M}|بشرب|كتابك|كتبت|بحبّك|ق《2》|ع《3》|خ《5》|ح《7》")
 
     /** Every bit of script has a romanization, and nothing of the script is left in it. */
     @Test
@@ -116,7 +120,7 @@ class CourseTest(private val language: Language) {
         val problems = files.flatMap { file ->
             file.readLines().filter { script.appearsIn(it) }.flatMap { line ->
                 script.stretches(line).map { line.substring(it) }
-                    .filterNot { it.all { c -> c in "っッー" || c in '一'..'龯' } } // no sound of their own
+                    .filterNot { it.all { c -> c in "っッーъЪьЬ /" || script == Script.JAPANESE && c in '一'..'龯' } || script == Script.ARABIC && BARE.matches(it) }
                     .filter { script.appearsIn(script.romanize(it)) || script.romanize(it).none(Char::isLetter) }
                     .map { "${file.name}: $it -> ${script.romanize(it)}" }
             }
@@ -124,13 +128,16 @@ class CourseTest(private val language: Language) {
         assertEquals(emptyList<String>(), problems)
     }
 
+    private fun latin(text: String) =
+        script?.let { listOfNotNull(it.romanize(text), it.phonetic(text)).joinToString(" ") }
+
     /** The recommended transformations of the syllabus are part of the course, with the same romanization. */
     @Test
     fun hasTheSampleTransformation() {
         val rows = syllabus.substringAfter("## Progressive", "").lines()
             .map { it.trim() }
             .map { if (it.startsWith("|")) it.trim('|', ' ').split(" | ") else it.split(Regex(" {2,}")) }
-            .filter { it.size == (if (script == null) 2 else 3) && it[0].any(Char::isLetter) }
+            .filter { it.size == (if (script == null) 2 else if (script == Script.ARABIC) 4 else 3) && it[0].any(Char::isLetter) }
             .filter { it.last() != "English" && (script == null || script.appearsIn(it[0])) }
         assumeTrue(rows.isNotEmpty())
         val steps = course.lessons.flatMap { it.sections }.flatMap { it.blocks }.flatMap {
@@ -139,9 +146,9 @@ class CourseTest(private val language: Language) {
                 is Block.Example -> listOf(it)
                 else -> emptyList()
             }
-        }.map { plain(script?.display(it.original) ?: it.original) to script?.romanize(it.original) }
+        }.map { plain(script?.display(it.original) ?: it.original) to latin(it.original) }
         rows.forEach { row ->
-            val romanization = if (script == null) null else row[1]
+            val romanization = if (script == null) null else row.subList(1, row.size - 1).joinToString(" ")
             assertTrue("$row", row[0] to romanization in steps || row[0] to "$romanization." in steps)
         }
     }

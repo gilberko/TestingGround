@@ -1,0 +1,1076 @@
+PART 6 | Conditions, Wishes and Advanced Structures | Upper intermediate
+
+LESSON 66 | Θα and Conditional Meanings | Θα + imperfect/aorist-related forms and past contexts for would; differentiate from ordinary future.
+@intro
+**Θα** also makes "would". With a past form after it, the future turns into a condition or a polite wish: **Θα ήθελα έναν καφέ.**
+@rules
+## Would: θα + imperfect
+D slots θα:would | πήγαινα:imperfect | στη θάλασσα:place
+- **Θα πήγαινα** I would go, **θα έκανα** I would do, **θα ήμουν** I would be, **θα είχα** I would have.
+## Polite
+- **Θα ήθελα** I'd like; **Θα μπορούσατε να...;** could you...?; **Θα έπρεπε να...** you should.
+## Compare
+- **Θα πάω** I'll go (plan), **Θα πήγαινα** I would go (if...).
+## Would have
+- The same form may refer to the past: **Θα ερχόμουν χθες, αλλά αρρώστησα** (I would have come). Clearer: **θα είχα έρθει** (lesson 69).
+## Was going to
+- **Θα έφευγα χθες, αλλά έμεινα.**
+## A guess
+- **θα** + aorist: **Θα έφυγε** (He must have left).
+@tables
+T Θα with different forms
+Greek | English
+Θα πάω. | I'll go. (once)
+Θα πηγαίνω. | I'll go. (regularly)
+Θα πήγαινα. | I would go.
+Θα είχα πάει. | I would have gone.
+Θα πήγε. | He must have gone.
+@examples
+Θα ήθελα έναν καφέ. = I'd like a coffee.
+Θα πήγαινα μαζί σου, αλλά δουλεύω. = I'd go with you, but I'm working.
+Θα μπορούσατε να μου πείτε την ώρα; = Could you tell me the time? (formal)
+Τι θα έκανες στη θέση μου; = What would you do in my place?
+Θα έπρεπε να ξεκουραστείς. = You should get some rest.
+Θα ήταν υπέροχο! = That would be wonderful!
+Δεν θα το έλεγα ποτέ. = I would never say that.
+Θα μου άρεσε να ζω σε νησί. = I would like to live on an island.
+Θα ερχόμουν, αλλά αρρώστησα. = I would have come, but I fell ill.
+Θα έφευγα χθες, αλλά έμεινα. = I was going to leave yesterday, but I stayed.
+Θα έφυγε. = He must have left.
+Θα αγόραζα αυτό το σπίτι! = I'd buy this house!
+@transform
+> Will and would
+Θα αγοράσω το σπίτι. = I'll buy the house.
+Θα αγόραζα το σπίτι. = I would buy the house.
+> Direct and polite
+Θέλω νερό. = I want water.
+Θα ήθελα νερό. = I'd like some water.
+> Statement, negative, question
+Θα το έκανες. = You would do it.
+Δεν θα το έκανες. = You wouldn't do it.
+Θα το έκανες; = Would you do it?
+@dialogue
+A: Τι θα θέλατε; = What would you like?
+B: Θα ήθελα ένα δωμάτιο με θέα. = I'd like a room with a view.
+A: Για πόσες νύχτες; = For how many nights?
+B: Θα έμενα έναν μήνα, αλλά έχω μόνο δύο μέρες! = I'd stay a month, but I've only got two days!
+@mistakes
+Θα θέλω έναν καφέ. (polite order) | Θα ήθελα έναν καφέ. | "I'd like": imperfect.
+Θα πήγα μαζί σου. (I would go) | Θα πήγαινα μαζί σου. | Aorist would be a guess.
+Θα ήμουν χαρούμενη να πήγαινα. | Θα ήμουν χαρούμενη να πάω. | **θα** only once; **να** + perfective.
+@exercises
+F Θα ___ ένα εισιτήριο. (θέλω, polite) | ήθελα | I'd like.
+F Τι θα ___ εσύ; (κάνω, would) | έκανες | Imperfect.
+F Θα ___ ωραία! (είμαι, it would be) | ήταν | He, it.
+F Θα ___ να με βοηθήσετε; (μπορώ, formal) | μπορούσατε | Could you.
+M "Θα πήγαινα" means: | I'll go / I would go / I went | 2 | **θα** + imperfect.
+M "Θα έφυγε" is: | a plan / a guess about the past | 2 | **θα** + aorist.
+T I'd like a coffee. | Θα ήθελα έναν καφέ. | **ήθελα**.
+T That would be nice. (ωραία) | Θα ήταν ωραία. | **ήταν**.
+B θέση / έκανες / στη / τι / μου / θα | Τι θα έκανες στη θέση μου; | "What would you do in my place?"
+@summary
+- **θα** + imperfect: would.
+- **θα ήθελα, θα μπορούσατε, θα έπρεπε**: polite.
+- **θα** + aorist: he must have.
+
+LESSON 67 | Real Conditional Sentences | Αν + nonpast, future/command and possible results.
+@intro
+**Αν** is "if". For something that may really happen: **Αν βρέξει, θα μείνουμε σπίτι.**
+@rules
+## Future
+D slots Αν:if | βρέξει:perfective, no θα | θα μείνουμε:future | σπίτι:place
+## Habit and general truth
+- Present in both parts: **Αν πίνω καφέ το βράδυ, δεν κοιμάμαι.**
+## Command
+- **Αν δεις τη Μαρία, δώσε της χαιρετισμούς.**
+## Now
+- **Αν θέλεις, πάμε. Αν έχεις χρόνο, έλα.** With **είμαι, έχω, θέλω, ξέρω**: present.
+## Negative
+- **αν δεν**: **Αν δεν έρθεις, θα φύγω.** "Unless": **εκτός αν**.
+## Άμα and εάν
+- **άμα**: spoken "if, when". **εάν**: careful.
+## Whether
+- **Δεν ξέρω αν θα έρθει**: here **θα** is right.
+@tables
+T Real conditions
+If-part | Result
+Αν τρέξεις, | θα προλάβεις το τρένο.
+Αν πεινάς, | φάε κάτι.
+Αν δεν διαβάζεις, | δεν μαθαίνεις.
+Αν έχει ήλιο, | θα πάμε στη θάλασσα.
+@examples
+Αν βρέξει, θα μείνουμε σπίτι. = If it rains, we'll stay at home.
+Αν θέλεις, έλα μαζί μας. = If you like, come with us.
+Αν έχω χρόνο, θα σε πάρω. = If I have time, I'll call you.
+Αν δεις τον Κώστα, πες του να με πάρει. = If you see Kostas, tell him to call me.
+Αν δεν φύγουμε τώρα, θα αργήσουμε. = If we don't leave now, we'll be late.
+Αν πίνω καφέ το βράδυ, δεν κοιμάμαι. = If I drink coffee in the evening, I don't sleep.
+Άμα θες, πάμε. = If you like, let's go. (spoken)
+Τι θα κάνεις αν χάσεις το τρένο; = What will you do if you miss the train?
+Θα έρθω, εκτός αν δουλεύω. = I'll come unless I'm working.
+Αν πεινάς, υπάρχει ψωμί. = If you're hungry, there's bread.
+Δεν ξέρω αν θα έρθει. = I don't know if he'll come.
+Αν χρειαστείτε κάτι, πείτε μου. = If you need anything, tell me. (formal)
+@transform
+> Two sentences to one
+Ίσως βρέξει. Θα πάρουμε ταξί. = It may rain. We'll take a taxi.
+Αν βρέξει, θα πάρουμε ταξί. = If it rains, we'll take a taxi.
+> Always and this time
+Αν δουλεύω πολύ, κουράζομαι. = If I work a lot, I get tired.
+Αν δουλέψω πολύ σήμερα, θα κουραστώ. = If I work a lot today, I'll get tired.
+> Not
+Αν έρθεις, θα χαρώ. = If you come, I'll be glad.
+Αν δεν έρθεις, θα στεναχωρηθώ. = If you don't come, I'll be sad.
+@dialogue
+A: Θα πάμε στην παραλία αύριο; = Are we going to the beach tomorrow?
+B: Αν έχει ήλιο, ναι. = If it's sunny, yes.
+A: Και αν βρέχει; = And if it's raining?
+B: Αν βρέχει, θα πάμε σινεμά. = If it's raining, we'll go to the cinema.
+@mistakes
+Αν θα βρέξει, θα μείνω. | Αν βρέξει, θα μείνω. | No **θα** after "if".
+Αν έρχεσαι αύριο, θα φάμε. (once) | Αν έρθεις αύριο, θα φάμε. | One event: perfective.
+Αν μην έρθεις | Αν δεν έρθεις | After **αν**: **δεν**.
+@exercises
+F Αν ___ (βρέχει), θα πάρουμε ομπρέλα. | βρέξει | Perfective.
+F Αν έρθεις, ___ φάμε μαζί. | θα | Result.
+F Αν ___ έχεις λεφτά, πληρώνω εγώ. (not) | δεν | After **αν**.
+F Αν ___ (βλέπω, you) την Άννα, πες της ένα γεια. | δεις | Irregular.
+M In which one is "αν" = "whether"? | Αν έρθει, θα φάμε / Δεν ξέρω αν θα έρθει | 2 | **θα** is allowed.
+M "Άμα θες" is: | very formal / everyday speech | 2 | **άμα** for **αν**.
+T If you like, let's go to the cinema. (informal) | Αν θέλεις, πάμε σινεμά. | **θέλεις**.
+T If I have time, I'll come. | Αν έχω χρόνο, θα έρθω. | **έχω** has one form.
+B σπίτι / βρέξει / θα / αν / μείνουμε | Αν βρέξει, θα μείνουμε σπίτι. | "If it rains, we'll stay at home."
+@summary
+- **Αν** + perfective (no **θα**), **θα** + verb.
+- Present for habits and with **έχω, θέλω, είμαι**.
+- **αν δεν, εκτός αν; άμα** in speech.
+
+LESSON 68 | Hypothetical Conditional Sentences | Αν + imperfect and θα + imperfect in typical unreal present/future situations.
+@intro
+Dreams and unreal ideas about now: **Αν είχα χρόνο, θα του το έδινα.** Imperfect in both parts, with **θα** in the second.
+@rules
+## Pattern
+D slots Αν:if | είχα:imperfect | χρόνο:object | θα:would | έδινα:imperfect
+## Real or unreal?
+- **Αν έχω χρόνο, θα έρθω** (perhaps I have). **Αν είχα χρόνο, θα ερχόμουν** (I don't have any).
+## Frequent forms
+- **ήμουν, είχα, ήθελα, μπορούσα, ήξερα; θα ήμουν, θα έκανα, θα πήγαινα, θα ζούσα**.
+## In your place
+- **Αν ήμουν στη θέση σου, θα δεχόμουν.**
+## Only one θα
+- Never in the **αν** part.
+## Order
+- **Θα αγόραζα το σπίτι, αν είχα λεφτά.**
+@tables
+T Real and unreal
+Real | Unreal
+Αν έχω λεφτά, θα ταξιδέψω. | Αν είχα λεφτά, θα ταξίδευα.
+Αν ξέρω, θα σου πω. | Αν ήξερα, θα σου έλεγα.
+Αν μπορώ, θα έρθω. | Αν μπορούσα, θα ερχόμουν.
+@examples
+Αν είχα χρόνο, θα του το έδινα. = If I had time, I would give it to him.
+Αν ήμουν πλούσιος, θα ταξίδευα. = If I were rich, I would travel. (a man)
+Αν ήξερα, θα σου έλεγα. = If I knew, I'd tell you.
+Τι θα έκανες αν κέρδιζες το λαχείο; = What would you do if you won the lottery?
+Αν μέναμε στην Ελλάδα, θα κολυμπούσαμε κάθε μέρα. = If we lived in Greece, we'd swim every day.
+Αν ήμουν στη θέση σου, θα δεχόμουν. = If I were you, I'd accept.
+Θα ερχόμουν, αν μπορούσα. = I'd come if I could.
+Αν είχα αυτοκίνητο, θα σε πήγαινα. = If I had a car, I'd drive you.
+Αν δεν δούλευα, θα κοιμόμουν τώρα. = If I weren't working, I'd be asleep now.
+Θα ήταν καλύτερα αν έμενες. = It would be better if you stayed.
+Αν μιλούσες πιο αργά, θα καταλάβαινα. = If you spoke more slowly, I'd understand.
+Πού θα ζούσες, αν μπορούσες να διαλέξεις; = Where would you live if you could choose?
+@transform
+> From fact to dream
+Δεν έχω κήπο. Δεν έχω σκύλο. = I don't have a garden. I don't have a dog.
+Αν είχα κήπο, θα είχα σκύλο. = If I had a garden, I'd have a dog.
+> Real, unreal
+Αν έχω χρόνο, θα του το δώσω. = If I have time, I'll give it to him.
+Αν είχα χρόνο, θα του το έδινα. = If I had time, I would give it to him.
+> Order
+Αν ήμουν εκεί, θα σε βοηθούσα. = If I were there, I'd help you.
+Θα σε βοηθούσα, αν ήμουν εκεί. = I'd help you if I were there.
+@dialogue
+A: Αν κέρδιζες ένα εκατομμύριο, τι θα έκανες; = If you won a million, what would you do?
+B: Θα αγόραζα ένα σπίτι στην Αμοργό. = I'd buy a house on Amorgos.
+A: Και θα δούλευες; = And would you work?
+B: Θα δούλευα, αλλά μόνο το πρωί! = I would, but only in the mornings!
+@mistakes
+Αν θα είχα χρόνο, θα ερχόμουν. | Αν είχα χρόνο, θα ερχόμουν. | No **θα** after **αν**.
+Αν είχα χρόνο, θα έρθω. | Αν είχα χρόνο, θα ερχόμουν. | Imperfect in the result too.
+Αν ήξερα, σου έλεγα θα. | Αν ήξερα, θα σου έλεγα. | **θα** + pronoun + verb.
+@exercises
+F Αν ___ (έχω, I) λεφτά, θα αγόραζα σπίτι. | είχα | Imperfect.
+F Αν ήξερα, θα σου ___ (λέω). | έλεγα | Imperfect.
+F Αν ___ (είμαι, I) εκεί, θα σε βοηθούσα. | ήμουν | I were.
+F Τι ___ έκανες; | θα | Would.
+F Αν μπορούσα, θα ___ (έρχομαι). | ερχόμουν | **-μαι** verb.
+M Which speaker has no car? | Αν έχω αυτοκίνητο... / Αν είχα αυτοκίνητο... | 2 | Unreal.
+T If I were rich, I would travel. (a woman) | Αν ήμουν πλούσια, θα ταξίδευα. | Feminine adjective.
+T I'd come if I could. | Θα ερχόμουν, αν μπορούσα. | Either order.
+B χρόνο / έδινα / αν / του / είχα / θα / το | Αν είχα χρόνο, θα του το έδινα. | "If I had time, I would give it to him."
+@summary
+- **Αν** + imperfect, **θα** + imperfect.
+- One **θα**, in the result only.
+- **Αν ήμουν στη θέση σου, θα...**
+
+LESSON 69 | Unreal Past Conditions | Αν + past perfect and θα + past perfect; mixed conditions and contextual alternatives.
+@intro
+Too late: **Αν είχα έρθει, θα σε είχα δει** (If I had come, I would have seen you). Past perfect in both parts.
+@rules
+## Pattern
+D slots Αν:if | είχα έρθει:past perfect | θα:would | είχα δει:past perfect
+## Simpler in speech
+- The imperfect often does for both: **Αν ερχόσουν χθες, θα τον έβλεπες.** With **χθες** it is clear.
+## Mixed
+- Past cause, present result: **Αν είχα σπουδάσει, τώρα θα ήμουν γιατρός.**
+## Without αν
+- **Χωρίς εσένα θα είχα χαθεί.** Without you I would have got lost.
+## Regret and reproach
+- **Έπρεπε να είχες έρθει** or **Έπρεπε να έρθεις** (You should have come).
+## Almost
+- **Παραλίγο να πέσω!** (I nearly fell!)
+@tables
+T Three conditions
+Type | Greek
+real | Αν έρθεις, θα τον δεις.
+unreal now | Αν ερχόσουν, θα τον έβλεπες.
+unreal past | Αν είχες έρθει, θα τον είχες δει.
+@examples
+Αν είχα έρθει, θα σε είχα δει. = If I had come, I would have seen you.
+Αν είχες τηλεφωνήσει, θα είχα περιμένει. = If you had phoned, I would have waited.
+Αν δεν είχε βρέξει, θα είχαμε πάει εκδρομή. = If it hadn't rained, we would have gone on a trip.
+Αν είχα σπουδάσει, τώρα θα ήμουν γιατρός. = If I had studied, I'd be a doctor now.
+Χωρίς εσένα θα είχα χαθεί. = Without you I would have got lost.
+Θα είχες προλάβει το τρένο, αν είχες ξυπνήσει νωρίς. = You would have caught the train if you'd woken up early.
+Αν το ήξερα, δεν θα ερχόμουν. = If I'd known, I wouldn't have come.
+Έπρεπε να μου το πεις. = You should have told me.
+Παραλίγο να πέσω! = I nearly fell!
+Τι θα είχε γίνει αν δεν ήσουν εκεί; = What would have happened if you hadn't been there?
+Αν είχαμε κλείσει εισιτήρια, θα μπαίναμε. = If we had booked tickets, we would have got in.
+Θα το είχα αγοράσει, αν ήταν φτηνό. = I would have bought it if it had been cheap.
+@transform
+> Fact, then regret
+Δεν διάβασα. Δεν πέρασα το μάθημα. = I didn't study. I didn't pass the course.
+Αν είχα διαβάσει, θα είχα περάσει το μάθημα. = If I had studied, I would have passed the course.
+> Three steps away from reality
+Αν έχω χρόνο, θα έρθω. = If I have time, I'll come.
+Αν είχα χρόνο, θα ερχόμουν. = If I had time, I would come.
+Αν είχα βρει χρόνο, θα είχα έρθει. = If I had found time, I would have come.
+@dialogue
+A: Χάσαμε το πλοίο! = We've missed the ship!
+B: Αν είχαμε φύγει νωρίτερα, θα το είχαμε προλάβει. = If we had left earlier, we would have caught it.
+A: Αν δεν είχες ξεχάσει το διαβατήριο! = If you hadn't forgotten your passport!
+B: Έχεις δίκιο. Έπρεπε να το βάλω στην τσάντα. = You're right. I should have put it in my bag.
+@mistakes
+Αν θα είχα έρθει | Αν είχα έρθει | No **θα**.
+Αν είχα έρθω | Αν είχα έρθει | Unchanging form.
+Αν είχα σπουδάσει, τώρα θα είχα είναι γιατρός. | Αν είχα σπουδάσει, τώρα θα ήμουν γιατρός. | Result now: imperfect.
+@exercises
+F Αν ___ έρθει, θα σε είχα δει. (I) | είχα | Past perfect.
+F Αν είχες ρωτήσει, θα σου ___ πει. (I) | είχα | Result.
+F Αν είχαμε ___ (φεύγω) νωρίς, θα είχαμε φτάσει. | φύγει | Unchanging form.
+F ___ εσένα θα είχα χαθεί. (without) | Χωρίς | No **αν**.
+M "Παραλίγο να πέσω" means: | I fell a little / I nearly fell / I will fall | 2 | It didn't happen.
+M Which describes a result now? | θα είχα γίνει / θα ήμουν τώρα | 2 | Mixed condition.
+T If you had phoned, I would have waited. (informal) | Αν είχες τηλεφωνήσει, θα είχα περιμένει. | Both past perfect.
+T You should have told me. (informal) | Έπρεπε να μου το πεις. | Also **να μου το είχες πει**.
+B δει / αν / έρθει / σε / είχα / είχα / θα | Αν είχα έρθει, θα σε είχα δει. | "If I had come, I would have seen you."
+@summary
+- **Αν είχα** + form, **θα είχα** + form.
+- Speech: imperfect with a past time word.
+- Mixed: **Αν είχα..., τώρα θα ήμουν...**
+- **έπρεπε να** should have, **παραλίγο να** nearly.
+
+LESSON 70 | Wishes, Hopes and Regrets | Μακάρι, εύχομαι, ελπίζω, θα ήθελα, να and appropriate aspect/mood.
+@intro
+**Μακάρι!** is a whole answer: "If only!" This lesson collects the ways to hope, wish and regret.
+@rules
+## Hope
+- **Ελπίζω να** + perfective: **Ελπίζω να έρθεις.** Or **Ελπίζω ότι θα έρθεις.**
+## Wish
+- **Εύχομαι να... Σου εύχομαι καλή επιτυχία!** (I wish you success!)
+## I would like
+- **Θα ήθελα να** + perfective: **Θα ήθελα να έρθεις.**
+## If only
+- **Μακάρι να** + perfective: possible: **Μακάρι να έρθει!** + imperfect: unreal: **Μακάρι να ήμουν εκεί!** + past perfect: too late: **Μακάρι να είχα έρθει!**
+## Regret
+- **Λυπάμαι που...** I'm sorry that; **Μετάνιωσα που...** I regret; **Κρίμα που...** a pity that; **δυστυχώς**.
+## Set wishes
+- **Χρόνια πολλά! Καλό ταξίδι! Καλή τύχη! Περαστικά!** (Get well!) **Να ζήσετε!** (to newlyweds) **Με γεια!** (new clothes, haircut) **Καλό μήνα!** (on the first of the month).
+@tables
+T Μακάρι να...
+Greek | English
+Μακάρι να έρθει! | I hope he comes!
+Μακάρι να ερχόταν! | If only he would come!
+Μακάρι να είχε έρθει! | If only he had come!
+@examples
+Ελπίζω να σου αρέσει. = I hope you like it.
+Μακάρι να ήμουν στη θάλασσα τώρα! = If only I were at the sea now!
+Μακάρι! = If only! I wish!
+Σου εύχομαι καλή τύχη. = I wish you good luck.
+Θα ήθελα να μάθω χορό. = I'd like to learn dancing.
+Λυπάμαι που δεν ήρθα. = I'm sorry I didn't come.
+Κρίμα που φεύγεις. = It's a pity you're leaving.
+Μακάρι να είχα διαβάσει! = If only I had studied!
+Μετάνιωσα που το πούλησα. = I regret selling it.
+Καλό ταξίδι! = Have a good trip!
+Περαστικά! = Get well soon!
+Εύχομαι να είστε πάντα καλά. = I wish you all the best. (formal)
+@transform
+> Hope, dream, regret
+Ελπίζω να έρθει. = I hope he comes.
+Μακάρι να ερχόταν! = If only he would come!
+Μακάρι να είχε έρθει! = If only he had come!
+> Fact and wish
+Δεν ξέρω να κολυμπάω. = I can't swim.
+Μακάρι να ήξερα να κολυμπάω! = I wish I could swim!
+@dialogue
+A: Φεύγω αύριο για την Αγγλία. = I'm leaving for England tomorrow.
+B: Κρίμα! Μακάρι να έμενες κι άλλο. = What a pity! If only you could stay longer.
+A: Ελπίζω να γυρίσω το Πάσχα. = I hope to come back at Easter.
+B: Καλό ταξίδι και να μας γράφεις! = Have a good trip, and write to us!
+@mistakes
+Ελπίζω έρθεις. | Ελπίζω να έρθεις. | With **να**.
+Μακάρι να είμαι πλούσιος! (but I'm not) | Μακάρι να ήμουν πλούσιος! | Unreal: imperfect.
+Λυπάμαι ότι δεν ήρθα. | Λυπάμαι που δεν ήρθα. | After feelings **που** is usual.
+@exercises
+F Ελπίζω ___ έρθεις. | να | Hope.
+F Μακάρι να ___ (έχω, I) περισσότερο χρόνο! | είχα | Unreal.
+F Λυπάμαι ___ άργησα. | που | Feeling.
+F Σου ___ χρόνια πολλά! (I wish) | εύχομαι | **-μαι** verb.
+F Καλό ___! (to a traveller) | ταξίδι | Trip.
+M "Μακάρι!" as an answer means: | certainly / if only / never | 2 | You would love it.
+M "Περαστικά!" is said to: | a traveller / a sick person / newlyweds | 2 | "May it pass."
+T I hope you like it. (informal) | Ελπίζω να σου αρέσει. | It pleases you.
+T It's a pity you're leaving. (informal) | Κρίμα που φεύγεις. | **που**.
+B εκεί / να / ήμουν / μακάρι | Μακάρι να ήμουν εκεί! | "If only I were there!"
+@summary
+- **ελπίζω να, εύχομαι να, θα ήθελα να**.
+- **μακάρι να** + perfective (possible), imperfect (unreal), past perfect (too late).
+- **λυπάμαι που, κρίμα που**.
+
+LESSON 71 | Dependent Perfective vs Imperfective | Να γράψω versus να γράφω; aspect in requests, wants, necessity and purpose.
+@intro
+After **να** you choose the stem every time: **να γράψω** once, **να γράφω** in general. This lesson trains the choice.
+@rules
+## Once, with a result
+- **Θέλω να αγοράσω ένα δώρο. Πρέπει να τηλεφωνήσω στη μαμά.**
+## In general, repeatedly, going on
+- **Μου αρέσει να διαβάζω. Θέλω να μιλάω καλά. Πρέπει να τρως πιο αργά.**
+## Always imperfective after
+- **αρχίζω να** begin, **συνεχίζω να** go on, **σταματάω να** stop, **μαθαίνω να** learn to, **ξέρω να** know how to, **συνηθίζω να** be used to: **Άρχισε να βρέχει.**
+## Usually perfective after
+- **καταφέρνω να** manage to, **προλαβαίνω να** have time to, **ξεχνάω να** forget to (once).
+## See and hear
+- **Τον είδα να τρέχει** (I saw him running): imperfective.
+## Same verb, two sentences
+- **Μπορείς να έρθεις;** (this time) **Μπορείς να έρχεσαι κάθε Τρίτη;**
+@tables
+T Once or in general
+Once | In general
+να φάω | να τρώω
+να πάω | να πηγαίνω
+να δω | να βλέπω
+να έρθω | να έρχομαι
+να πω | να λέω
+να μιλήσω | να μιλάω
+@examples
+Θέλω να γράψω ένα γράμμα. = I want to write a letter.
+Μου αρέσει να γράφω γράμματα. = I like writing letters.
+Άρχισε να βρέχει. = It has started to rain.
+Σταμάτα να φωνάζεις! = Stop shouting!
+Ξέχασα να κλειδώσω. = I forgot to lock up.
+Δεν πρόλαβα να φάω. = I didn't have time to eat.
+Πρέπει να πίνεις πολύ νερό. = You must drink a lot of water. (always)
+Πρέπει να πιεις αυτό το φάρμακο. = You must take this medicine. (now)
+Τον είδα να τρέχει. = I saw him running.
+Μαθαίνω να οδηγώ. = I'm learning to drive.
+Κατάφερα να τον βρω. = I managed to find him.
+Συνεχίζει να δουλεύει. = She goes on working.
+@transform
+> One time, always
+Θέλω να πάω στη θάλασσα. = I want to go to the sea.
+Θέλω να πηγαίνω στη θάλασσα κάθε μέρα. = I want to go to the sea every day.
+> Begin and finish
+Άρχισα να διαβάζω το βιβλίο. = I started reading the book.
+Κατάφερα να διαβάσω το βιβλίο. = I managed to read the book.
+> A request
+Μπορείς να μιλήσεις στον Νίκο; = Can you talk to Nikos?
+Μπορείς να μιλάς πιο σιγά; = Can you speak more quietly?
+@dialogue
+A: Θέλω να μάθω μαγειρική. = I want to learn cooking.
+B: Τότε πρέπει να μαγειρεύεις κάθε μέρα. = Then you have to cook every day.
+A: Από πού να αρχίσω; = Where should I start?
+B: Προσπάθησε να φτιάξεις μία σούπα! = Try making a soup!
+@mistakes
+Άρχισε να βρέξει. | Άρχισε να βρέχει. | After "begin": imperfective.
+Μου αρέσει να διαβάσω. | Μου αρέσει να διαβάζω. | In general.
+Θέλω να αγοράζω αυτό το πουκάμισο. | Θέλω να αγοράσω αυτό το πουκάμισο. | Once.
+@exercises
+M "I like swimming": | Μου αρέσει να κολυμπήσω / Μου αρέσει να κολυμπάω | 2 | General.
+M "Can you open the window?" (now) | Μπορείς να ανοίξεις το παράθυρο; / Μπορείς να ανοίγεις το παράθυρο; | 1 | Once.
+F Σταμάτα να ___ (κλαίω, you)! | κλαις | After "stop".
+F Ξέχασα να ___ (αγοράζω, I) γάλα. | αγοράσω | Once.
+F Ξέρει να ___ (χορεύω, he) καλά. | χορεύει | Skill.
+F Θέλω να ___ (βλέπω, I) αυτή την ταινία απόψε. | δω | Once.
+T It started to rain. | Άρχισε να βρέχει. | Imperfective.
+T I want to see you. (once, informal) | Θέλω να σε δω. | **δω**.
+B οδηγώ / μαθαίνω / να | Μαθαίνω να οδηγώ. | "I'm learning to drive."
+@summary
+- One time: **να** + perfective. General, going on: **να** + imperfective.
+- **αρχίζω, σταματάω, συνεχίζω, μαθαίνω, ξέρω να**: always imperfective.
+- **ξεχνάω, προλαβαίνω, καταφέρνω να**: usually perfective.
+
+LESSON 72 | Dependent Perfect and Other Time Forms | Να έχω + invariant verb form, past and hypothetical dependent contexts.
+@intro
+**Να** can also be followed by a past form or a perfect: "to have done", "he must have known". These are the finer shades.
+@rules
+## Να έχω + form
+- Finished by then: **Πρέπει να έχεις τελειώσει ως τις πέντε** (You must have finished by five).
+## A guess about the past
+- **Πρέπει να έφυγε** (He must have left): **να** + aorist. **Μπορεί να το ξέχασε** (He may have forgotten it).
+## Going on in the past
+- **Πρέπει να κοιμόταν** (He must have been asleep). **Μπορεί να ήταν ο Νίκος.**
+## Should have
+- **Έπρεπε να είχα φύγει / να φύγω** (I should have left).
+## Μακάρι, αντί, χωρίς
+- **Μακάρι να είχα έρθει. χωρίς να το έχω διαβάσει** (without having read it).
+## Two musts
+- **Πρέπει να φύγει** (has to leave), **Πρέπει να έφυγε** (has surely left).
+@tables
+T Must and may
+Greek | English
+Πρέπει να φύγει. | He has to leave.
+Πρέπει να έφυγε. | He must have left.
+Πρέπει να έχει φύγει. | He must have left. / He must be gone (by then).
+Μπορεί να έρθει. | He may come.
+Μπορεί να ήρθε. | He may have come.
+@examples
+Πρέπει να έφυγε. = He must have left.
+Μπορεί να έχασε το λεωφορείο. = He may have missed the bus.
+Πρέπει να έχετε κλείσει θέση. = You must have booked a seat. (formal)
+Μπορεί να ήταν ο Κώστας. = It may have been Kostas.
+Δεν μπορεί να το είπε αυτός! = He can't have said that!
+Θέλω να έχω τελειώσει ως την Παρασκευή. = I want to have finished by Friday.
+Έπρεπε να είχα έρθει νωρίτερα. = I should have come earlier.
+Μίλησε χωρίς να έχει διαβάσει το βιβλίο. = He spoke without having read the book.
+Πρέπει να κοιμόταν. = She must have been asleep.
+Ίσως να το ξέρει ήδη. = Perhaps she already knows.
+Χαίρομαι να βλέπω ότι τελείωσες. = I'm glad to see that you've finished.
+Μακάρι να μην το είχα πει! = If only I hadn't said it!
+@transform
+> Duty and guess
+Πρέπει να πάει σπίτι. = He has to go home.
+Πρέπει να πήγε σπίτι. = He must have gone home.
+> May, may have
+Μπορεί να αργήσει. = She may be late.
+Μπορεί να άργησε. = She may have been late.
+> A deadline
+Πρέπει να τελειώσεις. = You must finish.
+Πρέπει να έχεις τελειώσει ως αύριο. = You must have finished by tomorrow.
+@dialogue
+A: Ο Νίκος δεν απαντάει. = Nikos isn't answering.
+B: Πρέπει να κοιμάται. = He must be asleep.
+A: Ή μπορεί να ξέχασε το κινητό του. = Or he may have forgotten his mobile.
+B: Πάλι; Δεν μπορεί! = Again? It can't be!
+@mistakes
+Πρέπει να φύγει. (must have left) | Πρέπει να έφυγε. | Past guess: aorist.
+Έπρεψε να φύγει. | Πρέπει να έφυγε. / Έπρεπε να φύγει. | **πρέπει** has no aorist.
+Μπορώ να έχασε το τρένο. | Μπορεί να έχασε το τρένο. | "May": **μπορεί** never changes.
+@exercises
+F Πρέπει να ___ (φεύγω, he). (must have left) | έφυγε | Aorist.
+F Μπορεί να το ___ (ξεχνάω, she). (may have) | ξέχασε | Aorist.
+F Πρέπει να ___ τελειώσει ως αύριο. (you, informal) | έχεις | Deadline.
+F Έπρεπε να ___ έρθει νωρίτερα. (I) | είχα | Should have.
+M "Πρέπει να κοιμάται" at midnight means: | she has to sleep / she must be asleep / both are possible | 3 | Duty or guess.
+M "Δεν μπορεί!" alone means: | It can't be! / He isn't able | 1 | Disbelief.
+T He must have left. | Πρέπει να έφυγε. | A guess.
+T She may have missed the train. | Μπορεί να έχασε το τρένο. | One form **μπορεί**.
+B ήταν / μπορεί / Κώστας / να / ο | Μπορεί να ήταν ο Κώστας. | "It may have been Kostas."
+@summary
+- **πρέπει να** + aorist: must have; **μπορεί να** + aorist: may have.
+- **να έχω** + form: finished by then.
+- **έπρεπε να** should have.
+
+LESSON 73 | Passive and Middle Aorist | Γράφτηκα, -θηκα patterns, irregular forms and distinctions between passive and lexical middle.
+@intro
+Verbs in **-μαι** have a past in **-θηκα** or **-τηκα**: **σηκώθηκα** (I got up). After **θα, να**: **σηκωθώ**.
+@rules
+## Formation
+- Second stem + **-θηκα**: **ντύνομαι: ντύθηκα; κοιμάμαι: κοιμήθηκα; θυμάμαι: θυμήθηκα; φοβάμαι: φοβήθηκα**.
+- After **σ, φ, χ** sounds **-τηκα**: **γράφομαι: γράφτηκα; σκέφτομαι: σκέφτηκα; χτενίζομαι: χτενίστηκα; εργάζομαι: εργάστηκα**.
+## Endings
+- **-θηκα, -θηκες, -θηκε, -θήκαμε, -θήκατε, -θηκαν**.
+D slots σηκώ:stem | θηκ:past of -μαι verbs | α:I
+## Irregular
+- **έρχομαι: ήρθα; γίνομαι: έγινα; κάθομαι: κάθισα; χαίρομαι: χάρηκα; στέκομαι: στάθηκα; παντρεύομαι: παντρεύτηκα**.
+## After θα, να
+- **-θώ, -θείς, -θεί, -θούμε, -θείτε, -θούν**: **θα κοιμηθώ, να σκεφτώ, να ντυθείς**.
+## Meaning
+- Passive **Το σπίτι πουλήθηκε** (was sold); own action **Κοιμήθηκα** (I slept).
+@tables
+T Past and after να
+Present | Past | After να, θα
+κοιμάμαι | κοιμήθηκα | κοιμηθώ
+σηκώνομαι | σηκώθηκα | σηκωθώ
+σκέφτομαι | σκέφτηκα | σκεφτώ
+θυμάμαι | θυμήθηκα | θυμηθώ
+παντρεύομαι | παντρεύτηκα | παντρευτώ
+γίνομαι | έγινα | γίνω
+@examples
+Κοιμήθηκα καλά. = I slept well.
+Σηκώθηκε στις έξι. = He got up at six.
+Παντρεύτηκαν πέρυσι. = They got married last year.
+Το σκέφτηκα πολύ. = I thought about it a lot.
+Δεν θυμήθηκε το όνομά μου. = She didn't remember my name.
+Τι έγινε; = What happened?
+Το γράμμα γράφτηκε το 1950. = The letter was written in 1950.
+Χάρηκα πολύ! = Pleased to have met you!
+Θέλω να κοιμηθώ. = I want to sleep.
+Θα σε θυμηθεί. = She'll remember you.
+Γεννήθηκα στη Λάρισα. = I was born in Larissa.
+Τα παιδιά φοβήθηκαν. = The children got scared.
+@transform
+> Present to past
+Ντύνομαι γρήγορα. = I get dressed quickly.
+Ντύθηκα γρήγορα. = I got dressed quickly.
+> Past and after να
+Σηκώθηκα νωρίς. = I got up early.
+Πρέπει να σηκωθώ νωρίς. = I have to get up early.
+> Active and passive
+Πούλησαν το σπίτι. = They sold the house.
+Το σπίτι πουλήθηκε. = The house was sold.
+@dialogue
+A: Κοιμήθηκες καλά; = Did you sleep well?
+B: Όχι, σηκώθηκα τρεις φορές. = No, I got up three times.
+A: Γιατί; = Why?
+B: Θυμήθηκα ότι δεν είχα κλειδώσει! = I remembered that I hadn't locked the door!
+@mistakes
+κοίμησα (I slept) | κοιμήθηκα | **-μαι** verbs take **-θηκα**.
+Θέλω να κοιμήθηκα. | Θέλω να κοιμηθώ. | After **να**: **-θώ**.
+σηκώθηκαμε | σηκωθήκαμε | The accent moves.
+@exercises
+F Χθες κοιμήθηκ___ αργά. (I) | α | Ending.
+F Εμείς σηκωθήκ___ νωρίς. | αμε | We.
+F Θέλω να κοιμηθ___. | ώ | After **να**.
+F Τα παιδιά ντύθηκ___. | αν | They.
+F Πού ___ (γεννιέμαι, you, informal); | γεννήθηκες | "Were you born."
+M "Τι έγινε;" means: | What is it? / What happened? / Who came? | 2 | From **γίνομαι**.
+M "Χάρηκα!" is said: | when you meet or leave somebody new / when you are ill | 1 | "I was glad."
+T I slept well. | Κοιμήθηκα καλά. | **κοιμάμαι**.
+T They got married last year. | Παντρεύτηκαν πέρυσι. | **-τηκαν**.
+B πρέπει / σηκωθώ / νωρίς / να | Πρέπει να σηκωθώ νωρίς. | "I have to get up early."
+@summary
+- **-θηκα / -τηκα** + **-ες, -ε, -αμε, -ατε, -αν**.
+- After **να, θα**: **-θώ, -θείς, -θεί, -θούμε, -θείτε, -θούν**.
+- Irregular: **ήρθα, έγινα, κάθισα, χάρηκα**.
+
+LESSON 74 | Passive Voice Across Tenses | Γράφεται, γράφτηκε, θα γραφτεί, έχει γραφτεί; agent with από, result-state expressions.
+@intro
+The passive says what is done, not who does it: **Το βιβλίο γράφτηκε το 1946.** Speech often prefers "they": **Το έγραψαν**.
+@rules
+## Across the tenses
+- Present **γράφεται**, imperfect **γραφόταν**, aorist **γράφτηκε**, future **θα γραφτεί**, perfect **έχει γραφτεί**.
+## By whom
+- **από** + accusative: **Γράφτηκε από τον Καζαντζάκη.**
+## Everyday passives
+- **Πώς λέγεται;** What's it called? **Μιλιέται** is spoken, **Πωλείται / Ενοικιάζεται** for sale, for rent, **Απαγορεύεται, Επιτρέπεται, Χρησιμοποιείται** is used.
+## State: είμαι + -μένος
+- **Η πόρτα είναι κλεισμένη** (is closed, state), **Η πόρτα έκλεισε** (closed, event). Lesson 75.
+## Instead of the passive
+- "They": **Με κάλεσαν** (I was invited). Object first: **Το σπίτι το έχτισε ο παππούς μου.**
+@tables
+T Το γράμμα... (the letter)
+Tense | Passive | English
+present | γράφεται | is written
+imperfect | γραφόταν | was being written
+aorist | γράφτηκε | was written
+future | θα γραφτεί | will be written
+perfect | έχει γραφτεί | has been written
+@examples
+Το βιβλίο γράφτηκε από τον Καζαντζάκη. = The book was written by Kazantzakis.
+Πώς λέγεται αυτό στα ελληνικά; = What's this called in Greek?
+Ο ναός χτίστηκε πριν από 2.500 χρόνια. = The temple was built 2,500 years ago.
+Τα αποτελέσματα θα ανακοινωθούν αύριο. = The results will be announced tomorrow.
+Απαγορεύεται η είσοδος. = No entry.
+Ενοικιάζονται δωμάτια. = Rooms to let.
+Το πρόβλημα έχει λυθεί. = The problem has been solved.
+Τα ελληνικά μιλιούνται και στην Κύπρο. = Greek is spoken in Cyprus too.
+Με κάλεσαν στον γάμο. = I was invited to the wedding.
+Το σπίτι το έχτισε ο παππούς μου. = The house was built by my grandfather.
+Το αυτοκίνητο κλάπηκε. = The car was stolen.
+Η συνάντηση αναβλήθηκε. = The meeting was postponed.
+@transform
+> Active to passive
+Ο αρχιτέκτονας σχεδίασε το μουσείο. = The architect designed the museum.
+Το μουσείο σχεδιάστηκε από τον αρχιτέκτονα. = The museum was designed by the architect.
+> Three times
+Το σπίτι πουλιέται. = The house is being sold.
+Το σπίτι πουλήθηκε. = The house was sold.
+Το σπίτι θα πουληθεί. = The house will be sold.
+> Everyday way
+Προσκλήθηκα στο πάρτι. = I was invited to the party. (formal)
+Με κάλεσαν στο πάρτι. = I was invited to the party.
+@dialogue
+A: Ωραία γέφυρα! Πότε χτίστηκε; = Beautiful bridge! When was it built?
+B: Άνοιξε το 2004. = It opened in 2004.
+A: Από ποιον σχεδιάστηκε; = Who was it designed by?
+B: Από έναν Γάλλο αρχιτέκτονα, νομίζω. = By a French architect, I think.
+@mistakes
+Το βιβλίο γράφτηκε με τον Καζαντζάκη. | Το βιβλίο γράφτηκε από τον Καζαντζάκη. | By: **από**.
+Εγώ είμαι καλεσμένος από χθες τον Νίκο. | Με κάλεσε χθες ο Νίκος. | An event: active is more natural.
+Πώς λέει αυτό στα ελληνικά; | Πώς λέγεται αυτό στα ελληνικά; | Or **Πώς το λένε...;**
+@exercises
+F Πώς γράφ___ το όνομά σου; | εται | Present passive.
+F Το σπίτι χτίστ___ το 1900. | ηκε | Aorist.
+F Το βιβλίο θα γραφτ___ του χρόνου. | εί | After **θα**.
+F Σχεδιάστηκε ___ έναν Ιταλό. (by) | από | Agent.
+M "Ενοικιάζεται" on a door means: | for sale / to let / closed | 2 | Passive.
+M How do people usually say "I was invited"? | Με κάλεσαν / Προσκλήθηκα | 1 | They form.
+T The house was sold. | Το σπίτι πουλήθηκε. | **-ήθηκε**.
+T What's this called in Greek? | Πώς λέγεται αυτό στα ελληνικά; | Neuter plural for languages.
+B είσοδος / απαγορεύεται / η | Απαγορεύεται η είσοδος. | "No entry."
+@summary
+- **γράφεται, γραφόταν, γράφτηκε, θα γραφτεί, έχει γραφτεί**.
+- By: **από**.
+- Speech: "they" form or object first.
+
+LESSON 75 | Participles and Deverbal Forms | Active -οντας/-ώντας for adverbial clauses, -μένος agreement and state/result distinctions.
+@intro
+Two word forms made from verbs: **τρέχοντας** (running, while running) never changes; **κουρασμένος** (tired) agrees like an adjective.
+@rules
+## -οντας, -ώντας
+- Present stem: accent on the stem **-οντας**: **τρέχοντας, διαβάζοντας**; accent on the ending **-ώντας**: **μιλώντας, περπατώντας**.
+- Same subject as the main verb: how, while, by: **Μαθαίνω ακούγοντας τραγούδια.** Negative **μη(ν)**: **μην ξέροντας**.
+- Not a "progressive": never with **είμαι**.
+## -μένος
+- State after an action: **κλείνω: κλεισμένος; γράφω: γραμμένος; κουράζομαι: κουρασμένος; παντρεύομαι: παντρεμένος; ανοίγω: ανοιγμένος** (but usually **ανοιχτός**).
+- Agrees: **η πόρτα είναι κλεισμένη, τα μάτια κλεισμένα**.
+## With έχω
+- **Το έχω γραμμένο** (I have it written down).
+## In place of "having done"
+- **έχοντας τελειώσει** (having finished): written.
+@tables
+T Verb to adjective
+Verb | -μένος | English
+κουράζομαι | κουρασμένος | tired
+παντρεύομαι | παντρεμένος | married
+χάνω | χαμένος | lost
+σπάω | σπασμένος | broken
+γράφω | γραμμένος | written
+ντύνομαι | ντυμένος | dressed
+@examples
+Έφυγε τρέχοντας. = He ran off. (literally "left running")
+Μαθαίνω ελληνικά ακούγοντας τραγούδια. = I learn Greek by listening to songs.
+Η Άννα είναι παντρεμένη. = Anna is married.
+Είμαι πολύ κουρασμένος σήμερα. = I'm very tired today. (a man)
+Το ποτήρι είναι σπασμένο. = The glass is broken.
+Μιλώντας στο τηλέφωνο, έκαψε το φαγητό. = Talking on the phone, she burnt the food.
+Βρήκα το χαμένο κλειδί. = I found the lost key.
+Το έχω γραμμένο κάπου. = I have it written down somewhere.
+Μπήκε τραγουδώντας. = She came in singing.
+Τα παιδιά είναι ντυμένα. = The children are dressed.
+Θέλω δύο ψητά ψάρια και τηγανητές πατάτες. = I want two grilled fish and fried potatoes.
+Έχοντας τελειώσει, πήγε για ύπνο. = Having finished, he went to bed.
+@transform
+> Two verbs to one
+Περπατάει και τραγουδάει. = She walks and sings.
+Περπατάει τραγουδώντας. = She walks along singing.
+> Action and state
+Έσπασα το ποτήρι. = I broke the glass.
+Το ποτήρι είναι σπασμένο. = The glass is broken.
+> Agreement
+Ο Νίκος είναι κουρασμένος. = Nikos is tired.
+Η Μαρία είναι κουρασμένη. = Maria is tired.
+Τα παιδιά είναι κουρασμένα. = The children are tired.
+@dialogue
+A: Είσαι παντρεμένος; = Are you married? (to a man)
+B: Όχι, είμαι ερωτευμένος! = No, I'm in love!
+A: Πώς γνωριστήκατε; = How did you two meet?
+B: Χορεύοντας σε έναν γάμο. = Dancing at a wedding.
+@mistakes
+Είμαι τρέχοντας. | Τρέχω. | Not a continuous form.
+Η πόρτα είναι κλεισμένος. | Η πόρτα είναι κλεισμένη. | Agreement.
+Περπατώντας, άρχισε η βροχή. | Ενώ περπατούσα, άρχισε η βροχή. | The rain was not walking.
+@exercises
+F Έφυγε τρέχ___. | οντας | Never changes.
+F Μπήκε μιλ___ στο τηλέφωνο. | ώντας | Accent on the ending.
+F Η Ελένη είναι παντρεμέν___. | η | Feminine.
+F Τα παράθυρα είναι κλεισμέν___. | α | Neuter plural.
+F Είμαστε κουρασμέν___. (men) | οι | Masculine plural.
+M "Έσπασε" and "είναι σπασμένο": which describes a state? | the first / the second | 2 | **-μένο**.
+T Are you tired? (to a woman) | Είσαι κουρασμένη; | Feminine.
+T I learn by reading. | Μαθαίνω διαβάζοντας. | **-οντας**.
+B κλειδί / χαμένο / βρήκα / το | Βρήκα το χαμένο κλειδί. | "I found the lost key."
+@summary
+- **-οντας / -ώντας**: how, while; same subject; unchanging; never with **είμαι**.
+- **-μένος, -μένη, -μένο**: state; agrees.
+- **το έχω γραμμένο**.
+
+LESSON 76 | Causative and Impersonal Structures | Κάνω κάποιον να, αφήνω να, πρέπει, γίνεται, μου αρέσει and impersonal experiencers.
+@intro
+How to make somebody do something, let them, and talk without naming anybody: **με έκανε να γελάσω, άσε με να δω, πρέπει, κάνει κρύο**.
+@rules
+## Make: κάνω κάποιον να
+D slots Με:me | έκανε:made | να γελάσω:laugh, I
+- **Με έκανε να κλάψω.** He made me cry.
+## Let: αφήνω κάποιον να
+- **Άσε με να κοιμηθώ!** Let me sleep!
+## Get something done
+- No special form: **Έκοψα τα μαλλιά μου** can be "I had my hair cut". Clear: **Πήγα το αυτοκίνητο για επισκευή.**
+## Tell, ask somebody to
+- **Του είπα να έρθει. Της ζήτησα να περιμένει.**
+## Impersonal
+- **πρέπει** must, **μπορεί** may, **γίνεται** it's possible, **φαίνεται ότι** it seems, **αξίζει να** it's worth, **κάνει κρύο / ζέστη**, **νυχτώνει** it's getting dark.
+## The person in the genitive
+- **Μου αρέσει, μου φαίνεται, μου λείπει, μου έρχεται να** (I feel like), **με νοιάζει** (accusative) I care: **Δεν με νοιάζει!**
+@tables
+T Make, let, tell
+Greek | English
+Με έκανε να γελάσω. | He made me laugh.
+Με άφησε να φύγω. | He let me go.
+Μου είπε να περιμένω. | He told me to wait.
+Με βοήθησε να το βρω. | He helped me find it.
+@examples
+Αυτή η ταινία με έκανε να κλάψω. = This film made me cry.
+Άσε με να σου εξηγήσω. = Let me explain.
+Δεν γίνεται! = It's impossible! That can't be done!
+Μου φαίνεται ακριβό. = It seems expensive to me.
+Αξίζει να πας στα Μετέωρα. = It's worth going to Meteora.
+Κάνει κρύο σήμερα. = It's cold today.
+Οι γονείς μου δεν με άφησαν να βγω. = My parents didn't let me go out.
+Του είπα να μην ανησυχεί. = I told him not to worry.
+Δεν με νοιάζει. = I don't care.
+Μου λείπει η θάλασσα. = I miss the sea.
+Φαίνεται ότι θα βρέξει. = It looks like rain.
+Γίνεται να πληρώσω με κάρτα; = Is it possible to pay by card?
+@transform
+> Who does it?
+Γέλασα. = I laughed.
+Με έκανε να γελάσω. = He made me laugh.
+> Make and let
+Με έκανε να φύγω. = He made me leave.
+Με άφησε να φύγω. = He let me leave.
+> A person appears
+Είναι δύσκολο. = It's difficult.
+Μου φαίνεται δύσκολο. = It seems difficult to me.
+@dialogue
+A: Γίνεται να αλλάξω δωμάτιο; = Is it possible to change rooms?
+B: Βέβαια. Τι σας ενοχλεί; = Of course. What's bothering you?
+A: Ο θόρυβος δεν με αφήνει να κοιμηθώ. = The noise won't let me sleep.
+B: Θα πω να σας δώσουν ένα πιο ήσυχο. = I'll tell them to give you a quieter one.
+@mistakes
+Με έκανε γελάσω. | Με έκανε να γελάσω. | With **να**.
+Πρέπουμε να φύγουμε. | Πρέπει να φύγουμε. | Impersonal.
+Είμαι λείπω τη θάλασσα. | Μου λείπει η θάλασσα. | The sea is the subject.
+@exercises
+F Με έκανες ___ γελάσω! | να | Always.
+F ___ με να δω! (let, informal) | Άσε | From **αφήνω**.
+F ___ φαίνεται καλό. (to me) | Μου | Genitive.
+F ___ κρύο σήμερα. (it is) | Κάνει | Weather.
+F Του είπα ___ μην αργήσει. | να | Told him not to.
+M "Δεν γίνεται" means: | it isn't born / it can't be done / it doesn't matter | 2 | Impersonal.
+M "Μου λείπεις": who is missing? | I / you | 2 | "You are missing to me."
+T Let me sleep! (informal) | Άσε με να κοιμηθώ! | **άσε με να**.
+T I don't care. | Δεν με νοιάζει. | Accusative.
+B κλάψω / έκανε / να / με | Με έκανε να κλάψω. | "He made me cry."
+@summary
+- **κάνω κάποιον να** make, **αφήνω κάποιον να** let, **λέω σε κάποιον να** tell.
+- **πρέπει, μπορεί, γίνεται, φαίνεται, αξίζει, κάνει κρύο**.
+- **μου αρέσει, μου φαίνεται, μου λείπει; με νοιάζει**.
+
+LESSON 77 | Direct and Indirect Speech | Είπε ότι/πως, ρώτησε αν, embedded questions and contextual time shifts.
+@intro
+Reporting is easy: **Είπε ότι...** The tense usually stays as it was, only the persons change.
+@rules
+## Statements
+- **λέω, νομίζω, γράφω... ότι / πως**: **«Είμαι άρρωστη»: Είπε ότι είναι άρρωστη.** A past form is also possible: **ότι ήταν άρρωστη**.
+## Future
+- **«Θα έρθω»: Είπε ότι θα έρθει.** Or, seen from the past: **ότι θα ερχόταν**.
+## Yes-or-no questions
+- **αν**: **«Πεινάς;»: Με ρώτησε αν πεινάω.**
+## Question words
+- Stay, with accent: **Με ρώτησε πού μένω.**
+## Commands
+- **να**: **«Περίμενε!»: Μου είπε να περιμένω.** Negative **να μην**.
+## Said and told
+- **είπε ότι** (statement), **είπε να** (order).
+## Time words
+- **αύριο: την άλλη μέρα; χθες: την προηγούμενη μέρα**, if needed.
+@tables
+T Direct and reported
+Direct | Reported
+«Μένω εδώ.» | Είπε ότι μένει εδώ.
+«Αγόρασα σπίτι.» | Είπε ότι αγόρασε σπίτι.
+«Θα έρθεις;» | Ρώτησε αν θα έρθω.
+«Πού πας;» | Ρώτησε πού πάω.
+«Φύγε!» | Μου είπε να φύγω.
+@examples
+Είπε ότι είναι κουρασμένος. = He said he was tired.
+Μου είπε πως θα αργήσει. = She told me she'd be late.
+Με ρώτησε αν μιλάω ελληνικά. = He asked me if I spoke Greek.
+Ρώτησε πού είναι ο σταθμός. = She asked where the station was.
+Μου είπε να περιμένω. = He told me to wait.
+Ο γιατρός μου είπε να μην καπνίζω. = The doctor told me not to smoke.
+Δεν θυμάμαι πώς τον λένε. = I don't remember what his name is.
+Νόμιζα ότι ήσουν στην Αθήνα. = I thought you were in Athens.
+Μας υποσχέθηκε ότι θα γράψει. = He promised us he would write.
+Δεν ξέρω τι θέλει. = I don't know what he wants.
+Λένε ότι θα χιονίσει. = They say it's going to snow.
+«Έρχομαι», φώναξε. = "I'm coming," he shouted.
+@transform
+> Statement
+«Δουλεύω πολύ.» = "I work a lot."
+Είπε ότι δουλεύει πολύ. = She said she worked a lot.
+> Question
+«Σου αρέσει η Ελλάδα;» = "Do you like Greece?"
+Με ρώτησε αν μου αρέσει η Ελλάδα. = He asked me if I liked Greece.
+> Command
+«Μην ανησυχείς!» = "Don't worry!"
+Μου είπε να μην ανησυχώ. = He told me not to worry.
+@dialogue
+A: Τι είπε ο Γιάννης; = What did Yannis say?
+B: Είπε ότι δεν μπορεί να έρθει. = He said he can't come.
+A: Τον ρώτησες γιατί; = Did you ask him why?
+B: Ναι. Μου είπε να μη ρωτάω! = Yes. He told me not to ask!
+@mistakes
+Με ρώτησε ότι πεινάω. | Με ρώτησε αν πεινάω. | "If": **αν**.
+Μου είπε ότι περιμένω. (told me to) | Μου είπε να περιμένω. | Order: **να**.
+Ρώτησε που μένω. | Ρώτησε πού μένω. | The question word keeps its accent.
+@exercises
+F Είπε ___ είναι έτοιμη. | ότι | Or **πως**.
+F Με ρώτησε ___ θέλω καφέ. | αν | Yes or no.
+F Μου είπε ___ φύγω. | να | Order.
+F Δεν ξέρω ___ μένει. (where) | πού | With accent.
+F Μου είπε να ___ αργήσω. (not) | μην | After **να**.
+M "Είπε να έρθω" means: | he said I came / he told me to come | 2 | **να**: order.
+M "She said she would come": | Είπε ότι θα έρθει / Είπε να έρθει | 1 | Statement.
+T He asked me where I live. | Με ρώτησε πού μένω. | Present stays.
+T The doctor told me not to smoke. | Ο γιατρός μου είπε να μην καπνίζω. | **να μην**.
+B είναι / είπε / κουρασμένος / ότι | Είπε ότι είναι κουρασμένος. | "He said he was tired."
+@summary
+- **είπε ότι** statement, **ρώτησε αν** yes-no, **ρώτησε πού...** question word, **είπε να** order.
+- The tense usually stays; persons change.
+
+LESSON 78 | Common Particles and Conversational Nuance | Λοιπόν, άρα, βρε/ρε with register labels, μήπως, πια, ακόμα and emphasis.
+@intro
+Small words give conversation its colour: **λοιπόν, άρα, ρε, πια, έλα**. Learn to understand all, and to use the harmless ones.
+@rules
+## Organising
+- **λοιπόν** well, so; **άρα** so, therefore; **δηλαδή** that is, you mean?; **τέλος πάντων** anyway; **τελικά** in the end; **πάντως** in any case.
+## Reactions
+- **έλα!** come on, really?, hello (phone); **αλήθεια;** really?; **σοβαρά;** seriously?; **μπράβο!; κρίμα; άντε!** go on, come on; **ωχ!; ε;**
+## Calling words: careful
+- **ρε, βρε**: only among friends; rude to strangers: **Έλα, ρε Νίκο!** **βρε** is softer.
+## Time and patience
+- **πια**: **Φτάνει πια!** (That's enough now!) **ακόμα** still, even: **ακόμα πιο καλά**.
+## Doubt
+- **μήπως** perhaps; **τάχα** supposedly; **άραγε** I wonder: **Πού είναι άραγε;**
+## Emphasis
+- **και** even: **Και βέβαια!** (Of course!) **μα τι λες;** but what are you saying? **Εσύ να δεις!**
+@tables
+T Little words
+Greek | English | Register
+λοιπόν | well, so | neutral
+δηλαδή | I mean, you mean | neutral
+έλα | come on; hello | informal
+ρε, βρε | hey, man | close friends only
+άντε | come on, go on | informal
+άραγε | I wonder | neutral
+@examples
+Λοιπόν, πάμε; = Well, shall we go?
+Έλα, μη στενοχωριέσαι! = Come on, don't be sad!
+Δηλαδή δεν θα έρθεις; = You mean you're not coming?
+Σοβαρά μιλάς; = Are you serious?
+Φτάνει πια! = That's enough now!
+Τι κάνεις, βρε Γιώργο; = How are you, Yorgos, old friend?
+Μα τι λες! = What are you talking about!
+Και βέβαια θα έρθω! = Of course I'll come!
+Τι ώρα είναι άραγε; = I wonder what time it is.
+Τέλος πάντων, ας το ξεχάσουμε. = Anyway, let's forget it.
+Άντε, γεια! = Right, bye then!
+Σήμερα είναι ακόμα πιο ζεστά. = It's even hotter today.
+@transform
+> Neutral and lively
+Δεν το ξέρω. = I don't know.
+Μα δεν το ξέρω! = But I don't know!
+> The tone changes
+Έλα εδώ. = Come here.
+Έλα εδώ, βρε παιδί μου! = Come here, will you!
+> Question and wondering
+Πού είναι; = Where is he?
+Πού είναι άραγε; = I wonder where he is.
+@dialogue
+A: Έλα, Μαρία! Τι νέα; = Hello, Maria! What's new?
+B: Λοιπόν, άκου: βρήκα δουλειά! = Well, listen: I've found a job!
+A: Σοβαρά; Μπράβο! Άρα κερνάς; = Seriously? Well done! So it's your treat?
+B: Και βέβαια! Άντε, πάμε! = Of course! Come on, let's go!
+@mistakes
+Τι κάνετε, ρε κύριε; | Τι κάνετε, κύριε; | **ρε** is rude to strangers.
+Έλα; (on the phone, to an unknown caller) | Παρακαλώ; / Λέγετε; | **Έλα** for people you know.
+Φτάνει ακόμα! | Φτάνει πια! | "Enough now": **πια**.
+@exercises
+F ___, τι θα κάνουμε; (well) | Λοιπόν | Opens a topic.
+F Φτάνει ___! (enough now) | πια | Impatience.
+F Πού είναι ___; (I wonder) | άραγε | Wondering.
+F ___ βέβαια! (of course) | Και | Set phrase.
+M To whom can you say "ρε"? | a policeman / a close friend / a teacher | 2 | Careful!
+M On the phone, "Έλα!" is: | an order to come / a friendly hello | 2 | To people you know.
+T Are you serious? (informal) | Σοβαρά μιλάς; | "Do you speak seriously?"
+T Anyway, let's go. | Τέλος πάντων, πάμε. | **τέλος πάντων**.
+B έρθεις / δεν / δηλαδή / θα | Δηλαδή δεν θα έρθεις; | "You mean you're not coming?"
+@summary
+- **λοιπόν, άρα, δηλαδή, τελικά, τέλος πάντων**.
+- **έλα, άντε, σοβαρά, μα**.
+- **ρε, βρε**: friends only. **πια, ακόμα, άραγε**.
+
+LESSON 79 | Word Formation and Natural Speech | Common prefixes/suffixes, compounds, familiar contractions and dialect awareness.
+@intro
+Greek builds words from pieces, and loves small, affectionate forms: **καφές, καφεδάκι**. Know the pieces and you can guess a lot.
+@rules
+## Prefixes
+- **ξε-** undo: **ντύνω, ξεντύνω**; **ξανα-** again: **ξαναλέω**; **α(ν)-** without: **άγνωστος** unknown; **υπερ-, αντι-, προ-, συν-**: **συνεργάτης** colleague.
+## People and places
+- **-της, -τρια**: **φοιτητής, φοιτήτρια**; **-άς**: **ψαράς** fisherman; **-άδικο, -είο**: **φούρνος, αρτοποιείο; γραφείο, σχολείο**.
+## Ideas
+- **-ση**: **ερώτηση**; **-μα**: **μάθημα**; **-ότητα, -οσύνη**: **ποιότητα** quality, **καλοσύνη** kindness.
+## Small and dear
+- **-άκι**: **σπιτάκι, καφεδάκι, λεπτάκι**; **-ούλης, -ούλα**: **μικρούλης, μανούλα**; **-ίτσα**: **κουκλίτσα**. Also a polite trick: **ένα λεπτάκι!**
+## Compounds
+- Joined with **-ο-**: **μαχαιροπίρουνα** cutlery, **Σαββατοκύριακο** weekend, **ανοιγοκλείνω** open and close.
+## Speech and dialects
+- **θες** for **θέλεις**, **πας;** for **πού πας;** Crete says **ίντα** for **τι**, Cyprus has its own rich dialect (**ίντα που;**). Understand them; use the standard.
+@tables
+T Word families
+Word | From | English
+δουλειά | δουλεύω | work
+μαγείρισσα | μαγειρεύω | cook (a woman)
+ξαναγράφω | γράφω | rewrite
+αδύνατος | δυνατός | impossible, thin
+ψαράκι | ψάρι | little fish
+@examples
+Θέλεις ένα καφεδάκι; = Fancy a nice little coffee?
+Ένα λεπτάκι, παρακαλώ. = Just a minute, please.
+Πες το ξανά. = Say it again.
+Θα σε ξαναδώ; = Will I see you again?
+Τι θες; = What do you want? (spoken)
+Καλό Σαββατοκύριακο! = Have a good weekend!
+Είναι αδύνατο! = It's impossible!
+Τι ωραίο σπιτάκι! = What a lovely little house!
+Ο παππούς ήταν ψαράς. = Grandpa was a fisherman.
+Ευχαριστώ για την καλοσύνη σας. = Thank you for your kindness. (formal)
+Μανούλα μου! = Mummy dear!
+Ξέχασα τα μαχαιροπίρουνα. = I forgot the cutlery.
+@transform
+> Plain and dear
+ένας καφές = a coffee
+ένα καφεδάκι = a nice little coffee
+> Again
+Διάβασα το βιβλίο. = I read the book.
+Ξαναδιάβασα το βιβλίο. = I read the book again.
+> Opposites
+δυνατός = strong, possible
+αδύνατος = impossible, thin
+@dialogue
+A: Κάτσε, να σου κάνω ένα καφεδάκι! = Sit down, let me make you a little coffee!
+B: Ένα λεπτάκι κάθομαι μόνο. = I'll only stay a minute.
+A: Και ένα γλυκάκι; = And a little cake?
+B: Ε, αφού επιμένεις... = Well, since you insist...
+@mistakes
+ένας καφεδάκι | ένα καφεδάκι | **-άκι** is always neuter.
+πάλι λέω for "say again" in one word | ξαναλέω | **ξανα-** joins the verb.
+ακαταλαβαίνω | δεν καταλαβαίνω | **α-** makes adjectives, not verbs.
+@exercises
+M "Ξαναγράφω" means: | write badly / write again / stop writing | 2 | **ξανα-**.
+M "Ένα λεπτάκι" is: | a small leaf / just a minute | 2 | Polite diminutive.
+M "Άγνωστος" means: | well known / unknown | 2 | **α-** without.
+F σπίτι, σπιτ___ (little) | άκι | Neuter.
+F φοιτητής, φοιτή___ (woman) | τρια | Student.
+F ___ντύνομαι (undress) | ξε | Undo.
+T Have a good weekend! | Καλό Σαββατοκύριακο! | A compound.
+T Will I see you again? (informal) | Θα σε ξαναδώ; | **ξανα-** + **δω**.
+B καφεδάκι / θέλεις / ένα | Θέλεις ένα καφεδάκι; | "Fancy a nice little coffee?"
+@summary
+- **ξε-, ξανα-, α-, συν-; -της / -τρια, -ση, -μα, -ότητα**.
+- **-άκι, -ούλα, -ίτσα**: small, dear, polite.
+- **Σαββατοκύριακο**: compounds with **-ο-**.
+- Speech: **θες**; dialects: understand, don't imitate.
+
+LESSON 80 | Putting Everything Together | Dialogues and narratives with noun cases, aspect, clitics, conditions, να/θα and practical conversation.
+@intro
+Everything together: cases, the two stems, clitics, **να** and **θα**. Follow one sentence through its forms, read a story, and keep the checklist for your own sentences.
+@rules
+## Four questions for every sentence
+D slots ποιος;:nominative | ποιον; τι;:accusative | σε ποιον;:μου, του, της | μία φορά ή συχνά;:which stem
+## A short story
+- Χθες **περπατούσα** στο κέντρο όταν **άρχισε** να βρέχει. Δεν **είχα** ομπρέλα, γι' αυτό **μπήκα** σε ένα καφενείο **που** δεν το **είχα δει** ποτέ. Εκεί **καθόταν** η Ελένη, η παλιά μου συμμαθήτρια! **Ήπιαμε** καφέ και **μιλούσαμε** για ώρες. Μου **είπε** ότι **θα φύγει** για την Αυστραλία. Αν δεν **είχε βρέξει**, δεν **θα την είχα συναντήσει**.
+## Look closely
+- **περπατούσα, καθόταν, μιλούσαμε**: scene and process. **άρχισε, μπήκα, ήπιαμε, είπε**: events. **να βρέχει** after **άρχισε**: first stem. **θα την είχα**: pronoun between **θα** and **είχα**.
+## Checklist
+- Which stem? Which case, does **-ς** go? Pronoun before the verb (after a command)? No **θα** after **αν, όταν**? Accents and **;**?
+@tables
+T One idea in many forms
+Greek | English
+Δίνω το βιβλίο στο αγόρι. | I give the book to the boy.
+Του το δίνω. | I give it to him.
+Του το έδινα κάθε μέρα. | I used to give it to him every day.
+Του το έδωσα. | I gave it to him.
+Θα του το δώσω. | I will give it to him.
+Δώσε του το! | Give it to him!
+Μην του το δώσεις! | Don't give it to him!
+Θέλει να του το δώσω. | He wants me to give it to him.
+@examples
+Όταν ήρθα στην Ελλάδα, δεν ήξερα ούτε μία λέξη. = When I came to Greece, I didn't know a single word.
+Το σπίτι που μένουμε το έχτισε ο παππούς της. = The house we live in was built by her grandfather.
+Αν μου το είχες πει, θα σε είχα βοηθήσει. = If you had told me, I would have helped you.
+Πρέπει να του τηλεφωνήσω πριν φύγει. = I have to phone him before he leaves.
+Μου ζήτησε να της δείξω την πόλη. = She asked me to show her the city.
+Τα γυαλιά μου δεν τα βρίσκω πουθενά. = I can't find my glasses anywhere.
+Όσο πιο πολύ διαβάζω, τόσο πιο πολύ μου αρέσει. = The more I read, the more I like it.
+Ας φάμε κάτι και μετά βλέπουμε. = Let's eat something and then we'll see.
+Μακάρι να μπορούσα να μείνω λίγο ακόμα! = If only I could stay a little longer!
+Ενώ εγώ μαγείρευα, αυτός έβλεπε ποδόσφαιρο. = While I was cooking, he was watching football.
+Μου είπαν ότι το μουσείο κλείνει στις τρεις. = I was told that the museum closes at three.
+Χάρηκα που σε γνώρισα. = I'm glad I met you.
+@transform
+> From the boy to the dream
+Βλέπω το αγόρι. = I see the boy.
+Το βλέπω. = I see him. (the boy, a neuter word)
+Του δίνω το βιβλίο. = I give him the book.
+Του το δίνω. = I give it to him.
+Του το έδωσα. = I gave it to him.
+Θα του το δώσω. = I will give it to him.
+Αν είχα χρόνο, θα του το έδινα. = If I had time, I would give it to him.
+> The stems
+Γράφω. = I write. / I'm writing.
+Έγραφα. = I was writing.
+Έγραψα. = I wrote.
+Θέλω να γράψω. = I want to write.
+@dialogue
+A: Μαρία! Χρόνια και ζαμάνια! = Maria! Long time no see!
+B: Κώστα! Πότε γύρισες; = Kostas! When did you come back?
+A: Πριν από έναν μήνα. Θα σε έπαιρνα, αλλά έχασα το κινητό μου. = A month ago. I would have called you, but I lost my mobile.
+B: Πάντα τα ίδια! Πάμε να φάμε κάτι; = Always the same! Shall we go and eat something?
+A: Πάμε! Να πάρουμε και τον Νίκο; = Let's go! Shall we call Nikos too?
+B: Τον πήρα ήδη. Μας περιμένει στην ταβέρνα! = I've already called him. He's waiting for us at the taverna!
+@mistakes
+Αν θα είχα χρόνο, θα το έκανα. | Αν είχα χρόνο, θα το έκανα. | No **θα** after **αν**.
+Χθες του το έδινα μία φορά. | Χθες του το έδωσα. | One event: aorist.
+Θέλω δίνω του το. | Θέλω να του το δώσω. | **να** + pronouns + perfective.
+@exercises
+F Η γυναίκα ___ μιλάει είναι η δασκάλα μου. | που | Relative.
+F Κάθε πρωί ___ (πίνω, I) τσάι όταν ήμουν μικρός. | έπινα | Habit.
+F Το βιβλίο; Θα ___ το δώσω αύριο. (to her) | της | Person first.
+F Θέλω να ___ (βλέπω, I) τον Παρθενώνα! | δω | Once.
+F Αν ___ (έχω, we) αυτοκίνητο, θα πηγαίναμε. | είχαμε | Unreal.
+M "Don't give it to him!" is: | Μη δώσε του το! / Μην του το δώσεις! / Δεν του το δώσεις! | 2 | Ordinary form, pronouns before.
+M "I was told that..." is usually: | Ήμουν ειπωμένος ότι... / Μου είπαν ότι... | 2 | They form.
+T I gave it to him. (neuter) | Του το έδωσα. | Person, thing, verb.
+T If I had time, I would come. | Αν είχα χρόνο, θα ερχόμουν. | Imperfect twice.
+T When you arrive, call me. (informal) | Όταν φτάσεις, πάρε με. | No **θα**.
+B πριν / τηλεφωνήσω / πρέπει / φύγει / του / να | Πρέπει να του τηλεφωνήσω πριν φύγει. | "I have to phone him before he leaves."
+@summary
+- Case tells the role, the stem tells the view, clitics carry the known things.
+- **να, θα, ας, αν, όταν** each want the right form.
+- Read aloud, copy whole sentences, and talk to people. **Καλή επιτυχία!**

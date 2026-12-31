@@ -1,0 +1,762 @@
+PART 6 | Conditions, Wishes and Natural Speech | Upper intermediate
+
+LESSON 61 | Real Conditions | 如果…就…、要是…就… and time-dependent possibilities.
+@intro
+If I have time, I'll drink tea: **如果有时间，我就喝茶。** Two linkers, no special verb form.
+@rules
+## 如果…就…
+D slots 如果:if | 有时间:have time | 我:I | 就:then | 喝茶:drink tea
+- **就** stands after the subject, directly before the verb.
+## 要是: spoken
+- **要是下雨，我们就不去。** The end may take **…的话**: **下雨的话，我们就不去。**
+## One linker is enough
+- **明天下雨，我就不去。**
+## As long as, only if
+- **只要…就…** as long as: **只要你来，我就高兴。** **只有…才…** only if: **只有努力才能学好。**
+## Condition first
+- Normally the condition comes first.
+## Question
+- **如果他不来，怎么办？** What shall we do if he doesn't come?
+@tables
+T Kinds of conditions
+Chinese | English
+如果…就… | if..., then...
+要是…就… | if (spoken)
+…的话 | if (at the end of the clause)
+只要…就… | as long as
+只有…才… | only if
+@examples
+如果有时间，我就喝茶。 = If I have time, I will drink tea.
+要是明天下雨，我们就不去。 = If it rains tomorrow, we won't go.
+如果你累了，就休息吧。 = If you're tired, have a rest.
+有问题的话，请给我打电话。 = If you have a question, please phone me.
+只要你来，我就高兴。 = As long as you come, I'm happy.
+只有多练习，才能学好汉语。 = Only if you practise a lot can you learn Chinese well.
+如果他不来，怎么办？ = What do we do if he doesn't come?
+要是太贵，我就不买了。 = If it's too expensive, I won't buy it.
+你不去，我也不去。 = If you don't go, I won't either.
+如果你看见他，告诉他一下。 = If you see him, let him know.
+便宜的话，我买两个。 = If it's cheap, I'll buy two.
+如果不坐地铁，就会迟到。 = If we don't take the underground, we'll be late.
+@transform
+> From two sentences to a condition
+明天下雨。我们不去。 = It's raining tomorrow. We're not going.
+明天下雨，我们就不去。 = If it rains tomorrow, we won't go.
+如果明天下雨，我们就不去。 = If it rains tomorrow, we won't go.
+> The syllabus road: tea
+我喝茶。 = I drink tea.
+我明天要喝茶。 = I am going to drink tea tomorrow.
+如果有时间，我就喝茶。 = If I have time, I will drink tea.
+@dialogue
+A: 要是明天天气好，我们去爬山吧。 = If the weather is good tomorrow, let's go hiking.
+B: 要是下雨呢？ = And if it rains?
+A: 下雨的话，就在家看电影。 = If it rains, we'll watch a film at home.
+B: 我希望下雨！ = I hope it rains!
+@mistakes
+如果下雨，就我不去。 | 如果下雨，我就不去。 | **就** after the subject.
+只有你来，我就高兴。 | 只要你来，我就高兴。 | As long as: **只要…就**.
+我不知道如果他来。 | 我不知道他来不来。 | "Whether" is not **如果**.
+@exercises
+F 如果有时间，我___去。 | 就 | Then.
+F 下雨___话，我不去。 | 的 | If, at the end.
+F 只有努力，___能成功。 | 才 | Only if.
+M "As long as": | 只要 / 只有 | 1 | It is enough.
+M Where does **就** stand? | before the subject / before the verb | 2 | After the subject.
+T If you're hungry, eat something. | 如果你饿了，就吃点儿东西。 | **如果…就**.
+T If it's too far, we'll take a taxi. | 要是太远，我们就打车。 | **要是…就**.
+B 我 / 忙 / 明天 / 如果 / 就 / 去 / 不 | 如果明天不忙我就去。 | "If I'm not busy tomorrow, I'll go."
+@summary
+- **如果 / 要是…（的话），…就…**
+- **只要…就…** as long as, **只有…才…** only if.
+- No special verb form.
+
+LESSON 62 | Hypothetical and Counterfactual Conditions | 要不是、早知道、要是当时…就…了; context rather than a special conditional tense.
+@intro
+If I had known... Chinese has no "would have". Context, **当时**, **早** and **就…了** make it unreal.
+@rules
+## Unreal now
+- Same words as a real condition: **如果我是你，我就不去。** If I were you, I wouldn't go. Common sense says it is unreal.
+## Unreal past
+D slots 要是当时:if at that time | 听你的话:I had listened to you | 就好了:it would have been good
+- **要是…就…了**: **要是早点儿出发，就不会迟到了。** If we had left earlier, we wouldn't have been late.
+## 要不是: if it weren't for
+- **要不是你帮我，我就完了。** If you hadn't helped me, I'd have been finished.
+## 早知道
+- Had I known: **早知道这么贵，我就不来了。**
+## Signals
+- **当时** at that time, **早** earlier, **就好了** it would be good, **本来** originally.
+@tables
+T Real or unreal?
+Real | Unreal
+如果下雨，我就不去。 If it rains, I won't go. | 要是昨天没下雨，我就去了。 If it hadn't rained yesterday, I would have gone.
+如果有钱，我就买。 If I have money, I'll buy it. | 要是当时有钱，我就买了。 If I had had money then, I would have bought it.
+@examples
+如果我是你，我就不去。 = If I were you, I wouldn't go.
+要是我有很多钱，我就去旅行。 = If I had a lot of money, I'd travel.
+要是早点儿出发，就不会迟到了。 = If we had left earlier, we wouldn't have been late.
+要不是你帮我，我就迷路了。 = If you hadn't helped me, I would have got lost.
+早知道这么贵，我就不来了。 = Had I known it was so expensive, I wouldn't have come.
+要是昨天没下雨，我们就去公园了。 = If it hadn't rained yesterday, we would have gone to the park.
+要是我会飞就好了！ = If only I could fly!
+要是当时买了那个房子就好了。 = If only we had bought that house then.
+如果没有手机，我们怎么办？ = What would we do without mobiles?
+要不是下雨，我早就到了。 = If it hadn't been raining, I'd have been here long ago.
+如果你当时告诉我，我就会帮你。 = If you had told me at the time, I would have helped you.
+要是能再年轻一次就好了。 = If only I could be young again.
+@transform
+> From fact to "what if"
+昨天下雨了，我没去。 = It rained yesterday, I didn't go.
+要是昨天没下雨，我就去了。 = If it hadn't rained yesterday, I would have gone.
+> Without your help
+你帮了我，我没迷路。 = You helped me, I didn't get lost.
+要不是你帮我，我就迷路了。 = If you hadn't helped me, I would have got lost.
+@dialogue
+A: 火车走了！ = The train has gone!
+B: 要是你早点儿起床，就不会这样了。 = If you had got up earlier, this wouldn't have happened.
+A: 要不是你找不到票，我们早就到了！ = If you hadn't been unable to find the tickets, we'd have been here long ago!
+B: 好吧，好吧，坐下一班吧。 = All right, all right, let's take the next one.
+@mistakes
+looking for "would have" | 要是…就…了 | Context and **了** do it.
+要不是你不帮我 for "if you hadn't helped" | 要不是你帮我 | **要不是** is negative already.
+早知道，我就来了 for "had I known, I wouldn't have come" | 早知道，我就不来了。 | Put the **不** in the result.
+@exercises
+F 要___你帮我，我就迷路了。 (if not) | 不是 | Without you.
+F ___知道这么贵，我就不买了。 | 早 | Had I known.
+F 要是我会飞就好___！ | 了 | If only.
+M **要不是下雨，我就去了**. Did it rain? | yes / no | 1 | Without the rain I'd have gone.
+M "If I were you": | 如果我是你 / 如果我像你是 | 1 | Simply **是**.
+T If only I had a car! | 要是我有车就好了！ | **就好了**.
+T Had I known, I wouldn't have come. | 早知道，我就不来了。 | **早知道…就不…了**.
+B 去 / 我 / 我 / 你 / 如果 / 就 / 是 | 如果我是你我就去。 | "If I were you, I'd go."
+@summary
+- No special form: **要是（当时）…就…了**.
+- **要不是** if it weren't for; **早知道** had I known.
+- **…就好了** if only.
+
+LESSON 63 | Wishes, Hopes and Regrets | 希望、但愿、最好、真希望、早知道 and unfulfilled hopes.
+@intro
+I hope, I wish, better do, what a pity: talk about wishes and regrets.
+@rules
+## Hope
+- **希望** + sentence: **我希望你能来。** I hope you can come. **但愿** if only, may it be so: **但愿如此。** Let's hope so.
+## Wish for others
+- **祝你…**: **祝你生日快乐！** Happy birthday! **祝你一路平安！** Have a safe trip!
+## Unfulfilled
+- **真希望…**: **我真希望能见到他。** I really wish I could see him. **要是…就好了** (lesson 62).
+## Better do
+- **最好**: **你最好早点儿来。** You'd better come early.
+## Regret
+- **后悔**: **我后悔没去。** I regret not going. **可惜** what a pity: **可惜你没来。** **早知道…就…了**.
+D slots 祝你:I wish you | 生日快乐:happy birthday
+@tables
+T Good wishes
+Occasion | Say
+birthday | 生日快乐！
+New Year | 新年快乐！
+journey | 一路平安！
+exam | 祝你考试成功！
+wedding | 祝你们幸福！
+illness | 祝你早日康复！
+@examples
+我希望你能来。 = I hope you can come.
+希望明天不下雨。 = I hope it doesn't rain tomorrow.
+祝你生日快乐！ = Happy birthday!
+新年快乐！ = Happy New Year!
+祝你一路平安！ = Have a safe trip!
+你最好早点儿睡。 = You'd better go to bed early.
+可惜你没来。 = It's a pity you didn't come.
+我后悔没学汉语。 = I regret not having learned Chinese.
+但愿他没事。 = I hope he's all right.
+我真希望能再见到他。 = I really wish I could see him again.
+要是我也能去就好了。 = I wish I could go too.
+早知道就不告诉你了。 = I wish I hadn't told you.
+@transform
+> Hope, advice, regret
+我希望你来。 = I hope you come.
+你最好来。 = You'd better come.
+可惜你没来。 = It's a pity you didn't come.
+> A regret
+我没去。 = I didn't go.
+我后悔没去。 = I regret not going.
+@dialogue
+A: 听说你要去中国了！ = I hear you're going to China!
+B: 对，下个星期就走。 = Yes, next week.
+A: 祝你一路平安！可惜我不能去。 = Have a safe trip! It's a pity I can't come.
+B: 希望下次我们一起去。 = I hope we'll go together next time.
+@mistakes
+我希望你昨天来了。 for "I wish you had come" | 要是你昨天来了就好了。 | Unreal: **要是…就好了**.
+我祝你能来。 | 我希望你能来。 | **祝** is for good wishes.
+你最好了来。 | 你最好来。 | **最好** before the verb.
+@exercises
+F ___你生日快乐！ | 祝 | Wish.
+F 你___好早点儿来。 (you'd better) | 最 | Advice.
+F ___惜你没来。 (pity) | 可 | What a pity.
+M **但愿如此** means: | let's hope so / it is certain | 1 | A hope.
+M "I regret not going": | 我后悔没去。 / 我希望没去。 | 1 | Regret.
+T I hope you're happy. | 希望你快乐。 | **希望**.
+T Happy New Year! | 新年快乐！ | No verb.
+B 能 / 中国 / 希望 / 我 / 明年 / 去 | 我希望明年能去中国。 | "I hope to be able to go to China next year."
+@summary
+- **希望, 但愿** hope; **祝你…** good wishes.
+- **最好** had better; **可惜** pity; **后悔** regret.
+- Unreal: **要是…就好了**.
+
+LESSON 64 | Concessions and Alternatives | 即使…也…、不管…都…、无论 and choices.
+@intro
+Even if, no matter what, whether or not: nothing will change my mind.
+@rules
+## Even if: 即使…也…
+D slots 即使:even if | 下雨:it rains | 我:I | 也:still | 去:go
+- Spoken: **就是…也…**, **哪怕…也…**.
+## No matter: 不管…都…
+- After it a question word or a choice: **不管多贵，我都买。** However expensive, I'll buy it. **不管你去不去，我都去。** Written: **无论…都…**.
+## 连…也/都: even
+- **连孩子也知道。** Even children know that.
+## Either... or
+- **不是…就是…**: **他不是在睡觉就是在吃。** He's either asleep or eating. **要么…要么…** either... or (choose!).
+## Rather
+- **宁可…也不…** would rather... than. **与其…不如…** better... than.
+@tables
+T Compare
+Chinese | English
+虽然下雨，但是我去了。 | Although it was raining, I went. (fact)
+即使下雨，我也去。 | Even if it rains, I'll go. (possible)
+不管下不下雨，我都去。 | Whether it rains or not, I'll go.
+@examples
+即使下雨，我也去。 = Even if it rains, I'll go.
+不管多贵，我都要买。 = However expensive it is, I want to buy it.
+不管你说什么，他都不听。 = Whatever you say, he doesn't listen.
+无论什么时候，你都可以来。 = You can come at any time.
+连老师也不知道。 = Even the teacher doesn't know.
+他忙得连饭都没吃。 = He was so busy that he didn't even eat.
+要么今天去，要么明天去。 = We go either today or tomorrow.
+周末他不是看书就是睡觉。 = At the weekend he either reads or sleeps.
+即使你不说，我也知道。 = Even if you don't say it, I know.
+不管冷不冷，她都穿裙子。 = Cold or not, she wears a skirt.
+哪怕只有一天，我也想去。 = Even if it's only for a day, I'd like to go.
+我宁可走路，也不坐他的车。 = I'd rather walk than go in his car.
+@transform
+> If, even if, no matter
+如果下雨，我就不去。 = If it rains, I won't go.
+即使下雨，我也去。 = Even if it rains, I'll go.
+不管下不下雨，我都去。 = Whether it rains or not, I'll go.
+> Even
+他不会写自己的名字。 = He can't write his own name.
+他连自己的名字也不会写。 = He can't even write his own name.
+@dialogue
+A: 外面下大雨呢，别去跑步了。 = It's pouring outside, don't go running.
+B: 即使下雪我也要去。 = Even if it snowed I'd go.
+A: 不管天气怎么样，你都跑？ = You run whatever the weather?
+B: 对，天天跑！ = Yes, every day!
+@mistakes
+不管很贵，我都买。 | 不管多贵，我都买。 | After **不管** a question or a choice.
+即使下雨，我去。 | 即使下雨，我也去。 | Partner **也**.
+虽然明天下雨，我也去。 for "even if" | 即使明天下雨，我也去。 | Not a fact yet: **即使**.
+@exercises
+F 即使下雨，我___去。 | 也 | Pair.
+F 不管多难，我___要学。 | 都 | Pair.
+F ___孩子也知道。 (even) | 连 | Even.
+M After **不管** you can't say: | 很忙 / 多忙 / 忙不忙 | 1 | It needs a question.
+M **要么…要么…** means: | either... or / neither... nor | 1 | Choose.
+T Even if you don't come, I'll go. | 即使你不来，我也去。 | **即使…也**.
+T Whatever he says, I don't believe him. | 不管他说什么，我都不相信。 | **不管…都**.
+B 买 / 很 / 贵 / 我 / 要 / 即使 / 也 | 即使很贵我也要买。 | "Even if it's expensive, I want to buy it."
+@summary
+- **即使…也…** even if; **不管 / 无论** + question + **都…** no matter.
+- **连…也/都** even; **要么…要么…** either... or.
+- **宁可…也不…** rather than.
+
+LESSON 65 | Possibility and Inference | 可能、也许、应该、肯定 and degrees of certainty.
+@intro
+Certainly, probably, maybe, it looks as if: how sure are you?
+@rules
+## The scale
+- **肯定, 一定** certainly; **应该** should be, probably; **大概** probably, about; **可能** maybe, possible; **也许** perhaps.
+D slots 他:he | 可能:maybe | 不在家:is not at home
+## Place
+- Before the verb; **可能, 也许, 大概** also first: **也许他忘了。**
+## Not
+- **他可能不来。** He may not come. **他不可能来。** He can't possibly come.
+## About now or the past
+- No change: **他可能走了。** He may have left. **他应该到了。** He should have arrived by now.
+## Impressions
+- **好像** it seems, **看起来** it looks, **看来** it seems (I conclude), **听说** I hear.
+## With 会 …的
+- **他会来的。** He'll come, don't worry.
+@tables
+T How sure?
+Chinese | English
+他肯定在家。 | He's certainly at home.
+他应该在家。 | He should be at home.
+他可能在家。 | He may be at home.
+他好像在家。 | He seems to be at home.
+他不可能在家。 | He can't be at home.
+@examples
+他可能忘了。 = He may have forgotten.
+也许明天会下雨。 = Perhaps it will rain tomorrow.
+他肯定知道。 = He certainly knows.
+他们应该到了。 = They should have arrived by now.
+这不可能！ = That's impossible!
+他好像不太高兴。 = He doesn't seem very happy.
+看起来要下雨了。 = It looks like rain.
+大概三十个人会来。 = About thirty people will come.
+你一定很累。 = You must be tired.
+听说他们结婚了。 = I hear they've got married.
+他今天可能不来了。 = He may not come today after all.
+别担心，他会来的。 = Don't worry, he'll come.
+@transform
+> More and more certain
+也许他在家。 = Perhaps he's at home.
+他可能在家。 = He may be at home.
+他应该在家。 = He should be at home.
+他肯定在家。 = He's certainly at home.
+> Where is the "not"?
+他可能不来。 = He may not come.
+他不可能来。 = He can't possibly come.
+@dialogue
+A: 安娜怎么还没来？ = Why isn't Anna here yet?
+B: 可能堵车了。 = Maybe there's a traffic jam.
+A: 她会不会忘了？ = Could she have forgotten?
+B: 不可能，她肯定会来的。 = Impossible, she'll certainly come.
+@mistakes
+他能是老师。 for "he may be a teacher" | 他可能是老师。 | Possible: **可能**.
+他不可能来 for "he may not come" | 他可能不来。 | The other one is "impossible".
+我好像他很累。 | 他好像很累。 | The impression is about him.
+@exercises
+F 他___能不来。 | 可 | Maybe.
+F 他好___很累。 | 像 | It seems.
+F 你一___很饿。 (must be) | 定 | Certain.
+M The strongest: | 也许 / 可能 / 肯定 | 3 | Certain.
+M "He can't possibly know": | 他可能不知道。 / 他不可能知道。 | 2 | Impossible.
+T Perhaps she's asleep. | 也许她在睡觉。 | Or **她可能**.
+T It looks expensive. | 看起来很贵。 | Impression.
+B 了 / 他们 / 到 / 已经 / 应该 | 他们应该已经到了。 | "They should have arrived already."
+@summary
+- **肯定/一定 > 应该 > 大概 > 可能 > 也许**.
+- **可能不** maybe not, **不可能** impossible.
+- **好像, 看起来, 听说**.
+
+LESSON 66 | Purpose and Intention | 为了、以便、好让 and goal clauses.
+@intro
+What for? In order to, so that, so as not to: say the purpose.
+@rules
+## 为了: in order to
+D slots 为了:in order to | 学汉语:learn Chinese | 他来中国:he came to China
+- Usually first. For a person: **为了孩子** for the children.
+## No word at all
+- With **去, 来** the chain is enough (lesson 52): **我去买菜。**
+## So that
+- **好让**: **你说慢一点儿，好让他听懂。** Speak slowly so that he understands. **以便**: written.
+## So as not to
+- **省得**, **免得**: **带伞吧，省得淋雨。** Take an umbrella so you don't get wet.
+## Purpose or reason?
+- **为了** looks ahead to a goal, **因为** looks back to a cause.
+## What for?
+- **你为什么学汉语？ 为了工作。** Why are you learning Chinese? For my work.
+@tables
+T Goal and cause
+为了 goal | 因为 cause
+为了健康，他天天跑步。 He runs daily for his health. | 因为生病，他没跑步。 He didn't run because he was ill.
+@examples
+为了学汉语，他来了中国。 = He came to China to learn Chinese.
+为了孩子，他们搬家了。 = They moved for the sake of the children.
+他说得很慢，好让大家听懂。 = He speaks slowly so that everybody understands.
+早点儿出发，省得迟到。 = Leave early so as not to be late.
+我学汉语是为了工作。 = I'm learning Chinese for my work.
+为了身体健康，我不抽烟了。 = I've given up smoking for my health.
+请写下您的电话，以便联系。 = Please write down your phone number so that we can contact you.
+我记下来，省得忘了。 = I'll write it down so I don't forget.
+为了买房子，他们存了很多钱。 = They saved a lot of money to buy a house.
+我来是想跟你谈谈。 = I've come because I'd like to talk to you.
+为了我们的友谊，干杯！ = To our friendship, cheers!
+你打算做什么？ = What do you intend to do?
+@transform
+> Goal
+他天天跑步。 = He runs every day.
+为了健康，他天天跑步。 = He runs every day for his health.
+> Avoid it
+带伞吧。 = Take an umbrella.
+带伞吧，省得淋雨。 = Take an umbrella so you don't get wet.
+@dialogue
+A: 你为什么每天五点起床？ = Why do you get up at five every day?
+B: 为了学习。早上很安静。 = To study. It's quiet in the morning.
+A: 我六点起床，省得堵车。 = I get up at six to avoid the traffic.
+B: 我们都很努力！ = We're both hard-working!
+@mistakes
+因为学汉语，他来中国 for the goal | 为了学汉语，他来了中国。 | Goal: **为了**.
+为了我病了，我没去。 | 因为我病了，我没去。 | Cause: **因为**.
+省得不迟到 | 省得迟到 | **省得** is negative already.
+@exercises
+F ___了健康，他不喝酒。 | 为 | Goal.
+F 带伞吧，省___淋雨。 | 得 | So as not to.
+F 说慢一点儿，___让他听懂。 | 好 | So that.
+M "For the children": | 为了孩子 / 因为了孩子 | 1 | **为了**.
+M Which is written style? | 以便 / 好让 | 1 | Formal.
+T I'm learning Chinese for my work. | 我学汉语是为了工作。 | **是为了**.
+T Write it down so you don't forget. | 写下来，省得忘了。 | **省得**.
+B 搬家 / 了 / 孩子 / 为了 / 他们 | 为了孩子他们搬家了。 | "They moved for the children."
+@summary
+- **为了** goal, first; **因为** cause.
+- **好让** so that, **以便** written; **省得** so as not to.
+- With **去/来** no word is needed.
+
+LESSON 67 | Sentence-final Particles | 吧、啊、呢、嘛、了; speech intent and appropriate register.
+@intro
+One little syllable at the end, and the sentence is a suggestion, a doubt, a sigh or an obvious truth.
+@rules
+## 吧
+- Suggestion: **走吧！** Guess: **你是法国人吧？** Reluctant yes: **好吧。**
+## 呢
+- And you?: **你呢？** Still going on: **他在睡觉呢。** Wondering: **怎么办呢？**
+## 啊
+- Warm, lively, surprised: **好啊！**, **真漂亮啊！**, **谁啊？** After some vowels it sounds and is written **呀** or **哇**.
+## 嘛
+- "As you know", it's obvious: **他是孩子嘛！** He's only a child, after all!
+## 了
+- New situation (lesson 29): **走了！**
+## 呗
+- (north, casual) what else?: **那就走呗。**
+D slots 他是孩子:he's a child | 嘛:after all
+## Register
+- Particles belong to talking and messages. Leave most of them out in formal letters.
+@tables
+T The same words, five endings
+Sentence | Effect
+他来。 | He's coming.
+他来吗？ | Is he coming?
+他来吧？ | He's coming, isn't he?
+他来了。 | He's here. / He's coming now.
+他来啊！ | But he IS coming!
+@examples
+我们走吧！ = Let's go!
+你是新来的吧？ = You're new here, aren't you?
+好吧，我去。 = All right, I'll go.
+怎么办呢？ = What are we going to do?
+这儿真漂亮啊！ = It's so beautiful here!
+他还小嘛！ = He's still little, after all!
+谁啊？ = Who is it?
+有问题就问嘛！ = If you have a question, just ask!
+我的书呢？ = Where's my book?
+是啊，太贵了。 = Yes indeed, far too expensive.
+快来呀！ = Come quickly!
+算了吧。 = Oh, forget it.
+@transform
+> Change the ending
+你去。 = You're going.
+你去吗？ = Are you going?
+你去吧。 = You go. (go ahead)
+> Willing or reluctant
+好啊！ = Great!
+好吧。 = Oh, all right.
+@dialogue
+A: 谁啊？ = Who is it?
+B: 我啊！快开门吧！ = It's me! Open the door!
+A: 你怎么现在才来呢？ = Why are you so late?
+B: 堵车嘛！ = Well, the traffic!
+@mistakes
+好吧！ to accept happily | 好啊！ | **好吧** sounds reluctant.
+你去吗吧？ | 你去吧？ | One particle.
+您好啊嘛 in a formal letter | 您好！ | No chatty particles in formal writing.
+@exercises
+F 我们回家___！ (let's) | 吧 | Suggestion.
+F 我很好，你___？ | 呢 | And you?
+F 他是孩子___！ (after all) | 嘛 | Obvious.
+M "Great, let's!": | 好吧。 / 好啊！ | 2 | Willing.
+M **你是法国人吧？** the speaker: | has no idea / thinks so | 2 | A guess.
+T It's so cold! | 真冷啊！ | **啊**.
+T You're a student, aren't you? | 你是学生吧？ | **吧**.
+B 吃饭 / 一起 / 去 / 我们 / 吧 | 我们一起去吃饭吧。 | "Let's go and eat together."
+@summary
+- **吧** suggest, guess; **呢** and?, still; **啊** warm, surprised; **嘛** obvious; **了** new.
+- **好啊** yes!, **好吧** oh all right.
+- Speech and messages, not formal letters.
+
+LESSON 68 | Reported Speech | 说、告诉、问 and embedded statements without obligatory tense backshift.
+@intro
+He said he's coming. Chinese does not shift tenses: only the person changes.
+@rules
+## 说
+D slots 他:he | 说:said | 他明天来:he's coming tomorrow
+- No "that", no change of time: **他说他很忙。** He said he was busy.
+## 告诉 + person
+- **她告诉我她要结婚了。** She told me she was getting married. **说** can't take the person directly: **他跟我说**.
+## Questions
+- **问** + question; whether: A-not-A: **他问我去不去。** (lesson 58)
+## Orders
+- **让, 叫, 请**: **他让我等他。** He told me to wait. **别**: **他叫我别去。**
+## Word for word
+- **他说：“我明天来。”** In reported speech: **他说他明天来。**
+## Hearsay
+- **听说…**, **据说…** (written) they say.
+@tables
+T Direct and reported
+Direct | Reported
+“我很累。” | 她说她很累。
+“你去哪儿？” | 他问我去哪儿。
+“你来吗？” | 他问我来不来。
+“等我！” | 他让我等他。
+@examples
+他说他明天来。 = He said he was coming tomorrow.
+她告诉我她要结婚了。 = She told me she was getting married.
+他问我去哪儿。 = He asked me where I was going.
+他问我喜不喜欢中国。 = He asked me whether I liked China.
+老师让我们回家。 = The teacher told us to go home.
+医生说我应该多休息。 = The doctor said I should rest more.
+妈妈叫我别看电视了。 = Mum told me to stop watching TV.
+听说你会说汉语！ = I hear you can speak Chinese!
+他跟我说他没有钱。 = He told me he had no money.
+我以为你不来了。 = I thought you weren't coming.
+她说过她喜欢花。 = She once said she liked flowers.
+他说：“别等我了。” = He said: "Don't wait for me."
+@transform
+> A statement
+“我很忙。” = "I'm busy."
+他说他很忙。 = He said he was busy.
+> A question
+“你有时间吗？” = "Do you have time?"
+她问我有没有时间。 = She asked me whether I had time.
+> An order
+“别说话！” = "Don't talk!"
+老师让我们别说话。 = The teacher told us not to talk.
+@dialogue
+A: 小李说什么了？ = What did Xiao Li say?
+B: 他说他今天不能来。 = He said he can't come today.
+A: 你问他为什么了吗？ = Did you ask him why?
+B: 问了。他说他感冒了。 = Yes. He said he had a cold.
+@mistakes
+他说我他很忙。 | 他告诉我他很忙。 | With a person: **告诉** or **跟我说**.
+他问我如果我有时间。 | 他问我有没有时间。 | Whether: A-not-A.
+我以为你来了 for something true | 我知道你来了。 | **以为** means you were wrong.
+@exercises
+F 他___我他很忙。 (told) | 告诉 | With the person.
+F 她问我有___有时间。 | 没 | Whether.
+F 老师___我们写汉字。 (told to) | 让 | Order.
+M "He told me to wait": | 他说我等。 / 他让我等。 | 2 | An order.
+M **我以为他是老师** means: | he is a teacher / I thought so, but he isn't | 2 | Wrong belief.
+T She said she was tired. | 她说她很累。 | No tense shift.
+T I hear they've moved. | 听说他们搬家了。 | Hearsay.
+B 说 / 明天 / 来 / 不 / 他 / 他 | 他说他明天不来。 | "He said he isn't coming tomorrow."
+@summary
+- **说** + sentence; **告诉** + person + sentence.
+- **问** + question (A-not-A); orders **让/叫**.
+- No tense shift; **以为** wrongly thought.
+
+LESSON 69 | Natural Contractions and Erhua | Common spoken reductions, 儿化, tone changes and regional variation; do not force regional features.
+@intro
+Beijing taxi drivers growl their **r**, southerners say no "zh". What happens to standard Chinese in real mouths, and how much of it you need.
+@rules
+## Erhua
+- In the north many words get an **r** at the end, melting into the syllable: **这儿**, **哪儿**, **一点儿**, **玩儿**, **花儿**. In the south: **这里**, **哪里**, **一点**, **玩**.
+- **哪儿, 这儿, 那儿** and **一点儿** are standard. Don't add r everywhere.
+## Fast speech
+- **不知道** becomes "bur dao", **什么** "shem", **我们** "wom". **不用** contracts to **甭** (béng) in Beijing. **怎么了** often sounds like "zem le".
+## Tone changes again
+- 3 + 3, **不** and **一** (lesson 5); in fast speech weak syllables lose their tone: **看见**, **回来**.
+## Regional accents
+- South and Taiwan: zh, ch, sh sound like z, c, s; n and l, n and ng may merge. **四十** and **十四** become hard to tell apart: people show the number with their hands.
+## Other words in Taiwan
+- **出租车** taxi is **计程车** there, **自行车** bicycle **脚踏车**.
+## Dialects
+- Cantonese or Shanghainese are not accents but languages of their own. Everybody learns **普通话** at school.
+@tables
+T North and south
+North | South | English
+这儿 | 这里 | here
+哪儿 | 哪里 | where
+一点儿 | 一点 | a little
+玩儿 | 玩 | play, have fun
+聊天儿 | 聊天 | chat
+@examples
+你去哪儿？ = Where are you going? (north)
+你去哪里？ = Where are you going? (south)
+有点儿冷。 = It's a bit cold.
+我们去公园玩儿吧。 = Let's go to the park. (to have fun)
+甭客气！ = Don't mention it! (Beijing)
+慢点儿说，好吗？ = Speak a bit more slowly, okay?
+他有北京口音。 = He has a Beijing accent.
+他说的是广东话。 = He's speaking Cantonese.
+我只会说普通话。 = I only speak standard Chinese.
+等一会儿。 = Wait a while.
+这个字北方人怎么说？ = How do northerners say this character?
+没事儿！ = No problem!
+@transform
+> North and south
+这儿有一点儿远。 = It's a bit far here. (north)
+这里有一点远。 = It's a bit far here. (south)
+> Standard and Beijing
+不用谢。 = You're welcome.
+甭谢！ = You're welcome! (Beijing)
+@dialogue
+A: 师傅，去故宫！ = Driver, to the Forbidden City!
+B: 好嘞！您是哪儿的人啊？ = Right you are! Where are you from?
+A: 我是英国人。您慢点儿说，我听不懂北京话。 = I'm British. Speak more slowly, I don't understand the Beijing dialect.
+B: 没事儿，咱们慢慢聊！ = No problem, we'll chat slowly!
+@mistakes
+adding 儿 to every noun | 这儿, 哪儿, 一点儿 | Learn it word by word.
+saying "zher" with two syllables | one syllable: zhèr | The r melts in.
+imitating a strong regional accent | standard pronunciation | You will be understood everywhere.
+@exercises
+M **哪里** is the southern form of: | 那儿 / 哪儿 | 2 | Where?
+M **甭** stands for: | 不用 / 不好 | 1 | Beijing.
+M Cantonese is: | an accent of Mandarin / a language of its own | 2 | Chinese has several.
+F 有一点___冷。 (north) | 儿 | Erhua.
+F 你去哪___？ (south) | 里 | Where.
+R 等一会儿 | wait a while | yīhuìr: one melting r.
+R 没事儿 | it's nothing | shìr.
+T Speak a bit more slowly, please. | 请慢点儿说。 | Useful anywhere.
+T I don't speak Cantonese. | 我不会说广东话。 | **会**.
+B 是 / 他 / 普通话 / 说 / 的 | 他说的是普通话。 | "He's speaking standard Chinese."
+@summary
+- Erhua: standard in **这儿, 哪儿, 一点儿**; otherwise northern.
+- South: **这里, 哪里, 一点**; zh, ch, sh become z, c, s.
+- Speak standard, understand the rest.
+
+LESSON 70 | Practical Reading and Dialogues | Menus, signs, messages, transport, shopping and everyday conversations.
+@intro
+Menus, signs, messages, tickets, shopping: read what you will really see in China.
+@rules
+## Signs
+- **入口** entrance, **出口** exit, **男** men, **女** women, **推** push, **拉** pull, **禁止吸烟** no smoking, **小心地滑** careful, slippery, **营业中** open.
+## Menu
+- **凉菜** cold dishes, **热菜** hot dishes, **汤** soups, **主食** rice and noodles, **饮料** drinks. **微辣** a little hot, **不辣** not hot.
+## Ordering
+- **服务员，点菜！** **我要这个。** **不要辣的。** **买单！** The bill!
+## Paying
+- Mostly by phone: **扫二维码** scan the code. **可以刷卡吗？** Can I pay by card?
+## Transport
+- **一张去上海的票** a ticket to Shanghai, **几号站台？** which platform?, **下一站** next stop, **换车** change.
+## Messages
+- Short: **到了吗？ 马上到！ 好的。** **哈哈** haha.
+@tables
+T Signs you will see
+Sign | Meaning
+入口 | entrance
+出口 | exit
+洗手间 | toilet
+推 / 拉 | push / pull
+禁止吸烟 | no smoking
+请勿拍照 | no photos, please
+@examples
+服务员，买单！ = Excuse me, the bill, please!
+我要一碗牛肉面，不要辣的。 = I'd like a bowl of beef noodles, not spicy.
+这个菜辣不辣？ = Is this dish spicy?
+可以刷卡吗？ = Can I pay by card?
+请扫这个二维码。 = Please scan this code.
+我要一张去上海的票。 = I'd like a ticket to Shanghai.
+下一站是什么站？ = What's the next stop?
+能便宜一点儿吗？ = Can you make it a bit cheaper?
+我可以试试吗？ = Can I try it on?
+有大一点儿的吗？ = Do you have a bigger one?
+您坐几号线？ = Which line are you taking?
+好的，马上到！ = Okay, I'm almost there!
+@transform
+> Politer
+买单！ = The bill!
+请买单。 = The bill, please.
+> Shopping
+这个多少钱？ = How much is this?
+太贵了，便宜点儿吧！ = Too expensive, make it cheaper!
+好，我买了。 = Okay, I'll take it.
+@dialogue
+A: 您好，几位？ = Hello, how many?
+B: 两位。这是菜单吗？ = Two. Is this the menu?
+A: 是的。您想吃什么？ = Yes. What would you like?
+B: 一个烤鸭，一个豆腐，两碗米饭。 = One roast duck, one tofu and two bowls of rice.
+A: 喝点儿什么？ = Anything to drink?
+B: 茶就行了，谢谢。 = Tea will do, thank you.
+@mistakes
+taking **推** for "pull" | 推 push, 拉 pull | Look for the hand on the left in both.
+我是牛肉面。 to the waiter for the first order | 我要牛肉面。 | Order with **要**.
+looking for cash prices like $ | ¥ or 元 | Spoken **块**.
+@exercises
+M On the door you read **拉**. You: | push / pull | 2 | Pull.
+M You want to leave the station: | 入口 / 出口 | 2 | Exit.
+M **请勿拍照** means: | please take photos / no photos | 2 | **勿** is a written "don't".
+F 服务员，买___！ | 单 | The bill.
+F 能___宜一点儿吗？ | 便《pián》 | Cheaper.
+R 我马上到！ | I'm almost there! | A message to friends.
+T I'd like a bowl of rice. | 我要一碗米饭。 | **碗**.
+T Not spicy, please. | 不要辣的。 | The spicy one: no.
+B 去 / 一张 / 要 / 北京 / 的 / 我 / 票 | 我要一张去北京的票。 | "I'd like a ticket to Beijing."
+@summary
+- **入口 出口 推 拉 禁止 请勿**.
+- **点菜, 不要辣的, 买单, 刷卡, 扫码**.
+- **去上海的票, 下一站; 能便宜一点儿吗？**
+
+LESSON 71 | Putting Everything Together | Build connected stories using aspect, classifiers, complements, questions and conditions.
+@intro
+The last lesson: one sentence through everything you have learned, a story to read, and a checklist.
+@rules
+## A short story
+- **上个星期六，我跟朋友去爬山。** Last Saturday I went hiking with a friend.
+- **我们是坐公共汽车去的。** We went by bus.
+- **爬了两个小时以后，突然下雨了。** After we had climbed for two hours, it suddenly started to rain.
+- **我们没带伞，衣服都湿了。** We had no umbrellas, our clothes were all wet.
+- **要不是一个老爷爷请我们去他家喝茶，我们就感冒了。** If an old man hadn't invited us to his home for tea, we would have caught colds.
+- **那是我喝过的最好喝的茶！** That was the best tea I've ever had!
+## Checklist
+- Time and place before the verb? Measure word? **不** or **没**? **了**, **过**, **着** or **在**? Description before the noun with **的**? Result after the verb?
+D slots 我:who | 昨天:when | 跟朋友:with whom | 在饭馆:where | 吃了:did | 两碗面:how much, what
+@tables
+T One verb, many shapes
+Chinese | English
+我喝茶。 | I drink tea.
+我在喝茶。 | I'm drinking tea.
+我喝了一杯茶。 | I drank a cup of tea.
+我喝过这种茶。 | I've tried this tea.
+我不喝茶了。 | I don't drink tea any more.
+茶喝完了。 | The tea is finished.
+茶被他喝了。 | He drank the tea.
+@examples
+我学了一年汉语了，可是还听不懂电影。 = I've been learning Chinese for a year, but I still can't understand films.
+昨天买的那本书，我已经看完了。 = I've already finished the book I bought yesterday.
+如果你明天有空，我们就一起去吃饭吧。 = If you're free tomorrow, let's go and eat together.
+他把车停在学校门口了。 = He parked the car at the school gate.
+你知道这个字怎么写吗？ = Do you know how to write this character?
+她唱歌唱得比我好。 = She sings better than me.
+我是坐飞机来的，不是坐火车来的。 = I came by plane, not by train.
+我一到北京就给你打电话。 = I'll phone you as soon as I get to Beijing.
+虽然汉字很难，但是我越来越喜欢。 = Although characters are difficult, I like them more and more.
+穿红衣服的那个女孩是我妹妹。 = The girl in the red clothes is my younger sister.
+多说，多听，就能学好！ = Speak a lot, listen a lot, and you'll learn it well!
+我想告诉你一件事。 = I'd like to tell you something.
+@transform
+> The whole road
+你好。 = Hello.
+我是学生。 = I am a student.
+我喝茶。 = I drink tea.
+我在喝茶。 = I am drinking tea.
+我喝了茶。 = I drank tea.
+我喝过这种茶。 = I have tried this kind of tea.
+我明天要喝茶。 = I am going to drink tea tomorrow.
+如果有时间，我就喝茶。 = If I have time, I will drink tea.
+> And beyond
+要是当时有时间，我就喝了。 = If I had had time then, I would have drunk it.
+即使没有时间，我也要喝茶！ = Even if I have no time, I want my tea!
+@dialogue
+A: 小李！好久不见！你什么时候回来的？ = Xiao Li! Long time no see! When did you come back?
+B: 上个星期回来的。我一直想给你打电话。 = Last week. I've been meaning to phone you.
+A: 你汉语说得越来越好了！ = Your Chinese is getting better and better!
+B: 哪里哪里。有空一起喝杯茶吧？ = Not at all. Shall we have tea together if you have time?
+A: 好啊！不过这次我请客！ = Great! But this time it's on me!
+B: 不行不行，我请你！ = No way, I'm inviting you!
+@mistakes
+我昨天不吃饭了在家。 | 我昨天没在家吃饭。 | **没**, and the place before the verb.
+三个我昨天买书 | 我昨天买的三本书 | Clause + **的** + number + measure + noun.
+他说汉语很好。 | 他汉语说得很好。 | How well: **得**.
+@exercises
+F 我喝___这种茶。 (have tried) | 过 | Experience.
+F 我昨天___去上班。 (didn't) | 没 | Event.
+F 请___门关上。 | 把 | Known object.
+F 他比我高一点___。 | 儿 | A little.
+F 这是我昨天买___书。 | 的 | That.
+M "I can't find it": | 我不能找。 / 我找不到。 | 2 | Potential.
+M **他去过上海** means: | he has been there / he is there now | 1 | Experience.
+T I've been waiting for an hour. | 我等了一个小时了。 | Two times **了**.
+T Do you know where he lives? | 你知道他住在哪儿吗？ | Order stays.
+T If I were you, I'd go. | 如果我是你，我就去。 | No special form.
+B 昨天 / 跟 / 朋友 / 了 / 吃饭 / 我 / 去 | 我昨天跟朋友去吃饭了。 | "I went to eat with a friend yesterday."
+@summary
+- Who, when, where, how, does, how long, what.
+- Aspect: **在, 着, 了, 过**; results: **完, 到, 见, 懂**.
+- Copy whole sentences and speak. **加油！祝你成功！** Keep going, and good luck!

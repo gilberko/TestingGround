@@ -1,0 +1,1278 @@
+PART 2 | Present Tense, Cases and Everyday Grammar | Beginner
+
+LESSON 16 | To Have – Έχω | Possession, common expressions, age and experiential meanings.
+@intro
+**Έχω** (I have) is regular and useful far beyond possession: for age, for being right or wrong, for "there is" in shops.
+@rules
+## Present
+- **έχω, έχεις, έχει, έχουμε, έχετε, έχουν(ε)**.
+## Possession
+- Often without "a": **Έχω αυτοκίνητο.** (I have a car.)
+## Expressions
+- **έχω δίκιο** be right, **έχω άδικο** be wrong, **έχω δουλειά** be busy, **έχω πυρετό** have a fever, **έχω χρόνο** have time, **έχω όρεξη** feel like it, **τι έχεις;** what's the matter?
+## Age is with είμαι
+- **Πόσων χρονών είσαι; Είμαι είκοσι χρονών.** Not **έχω**.
+## Έχει: there is
+- **Έχει ζέστη** it's hot, **Έχει ωραίο καιρό. Έχει ψάρι σήμερα;** (Is there fish today?)
+## How long?
+- **Έχω δύο χρόνια εδώ**: I've been here for two years.
+@tables
+T Έχω
+Person | Form | English
+εγώ | έχω | I have
+εσύ | έχεις | you have
+αυτός | έχει | he has
+εμείς | έχουμε | we have
+εσείς | έχετε | you have
+αυτοί | έχουν | they have
+@examples
+Έχω δύο αδέλφια. = I have two brothers and sisters.
+Έχεις χρόνο; = Do you have time?
+Η Άννα έχει σκύλο. = Anna has a dog.
+Έχουμε εισιτήρια. = We have tickets.
+Έχετε δωμάτιο; = Do you have a room? (formal)
+Δεν έχω λεφτά. = I don't have any money.
+Έχεις δίκιο. = You're right.
+Σήμερα έχει ζέστη. = It's hot today.
+Τι έχεις; = What's the matter?
+Έχω πονοκέφαλο. = I have a headache.
+Έχουν μεγάλο σπίτι. = They have a big house.
+Έχω πολλή δουλειά. = I have a lot of work.
+@transform
+> Statement, negative, question
+Έχεις κινητό. = You have a mobile phone.
+Δεν έχεις κινητό. = You don't have a mobile phone.
+Έχεις κινητό; = Do you have a mobile phone?
+> The person
+Έχω δίκιο. = I'm right.
+Έχουμε δίκιο. = We're right.
+@dialogue
+A: Έχετε τραπέζι για δύο; = Do you have a table for two?
+B: Ναι, έχουμε ένα εδώ. = Yes, we have one here.
+A: Έχει ψάρι σήμερα; = Is there fish today?
+B: Βέβαια! Έχουμε φρέσκο ψάρι. = Of course! We have fresh fish.
+@mistakes
+Έχω είκοσι χρονών. | Είμαι είκοσι χρονών. | Age with **είμαι**.
+Είμαι δίκιο. | Έχω δίκιο. | "Have right."
+Όχι έχω χρόνο. | Δεν έχω χρόνο. | **δεν**.
+@exercises
+F Εμείς ___ σκύλο. | έχουμε | We.
+F Εσύ ___ δίκιο. | έχεις | You.
+F Τα παιδιά ___ μάθημα. | έχουν | They.
+F Σήμερα ___ κρύο. (it's cold) | έχει | Weather.
+M "Έχω δουλειά" often means: | I have a job / I'm busy / both | 3 | The situation decides.
+M "I'm twenty" is: | Έχω είκοσι / Είμαι είκοσι χρονών | 2 | **είμαι**.
+T I don't have time. | Δεν έχω χρόνο. | No article.
+T Do you have a room? (formal) | Έχετε δωμάτιο; | **-ετε**.
+B σκύλο / Άννα / έχει / η | Η Άννα έχει σκύλο. | "Anna has a dog."
+@summary
+- **έχω, έχεις, έχει, έχουμε, έχετε, έχουν**.
+- **έχω δίκιο, δουλειά, χρόνο; έχει ζέστη**.
+- Age: **είμαι ... χρονών**.
+
+LESSON 17 | Present Regular Verbs | Main active conjugation groups, personal endings, stems and accent placement.
+@intro
+The largest group of verbs has the accent before the ending and works like **κάνω** and **έχω**. Greek has no infinitive: the dictionary gives the "I" form.
+@rules
+## Endings
+- **-ω, -εις, -ει, -ουμε, -ετε, -ουν(ε)**: **γράφω, γράφεις, γράφει, γράφουμε, γράφετε, γράφουν**.
+D slots γράφ:stem | ουμε:we
+## Accent
+- Stays on the stem: **διαβάζω, διαβάζεις**. In the **-ουμε, -ετε** forms it does not move.
+## Two meanings
+- **Γράφω**: "I write" and "I'm writing".
+## Common stems
+- **-ζω**: **διαβάζω, παίζω, αγοράζω**. **-νω**: **κάνω, μένω, πίνω, πηγαίνω**. **-εύω**: **δουλεύω, μαγειρεύω, χορεύω**. **-άζω, -ίζω**: **κοιτάζω, γυρίζω**.
+## They
+- **-ουν** or **-ουνε** in speech: **κάνουν, κάνουνε**.
+@tables
+T The first group
+Person | γράφω | διαβάζω | δουλεύω
+εγώ | γράφω | διαβάζω | δουλεύω
+εσύ | γράφεις | διαβάζεις | δουλεύεις
+αυτός | γράφει | διαβάζει | δουλεύει
+εμείς | γράφουμε | διαβάζουμε | δουλεύουμε
+εσείς | γράφετε | διαβάζετε | δουλεύετε
+αυτοί | γράφουν | διαβάζουν | δουλεύουν
+@examples
+Γράφω ένα γράμμα. = I'm writing a letter.
+Διαβάζεις πολύ. = You read a lot.
+Ο Νίκος δουλεύει σε τράπεζα. = Nikos works in a bank.
+Μένουμε στη Θεσσαλονίκη. = We live in Thessaloniki.
+Τι κάνετε το Σάββατο; = What are you doing on Saturday? (formal)
+Τα παιδιά παίζουν μπάλα. = The children are playing ball.
+Μαγειρεύω κάθε μέρα. = I cook every day.
+Δεν καταλαβαίνω. = I don't understand.
+Ξέρεις πού είναι; = Do you know where it is?
+Αγοράζουμε φρούτα. = We're buying fruit.
+Το μαγαζί ανοίγει στις εννέα. = The shop opens at nine.
+Μαθαίνω ελληνικά. = I'm learning Greek.
+@transform
+> Through the persons
+Διαβάζω εφημερίδα. = I read a newspaper.
+Διαβάζει εφημερίδα. = He reads a newspaper.
+Διαβάζουν εφημερίδα. = They read a newspaper.
+> Statement, negative, question
+Δουλεύεις σήμερα. = You're working today.
+Δεν δουλεύεις σήμερα. = You're not working today.
+Δουλεύεις σήμερα; = Are you working today?
+@dialogue
+A: Τι κάνεις τώρα; = What are you doing now?
+B: Μαγειρεύω. Εσύ; = I'm cooking. And you?
+A: Διαβάζω για το μάθημα. = I'm studying for class.
+B: Μπράβο! Εγώ δεν διαβάζω ποτέ. = Well done! I never study.
+@mistakes
+Θέλω δουλεύω. | Θέλω να δουλεύω. | Between two verbs: **να** (lesson 24).
+αυτός γράφεις | αυτός γράφει | He: **-ει**.
+Είμαι διαβάζω. | Διαβάζω. | No "be" for "-ing".
+@exercises
+F Εγώ μέν___ εδώ. | ω | I.
+F Εσύ δουλεύ___ πολύ. | εις | You.
+F Εμείς παίζ___ τάβλι. | ουμε | We.
+F Εσείς τι πίν___; | ετε | You, formal.
+F Αυτοί δεν ξέρ___. | ουν | They.
+M "Μαθαίνει" means: | I learn / he or she learns / they learn | 2 | **-ει**.
+T I don't understand. | Δεν καταλαβαίνω. | A phrase you will need.
+T We live in Athens. | Μένουμε στην Αθήνα. | **-ουμε**.
+B τράπεζα / δουλεύει / Νίκος / σε / ο | Ο Νίκος δουλεύει σε τράπεζα. | "Nikos works in a bank."
+@summary
+- **-ω, -εις, -ει, -ουμε, -ετε, -ουν**, accent on the stem.
+- One present for "do" and "am doing".
+- The dictionary form is "I".
+
+LESSON 18 | Present Contracted Verbs | Αγαπάω/αγαπώ, μπορώ, θεωρώ types and common endings.
+@intro
+The second group has the accent on the ending: **μιλάω / μιλώ, μπορώ**. "Contracted" verbs, because two vowels have melted together.
+@rules
+## Type μιλάω (-άω)
+- **μιλάω / μιλώ, μιλάς, μιλάει / μιλά, μιλάμε, μιλάτε, μιλάνε / μιλούν**. So: **αγαπάω, ρωτάω, περπατάω, ξεχνάω, χτυπάω, πεινάω, διψάω**.
+## Type μπορώ (-ώ)
+- **μπορώ, μπορείς, μπορεί, μπορούμε, μπορείτε, μπορούν**. So: **ζω, αργώ, τηλεφωνώ, οδηγώ, προσπαθώ, θεωρώ**.
+## Which form?
+- **μιλάω** is everyday speech, **μιλώ** slightly more formal. Both are right.
+## How do I know the type?
+- Learn the "you" form too: **-άς** or **-είς**. A few verbs allow both.
+## Hungry, thirsty
+- **πεινάω, διψάω**: verbs, not adjectives.
+@tables
+T The second group
+Person | μιλάω | μπορώ
+εγώ | μιλάω, μιλώ | μπορώ
+εσύ | μιλάς | μπορείς
+αυτός | μιλάει, μιλά | μπορεί
+εμείς | μιλάμε, μιλούμε | μπορούμε
+εσείς | μιλάτε | μπορείτε
+αυτοί | μιλάνε, μιλούν | μπορούν
+@examples
+Μιλάω λίγο ελληνικά. = I speak a little Greek.
+Σε αγαπάω. = I love you.
+Πεινάς; = Are you hungry?
+Διψάμε πολύ. = We're very thirsty.
+Η γιαγιά περπατάει στο πάρκο. = Grandma is walking in the park.
+Δεν μπορώ σήμερα. = I can't today.
+Μπορείτε να βοηθήσετε; = Can you help? (formal)
+Ζούμε στην Πάτρα. = We live in Patras.
+Οδηγείς; = Do you drive?
+Το τρένο αργεί. = The train is late.
+Ρωτάνε πού είναι ο σταθμός. = They're asking where the station is.
+Τηλεφωνώ στη μητέρα μου. = I'm phoning my mother.
+@transform
+> Two styles
+Μιλώ ισπανικά. = I speak Spanish. (more formal)
+Μιλάω ισπανικά. = I speak Spanish.
+> Through the persons
+Αγαπάω τη θάλασσα. = I love the sea.
+Αγαπάς τη θάλασσα. = You love the sea.
+Αγαπάνε τη θάλασσα. = They love the sea.
+> Question
+Μπορείς. = You can.
+Μπορείς; = Can you?
+@dialogue
+A: Μιλάτε αγγλικά; = Do you speak English?
+B: Λίγο. Μπορώ να βοηθήσω; = A little. Can I help?
+A: Ναι! Πού είναι ο σταθμός; = Yes! Where's the station?
+B: Εκεί. Αλλά το τρένο σήμερα αργεί! = There. But the train is late today!
+@mistakes
+Είμαι πεινάω. | Πεινάω. | A verb of its own.
+μιλάεις | μιλάς | You: **-άς**.
+μπορούς | μπορείς | You: **-είς**.
+@exercises
+F Εσύ μιλ___ γαλλικά; | άς | Type **-άω**.
+F Εμείς δεν μπορ___. | ούμε | Type **-ώ**.
+F Αυτοί αγαπ___ τη μουσική. | άνε | Or **αγαπούν**.
+F Εσείς οδηγ___; | είτε | Type **-ώ**.
+F Η Άννα ζ___ στην Κρήτη. | ει | From **ζω**: one syllable, no accent.
+M "Μιλώ" and "μιλάω": | mean different things / are two forms of the same word | 2 | More formal and everyday.
+T I'm hungry. | Πεινάω. | One word.
+T Do you speak English? (formal) | Μιλάτε αγγλικά; | **-άτε**.
+B σήμερα / μπορώ / δεν | Δεν μπορώ σήμερα. | "I can't today." **Σήμερα δεν μπορώ** also works.
+@summary
+- **-άω, -άς, -άει, -άμε, -άτε, -άνε**.
+- **-ώ, -είς, -εί, -ούμε, -είτε, -ούν**.
+- **πεινάω, διψάω** I'm hungry, thirsty.
+
+LESSON 19 | Present Irregular Verbs | Πάω, λέω, τρώω, ακούω, βλέπω, πίνω, δίνω and other frequent forms.
+@intro
+A handful of short, very frequent verbs has forms of its own. They look alike, so learn **πάω** and the rest will follow.
+@rules
+## The short ones
+- **πάω**: **πάω, πας, πάει, πάμε, πάτε, πάνε**. So also **λέω**: **λέω, λες, λέει, λέμε, λέτε, λένε**; **τρώω**: **τρώω, τρως, τρώει, τρώμε, τρώτε, τρώνε**; **ακούω**: **ακούω, ακούς, ακούει, ακούμε, ακούτε, ακούνε**; **κλαίω** cry, **φταίω** be to blame, **καίω** burn.
+## Πάω or πηγαίνω?
+- **πάω** now or once, **πηγαίνω** regularly; often interchangeable.
+## Regular, but with an irregular past
+- **βλέπω, πίνω, δίνω, παίρνω, φεύγω, έρχομαι** (lesson 36).
+## Verbs in -μαι
+- **έρχομαι** come, **κάθομαι** sit, **κοιμάμαι** sleep, **θυμάμαι** remember, **φοβάμαι** fear (lesson 65): **έρχομαι, έρχεσαι, έρχεται, ερχόμαστε, έρχεστε, έρχονται**.
+@tables
+T Four short verbs
+Person | πάω | λέω | τρώω
+εγώ | πάω | λέω | τρώω
+εσύ | πας | λες | τρως
+αυτός | πάει | λέει | τρώει
+εμείς | πάμε | λέμε | τρώμε
+εσείς | πάτε | λέτε | τρώτε
+αυτοί | πάνε | λένε | τρώνε
+@examples
+Πάμε στη θάλασσα! = Let's go to the sea!
+Πού πας; = Where are you going?
+Τι λες; = What are you saying? What do you think?
+Τρώμε στις δύο. = We eat at two.
+Ακούς μουσική; = Are you listening to music?
+Δεν τρώω κρέας. = I don't eat meat.
+Πώς το λένε; = What's it called?
+Βλέπω τηλεόραση. = I'm watching television.
+Πίνουν κρασί. = They're drinking wine.
+Έρχεσαι μαζί μας; = Are you coming with us?
+Το μωρό κλαίει. = The baby is crying.
+Φεύγουμε αύριο. = We're leaving tomorrow.
+@transform
+> I and you
+Λέω την αλήθεια. = I'm telling the truth.
+Λες την αλήθεια. = You're telling the truth.
+> Now and usually
+Τώρα πάω στη δουλειά. = I'm going to work now.
+Πηγαίνω στη δουλειά με το μετρό. = I go to work by metro.
+> Statement, question
+Πάνε στην αγορά. = They're going to the market.
+Πάνε στην αγορά; = Are they going to the market?
+@dialogue
+A: Πού πάτε; = Where are you going?
+B: Πάμε για φαγητό. Έρχεσαι; = We're going for a meal. Are you coming?
+A: Τι τρώτε; = What are you eating?
+B: Ψάρι! Τι λες; = Fish! What do you say?
+@mistakes
+λέεις | λες | One syllable.
+τρώεις | τρως | One syllable.
+Πάω έρχομαι μαζί σου. | Έρχομαι μαζί σου. | "With you" is coming, not going.
+@exercises
+F Εσύ τι ___; (λέω) | λες | Short form.
+F Εμείς ___ στο σινεμά. (πάω) | πάμε | Also "let's go".
+F Αυτοί δεν ___ κρέας. (τρώω) | τρώνε | They.
+F Εσύ ___ μουσική; (ακούω) | ακούς | You.
+F Η Μαρία ___ αύριο. (έρχομαι) | έρχεται | She, **-εται**.
+M "Πάμε!" means: | We went! / Let's go! / Go! | 2 | "We go."
+T I don't eat meat. | Δεν τρώω κρέας. | **τρώω**.
+T Where are you going? (informal) | Πού πας; | **πού** with accent.
+B αλήθεια / λέω / την | Λέω την αλήθεια. | "I'm telling the truth."
+@summary
+- **πάω, πας, πάει, πάμε, πάτε, πάνε**; so also **λέω, τρώω, ακούω**.
+- **έρχομαι** come: endings in **-μαι**.
+- **Πάμε!** Let's go!
+
+LESSON 20 | Accusative Case | Direct objects, articles, masculine/feminine endings, neuter syncretism and preposition use.
+@intro
+The accusative marks the object, and follows almost every preposition. Feminine and neuter nouns do not change; masculine ones lose their **-ς**.
+@rules
+## Masculine singular
+- **ο φίλος, τον φίλο; ο άντρας, τον άντρα; ο χάρτης, τον χάρτη**. Rule: drop the **-ς**.
+## Feminine, neuter
+- Noun unchanged; feminine article **τη(ν)**: **η Μαρία, τη Μαρία; την πόλη**. Neuter **το**.
+## Plural
+- **οι φίλοι, τους φίλους**. Others like the nominative: **τους άντρες, τις γυναίκες, τα παιδιά**.
+## A
+- **έναν, μία, ένα**: **έναν καφέ**.
+## The final ν
+- **τη(ν)** keeps **ν** before a vowel and **κ, π, τ, μπ, ντ, γκ, ξ, ψ, τσ, τζ**: **την Άννα, την πόρτα**, but **τη Μαρία, τη βάρκα**. **τον** and **έναν** always keep it in today's schoolbooks.
+## After prepositions
+- **σε, από, με, για, χωρίς**: **με τον Νίκο**.
+@tables
+T Nominative and accusative
+Gender | Nominative | Accusative | Accusative plural
+masculine -ος | ο φίλος | τον φίλο | τους φίλους
+masculine -ας | ο άντρας | τον άντρα | τους άντρες
+feminine | η γυναίκα | τη γυναίκα | τις γυναίκες
+neuter | το παιδί | το παιδί | τα παιδιά
+@examples
+Βλέπω τον Νίκο. = I see Nikos.
+Αγαπάω τη θάλασσα. = I love the sea.
+Θέλω έναν καφέ. = I want a coffee.
+Ξέρεις την Άννα; = Do you know Anna?
+Περιμένουμε τους φίλους μας. = We're waiting for our friends.
+Διαβάζω τις ειδήσεις. = I'm reading the news.
+Ανοίγει την πόρτα. = She's opening the door.
+Πάω με τον αδελφό μου. = I'm going with my brother.
+Παίρνω το λεωφορείο. = I take the bus.
+Ακούω τα πουλιά. = I hear the birds.
+Ψάχνω έναν γιατρό. = I'm looking for a doctor.
+Το γράμμα είναι για τη Μαρία. = The letter is for Maria.
+@transform
+> Subject and object
+Ο Νίκος αγαπάει τη Μαρία. = Nikos loves Maria.
+Η Μαρία αγαπάει τον Νίκο. = Maria loves Nikos.
+> Singular and plural
+Βλέπω τον φίλο μου. = I see my friend.
+Βλέπω τους φίλους μου. = I see my friends.
+> With an adjective
+Θέλω έναν καφέ. = I want a coffee.
+Θέλω έναν κρύο καφέ. = I want a cold coffee.
+@dialogue
+A: Ποιον περιμένεις; = Who are you waiting for?
+B: Τον Κώστα και την Ελένη. = Kostas and Eleni.
+A: Βλέπω την Ελένη! = I can see Eleni!
+B: Και τον Κώστα; = And Kostas?
+@mistakes
+Βλέπω ο Νίκος. | Βλέπω τον Νίκο. | Object: accusative.
+Θέλω ένας καφές. | Θέλω έναν καφέ. | Without **-ς**.
+με ο φίλος μου | με τον φίλο μου | After prepositions too.
+@exercises
+F Ξέρω ___ Γιώργο. | τον | Masculine.
+F Βλέπω τον πατέρα και ___ μητέρα. | τη | No **ν** before **μ**.
+F Περιμένω τον Νίκ___. | ο | Without **-ς**.
+F Αγαπάει τους φίλ___ της. | ους | Plural **-ος**.
+F Ανοίγω ___ πόρτα. | την | **ν** before **π**.
+M "Τη Μαρία ξέρει ο Νίκος": who knows? | Maria / Nikos | 2 | **ο Νίκος** is the subject.
+T I'm waiting for the bus. | Περιμένω το λεωφορείο. | No preposition.
+T I want a coffee. | Θέλω έναν καφέ. | **έναν**.
+B Άννα / αδελφό / ξέρει / μου / η / τον | Η Άννα ξέρει τον αδελφό μου. | "Anna knows my brother."
+@summary
+- Masculine: drop **-ς**; plural of **-ος**: **-ους**.
+- Articles **τον, τη(ν), το; τους, τις, τα**; **έναν**.
+- After prepositions too.
+
+LESSON 21 | Genitive Case | Possession, indirect clitics, singular/plural endings and alternative prepositional structures.
+@intro
+The genitive says "of" and "whose": **το σπίτι του Νίκου**. It is also the case of short pronouns meaning "to me, to him" (lesson 58).
+@rules
+## Masculine
+- **-ος: -ου**: **του φίλου**. **-ας, -ης**: drop **-ς**: **του άντρα, του μαθητή**.
+## Feminine
+- Add **-ς**: **της Μαρίας, της φίλης**. **-η / -εις** nouns: **της πόλης** (formal **της πόλεως**).
+## Neuter
+- **-ο: -ου**: **του βιβλίου**. **-ι: -ιού**: **του παιδιού, του σπιτιού**. **-μα: -ματος**: **του μαθήματος**.
+## Plural
+- **-ων**, often with the accent moving: **των φίλων, των παιδιών, των γυναικών, των μαθημάτων**.
+## Order
+- The owner comes after the thing: **το αυτοκίνητο της Άννας**.
+## Instead of the genitive
+- In speech **από** and **με** are frequent: **ένα ποτήρι νερό** (a glass of water): two nouns, no genitive.
+## Time and place
+- **του χρόνου** next year, **η κεντρική πλατεία της πόλης**.
+@tables
+T Genitive
+Kind | Nominative | Singular | Plural
+masculine | ο φίλος | του φίλου | των φίλων
+masculine | ο άντρας | του άντρα | των αντρών
+feminine | η χώρα | της χώρας | των χωρών
+neuter | το παιδί | του παιδιού | των παιδιών
+neuter | το μάθημα | του μαθήματος | των μαθημάτων
+@examples
+το σπίτι του Νίκου = Nikos's house
+το αυτοκίνητο της Άννας = Anna's car
+η αρχή του βιβλίου = the beginning of the book
+το όνομα του παιδιού = the child's name
+Η πόρτα του σπιτιού είναι ανοιχτή. = The door of the house is open.
+Είμαι φίλος της Μαρίας. = I'm a friend of Maria's. (a man)
+το κέντρο της πόλης = the city centre
+τα παιχνίδια των παιδιών = the children's toys
+ένα ποτήρι νερό = a glass of water
+ένα κιλό ντομάτες = a kilo of tomatoes
+Τίνος είναι αυτό; = Whose is this?
+Η τιμή του εισιτηρίου είναι δέκα ευρώ. = The price of the ticket is ten euros.
+@transform
+> The owner
+Ο Γιώργος έχει ποδήλατο. = Yorgos has a bicycle.
+το ποδήλατο του Γιώργου = Yorgos's bicycle
+> One child, many children
+το δωμάτιο του παιδιού = the child's room
+το δωμάτιο των παιδιών = the children's room
+> Amount
+ένα μπουκάλι = a bottle
+ένα μπουκάλι κρασί = a bottle of wine
+@dialogue
+A: Τίνος είναι το κινητό; = Whose mobile is this?
+B: Της Κατερίνας. = Katerina's.
+A: Και τα κλειδιά; = And the keys?
+B: Του πατέρα μου. = My father's.
+@mistakes
+του Νίκος το σπίτι | το σπίτι του Νίκου | Genitive after the thing.
+ένα ποτήρι του νερού | ένα ποτήρι νερό | Amounts: no genitive.
+της Μαρία | της Μαρίας | Feminine: add **-ς**.
+@exercises
+F το βιβλίο ___ δασκάλου | του | Masculine.
+F το σπίτι της Ελέν___ | ης | Feminine.
+F το όνομα του δρόμ___ | ου | **-ος: -ου**.
+F η αρχή του μαθήματ___ | ος | **-μα: -ματος**.
+F οι γονείς ___ παιδιών | των | Plural.
+M "A cup of coffee" is: | μία κούπα του καφέ / μία κούπα καφέ | 2 | No genitive.
+T Anna's car | το αυτοκίνητο της Άννας | Owner last.
+T Whose is this? | Τίνος είναι αυτό; | Also **Ποιανού**.
+B φίλου / σπίτι / του / μου / το | το σπίτι του φίλου μου | "my friend's house"
+@summary
+- **του -ου / της -ς / του -ού, -ματος / των -ων**.
+- Thing first, owner second.
+- Amounts without genitive: **ένα κιλό ντομάτες**.
+
+LESSON 22 | Vocative Case | Calling people, names, endings, and everyday contexts.
+@intro
+To call somebody, Greek has a case of its own: the vocative. Only masculine words change: **Νίκο! Κύριε!**
+@rules
+## Masculine
+- Names in **-ος** of two syllables, and many others: **-ο**: **Νίκο! Γιώργο! Μάριο!** Other nouns in **-ος**: **-ε**: **φίλε! κύριε! δάσκαλε!** Names of three or more syllables often **-ε**: **Αλέξανδρε!**
+- **-ας, -ης**: drop **-ς**: **Κώστα! Γιάννη! πατέρα!**
+## Feminine, neuter, plural
+- Like the nominative, without article: **Μαρία! παιδί μου! παιδιά!**
+## No article
+- Never **ο Νίκο!** when calling.
+## Polite address
+- **κύριε, κυρία**: **Κύριε Παπαδόπουλε! Κυρία Παπά!** To a stranger: **Συγγνώμη, κύριε!**
+## Warm words
+- **αγάπη μου** my love, **καλέ** (hey, my dear), **φίλε μου**.
+@tables
+T Calling
+Nominative | Vocative
+ο Νίκος | Νίκο!
+ο Γιάννης | Γιάννη!
+ο κύριος Παπάς | κύριε Παπά!
+ο φίλος | φίλε!
+η Ελένη | Ελένη!
+τα παιδιά | παιδιά!
+@examples
+Νίκο, έλα εδώ! = Nikos, come here!
+Γεια σου, Γιάννη! = Hi, Yannis!
+Καλημέρα, κύριε Γιώργο! = Good morning, Mr Yorgos!
+Συγγνώμη, κυρία! = Excuse me, madam!
+Πού είσαι, αγάπη μου; = Where are you, my love?
+Παιδιά, πάμε! = Come on, everybody! (literally "children")
+Κώστα, το τηλέφωνο! = Kostas, the phone!
+Ευχαριστώ, φίλε μου. = Thank you, my friend.
+Γιατρέ, πονάει το χέρι μου. = Doctor, my hand hurts.
+Μαρία, άκου! = Maria, listen!
+Κύριε καθηγητά, έχω μία ερώτηση. = Sir, I have a question. (to a professor)
+Μαμά, πεινάω! = Mum, I'm hungry!
+@transform
+> About him, to him
+Ο Πέτρος είναι εδώ. = Petros is here.
+Πέτρο, είσαι εδώ; = Petros, are you here?
+> Friendly and formal
+Γεια σου, Νίκο! = Hi, Nikos!
+Χαίρετε, κύριε Νικολάου! = Good day, Mr Nikolaou!
+@dialogue
+A: Γιάννη! Γιάννη! = Yannis! Yannis!
+B: Τι είναι, μαμά; = What is it, Mum?
+A: Έλα, παιδί μου, το φαγητό! = Come on, dear, food's ready!
+B: Έρχομαι! = Coming!
+@mistakes
+Νίκος, έλα! | Νίκο, έλα! | Without **-ς**.
+Κύριος Παπάς! | Κύριε Παπά! | Both words.
+Η Μαρία, έλα! | Μαρία, έλα! | No article.
+@exercises
+F Γεια σου, Γιώργ___! | ο | Name in **-ος**.
+F Καλημέρα, κύρι___! | ε | **κύριος**.
+F Έλα, Κώστ___! | α | Without **-ς**.
+F Ευχαριστώ, φίλ___ μου! | ε | Noun in **-ος**.
+M Calling Yannis: | Γιάννης! / Γιάννη! / τον Γιάννη! | 2 | Drop **-ς**.
+M "Παιδιά, πάμε!" is said to: | only children / any group of friends | 2 | "Guys".
+T Excuse me, sir! | Συγγνώμη, κύριε! | **κύριε**.
+T Good morning, Maria! | Καλημέρα, Μαρία! | No change.
+B εδώ / Νίκο / έλα | Νίκο, έλα εδώ! | "Nikos, come here!" **Έλα εδώ, Νίκο!** works too.
+@summary
+- **-ος: -ο** (short names) or **-ε**; **-ας, -ης**: without **-ς**.
+- Feminine and neuter unchanged; no article.
+- **κύριε, κυρία; αγάπη μου, παιδιά**.
+
+LESSON 23 | Adjective and Article Declensions | Nominative, genitive, accusative and vocative agreement; regular and irregular adjective groups.
+@intro
+Now all together: article, adjective and noun change as a team. If you know **ο, του, τον**, the adjective nearly takes care of itself.
+@rules
+## Masculine
+- **ο καλός φίλος, του καλού φίλου, τον καλό φίλο; οι καλοί φίλοι, των καλών φίλων, τους καλούς φίλους**.
+## Feminine
+- **η καλή φίλη, της καλής φίλης, την καλή φίλη; οι καλές φίλες, των καλών φίλων, τις καλές φίλες**.
+## Neuter
+- **το καλό παιδί, του καλού παιδιού, το καλό παιδί; τα καλά παιδιά, των καλών παιδιών, τα καλά παιδιά**.
+## Vocative
+- **καλέ μου φίλε! καλή μου Άννα!**
+## Irregular
+- **πολύς, πολύ (acc.), πολλή; πολλοί, πολλές, πολλά**. **βαθύς, βαθιά, βαθύ** (deep); **διεθνής, διεθνής, διεθνές** (international): learn as you meet them.
+## The word "this"
+- **αυτός ο καλός φίλος, αυτού του καλού φίλου** (lesson 30).
+@tables
+T Masculine and feminine
+Case | Masculine | Feminine
+nominative | ο νέος δρόμος | η νέα πόλη
+genitive | του νέου δρόμου | της νέας πόλης
+accusative | τον νέο δρόμο | τη νέα πόλη
+nominative pl. | οι νέοι δρόμοι | οι νέες πόλεις
+genitive pl. | των νέων δρόμων | των νέων πόλεων
+accusative pl. | τους νέους δρόμους | τις νέες πόλεις
+@examples
+Ξέρω έναν καλό γιατρό. = I know a good doctor.
+το σπίτι του καλού μου φίλου = my good friend's house
+Μένουμε σε μία μικρή πόλη. = We live in a small town.
+Αγοράζω τα φτηνά εισιτήρια. = I'm buying the cheap tickets.
+η πόρτα του παλιού σπιτιού = the door of the old house
+Έχω πολλούς φίλους. = I have many friends.
+Δεν έχω πολύ χρόνο. = I don't have much time.
+η ζωή των μεγάλων πόλεων = the life of big cities
+Βλέπεις την ψηλή γυναίκα; = Do you see the tall woman?
+Φοράει έναν μαύρο σκούφο. = He's wearing a black cap.
+Αγαπητέ Νίκο = Dear Nikos (in a letter)
+με τους νέους συναδέλφους μου = with my new colleagues
+@transform
+> One phrase through the cases
+Ο νέος δάσκαλος είναι καλός. = The new teacher is good.
+το βιβλίο του νέου δασκάλου = the new teacher's book
+Ξέρω τον νέο δάσκαλο. = I know the new teacher.
+> Many
+Έχω έναν καλό φίλο. = I have a good friend.
+Έχω πολλούς καλούς φίλους. = I have many good friends.
+@dialogue
+A: Ψάχνω ένα καλό εστιατόριο. = I'm looking for a good restaurant.
+B: Ξέρω έναν μικρό χώρο με ωραία θέα. = I know a little place with a nice view.
+A: Έχει πολλούς τουρίστες; = Are there many tourists?
+B: Όχι, μόνο ανθρώπους της γειτονιάς. = No, only people from the neighbourhood.
+@mistakes
+Ξέρω έναν καλός γιατρό. | Ξέρω έναν καλό γιατρό. | All three words agree.
+Έχω πολλοί φίλους. | Έχω πολλούς φίλους. | Accusative.
+της μικρή πόλης | της μικρής πόλης | Feminine genitive **-ς**.
+@exercises
+F Θέλω έναν κρύ___ καφέ. | ο | Accusative.
+F το αυτοκίνητο του νέ___ γείτονα | ου | Genitive.
+F Έχω πολλ___ φίλους. | ούς | Accusative plural.
+F στην παλι___ πόλη | ά | Feminine.
+F Διαβάζω τις νέ___ λέξεις. | ες | Feminine plural.
+M Which is right? | τον μεγάλος δρόμο / τον μεγάλο δρόμο / τον μεγάλου δρόμο | 2 | Accusative.
+T I know a good doctor. | Ξέρω έναν καλό γιατρό. | Three endings.
+T We live in a small town. | Μένουμε σε μία μικρή πόλη. | After **σε**.
+B χρόνο / έχω / πολύ / δεν | Δεν έχω πολύ χρόνο. | "I don't have much time."
+@summary
+- Masculine **-ος, -ου, -ο; -οι, -ων, -ους**.
+- Feminine **-η, -ης, -η; -ες, -ων, -ες**.
+- Neuter **-ο, -ου, -ο; -α, -ων, -α**.
+- **πολύς, πολλή, πολύ**: irregular.
+
+LESSON 24 | Modal and Να Structures | Μπορώ να, θέλω να, πρέπει να, χρειάζεται να; finite subordinate verbs instead of ordinary infinitive.
+@intro
+Modern Greek has no infinitive. "I want to eat" is "I want that I eat": **Θέλω να φάω**. Both verbs carry a person.
+@rules
+## The pattern
+D slots Θέλω:I want | να:that | πιω:I drink | νερό:water
+- Another person, another ending: **Θέλω να έρθεις** (I want you to come).
+## Can, must, need
+- **μπορώ να** can, **θέλω να** want to, **ξέρω να** know how to. **πρέπει να** must, **μπορεί να** may, perhaps, **χρειάζεται να** it is necessary to, **επιτρέπεται να** it is allowed to: these stay the same for every person: **Πρέπει να φύγω, πρέπει να φύγεις.**
+## Which form after να?
+- For one single action a special short form: **να γράψω, να φάω, να πάω**. For habits the present: **να γράφω**. Lesson 34 explains; learn the frequent ones now.
+## Negative
+- The first verb with **δεν**, the second with **μην**: **Δεν θέλω να πάω. Προσπαθώ να μην αργώ** (I try not to be late).
+@tables
+T Frequent forms after να
+Present | After να | English
+τρώω | να φάω | eat
+πίνω | να πιω | drink
+βλέπω | να δω | see
+φεύγω | να φύγω | leave
+έρχομαι | να έρθω | come
+λέω | να πω | say
+κάνω | να κάνω | do
+@examples
+Θέλω να φάω. = I want to eat.
+Μπορώ να μπω; = May I come in?
+Πρέπει να φύγω. = I have to leave.
+Θέλεις να πιεις κάτι; = Would you like something to drink?
+Δεν μπορώ να κοιμηθώ. = I can't sleep.
+Ξέρεις να κολυμπάς; = Can you swim?
+Μπορεί να βρέξει. = It may rain.
+Πρέπει να πας στον γιατρό. = You must go to the doctor.
+Θέλω να έρθεις μαζί μου. = I want you to come with me.
+Δεν χρειάζεται να περιμένετε. = You don't need to wait. (formal)
+Προσπαθώ να μην αργώ. = I try not to be late.
+Μπορείτε να μιλάτε πιο αργά; = Can you speak more slowly? (formal)
+@transform
+> I and you
+Θέλω να φύγω. = I want to leave.
+Θέλω να φύγεις. = I want you to leave.
+> The person changes only after να
+Πρέπει να δουλέψω. = I have to work.
+Πρέπει να δουλέψουμε. = We have to work.
+> Two places for "not"
+Δεν θέλω να πάω. = I don't want to go.
+Θέλω να μην πάω. = I'd rather not go.
+@dialogue
+A: Θέλεις να πάμε σινεμά; = Do you want to go to the cinema?
+B: Θέλω, αλλά πρέπει να διαβάσω. = I do, but I have to study.
+A: Μπορείς να διαβάσεις αύριο! = You can study tomorrow!
+B: Έχεις δίκιο. Πάμε! = You're right. Let's go!
+@mistakes
+Θέλω φάω. | Θέλω να φάω. | Never without **να**.
+Πρέπω να φύγω. | Πρέπει να φύγω. | **πρέπει** has one form.
+Θέλω να δεν πάω. | Θέλω να μην πάω. | After **να**: **μην**.
+@exercises
+F Θέλω ___ πιω νερό. | να | Between the verbs.
+F ___ να φύγουμε. (we must) | Πρέπει | One form.
+F Μπορ___ να έρθεις; | είς | You can.
+F Προσπαθώ να ___ αργώ. (not) | μην | After **να**.
+F Θέλουν να φύγ___. | ουν | They leave.
+M "I want you to come": | Θέλω να έρθω / Θέλω να έρθεις / Θέλεις να έρθω | 2 | The second verb names "you".
+M "Μπορεί να βρέξει" means: | It can rain (it knows how) / It may rain | 2 | One form: perhaps.
+T I have to go. (φύγω) | Πρέπει να φύγω. | Impersonal.
+T May I come in? | Μπορώ να μπω; | **να μπω**.
+B θέλω / μου / να / μαζί / έρθεις | Θέλω να έρθεις μαζί μου. | "I want you to come with me."
+@summary
+- Verb + **να** + verb with a person; no infinitive.
+- **πρέπει, μπορεί, χρειάζεται** never change.
+- **δεν** before the first verb, **μην** after **να**.
+
+LESSON 25 | Negation | Δεν for indicative, μην/μη for dependent and imperative clauses, κανείς/τίποτα and negative concord.
+@intro
+Two words for "not": **δεν** for facts, **μην** after **να** and in commands. And negatives pile up: **Δεν ξέρω τίποτα.**
+@rules
+## Δεν
+- Before the verb, before **θα** and short pronouns: **Δεν θα έρθω. Δεν το ξέρω.**
+## Μη(ν)
+- After **να, ας**, and for "don't": **να μην πας; Μη μιλάς!** The **ν** drops before some consonants (as with **τη(ν)**).
+## Όχι
+- "No" as an answer, and "not" without a verb: **όχι εγώ, όχι σήμερα**.
+## Nobody, nothing
+- **κανείς / κανένας, καμία, κανένα; τίποτα; ποτέ; πουθενά** + **δεν**: **Δεν βλέπω κανέναν.**
+- In questions the same words mean "any": **Θέλεις τίποτα;** (Do you want anything?)
+## Neither... nor
+- **ούτε... ούτε...**: **Δεν πίνω ούτε καφέ ούτε τσάι.**
+## No longer, not yet
+- **δεν... πια; δεν... ακόμα**.
+@tables
+T Negative words
+Greek | English | Example
+κανείς | nobody | Δεν είναι κανείς εδώ.
+τίποτα | nothing | Δεν θέλω τίποτα.
+ποτέ | never | Δεν αργώ ποτέ.
+πουθενά | nowhere | Δεν πάω πουθενά.
+πια | no longer | Δεν καπνίζω πια.
+@examples
+Δεν ξέρω τίποτα. = I don't know anything.
+Δεν είναι κανείς στο σπίτι. = There's nobody at home.
+Δεν τρώω ποτέ κρέας. = I never eat meat.
+Μη φωνάζεις! = Don't shout!
+Όχι εγώ, αυτός! = Not me, him!
+Δεν πάω πουθενά. = I'm not going anywhere.
+Δεν έχω ούτε χρόνο ούτε λεφτά. = I have neither time nor money.
+Δεν μένει πια εδώ. = He doesn't live here any more.
+Δεν είμαι έτοιμη ακόμα. = I'm not ready yet. (a woman)
+Καλύτερα να μην πας. = Better not go.
+Κανένα πρόβλημα! = No problem!
+Θέλεις τίποτα; = Do you want anything?
+@transform
+> Building up
+Ξέρω. = I know.
+Δεν ξέρω. = I don't know.
+Δεν ξέρω τίποτα. = I don't know anything.
+Δεν ξέρει κανείς τίποτα. = Nobody knows anything.
+> Fact and wish
+Δεν καπνίζεις. = You don't smoke.
+Θέλω να μην καπνίζεις. = I want you not to smoke.
+@dialogue
+A: Είναι κανείς εδώ; = Is anybody here?
+B: Όχι, κανείς. = No, nobody.
+A: Ακούς τίποτα; = Can you hear anything?
+B: Δεν ακούω τίποτα. = I can't hear anything.
+@mistakes
+Ξέρω τίποτα. | Δεν ξέρω τίποτα. | With **δεν**.
+να δεν πάω | να μην πάω | After **να**.
+Όχι θέλω. | Δεν θέλω. | With a verb: **δεν**.
+@exercises
+F ___ θέλω κρασί. | Δεν | Fact.
+F Προσπαθώ να ___ ξεχνάω. | μην | After **να**.
+F Δεν βλέπω ___. (nothing) | τίποτα | With **δεν**.
+F Δεν καπνίζω ___. (never) | ποτέ | Accent on the end.
+F Δεν έχω ούτε χαρτί ___ στιλό. | ούτε | "Neither... nor."
+M "Κανένα πρόβλημα" means: | a problem / no problem / any problem? | 2 | Without a verb.
+M "Not today" is: | Δεν σήμερα / Όχι σήμερα / Μη σήμερα | 2 | No verb: **όχι**.
+T I never drink coffee. | Δεν πίνω ποτέ καφέ. | Double negative.
+T He doesn't work here any more. | Δεν δουλεύει πια εδώ. | **πια**.
+B κανείς / σπίτι / είναι / στο / δεν | Δεν είναι κανείς στο σπίτι. | "There's nobody at home."
+@summary
+- **δεν** facts, **μην** after **να** and in commands, **όχι** without a verb.
+- **κανείς, τίποτα, ποτέ, πουθενά** + **δεν**.
+- **ούτε... ούτε; πια; ακόμα**.
+
+LESSON 26 | Questions and Answers | Ποιος, τι, πού, πότε, γιατί, πώς, πόσο and question intonation; Greek semicolon question mark.
+@intro
+Question words come first; the rest stays as it is. Mind the accents: **πού, πώς** ask, **που, πως** connect.
+@rules
+## The words
+- **τι** what, **ποιος, ποια, ποιο** who, which, **πού** where, **πότε** when, **γιατί** why, **πώς** how, **πόσο** how much, **πόσοι, πόσες, πόσα** how many, **τι ώρα** at what time.
+## Who and which change
+- Accusative **ποιον, ποια(ν), ποιο**: **Ποιον βλέπεις;** Genitive **ποιου / ποιανού, τίνος** whose.
+## With prepositions
+- First: **Από πού είσαι; Με ποιον μιλάς; Για ποιο λόγο;**
+## Yes or no
+- Only the voice. **Μήπως** makes it polite: **Μήπως ξέρετε πού είναι...;**
+## Tags
+- **έτσι δεν είναι; ε;** (isn't it?): **Ωραία μέρα, ε;**
+## Spelling
+- The question mark is **;**.
+@tables
+T Question words
+Greek | English | Example
+τι | what | Τι θέλεις;
+ποιος | who, which | Ποιος είναι;
+πού | where | Πού μένεις;
+πότε | when | Πότε φεύγεις;
+γιατί | why | Γιατί γελάς;
+πώς | how | Πώς είσαι;
+πόσο | how much | Πόσο κάνει;
+@examples
+Τι κάνεις εδώ; = What are you doing here?
+Ποιος είναι αυτός; = Who is he?
+Πού είναι η τουαλέτα; = Where's the toilet?
+Πότε φεύγει το πλοίο; = When does the ship leave?
+Γιατί κλαις; = Why are you crying?
+Πώς πάμε στο κέντρο; = How do we get to the centre?
+Πόσα παιδιά έχετε; = How many children do you have? (formal)
+Ποια είναι η Μαρία; = Which one is Maria?
+Από πού είσαι; = Where are you from?
+Με ποιον πας; = Who are you going with?
+Μήπως ξέρετε τι ώρα είναι; = Do you happen to know what time it is?
+Είναι καλό, ε; = It's good, isn't it?
+@transform
+> Statement and question
+Ο Νίκος μένει στην Αθήνα. = Nikos lives in Athens.
+Ο Νίκος μένει στην Αθήνα; = Does Nikos live in Athens?
+Πού μένει ο Νίκος; = Where does Nikos live?
+> Asking for each part
+Η Άννα αγοράζει φρούτα. = Anna is buying fruit.
+Ποιος αγοράζει φρούτα; = Who's buying fruit?
+Τι αγοράζει η Άννα; = What is Anna buying?
+@dialogue
+A: Πόσο κάνει το εισιτήριο; = How much is the ticket?
+B: Τριάντα ευρώ. = Thirty euros.
+A: Και τι ώρα φεύγει το πλοίο; = And what time does the ship leave?
+B: Στις επτά το πρωί. = At seven in the morning.
+@mistakes
+Που είναι; | Πού είναι; | The question word has an accent.
+Ποιος βλέπεις; | Ποιον βλέπεις; | Object: accusative.
+Πού είσαι από; | Από πού είσαι; | Preposition first.
+@exercises
+F ___ μένεις; (where) | Πού | Accent.
+F ___ είναι στην πόρτα; (who) | Ποιος | Subject.
+F ___ κάνει; (how much) | Πόσο | Price.
+F ___ έρχεσαι; (when) | Πότε | Accent on **ό**.
+F Με ___ μιλάς; (whom) | ποιον | After a preposition.
+M "Πόσες" goes with: | φίλοι / μέρες / παιδιά | 2 | Feminine plural.
+T Why aren't you eating? (informal) | Γιατί δεν τρως; | **τρως**.
+T Where are you from? (informal) | Από πού είσαι; | Preposition first.
+B πλοίο / φεύγει / πότε / το | Πότε φεύγει το πλοίο; | "When does the ship leave?"
+@summary
+- **τι, ποιος, πού, πότε, γιατί, πώς, πόσο**.
+- **ποιος / ποιον / ποιανού**; **πόσοι, πόσες, πόσα**.
+- Prepositions first; **μήπως** for politeness.
+
+LESSON 27 | Present Continuous Meanings | Ordinary imperfective present, τώρα and current-action context; no distinct obligatory continuous form.
+@intro
+"I read" and "I'm reading" are both **διαβάζω**. Time words tell which one is meant; no special form is needed.
+@rules
+## Now
+- **τώρα** now, **αυτή τη στιγμή** at this moment, **ακόμα** still: **Τώρα διαβάζω.**
+## Habit
+- **κάθε μέρα** every day, **συνήθως** usually, **πάντα** always: **Διαβάζω κάθε μέρα.**
+## Since, for
+- Present too: **Μένω εδώ δύο χρόνια** (I've lived here for two years). **Μαθαίνω ελληνικά από τον Μάιο** (since May).
+## Near future
+- **Φεύγω αύριο** (I'm leaving tomorrow).
+## Look!
+- **Να ο Νίκος!** There's Nikos! **Να τος!** There he is!
+## In the middle of
+- **Την ώρα που τρώω** (just when I'm eating).
+@tables
+T One form, several meanings
+Greek | English
+Δουλεύω τώρα. | I'm working now.
+Δουλεύω κάθε μέρα. | I work every day.
+Δουλεύω εδώ έναν χρόνο. | I've been working here for a year.
+Δουλεύω αύριο. | I'm working tomorrow.
+@examples
+Τι κάνεις τώρα; = What are you doing now?
+Διαβάζω εφημερίδα. = I'm reading a newspaper.
+Τα παιδιά κοιμούνται. = The children are asleep.
+Βρέχει. = It's raining.
+Συνήθως τρώμε στις εννέα. = We usually eat at nine.
+Μένω στην Αθήνα τρία χρόνια. = I've lived in Athens for three years.
+Σε περιμένω μία ώρα! = I've been waiting for you for an hour!
+Μιλάει στο τηλέφωνο. = She's on the phone.
+Φεύγουμε την Παρασκευή. = We're leaving on Friday.
+Ακόμα δουλεύεις; = Are you still working?
+Να το λεωφορείο! = There's the bus!
+Αυτή τη στιγμή δεν μπορώ. = I can't at the moment.
+@transform
+> Habit and now
+Κάθε πρωί πίνω τσάι. = Every morning I drink tea.
+Τώρα πίνω τσάι. = I'm drinking tea now.
+> How long?
+Μαθαίνω ελληνικά. = I'm learning Greek.
+Μαθαίνω ελληνικά έναν χρόνο. = I've been learning Greek for a year.
+> Negative
+Δεν βρέχει τώρα. = It isn't raining now.
+Δεν βρέχει συχνά. = It doesn't often rain.
+@dialogue
+A: Έλα, τι κάνεις; = Hello, what are you up to?
+B: Μαγειρεύω. Εσύ; = I'm cooking. And you?
+A: Περιμένω το λεωφορείο μισή ώρα! = I've been waiting for the bus for half an hour!
+B: Έλα με τα πόδια, δεν βρέχει. = Come on foot, it isn't raining.
+@mistakes
+Είμαι τρώω. | Τρώω. | One word.
+Έχω μείνει εδώ δύο χρόνια. (still living here) | Μένω εδώ δύο χρόνια. | Still true: present.
+Τώρα είμαι διαβάζοντας. | Τώρα διαβάζω. | No "be + -ing".
+@exercises
+F Τώρα η Άννα ___ (γράφω). | γράφει | Simple present.
+F Μένουμε εδώ ___ χρόνια. (two) | δύο | "For" is not translated.
+F ___ δουλεύεις; (still) | Ακόμα | Going on.
+F Αυτή τη ___ δεν μπορώ. (moment) | στιγμή | Set phrase.
+M "Σε περιμένω μία ώρα" means: | I waited for an hour / I've been waiting for an hour / I will wait | 2 | Present, still going on.
+M "Φεύγω αύριο" is about: | today / the future | 2 | A plan.
+T It's raining. | Βρέχει. | One word.
+T I've been learning Greek for two years. | Μαθαίνω ελληνικά δύο χρόνια. | Present.
+B τώρα / κάνεις / τι | Τι κάνεις τώρα; | "What are you doing now?"
+@summary
+- One present: "do" and "am doing".
+- **τώρα, αυτή τη στιγμή** against **κάθε μέρα, συνήθως**.
+- "Have been doing": present + time.
+
+LESSON 28 | Adverbs | Time, frequency, manner, degree, adjective-derived adverbs and placement.
+@intro
+Adverbs never change. Most come from adjectives and look like the neuter plural: **καλός, καλά**.
+@rules
+## From adjectives
+- **-α**: **ωραίος, ωραία; γρήγορος, γρήγορα; ακριβός, ακριβά**. From **-ύς**: **πολύ**. A few in **-ως**: **συνήθως, αμέσως, ευτυχώς, δυστυχώς**.
+## Place in the sentence
+- Usually after the verb: **Μιλάς καλά ελληνικά.**
+## Time
+- **τώρα, σήμερα, χθες (χτες), αύριο, μετά, πριν, νωρίς, αργά, ήδη**.
+## Frequency
+- **πάντα, συνήθως, συχνά, μερικές φορές, σπάνια, ποτέ**.
+## Degree
+- **πολύ, λίγο, πάρα πολύ** (very much), **αρκετά** quite, enough, **σχεδόν** almost, **τόσο** so.
+## Place
+- **εδώ, εκεί, πάνω, κάτω, μέσα, έξω, κοντά, μακριά**.
+@tables
+T Adjective and adverb
+Adjective | Adverb | English
+καλός | καλά | well
+άσχημος | άσχημα | badly
+γρήγορος | γρήγορα | quickly
+αργός | αργά | slowly, late
+εύκολος | εύκολα | easily
+@examples
+Μιλάς πολύ καλά ελληνικά. = You speak Greek very well.
+Οδηγεί γρήγορα. = He drives fast.
+Μιλάτε αργά, παρακαλώ. = Speak slowly, please. (formal)
+Πάντα τρώω πρωινό. = I always eat breakfast.
+Μερικές φορές πάω με τα πόδια. = Sometimes I go on foot.
+Είναι πολύ μακριά; = Is it very far?
+Μου αρέσει πάρα πολύ! = I like it very much!
+Έρχομαι αμέσως. = I'm coming right away.
+Δυστυχώς δεν μπορώ. = Unfortunately I can't.
+Σχεδόν τελείωσα. = I've almost finished.
+Τα παιδιά παίζουν έξω. = The children are playing outside.
+Είναι ήδη αργά. = It's already late.
+@transform
+> Adjective and adverb
+Ο δρόμος είναι εύκολος. = The road is easy.
+Βρίσκω εύκολα τον δρόμο. = I find the way easily.
+> How often?
+Πάω συχνά στη θάλασσα. = I often go to the sea.
+Πάω σπάνια στη θάλασσα. = I rarely go to the sea.
+Δεν πάω ποτέ στη θάλασσα. = I never go to the sea.
+@dialogue
+A: Πώς πάει; = How's it going?
+B: Αρκετά καλά. Δουλεύω πολύ. = Quite well. I work a lot.
+A: Βγαίνεις καθόλου; = Do you go out at all?
+B: Σπάνια. Συνήθως είμαι κουρασμένη. = Rarely. I'm usually tired.
+@mistakes
+Μιλάς καλός ελληνικά. | Μιλάς καλά ελληνικά. | With a verb: adverb.
+Πάω ποτέ. | Δεν πάω ποτέ. | **ποτέ** with **δεν**.
+Μου αρέσει πάρα. | Μου αρέσει πάρα πολύ. | **πάρα** needs **πολύ**.
+@exercises
+F Τραγουδάει ωραί___. | α | Adverb.
+F Τρώμε ___ έξω. (often) | συχνά | Frequency.
+F ___ δεν έχω χρόνο. (unfortunately) | Δυστυχώς | In **-ως**.
+F Μένω πολύ ___. (near) | κοντά | Place.
+F Είναι ___ εδώ. (already) | ήδη | Time.
+M "Αργά" can mean: | slowly / late / both | 3 | Context tells.
+T He drives very fast. | Οδηγεί πολύ γρήγορα. | Two adverbs.
+T I always drink coffee. | Πάντα πίνω καφέ. | Or **Πίνω πάντα καφέ.**
+B ελληνικά / καλά / μιλάς / πολύ | Μιλάς πολύ καλά ελληνικά. | "You speak Greek very well."
+@summary
+- Adjective: **-α**; some **-ως**.
+- After the verb.
+- **πάντα, συνήθως, συχνά, σπάνια, ποτέ**.
+- **πολύ, πάρα πολύ, αρκετά, σχεδόν**.
+
+LESSON 29 | Possessives | Μου, σου, του, της, μας, σας, τους and emphatic δικός μου; noun phrase placement and stress.
+@intro
+"My house" is **το σπίτι μου**: article, noun, then a little word that never changes. For "mine" and strong emphasis there is **δικός μου**.
+@rules
+## After the noun
+- **μου, σου, του, της, του, μας, σας, τους**: **ο φίλος μου, η φίλη μου, οι φίλοι μου**. The article stays.
+D slots το:article | σπίτι:noun | μου:my
+## With an adjective
+- It may move after the adjective: **το ωραίο σπίτι μου** or **το ωραίο μου σπίτι**.
+## A second accent
+- Words with the accent on the third syllable from the end get one more: **το αυτοκίνητό μου, το όνομά σου**.
+## Mine
+- **δικός μου, δική μου, δικό μου**: agrees with the thing: **Η τσάντα είναι δική μου. το δικό μου σπίτι** (MY house).
+## Friends of mine
+- **ένας φίλος μου** (without "of").
+## Family in short
+- **η μαμά μου, ο άντρας μου** (my husband), **η γυναίκα μου** (my wife).
+@tables
+T Possessives
+Person | After the noun | Emphatic
+my | μου | δικός μου
+your | σου | δικός σου
+his, its | του | δικός του
+her | της | δικός της
+our | μας | δικός μας
+your (pl., formal) | σας | δικός σας
+their | τους | δικός τους
+@examples
+το σπίτι μου = my house
+η αδελφή σου = your sister
+ο άντρας της = her husband
+τα παιδιά τους = their children
+Πού είναι τα κλειδιά μας; = Where are our keys?
+Το αυτοκίνητό μου είναι μπλε. = My car is blue.
+Ποιο είναι το όνομά σας; = What's your name? (formal)
+Αυτή η τσάντα είναι δική μου. = This bag is mine.
+Τα δικά σου παιδιά είναι ήσυχα. = YOUR children are quiet.
+Ένας φίλος μου είναι γιατρός. = A friend of mine is a doctor.
+Αγαπάει τη δουλειά του. = He loves his job.
+Η μητέρα μου μένει στη Ρόδο. = My mother lives on Rhodes.
+@transform
+> Whose?
+ο σκύλος μου = my dog
+ο σκύλος σου = your dog
+ο σκύλος τους = their dog
+> The second accent
+το εισιτήριο = the ticket
+το εισιτήριό μου = my ticket
+> Emphasis
+Είναι το βιβλίο μου. = It's my book.
+Το βιβλίο είναι δικό μου. = The book is mine.
+@dialogue
+A: Είναι δική σας η βαλίτσα; = Is the suitcase yours?
+B: Όχι, η δική μου είναι κόκκινη. = No, mine is red.
+A: Και αυτή; = And this one?
+B: Είναι του άντρα μου. = It's my husband's.
+@mistakes
+μου σπίτι | το σπίτι μου | After the noun, with article.
+το αυτοκίνητο μου | το αυτοκίνητό μου | Second accent.
+Η τσάντα είναι μου. | Η τσάντα είναι δική μου. | "Mine": **δικός**.
+@exercises
+F το σπίτι ___ (her) | της | After the noun.
+F οι φίλοι ___ (our) | μας | Unchanging.
+F Το βιβλίο είναι δικ___ μου. | ό | Neuter.
+F ___ αδελφός μου μένει εδώ. | Ο | The article stays.
+F Η τσάντα είναι ___ σου; | δική | Feminine.
+M "Το όνομά του" is: | her name / his name / their name | 2 | **της** would be "her".
+T my name (όνομα) | το όνομά μου | Two accents.
+T Where are your keys? (informal) | Πού είναι τα κλειδιά σου; | **σου**.
+B μητέρα / Ρόδο / μένει / στη / μου / η | Η μητέρα μου μένει στη Ρόδο. | "My mother lives on Rhodes."
+@summary
+- Article + noun + **μου, σου, του, της, μας, σας, τους**.
+- Extra accent: **το όνομά μου**.
+- **δικός, δική, δικό μου**: mine, emphatic.
+
+LESSON 30 | Demonstratives | Αυτός, εκείνος, τούτος and gender/case agreement, ordinary article presence in relevant phrases.
+@intro
+"This" and "that" need the article as well: **αυτό το σπίτι**, literally "this the house".
+@rules
+## This
+- **αυτός ο, αυτή η, αυτό το; αυτοί οι, αυτές οι, αυτά τα** + noun.
+## That
+- **εκείνος, εκείνη, εκείνο...** for something far away or long ago.
+## Cases
+- They change like adjectives: **αυτόν τον δρόμο, αυτή την πόλη, αυτού του ανθρώπου**.
+## Alone
+- **Τι είναι αυτό; Αυτή είναι η αδελφή μου.** The same words serve as "he, she, it".
+## Here, there
+- **αυτός εδώ, εκείνος εκεί**.
+## Τούτος
+- "This one here": songs, islands, older people. Recognise it.
+## Such, so big
+- **τέτοιος, τέτοια, τέτοιο** such; **τόσος** so much, so big: **τέτοια μέρα!**
+@tables
+T This and that
+Gender | this | that
+masculine | αυτός ο δρόμος | εκείνος ο δρόμος
+feminine | αυτή η μέρα | εκείνη η μέρα
+neuter | αυτό το σπίτι | εκείνο το σπίτι
+plural | αυτά τα σπίτια | εκείνα τα σπίτια
+@examples
+Αυτό το βιβλίο είναι καλό. = This book is good.
+Αυτή η πόλη είναι παλιά. = This city is old.
+Ποιος είναι εκείνος ο άντρας; = Who's that man?
+Αυτά τα παπούτσια είναι ακριβά. = These shoes are expensive.
+Θέλω αυτόν τον χάρτη. = I want this map.
+Εκείνη τη μέρα έβρεχε. = It was raining that day.
+Τι είναι αυτό; = What's this?
+Αυτός είναι ο Κώστας. = This is Kostas.
+Δεν ξέρω αυτή τη λέξη. = I don't know this word.
+Μένουμε σε αυτόν τον δρόμο. = We live in this street.
+Δεν θέλω τέτοια προβλήματα. = I don't want problems like that.
+Αυτό εδώ ή εκείνο εκεί; = This one here or that one there?
+@transform
+> Near and far
+αυτό το καφενείο = this café
+εκείνο το καφενείο = that café
+> As a subject, as an object
+Αυτός ο καφές είναι κρύος. = This coffee is cold.
+Δεν πίνω αυτόν τον καφέ. = I'm not drinking this coffee.
+> One and many
+αυτή η γυναίκα = this woman
+αυτές οι γυναίκες = these women
+@dialogue
+A: Πόσο κάνουν αυτά τα γυαλιά; = How much are these glasses?
+B: Αυτά κάνουν τριάντα ευρώ. = These are thirty euros.
+A: Και εκείνα εκεί; = And those over there?
+B: Εκείνα είναι πιο φτηνά. = Those are cheaper.
+@mistakes
+αυτό σπίτι | αυτό το σπίτι | The article is needed.
+αυτή κορίτσι | αυτό το κορίτσι | Neuter.
+Θέλω αυτός ο χάρτης. | Θέλω αυτόν τον χάρτη. | Object: accusative.
+@exercises
+F αυτή ___ πόρτα | η | Article.
+F ___ το παιδί (this) | αυτό | Neuter.
+F ___ οι άνθρωποι (these) | αυτοί | Masculine plural.
+F Βλέπεις εκείν___ το νησί; | ο | Neuter.
+F Δεν ξέρω ___ τον άντρα. (this) | αυτόν | Accusative.
+M "Εκείνη η μέρα" is: | this day / that day / every day | 2 | Far away.
+T This book is good. | Αυτό το βιβλίο είναι καλό. | With **το**.
+T Who's that woman? | Ποια είναι εκείνη η γυναίκα; | **ποια**.
+B ακριβά / παπούτσια / είναι / αυτά / τα | Αυτά τα παπούτσια είναι ακριβά. | "These shoes are expensive."
+@summary
+- **αυτός ο, αυτή η, αυτό το**; **εκείνος ο...**: always with the article.
+- They take the case of the noun.
+- **τέτοιος** such.
+
+LESSON 31 | Existence and Location | Υπάρχει/υπάρχουν, είναι and locative expressions.
+@intro
+"There is" is **υπάρχει**, in speech often **έχει**. For things you know, simply **είναι**.
+@rules
+## There is, there are
+- **υπάρχει** + singular, **υπάρχουν** + plural: **Υπάρχει ένα πρόβλημα. Υπάρχουν δύο δρόμοι.** What exists is the subject: nominative.
+## Έχει
+- Spoken, one form, with the accusative: **Έχει έναν φούρνο εδώ;** (Is there a bakery here?) **Έχει κόσμο** (It's crowded).
+## Είναι
+- Where something known is: **Ο φούρνος είναι στη γωνία.** Also **βρίσκεται** (is situated).
+D slots Υπάρχει:there is, new | ένας φούρνος:nominative
+D slots Ο φούρνος:known | είναι:is | εδώ:place
+## Place words
+- **εδώ, εκεί, στη γωνία** at the corner, **δίπλα** next door, **απέναντι** opposite, **πάνω, κάτω, μέσα, έξω**.
+## None
+- **Δεν υπάρχει / Δεν έχει** + noun without article: **Δεν υπάρχει χρόνος.**
+@tables
+T Three ways
+Greek | Use
+Υπάρχει ξενοδοχείο; | Does one exist? (neutral)
+Έχει ξενοδοχείο; | the same in speech
+Πού είναι το ξενοδοχείο; | Where is the one I mean?
+@examples
+Υπάρχει τράπεζα εδώ κοντά; = Is there a bank near here?
+Υπάρχουν δύο φαρμακεία. = There are two pharmacies.
+Δεν υπάρχει πρόβλημα. = There's no problem.
+Έχει καφέ; = Is there any coffee?
+Η τράπεζα είναι απέναντι. = The bank is opposite.
+Το μουσείο βρίσκεται στο κέντρο. = The museum is in the centre.
+Στο δωμάτιο υπάρχουν τρία κρεβάτια. = There are three beds in the room.
+Έχει πολύ κόσμο σήμερα. = It's very crowded today.
+Τα κλειδιά είναι πάνω στο τραπέζι. = The keys are on the table.
+Δεν έχει νερό. = There's no water.
+Υπάρχει κάποιος στην πόρτα. = There's someone at the door.
+Ο σκύλος είναι έξω. = The dog is outside.
+@transform
+> New, then known
+Υπάρχει ένας φούρνος στην πλατεία. = There's a bakery in the square.
+Ο φούρνος είναι στην πλατεία. = The bakery is in the square.
+> One and many
+Υπάρχει μία καρέκλα. = There's one chair.
+Υπάρχουν τέσσερις καρέκλες. = There are four chairs.
+> Statement, negative, question
+Υπάρχει λύση. = There is a solution.
+Δεν υπάρχει λύση. = There's no solution.
+Υπάρχει λύση; = Is there a solution?
+@dialogue
+A: Συγγνώμη, υπάρχει περίπτερο εδώ; = Excuse me, is there a kiosk here?
+B: Ναι, είναι στη γωνία. = Yes, it's at the corner.
+A: Και στάση λεωφορείου; = And a bus stop?
+B: Απέναντι από το περίπτερο. = Opposite the kiosk.
+@mistakes
+Υπάρχει δύο δρόμοι. | Υπάρχουν δύο δρόμοι. | Plural.
+Υπάρχει έναν φούρνο. | Υπάρχει ένας φούρνος. | It is the subject.
+Υπάρχει η Μαρία στο σπίτι. | Η Μαρία είναι στο σπίτι. | Known: **είναι**.
+@exercises
+F ___ ένα πρόβλημα. (there is) | Υπάρχει | Singular.
+F ___ πολλά εστιατόρια. (there are) | Υπάρχουν | Plural.
+F Ο Νίκος ___ στην κουζίνα. | είναι | Known person.
+F Δεν ___ λύση. | υπάρχει | "There's no solution."
+F Το ξενοδοχείο είναι ___. (opposite) | απέναντι | Place.
+M "Έχει κόσμο" means: | he has a world / it's crowded / there is a planet | 2 | **κόσμος** also "people".
+T Is there a pharmacy near here? | Υπάρχει φαρμακείο εδώ κοντά; | Or **Έχει φαρμακείο...;**
+T The keys are here. | Τα κλειδιά είναι εδώ. | Known.
+B κρεβάτια / δωμάτιο / τρία / στο / υπάρχουν | Στο δωμάτιο υπάρχουν τρία κρεβάτια. | "There are three beds in the room."
+@summary
+- **υπάρχει / υπάρχουν** + nominative; **έχει** in speech.
+- **είναι** for known things.
+- **εδώ, εκεί, απέναντι, δίπλα, στη γωνία**.
+
+LESSON 32 | Comparisons and Superlatives | Πιο, λιγότερο, τόσο…όσο, από, καλύτερος/χειρότερος and ο πιο.
+@intro
+"More" is **πιο** before any adjective, "than" is **από**. A few adjectives also have a one-word form: **καλύτερος**.
+@rules
+## Comparative
+- **πιο** + adjective: **πιο μεγάλος, πιο ακριβή**. One word: **-τερος, -ύτερος**: **μεγαλύτερος, μικρότερος, παλιότερος**.
+## Irregular
+- **καλός: καλύτερος; κακός: χειρότερος; πολύς: περισσότερος; λίγος: λιγότερος**.
+## Than
+- **από** + accusative: **Είναι πιο ψηλός από τον Νίκο. από μένα** than me. Before a clause **από ό,τι**: **πιο δύσκολο από ό,τι νόμιζα** (than I thought).
+## Less
+- **λιγότερο**: **λιγότερο ακριβό**.
+## As... as
+- **τόσο... όσο**: **τόσο ψηλός όσο ο πατέρας του. σαν** like: **σαν παιδί**.
+## The most
+- Article + comparative: **ο πιο μεγάλος, η καλύτερη**; "of, in": **από** or genitive: **ο καλύτερος της τάξης**.
+## Adverbs
+- **πιο γρήγορα, καλύτερα, χειρότερα, περισσότερο, λιγότερο**.
+@tables
+T Irregular forms
+Adjective | Comparative | Superlative
+καλός | καλύτερος | ο καλύτερος
+κακός | χειρότερος | ο χειρότερος
+πολύς | περισσότερος | ο περισσότερος
+μεγάλος | μεγαλύτερος | ο μεγαλύτερος
+@examples
+Η Αθήνα είναι πιο μεγάλη από την Πάτρα. = Athens is bigger than Patras.
+Αυτό το κρασί είναι καλύτερο. = This wine is better.
+Είμαι μικρότερος από τον αδελφό μου. = I'm younger than my brother. (a man)
+Σήμερα είναι πιο ζεστά από χθες. = It's warmer today than yesterday.
+Μιλάτε πιο αργά! = Speak more slowly! (formal)
+Είναι τόσο ψηλή όσο η μητέρα της. = She's as tall as her mother.
+Αυτό είναι το πιο ωραίο νησί. = This is the most beautiful island.
+Ο Κώστας είναι ο καλύτερος φίλος μου. = Kostas is my best friend.
+Είμαι καλύτερα σήμερα. = I'm better today.
+Είναι πιο δύσκολο από ό,τι νόμιζα. = It's harder than I thought.
+Το λεωφορείο είναι λιγότερο ακριβό. = The bus is less expensive.
+Θέλω περισσότερο χρόνο. = I want more time.
+@transform
+> Up to the top
+ένα ακριβό ξενοδοχείο = an expensive hotel
+ένα πιο ακριβό ξενοδοχείο = a more expensive hotel
+το πιο ακριβό ξενοδοχείο = the most expensive hotel
+> Two ways
+Η Μαρία είναι πιο μεγάλη από μένα. = Maria is older than me.
+Η Μαρία είναι μεγαλύτερη από μένα. = Maria is older than me.
+@dialogue
+A: Ποιο νησί είναι πιο ήσυχο; = Which island is quieter?
+B: Η Σίφνος είναι πιο ήσυχη από τη Μύκονο. = Sifnos is quieter than Mykonos.
+A: Και πιο φτηνή; = And cheaper?
+B: Πολύ πιο φτηνή! = Much cheaper!
+@mistakes
+πιο καλύτερος | καλύτερος | One comparison is enough.
+πιο ψηλός από εγώ | πιο ψηλός από μένα | After **από**: accusative.
+είναι πιο ωραίο νησί (the most) | είναι το πιο ωραίο νησί | "The most" needs the article.
+@exercises
+F Ο Νίκος είναι ___ ψηλός από τον Γιάννη. | πιο | "More."
+F Το σπίτι μας είναι πιο μικρό ___ το δικό σας. | από | "Than."
+F Είναι τόσο έξυπνη ___ εσύ. | όσο | "As."
+F Αυτός είναι ο ___ καφές! (best) | καλύτερος | Irregular.
+F Σήμερα είμαι ___. (worse) | χειρότερα | Adverb.
+M "The biggest" (city) is: | πιο μεγάλη / η πιο μεγάλη / μεγάλη από | 2 | With article.
+T Athens is bigger than Patras. (πιο) | Η Αθήνα είναι πιο μεγάλη από την Πάτρα. | **από** + accusative.
+T He's taller than me. (πιο) | Είναι πιο ψηλός από μένα. | **μένα**.
+B φίλος / είναι / καλύτερος / μου / ο | Είναι ο καλύτερος φίλος μου. | "He's my best friend."
+@summary
+- **πιο** + adjective + **από**; **μεγαλύτερος, καλύτερος, χειρότερος**.
+- **ο πιο..., ο καλύτερος**: with the article.
+- **τόσο... όσο; λιγότερο; από ό,τι** + clause.
+
+LESSON 33 | Indefinite and Quantifying Expressions | Κάποιος, κανείς, κάτι, τίποτα, κάθε, όλοι, πολύς and λίγος.
+@intro
+Someone, nobody, something, every, all, much, a little: small words you need in every conversation. Some change their form, some never do.
+@rules
+## Someone, something
+- **κάποιος, κάποια, κάποιο** someone, some; **κάτι** something; **κάπου** somewhere; **κάποτε** once.
+## Nobody, any
+- **κανείς / κανένας, καμία, κανένα; τίποτα**: with **δεν** "no", in questions "any".
+## Every
+- **κάθε** never changes: **κάθε μέρα, κάθε παιδί**. **καθένας** everyone.
+## All
+- **όλος, όλη, όλο** + article: **όλη η μέρα** the whole day; **όλοι οι φίλοι** all the friends; **όλοι** everybody; **όλα** everything.
+## Much, little
+- **πολύς, πολλή, πολύ; πολλοί, πολλές, πολλά; λίγος, λίγη, λίγο; λίγοι...**. **μερικοί, μερικές, μερικά** some, a few. **αρκετός** enough.
+## Other
+- **άλλος, άλλη, άλλο**: **ένας άλλος** another. **Κάτι άλλο;** Anything else?
+@tables
+T Some, any, every
+Greek | English | Example
+κάποιος | someone | Κάποιος χτυπάει.
+κάτι | something | Θέλω κάτι.
+κάθε | every | κάθε χρόνο
+όλοι | everybody | Όλοι ξέρουν.
+μερικοί | some | μερικοί φίλοι
+άλλος | other | μία άλλη μέρα
+@examples
+Κάποιος χτυπάει την πόρτα. = Someone is knocking at the door.
+Θέλεις να φας κάτι; = Do you want to eat something?
+Κάθε πρωί τρέχω. = I run every morning.
+Όλοι ξέρουν την αλήθεια. = Everybody knows the truth.
+Δουλεύω όλη τη μέρα. = I work all day.
+Όλα είναι έτοιμα. = Everything is ready.
+Έχω λίγο χρόνο. = I have a little time.
+Μερικοί άνθρωποι δεν τρώνε κρέας. = Some people don't eat meat.
+Κάτι άλλο; = Anything else?
+Έχετε κανένα δωμάτιο; = Do you have any rooms? (formal)
+Πάμε κάπου αλλού. = Let's go somewhere else.
+Έχει πολλή ζέστη. = It's very hot.
+@transform
+> Someone, nobody, everybody
+Κάποιος είναι εδώ. = Someone is here.
+Δεν είναι κανείς εδώ. = Nobody is here.
+Όλοι είναι εδώ. = Everybody is here.
+> Something, nothing, everything
+Ξέρω κάτι. = I know something.
+Δεν ξέρω τίποτα. = I don't know anything.
+Τα ξέρω όλα. = I know everything.
+> Every and the whole
+κάθε μέρα = every day
+όλη η μέρα = the whole day
+@dialogue
+A: Θέλετε κάτι; = Would you like something?
+B: Ναι, λίγο ψωμί και μερικές ελιές. = Yes, a little bread and some olives.
+A: Κάτι άλλο; = Anything else?
+B: Όχι, αυτά είναι όλα. = No, that's all.
+@mistakes
+κάθε μέρες | κάθε μέρα | Singular.
+όλοι φίλοι | όλοι οι φίλοι | With the article.
+Θέλω τίποτα. (something) | Θέλω κάτι. | In statements **κάτι**.
+@exercises
+F ___ σε ψάχνει. (someone) | Κάποιος | Statement.
+F Πίνω καφέ ___ πρωί. (every) | κάθε | Never changes.
+F ___ τα παιδιά παίζουν. (all) | Όλα | Neuter plural.
+F Έχω ___ λεφτά. (a little, few) | λίγα | Neuter plural.
+F Θέλω ένα ___ ποτήρι. (other) | άλλο | Neuter.
+M "Everything is good" is: | Όλοι είναι καλά / Όλα είναι καλά / Όλη είναι καλά | 2 | Neuter plural.
+T Everybody knows. | Όλοι ξέρουν. | Plural verb.
+T I work all day. | Δουλεύω όλη τη μέρα. | Accusative with article.
+B τρέχω / πρωί / κάθε | Κάθε πρωί τρέχω. | "I run every morning." **Τρέχω κάθε πρωί** is just as good.
+@summary
+- **κάποιος, κάτι, κάπου; κανείς, τίποτα; κάθε; όλος, όλοι, όλα**.
+- **πολύς, λίγος, μερικοί, άλλος**.
+- **όλος** with article, **κάθε** with singular and no article.

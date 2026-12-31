@@ -1,0 +1,893 @@
+PART 5 | Prepositions and Complex Sentences | Intermediate
+
+LESSON 48 | Location and Destination | В/на + prepositional for location and accusative for direction.
+@intro
+**В** and **на** answer two questions. **Где?** (where) takes the prepositional, **куда́?** (where to) the accusative: **Я в шко́ле. Я иду́ в шко́лу.**
+@rules
+## Where: prepositional
+- **в го́роде, на столе́, на рабо́те**.
+## Where to: accusative
+- **в го́род, на стол, на рабо́ту**.
+D slots иду́:movement | в парк:accusative, goal
+D slots гуля́ю:no movement to a goal | в па́рке:prepositional, place
+## В or на stays the same
+- A place that takes **на** for "where" also takes **на** for "where to": **на вокза́ле, на вокза́л**.
+## People: not в
+- To a person **к** + dative, at a person's **у** + genitive: **к врачу, у врача**.
+## Put, stand, lie
+- **Я кладу́ кни́гу на стол** (put, accusative). **Кни́га лежи́т на столе́** (lies, prepositional). **ста́вить / стоя́ть** upright, **ве́шать / висе́ть** hang.
+## Home
+- **до́ма / домо́й**.
+@tables
+T Where and where to
+Where? | Where to? | English
+в школе | в школу | at, to school
+в Москве | в Москву | in, to Moscow
+на море | на море | at, to the sea
+на работе | на работу | at, to work
+у врача | к врачу | at, to the doctor's
+дома | домой | at home, home
+@examples
+Мы живём в Самаре. = We live in Samara.
+Мы едем в Самару. = We're going to Samara.
+Она на концерте. = She's at a concert.
+Она идёт на концерт. = She's going to a concert.
+Я кладу ключи на стол. = I'm putting the keys on the table.
+Ключи лежат на столе. = The keys are lying on the table.
+Я был у врача. = I was at the doctor's. (a man)
+Я иду к врачу. = I'm going to the doctor.
+Поставь вазу на окно. = Put the vase on the windowsill.
+Картина висит на стене. = The picture is hanging on the wall.
+Поезд идёт в Киров. = The train is going to Kirov.
+Дети играют на улице. = The children are playing outside.
+@transform
+> Place and goal
+Я на вокзале. = I'm at the station.
+Я еду на вокзал. = I'm going to the station.
+> Put and lie
+Он поставил машину в гараж. = He put the car in the garage.
+Машина стоит в гараже. = The car is in the garage.
+> Yes, no, question
+Ты идёшь в парк. = You're going to the park.
+Ты не идёшь в парк. = You're not going to the park.
+Ты идёшь в парк? = Are you going to the park?
+@dialogue
+A: Где Олег? = Where's Oleg?
+B: На работе. А потом он идёт в спортзал. = At work. And then he's going to the gym.
+A: А ты куда? = And where are you off to?
+B: На почту, а потом домой. = To the post office, and then home.
+@mistakes
+Я иду в школе. | Я иду в школу. | A goal: accusative.
+Я живу в Москву. | Я живу в Москве. | A place: prepositional.
+Я иду в врача. | Я иду к врачу. | People: **к**.
+@exercises
+F Я иду в ___ (библиотека). | библиотеку | Goal.
+F Я в ___ (библиотека). | библиотеке | Place.
+F Книга лежит на ___ (полка). | полке | Place.
+F Положи книгу на ___ (полка). | полку | Goal.
+F Они едут на ___ (работа). | работу | Goal.
+M "She's at the doctor's" is: | Она к врачу / Она у врача / Она в враче | 2 | **у** + genitive.
+T We're going to Moscow. (by vehicle) | Мы едем в Москву. | Accusative.
+T The keys are on the table. (лежать) | Ключи лежат на столе. | Prepositional.
+B концерт / идём / на / мы | Мы идём на концерт. | "We're going to a concert."
+@summary
+- **где?** prepositional, **куда?** accusative.
+- **на** places keep **на**: **на работе, на работу**.
+- People: **у врача, к врачу**.
+- **класть / лежать, ставить / стоять, вешать / висеть**.
+
+LESSON 49 | Origin and Direction | Из/с/от, к, до, через, мимо and their case government.
+@intro
+Where from, as far as, towards, through, past: each preposition has its case. "From" depends on "to": **в – из, на – с, к – от**.
+@rules
+## From: three words, all genitive
+- **в шко́лу – из шко́лы; на работу – с рабо́ты; к врачу́ – от врача́**.
+D slots в:into | из:out of
+D slots на:onto | с:off, from
+D slots к:towards a person | от:away from
+## As far as
+- **до** + genitive: **от Москвы́ до Ту́лы; до угла́**.
+## Towards
+- **к** + dative: **к метро́, к мо́рю**.
+## Through, across
+- **че́рез** + accusative: **через парк, через у́лицу**; also "in" (time).
+## Past, along, around
+- **ми́мо** + genitive: **мимо банка**; **по** + dative: **по у́лице**; **вокру́г** + genitive: **вокруг о́зера**.
+## Near
+- **о́коло, у, недалеко́ от** + genitive.
+@tables
+T To, at, from
+Where to? | Where? | Where from?
+в Москву | в Москве | из Москвы
+на вокзал | на вокзале | с вокзала
+к другу | у друга | от друга
+домой | дома | из дома
+сюда | здесь | отсюда
+@examples
+Я из Казани. = I'm from Kazan.
+Мы идём с концерта. = We're coming from a concert.
+Это письмо от мамы. = This letter is from Mum.
+Как дойти до метро? = How do I get to the metro?
+Поезд идёт от Москвы до Сочи. = The train goes from Moscow to Sochi.
+Он подошёл к двери. = He went up to the door.
+Мы шли через лес. = We walked through the forest.
+Автобус едет мимо музея. = The bus goes past the museum.
+Они гуляют по городу. = They're walking around the city.
+Она вышла из магазина. = She came out of the shop.
+Мы бегаем вокруг озера. = We run around the lake.
+Сними книгу с полки. = Take the book off the shelf.
+@transform
+> There and back
+Я иду на работу. = I'm going to work.
+Я иду с работы. = I'm coming from work.
+> The person
+Я иду к бабушке. = I'm going to Grandma's.
+Я иду от бабушки. = I'm coming from Grandma's.
+> The way
+Мы идём в парк. = We're going to the park.
+Мы идём через парк. = We're going through the park.
+@dialogue
+A: Извините, как дойти до театра? = Excuse me, how do I get to the theatre?
+B: Идите прямо до банка, потом через площадь. = Go straight on to the bank, then across the square.
+A: Мимо церкви? = Past the church?
+B: Да, и вы увидите театр справа. = Yes, and you'll see the theatre on the right.
+@mistakes
+из работы | с работы | **на работу**, so **с**.
+Письмо из мамы | Письмо от мамы | A person: **от**.
+через парка | через парк | **через** + accusative.
+@exercises
+F Я иду ___ школы. (from) | из | **в школу**.
+F Он пришёл ___ концерта. (from) | с | **на концерт**.
+F Подарок ___ сестры (from) | от | Person.
+F Идите ___ светофора. (as far as) | до | Genitive.
+F Мы прошли ___ парк. (through) | через | Accusative.
+M The opposite of "к врачу" is: | из врача / с врача / от врача | 3 | People.
+T I'm from Russia. | Я из России. | **в Россию – из России**.
+T He came out of the house. | Он вышел из дома. | **из**.
+B метро / дойти / до / как | Как дойти до метро? | "How do I get to the metro?"
+@summary
+- **в – из, на – с, к – от**: "from" + genitive.
+- **до** + genitive, **к** + dative, **через** + accusative, **по** + dative, **мимо, вокруг** + genitive.
+
+LESSON 50 | Means, Accompaniment and Position | С, без, над, под, перед, за, между and case distinctions.
+@intro
+Position words such as "over, under, behind, between" take the instrumental for "where". Some take the accusative for "where to".
+@rules
+## With and without
+- **с** + instrumental: **с друзья́ми**. **без** + genitive: **без друзе́й**.
+## Position: instrumental
+- **над** above, **под** under, **пе́ред** in front of, **за** behind, **ме́жду** between, **ря́дом с** next to: **под столо́м, за до́мом**.
+## Movement: accusative
+- **под** and **за**: **Кот идёт под стол. Мы сели за стол** (sat down at the table).
+D slots под столо́м:where, instrumental | под стол:where to, accusative
+## Fixed
+- **за столо́м** at the table, **за грани́цей** abroad, **за грани́цу** (going) abroad, **за го́родом** in the country, **перед обе́дом** before lunch.
+## За for a purpose, thanks
+- **идти за хле́бом** (go for bread, instrumental); **спаси́бо за по́мощь** (accusative).
+## Means
+- No preposition: **ру́чкой, поездом** (lesson 25).
+@tables
+T Where things are
+Preposition | Example | English
+над | над столом | above the table
+под | под столом | under the table
+перед | перед домом | in front of the house
+за | за домом | behind the house
+между | между домами | between the houses
+рядом с | рядом с домом | next to the house
+@examples
+Кот спит под столом. = The cat is sleeping under the table.
+Лампа висит над столом. = The lamp hangs above the table.
+Машина стоит перед домом. = The car is in front of the house.
+За домом есть сад. = Behind the house there's a garden.
+Банк между почтой и аптекой. = The bank is between the post office and the pharmacy.
+Я пью кофе без сахара. = I drink coffee without sugar.
+Она пришла с мужем. = She came with her husband.
+Они живут за границей. = They live abroad.
+Мы сидим за столом. = We're sitting at the table.
+Мяч упал под машину. = The ball fell under the car.
+Спасибо за помощь! = Thanks for your help!
+Я иду за хлебом. = I'm going to get some bread.
+@transform
+> Where, where to
+Кошка под кроватью. = The cat is under the bed.
+Кошка бежит под кровать. = The cat is running under the bed.
+> With and without
+чай с сахаром = tea with sugar
+чай без сахара = tea without sugar
+> Abroad
+Он работает за границей. = He works abroad.
+Он едет за границу. = He's going abroad.
+@dialogue
+A: Где мои тапочки? = Where are my slippers?
+B: Посмотри под кроватью. = Look under the bed.
+A: Там только кот! = There's only the cat!
+B: Тогда за дверью. = Then behind the door.
+@mistakes
+под стол (is lying) | под столом | Place: instrumental.
+с сахара | с сахаром | **с** "with": instrumental.
+за граница | за границей | Instrumental.
+@exercises
+F Сумка под ___ (стул). | стулом | Place.
+F Дом стоит за ___ (река). | рекой | Behind, across.
+F Чай без ___ (молоко) | молока | Genitive.
+F Между ___ (окно, plural) стоит шкаф. | окнами | Plural.
+F Мяч упал под ___ (стол). | стол | Movement: accusative.
+M "Thanks for the present!" is: | Спасибо для подарка! / Спасибо за подарок! / Спасибо о подарке! | 2 | **за** + accusative.
+T The car is in front of the house. | Машина стоит перед домом. | **стоит** or no verb.
+T I live next to the park. | Я живу рядом с парком. | **рядом с**.
+B столом / спит / под / кот | Кот спит под столом. | "The cat is sleeping under the table."
+@summary
+- **над, под, перед, за, между, рядом с** + instrumental for place.
+- **под, за** + accusative for movement.
+- **с** + instrumental, **без** + genitive.
+- **за столом, за границей, спасибо за**.
+
+LESSON 51 | Time Prepositions | В, на, за, через, до, после, с, по; dates, durations and event timing.
+@intro
+Time has its own prepositions and cases. Learn them as ready phrases: **в суббо́ту, в ма́е, че́рез час, час наза́д**.
+@rules
+## When?
+- Day: **в** + accusative: **в понеде́льник, в пя́тницу**. Hour: **в пять часо́в**. Month, year: **в** + prepositional: **в январе́, в э́том году́**. Week: **на этой неде́ле**. Date: genitive: **тре́тьего ию́ля**.
+## How long?
+- Accusative without preposition: **всю неде́лю, два часа́**.
+## Within, for
+- **за** + accusative: needed time: **Я прочитал книгу за день.** **на** + accusative: planned time: **Я еду на неделю** (for a week).
+## In, ago
+- **че́рез** + accusative: **через неделю**. **наза́д** after the time: **год наза́д**.
+## Before, after
+- **до, по́сле** + genitive; **пе́ред** + instrumental (just before): **перед сном**.
+## From, to, by
+- **с** + genitive: **с утра́**; **с девяти́ до пяти́** from nine to five; **к** + dative: **к пя́тнице** by Friday.
+## Every
+- **ка́ждый день; по вто́рникам** on Tuesdays.
+@tables
+T Time phrases
+Russian | English
+в среду | on Wednesday
+в мае | in May
+на прошлой неделе | last week
+через два дня | in two days' time
+три года назад | three years ago
+за час | within an hour
+на час | for an hour (planned)
+до обеда | before lunch
+@examples
+Мы встречаемся в субботу. = We're meeting on Saturday.
+Я родился в июне. = I was born in June. (a man)
+Фильм начнётся через десять минут. = The film starts in ten minutes.
+Мы познакомились год назад. = We met a year ago.
+Она сделала работу за час. = She did the work in an hour.
+Он приехал на неделю. = He has come for a week.
+Я работаю с девяти до шести. = I work from nine to six.
+После ужина мы гуляем. = After dinner we go for a walk.
+Перед сном я читаю. = Before going to sleep I read.
+На следующей неделе у нас экзамен. = Next week we have an exam.
+По вторникам я играю в теннис. = On Tuesdays I play tennis.
+Сделай это к пятнице. = Do it by Friday.
+@transform
+> Past and future
+неделю назад = a week ago
+через неделю = in a week's time
+> Three durations
+Я читал час. = I read for an hour. (a man)
+Я прочитал статью за час. = I finished the article in an hour.
+Я взял книгу на час. = I borrowed the book for an hour.
+> This one, every one
+В среду я иду в бассейн. = On Wednesday I'm going to the pool.
+По средам я хожу в бассейн. = On Wednesdays I go to the pool.
+@dialogue
+A: Когда ты вернёшься? = When will you be back?
+B: Через неделю. Я еду на пять дней. = In a week. I'm going for five days.
+A: А когда самолёт? = And when's the plane?
+B: В пятницу, в семь утра. = On Friday, at seven in the morning.
+@mistakes
+на субботу (on Saturday) | в субботу | Days take **в**.
+в неделе | через неделю | "In a week's time": **через**.
+Я приехал за неделю. (to stay a week) | Я приехал на неделю. | Planned time: **на**.
+@exercises
+F Мы встретимся ___ пятницу. | в | Day.
+F Поезд уходит ___ час. (in an hour's time) | через | From now.
+F Я был там два года ___. | назад | "Ago."
+F Он выучил стихи ___ час. (within) | за | Result in time.
+F Она уехала ___ месяц. (for, planned) | на | Length of stay.
+F ___ ужина мы смотрим кино. (after) | После | Genitive.
+M "In May" is: | в май / в мае / на мае | 2 | Prepositional.
+T I work from nine to six. | Я работаю с девяти до шести. | Genitive of the numbers.
+T We met a year ago. | Мы познакомились год назад. | **назад** last.
+B самолёт / в / утра / семь | Самолёт в семь утра. | "The plane is at seven in the morning."
+@summary
+- **в субботу, в пять часов; в мае, в этом году; на этой неделе**.
+- **через** in, **назад** ago, **за** within, **на** for (planned).
+- **до, после** + genitive, **перед** + instrumental, **к** by.
+- **по вторникам** every Tuesday.
+
+LESSON 52 | Conjunctions – Coordination | И, а, но, или, зато, либо and contrast between а/но.
+@intro
+**И** adds, **а** compares, **но** objects. English "and" and "but" do not match them one to one, so the pair **а / но** needs practice.
+@rules
+## И
+- "And", same direction: **Он поёт и танцу́ет.** Before each item: **и чай, и кофе** (both... and).
+## А
+- Contrast without conflict: "and, while, but": **Я врач, а он учи́тель.** Correction: **не чай, а кофе** (not tea but coffee). New question: **А ты?**
+## Но
+- Against expectation: **Он ста́рый, но си́льный.**
+## Или, либо
+- **чай и́ли кофе? ли́бо..., ли́бо...** either... or.
+## Зато́
+- "But on the other hand": **Дорого, зато́ вку́сно.**
+## Также, тоже
+- **то́же**: the same is true of another person: **Я то́же студент.** **та́кже**: in addition: **Он говорит также по-немецки.**
+## Comma
+- Before **а, но, зато**: always. Before **и**: between two full sentences.
+@tables
+T И, а, но
+Word | Idea | Example
+и | adds | Анна поёт, и Иван поёт.
+а | compares | Анна поёт, а Иван играет.
+но | objects | Анна поёт, но плохо.
+не..., а... | corrects | Это не Анна, а Ольга.
+зато | makes up for it | Поёт плохо, зато громко.
+@examples
+Я люблю чай и кофе. = I like tea and coffee.
+Я пью чай, а она пьёт кофе. = I drink tea and she drinks coffee.
+Он устал, но работает. = He's tired but he's working.
+Это не море, а озеро. = This isn't a sea but a lake.
+Ты будешь чай или кофе? = Will you have tea or coffee?
+Квартира маленькая, зато в центре. = The flat is small, but at least it's in the centre.
+Я тоже хочу мороженое. = I want an ice cream too.
+Он знает и русский, и польский. = He knows both Russian and Polish.
+Либо сегодня, либо никогда! = Either today or never!
+Меня зовут Олег, а вас? = My name's Oleg, and yours?
+Дождь идёт, но тепло. = It's raining, but it's warm.
+Она говорит также по-китайски. = She also speaks Chinese.
+@transform
+> Same, different, unexpected
+Брат работает, и сестра работает. = My brother works and my sister works.
+Брат работает, а сестра учится. = My brother works and my sister studies.
+Брат болеет, но работает. = My brother is ill but he's working.
+> Correcting
+Он врач. = He's a doctor.
+Он не врач, а инженер. = He's not a doctor but an engineer.
+@dialogue
+A: Ты любишь горы или море? = Do you like the mountains or the sea?
+B: Я люблю горы, а муж любит море. = I like the mountains, and my husband likes the sea.
+A: И куда вы едете? = So where are you going?
+B: На море. Зато зимой поедем в горы! = To the sea. But in winter we'll go to the mountains!
+@mistakes
+Я врач, но он учитель. | Я врач, а он учитель. | A plain comparison: **а**.
+Это не чай, но кофе. | Это не чай, а кофе. | Correction: **а**.
+Я также студент. (me too) | Я тоже студент. | Another person: **тоже**.
+@exercises
+F Мама читает, ___ папа готовит. | а | Comparison.
+F Он богатый, ___ несчастный. | но | Against expectation.
+F Это не кошка, ___ собака. | а | Correction.
+F Чай ___ кофе? | или | Choice.
+F Дорого, ___ красиво! (but on the plus side) | зато | Makes up for it.
+M "Me too!" is: | Я также! / Я тоже! / И я но! | 2 | **тоже**.
+T I'm from Moscow, and he's from Omsk. | Я из Москвы, а он из Омска. | Comparison.
+T It's cold but sunny. (холодно, солнечно) | Холодно, но солнечно. | Contrast.
+B а / она / чай / кофе / пьёт / пью / я | Я пью чай, а она пьёт кофе. | "I drink tea and she drinks coffee." With tea and coffee swapped it is right too.
+@summary
+- **и** adds, **а** compares and corrects, **но** objects.
+- **или, либо... либо; зато**.
+- **тоже** me too, **также** in addition.
+- A comma before **а, но, зато**.
+
+LESSON 53 | Subordinating Conjunctions | Потому что, чтобы, когда, пока, хотя, если and clause structure.
+@intro
+Now clauses with a connecting word inside a bigger sentence. The comma before the connecting word is obligatory; the word order does not change.
+@rules
+## Because, so
+- **потому́ что** because; **так как** as; **поэ́тому** therefore: **Я устал, поэ́тому иду домой.**
+## That
+- **что**: **Я знаю, что он прав.**
+## In order to, that... should
+- **что́бы** + infinitive (same person), + past form (another person): **Я хочу, чтобы ты пришёл** (I want you to come).
+## Time
+- **когда́** when, **пока́** while, **пока́ не** until, **как то́лько** as soon as, **с тех пор как** since.
+- About the future Russian uses the future: **Когда́ я приду́, я позвоню́** (When I come...).
+## Although
+- **хотя́**: **Хотя́ было поздно, ...**
+## If
+- **е́сли** (lesson 60).
+## Two commas
+- A clause in the middle is closed on both sides.
+@tables
+T Connecting words
+Russian | English | Example
+потому что | because | ..., потому что холодно
+поэтому | so, therefore | ..., поэтому я дома
+что | that | Думаю, что да.
+чтобы | in order to | ..., чтобы жить
+пока | while | ..., пока ты спал
+хотя | although | Хотя холодно, ...
+@examples
+Я дома, потому что болею. = I'm at home because I'm ill.
+Идёт дождь, поэтому мы не гуляем. = It's raining, so we're not going for a walk.
+Я думаю, что он прав. = I think he's right.
+Я учу русский, чтобы читать Чехова. = I'm learning Russian in order to read Chekhov.
+Она хочет, чтобы я пришёл. = She wants me to come. (a man)
+Когда я приду домой, я позвоню тебе. = When I get home, I'll phone you.
+Пока мама готовит, дети играют. = While Mum cooks, the children play.
+Подожди, пока я не вернусь. = Wait until I come back.
+Как только он пришёл, мы начали. = As soon as he came, we started.
+Хотя было поздно, они не спали. = Although it was late, they weren't asleep.
+Если хочешь, пойдём вместе. = If you like, let's go together.
+Так как билетов не было, мы ушли. = As there were no tickets, we left.
+@transform
+> Joining two sentences
+Он не пришёл. Он болеет. = He didn't come. He's ill.
+Он не пришёл, потому что болеет. = He didn't come because he's ill.
+Он болеет, поэтому не пришёл. = He's ill, so he didn't come.
+> One person, two people
+Я хочу отдохнуть. = I want to rest.
+Я хочу, чтобы ты отдохнул. = I want you to rest. (to a man)
+> Present habit, future
+Когда я прихожу домой, я ужинаю. = When I get home, I have dinner.
+Когда я приду домой, я поужинаю. = When I get home, I'll have dinner.
+@dialogue
+A: Почему ты не ешь? = Why aren't you eating?
+B: Потому что я уже поел. = Because I've already eaten.
+A: Жаль. Я готовила, чтобы мы поужинали вместе. = Pity. I cooked so that we could have dinner together.
+B: Хорошо, тогда я съем немного! = All right, then I'll have a little!
+@mistakes
+Когда я прихожу, я позвоню. (future) | Когда я приду, я позвоню. | Future in both parts.
+Я хочу ты пришёл. | Я хочу, чтобы ты пришёл. | **чтобы** + past form.
+Я думаю он прав. (in writing) | Я думаю, что он прав. | **что**, or at least a comma.
+@exercises
+F Я не пойду, ___ что устал. | потому | Reason.
+F Идёт снег, ___ мы дома. (so) | поэтому | Result.
+F Я встал рано, ___ не опоздать. | чтобы | Purpose.
+F ___ было холодно, мы гуляли. (although) | Хотя | Concession.
+F Позвони, ___ только приедешь. | как | "As soon as."
+M "When I arrive, I'll write": | Когда я приезжаю, я напишу / Когда я приеду, я напишу / Когда я приехал, я напишу | 2 | Future.
+T I think he's at home. | Я думаю, что он дома. | **что**.
+T She wants me to come. (I = a woman) | Она хочет, чтобы я пришла. | Past form.
+B болею / потому / дома / что / я | Я дома, потому что болею. | "I'm at home because I'm ill."
+@summary
+- **потому что, так как; поэтому**.
+- **что** that; **чтобы** + infinitive or past form.
+- **когда, пока, пока не, как только**: future for the future.
+- **хотя** although. Always a comma.
+
+LESSON 54 | Relative Clauses | Который declined by its clause role; где, куда and чей.
+@intro
+**Кото́рый** (who, which, that) looks like an adjective. Its gender and number come from the noun before it, its case from its job in its own clause.
+@rules
+## Two sources
+D slots де́вушка:feminine, singular | кото́рую:accusative, object of "I see" | я ви́жу:clause
+## Forms
+- Like **но́вый**: **кото́рый, кото́рая, кото́рое, кото́рые; кото́рого, кото́рому, кото́рым, о кото́ром; кото́рой, кото́рую; кото́рых...**
+## With prepositions
+- The preposition comes first: **дом, в кото́ром я живу́; друг, с кото́рым я говорил**.
+## Whose
+- **кото́рого, кото́рой, кото́рых** after the noun: **друг, брат кото́рого живёт в Риге** (whose brother). **чей** is bookish.
+## Where
+- **где, куда́, отку́да**: **город, где я роди́лся**.
+## The one who, what
+- **тот, кто; то, что**: **Я не понимаю того́, что ты говоришь.** **всё, что**; **все, кто**.
+## Never left out
+- **фильм, кото́рый я видел** (the film I saw). Always with commas.
+@tables
+T Который in its clause
+Example | English | Case
+друг, который живёт здесь | the friend who lives here | nominative
+друг, которого я жду | the friend I'm waiting for | accusative
+друг, которому я звоню | the friend I'm phoning | dative
+друг, с которым я живу | the friend I live with | instrumental
+друг, о котором я говорю | the friend I'm talking about | prepositional
+@examples
+Это женщина, которая живёт рядом. = This is the woman who lives next door.
+Книга, которую я читаю, интересная. = The book I'm reading is interesting.
+Дом, в котором мы живём, старый. = The house we live in is old.
+Это друг, о котором я говорил. = This is the friend I talked about. (a man)
+Человек, которому я помог, сказал спасибо. = The man I helped said thank you.
+Город, где я родилась, маленький. = The town where I was born is small. (a woman)
+Все, кто был там, знают это. = Everybody who was there knows it.
+Это всё, что я знаю. = That's all I know.
+Девушка, с которой он танцует, – моя сестра. = The girl he's dancing with is my sister.
+Где деньги, которые лежали здесь? = Where's the money that was here?
+Писатель, книги которого я люблю, живёт в Томске. = The writer whose books I love lives in Tomsk.
+Кто не работает, тот не ест. = He who does not work shall not eat. (a saying)
+@transform
+> Two sentences to one
+Вот студент. Он живёт с нами. = Here's the student. He lives with us.
+Вот студент, который живёт с нами. = Here's the student who lives with us.
+> The job changes the form
+девушка, которая поёт = the girl who's singing
+девушка, которую я знаю = the girl I know
+девушка, которой я звоню = the girl I'm phoning
+@dialogue
+A: Кто этот мужчина, который стоит у окна? = Who's the man standing by the window?
+B: Это врач, у которого я лечусь. = That's the doctor who treats me.
+A: А женщина, с которой он говорит? = And the woman he's talking to?
+B: Это его жена. = That's his wife.
+@mistakes
+книга, который я читаю | книга, которую я читаю | Feminine, object.
+фильм я видел | фильм, который я видел | Never left out.
+дом, который я живу в | дом, в котором я живу | Preposition first.
+@exercises
+F Это фильм, ___ я люблю. | который | Masculine thing, object.
+F Это песня, ___ я люблю. | которую | Feminine, object.
+F Человек, с ___ я говорил, врач. | которым | Instrumental.
+F Люди, ___ живут здесь, добрые. | которые | Plural, subject.
+F Дом, в ___ мы живём, новый. | котором | Prepositional.
+M "The girl I'm phoning": | девушка, которая я звоню / девушка, которой я звоню / девушка, которую я звоню | 2 | **звонить** + dative.
+T That's all I know. | Это всё, что я знаю. | **всё, что**.
+T The book I'm reading is interesting. | Книга, которую я читаю, интересная. | Two commas.
+B нами / студент / который / это / живёт / с | Это студент, который живёт с нами. | "This is the student who lives with us."
+@summary
+- Gender and number from the noun, case from the clause.
+- Preposition before **который**.
+- **где, куда, откуда**; **все, кто; всё, что**.
+- Never omitted, always commas.
+
+LESSON 55 | Infinitive Clauses | Purpose, intention and impersonal constructions; чтобы with infinitive or finite clause.
+@intro
+The infinitive follows many verbs, adjectives and little words. With **что́бы** it gives a purpose; for a second person you need **чтобы** + past form.
+@rules
+## After verbs
+- **хоте́ть, люби́ть, нача́ть, продолжа́ть, переста́ть, реши́ть, пыта́ться, забы́ть, научи́ться, помо́чь** + infinitive.
+- After **начать, продолжать, перестать, конча́ть**: always imperfective: **начал рабо́тать**.
+## Purpose
+- **что́бы**: **Я пришёл, чтобы помо́чь.** After verbs of motion it can go: **Я пришёл помочь.**
+## Another person
+- **Я хочу, что́бы ты помо́г.** After **проси́ть, сказа́ть** (tell to), **ва́жно, на́до**.
+- With **проси́ть, сове́товать, помога́ть** also person + infinitive: **Он попросил меня́ помочь.**
+## Impersonal
+- **тру́дно, легко́, ва́жно, прия́тно, пора́** + infinitive: **Пора́ идти́!**
+## Shall I?
+- **Откры́ть окно?** (Shall I open the window?) **Что де́лать?** (What is to be done?)
+## Instead of, before
+- **вме́сто того́ что́бы, пе́ред тем как** + infinitive.
+@tables
+T Infinitive or чтобы
+Russian | English
+Я хочу поехать. | I want to go.
+Я хочу, чтобы ты поехал. | I want you to go.
+Он попросил меня подождать. | He asked me to wait.
+Он сказал, чтобы я подождал. | He told me to wait.
+@examples
+Я начал учить японский. = I've started learning Japanese. (a man)
+Она перестала курить. = She has stopped smoking.
+Мы решили остаться. = We decided to stay.
+Я пришёл помочь. = I've come to help. (a man)
+Он учится, чтобы стать врачом. = He's studying in order to become a doctor.
+Трудно найти хорошую работу. = It's hard to find a good job.
+Пора спать! = It's time to go to bed!
+Врач посоветовал мне больше гулять. = The doctor advised me to walk more.
+Важно, чтобы все поняли. = It's important that everybody understands.
+Я забыла купить молоко. = I forgot to buy milk. (a woman)
+Закрыть окно? = Shall I close the window?
+Вместо того чтобы спать, он играет. = Instead of sleeping, he's playing.
+@transform
+> I and you
+Я хочу купить машину. = I want to buy a car.
+Я хочу, чтобы ты купил машину. = I want you to buy a car. (to a man)
+> With and without чтобы
+Мы приехали, чтобы отдохнуть. = We've come in order to rest.
+Мы приехали отдохнуть. = We've come to rest.
+> Begin, go on, stop
+Он начал работать. = He started working.
+Он продолжает работать. = He goes on working.
+Он перестал работать. = He stopped working.
+@dialogue
+A: Что ты хочешь, чтобы я сделал? = What do you want me to do?
+B: Помоги мне приготовить ужин. = Help me make dinner.
+A: Хорошо. Почистить картошку? = All right. Shall I peel the potatoes?
+B: Да! А я начну резать овощи. = Yes! And I'll start chopping the vegetables.
+@mistakes
+Я хочу тебя прийти. | Я хочу, чтобы ты пришёл. | Another person: **чтобы**.
+Он начал сделать | Он начал делать | After **начать**: imperfective.
+Я хочу, что ты придёшь. | Я хочу, чтобы ты пришёл. | Not **что**.
+@exercises
+F Она начала ___ (писать / написать). | писать | Imperfective.
+F Я встал рано, ___ сделать зарядку. | чтобы | Purpose.
+F Мама хочет, чтобы я ___ (позвонить, a man). | позвонил | Past form.
+F ___ идти домой! (it's time) | Пора | Impersonal.
+F Он попросил меня ___ (подождать). | подождать | Infinitive after the person.
+M "I want him to come": | Я хочу его прийти / Я хочу, чтобы он пришёл / Я хочу, что он пришёл | 2 | **чтобы** + past form.
+T I forgot to call. (a man) | Я забыл позвонить. | Perfective infinitive.
+T It's hard to get up early. | Трудно вставать рано. | Habit: imperfective.
+B врачом / чтобы / учится / он / стать | Он учится, чтобы стать врачом. | "He's studying in order to become a doctor."
+@summary
+- Verb + infinitive; after **начать, перестать** imperfective.
+- Purpose: **чтобы** + infinitive.
+- Another person: **чтобы** + past form.
+- **трудно, важно, пора** + infinitive.
+
+LESSON 56 | Direct and Indirect Objects | Replace nouns with case pronouns, recipient versus theme, and flexible pronoun order.
+@intro
+"I give it to him": the thing is accusative, the person dative. Because the endings tell who is who, the order is flexible, yet some orders sound more natural.
+@rules
+## Roles
+D slots Я:nominative, giver | даю́:verb | ему́:dative, receiver | кни́гу:accusative, thing
+## Usual order
+- Person before thing: **Я даю Анне книгу.** If the person is the news, last: **Я даю книгу А́нне.**
+## One pronoun
+- The pronoun comes earlier: **Я дал ему́ книгу. Я дал её Анне.**
+## Two pronouns
+- **Я даю ему́ её** and **Я даю её ему́**: both possible; the second is very common.
+## Leaving out "it"
+- In answers the thing often disappears: **Ты дал ему книгу? – Дал.**
+## Other verbs
+- **показа́ть, подари́ть, купи́ть, присла́ть, рассказа́ть, объясни́ть, верну́ть** + person (dative) + thing (accusative).
+- **спроси́ть** + accusative (**спроси́ть Анну**), **попроси́ть** + accusative, **помо́чь** + dative.
+@tables
+T Two objects
+Russian | English
+Я показал другу фото. | I showed my friend the photo.
+Я показал ему фото. | I showed him the photo.
+Я показал его другу. | I showed it to my friend.
+Я показал его ему. | I showed it to him.
+@examples
+Я даю ему книгу. = I give him the book.
+Я дал ему книгу. = I gave him the book. (a man)
+Она подарила мне часы. = She gave me a watch as a present.
+Покажите мне паспорт. = Show me your passport. (formal)
+Я верну тебе деньги завтра. = I'll give you the money back tomorrow.
+Он объяснил нам правило. = He explained the rule to us.
+Купи ей цветы! = Buy her some flowers!
+Кому ты дал ключи? = Who did you give the keys to?
+Я дал их соседу. = I gave them to the neighbour. (a man)
+Расскажи мне всё. = Tell me everything.
+Мы прислали им открытку. = We sent them a postcard.
+Я спросил Анну об этом. = I asked Anna about it. (a man)
+@transform
+> Step by step
+Я даю мальчику книгу. = I give the boy the book.
+Я даю ему книгу. = I give him the book.
+Я даю её мальчику. = I give it to the boy.
+Я даю ему её. = I give it to him.
+> The news goes last
+Я купил сыну велосипед. = I bought my son a bicycle.
+Я купил велосипед сыну. = I bought the bicycle for my son.
+> Past, future
+Она показала нам дом. = She showed us the house.
+Она покажет нам дом. = She'll show us the house.
+@dialogue
+A: Ты вернул Маше книгу? = Have you given Masha her book back?
+B: Вернул. Она дала мне другую. = I have. She gave me another one.
+A: Дай её мне, когда прочитаешь! = Give it to me when you've read it!
+B: Хорошо, дам. = All right, I will.
+@mistakes
+Я дал его книгу. (to him) | Я дал ему книгу. | **его книгу** means "his book".
+Я спросил Анне. | Я спросил Анну. | **спросить** + accusative.
+Он объяснил нас правило. | Он объяснил нам правило. | Receiver: dative.
+@exercises
+F Я дал ___ ключ. (her) | ей | Dative.
+F Где ключ? Я дал ___ Анне. (it) | его | Accusative, masculine.
+F Покажи ___ фото! (us) | нам | Dative.
+F Она спросила ___ (я). | меня | Accusative.
+F Я купил ___ подарок. (them) | им | Dative.
+M "I gave him the book" is: | Я дал его книгу / Я дал ему книгу / Я дал он книгу | 2 | Dative.
+T Tell me everything. (informal) | Расскажи мне всё. | **рассказать**.
+T I'll give you the book tomorrow. (informal) | Я дам тебе книгу завтра. | Perfective future.
+B цветы / подарил / ей / он | Он подарил ей цветы. | "He gave her flowers."
+@summary
+- Receiver dative, thing accusative.
+- Neutral: person, then thing; news at the end.
+- Two pronouns: **ему её** or **её ему**.
+- **спросить** + accusative, **помочь** + dative.
+
+LESSON 57 | Reflexive Pronouns and Possessives | Себя and свой; subject reference and ambiguity.
+@intro
+**Себя́** is "myself, yourself, himself..." for all persons. **Свой** is "one's own", for all persons too. Both point back to the subject.
+@rules
+## Себя
+- No nominative. **себя́** (gen., acc.), **себе́** (dat., prep.), **собо́й** (instr.): **Он видит себя́ в зе́ркале.**
+## Phrases
+- **чу́вствовать себя** feel, **вести́ себя** behave, **взять с собо́й** take along, **представля́ть себе́** imagine, **Как вы себя́ чувствуете?**
+## Свой
+- Declined like **мой**. Obligatory for **он, она, они** if the owner is the subject: **Она любит свою́ работу.** With **я, ты** both work: **Я люблю свою / мою работу.**
+## The difference
+- **Иван взял свою́ ручку** (his own). **Иван взял его́ ручку** (someone else's).
+## Not in the subject
+- **Его́ брат живёт здесь**, not "свой брат". Exception: "own": **У него́ своя́ квартира.**
+## Myself, in person
+- **сам, сама́, са́ми**: **Я сам сде́лаю!** (I'll do it myself.) **друг друга**: lesson 59.
+@tables
+T Себя
+Case | Form | Example
+genitive | себя | Он не похож на себя.
+dative | себе | Купи себе шарф!
+accusative | себя | Я вижу себя.
+instrumental | собой | Возьми с собой воду.
+prepositional | о себе | Расскажите о себе.
+@examples
+Он видит себя в зеркале. = He sees himself in the mirror.
+Как вы себя чувствуете? = How do you feel? (formal)
+Она купила себе платье. = She bought herself a dress.
+Возьми с собой зонт. = Take an umbrella with you.
+Расскажите о себе. = Tell me about yourself. (formal)
+Она любит свою работу. = She loves her job.
+Он позвонил своей маме. = He phoned his mum. (his own)
+Я сам приготовил ужин. = I made dinner myself. (a man)
+Дети хорошо себя ведут. = The children are behaving well.
+У них свой дом. = They have a house of their own.
+Он думает только о себе. = He only thinks of himself.
+Его машина сломалась. = His car broke down.
+@transform
+> Whose wife?
+Олег любит свою жену. = Oleg loves his (own) wife.
+Олег любит его жену. = Oleg loves his (another man's) wife.
+> For somebody, for yourself
+Я купил сыну куртку. = I bought my son a jacket. (a man)
+Я купил себе куртку. = I bought myself a jacket.
+> The person changes, свой does not
+Я взял свою сумку. = I took my bag.
+Она взяла свою сумку. = She took her bag.
+Они взяли свои сумки. = They took their bags.
+@dialogue
+A: Как ты себя чувствуешь? = How are you feeling?
+B: Уже лучше. Сам приготовил завтрак. = Better now. I made breakfast myself.
+A: Молодец! Не забудь взять с собой лекарство. = Well done! Don't forget to take your medicine with you.
+B: Не забуду. = I won't.
+@mistakes
+Анна любит её мужа. (her own husband) | Анна любит своего мужа. | Owner = subject.
+Свой брат живёт в Уфе. | Его брат живёт в Уфе. | Not in the subject.
+Я чувствую хорошо. | Я чувствую себя хорошо. | **себя** belongs to the verb.
+@exercises
+F Он купил ___ машину. (himself) | себе | Dative.
+F Возьми меня с ___! | собой | Set phrase.
+F Она забыла ___ зонт. (her own) | свой | Masculine.
+F Как вы ___ чувствуете? | себя | "How do you feel?"
+F Мы ___ всё сделаем! (ourselves) | сами | In person.
+M "Он потерял его ключи" means: | he lost his own keys / he lost another man's keys | 2 | For his own: **свои**.
+T She loves her job. | Она любит свою работу. | **свою**.
+T Tell me about yourself. (formal) | Расскажите о себе. | Prepositional.
+B себя / хорошо / чувствую / я | Я чувствую себя хорошо. | "I feel well." **Я хорошо себя чувствую** is right too.
+@summary
+- **себя, себе, собой** for all persons.
+- **свой** = the subject's own; never part of the subject itself.
+- **чувствовать себя, вести себя, взять с собой**.
+- **сам, сама, сами**: in person.
+
+LESSON 58 | Reflexive Verbs | Ся/сь, self-directed, reciprocal, middle and lexical reflexives; aspect and meaning changes.
+@intro
+Verbs in **-ся / -сь** are called reflexive, but only some mean "oneself". Others are reciprocal, some describe what happens by itself, and many simply are that way.
+@rules
+## Form
+- **-ся** after a consonant, **-сь** after a vowel: **мо́ется, мо́юсь; мы́лся, мы́лась**. Never with a direct object.
+## Self
+- **мы́ться** wash, **одева́ться** dress, **бри́ться** shave, **причёсываться**.
+## Each other
+- **встреча́ться** meet, **ви́деться, целова́ться, обнима́ться**.
+## By itself
+- **Дверь откры́лась. Фильм начина́ется. Магазин закрыва́ется.**
+## Only with -ся
+- **смея́ться** laugh, **боя́ться** (+ genitive) fear, **наде́яться** hope, **улыба́ться** smile, **нра́виться, стара́ться** try.
+## New meaning
+- **учи́ть** learn something, teach; **учи́ться** study; **занима́ть** occupy, **занима́ться** do; **находи́ть** find, **находи́ться** be situated.
+## Pairs that differ
+- **сади́ться / сесть, ложи́ться / лечь, станови́ться / стать**: perfective without **-ся**.
+@tables
+T With and without -ся
+Without | English | With | English
+мыть | wash (something) | мыться | wash oneself
+открывать | open (something) | открываться | open (by itself)
+начинать | begin (something) | начинаться | begin
+встречать | meet (someone) | встречаться | meet up
+учить | learn, teach | учиться | study, be a student
+@examples
+Я моюсь утром. = I wash in the morning.
+Она одевается. = She's getting dressed.
+Где вы учитесь? = Where do you study?
+Фильм начинается в семь. = The film starts at seven.
+Дверь открылась. = The door opened.
+Мы встречаемся в шесть. = We're meeting at six.
+Дети смеются. = The children are laughing.
+Я боюсь собак. = I'm afraid of dogs.
+Надеюсь, ты прав. = I hope you're right. (to a man)
+Банк находится в центре. = The bank is in the centre.
+Он сел и улыбнулся. = He sat down and smiled.
+Становится холодно. = It's getting cold.
+@transform
+> Do it, it happens
+Он закрыл дверь. = He closed the door.
+Дверь закрылась. = The door closed.
+> Someone else, yourself
+Мама одевает ребёнка. = Mum is dressing the child.
+Мама одевается. = Mum is getting dressed.
+> One person, each other
+Анна встретила Ивана. = Anna met Ivan.
+Анна и Иван встретились. = Anna and Ivan met.
+@dialogue
+A: Когда открывается музей? = When does the museum open?
+B: В десять. А закрывается в шесть. = At ten. And it closes at six.
+A: Давай встретимся у входа! = Let's meet at the entrance!
+B: Договорились! = Agreed!
+@mistakes
+Дверь открыла. (opened by itself) | Дверь открылась. | Without an object: **-ся**.
+Я учу в университете. (as a student) | Я учусь в университете. | Study: **учиться**.
+Я боюсь собаки. (dogs in general) | Я боюсь собак. | Genitive plural.
+@exercises
+F Урок ___ (начинать / начинаться) в девять. | начинается | No object.
+F Мы ___ (встречать / встречаться) у метро. | встречаемся | Each other.
+F Она ___ (учить / учиться) в школе. | учится | Study.
+F Я ___ (бояться) темноты. | боюсь | **-сь** after a vowel.
+F Дети громко ___ (смеяться). | смеются | Only with **-ся**.
+M "The shop is closing" is: | Магазин закрывает / Магазин закрывается / Магазин закрыл себя | 2 | By itself.
+T When does the film start? | Когда начинается фильм? | **начинаться**.
+T I hope he's at home. | Надеюсь, что он дома. | Only with **-ся**.
+B шесть / встречаемся / в / мы | Мы встречаемся в шесть. | "We're meeting at six."
+@summary
+- **-ся** after consonants, **-сь** after vowels; no direct object.
+- Self, each other, by itself, or simply part of the verb.
+- **учить / учиться, встречать / встречаться**.
+- **садиться / сесть, ложиться / лечь**.
+
+LESSON 59 | Reciprocal Expressions | Друг друга declined according to case and reciprocal verbs.
+@intro
+"Each other" is **друг дру́га**. The first word stays fixed, the second takes the case, and a preposition goes in between.
+@rules
+## Forms
+- **друг дру́га** (gen., acc.), **друг дру́гу** (dat.), **друг дру́гом** (instr.), **друг о дру́ге** (prep.).
+D slots друг:fixed | с:preposition | дру́гом:case
+## Which case?
+- The verb decides: **любить друг друга, помогать друг другу, говорить друг с другом, думать друг о друге**.
+## No plural, no gender
+- Also for women and groups: **Сёстры любят друг друга.**
+## Reciprocal verbs
+- **встреча́ться, ссо́риться** quarrel, **мири́ться** make up, **здоро́ваться** say hello, **перепи́сываться** write to each other. With one person: **с** + instrumental: **Я встреча́юсь с Анной.**
+## Not both
+- **-ся** verbs already mean "each other": **Мы встре́тились**; but **познако́мились друг с другом** is possible.
+## In turn
+- **по о́череди** taking turns, **вме́сте** together.
+@tables
+T Each other in the cases
+Case | Form | Example
+accusative | друг друга | Мы знаем друг друга.
+dative | друг другу | Мы пишем друг другу.
+instrumental | друг с другом | Мы спорим друг с другом.
+prepositional | друг о друге | Мы думаем друг о друге.
+with для | друг для друга | созданы друг для друга
+@examples
+Они любят друг друга. = They love each other.
+Мы помогаем друг другу. = We help each other.
+Дети играют друг с другом. = The children play with each other.
+Они часто думают друг о друге. = They often think of each other.
+Мы давно знаем друг друга. = We've known each other for a long time.
+Они не похожи друг на друга. = They don't look like each other.
+Мы сидели друг напротив друга. = We were sitting opposite each other.
+Соседи здороваются. = The neighbours say hello to each other.
+Они поссорились и помирились. = They quarrelled and made up.
+Мы переписываемся каждый день. = We write to each other every day.
+Я познакомился с ней в Праге. = I met her in Prague. (a man)
+Они смотрят друг на друга. = They're looking at each other.
+@transform
+> One way, both ways
+Анна помогает Ольге. = Anna helps Olga.
+Анна и Ольга помогают друг другу. = Anna and Olga help each other.
+> The verb decides the case
+Они видят друг друга. = They see each other.
+Они звонят друг другу. = They phone each other.
+Они говорят друг с другом. = They talk to each other.
+> With a -ся verb
+Иван встретил Анну. = Ivan met Anna.
+Иван и Анна встретились. = Ivan and Anna met.
+@dialogue
+A: Вы давно знаете друг друга? = Have you known each other long?
+B: С детства. Мы жили рядом. = Since childhood. We lived next door.
+A: И никогда не ссорились? = And you never quarrelled?
+B: Ссорились, но всегда мирились! = We did, but we always made up!
+@mistakes
+Они любят себя. (each other) | Они любят друг друга. | **себя** is "themselves".
+с друг другом | друг с другом | The preposition goes in the middle.
+Они помогают друг друга. | Они помогают друг другу. | **помогать** + dative.
+@exercises
+F Мы хорошо знаем друг ___. | друга | Accusative.
+F Они звонят друг ___. | другу | Dative.
+F Мы спорим друг ___ другом. | с | In the middle.
+F Они думают друг ___ друге. | о | In the middle.
+F Я часто встречаюсь ___ Анной. | с | One person named.
+M "They're looking at each other": | Они смотрят на друг друга / Они смотрят друг на друга / Они смотрят на себя | 2 | Preposition inside.
+T They love each other. | Они любят друг друга. | Accusative.
+T We help each other. | Мы помогаем друг другу. | Dative.
+B друг / играют / другом / дети / с | Дети играют друг с другом. | "The children play with each other."
+@summary
+- **друг друга, другу, с другом, о друге**: only the second word changes.
+- Preposition in the middle.
+- **встречаться, ссориться, переписываться** + **с**.
+- **себя** is not "each other".

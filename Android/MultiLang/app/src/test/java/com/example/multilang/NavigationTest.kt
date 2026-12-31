@@ -146,6 +146,48 @@ class NavigationTest {
     }
 
     @Test
+    fun showsRussian() {
+        openLesson("Russian", "Part 4 – Past, Future, Aspect and Motion", "42. Motion Verbs – Walking")
+        click("Rules")
+        picture("ru_rules")
+        click("Tables")
+        picture("ru_tables")
+        click("Examples")
+        picture("ru_examples")
+        click("Exercises")
+        picture("ru_exercises")
+    }
+
+    @Test
+    fun showsGreek() {
+        openLesson("Greek", "Part 1 – Alphabet, Pronunciation and Fundamentals", "3. Vowel and Consonant Combinations")
+        click("Rules")
+        picture("el_rules")
+        click("Dialogue")
+        picture("el_dialogue")
+        click("Exercises")
+        picture("el_exercises")
+    }
+
+    @Test
+    fun showsChinese() {
+        openLesson("Chinese", "Part 4 – Modifiers, Particles and Connecting Sentences", "41. Potential Complements")
+        listOf("Rules", "Tables", "Examples", "Exercises").forEach {
+            click(it)
+            picture("zh_" + it.lowercase())
+        }
+    }
+
+    @Test
+    fun showsPalestinianArabic() {
+        openLesson("Palestinian Arabic", "Part 6 – Objects, Reflexive and Derived Verbs", "61. Combined Objects")
+        listOf("Rules", "Tables", "Examples", "Common Mistakes", "Exercises").forEach {
+            click(it)
+            picture("ar_" + it.lowercase().replace(' ', '_'))
+        }
+    }
+
+    @Test
     fun answersExercises() {
         openPart("Part 1 – Italian Fundamentals")
         click("1. Alphabet and Pronunciation")

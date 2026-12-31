@@ -1,0 +1,512 @@
+PART 1 | Cyrillic and Pronunciation | Beginner
+
+LESSON 1 | The Cyrillic Alphabet | All 33 letters, print and handwriting, familiar-looking letters with different sounds.
+@intro
+Russian uses the **Cyrillic** alphabet: 33 letters, most with one steady sound. You need no earlier knowledge. Learn the letters in four groups and you can read signs within days.
+@rules
+## Friends: look and sound familiar
+- **А, К, М, О, Т**: as in "a, k, m, o, t".
+## False friends: look Latin, sound different
+- **В** is "v", **Н** is "n", **Р** is "r", **С** is "s", **У** is "oo", **Х** is a rough "h", **Е** is "e" or "ye".
+## New shapes, known sounds
+- **Б** b, **Г** g, **Д** d, **З** z, **И** ee, **Й** y as in "boy", **Л** l, **П** p, **Ф** f, **Э** e as in "met", **Ю** yu, **Я** ya, **Ё** yo.
+## New sounds
+- **Ж** zh, **Ц** ts, **Ч** ch, **Ш** sh, **Щ** a long soft sh, **Ы** a deep "i". The signs **Ъ** and **Ь** have no sound.
+## Print and handwriting
+- Handwritten **т** can look like "m", **д** like "g", **и** like "u", **п** like "n". Italic print does the same.
+## The transcription
+- The Latin line follows the letters, not the exact sound: **е** is always written "e", **й** is "j".
+@tables
+T False friends
+Letter | Sound | Example
+В | v | вода́
+Н | n | нос
+Р | r | рис
+С | s | сок
+У | oo | суп
+Х | h, rough | хлеб
+T New sounds
+Letter | Sound | Example
+Ж | zh | жена́
+Ц | ts | центр
+Ч | ch | чай
+Ш | sh | шко́ла
+Щ | long soft sh | борщ
+@examples
+кот = cat
+мама = mum
+вода́ = water
+нос = nose
+рис = rice
+суп = soup
+хлеб = bread
+дом = house
+чай = tea
+шко́ла = school
+борщ = borscht, beetroot soup
+ты = you (informal)
+Это дом. = This is a house.
+@transform
+> One letter, another word
+кот = cat
+рот = mouth
+> Capital and small letters
+МОСКВА = MOSCOW
+Москва = Moscow
+> One more letter
+сок = juice
+кусо́к = piece
+@dialogue
+A: Это кот? = Is this a cat?
+B: Да, это кот. = Yes, this is a cat.
+A: А это? = And this?
+B: Это дом. = This is a house.
+@mistakes
+Reading **Р** as "p" | рис is "rees" | **Р** is "r"; "p" is **П**.
+Reading **Н** as "h" | нос is "nos" | **Н** is "n".
+Reading **В** as "b" | вода is "vada" | **В** is "v"; "b" is **Б**.
+@exercises
+M Which letter sounds like "s"? | З / С / Ц | 2 | It looks like a Latin C.
+M How do you read "суп"? | cyn / soop / kup | 2 | **с** s, **у** oo, **п** p.
+M Which letter has no sound of its own? | Ы / Ь / Й | 2 | It only makes the consonant soft.
+F д___м (house) | о | "dom".
+F ш___о́ла (school) | к | "shkola".
+T This is a cat. | Это кот. | No word for "is" and none for "a".
+T tea | чай | **ч, а, й**.
+B дом / это | Это дом. | "This is a house."
+R ТАКСИ, КАФЕ, БАНК, МЕТРО | taxi, café, bank, metro | International words are the best reading practice.
+@summary
+- Familiar: **А К М О Т**. False friends: **В Н Р С У Х Е**.
+- New sounds: **Ж Ц Ч Ш Щ Ы**. Signs without sound: **Ъ Ь**.
+- The Latin line shows letters, not exact sounds.
+
+LESSON 2 | Vowels and Stress | А, о, у, э, ы, и, я, ё, ю, е; stressed versus unstressed vowels.
+@intro
+Russian has ten vowel letters in five pairs. The second letter of each pair adds a "y" sound or softens the consonant before it. One vowel in every word is **stressed**: longer, clearer and never written in ordinary texts.
+@rules
+## Five pairs
+- **а / я, о / ё, у / ю, э / е, ы / и**.
+## At the start or after a vowel
+- **я, ё, ю, е** are "ya, yo, yu, ye": **я́блоко, моё, юг, е́сли**.
+## After a consonant
+- No "y": the consonant becomes soft (lesson 3): **мя́со, нет**.
+## Ы
+- Say "ee", then pull the tongue back: **ты, мы, сыр**.
+## Stress
+- It can fall on any syllable and can move. Lessons mark it: **вода́**. **Ё** is always stressed. Words of one syllable need no mark.
+- Stress can change the meaning: **за́мок** castle, **замо́к** lock.
+## Without stress
+- Vowels get short; **о** sounds like "a" (lesson 6).
+@tables
+T Vowel pairs
+Hard | Soft | Examples
+а | я | да, дя́дя
+о | ё | нос, нёс
+у | ю | лук, люк
+э | е | э́то, нет
+ы | и | был, бил
+@examples
+я́блоко = apple
+мя́со = meat
+ёлка = fir tree
+юг = south
+е́сли = if
+э́то = this, it
+ты = you
+мы = we
+сыр = cheese
+мир = world, peace
+за́мок = castle
+замо́к = lock
+молоко́ = milk
+@transform
+> Hard and soft vowel
+лук = onion
+люк = hatch
+> ы and и
+был = was
+бил = was hitting
+> The stress moves
+мука́ = flour
+му́ка = torment
+@dialogue
+A: Что это? = What's this?
+B: Это молоко́. = This is milk.
+A: А это? = And this?
+B: Это сыр. = This is cheese.
+@mistakes
+Reading ты as "tee" | ты with a deep vowel | **ы** is not **и**: **бил** and **был** differ.
+молоко with three equal "o"s | "malako", strong last syllable | Only the stressed **о** is a full "o".
+Writing е for ё while learning | ёлка | Russians often drop the dots; here we keep them.
+@exercises
+M Which letter is always stressed? | е / ё / я | 2 | A useful clue.
+M "За́мок" means: | lock / castle | 2 | Stress on the first syllable.
+M Which word starts with "ye"? | е́сли / э́то / юг | 1 | **е** at the start of a word.
+F с___р (cheese) | ы | Deep vowel.
+F ___блоко (apple) | Я | "Ya" at the start.
+T milk | молоко | Stress on the last syllable.
+T This is meat. | Это мясо. | Stress on **мя**.
+B сыр / это | Это сыр. | "This is cheese."
+R Мы и ты | We and you | Two different vowels: deep, "ee", deep.
+@summary
+- Pairs: **а/я, о/ё, у/ю, э/е, ы/и**.
+- **я, ё, ю, е** say "y" at the start and after a vowel; after a consonant they soften it.
+- One strong stress per word; **ё** is always stressed.
+
+LESSON 3 | Hard and Soft Consonants | Palatalization, vowel indicators and soft sign ь; always-hard/soft exceptions.
+@intro
+Almost every Russian consonant comes in two versions: **hard** and **soft**. Soft means that the middle of the tongue rises towards the roof of the mouth, as if you said "y" at the same time. It can change the meaning.
+@rules
+## The next letter tells you
+- Hard before **а, о, у, э, ы** or at the end: **мать** has a hard **м**. Soft before **я, ё, ю, е, и** and **ь**: **мять**.
+## The soft sign
+- **ь** after a consonant: soft, no vowel: **день, соль, мать**.
+## Always hard
+- **ж, ш, ц**, whatever follows: **жить** sounds like "zhyt'"; **ци** like "tsy".
+## Always soft
+- **ч, щ, й**: **час** sounds soft although **а** follows.
+## Not a separate "y"
+- **нет** is not "nyet" with a full "y": the "n" itself is soft, like the "ni" in "onion".
+@tables
+T Hard and soft
+Hard | English | Soft | English
+мат | checkmate | мать | mother
+у́гол | corner | у́голь | coal
+брат | brother | брать | to take
+был | was | бил | was hitting
+@examples
+мать = mother
+день = day
+соль = salt
+нет = no
+дя́дя = uncle
+тётя = aunt
+брат = brother
+брать = to take
+жить = to live
+цирк = circus
+час = hour
+пять = five
+Мать и брат дома. = Mother and brother are at home.
+@transform
+> The soft sign changes the word
+брат = brother
+брать = to take
+> A soft vowel letter
+лук = onion
+люк = hatch
+> End of the word
+кон = stake, round (in a game)
+конь = horse
+@dialogue
+A: Это соль? = Is this salt?
+B: Нет, это сахар. = No, this is sugar.
+A: А где соль? = And where's the salt?
+B: Вот соль. = Here's the salt.
+@mistakes
+мат for "mother" | мать | Without **ь** it means checkmate.
+"nee-yet" for нет | one syllable, soft "n" | Softness is part of the consonant.
+жить with a soft first sound | "zhyt'" | **ж** is always hard, so **и** sounds like **ы**.
+@exercises
+M Which consonant is soft in "дя́дя"? | none / both д | 2 | **я** follows.
+M Which letters are always hard? | ж, ш, ц / ч, щ, й | 1 | Learn the two groups of three.
+M In "час" the ч is: | hard / soft | 2 | Always soft.
+F ден___ (day) | ь | Soft end.
+F мат___ (mother) | ь | Without it: checkmate.
+T salt | соль | Soft **л**.
+T No, this is sugar. (сахар) | Нет, это сахар. | Soft **н** in **нет**.
+B мать / это | Это мать. | "This is the mother."
+R День, пять, мать, соль | day, five, mother, salt | Four soft endings.
+@summary
+- Soft before **я ё ю е и ь**; hard otherwise.
+- Always hard: **ж ш ц**. Always soft: **ч щ й**.
+- Softness changes meaning: **брат / брать**.
+
+LESSON 4 | Consonant Pronunciation | Ж, ш, щ, ч, ц, х, р, voicing, final devoicing and assimilation.
+@intro
+Now the hissing sounds, the rolled **р** and two rules that change consonants: voiced ones lose their voice at the end of a word, and neighbours adapt to each other.
+@rules
+## Sounds to practise
+- **Ж** like the "s" in "pleasure", but hard. **Ш** hard "sh", tongue low. **Щ** long and soft, as in "fresh sheets". **Ч** soft "ch". **Ц** "ts" as in "cats". **Х** as in Scottish "loch". **Р** a short roll with the tip of the tongue.
+## Pairs with and without voice
+- **б/п, в/ф, г/к, д/т, ж/ш, з/с**.
+## At the end of a word
+- The voiced one sounds voiceless: **хлеб** "khlep", **друг** "druk", **муж** "mush", **год** "got".
+## Next to each other
+- The last consonant decides: **во́дка** "votka", **вокза́л** "vagzal", **сде́лать** "zdelat'". Before **в** and **м, н, л, р** nothing changes.
+## Spelling stays
+- The letters and the Latin line do not change; only the sound does.
+@tables
+T Written and spoken
+Written | Sounds like | English
+хлеб | khlep | bread
+друг | druk | friend
+но́жка | noshka | little leg
+во́дка | votka | vodka
+вокза́л | vagzal | railway station
+@examples
+жена́ = wife
+ша́пка = hat
+щи = cabbage soup
+чай = tea
+центр = centre
+хорошо́ = good, well
+друг = friend
+муж = husband
+год = year
+вокза́л = railway station
+во́дка = vodka
+рыба = fish
+Мой друг дома. = My friend is at home.
+@transform
+> The voice comes back before a vowel
+друг = friend (sounds "druk")
+друга = of a friend (sounds "druga")
+> Same again
+муж = husband (sounds "mush")
+мужа = of a husband (sounds "muzha")
+> ш and щ
+шить = to sew
+щи = cabbage soup
+@dialogue
+A: Это ваш муж? = Is this your husband?
+B: Нет, это мой друг. = No, this is my friend.
+A: А где муж? = And where's your husband?
+B: Он дома. = He's at home.
+@mistakes
+Saying друг with a clear "g" | "druk" | Voiced consonants lose their voice at the end.
+Writing "хлеп" | хлеб | Spelling keeps the original letter: **хле́ба**.
+Same sound for ш and щ | ш hard, щ long and soft | **ш** is low and dark.
+@exercises
+M "Год" (year) ends like: | d / t | 2 | Final devoicing.
+M How does "водка" sound? | vodka / votka | 2 | **д** before **к**.
+M Which is the hard "sh"? | ш / щ | 1 | **щ** is long and soft.
+F дру___ (friend) | г | Written **г**, spoken "k".
+F ___ена́ (wife) | ж | "Zh".
+T My husband is at home. | Мой муж дома. | No "is".
+T Good! | Хорошо! | Stress on the last syllable.
+B друг / это / мой | Это мой друг. | "This is my friend."
+R Хлеб, год, муж, друг | bread, year, husband, friend | khlep, got, mush, druk.
+@summary
+- Hard **ж ш ц**, soft **ч щ**, rough **х**, rolled **р**.
+- End of the word: voiced becomes voiceless.
+- In a group, the last consonant decides.
+- Spelling does not show these changes.
+
+LESSON 5 | Hard and Soft Signs | Ъ and ь as non-sound letters, separating functions and grammar uses.
+@intro
+**Ь** and **Ъ** have no sound of their own. **Ь** makes a consonant soft, separates, and marks grammar. **Ъ** only separates.
+@rules
+## Ь: softening
+- **день, мать, пальто́**.
+## Ь: separating
+- Between a consonant and **я, ё, ю, е, и**: a clear "y": **семья́** "sem-YA", **пьёт** "p-yot", **статья́**.
+## Ъ: separating
+- After a prefix, before **я, ё, ю, е**: **съесть** "s-yest'", **объясни́ть, подъе́зд**.
+## Ь: grammar, no sound
+- Feminine nouns in **-жь, -шь, -чь, -щь**: **ночь, мышь**. Masculine without: **врач, нож**.
+- Infinitives **-ть, -чь**: **чита́ть**. The ending for **ты**: **чита́ешь**. Some commands: **режь!**
+## In the transcription
+- **ь** is one apostrophe, **ъ** is two: **день, объе́кт**.
+@tables
+T Jobs of the two signs
+Sign | Job | Example
+ь | softens | соль
+ь | separates | друзья́
+ь | feminine noun | ночь
+ь | infinitive | жить
+ъ | separates after a prefix | съесть
+@examples
+день = day
+семья́ = family
+друзья́ = friends
+пьёт = drinks (he, she)
+статья́ = article
+ночь = night
+врач = doctor
+нож = knife
+съесть = to eat up
+объясни́ть = to explain
+подъе́зд = entrance (of a block of flats)
+пальто́ = coat
+Он пьёт чай. = He drinks tea.
+@transform
+> With and without the separating sign
+сел = sat down
+съел = ate up
+> A family grows
+друг = friend
+друзья = friends
+> Masculine and feminine
+врач = doctor (masculine noun)
+ночь = night (feminine noun)
+@dialogue
+A: Это ваша семья? = Is this your family?
+B: Да, это моя семья. = Yes, this is my family.
+A: А кто врач? = And who's a doctor?
+B: Мой брат врач. = My brother is a doctor.
+@mistakes
+семя for "family" | семья | **семя** means "seed".
+сел for "ate" | съел | **сел** means "sat down".
+врачь | врач | Masculine nouns have no **ь** after **ч**.
+@exercises
+M What does ъ do? | softens / separates / makes a long vowel | 2 | Its only job.
+M Which noun is feminine? | нож / ночь / врач | 2 | **ь** after **ч**.
+F сем___я (family) | ь | Separating.
+F с___есть (to eat up) | ъ | After the prefix **с-**.
+F ноч___ (night) | ь | Feminine.
+T This is my family. | Это моя семья. | "sem-YA".
+T He drinks tea. | Он пьёт чай. | "p-yot".
+B врач / брат / мой | Мой брат врач. | "My brother is a doctor."
+R Моя семья пьёт чай. | My family drinks tea. | Two separating signs.
+@summary
+- **ь**: soft consonant, separation, grammar.
+- **ъ**: separation after prefixes.
+- Feminine **ночь**, masculine **врач**.
+
+LESSON 6 | Vowel Reduction and Connected Speech | Unstressed о/а, е/я, common sound changes and syllable stress.
+@intro
+Russian rhythm rests on one strong syllable; the other vowels shrink. That is why **молоко́** sounds like "malako". Once you hear this, fast speech becomes clearer.
+@rules
+## О and а
+- Just before the stress, or at the start of the word: a short "a": **вода́** "vada", **окно́** "akno". Elsewhere: a weak "uh": **хорошо́** "khuh-ra-SHO", **э́то** "etuh".
+## Е and я
+- Without stress close to a short "i": **река́** "rika", **язы́к** "yizyk", **телефо́н** "tilifon". In endings often "uh".
+## И, ы, у
+- Hardly change.
+## Common sound changes
+- **-ого, -его** with "v": **его́** "yivo", **сего́дня** "sivodnya".
+- **что** "shto", **коне́чно** "kaneshna"; silent letters: **здра́вствуйте** "zdrastvuytye", **со́лнце** "sontse".
+## Prepositions are glued on
+- **в до́ме** "vdomye", **без о́кон**.
+## Transcription and sound
+- The Latin line keeps the letters: **молоко́** is written "moloko" though you say "malako". Use it to find letters, use your ears for the sound.
+@tables
+T Letters and sounds
+Written | Sounds like | English
+вода́ | vada | water
+Москва́ | maskva | Moscow
+река́ | rika | river
+его́ | yivo | his, him
+что | shto | what
+сего́дня | sivodnya | today
+@examples
+вода́ = water
+окно́ = window
+Москва́ = Moscow
+река́ = river
+язы́к = language, tongue
+сего́дня = today
+коне́чно = of course
+здра́вствуйте = hello (formal)
+со́лнце = sun
+спаси́бо = thank you
+соба́ка = dog
+Что это? = What is this?
+Сегодня хорошо. = It's nice today.
+@transform
+> The stress moves, the vowels change
+окно́ = window
+о́кна = windows
+> Same with "water"
+вода́ = water
+во́ду = water (as an object)
+> Careful and connected
+в доме = in the house
+в этом доме = in this house
+@dialogue
+A: Здравствуйте! Что это? = Hello! What is this?
+B: Это Москва-река. = This is the Moskva River.
+A: Красиво! = Beautiful!
+B: Конечно! = Of course!
+@mistakes
+"ego" with a hard g for его | "yivo" | **-его, -ого** have a "v" sound.
+"chto" for что | "shto" | A common exception.
+Full "o" in every syllable of хорошо | "khuh-ra-SHO" | Only the last one is strong.
+@exercises
+M "Вода" sounds like: | voda / vada / vuda | 2 | Unstressed **о**.
+M In "сегодня" the г sounds like: | g / v / k | 2 | Old spelling.
+M Which vowel keeps its full sound? | the first one / the stressed one | 2 | Always.
+F ок___о́ (window) | н | "akno".
+F ___то это? (what) | Ч | Sounds "shto".
+T Of course! | Конечно! | "kaneshna".
+T Thank you. | Спасибо. | Stress on **си**.
+B река / это | Это река. | "This is a river."
+R Сегодня его собака дома. | His dog is at home today. | "sivodnya yivo sabaka domuh".
+@summary
+- Unstressed **о** sounds like "a" or "uh"; **е, я** like a short "i".
+- **-ого, -его** with "v"; **что** "shto".
+- Prepositions join the next word.
+- Read the letters, listen for the stress.
+
+LESSON 7 | Reading and Typing Practice | Read common words, signs, names and short sentences; Cyrillic keyboard.
+@intro
+Time to read real things: signs, names and short sentences. At the end you find how to type Cyrillic on a phone or computer.
+@rules
+## Read in three steps
+- Find the letters, find the stress, then say the word again quickly.
+## Signs
+- **ВХОД** entrance, **ВЫХОД** exit, **ОТКРЫТО** open, **ЗАКРЫТО** closed, **КАССА** ticket office, **ТУАЛЕТ** toilet, **СТОП** stop.
+- **М** men, **Ж** women on toilet doors.
+## Names
+- First name, father's name, family name: **Анна Ивановна Петрова**. A woman's family name often ends in **-а**.
+## Loan words
+- **ресторан, компьютер, интернет, футбол, шоколад**.
+## Typing
+- Add "Russian" in the keyboard settings. The standard layout starts with **ЙЦУКЕН**. A "phonetic" layout puts **А** on A, **Т** on T.
+- Hold **Е** on a phone to get **Ё**, and often **Ь** to get **Ъ**.
+@tables
+T Signs
+Sign | English
+ВХОД | entrance
+ВЫХОД | exit
+ОТКРЫТО | open
+ЗАКРЫТО | closed
+АПТЕКА | pharmacy
+НЕ КУРИТЬ | no smoking
+ОСТОРОЖНО | caution
+@examples
+метро́ = metro, underground
+рестора́н = restaurant
+апте́ка = pharmacy
+Анна Петрова = Anna Petrova (a name)
+Санкт-Петербург = Saint Petersburg
+Росси́я = Russia
+Это ресторан. = This is a restaurant.
+Где метро? = Where is the metro?
+Вот аптека. = Here is the pharmacy.
+Музей закрыт. = The museum is closed.
+Я Анна. = I'm Anna.
+Это мой телефон. = This is my phone.
+@transform
+> From sign to sentence
+КАССА = TICKET OFFICE
+Где касса? = Where is the ticket office?
+> A question and its answer
+Это музей? = Is this a museum?
+Да, это музей. = Yes, this is a museum.
+Нет, это не музей. = No, this is not a museum.
+@dialogue
+A: Извините, где метро? = Excuse me, where is the metro?
+B: Метро там. = The metro is over there.
+A: А аптека? = And the pharmacy?
+B: Аптека тут. = The pharmacy is here.
+@mistakes
+Reading "ресторан" as "pectopah" | "ristaran" | The classic joke: Cyrillic is not Latin.
+Leaving out ь when typing | мать | It is a real letter with its own key.
+"выход" to go in | вход | **вы-** is "out", **в-** is "in".
+@exercises
+M You want to leave the building. You look for: | ВХОД / ВЫХОД / КАССА | 2 | **вы-** is "out".
+M "ЗАКРЫТО" means: | open / closed / caution | 2 | On shop doors.
+M On a toilet door "Ж" is for: | men / women | 2 | From **же́нщины**.
+F ___ аптека? (where) | Где | "Where is the pharmacy?"
+F Это ___ музей. (not) | не | Negative.
+T Here is the restaurant. | Вот ресторан. | **вот** points.
+T Where is the metro? | Где метро? | No "is".
+B закрыт / музей | Музей закрыт. | "The museum is closed."
+R КАФЕ «МОСКВА» ОТКРЫТО | The café "Moskva" is open. | Capital letters.
+R Я Иван, а это Ольга. | I'm Ivan, and this is Olga. | Soft **л** in **Ольга**.
+@summary
+- **ВХОД** in, **ВЫХОД** out, **ОТКРЫТО, ЗАКРЫТО**.
+- **Где...? Вот... Это... Это не...**
+- Keyboard: **ЙЦУКЕН** or phonetic.

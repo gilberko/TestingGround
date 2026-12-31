@@ -2,30 +2,54 @@ package com.example.multilang.script
 
 import java.util.Locale
 
+/** The accent over a stressed vowel in dictionaries and lessons, not in ordinary text. */
+private const val STRESS = '\u0301'
+
 /** A writing system that the lessons show together with a romanization. */
 enum class Script(val locale: Locale, val romanizationName: String, private val romanizer: Romanizer) {
     KOREAN(Locale.KOREA, "romanization", KoreanRomanizer),
-    JAPANESE(Locale.JAPAN, "rōmaji", JapaneseRomanizer);
+    JAPANESE(Locale.JAPAN, "rōmaji", JapaneseRomanizer),
+    RUSSIAN(Locale.forLanguageTag("ru-RU"), "transcription", RussianRomanizer),
+    GREEK(Locale.forLanguageTag("el-GR"), "transcription", GreekRomanizer),
+    ARABIC(Locale.forLanguageTag("ar-PS"), "Arabizi", ArabicReader),
+    CHINESE(Locale.SIMPLIFIED_CHINESE, "Pinyin", ChineseRomanizer);
+
+    /** Written from right to left. */
+    val rightToLeft get() = this == ARABIC
 
     /** Characters that may stand inside a stretch of script, between two of its letters. */
-    private val joints = " /,.~～()（）?!？！…·_-、。「」^+"
+    private val joints = " /,.~～()（）?!？！…·_-、。，：；“”「」^+'’$STRESS"
 
     fun appearsIn(text: String): Boolean = text.any(romanizer::isScript)
 
     /** The text as it should appear on screen, without the marks that are only for [romanize]. */
-    fun display(text: String): String = if (this == JAPANESE) JapaneseRomanizer.display(text) else text
+    fun display(text: String): String = when (this) {
+        JAPANESE -> JapaneseRomanizer.display(text)
+        ARABIC -> ArabicReader.display(text)
+        CHINESE -> ChineseRomanizer.display(text)
+        else -> text
+    }
 
-    fun spoken(text: String): String = if (this == JAPANESE) JapaneseRomanizer.spoken(text) else text
+    fun spoken(text: String): String =
+        if (this == JAPANESE) JapaneseRomanizer.spoken(text) else display(text).replace("$STRESS", "")
 
     /** The text with every stretch of script replaced by Latin letters. */
     fun romanize(text: String): String = romanizer.romanize(text)
 
+    /** A second line that shows the pronunciation more exactly, for the scripts that have one. */
+    fun phonetic(text: String): String? = if (this == ARABIC) ArabicReader.phonetic(text) else null
+
     /** False for a lone sign such as ㄱ, っ or a kanji, whose sound a lesson has to describe. */
     fun hasSound(text: String): Boolean =
-        if (this == KOREAN) text.any(KoreanRomanizer::isBlock) else romanize(text).any(Char::isLetter)
+        when (this) {
+            KOREAN -> text.any(KoreanRomanizer::isBlock)
+            ARABIC -> '《' in text
+            else -> romanize(text).any(Char::isLetter)
+        }
 
     /** The stretches of script in [text]. Bare Korean letters are left out: a lesson describes their sound. */
     fun stretches(text: String): List<IntRange> {
+        if (this == ARABIC) return ArabicReader.STRETCH.findAll(text).map { it.range }.toList()
         val found = mutableListOf<IntRange>()
         var i = 0
         while (i < text.length) {
@@ -34,7 +58,9 @@ enum class Script(val locale: Locale, val romanizationName: String, private val 
             var end = i
             var j = i
             while (j < text.length && (romanizer.isScript(text[j]) || text[j] in joints) && !endsClause(text, j)) {
-                if (romanizer.isScript(text[j])) end = j
+                // The Pinyin in 还《huán》 belongs to the character.
+                if (this == CHINESE && text[j] == '《') j = text.indexOf('》', j)
+                if (romanizer.isScript(text[j]) || text[j] == STRESS) end = j
                 j++
             }
             // Take in a bracket whose partner is inside: (으)로.

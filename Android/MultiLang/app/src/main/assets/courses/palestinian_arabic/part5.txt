@@ -1,0 +1,681 @@
+PART 5 | Prepositions and Connecting Sentences | Intermediate
+
+LESSON 49 | Basic Prepositions | Fī, ʿa/ʿala, min, la-/ilā, maʿ, ʿind, bi-, ʿan and uses.
+@intro
+A handful of little words connects people, places and things. Some are so short that they are written as part of the next word.
+@rules
+## In, at, by, with a tool: b-
+- **بالبيت《bil-bayt》** at home, **بنابلس《b-naablus》** in Nablus, **بالباص《bil-baaS》** by bus. The written **في《fee》** is less common in speech for "in".
+## To, on: 3a
+- **على《3ala》**, usually short **ع《3a》**: **عالبيت《3al-bayt》** (to the) house, **عالطاولة《3aT-Taawle》** on the table. Both direction and "on"!
+## From: min
+- **من البيت《min il-bayt》**.
+## To, for, belonging to: la-
+- **لأمّي《la-ummi》** for my mother; **للبيت《lal-bayt》** to the house.
+## With: ma3
+- People: **مع سارة《ma3 saara》**.
+## At somebody's: 3ind
+- **عند الدكتور《3ind id-daktawr》** at the doctor's. Also "have" (lesson 22).
+## About, from: 3an
+- **عن الشغل《3an ish-shughul》** about work.
+## Without
+- **بلا《bala》** or **بدون《bidoon》**: **بلا سكّر《bala sukkar》**.
+@tables
+T Small words
+Arabic | English | Example
+بـ《b-》 | in, at, by | بالشغل《bish-shughul》
+على، عـ《3ala, 3a》 | on, to | عالسوق《3as-soo2》
+من《min》 | from | من هون《min hawn》
+لـ《la-》 | to, for | لإلك《la-ilak》
+مع《ma3》 | with | مع أخوي《ma3 a5ooy》
+عند《3ind》 | at (a person's) | عند ستّي《3ind sitti》
+عن《3an》 | about | عن إيش؟《3an aysh?》
+@examples
+أنا بالبيت.《ana bil-bayt.》 = I'm at home.
+رايح عالسوق.《raaye7 3as-soo2.》 = I'm going to the market. (a man)
+المفتاح عالطاولة.《il-mufta7 3aT-Taawle.》 = The key is on the table.
+إحنا من يافا.《i7na min yaafa.》 = We're from Jaffa.
+هاي الهديّة لأمّي.《haay il-hdiyye la-ummi.》 = This present is for my mother.
+بروح بالباص.《baroo7 bil-baaS.》 = I go by bus.
+كنت عند الدكتور.《kunt 3ind id-daktawr.》 = I was at the doctor's.
+احكيلي عن عيلتك.《i7keeli 3an 3ayltak.》 = Tell me about your family. (to a man)
+قهوة بلا سكّر، لو سمحت.《2ahwe bala sukkar, law sama7t.》 = Coffee without sugar, please.
+سافرت مع أصحابي.《saafart ma3 aS7aabi.》 = I travelled with my friends.
+بكتب بقلم أزرق.《baktob ib-2alam azra2.》 = I write with a blue pen.
+وصلنا عالبيت بالليل.《wSilna 3al-bayt bil-layl.》 = We got home at night.
+@transform
+> At, to, from
+أنا بالمدرسة.《ana bil-madrase.》 = I'm at school.
+رايح عالمدرسة.《raaye7 3al-madrase.》 = I'm going to school. (a man)
+جاي من المدرسة.《jaay min il-madrase.》 = I'm coming from school. (a man)
+> For whom?
+هاد لأخوي.《haad la-a5ooy.》 = This is for my brother.
+هاد من أخوي.《haad min a5ooy.》 = This is from my brother.
+@dialogue
+A: وين رايحة؟《wayn raay7a?》 = Where are you going? (to a woman)
+B: عند ستّي، بحيفا.《3ind sitti, b-7ayfa.》 = To my grandmother's, in Haifa.
+A: كيف بتروحي؟《kayf bitroo7i?》 = How are you getting there?
+B: بالباص، مع أختي.《bil-baaS, ma3 u5ti.》 = By bus, with my sister.
+@mistakes
+رايح في السوق《raaye7 fee s-soo2》 | رايح عالسوق《raaye7 3as-soo2》 | Direction: **3a**.
+بكتب مع قلم《baktob ma3 2alam》 | بكتب بقلم《baktob ib-2alam》 | A tool: **b-**.
+كنت في الدكتور《kunt fee d-daktawr》 | كنت عند الدكتور《kunt 3ind id-daktawr》 | At a person's place: **3ind**.
+@exercises
+F رايح ___سوق.《raaye7 ___-soo2.》 (to the) | عال《3as》 | **3a** + article.
+F الهديّة ___أمّي.《il-hdiyye ___-ummi.》 (for) | ل《la》 | For.
+F قهوة ___ سكّر《2ahwe ___ sukkar》 (without) | بلا《bala》 | Or **bidoon**.
+F إحنا ___ نابلس.《i7na ___ naablus.》 (from) | من《min》 | Origin.
+M "at my aunt's": | بخالتي《b-5aalti》 / عند خالتي《3ind 5aalti》 | 2 | A person's place.
+M "by bus": | بالباص《bil-baaS》 / مع الباص《ma3 il-baaS》 | 1 | A means: **b-**.
+T Tell me about your work. (to a man) | احكيلي عن شغلك.《i7keeli 3an shughlak.》 | **3an**.
+T I'm at home. | أنا بالبيت.《ana bil-bayt.》 | **b-** + article.
+B أختي《u5ti》 / سافرت《saafart》 / عالأردن《3al-urdun》 / مع《ma3》 | سافرت مع أختي عالأردن.《saafart ma3 u5ti 3al-urdun.》 | "I travelled to Jordan with my sister."
+@summary
+- **b-** in, by; **3a** on, to; **min** from; **la-** for; **ma3** with; **3ind** at someone's; **3an** about; **bala** without.
+- With the article: **bil-, 3al-, lal-**.
+
+LESSON 50 | Preposition + Pronoun Suffixes | Maʿi/maʿak, ʿindi, fīh, ʿalēh, minno and sound changes.
+@intro
+With me, from you, on him: prepositions take the same endings as nouns, with a few sound changes.
+@rules
+## Regular
+- **مع《ma3》**: **معي《ma3i》**, **معك《ma3ak, ma3ik》**, **معه《ma3o》**, **معها《ma3ha》**, **معنا《ma3na》**, **معكم《ma3kum》**, **معهم《ma3hum》**. Also **ma3aay, ma3aak** in some areas.
+## Doubled n
+- **من《min》**: **منّي《minni》**, **منّك《minnak》**, **منّه《minno》**, but **منها《minha》**. **عن《3an》**: **عنّي《3anni》**, **عنّه《3anno》**.
+## 3ala becomes 3al-ay-
+- **عليّ《3alayy》**, **عليك《3alayk》** (man), **عليكي《3alayki》** (woman), **عليه《3alayh》**, **عليها《3alayha》**, **علينا《3alayna》**.
+## fee
+- **فيّ《fiyy》**, **فيك《feek》**, **فيه《feeh》**, **فيها《feeha》**. This is where **fee** lives in speech: "in it".
+## la-
+- **إلي《ili》**, **إلك《ilak》**, **إله《ilo》**, **إلها《ilha》** mine, for me... Or attached: lesson 60.
+## No standalone "it"
+- "On it" = **عليه《3alayh》**, about a car **عليها《3alayha》**.
+@tables
+T With endings
+Person | with | from | on
+me | معي《ma3i》 | منّي《minni》 | عليّ《3alayy》
+you (man) | معك《ma3ak》 | منّك《minnak》 | عليك《3alayk》
+you (woman) | معك《ma3ik》 | منّك《minnik》 | عليكي《3alayki》
+him | معه《ma3o》 | منّه《minno》 | عليه《3alayh》
+her | معها《ma3ha》 | منها《minha》 | عليها《3alayha》
+us | معنا《ma3na》 | منّا《minna》 | علينا《3alayna》
+them | معهم《ma3hum》 | منهم《minhum》 | عليهم《3alayhum》
+@examples
+بدّك تيجي معي؟《biddak tiji ma3i?》 = Do you want to come with me? (to a man)
+هاي الهديّة منّي.《haay il-hdiyye minni.》 = This present is from me.
+السلام عليكم!《is-salaamu 3alaykum!》 = Peace be upon you!
+شو في فيه؟《shoo fee feeh?》 = What's in it?
+الحساب عليّ!《li-7saab 3alayy!》 = The bill is on me!
+حكو عنّك.《7aku 3annak.》 = They talked about you. (to a man)
+مشتاق إلك.《mushtaa2 ilik.》 = I miss you. (a man, to a woman)
+هاي السيّارة إلنا.《haay is-sayyaara ilna.》 = This car is ours.
+خد منها كعكة.《5ud minha ka3ke.》 = Take a biscuit from her. (to a man)
+سلّم عليها.《sallim 3alayha.》 = Say hello to her. (to a man)
+ما بقدر أعيش بلاكي.《ma ba2dar a3eesh balaaki.》 = I can't live without you. (to a woman)
+كنت عندهم.《kunt 3indhum.》 = I was at their place.
+@transform
+> From noun to ending
+مع سارة《ma3 saara》 = with Sara
+معها《ma3ha》 = with her
+> Sound changes
+من أحمد《min a7mad》 = from Ahmad
+منّه《minno》 = from him
+على الطاولة《3ala T-Taawle》 = on the table
+عليها《3alayha》 = on it
+@dialogue
+A: لمين هالشنطة؟《la-meen hash-shanTa?》 = Whose is this bag?
+B: إلي. شو فيها؟《ili. shoo feeha?》 = Mine. What's in it?
+A: ما بعرف، ما فتحتها!《ma ba3rif, ma fata7tha!》 = I don't know, I didn't open it!
+B: طيّب، هاتي، فيها هديّة إلك!《Tayyib, haati, feeha hdiyye ilik!》 = Okay, give it here, there's a present in it for you! (to a woman)
+@mistakes
+مني《mini》 | منّي《minni》 | Double n before a vowel.
+عَلاه《3alaa-o》 | عليه《3alayh》 | **3ala** changes to **3alay-**.
+مع أنا《ma3 ana》 | معي《ma3i》 | Endings, not pronouns.
+@exercises
+F بدّي أجي مع___.《biddi aaji ma3___.》 (you, several) | كم《kum》 | You all.
+F هاي الهديّة ___.《haay il-hdiyye ___.》 (from me) | منّي《minni》 | Double n.
+F سلّم علي___.《sallim 3alay___.》 (them) | هم《hum》 | Them.
+F شو في في___؟《shoo fee fee___?》 (it: a bag) | ها《ha》 | Bag is feminine.
+M "from him": | منه《mino》 / منّه《minno》 | 2 | Double n.
+M **إلي《ili》** means: | to him / mine | 2 | Belonging to me.
+T Do you want to come with us? (to a woman) | بدّك تيجي معنا؟《biddik tiji ma3na?》 | **-na**.
+T The bill is on me! | الحساب عليّ!《li-7saab 3alayy!》 | A useful sentence, if you are quick.
+B حكيت《7akayt》 / معه《ma3o》 / الجديد《ij-jdeed》 / عن《3an》 / الشغل《ish-shughul》 | حكيت معه عن الشغل الجديد.《7akayt ma3o 3an ish-shughul ij-jdeed.》 | "I talked to him about the new job."
+@summary
+- **ma3i, minni, 3anni, 3alayy, fiyy, ili**.
+- **min, 3an**: double n before vowels. **3ala**: **3alay-**.
+- "In it, on it": **feeh / feeha, 3alayh / 3alayha**.
+
+LESSON 51 | Location, Direction and Position | Jūwa, barra, fōʾ, taḥt, ʾuddām, wara, jamb, movement with la/ʿa and sources.
+@intro
+Next to the mosque, opposite the bank, behind the school: how to find your way, since directions here use landmarks rather than street names.
+@rules
+## Where?
+- **جوّا《juwwa》** inside, **برّا《barra》** outside, **فوق《faw2》** up, above, **تحت《ta7t》** under, down, **قدّام《2uddaam》** in front of, **ورا《wara》** behind, **جنب《jamb》** next to, **بين《bayn》** between, **مقابل《m2aabil》** opposite, **حوالين《7awaleen》** around, **قريب من《2areeb min》** near, **بعيد عن《b3eed 3an》** far from.
+D slots جنب《jamb》:next to | الجامع《ij-jaami3》:the mosque
+## With endings
+- **جنبي《jambi》** next to me, **ورايي《waraay》** behind me, **فوقها《faw2ha》** above it, **بيننا《baynna》** between us.
+## Where to?
+- **لوين؟《la-wayn?》** **ع《3a》** or **لـ《la-》**: **بروح لجوّا《baroo7 la-juwwa》** I go in.
+## Directions
+- **دغري《dughri》** straight on, **عاليمين《3al-yameen》** on the right, **عالشمال《3ash-shmaal》** on the left (also **3al-yasaar**), **لفّ《liff》** turn, **الدوّار《id-duwwaar》** roundabout, **الإشارة《il-ishaara》** traffic light.
+@tables
+T Opposites
+One | The other
+فوق《faw2》 up, on top | تحت《ta7t》 down, under
+جوّا《juwwa》 inside | برّا《barra》 outside
+قدّام《2uddaam》 in front | ورا《wara》 behind
+عاليمين《3al-yameen》 on the right | عالشمال《3ash-shmaal》 on the left
+@examples
+البنك جنب الجامع.《il-bank jamb ij-jaami3.》 = The bank is next to the mosque.
+القطّة تحت الطاولة.《il-2uTTa ta7t iT-Taawle.》 = The cat is under the table.
+امشي دغري وبعدين لفّ عاليمين.《imshi dughri w-ba3dayn liff 3al-yameen.》 = Go straight on and then turn right. (to a man)
+الأولاد برّا.《il-a^wlaad barra.》 = The children are outside.
+ساكنين فوق الدكّان.《saakneen faw2 id-dukkaan.》 = We live above the shop.
+اقعد جنبي!《u23ud jambi!》 = Sit next to me! (to a man)
+في مطعم مقابل البنك.《fee maT3am im2aabil il-bank.》 = There's a restaurant opposite the bank.
+السيّارة ورا البيت.《is-sayyaara wara l-bayt.》 = The car is behind the house.
+رام الله قريبة من القدس.《raamalla 2areebe min il-2uds.》 = Ramallah is near Jerusalem.
+فوت لجوّا!《foot la-juwwa!》 = Come inside! (to a man)
+عند الإشارة، عالشمال.《3ind il-ishaara, 3ash-shmaal.》 = At the traffic light, on the left.
+المكتبة بين البنك والمدرسة.《il-maktabe bayn il-bank w-il-madrase.》 = The library is between the bank and the school.
+@transform
+> Where, where to
+هي برّا.《hiyyi barra.》 = She's outside.
+هي طالعة لبرّا.《hiyyi Taal3a la-barra.》 = She's going outside.
+> With an ending
+السيّارة ورا البيت.《is-sayyaara wara l-bayt.》 = The car is behind the house.
+السيّارة وراه.《is-sayyaara waraah.》 = The car is behind it.
+@dialogue
+A: لو سمحت، وين المحطّة؟《law sama7t, wayn il-ma7aTTa?》 = Excuse me, where's the station?
+B: امشي دغري، عند الدوّار لفّي عالشمال.《imshi dughri, 3ind id-duwwaar liffi 3ash-shmaal.》 = Go straight on, at the roundabout turn left. (to a woman)
+A: بعيدة؟《b3eede?》 = Is it far?
+B: لأ، خمس دقايق مشي. جنب المستشفى.《la2, 5amis da2aaye2 mashi. jamb il-mustashfa.》 = No, five minutes on foot. Next to the hospital.
+@mistakes
+جنب من البنك《jamb min il-bank》 | جنب البنك《jamb il-bank》 | No **min** after **jamb**.
+قريب البنك《2areeb il-bank》 | قريب من البنك《2areeb min il-bank》 | But **2areeb** needs **min**.
+لفّ دغري《liff dughri》 | امشي دغري《imshi dughri》 | You turn, or go straight on.
+@exercises
+F القطّة ___ الطاولة.《il-2uTTa ___ iT-Taawle.》 (under) | تحت《ta7t》 | Below.
+F البيت قريب ___ المدرسة.《il-bayt 2areeb ___ il-madrase.》 | من《min》 | Near: with **min**.
+F لفّ عال___!《liff 3al-___!》 (right) | يمين《yameen》 | Right.
+F اقعدي جنب___!《u23udi jamb___!》 (me) | ي《i》 | Next to me.
+M The opposite of **برّا《barra》**: | جوّا《juwwa》 / تحت《ta7t》 | 1 | Inside.
+M **دغري《dughri》** means: | straight on / back / at the corner | 1 | From Turkish.
+T The bank is opposite the mosque. | البنك مقابل الجامع.《il-bank im2aabil ij-jaami3.》 | No other word needed.
+T The children are outside. | الأولاد برّا.《il-a^wlaad barra.》 | No verb.
+B دكّان《dukkaan》 / الجامع《j-jaami3》 / الكبير《li-kbeer》 / في《fee》 / ورا《wara》 | في دكّان ورا الجامع الكبير.《fee dukkaan wara j-jaami3 li-kbeer.》 | "There's a shop behind the big mosque."
+@summary
+- **juwwa, barra, faw2, ta7t, 2uddaam, wara, jamb, bayn, m2aabil**.
+- **2areeb min, b3eed 3an**.
+- **dughri, 3al-yameen, 3ash-shmaal, liff**.
+
+LESSON 52 | Time, Duration and Origin | Min, la-ḥadd, ʾabl, baʿd, mudde, ṣārlo and temporal expressions.
+@intro
+Since when, until when, for how long. The star of this lesson is **صارلي《Saarli》**, "it has become for me".
+@rules
+## From, until
+- **من... لـ《min... la-》**: **من تمانية لأربعة《min tamaanye la-arba3a》**. **لحدّ《la-7add》** until: **لحدّ بكرا《la-7add bukra》**.
+## Before, after
+- **قبل《2abl》**, **بعد《ba3d》** + noun: **قبل الأكل《2abl il-akil》**. Ago: **قبل سنتين《2abl santayn》** or **من سنتين《min santayn》**.
+## In two hours
+- **بعد ساعتين《ba3d saa3tayn》**.
+## For how long?
+- Up to now: **صارلي《Saarli》** + time + present or participle: **صارلي سنة ساكن هون《Saarli sane saakin hawn》** I've been living here for a year.
+- **صارلك《Saarlak, Saarlik》**, **صارله《Saarlo》**, **صارلها《Saarilha》**, **صارلنا《Saarilna》**, **صارلهم《Saarilhum》**. Also **إلي《ili》**: **إلي سنة هون《ili sane hawn》**.
+## Finished
+- Just the time: **سكنت هناك سنتين《sakant hunaak santayn》**. **لمدّة《la-muddit》** for a period of.
+## During
+- **خلال《5ilaal》**, **طول《Tool》** all through: **طول الليل《Tool il-layl》**.
+@tables
+T Time words
+Arabic | English
+من الصبح《min iS-Subu7》 | since the morning
+لحدّ هلّأ《la-7add halla2》 | until now
+قبل أسبوع《2abl usboo3》 | a week ago
+بعد أسبوع《ba3d usboo3》 | in a week
+صارلي أسبوع《Saarli usboo3》 | for a week (up to now)
+طول النهار《Tool in-nhaar》 | all day long
+@examples
+بشتغل من تمانية لأربعة.《bashtghil min tamaanye la-arba3a.》 = I work from eight to four.
+صارلي سنة بتعلّم عربي.《Saarli sane bat3allam 3arabi.》 = I've been learning Arabic for a year.
+قدّيش صارلك هون؟《2addaysh Saarlik hawn?》 = How long have you been here? (to a woman)
+اتجوّزو قبل سنتين.《tjawwazu 2abl santayn.》 = They got married two years ago.
+برجع بعد ساعة.《barja3 ba3d saa3a.》 = I'll be back in an hour.
+استنّيتك لحدّ الخمسة.《stannaytak la-7add il-5amse.》 = I waited for you until five. (to a man)
+اغسل إيديك قبل الأكل!《ighsil eedayk 2abl il-akil!》 = Wash your hands before eating! (to a man)
+سكنّا بلبنان عشر سنين.《sakanna b-lubnaan 3ashar isneen.》 = We lived in Lebanon for ten years.
+صارله ساعة بيحكي!《Saarlo saa3a byi7ki!》 = He's been talking for an hour!
+ما نمت طول الليل.《ma nimt Tool il-layl.》 = I didn't sleep all night.
+الدكّان فاتح لحدّ نصّ الليل.《id-dukkaan faati7 la-7add nuSS il-layl.》 = The shop is open until midnight.
+من زمان ما شفتك!《min zamaan ma shuftak!》 = I haven't seen you for ages! (to a man)
+@transform
+> Up to now, finished, ago
+صارلي سنتين ساكن هون.《Saarli santayn saakin hawn.》 = I've been living here for two years. (a man)
+سكنت هون سنتين.《sakant hawn santayn.》 = I lived here for two years.
+سكنت هون قبل سنتين.《sakant hawn 2abl santayn.》 = I lived here two years ago.
+> Whose time?
+صارلي أسبوع مريض.《Saarli usboo3 mareeD.》 = I've been ill for a week. (a man)
+صارلها أسبوع مريضة.《Saarilha usboo3 mareeDa.》 = She's been ill for a week.
+@dialogue
+A: قدّيش صارلك بفلسطين؟《2addaysh Saarlak ib-falasTeen?》 = How long have you been in Palestine? (to a man)
+B: صارلي تلات شهور.《Saarli talat ishhoor.》 = Three months.
+A: وبتحكي هيك منيح! لإيمتى قاعد؟《w-bti7ki hayk imnee7! la-aymta 2aa3id?》 = And you speak so well! Until when are you staying?
+B: لحدّ الصيف، إن شاء الله.《la-7add iS-Sayf, inshaalla.》 = Until the summer, I hope.
+@mistakes
+سكنت هون لسنتين《sakant hawn la-santayn》 and still there | صارلي سنتين ساكن هون《Saarli santayn saakin hawn》 | Up to now: **Saarli**.
+بعد ساعة《ba3d saa3a》 for "an hour ago" | قبل ساعة《2abl saa3a》 | Before now: **2abl**.
+صارلي سكنت هون سنة《Saarli sakant hawn sane》 | صارلي سنة ساكن هون《Saarli sane saakin hawn》 | Time first, then the present state.
+@exercises
+F ___ سنة بتعلّم عربي.《___ sane bat3allam 3arabi.》 (I, for) | صارلي《Saarli》 | Up to now.
+F إجا ___ أسبوع.《aja ___ usboo3.》 (ago) | قبل《2abl》 | Or **min**.
+F بشتغل من تسعة ___خمسة.《bashtghil min tis3a ___-5amse.》 (to) | ل《la》 | Until.
+F ما نمت ___ الليل.《ma nimt ___ il-layl.》 (all) | طول《Tool》 | All through.
+M "In two hours": | بعد ساعتين《ba3d saa3tayn》 / قبل ساعتين《2abl saa3tayn》 | 1 | The other one is "two hours ago".
+M "She's been ill for a week": | كانت مريضة أسبوع《kaanat mareeDa usboo3》 / صارلها أسبوع مريضة《Saarilha usboo3 mareeDa》 | 2 | Still ill.
+T I haven't seen you for ages! (to a woman) | من زمان ما شفتك!《min zamaan ma shuftik!》 | A greeting among friends.
+T I'll be back in an hour. | برجع بعد ساعة.《barja3 ba3d saa3a.》 | **ba3d**.
+B صارلك《Saarlik》 / بالقدس《bil-2uds》 / ساكنة《saakne》 / قدّيش《2addaysh》 | قدّيش صارلك ساكنة بالقدس؟《2addaysh Saarlik saakne bil-2uds?》 | "How long have you been living in Jerusalem?" (to a woman)
+@summary
+- **min... la-, la-7add; 2abl** before, ago; **ba3d** after, in.
+- **Saarli** + time + present or participle: up to now.
+- **Tool il-layl, min zamaan**.
+
+LESSON 53 | Coordinating Conjunctions | W/wi, aw, walla, bas, lakin in its register, fa- and contrast.
+@intro
+And, or, but: easy words with one or two habits of their own.
+@rules
+## And: w-
+- Joined to the next word: **خبز وزيت《5ubz w-zayt》**. Before two consonants or alone **wi**. Arabic likes "and" between all items of a list, not just the last.
+## Or
+- In statements **أو《aw》**: **بكرا أو بعد بكرا《bukra aw ba3d bukra》**. In choice questions **ولّا《walla》**: **شاي ولّا قهوة؟《shaay walla 2ahwe?》**
+## But
+- **بس《bas》**: **صغير بس حلو《zgheer bas 7ilu》**. **لكن《laakin》** is more formal.
+- **بسّ《bass》** also means "only" and "enough!".
+## So, and then: fa-
+- **فـ《fa》**: **كنت تعبان، فنمت《kunt ta3baan, fa-nimt》** so I slept. Common in stories.
+## Not only, but also
+- **مش بسّ... كمان《mish bass... kamaan》**: **مش بسّ حلو، كمان رخيص《mish bass 7ilu, kamaan ir5eeS》**.
+## Too, neither
+- **كمان《kamaan》** also: **وأنا كمان《w-ana kamaan》** me too. **ولا أنا《wala ana》** me neither.
+@tables
+T Joining words
+Arabic | English | Example
+و《w-》 | and | أنا وإنت《ana w-inta》
+أو《aw》 | or | اليوم أو بكرا《il-yawm aw bukra》
+ولّا《walla》 | or (which?) | هاد ولّا هداك؟《haad walla hadaak?》
+بس《bas》 | but | حلو بس غالي《7ilu bas ghaali》
+فـ《fa》 | so | فرحت《fa-ru7t》
+كمان《kamaan》 | also | كمان مرّة《kamaan marra》
+@examples
+بدّي خبز وجبنة وزيتون.《biddi 5ubz w-jibne w-zaytoon.》 = I want bread, cheese and olives.
+البيت صغير بس حلو.《il-bayt izgheer bas 7ilu.》 = The house is small but nice.
+بدّك تيجي اليوم ولّا بكرا؟《biddak tiji l-yawm walla bukra?》 = Do you want to come today or tomorrow? (to a man)
+باجي الساعة خمسة أو ستّة.《baaji s-saa3a 5amse aw sitte.》 = I'll come at five or six.
+كنت تعبان، فنمت بكّير.《kunt ta3baan, fa-nimt bakkeer.》 = I was tired, so I went to sleep early. (a man)
+وأنا كمان!《w-ana kamaan!》 = Me too!
+ما بحبّ السمك. ولا أنا.《ma ba7ibb is-samak. wala ana.》 = I don't like fish. Me neither.
+بدّي بسّ كاسة مي.《biddi bass kaasit mayy.》 = I only want a glass of water.
+يا بتيجي يا بروح لحالي.《ya btiji ya baroo7 la-7aali.》 = Either you come or I go alone.
+مش بسّ حلوة، كمان ذكيّة.《mish bass 7ilwe, kamaan zakiyye.》 = Not only pretty, clever too.
+كمان مرّة، لو سمحت.《kamaan marra, law sama7t.》 = Once more, please.
+بحبّه بس ما بفهمه.《ba7ibbo bas ma bafhamo.》 = I love him but I don't understand him.
+@transform
+> Two sentences, one
+الأكل طيّب. الأكل غالي.《il-akil Tayyib. il-akil ghaali.》 = The food is good. The food is expensive.
+الأكل طيّب بس غالي.《il-akil Tayyib bas ghaali.》 = The food is good but expensive.
+> Statement and choice
+بشرب شاي أو قهوة.《bashrab shaay aw 2ahwe.》 = I drink tea or coffee.
+بتشرب شاي ولّا قهوة؟《btishrab shaay walla 2ahwe?》 = Will you have tea or coffee? (to a man)
+@dialogue
+A: بدّك تفّاح ولّا موز؟《biddik tuffaa7 walla mawz?》 = Do you want apples or bananas? (to a woman)
+B: تفّاح وموز، وكمان برتقان.《tuffaa7 w-mawz, w-kamaan burt2aan.》 = Apples and bananas, and oranges too.
+A: في إشي تاني؟《fee ishi taani?》 = Anything else?
+B: لأ، بسّ هيك.《la2, bass hayk.》 = No, that's all.
+@mistakes
+شاي أو قهوة؟《shaay aw 2ahwe?》 (choose) | شاي ولّا قهوة؟《shaay walla 2ahwe?》 | Choice question.
+خبز، جبنة وزيتون《5ubz, jibne w-zaytoon》 | خبز وجبنة وزيتون《5ubz w-jibne w-zaytoon》 | "And" every time sounds natural.
+وأنا كمان《w-ana kamaan》 after a negative | ولا أنا《wala ana》 | Me neither.
+@exercises
+F حلو ___ غالي.《7ilu ___ ghaali.》 (but) | بس《bas》 | But.
+F اليوم ___ بكرا؟《il-yawm ___ bukra?》 (which?) | ولّا《walla》 | Choice.
+F كنت جوعان، ___أكلت.《kunt jaw3aan, ___-akalt.》 (so) | ف《fa》 | Result.
+F وأنا ___!《w-ana ___!》 (too) | كمان《kamaan》 | Me too.
+M "I don't smoke." You don't either. You say: | وأنا كمان《w-ana kamaan》 / ولا أنا《wala ana》 | 2 | After a negative.
+M **بسّ هيك《bass hayk》** in a shop means: | that's all / but why | 1 | Only this.
+T small but nice | صغير بس حلو《zgheer bas 7ilu》 | **bas**.
+T Once more, please. (to a man) | كمان مرّة، لو سمحت.《kamaan marra, law sama7t.》 | Another time.
+B أروح《aroo7》 / ما《ma》 / وقت《wa2it》 / عندي《3indi》 / بدّي《biddi》 / بس《bas》 | بدّي أروح بس ما عندي وقت.《biddi aroo7 bas ma 3indi wa2it.》 | "I want to go but I don't have time."
+@summary
+- **w-** between all items; **aw** or; **walla** which one?; **bas** but, only.
+- **fa-** so; **kamaan** also; **wala ana** me neither; **ya... ya** either... or.
+
+LESSON 54 | Reasons and Consequences | Laʾanno, ʿashān, ʿa-shān hēk, fa- and discourse context.
+@intro
+**ليش؟《laysh?》** Why? Because... This lesson gives reasons and results.
+@rules
+## Because
+- **لأنّه《la2anno》** + sentence, or with endings: **لأنّي《la2anni》** because I, **لأنّك《la2annak》**, **لأنّها《la2annha》**.
+- **عشان《3ashaan》** because (also "in order to", lesson 57): **ما إجيت عشان كنت مريض《ma jeet 3ashaan kunt mareeD》**.
+## Because of
+- **بسبب《b-sabab》** or **من《min》** + noun: **بسبب الشتا《b-sabab ish-shita》** because of the rain.
+## That's why, so
+- **عشان هيك《3ashaan hayk》**, **منشان هيك《minshaan hayk》** (north): **كنت مريض، عشان هيك ما إجيت《kunt mareeD, 3ashaan hayk ma jeet》**.
+- **فـ《fa》** so.
+## Two ways round
+- Result + **la2anno** + reason; reason + **3ashaan hayk** + result.
+@tables
+T Reason and result
+Reason first | Result first
+تعبان، عشان هيك نمت.《ta3baan, 3ashaan hayk nimt.》 | نمت لأنّي تعبان.《nimt la2anni ta3baan.》
+شتّت، فضلّينا بالبيت.《shattat, fa-Dallayna bil-bayt.》 | ضلّينا بالبيت لأنّها شتّت.《Dallayna bil-bayt la2annha shattat.》
+@examples
+ما إجيت لأنّي كنت مريض.《ma jeet la2anni kunt mareeD.》 = I didn't come because I was ill. (a man)
+بتعلّم عربي لأنّه بحبّ الناس هون.《bat3allam 3arabi la2anno ba7ibb in-naas hawn.》 = I'm learning Arabic because I like the people here.
+في شغل كتير، عشان هيك تأخّرت.《fee shughul ikteer, 3ashaan hayk it2a55art.》 = There's a lot of work, that's why I was late.
+تأخّرنا بسبب الأزمة.《t2a55arna b-sabab il-azme.》 = We were late because of the traffic.
+ليش زعلانة؟《laysh za3laane?》 = Why are you upset? (to a woman)
+لأنّك نسيت عيد ميلادي!《la2annak inseet 3eed meelaadi!》 = Because you forgot my birthday! (to a man)
+ما بدّي آكل لأنّي شبعان.《ma biddi aakul la2anni shab3aan.》 = I don't want to eat because I'm full. (a man)
+كان مسكّر، فرحنا عمطعم تاني.《kaan imsakkar, fa-ru7na 3a-maT3am taani.》 = It was closed, so we went to another restaurant.
+بحبّها عشان هي طيّبة.《ba7ibbha 3ashaan hiyyi Tayybe.》 = I like her because she's kind.
+ما نمت من الحرّ.《ma nimt min il-7arr.》 = I didn't sleep because of the heat.
+عشان هيك بحبّك!《3ashaan hayk ba7ibbak!》 = That's why I love you! (to a man)
+لأنّه هيك!《la2anno hayk!》 = Just because!
+@transform
+> Turn it round
+كنت مريض، عشان هيك ما إجيت.《kunt mareeD, 3ashaan hayk ma jeet.》 = I was ill, that's why I didn't come. (a man)
+ما إجيت لأنّي كنت مريض.《ma jeet la2anni kunt mareeD.》 = I didn't come because I was ill.
+> Sentence and noun
+تأخّرت لأنّه في أزمة.《t2a55art la2anno fee azme.》 = I was late because there was traffic.
+تأخّرت بسبب الأزمة.《t2a55art ib-sabab il-azme.》 = I was late because of the traffic.
+@dialogue
+A: ليش ما أكلت؟《laysh ma akalt?》 = Why haven't you eaten? (to a man)
+B: لأنّي مش جوعان.《la2anni mish jaw3aan.》 = Because I'm not hungry.
+A: مش جوعان ولّا الأكل مش طيّب؟《mish jaw3aan walla l-akil mish Tayyib?》 = Not hungry, or is the food no good?
+B: الأكل طيّب كتير، ماما!《il-akil Tayyib ikteer, maama!》 = The food is very good, Mum!
+@mistakes
+لأنّه الأزمة تأخّرت《la2anno l-azme t2a55art》 | تأخّرت بسبب الأزمة《t2a55art ib-sabab il-azme》 | Before a noun: **b-sabab**.
+عشان هيك كنت مريض، ما إجيت《3ashaan hayk kunt mareeD, ma jeet》 | كنت مريض، عشان هيك ما إجيت《kunt mareeD, 3ashaan hayk ma jeet》 | It introduces the result.
+لأن أنا《la2ann ana》 | لأنّي《la2anni》 | Endings.
+@exercises
+F ما إجيت ___ كنت تعبان.《ma jeet ___ kunt ta3baan.》 (because I) | لأنّي《la2anni》 | Ending **-i**.
+F كنت تعبان، ___ هيك نمت.《kunt ta3baan, ___ hayk nimt.》 | عشان《3ashaan》 | That's why.
+F تأخّرنا ___ الأزمة.《t2a55arna ___ il-azme.》 (because of) | بسبب《b-sabab》 | Before a noun.
+M "because she": | لأنّه《la2anno》 / لأنّها《la2annha》 | 2 | **-ha**.
+M **عشان هيك《3ashaan hayk》** introduces: | the reason / the result | 2 | That's why.
+T Why are you tired? (to a woman) | ليش تعبانة؟《laysh ta3baane?》 | No "are".
+T Because I worked all day. | لأنّي اشتغلت طول النهار.《la2anni shtaghalt Tool in-nhaar.》 | **-i**.
+B ما《ma》 / عم《3am》 / لأنّها《la2annha》 / بتشتّي《bitshatti》 / كانت《kaanat》 / طلعنا《Tli3na》 | ما طلعنا لأنّها كانت عم بتشتّي.《ma Tli3na la2annha kaanat 3am bitshatti.》 | "We didn't go out because it was raining."
+@summary
+- **la2anno / la2anni, 3ashaan** because; **b-sabab** because of.
+- **3ashaan hayk** that's why; **fa-** so.
+
+LESSON 55 | Time and Condition Connectors | Lamma, waqt, ʾabl ma, baʿd ma, iza, mā dām and order.
+@intro
+When I arrive, before he comes, if you want: connectors that open a second sentence.
+@rules
+## When
+- **لمّا《lamma》**: past **لمّا وصلت《lamma wSilt》**; future bare verb **لمّا أوصل《lamma awSal》** when I arrive. Also **وقت ما《wa2t ma》**.
+- "When?" as a question is **إيمتى《aymta》**.
+## Before, after
+- **قبل ما《2abl ma》** + bare verb, always, even for the past: **قبل ما يروح《2abl ma yroo7》** before he goes / went.
+- **بعد ما《ba3d ma》**: past **بعد ما أكلنا《ba3d ma akalna》**; future bare: **بعد ما ناكل《ba3d ma naakul》**.
+## If
+- **إذا《iza》**: **إذا بدّك《iza biddak》** if you like (lesson 69).
+## While, as long as, until, whenever
+- **وأنا《w-ana》** + present: "while I": **وأنا نايم《w-ana naayim》**. **ما دام《ma daam》** as long as, since. **لحدّ ما《la-7add ma》** until. **كلّ ما《kull ma》** whenever. **أوّل ما《awwal ma》** as soon as.
+@tables
+T Connectors with ma
+Arabic | English
+قبل ما يجي《2abl ma yiji》 | before he comes
+بعد ما إجا《ba3d ma aja》 | after he came
+أوّل ما توصل《awwal ma tooSal》 | as soon as you arrive
+لحدّ ما أرجع《la-7add ma arja3》 | until I come back
+كلّ ما بشوفه《kull ma bashoofo》 | whenever I see him
+@examples
+لمّا أوصل، بتّصل فيك.《lamma awSal, battiSil feek.》 = When I arrive, I'll call you. (to a man)
+لمّا كنت بعمّان، شفت سامي.《lamma kunt ib-3ammaan, shuft saami.》 = When I was in Amman, I saw Sami.
+اشربي قهوة قبل ما تروحي.《shrabi 2ahwe 2abl ma troo7i.》 = Have a coffee before you go. (to a woman)
+بعد ما أكلنا، طلعنا نمشي.《ba3d ma akalna, Tli3na nimshi.》 = After we ate, we went for a walk.
+إذا بدّك، منروح سوا.《iza biddik, minroo7 sawa.》 = If you like, we'll go together. (to a woman)
+استنّيني لحدّ ما أرجع.《stannaani la-7add ma arja3.》 = Wait for me until I come back. (to a man)
+كلّ ما بشوفها، بتضحك.《kull ma bashoofha, btiD7ak.》 = Whenever I see her, she's laughing.
+أوّل ما توصلي، احكي معي.《awwal ma tooSali, i7ki ma3i.》 = As soon as you arrive, talk to me. (to a woman)
+اتّصل وأنا نايم.《ttaSal w-ana naayim.》 = He called while I was asleep. (a man)
+ما دام إنت هون، ساعدني!《ma daam inta hawn, saa3idni!》 = Since you're here, help me! (to a man)
+قبل ما أنام بقرأ شوي.《2abl ma anaam ba2ra shway.》 = Before I sleep I read a little.
+وقت ما بدّك!《wa2t ma biddak!》 = Whenever you like! (to a man)
+@transform
+> Past and future
+لمّا وصل، أكلنا.《lamma wiSil, akalna.》 = When he arrived, we ate.
+لمّا يوصل، بناكل.《lamma yooSal, bnaakul.》 = When he arrives, we'll eat.
+> Before, after
+أكلنا قبل ما يجي.《akalna 2abl ma yiji.》 = We ate before he came.
+أكلنا بعد ما إجا.《akalna ba3d ma aja.》 = We ate after he came.
+@dialogue
+A: إيمتى بتّصل فيكي؟《aymta battiSil feeki?》 = When shall I call you? (to a woman)
+B: لمّا تخلّص شغل.《lamma t5alliS shughul.》 = When you finish work.
+A: بخلّص عالستّة.《ba5alliS 3as-sitte.》 = I finish at six.
+B: طيّب، بسّ قبل ما أنام!《Tayyib, bass 2abl ma anaam!》 = Okay, but before I go to sleep!
+@mistakes
+إيمتى أوصل، بتّصل《aymta awSal, battiSil》 | لمّا أوصل، بتّصل《lamma awSal, battiSil》 | Not a question: **lamma**.
+قبل ما راح《2abl ma raa7》 | قبل ما يروح《2abl ma yroo7》 | Always the bare present.
+قبل يروح《2abl yroo7》 | قبل ما يروح《2abl ma yroo7》 | Before a verb: with **ma**.
+@exercises
+F ___ أوصل، بحكي معك.《___ awSal, ba7ki ma3ak.》 (when) | لمّا《lamma》 | Future.
+F كلي قبل ___ تروحي.《kuli 2abl ___ troo7i.》 | ما《ma》 | Before a verb.
+F قبل ما ___، أكلنا.《2abl ma ___, akalna.》 (he came) | يجي《yiji》 | Bare form, even in the past.
+F ___ ما بشوفه بيضحك.《___ ma bashoofo byiD7ak.》 (whenever) | كلّ《kull》 | Each time.
+M "after we ate": | بعد ما أكلنا《ba3d ma akalna》 / قبل ما ناكل《2abl ma naakul》 | 1 | The other one is "before we eat".
+M **أوّل ما《awwal ma》** means: | the first time / as soon as | 2 | Immediately when.
+T If you like, we'll go together. (to a man) | إذا بدّك، منروح سوا.《iza biddak, minroo7 sawa.》 | **iza**.
+T He called while I was asleep. (a man speaks) | اتّصل وأنا نايم.《ttaSal w-ana naayim.》 | "And I sleeping."
+B لازم《laazim》 / ما《ma》 / آكل《aakul》 / قبل《2abl》 / أطلع《aTla3》 | لازم آكل قبل ما أطلع.《laazim aakul 2abl ma aTla3.》 | "I must eat before I go out."
+@summary
+- **lamma** when; **2abl ma** + bare; **ba3d ma**; **iza** if.
+- **la-7add ma, kull ma, awwal ma, ma daam**.
+- **w-ana...**: while I...
+
+LESSON 56 | Relative Clauses | Illi, relative constructions with resumptive pronouns where required; person/object examples.
+@intro
+The man who called, the book that I bought. One word does it all: **اللي《illi》**.
+@rules
+## illi
+- Who, which, that: for all genders and numbers.
+D slots الرجّال《ir-rijjaal》:the man | اللي《illi》:who | اتّصل《ttaSal》:called
+## Bring back the object
+- If "that" is the object, the verb still gets an ending: **الكتاب اللي اشتريته《li-ktaab illi shtarayto》** "the book that I bought it".
+D slots الكتاب《li-ktaab》:the book | اللي《illi》:that | اشتريت《shtarayt》:I bought | ـه《o》:it
+## With prepositions
+- **البنت اللي حكيت معها《il-bint illi 7akayt ma3ha》** "the girl that I talked with her".
+## Only after definite nouns
+- After "a..." there is no **illi**: **في واحد بيحكي عربي《fee waa7ad byi7ki 3arabi》** There's somebody who speaks Arabic. **بدّي كتاب أقرأه《biddi ktaab a2raa》**.
+## On its own
+- **اللي《illi》** the one who, what: **اللي بدّك إيّاه《illi biddak iyyaah》** whatever you want.
+@tables
+T With and without illi
+Definite | Indefinite
+البيت اللي اشتريناه《il-bayt illi shtaraynaa》 the house we bought | بيت اشتريناه《bayt ishtaraynaa》 a house we bought
+الناس اللي بعرفهم《in-naas illi ba3rifhum》 the people I know | ناس بعرفهم《naas ba3rifhum》 people I know
+@examples
+الرجّال اللي اتّصل《ir-rijjaal illi ttaSal》 = the man who called
+الكتاب اللي اشتريته حلو.《li-ktaab illi shtarayto 7ilu.》 = The book I bought is nice.
+البنت اللي حكيت معها《il-bint illi 7akayt ma3ha》 = the girl I talked to
+وين المفتاح اللي كان هون؟《wayn il-mufta7 illi kaan hawn?》 = Where's the key that was here?
+مين اللي أكل الكعكة؟《meen illi akal il-ka3ke?》 = Who ate the biscuit?
+في مطعم بيعمل كنافة طيّبة.《fee maT3am byi3mal iknaafe Tayybe.》 = There's a restaurant that makes good knafeh.
+الناس اللي بشتغل معهم《in-naas illi bashtghil ma3hum》 = the people I work with
+هاد اللي بدّي إيّاه!《haad illi biddi iyyaah!》 = That's what I want!
+البيت اللي ساكنين فيه《il-bayt illi saakneen feeh》 = the house we live in
+هي اللي ساعدتني.《hiyyi illi saa3datni.》 = It was she who helped me.
+بدّي أشوف الصور اللي أخدتيها.《biddi ashoof iS-Suwar illi a5adteeha.》 = I want to see the pictures you took. (to a woman)
+كلّ اللي بعرفه《kull illi ba3rifo》 = all that I know
+@transform
+> Two sentences, one
+هاد الرجّال. الرجّال ساعدني.《haad ir-rijjaal. ir-rijjaal saa3adni.》 = This is the man. The man helped me.
+هاد الرجّال اللي ساعدني.《haad ir-rijjaal illi saa3adni.》 = This is the man who helped me.
+> The object comes back
+شفت الفيلم.《shuft il-film.》 = I saw the film.
+الفيلم اللي شفته《il-film illi shufto》 = the film I saw
+> A, the
+بعرف واحد بيحكي صيني.《ba3rif waa7ad byi7ki Seeni.》 = I know somebody who speaks Chinese.
+الزلمة اللي بيحكي صيني《iz-zalame illi byi7ki Seeni》 = the man who speaks Chinese
+@dialogue
+A: مين هاي البنت؟《meen haay il-bint?》 = Who's that girl?
+B: أيّ بنت؟《ayy bint?》 = Which girl?
+A: اللي لابسة أحمر.《illi laabse a7mar.》 = The one wearing red.
+B: هاي أختي اللي ساكنة بباريس.《haay u5ti illi saakne b-baarees.》 = That's my sister who lives in Paris.
+@mistakes
+الكتاب اللي اشتريت《li-ktaab illi shtarayt》 | الكتاب اللي اشتريته《li-ktaab illi shtarayto》 | Bring back "it".
+في واحد اللي بيحكي عربي《fee waa7ad illi byi7ki 3arabi》 | في واحد بيحكي عربي《fee waa7ad byi7ki 3arabi》 | No **illi** after "a, somebody".
+البنت مين حكيت معها《il-bint meen 7akayt ma3ha》 | البنت اللي حكيت معها《il-bint illi 7akayt ma3ha》 | **meen** only asks.
+@exercises
+F الرجّال ___ اتّصل《ir-rijjaal ___ ttaSal》 | اللي《illi》 | Who.
+F الفيلم اللي شفت___《il-film illi shuft___》 | ه《o》 | The object returns.
+F البنت اللي حكيت مع___《il-bint illi 7akayt ma3___》 | ها《ha》 | With her.
+F البيت اللي ساكنين في___《il-bayt illi saakneen fee___》 | ه《h》 | In it: masculine.
+M "a man who speaks French": | زلمة اللي بيحكي فرنسي《zalame illi byi7ki faransi》 / زلمة بيحكي فرنسي《zalame byi7ki faransi》 | 2 | Indefinite: no **illi**.
+M **هاد اللي بدّي إيّاه《haad illi biddi iyyaah》** means: | That's what I want / Who wants this? | 1 | "This is that I want it."
+T Who ate the bread? | مين اللي أكل الخبز؟《meen illi akal il-5ubz?》 | Or just **meen akal**.
+T the people I know | الناس اللي بعرفهم《in-naas illi ba3rifhum》 | Them.
+B الكتاب《il-iktaab》 / أعطيتك《a3Taytak》 / إيّاه《iyyaah》 / وين《wayn》 / اللي《illi》 | وين الكتاب اللي أعطيتك إيّاه؟《wayn il-iktaab illi a3Taytak iyyaah?》 | "Where's the book I gave you?" (to a man)
+@summary
+- **illi**: who, which, that, after definite nouns.
+- The object returns as an ending: **illi shufto**.
+- Indefinite: no **illi**.
+
+LESSON 57 | Purpose and Dependent Clauses | ʿAshān, la-, ḥatta, bare imperfect and purpose versus consequence.
+@intro
+I came to see you. Purpose is **عشان《3ashaan》** or **لـ《la-》** plus the bare verb.
+@rules
+## In order to
+D slots إجيت《jeet》:I came | عشان《3ashaan》:in order to | أشوفك《ashoofak》:see you
+- **عشان أشوفك《3ashaan ashoofak》**, **لأشوفك《la-ashoofak》**, or after going and coming just the verb: **إجيت أشوفك《jeet ashoofak》**.
+- North and Lebanon: **منشان《minshaan》**, **تـ《ta》**.
+## Somebody else
+- The verb shows the person: **عشان تفهم《3ashaan tifham》** so that you understand.
+## Not
+- **عشان ما《3ashaan ma》** + bare: **عشان ما أنسى《3ashaan ma ansa》** so as not to forget.
+## Purpose or reason?
+- **عشان《3ashaan》** + bare verb: purpose. **عشان《3ashaan》** + fact (b-, past): reason: **عشان بحبّك《3ashaan ba7ibbak》** because I love you.
+## So that, until
+- **حتّى《7atta》** a little more formal: so that; also "even".
+## With a noun
+- **عشانك《3ashaanak》** for you, for your sake: **عملت هيك عشانك《3milt hayk 3ashaanak》**.
+@tables
+T Purpose and reason
+Purpose (bare verb) | Reason (fact)
+عشان أتعلّم《3ashaan at3allam》 in order to learn | عشان بتعلّم《3ashaan bat3allam》 because I'm learning
+عشان يجي《3ashaan yiji》 so that he comes | عشان إجا《3ashaan aja》 because he came
+@examples
+إجيت أشوفك.《jeet ashoofak.》 = I came to see you. (to a man)
+بشتغل عشان أعيش.《bashtghil 3ashaan a3eesh.》 = I work in order to live.
+بتعلّم عربي عشان أحكي مع جيراني.《bat3allam 3arabi 3ashaan a7ki ma3 jeeraani.》 = I'm learning Arabic to talk to my neighbours.
+كتبتها عشان ما أنساها.《katabtha 3ashaan ma ansaaha.》 = I wrote it down so as not to forget it.
+احكي عالمهل عشان أفهم.《i7ki 3al-mahl 3ashaan afham.》 = Speak slowly so that I understand.
+راح يشتري خبز.《raa7 yishtri 5ubz.》 = He went to buy bread.
+عملت هيك عشانك.《3milt hayk 3ashaanik.》 = I did it for you. (to a woman)
+قوم بكّير عشان تلحق الباص!《2oom bakkeer 3ashaan til7a2 il-baaS!》 = Get up early so that you catch the bus! (to a man)
+بدّي حدا يساعدني.《biddi 7ada ysaa3idni.》 = I need somebody to help me.
+اتّصلت لأعرف إيمتى جايين.《ttaSalt la-a3rif aymta jaayeen.》 = I called to find out when you're coming.
+سكّري الباب عشان ما نبرد.《sakkri l-baab 3ashaan ma nibrad.》 = Close the door so that we don't get cold. (to a woman)
+هاد عشان إيش؟《haad 3ashaan aysh?》 = What's this for?
+@transform
+> Two sentences, one purpose
+بدّي أدرس. رحت عالمكتبة.《biddi adrus. ru7t 3al-maktabe.》 = I want to study. I went to the library.
+رحت عالمكتبة عشان أدرس.《ru7t 3al-maktabe 3ashaan adrus.》 = I went to the library to study.
+> My aim, your aim
+جبت الكتاب عشان أقرأ.《jibt li-ktaab 3ashaan a2ra.》 = I brought the book to read.
+جبت الكتاب عشان تقرأ.《jibt li-ktaab 3ashaan ti2ra.》 = I brought the book so that you can read. (to a man)
+@dialogue
+A: ليش صاحي بكّير؟《laysh Saa7i bakkeer?》 = Why are you up early? (to a man)
+B: عشان أركض.《3ashaan arkuD.》 = To go running.
+A: كلّ يوم؟《kull yawm?》 = Every day?
+B: لأ، بسّ اليوم. اشتريت بوط جديد!《la2, bass il-yawm. shtarayt booT ijdeed!》 = No, only today. I've bought new shoes!
+@mistakes
+إجيت عشان بشوفك《jeet 3ashaan bashoofak》 | إجيت عشان أشوفك《jeet 3ashaan ashoofak》 | Purpose: bare verb.
+عشان مش أنسى《3ashaan mish ansa》 | عشان ما أنسى《3ashaan ma ansa》 | **ma** with verbs.
+رحت لاشتريت خبز《ru7t la-shtarayt 5ubz》 | رحت أشتري خبز《ru7t ashtri 5ubz》 | Bare verb, not the past.
+@exercises
+F رحت عالسوق ___ أشتري خضرة.《ru7t 3as-soo2 ___ ashtri 5uDra.》 (to) | عشان《3ashaan》 | Purpose.
+F كتبتها عشان ___ أنسى.《katabtha 3ashaan ___ ansa.》 | ما《ma》 | So as not to.
+F إجيت ___ك.《jeet ___-ak.》 (see) | أشوف《ashoof》 | Straight after coming.
+F هاي الهديّة عشان___.《haay il-hdiyye 3ashaan___.》 (her) | ها《ha》 | For her.
+M **عشان بحبّك《3ashaan ba7ibbak》** means: | in order to love you / because I love you | 2 | With b-: a reason.
+M "He went to buy bread": | راح يشتري خبز《raa7 yishtri 5ubz》 / راح بيشتري خبز《raa7 byishtri 5ubz》 | 1 | Bare.
+T I'm calling to talk to you. (to a man) | بتّصل عشان أحكي معك.《battiSil 3ashaan a7ki ma3ak.》 | Purpose.
+T What's this for? | هاد عشان إيش؟《haad 3ashaan aysh?》 | Also **la-shoo haad?**
+B منيح《mnee7》 / أصحى《aS7a》 / بكّير《bakkeer》 / أنام《anaam》 / بدّي《biddi》 / عشان《3ashaan》 | بدّي أنام بكّير عشان أصحى منيح.《biddi anaam bakkeer 3ashaan aS7a mnee7.》 | "I want to sleep early so that I wake up well."
+@summary
+- **3ashaan, la-** + bare verb: in order to; after going and coming nothing.
+- **3ashaan ma** so as not to. **3ashaan** + fact: because.
+- **3ashaanak** for you.
+
+LESSON 58 | Linking and Word Changes | Bil-, ʿal-, lal-, assimilation, vowel deletion, weak-stem alternations and natural connected speech.
+@intro
+In real speech words melt together: **عالبيت《3al-bayt》**, **بالسوق《bis-soo2》**. Knowing the joints helps you hear them.
+@rules
+## Preposition + il-
+- **b + il = bil-**: **بالبيت《bil-bayt》**; **3a + il = 3al-**: **عالبيت《3al-bayt》**; **la + il = lal-**: **للبيت《lal-bayt》**; **w + il = w-il-**: **والبيت《w-il-bayt》**.
+## Sun letters
+- **بالسوق《bis-soo2》**, **عالشغل《3ash-shughul》**, **للدكتور《lad-daktawr》**, **والناس《w-in-naas》**.
+## Vowels that drop
+- **صاحب《Saa7ib》** + **-i**: **صاحبي《Saa7bi》**; **بيفهم《byifham》** + **-u**: **بيفهمو《byifhamu》**; **طالب، طالبة《Taalib, Taalbe》**.
+## Vowels that help
+- Between words: **كيف حالك《kayf 7aalak》**, but **البنت اكبيرة《il-bint ikbeere》**. In writing you rarely see them.
+## il- after a vowel
+- **هادا البيت《haada l-bayt》**, **بدّي القهوة《biddi l-2ahwe》**.
+## Fast speech
+- **إيش هاد؟《aysh haad?》** becomes **إيشاد《ayshaad》**; **شو بدّك《shoo biddak》**, **شبدّك《shbiddak》**; **ما عليه شي《ma 3alayh shi》**: **معليش《ma3laysh》** never mind.
+@tables
+T Joints
+Parts | Together | English
+بـ + البيت《bi il-bayt》 | بالبيت《bil-bayt》 | at home
+على + الشغل《3ala sh-shughul》 | عالشغل《3ash-shughul》 | to work
+لـ + الدكتور《la id-daktawr》 | للدكتور《lad-daktawr》 | for the doctor
+هادا + البيت《haada il-bayt》 | هالبيت《hal-bayt》 | this house
+@examples
+أنا بالسوق.《ana bis-soo2.》 = I'm at the market.
+رايحين عالبحر.《raay7een 3al-ba7ar.》 = We're going to the sea.
+هاي للأولاد.《haay lal-a^wlaad.》 = This is for the children.
+البيت والجنينة《il-bayt w-ij-jnayne》 = the house and the garden
+صاحبي من الناصرة.《Saa7bi min in-naaSre.》 = My friend is from Nazareth.
+معليش!《ma3laysh!》 = Never mind! It's all right!
+بدّي الحساب.《biddi l-i7saab.》 = I'd like the bill.
+حطّ الأكل بالتلّاجة.《7uTT il-akil bit-tallaaje.》 = Put the food in the fridge. (to a man)
+احكي مع المعلّمة.《i7ki ma3 li-m3allme.》 = Talk to the teacher. (a woman teacher)
+شو هالحكي!《shoo hal-7aki!》 = What kind of talk is that!
+من الصبح لليل《min iS-Subu7 lal-layl》 = from morning till night
+كتبلها رسالة.《katabilha risaale.》 = He wrote her a message.
+@transform
+> Joining
+السوق《is-soo2》 = the market
+بالسوق《bis-soo2》 = at the market
+عالسوق《3as-soo2》 = to the market
+> A vowel drops
+صاحب《Saa7ib》 = a friend
+صاحبي《Saa7bi》 = my friend
+@dialogue
+A: وين الأكل؟《wayn il-akil?》 = Where's the food?
+B: بالتلّاجة، والخبز عالطاولة.《bit-tallaaje, w-il-5ubz 3aT-Taawle.》 = In the fridge, and the bread is on the table.
+A: آسف، كسرت كاسة.《aasif, kasart kaase.》 = Sorry, I've broken a glass.
+B: معليش، حبيبي.《ma3laysh, 7abeebi.》 = Never mind, dear.
+@mistakes
+في البيت《fee il-bayt》 every time | بالبيت《bil-bayt》 | Natural speech joins.
+بالـسوق《bil-soo2》 | بالسوق《bis-soo2》 | Sun letter.
+صاحبي《Saa7ibi》 | صاحبي《Saa7bi》 | The short i drops.
+@exercises
+F أنا ب___بيت.《ana b___-bayt.》 | ال《il》 | At the.
+F رايحة ع___شغل.《raay7a 3a___-shughul.》 | ال《sh》 | Sun letter.
+F هاي ل___ولاد.《haay la___-a^wlaad.》 (for the) | لأ《l》 | **la** + **il**.
+M "to the doctor" is said: | لالدكتور《la-il-daktawr》 / للدكتور《lad-daktawr》 | 2 | l + sun letter.
+M **معليش《ma3laysh》** means: | what's wrong? / never mind | 2 | From "there's nothing on it".
+M "my friend": | صاحبي《Saa7bi》 / صاحبي《Saa7ibi》 | 1 | Short i drops.
+T I'm at work. | أنا بالشغل.《ana bish-shughul.》 | Sun letter.
+T This is for the children. | هاي للأولاد.《haay lal-a^wlaad.》 | Moon letter.
+B حطّي《7uTTi》 / سمحتي《sama7ti》 / بالتلّاجة《bit-tallaaje》 / الحليب《l-7aleeb》 / لو《law》 | حطّي الحليب بالتلّاجة، لو سمحتي.《7uTTi l-7aleeb bit-tallaaje, law sama7ti.》 | "Put the milk in the fridge, please." (to a woman)
+@summary
+- **bil-, 3al-, lal-, w-il-**, with sun letters **bis-, 3ash-, lad-**.
+- Short vowels drop before endings: **Saa7bi, Taalbe**.
+- **ma3laysh**, and quick forms: listen, don't force them.

@@ -1,0 +1,755 @@
+PART 4 | Past, Future, Commands and Requests | Intermediate
+
+LESSON 38 | Past Tense – Regular Suffixes | Past base plus personal suffixes, gender and number; use clear complete conjugation tables.
+@intro
+The past is the simplest tense: take "he wrote", **كتب《katab》**, and add an ending that shows the person.
+@rules
+## The endings
+- I and you (man) **-t**: **كتبت《katabt》**; you (woman) **-ti**: **كتبتي《katabti》**; he: nothing: **كتب《katab》**; she **-at**: **كتبت《katbat》**; we **-na**: **كتبنا《katabna》**; you (several) **-tu**: **كتبتو《katabtu》**; they **-u**: **كتبو《katabu》**.
+D slots كتب《katab》:wrote | ـت《t》:I, or you (man)
+## Two that look alike
+- **كتبت** is **katabt** (I, you) or **katbat** (she). Only the sound differs.
+## Verbs of the shirib kind
+- **شرب《shirib》** he drank, **شربت《shribt》** I drank, **شربت《shirbat》** she drank, **شربو《shirbu》** they drank.
+## Negative
+- **ما《ma》**: **ما كتبت《ma katabt》**, with -sh **ما كتبتش《ma katabtish》**.
+## Meaning
+- One tense for "I wrote" and "I have written".
+@tables
+T wrote, drank
+Person | write | drink
+I | كتبت《katabt》 | شربت《shribt》
+you (man) | كتبت《katabt》 | شربت《shribt》
+you (woman) | كتبتي《katabti》 | شربتي《shribti》
+he | كتب《katab》 | شرب《shirib》
+she | كتبت《katbat》 | شربت《shirbat》
+we | كتبنا《katabna》 | شربنا《shribna》
+you (several) | كتبتو《katabtu》 | شربتو《shribtu》
+they | كتبو《katabu》 | شربو《shirbu》
+@examples
+كتبت رسالة لأمّي.《katabt risaale la-ummi.》 = I wrote a message to my mother.
+شو عملت مبارح؟《shoo 3milt imbaari7?》 = What did you do yesterday? (to a man)
+شربنا قهوة سوا.《shribna 2ahwe sawa.》 = We had coffee together.
+سارة طبخت مقلوبة.《saara Tab5at ma2loobe.》 = Sara cooked maqluba.
+درستي اليوم؟《darasti l-yawm?》 = Did you study today? (to a woman)
+الأولاد لعبو برّا.《il-a^wlaad li3bu barra.》 = The children played outside.
+ما فهمت.《ma fhimt.》 = I didn't understand.
+نزل المطر.《nizil il-maTar.》 = The rain came down.
+سكنّا بعمّان سنتين.《sakanna b-3ammaan santayn.》 = We lived in Amman for two years.
+فتحت الشبّاك؟《fata7t ish-shubbaak?》 = Did you open the window? (to a man)
+وصلو متأخّرين.《wiSlu mit2a55reen.》 = They arrived late.
+سألتها سؤال.《sa2altha su2aal.》 = I asked her a question.
+@transform
+> Present to past
+بكتب رسالة.《baktob risaale.》 = I'm writing a message.
+كتبت رسالة.《katabt risaale.》 = I wrote a message.
+> Persons
+كتب مكتوب.《katab maktoob.》 = He wrote a letter.
+كتبت مكتوب.《katbat maktoob.》 = She wrote a letter.
+كتبو مكتوب.《katabu maktoob.》 = They wrote a letter.
+> Statement, negative, question
+فهمتي الدرس.《fhimti d-dars.》 = You understood the lesson. (to a woman)
+ما فهمتي الدرس.《ma fhimti d-dars.》 = You didn't understand the lesson.
+فهمتي الدرس؟《fhimti d-dars?》 = Did you understand the lesson?
+@dialogue
+A: شو عملتي يوم الجمعة؟《shoo 3milti yawm ij-jum3a?》 = What did you do on Friday? (to a woman)
+B: طبخت، وبعدين طلعنا عالجبل.《Taba5t, w-ba3dayn Tli3na 3aj-jabal.》 = I cooked, and then we went up the mountain.
+A: والأولاد؟《w-il-a^wlaad?》 = And the children?
+B: لعبو طول النهار!《li3bu Tool in-nhaar!》 = They played all day long!
+@mistakes
+أنا كتب《ana katab》 | أنا كتبت《ana katabt》 | Without an ending it is "he".
+بكتبت《bakatabt》 | كتبت《katabt》 | No **b-** in the past.
+هم كتب《humme katab》 | هم كتبو《humme katabu》 | They: **-u**.
+@exercises
+F أنا درس___ عربي.《ana daras___ 3arabi.》 | ت《t》 | I.
+F إحنا شرب___ شاي.《i7na shrib___ shaay.》 | نا《na》 | We.
+F هم لعب___.《humme li3b___.》 | و《u》 | They.
+F إنتي فهم___؟《inti fhim___?》 | تي《ti》 | Woman.
+M "She wrote" is said: | كتبت《katabt》 / كتبت《katbat》 | 2 | **-at**.
+M **ما فهمت《ma fhimt》** means: | I didn't understand / I don't understand | 1 | Past.
+T What did you do yesterday? (to a man) | شو عملت مبارح؟《shoo 3milt imbaari7?》 | **-t**.
+T We had coffee together. | شربنا قهوة سوا.《shribna 2ahwe sawa.》 | **sawa** together.
+B سارة《saara》 / رسالة《risaale》 / طويلة《Taweele》 / لأخوها《la-a5ooha》 / كتبت《katbat》 | سارة كتبت رسالة طويلة لأخوها.《saara katbat risaale Taweele la-a5ooha.》 | "Sara wrote a long message to her brother."
+@summary
+- **-t, -t, -ti, (nothing), -at, -na, -tu, -u**.
+- **katabt** I / you, **katbat** she.
+- **ma** + past: didn't, haven't.
+
+LESSON 39 | Past Tense – Weak and Irregular Verbs | Hollow, defective, geminate and frequent irregular verbs; stem alternations with suffixes.
+@intro
+Verbs with a weak letter change their base before the endings: **شاف《shaaf》** he saw, but **شفت《shuft》** I saw.
+@rules
+## Long vowel in the middle
+- He, she, they keep it: **شاف، شافت، شافو《shaaf, shaafat, shaafu》**. The others get a short vowel: **شفت《shuft》**, **شفنا《shufna》**.
+- With present oo: u: **راح، رحت《raa7, ru7t》**, **قال، قلت《2aal, 2ult》**. With present ee or aa: i: **جاب، جبت《jaab, jibt》**, **نام، نمت《naam, nimt》**.
+## Weak at the end
+- **حكى《7aka》**: **حكيت《7akayt》** I spoke, **حكت《7akat》** she spoke, **حكو《7aku》** they spoke. **نسي《nisi》**: **نسيت《nseet》** I forgot, **نسيت《nisyat》** she forgot.
+## Doubled
+- **حبّ《7abb》**: **حبّيت《7abbayt》** I liked, **حبّت《7abbat》** she liked.
+## Come
+- **إجا《aja》**: **إجيت《jeet》** I came, **إجت《ajat》** she came, **إجينا《jeena》**, **إجو《aju》**.
+## Eat, take, give
+- **أكلت《akalt》**, **أخدت《a5adt》**, **أعطيت《a3Tayt》**.
+@tables
+T I, he, she, they
+Verb | I | he, she | they
+see | شفت《shuft》 | شاف، شافت《shaaf, shaafat》 | شافو《shaafu》
+go | رحت《ru7t》 | راح، راحت《raa7, raa7at》 | راحو《raa7u》
+bring | جبت《jibt》 | جاب، جابت《jaab, jaabat》 | جابو《jaabu》
+speak | حكيت《7akayt》 | حكى، حكت《7aka, 7akat》 | حكو《7aku》
+like | حبّيت《7abbayt》 | حبّ، حبّت《7abb, 7abbat》 | حبّو《7abbu》
+come | إجيت《jeet》 | إجا، إجت《aja, ajat》 | إجو《aju》
+@examples
+شفت الولد.《shuft il-walad.》 = I saw the boy.
+رحنا عالبحر.《ru7na 3al-ba7ar.》 = We went to the sea.
+شو قلتي؟《shoo 2ulti?》 = What did you say? (to a woman)
+نمت منيح؟《nimt imnee7?》 = Did you sleep well? (to a man)
+حكيت مع المدير.《7akayt ma3 il-mudeer.》 = I talked to the boss.
+نسيت المفتاح.《nseet il-mufta7.》 = I forgot the key.
+إيمتى إجيتو؟《aymta jeetu?》 = When did you come? (to several)
+حبّيت الفيلم كتير.《7abbayt il-film ikteer.》 = I liked the film a lot.
+جابت معها كعك.《jaabat ma3ha ka3ek.》 = She brought ka'ek with her.
+أكلنا فلافل بالبلد.《akalna falaafil bil-balad.》 = We ate falafel in town.
+اشتريت بندورة وخيار.《shtarayt banadawra w-5yaar.》 = I bought tomatoes and cucumbers.
+ليلى إجت مبارح.《layla ajat imbaari7.》 = Layla came yesterday.
+@transform
+> He and I
+راح عالسوق.《raa7 3as-soo2.》 = He went to the market.
+رحت عالسوق.《ru7t 3as-soo2.》 = I went to the market.
+> Present, past
+بشوف الولد.《bashoof il-walad.》 = I see the boy.
+شفت الولد.《shuft il-walad.》 = I saw the boy.
+ما شفت الولد.《ma shuft il-walad.》 = I didn't see the boy.
+@dialogue
+A: وين رحتو مبارح؟《wayn ru7tu mbaari7?》 = Where did you go yesterday? (to several)
+B: رحنا ع بيت لحم. شفنا الكنيسة وأكلنا كنافة.《ru7na 3a bayt la7im. shufna l-kaneese w-akalna knaafe.》 = We went to Bethlehem. We saw the church and ate knafeh.
+A: حبّيتو؟《7abbaytu?》 = Did you like it?
+B: كتير! بس نمنا متأخّرين.《kteer! bas nimna mit2a55reen.》 = A lot! But we got to bed late.
+@mistakes
+شافت الولد《shaaft il-walad》 for "I saw" | شفت الولد《shuft il-walad》 | Short vowel before **-t**.
+حكات《7akaat》 for "she spoke" | حكت《7akat》 | Short, no long a.
+حبّت الفيلم《7abbt il-film》 (I liked) | حبّيت الفيلم《7abbayt il-film》 | Doubled verbs add **-ay-**.
+@exercises
+F أنا ___ عالبيت.《ana ___ 3al-bayt.》 (went) | رحت《ru7t》 | Short u.
+F هي ___ عالبيت.《hiyyi ___ 3al-bayt.》 (went) | راحت《raa7at》 | Long a stays.
+F أنا حك___ معه.《ana 7ak___ ma3o.》 | يت《ayt》 | Weak ending.
+F إحنا ن___نا منيح.《i7na n___na mnee7.》 (slept) | م《im》 | Short i.
+M "They came": | إجينا《jeena》 / إجو《aju》 | 2 | The other one is "we came".
+M "I forgot": | نسيت《nseet》 / نسيت《nisyat》 | 1 | The other one is "she forgot".
+T What did you say? (to a man) | شو قلت؟《shoo 2ult?》 | From **2aal**.
+T We saw the boy. | شفنا الولد.《shufna l-walad.》 | Short u.
+B خضرة《5uDra》 / عالسوق《3as-soo2》 / واشتريت《w-ishtarayt》 / رحت《ru7t》 | رحت عالسوق واشتريت خضرة.《ru7t 3as-soo2 w-ishtarayt 5uDra.》 | "I went to the market and bought vegetables."
+@summary
+- **shaaf / shuft, raa7 / ru7t, jaab / jibt, naam / nimt**.
+- **7aka / 7akayt, 7abb / 7abbayt, nisi / nseet**.
+- **aja / jeet**; long vowel only with he, she, they.
+
+LESSON 40 | Past To Be – Kān | Kunt, kān, kānat, kunna and other forms; past states and possession/existence with kān.
+@intro
+The past of "to be" is a real verb: **كان《kaan》** he was. Put it in front of any verbless sentence and it moves into the past.
+@rules
+## Forms
+- **كنت《kunt》** I, you (man); **كنتي《kunti》**; **كان《kaan》**; **كانت《kaanat》**; **كنّا《kunna》**; **كنتو《kuntu》**; **كانو《kaanu》**.
+## Was
+D slots كان《kaan》:was | البيت《il-bayt》:the house | كبير《kbeer》:big
+- Before or after the subject: **البيت كان كبير《il-bayt kaan ikbeer》**.
+## Had
+- **كان《kaan》** + **عندي《3indi》**: **كان عندي سيّارة《kaan 3indi sayyaara》** I had a car. Here **kaan** usually stays the same.
+## There was
+- **كان في《kaan fee》**: **كان في ناس كتير《kaan fee naas ikteer》**.
+## Wanted, had to
+- **كان بدّي《kaan biddi》** I wanted, **كان لازم《kaan laazim》** had to, should have.
+## Not
+- **ما كان《ma kaan》**: **ما كنت بالبيت《ma kunt bil-bayt》**.
+@tables
+T kaan
+Person | Arabic
+I | كنت《kunt》
+you (man) | كنت《kunt》
+you (woman) | كنتي《kunti》
+he | كان《kaan》
+she | كانت《kaanat》
+we | كنّا《kunna》
+you (several) | كنتو《kuntu》
+they | كانو《kaanu》
+@examples
+كنت تعبان.《kunt ta3baan.》 = I was tired. (a man)
+وين كنتي؟《wayn kunti?》 = Where were you? (to a woman)
+كانت الحفلة حلوة.《kaanat il-7afle 7ilwe.》 = The party was nice.
+كنّا بالبيت.《kunna bil-bayt.》 = We were at home.
+كان عندي كلب.《kaan 3indi kalb.》 = I had a dog.
+كان في ناس كتير.《kaan fee naas ikteer.》 = There were a lot of people.
+ما كان في محلّ.《ma kaan fee ma7all.》 = There was no room.
+كان بدّي أحكي معك.《kaan biddi a7ki ma3ak.》 = I wanted to talk to you. (to a man)
+كان لازم أروح.《kaan laazim aroo7.》 = I had to go.
+أبوي كان معلّم.《abooy kaan im3allim.》 = My father was a teacher.
+كانو جوعانين.《kaanu jaw3aaneen.》 = They were hungry.
+كيف كان الأكل؟《kayf kaan il-akil?》 = How was the food?
+@transform
+> Now and then
+أنا بالبيت.《ana bil-bayt.》 = I'm at home.
+كنت بالبيت.《kunt bil-bayt.》 = I was at home.
+> There is, there was
+في خبز.《fee 5ubz.》 = There's bread.
+كان في خبز.《kaan fee 5ubz.》 = There was bread.
+ما كان في خبز.《ma kaan fee 5ubz.》 = There was no bread.
+> Have, had
+عندي وقت.《3indi wa2it.》 = I have time.
+كان عندي وقت.《kaan 3indi wa2it.》 = I had time.
+@dialogue
+A: وين كنت مبارح؟《wayn kunt imbaari7?》 = Where were you yesterday? (to a man)
+B: كنت بعرس بالخليل.《kunt ib-3urs bil-5aleel.》 = I was at a wedding in Hebron.
+A: كيف كان؟《kayf kaan?》 = How was it?
+B: كان حلو كتير! كان في ميّة شخص!《kaan 7ilu kteer! kaan fee meet sha5S!》 = It was great! There were a hundred people!
+@mistakes
+أنا كان تعبان《ana kaan ta3baan》 | أنا كنت تعبان《ana kunt ta3baan》 | **kaan** has persons.
+كنت عندي سيّارة《kunt 3indi sayyaara》 | كان عندي سيّارة《kaan 3indi sayyaara》 | "There was at me": he-form.
+كان مش بالبيت《kaan mish bil-bayt》 | ما كان بالبيت《ma kaan bil-bayt》 | The verb **kaan** takes **ma**.
+@exercises
+F إحنا ك___ بالبيت.《i7na k___ bil-bayt.》 | نّا《unna》 | We.
+F ليلى ___ تعبانة.《layla ___ ta3baane.》 | كانت《kaanat》 | She.
+F ___ عندي كلب.《___ 3indi kalb.》 (had) | كان《kaan》 | Stays the same.
+F كان ___ ناس كتير.《kaan ___ naas ikteer.》 (there) | في《fee》 | There were.
+M "I wasn't at home": | مش كنت بالبيت《mish kunt bil-bayt》 / ما كنت بالبيت《ma kunt bil-bayt》 | 2 | **ma** + verb.
+M "I had to go": | كان لازم أروح《kaan laazim aroo7》 / كنت لازم رحت《kunt laazim ru7t》 | 1 | Bare verb after **laazim**.
+T Where were you? (to a man) | وين كنت؟《wayn kunt?》 | **-t**.
+T The food was good. | الأكل كان طيّب.《il-akil kaan Tayyib.》 | Or **kaan il-akil Tayyib**.
+B بيافا《ib-yaafa》 / عندنا《3inna》 / بيت《bayt》 / كبير《ikbeer》 / كان《kaan》 | كان عندنا بيت كبير بيافا.《kaan 3inna bayt ikbeer ib-yaafa.》 | "We had a big house in Jaffa."
+@summary
+- **kunt, kunti, kaan, kaanat, kunna, kuntu, kaanu**.
+- **kaan 3indi** had, **kaan fee** there was, **kaan biddi** wanted, **kaan laazim** had to.
+- Not: **ma kaan**.
+
+LESSON 41 | Past Habits and Background | Kān + indicative imperfect, habitual phrases and contrast with completed past; no direct Romance imperfect conjugation.
+@intro
+"When I was small we used to swim here." Past habits are **كان《kaan》** plus the present with **b-**.
+@rules
+## Used to
+D slots كنّا《kunna》:we were | نلعب《nil3ab》:play | هون《hawn》:here
+- Both parts show the person: **كنت أشرب《kunt ashrab》** or **كنت بشرب《kunt bashrab》**. In Palestine both with and without **b-** are heard; we mostly write **b-**.
+## Compare
+- One event: **رحت عالبحر《ru7t 3al-ba7ar》** I went to the sea. Habit: **كنت بروح عالبحر《kunt baroo7 3al-ba7ar》** I used to go.
+## Setting
+- **لمّا كنت صغير《lamma kunt izgheer》** when I was little, **زمان《zamaan》** long ago, **كلّ صيف《kull Sayf》** every summer.
+## Not
+- **ما كنت بشرب《ma kunt bashrab》** I didn't use to drink.
+## States
+- **كنت بعرف《kunt ba3rif》** I knew, **كنت بحبّ《kunt ba7ibb》** I used to like.
+@tables
+T One time, or often
+Once | Used to
+رحت《ru7t》 | كنت بروح《kunt baroo7》
+لعبنا《l3ibna》 | كنّا بنلعب《kunna bnil3ab》
+طبخت《Tab5at》 she cooked | كانت بتطبخ《kaanat ibtuTbu5》
+سافرو《saafaru》 they travelled | كانو بيسافرو《kaanu bisaafru》
+@examples
+كنّا بنلعب هون.《kunna bnil3ab hawn.》 = We used to play here.
+كنت بروح عالبحر كلّ صيف.《kunt baroo7 3al-ba7ar kull Sayf.》 = I used to go to the sea every summer.
+ستّي كانت بتحكيلنا قصص.《sitti kaanat ibti7keelna 2iSaS.》 = My grandmother used to tell us stories.
+سيدي كان بيشتغل بالأرض.《seedi kaan byishtghil bil-arD.》 = My grandfather used to work the land.
+لمّا كنت صغير، كنت بحبّ الحلو.《lamma kunt izgheer, kunt ba7ibb il-7ilu.》 = When I was little, I used to like sweets. (a man)
+زمان كانو الناس بيمشو أكتر.《zamaan kaanu n-naas byimshu aktar.》 = In the old days people walked more.
+ما كنت بشرب قهوة.《ma kunt bashrab 2ahwe.》 = I didn't use to drink coffee.
+وين كنتو بتسكنو؟《wayn kuntu btusknu?》 = Where did you use to live? (to several)
+كنت بعرف أبوك.《kunt ba3rif abook.》 = I knew your father. (to a man)
+كلّ يوم كنّا بنفطر سوا.《kull yawm kunna bnifTar sawa.》 = We used to have breakfast together every day.
+كان دايما بيضحك.《kaan daayman byiD7ak.》 = He was always laughing.
+كنتي بتدخّني؟《kunti bitda55ni?》 = Did you use to smoke? (to a woman)
+@transform
+> Now, then, once
+بشرب شاي.《bashrab shaay.》 = I drink tea.
+كنت بشرب شاي.《kunt bashrab shaay.》 = I used to drink tea.
+شربت شاي.《shribt shaay.》 = I drank a tea.
+> Then and now
+كنت بدخّن.《kunt bada55in.》 = I used to smoke.
+هلّأ ما بدخّن.《halla2 ma bada55in.》 = I don't smoke now.
+@dialogue
+A: وين كنتي بتسكني زمان؟《wayn kunti btuskuni zamaan?》 = Where did you use to live? (to a woman)
+B: بعكّا. كنّا بنسبح كلّ يوم!《b-3akka. kunna bnisba7 kull yawm!》 = In Acre. We used to swim every day!
+A: وهلّأ؟《w-halla2?》 = And now?
+B: هلّأ ساكنة بالجبل. ما في بحر!《halla2 saakne bij-jabal. ma fee ba7ar!》 = Now I live in the mountains. There's no sea!
+@mistakes
+كان أروح كلّ يوم《kaan aroo7 kull yawm》 | كنت بروح كلّ يوم《kunt baroo7 kull yawm》 | Both parts: I.
+كنت رحت كلّ صيف《kunt ru7t kull Sayf》 | كنت بروح كلّ صيف《kunt baroo7 kull Sayf》 | Habit: present after **kunt**.
+مبارح كنت بروح عالسوق《mbaari7 kunt baroo7 3as-soo2》 (once) | مبارح رحت عالسوق《mbaari7 ru7t 3as-soo2》 | One event: simple past.
+@exercises
+F ___ بشرب شاي.《___ bashrab shaay.》 (I used to) | كنت《kunt》 | I.
+F هي ___ بتطبخ كلّ يوم.《hiyyi ___ btuTbu5 kull yawm.》 | كانت《kaanat》 | She.
+F لمّا كنّا ___《lamma kunna ___》 (little) | صغار《zghaar》 | Plural.
+M "I used to go": | رحت《ru7t》 / كنت بروح《kunt baroo7》 | 2 | Habit.
+M **زمان《zamaan》** means: | long ago / soon | 1 | Setting for memories.
+T We used to live in Acre. | كنّا بنسكن بعكّا.《kunna bnuskun ib-3akka.》 | Also **kunna saakneen**.
+T I didn't use to like fish. | ما كنت بحبّ السمك.《ma kunt ba7ibb is-samak.》 | **ma** + **kunt**.
+B بنلعب《bnil3ab》 / هون《hawn》 / يوم《yawm》 / كلّ《kull》 / كنّا《kunna》 | كنّا بنلعب هون كلّ يوم.《kunna bnil3ab hawn kull yawm.》 | "We used to play here every day."
+@summary
+- **kaan** (with person) + present (with person): used to.
+- Once: simple past.
+- **lamma kunt izgheer, zamaan, kull Sayf**.
+
+LESSON 42 | Past Continuous | Kān + ongoing-action expression or active participle where appropriate; compare past event versus ongoing background.
+@intro
+"I was sleeping when you called." The background was going on; the event breaks in.
+@rules
+## Was doing
+D slots كنت《kunt》:I was | عم باكل《3am baakul》:eating | لمّا《lamma》:when | اتّصلت《ttaSalt》:you called
+- **كنت عم باكل《kunt 3am baakul》**, or in the centre also **كنت باكل《kunt baakul》**, **كنت قاعد باكل《kunt 2aa3id baakul》**.
+## With states: participle
+- **كنت نايم《kunt naayim》** I was asleep, **كانت رايحة《kaanat raay7a》** she was on her way, **كنّا قاعدين《kunna 2aa3deen》** we were sitting.
+## The event
+- Simple past, with **لمّا《lamma》** when, or **وفجأة《w-faj2a》** and suddenly.
+## Two backgrounds
+- **هي كانت عم بتطبخ وأنا كنت عم بدرس《hiyyi kaanat 3am btuTbu5 w-ana kunt 3am badrus》**.
+## Was going to
+- **كنت رح أتّصل فيك《kunt ra7 attiSil feek》** I was going to call you.
+@tables
+T Background and event
+Background | Event
+كنت نايم《kunt naayim》 I was asleep | لمّا رنّ التلفون《lamma rann it-talafawn》 when the phone rang
+كنّا عم ناكل《kunna 3am naakul》 we were eating | لمّا إجا سامي《lamma aja saami》 when Sami came
+كانت رايحة《kaanat raay7a》 she was on her way | لمّا شفتها《lamma shuftha》 when I saw her
+@examples
+كنت نايم لمّا اتّصلت.《kunt naayim lamma ttaSalt.》 = I was asleep when you called. (a man, to a man)
+شو كنت عم بتعمل؟《shoo kunt 3am bti3mal?》 = What were you doing? (to a man)
+كنّا قاعدين بالجنينة.《kunna 2aa3deen bij-jnayne.》 = We were sitting in the garden.
+كانت عم بتشتّي.《kaanat 3am bitshatti.》 = It was raining.
+كنت رايح عالشغل لمّا شفته.《kunt raaye7 3ash-shughul lamma shufto.》 = I was going to work when I saw him. (a man)
+الأولاد كانو عم بيلعبو.《il-a^wlaad kaanu 3am byil3abu.》 = The children were playing.
+كنت رح أتّصل فيكي.《kunt ra7 attiSil feeki.》 = I was going to call you. (to a woman)
+كنت عم بمشي وفجأة وقعت.《kunt 3am bamshi w-faj2a w2i3t.》 = I was walking and suddenly I fell.
+مع مين كنتي عم بتحكي؟《ma3 meen kunti 3am bti7ki?》 = Who were you talking to? (to a woman)
+ما كنت عم بسمع.《ma kunt 3am basma3.》 = I wasn't listening.
+كان لابس قميص أزرق.《kaan laabis 2ameeS azra2.》 = He was wearing a blue shirt.
+كنّا عم نحكي عنّك!《kunna 3am ni7ki 3annak!》 = We were talking about you! (to a man)
+@transform
+> Now, then
+عم بطبخ.《3am baTbu5.》 = I'm cooking.
+كنت عم بطبخ.《kunt 3am baTbu5.》 = I was cooking.
+> Background, then event after event
+كنت عم بطبخ لمّا إجا سامي.《kunt 3am baTbu5 lamma aja saami.》 = I was cooking when Sami came.
+لمّا إجا، شربنا قهوة.《lamma aja, shribna 2ahwe.》 = When he came, we had coffee.
+@dialogue
+A: ليش ما ردّيت؟《laysh ma raddayt?》 = Why didn't you answer? (to a man)
+B: كنت عم بتحمّم!《kunt 3am bat7ammam!》 = I was having a shower!
+A: وبعدين؟《w-ba3dayn?》 = And then?
+B: كنت رح أتّصل، بس نسيت.《kunt ra7 attiSil, bas inseet.》 = I was going to call, but I forgot.
+@mistakes
+كان عم باكل《kaan 3am baakul》 for "I" | كنت عم باكل《kunt 3am baakul》 | Both parts: I.
+كنت عم بنام《kunt 3am banaam》 | كنت نايم《kunt naayim》 | State: participle.
+كنت عم باكل لمّا كان بييجي《kunt 3am baakul lamma kaan biji》 | كنت عم باكل لمّا إجا《kunt 3am baakul lamma aja》 | The event: simple past.
+@exercises
+F ___ نايم لمّا إجيت.《___ naayim lamma jeet.》 (I was) | كنت《kunt》 | Background.
+F كنّا عم ناكل لمّا ___ سامي.《kunna 3am naakul lamma ___ saami.》 (came) | إجا《aja》 | Event.
+F هي كانت راي___ عالبيت.《hiyyi kaanat raay___ 3al-bayt.》 | حة《7a》 | Feminine.
+M "I was going to call": | كنت رح أتّصل《kunt ra7 attiSil》 / كنت عم بتّصل《kunt 3am battiSil》 | 1 | An intention.
+M "I was asleep": | نمت《nimt》 / كنت نايم《kunt naayim》 | 2 | The other one is "I slept".
+T It was raining. | كانت عم بتشتّي.《kaanat 3am bitshatti.》 | "She was raining."
+T What were you doing? (to a woman) | شو كنتي عم بتعملي؟《shoo kunti 3am bti3mali?》 | Woman in both parts.
+B قاعدين《2aa3deen》 / وصلو《wiSlu》 / برّا《barra》 / كنّا《kunna》 / لمّا《lamma》 | كنّا قاعدين برّا لمّا وصلو.《kunna 2aa3deen barra lamma wiSlu.》 | "We were sitting outside when they arrived."
+@summary
+- **kaan** + **3am** + present: was doing. States: **kaan** + participle.
+- Event: **lamma** + simple past.
+- **kunt ra7** I was going to.
+
+LESSON 43 | Earlier Past and Experience | Kān + past when context supports earlier events, min ʾabl, already/ever expressions; no single obligatory English perfect equivalent.
+@intro
+"I had already eaten when he came." Arabic uses the simple past for most of this, and adds **كان《kaan》** when the order must be clear.
+@rules
+## Had done
+- **كان《kaan》** + past: **كنت أكلت《kunt akalt》** I had eaten.
+D slots كنّا《kunna》:we were | أكلنا《akalna》:we ate | لمّا إجا《lamma aja》:when he came
+- Also **كنت ماكل《kunt maakil》** with the participle.
+## Often not needed
+- **أكلت قبل ما يجي《akalt 2abl ma yiji》** I ate before he came.
+## Already
+- **خلص《5alaS》** done, **من زمان《min zamaan》** long ago: **خلص، أكلت《5alaS, akalt》** I've already eaten.
+## Ever, never
+- **زرت القدس من قبل؟《zurt il-2uds min 2abl?》** Have you been to Jerusalem before? **عمرك《3umrak》** ("your life"): **عمرك أكلت كنافة؟《3umrak akalt iknaafe?》** Have you ever eaten knafeh? **عمري ما《3umri ma》** I have never: **عمري ما شفت التلج《3umri ma shuft it-talj》**.
+## First time
+- **أوّل مرّة《awwal marra》**: **هاي أوّل مرّة بشوفه《haay awwal marra bashoofo》**.
+@tables
+T Experience
+Arabic | English
+عمرك رحت؟《3umrak ru7t?》 | Have you ever been?
+عمري ما رحت.《3umri ma ru7t.》 | I've never been.
+رحت مرّة.《ru7t marra.》 | I've been once.
+لسّا ما رحت.《lissa ma ru7t.》 | I haven't been yet.
+@examples
+كنت أكلت لمّا إجا.《kunt akalt lamma aja.》 = I had eaten when he came.
+عمرك زرت عكّا؟《3umrak zurt 3akka?》 = Have you ever visited Acre? (to a man)
+عمري ما أكلت سوشي.《3umri ma akalt sooshi.》 = I've never eaten sushi.
+الباص كان راح.《il-baaS kaan raa7.》 = The bus had left.
+زرتي فلسطين من قبل؟《zurti falasTeen min 2abl?》 = Have you been to Palestine before? (to a woman)
+خلص، دفعت.《5alaS, dafa3t.》 = It's done, I've already paid.
+هاي أوّل مرّة باكل كنافة.《haay awwal marra baakul iknaafe.》 = This is the first time I'm eating knafeh.
+شفته من قبل.《shufto min 2abl.》 = I've seen him before.
+كانو نامو لمّا وصلنا.《kaanu naamu lamma wSilna.》 = They had gone to sleep when we arrived.
+لسّا ما خلّصت.《lissa ma 5allaSt.》 = I haven't finished yet.
+أكلت قبل ما أطلع.《akalt 2abl ma aTla3.》 = I ate before I went out.
+كنت نسيت الموضوع.《kunt inseet il-mawDoo3.》 = I had forgotten about it.
+@transform
+> Order of events
+راح الباص. وصلنا.《raa7 il-baaS. wSilna.》 = The bus left. We arrived.
+لمّا وصلنا، كان الباص راح.《lamma wSilna, kaan il-baaS raa7.》 = When we arrived, the bus had left.
+> Ever, never, once
+عمرك رحت عالبترا؟《3umrak ru7t 3al-batra?》 = Have you ever been to Petra? (to a man)
+عمري ما رحت.《3umri ma ru7t.》 = I've never been.
+رحت مرّة.《ru7t marra.》 = I've been once.
+@dialogue
+A: عمرك أكلتي مسخّن؟《3umrik akalti msa55an?》 = Have you ever eaten musakhan? (to a woman)
+B: لأ، هاي أوّل مرّة.《la2, haay awwal marra.》 = No, this is the first time.
+A: وكيف؟《w-kayf?》 = And how is it?
+B: يالله، عمري ما أكلت إشي أطيب!《yalla, 3umri ma akalt ishi aTyab!》 = My goodness, I've never eaten anything better!
+@mistakes
+عمري أكلت سوشي《3umri akalt sooshi》 for "never" | عمري ما أكلت سوشي《3umri ma akalt sooshi》 | Never: with **ma**.
+عندي أكلت《3indi akalt》 for "I have eaten" | أكلت《akalt》 | No helping verb "have".
+كان أكلت《kaan akalt》 for "I had eaten" | كنت أكلت《kunt akalt》 | **kaan** shows the person.
+@exercises
+F عمري ___ رحت عالبترا.《3umri ___ ru7t 3al-batra.》 (never) | ما《ma》 | "My life not."
+F ___ أكلنا لمّا إجا.《___ akalna lamma aja.》 (we had) | كنّا《kunna》 | We.
+F شفته من ___.《shufto min ___.》 (before) | قبل《2abl》 | Before now.
+F هاي ___ مرّة.《haay ___ marra.》 (first) | أوّل《awwal》 | First.
+M "Have you ever...?" to a man begins: | عمرك《3umrak》 / عمري《3umri》 | 1 | Your life.
+M "I've already paid": | خلص، دفعت《5alaS, dafa3t》 / لسّا ما دفعت《lissa ma dafa3t》 | 1 | Done.
+T I haven't eaten yet. | لسّا ما أكلت.《lissa ma akalt.》 | Not yet.
+T I've seen him before. | شفته من قبل.《shufto min 2abl.》 | Simple past.
+B عمري《3umri》 / ما《ma》 / بحر《ba7ar》 / شفت《shuft》 / أحلى《a7la》 | عمري ما شفت بحر أحلى.《3umri ma shuft ba7ar a7la.》 | "I've never seen a more beautiful sea."
+@summary
+- Had done: **kaan** + past, only when needed.
+- Ever / never: **3umrak...? / 3umri ma**.
+- **min 2abl** before, **5alaS** already, **lissa ma** not yet, **awwal marra** first time.
+
+LESSON 44 | Future Plans | Raḥ + bare imperfect, biddi for intentions, future time expressions and context.
+@intro
+The future is one small word, **رح《ra7》**, and the bare verb: **رح أروح《ra7 aroo7》** I'll go.
+@rules
+## Will
+D slots رح《ra7》:will | أشوفه《ashoofo》:see him, I
+- **ra7** never changes; the verb has no **b-**: **رح تروحي《ra7 troo7i》**, **رح يروحو《ra7 yroo7u》**. Also **راح《raa7》** and a short **ح《7a》** joined to the verb: **حأروح《7a-roo7》**.
+## Will be
+- **رح يكون《ra7 yikoon》**, she **رح تكون《ra7 itkoon》**: **رح يكون سهل《ra7 yikoon sahil》**. There will be: **رح يكون في《ra7 yikoon fee》**. I'll have: **رح يكون عندي《ra7 yikoon 3indi》**.
+## Plans with the present
+- **بكرا بروح《bukra baroo7》** I'm going tomorrow: natural with a time word.
+## Intention
+- **بدّي أروح《biddi aroo7》** I want to, I'm going to.
+## Future words
+- **بكرا《bukra》**, **بعد بكرا《ba3d bukra》**, **الأسبوع الجاي《il-usboo3 ij-jaay》**, **السنة الجاية《is-sane j-jaaye》**, **بعدين《ba3dayn》**, **قريبا《2areeban》** soon.
+@tables
+T Will go, will be
+Person | go | be
+I | رح أروح《ra7 aroo7》 | رح أكون《ra7 akoon》
+you (man), she | رح تروح《ra7 itroo7》 | رح تكون《ra7 itkoon》
+you (woman) | رح تروحي《ra7 itroo7i》 | رح تكوني《ra7 itkooni》
+he | رح يروح《ra7 yroo7》 | رح يكون《ra7 yikoon》
+we | رح نروح《ra7 inroo7》 | رح نكون《ra7 inkoon》
+they | رح يروحو《ra7 yroo7u》 | رح يكونو《ra7 yikoonu》
+@examples
+رح أشوفه.《ra7 ashoofo.》 = I will see him.
+رح أروح عالدكتور بكرا.《ra7 aroo7 3ad-daktawr bukra.》 = I'll go to the doctor tomorrow.
+شو رح تعملي؟《shoo ra7 ti3mali?》 = What will you do? (to a woman)
+رح نتأخّر!《ra7 nit2a55ar!》 = We're going to be late!
+رح تشتّي اليوم.《ra7 itshatti l-yawm.》 = It's going to rain today.
+رح يكون في أكل كتير.《ra7 yikoon fee akil ikteer.》 = There will be a lot of food.
+إيمتى رح توصلو؟《aymta ra7 tooSalu?》 = When will you arrive? (to several)
+السنة الجاية رح نتجوّز.《is-sane j-jaaye ra7 nitjawwaz.》 = We're getting married next year.
+رح أتّصل فيك بعدين.《ra7 attiSil feek ba3dayn.》 = I'll call you later. (to a man)
+بكرا عندي امتحان.《bukra 3indi mti7aan.》 = I have an exam tomorrow.
+رح أكون بالبيت عالخمسة.《ra7 akoon bil-bayt 3al-5amse.》 = I'll be at home at five.
+رح يعجبك!《ra7 yi3ijbak!》 = You'll like it! (to a man)
+@transform
+> Past, present, future
+شفته.《shufto.》 = I saw him.
+بشوفه.《bshoofo.》 = I see him.
+رح أشوفه.《ra7 ashoofo.》 = I will see him.
+> Is, will be
+الطقس حلو.《iT-Ta2is 7ilu.》 = The weather is nice.
+الطقس رح يكون حلو.《iT-Ta2is ra7 yikoon 7ilu.》 = The weather will be nice.
+@dialogue
+A: شو رح تعمل بالعطلة؟《shoo ra7 ti3mal bil-3uTle?》 = What will you do in the holidays? (to a man)
+B: رح أسافر عالأردن.《ra7 asaafir 3al-urdun.》 = I'll travel to Jordan.
+A: لحالك؟《la-7aalak?》 = Alone?
+B: لأ، رح يجي أخوي معي.《la2, ra7 yiji a5ooy ma3i.》 = No, my brother will come with me.
+@mistakes
+رح بروح《ra7 baroo7》 | رح أروح《ra7 aroo7》 | No **b-** after **ra7**.
+الطقس رح حلو《iT-Ta2is ra7 7ilu》 | الطقس رح يكون حلو《iT-Ta2is ra7 yikoon 7ilu》 | In the future "be" is needed.
+رحت أروح《ru7t aroo7》 | رح أروح《ra7 aroo7》 | **ra7** has no persons.
+@exercises
+F ___ أتّصل فيك.《___ attiSil feek.》 (will) | رح《ra7》 | Future.
+F الأكل رح ___ طيّب.《il-akil ra7 ___ Tayyib.》 (be) | يكون《yikoon》 | He.
+F هم رح ي___و.《humme ra7 y___u.》 (go) | روح《roo7》 | Bare form.
+M After **رح《ra7》** the verb is: | with b- / bare | 2 | Like after **biddi**.
+M Which is also a natural way to talk about tomorrow? | بكرا رحت《bukra ru7t》 / بكرا بروح《bukra baroo7》 | 2 | b-present for plans.
+T I will see him. | رح أشوفه.《ra7 ashoofo.》 | One of the model sentences.
+T It's going to rain. | رح تشتّي.《ra7 itshatti.》 | "She".
+B أتعلّم《at3allam》 / أسوق《asoo2》 / الجاية《j-jaaye》 / رح《ra7》 / السنة《is-sane》 | السنة الجاية رح أتعلّم أسوق.《is-sane j-jaaye ra7 at3allam asoo2.》 | "Next year I'll learn to drive."
+@summary
+- **ra7** + bare verb. **ra7 yikoon** will be.
+- Plans also with the b-present + time word.
+- **ij-jaay / ij-jaaye** next.
+
+LESSON 45 | Future Negation and Uncertainty | Mā raḥ, mumkin, yimkin, ʾakīd and common future possibilities.
+@intro
+Won't, maybe, probably, surely. And of course **إن شاء الله《inshaalla》**.
+@rules
+## Won't
+- **ما رح《ma ra7》** or **مش رح《mish ra7》** + bare verb: **ما رح أروح《ma ra7 aroo7》**.
+## Maybe
+- **يمكن《yimkin》** maybe: any verb form can follow: **يمكن رح يجي《yimkin ra7 yiji》**, **يمكن يجي《yimkin yiji》**.
+- **ممكن《mumkin》** possible: **ممكن تشتّي《mumkin itshatti》** it may rain.
+## Sure, probably
+- **أكيد《akeed》** certainly, **غالبا《ghaaliban》** probably, **عالأغلب《3al-aghlab》** most likely.
+## I think, I don't think
+- **بفكّر《bafakkir》**, **بظنّ《baZunn》** I think: **ما بظنّ يجي《ma baZunn yiji》** I don't think he'll come.
+## If God wills
+- **إن شاء الله《inshaalla》** with every plan: "hopefully". From a parent it can also be a gentle "we'll see".
+@tables
+T How sure?
+Arabic | English
+أكيد رح يجي《akeed ra7 yiji》 | he'll certainly come
+غالبا رح يجي《ghaaliban ra7 yiji》 | he'll probably come
+يمكن يجي《yimkin yiji》 | maybe he'll come
+ما بظنّ يجي《ma baZunn yiji》 | I don't think he'll come
+أكيد ما رح يجي《akeed ma ra7 yiji》 | he certainly won't come
+@examples
+ما رح أروح.《ma ra7 aroo7.》 = I won't go.
+مش رح أنسى.《mish ra7 ansa.》 = I won't forget.
+يمكن تشتّي بكرا.《yimkin itshatti bukra.》 = Maybe it'll rain tomorrow.
+أكيد رح ينجح.《akeed ra7 yinja7.》 = He'll certainly pass.
+يمكن آه، يمكن لأ.《yimkin aah, yimkin la2.》 = Maybe yes, maybe no.
+بشوفك بكرا، إن شاء الله.《bashoofak bukra, inshaalla.》 = See you tomorrow, hopefully. (to a man)
+ما بظنّ في محلّ.《ma baZunn fee ma7all.》 = I don't think there's room.
+غالبا رح نضلّ بالبيت.《ghaaliban ra7 inDall bil-bayt.》 = We'll probably stay at home.
+ممكن أتأخّر شوي.《mumkin at2a55ar ishway.》 = I may be a bit late.
+ما رح يصير إشي.《ma ra7 iSeer ishi.》 = Nothing will happen.
+مش أكيد.《mish akeed.》 = It isn't certain.
+رح تيجي ولّا لأ؟《ra7 tiji walla la2?》 = Are you coming or not? (to a man)
+@transform
+> Will, won't, maybe
+رح يجي.《ra7 yiji.》 = He'll come.
+ما رح يجي.《ma ra7 yiji.》 = He won't come.
+يمكن يجي.《yimkin yiji.》 = Maybe he'll come.
+> Certain and less certain
+أكيد في باص.《akeed fee baaS.》 = There's certainly a bus.
+يمكن في باص.《yimkin fee baaS.》 = Maybe there's a bus.
+@dialogue
+A: رح تيجي عالحفلة؟《ra7 tiji 3al-7afle?》 = Will you come to the party? (to a woman)
+B: يمكن. عندي شغل كتير.《yimkin. 3indi shughul ikteer.》 = Maybe. I have a lot of work.
+A: يعني لأ!《ya3ni la2!》 = So that's a no!
+B: لأ والله، إن شاء الله باجي!《la2 walla, inshaalla baaji!》 = No, really, I hope I can come!
+@mistakes
+رح ما أروح《ra7 ma aroo7》 | ما رح أروح《ma ra7 aroo7》 | **ma** before **ra7**.
+بيمكن يجي《biyimkin yiji》 | يمكن يجي《yimkin yiji》 | No **b-**.
+إن شاء الله مبارح《inshaalla mbaari7》 | الحمد لله《il-7amdilla》 | **inshaalla** is for the future, **il-7amdilla** for what went well.
+@exercises
+F ___ رح أنسى.《___ ra7 ansa.》 (won't) | ما《ma》 | Or **mish**.
+F ___ تشتّي بكرا.《___ itshatti bukra.》 (maybe) | يمكن《yimkin》 | Maybe.
+F ___ رح ينجح!《___ ra7 yinja7!》 (certainly) | أكيد《akeed》 | Sure.
+M The surest one: | غالبا《ghaaliban》 / أكيد《akeed》 / يمكن《yimkin》 | 2 | Certainly.
+M "I don't think he'll come": | ما بظنّ يجي《ma baZunn yiji》 / بظنّ يجي《baZunn yiji》 | 1 | **ma** with "think".
+T I won't go. | ما رح أروح.《ma ra7 aroo7.》 | Or **mish ra7 aroo7**.
+T Maybe tomorrow. | يمكن بكرا.《yimkin bukra.》 | Simple.
+B غالبا《ghaaliban》 / رح《ra7》 / ما《ma》 / نروح《inroo7》 / عالبحر《3al-ba7ar》 | غالبا ما رح نروح عالبحر.《ghaaliban ma ra7 inroo7 3al-ba7ar.》 | "We probably won't go to the sea."
+@summary
+- Won't: **ma ra7** or **mish ra7**.
+- **yimkin, mumkin, ghaaliban, akeed; (ma) baZunn**.
+- **inshaalla** for the future.
+
+LESSON 46 | Imperatives – Affirmative | Second-person masculine, feminine and plural commands; vowel changes and common irregulars such as taʿāl and rūḥ.
+@intro
+Commands and friendly invitations: **اقعد!《u23ud!》** Sit down! Three forms: to a man, to a woman, to several.
+@rules
+## From the present
+- "You" without the prefix: **تشرب《tishrab》**: **اشرب!《ishrab!》**. If two consonants begin the word, add a helping vowel: i-, or u- before o/u: **اكتب!《uktub!》**.
+- Woman **-i**: **اشربي!《ishrabi!》**; several **-u**: **اشربو!《ishrabu!》**.
+## Long vowel verbs
+- **روح! روحي! روحو!《roo7! roo7i! roo7u!》** go, **شوف!《shoof!》** look, **جيب!《jeeb!》** bring, **نام!《naam!》** sleep, **قول!《2ool!》** say.
+## Irregular
+- **تعال! تعالي! تعالو!《ta3aal! ta3aali! ta3aalu!》** come! **كول! كلي! كلو!《kool! kuli! kulu!》** eat! **خد! خدي! خدو!《5ud! 5udi! 5udu!》** take! **هات! هاتي!《haat! haati!》** give me, hand me!
+## Weak at the end
+- **احكي!《i7ki!》** speak, to a man and to a woman; **استنّى!《stanna!》** wait!, woman **استنّي!《stanni!》**.
+## Softer
+- With **لو سمحت《law sama7t》**, **شوي《shway》**, **يا《ya》** + name.
+@tables
+T To a man, to a woman, to several
+English | Man | Woman | Several
+drink | اشرب《ishrab》 | اشربي《ishrabi》 | اشربو《ishrabu》
+write | اكتب《uktub》 | اكتبي《uktubi》 | اكتبو《uktubu》
+go | روح《roo7》 | روحي《roo7i》 | روحو《roo7u》
+come | تعال《ta3aal》 | تعالي《ta3aali》 | تعالو《ta3aalu》
+eat | كول《kool》 | كلي《kuli》 | كلو《kulu》
+take | خد《5ud》 | خدي《5udi》 | خدو《5udu》
+@examples
+تعال هون!《ta3aal hawn!》 = Come here! (to a man)
+اقعدي، ارتاحي!《u23udi, irtaa7i!》 = Sit down, relax! (to a woman)
+كلو، كلو!《kulu, kulu!》 = Eat, eat! (to several)
+روح دغري.《roo7 dughri.》 = Go straight on. (to a man)
+لفّ عاليمين.《liff 3al-yameen.》 = Turn right. (to a man)
+استنّى شوي.《stanna shway.》 = Wait a moment. (to a man)
+احكيلي!《i7keeli!》 = Tell me!
+خدي هاي.《5udi haay.》 = Take this. (to a woman)
+افتح الباب، لو سمحت.《ifta7 il-baab, law sama7t.》 = Open the door, please. (to a man)
+جيبي المي!《jeebi l-mayy!》 = Bring the water! (to a woman)
+شوف هالسيّارة!《shoof has-sayyaara!》 = Look at that car! (to a man)
+سكّري الشبّاك.《sakkri sh-shubbaak.》 = Close the window. (to a woman)
+@transform
+> From "you" to a command
+بتشرب مي.《btishrab mayy.》 = You drink water. (to a man)
+اشرب مي!《ishrab mayy!》 = Drink water!
+> Man, woman, several
+خد القهوة.《5ud il-2ahwe.》 = Take the coffee. (to a man)
+خدي القهوة.《5udi l-2ahwe.》 = Take the coffee. (to a woman)
+خدو القهوة.《5udu l-2ahwe.》 = Take the coffee. (to several)
+@dialogue
+A: أهلا وسهلا! فوتي، اقعدي!《ahlan w-sahlan! footi, u23udi!》 = Welcome! Come in, sit down! (to a woman)
+B: شكرا كتير.《shukran ikteer.》 = Thank you very much.
+A: خدي كعكة. كلي!《5udi ka3ke. kuli!》 = Have a biscuit. Eat!
+B: يسلمو إيديك!《yislamu eedayki!》 = Bless your hands!
+@mistakes
+تعالي《ta3aali》 to a man | تعال《ta3aal》 | **-i** only to a woman.
+إجي هون!《iji hawn!》 | تعال هون!《ta3aal hawn!》 | "Come" has a special command.
+بتشرب!《btishrab!》 | اشرب!《ishrab!》 | No prefix in a command.
+@exercises
+F ___ هون!《___ hawn!》 (come, to a woman) | تعالي《ta3aali》 | Irregular.
+F اكتب___!《uktub___!》 (to several) | و《u》 | **-u**.
+F ___ دغري.《___ dughri.》 (go, to a man) | روح《roo7》 | Long vowel.
+M To a man: "Eat!" | كول!《kool!》 / كلي!《kuli!》 | 1 | The other one is to a woman.
+M **هات المي!《haat il-mayy!》** means: | Take the water! / Give me the water! | 2 | **haat** hand me.
+T Wait a moment. (to a woman) | استنّي شوي.《stanni shway.》 | Weak ending.
+T Open the door, please. (to a man) | افتح الباب، لو سمحت.《ifta7 il-baab, law sama7t.》 | Helping vowel.
+B اشربي《shrabi》 / تعالي《ta3aali》 / قهوة《2ahwe》 / معنا《ma3na》 | تعالي اشربي قهوة معنا.《ta3aali shrabi 2ahwe ma3na.》 | "Come and have coffee with us." (to a woman)
+@summary
+- "You" minus the prefix; woman **-i**, several **-u**.
+- **roo7, shoof, jeeb; ta3aal, kool, 5ud, haat**.
+- Soften with **law sama7t**.
+
+LESSON 47 | Negative Commands | Mā + appropriate second-person imperfect, lā in relevant usage and common mā…sh regional variants; register and tone.
+@intro
+Don't! Put **ما《ma》** or **لا《la》** before the bare "you" form. In the centre and south, **-sh** at the end.
+@rules
+## Formation
+D slots ما《ma》:not | تنسى《tinsa》:you forget
+- **ما تنسى!《ma tinsa!》** or **لا تنسى!《la tinsa!》** Don't forget! Woman **ما تنسي!《ma tinsi!》**, several **ما تنسو!《ma tinsu!》**.
+## With -sh
+- **ما تنساش!《ma tinsaash!》**, **تنساش!《tinsaash!》**; **ما تروحش!《ma troo7ish!》**, **تخافش!《t5aafish!》** Don't be afraid!
+## Not the command form
+- Never **ma** + command: not "ma + roo7" but **ما تروح《ma troo7》**.
+## Tone
+- **la** is common in the north and a little stronger. Soften with **يا《ya》** + name, **بترجّاك《batrajjaak》** (I beg you).
+## Set phrases
+- **ولا يهمّك!《wala yhimmak!》** Don't worry about it! **ما تآخذني《ma t2aa5izni》** Excuse me.
+@tables
+T Do and don't
+Do | Don't | With -sh
+روح《roo7》 | ما تروح《ma troo7》 | ما تروحش《ma troo7ish》
+احكي《i7ki》 | ما تحكي《ma ti7ki》 | ما تحكيش《ma ti7keesh》
+خد《5ud》 | ما تاخد《ma taa5ud》 | ما تاخدش《ma taa5udsh》
+تعال《ta3aal》 | ما تيجي《ma tiji》 | ما تيجيش《ma tijeesh》
+@examples
+ما تنسى!《ma tinsa!》 = Don't forget! (to a man)
+ما تخافي.《ma t5aafi.》 = Don't be afraid. (to a woman)
+لا تروح!《la troo7!》 = Don't go! (to a man)
+تقلقش!《ti2la2ish!》 = Don't worry! (to a man; centre, south)
+ما تحكو بالدرس!《ma ti7ku bid-dars!》 = Don't talk in the lesson! (to several)
+ما تنسي تاخدي المفتاح.《ma tinsi taa5di l-mufta7.》 = Don't forget to take the key. (to a woman)
+ولا يهمّك!《wala yhimmak!》 = Don't worry about it! (to a man)
+ما تتأخّرو!《ma tit2a55aru!》 = Don't be late! (to several)
+ما تدفع! أنا بدفع.《ma tidfa3! ana badfa3.》 = Don't pay! I'm paying. (to a man)
+ما تزعلي منّي.《ma tiz3ali minni.》 = Don't be angry with me. (to a woman)
+لا تفتح الشبّاك، برد!《la tifta7 ish-shubbaak, bard!》 = Don't open the window, it's cold! (to a man)
+ما تعمل هيك!《ma ti3mal hayk!》 = Don't do that! (to a man)
+@transform
+> Do, don't
+افتح الباب!《ifta7 il-baab!》 = Open the door! (to a man)
+ما تفتح الباب!《ma tifta7 il-baab!》 = Don't open the door!
+> Man, woman, several
+ما تخاف!《ma t5aaf!》 = Don't be afraid! (to a man)
+ما تخافي!《ma t5aafi!》 = Don't be afraid! (to a woman)
+ما تخافو!《ma t5aafu!》 = Don't be afraid! (to several)
+@dialogue
+A: يلّا، باي! ما تتأخّري!《yalla, baay! ma tit2a55ari!》 = Right, bye! Don't be late! (to a woman)
+B: ما تخافي، ماما.《ma t5aafi, maama.》 = Don't worry, Mum.
+A: وما تنسي تتّصلي!《w-ma tinsi tittiSli!》 = And don't forget to call!
+B: طيّب، طيّب! ما رح أنسى.《Tayyib, Tayyib! ma ra7 ansa.》 = Okay, okay! I won't forget.
+@mistakes
+ما روح!《ma roo7!》 | ما تروح!《ma troo7!》 | After **ma** the "you" form.
+ما بتنسى!《ma btinsa!》 for a command | ما تنسى!《ma tinsa!》 | With **b-** it means "you don't forget".
+ما تنسى《ma tinsa》 to a woman | ما تنسي《ma tinsi》 | **-i**.
+@exercises
+F ما ت___!《ma t___!》 (go, to a man) | روح《roo7》 | Bare form.
+F ما تنس___ المفتاح!《ma tins___ l-mufta7!》 (to a woman) | ي《i》 | Woman.
+F ___ يهمّك!《___ yhimmak!》 (don't worry about it) | ولا《wala》 | Set phrase.
+M "Don't talk!" to several: | ما احكو!《ma i7ku!》 / ما تحكو!《ma ti7ku!》 | 2 | With **t-**.
+M **تخافش!《t5aafish!》** means: | Are you afraid? / Don't be afraid! | 2 | **-sh** alone.
+T Don't forget! (to a man) | ما تنسى!《ma tinsa!》 | Or **la tinsa**.
+T Don't be late! (to several) | ما تتأخّرو!《ma tit2a55aru!》 | **-u**.
+B معك《ma3ak》 / تجيب《tjeeb》 / خبز《5ubz》 / ما《ma》 / تنسى《tinsa》 | ما تنسى تجيب خبز معك.《ma tinsa tjeeb 5ubz ma3ak.》 | "Don't forget to bring bread with you." (to a man)
+@summary
+- **ma** or **la** + **t-** form: **ma troo7, ma troo7i, ma troo7u**.
+- With **-sh**: **ma troo7ish**.
+- **wala yhimmak** never mind.
+
+LESSON 48 | Requests, Offers and Suggestions | Law samaḥt, mumkin, btiʾdar, khallīna, yalla, tfaḍḍal/tfaḍḍali and natural responses.
+@intro
+How to ask nicely, offer coffee, and accept only at the third offer: the polite side of Palestinian life.
+@rules
+## Asking
+- **ممكن《mumkin》** + bare verb: **ممكن تساعدني؟《mumkin tsaa3idni?》**. **بتقدر《bti2dar》** can you. **لو سمحت《law sama7t》**, **من فضلك《min faDlak》** please; **بليز《bleez》** among the young.
+- Very polite: **إذا ممكن《iza mumkin》** if possible.
+## Offering
+- **تفضّل، تفضّلي، تفضّلو《tfaDDal, tfaDDali, tfaDDalu》**. **بتشرب إشي؟《btishrab ishi?》** Will you drink something?
+## Suggesting
+- **يلّا《yalla》** let's go, come on; **خلّينا《5alleena》** let's, "leave us": **خلّينا نروح《5alleena nroo7》**. **شو رأيك؟《shoo ra2yak?》** What do you think?
+## Answering
+- Yes: **أكيد《akeed》**, **من عيوني《min 3yooni》** ("from my eyes": gladly), **ولو!《wa-law!》** of course, don't mention it.
+- No, thanks: **لا شكرا《la shukran》**, **يسلمو، شبعت《yislamu, shbi3t》** Thanks, I'm full. The host will insist; a polite guest refuses once or twice.
+## Letting
+- **خلّيني أشوف《5alleeni ashoof》** let me see.
+@tables
+T Request, offer, suggestion
+Arabic | English
+ممكن المي؟《mumkin il-mayy?》 | Could I have the water?
+بدّك مساعدة؟《biddik musaa3ade?》 | Do you need help? (to a woman)
+خلّينا ناكل《5alleena naakul》 | let's eat
+شو رأيك نروح؟《shoo ra2yak inroo7?》 | How about going? (to a man)
+@examples
+ممكن تساعديني، لو سمحتي؟《mumkin tsaa3deeni, law sama7ti?》 = Could you help me, please? (to a woman)
+تفضّلو، الأكل جاهز!《tfaDDalu, il-akil jaahiz!》 = Come and eat, the food is ready! (to several)
+يلّا نروح!《yalla nroo7!》 = Let's go!
+خلّينا نقعد برّا.《5alleena nu23ud barra.》 = Let's sit outside.
+شو رأيك نشرب قهوة؟《shoo ra2yik nishrab 2ahwe?》 = How about having a coffee? (to a woman)
+من عيوني!《min 3yooni!》 = With pleasure!
+بتقدر تحكي عالمهل؟《bti2dar ti7ki 3al-mahl?》 = Can you speak slowly? (to a man)
+بدّك أجيبلك مي؟《biddak ajeeblak mayy?》 = Shall I bring you some water? (to a man)
+لا شكرا، شبعت.《la shukran, shbi3t.》 = No thank you, I'm full.
+خلّيني أشوف.《5alleeni ashoof.》 = Let me see.
+من فضلك، وين المحطّة؟《min faDlak, wayn il-ma7aTTa?》 = Excuse me, where's the station? (to a man)
+ولو! أهلا وسهلا!《wa-law! ahlan w-sahlan!》 = Not at all! You're welcome!
+@transform
+> Order, request, very polite
+سكّر الباب.《sakkir il-baab.》 = Close the door. (to a man)
+ممكن تسكّر الباب؟《mumkin itsakkir il-baab?》 = Could you close the door?
+ممكن تسكّر الباب، لو سمحت؟《mumkin itsakkir il-baab, law sama7t?》 = Could you close the door, please?
+> We go, let's go
+منروح عالبحر.《minroo7 3al-ba7ar.》 = We're going to the sea.
+يلّا نروح عالبحر!《yalla nroo7 3al-ba7ar!》 = Let's go to the sea!
+@dialogue
+A: تفضّل، اشرب شاي!《tfaDDal, ishrab shaay!》 = Please, have some tea! (to a man)
+B: لا شكرا، ما بدّي أتعّبك.《la shukran, ma biddi atta3bik.》 = No thank you, I don't want to trouble you.
+A: ولو! كاسة وحدة بسّ!《wa-law! kaase wa7de bass!》 = Not at all! Just one glass!
+B: طيّب، يسلمو إيديكي.《Tayyib, yislamu eedayki.》 = All right, bless your hands.
+@mistakes
+بدّي مي!《biddi mayy!》 to a stranger | ممكن مي، لو سمحت؟《mumkin mayy, law sama7t?》 | **biddi** alone may sound direct.
+خلّينا منروح《5alleena minroo7》 | خلّينا نروح《5alleena nroo7》 | Bare verb.
+تفضّل《tfaDDal》 to a woman | تفضّلي《tfaDDali》 | Three forms.
+@exercises
+F ___ تساعدني؟《___ tsaa3idni?》 (could you) | ممكن《mumkin》 | Request.
+F ___نا ناكل!《___na naakul!》 (let's) | خلّي《5allee》 | Leave us.
+F شو ___ نروح؟《shoo ___ nroo7?》 (your opinion, to a man) | رأيك《ra2yak》 | How about.
+M Somebody asks for help. You say gladly: | من عيوني!《min 3yooni!》 / لا شكرا《la shukran》 | 1 | From my eyes.
+M A host offers more food; you're full: | تفضّل《tfaDDal》 / يسلمو، شبعت《yislamu, shbi3t》 | 2 | Thanks and a reason.
+T Let's go! | يلّا نروح!《yalla nroo7!》 | **yalla** + bare verb.
+T Could you help me? (to a man) | ممكن تساعدني؟《mumkin tsaa3idni?》 | **mumkin**.
+B شو《shoo》 / نشرب《nishrab》 / رأيك《ra2yak》 / قهوة《2ahwe》 / سوا《sawa》 | شو رأيك نشرب قهوة سوا؟《shoo ra2yak nishrab 2ahwe sawa?》 | "How about having a coffee together?" (to a man)
+@summary
+- **mumkin, bti2dar, law sama7t, min faDlak**.
+- **tfaDDal(i/u); yalla, 5alleena; shoo ra2yak**.
+- **min 3yooni, wa-law, yislamu**.

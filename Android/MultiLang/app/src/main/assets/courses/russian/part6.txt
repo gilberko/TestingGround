@@ -1,0 +1,1023 @@
+PART 6 | Conditions, Wishes, Passive and Advanced Grammar | Upper intermediate
+
+LESSON 60 | Real Conditions | Если with indicative, present/future and commands.
+@intro
+A real condition may well come true: **Е́сли бу́дет дождь, мы оста́немся до́ма** (If it rains, we'll stay at home). Unlike English, Russian uses the future in both parts.
+@rules
+## Pattern
+D slots Если:if | будет дождь:future | мы останемся:future, present or command
+## Future
+- **Если ты придёшь, я пригото́влю ужин.** Never the present for a future event.
+## General truth
+- Present + present: **Если я пью кофе ве́чером, я пло́хо сплю.**
+## Commands
+- **Если уви́дишь Анну, передай привет!**
+## То
+- **то** (then) may open the second part: **Если хочешь, то пойдём.**
+## With an infinitive
+- "If one...": **Если хорошо подумать, ...** (If you think about it).
+## Whether is ли
+- **Я не знаю, придёт ли он** (whether he'll come), not **если**.
+## Unless, otherwise
+- **если не**; **ина́че, а то**: **Быстрее, а то опоздаем!**
+@tables
+T Real conditions
+If-part | Result | English
+Если захочешь, | позвони. | If you want to, call.
+Если будет время, | я зайду. | If I have time, I'll drop in.
+Если он дома, | он ответит. | If he's at home, he'll answer.
+Если нагреть лёд, | он тает. | If you heat ice, it melts.
+@examples
+Если будет дождь, мы останемся дома. = If it rains, we'll stay at home.
+Если хочешь, пойдём в кино. = If you like, let's go to the cinema.
+Если ты поможешь, мы закончим быстро. = If you help, we'll finish quickly.
+Если увидишь Анну, передай ей привет. = If you see Anna, say hello to her.
+Я куплю билеты, если они есть. = I'll buy tickets if there are any.
+Если не поспешим, опоздаем. = If we don't hurry, we'll be late.
+Если болит голова, выпей воды. = If you have a headache, drink some water.
+Если я пью кофе вечером, я не сплю. = If I drink coffee in the evening, I don't sleep.
+Если будут вопросы, звоните. = If you have any questions, phone. (formal)
+Я не знаю, дома ли он. = I don't know if he's at home.
+Одевайся теплее, а то замёрзнешь! = Dress warmly or you'll freeze!
+Что ты сделаешь, если поезд опоздает? = What will you do if the train is late?
+@transform
+> Two sentences to a condition
+Может быть, будет солнце. Мы пойдём на пляж. = Maybe it'll be sunny. We'll go to the beach.
+Если будет солнце, мы пойдём на пляж. = If it's sunny, we'll go to the beach.
+> Always and this time
+Если идёт снег, дети рады. = If it snows, the children are happy.
+Если завтра пойдёт снег, дети будут рады. = If it snows tomorrow, the children will be happy.
+> If and whether
+Если он придёт, я скажу. = If he comes, I'll tell you.
+Я не знаю, придёт ли он. = I don't know if he'll come.
+@dialogue
+A: Если завтра будет тепло, поедем на озеро? = If it's warm tomorrow, shall we go to the lake?
+B: Поедем! А если нет? = Let's! And if it isn't?
+A: Тогда пойдём в кино. = Then we'll go to the cinema.
+B: Договорились. = Agreed.
+@mistakes
+Если завтра дождь идёт, я останусь. | Если завтра пойдёт дождь, я останусь. | Future event: future tense.
+Я не знаю, если он придёт. | Я не знаю, придёт ли он. | "Whether": **ли**.
+Если хочешь пойдём. | Если хочешь, пойдём. | Comma.
+@exercises
+F Если завтра ___ (быть) солнце, пойдём гулять. | будет | Future.
+F Если ты ___ (прийти), я буду рад. | придёшь | Perfective future.
+F ___ увидишь его, скажи мне. | Если | Condition.
+F Быстрее, а ___ опоздаем! | то | "Or else."
+F Я не знаю, работает ___ банк. | ли | "Whether."
+M "If I have time, I'll help": | Если у меня есть время, я помогу завтра / Если у меня будет время, я помогу / Если у меня было время, я помогу | 2 | Future in both parts.
+T If you like, let's go to the park. (informal) | Если хочешь, пойдём в парк. | **хочешь** present: wish now.
+T I don't know if she's at home. | Я не знаю, дома ли она. | **ли** after the asked word.
+B будет / дома / дождь / если / останемся / мы | Если будет дождь, мы останемся дома. | "If it rains, we'll stay at home."
+@summary
+- **если** + future, future for a future event.
+- Present + present for general truths.
+- **то** may open the result; **а то** or else.
+- "Whether": **ли**.
+
+LESSON 61 | Conditional Mood | Бы + past-form verb; person/gender agreement remains on the past form.
+@intro
+One tiny word makes "would": **бы** + the past form. **Я бы пошёл** can mean "I would go" or "I would have gone"; the context decides.
+@rules
+## Formation
+D slots Я:who | бы:would | пошёл:past form, by gender | с тобо́й:rest
+- A woman: **я бы пошла́**. Plural: **мы бы пошли́**.
+## Position
+- Second in the clause or after the verb: **Я бы вы́пил чаю. Вы́пил бы чаю.** Short form after a vowel in speech: **б**.
+## No tenses
+- Neither present nor future with **бы**, and no **был бы** as a helper; **был бы** is only "would be": **Было бы хорошо́.**
+## Uses
+- Wish: **Я бы хоте́л / хоте́ла...** (I'd like). Advice: **Тебе бы отдохну́ть. Я бы на твоём ме́сте не спо́рил** (In your place I wouldn't argue). Polite request: **Вы не могли́ бы...?**
+## With an infinitive
+- **Поспа́ть бы!** (If only I could sleep!)
+## With question words + ни
+- **кто бы ни, что бы ни, где бы ни**: whoever, whatever, wherever: **Что бы он ни сказа́л...**
+@tables
+T With бы
+Person | Form | English
+я (a man) | я бы поехал | I would go
+я (a woman) | я бы поехала | I would go
+он | он бы поехал | he would go
+оно | было бы хорошо | it would be good
+мы, вы, они | они бы поехали | they would go
+@examples
+Я бы хотел заказать столик. = I'd like to book a table. (a man)
+Я бы хотела чаю. = I'd like some tea. (a woman)
+Было бы здорово! = That would be great!
+Я бы на твоём месте позвонил. = In your place I'd phone. (a man)
+Вы не могли бы повторить? = Could you repeat that? (formal)
+Мы бы с радостью пришли. = We'd gladly come.
+Она бы никогда так не сказала. = She would never say that.
+Что бы ты сделал? = What would you do? (to a man)
+Тебе бы поспать. = You should get some sleep.
+Я бы съел что-нибудь. = I could eat something. (a man)
+Что бы он ни делал, ему скучно. = Whatever he does, he's bored.
+Кто бы мог подумать! = Who would have thought it!
+@transform
+> Will and would
+Я куплю этот дом. = I'll buy this house.
+Я бы купил этот дом. = I'd buy this house. (a man)
+> Direct and polite
+Я хочу кофе. = I want coffee.
+Я бы хотел кофе. = I'd like a coffee. (a man)
+> He, she, they
+Он бы помог. = He would help.
+Она бы помогла. = She would help.
+Они бы помогли. = They would help.
+@dialogue
+A: Что бы вы хотели заказать? = What would you like to order?
+B: Я бы попробовала рыбу. = I'd try the fish.
+A: А я бы взял суп. = And I'd have the soup.
+B: И было бы неплохо выпить вина! = And it would be nice to have some wine!
+@mistakes
+Я бы пойду. | Я бы пошёл. | **бы** + past form.
+Анна бы пришёл. | Анна бы пришла. | Gender remains.
+Я буду бы рад. | Я был бы рад. | Never with the future.
+@exercises
+F Я ___ хотел поговорить с вами. | бы | Polite wish.
+F Она бы ___ (помочь). | помогла | Feminine past form.
+F ___ бы хорошо! (it would be) | Было | Neuter.
+F Мы бы ___ (поехать) с вами. | поехали | Plural.
+F Вы не ___ бы мне помочь? | могли | Polite request.
+M A woman says "I would buy": | Я бы купил / Я бы купила / Я бы куплю | 2 | Her gender.
+T I'd like a coffee. (a woman) | Я бы хотела кофе. | **хотела**.
+T What would you do? (to a woman, informal) | Что бы ты сделала? | Feminine.
+B никогда / бы / так / она / сказала / не | Она бы никогда так не сказала. | "She would never say that."
+@summary
+- **бы** + past form: would, would have.
+- Gender and number as in the past.
+- **я бы хотел(а), не могли бы вы, на твоём месте я бы...**
+- **что бы ни, кто бы ни**: whatever, whoever.
+
+LESSON 62 | Hypothetical and Unreal Conditions | Если бы…бы, word order and present/past counterfactual interpretation.
+@intro
+For something unreal, put **бы** in both parts: **Е́сли бы у меня́ бы́ло вре́мя, я бы дал ему́ кни́гу.** Present and past look the same.
+@rules
+## Pattern
+D slots Если бы:if, unreal | у меня́ бы́ло вре́мя:past form | я бы дал:would | кни́гу:object
+## Two meanings
+- "If I had time, I would give" or "If I had had time, I would have given". Time words help: **сейча́с, тогда́, вчера́**.
+## Real against unreal
+- **Если будет время, я приду́** (possible). **Если бы было время, я бы пришёл** (unreal).
+## Order
+- **Я бы дал ему книгу, если бы у меня было время.**
+## Without если
+- **Будь у меня время, я бы пришёл** (Had I the time...): bookish, with the command form. **Без тебя́ я бы не справился** (Without you I wouldn't have managed).
+## Negative
+- **Если бы не ты / не дождь, ...** (If it weren't for you / the rain).
+@tables
+T Real and unreal
+Real | Unreal
+Если успею, приду. | Если бы успел, пришёл бы.
+Если он знает, он скажет. | Если бы он знал, он бы сказал.
+Если будет тепло, поедем. | Если бы было тепло, мы бы поехали.
+@examples
+Если бы у меня было время, я бы дал ему книгу. = If I had time, I would give him the book.
+Если бы я был богатым, я бы путешествовал. = If I were rich, I would travel. (a man)
+Если бы я знала, я бы сказала. = If I knew, I would say. (a woman)
+Если бы ты позвонил вчера, я бы пришёл. = If you had phoned yesterday, I would have come. (two men)
+Что бы ты сделал, если бы выиграл миллион? = What would you do if you won a million? (to a man)
+Если бы не дождь, мы бы пошли гулять. = If it weren't for the rain, we'd go for a walk.
+Без тебя я бы не справился. = Without you I wouldn't have managed. (a man)
+Было бы лучше, если бы ты остался. = It would be better if you stayed. (to a man)
+Если бы мы жили у моря, мы бы плавали каждый день. = If we lived by the sea, we'd swim every day.
+Если бы она не опоздала, она бы увидела его. = If she hadn't been late, she would have seen him.
+Если бы я был на твоём месте, я бы согласился. = If I were you, I would agree. (a man)
+Он бы пришёл, если бы мог. = He would come if he could.
+@transform
+> From fact to dream
+У меня нет машины. Я не еду. = I don't have a car. I'm not going.
+Если бы у меня была машина, я бы поехал. = If I had a car, I would go. (a man)
+> Real, unreal
+Если у меня будет время, я дам ему книгу. = If I have time, I'll give him the book.
+Если бы у меня было время, я бы дал ему книгу. = If I had time, I would give him the book.
+> Now, then
+Если бы я сейчас был дома, я бы спал. = If I were at home now, I'd be asleep. (a man)
+Если бы я вчера был дома, я бы спал. = If I had been at home yesterday, I would have slept.
+@dialogue
+A: Если бы ты мог жить где угодно, где бы ты жил? = If you could live anywhere, where would you live?
+B: Я бы жил на острове. А ты? = I'd live on an island. And you?
+A: Если бы не работа, я бы переехала в горы. = If it weren't for my job, I'd move to the mountains.
+B: А я бы приезжал к тебе в гости! = And I'd come to visit you!
+@mistakes
+Если бы у меня будет время | Если бы у меня было время | **бы** + past form.
+Если у меня было время, я бы пришёл. (unreal) | Если бы у меня было время, я бы пришёл. | **бы** in both parts.
+Если бы у меня было время, я приду. | Если бы у меня было время, я бы пришёл. | Unreal result too.
+@exercises
+F Если ___ я знал, я бы сказал. | бы | Unreal.
+F Если бы у меня ___ (быть) деньги, я бы купил дом. | были | Plural.
+F Если бы она пришла, мы бы ___ (поговорить). | поговорили | Past form.
+F Если бы ___ дождь, мы бы пошли гулять. (if it weren't for) | не | Set pattern.
+M Which one is still possible? | Если будет время, приду / Если бы было время, пришёл бы | 1 | No **бы**.
+M "Если бы ты позвонил вчера" means: | if you phone / if you had phoned yesterday / when you phoned | 2 | Unreal past.
+T If I had a car, I would go. (a woman) | Если бы у меня была машина, я бы поехала. | **была** with **машина**.
+T Without you I wouldn't have managed. (a man, informal) | Без тебя я бы не справился. | Without **если**.
+B бы / бы / он / пришёл / если / мог | Он бы пришёл, если бы мог. | "He would come if he could."
+@summary
+- **Если бы** + past form, **бы** + past form.
+- Same form for now and then.
+- **Если бы не...**; **без тебя...**
+- Never **бы** with present or future.
+
+LESSON 63 | Wishes, Hopes and Regrets | Хотел бы, надеюсь, если бы только, жаль and чтобы clauses.
+@intro
+From "I hope" to "what a pity": each wish has its own grammar. **Наде́юсь, что...** takes ordinary tenses, **хочу, чтобы...** the past form.
+@rules
+## Hope
+- **Я наде́юсь, что он придёт.** Ordinary future or past.
+## I would like
+- **Я бы хоте́л(а)** + infinitive; another person: **чтобы** + past form: **Я бы хоте́л, чтобы ты оста́лся.**
+## If only
+- **Е́сли бы то́лько! Вот бы!**: **Вот бы пое́хать на мо́ре!** **Хоть бы** (at least): **Хоть бы он позвони́л!**
+## Regret
+- **Жаль, что... Как жаль! К сожале́нию** (unfortunately), **я жале́ю, что...** (I regret), **зря** (in vain, should not have): **Зря я это сказал.**
+## I should have
+- **Надо бы́ло** + infinitive: **Надо было позвони́ть.**
+## Good wishes
+- **Жела́ю** + dative + genitive: **Жела́ю вам сча́стья!** Often without the verb: **Счастли́вого пути́! Прия́тного аппети́та! Уда́чи!** **С днём рожде́ния!** (instrumental after **поздравля́ю с**). **Выздора́вливай!**
+@tables
+T Wish patterns
+Russian | English
+Надеюсь, что ты придёшь. | I hope you'll come.
+Хочу, чтобы ты пришёл. | I want you to come.
+Вот бы ты пришёл! | If only you'd come!
+Жаль, что ты не пришёл. | It's a pity you didn't come.
+@examples
+Надеюсь, вам понравится. = I hope you'll like it. (formal)
+Я бы хотел, чтобы ты остался. = I'd like you to stay. (two men)
+Вот бы сейчас на море! = If only I were at the sea now!
+Хоть бы дождь кончился! = If only the rain would stop!
+Жаль, что вы уезжаете. = It's a pity you're leaving. (formal)
+К сожалению, билетов нет. = Unfortunately there are no tickets.
+Зря я это купил. = I shouldn't have bought this. (a man)
+Надо было взять зонт. = We should have taken an umbrella.
+Я жалею, что не поехала с вами. = I regret not going with you. (a woman)
+Желаю вам счастья! = I wish you happiness! (formal)
+С днём рождения! = Happy birthday!
+Счастливого пути! = Have a good trip!
+Удачи на экзамене! = Good luck in the exam!
+@transform
+> Hope and wish
+Надеюсь, он позвонит. = I hope he'll phone.
+Хочу, чтобы он позвонил. = I want him to phone.
+Хоть бы он позвонил! = If only he would phone!
+> Fact and regret
+Я не выучил слова. = I didn't learn the words. (a man)
+Надо было выучить слова! = I should have learned the words!
+> Myself, another person
+Я бы хотела поехать. = I'd like to go. (a woman)
+Я бы хотела, чтобы ты поехала. = I'd like you to go. (to a woman)
+@dialogue
+A: С днём рождения! Желаю тебе здоровья и счастья! = Happy birthday! I wish you health and happiness!
+B: Спасибо! Жаль, что Олег не пришёл. = Thank you! It's a pity Oleg didn't come.
+A: Он болеет. Надеюсь, скоро поправится. = He's ill. I hope he'll get better soon.
+B: Надо было ему позвонить! = I should have phoned him!
+@mistakes
+Я надеюсь, чтобы он пришёл. | Я надеюсь, что он придёт. | Hope: **что** + ordinary tense.
+Я хочу, что ты остался. | Я хочу, чтобы ты остался. | Wish: **чтобы**.
+Желаю вам счастье! | Желаю вам счастья! | **желать** + genitive.
+@exercises
+F Надеюсь, ___ ты здоров. | что | Hope.
+F Я хочу, ___ все были счастливы. | чтобы | Wish.
+F ___, что вы не можете прийти. (it's a pity) | Жаль | Regret.
+F Надо ___ позвонить! (should have) | было | Past of **надо**.
+F ___ бы поехать в горы! (if only) | Вот | Dream.
+M "Счастливого пути!" is said to somebody who: | is ill / is leaving on a trip / has a birthday | 2 | Good wishes.
+T Happy birthday! | С днём рождения! | Short for **поздравляю с**.
+T I hope he'll come. | Надеюсь, что он придёт. | Future.
+B взять / было / зонт / надо | Надо было взять зонт. | "We should have taken an umbrella."
+@summary
+- **Надеюсь, что** + ordinary tense.
+- **Хочу / хотел бы, чтобы** + past form.
+- **Вот бы, хоть бы, если бы только**.
+- **Жаль, что; зря; надо было**.
+- **Желаю** + genitive; **С днём рождения!**
+
+LESSON 64 | Passive Voice | Short passive participles, быть where needed and agent in instrumental.
+@intro
+The result of an action is often put with a short passive participle: **Дом постро́ен** (The house is built). It is made from perfective verbs.
+@rules
+## Formation
+- **-н**: **сде́лать: сде́лан; написа́ть: напи́сан**. **-ен / -ён**: **постро́ить: постро́ен; реши́ть: решён; купи́ть: ку́плен**. **-т**: **откры́ть: откры́т; закры́ть: закры́т; взять: взят; заня́ть: за́нят**.
+## Agreement
+- **-, -а, -о, -ы**: **магазин закры́т, дверь закры́та, окно закры́то, магази́ны закры́ты**.
+## Time
+- Present: nothing. Past **был**, future **бу́дет**: **Дом был постро́ен в 1900 году́.**
+## Agent: instrumental
+- **Роман напи́сан Толсты́м.** No preposition.
+## One н
+- The short form has one **н**: **напи́сан, напи́сана**.
+## In speech
+- More often active without a subject: **Дом постро́или в прошлом году** (lesson 65).
+@tables
+T Short passive participles
+Verb | Participle | Example
+сделать | сделан | Работа сделана.
+написать | написан | Письмо написано.
+открыть | открыт | Музей открыт.
+продать | продан | Билеты проданы.
+построить | построен | Дом построен.
+@examples
+Магазин закрыт. = The shop is closed.
+Письмо написано по-русски. = The letter is written in Russian.
+Дом был построен в 1900 году. = The house was built in 1900.
+Все билеты проданы. = All the tickets are sold.
+Роман написан Толстым. = The novel was written by Tolstoy.
+Место занято? = Is this seat taken?
+Дверь открыта. = The door is open.
+Обед готов, стол накрыт. = Lunch is ready, the table is laid.
+Мост будет открыт в мае. = The bridge will be opened in May.
+Проблема решена. = The problem is solved.
+Город был основан Петром Первым. = The city was founded by Peter the First.
+Машина ещё не продана. = The car isn't sold yet.
+@transform
+> Action to result
+Иван открыл окно. = Ivan opened the window.
+Окно открыто. = The window is open.
+> Three times
+Музей закрыт. = The museum is closed.
+Музей был закрыт. = The museum was closed.
+Музей будет закрыт. = The museum will be closed.
+> With an agent
+Архитектор построил театр. = The architect built the theatre.
+Театр построен архитектором. = The theatre was built by the architect.
+@dialogue
+A: Извините, это место занято? = Excuse me, is this seat taken?
+B: Нет, свободно. Садитесь! = No, it's free. Have a seat!
+A: А кафе открыто? = And is the café open?
+B: Уже закрыто, к сожалению. = Closed already, unfortunately.
+@mistakes
+Дверь закрыт. | Дверь закрыта. | Agreement.
+Роман написан от Толстого. | Роман написан Толстым. | Agent: instrumental.
+Дом строен в 1900 году. | Дом построен в 1900 году. | From the perfective.
+@exercises
+F Окно ___ (закрыть). | закрыто | Neuter.
+F Билеты ___ (продать). | проданы | Plural.
+F Книга ___ (написать) Чеховым. | написана | Feminine.
+F Музей ___ открыт завтра. (will be) | будет | Future.
+F Картина написана ___ (Репин). | Репиным | Instrumental.
+M "Место занято" means: | the seat is free / the seat is taken / the seat is far | 2 | From **занять**.
+T The shop is closed. | Магазин закрыт. | **закрыт**.
+T The house was built last year. (в прошлом году) | Дом был построен в прошлом году. | Past.
+B решена / проблема | Проблема решена. | "The problem is solved."
+@summary
+- **-н, -ен / -ён, -т** from perfective verbs.
+- Agrees: **закрыт, закрыта, закрыто, закрыты**.
+- **был, будет** for time; agent in the instrumental.
+
+LESSON 65 | Reflexive Passive and Impersonal Alternatives | Ся-passive, indefinite-person and impersonal sentences.
+@intro
+In everyday Russian the passive is rare. People say **Здесь стро́ят шко́лу** ("they are building a school here") or use a verb in **-ся**.
+@rules
+## Passive with -ся
+- Imperfective verbs, processes and rules: **Дом стро́ится. Эта книга хорошо́ продаётся. Как э́то пи́шется?** (How is it spelled?)
+- Agent possible, but bookish: **Дом стро́ится рабо́чими.**
+## They without они
+- Third person plural, no subject: **Говоря́т, что... Меня́ зову́т... Здесь не ку́рят. Мне сказа́ли.** The most usual way.
+## Impersonal
+- **Здесь мо́жно, нельзя́; темне́ет** (it's getting dark); **пахнет хле́бом** (it smells of bread). **Доро́гу занесло́ сне́гом** (The road was covered by snow).
+## General "you"
+- **ты** form without **ты**: **Ти́ше е́дешь – да́льше бу́дешь** (Go slower and you'll get further: more haste, less speed).
+## Which one?
+- Result: **Дом постро́ен.** Process: **Дом стро́ится / Дом стро́ят.**
+@tables
+T Without naming who does it
+Way | Russian | English
+result | Школа построена. | The school is built.
+process, -ся | Школа строится. | The school is being built.
+they | Школу строят. | They're building the school.
+@examples
+Здесь строят новую школу. = They're building a new school here.
+Дом строится уже год. = The house has been under construction for a year.
+Как это пишется? = How is this spelled?
+Говорят, что зима будет холодной. = They say the winter will be cold.
+Мне сказали, что музей закрыт. = I was told that the museum is closed.
+Здесь не курят. = No smoking here.
+У меня украли телефон! = My phone was stolen!
+Эта книга хорошо продаётся. = This book sells well.
+На улице темнеет. = It's getting dark outside.
+Пахнет кофе. = It smells of coffee.
+Его пригласили на работу. = He was offered a job.
+В Бразилии говорят по-португальски. = They speak Portuguese in Brazil.
+@transform
+> Active, without a subject
+Кто-то украл мой телефон. = Someone stole my phone.
+У меня украли телефон. = My phone was stolen.
+> Process, result
+Мост строится. = The bridge is being built.
+Мост построен. = The bridge is finished.
+> Pronoun object
+Пригласили Анну. = Anna was invited.
+Её пригласили. = She was invited.
+@dialogue
+A: Как пишется ваша фамилия? = How do you spell your surname?
+B: Через «о»: Морозов. = With an "o": Morozov.
+A: Вас уже зарегистрировали? = Have you been registered yet?
+B: Нет, мне сказали подождать. = No, I was told to wait.
+@mistakes
+Я был сказан, что... | Мне сказали, что... | "I was told": they form.
+Они говорят, что будет дождь. (people in general) | Говорят, что будет дождь. | Without **они**.
+Дом построится год. (is under construction) | Дом строится год. | Process: imperfective.
+@exercises
+F ___, что он уехал. (they say) | Говорят | No subject.
+F Как это ___? (писать + ся) | пишется | Spelling.
+F Мне ___, что вы заняты. (was told) | сказали | Plural past.
+F Здесь ___ новый дом. (they're building) | строят | Accusative object.
+F У неё ___ сумку! (stole) | украли | "Her bag was stolen!"
+M "The house is being built" is: | Дом построен / Дом строится / Дом построил | 2 | Process.
+T I was told that the museum is closed. | Мне сказали, что музей закрыт. | Dative.
+T No smoking here. (they form) | Здесь не курят. | A polite sign.
+B по-русски / здесь / говорят | Здесь говорят по-русски. | "Russian is spoken here."
+@summary
+- **-ся**: process: **Дом строится.**
+- They form without **они**: **Говорят. Мне сказали. Украли.**
+- Impersonal: **темнеет, пахнет**.
+- Result: **построен**.
+
+LESSON 66 | Participles – Active | Present/past active participles, adjective-like declension and relative clause alternatives.
+@intro
+**Чита́ющий** means "(who is) reading". Active participles replace **кото́рый** clauses in books, news and official texts. Recognise them; in speech use **который**.
+@rules
+## Present: -ущ-, -ющ-, -ащ-, -ящ-
+- From the **они** form: **чита́ют: чита́ющий; пи́шут: пи́шущий; говоря́т: говоря́щий; живу́т: живу́щий**. Only imperfective.
+## Past: -вш-, -ш-
+- From the past: **чита́л: чита́вший; прочита́л: прочита́вший; пришёл: прише́дший; нёс: нёсший**.
+## They decline
+- Like adjectives, soft after **щ, ш**: **чита́ющего, чита́ющая, чита́ющие**.
+## With -ся
+- Always **-ся**: **занима́ющийся, улыба́ющаяся**.
+## Position and comma
+- After the noun with commas: **Студе́нт, чита́ющий книгу, ...** Before it without: **чита́ющий книгу студент**.
+## Become adjectives or nouns
+- **бу́дущий** future, **настоя́щий** real, **сле́дующий** next, **куря́щий** smoker, **бы́вший** former.
+@tables
+T Active participles
+Verb | Present | Past
+читать | читающий | читавший
+говорить | говорящий | говоривший
+жить | живущий | живший
+прийти | – | пришедший
+заниматься | занимающийся | занимавшийся
+@examples
+Студент, читающий книгу, – мой брат. = The student reading a book is my brother.
+Люди, живущие здесь, очень добрые. = The people living here are very kind.
+Девушка, говорящая по телефону, – Анна. = The girl talking on the phone is Anna.
+Мы ждали опоздавших гостей. = We waited for the guests who were late.
+Человек, написавший это письмо, неизвестен. = The person who wrote this letter is unknown.
+Я знаю всех работающих здесь. = I know everyone working here.
+улыбающийся ребёнок = a smiling child
+следующая остановка = the next stop
+мой бывший коллега = my former colleague
+Это настоящий друг. = This is a real friend.
+Вагон для некурящих. = A non-smoking carriage.
+Пришедшие раньше сели впереди. = Those who came earlier sat in front.
+@transform
+> который to participle
+студент, который читает книгу = the student who is reading a book
+студент, читающий книгу = the student reading a book
+> Past
+женщина, которая потеряла ключи = the woman who lost her keys
+женщина, потерявшая ключи = the woman who lost her keys (written)
+> Another case
+Я вижу человека, который спит. = I see a man who is sleeping.
+Я вижу спящего человека. = I see a sleeping man.
+@dialogue
+A: Что значит «говорящий попугай»? = What does "talking parrot" mean?
+B: Попугай, который говорит. = A parrot that talks.
+A: А «летающая тарелка»? = And "flying saucer"?
+B: Буквально «тарелка, которая летает». НЛО! = Literally "a plate that flies". A UFO!
+@mistakes
+прочитающий | прочитавший | Perfective verbs have no present participle.
+студентка, читающий книгу | студентка, читающая книгу | Agreement.
+занимающийсь | занимающийся | Always **-ся**.
+@exercises
+M "Живущие здесь люди" means: | people who lived here / people who live here / people who will live here | 2 | Present participle.
+M "Пришедший" comes from: | прийти / принести / просить | 1 | Irregular.
+F чита___ студент (reading) | ющий | From **читают**.
+F Девушка, ___ (говорить) по-английски (present) | говорящая | Feminine.
+F ___ остановка – «Парк». (next) | Следующая | A participle turned adjective.
+T a sleeping child | спящий ребёнок | From **спят**.
+T Replace the participle: студент, работающий здесь | студент, который работает здесь | Everyday Russian.
+B книгу / брат / студент / мой / читающий | Студент, читающий книгу, мой брат. | "The student reading a book is my brother."
+@summary
+- Present: **они** form + **-щий**; past: **-вший, -ший**.
+- Decline like adjectives; always **-ся**.
+- Written style; in speech **который**.
+- **следующий, настоящий, бывший, будущий** are everyday words.
+
+LESSON 67 | Participles – Passive | Present/past passive participles, short forms, aspect/lexical restrictions and written register.
+@intro
+Passive participles describe what is done or has been done: **люби́мый** (loved, favourite), **напи́санный** (written). The past ones are frequent, the present ones mostly bookish.
+@rules
+## Present: -емый, -имый
+- From the **мы** form of transitive imperfective verbs: **чита́ем: чита́емый; лю́бим: люби́мый**. Many verbs have none.
+## Past: -нный, -тый
+- From perfective verbs: **написа́ть: напи́санный; купи́ть: ку́пленный; откры́ть: откры́тый; забы́ть: забы́тый**.
+## Long and short
+- Long before or after the noun, declined, with **нн**: **напи́санное письмо**. Short after "to be", one **н**: **Письмо напи́сано** (lesson 64).
+## Agent
+- Instrumental: **письмо, напи́санное мамой**.
+## Replaces который
+- **книга, кото́рую купил Иван = книга, ку́пленная Иваном**.
+## Everyday adjectives
+- **уважа́емый** dear, respected (letters), **люби́мый** favourite, **так называ́емый** so-called, **откры́тый, закры́тый, за́нятый, жа́реный** fried (one **н**: from an imperfective verb).
+@tables
+T Passive participles
+Verb | Long form | Short form
+написать | написанный | написан
+купить | купленный | куплен
+открыть | открытый | открыт
+забыть | забытый | забыт
+любить | любимый | любим
+@examples
+Это моя любимая песня. = This is my favourite song.
+Уважаемая Анна Ивановна! = Dear Anna Ivanovna, (in a letter)
+письмо, написанное по-английски = a letter written in English
+Мы нашли забытый зонт. = We found a forgotten umbrella.
+Книга, купленная вчера, уже прочитана. = The book bought yesterday has already been read.
+Я люблю жареную картошку. = I like fried potatoes.
+открытое окно = an open window
+Дом, построенный дедом, стоит до сих пор. = The house built by Grandfather is still standing.
+Все приглашённые пришли. = All those invited came.
+так называемый эксперт = a so-called expert
+Сделано в Японии. = Made in Japan.
+Он вернул потерянные документы. = He returned the lost documents.
+@transform
+> который to participle
+фильм, который снял Тарковский = the film that Tarkovsky made
+фильм, снятый Тарковским = the film made by Tarkovsky
+> Long and short
+закрытая дверь = a closed door
+Дверь закрыта. = The door is closed.
+> Doer and thing
+человек, написавший книгу = the person who wrote the book
+книга, написанная человеком = the book written by a person
+@dialogue
+A: Какой твой любимый фильм? = What's your favourite film?
+B: «Сталкер», снятый Тарковским. = "Stalker", made by Tarkovsky.
+A: По книге? = Based on a book?
+B: Да, по повести, написанной братьями Стругацкими. = Yes, on a story written by the Strugatsky brothers.
+@mistakes
+письмо написанно | письмо написано | Short form: one **н**.
+написаное письмо | написанное письмо | Long form: two.
+книга, написавшая Толстым | книга, написанная Толстым | Passive, not active.
+@exercises
+M "Любимый" is: | loving / loved, favourite / lover of | 2 | Passive.
+M Which is correct? | Дверь закрыт / Дверь закрыта / Дверь закрытый | 2 | Short form as the predicate.
+F куплен___ книга | ная | Long, feminine: **купленная**.
+F Письмо написа___ мамой. | но | Short, neuter.
+F картина, написанная ___ (Репин) | Репиным | Agent.
+T Made in Russia. | Сделано в России. | Short neuter.
+T my favourite book | моя любимая книга | Agreement.
+B картошку / жареную / люблю / я | Я люблю жареную картошку. | "I like fried potatoes."
+@summary
+- Present **-емый, -имый**; past **-нный, -тый**.
+- Long form **нн**, short form **н**.
+- Agent in the instrumental.
+- Everyday: **любимый, уважаемый, открытый, жареный**.
+
+LESSON 68 | Adverbial Participles | Деепричастия, simultaneous/prior action, shared-subject constraint and register.
+@intro
+**Чита́я кни́гу, он улыба́лся** (Reading the book, he smiled). The **deeprichastie** ("adverbial participle") adds a second action by the same person. It belongs to writing and careful speech.
+@rules
+## Same time: imperfective, -я / -а
+- From the **они** form: **чита́ют: чита́я; говоря́т: говоря́; слы́шат: слы́ша**. **-ся: -сь**: **улыба́ясь**.
+## Before: perfective, -в
+- From the infinitive: **прочита́ть: прочита́в; уви́деть: уви́дев**. **-ся: -вшись**: **верну́вшись**. From **-йти**: **придя́, уйдя́**.
+## One subject only!
+- **Входя́ в дом, я уви́дел кота** (I went in, I saw). Not: "Входя́ в дом, меня́ встре́тил кот."
+## Negative
+- "Without doing": **не говоря́ ни слова** (without saying a word).
+## No form
+- Verbs such as **писать, петь, пить, есть** have none in use, or avoid it.
+## Fixed
+- **че́стно говоря́** to be honest, **су́дя по** judging by, **благодаря́** (+ dative) thanks to, **несмотря́ на** (+ accusative) in spite of.
+@tables
+T Two kinds
+Verb | Form | English
+читать | читая | (while) reading
+улыбаться | улыбаясь | smiling
+прочитать | прочитав | having read
+вернуться | вернувшись | having returned
+прийти | придя | having come
+@examples
+Читая книгу, он улыбался. = Reading the book, he smiled.
+Прочитав письмо, она заплакала. = Having read the letter, she started to cry.
+Вернувшись домой, я позвонил маме. = When I got back home, I phoned Mum. (a man)
+Он ушёл, не сказав ни слова. = He left without saying a word.
+Она слушала, улыбаясь. = She listened, smiling.
+Гуляя по парку, мы встретили друзей. = While walking in the park, we met friends.
+Честно говоря, я устал. = To be honest, I'm tired. (a man)
+Несмотря на дождь, мы пошли гулять. = In spite of the rain, we went for a walk.
+Благодаря вам всё получилось. = Thanks to you, everything worked out. (formal)
+Судя по погоде, скоро зима. = Judging by the weather, winter is coming.
+Не зная языка, трудно жить за границей. = It's hard to live abroad without knowing the language.
+Открыв окно, он увидел снег. = Opening the window, he saw snow.
+@transform
+> Two verbs to one
+Он сидел и читал. = He sat and read.
+Он сидел, читая. = He sat reading.
+> When-clause to -в
+Когда она закончила работу, она ушла. = When she had finished work, she left.
+Закончив работу, она ушла. = Having finished work, she left.
+> Positive and negative
+Он ответил, подумав. = He answered after thinking.
+Он ответил, не подумав. = He answered without thinking.
+@dialogue
+A: Как ты выучил столько слов? = How did you learn so many words?
+B: Слушая музыку и читая книги. = By listening to music and reading books.
+A: Не заглядывая в словарь? = Without looking in the dictionary?
+B: Честно говоря, иногда заглядывал! = To be honest, I sometimes did!
+@mistakes
+Гуляя в парке, начался дождь. | Когда мы гуляли в парке, начался дождь. | The rain was not walking: two subjects.
+Прочитая книгу, он уснул. | Прочитав книгу, он уснул. | Perfective: **-в**.
+улыбаяся | улыбаясь | **-сь** after a vowel.
+@exercises
+F ___ (читать) газету, он пил чай. | Читая | Same time.
+F ___ (прочитать) газету, он ушёл. | Прочитав | Before.
+F Она вошла, ___ (улыбаться). | улыбаясь | **-сь**.
+F ___ на холод, они плавают. (in spite of) | Несмотря | Fixed phrase.
+F Он ушёл, не ___ (попрощаться). | попрощавшись | "Without saying goodbye."
+M Which is correct? | Идя домой, пошёл дождь / Идя домой, я думал о тебе / Идя домой, мне было холодно | 2 | One subject: **я**.
+T To be honest, I don't know. | Честно говоря, я не знаю. | Fixed phrase.
+T Having finished work, she left. | Закончив работу, она ушла. | Perfective.
+B слова / ушёл / сказав / он / не / ни | Он ушёл, не сказав ни слова. | "He left without saying a word."
+@summary
+- **-я / -а** at the same time, **-в / -вшись** before.
+- Same subject in both parts.
+- **не** + form: without doing.
+- **честно говоря, несмотря на, благодаря**.
+
+LESSON 69 | Short Adjectives and Predicatives | Готов, рад, должен; мне холодно and other state constructions.
+@intro
+Short adjectives such as **рад, гото́в, до́лжен** exist mainly as the predicate. A related group, **хо́лодно, ну́жно, мо́жно**, builds sentences without any subject.
+@rules
+## Short form
+- **-, -а, -о, -ы**: **гото́в, гото́ва, гото́во, гото́вы**. Sometimes with an extra vowel: **бо́лен, больна́; свобо́ден, свобо́дна**.
+## Only or mostly short
+- **рад** glad, **до́лжен** must, **гото́в** ready, **согла́сен** agree, **уве́рен** sure, **прав** right, **за́нят** busy, **ну́жен** needed, **похо́ж** similar.
+## Short or long: a difference
+- **Он бо́лен** (ill now), **Он больно́й** (a sick man). **Ту́фли малы́** (too small for me), **Ту́фли ма́ленькие** (small shoes).
+## State words with the dative
+- **Мне хо́лодно, жа́рко, гру́стно, ве́село, сты́дно** (ashamed), **бо́льно** (it hurts), **жаль, пора́**.
+- Past **бы́ло**, future **бу́дет**: **Мне было ве́село.**
+## With an infinitive
+- **Мне тру́дно говорить. Интере́сно знать...**
+@tables
+T Short adjectives
+Он | Она | Они | English
+рад | рада | рады | glad
+готов | готова | готовы | ready
+занят | занята | заняты | busy
+болен | больна | больны | ill
+прав | права | правы | right
+согласен | согласна | согласны | agree
+@examples
+Я рад вас видеть. = I'm glad to see you. (a man)
+Ты готова? = Are you ready? (to a woman)
+Обед готов. = Lunch is ready.
+Вы правы. = You're right. (formal)
+Я не согласна. = I don't agree. (a woman)
+Он похож на отца. = He looks like his father.
+Она больна. = She's ill.
+Мне грустно. = I'm sad.
+Детям было весело. = The children had fun.
+Мне стыдно. = I'm ashamed.
+Вам удобно? = Are you comfortable? (formal)
+Эти туфли мне малы. = These shoes are too small for me.
+Я уверен, что он придёт. = I'm sure he'll come. (a man)
+@transform
+> He, she, they
+Он занят. = He's busy.
+Она занята. = She's busy.
+Они заняты. = They're busy.
+> Three times
+Мне холодно. = I'm cold.
+Мне было холодно. = I was cold.
+Мне будет холодно. = I'll be cold.
+> General and personal
+Здесь скучно. = It's boring here.
+Мне здесь скучно. = I'm bored here.
+@dialogue
+A: Ты готов? Нам пора! = Are you ready? It's time for us to go!
+B: Почти. Тебе не холодно в этой куртке? = Almost. Aren't you cold in that jacket?
+A: Нет, мне хорошо. = No, I'm fine.
+B: Тогда я готов. Пошли! = Then I'm ready. Let's go!
+@mistakes
+Я холодный. (I feel cold) | Мне холодно. | A state: dative.
+Она рад. | Она рада. | Agreement.
+Я согласный с вами. | Я согласен с вами. | Predicate: short form.
+@exercises
+F Мы ___ вас видеть. (glad) | рады | Plural.
+F Анна ___. (busy) | занята | Feminine.
+F ___ скучно. (he) | Ему | Dative.
+F Вчера мне ___ весело. | было | Past.
+F Вы ___! (right) | правы | Plural with **вы**.
+M "Туфли малы" means: | small shoes / the shoes are too small / a few shoes | 2 | Short form: for somebody.
+T I agree with you. (a man, formal) | Я согласен с вами. | **с** + instrumental.
+T The children were cold. | Детям было холодно. | Dative plural.
+B отца / на / похож / он | Он похож на отца. | "He looks like his father."
+@summary
+- **рад, готов, занят, болен, прав, согласен, уверен, похож**: short, agreeing.
+- State: dative + **холодно, грустно, весело**; past **было**, future **будет**.
+- Short form may mean "too": **малы, велики**.
+
+LESSON 70 | Reported Speech and Embedded Questions | Что, ли, question words, quoted speech and contextual time shifts.
+@intro
+Reporting is simple in Russian: the tense stays as it was said. **"Я болен." – Он сказал, что он бо́лен** (He said he was ill).
+@rules
+## Statements
+- **сказать, говорить, думать, писать, что...** Keep the original tense; change the person: **«Я приду́»: Он сказал, что придёт.**
+D slots Он сказа́л:past | что:that | придёт:future, as he said it
+## Yes-or-no questions
+- **ли** after the word asked about, which comes first: **«Анна дома?»: Он спроси́л, до́ма ли Анна.**
+## Question words
+- Stay: **Он спросил, где я живу.** The order does not change.
+## Requests
+- **что́бы** + past form, or infinitive after **попроси́ть**: **Она сказала, что́бы я подожда́л. Она попроси́ла меня подожда́ть.**
+## Time words
+- **сего́дня, за́втра** change only if necessary: **в тот день, на сле́дующий день**.
+## Quoting
+- **Он сказал: «Я болен».** Or: **«Я болен», – сказал он.**
+## Doubt
+- **я́кобы** allegedly, **мол, де** (colloquial): somebody else's words.
+@tables
+T Direct and reported
+Direct | Reported
+«Я работаю». | Он сказал, что работает.
+«Я купила дом». | Она сказала, что купила дом.
+«Ты придёшь?» | Он спросил, приду ли я.
+«Где метро?» | Он спросил, где метро.
+«Подожди!» | Он сказал, чтобы я подождал.
+@examples
+Он сказал, что болен. = He said he was ill.
+Она говорит, что придёт. = She says she'll come.
+Анна написала, что купила билеты. = Anna wrote that she had bought tickets.
+Он спросил, где я живу. = He asked where I lived.
+Меня спросили, говорю ли я по-русски. = I was asked if I spoke Russian.
+Я не помню, как его зовут. = I don't remember what his name is.
+Она сказала, чтобы я подождал. = She told me to wait. (to a man)
+Врач попросил меня открыть рот. = The doctor asked me to open my mouth.
+Я не знаю, сколько это стоит. = I don't know how much this costs.
+Он обещал, что позвонит. = He promised he would phone.
+Мама спрашивает, когда ты приедешь. = Mum is asking when you're coming.
+«Я не согласен», – ответил он. = "I don't agree," he answered.
+@transform
+> Statement
+«Я живу в Риге». = "I live in Riga."
+Он сказал, что живёт в Риге. = He said he lived in Riga.
+> Question
+«Ты любишь рыбу?» = "Do you like fish?"
+Она спросила, люблю ли я рыбу. = She asked if I liked fish.
+> Request
+«Закрой дверь!» = "Close the door!"
+Он сказал, чтобы я закрыл дверь. = He told me to close the door. (to a man)
+Он попросил меня закрыть дверь. = He asked me to close the door.
+@dialogue
+A: Что сказала Ольга? = What did Olga say?
+B: Она сказала, что опоздает. = She said she'd be late.
+A: А ты спросил, купила ли она торт? = And did you ask if she'd bought the cake?
+B: Спросил. Она ответила, чтобы мы не волновались. = I did. She told us not to worry.
+@mistakes
+Он спросил, если я говорю по-русски. | Он спросил, говорю ли я по-русски. | "Whether": **ли**.
+Он сказал, что он был болен. (he was ill at that time) | Он сказал, что болен. | No tense shift; **был** means "had been ill earlier".
+Она сказала, что я подождал. (told me to) | Она сказала, чтобы я подождал. | Order: **чтобы**.
+@exercises
+F Он сказал, ___ устал. | что | Statement.
+F Я не знаю, дома ___ Иван. | ли | Whether.
+F Она попросила, ___ я пришёл. | чтобы | Request.
+F Он обещал, что ___ (помочь, future). | поможет | Tense as he said it.
+F Она спросила, ___ стоит билет. (how much) | сколько | Question word.
+M "He asked if Anna was at home": | Он спросил, если Анна дома / Он спросил, дома ли Анна / Он спросил, что Анна дома | 2 | **ли**.
+T He said he would come. | Он сказал, что придёт. | Future stays.
+T I don't remember where he lives. | Я не помню, где он живёт. | Order unchanged.
+B живу / спросил / где / я / он | Он спросил, где я живу. | "He asked where I lived."
+@summary
+- **что** + the original tense.
+- **ли** for whether; question words stay.
+- Requests: **чтобы** + past form or **попросить** + infinitive.
+
+LESSON 71 | Contractions, Particles and Connected Speech | Что/чтобы pronunciation, бы/б, же, ведь, вот, ли and orthography distinction.
+@intro
+Little words carry the tone of spoken Russian: **же, ведь, вот, ну**. Learn to hear them, and to hear the sounds that vanish in fast speech.
+@rules
+## Particles
+- **же**: emphasis, "but surely": **Я же говори́л!** (I told you!) **Где же он?** (Where on earth is he?) **тот же** the same.
+- **ведь**: "after all, you know": **Ведь ты обеща́л!**
+- **вот** here is, that's: **Вот и всё.** **ну** well: **Ну, пошли!** **-то**: **Я-то зна́ю.** **-ка** softens a command: **Скажи́-ка!** **даже** even, **уж** really.
+- **ли**, **бы / б, ж**: short forms after vowels in speech.
+## Sounds in fast speech
+- **сейча́с** "shchas", **здра́вствуйте** "zdraste", **что** "shto", "cho" in slang, **пожа́луйста** "pazhalsta", **говорю́** "gryu", **ты́сяча** "tyshcha", **челове́к** "chek".
+## Чтобы or что бы?
+- **что́бы** "in order to": one word. **что бы** "what... would": two: **Что бы ты сделал?** Test: can you leave out **бы**?
+## Also
+- **то́же** too, **то же** the same thing; **та́кже / так же**; **зато́ / за то**.
+@tables
+T Particles
+Particle | Tone | Example
+же | emphasis, impatience | Иди же!
+ведь | you know, after all | Ведь это правда.
+вот | pointing | Вот твой чай.
+ну | well, come on | Ну как?
+-ка | friendly push | Посмотри-ка!
+@examples
+Я же говорил! = I told you so! (a man)
+Ведь ты знаешь его. = You know him, after all.
+Вот и мы! = Here we are!
+Ну как дела? = So, how are things?
+Дай-ка посмотреть! = Let me have a look!
+Где же мои очки? = Where on earth are my glasses?
+Мы живём в том же доме. = We live in the same house.
+Даже дети это знают. = Even children know that.
+Что бы ты сделал? = What would you do? (to a man)
+Я пришёл, чтобы помочь. = I've come to help. (a man)
+Он сказал то же самое. = He said the same thing.
+Я тоже так думаю. = I think so too.
+@transform
+> The tone changes
+Иди сюда! = Come here!
+Иди же сюда! = Do come here!
+Иди-ка сюда! = Come over here, will you!
+> One word or two
+Он тоже пришёл. = He came too.
+Он сказал то же. = He said the same.
+> Neutral and emphatic
+Это правда. = That's true.
+Ведь это правда! = But that's true, you know!
+@dialogue
+A: Ну где же ты? Я жду уже час! = Where on earth are you? I've been waiting for an hour!
+B: Сейчас, сейчас! Я ведь предупреждал. = Coming, coming! I did warn you, you know.
+A: Да когда же? = But when?
+B: Вчера! Ладно, вот и автобус. = Yesterday! All right, here's the bus.
+@mistakes
+Что бы жить, надо работать. | Чтобы жить, надо работать. | "In order to": one word.
+Я то же люблю чай. (me too) | Я тоже люблю чай. | "Too": one word.
+Же ты обещал! | Ты же обещал! | **же** never comes first.
+@exercises
+M "Я же говорил!" expresses: | a question / "I told you so!" / thanks | 2 | Emphasis.
+M "Сейчас" in fast speech sounds like: | sichas / shchas / sas | 2 | Common everywhere.
+M Which is right? | Чтобы ты хотел? / Что бы ты хотел? | 2 | "What would you like?"
+F Он учится, ___ стать врачом. | чтобы | One word.
+F Я ___ хочу чай! (too) | тоже | One word.
+F ___ и всё! (that's) | Вот | Pointing.
+T Here's your tea. (informal) | Вот твой чай. | **вот**.
+T I've come to help. (a woman, with чтобы) | Я пришла, чтобы помочь. | Purpose.
+B доме / том / мы / живём / в / же | Мы живём в том же доме. | "We live in the same house."
+@summary
+- **же, ведь, вот, ну, -ка** set the tone.
+- **чтобы** purpose, **что бы** what would; **тоже** too, **то же** the same.
+- Fast speech: "shchas", "pazhalsta", "zdraste".
+
+LESSON 72 | Word Formation and Diminutives | Prefixes, suffixes, productive patterns and register.
+@intro
+Russian builds words like a construction set: prefix, root, suffix. Recognise the parts and you can guess hundreds of new words, and hear the warmth in **до́мик** or **ма́мочка**.
+@rules
+## Prefixes
+- **пере-** again, over: **перечита́ть**; **при-** arriving, adding; **без-** without: **безрабо́тный**; **не-** not: **небольшо́й**; **под-** under, a bit; **со-** together: **сове́т**.
+## People
+- **-тель**: **учи́тель, писа́тель**; **-ник / -ница**: **рабо́тник, учени́ца**; **-ист**: **журнали́ст**; **-ец**: **америка́нец**.
+## Things and ideas
+- **-ние**: **чте́ние** reading; **-ость**: **но́вость** news; **-ство**: **де́тство** childhood.
+## Adjectives
+- **-ный, -ский, -овый**: **вку́сный, городско́й, шёлковый**.
+## Diminutives
+- **-ик, -чик, -ок**: **до́мик, стака́нчик**; **-ка, -очка, -ушка**: **ру́чка, ма́мочка, ба́бушка**; **-ечко, -ышко**: **со́лнышко**. Small, dear or simply polite: **чаёк, мину́точку!**
+- Some are ordinary words now: **ру́чка** pen, **ча́шка** cup, **ло́жка** spoon.
+## Names
+- **Алекса́ндр: Са́ша, Са́шенька; Мари́я: Ма́ша; Екатери́на: Ка́тя; Дми́трий: Ди́ма**. In **-ка** (**Са́шка**): rough or very familiar.
+@tables
+T One root: уч-
+Word | English
+учить | teach, learn
+учитель | teacher
+ученик, ученица | pupil
+учёба | studies
+учебник | textbook
+научный | scientific
+@examples
+учитель и ученик = teacher and pupil
+маленький домик = a little house
+Минуточку, пожалуйста! = Just a moment, please!
+Солнышко моё! = My darling! (literally "my little sun")
+Хочешь чайку? = Fancy a nice cup of tea?
+Какие новости? = What's the news?
+Он безработный. = He's unemployed.
+Чтение – моё хобби. = Reading is my hobby.
+Это было в детстве. = That was in my childhood.
+Саша – это Александр или Александра. = Sasha is short for Aleksandr or Aleksandra.
+Я перечитал роман. = I reread the novel. (a man)
+Какой хорошенький котёнок! = What a sweet kitten!
+@transform
+> Verb, person, thing
+писать = to write
+писатель = writer
+письмо = letter
+> Big, small
+кот = cat
+котик = little cat, kitty
+> Formal, friendly, tender
+Екатерина = Yekaterina
+Катя = Katya
+Катенька = dear Katya
+@dialogue
+A: Катенька, хочешь супчику? = Katya dear, would you like some soup?
+B: Спасибо, бабушка, только чайку. = Thank you, Grandma, just some tea.
+A: А пирожок? = And a little pie?
+B: Ну, один кусочек! = Well, one little piece!
+@mistakes
+Сашка! (to your boss) | Александр Петрович! | Short names are for friends; **-ка** can be rude.
+Дайте денежку. (in a bank) | Дайте, пожалуйста, деньги. | Diminutives belong to family and small talk.
+ручка as "little hand" only | ручка: pen, handle, little hand | Many diminutives have their own meaning.
+@exercises
+M "Безработный" is a person: | who works a lot / without a job / at work | 2 | **без-** without.
+M Who is "Дима"? | Дмитрий / Владимир / Денис | 1 | Short name.
+M "Перечитать" is: | to read again / to read a bit / to stop reading | 1 | **пере-**.
+F учи___ (teacher) | тель | A person.
+F нов___ (news) | ость | An idea; feminine.
+F дом___ (little house) | ик | Diminutive.
+T Just a moment, please! (diminutive) | Минуточку, пожалуйста! | Polite.
+T teacher and pupil | учитель и ученик | Same root.
+B моё / хобби / чтение | Чтение моё хобби. | "Reading is my hobby."
+@summary
+- Prefixes: **пере-, без-, не-, при-**.
+- People: **-тель, -ник, -ист**; ideas: **-ость, -ние, -ство**.
+- Diminutives: size, warmth or politeness.
+- Short names among friends: **Саша, Маша, Катя, Дима**.
+
+LESSON 73 | Putting Everything Together | Dialogues and stories combining cases, aspect, motions, conditions and advanced clauses.
+@intro
+The last lesson joins cases, aspect, motion, conditions and clauses. Follow one sentence through its forms, read a short story, and use the checklist when you write your own.
+@rules
+## Four questions for every sentence
+D slots кто?:nominative | кого́, что?:accusative | кому́?:dative | проце́сс или результа́т?:aspect
+## A short story
+- Вчера́ я **шёл** домой, когда **пошёл** дождь. Я **забы́л** зонт, поэ́тому **зашёл** в кафе́, **кото́рое** нахо́дится о́коло метро. Там **сиде́ла** моя ста́рая подру́га, **с кото́рой** мы **не ви́делись** пять лет! Мы **пи́ли** чай и **разгова́ривали**. Она **сказа́ла**, что ско́ро **уе́дет** в Кана́ду. **Е́сли бы не** дождь, мы **бы** никогда́ **не встре́тились**.
+## Look closely
+- **шёл** (on the way) but **зашёл** (dropped in); **пи́ли, разгова́ривали** (process) but **сказа́ла** (event); **уе́дет** (future kept in reported speech).
+## Checklist
+- Verb: which aspect? Motion: one way or there and back? Noun: which case, and why? Adjective: same case? Comma before **что, кото́рый, е́сли, потому́ что**.
+@tables
+T One idea in many forms
+Russian | English
+Я даю мальчику книгу. | I give the boy the book.
+Я даю ему её. | I give it to him.
+Я каждый день даю ему книгу. | I give him the book every day.
+Я дал ему книгу. | I gave him the book.
+Я дам ему книгу. | I will give him the book.
+Не давай ему книгу! | Don't give him the book!
+Он хочет, чтобы я дал ему книгу. | He wants me to give him the book.
+Книга, которую я дал ему, новая. | The book I gave him is new.
+@examples
+Когда я приехал в Россию, я почти не говорил по-русски. = When I came to Russia, I hardly spoke any Russian. (a man)
+Мы познакомились в поезде, который шёл в Казань. = We met on a train that was going to Kazan.
+Она попросила меня помочь ей перенести шкаф. = She asked me to help her move the wardrobe.
+Если завтра не будет дождя, мы поедем за город. = If it doesn't rain tomorrow, we'll go to the country.
+Я хочу, чтобы дети выросли счастливыми. = I want the children to grow up happy.
+Он долго искал работу и наконец нашёл. = He looked for a job for a long time and finally found one.
+Мне сказали, что вы интересуетесь музыкой. = I was told you're interested in music. (formal)
+Чем больше я читаю, тем лучше понимаю. = The more I read, the better I understand.
+Жаль, что ты не был с нами на море. = It's a pity you weren't with us at the seaside. (to a man)
+Квартира, в которой мы живём, находится рядом с парком. = The flat we live in is next to the park.
+Я ещё не решил, куда поеду летом. = I haven't decided yet where I'll go in the summer. (a man)
+Несмотря на холод, на улице было много людей. = In spite of the cold there were many people outside.
+@transform
+> From the boy to the dream
+Я вижу мальчика. = I see the boy.
+Я вижу его. = I see him.
+Я даю ему книгу. = I give him the book.
+Я даю ему её. = I give it to him.
+Я дал ему книгу. = I gave him the book.
+Я дам ему книгу. = I will give him the book.
+Если бы у меня было время, я бы дал ему книгу. = If I had time, I would give him the book.
+> There and back
+Я иду в театр. = I'm on my way to the theatre.
+Я ходил в театр. = I went to the theatre. (a man)
+Я часто хожу в театр. = I often go to the theatre.
+@dialogue
+A: Сколько лет, сколько зим! Как ты? = Long time no see! How are you?
+B: Отлично! Я переехал в Тверь и купил дом. = Great! I've moved to Tver and bought a house.
+A: Да что ты! Если бы я знала, я бы помогла тебе с ремонтом. = You don't say! If I'd known, I would have helped you with the renovation.
+B: Ремонт ещё не закончен. Приезжай в субботу! = The renovation isn't finished yet. Come on Saturday!
+A: С удовольствием! Что мне привезти? = With pleasure! What shall I bring?
+B: Хорошее настроение. И рабочие перчатки! = A good mood. And work gloves!
+@mistakes
+Вчера я шёл в театр и видел «Чайку». (went there and back) | Вчера я ходил в театр и видел «Чайку». | Round trip.
+Если бы у меня есть время | Если бы у меня было время | **бы** + past form.
+девушка, с которая я говорил | девушка, с которой я говорил | Case inside the clause.
+@exercises
+F Книга, ___ ты мне дал, очень интересная. | которую | Accusative.
+F Каждое утро он ___ (покупать / купить) газету. (present) | покупает | Repetition.
+F Я хочу, чтобы ты ___ (прийти, to a man). | пришёл | Past form.
+F Летом мы ___ в Грузию. (went, round trip) | ездили | By vehicle.
+F У меня нет ___ (время). | времени | Genitive.
+M "I finished the book in two days": | Я читал книгу два дня / Я прочитал книгу за два дня / Я прочитал книгу два дня | 2 | Result, **за**.
+M "He asked if I was busy": | Он спросил, если я занят / Он спросил, занят ли я / Он спросил, что я занят | 2 | **ли**.
+T I gave him the book. (a man) | Я дал ему книгу. | Perfective, dative, accusative.
+T If I had time, I would come. (a woman) | Если бы у меня было время, я бы пришла. | **бы** twice.
+T Call me when you get home. (informal) | Позвони мне, когда придёшь домой. | Future.
+B живём / в / которой / квартира / мы / маленькая | Квартира, в которой мы живём, маленькая. | "The flat we live in is small."
+@summary
+- Case tells the role, aspect the view, motion verbs the path.
+- **что** keeps the tense, **чтобы** + past form for wishes, **если бы... бы** for dreams.
+- **который**: gender from outside, case from inside.
+- Read aloud, mark the stress, learn verbs in pairs. Успе́хов!

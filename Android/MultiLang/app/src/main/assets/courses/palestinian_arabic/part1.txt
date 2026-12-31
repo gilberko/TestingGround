@@ -1,0 +1,729 @@
+PART 1 | Arabic Script, Pronunciation and Arabizi | Beginner
+
+LESSON 1 | Writing Systems and Dialect | Arabic alphabet, RTL writing, Arabic numerals, Arabizi and the relationship between Palestinian Arabic and MSA.
+@intro
+Welcome! This course teaches **spoken Palestinian Arabic**, the language of home, street and market. First, how it is written and how it relates to the Arabic of books and news.
+@rules
+## The alphabet
+- 28 letters, written **from right to left**, joined together like handwriting. There are no capital letters.
+- Short vowels are normally not written: you see only "ktb" and know the word. That is why every example here also has Latin letters.
+## Two lines in Latin letters
+- **Arabizi**, as people type in messages, with numbers for some sounds: **مرحبا《mar7aba》**.
+- **Pronunciation**, the same with special letters instead of numbers. The **abc** button at the top switches each line on and off.
+## Dialect and Standard Arabic
+- **Modern Standard Arabic (MSA)** is for books, news and speeches. Nobody speaks it at home. Palestinians speak their dialect, close to Lebanese, Syrian and Jordanian: together "Levantine".
+- One idea, two forms: "I want": MSA **أريد《ureed》**, Palestinian **بدّي《biddi》**.
+## Our model
+- The speech of the central Palestinian towns. Village and Bedouin speech sound a little different; lesson 5 shows how. All are good Arabic.
+## Numbers
+- Written left to right, even in Arabic text: ٠ ١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩ are 0 to 9. You will also see ordinary 0 to 9.
+@tables
+T Dialect and Standard Arabic
+English | Palestinian | MSA
+what | شو《shoo》 | ماذا《maatha》
+now | هلّأ《halla2》 | الآن《al-aan》
+I want | بدّي《biddi》 | أريد《ureed》
+good | منيح《mnee7》 | جيّد《jayyid》
+T Digits
+0 to 4 | 5 to 9
+٠ zero | ٥ five
+١ one | ٦ six
+٢ two | ٧ seven
+٣ three | ٨ eight
+٤ four | ٩ nine
+@examples
+مرحبا!《mar7aba!》 = Hello!
+أهلا!《ahla!》 = Hi! Welcome!
+شو؟《shoo?》 = What?
+بدّي قهوة.《biddi 2ahwe.》 = I want coffee.
+منيح.《mnee7.》 = Good.
+هلّأ.《halla2.》 = Now.
+آه.《aah.》 = Yes.
+لأ.《la2.》 = No.
+شكرا!《shukran!》 = Thank you!
+فلسطين《falasTeen》 = Palestine
+القدس《il-2uds》 = Jerusalem
+أنا من فلسطين.《ana min falasTeen.》 = I'm from Palestine.
+@transform
+> From Standard Arabic to speech
+أريد قهوة.《ureed qahwa.》 = I want coffee. (MSA, written)
+بدّي قهوة.《biddi 2ahwe.》 = I want coffee. (spoken)
+> One word grows
+قهوة《2ahwe》 = coffee
+قهوة، شكرا!《2ahwe, shukran!》 = Coffee, thank you!
+بدّي قهوة، شكرا!《biddi 2ahwe, shukran!》 = I want coffee, thank you!
+@dialogue
+A: مرحبا!《mar7aba!》 = Hello!
+B: أهلا! شو بدّك؟《ahla! shoo biddak?》 = Hi! What would you like? (to a man)
+A: قهوة، شكرا.《2ahwe, shukran.》 = Coffee, thank you.
+@mistakes
+reading a word from left to right | start at the right | Arabic runs from right to left; numbers from left to right.
+أريد قهوة《ureed qahwa》 (in a café) | بدّي قهوة《biddi 2ahwe》 | The first is book language. People understand it, but it sounds like a newsreader.
+looking for capital letters | there are none | Names and sentences begin with ordinary letters.
+@exercises
+M In which direction is Arabic text read? | left to right / right to left | 2 | Only numbers run from left to right.
+M Which do people say at home? | أريد《ureed》 / بدّي《biddi》 | 2 | The other one is MSA.
+M ٣ is: | 2 / 3 / 7 | 2 | It looks like a 3 turned round.
+M ٦ is: | 6 / 7 / 8 | 1 | ٧ is seven and ٨ is eight.
+F ___ قهوة.《___ 2ahwe.》 (I want) | بدّي《biddi》 | The spoken form.
+R شكرا!《shukran!》 | Thank you! | The final "n" is not a separate letter here.
+T Hello! | مرحبا!《mar7aba!》 | The 7 is a strong, breathy h.
+T I'm from Palestine. | أنا من فلسطين.《ana min falasTeen.》 | There is no word for "am".
+B من《min》 / فلسطين《falasTeen》 / أنا《ana》 | أنا من فلسطين.《ana min falasTeen.》 | "I'm from Palestine."
+@summary
+- 28 letters, right to left, joined, no capitals; short vowels are usually not written.
+- Every example has Arabic, Arabizi and pronunciation.
+- Speech is dialect; MSA is for books and news.
+
+LESSON 2 | Letter Shapes and Joining | Isolated, initial, medial and final forms of the 28 letters; nonjoining letters and practice.
+@intro
+Arabic letters hold hands. A letter changes its outline a little depending on whether it stands alone, at the start, in the middle or at the end of a word.
+@rules
+## Four shapes, one letter
+- The heart of the letter stays: **ب** has one dot below in all of its shapes: ب, بـ, ـبـ, ـب.
+- At the end, letters often get a tail; before another letter they lose it.
+## Dots matter
+- **ب** b, **ت** t, **ث** th or t: one below, two above, three above. **ن** n: one above. **ي** y: two below.
+## Six letters do not join to the next one
+- **ا د ذ ر ز و** join only to the letter before them. After them the word has a small gap: **دار《daar》**, **ورد《ward》**.
+## Lam and alif
+- **ل** and **ا** together make one sign: **لا**.
+## How to practise
+- Write each word from right to left: first the line, then the dots.
+@tables
+T Letters 1 to 14
+Alone | Start | Middle | End
+ا aa | ا | ـا | ـا
+ب b | بـ | ـبـ | ـب
+ت t | تـ | ـتـ | ـت
+ث th, t | ثـ | ـثـ | ـث
+ج j | جـ | ـجـ | ـج
+ح strong h | حـ | ـحـ | ـح
+خ kh | خـ | ـخـ | ـخ
+د d | د | ـد | ـد
+ذ dh, d | ذ | ـذ | ـذ
+ر r | ر | ـر | ـر
+ز z | ز | ـز | ـز
+س s | سـ | ـسـ | ـس
+ش sh | شـ | ـشـ | ـش
+ص heavy s | صـ | ـصـ | ـص
+T Letters 15 to 28
+Alone | Start | Middle | End
+ض heavy d | ضـ | ـضـ | ـض
+ط heavy t | طـ | ـطـ | ـط
+ظ heavy z | ظـ | ـظـ | ـظ
+ع throat sound | عـ | ـعـ | ـع
+غ gh | غـ | ـغـ | ـغ
+ف f | فـ | ـفـ | ـف
+ق q | قـ | ـقـ | ـق
+ك k | كـ | ـكـ | ـك
+ل l | لـ | ـلـ | ـل
+م m | مـ | ـمـ | ـم
+ن n | نـ | ـنـ | ـن
+ه h | هـ | ـهـ | ـه
+و w, oo | و | ـو | ـو
+ي y, ee | يـ | ـيـ | ـي
+@examples
+باب《baab》 = door
+بيت《bayt》 = house
+بنت《bint》 = girl
+تين《teen》 = figs
+دار《daar》 = house, home
+ورد《ward》 = roses
+كتاب《ktaab》 = book
+ليمون《laymoon》 = lemon
+شمس《shams》 = sun
+حليب《7aleeb》 = milk
+خبز《5ubz》 = bread
+سمك《samak》 = fish
+@transform
+> The letters join
+ب + ي + ت《bayt》 = b, y, t
+بيت《bayt》 = house
+> A letter that does not join on
+د + ا + ر《daar》 = d, aa, r
+دار《daar》 = home
+> Watch ك at the start and at the end
+كتاب《ktaab》 = book
+شبّاك《shubbaak》 = window
+@dialogue
+A: شو هاد؟《shoo haad?》 = What's this?
+B: هاد كتاب.《haad ktaab.》 = This is a book.
+A: وهاي؟《w-haay?》 = And this? (feminine)
+B: هاي شمس.《haay shams.》 = This is a sun.
+@mistakes
+joining د to the next letter | leaving a gap: دار《daar》 | **ا د ذ ر ز و** never join to what follows.
+reading ن as ب《b》 | ن has its dot above, ب below | Look at the dots first.
+writing the dots while writing the line | line first, dots after | It is faster and that is how people write.
+@exercises
+M Which letter has one dot below? | ب / ت / ن | 1 | The others have their dots above.
+M Which letter does not join to the next one? | س / ر / ل | 2 | One of the six.
+M ـكـ is the middle shape of: | ك / ل / ف | 1 | It keeps its stroke at the top.
+M عـ is the start shape of: | غ / ع / ح | 2 | No dot.
+M How many letters are in **شمس《shams》**? | two / three / five | 2 | sh, m, s. The short "a" is not written.
+F با___《baa___》 (door) | ب《b》 | The first letter again.
+R بنت《bint》 | girl | b, n, t: only the dots tell them apart.
+R سمك《samak》 | fish | The last letter in its end shape.
+T house | بيت《bayt》 | Or **دار《daar》**.
+B كبير《kbeer》 / كتاب《ktaab》 / هاد《haad》 | هاد كتاب كبير.《haad ktaab kbeer.》 | "This is a big book."
+@summary
+- Four shapes: alone, start, middle, end.
+- **ا د ذ ر ز و** do not join to the next letter.
+- Dots decide: **ب ت ث ن ي**.
+
+LESSON 3 | Short and Long Vowels | Optional fatḥa/kasra/ḍamma, alif/waw/ya, dialect ē/ō and vowel length.
+@intro
+Length changes meaning in Arabic. Three letters write long vowels; short vowels are small marks that people leave out.
+@rules
+## Short vowels
+- A stroke above, **فتحة《fat7a》**: a. A stroke below, **كسرة《kasra》**: i. A small loop above, **ضمّة《Damme》**: u. You see them in children's books, in the Quran and to avoid doubt: **كُتُب《kutub》**.
+- In speech the short vowels may also sound like "e" and "o": **بكتب《baktob》**, **مدرسة《madrase》**.
+## Long vowels
+- **ا** long a: **باب《baab》**. **ي** long i: **كبير《kbeer》**. **و** long u: **شوف《shoof》**.
+## Two more in the dialect
+- **ي** also writes a long e: **بيت《bayt》**, **كيف《kayf》**. In Arabizi we write **ay**; it is said like the "ai" in "air", without gliding.
+- **و** also writes a long o: **يوم《yawm》**, **موز《mawz》**. In Arabizi **aw**, one steady "oh".
+- At the end of a word and before vowels, **ay** and **aw** are real glides: **جاي《jaay》**, **أو《aw》**.
+## Hold it
+- A long vowel lasts about twice as long as a short one.
+@tables
+T Long vowels
+Letter | Arabizi | Pronunciation | Example
+ا | aa | ā | باب《baab》
+ي | ee | ī | كبير《kbeer》
+و | oo | ū | حوت《7oot》
+ي | ay | ē | بيت《bayt》
+و | aw | ō | يوم《yawm》
+@examples
+باب《baab》 = door
+كبير《kbeer》 = big
+شوف!《shoof!》 = Look! (to a man)
+بيت《bayt》 = house
+يوم《yawm》 = day
+كيف؟《kayf?》 = How?
+موز《mawz》 = bananas
+زيت《zayt》 = oil
+زيتون《zaytoon》 = olives
+كُتُب《kutub》 = books
+مدرسة《madrase》 = school
+وين البيت؟《wayn il-bayt?》 = Where's the house?
+@transform
+> Short and long
+كتب《katab》 = he wrote
+كاتب《kaatib》 = writer
+كتاب《ktaab》 = book
+> The same letter, two vowels
+تين《teen》 = figs
+بين《bayn》 = between
+> And with و
+حوت《7oot》 = whale
+موت《mawt》 = death
+@dialogue
+A: وين زيد؟《wayn zayd?》 = Where's Zayd?
+B: بالبيت.《bil-bayt.》 = At home.
+A: كيف البيت؟《kayf il-bayt?》 = How is the house?
+B: كبير!《kbeer!》 = Big!
+@mistakes
+بيت《bayt》 said "bite" | one long e: **بيت《bayt》** | Look at the pronunciation line: ē.
+كتاب《ktaab》 with a short a | hold the vowel: **كتاب《ktaab》** | Length is part of the word.
+adding all the vowel marks to a message | leaving them out | Adults write without them.
+@exercises
+M Which word has a long o? | يوم《yawm》 / حوت《7oot》 | 1 | The other one has a long u.
+M Which word has a long e? | كبير《kbeer》 / زيت《zayt》 | 2 | The other one has a long i.
+M The mark under a letter means: | a / i / u | 2 | It is called kasra.
+F ب___ت《b___t》 (house) | ي《ay》 | The letter that writes the long e.
+F ي___م《y___m》 (day) | و《aw》 | The letter that writes the long o.
+R زيتون《zaytoon》 | olives | First a long e, then a long u.
+R موز《mawz》 | bananas | One steady o.
+T big | كبير《kbeer》 | A long i.
+T Where's the house? | وين البيت؟《wayn il-bayt?》 | Two long e's.
+B الكبير《li-kbeer》 / البيت《il-bayt》 / وين《wayn》 | وين البيت الكبير؟《wayn il-bayt li-kbeer?》 | "Where's the big house?" After the article, a helping vowel makes **kbeer** easier to say.
+@summary
+- Short a, i, u: small marks, usually not written.
+- Long: **ا** ā, **ي** ī or ē, **و** ū or ō.
+- Arabizi **aa ee oo ay aw**; hold them.
+
+LESSON 4 | Consonants and Emphatic Sounds | Throat consonants ح/ع/خ/غ, ق, hamza, emphatic ص/ض/ط/ظ, articulation and sound contrasts.
+@intro
+Some Arabic sounds do not exist in English. They need practice, not magic. Go slowly and exaggerate; listening to Palestinian speakers will do the rest.
+@rules
+## In the throat
+- **ح** (7): a strong, breathy h, as when you breathe on glasses to clean them: **حليب《7aleeb》**.
+- **ع** (3): the same place, with voice, a squeezed "a" sound: **عين《3ayn》**. Tighten the throat as if you were swallowing.
+## At the back of the mouth
+- **خ** (5): as in Scottish "loch": **خبز《5ubz》**.
+- **غ** (gh): the same place with voice, a soft gargle, like a French r: **غالي《ghaali》**.
+## Glottal stop
+- **ء**, **أ** (2): the break in "uh-oh": **سؤال《su2aal》**. At the start of a word we do not write it: **أنا《ana》**.
+- **ق** is said the same way in the towns: **قهوة《2ahwe》** (lesson 5).
+## Heavy (emphatic) letters
+- **ص ض ط ظ** (S D T Z): like s, d, t, z with the back of the tongue low and the mouth hollow. The vowel next to them turns dark: **صيف《Sayf》** (summer), but **سيف《sayf》** (sword).
+## Rolled r
+- **ر** is a quick tap of the tongue: **رمّان《rummaan》**.
+@tables
+T Pairs to hear
+Light | Heavy or deep
+سيف《sayf》 sword | صيف《Sayf》 summer
+تين《teen》 figs | طين《Teen》 mud
+هون《hawn》 here | حول《7awl》 around
+دلّ《dall》 he guided | ضلّ《Dall》 he stayed
+@examples
+حليب《7aleeb》 = milk
+عين《3ayn》 = eye
+خبز《5ubz》 = bread
+غالي《ghaali》 = expensive
+صغير《zgheer》 = small
+طيّب《Tayyib》 = tasty; okay
+بيضة《bayDa》 = egg
+سؤال《su2aal》 = question
+عربي《3arabi》 = Arabic
+صباح《Sabaa7》 = morning
+حمّام《7ammaam》 = bathroom
+سبعة《sab3a》 = seven
+@transform
+> h, deep h, kh
+هون《hawn》 = here
+حلو《7ilu》 = sweet, nice
+خلّ《5all》 = vinegar
+> Without voice, with voice
+حين《7een》 = moment (bookish)
+عين《3ayn》 = eye
+> A sentence grows
+الخبز《il-5ubz》 = the bread
+الخبز طيّب.《il-5ubz Tayyib.》 = The bread is tasty.
+الخبز طيّب بس غالي.《il-5ubz Tayyib bas ghaali.》 = The bread is tasty but expensive.
+@dialogue
+A: في خبز؟《fee 5ubz?》 = Is there any bread?
+B: آه، وفي حليب.《aah, w-fee 7aleeb.》 = Yes, and there's milk.
+A: الحليب غالي؟《il-7aleeb ghaali?》 = Is the milk expensive?
+B: لأ!《la2!》 = No!
+@mistakes
+حليب《7aleeb》 with a k sound | breathe it: **حليب《7aleeb》** | **7** is not **5**: nothing scrapes.
+leaving out **ع** | **عربي《3arabi》** | It is a full consonant.
+طين《Teen》 for "figs" | تين《teen》 | The heavy one is mud!
+@exercises
+M Which number writes **ع** in Arabizi? | 2 / 3 / 7 | 2 | It looks like the letter turned round.
+M Which is "summer"? | سيف《sayf》 / صيف《Sayf》 | 2 | Heavy S.
+M **خ** sounds like: | the h in "hat" / the ch in "loch" | 2 | It scrapes at the back of the mouth.
+M Which letter is NOT heavy? | ص / ط / س | 3 | Plain s.
+F ___ين《___ayn》 (eye) | ع《3》 | The throat sound with voice.
+R غالي《ghaali》 | expensive | Start with a soft gargle.
+R صباح《Sabaa7》 | morning | Heavy at the start, breathy at the end.
+T The bread is tasty. | الخبز طيّب.《il-5ubz Tayyib.》 | No word for "is".
+T milk | حليب《7aleeb》 | Breathy h.
+B غالي《ghaali》 / طيّب《Tayyib》 / الخبز《il-5ubz》 / بس《bas》 | الخبز طيّب بس غالي.《il-5ubz Tayyib bas ghaali.》 | "The bread is tasty but expensive."
+@summary
+- **ح** 7, **ع** 3: throat. **خ** 5, **غ** gh: back of the mouth.
+- **ء** and town **ق**: 2, a short break.
+- **ص ض ط ظ**: heavy S D T Z.
+
+LESSON 5 | Urban and Regional Pronunciation | ق as glottal stop or q/k/g in different contexts/communities, interdentals and regional variation without prescribing one variety as superior.
+@intro
+Ask three Palestinians to say "coffee" and you may hear three first sounds. The letter is always **ق**; the sound tells where the family comes from.
+@rules
+## The letter ق
+- In the towns (Jerusalem, Nablus, Haifa, Jaffa...): a glottal stop: **قهوة《2ahwe》**. This course uses it.
+- In many villages of the centre: **k**: **كهوة《kahwe》** in sound (written with ق).
+- Among Bedouin and in the south, Gaza and Hebron areas: often **g**: **قهوة《gahwe》**.
+- Druze and some northern villages, and everybody in MSA: a deep **q**: **قهوة《qahwe》**.
+## Learned words
+- Townspeople also say **q** in bookish words: **القرآن《il-qur2aan》**, **ثقافة《saqaafe》** (culture).
+## The letter ك
+- In some villages **ch**: **كيف حالك؟《chayf 7aalak?》**
+## ث ذ ظ
+- In the towns **t** or **s**, **d** or **z**: **ثلاثة《talaate》**, **ثانية《saanye》** (second), **هذا《haatha》** written, **هاد《haad》** said.
+- In villages and Bedouin speech like English "th": **ثلاثة《thalaathe》**.
+## No ranking
+- None of these is "wrong" or "better". Many people switch with the listener. Learn one, understand all.
+@tables
+T Coffee, in four voices
+Where | Sound | English
+most towns | قهوة《2ahwe》 | coffee
+many central villages | قهوة《kahwe》 | coffee
+Bedouin, much of the south | قهوة《gahwe》 | coffee
+Druze, MSA | قهوة《qahwe》 | coffee
+@examples
+قهوة《2ahwe》 = coffee (towns)
+قلب《2alb》 = heart
+قدّيش؟《2addaysh?》 = How much?
+قريب《2areeb》 = near
+فوق《faw2》 = up, above
+سوق《soo2》 = market
+دقيقة《da2ee2a》 = minute
+ثلاثة《talaate》 = three (towns)
+ثلاثة《thalaathe》 = three (villages)
+القرآن《il-qur2aan》 = the Quran
+كلب《chalb》 = dog (some villages)
+كلب《kalb》 = dog (towns)
+@transform
+> The same question, two places
+قدّيش القهوة؟《2addaysh il-2ahwe?》 = How much is the coffee? (town)
+قدّيش القهوة؟《gaddaysh il-gahwe?》 = How much is the coffee? (Bedouin, south)
+> Written and said
+ثلاثة《thalaatha》 = three (MSA)
+تلاتة《talaate》 = three (town, as people type it)
+@dialogue
+A: بدّي قهوة.《biddi 2ahwe.》 = I want coffee. (from Nablus)
+B: قهوة؟ تفضّل!《gahwe? tfaDDal!》 = Coffee? Here you are! (from the Negev)
+A: شكرا! من وين إنت؟《shukran! min wayn inta?》 = Thanks! Where are you from?
+B: من رهط.《min rahaT.》 = From Rahat.
+@mistakes
+قلب《2alb》 heard as كلب《kalb》 | context helps | In towns "heart" begins with a stop, "dog" with k.
+القرآن《il-2ur2aan》 | القرآن《il-qur2aan》 | This word keeps its q.
+calling village speech "wrong" | every variety has its own rules | It is another accent, not a mistake.
+@exercises
+M In the towns **ق** sounds like: | a short break, as in "uh-oh" / a deep k / g | 1 | We write it 2.
+M A Bedouin speaker will probably say: | قهوة《2ahwe》 / قهوة《gahwe》 | 2 | g for **ق**.
+M Which word keeps q in the towns? | قلب《2alb》 / القرآن《il-qur2aan》 | 2 | Religious and learned words.
+M **ثلاثة《talaate》** in the towns: | thalaathe / talaate | 2 | t for "th".
+F سو___《soo___》 (market) | ق《2》 | A stop at the end.
+R دقيقة《da2ee2a》 | minute | Two stops.
+T How much? | قدّيش؟《2addaysh?》 | Town pronunciation.
+T Where are you from? (to a man) | من وين إنت؟《min wayn inta?》 | "From where you?"
+B القهوة《il-2ahwe》 / قدّيش《2addaysh》 / هون《hawn》 | قدّيش القهوة هون؟《2addaysh il-2ahwe hawn?》 | "How much is the coffee here?"
+@summary
+- **ق**: 2 in towns; k, g or q elsewhere.
+- **ث ذ ظ**: t/s, d/z, Z in towns; "th" sounds in villages.
+- Same words, different accents: none is better.
+
+LESSON 6 | Sukūn, Shadda and Syllables | Gemination, consonant clusters, vowel insertion, stress and optional diacritics.
+@intro
+**حمام《7amaam》** are pigeons, **حمّام《7ammaam》** is a bathroom. A doubled consonant is held longer, and it matters.
+@rules
+## Shadda
+- The small sign ّ doubles a letter: **سيّارة《sayyaara》**, **كلّ《kull》**. Hold it, as in "bus stop".
+- It is often left out in messages, but always said.
+## Sukoon
+- The small circle ْ means "no vowel here": **بنْت《bint》**. You will rarely see it.
+## Two consonants at the start
+- Fine in this dialect: **كتاب《ktaab》**, **كبير《kbeer》**, **منيح《mnee7》**.
+## Helping vowel
+- Three consonants in a row are broken by a short i: **البنت《il-bint》** + **كبيرة《kbeere》**: **البنت كبيرة《il-bint ikbeere》**. We write it only where it is very clear.
+## Stress
+- On the last syllable if it is very heavy (long vowel + consonant): ki-**TAAB**, m-**NEE7**.
+- Otherwise on the second last if it is heavy: **madrase** is mad-ra-se, stressed on **mad**, while **sayyaara** has its stress on **yaa**.
+- Endings can move it: **madrase**, but mad-**ras**-ti (my school).
+@tables
+T One or two
+Single | Double
+حمام《7amaam》 pigeons | حمّام《7ammaam》 bathroom
+درس《daras》 he studied | درّس《darras》 he taught
+علم《3alam》 flag | علّم《3allam》 he taught
+@examples
+سيّارة《sayyaara》 = car
+حمّام《7ammaam》 = bathroom
+كلّ يوم《kull yawm》 = every day
+ستّ《sitt》 = lady; grandmother
+بسّ《bass》 = only; but; enough
+شبّاك《shubbaak》 = window
+بنت《bint》 = girl
+كلب《kalb》 = dog
+منيح《mnee7》 = good
+مدرسة《madrase》 = school
+مدرستي《madrasti》 = my school
+خمسة《5amse》 = five
+@transform
+> One consonant or two
+درس《daras》 = he studied
+درّس《darras》 = he taught
+> The stress moves
+مدرسة《madrase》 = school
+مدرستي《madrasti》 = my school
+> Two consonants at the start
+كبير《kbeer》 = big
+البيت كبير.《il-bayt ikbeer.》 = The house is big. (with a helping vowel)
+@dialogue
+A: وين الحمّام؟《wayn il-7ammaam?》 = Where's the bathroom?
+B: هون، جنب الشبّاك.《hawn, jamb ish-shubbaak.》 = Here, next to the window.
+A: شكرا.《shukran.》 = Thanks.
+@mistakes
+وين الحمام؟《wayn il-7amaam?》 | وين الحمّام؟《wayn il-7ammaam?》 | The first asks for the pigeons!
+kitaab in everyday speech | كتاب《ktaab》 | The first vowel drops in the dialect.
+كل《kul》 for "every" with a short l | كلّ《kull》 | Hold the l. **كل!《kul!》** means "eat!".
+@exercises
+M Which means "bathroom"? | حمام《7amaam》 / حمّام《7ammaam》 | 2 | Two m's.
+M The sign ّ means: | a long vowel / a double consonant / no vowel | 2 | It is called shadda.
+M Where is the stress in **كتاب《ktaab》**? | on the only long vowel / there is none | 1 | A very heavy last syllable takes it.
+M Which means "he taught"? | درس《daras》 / درّس《darras》 | 2 | The double r.
+F سيّ___رة《sayy___ra》 (car) | ا《aa》 | A long a.
+R شبّاك《shubbaak》 | window | Hold the b.
+T Where's the bathroom? | وين الحمّام؟《wayn il-7ammaam?》 | Double m.
+T every day | كلّ يوم《kull yawm》 | Double l.
+B الجديدة《l-ijdeede》 / وين《wayn》 / مدرستي《madrasti》 | وين مدرستي الجديدة؟《wayn madrasti l-ijdeede?》 | "Where's my new school?"
+@summary
+- ّ doubles; hold the sound. ْ no vowel.
+- Two consonants may start a word: **كتاب《ktaab》**.
+- Stress goes to the heaviest syllable near the end and may move.
+
+LESSON 7 | Sun and Moon Letters | Definite article il-/l-, assimilation, pronunciation and written ال.
+@intro
+"The" is **ال**, joined to the word. Before some letters its l disappears into the next sound: **الشمس《ish-shams》**.
+@rules
+## The article
+- Written **ال**, said **il-**: **البيت《il-bayt》**. After a vowel only **l-**: **وين《wayn》**, but **هادا البيت《haada l-bayt》**.
+## Moon letters: il- stays
+- **ا ب ج ح خ ع غ ف ق ك م ه و ي**: **القمر《il-2amar》** (the moon).
+## Sun letters: the l becomes the next letter
+- **ت ث د ذ ر ز س ش ص ض ط ظ ل ن**: made with the tip of the tongue, like l. **الشمس《ish-shams》**, **النور《in-noor》**.
+- The writing stays the same: you still write **ل**.
+## The letter ج
+- By the rule a moon letter: **الجامعة《il-jaam3a》**. Many Palestinians say **ij-jaam3a**. Both are fine.
+## With two consonants
+- Words such as **كتاب《ktaab》**: **الكتاب《il-ktaab》** or **li-ktaab**.
+@tables
+T Sun and moon
+Moon: il- | Sun: doubled
+القمر《il-2amar》 the moon | الشمس《ish-shams》 the sun
+الباب《il-baab》 the door | الدار《id-daar》 the house
+الخبز《il-5ubz》 the bread | الزيت《iz-zayt》 the oil
+الولد《il-walad》 the boy | الناس《in-naas》 the people
+العربي《il-3arabi》 Arabic | الرجل《ir-rijil》 the leg
+@examples
+البيت《il-bayt》 = the house
+الشمس《ish-shams》 = the sun
+السوق《is-soo2》 = the market
+الدكّان《id-dukkaan》 = the shop
+الزيتون《iz-zaytoon》 = the olives
+القهوة《il-2ahwe》 = the coffee
+الطاولة《iT-Taawle》 = the table
+الصبح《iS-Subu7》 = the morning
+الناس《in-naas》 = the people
+البنت《il-bint》 = the girl
+الليل《il-layl》 = the night
+وين السيّارة؟《wayn is-sayyaara?》 = Where's the car?
+@transform
+> A thing, the thing
+بيت《bayt》 = a house
+البيت《il-bayt》 = the house
+> With a sun letter
+سوق《soo2》 = a market
+السوق《is-soo2》 = the market
+> After a vowel
+الولد《il-walad》 = the boy
+هادا الولد《haada l-walad》 = this boy
+@dialogue
+A: وين السوق؟《wayn is-soo2?》 = Where's the market?
+B: جنب المدرسة.《jamb il-madrase.》 = Next to the school.
+A: والدكّان؟《w-id-dukkaan?》 = And the shop?
+B: الدكّان بالسوق.《id-dukkaan bis-soo2.》 = The shop is in the market.
+@mistakes
+الشمس《il-shams》 | الشمس《ish-shams》 | **ش** is a sun letter.
+القمر《i2-2amar》 | القمر《il-2amar》 | **ق** is a moon letter; l stays.
+writing اشّمس《ish-shams》 | الشمس《ish-shams》 | Write **ال** always, whatever you say.
+@exercises
+M "the oil": | الزيت《il-zayt》 / الزيت《iz-zayt》 | 2 | **ز** is a sun letter.
+M "the bread": | الخبز《il-5ubz》 / الخبز《i5-5ubz》 | 1 | **خ** is a moon letter.
+M Which one is a sun letter? | ب / م / د | 3 | Tip of the tongue.
+F ا___بيت《i___-bayt》 (the house) | ل《l》 | Moon letter: the l stays.
+F ___ناس《___-naas》 (the people) | ال《in》 | Written **ال**, said "in".
+R الطاولة《iT-Taawle》 | the table | A heavy, doubled T.
+T the market | السوق《is-soo2》 | Sun letter.
+T Where's the girl? | وين البنت؟《wayn il-bint?》 | Moon letter.
+B بالسوق《bis-soo2》 / الدكّان《id-dukkaan》 / الكبير《li-kbeer》 | الدكّان بالسوق الكبير.《id-dukkaan bis-soo2 li-kbeer.》 | "The shop is in the big market."
+@summary
+- **ال** is joined to the word: il-, after a vowel l-.
+- Sun letters swallow the l: **ish-shams, iz-zayt**.
+- Spelling never changes.
+
+LESSON 8 | Special Letter Forms | Tāʾ marbūṭa ة, hamza forms, alif maqṣūra ى, common dialect spellings, recognition of MSA orthographic conventions.
+@intro
+A few letters have a special job at the end of words, and the little sign **ء** sits on different chairs. This lesson helps you recognise them.
+@rules
+## ة at the end
+- **تاء مربوطة《taa marbooTa》**, a ه with two dots: the usual feminine ending. Said **-e**, or **-a** after throat and heavy sounds and mostly after r: **مدرسة《madrase》**, **سيّارة《sayyaara》**, **قاعة《2aa3a》** (hall).
+- In combinations it wakes up as t: **مدرسة البنات《madrasit il-banaat》** (the girls' school), lesson 19.
+## ى at the end
+- A **ي** without dots, called alif maqsoora: a final **a**: **على《3ala》**, **مستشفى《mustashfa》** (hospital). Some people also write final ee without dots.
+## Hamza
+- **ء** alone, or on a chair: **أ إ ؤ ئ**: **سؤال《su2aal》**, **رئيس《ra2ees》**. **آ** is a stop with a long a: **آخر《aa5ir》**.
+- In speech many hamzas vanish: MSA **بئر《bi2r》**, dialect **بير《beer》** (well).
+## No official dialect spelling
+- You will see **بدّي《biddi》**, **بدي《biddi》**, **هلّأ《halla2》**, **هلق《halla2》**. Read aloud and it becomes clear.
+- **-o** (his) is written **ه** or **و**: **كتابه《ktaabo》**, **كتابو《ktaabo》**.
+@tables
+T Special endings
+Letter | Sound | Example
+ة | -e, -a | مدرسة《madrase》
+ى | -a | مستشفى《mustashfa》
+ه | -o or h | بيته《bayto》
+ء | 2 or silent | شيء《ishi》
+@examples
+مدرسة《madrase》 = school
+سيّارة《sayyaara》 = car
+قهوة《2ahwe》 = coffee
+غرفة《ghurfe》 = room
+مستشفى《mustashfa》 = hospital
+على الطاولة《3a T-Taawle》 = on the table
+سؤال《su2aal》 = question
+مي《mayy》 = water
+مسا《masa》 = evening
+بيته《bayto》 = his house
+بير《beer》 = a well
+آخر يوم《aa5ir yawm》 = the last day
+@transform
+> The ending wakes up
+مدرسة《madrase》 = school
+مدرستي《madrasti》 = my school
+> Written and spoken
+ماء《maa2》 = water (MSA)
+مي《mayy》 = water (spoken)
+@dialogue
+A: وين الدفتر؟《wayn id-daftar?》 = Where's the notebook?
+B: على الطاولة.《3a T-Taawle.》 = On the table.
+A: أيّ طاولة؟《ayy Taawle?》 = Which table?
+B: الطاولة الكبيرة.《iT-Taawle li-kbeere.》 = The big table.
+@mistakes
+سيّارة《sayyaare》 in Jerusalem | سيّارة《sayyaara》 | After r usually -a. In parts of the north you do hear -e in some words.
+writing مدرسه《madrase》 in an exam | مدرسة《madrase》 | In messages the dots are often dropped, in careful writing not.
+على《3ali》 | على《3ala》 | Without dots it is an a. With dots, **علي《3ali》** is the name Ali.
+@exercises
+M **ة** is usually a sign of: | the plural / the feminine / the past | 2 | Feminine nouns.
+M **على《3ala》** ends in the sound: | i / a | 2 | No dots.
+M "his house": | بيته《bayto》 / بيتي《bayti》 | 1 | **-o** is "his".
+F غرف___《ghurf___》 (room) | ة《e》 | The feminine ending.
+R مستشفى《mustashfa》 | hospital | The last sound is a.
+R سؤال《su2aal》 | question | A break in the middle.
+T on the table | على الطاولة《3a T-Taawle》 | **3ala** is short in speech: 3a.
+T water | مي《mayy》 | The spoken word.
+B سيّارة《sayyaara》 / كبيرة《kbeere》 / وين《wayn》 / آخر《aa5ir》 | وين آخر سيّارة كبيرة؟《wayn aa5ir sayyaara kbeere?》 | "Where's the last big car?"
+@summary
+- **ة**: -e or -a, feminine; t in combinations.
+- **ى**: final a. **ء أ إ ؤ ئ**: a stop, often silent in speech.
+- Dialect spelling varies; read aloud.
+
+LESSON 9 | Arabizi and Latin Pronunciation | Read typed Arabizi using 2/3/7/5, compare standard letters and pronunciation transcription, and practice all three representations.
+@intro
+Three ways to see one word: Arabic letters, **Arabizi** for the thumbs, and a **pronunciation** line for the ears. Now you read all three with confidence.
+@rules
+## Arabizi numbers
+- **2** ء and town ق; **3** ع; **7** ح; **5** خ. They look a bit like the letters.
+- Capitals **T S D Z** are heavy; small ones are light. So capitals never start a sentence here.
+- **sh** ش, **gh** غ, **aa ee oo** long.
+## Pronunciation line
+- ʾ, ʿ, ḥ for 2, 3, 7; kh for 5; a dot below for heavy sounds: ṭ ṣ ḍ ẓ; a line above for long vowels: ā ī ū ē ō.
+## Everybody types a little differently
+- خ also "kh" or 7', غ also 8 or 3', ش also "ch" or $, ق also "q" or 9. Double vowels are often not typed: "ktab".
+## Which one to use?
+- Read the Arabic first, then check. Switch the Latin lines off with **abc** when you feel ready.
+@tables
+T Three writings
+Arabic | English
+مرحبا《mar7aba》 | hello
+عيلة《3ayle》 | family
+خالي《5aali》 | my uncle; empty
+قلم《2alam》 | pen
+صحّة《Si77a》 | health
+طبيب《Tabeeb》 | doctor
+@examples
+صباح الخير《Sabaa7 il-5ayr》 = Good morning
+عيلة《3ayle》 = family
+قلم《2alam》 = pen
+عشرة《3ashara》 = ten
+تفّاح《tuffaa7》 = apples
+خالي《5aali》 = my uncle (mother's brother)
+غدا《ghada》 = lunch
+صحتين!《Sa7tayn!》 = Enjoy your meal! ("two healths")
+شغل《shughul》 = work
+طويل《Taweel》 = tall, long
+ضيف《Dayf》 = guest
+حبيبي《7abeebi》 = my dear (to a man)
+@transform
+> From sound to letters
+عيلة《3ayle》 = family
+عيلتي《3aylti》 = my family
+> A whole message
+وينك؟《waynak?》 = Where are you? (to a man)
+وينك هلّأ؟《waynak halla2?》 = Where are you now?
+@dialogue
+A: وينك؟《waynak?》 = Where are you?
+B: بالشغل.《bish-shughul.》 = At work.
+A: والغدا؟《w-il-ghada?》 = And lunch?
+B: بعد شوي!《ba3d shway!》 = In a little while!
+@mistakes
+typing 7 for خ《5》 | 7 is **ح**, 5 is **خ** | The dot of **خ** makes the difference.
+reading "T" as the start of a sentence | T is a heavy t | Capitals show sounds here.
+reading 3ayle as "three-ayle" | **عيلة《3ayle》** | 3 is a letter: **ع**.
+@exercises
+M In Arabizi, **ح** is: | 5 / 7 / 3 | 2 | A strong h.
+M "2alam" in Arabic letters: | قلم《2alam》 / كلم《kalam》 | 1 | 2 is **ق** here.
+M ḥ in the pronunciation line equals: | 7 / 5 | 1 | kh equals 5.
+M Which has a heavy sound? | طويل《Taweel》 / تفّاح《tuffaa7》 | 1 | Capital T.
+F ___باح الخير《___abaa7 il-5ayr》 | ص《S》 | Heavy s.
+R صباح الخير《Sabaa7 il-5ayr》 | Good morning | Three special sounds.
+R شغل《shughul》 | work | sh and gh.
+T my family | عيلتي《3aylti》 | **ة** became t.
+T Enjoy your meal! | صحتين!《Sa7tayn!》 | Two healths.
+B وينك《waynak》 / يا《ya》 / هلّأ《halla2》 / حبيبي《7abeebi》 | وينك هلّأ يا حبيبي؟《waynak halla2 ya 7abeebi?》 | "Where are you now, my dear?"
+@summary
+- 2 ء/ق, 3 ع, 7 ح, 5 خ, gh غ, sh ش, T S D Z heavy.
+- Pronunciation: ʾ ʿ ḥ kh ṭ ṣ ḍ ẓ, ā ī ū ē ō.
+- Typing habits vary; aim to read the Arabic.
+
+LESSON 10 | Reading and Writing Review | Decode signs, messages and frequent dialect words; read with and without transcription; distinguish formal written labels from spoken usage.
+@intro
+Time to read! Signs, a message, and the words you will see every day. Try first with both Latin lines off.
+@rules
+## Signs are in MSA
+- **ممنوع الدخول《mamnoo3 id-du5ool》** No entry, **مفتوح《maftoo7》** open, **مغلق《mughlaq》** closed (people say **مسكّر《msakkar》**).
+## Messages are in dialect
+- **وينك؟ أنا بالقهوة.《waynak? ana bil-2ahwe.》** **القهوة《il-2ahwe》** is coffee and also the coffee house.
+## How to decode
+- Step 1: is there **ال**? Take it off. Step 2: is there **ة** or a suffix at the end? Step 3: read the remaining consonants and try vowels.
+D slots الـ:the | مدرس《mdrs》:consonants | ة:feminine
+## Short words to know by sight
+- **من《min》** from, **في《fee》** there is; in, **مع《ma3》** with, **على《3ala》** on, **هاد《haad》** this, **مش《mish》** not, **كمان《kamaan》** also.
+@tables
+T Sign and speech
+Sign (MSA) | People say | English
+مغلق《mughlaq》 | مسكّر《msakkar》 | closed
+مخرج《ma5raj》 | باب《baab》 | exit, door
+مستشفى《mustashfa》 | مستشفى《mustashfa》 | hospital
+صيدليّة《Saydaliyye》 | صيدليّة《Saydaliyye》 | pharmacy
+@examples
+مفتوح《maftoo7》 = open
+مسكّر《msakkar》 = closed (spoken)
+ممنوع الدخول《mamnoo3 id-du5ool》 = No entry
+مطعم《maT3am》 = restaurant
+محطّة《ma7aTTa》 = station
+مطار《maTaar》 = airport
+حمّامات《7ammaamaat》 = toilets
+أنا بالبيت.《ana bil-bayt.》 = I'm at home.
+في قهوة؟《fee 2ahwe?》 = Is there coffee?
+الدكّان مسكّر.《id-dukkaan msakkar.》 = The shop is closed.
+من وين إنت؟《min wayn inta?》 = Where are you from? (to a man)
+مع السلامة!《ma3 is-salaame!》 = Goodbye!
+@transform
+> Take a word apart
+المدرسة《il-madrase》 = the school
+مدرسة《madrase》 = a school
+> Sign and speech
+المطعم مغلق.《al-maT3am mughlaq.》 = The restaurant is closed. (MSA)
+المطعم مسكّر.《il-maT3am msakkar.》 = The restaurant is closed. (spoken)
+> Statement, negative, question
+المطعم مفتوح.《il-maT3am maftoo7.》 = The restaurant is open.
+المطعم مش مفتوح.《il-maT3am mish maftoo7.》 = The restaurant isn't open.
+المطعم مفتوح؟《il-maT3am maftoo7?》 = Is the restaurant open?
+@dialogue
+A: وينك؟《waynak?》 = Where are you?
+B: بالسوق. المطعم مسكّر.《bis-soo2. il-maT3am msakkar.》 = At the market. The restaurant is closed.
+A: وفي مطعم تاني؟《w-fee maT3am taani?》 = And is there another restaurant?
+B: آه، جنب المحطّة.《aah, jamb il-ma7aTTa.》 = Yes, next to the station.
+@mistakes
+مغلق《mughlaq》 to a friend | مسكّر《msakkar》 | The first is for signs.
+reading every word letter by letter | learn short words by sight | **من، في، مع، مش《min, fee, ma3, mish》** come up all the time.
+مطعم《maT3am》 confused with مطار《maTaar》 | look at the third letter | Restaurant has **ع**, airport **ا**.
+@exercises
+R مفتوح《maftoo7》 | open | On shop doors.
+R محطّة《ma7aTTa》 | station | Double heavy T.
+R مطعم《maT3am》 | restaurant | Heavy T, then the throat sound.
+R أنا بالبيت.《ana bil-bayt.》 | I'm at home. | **بـ《bi-》** plus the article.
+M **ممنوع《mamnoo3》** on a sign means: | open / forbidden / free | 2 | Often with a picture.
+M Which word is spoken, not on signs? | مغلق《mughlaq》 / مسكّر《msakkar》 | 2 | Both mean closed.
+F ال___ مفتوح.《il-___ maftoo7.》 (restaurant) | مطعم《maT3am》 | You will need this one.
+T The shop is closed. | الدكّان مسكّر.《id-dukkaan msakkar.》 | Spoken.
+T Goodbye! | مع السلامة!《ma3 is-salaame!》 | "With safety."
+B في《fee》 / المحطّة《il-ma7aTTa》 / مطعم《maT3am》 / جنب《jamb》 | في مطعم جنب المحطّة؟《fee maT3am jamb il-ma7aTTa?》 | "Is there a restaurant next to the station?"
+@summary
+- Signs: MSA. Messages and talk: dialect.
+- Take off **ال** and endings, then read the consonants.
+- Learn the short words by sight.

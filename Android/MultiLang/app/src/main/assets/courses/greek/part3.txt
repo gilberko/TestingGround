@@ -1,0 +1,987 @@
+PART 3 | Past, Future, Aspect and Commands | Lower intermediate
+
+LESSON 34 | Aspect – Imperfective and Perfective | Present/continuous stems versus aorist/perfective stems; process/habit versus bounded action.
+@intro
+Every Greek verb has two stems. The **imperfective** one looks at an action as going on or repeated, the **perfective** one as a single whole. Learn both together: **γράφω, έγραψα**.
+@rules
+## Two stems
+D slots γράφ-:process, habit | γράψ-:one whole action
+- From the first: **γράφω** (present), **έγραφα** (I was writing), **θα γράφω, να γράφω**.
+- From the second: **έγραψα** (I wrote), **θα γράψω, να γράψω**.
+## How the second stem is made
+- **-νω, -ζω: -σ-**: **πληρώνω, πλήρωσα; αγοράζω, αγόρασα**.
+- **π, β, φ, πτ: ψ**: **γράφω, έγραψα; κόβω, έκοψα**. **κ, γ, χ, χν, some -ζω: ξ**: **ανοίγω, άνοιξα; παίζω, έπαιξα**.
+- **-εύω: -εψ-**: **δουλεύω, δούλεψα**. **-άω, -ώ: -ησ-**: **μιλάω, μίλησα**; some **-ασ-, -εσ-**: **γελάω, γέλασα; μπορώ, μπόρεσα**.
+- **λ, ρ, ν** often change the vowel: **φέρνω, έφερα; μένω, έμεινα**.
+## Choosing
+- Ask: do I mean the film or the photo? Film, series, habit: first stem. One click: second stem.
+@tables
+T Two stems
+Present | Past, one whole | After να, θα
+γράφω | έγραψα | γράψω
+αγοράζω | αγόρασα | αγοράσω
+ανοίγω | άνοιξα | ανοίξω
+δουλεύω | δούλεψα | δουλέψω
+μιλάω | μίλησα | μιλήσω
+μένω | έμεινα | μείνω
+@examples
+Γράφω κάθε μέρα. = I write every day.
+Έγραψα ένα μήνυμα. = I wrote a message.
+Θέλω να γράψω ένα μήνυμα. = I want to write a message.
+Θέλω να γράφω καλά ελληνικά. = I want to write Greek well. (always)
+Αγόρασα ψωμί. = I bought bread.
+Αγόραζα ψωμί εδώ κάθε μέρα. = I used to buy bread here every day.
+Άνοιξε την πόρτα. = He opened the door.
+Χθες δούλεψα δέκα ώρες. = I worked ten hours yesterday.
+Μίλησα με τη Μαρία. = I talked to Maria.
+Μιλούσα με τη Μαρία όταν ήρθες. = I was talking to Maria when you came.
+Πρέπει να πληρώσουμε. = We have to pay.
+Μου αρέσει να διαβάζω. = I like reading.
+@transform
+> Film and photo
+Έπαιζα κιθάρα. = I was playing the guitar.
+Έπαιξα ένα τραγούδι. = I played a song.
+> After να
+Πρέπει να διαβάζεις. = You must study. (regularly)
+Πρέπει να διαβάσεις αυτό. = You must read this. (once)
+> Three times
+Πληρώνω τον λογαριασμό. = I'm paying the bill.
+Πλήρωσα τον λογαριασμό. = I paid the bill.
+Θα πληρώσω τον λογαριασμό. = I'll pay the bill.
+@dialogue
+A: Τι έκανες χθες; = What did you do yesterday?
+B: Διάβαζα όλη τη μέρα. = I was reading all day.
+A: Τελείωσες το βιβλίο; = Did you finish the book?
+B: Ναι, το τελείωσα! = Yes, I finished it!
+@mistakes
+Χθες αγόραζα ένα ψωμί. (once) | Χθες αγόρασα ένα ψωμί. | One whole action.
+Θέλω να γράφω ένα μήνυμα τώρα. | Θέλω να γράψω ένα μήνυμα τώρα. | One message: perfective.
+Κάθε μέρα έγραψα. | Κάθε μέρα έγραφα. | Habit: imperfective.
+@exercises
+M "Έγραφα" is: | one finished act / going on or repeated | 2 | First stem.
+M "I want to read this book" (once): | Θέλω να διαβάζω αυτό το βιβλίο / Θέλω να διαβάσω αυτό το βιβλίο | 2 | One whole.
+M The perfective stem of "γράφω" is: | γραφ / γραψ / γραξ | 2 | **φ** + **σ** becomes **ψ**.
+F ανοίγω, άνοι___α | ξ | **γ** + **σ**.
+F αγοράζω, αγόρα___α | σ | Most **-ζω** verbs.
+F δουλεύω, δούλε___α | ψ | **-εύω**.
+T I bought bread. | Αγόρασα ψωμί. | Once.
+T We have to pay. (πληρώνω) | Πρέπει να πληρώσουμε. | Once.
+B μήνυμα / γράψω / ένα / θέλω / να | Θέλω να γράψω ένα μήνυμα. | "I want to write a message."
+@summary
+- Imperfective stem: going on, repeated. Perfective stem: one whole.
+- **-σ-, -ψ-, -ξ-, -ησ-**: the usual marks of the second stem.
+- Learn pairs: **γράφω, έγραψα**.
+
+LESSON 35 | Simple Past – Aorist | Perfective past endings, augment, stress and high-frequency regular forms.
+@intro
+The **aorist** is the ordinary past for finished actions: **έγραψα** (I wrote). It takes the second stem, special endings, and an accent as far to the front as possible.
+@rules
+## Endings
+- **-α, -ες, -ε, -αμε, -ατε, -αν(ε)**.
+D slots έ:augment | γραψ:perfective stem | α:I
+## Accent on the third syllable from the end
+- **αγόρασα, αγοράσαμε**. If the word is too short, **έ-** is added: **έ-γραψα**. It goes when it is not stressed: **έγραψα**, but **γράψαμε**.
+## Regular patterns
+- **-νω, -ζω: -σα**: **τελείωσα, διάβασα**. **-ψα**: **έκοψα, δούλεψα**. **-ξα**: **έπαιξα, άνοιξα**. **-ησα**: **ρώτησα, μίλησα**.
+## Use
+- One finished event, also with a length of time: **Έμεινα τρεις μέρες** (I stayed for three days). English "have done" often too: **Έφαγες;** (Have you eaten?)
+## Negative, question
+- **Δεν διάβασα. Διάβασες;**
+@tables
+T Aorist endings
+Person | γράφω | αγοράζω | μιλάω
+εγώ | έγραψα | αγόρασα | μίλησα
+εσύ | έγραψες | αγόρασες | μίλησες
+αυτός | έγραψε | αγόρασε | μίλησε
+εμείς | γράψαμε | αγοράσαμε | μιλήσαμε
+εσείς | γράψατε | αγοράσατε | μιλήσατε
+αυτοί | έγραψαν | αγόρασαν | μίλησαν
+@examples
+Χθες διάβασα ένα βιβλίο. = Yesterday I read a book.
+Τελείωσες; = Have you finished?
+Η Άννα αγόρασε παπούτσια. = Anna bought shoes.
+Δεν δουλέψαμε το Σάββατο. = We didn't work on Saturday.
+Τι ρώτησε; = What did he ask?
+Τα παιδιά έπαιξαν στον κήπο. = The children played in the garden.
+Άνοιξα το παράθυρο. = I opened the window.
+Το λεωφορείο άργησε. = The bus was late.
+Μαγειρέψατε εσείς; = Did you cook it yourselves?
+Έκλεισαν την πόρτα. = They closed the door.
+Χόρεψα όλη τη νύχτα! = I danced all night!
+Πόσο πλήρωσες; = How much did you pay?
+@transform
+> Present to past
+Αγοράζω φρούτα. = I'm buying fruit.
+Αγόρασα φρούτα. = I bought fruit.
+> The extra syllable
+Έγραψα στον Νίκο. = I wrote to Nikos.
+Γράψαμε στον Νίκο. = We wrote to Nikos.
+> Statement, negative, question
+Τηλεφώνησες. = You phoned.
+Δεν τηλεφώνησες. = You didn't phone.
+Τηλεφώνησες; = Did you phone?
+@dialogue
+A: Πώς πέρασες το Σαββατοκύριακο; = How was your weekend?
+B: Ωραία! Μαγείρεψα και κάλεσα φίλους. = Nice! I cooked and invited friends.
+A: Τι μαγείρεψες; = What did you cook?
+B: Μουσακά. Τον τέλειωσαν σε δέκα λεπτά! = Moussaka. They finished it in ten minutes!
+@mistakes
+γράψα | έγραψα | Two syllables: add **έ-**.
+αγόρασαμε | αγοράσαμε | The accent moves: third from the end.
+Έχω αγοράσει χθες. | Αγόρασα χθες. | With a past time: aorist.
+@exercises
+F Εγώ τελείωσ___ τη δουλειά. | α | I.
+F Εσύ τι αγόρασ___; | ες | You.
+F Εμείς παίξ___ τάβλι. | αμε | We, no **έ-**.
+F Αυτοί ___γραψαν ένα γράμμα. | έ | Augment.
+F Η Μαρία άνοιξ___ την πόρτα. | ε | She.
+M "We asked" is: | ρώτησαμε / ρωτήσαμε / έρωτήσαμε | 2 | Accent third from the end.
+T I read a book yesterday. | Χθες διάβασα ένα βιβλίο. | **διαβάζω, διάβασα**.
+T Have you finished? (informal) | Τελείωσες; | One word.
+B Σάββατο / δουλέψαμε / δεν / το | Δεν δουλέψαμε το Σάββατο. | "We didn't work on Saturday."
+@summary
+- Second stem + **-α, -ες, -ε, -αμε, -ατε, -αν**.
+- Accent on the third syllable from the end; **έ-** if needed.
+- Finished events; often English "have done".
+
+LESSON 36 | Aorist – Irregular Stems | Είδα, είπα, πήγα, έφαγα, ήπια, έδωσα and common stem alternations.
+@intro
+The most frequent verbs have an irregular aorist. There are about fifteen; the endings are the same as always.
+@rules
+## See, say, go, eat, drink
+- **βλέπω: είδα; λέω: είπα; πάω: πήγα; τρώω: έφαγα; πίνω: ήπια**.
+## Give, take, come, leave
+- **δίνω: έδωσα; παίρνω: πήρα; έρχομαι: ήρθα; φεύγω: έφυγα**.
+## Others
+- **βρίσκω: βρήκα** find; **βγαίνω: βγήκα** go out; **μπαίνω: μπήκα** go in; **ανεβαίνω: ανέβηκα**; **κατεβαίνω: κατέβηκα**; **μαθαίνω: έμαθα**; **βάζω: έβαλα** put; **θέλω: θέλησα**; **ξέρω, έχω, είμαι**: no aorist (lesson 37).
+## The stem after να, θα
+- **να δω, να πω, να πάω, να φάω, να πιω, να δώσω, να πάρω, να έρθω, να φύγω, να βρω, να βγω, να μπω, να μάθω, να βάλω**.
+## Endings
+- **είδα, είδες, είδε, είδαμε, είδατε, είδαν**.
+@tables
+T Irregular aorists
+Present | Past | After να, θα
+βλέπω | είδα | δω
+λέω | είπα | πω
+πάω | πήγα | πάω
+τρώω | έφαγα | φάω
+πίνω | ήπια | πιω
+δίνω | έδωσα | δώσω
+παίρνω | πήρα | πάρω
+έρχομαι | ήρθα | έρθω
+@examples
+Είδα τον Νίκο χθες. = I saw Nikos yesterday.
+Τι είπες; = What did you say?
+Πήγαμε στην Κρήτη. = We went to Crete.
+Έφαγες; = Have you eaten?
+Ήπια δύο καφέδες. = I drank two coffees.
+Μου έδωσε ένα δώρο. = She gave me a present.
+Πήρα το τρένο. = I took the train.
+Ποιος ήρθε; = Who came?
+Έφυγαν νωρίς. = They left early.
+Δεν βρήκα το κινητό μου. = I didn't find my mobile.
+Χθες βγήκαμε έξω. = Yesterday we went out.
+Πού έβαλες τα κλειδιά; = Where did you put the keys?
+Του το έδωσα. = I gave it to him.
+@transform
+> Present to past
+Πάω στην αγορά. = I'm going to the market.
+Πήγα στην αγορά. = I went to the market.
+> Past and after να
+Είδα την ταινία. = I saw the film.
+Θέλω να δω την ταινία. = I want to see the film.
+> One and many
+Ήρθε ο φίλος μου. = My friend came.
+Ήρθαν οι φίλοι μου. = My friends came.
+@dialogue
+A: Τι έκανες χθες; = What did you do yesterday?
+B: Πήγα σινεμά και είδα μία κωμωδία. = I went to the cinema and saw a comedy.
+A: Με ποιον πήγες; = Who did you go with?
+B: Με την Άννα. Μετά φάγαμε πίτσα. = With Anna. Then we had pizza.
+@mistakes
+έβλεψα | είδα | Irregular.
+έτρωξα | έφαγα | Irregular.
+έφαγαμε | φάγαμε | Without **έ-** when it is not stressed.
+@exercises
+F Χθες ___ τη Μαρία. (βλέπω, I) | είδα | Irregular.
+F Τι ___ ο γιατρός; (λέω) | είπε | He said.
+F Εμείς ___ στη θάλασσα. (πάω) | πήγαμε | We went.
+F Τα παιδιά ___ παγωτό. (τρώω) | έφαγαν | They ate.
+F Ποιος ___ το τηλέφωνό μου; (παίρνω) | πήρε | Took.
+M "Ήρθε" comes from: | ξέρω / έρχομαι / φεύγω | 2 | He came.
+M The present of "ήπια" is: | πίνω / πηγαίνω / παίζω | 1 | Drink.
+T What did you say? (informal) | Τι είπες; | **λέω, είπα**.
+T They left early. | Έφυγαν νωρίς. | **φεύγω**.
+B δώρο / ένα / έδωσε / μου | Μου έδωσε ένα δώρο. | "She gave me a present."
+@summary
+- **είδα, είπα, πήγα, έφαγα, ήπια, έδωσα, πήρα, ήρθα, έφυγα, βρήκα, έβαλα, έμαθα**.
+- After **να, θα**: **δω, πω, πάω, φάω, πιω, δώσω, πάρω, έρθω, φύγω, βρω**.
+
+LESSON 37 | Imperfect Past – Paratatikos | Habitual/ongoing/background actions, endings, augment and είμαι/έχω past forms.
+@intro
+The **paratatikos** is the past of the first stem: what was going on, or used to happen. **Έγραφα** is "I was writing" or "I used to write".
+@rules
+## Group 1
+- Present stem + the endings you know: **έγραφα, έγραφες, έγραφε, γράφαμε, γράφατε, έγραφαν**.
+## Group 2
+- **-ούσα**: **μιλούσα, μιλούσες, μιλούσε, μιλούσαμε, μιλούσατε, μιλούσαν**; **μπορούσα**. In speech for **-άω** verbs also **μίλαγα**.
+## Be and have
+- **ήμουν(α), ήσουν(α), ήταν, ήμασταν, ήσασταν, ήταν**. **είχα, είχες, είχε, είχαμε, είχατε, είχαν**.
+## Others
+- **ήθελα** wanted, **ήξερα** knew, **έπρεπε** had to, **πήγαινα, έλεγα, έτρωγα, άκουγα**.
+## Use
+- Habit: **Κάθε καλοκαίρι πηγαίναμε στη Νάξο.** Process: **Έβρεχε.** Background and states: **Ήμουν μικρός.**
+@tables
+T Imperfect
+Person | γράφω | μιλάω | είμαι
+εγώ | έγραφα | μιλούσα | ήμουν
+εσύ | έγραφες | μιλούσες | ήσουν
+αυτός | έγραφε | μιλούσε | ήταν
+εμείς | γράφαμε | μιλούσαμε | ήμασταν
+εσείς | γράφατε | μιλούσατε | ήσασταν
+αυτοί | έγραφαν | μιλούσαν | ήταν
+@examples
+Ήμουν κουρασμένος. = I was tired. (a man)
+Χθες έβρεχε. = It was raining yesterday.
+Κάθε καλοκαίρι πηγαίναμε στη Νάξο. = Every summer we used to go to Naxos.
+Δεν είχα χρόνο. = I didn't have time.
+Ήθελα να σε δω. = I wanted to see you.
+Δεν το ήξερα. = I didn't know that.
+Έπρεπε να φύγω. = I had to leave.
+Παλιά κάπνιζα. = I used to smoke.
+Μιλούσαν στο τηλέφωνο. = They were talking on the phone.
+Πού ήσουν; = Where were you?
+Ήταν ωραία μέρα. = It was a lovely day.
+Μέναμε σε ένα χωριό. = We used to live in a village.
+@transform
+> Now and then
+Δουλεύω σε τράπεζα. = I work in a bank.
+Δούλευα σε τράπεζα. = I used to work in a bank.
+> Be and have
+Είμαι στο σπίτι και έχω πυρετό. = I'm at home and I have a fever.
+Ήμουν στο σπίτι και είχα πυρετό. = I was at home and I had a fever.
+> Can
+Δεν μπορώ να κοιμηθώ. = I can't sleep.
+Δεν μπορούσα να κοιμηθώ. = I couldn't sleep.
+@dialogue
+A: Πού έμενες μικρή; = Where did you live as a child? (to a woman)
+B: Σε ένα νησί. Κολυμπούσαμε κάθε μέρα! = On an island. We swam every day!
+A: Τι ωραία! Είχατε και βάρκα; = How lovely! Did you have a boat too?
+B: Ο παππούς μου είχε. Ήταν ψαράς. = My grandfather did. He was a fisherman.
+@mistakes
+Κάθε καλοκαίρι πήγα στη Νάξο. | Κάθε καλοκαίρι πήγαινα στη Νάξο. | Habit.
+είμουν | ήμουν | With **ή**.
+μίλουσα | μιλούσα | Accent on **-ού-**.
+@exercises
+F Χθες ___ στο σπίτι. (είμαι, I) | ήμουν | Also **ήμουνα**.
+F Εμείς δεν ___ λεφτά. (έχω) | είχαμε | We had.
+F Τα παιδιά ___ κάθε μέρα. (παίζω) | έπαιζαν | Habit.
+F Εσύ μιλ___ με τον Νίκο; | ούσες | Group 2.
+F ___ να φύγουμε. (πρέπει) | Έπρεπε | One form.
+M "Παλιά κάπνιζα" means: | I smoked once / I used to smoke / I'm smoking | 2 | Past habit.
+T I didn't have time. | Δεν είχα χρόνο. | **είχα**.
+T It was raining. | Έβρεχε. | Process.
+B κάθε / Νάξο / στη / πηγαίναμε / καλοκαίρι | Κάθε καλοκαίρι πηγαίναμε στη Νάξο. | "Every summer we used to go to Naxos."
+@summary
+- First stem + **-α, -ες, -ε, -αμε, -ατε, -αν**; group 2 **-ούσα**.
+- **ήμουν, ήσουν, ήταν, ήμασταν, ήσασταν, ήταν; είχα**.
+- Habit, process, background, state.
+
+LESSON 38 | Aorist vs Imperfect | Narrative events and background, bounded versus ongoing repeats, tense/aspect meaning.
+@intro
+In a story the two past tenses work together: the imperfect paints the scene, the aorist moves the action on.
+@rules
+## Scene and event
+D slots Έτρωγα:scene, imperfect | όταν:when | χτύπησε το τηλέφωνο:event, aorist
+## A chain of events
+- **Ξύπνησα, ήπια καφέ και έφυγα.** All aorist.
+## How often?
+- A number of times, seen as a whole: aorist: **Πήγα τρεις φορές.** Repeated without limit: imperfect: **Πήγαινα συχνά.**
+## How long?
+- A closed stretch: aorist: **Έζησα πέντε χρόνια στη Γερμανία.** Going on around something else: imperfect: **Ζούσα στη Γερμανία όταν γνώρισα τον άντρα μου.**
+## Different meanings
+- **ήξερα** knew, **έμαθα** found out; **είχα** had, **πήρα** got; **ήθελα** wanted, **μπόρεσα** managed to, **μπορούσα** was able to.
+@tables
+T Imperfect or aorist
+Imperfect | Aorist
+Έγραφα. (was writing) | Έγραψα. (wrote, done)
+Πήγαινα συχνά. (often) | Πήγα μία φορά. (once)
+Μπορούσα. (was able to) | Μπόρεσα. (managed)
+Ήξερα. (knew) | Έμαθα. (found out)
+@examples
+Έτρωγα όταν χτύπησε το τηλέφωνο. = I was eating when the phone rang.
+Ξύπνησα, ήπια καφέ και έφυγα. = I woke up, had a coffee and left.
+Ενώ περπατούσα, είδα τη Μαρία. = While I was walking, I saw Maria.
+Πήγα τρεις φορές στη Ρώμη. = I've been to Rome three times.
+Έζησα πέντε χρόνια στη Γερμανία. = I lived in Germany for five years.
+Έβρεχε και πήραμε ταξί. = It was raining and we took a taxi.
+Ήταν αργά και κλείσαμε το μαγαζί. = It was late and we closed the shop.
+Δεν ήξερα τίποτα, το έμαθα χθες. = I didn't know anything, I found out yesterday.
+Τελικά μπόρεσα να έρθω. = In the end I managed to come.
+Κάθε βράδυ διάβαζε, αλλά χθες κοιμήθηκε. = She used to read every evening, but yesterday she fell asleep.
+Όταν ήμουν παιδί, φοβόμουν τα σκυλιά. = When I was a child, I was afraid of dogs.
+Άνοιξε την πόρτα και μπήκε. = He opened the door and came in.
+@transform
+> A scene gets an event
+Κοιμόμουν. = I was sleeping.
+Κοιμόμουν όταν ήρθες. = I was sleeping when you came.
+> Habit and once
+Κάθε Κυριακή τρώγαμε ψάρι. = Every Sunday we ate fish.
+Την Κυριακή φάγαμε ψάρι. = On Sunday we ate fish.
+> Process and result
+Διάβαζα το βιβλίο. = I was reading the book.
+Διάβασα το βιβλίο. = I read the book. (all of it)
+@dialogue
+A: Τι έγινε χθες; = What happened yesterday?
+B: Οδηγούσα στο κέντρο και ξαφνικά σταμάτησε το αυτοκίνητο. = I was driving in the centre and suddenly the car stopped.
+A: Και τι έκανες; = And what did you do?
+B: Περίμενα μία ώρα και μετά ήρθε ο αδελφός μου. = I waited for an hour and then my brother came.
+@mistakes
+Έφαγα όταν χτύπησε το τηλέφωνο. (was eating) | Έτρωγα όταν χτύπησε το τηλέφωνο. | Scene: imperfect.
+Ξυπνούσα, έπινα καφέ και έφευγα. (yesterday) | Ξύπνησα, ήπια καφέ και έφυγα. | A chain on one day.
+Πήγαινα τρεις φορές στη Ρώμη. | Πήγα τρεις φορές στη Ρώμη. | Counted: aorist.
+@exercises
+F Διάβαζα όταν ___ ο Νίκος. (έρχομαι) | ήρθε | Event.
+F Ενώ ___ (μαγειρεύω, I), άκουγα μουσική. | μαγείρευα | Scene.
+F Χθες ___ (αγοράζω, we) ένα τραπέζι. | αγοράσαμε | Once.
+F Παλιά ___ (καπνίζω, he) πολύ. | κάπνιζε | Habit.
+M "Μπόρεσα να έρθω" means: | I was able to but didn't / I managed to come | 2 | Aorist: it happened.
+M Which fits "every evening"? | διάβασε / διάβαζε | 2 | Habit.
+T It was raining and we took a taxi. | Έβρεχε και πήραμε ταξί. | Scene, event.
+T I was sleeping when you phoned. (informal) | Κοιμόμουν όταν τηλεφώνησες. | **κοιμόμουν**: imperfect.
+B Μαρία / περπατούσα / τη / είδα / ενώ | Ενώ περπατούσα, είδα τη Μαρία. | "While I was walking, I saw Maria."
+@summary
+- Imperfect: scene, habit, state. Aorist: event, chain, counted times, closed periods.
+- **ήξερα / έμαθα, μπορούσα / μπόρεσα**.
+
+LESSON 39 | Past Continuous | Paratatikos and time adverbs; non-equivalence to a separate English progressive conjugation.
+@intro
+"I was reading" has no form of its own in Greek: the imperfect does it. The words around it show what was going on.
+@rules
+## What was going on
+- **Στις οκτώ έτρωγα.** At eight I was having dinner.
+## Helpful words
+- **ενώ, καθώς** while, as; **την ώρα που** just when; **εκείνη τη στιγμή** at that moment; **όλη τη μέρα** all day.
+## Two processes at once
+- **Ενώ εγώ μαγείρευα, αυτός έβλεπε τηλεόραση.**
+## All day: which tense?
+- **Όλη τη μέρα διάβαζα** (in the middle of it) and **Διάβασα όλη τη μέρα** (a finished day of reading) are both possible.
+## I was just going to
+- **Ετοιμαζόμουν να φύγω** (I was getting ready to leave). **Ήμουν έτοιμος να φύγω.**
+## Had been doing
+- Imperfect too: **Περίμενα δύο ώρες όταν ήρθε** (I had been waiting for two hours when he came).
+@tables
+T English and Greek
+English | Greek
+I was reading | διάβαζα
+I used to read | διάβαζα
+I had been reading for an hour | διάβαζα μία ώρα
+I read (once) | διάβασα
+@examples
+Στις οκτώ έτρωγα. = At eight I was having dinner.
+Τι έκανες εκείνη τη στιγμή; = What were you doing at that moment?
+Ενώ μαγείρευα, άκουγα ραδιόφωνο. = While I was cooking, I was listening to the radio.
+Την ώρα που έφευγα, ήρθε η Άννα. = Just as I was leaving, Anna came.
+Τα παιδιά έπαιζαν και εμείς μιλούσαμε. = The children were playing and we were talking.
+Χθες τέτοια ώρα ταξιδεύαμε. = This time yesterday we were travelling.
+Περίμενα μία ώρα όταν ήρθε το λεωφορείο. = I had been waiting for an hour when the bus came.
+Χιόνιζε όλη τη νύχτα. = It was snowing all night.
+Δεν άκουγες; = Weren't you listening?
+Καθώς περπατούσαμε, άρχισε να βρέχει. = As we were walking, it started to rain.
+Δούλευα ακόμα στις δέκα. = I was still working at ten.
+Κοιμόταν και δεν άκουσε τίποτα. = She was asleep and didn't hear anything.
+@transform
+> Now and then
+Τώρα διαβάζω. = I'm reading now.
+Τότε διάβαζα. = I was reading then.
+> Side by side
+Εγώ έγραφα και αυτός διάβαζε. = I was writing and he was reading.
+Ενώ εγώ έγραφα, αυτός διάβαζε. = While I was writing, he was reading.
+> Interrupted
+Έφευγα από το σπίτι. = I was leaving the house.
+Έφευγα από το σπίτι όταν με πήρες. = I was leaving the house when you called me.
+@dialogue
+A: Σε πήρα στις εννέα. Πού ήσουν; = I called you at nine. Where were you?
+B: Έκανα μπάνιο! = I was in the shower!
+A: Και στις δέκα; = And at ten?
+B: Στις δέκα κοιμόμουν. = At ten I was asleep.
+@mistakes
+Ήμουν διαβάζοντας. | Διάβαζα. | No "was + -ing".
+Στις οκτώ έφαγα. (was in the middle) | Στις οκτώ έτρωγα. | Going on at that time.
+Ενώ μαγείρεψα, άκουγα μουσική. | Ενώ μαγείρευα, άκουγα μουσική. | After **ενώ** "while": imperfect.
+@exercises
+F Στις επτά ___ (τρώω, we). | τρώγαμε | Going on; no **έ-**.
+F Ενώ ___ (δουλεύω, I), άκουγα μουσική. | δούλευα | While.
+F Την ώρα που ___ (φεύγω, he), χτύπησε το τηλέφωνο. | έφευγε | Just when.
+F Χθες ___ (βρέχει) όλη τη μέρα. | έβρεχε | Process.
+M "What were you doing at eight?" | Τι έκανες στις οκτώ; / Τι ήσουν κάνοντας στις οκτώ; | 1 | Imperfect of **κάνω**, which looks like its aorist.
+M "Περίμενα μία ώρα όταν ήρθε" means: | I waited an hour after he came / I had been waiting for an hour when he came | 2 | Imperfect.
+T While I was cooking, he was reading. | Ενώ μαγείρευα, αυτός διάβαζε. | Two processes.
+T I was still working at ten. | Δούλευα ακόμα στις δέκα. | **ακόμα**.
+B έφευγα / που / Άννα / ώρα / ήρθε / την / η | Την ώρα που έφευγα, ήρθε η Άννα. | "Just as I was leaving, Anna came."
+@summary
+- "Was doing" = imperfect, no extra form.
+- **ενώ, καθώς, την ώρα που**.
+- "Had been doing" = imperfect + time.
+
+LESSON 40 | Perfect – Parakeimenos | Έχω + invariant nonfinite verb form, completed/current-relevant actions and contrast with aorist.
+@intro
+The perfect **έχω γράψει** (I have written) exists, but Greeks use it less than English speakers. The aorist often does the job.
+@rules
+## Formation
+D slots έχω:have | γράψει:never changes | το γράμμα:object
+- The second part is the **να** form for "he": **να γράψει, έχω γράψει; να φάει, έχω φάει; να πάει, έχω πάει; να δει, έχω δει; να έρθει, έχω έρθει**.
+## Use
+- Experience up to now: **Έχεις πάει ποτέ στην Κρήτη;** A result that matters now: **Έχω τελειώσει. Δεν έχω φάει ακόμα.**
+## Not with a past time
+- **χθες, το 2010**: aorist: **Πήγα χθες.**
+## Aorist instead
+- **Έφαγες;** is the normal "Have you eaten?" **Μόλις ήρθα** (I've just come).
+## Still going on: present
+- **Μένω εδώ δύο χρόνια.**
+@tables
+T Perfect
+Person | Form | English
+εγώ | έχω δει | I have seen
+εσύ | έχεις δει | you have seen
+αυτός | έχει δει | he has seen
+εμείς | έχουμε δει | we have seen
+εσείς | έχετε δει | you have seen
+αυτοί | έχουν δει | they have seen
+@examples
+Έχεις πάει ποτέ στην Κρήτη; = Have you ever been to Crete?
+Έχω δει αυτή την ταινία. = I've seen this film.
+Δεν έχω φάει ακόμα. = I haven't eaten yet.
+Η Άννα έχει φύγει. = Anna has left.
+Έχουμε τελειώσει. = We've finished.
+Δεν έχω γνωρίσει τον πατέρα του. = I haven't met his father.
+Έχετε διαβάσει αυτό το βιβλίο; = Have you read this book? (formal)
+Έχω χάσει τα κλειδιά μου. = I've lost my keys.
+Δεν έχουν έρθει ακόμα. = They haven't come yet.
+Μόλις ήρθα. = I've just come.
+Έχει αλλάξει πολύ. = He's changed a lot.
+Σου το έχω πει εκατό φορές! = I've told you a hundred times!
+@transform
+> Ever and yesterday
+Έχω πάει στη Σάμο. = I've been to Samos.
+Πέρυσι πήγα στη Σάμο. = Last year I went to Samos.
+> Statement, negative, question
+Έχουν φτάσει. = They have arrived.
+Δεν έχουν φτάσει. = They haven't arrived.
+Έχουν φτάσει; = Have they arrived?
+> Everyday alternative
+Έχεις φάει; = Have you eaten?
+Έφαγες; = Have you eaten?
+@dialogue
+A: Έχεις δοκιμάσει ποτέ χταπόδι; = Have you ever tried octopus?
+B: Όχι, δεν έχω δοκιμάσει. = No, I haven't.
+A: Εγώ έφαγα χθες. Τέλειο! = I had some yesterday. Perfect!
+B: Τότε πάμε! = Then let's go!
+@mistakes
+Έχω πάει χθες. | Πήγα χθες. | Past time: aorist.
+έχω γράφει | έχω γράψει | Second stem.
+έχουμε φάμε | έχουμε φάει | The second part never changes.
+@exercises
+F Εμείς έχ___ τελειώσει. | ουμε | Only **έχω** changes.
+F Έχεις ___ ποτέ στη Ρώμη; (πάω) | πάει | He form after **να**.
+F Δεν έχω ___ την ταινία. (βλέπω) | δει | From **να δει**.
+F Η Μαρία ___ φύγει. | έχει | She.
+F Δεν έχουν ___ ακόμα. (έρχομαι) | έρθει | From **να έρθει**.
+M Which goes with "yesterday"? | έχω δει / είδα | 2 | Aorist.
+T I've lost my keys. | Έχω χάσει τα κλειδιά μου. | Result now; **Έχασα** too.
+T I haven't eaten yet. | Δεν έχω φάει ακόμα. | **ακόμα**.
+B βιβλίο / έχω / αυτό / διαβάσει / το | Έχω διαβάσει αυτό το βιβλίο. | "I've read this book."
+@summary
+- **έχω** + unchanging form (**γράψει, δει, πάει, φάει**).
+- Experience, result for now, "not yet".
+- Past time: aorist. Aorist is frequent in speech anyway.
+
+LESSON 41 | Past Perfect – Ypersyntelikos | Είχα + invariant verb form for earlier past.
+@intro
+**Είχα φάει** (I had eaten): an action that was over before another past moment.
+@rules
+## Formation
+- **είχα, είχες, είχε, είχαμε, είχατε, είχαν** + the same unchanging form.
+D slots είχε:had | φύγει:left | όταν ήρθα:later moment
+## Use
+- The earlier of two past events: **Όταν φτάσαμε, το πλοίο είχε φύγει.**
+- With **ήδη** already, **ποτέ** never, **δεν... ακόμα** not yet, **μέχρι τότε** until then.
+## When the order is clear
+- The aorist is enough: **Αφού έφαγα, έφυγα** (After I had eaten, I left).
+## Reported speech
+- **Είπε ότι είχε χάσει το τρένο.**
+## In conditions
+- **Αν είχα πάει...** (If I had gone): lesson 69.
+@tables
+T Past perfect
+Person | Form | English
+εγώ | είχα δει | I had seen
+εσύ | είχες δει | you had seen
+αυτός | είχε δει | he had seen
+εμείς | είχαμε δει | we had seen
+εσείς | είχατε δει | you had seen
+αυτοί | είχαν δει | they had seen
+@examples
+Όταν φτάσαμε, το πλοίο είχε φύγει. = When we arrived, the ship had left.
+Είχα ήδη φάει. = I had already eaten.
+Δεν είχα πάει ποτέ στην Αθήνα. = I had never been to Athens.
+Μου είπε ότι είχε χάσει το τρένο. = He told me he had missed the train.
+Η ταινία είχε αρχίσει. = The film had started.
+Τον είχα γνωρίσει στο πανεπιστήμιο. = I had met him at university.
+Μέχρι τότε δεν είχαμε δει χιόνι. = Until then we hadn't seen snow.
+Είχες κλειδώσει την πόρτα; = Had you locked the door?
+Είχαν φάει πριν έρθουμε. = They had eaten before we came.
+Χάρηκα, γιατί είχε έρθει. = I was glad, because she had come.
+Το είχα ξεχάσει! = I had forgotten it!
+Αφού έφαγα, έφυγα. = After I had eaten, I left.
+@transform
+> Two past events
+Το τρένο έφυγε. Φτάσαμε. = The train left. We arrived.
+Όταν φτάσαμε, το τρένο είχε φύγει. = When we arrived, the train had left.
+> Now and then
+Δεν έχω φάει ακόμα. = I haven't eaten yet.
+Δεν είχα φάει ακόμα. = I hadn't eaten yet.
+@dialogue
+A: Γιατί δεν μπήκατε στο θέατρο; = Why didn't you go into the theatre?
+B: Η παράσταση είχε αρχίσει. = The performance had started.
+A: Κρίμα! Και τι κάνατε; = What a pity! And what did you do?
+B: Είχαμε πεινάσει και πήγαμε για φαγητό. = We had got hungry, so we went for a meal.
+@mistakes
+Όταν φτάσαμε, το πλοίο έχει φύγει. | Όταν φτάσαμε, το πλοίο είχε φύγει. | Past before past.
+είχα έφαγα | είχα φάει | Unchanging form.
+Είχα πάει χθες στην αγορά. (nothing after it) | Πήγα χθες στην αγορά. | One simple past event.
+@exercises
+F Όταν ήρθες, εγώ ___ φύγει. | είχα | I had.
+F Το μάθημα είχε ___. (αρχίζω) | αρχίσει | Unchanging form.
+F Δεν ___ δει ποτέ χιόνι. (we had) | είχαμε | We.
+F Είχαν ήδη ___. (τρώω) | φάει | From **να φάει**.
+M "Το είχα ξεχάσει" means: | I forget it / I had forgotten it / I will forget it | 2 | Past perfect.
+M In "Αφού έφαγα, έφυγα" which came first? | leaving / eating | 2 | **αφού** after.
+T I had already eaten. | Είχα ήδη φάει. | **ήδη**.
+T When we arrived, the film had started. | Όταν φτάσαμε, η ταινία είχε αρχίσει. | Earlier event.
+B Αθήνα / είχα / ποτέ / στην / πάει / δεν | Δεν είχα πάει ποτέ στην Αθήνα. | "I had never been to Athens."
+@summary
+- **είχα** + unchanging form: earlier than another past moment.
+- With **ήδη, ποτέ, μέχρι τότε**.
+- Clear order (**αφού, και μετά**): aorist is enough.
+
+LESSON 42 | Future – Perfective | Θα + perfective nonpast form, simple/bounded action and irregular stems.
+@intro
+**Θα** plus the perfective form: **Θα γράψω** (I'll write). One action, one promise, one plan.
+@rules
+## Formation
+D slots θα:will | γράψ:perfective stem | ω:I
+- **θα γράψω, θα γράψεις, θα γράψει, θα γράψουμε, θα γράψετε, θα γράψουν**. The same form as after **να**.
+## Irregular
+- **θα πάω, θα έρθω, θα φάω, θα πιω, θα δω, θα πω, θα δώσω, θα πάρω, θα βρω, θα φύγω, θα μείνω, θα γίνω**.
+## Negative
+- **Δεν θα πάω.** Short pronouns between **θα** and the verb: **Θα σε πάρω.** (I'll call you.)
+## Be and have
+- **θα είμαι, θα έχω**: only one form.
+## No future after όταν?
+- After **όταν, αν, μόλις**: no **θα**, just the perfective: **Όταν έρθεις, θα φάμε** (When you come, we'll eat).
+@tables
+T Perfective future
+Present | Future | English
+γράφω | θα γράψω | I'll write
+αγοράζω | θα αγοράσω | I'll buy
+μιλάω | θα μιλήσω | I'll speak
+πάω | θα πάω | I'll go
+έρχομαι | θα έρθω | I'll come
+βλέπω | θα δω | I'll see
+δίνω | θα δώσω | I'll give
+@examples
+Θα σε πάρω αύριο. = I'll call you tomorrow.
+Θα του το δώσω. = I will give it to him.
+Θα πάμε στη Ρόδο. = We'll go to Rhodes.
+Δεν θα έρθει. = He won't come.
+Τι θα φας; = What will you eat?
+Θα αγοράσω εισιτήρια. = I'll buy tickets.
+Πότε θα φύγετε; = When will you leave? (formal)
+Θα είμαι στο σπίτι. = I'll be at home.
+Όταν έρθεις, θα φάμε. = When you come, we'll eat.
+Θα δούμε. = We'll see.
+Θα το βρεις! = You'll find it!
+Αύριο θα έχει ήλιο. = It'll be sunny tomorrow.
+@transform
+> Present, past, future
+Αγοράζω ψωμί. = I'm buying bread.
+Αγόρασα ψωμί. = I bought bread.
+Θα αγοράσω ψωμί. = I'll buy bread.
+> Statement, negative, question
+Θα έρθεις. = You'll come.
+Δεν θα έρθεις. = You won't come.
+Θα έρθεις; = Will you come?
+> After όταν
+Θα φτάσω και θα σε πάρω. = I'll arrive and I'll call you.
+Όταν φτάσω, θα σε πάρω. = When I arrive, I'll call you.
+@dialogue
+A: Τι θα πάρετε; = What will you have?
+B: Θα πάρω μία χωριάτικη σαλάτα. = I'll have a Greek salad.
+A: Και θα πιείτε κάτι; = And will you drink something?
+B: Θα πιω ένα ποτήρι κρασί. = I'll have a glass of wine.
+@mistakes
+Θα γράφω ένα μήνυμα τώρα. (once) | Θα γράψω ένα μήνυμα τώρα. | One action.
+Όταν θα έρθεις, θα φάμε. | Όταν έρθεις, θα φάμε. | No **θα** after **όταν**.
+Θα δεν πάω. | Δεν θα πάω. | **δεν** first.
+@exercises
+F Αύριο ___ πάω στην αγορά. | θα | Future.
+F Θα αγορά___ ένα δώρο. (I) | σω | **-ζω: -σω**.
+F Τι θα ___; (τρώω, you) | φας | Irregular.
+F ___ θα έρθουμε. (not) | Δεν | Before **θα**.
+F Όταν ___ (φτάνω, I), θα σε πάρω. | φτάσω | Without **θα**.
+M "Θα δούμε" means: | we saw / we'll see / we see | 2 | From **βλέπω**.
+T I'll call you tomorrow. (informal) | Θα σε πάρω αύριο. | **παίρνω** also "phone".
+T He won't come. | Δεν θα έρθει. | **έρχομαι**.
+B Ρόδο / θα / στη / πάμε | Θα πάμε στη Ρόδο. | "We'll go to Rhodes."
+@summary
+- **θα** + perfective form: one action.
+- **δεν θα**; pronoun between **θα** and verb.
+- After **όταν, αν, μόλις** no **θα**.
+
+LESSON 43 | Future – Imperfective | Θα + imperfective present form for duration or repetition; compare perfective future.
+@intro
+**Θα γράφω** with the first stem: I'll be writing, I'll write regularly. The contrast is the same as in the past.
+@rules
+## Formation
+- **θα** + present form: **θα γράφω, θα δουλεύω, θα πηγαίνω, θα έρχομαι**.
+## Repetition
+- **Θα σου τηλεφωνώ κάθε μέρα.** I'll phone you every day.
+## Going on
+- **Αύριο τέτοια ώρα θα ταξιδεύουμε.** This time tomorrow we'll be travelling.
+## Compare
+- **Θα γράψω** one letter; **θα γράφω** every week, or for hours.
+## Guessing
+- **Θα** + present also means "probably": **Θα κοιμάται τώρα** (He'll be asleep now). **Θα είναι ο ταχυδρόμος** (That'll be the postman).
+@tables
+T Once, again and again
+Once | Often or going on
+Θα σε πάρω. | Θα σε παίρνω συχνά.
+Θα διαβάσω το βιβλίο. | Θα διαβάζω όλη μέρα.
+Θα πάω στο γυμναστήριο. | Θα πηγαίνω στο γυμναστήριο.
+Θα έρθω αύριο. | Θα έρχομαι κάθε Τρίτη.
+@examples
+Θα σου γράφω κάθε εβδομάδα. = I'll write to you every week.
+Αύριο θα δουλεύω όλη τη μέρα. = Tomorrow I'll be working all day.
+Τέτοια ώρα αύριο θα πετάμε. = This time tomorrow we'll be flying.
+Θα πηγαίνω στο γυμναστήριο. = I'm going to go to the gym regularly.
+Τα παιδιά θα μένουν με τη γιαγιά. = The children will be staying with Grandma.
+Δεν θα καπνίζω πια. = I won't smoke any more.
+Θα σε περιμένω στον σταθμό. = I'll be waiting for you at the station.
+Θα μαθαίνουμε πέντε λέξεις τη μέρα. = We'll learn five words a day.
+Θα κοιμάται τώρα. = He'll be asleep now.
+Θα έρχεσαι συχνά; = Will you come often?
+Από αύριο θα τρώω λιγότερο. = From tomorrow I'll eat less.
+Θα είναι η Άννα. = That'll be Anna.
+@transform
+> Once and often
+Θα σου τηλεφωνήσω. = I'll phone you.
+Θα σου τηλεφωνώ κάθε βράδυ. = I'll phone you every evening.
+> Habit now, habit later
+Ξυπνάω στις επτά. = I get up at seven.
+Θα ξυπνάω στις επτά. = I'll be getting up at seven.
+> Sure and probable
+Είναι στο γραφείο. = He's at the office.
+Θα είναι στο γραφείο. = He'll be at the office, I suppose.
+@dialogue
+A: Φεύγεις για έναν χρόνο; = Are you leaving for a year?
+B: Ναι, αλλά θα μιλάμε κάθε μέρα. = Yes, but we'll talk every day.
+A: Και θα μου στέλνεις φωτογραφίες; = And will you send me photos?
+B: Βέβαια! Θα σου στείλω την πρώτη αύριο. = Of course! I'll send you the first one tomorrow.
+@mistakes
+Θα σου γράψω κάθε μέρα. | Θα σου γράφω κάθε μέρα. | Repeated.
+Θα αγοράζω ένα δώρο αύριο. | Θα αγοράσω ένα δώρο αύριο. | Once.
+Από αύριο δεν θα καπνίσω πια. | Από αύριο δεν θα καπνίζω πια. | A new habit.
+@exercises
+F Θα σε ___ κάθε Κυριακή. (παίρνω, I) | παίρνω | Repeated.
+F Αύριο θα ___ ένα βιβλίο. (αγοράζω, I) | αγοράσω | Once.
+F Όλο το καλοκαίρι θα ___ στη θάλασσα. (κολυμπάω, we) | κολυμπάμε | Going on.
+F Θα ___ ο ταχυδρόμος. (είμαι) | είναι | A guess.
+M "Θα κοιμάται" at midnight probably means: | he will sleep tomorrow / he's probably asleep | 2 | A guess about now.
+M Which fits "every day"? | θα διαβάσω / θα διαβάζω | 2 | First stem.
+T I'll write to you every week. (informal) | Θα σου γράφω κάθε εβδομάδα. | **γράφω**.
+T Tomorrow I'll be working. | Αύριο θα δουλεύω. | Going on.
+B πια / θα / δεν / καπνίζω | Δεν θα καπνίζω πια. | "I won't smoke any more."
+@summary
+- **θα** + present stem: repeated or going on.
+- **θα** + perfective: once.
+- **Θα είναι...** also a guess.
+
+LESSON 44 | Future Perfect | Θα έχω + invariant form, completed future actions.
+@intro
+**Θα έχω τελειώσει** (I'll have finished): something will be over before a future moment. It is rare, but useful with deadlines.
+@rules
+## Formation
+D slots θα:will | έχω:have | τελειώσει:never changes
+## Use
+- Finished before then: **Μέχρι τις πέντε θα έχω τελειώσει.** By five I'll have finished.
+## Signal words
+- **μέχρι** by, until, **ως τότε** by then, **σε δύο μέρες** in two days, **πριν** before.
+## Guessing about the past
+- **Θα έχει φύγει** (He'll have left, he must have left). **Θα έχασε το λεωφορείο** (He must have missed the bus): **θα** + aorist, common in speech.
+## Often simpler
+- **Μέχρι τις πέντε θα τελειώσω** says nearly the same.
+@tables
+T Three futures
+Greek | English
+Θα γράψω. | I'll write (it).
+Θα γράφω. | I'll be writing.
+Θα έχω γράψει. | I'll have written (it).
+@examples
+Μέχρι τις πέντε θα έχω τελειώσει. = I'll have finished by five.
+Όταν έρθεις, θα έχουμε φάει. = When you come, we'll have eaten.
+Ως αύριο θα έχει φτάσει το γράμμα. = The letter will have arrived by tomorrow.
+Σε έναν μήνα θα έχω μάθει πολλά. = In a month I'll have learned a lot.
+Θα έχει φύγει. = He'll have left by now.
+Μέχρι το καλοκαίρι θα έχουν χτίσει το σπίτι. = By summer they'll have built the house.
+Θα έχεις διαβάσει ως τότε; = Will you have studied by then?
+Δεν θα έχουν γυρίσει πριν τις δέκα. = They won't be back before ten.
+Θα έχασε το λεωφορείο. = He must have missed the bus.
+Το 2030 θα έχουμε παντρευτεί. = In 2030 we'll have got married.
+Θα το έχεις ακούσει. = You'll have heard about it.
+Σε λίγο θα έχει βραδιάσει. = Soon it will have got dark.
+@transform
+> Have, had, will have
+Έχω τελειώσει. = I have finished.
+Είχα τελειώσει. = I had finished.
+Θα έχω τελειώσει. = I'll have finished.
+> By then
+Θα φάμε στις οκτώ. = We'll eat at eight.
+Στις εννέα θα έχουμε φάει. = At nine we'll have eaten.
+@dialogue
+A: Θα έχεις τελειώσει μέχρι την Παρασκευή; = Will you have finished by Friday?
+B: Θα έχω γράψει τα μισά. = I'll have written half.
+A: Και τα άλλα; = And the rest?
+B: Μέχρι τη Δευτέρα θα είναι έτοιμα. = It'll be ready by Monday.
+@mistakes
+Μέχρι τις πέντε θα τελειώνω. | Μέχρι τις πέντε θα έχω τελειώσει. | Over by then.
+θα έχω τελειώσω | θα έχω τελειώσει | The last word never changes.
+θα είμαι φάει | θα έχω φάει | With **έχω**.
+@exercises
+F Μέχρι αύριο θα ___ φύγει. (they) | έχουν | Changes with the person.
+F Όταν γυρίσεις, θα έχω ___. (μαγειρεύω) | μαγειρέψει | Unchanging.
+F Θα έχουμε ___ ως τότε. (τρώω) | φάει | Irregular.
+F ___ τις έξι θα έχω τελειώσει. (by) | Μέχρι | Deadline.
+M "Θα έχει φύγει" can mean: | he must have left / he is leaving / he never left | 1 | A guess about the past.
+M At nine you will have eaten. When do you eat? | before nine / at nine | 1 | Over by then.
+T I'll have finished by five. | Μέχρι τις πέντε θα έχω τελειώσει. | Order is free.
+T He must have missed the bus. | Θα έχασε το λεωφορείο. | **θα** + aorist: a guess.
+B φάει / έρθεις / έχουμε / όταν / θα | Όταν έρθεις, θα έχουμε φάει. | "When you come, we'll have eaten."
+@summary
+- **θα έχω** + unchanging form: over before a future moment.
+- With **μέχρι, ως τότε, σε έναν μήνα**.
+- Also a guess: **θα έχει φύγει, θα έχασε**.
+
+LESSON 45 | Imperative – Affirmative | Second-person singular/plural, aspect-sensitive commands and common irregular forms.
+@intro
+Commands exist only for "you": **Γράψε!** to one friend, **Γράψτε!** to several people or formally. The perfective is normal for a single request.
+@rules
+## One request: perfective
+- Singular **-ε**, plural **-τε**: **γράψε, γράψτε; άνοιξε, ανοίξτε; μίλησε, μιλήστε**.
+- The accent goes to the front in the singular: **αγόρασε, αγοράστε**.
+## Habit, going on: imperfective
+- **γράφε, γράφετε; μίλα, μιλάτε**: **Διάβαζε κάθε μέρα!** (Read every day!)
+## Irregular
+- **έλα, ελάτε** come; **πες, πείτε** say; **δες, δείτε** look; **φάε, φάτε** eat; **πιες, πιείτε** drink; **πάρε, πάρτε** take; **δώσε, δώστε** give; **άσε, αφήστε** leave; **βγες, βγείτε; μπες, μπείτε; βρες, βρείτε; φύγε, φύγετε; πήγαινε, πηγαίνετε** go.
+## Pronoun after the verb
+- **Πες μου! Δώσε μού το! Πάρε το!** (lesson 61).
+## Softer
+- **Να** + verb: **Να προσέχεις!** (Take care!) With **παρακαλώ**: **Περιμένετε, παρακαλώ.**
+@tables
+T Commands
+Verb | To a friend | Formal, plural
+γράφω | γράψε | γράψτε
+ανοίγω | άνοιξε | ανοίξτε
+έρχομαι | έλα | ελάτε
+λέω | πες | πείτε
+βλέπω | δες | δείτε
+δίνω | δώσε | δώστε
+@examples
+Έλα εδώ! = Come here!
+Άνοιξε το παράθυρο, σε παρακαλώ. = Open the window, please.
+Περιμένετε λίγο. = Wait a moment. (formal)
+Πες μου την αλήθεια! = Tell me the truth!
+Δώστε μου δύο εισιτήρια. = Give me two tickets. (formal)
+Κοίτα! = Look!
+Φάε το φαγητό σου! = Eat your food!
+Στρίψτε δεξιά. = Turn right. (formal)
+Κλείσε την πόρτα. = Close the door.
+Πήγαινε ευθεία. = Go straight on.
+Άκουσέ με! = Listen to me!
+Να προσέχεις! = Take care!
+@transform
+> To a friend, to a stranger
+Πάρε το μετρό. = Take the metro.
+Πάρτε το μετρό. = Take the metro. (formal)
+> Once and regularly
+Διάβασε αυτό! = Read this!
+Διάβαζε περισσότερο! = Read more!
+> Softer
+Βοήθησέ με! = Help me!
+Μπορείς να με βοηθήσεις; = Can you help me?
+@dialogue
+A: Συγγνώμη, πού είναι το μουσείο; = Excuse me, where's the museum?
+B: Πηγαίνετε ευθεία και στρίψτε αριστερά. = Go straight on and turn left.
+A: Είναι μακριά; = Is it far?
+B: Όχι. Ελάτε, πάω κι εγώ εκεί! = No. Come on, I'm going there too!
+@mistakes
+Έρχεσαι εδώ! | Έλα εδώ! | Irregular command.
+Μου πες! | Πες μου! | Pronoun after the command.
+Γράψε, κύριε Παπά. | Γράψτε, κύριε Παπά. | Formal: **-τε**.
+@exercises
+F ___ εδώ! (έρχομαι, friend) | Έλα | Irregular.
+F Άνοιξ___ την πόρτα! (friend) | ε | Singular.
+F Γράψ___ το όνομά σας. (formal) | τε | Plural.
+F ___ μου! (λέω, friend) | Πες | Tell me.
+F ___ το λεωφορείο! (παίρνω, formal) | Πάρτε | Take.
+M "Διάβαζε κάθε μέρα!" uses the first stem because: | it is polite / it is a habit | 2 | Repeated.
+T Look! (friend) | Κοίτα! | Or **Δες!**
+T Give me the keys. (friend) | Δώσε μου τα κλειδιά. | Pronoun after.
+B δεξιά / στρίψτε | Στρίψτε δεξιά. | "Turn right."
+@summary
+- One request: perfective + **-ε / -τε**. Habit: imperfective.
+- **έλα, πες, δες, φάε, πάρε, δώσε, πήγαινε**.
+- Pronouns after the verb: **πες μου**.
+
+LESSON 46 | Negative Commands and Requests | Μην + dependent form, aspect contrast, παρακαλώ and polite μπορώ/μπορείτε.
+@intro
+There is no negative of the command form. "Don't" is **μη(ν)** + the ordinary verb form: **Μη φύγεις!**
+@rules
+## Formation
+D slots μην:don't | ανοίγεις:verb, you | το παράθυρο:object
+- **Μη γράφεις! Μη γράφετε!** or with **να**: **Να μη γράφεις.**
+## Which stem?
+- First stem: stop it, or never do it: **Μη φωνάζεις!** (Don't shout!) Second: this one time: **Μη φύγεις!** (Don't leave!) **Μην ξεχάσεις!** (Don't forget!)
+## Pronoun before the verb
+- **Μη μου λες ψέματα! Μην το πεις!**
+## Polite requests
+- **Μπορείτε να...; Θα μπορούσατε να...;** Could you...? **Θα ήθελα...** I'd like. **Σε παρακαλώ / Σας παρακαλώ.**
+## Signs
+- **Μην πατάτε το γρασίδι** (Keep off the grass). **Απαγορεύεται το κάπνισμα** (No smoking).
+## Comfort
+- **Μη στενοχωριέσαι! Μην ανησυχείς!** Don't worry!
+@tables
+T Do and don't
+Do | Don't | English
+Φύγε! | Μη φύγεις! | leave
+Πες το! | Μην το πεις! | say it
+Άνοιξε! | Μην ανοίξεις! | open
+Έλα! | Μην έρθεις! | come
+Μίλα! | Μη μιλάς! | talk
+@examples
+Μη φεύγεις! = Don't go!
+Μην ανοίγεις το παράθυρο. = Don't open the window.
+Μην ξεχάσεις τα κλειδιά! = Don't forget the keys!
+Μην ανησυχείτε. = Don't worry. (formal)
+Μη μιλάς τόσο γρήγορα. = Don't talk so fast.
+Μην το πεις σε κανέναν! = Don't tell anyone!
+Μπορείτε να με βοηθήσετε; = Can you help me? (formal)
+Θα μπορούσατε να μιλάτε πιο αργά; = Could you speak more slowly?
+Θα ήθελα έναν λογαριασμό, παρακαλώ. = I'd like the bill, please.
+Απαγορεύεται το κάπνισμα. = No smoking.
+Μην αργήσεις! = Don't be late!
+Σε παρακαλώ, μη γελάς! = Please don't laugh!
+@transform
+> Do and don't
+Πάρε το αυτοκίνητο. = Take the car.
+Μην πάρεις το αυτοκίνητο. = Don't take the car.
+> The pronoun moves
+Δώσε του το βιβλίο. = Give him the book.
+Μην του δώσεις το βιβλίο. = Don't give him the book.
+> More and more polite
+Κλείσε την πόρτα. = Close the door.
+Μπορείς να κλείσεις την πόρτα; = Can you close the door?
+Θα μπορούσατε να κλείσετε την πόρτα; = Could you close the door? (formal)
+@dialogue
+A: Μην αγγίζεις, είναι ζεστό! = Don't touch, it's hot!
+B: Μπορώ να δοκιμάσω λίγο; = Can I try a little?
+A: Περίμενε πέντε λεπτά. = Wait five minutes.
+B: Μην το φας όλο μόνος σου! = Don't eat it all by yourself!
+@mistakes
+Μη άνοιξε! | Μην ανοίγεις! | Never **μη** + command form.
+Δεν φύγεις! | Μη φύγεις! | "Don't": **μη(ν)**.
+Μην δώσε μου! | Μη μου δώσεις! | Ordinary form, pronoun before it.
+@exercises
+F ___ φωνάζεις! (don't) | Μη | No **ν** before **φ**.
+F Μην ξεχάσ___! (you) | εις | Ordinary ending.
+F Μην ___ πεις! (it) | το | Before the verb.
+F ___ να με βοηθήσετε; (can you, formal) | Μπορείτε | Polite.
+M "Μη φύγεις!" and "Μη φεύγεις!": | both can mean "Don't go!" / only one is Greek | 1 | One time, or stop doing it.
+M On a sign, "Απαγορεύεται" means: | it is allowed / it is forbidden | 2 | Read signs first.
+T Don't worry! (informal) | Μην ανησυχείς! | First stem.
+T Don't forget the keys! (informal) | Μην ξεχάσεις τα κλειδιά! | One time.
+B παράθυρο / μην / το / ανοίγεις | Μην ανοίγεις το παράθυρο. | "Don't open the window."
+@summary
+- **μη(ν)** + ordinary form; pronoun before the verb.
+- First stem: stop, never. Second stem: this time.
+- **Μπορείτε να...; Θα μπορούσατε να...; Θα ήθελα...**
+
+LESSON 47 | Suggestions and Permission | Ας, να, μήπως, μπορώ να, επιτρέπεται and invitation formulas.
+@intro
+"Let's", "shall I?", "may I?", "perhaps we could...": Greek does all this with **ας, να, μήπως** and **μπορώ να**.
+@rules
+## Let's
+- **Ας** + verb: **Ας φύγουμε.** Or simply the "we" form: **Πάμε!** (Let's go!)
+- Let him: **Ας έρθει!** Resigned: **Ας είναι.** (So be it.)
+## Shall I, shall we?
+- **Να** + verb as a question: **Να ανοίξω το παράθυρο; Τι να κάνω;** (What should I do?)
+## Perhaps
+- **Μήπως** softens: **Μήπως θέλετε κάτι;**
+## Permission
+- **Μπορώ να...; Επιτρέπεται να...; Γίνεται να...;** (Is it possible to...?) Answers: **Βέβαια! Φυσικά!** or **Δυστυχώς όχι.**
+## Invitations
+- **Θέλεις να...; Τι λες να...;** (How about...?) **Γιατί δεν...;** Answers: **Ευχαρίστως! Με χαρά!** or **Δεν μπορώ, άλλη φορά.**
+@tables
+T Suggest, offer, ask
+Greek | English
+Ας περιμένουμε. | Let's wait.
+Να βοηθήσω; | Shall I help?
+Τι λες να φάμε έξω; | How about eating out?
+Μπορώ να καθίσω; | May I sit down?
+@examples
+Ας φάμε κάτι. = Let's eat something.
+Πάμε μία βόλτα! = Let's go for a walk!
+Να σε βοηθήσω; = Shall I help you?
+Τι να κάνουμε; = What shall we do? What can you do!
+Μήπως θέλετε νερό; = Would you perhaps like some water? (formal)
+Μπορώ να καθίσω εδώ; = May I sit here?
+Επιτρέπεται να βγάλω φωτογραφία; = Is it allowed to take a photo?
+Τι λες να πάμε στη θάλασσα; = How about going to the sea?
+Θέλεις να έρθεις στο πάρτι μου; = Do you want to come to my party?
+Ευχαρίστως! = With pleasure!
+Ας μην το συζητήσουμε. = Let's not discuss it.
+Να φέρω κάτι; = Shall I bring something?
+@transform
+> Statement to suggestion
+Περιμένουμε. = We're waiting.
+Ας περιμένουμε. = Let's wait.
+Να περιμένουμε; = Shall we wait?
+> Direct, polite
+Θέλεις καφέ; = Do you want coffee?
+Μήπως θέλεις καφέ; = Would you like some coffee, perhaps?
+> Not
+Ας πάμε. = Let's go.
+Ας μην πάμε. = Let's not go.
+@dialogue
+A: Τι λες να πάμε στο θέατρο απόψε; = How about going to the theatre tonight?
+B: Ευχαρίστως! Να κλείσω εισιτήρια; = With pleasure! Shall I book tickets?
+A: Ναι. Μήπως θέλει να έρθει και η Ελένη; = Yes. Would Eleni like to come too, perhaps?
+B: Ας τη ρωτήσουμε. = Let's ask her.
+@mistakes
+Ας να φύγουμε. | Ας φύγουμε. | **ας** without **να**.
+Ανοίγω το παράθυρο; (shall I?) | Να ανοίξω το παράθυρο; | Offer: **να**.
+Ας δεν πάμε. | Ας μην πάμε. | After **ας**: **μην**.
+@exercises
+F ___ φύγουμε! (let's) | Ας | Without **να**.
+F ___ σε βοηθήσω; (shall I) | Να | Offer.
+F ___ να καθίσω; (may I) | Μπορώ | Permission.
+F Τι ___ να φάμε έξω; (how about) | λες | "What do you say".
+F Ας ___ αργήσουμε. (not) | μην | After **ας**.
+M "Τι να κάνουμε;" can also mean: | What can you do? (resigned) / What did we do? | 1 | A shrug.
+T Shall I open the window? | Να ανοίξω το παράθυρο; | Perfective.
+T Let's go to the sea! | Πάμε στη θάλασσα! | Or **Ας πάμε...**
+B κάτι / θέλετε / μήπως | Μήπως θέλετε κάτι; | "Would you perhaps like something?"
+@summary
+- **Ας** + verb, **Πάμε!** let's; **Να...;** shall I?
+- **Μήπως** perhaps; **Μπορώ να...; Επιτρέπεται...;**
+- **Τι λες να...; Ευχαρίστως!**

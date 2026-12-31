@@ -1,0 +1,949 @@
+PART 4 | Modifiers, Particles and Connecting Sentences | Intermediate
+
+LESSON 36 | Attributive Modifiers | 的 with nouns, adjectives and clauses; when 的 may be omitted.
+@intro
+Everything that describes a noun stands in front of it, and **的** is the glue: **很漂亮的衣服**.
+@rules
+## Description + 的 + noun
+D slots 很大:very big | 的:(glue) | 房子:house
+- Owner: **老师的书**. Adjective: **很贵的手机**. Sentence: **我买的书** the book I bought (lesson 49).
+## When 的 drops
+- One-syllable adjectives: **大房子**, **好朋友**, **新车**. With **很** it comes back: **很大的房子**.
+- Family and close groups: **我妈妈**, **我们公司**.
+- Material, country, kind: **中国菜**, **英语老师**, **木头桌子**.
+## The noun may drop
+- **红的** the red one, **大的** the big one, **我的** mine.
+## Order
+- Owner, this + number + measure, description, noun: **我的那两本新书** those two new books of mine.
+@tables
+T With or without 的
+Without | With
+新手机 a new phone | 很新的手机 a very new phone
+我爸爸 my dad | 我的手机 my phone
+中国菜 Chinese food | 中国的历史 China's history
+好人 a good person | 聪明的人 a clever person
+@examples
+这是一个很有意思的故事。 = This is a very interesting story.
+她是我的好朋友。 = She's my good friend.
+我想买一辆新车。 = I'd like to buy a new car.
+你要大的还是小的？ = Do you want the big one or the small one?
+红的比较便宜。 = The red one is cheaper.
+他是一个聪明的孩子。 = He's a clever child.
+我们公司在北京。 = Our company is in Beijing.
+昨天的作业很难。 = Yesterday's homework was difficult.
+我喜欢中国音乐。 = I like Chinese music.
+漂亮的衣服都很贵。 = Beautiful clothes are all expensive.
+那个高高的男人是谁？ = Who's that tall man?
+这是我最喜欢的歌。 = This is my favourite song.
+@transform
+> The description grows
+房子 = house
+大房子 = big house
+很大的房子 = very big house
+> Leave the noun out
+我要红的苹果。 = I want the red apples.
+我要红的。 = I want the red ones.
+@dialogue
+A: 你喜欢哪件衣服？ = Which piece of clothing do you like?
+B: 那件蓝的。 = That blue one.
+A: 蓝的太贵了，红的呢？ = The blue one is too expensive, what about the red one?
+B: 红的也不错。 = The red one is nice too.
+@mistakes
+很大房子 | 很大的房子 | With **很**: **的**.
+房子大的 for "a big house" | 大房子 | Description first.
+漂亮衣服 | 漂亮的衣服 | Two-syllable adjectives normally take **的**.
+@exercises
+F 很好吃___菜 | 的 | With **很**.
+F 我要大___。 (the big one) | 的 | Noun left out.
+M "my dad": | 我爸爸 / 爸爸我 | 1 | Family: **的** drops.
+M Which needs **的**? | 好___朋友 / 很好___朋友 | 2 | Because of **很**.
+T a very expensive phone | 很贵的手机 | **很…的**.
+T an interesting film | 有意思的电影 | Two or more syllables: **的**.
+T my new car | 我的新车 | Owner first.
+B 这 / 漂亮 / 是 / 一个 / 很 / 地方 / 的 | 这是一个很漂亮的地方。 | "This is a very beautiful place."
+@summary
+- Description + **的** + noun, always in front.
+- No **的**: one-syllable adjectives, family, country and material.
+- **大的** the big one.
+
+LESSON 37 | Adverbial Modifiers | 地, adjective/adverb placement and common omissions in spoken language.
+@intro
+Slowly, happily, seriously: to describe **how** something is done, put the word before the verb with **地**.
+@rules
+## Description + 地 + verb
+D slots 高兴:happy | 地:-ly | 说:says
+- **他高兴地说。** He said happily.
+## Three "de"
+- **的** before a noun, **地** before a verb, **得** after a verb. All sound the same: de.
+## Often without 地
+- Doubled words: **慢慢吃**, **好好休息**. One-syllable: **快走！** Go quickly! **早点儿来** come a bit earlier, **多吃点儿** eat more.
+## Before or after the verb?
+- Before: the manner while you do it, or a request: **认真地学习**. After, with **得**: a judgement on how well: **他学得很好** (lesson 38).
+## In speech
+- Long expressions with **地** belong more to writing and stories.
+@tables
+T Three times de
+Character | Place | Example
+的 | before a noun | 高兴的孩子
+地 | before a verb | 高兴地唱歌
+得 | after a verb | 唱得很高兴
+@examples
+他高兴地说：“我找到工作了！” = He said happily: "I've found a job!"
+孩子们安静地坐着。 = The children are sitting quietly.
+请慢慢说。 = Please speak slowly.
+你要好好休息。 = You must have a good rest.
+她认真地写作业。 = She's doing her homework carefully.
+快走，要迟到了！ = Hurry up, we'll be late!
+多吃点儿！ = Eat some more!
+明天早点儿来。 = Come a bit earlier tomorrow.
+他突然站起来了。 = He suddenly stood up.
+我们努力地学习汉语。 = We're studying Chinese hard.
+他着急地问我：“几点了？” = He asked me anxiously: "What time is it?"
+少喝点儿酒。 = Drink a little less alcohol.
+@transform
+> Adjective to manner
+他很高兴。 = He's happy.
+他高兴地说。 = He says happily.
+> Three times de
+认真的学生 = a careful student
+认真地学习 = to study carefully
+学得很认真 = to study with great care
+@dialogue
+A: 你慢慢说，我听不懂。 = Speak slowly, I don't understand.
+B: 对不起。我说：明天早点儿来。 = Sorry. I said: come a bit earlier tomorrow.
+A: 几点？ = What time?
+B: 八点。别迟到！ = Eight. Don't be late!
+@mistakes
+他说高兴地。 | 他高兴地说。 | Manner before the verb.
+高兴的说 in writing | 高兴地说 | Before a verb: **地**.
+慢慢地的吃 | 慢慢吃 | Doubled words need nothing more.
+@exercises
+F 他认真___学习。 | 地 | Before a verb.
+F 高兴___孩子 | 的 | Before a noun.
+F 请___说。 (slowly) | 慢慢 | Doubled.
+M Which one goes after the verb? | 的 / 地 / 得 | 3 | Lesson 38.
+M **多吃点儿** means: | eat a bit more / you ate too much | 1 | A friendly order.
+T The children are playing happily. | 孩子们高兴地玩儿。 | With **在** too: **在高兴地玩儿**.
+T Have a good sleep! | 好好睡觉！ | **好好** before the verb.
+B 高兴 / 回答 / 他 / 地 / 问题 / 了 | 他高兴地回答了问题。 | "He answered the question happily."
+@summary
+- Manner + **地** + verb.
+- **慢慢, 好好, 快, 早点儿, 多, 少** without **地**.
+- **的** noun, **地** verb, **得** after the verb.
+
+LESSON 38 | Degree and Manner Complements | 得 after verbs, describing how well or how fast an action is done.
+@intro
+How well do you sing? How fast does he run? The judgement comes **after** the verb with **得**.
+@rules
+## Verb + 得 + 很 + adjective
+D slots 他:he | 跑:run | 得:(how) | 很快:fast
+## Not
+- **不** stands after **得**: **他跑得不快。**
+## Question
+- **他跑得快吗？**, **快不快？**, **怎么样？**: **他唱得怎么样？**
+## With an object
+- The verb twice: **他说汉语说得很好。** Or the object first: **他汉语说得很好。**
+## Strong degrees
+- **…得多** much more, **…得很**, **…得不得了**; with **极了**: **好吃极了！** Without 得: **累死了** dead tired.
+## So... that
+- **我累得不想说话。** I'm so tired that I don't want to talk.
+@tables
+T Object and 得
+Pattern | Example
+verb twice | 她做饭做得很好。
+object first | 她饭做得很好。
+no object | 她做得很好。
+@examples
+他跑得很快。 = He runs fast.
+你说得很好。 = You speak well.
+她唱得不好。 = She doesn't sing well.
+你睡得好吗？ = Did you sleep well?
+他汉语说得很好。 = He speaks Chinese well.
+她做饭做得非常好。 = She cooks extremely well.
+你写得太小了。 = You write too small.
+昨天我们玩儿得很开心。 = We had a lot of fun yesterday.
+我起得很早。 = I get up early.
+他高兴得跳起来了。 = He was so happy that he jumped up.
+我累得不想说话。 = I'm so tired that I don't want to talk.
+这个菜好吃极了！ = This dish is absolutely delicious!
+@transform
+> Add a judgement
+他唱歌。 = He sings.
+他唱得很好。 = He sings well.
+他唱得不好。 = He doesn't sing well.
+他唱得好不好？ = Does he sing well?
+> With an object
+他说汉语。 = He speaks Chinese.
+他说汉语说得很好。 = He speaks Chinese well.
+@dialogue
+A: 你汉语说得真好！ = Your Chinese is really good!
+B: 哪里哪里，说得不好。 = Not at all, I don't speak well.
+A: 你学了多长时间了？ = How long have you been learning?
+B: 两年了。可是我写得很慢。 = Two years. But I write slowly.
+@mistakes
+他说汉语得很好。 | 他说汉语说得很好。 | **得** right after a verb.
+他不跑得快。 | 他跑得不快。 | **不** before the adjective.
+他很好唱歌。 | 他唱得很好。 | Judgement after the verb.
+@exercises
+F 他跑___很快。 | 得 | After the verb.
+F 她唱得___好。 (not) | 不 | Before the adjective.
+F 你说汉语___得很好。 | 说 | The verb again.
+M "Did you sleep well?": | 你睡得好吗？ / 你好睡吗？ | 1 | **得**.
+M **累得不想吃饭** means: | too tired to want to eat / tired of eating | 1 | So... that.
+T You write well. | 你写得很好。 | With **很**.
+T He gets up late. | 他起得很晚。 | **起** without **床**.
+B 很 / 他 / 做饭 / 好 / 做 / 得 | 他做饭做得很好。 | "He cooks well."
+@summary
+- Verb + **得** + (很) adjective; negation after **得**.
+- With object: repeat the verb or put the object first.
+- **…极了, …得不想…**
+
+LESSON 39 | Result Complements | 完、好、到、见、懂 and 了; outcomes versus bare actions.
+@intro
+**看** is to look; **看见** is to see. **找** is to look for; **找到** is to find. A second word shows the **result**.
+@rules
+## Verb + result
+D slots 找:look for | 到:reach, result | 了:done
+## Useful results
+- **完** finished: **吃完**. **好** ready, properly: **做好**. **到** reached: **找到, 买到**. **见** perceived: **看见, 听见**. **懂** understood: **听懂, 看懂**. **错** wrongly: **写错**. **会** mastered: **学会**. **干净** clean: **洗干净**.
+## Not: 没
+- **我没找到。** I didn't find it. **我没听懂。** I didn't understand.
+## 了 and the object
+- They follow the whole pair: **我看完了这本书。**
+## Action or result?
+- **我找了，可是没找到。** I looked for it but didn't find it.
+@tables
+T Action and result
+Action | With result
+看 look | 看见 see
+听 listen | 听懂 understand (by ear)
+找 look for | 找到 find
+学 study | 学会 learn, master
+做 do | 做完 finish
+@examples
+我吃完了。 = I've finished eating.
+你听懂了吗？ = Did you understand?
+我没听懂。 = I didn't understand.
+钥匙找到了！ = The keys have been found!
+我看见他了。 = I saw him.
+饭做好了，来吃吧！ = The food is ready, come and eat!
+你写错了一个字。 = You wrote one character wrong.
+票买到了吗？ = Did you manage to get the tickets?
+衣服洗干净了。 = The clothes are clean now.
+他学会了开车。 = He has learned to drive.
+这本书我还没看完。 = I haven't finished this book yet.
+对不起，我打错了。 = Sorry, I dialled the wrong number.
+@transform
+> Try and succeed
+我找钥匙。 = I'm looking for the keys.
+我找到了钥匙。 = I found the keys.
+我没找到钥匙。 = I didn't find the keys.
+> Look and see
+我看了，可是没看见。 = I looked but didn't see it.
+我看见了。 = I saw it.
+@dialogue
+A: 作业做完了吗？ = Have you finished your homework?
+B: 做完了，可是我怕做错了。 = Yes, but I'm afraid I got it wrong.
+A: 给我看看。这个字写错了。 = Let me see. This character is wrong.
+B: 哎呀，又写错了！ = Oh no, wrong again!
+@mistakes
+我不找到。 for "I didn't find it" | 我没找到。 | A result that didn't come: **没**.
+我看完书了三本。 | 我看完了三本书。 | Pair, **了**, amount.
+我听了，不懂了。 for "I didn't understand" | 我没听懂。 | Action + result in one word.
+@exercises
+F 我吃___了。 (finished) | 完 | End.
+F 我没听___。 (understand) | 懂 | Result.
+F 手机找___了！ | 到 | Found.
+F 这个字写___了。 (wrong) | 错 | Mistake.
+M **看见** is: | to look / to see | 2 | With result.
+M "I haven't finished it": | 我没做完。 / 我不做完。 | 1 | **没**.
+T Dinner is ready! | 晚饭做好了！ | **好**: ready.
+T I saw your friend. | 我看见你朋友了。 | Or **看见了你朋友**.
+B 本 / 没 / 书 / 我 / 这 / 看完 / 还 | 我还没看完这本书。 | "I haven't finished this book yet."
+@summary
+- Verb + **完 好 到 见 懂 错 会 干净**.
+- **没** + pair; **了** after the pair.
+- Doing is not yet achieving.
+
+LESSON 40 | Directional Complements | 来、去、上、下、进、出、回 and compound directions.
+@intro
+Come up, go down, run out, bring back: direction words after the verb show where the movement goes, seen from the speaker.
+@rules
+## 来 and 去
+- **来** towards me, **去** away from me: **上来！** Come up! **上去！** Go up!
+## Six directions
+- **上 下 进 出 回 过** + **来 / 去**.
+## After any verb of movement
+D slots 他:he | 跑:run | 进:in | 来:here | 了:done
+- **走出去** walk out, **拿回来** bring back, **站起来** stand up.
+## Place in the middle
+- **他跑进教室来了。** He ran into the classroom. A place never goes after **来 / 去**.
+## Things
+- Before or after: **带一本书来** or **带来一本书** bring a book.
+## 起来 with other meanings
+- begin: **下起雨来了**; judge: **看起来很好** it looks good.
+@tables
+T Directions
+Direction | towards me 来 | away 去
+上 up | 上来 | 上去
+下 down | 下来 | 下去
+进 in | 进来 | 进去
+出 out | 出来 | 出去
+回 back | 回来 | 回去
+过 over | 过来 | 过去
+@examples
+请进来！ = Come in, please!
+他出去了。 = He's gone out.
+你什么时候回来？ = When are you coming back?
+下来吧，饭好了！ = Come down, the food is ready!
+他跑进教室来了。 = He came running into the classroom.
+大家都站起来了。 = Everybody stood up.
+把书拿出来。 = Take out your books.
+她从楼上走下来。 = She's coming down from upstairs.
+我想回家去。 = I'd like to go home.
+你看起来很累。 = You look tired.
+明天把孩子带来吧。 = Bring your child along tomorrow.
+鸟飞走了。 = The bird has flown away.
+@transform
+> Where is the speaker?
+他上来了。 = He came up. (I'm upstairs)
+他上去了。 = He went up. (I'm downstairs)
+> Add the way of moving
+他进来了。 = He came in.
+他走进来了。 = He walked in.
+他跑进来了。 = He ran in.
+@dialogue
+A: 妈妈，我可以出去玩儿吗？ = Mum, may I go out and play?
+B: 可以，六点以前回来。 = Yes, be back before six.
+A: 小明也可以来吗？ = Can Xiaoming come too?
+B: 可以，叫他上来吃饭。 = Yes, tell him to come up and eat.
+@mistakes
+他进来教室了。 | 他进教室来了。 | The place before **来**.
+Come up!: 上去！ when you are upstairs | 上来！ | Towards the speaker: **来**.
+他回去家了。 | 他回家去了。 | Place in the middle.
+@exercises
+F 请进___！ (I'm inside) | 来 | Towards me.
+F 他出___了。 (away) | 去 | Away.
+F 大家站___来。 (up) | 起 | Stand up.
+M You are downstairs, he goes upstairs: | 他上来了。 / 他上去了。 | 2 | Away from you.
+M **看起来** means: | it looks as if / to look up at the sky | 1 | Judgement.
+T Come back soon! | 早点儿回来！ | **回来**.
+T He ran out. | 他跑出去了。 | Or **跑出来了**, towards you.
+B 来 / 教室 / 他 / 了 / 跑 / 进 | 他跑进教室来了。 | "He came running into the classroom."
+@summary
+- **来** here, **去** there; with **上下进出回过**.
+- Verb + direction + (place) + **来/去**.
+- **起来** up, begin, seem.
+
+LESSON 41 | Potential Complements | 得/不 between verb and result/directional complement; contrast with 能.
+@intro
+**听得懂** I can understand it, **听不懂** I can't. Slip **得** or **不** between verb and result, and you say whether you can manage it.
+@rules
+## Pattern
+D slots 听:listen | 不:can't | 懂:understand
+- Yes: verb + **得** + result. No: verb + **不** + result: **看不见** can't see, **找不到** can't find, **买不到** can't get.
+## With directions
+- **上不去** can't get up there, **回不来** can't get back, **进得去吗？**
+## Question
+- **听得懂听不懂？** or **听得懂吗？**
+## Not finishing: 不了
+- **吃不了** can't eat it all, **来不了** can't come.
+## 能 or 得?
+- "Can't" is mostly **不** in the middle. **不能** means "it isn't allowed", "I shouldn't": **不能看** mustn't look, **看不见** can't see.
+## Two kinds of 得
+- **他说得很好**: he speaks well (judgement). **他说得好**: may be "he can say it well". The context decides.
+@tables
+T Result and possibility
+Did / didn't | Can / can't
+听懂了 / 没听懂 | 听得懂 / 听不懂
+找到了 / 没找到 | 找得到 / 找不到
+看见了 / 没看见 | 看得见 / 看不见
+吃完了 / 没吃完 | 吃得完 / 吃不完
+@examples
+我听不懂。 = I can't understand it.
+你听得懂吗？ = Can you understand it?
+我找不到钥匙。 = I can't find the keys.
+太远了，我看不见。 = It's too far away, I can't see it.
+这么多菜，我们吃不完。 = So much food, we can't finish it.
+我今天来不了。 = I can't come today.
+门太小，车进不去。 = The gate is too small, the car can't get in.
+票已经买不到了。 = There are no more tickets to be had.
+一个小时做得完吗？ = Can it be done in an hour?
+我记不住汉字。 = I can't remember characters.
+昨天晚上我睡不着。 = I couldn't sleep last night.
+太贵了，我买不起。 = It's too expensive, I can't afford it.
+@transform
+> Did, didn't, can, can't
+我看懂了。 = I understood it. (reading)
+我没看懂。 = I didn't understand it.
+我看得懂。 = I can understand it.
+我看不懂。 = I can't understand it.
+> Allowed or able
+你不能进去。 = You mustn't go in.
+我进不去。 = I can't get in.
+@dialogue
+A: 你看得见那座山吗？ = Can you see that mountain?
+B: 看不见，太远了。 = No, it's too far.
+A: 戴上眼镜呢？ = And with your glasses on?
+B: 眼镜找不到了！ = I can't find my glasses!
+@mistakes
+我不能听懂。 | 我听不懂。 | Can't manage: **不** in the middle.
+我不找到。 | 我找不到。 | **不** between the two.
+我找不到钥匙了没有？ | 你找得到钥匙吗？ | Question with **得…吗**.
+@exercises
+F 我听___懂。 (can't) | 不 | Middle.
+F 你看___见吗？ (can) | 得 | Middle.
+F 这么多，我吃不___。 (finish) | 完 | Result.
+M The shop is out of it. You say: | 买不到。 / 没买。 | 1 | Impossible to get.
+M **不能看** and **看不见**: | mean the same / one forbids, the other is about ability | 2 | Not allowed, not able.
+T I can't find my phone. | 我找不到手机。 | **找不到**.
+T Can you understand (by ear)? | 你听得懂吗？ | **听得懂**.
+B 我 / 看不懂 / 个 / 这 / 字 | 我看不懂这个字。 | "I can't read this character."
+@summary
+- Verb + **得 / 不** + result or direction: can, can't.
+- **不了** can't manage; **买不起** can't afford.
+- **不能** mostly forbids.
+
+LESSON 42 | Locative Expressions | 在、上、下、里、旁边、前面 and noun-localizer order.
+@intro
+In the box, on the table, next to the bank: the place word comes **after** the noun.
+@rules
+## 在 + noun + place word
+D slots 在:at | 桌子:table | 上:on
+- **在桌子上** on the table, **在包里** in the bag, **在学校旁边** next to the school.
+## The place words
+- **上** on, **下** under, **里** in, **外** outside, **前面** in front of, **后面** behind, **旁边** beside, **中间** between, **对面** opposite. Short ones attach directly; for longer ones **的** is possible: **银行的旁边**.
+## Names of places need no 里
+- **在中国**, **在北京**; with buildings it is optional: **在学校（里）**.
+## Where does it stand?
+- Before the verb for the scene: **他在桌子上写字。** After **住, 放, 坐**: **坐在椅子上**.
+## Between
+- **在银行和邮局中间** between the bank and the post office. **离** distance from: **我家离这儿很远。**
+@tables
+T Place words
+Chinese | English
+书在包里。 | The book is in the bag.
+猫在桌子下面。 | The cat is under the table.
+车在门口。 | The car is at the door.
+他在我后面。 | He's behind me.
+银行在邮局对面。 | The bank is opposite the post office.
+@examples
+手机在包里。 = The phone is in the bag.
+猫在床上睡觉。 = The cat is sleeping on the bed.
+学校前面有一个公园。 = There's a park in front of the school.
+银行在超市旁边。 = The bank is next to the supermarket.
+请坐在这儿。 = Please sit here.
+他住在我楼上。 = He lives above me.
+邮局在银行和饭店中间。 = The post office is between the bank and the restaurant.
+我把钥匙放在桌子上了。 = I put the keys on the table.
+外面很冷。 = It's cold outside.
+我家离地铁站很近。 = My home is near the underground station.
+左边是厨房，右边是卧室。 = On the left is the kitchen, on the right the bedroom.
+墙上有一张地图。 = There's a map on the wall.
+@transform
+> Turn it round
+书在桌子上。 = The book is on the table.
+桌子上有一本书。 = There's a book on the table.
+> Move the cat
+猫在床上。 = The cat is on the bed.
+猫在床下面。 = The cat is under the bed.
+猫在床旁边。 = The cat is beside the bed.
+@dialogue
+A: 请问，地铁站在哪儿？ = Excuse me, where's the underground station?
+B: 在前面，银行的旁边。 = Over there in front, next to the bank.
+A: 离这儿远吗？ = Is it far from here?
+B: 不远，走路五分钟。 = No, five minutes on foot.
+@mistakes
+在上桌子 | 在桌子上 | Place word after the noun.
+在中国里 | 在中国 | No **里** with countries.
+我家很远从这儿。 | 我家离这儿很远。 | Distance: **离**, before the adjective.
+@exercises
+F 手机在包___。 (in) | 里 | After the noun.
+F 银行在学校___边。 (next to) | 旁 | Side.
+F 我家___公司很近。 (from) | 离 | Distance.
+M "in front of the school": | 前面学校 / 学校前面 | 2 | Noun first.
+M Which is right? | 在北京里 / 在北京 | 2 | City names need no **里**.
+T The cat is under the chair. | 猫在椅子下面。 | Or **椅子下**.
+T There's a lot of water in the bottle. | 瓶子里有很多水。 | Place + **有**.
+B 旁边 / 有 / 一个 / 学校 / 银行 | 学校旁边有一个银行。 | "There's a bank next to the school."
+@summary
+- (**在**) noun + **上 下 里 外 前面 后面 旁边 中间 对面**.
+- No **里** with countries and cities.
+- **A 离 B 远/近** distance.
+
+LESSON 43 | Coverbs and Preposition-like Structures | 给、跟、对、从、往、到、用 and their position relative to verbs.
+@intro
+With, for, from, to: Chinese "prepositions" were once verbs. They stand with their noun **before** the main verb.
+@rules
+## The place
+D slots 我:I | 跟朋友:with a friend | 吃饭:eat
+## The set
+- **跟** with: **我跟他说。** I talk to him. **给** for, to: **给妈妈打电话** phone mum. **对** towards: **他对我很好。** He's good to me. **从** from: **我从法国来。** **往** in the direction of: **往左拐** turn left. **到** to: **到北京去**. **用** with (a tool): **用筷子吃饭**. **坐** by (transport): **坐火车去**.
+## From... to
+- **从星期一到星期五** from Monday to Friday; **从家到公司**.
+## Not, can, want
+- Before the coverb: **我不跟他说话。** I don't talk to him. **我想给你介绍一下。**
+## After the verb
+- **给** and **到**, **在** can also follow some verbs: **送给他**, **走到车站**, **住在北京**.
+@tables
+T Coverbs
+Word | Meaning | Example
+跟 | with | 跟我来！
+给 | for, to | 给他买礼物
+对 | to, towards | 对我说
+从 | from | 从学校回来
+往 | towards | 往前走
+用 | with, using | 用手机付钱
+@examples
+我跟朋友一起去旅行。 = I'm travelling with a friend.
+我晚上给你打电话。 = I'll phone you this evening.
+他对我很好。 = He's good to me.
+我从英国来。 = I come from Britain.
+往前走，然后往左拐。 = Go straight on, then turn left.
+中国人用筷子吃饭。 = The Chinese eat with chopsticks.
+我坐地铁上班。 = I go to work by underground.
+从这儿到机场要一个小时。 = It takes an hour from here to the airport.
+我不想跟他说话。 = I don't want to talk to him.
+妈妈给孩子做饭。 = Mum is cooking for the children.
+我对历史很感兴趣。 = I'm very interested in history.
+跟我来！ = Come with me!
+@transform
+> Add a coverb
+我打电话。 = I'm phoning.
+我给妈妈打电话。 = I'm phoning mum.
+> With whom, how, where from
+我去北京。 = I'm going to Beijing.
+我跟他去北京。 = I'm going to Beijing with him.
+我跟他坐火车去北京。 = I'm going to Beijing with him by train.
+> Not
+我跟他说话。 = I talk to him.
+我不跟他说话。 = I don't talk to him.
+@dialogue
+A: 请问，去火车站怎么走？ = Excuse me, how do I get to the station?
+B: 往前走，到红绿灯往右拐。 = Straight on, turn right at the traffic lights.
+A: 从这儿走路要多长时间？ = How long does it take on foot from here?
+B: 二十分钟。你可以坐地铁。 = Twenty minutes. You can take the underground.
+@mistakes
+我吃饭跟朋友。 | 我跟朋友吃饭。 | Before the verb.
+我打电话你。 | 我给你打电话。 | Phone "for" somebody: **给**.
+我跟他不说话。 | 我不跟他说话。 | **不** before the coverb.
+@exercises
+F 我___你打电话。 | 给 | To you.
+F 我___法国来。 | 从 | From.
+F ___前走！ | 往 | Straight on.
+F 我想___你说话。 (with) | 跟 | Also **和**.
+M "He eats with chopsticks": | 他用筷子吃饭。 / 他吃饭用筷子的。 | 1 | Tool before the verb.
+M Where does **不** go? | 我不给他打电话。 / 我给他打不电话。 | 1 | Before the coverb.
+T I go to work by bus. | 我坐公共汽车上班。 | **坐** + transport.
+T From Monday to Friday I work. | 从星期一到星期五我工作。 | **从…到**.
+B 我 / 打电话 / 给 / 晚上 / 你 | 我晚上给你打电话。 | "I'll phone you this evening."
+@summary
+- Coverb + noun + verb: **跟 给 对 从 往 到 用 坐**.
+- **不, 想, 能** before the coverb.
+- **从…到…**
+
+LESSON 44 | Duration and Frequency | Count actions with 次/遍, duration after verbs, object placement and continued states.
+@intro
+How long, how many times: the amount comes **after** the verb, unlike the time when, which comes before.
+@rules
+## When or how long
+D slots 我:I | 昨天:when | 睡了:slept | 八个小时:how long
+## With an object
+- Between verb and object, with or without **的**: **看了两个小时（的）电视**. Or verb twice: **看电视看了两个小时**.
+- A person or place goes first: **我等了他半个小时。** **我去过北京两次。**
+## How many times: 次, 遍
+- **去过三次** been three times; **遍** from beginning to end: **再说一遍**, **看了两遍**.
+## Still going on: two 了
+- **我学了两年了。** (lesson 29)
+## Since, not for
+- **我三天没睡觉了。** I haven't slept for three days: with a negative the time comes before.
+@tables
+T Before or after the verb
+Time when: before | How long: after
+我八点睡觉。 I go to bed at eight. | 我睡了八个小时。 I slept for eight hours.
+我去年在北京。 I was in Beijing last year. | 我在北京住了一年。 I lived in Beijing for a year.
+@examples
+我睡了八个小时。 = I slept for eight hours.
+他在中国住了三年。 = He lived in China for three years.
+我每天学习一个小时。 = I study for an hour every day.
+你等了多长时间？ = How long did you wait?
+我去过两次。 = I've been there twice.
+请再说一遍。 = Please say it once more.
+我们看了两个小时电视。 = We watched TV for two hours.
+我学汉语学了一年了。 = I've been learning Chinese for a year.
+他病了三天。 = He was ill for three days.
+我等了他半个小时。 = I waited for him for half an hour.
+这个药一天吃三次。 = Take this medicine three times a day.
+我三天没喝咖啡了。 = I haven't had coffee for three days.
+@transform
+> How long?
+我看书。 = I read.
+我看了一个小时书。 = I read for an hour.
+我看书看了一个小时。 = I read for an hour.
+> Finished or not?
+我住了两年。 = I lived there for two years.
+我住了两年了。 = I've lived here for two years.
+@dialogue
+A: 你来中国多长时间了？ = How long have you been in China?
+B: 半年了。 = Half a year.
+A: 去过长城吗？ = Have you been to the Great Wall?
+B: 去过三次！我爸妈来了三次。 = Three times! My parents came three times.
+@mistakes
+我八个小时睡了。 | 我睡了八个小时。 | How long: after the verb.
+我看电视了两个小时。 | 我看了两个小时电视。 | Amount right after verb + **了**.
+我等了半个小时他。 | 我等了他半个小时。 | A person comes first.
+@exercises
+F 我睡了七___小时。 | 个 | Hours take a measure word.
+F 我去过一___。 (once) | 次 | Times.
+F 请再说一___。 | 遍 | The whole sentence.
+M "I waited for two hours": | 我两个小时等了。 / 我等了两个小时。 | 2 | After the verb.
+M **我学了一年了** means: | I'm still learning / I stopped | 1 | Two times **了**.
+T I've been to China three times. | 我去过中国三次。 | Also **去过三次中国**.
+T How long did you sleep? | 你睡了多长时间？ | After the verb.
+B 两 / 我 / 小时 / 每天 / 学习 / 个 | 我每天学习两个小时。 | "I study for two hours every day."
+@summary
+- When: before; how long, how often: after the verb.
+- Verb + **了** + time + object; person before the time.
+- **次** times, **遍** all through.
+
+LESSON 45 | Comparisons | 比、没有、一样、最、更 and avoiding unnecessary 很 in comparative predicates.
+@intro
+Bigger, cheaper, the best: comparing in Chinese needs no new forms, only **比** and **最**.
+@rules
+## A 比 B + adjective
+D slots 我:A | 比:than | 他:B | 高:tall
+- **我比他高。** I'm taller than he is. No **很**!
+## How much
+- After the adjective: **我比他高一点儿** a little, **高得多**, **高多了** much, **大三岁** three years older.
+- **更**, **还** even more: **今天比昨天还冷。**
+## Not as... as
+- **没有**: **我没有他高。** I'm not as tall as he is.
+## The same
+- **跟…一样**: **我跟他一样高。** I'm as tall as he is.
+## The most
+- **最**: **最高**, **我最喜欢…** I like... best.
+## Verb + 得
+- **他比我跑得快。** He runs faster than me.
+@tables
+T Compare
+Pattern | Example | English
+A 比 B | 火车比汽车快。 | faster than
+A 没有 B | 汽车没有火车快。 | not as fast as
+A 跟 B 一样 | 我跟他一样大。 | the same age as
+最 | 飞机最快。 | fastest
+@examples
+我比他高。 = I'm taller than he is.
+今天比昨天冷。 = Today is colder than yesterday.
+这个比那个便宜多了。 = This one is much cheaper than that one.
+我没有姐姐聪明。 = I'm not as clever as my sister.
+她跟妈妈一样漂亮。 = She's as beautiful as her mother.
+哥哥比我大三岁。 = My brother is three years older than me.
+这是最好的饭馆。 = This is the best restaurant.
+我最喜欢夏天。 = I like summer best.
+他比我跑得快。 = He runs faster than me.
+坐地铁更快。 = It's even faster by underground.
+汉语比英语难吗？ = Is Chinese harder than English?
+你的手机跟我的一样。 = Your phone is the same as mine.
+@transform
+> Up and down the scale
+他很高。 = He's tall.
+他比我高。 = He's taller than me.
+他比我高多了。 = He's much taller than me.
+他最高。 = He's the tallest.
+> The other way round
+他比我高。 = He's taller than me.
+我没有他高。 = I'm not as tall as he is.
+@dialogue
+A: 坐火车好还是坐飞机好？ = Is it better by train or by plane?
+B: 飞机比火车快，可是火车便宜一点儿。 = The plane is faster than the train, but the train is a bit cheaper.
+A: 哪个更舒服？ = Which is more comfortable?
+B: 我觉得火车最舒服。 = I think the train is the most comfortable.
+@mistakes
+我比他很高。 | 我比他高。 | No **很** with **比**.
+我比他高很。 | 我比他高多了。 | "Much": **多了** or **得多**.
+我不比他高 for "not as tall as" | 我没有他高。 | **不比** only says "not taller".
+@exercises
+F 我___他高。 (than) | 比 | Compare.
+F 我没___他高。 | 有 | Not as.
+F 我跟他一___大。 | 样 | The same.
+F 这个___好。 (the best) | 最 | Top.
+M Which is right? | 今天比昨天很冷。 / 今天比昨天冷得多。 | 2 | No **很**.
+M How much older? | 他大三岁比我。 / 他比我大三岁。 | 2 | Difference at the end.
+T Trains are faster than cars. | 火车比汽车快。 | **比**.
+T I like tea best. | 我最喜欢茶。 | **最** + verb.
+B 冷 / 没有 / 今天 / 昨天 | 今天没有昨天冷。 | "Today isn't as cold as yesterday."
+@summary
+- **A 比 B** + adjective (+ difference); never **很**.
+- **没有** not as; **跟…一样** same.
+- **更** even more, **最** most.
+
+LESSON 46 | Conjunctions | 和、或者、还是、但是、所以 and joining nouns versus clauses.
+@intro
+And, or, but, so. Careful: "and" joins only nouns, and there are two words for "or".
+@rules
+## 和: and, between nouns
+- **茶和咖啡**, **我和你**. Not between sentences! There Chinese uses a comma or **也, 还**: **我喝茶，也喝咖啡。**
+## Or
+- In a question **还是**: **你喝茶还是咖啡？** In a statement **或者**: **明天或者后天都行。**
+D slots 茶:tea | 还是:or? | 咖啡:coffee
+## But
+- **但是**, **可是** (spoken), **不过** (softer).
+## So
+- **所以**. **我病了，所以没来。**
+## And then
+- **然后**: **我先吃饭，然后去上班。**
+## Not only... but also
+- **不但…而且…**
+@tables
+T Joining
+Word | Joins | Example
+和 | nouns | 爸爸和妈妈
+也 / 还 | sentences | 我会唱歌，也会跳舞。
+还是 | choice in questions | 你去还是他去？
+或者 | choice in statements | 今天或者明天
+但是 / 可是 | contrast | 很贵，但是很好。
+@examples
+我有一个哥哥和一个妹妹。 = I have an elder brother and a younger sister.
+你喝茶还是咖啡？ = Do you drink tea or coffee?
+我们坐火车或者飞机去。 = We'll go by train or by plane.
+这件衣服很漂亮，但是太贵了。 = This piece of clothing is beautiful, but too expensive.
+我想去，可是没有时间。 = I'd like to go, but I have no time.
+我饿了，所以想吃饭。 = I'm hungry, so I want to eat.
+我会说英语，也会说法语。 = I can speak English and French.
+他不但聪明，而且很努力。 = He's not only clever but also hard-working.
+我们先吃饭，然后看电影。 = We'll eat first, then watch a film.
+你今天来还是明天来？ = Are you coming today or tomorrow?
+他很忙，不过会来的。 = He's busy, but he'll come.
+你和谁一起去？ = Who are you going with?
+@transform
+> Two sentences, one
+我喜欢茶。我喜欢咖啡。 = I like tea. I like coffee.
+我喜欢茶和咖啡。 = I like tea and coffee.
+> Or? or
+你要红的还是蓝的？ = Do you want the red one or the blue one?
+红的或者蓝的都可以。 = The red one or the blue one, both are fine.
+@dialogue
+A: 你要米饭还是面条？ = Would you like rice or noodles?
+B: 面条。还要一个汤和一杯茶。 = Noodles. And a soup and a cup of tea.
+A: 绿茶还是红茶？ = Green or black tea?
+B: 都可以。 = Either is fine.
+@mistakes
+我喝茶和看书。 | 我喝茶，看书。 | **和** does not join verbs like this.
+你喝茶或者咖啡？ | 你喝茶还是咖啡？ | Question: **还是**.
+你去还是不去吗？ | 你去还是不去？ | No **吗**.
+@exercises
+F 茶___咖啡都很好喝。 (and) | 和 | Nouns.
+F 你去___他去？ (or) | 还是 | Question.
+F 今天___明天都行。 (or) | 或者 | Statement.
+F 我累了，___我要睡觉。 (so) | 所以 | Result.
+M **红茶** is: | red wine / black tea | 2 | "Red tea" by the colour of the drink.
+M Joining two sentences you avoid: | 和 / 但是 | 1 | It joins nouns.
+T I like dogs and cats. | 我喜欢狗和猫。 | Nouns.
+T It's expensive, but I like it. | 很贵，但是我喜欢。 | Or **可是**.
+B 咖啡 / 喝 / 茶 / 喝 / 你 / 还是 | 你喝茶还是喝咖啡？ | "Do you drink tea or coffee?"
+@summary
+- **和** nouns; sentences: comma, **也, 还**.
+- **还是** in questions, **或者** in statements.
+- **但是, 可是, 不过; 所以; 然后; 不但…而且…**
+
+LESSON 47 | Reasons and Contrasts | 因为…所以…、虽然…但是…、既然 and natural omission of paired linkers.
+@intro
+Because... so... , although... but... : Chinese likes its linkers in pairs. In speech one of them often drops.
+@rules
+## 因为…所以…
+D slots 因为:because | 下雨:it's raining | 所以:so | 我没去:I didn't go
+- One alone is enough: **下雨了，所以我没去。** The reason normally comes first.
+## 虽然…但是…
+- **虽然很贵，但是我买了。** Although it was expensive, I bought it. Keep **但是** even if you say **虽然**: in English there is only one.
+## 既然…就…
+- since, as: **既然来了，就喝杯茶吧。** Since you're here, have some tea.
+## Why and because
+- **为什么？因为…**
+## Place of the subject
+- Before or after the first linker: **我因为病了…**, **因为我病了…** The second linker comes first in its half: **所以我…**.
+@tables
+T Pairs
+First half | Second half | English
+因为… | 所以… | because..., (so)...
+虽然… | 但是 / 可是… | although..., ...
+既然… | 就… | since..., (then)...
+不但… | 而且… | not only..., but also...
+@examples
+因为下雨，所以我没去。 = I didn't go because it was raining.
+虽然汉字很难，但是很有意思。 = Although characters are difficult, they're interesting.
+他病了，所以没来上班。 = He's ill, so he didn't come to work.
+既然你累了，就早点儿睡吧。 = Since you're tired, go to bed early.
+你为什么学汉语？因为我女朋友是中国人。 = Why are you learning Chinese? Because my girlfriend is Chinese.
+虽然他很有钱，可是不快乐。 = Although he's rich, he isn't happy.
+因为太贵了，我没买。 = I didn't buy it because it was too expensive.
+我没去，因为我很忙。 = I didn't go because I was busy.
+虽然下雨，我们还是去了。 = Although it was raining, we went all the same.
+既然大家都来了，我们就开始吧。 = Since everybody is here, let's start.
+外面很冷，所以要穿大衣。 = It's cold outside, so you need to wear a coat.
+虽然我不会做饭，但是我会吃！ = I may not be able to cook, but I can eat!
+@transform
+> Two sentences, one reason
+他病了。他没来。 = He was ill. He didn't come.
+因为他病了，所以没来。 = He didn't come because he was ill.
+> Contrast
+这个菜很辣。我喜欢。 = This dish is hot. I like it.
+虽然这个菜很辣，但是我喜欢。 = Although this dish is hot, I like it.
+@dialogue
+A: 你昨天为什么没来？ = Why didn't you come yesterday?
+B: 因为我感冒了。 = Because I had a cold.
+A: 既然感冒了，今天就应该休息。 = Since you've got a cold, you should rest today.
+B: 虽然感冒了，但是工作很多！ = Although I've got a cold, there's a lot of work!
+@mistakes
+虽然很贵，我买了。 | 虽然很贵，但是我买了。 | The second half needs **但是**, **可是** or **还是**.
+但是虽然… | 虽然…，但是… | Fixed order.
+所以我累了，我睡觉。 | 因为我累了，所以我睡觉。 | Reason with **因为**.
+@exercises
+F 因为下雨，___我没去。 | 所以 | Pair.
+F ___很贵，但是很好。 | 虽然 | Pair.
+F 既然你来了，___一起吃饭吧。 | 就 | Pair.
+M Which is wrong in Chinese? | 虽然…但是… / 虽然 alone | 2 | The partner is needed.
+M In speech **因为** or **所以** may: | drop, one of them / never drop | 1 | One is enough.
+T I'm tired, so I'm going home. | 我累了，所以我回家。 | **所以**.
+T Although he's young, he knows a lot. | 虽然他很年轻，但是知道很多。 | Pair.
+B 去 / 没 / 很 / 忙 / 我 / 所以 / 因为 | 因为我很忙所以没去。 | "I didn't go because I was busy."
+@summary
+- **因为…所以…** one may drop.
+- **虽然…但是…** the partner stays.
+- **既然…就…** since.
+
+LESSON 48 | Time and Sequence | 先…再…、以后、以前、的时候、一…就… and simultaneous actions.
+@intro
+First this, then that, as soon as, while: put events in order.
+@rules
+## First, then
+- **先…，再…**: **先吃饭，再走。** **先…，然后…**.
+## Before and after
+D slots 吃饭:eating | 以后:after | 休息:rest
+- **…以前**, **…以后** stand after their phrase, the opposite of English.
+## When, while
+- **…的时候**: **我睡觉的时候，手机关了。**
+## As soon as
+- **一…就…**: **我一到家就给你打电话。** I'll call you as soon as I get home.
+## At the same time
+- **一边…一边…**: **他一边吃饭一边看手机。** With one subject.
+## Order of events
+- Chinese tells things in the order they happen: **我下了课去图书馆。** First class, then library.
+@tables
+T Time links
+Chinese | English
+吃饭以前 | before eating
+吃饭以后 | after eating
+吃饭的时候 | while eating
+一吃完饭就… | as soon as I finish eating...
+@examples
+先洗手，再吃饭。 = Wash your hands first, then eat.
+吃饭以前要洗手。 = You should wash your hands before eating.
+下班以后我去买菜。 = After work I go and buy food.
+我小的时候很怕黑。 = When I was little I was afraid of the dark.
+我一到家就给你打电话。 = I'll call you as soon as I get home.
+他一边吃饭一边看手机。 = He eats and looks at his phone at the same time.
+我们先坐地铁，然后走路。 = First we take the underground, then we walk.
+睡觉以前别喝咖啡。 = Don't drink coffee before going to bed.
+开车的时候不要打电话。 = Don't phone while driving.
+她一看见狗就跑。 = She runs as soon as she sees a dog.
+三天以后再来吧。 = Come back in three days.
+毕业以后你想做什么？ = What would you like to do after graduating?
+@transform
+> Put them in order
+我吃饭。我去上班。 = I eat. I go to work.
+我先吃饭，然后去上班。 = I eat first and then go to work.
+吃饭以后我去上班。 = After eating I go to work.
+一吃完饭我就去上班。 = I go to work as soon as I've finished eating.
+> Two things at once
+他听音乐。他做饭。 = He listens to music. He cooks.
+他一边听音乐一边做饭。 = He listens to music while cooking.
+@dialogue
+A: 你到了以后给我打电话，好吗？ = Phone me after you arrive, okay?
+B: 好，我一下飞机就打。 = Okay, I'll phone as soon as I'm off the plane.
+A: 睡觉以前也打一个。 = And give me a call before going to bed too.
+B: 妈，我三十岁了！ = Mum, I'm thirty!
+@mistakes
+以后吃饭 for "after eating" | 吃饭以后 | After its phrase.
+的时候我睡觉 | 我睡觉的时候 | After its phrase.
+我一到家，我给你打电话。 | 我一到家就给你打电话。 | **一** needs **就**.
+@exercises
+F ___洗手，再吃饭。 | 先 | First.
+F 我一到家___睡觉。 | 就 | As soon as.
+F 下课___我去图书馆。 (after) | 以后 | After its phrase.
+F 他一边走一___唱。 | 边 | Two at once.
+M "before sleeping": | 以前睡觉 / 睡觉以前 | 2 | After its phrase.
+M **一下课就走** means: | leave as soon as class is over / one class and go | 1 | Immediately.
+T When I was eating, he came. | 我吃饭的时候，他来了。 | **…的时候**.
+T First we eat, then we go. | 我们先吃饭，再走。 | **先…再**.
+B 以后 / 电影 / 去 / 看 / 吃饭 / 我们 | 吃饭以后我们去看电影。 | "After eating we're going to see a film."
+@summary
+- **先…再/然后…; …以前; …以后; …的时候**.
+- **一…就…** as soon as; **一边…一边…** at the same time.
+- Tell events in the order they happen.
+
+LESSON 49 | Relative Clauses | Pre-nominal clauses with 的; the person I saw and the book I bought.
+@intro
+"The book that I bought" is "I-buy-的 book". The whole clause goes in front of the noun, and there is no "who" or "which".
+@rules
+## Clause + 的 + noun
+D slots 我昨天买:I bought yesterday | 的:that | 书:book
+## Subject or object
+- The one who does it: **来的人** the person who came. The thing it is done to: **我买的书** the book I bought.
+## Read it from behind
+- Find **的**, then the noun: **我昨天在公园看见的人**: the person I saw in the park yesterday.
+## With this and that
+- **我买的那本书** or **那本我买的书**.
+## Without the noun
+- **我说的** what I said, **会说汉语的** those who can speak Chinese, **卖菜的** the vegetable seller.
+## Time and place
+- **我来的时候** when I came, **他住的地方** the place where he lives.
+@tables
+T Relative clauses
+Chinese | Word by word | English
+我买的书 | I buy 的 book | the book I bought
+买书的人 | buy book 的 person | the person who buys books
+他住的房子 | he live 的 house | the house he lives in
+我最喜欢的菜 | I most like 的 dish | my favourite dish
+@examples
+我昨天买的书很有意思。 = The book I bought yesterday is interesting.
+我看见的人是你哥哥。 = The person I saw is your brother.
+会说汉语的人很多。 = There are many people who can speak Chinese.
+这是我做的蛋糕。 = This is the cake I made.
+穿红衣服的女孩是谁？ = Who's the girl in the red clothes?
+我住的地方很安静。 = The place where I live is quiet.
+他说的话我听不懂。 = I can't understand what he says.
+你要的咖啡来了。 = Here's the coffee you ordered.
+我认识的中国人都很客气。 = The Chinese people I know are all polite.
+坐在那儿的那个人是我老师。 = The person sitting there is my teacher.
+你说的对。 = What you say is right.
+这是我见过的最高的楼。 = This is the tallest building I've ever seen.
+@transform
+> From sentence to description
+我买了书。 = I bought a book.
+我买的书 = the book I bought
+我买的书很贵。 = The book I bought was expensive.
+> The person who...
+那个人会说汉语。 = That person can speak Chinese.
+会说汉语的那个人是我朋友。 = The person who can speak Chinese is my friend.
+@dialogue
+A: 你昨天买的手机怎么样？ = How's the phone you bought yesterday?
+B: 不错。这是我用过的最好的手机。 = Good. It's the best phone I've ever used.
+A: 卖手机的人说什么了？ = What did the seller say?
+B: 他说：“别掉在水里！” = He said: "Don't drop it in water!"
+@mistakes
+书我买的很贵。 | 我买的书很贵。 | Clause before the noun.
+我买书很贵。 for "the book I bought" | 我买的书很贵。 | **的** is needed.
+谁会说汉语的人 | 会说汉语的人 | No "who".
+@exercises
+F 我买___书 (that) | 的 | Glue.
+F 他住的___方 | 地 | Place.
+M "the person who came": | 来的人 / 人来的 | 1 | Clause first.
+M **我认识的人** is: | the person I know / the person who knows me | 1 | I am the one who knows.
+M **认识我的人** is: | the person I know / the person who knows me | 2 | I am the object.
+T the dish I made | 我做的菜 | Clause + **的**.
+T The film we saw was good. | 我们看的电影很好。 | No "that".
+B 的 / 很 / 车 / 他 / 昨天 / 贵 / 买 | 他昨天买的车很贵。 | "The car he bought yesterday was expensive."
+@summary
+- Clause + **的** + noun; no relative pronoun.
+- **买书的人** who; **我买的书** which.
+- Noun may drop: **我说的** what I say.

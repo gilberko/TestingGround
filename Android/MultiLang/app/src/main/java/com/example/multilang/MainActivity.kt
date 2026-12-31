@@ -57,11 +57,14 @@ fun MultiLangApp() {
     BackHandler(enabled = route.parent != null) { goBack() }
 
     var showRomanization by rememberSaveable { mutableStateOf(true) }
+    var showPhonetic by rememberSaveable { mutableStateOf(true) }
     val speaker = rememberSpeaker(route.language?.voice)
     val scriptStyle = ScriptStyle(
         script = route.language?.script,
         showRomanization = showRomanization,
         onToggle = { showRomanization = !showRomanization },
+        showPhonetic = showPhonetic,
+        onTogglePhonetic = { showPhonetic = !showPhonetic },
         speaker = speaker,
     )
 

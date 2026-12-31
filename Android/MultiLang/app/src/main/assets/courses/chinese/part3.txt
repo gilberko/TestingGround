@@ -1,0 +1,940 @@
+PART 3 | Verbs, Aspect and Everyday Speech | Lower intermediate
+
+LESSON 22 | Verb Forms and Nonpast | No person or tense conjugation; time adverbs and context indicate time.
+@intro
+A Chinese verb has one single form. **去** is go, goes, went, will go. Time comes from words like "yesterday", or from the situation.
+@rules
+## One form for all
+- **我去, 他去, 我们去**: nothing changes for the person.
+## Time words do the work
+D slots 我:I | 昨天:yesterday | 在家:at home
+D slots 我:I | 明天:tomorrow | 在家:at home
+- **昨天我在家。** Yesterday I was at home. **明天我在家。** Tomorrow I'll be at home.
+## Habit and fact
+- The plain verb: **我每天喝茶。** I drink tea every day.
+## Near future
+- The plain verb with a time word is enough: **我明天去。** I'm going tomorrow.
+## Aspect instead of tense
+- Small words tell how you look at the action: **在** going on, **了** completed, **过** once in your life, **着** state. They come in the next lessons. They are not past, present and future.
+@tables
+T One verb, three times
+Time | Chinese | English
+昨天 | 他昨天很忙。 | He was busy yesterday.
+今天 | 他今天很忙。 | He's busy today.
+明天 | 他明天很忙。 | He'll be busy tomorrow.
+@examples
+我每天喝茶。 = I drink tea every day.
+他住在北京。 = He lives in Beijing.
+昨天我在家。 = Yesterday I was at home.
+明天我在家。 = Tomorrow I'll be at home.
+我们下个月搬家。 = We're moving next month.
+去年他是学生。 = Last year he was a student.
+现在他是老师。 = Now he's a teacher.
+她早上不吃饭。 = She doesn't eat in the morning.
+你周末做什么？ = What do you do at the weekend?
+以前我不喜欢咖啡。 = I didn't use to like coffee.
+火车几点到？ = What time does the train arrive?
+太阳很大。 = The sun is strong.
+@transform
+> Move through time
+他在家。 = He's at home.
+昨天他在家。 = He was at home yesterday.
+明天他在家。 = He'll be at home tomorrow.
+> Statement, negative, question
+她每天跑步。 = She runs every day.
+她不跑步。 = She doesn't run.
+她跑步吗？ = Does she run?
+@dialogue
+A: 你昨天在哪儿？ = Where were you yesterday?
+B: 昨天我在家，今天我去公司。 = Yesterday I was at home, today I'm going to the office.
+A: 明天呢？ = And tomorrow?
+B: 明天我也在公司。 = Tomorrow I'll be at the office too.
+@mistakes
+昨天我是在家了。 | 昨天我在家。 | No past form needed; the time word is enough.
+looking for a word for "will" every time | 我明天去。 | A time word is enough.
+他们去们 | 他们去 | The verb has no plural.
+@exercises
+F ___我在家。 (yesterday) | 昨天 | The time word carries the past.
+F 他___在北京。 (lives) | 住 | One form.
+M "He was busy yesterday": | 他昨天很忙。 / 他昨天是忙了。 | 1 | The adjective stays as it is.
+M **我去** can mean: | only "I go" / "I go" or "I'm going to go", from context | 2 | One form.
+T I drink coffee every day. | 我每天喝咖啡。 | Time before the verb.
+T Last year I was a student. | 去年我是学生。 | **是** does not change.
+B 公园 / 去 / 我们 / 明天 | 我们明天去公园。 | "We're going to the park tomorrow."
+B 跑步 / 早上 / 每天 / 她 | 她每天早上跑步。 | "She runs every morning."
+@summary
+- One verb form for all persons and times.
+- Time words: **昨天, 今天, 明天, 以前, 现在**.
+- Aspect words show how the action is seen.
+
+LESSON 23 | Affirmation and Negation | 不 versus 没/没有 with habits, states and past events.
+@intro
+Two words for "not": **不** for what I don't do or won't do, **没** for what did not happen.
+@rules
+## 不
+- Habits, wishes, the future, facts: **我不喝酒。** I don't drink alcohol. **我明天不去。** I'm not going tomorrow. With **是**, adjectives, **会**, **想**.
+## 没 or 没有
+- Did not, have not: **我没去。** I didn't go. **他还没来。** He hasn't come yet. And always with **有**: **没有**.
+## No 了 after 没
+D slots 我:I | 没:didn't | 看:watch | 电视:TV
+- **我看了** becomes **我没看**, without **了**.
+## Compare
+- **他不来。** He isn't coming (he doesn't want to). **他没来。** He didn't come.
+## Questions
+- About habits: **你喝不喝酒？** About past events: **你去了吗？** or **你去了没有？**
+@tables
+T 不 and 没
+不 | 没
+我不吃肉。 I don't eat meat. | 我没吃饭。 I haven't eaten.
+他不工作。 He doesn't work. | 他昨天没工作。 He didn't work yesterday.
+我不想去。 I don't want to go. | 我没有时间。 I have no time.
+@examples
+我不喝酒。 = I don't drink alcohol.
+我昨天没喝酒。 = I didn't drink any alcohol yesterday.
+他明天不来。 = He isn't coming tomorrow.
+他昨天没来。 = He didn't come yesterday.
+我没看见你。 = I didn't see you.
+她不是老师。 = She isn't a teacher.
+我还没吃饭。 = I haven't eaten yet.
+我不知道。 = I don't know.
+我们没有钱。 = We have no money.
+今天不冷。 = It isn't cold today.
+你为什么没说？ = Why didn't you say so?
+我以前不会游泳。 = I couldn't swim before.
+@transform
+> Yes, no
+我去了。 = I went.
+我没去。 = I didn't go.
+> Won't and didn't
+他不吃。 = He won't eat it.
+他没吃。 = He didn't eat it.
+> Question and answer
+你吃饭了吗？ = Have you eaten?
+没有，还没吃。 = No, not yet.
+@dialogue
+A: 你昨天去上班了吗？ = Did you go to work yesterday?
+B: 没去，昨天是星期天。 = No, yesterday was Sunday.
+A: 你星期六也不上班吗？ = You don't work on Saturdays either?
+B: 不上班。太好了！ = No. It's great!
+@mistakes
+我昨天不去。 for "I didn't go" | 我昨天没去。 | An event that did not happen: **没**.
+我没去了。 for "I didn't go" | 我没去。 | No **了** after **没**.
+我没是老师。 | 我不是老师。 | **是** always with **不**.
+@exercises
+F 我昨天___看电视。 | 没 | Did not.
+F 我___喜欢咖啡。 (don't) | 不 | A taste, not an event.
+F 他还___来。 (not yet) | 没 | Has not.
+M **他没来** means: | he isn't coming / he didn't come | 2 | An event.
+M "I don't eat meat": | 我没吃肉。 / 我不吃肉。 | 2 | A habit.
+T I didn't see him. | 我没看见他。 | No **了**.
+T I'm not going tomorrow. | 我明天不去。 | Future: **不**.
+B 学校 / 昨天 / 没 / 去 / 我 | 我昨天没去学校。 | "I didn't go to school yesterday."
+@summary
+- **不**: don't, won't, isn't. **没**: didn't, haven't, and with **有**.
+- After **没** no **了**.
+- **还没** not yet.
+
+LESSON 24 | Modal Verbs | 会、能、可以、想、要、应该 and distinctions among ability, permission and intention.
+@intro
+Can, want, must: in Chinese "can" has three words, depending on whether you learned it, are able to, or are allowed to.
+@rules
+## Can
+- **会** learned skill: **我会游泳。** I can swim. **能** ability or circumstances: **我今天不能来。** I can't come today. **可以** permission or possibility: **这儿可以抽烟吗？** May one smoke here?
+## Want
+- **想** would like: **我想喝茶。** **要** want, going to: **我要一杯茶。**
+## Not want
+- **不想** don't feel like it. **不要** don't want it, or "don't!".
+## Should, must
+- **应该** should, **得《děi》** have to (spoken), **必须** must (strong). **不用** need not.
+D slots 我:I | 应该:should | 学习:study
+## Questions
+- **你会不会开车？** **你能来吗？**
+## Also "will"
+- **会** also predicts: **明天会下雨。** It will rain tomorrow.
+@tables
+T Three times "can"
+Word | Idea | Example
+会 | have learned | 我会说汉语。
+能 | be able, it is possible | 我能帮你。
+可以 | may, it is allowed | 你可以走了。
+@examples
+我会说一点儿汉语。 = I can speak a little Chinese.
+你会开车吗？ = Can you drive?
+他病了，不能来。 = He's ill, he can't come.
+我可以坐这儿吗？ = May I sit here?
+我想喝水。 = I'd like to drink some water.
+我要两张票。 = I want two tickets.
+你应该休息。 = You should rest.
+我得《děi》走了。 = I have to go now.
+你不用等我。 = You don't have to wait for me.
+这儿不可以停车。 = You can't park here.
+我不想去。 = I don't want to go.
+明天会下雨吗？ = Will it rain tomorrow?
+@transform
+> Four modal verbs
+我去。 = I'm going.
+我想去。 = I'd like to go.
+我能去。 = I'm able to go.
+我应该去。 = I should go.
+> Statement, negative, question
+他会做饭。 = He can cook.
+他不会做饭。 = He can't cook.
+他会不会做饭？ = Can he cook?
+@dialogue
+A: 你会游泳吗？ = Can you swim?
+B: 会，可是今天不能游泳，我感冒了。 = Yes, but I can't swim today, I've got a cold.
+A: 那你应该在家休息。 = Then you should rest at home.
+B: 我不想休息，我想看电影！ = I don't want to rest, I want to see a film!
+@mistakes
+我能说汉语 for a skill you learned | 我会说汉语。 | Learned skill: **会**.
+这儿会抽烟吗？ for "is it allowed?" | 这儿可以抽烟吗？ | Permission: **可以**.
+不得去 for "needn't go" | 不用去 | "Need not": **不用**.
+@exercises
+F 我___开车。 (I have learned to) | 会 | Skill.
+F 我___喝茶。 (would like to) | 想 | Wish.
+F 这儿___拍照吗？ (is it allowed) | 可以 | Permission.
+M Your leg hurts. You say: | 我不会走。 / 我不能走。 | 2 | Not a missing skill, but the circumstances.
+M **不用谢** literally: | need not thank / must not thank | 1 | You're welcome.
+T You should sleep. | 你应该睡觉。 | Before the verb.
+T I don't want to eat. | 我不想吃。 | **不** first.
+B 会 / 吗 / 英语 / 说 / 你 | 你会说英语吗？ | "Can you speak English?"
+@summary
+- **会** learned, **能** able, **可以** allowed.
+- **想** would like, **要** want.
+- **应该, 得《děi》, 必须; 不用** needn't.
+
+LESSON 25 | Adverbs and Word Order | 常常、经常、都、也、只、还、就 and position before predicates.
+@intro
+Little words like "often", "all", "also" and "only" have one fixed place: directly before the verb.
+@rules
+## The place
+D slots 我们:subject | 都:all | 喜欢:verb | 茶:object
+- Never at the beginning or the end of the sentence.
+## 都 all, both
+- Points back to what stands before it: **我们都去。** We're all going. **书他都看了。** He has read all the books.
+## 也 also
+- **我也去。** I'm going too. Together: **也都**: **他们也都去。**
+## 只 only, 还 still, 就 right away
+- **我只有一本。** I have only one. **他还在睡觉。** He's still asleep. **我就来。** I'm just coming.
+## Often
+- **常常**, **经常**; not often: **不常**.
+## With 不
+- **都不** none: **我们都不去。** None of us is going. **不都** not all: **我们不都去。**
+@tables
+T Adverbs
+Word | Meaning | Example
+都 | all, both | 他们都是学生。
+也 | also | 我也是。
+只 | only | 我只喝水。
+还 | still; also | 他还没来。
+就 | right away, exactly | 我就来。
+常常 | often | 她常常迟到。
+@examples
+我们都喜欢猫。 = We all like cats.
+我也是学生。 = I'm a student too.
+他常常迟到。 = He's often late.
+我只喝绿茶。 = I only drink green tea.
+她还在睡觉。 = She's still sleeping.
+我马上就来。 = I'm coming right away.
+爸爸妈妈都工作。 = Dad and mum both work.
+他们也都来了。 = They have all come too.
+我们都不认识他。 = None of us knows him.
+我不常看电视。 = I don't often watch TV.
+你总是说这个！ = You always say that!
+他也不知道。 = He doesn't know either.
+@transform
+> Add an adverb
+他喝茶。 = He drinks tea.
+他也喝茶。 = He drinks tea too.
+他只喝茶。 = He drinks only tea.
+> All, not all, none
+我们都去。 = We're all going.
+我们不都去。 = Not all of us are going.
+我们都不去。 = None of us is going.
+@dialogue
+A: 你们都是法国人吗？ = Are you all French?
+B: 不都是。我是法国人，她是德国人。 = Not all of us. I'm French, she's German.
+A: 你们也都会说汉语！ = And you can all speak Chinese too!
+B: 我们只会一点儿。 = We only know a little.
+@mistakes
+也我去。 | 我也去。 | After the subject.
+都我们去。 | 我们都去。 | **都** points back.
+我喜欢茶也。 | 我也喜欢茶。 | Before the verb.
+@exercises
+F 他是学生，我___是。 (also) | 也 | Before **是**.
+F 我们___喜欢中国菜。 (all) | 都 | After the subject.
+F 我___有十块钱。 (only) | 只 | Before the verb.
+M "None of them is coming": | 他们都不来。 / 他们不都来。 | 1 | The other one is "not all".
+M Where does **常常** stand? | before the verb / at the end | 1 | As all adverbs.
+T He's still at work. | 他还在工作。 | **还在**.
+T My dad is a doctor too. | 我爸爸也是医生。 | **也是**.
+B 会 / 都 / 游泳 / 他们 / 也 | 他们也都会游泳。 | "They can all swim too."
+@summary
+- Adverb between subject and verb.
+- **都** points back; **都不** none, **不都** not all.
+- **也, 只, 还, 就, 常常, 总是**.
+
+LESSON 26 | Ongoing Actions | 在、正在 and 呢; when progressive marking is optional.
+@intro
+Something is going on right now: **我在喝茶。** One little word before the verb.
+@rules
+## 在 + verb
+D slots 我:I | 在:am | 喝茶:drinking tea
+- Stronger, "just at this moment": **正在**. Often with **呢** at the end: **我在吃饭呢。**
+## Any time
+- **昨天八点我在看书。** Yesterday at eight I was reading. No change for the past.
+## With a place
+- Only one **在**: **他在家看书。** He's reading at home.
+## Not
+- **没在**: **我没在睡觉。** I'm not sleeping.
+## Not needed
+- Often context is enough: **你做什么呢？** What are you doing? Verbs of knowing, liking and being take no **在**.
+## 在 has two jobs
+- With a place "be at": **他在学校。** Before a verb "be doing": **他在学习。**
+@tables
+T 在 with place and verb
+在 + place | 在 + verb
+他在学校。 He's at school. | 他在学习。 He's studying.
+她在厨房。 She's in the kitchen. | 她在做饭。 She's cooking.
+@examples
+我在喝茶。 = I am drinking tea.
+你在做什么？ = What are you doing?
+他正在打电话。 = He's just on the phone.
+孩子们在睡觉呢。 = The children are asleep.
+外面在下雨。 = It's raining outside.
+昨天八点我在看书。 = I was reading at eight yesterday.
+她没在工作，她在玩儿手机。 = She isn't working, she's playing with her phone.
+你在听吗？ = Are you listening?
+妈妈在厨房做饭。 = Mum is cooking in the kitchen.
+你想什么呢？ = What are you thinking about?
+我们正在等你。 = We're just waiting for you.
+他在学开车。 = He's learning to drive.
+@transform
+> From habit to now
+我喝茶。 = I drink tea.
+我在喝茶。 = I am drinking tea.
+我没在喝茶。 = I'm not drinking tea.
+> Now and then
+她在做饭。 = She's cooking.
+昨天六点她在做饭。 = She was cooking at six yesterday.
+@dialogue
+A: 喂，你在做什么呢？ = Hello, what are you doing?
+B: 我在看电视呢。你呢？ = I'm watching TV. And you?
+A: 我在你家门口等你！ = I'm waiting for you in front of your house!
+B: 哎呀！我马上来！ = Oh no! I'm coming right away!
+@mistakes
+他在在家看书。 | 他在家看书。 | One **在** is enough.
+我在喜欢你。 | 我喜欢你。 | No progressive with feelings.
+我是喝茶。 for "I am drinking tea" | 我在喝茶。 | Not **是**.
+@exercises
+F 他___睡觉。 (is) | 在 | Going on.
+F 我们正___吃饭。 | 在 | **正在**.
+F 你做什么___？ (at the end) | 呢 | Lively question.
+M "He's studying": | 他在学校。 / 他在学习。 | 2 | The other one is "at school".
+M Which can't take **在**? | 看书 / 知道 | 2 | Knowing is a state.
+T It's raining. | 在下雨。 | No "it".
+T I'm not sleeping. | 我没在睡觉。 | **没在**.
+B 做饭 / 正在 / 厨房 / 妈妈 | 妈妈正在厨房做饭。 | "Mum is cooking in the kitchen."
+@summary
+- **在 / 正在** + verb (+ **呢**).
+- Not **没在**; works for the past too.
+- Only one **在** with a place.
+
+LESSON 27 | Continuing States | 着 for maintained states and accompanying actions; contrast with 在.
+@intro
+The door is open, he's wearing a hat, she's sitting: **着** after the verb shows a state that lasts.
+@rules
+## Verb + 着
+D slots 门:door | 开:open | 着:lasting | 呢:(lively)
+- **他穿着大衣。** He's wearing a coat. **墙上挂着一张地图。** A map is hanging on the wall.
+## In what way?
+- First verb with **着**, then the main action: **他笑着说。** He said with a smile. **别躺着看书！** Don't read lying down!
+## 在 or 着?
+- **他在穿衣服。** He's putting his clothes on (action). **他穿着新衣服。** He's wearing new clothes (state).
+## Not
+- **没…着**: **门没开着。**
+## Place first
+- Place + verb + **着** + thing: **桌子上放着两个杯子。** Two cups are standing on the table.
+@tables
+T Action and state
+在: action | 着: state
+他在开门。 He's opening the door. | 门开着。 The door is open.
+她在穿鞋。 She's putting on her shoes. | 她穿着红鞋。 She's wearing red shoes.
+@examples
+门开着。 = The door is open.
+灯还开着呢。 = The light is still on.
+他穿着一件黑大衣。 = He's wearing a black coat.
+她戴着眼镜。 = She's wearing glasses.
+墙上挂着一张照片。 = There's a photo hanging on the wall.
+他笑着说：“没问题！” = He said with a smile: "No problem!"
+老师站着，学生坐着。 = The teacher is standing, the students are sitting.
+我们走着去吧。 = Let's go on foot.
+她抱着一只《zhī》猫。 = She's holding a cat in her arms.
+别躺着看书。 = Don't read lying down.
+窗户没开着。 = The window isn't open.
+外面下着雨呢。 = It's raining outside.
+@transform
+> Action and result
+他在开门。 = He's opening the door.
+门开着。 = The door is open.
+> Two things at once
+他说。 = He says.
+他笑着说。 = He says with a smile.
+> Not, question
+灯开着。 = The light is on.
+灯没开着。 = The light isn't on.
+灯开着吗？ = Is the light on?
+@dialogue
+A: 哪位是王老师？ = Which one is Ms Wang?
+B: 戴着眼镜的那位。 = The one wearing glasses.
+A: 站着的那位吗？ = The one standing?
+B: 不是，坐着喝茶的那位。 = No, the one sitting drinking tea.
+@mistakes
+他在穿着大衣。 | 他穿着大衣。 | A state, not an action.
+他说着笑。 for "said with a smile" | 他笑着说。 | The accompanying verb takes **着** and comes first.
+门开了着。 | 门开着。 | Not together with **了**.
+@exercises
+F 门开___呢。 | 着 | A state.
+F 她戴___帽子。 | 着 | Wearing.
+F 他___着说。 (smiling) | 笑 | How he says it.
+M "She's wearing red shoes": | 她在穿红鞋。 / 她穿着红鞋。 | 2 | The state.
+M "Let's walk there": | 走着去吧。 / 去着走吧。 | 1 | How first, then what.
+T The light is on. | 灯开着。 | "Is open".
+T There's a map on the wall. | 墙上挂着一张地图。 | Place first.
+B 笑 / 再见 / 他 / 说 / 着 | 他笑着说再见。 | "He said goodbye with a smile."
+@summary
+- Verb + **着**: a lasting state; wearing, hanging, open.
+- Verb + **着** + main verb: how it is done.
+- Action: **在**; state: **着**.
+
+LESSON 28 | Completed Events | Perfective 了 after verbs; completion, bounded events and its distinction from English past tense.
+@intro
+**了** after the verb means: this is done. It is not a past tense, though it often translates as one.
+@rules
+## Verb + 了 + a definite amount
+D slots 我:I | 买:buy | 了:done | 两本书:two books
+- **我买了两本书。** I bought two books. **他喝了一杯咖啡。**
+## With a simple object
+- **我喝了茶。** sounds unfinished without context, "Having drunk the tea...". More often **我喝茶了**, or with an amount: **我喝了一杯茶。**
+## Not past
+- Habits and states in the past take no **了**: **小时候我常常去河边。** As a child I often went to the river. **昨天很冷。**
+- And **了** works for the future: **我下了课就去。** I'll go when class is over.
+## Not
+- **没** without **了**: **我没买书。**
+## Question
+- **你买了几本？** How many did you buy? **你买了吗？ 你买了没有？**
+@tables
+T With or without 了
+With 了: finished event | Without 了: habit, state
+昨天我看了一个电影。 Yesterday I saw a film. | 去年我常常看电影。 Last year I often went to the cinema.
+他住了三天。 He stayed for three days. | 他以前住在上海。 He used to live in Shanghai.
+@examples
+我喝了茶。 = I drank tea.
+我买了两本书。 = I bought two books.
+他昨天看了一个电影。 = He watched a film yesterday.
+我们吃了很多饺子。 = We ate a lot of dumplings.
+她写了一封信。 = She wrote a letter.
+你买了什么？ = What did you buy?
+我没买东西。 = I didn't buy anything.
+他等了一个小时。 = He waited for an hour.
+我吃了饭就去。 = I'll go as soon as I've eaten.
+小时候我常常去那儿。 = As a child I often went there.
+他昨天很高兴。 = He was happy yesterday.
+你昨天睡了几个小时？ = How many hours did you sleep last night?
+@transform
+> Finished
+我喝茶。 = I drink tea.
+我喝了一杯茶。 = I drank a cup of tea.
+我没喝茶。 = I didn't drink any tea.
+> Event and habit
+昨天我去了公园。 = Yesterday I went to the park.
+以前我常常去公园。 = I often used to go to the park.
+@dialogue
+A: 你昨天买了什么？ = What did you buy yesterday?
+B: 我买了一件大衣和两条裤子。 = I bought a coat and two pairs of trousers.
+A: 花了多少钱？ = How much did you spend?
+B: 花了八百块。别告诉我老公！ = Eight hundred yuan. Don't tell my husband!
+@mistakes
+我没买了书。 | 我没买书。 | No **了** after **没**.
+去年我常常去了公园。 | 去年我常常去公园。 | No **了** with habits.
+昨天很冷了。 for "it was cold" | 昨天很冷。 | No **了** with states.
+@exercises
+F 我买___三张票。 | 了 | Finished, with an amount.
+F 他昨天___喝酒。 (didn't) | 没 | No **了**.
+F 我吃了饭___去。 (then) | 就 | As soon as.
+M Which needs **了**? | "I often went there." / "I bought two tickets." | 2 | A finished event with an amount.
+M **我下了课就去** is about: | the past only / what I'll do after class | 2 | Not a tense.
+T He drank three coffees. | 他喝了三杯咖啡。 | Verb + **了** + amount.
+T What did you eat? | 你吃了什么？ | Question word in place.
+B 一个 / 看 / 昨天 / 电影 / 我们 / 了 | 我们昨天看了一个电影。 | "We watched a film yesterday."
+@summary
+- Verb + **了** + amount: a finished event.
+- Not with **没**, habits or states.
+- Not a past tense: **下了课就去**.
+
+LESSON 29 | Sentence-final 了 | Change of situation, new relevance or imminent change; distinguish from verbal 了.
+@intro
+**了** at the end of the sentence says: something is new. The situation has changed.
+@rules
+## New situation
+D slots 下雨:rain | 了:now, new
+- **下雨了！** It's raining (it wasn't before)! **他高了。** He's got taller. **我饿了。** I'm hungry now.
+## Not any more
+- **不…了**: **我不喝酒了。** I don't drink any more. **没…了**: **没有牛奶了。** There's no milk left.
+## About to
+- **快…了**, **要…了**: **火车要开了！** The train is about to leave!
+## Age and time
+- **他二十岁了。** He's twenty (already). **八点了！** It's eight o'clock!
+## Two times 了
+- **我学了两年了。** I've been studying for two years (and still am). With one: **我学了两年。** I studied for two years (finished).
+## Too, extremely
+- **太好了！** Great! Part of the pattern **太…了**.
+@tables
+T Two kinds of 了
+Position | Meaning | Example
+after the verb | finished | 我买了一辆车。
+end of the sentence | new situation | 我有车了。
+both | up to now | 我等了一个小时了。
+@examples
+下雨了！ = It's raining!
+我饿了。 = I'm hungry.
+他不来了。 = He isn't coming after all.
+我不抽烟了。 = I don't smoke any more.
+没有牛奶了。 = There's no milk left.
+八点了，起床吧！ = It's eight, get up!
+火车要开了。 = The train is about to leave.
+你女儿几岁了？ = How old is your daughter now?
+天冷了，多穿点儿。 = It's getting cold, put on something warm.
+我学了两年汉语了。 = I've been learning Chinese for two years.
+我会游泳了！ = I can swim now!
+他们结婚了。 = They have got married.
+@transform
+> What changed?
+我没有钱。 = I have no money.
+我没有钱了。 = I have no money left.
+> Not and not any more
+我不吃肉。 = I don't eat meat.
+我不吃肉了。 = I don't eat meat any more.
+> Finished or still going?
+我等了一个小时。 = I waited an hour.
+我等了一个小时了。 = I've been waiting for an hour.
+@dialogue
+A: 几点了？ = What time is it?
+B: 七点半了。 = It's half past seven.
+A: 哎呀，电影要开始了！ = Oh no, the film is about to start!
+B: 别着急，我们快到了。 = Don't worry, we're almost there.
+@mistakes
+我不喝酒。 for "I don't drink any more" | 我不喝酒了。 | The change needs **了**.
+昨天下雨了三个小时。 | 昨天下了三个小时雨。 | The amount comes after verb + **了**.
+我学了两年汉语。 if you are still learning | 我学了两年汉语了。 | Two times **了**: up to now.
+@exercises
+F 没有面包___。 (left) | 了 | New: none any more.
+F 火车___开了。 (about to) | 要 | Or **快要**.
+F 我不喝咖啡___。 (any more) | 了 | Change.
+M **他不来了** suggests: | he had planned to come / he never comes | 1 | A change of plan.
+M You are still waiting. You say: | 我等了一个小时。 / 我等了一个小时了。 | 2 | Two times **了**.
+T I'm tired now. | 我累了。 | New state.
+T It's ten o'clock already! | 十点了！ | **了** alone is enough.
+B 我 / 了 / 去 / 不 / 想 / 现在 | 我现在不想去了。 | "I don't want to go any more."
+@summary
+- Final **了**: change, new situation; **不…了** no longer.
+- **要…了, 快…了** about to.
+- Verb **了** … **了**: up to now.
+
+LESSON 30 | Past Experience | 过, 曾经 and experience questions; contrast 过 with 了.
+@intro
+Have you ever...? **过** after the verb: it happened at least once in your life.
+@rules
+## Verb + 过
+D slots 我:I | 去:go | 过:have ever | 中国:China
+- **我去过中国。** I've been to China.
+## Never
+- **没…过**: **我没去过。** Stronger: **从来没…过**.
+## Question
+- **你吃过烤鸭吗？** or **你吃过烤鸭没有？**
+## How often?
+- **我去过三次。** I've been there three times.
+## 过 or 了?
+- **他去过北京。** He's been to Beijing (he's back). **他去北京了。** He's gone to Beijing (he's there).
+- A definite time in the past goes with **了**: **我去年去了北京。**
+## 曾经
+- once, formerly; mostly written: **他曾经住过上海。**
+@tables
+T Experience or event
+过: at some time | 了: this time
+我看过这个电影。 I've seen this film before. | 我昨天看了这个电影。 I saw this film yesterday.
+他学过法语。 He has studied French (once). | 他学了三年法语。 He studied French for three years.
+@examples
+我喝过这种茶。 = I have tried this kind of tea.
+我去过中国。 = I've been to China.
+你吃过烤鸭吗？ = Have you ever eaten roast duck?
+我没坐过飞机。 = I've never been on a plane.
+这本书我看过两遍。 = I've read this book twice.
+他从来没迟到过。 = He's never been late.
+你见过大熊猫吗？ = Have you ever seen a giant panda?
+我们以前见过吧？ = We've met before, haven't we?
+她曾经当过老师。 = She was once a teacher.
+我听说过他。 = I've heard of him.
+你去过几个国家？ = How many countries have you been to?
+我没学过法语。 = I've never studied French.
+@transform
+> Statement, negative, question
+我去过上海。 = I've been to Shanghai.
+我没去过上海。 = I've never been to Shanghai.
+你去过上海吗？ = Have you ever been to Shanghai?
+> Back or still there?
+他去过北京。 = He has been to Beijing.
+他去北京了。 = He has gone to Beijing.
+@dialogue
+A: 你去过长城吗？ = Have you been to the Great Wall?
+B: 去过一次。你呢？ = Once. And you?
+A: 从来没去过。 = Never.
+B: 那我们一起去吧！ = Then let's go together!
+@mistakes
+我没去了中国。 | 我没去过中国。 | Never in my life: **过**.
+我昨天去过公园。 for a plain report | 我昨天去了公园。 | Definite time: **了**.
+我不吃过。 | 我没吃过。 | **没** with **过**.
+@exercises
+F 你吃___饺子吗？ (ever) | 过 | Experience.
+F 我___坐过飞机。 (never) | 没 | **没…过**.
+F 我去过两___。 (times) | 次 | How often.
+M He is in Beijing now. You say: | 他去过北京。 / 他去北京了。 | 2 | Gone, not back.
+M **从来没** means: | never / not yet today | 1 | Never at all.
+T I've seen this film. | 我看过这个电影。 | Experience.
+T Have you ever drunk Chinese tea? | 你喝过中国茶吗？ | **过…吗**.
+B 从来 / 他 / 过 / 我 / 见 / 没 | 我从来没见过他。 | "I've never met him."
+@summary
+- Verb + **过**: at least once; **没…过** never.
+- **去过** been (and back), **去了** gone.
+- Count with **次** or **遍**.
+
+LESSON 31 | Past Time and Background | 以前、那时候、昨天, habitual actions and descriptions; no dedicated imperfect conjugation.
+@intro
+When I was a child, back then, in the past: telling how things used to be needs no special verb form.
+@rules
+## Time words
+- **以前** before, in the past; **那时候** at that time; **小时候** as a child; **…年前** ... years ago; **去年**, **昨天**.
+## Background: plain verb
+- **那时候我们没有电视。** At that time we had no TV. No **了**.
+## Used to
+- **以前** + **常常** or the plain verb: **以前我常常来这儿。** I used to come here often. "But now": **现在不…了**.
+## Event against background
+D slots 我在睡觉:background | 他来了:event
+- **我在睡觉的时候，他来了。** He came while I was asleep.
+## Two uses of 以前
+- Alone: in the past. After a phrase: before: **吃饭以前** before eating; **三年以前** three years ago.
+@tables
+T Then and now
+以前 | 现在
+以前我住在农村。 I used to live in the country. | 现在我住在城市。 Now I live in the city.
+以前这儿有很多树。 There used to be many trees here. | 现在没有了。 Now there are none.
+@examples
+以前我住在上海。 = I used to live in Shanghai.
+小时候我怕狗。 = As a child I was afraid of dogs.
+那时候没有手机。 = There were no mobiles then.
+三年以前我不会说汉语。 = Three years ago I couldn't speak Chinese.
+昨天天气很好。 = The weather was good yesterday.
+他以前是老师，现在是作家。 = He used to be a teacher, now he's a writer.
+奶奶常常给我们讲故事。 = Grandma often told us stories.
+我来的时候，他们在吃饭。 = When I came, they were eating.
+那时候我们很年轻。 = We were young then.
+以前这儿是一个公园。 = There used to be a park here.
+你小时候喜欢什么？ = What did you like as a child?
+以前我不喜欢咖啡，现在每天喝。 = I didn't like coffee before, now I drink it every day.
+@transform
+> Now and then
+我住在北京。 = I live in Beijing.
+以前我住在北京。 = I used to live in Beijing.
+我不住在北京了。 = I don't live in Beijing any more.
+> Background and event
+我在看书。 = I was reading.
+我在看书的时候，他打电话来了。 = He phoned while I was reading.
+@dialogue
+A: 爷爷，您小时候玩儿什么？ = Grandpa, what did you play as a child?
+B: 我们没有电脑，常常在河边玩儿。 = We had no computers, we often played by the river.
+A: 有意思吗？ = Was it fun?
+B: 非常有意思！ = Great fun!
+@mistakes
+小时候我怕了狗。 | 小时候我怕狗。 | A state in the past: no **了**.
+以前三年 | 三年以前 | "Ago" comes after the time.
+那时候我们没有了电视。 for "we had no TV" | 那时候我们没有电视。 | Background: plain.
+@exercises
+F ___我住在上海。 (in the past) | 以前 | Used to.
+F 三年___我不会开车。 (ago) | 以前 | Or **前**.
+F ___时候我很矮。 (as a child) | 小 | "Small time."
+M "We were young then": | 那时候我们很年轻。 / 那时候我们年轻了。 | 1 | The other one would be a change.
+M **吃饭以前** means: | before eating / in the past I ate | 1 | After the phrase: before.
+T He used to be a doctor. | 他以前是医生。 | **以前** + plain verb.
+T When I came, he was sleeping. | 我来的时候，他在睡觉。 | Background with **在**.
+B 河边 / 去 / 小时候 / 常常 / 我们 | 小时候我们常常去河边。 | "As children we often went to the river."
+@summary
+- **以前, 那时候, 小时候, …年前** + plain verb.
+- No **了** for habits and states.
+- **…的时候** while, when.
+
+LESSON 32 | Future Plans and Predictions | 明天、会、要、打算、准备、快要 and time/context instead of future conjugation.
+@intro
+Plans, predictions, things about to happen: the future is made with time words and a few helpers.
+@rules
+## Time word only
+- **我明天去。** Fixed plans need nothing more.
+## 要: going to
+- **我明天要喝茶。** A firm intention. "Not going to": **不** or **不想**: **我明天不去**.
+## 会: will
+- Prediction: **他会来的。** He will come (I'm sure). **不会**: **不会下雨。**
+## 打算, 准备: plan to
+- **我打算学法语。** I plan to learn French.
+## About to
+- **快要…了**, **就要…了**: **飞机快要起飞了。** With an exact time only **就要…了**: **他明天就要走了。**
+D slots 飞机:plane | 就要:about to | 起飞:take off | 了:change
+@tables
+T Kinds of future
+Word | Idea | Example
+time word | plan, timetable | 我明天去北京。
+要 | intention | 我要学汉语。
+会 | prediction | 明天会很冷。
+打算 | plan | 我打算买车。
+快要…了 | very soon | 快要下雨了。
+@examples
+我明天要喝茶。 = I am going to drink tea tomorrow.
+明天会下雨。 = It will rain tomorrow.
+他不会忘记的。 = He won't forget.
+我打算明年去中国。 = I plan to go to China next year.
+你准备什么时候结婚？ = When are you planning to get married?
+飞机快要起飞了。 = The plane is about to take off.
+他下个星期就要走了。 = He's leaving next week already.
+我们晚上去看电影。 = We're going to the cinema tonight.
+你会来吗？ = Will you come?
+周末你有什么打算？ = What are your plans for the weekend?
+我以后要当医生。 = I'm going to be a doctor one day.
+春节快要到了。 = Chinese New Year is coming soon.
+@transform
+> More and more certain?
+我去中国。 = I'm going to China.
+我打算去中国。 = I plan to go to China.
+我明年要去中国。 = I'm going to go to China next year.
+> Prediction
+他来。 = He's coming.
+他会来。 = He will come.
+他不会来。 = He won't come.
+他会来吗？ = Will he come?
+@dialogue
+A: 你暑假有什么打算？ = What are your plans for the summer holidays?
+B: 我打算去云南旅行。 = I plan to travel to Yunnan.
+A: 天气会不会很热？ = Won't it be very hot?
+B: 不会，那儿很舒服。 = No, it's pleasant there.
+@mistakes
+我明天会去 for a simple plan | 我明天去。 | **会** predicts; for a plan the time word is enough.
+明天快要下雨了。 | 明天会下雨。 | **快要…了** without a time word.
+我明天不要去。 for "I'm not going" | 我明天不去。 | **不要** is "don't want" or "don't!".
+@exercises
+F 明天___下雨。 (will) | 会 | Prediction.
+F 火车___要开了！ | 快 | Or **就**.
+F 我___明年结婚。 (plan) | 打算 | Plan to.
+M "He won't come": | 他不会来。 / 他没来。 | 1 | The other one is past.
+M With "next week" you use: | 快要…了 / 就要…了 | 2 | A time word: **就要**.
+T I plan to learn Chinese. | 我打算学汉语。 | **打算** + verb.
+T Will it be cold tomorrow? | 明天会冷吗？ | Prediction.
+B 去 / 明年 / 中国 / 打算 / 我们 | 我们打算明年去中国。 | "We plan to go to China next year."
+@summary
+- Time word + verb is enough.
+- **要** intention, **会** prediction, **打算 / 准备** plan.
+- **快要…了 / 就要…了** very soon.
+
+LESSON 33 | Already, Still and Not Yet | 已经、还、还没、再 and 又; expectations and event timing.
+@intro
+Already, still, not yet, again: small words with big effect. And Chinese has two words for "again".
+@rules
+## 已经…了 already
+D slots 他:he | 已经:already | 走:leave | 了:(new)
+## 还 still, 还没 not yet
+- **他还在这儿。** He's still here. **我还没吃（呢）。** I haven't eaten yet.
+## 再 or 又
+- **再**: again, in the future: **明天再来！** Come again tomorrow! **又**: again, it has happened: **他又迟到了！** He's late again!
+## 再 also "more", "then"
+- **再喝一杯！** Have another one! **吃了饭再走。** Eat first, then go.
+## 才 or 就
+- **才** only then, later than expected: **他十点才来。** He didn't come until ten. **就** as early as: **他六点就来了。** He was here by six.
+@tables
+T Early or late?
+Sentence | Feeling
+他八点就来了。 | He came at eight already: early.
+他八点才来。 | He only came at eight: late.
+他已经来了。 | He has already come.
+他还没来。 | He hasn't come yet.
+@examples
+他已经走了。 = He has already left.
+我还没准备好。 = I'm not ready yet.
+她还在睡觉。 = She's still asleep.
+请再说一遍。 = Please say it once more.
+你又忘了！ = You forgot again!
+明天再说吧。 = Let's talk about it tomorrow.
+再来一杯啤酒！ = Another beer!
+他十点才起床。 = He didn't get up until ten.
+我五点就起床了。 = I got up as early as five.
+你已经结婚了吗？ = Are you married already?
+电影还没开始呢。 = The film hasn't started yet.
+又下雨了。 = It's raining again.
+@transform
+> Already, not yet
+他已经来了。 = He has already come.
+他还没来。 = He hasn't come yet.
+他来了没有？ = Has he come yet?
+> Again
+他昨天又来了。 = He came again yesterday.
+他明天再来。 = He'll come again tomorrow.
+@dialogue
+A: 安娜来了吗？ = Is Anna here?
+B: 还没呢。她又迟到了。 = Not yet. She's late again.
+A: 再等五分钟吧。 = Let's wait another five minutes.
+B: 我已经等了半个小时了！ = I've already been waiting for half an hour!
+@mistakes
+他昨天再来了。 | 他昨天又来了。 | It happened: **又**.
+明天又来！ for "come again" | 明天再来！ | Not yet happened: **再**.
+他还没来了。 | 他还没来。 | No **了** after **没**.
+@exercises
+F 请___说一遍。 (again) | 再 | Future.
+F 他___迟到了。 (again) | 又 | It has happened.
+F 他___没来。 (yet) | 还 | Not yet.
+F 他___走了。 (already) | 已经 | With **了**.
+M "He didn't come until ten": | 他十点就来了。 / 他十点才来。 | 2 | Later than expected.
+M **再喝一杯** means: | have another one / you drank again | 1 | One more.
+T I haven't seen it yet. | 我还没看。 | **还没**.
+T He's still working. | 他还在工作。 | **还在**.
+B 已经 / 了 / 早饭 / 了 / 吃 / 我 | 我已经吃了早饭了。 | "I've already had breakfast."
+@summary
+- **已经…了** already, **还** still, **还没** not yet.
+- **再** again (to come), **又** again (happened).
+- **才** late, **就** early.
+
+LESSON 34 | Commands and Requests | Imperatives without conjugation; 请、吧、别、不要 and polite requests.
+@intro
+Telling, asking, forbidding. The bare verb is a command; **请** and **吧** make it friendly.
+@rules
+## Bare verb
+- **坐！** Sit! **来！** Come! It sounds direct, so soften it.
+## Please
+- **请** at the beginning: **请坐。** Please sit down.
+## 吧: a suggestion
+- **走吧！** Let's go! **吃吧！** Go ahead, eat.
+## Don't
+- **别** or **不要**: **别说话！** Don't talk! With **了**: "stop": **别哭了！** Stop crying! On signs **请勿**, **禁止**: **禁止吸烟** No smoking.
+D slots 别:don't | 忘:forget | 了:(!)
+## Polite requests
+- **你能帮我一下吗？** Could you help me? **麻烦你…** May I trouble you... **一下** makes it small: **等一下！** Just a moment!
+@tables
+T From hard to soft
+Chinese | Effect
+坐！ | order
+坐吧。 | friendly
+请坐。 | polite
+您请坐。 | very polite
+@examples
+请坐！ = Please sit down!
+请进！ = Please come in!
+别说话！ = Don't talk!
+别哭了。 = Stop crying.
+走吧！ = Let's go!
+等一下！ = Just a moment!
+请给我菜单。 = Please give me the menu.
+你能帮我一下吗？ = Could you help me?
+不要忘了护照！ = Don't forget your passport!
+麻烦你开一下门。 = Could you open the door, please?
+小心！ = Careful!
+慢慢吃！ = Enjoy your meal! (take your time)
+@transform
+> Softer and softer
+开门！ = Open the door!
+请开门。 = Please open the door.
+你能开一下门吗？ = Could you open the door?
+> Do, don't
+告诉他！ = Tell him!
+别告诉他！ = Don't tell him!
+@dialogue
+A: 请进，请坐！喝点儿茶吧。 = Come in, sit down! Have some tea.
+B: 谢谢，别客气。 = Thank you, don't go to any trouble.
+A: 等一下，茶很热。 = Wait, the tea is hot.
+B: 好，我慢慢喝。 = All right, I'll take my time.
+@mistakes
+不坐！ for "Don't sit!" | 别坐！ | **不坐** means "I won't sit".
+给我水！ to a waiter | 请给我一杯水。 | Bare commands sound rude.
+别去吗！ | 别去！ | **吗** only for questions.
+@exercises
+F ___坐！ (please) | 请 | First.
+F ___忘了！ (don't) | 别 | Or **不要**.
+F 等一___！ | 下 | A moment.
+F 我们走___！ (let's) | 吧 | Suggestion.
+M **别哭了** means: | don't cry any more / he didn't cry | 1 | Stop it.
+M To a stranger, politely: | 帮我！ / 你能帮我一下吗？ | 2 | Question + **一下**.
+T Please say it again. | 请再说一遍。 | **请再**.
+T Don't open the window! | 别开窗户！ | **别** + verb.
+B 杯 / 我 / 请 / 给 / 水 / 一 | 请给我一杯水。 | "Please give me a glass of water."
+@summary
+- Bare verb: order; **请**, **吧**, **一下** soften.
+- **别 / 不要** don't; **别…了** stop.
+- **你能…吗？ 麻烦你…**
+
+LESSON 35 | Suggestions and Permission | 一起、好不好、可以吗、怎么样 and conversational responses.
+@intro
+Shall we? May I? Good idea! Suggest something, ask for permission, and answer.
+@rules
+## Suggest
+- **我们一起去吧！** Let's go together! **去喝咖啡，怎么样？** How about a coffee? **…，好不好？** **…，好吗？** okay?
+- **要不要…？** would you like to? **不如…** might as well.
+## Permission
+- **我可以…吗？** or statement + **可以吗？**: **我坐这儿，可以吗？**
+## Yes
+- **好啊！**, **行**, **没问题**, **可以**, **当然可以**.
+## No, politely
+- **不好意思，我今天没空。** Sorry, I'm not free today. **下次吧。** Next time. **不行** is a clear no.
+## What do you think?
+- **你觉得呢？**, **你看怎么样？**
+@tables
+T Suggest and answer
+Suggestion | Yes | No
+一起吃饭吧！ | 好啊！ | 不好意思，我吃了。
+我们走，好不好？ | 好，走吧。 | 再等一下吧。
+我可以进来吗？ | 请进！ | 请等一下。
+@examples
+我们一起去吧！ = Let's go together!
+去看电影，怎么样？ = How about going to the cinema?
+我们喝茶，好不好？ = Let's have tea, okay?
+我可以用你的电脑吗？ = May I use your computer?
+可以，没问题。 = Yes, no problem.
+当然可以！ = Of course you may!
+这儿不行。 = Not here.
+你要不要喝点儿什么？ = Would you like something to drink?
+好啊，几点？ = Good idea, what time?
+不好意思，我今天没空。 = I'm sorry, I'm not free today.
+下次吧。 = Another time.
+你觉得呢？ = What do you think?
+@transform
+> Three ways to suggest
+我们去公园。 = We're going to the park.
+我们去公园吧！ = Let's go to the park!
+我们去公园，好不好？ = Shall we go to the park?
+> Ask for permission
+我坐这儿。 = I'm sitting here.
+我可以坐这儿吗？ = May I sit here?
+@dialogue
+A: 周末一起去爬山，怎么样？ = How about going hiking together at the weekend?
+B: 好啊！几点出发？ = Great! What time do we leave?
+A: 早上六点，好不好？ = Six in the morning, okay?
+B: 六点？太早了！九点吧。 = Six? Too early! Let's say nine.
+@mistakes
+我们一起去吗吧？ | 我们一起去吧？ | **吗** or **吧**, not both.
+不！ as the answer to an invitation | 不好意思，我没空。 | A bare "no" sounds cold.
+我可以坐这儿吧吗 | 我可以坐这儿吗？ | Permission: **可以…吗**.
+@exercises
+F 去喝茶，怎么___？ | 样 | How about?
+F 我们___起去吧。 | 一 | Together.
+F 我___进来吗？ (may) | 可以 | Permission.
+M A polite refusal: | 不去！ / 不好意思，我没空。 | 2 | With a reason.
+M **没问题** means: | no problem, sure / no question was asked | 1 | Yes.
+T Let's eat together! | 我们一起吃饭吧！ | **一起…吧**.
+T May I open the window? | 我可以开窗户吗？ | **可以…吗**.
+B 去 / 我们 / 一起 / 吃饭 / 吧 | 我们一起去吃饭吧！ | "Let's go and eat together!"
+@summary
+- **一起…吧, …怎么样？ …好不好？**
+- **可以…吗？** Answers: **好啊, 行, 没问题, 当然可以**.
+- No: **不好意思…, 下次吧**.

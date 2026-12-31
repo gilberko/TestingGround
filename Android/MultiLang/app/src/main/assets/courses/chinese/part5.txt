@@ -1,0 +1,733 @@
+PART 5 | Objects, Complex Verbs and Sentence Patterns | Intermediate
+
+LESSON 50 | Contextual Omission and Pronouns | Replace or omit repeated nouns; 他、她、它 and when an explicit object is needed.
+@intro
+If it is clear, leave it out. Chinese repeats a noun or drops it where English needs "he" or "it".
+@rules
+## Drop it
+- **你看过这个电影吗？看过。** Have you seen this film? I have. No "I", no "it".
+D slots (我):I, dropped | 看过:have seen | (它):it, dropped
+## Same subject, one mention
+- **他起床以后，洗了脸，吃了早饭，就去上班了。** One "he" for four actions.
+## it
+- **它** is rare for things. Say the noun again, or put it first and drop it: **这本书，你看完了吗？**
+## him, her
+- For people as objects use the pronoun: **我认识他。**
+## When you need the noun
+- Change of subject, or if two people could be meant: name them again.
+## 这个, 那个
+- "This one" often replaces it: **这个我不要。**
+@tables
+T Leave out or say?
+English | Natural Chinese
+Do you like it? | 你喜欢吗？
+I'll buy it. | 我买。
+I know him. | 我认识他。
+I've lost it. | 丢了。
+@examples
+你看过这个电影吗？ = Have you seen this film?
+看过，很好看。 = Yes, it's very good.
+这件衣服我很喜欢，可是太贵了。 = I like this piece of clothing a lot, but it's too expensive.
+他起床以后洗了脸，吃了早饭，就走了。 = After getting up he washed his face, had breakfast and left.
+咖啡喝完了吗？ = Have you finished your coffee?
+喝完了。 = Yes, I have.
+我找你找了半天！ = I've been looking for you for ages!
+那个人我不认识。 = I don't know that person.
+钥匙呢？在桌子上。 = Where are the keys? On the table.
+这个多少钱？我买两个。 = How much is this? I'll take two.
+我爱我妈妈，她也爱我。 = I love my mum, and she loves me.
+票买了吗？还没买。 = Have you bought the tickets? Not yet.
+@transform
+> From full to natural
+你喜欢这个菜吗？我喜欢这个菜。 = Do you like this dish? I like this dish.
+你喜欢这个菜吗？喜欢。 = Do you like this dish? Yes.
+> The known thing first
+我看完了那本书。 = I've finished that book.
+那本书我看完了。 = That book I've finished.
+@dialogue
+A: 我的手机呢？ = Where's my phone?
+B: 没看见。在包里吗？ = I haven't seen it. Is it in your bag?
+A: 不在。你给我打个电话吧。 = No. Give me a ring.
+B: 好……在冰箱里！ = Okay... It's in the fridge!
+@mistakes
+我买了一本书，它很有意思。 in speech | 我买了一本书，很有意思。 | Things: leave "it" out.
+他起床了，他洗脸，他吃饭，他走了。 | 他起床以后洗脸、吃饭，然后走了。 | One subject is enough.
+我认识。 for "I know him" when he's new in the talk | 我认识他。 | A person: say it.
+@exercises
+M **你吃了吗？** Natural answer: | 我吃了我的饭。 / 吃了。 | 2 | Everything else is clear.
+M "I'll take it" in a shop: | 我买。 / 我买它了。 | 1 | No "it".
+F 这本书___看完了。 (I) | 我 | Topic, then subject.
+F 我不认识___。 (her) | 她 | A person.
+T Do you want it? | 你要吗？ | No object.
+T That film I haven't seen. | 那个电影我没看过。 | Topic first.
+B 件 / 我 / 很 / 衣服 / 喜欢 / 这 | 这件衣服我很喜欢。 | "I like this piece of clothing a lot."
+@summary
+- What is clear is dropped: subject and object.
+- **它** for things is rare; put the thing first or repeat it.
+- People: use the pronoun.
+
+LESSON 51 | Giving and Receiving | 给、送、借、还, double-object order, recipients and context-dependent meaning.
+@intro
+Give, lend, borrow, return: two objects, first the person, then the thing.
+@rules
+## Verb + person + thing
+D slots 我:I | 给:give | 他:him | 一本书:a book
+## 给 after other verbs
+- **送给** give as a present, **借给** lend, **还给** return to, **卖给** sell to: **我把书还给他。**
+## 借: two directions
+- **我借给他钱。** I lend him money. **我跟他借钱。** I borrow money from him.
+## 还 has two readings
+- **还《hái》** still; **还《huán》** give back: **还书** return a book.
+## Without 给
+- **问**, **告诉**, **教** take two objects directly: **他教我们汉语。**
+## Receive
+- **收到**, **拿到**: **我收到了你的信。**
+@tables
+T Give and take
+Chinese | English
+给他一本书 | give him a book
+送给她一个礼物 | give her a present
+借给我十块钱 | lend me ten yuan
+跟他借十块钱 | borrow ten yuan from him
+还给老师 | give back to the teacher
+@examples
+他给我一杯水。 = He gives me a glass of water.
+我送给妈妈一件大衣。 = I gave my mum a coat.
+你能借给我一支笔吗？ = Can you lend me a pen?
+我跟他借了两百块钱。 = I borrowed two hundred yuan from him.
+书已经还给图书馆了。 = The book has already been returned to the library.
+王老师教我们汉语。 = Ms Wang teaches us Chinese.
+别告诉他这件事。 = Don't tell him about this.
+我收到了你的礼物，谢谢！ = I got your present, thank you!
+请给我看看。 = Please show me.
+他把车卖给朋友了。 = He sold his car to a friend.
+我想问你一个问题。 = I'd like to ask you a question.
+这是朋友送给我的。 = A friend gave it to me.
+@transform
+> Add the receiver
+我送礼物。 = I give a present.
+我送给她礼物。 = I give her a present.
+我送给她一个很漂亮的礼物。 = I give her a beautiful present.
+> Lend and borrow
+我借给他一本书。 = I lend him a book.
+我跟他借一本书。 = I borrow a book from him.
+@dialogue
+A: 你能借给我一百块吗？ = Can you lend me a hundred yuan?
+B: 上次的两百块你还没还呢！ = You haven't paid back the two hundred from last time!
+A: 下个星期一起还给你。 = I'll give it all back next week.
+B: 好吧，再借你一次。 = All right, one more time.
+@mistakes
+我给一本书他。 | 我给他一本书。 | Person first.
+我借他钱 for "I borrow from him" | 我跟他借钱。 | Borrow from: **跟…借**.
+他教汉语给我们。 | 他教我们汉语。 | **教** takes both directly.
+@exercises
+F 我送___她一个礼物。 | 给 | To her.
+F 我___他借了一本书。 (from) | 跟 | Borrow.
+F 你什么时候把书还___我？ | 给 | Return to.
+M **我借给他钱** means: | I lend him money / I borrow from him | 1 | **给**: to him.
+M In **还没还钱**, how is the second 还 said? | hái / huán | 2 | Give back.
+T Please give me a pen. | 请给我一支笔。 | Person, then thing.
+T He teaches me English. | 他教我英语。 | No **给**.
+B 朋友 / 送给 / 一本 / 书 / 我 | 我送给朋友一本书。 | "I give my friend a book."
+@summary
+- Verb (+ **给**) + person + thing.
+- **借给** lend, **跟…借** borrow, **还给** return.
+- **教, 问, 告诉** without **给**.
+
+LESSON 52 | Serial Verb Constructions | Multiple verbs for movement, purpose and actions in sequence.
+@intro
+"I go buy food": verbs simply follow each other, in the order things happen, without "to" or "and".
+@rules
+## Go and do
+D slots 我:I | 去:go | 超市:supermarket | 买:buy | 牛奶:milk
+- **去, 来, 回** + place + purpose.
+## By what means
+- Means first: **坐火车去上海** go to Shanghai by train; **用手机付钱** pay by phone.
+## In sequence
+- **他开门进来坐下了。** He opened the door, came in and sat down.
+## 了 comes late
+- For the whole chain **了** stands with the last verb or at the end: **我去超市买了牛奶。**
+## 有 + thing + verb
+- **我没有时间看书。** I have no time to read. **我有很多事要做。** I've got a lot to do.
+## Not
+- Before the first verb: **我不去看电影。** **我没去买菜。**
+@tables
+T Verb chains
+Chain | English
+去看朋友 | go and see friends
+来吃饭 | come and eat
+回家睡觉 | go home to sleep
+坐飞机去 | go by plane
+有事要做 | have things to do
+@examples
+我去超市买牛奶。 = I'm going to the supermarket to buy milk.
+他来中国学汉语。 = He's come to China to learn Chinese.
+我们坐火车去上海。 = We're going to Shanghai by train.
+晚上来我家吃饭吧！ = Come and eat at our place this evening!
+我没有时间看电视。 = I have no time to watch TV.
+她去机场接朋友了。 = She's gone to the airport to pick up a friend.
+我有很多作业要做。 = I've got a lot of homework to do.
+我去超市买了很多东西。 = I went to the supermarket and bought a lot.
+他拿起包走了。 = He took his bag and left.
+你有钱买车吗？ = Do you have money to buy a car?
+我回家拿一下护照。 = I'm just going home to get my passport.
+我不想去看医生。 = I don't want to go to the doctor's.
+@transform
+> The chain grows
+我去。 = I'm going.
+我去公园。 = I'm going to the park.
+我去公园跑步。 = I'm going to the park to run.
+我骑车去公园跑步。 = I'm cycling to the park to run.
+> Not
+我去看电影。 = I'm going to see a film.
+我不去看电影。 = I'm not going to see a film.
+@dialogue
+A: 你去哪儿？ = Where are you going?
+B: 我去邮局寄东西。 = To the post office to send something.
+A: 你能帮我买一瓶水吗？ = Can you buy me a bottle of water?
+B: 行，我回来的时候去超市买。 = Sure, I'll go to the supermarket on the way back.
+@mistakes
+我去买牛奶到超市。 | 我去超市买牛奶。 | Place, then purpose.
+我去了超市买牛奶了 for a plain report | 我去超市买了牛奶。 | **了** with the last verb.
+我去上海坐火车。 for "by train" | 我坐火车去上海。 | Means first.
+@exercises
+F 我___超市买水果。 (go) | 去 | First verb.
+F 我没有时间___书。 (read) | 看 | Purpose.
+F 他___飞机去北京。 | 坐 | Means.
+M "I'm going home to sleep": | 我睡觉回家。 / 我回家睡觉。 | 2 | Order of events.
+M In the negative **不** stands: | before the first verb / before the last verb | 1 | **不去看**.
+T I've got a lot of work to do. | 我有很多工作要做。 | **有…要做**.
+T She came to see me. | 她来看我了。 | **来** + verb.
+B 去 / 公园 / 我们 / 玩儿 / 吧 | 我们去公园玩儿吧。 | "Let's go to the park to play."
+@summary
+- Verbs in the order of events: go, place, do.
+- Means first; **了** with the last verb.
+- **有时间 / 有钱 / 有事** + verb.
+
+LESSON 53 | Pivot Constructions | 请他来、让他做 and shared participants.
+@intro
+"I invite him to come": **我请他来**. "Him" is the object of the first verb and the doer of the second.
+@rules
+## The pivot
+D slots 我:I | 请:invite | 他:him, he | 来:come
+## Verbs that do this
+- **请** invite, ask politely, treat; **让** let, make, tell; **叫** tell, call; **派** send; **教** teach to; **帮** help; **求** beg.
+## 请 also treats
+- **我请你吃饭。** Dinner is on me.
+## Not
+- Before the first verb: **他没让我进去。** He didn't let me in. A forbidden second action: **医生叫我别抽烟。** The doctor told me not to smoke.
+## 有 as the first verb
+- **有人找你。** There's somebody looking for you. **我有一个朋友会说汉语。**
+@tables
+T Pivot verbs
+Verb | Example | English
+请 | 请他来 | invite him
+让 | 让我看看 | let me see
+叫 | 叫孩子吃饭 | call the children to eat
+教 | 教我做饭 | teach me to cook
+帮 | 帮我拿 | help me carry
+有 | 有人敲门 | somebody is knocking
+@examples
+我请他来我家。 = I'm inviting him to my home.
+让我看看。 = Let me see.
+妈妈叫你吃饭。 = Mum is calling you to eat.
+医生让我休息三天。 = The doctor told me to rest for three days.
+今天我请你喝咖啡。 = The coffee's on me today.
+他没让我说话。 = He didn't let me speak.
+请帮我拿一下。 = Please hold this for me.
+有人找你。 = There's somebody asking for you.
+奶奶教我包饺子。 = Grandma taught me to make dumplings.
+老师叫我们别说话。 = The teacher told us not to talk.
+公司派他去上海。 = The company is sending him to Shanghai.
+我有一个朋友住在巴黎。 = I have a friend who lives in Paris.
+@transform
+> Who does it?
+我来。 = I'm coming.
+他请我来。 = He invites me to come.
+他没请我来。 = He didn't invite me.
+> An order passed on
+早点儿睡！ = Go to bed early!
+妈妈让我早点儿睡。 = Mum told me to go to bed early.
+@dialogue
+A: 有人敲门。 = Somebody's knocking.
+B: 是小王。我请他来吃饭。 = It's Xiao Wang. I invited him to dinner.
+A: 你怎么没告诉我？ = Why didn't you tell me?
+B: 我让孩子告诉你了…… = I told our child to tell you...
+@mistakes
+我请来他。 | 我请他来。 | The person in the middle.
+他让我不进去。 for "didn't let me in" | 他没让我进去。 | Negate the first verb.
+有人在找你他 | 有人找你。 | No extra pronoun.
+@exercises
+F 我想___你吃饭。 (treat) | 请 | Invite.
+F ___我看看！ (let) | 让 | Permission.
+F 有___找你。 | 人 | Somebody.
+M In **我请他来**, who comes? | 我 / 他 | 2 | The pivot.
+M "The doctor told me not to drink": | 医生让我别喝酒。 / 医生不让我说喝酒。 | 1 | Second action negated with **别**.
+T My brother taught me to swim. | 哥哥教我游泳。 | Pivot **我**.
+T Mum didn't let me go. | 妈妈没让我去。 | **没让**.
+B 我们 / 汉字 / 写 / 让 / 老师 | 老师让我们写汉字。 | "The teacher has us write characters."
+@summary
+- Verb 1 + person + verb 2: **请, 让, 叫, 派, 教, 帮, 有**.
+- Not: before verb 1; forbidden action: **别** before verb 2.
+- **我请你** it's on me.
+
+LESSON 54 | 把 Constructions | Definite affected objects, disposal or results, placement of negatives and modals.
+@intro
+**把** takes the object, moves it before the verb, and says what happens to it: "take the book, put it on the table".
+@rules
+## Pattern
+D slots 我:I | 把:take | 门:the door | 关上:shut | 了:done
+## Two conditions
+- The object is **known**: "the", "this", "my". And the verb is never bare: it needs a result, direction, place, person, **了** or a doubled verb.
+## Where you need it
+- When the thing ends up somewhere: **把书放在桌子上**. With somebody: **把钱还给我**. As something: **把它翻译成英语**.
+## 没, 别, can
+- All before **把**: **我没把门关上。** **别把手机忘了！** **你能把窗户打开吗？**
+## Not with
+- Verbs that change nothing: **喜欢, 知道, 看见, 有, 是**.
+@tables
+T Without and with 把
+Plain | With 把: what happens to it
+我吃了蛋糕。 I ate cake. | 我把蛋糕吃了。 I ate the cake up.
+他关门。 He closes doors. | 他把门关上了。 He closed the door.
+@examples
+请把门关上。 = Please close the door.
+我把钥匙忘在家里了。 = I left the keys at home.
+他把书放在桌子上了。 = He put the book on the table.
+谁把我的蛋糕吃了？ = Who ate my cake?
+别把手机丢了！ = Don't lose your phone!
+你能把窗户打开吗？ = Can you open the window?
+我还没把作业做完。 = I haven't finished my homework yet.
+请把这句话翻译成英语。 = Please translate this sentence into English.
+把衣服洗干净！ = Wash the clothes clean!
+她把孩子送到学校去了。 = She took the child to school.
+把你的想法说出来。 = Say what you think.
+把手给我。 = Give me your hand.
+@transform
+> Move the object
+他关门。 = He closes the door.
+他把门关上了。 = He closed the door.
+他没把门关上。 = He didn't close the door.
+> Where to?
+放书！ = Put the book down!
+把书放在桌子上！ = Put the book on the table!
+@dialogue
+A: 你把票放在哪儿了？ = Where did you put the tickets?
+B: 我把票放在包里了。 = I put them in the bag.
+A: 你把包放在哪儿了？ = And where did you put the bag?
+B: 哎呀！我把包忘在出租车上了！ = Oh no! I left the bag in the taxi!
+@mistakes
+我把门关。 | 我把门关上了。 | The verb is never bare.
+我把门没关上。 | 我没把门关上。 | **没** before **把**.
+我把他喜欢。 | 我喜欢他。 | Nothing happens to him.
+@exercises
+F 请___门关上。 | 把 | Known object.
+F 我___把作业做完。 (didn't) | 没 | Before **把**.
+F 把书放___桌子上。 | 在 | Place.
+M Which is right? | 我把书看。 / 我把书看完了。 | 2 | With a result.
+M Which verb can't take **把**? | 知道 / 打开 | 1 | It changes nothing.
+T Don't forget your passport! | 别把护照忘了！ | **别把…忘了**.
+T I ate the apple. | 我把苹果吃了。 | Known apple.
+B 车 / 在 / 门口 / 把 / 他 / 停 / 了 | 他把车停在门口了。 | "He parked the car at the door."
+@summary
+- **把** + known object + verb + something more.
+- **没, 别, 能** before **把**.
+- Needed for "put it there", "give it to", "turn into".
+
+LESSON 55 | Passive Voice | 被 and colloquial alternatives such as 让/叫 in suitable contexts; affected objects and agency.
+@intro
+My phone was stolen: **我的手机被偷了**. The passive is mostly for bad news.
+@rules
+## Pattern
+D slots 手机:phone | 被:by | 小偷:thief | 偷走:stolen | 了:done
+- The doer may drop: **手机被偷了。**
+## The verb needs something after it
+- As with **把**: **了**, result, direction.
+## Not
+- **没** before **被**: **没被发现**.
+## In speech: 让, 叫
+- **我的伞让他拿走了。** With these the doer must be named.
+## No marker needed
+- For things that obviously don't act: **饭做好了。** The food is ready. **票卖完了。** The tickets are sold out.
+## Good news too
+- In modern writing also neutral: **他被选为校长。** He was elected headmaster.
+@tables
+T Three views
+Pattern | Example
+plain | 小偷偷了我的钱包。
+把 | 小偷把我的钱包偷走了。
+被 | 我的钱包被小偷偷走了。
+@examples
+我的手机被偷了。 = My phone was stolen.
+蛋糕被弟弟吃了。 = The cake was eaten by my little brother.
+他被狗咬了。 = He was bitten by a dog.
+我的伞让他拿走了。 = He took my umbrella away.
+票都卖完了。 = The tickets are all sold out.
+衣服洗好了。 = The clothes are washed.
+他没被发现。 = He wasn't discovered.
+我被雨淋了。 = I got caught in the rain.
+杯子被我打破了。 = The cup was broken by me.
+他常常被老师批评。 = He's often criticised by the teacher.
+门被风关上了。 = The door was shut by the wind.
+他的书被翻译成了很多语言。 = His books have been translated into many languages.
+@transform
+> Active, 把, 被
+弟弟吃了蛋糕。 = My little brother ate cake.
+弟弟把蛋糕吃了。 = My little brother ate the cake up.
+蛋糕被弟弟吃了。 = The cake was eaten by my little brother.
+> Leave the doer out
+自行车被人偷走了。 = The bike was stolen by somebody.
+自行车被偷走了。 = The bike was stolen.
+@dialogue
+A: 你怎么了？ = What's the matter?
+B: 我的自行车被偷了！ = My bike was stolen!
+A: 又被偷了？你没锁上吗？ = Again? Didn't you lock it?
+B: 锁上了，锁也被偷了。 = I did, the lock was stolen too.
+@mistakes
+饭被做好了。 | 饭做好了。 | Ordinary good news: no **被**.
+手机被偷。 | 手机被偷了。 | The verb needs **了** or a result.
+他被没发现。 | 他没被发现。 | **没** before **被**.
+@exercises
+F 我的钱包___偷了。 | 被 | Passive.
+F 蛋糕被弟弟吃___。 | 了 | Not bare.
+F 他___被发现。 (wasn't) | 没 | Before **被**.
+M "The tickets are sold out": | 票卖完了。 / 票被卖完。 | 1 | No marker needed.
+M After **让** or **叫** (passive) the doer: | must be named / always drops | 1 | Unlike **被**.
+T My bike was stolen. | 我的自行车被偷了。 | Bad news.
+T He was bitten by a dog. | 他被狗咬了。 | Doer after **被**.
+B 拿走 / 的 / 被 / 我 / 他 / 了 / 伞 | 我的伞被他拿走了。 | "My umbrella was taken by him."
+@summary
+- Thing + **被** (+ doer) + verb + something more; mostly bad news.
+- **让, 叫** in speech with the doer.
+- Often no marker: **票卖完了**.
+
+LESSON 56 | Reflexive and Reciprocal Expressions | 自己、亲自、互相; no dedicated reflexive conjugation.
+@intro
+Myself, each other, in person: a few words do the job; verbs have no reflexive form.
+@rules
+## 自己
+- "self", after the person or alone: **我自己做。** I do it myself. **照顾自己** look after oneself. **自己的** one's own.
+## No reflexive verbs
+- Wash, get dressed, sit down: plain verbs: **我洗澡**, **他穿衣服**. Feelings too: **我很高兴**.
+## 互相 each other
+- Before the verb: **他们互相帮助。**
+## 亲自 in person
+- **经理亲自来了。** The manager came in person.
+## 一个人 alone
+- **我一个人住。** I live alone.
+D slots 他们:they | 互相:each other | 帮助:help
+@tables
+T Self and each other
+Word | Place | Example
+自己 | after the person | 你自己决定。
+自己 | object | 别骗自己。
+互相 | before the verb | 互相学习
+亲自 | before the verb | 亲自做饭
+@examples
+我自己做的。 = I made it myself.
+你要照顾好自己。 = Take good care of yourself.
+他有自己的公司。 = He has his own company.
+我们互相帮助。 = We help each other.
+经理亲自来了。 = The manager came in person.
+我一个人住。 = I live alone.
+孩子会自己穿衣服了。 = The child can get dressed by himself now.
+他们互相不认识。 = They don't know each other.
+这是我自己的事。 = This is my own business.
+你自己看吧！ = See for yourself!
+别只想着自己。 = Don't only think of yourself.
+我们常常给对方写信。 = We often write to each other.
+@transform
+> Myself
+我做饭。 = I cook.
+我自己做饭。 = I cook for myself.
+> One to the other
+他帮助她，她帮助他。 = He helps her, she helps him.
+他们互相帮助。 = They help each other.
+@dialogue
+A: 这个蛋糕是你自己做的吗？ = Did you make this cake yourself?
+B: 是我自己做的。 = Yes, I did.
+A: 真好吃！教教我吧。 = It's delicious! Teach me.
+B: 好，我们互相学习。你教我做汤。 = Okay, we'll learn from each other. You teach me to make soup.
+@mistakes
+我洗我自己。 for "I'm having a wash" | 我洗澡。 | No reflexive.
+他们帮助互相。 | 他们互相帮助。 | Before the verb.
+自己我做。 | 我自己做。 | After the person.
+@exercises
+F 我___做的。 (myself) | 自己 | After the person.
+F 他们___帮助。 | 互相 | Each other.
+F 我一个___去。 (alone) | 人 | One person.
+M "The headmaster came in person": | 校长亲自来了。 / 校长互相来了。 | 1 | Personally.
+M "He's getting dressed": | 他穿自己。 / 他在穿衣服。 | 2 | Plain verb.
+T I have my own room. | 我有自己的房间。 | **自己的**.
+T Decide for yourself! | 你自己决定吧！ | **你自己**.
+B 互相 / 应该 / 学习 / 我们 | 我们应该互相学习。 | "We should learn from each other."
+@summary
+- **自己** self, **自己的** own.
+- **互相** + verb: each other; **亲自** in person; **一个人** alone.
+- Washing, dressing, feeling: plain verbs.
+
+LESSON 57 | Causatives | 让、使、叫 and helping with 帮; distinguishing permission and causing.
+@intro
+Make, let, have somebody do: **让** covers it all, and the situation tells whether it is permission, request or cause.
+@rules
+## 让
+- Permission: **妈妈让我去。** Mum lets me go. Order: **老师让我写。** The teacher tells me to write. Cause: **这个消息让我很高兴。** This news makes me happy.
+D slots 这件事:this | 让:makes | 他:him | 很生气:angry
+## 叫
+- Tell to: **我叫他等一下。**
+## 使
+- Cause, in writing: **使人快乐** make people happy.
+## 帮
+- **我帮你拿。** I'll carry it for you.
+## Have it done
+- **我去理发。** I'm having my hair cut. Say who does it: **我请人修了车。** I had the car repaired.
+## Not let
+- **不让**: **他不让我进去。**
+@tables
+T Four causatives
+Word | Sense | Example
+让 | let; tell; make | 让我想想
+叫 | tell to | 叫他来
+使 | cause (written) | 使我感动
+帮 | help, do for | 帮我开门
+@examples
+这个消息让我很高兴。 = This news makes me very happy.
+妈妈不让我吃糖。 = Mum doesn't let me eat sweets.
+让他进来吧。 = Let him come in.
+我叫他早点儿来。 = I told him to come early.
+音乐使人快乐。 = Music makes people happy.
+我帮你拿行李。 = I'll carry your luggage for you.
+对不起，让你久等了。 = Sorry to have kept you waiting.
+别让孩子一个人出去。 = Don't let the child go out alone.
+我请人修了电脑。 = I had the computer repaired.
+这个电影让我哭了。 = This film made me cry.
+让我想一想。 = Let me think.
+老板让我们加班。 = The boss is making us work overtime.
+@transform
+> What makes you so?
+我很高兴。 = I'm happy.
+这件事让我很高兴。 = This makes me happy.
+> Let, not let
+他让我去。 = He lets me go.
+他不让我去。 = He doesn't let me go.
+他让不让你去？ = Does he let you go?
+@dialogue
+A: 你妈妈让你去旅行吗？ = Does your mum let you go travelling?
+B: 让我去，可是不让我一个人去。 = Yes, but not alone.
+A: 那我跟你一起去！ = Then I'll go with you!
+B: 那她更不让我去了！ = Then she'll be even more against it!
+@mistakes
+这件事做我高兴。 | 这件事让我高兴。 | "Make" is **让**.
+妈妈让我不去 for "didn't let me" | 妈妈不让我去。 | Negate **让**.
+使 in casual talk: 使他来！ | 让他来！ | **使** is written, for causes.
+@exercises
+F ___我想想。 (let) | 让 | Give me time.
+F 妈妈___让我喝酒。 | 不 | Doesn't let.
+F 我___你开门。 (for you) | 帮 | Help.
+M **让你久等了** you say when: | you have kept somebody waiting / you are waiting | 1 | Polite apology.
+M Written style for "cause": | 使 / 叫 | 1 | **使人快乐**.
+T This film makes me sad. | 这个电影让我难过。 | **让**.
+T Don't let him in! | 别让他进来！ | **别让**.
+B 生气 / 她 / 让 / 事 / 件 / 很 / 这 | 这件事让她很生气。 | "This made her very angry."
+@summary
+- **让**: let, tell, make; not: **不让**.
+- **叫** tell; **使** cause, written; **帮** do for.
+- **请人修** have it repaired.
+
+LESSON 58 | Questions Embedded in Sentences | 知道、想知道、不知道 followed by question clauses without English-style inversion.
+@intro
+I don't know where he lives: **我不知道他住在哪儿。** The question inside keeps its order.
+@rules
+## Question word inside
+D slots 我不知道:I don't know | 他:he | 住在:lives | 哪儿:where
+## Whether: A-not-A
+- **我不知道他来不来。** I don't know whether he's coming. Also **是不是**, **有没有**. Never **吗** inside, and never **如果**.
+## Which verbs
+- **知道, 想知道, 问, 告诉, 忘了, 不清楚, 看看**.
+## Question or not?
+- **你知道他是谁吗？** Do you know who he is? The **吗** belongs to "do you know".
+## Any, every
+- Question word + **都 / 也**: **谁都知道** everybody knows; **我什么都不要** I don't want anything.
+@tables
+T Direct and inside
+Direct | Inside a sentence
+他是谁？ | 我不知道他是谁。
+银行在哪儿？ | 请问，您知道银行在哪儿吗？
+他来吗？ | 我不知道他来不来。
+@examples
+我不知道他是谁。 = I don't know who he is.
+你知道洗手间在哪儿吗？ = Do you know where the toilet is?
+我想知道他为什么没来。 = I'd like to know why he didn't come.
+他问我去不去。 = He asked me whether I was going.
+我忘了他叫什么名字。 = I've forgotten his name.
+请告诉我这个字怎么写。 = Please tell me how to write this character.
+我不知道他有没有时间。 = I don't know whether he has time.
+看看他在不在家。 = See whether he's at home.
+谁都知道这件事。 = Everybody knows about this.
+我什么都不想吃。 = I don't want to eat anything.
+你想喝什么就喝什么。 = Drink whatever you like.
+没有人知道他几点来。 = Nobody knows what time he's coming.
+@transform
+> Question into sentence
+他住在哪儿？ = Where does he live?
+我不知道他住在哪儿。 = I don't know where he lives.
+你知道他住在哪儿吗？ = Do you know where he lives?
+> Whether
+他来吗？ = Is he coming?
+我不知道他来不来。 = I don't know whether he's coming.
+@dialogue
+A: 你知道安娜在哪儿吗？ = Do you know where Anna is?
+B: 不知道。你问问小李吧。 = No. Ask Xiao Li.
+A: 小李也不知道她去哪儿了。 = Xiao Li doesn't know where she's gone either.
+B: 我们给她打电话，看看她来不来。 = Let's phone her and see whether she's coming.
+@mistakes
+我不知道他来吗。 | 我不知道他来不来。 | Whether: A-not-A.
+我不知道如果他来。 | 我不知道他来不来。 | **如果** is only the "if" of conditions.
+我不知道哪儿他住。 | 我不知道他住在哪儿。 | The order stays.
+@exercises
+F 我不知道他是___。 (who) | 谁 | In place.
+F 我不知道她喜___喜欢。 | 不 | Whether.
+F 你知道他几点来___？ | 吗 | Do you know?
+F 我什么___不想吃。 | 都 | Not anything.
+M "I don't know if he's coming": | 我不知道如果他来。 / 我不知道他来不来。 | 2 | Whether.
+T Do you know where the bank is? | 你知道银行在哪儿吗？ | **吗** at the end.
+T Everybody likes him. | 谁都喜欢他。 | Or **大家都**.
+B 请 / 这 / 钱 / 告诉 / 我 / 个 / 多少 | 请告诉我这个多少钱。 | "Please tell me how much this is."
+@summary
+- Question inside: same order, question word in place.
+- Whether: A-not-A, not **吗** or **如果**.
+- **谁都, 什么都不** everybody, nothing.
+
+LESSON 59 | Focus with 是…的 | Emphasizing time, place, manner or agent of established events; contrast with ordinary 了.
+@intro
+You know that he came. But **when**, **how**, **with whom**? For the details of a known event: **是…的**.
+@rules
+## Pattern
+D slots 我:I | 是:it was | 昨天:yesterday | 来:come | 的:that
+- **我是昨天来的。** It was yesterday that I came.
+## What can stand after 是
+- Time, place, manner, transport, doer: **是坐飞机来的**, **是在北京买的**, **是他告诉我的**.
+## Not, question
+- **不是**: **我不是昨天来的。** **你是怎么来的？** How did you come? **是** may drop in statements and questions, not in the negative.
+## With an object
+- **的** often before it: **我是在北京学的汉语。**
+## 了 or 是…的?
+- First the news: **他来了。** Then the details: **他是什么时候来的？**
+@tables
+T News and details
+News: 了 | Details: 是…的
+你来了！ | 你是怎么来的？
+我买了一辆车。 | 是在哪儿买的？
+他们结婚了。 | 是什么时候结婚的？
+@examples
+我是昨天来的。 = It was yesterday that I came.
+你是怎么来的？ = How did you get here?
+我是坐地铁来的。 = I came by underground.
+这是在哪儿买的？ = Where was this bought?
+是在网上买的。 = It was bought online.
+我不是一个人来的。 = I didn't come alone.
+这件事是谁告诉你的？ = Who told you about this?
+是小王告诉我的。 = It was Xiao Wang who told me.
+我是在上海出生的。 = I was born in Shanghai.
+你们是什么时候认识的？ = When did you two meet?
+我们是去年认识的。 = We met last year.
+我是在大学学的汉语。 = It was at university that I learned Chinese.
+@transform
+> News, then details
+他来了。 = He has come.
+他是昨天来的。 = It was yesterday that he came.
+他是跟谁来的？ = Who did he come with?
+> Yes, no
+我是坐飞机来的。 = I came by plane.
+我不是坐飞机来的。 = I didn't come by plane.
+@dialogue
+A: 你的大衣真漂亮！是在哪儿买的？ = Your coat is really beautiful! Where did you buy it?
+B: 是在上海买的。 = In Shanghai.
+A: 是什么时候买的？ = When?
+B: 去年买的。是我姐姐送我的。 = Last year. It was a present from my sister.
+@mistakes
+你昨天怎么来了？ for "how did you travel" | 你昨天是怎么来的？ | Detail of a known event.
+我是昨天来了。 | 我是昨天来的。 | **的**, not **了**.
+我是明天来的。 | 我明天来。 | Only for past events.
+@exercises
+F 我是坐火车来___。 | 的 | End.
+F 你___什么时候来的？ | 是 | Detail.
+F 我___是一个人来的。 | 不 | Negation keeps **是**.
+M Your friend stands at the door. You ask how he came: | 你怎么来了？ / 你是怎么来的？ | 2 | The other one is "What brings you here?"
+M **是…的** is for: | known events in the past / future plans | 1 | Details.
+T I was born in Paris. | 我是在巴黎出生的。 | Place.
+T Who told you? | 是谁告诉你的？ | Doer.
+B 的 / 学校 / 我们 / 认识 / 在 / 是 | 我们是在学校认识的。 | "It was at school that we met."
+@summary
+- **是** + detail + verb + **的**: when, where, how, who.
+- For known past events; news itself with **了**.
+- **不是…的** not (then, there).
+
+LESSON 60 | Reduplication | Verb reduplication, 一下, adjective reduplication and their pragmatic effects.
+@intro
+**看看** have a look, **想想** have a think. Say the verb twice and it becomes short and light.
+@rules
+## Verb twice
+- One syllable: **看看**, **看一看**; finished: **看了看**. Two syllables: **休息休息**, **介绍介绍**.
+## Effect
+- "A bit", "just try": friendly in requests and suggestions: **你尝尝！** Have a taste!
+## 一下
+- The same effect: **等一下**, **介绍一下**.
+## Not
+- Not with **在**, **过**, results, or in plain negatives.
+## Adjectives twice
+D slots 高高:nice and tall | 的:(glue) | 个子:build
+- Vivid, often affectionate: **大大的眼睛** big eyes, **慢慢地走**. Two syllables AABB: **高高兴兴**, **干干净净**. No **很** with them.
+## Measure words twice: every
+- **天天** every day, **人人** everybody, **个个** each one.
+@tables
+T Patterns
+Word | Doubled | Kind
+看 | 看看, 看一看, 看了看 | verb
+休息 | 休息休息 | verb, two syllables
+大 | 大大的 | adjective
+高兴 | 高高兴兴 | adjective, two syllables
+天 | 天天 | measure word
+@examples
+我可以看看吗？ = May I have a look?
+你尝尝这个菜。 = Have a taste of this dish.
+让我想想。 = Let me think a moment.
+我们休息休息吧。 = Let's have a little rest.
+给大家介绍一下，这是小王。 = Let me introduce Xiao Wang to everybody.
+他看了看手表。 = He glanced at his watch.
+周末我喜欢听听音乐，看看书。 = At the weekend I like to listen to music and read a bit.
+她有一双大大的眼睛。 = She has lovely big eyes.
+孩子们高高兴兴地回家了。 = The children went home cheerfully.
+房间干干净净的。 = The room is spotless.
+他天天跑步。 = He runs every single day.
+这双鞋我能试试吗？ = Can I try these shoes on?
+@transform
+> Lighter
+你看。 = Look.
+你看看。 = Have a look.
+你看一看。 = Have a look.
+> More vivid
+她的眼睛很大。 = Her eyes are big.
+她有大大的眼睛。 = She has lovely big eyes.
+@dialogue
+A: 我可以试试这件大衣吗？ = Can I try this coat on?
+B: 当然，您试试吧。 = Of course, go ahead.
+A: 你帮我看看，怎么样？ = Have a look for me, how is it?
+B: 漂漂亮亮的！ = Just beautiful!
+@mistakes
+我在看看书。 | 我在看书。 | Not with **在**.
+很大大的眼睛 | 大大的眼睛 | No **很** with doubled adjectives.
+我看看完了。 | 我看完了。 | Not with a result.
+@exercises
+F 你尝___！ (have a taste) | 尝 | Twice.
+F 让我想一___。 | 想 | With **一**.
+F 等一___！ | 下 | A moment.
+M **高兴** doubled as an adjective: | 高兴高兴 / 高高兴兴 | 2 | AABB.
+M **天天** means: | every day / the sky | 1 | Measure word twice.
+T May I try it? | 我可以试试吗？ | Lighter than **试**.
+T Let's take a walk. | 我们走走吧。 | Or **散散步**.
+B 吧 / 公园 / 走走 / 去 / 我们 | 我们去公园走走吧。 | "Let's go for a little walk in the park."
+@summary
+- Verb twice (or **一下**): short, light, polite.
+- Adjectives twice: vivid, without **很**; two syllables AABB.
+- **天天, 人人** every.

@@ -1,0 +1,1062 @@
+PART 1 | Alphabet, Pronunciation and Fundamentals | Beginner
+
+LESSON 1 | The Modern Greek Alphabet | All 24 letters, uppercase/lowercase, final sigma ς, alphabetical order and Greek keyboard.
+@intro
+Greek has 24 letters. You know many already, and some from mathematics: **π, δ, Σ**. A line in Latin letters stands next to every Greek text; hide it with "Hide abc" as soon as you can.
+@rules
+## Same shape, same sound
+- **Α α, Ε ε, Ι ι, Κ κ, Μ μ, Ν ν, Ο ο, Τ τ, Ζ ζ**.
+## False friends
+- **Β β** is "v", **Ρ ρ** is a rolled "r", **Χ χ** is "ch" as in Scottish "loch", **Η η** and **Υ υ** are both "ee".
+- Small letters mislead too: **ν** is "n", not "v"; **ρ** is "r", not "p"; **ω** is "o", not "w".
+## New shapes
+- **Γ γ** soft "gh", **Δ δ** "th" in "this", **Θ θ** "th" in "think", **Λ λ** "l", **Ξ ξ** "ks", **Π π** "p", **Σ σ** "s", **Φ φ** "f", **Ψ ψ** "ps", **Ω ω** "o".
+## Final sigma
+- At the end of a word **σ** is written **ς**: **σωστός** (correct).
+## Order
+- α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ σ τ υ φ χ ψ ω.
+## Keyboard
+- The Greek keyboard puts most letters where the Latin ones are. The accent key comes before the vowel; **ς** has its own key.
+@tables
+T The alphabet, 1 to 12
+Letter | Name | Sound
+Α α | άλφα | a
+Β β | βήτα | v
+Γ γ | γάμα | gh, y
+Δ δ | δέλτα | th in "this"
+Ε ε | έψιλον | e
+Ζ ζ | ζήτα | z
+Η η | ήτα | ee
+Θ θ | θήτα | th in "think"
+Ι ι | γιώτα | ee
+Κ κ | κάπα | k
+Λ λ | λάμδα | l
+Μ μ | μι | m
+T The alphabet, 13 to 24
+Letter | Name | Sound
+Ν ν | νι | n
+Ξ ξ | ξι | ks
+Ο ο | όμικρον | o
+Π π | πι | p
+Ρ ρ | ρο | r
+Σ σ ς | σίγμα | s
+Τ τ | ταυ | t
+Υ υ | ύψιλον | ee
+Φ φ | φι | f
+Χ χ | χι | ch in "loch"
+Ψ ψ | ψι | ps
+Ω ω | ωμέγα | o
+@examples
+ένα = one
+νερό = water
+καφές = coffee
+ταξί = taxi
+θέατρο = theatre
+βιβλίο = book
+δέκα = ten
+ψωμί = bread
+ρύζι = rice
+φίλος = friend (male)
+χάρτης = map
+ώρα = hour
+@transform
+> Capital and small
+ΤΑΞΙ = TAXI
+ταξί = taxi
+> The final sigma
+σώμα = body
+φως = light
+σεισμός = earthquake
+@dialogue
+A: Τι είναι αυτό; = What's this?
+B: Είναι βιβλίο. = It's a book.
+A: Και αυτό; = And this?
+B: Είναι χάρτης. = It's a map.
+@mistakes
+Reading νερό as "vepo" | neró | **ν** is n, **ρ** is r.
+φίλοσ | φίλος | At the end: **ς**.
+Reading βιβλίο with "b" | vivlío | **β** is "v".
+@exercises
+M Which letter is "v"? | β / ν / υ | 1 | **ν** is n, **υ** is "ee".
+M Which letter is "r"? | π / ρ / γ | 2 | It looks like a Latin p.
+M The s at the end of a word is written: | σ / ς / ξ | 2 | Only at the end.
+F νερ___ (water) | ό | With the accent.
+F φίλο___ (friend) | ς | Final sigma.
+T bread | ψωμί | One letter for "ps".
+T book | βιβλίο | Twice "v".
+B βιβλίο / είναι | Είναι βιβλίο. | "It's a book."
+R ένα, δέκα, ταξί | one, ten, taxi | **ξ** is "ks".
+@summary
+- 24 letters; **σ** becomes **ς** at the end.
+- False friends: **β** v, **ρ** r, **ν** n, **χ** ch, **η, υ** ee, **ω** o.
+
+LESSON 2 | Vowels and Iotacism | Α, ε, η, ι, ο, υ, ω; αι, ει, οι, υι, ου and modern sound mergers.
+@intro
+Greek has only five vowel sounds: a, e, i, o, u. But several spellings share one sound, above all "ee". Reading is easy; spelling takes time.
+@rules
+## Five sounds
+- a: **α**. e: **ε, αι**. i: **ι, η, υ, ει, οι, υι**. o: **ο, ω**. u: **ου**.
+## Iotacism
+- In ancient times **η, υ, ει, οι** had sounds of their own. Today all are "ee".
+## Pure and short
+- Vowels are never drawn out or blurred: **καλό** has a clear "a" and a clear "o".
+## Which i?
+- The ending helps: **η** ends many feminine words (**η πόλη**), **ι** neuter words (**το παιδί**), **ει** verbs (**κάνει**), **οι** plurals (**οι φίλοι**).
+## Which o?
+- **ο** in **το νερό**, **ω** in "I" forms of verbs: **κάνω**.
+@tables
+T One sound, many spellings
+Sound | Spellings | Example
+e | ε, αι | παιδί, ναι
+i | ι, η, υ | φίλη, λύκος
+i | ει, οι, υι | είναι, οι φίλοι
+o | ο, ω | κάνω, όχι
+u | ου | ουρανός
+@examples
+ναι = yes
+όχι = no
+παιδί = child
+και = and
+είναι = is
+φίλη = friend (female)
+πόλη = city
+ουρανός = sky
+κρασί = wine
+μουσική = music
+οι φίλοι = the friends
+σπίτι = house, home
+@transform
+> Same sound, new meaning
+φίλη = friend (female)
+φίλοι = friends
+> Same sound at the end
+το παιδί = the child
+η πόλη = the city
+κάνει = he does
+@dialogue
+A: Είναι η Ελένη εδώ; = Is Eleni here?
+B: Όχι, είναι στο σπίτι. = No, she's at home.
+A: Και τα παιδιά; = And the children?
+B: Ναι, είναι εδώ. = Yes, they're here.
+@mistakes
+ναι sounding like "nay" | "neh" | **αι** is a short e. And it means yes!
+ου read as "oh-ee" | "oo" | Two letters, one sound.
+κε for και | και | Same sound, but the spelling is fixed.
+@exercises
+M Which is not "ee"? | η / οι / αι | 3 | **αι** is "e".
+M "Ναι" means: | no / yes / near | 2 | A classic trap.
+M "ου" sounds like: | oo / oh / ow | 1 | One sound.
+F π___δί (child) | αι | Sound "e".
+F ___ρανός (sky) | ου | Sound "oo".
+T yes and no | ναι και όχι | **και** "and".
+T music | μουσική | **ου** and **η**.
+B σπίτι / στο / είναι | Είναι στο σπίτι. | "He's at home."
+R φίλη, φίλοι, πόλη, είναι | friend, friends, city, is | The same "ee".
+@summary
+- Five sounds: a, e, i, o, u.
+- e = **ε, αι**; i = **ι, η, υ, ει, οι, υι**; o = **ο, ω**; u = **ου**.
+- **ναι** yes, **όχι** no.
+
+LESSON 3 | Vowel and Consonant Combinations | Αυ/ευ before voiced or voiceless sounds, μπ/ντ/γκ/γγ, τσ, τζ and reading.
+@intro
+Some pairs of letters make one new sound. Greek writes "b, d, g" with two letters, because **β, δ, γ** have softened.
+@rules
+## Two letters with υ
+- **αυ, ευ** before a vowel or a voiced consonant (**β γ δ ζ λ μ ν ρ**) "av, ev": **αύριο, ευρώ**.
+- Before a voiceless one (**θ κ ξ π σ τ φ χ ψ**) and at the end "af, ef": **αυτό, ευχαριστώ**.
+## b, d, g
+- **μπ, ντ, γκ** at the start of a word: **μπάλα, ντομάτα, γκολ**.
+- Inside a word often with a nasal sound, "mb, nd, ng": **πέντε, κουμπί, αγκαλιά**. Many people, above all young ones, say plain "b, d, g" there too. Both are fine; we write the nasal.
+## γγ, γχ
+- **αγγλικά, άγχος**. Before **ν** the first one is just "gh": **συγγνώμη**.
+## τσ, τζ
+- **τσάι, τζάμι**.
+## Double letters
+- One sound: **θάλασσα, Ελλάδα**.
+@tables
+T Letter pairs
+Pair | Sound | Example
+αυ, ευ | av, ev | αύριο, ευρώ
+αυ, ευ | af, ef | αυτό, εύκολο
+μπ | b, mb | μπίρα, κουμπί
+ντ | d, nd | ντους, πάντα
+γκ, γγ | g, ng | γκρι, αγγλικά
+τσ, τζ | ts, dz | τσάι, τζάμι
+@examples
+αύριο = tomorrow
+ευρώ = euro
+αυτό = this
+ευχαριστώ = thank you
+μπίρα = beer
+ντομάτα = tomato
+γκρι = grey
+πέντε = five
+αγγλικά = English (language)
+τσάι = tea
+τζάμι = window pane
+θάλασσα = sea
+@transform
+> av and af
+αύριο = tomorrow
+αυτοκίνητο = car
+> At the start, inside
+μπάλα = ball
+κουμπί = button
+@dialogue
+A: Μία μπίρα, παρακαλώ. = A beer, please.
+B: Πέντε ευρώ. = Five euros.
+A: Ορίστε. Ευχαριστώ! = Here you are. Thank you!
+B: Παρακαλώ! = You're welcome!
+@mistakes
+αυτό read as "a-u-to" | "aftó" | **αυ** before **τ** is "af".
+βίρα | μπίρα | **β** would be "v".
+Ελάδα | Ελλάδα | Double in writing, one sound.
+@exercises
+M "Ευρώ" starts with: | ef / ev / eu | 2 | Before **ρ**: voiced.
+M "Ευχαριστώ" starts with: | ef / ev | 1 | Before **χ**: voiceless.
+M How do you write a "b" at the start? | β / μπ / π | 2 | Two letters.
+F ___ομάτα (tomato) | ντ | "d".
+F ___άι (tea) | τσ | "ts".
+T five euros | πέντε ευρώ | **ευρώ** never changes.
+T sea | θάλασσα | Double **σ**.
+B παρακαλώ / μπίρα / μία | Μία μπίρα, παρακαλώ. | "A beer, please."
+R αύριο, αυτό, εύκολο | tomorrow, this, easy | av, af, ef.
+@summary
+- **αυ, ευ**: av, ev or af, ef, depending on the next sound.
+- **μπ** b, **ντ** d, **γκ** g, **γγ** ng, **τσ** ts, **τζ** dz.
+- Double consonants sound single.
+
+LESSON 4 | Consonants and Palatalization | Θ, δ, χ, γ, ξ, ψ, consonant variants before front vowels and digraph pronunciation.
+@intro
+Four consonants need practice: **θ, δ, γ, χ**. The last two change before the sounds e and i, just as English "k" differs in "key" and "car".
+@rules
+## θ and δ
+- **θ** as in "think": **θέλω**. **δ** as in "this": **δεν**. English speakers have a head start here.
+## γ
+- Before a, o, u and consonants: a soft gargled "gh": **γάλα, γράμμα**. Before e and i: like English "y": **γεια, γυναίκα**.
+- **γι** + vowel is a plain "y": **για** ya, **γιατί** yatí.
+## χ
+- Before a, o, u and consonants as in "loch": **χαρά**. Before e and i softer, like the h in "huge": **χέρι, όχι**. We write "ch" for both.
+## κ, λ, ν
+- Before i + vowel they soften a little: **κιόλας, ήλιος, νιώθω**.
+## Unstressed i before a vowel
+- Usually melts into the consonant: **παιδιά** in two beats, "pe-THYA". We write "pedhiá".
+## σ
+- Before **β, γ, δ, μ** it is "z": **κόσμος**.
+## ξ, ψ
+- "ks" and "ps", also at the start: **ξένος, ψάρι**.
+@tables
+T Hard and soft
+Letter | Before a, o, u | Before e, i
+γ | γάλα | γη, γέρος
+χ | χώρα | χέρι, όχι
+κ | καλός | και, κήπος
+@examples
+θέλω = I want
+δεν ξέρω = I don't know
+γάλα = milk
+γυναίκα = woman
+γιατί = why, because
+χαρά = joy
+χέρι = hand
+όχι = no
+ψάρι = fish
+ξένος = foreigner, foreign
+κόσμος = world, people
+γράμμα = letter
+@transform
+> gh and y
+γάτα = cat
+γιαγιά = grandmother
+> th and dh
+θέμα = topic
+δέμα = parcel
+> One child, two children
+το παιδί = the child
+τα παιδιά = the children
+@dialogue
+A: Θέλεις γάλα; = Do you want milk?
+B: Όχι, δεν θέλω. = No, I don't.
+A: Γιατί; = Why?
+B: Γιατί θέλω τσάι! = Because I want tea!
+@mistakes
+δεν with a hard d | "dhen" | As in "then".
+γιατί as "ghi-a-tí" | "yatí" | **γι** + vowel: y.
+χαρά with English h or k | "chará", as in "loch" | A soft rough sound.
+@exercises
+M γ in "γυναίκα" sounds like: | g / y / gh | 2 | Before the sound "i".
+M δ sounds like th in: | think / this | 2 | Voiced.
+M Which word starts with "y"? | γάτα / γιατί / γράμμα | 2 | **γι** + vowel.
+F ___έλω (I want) | θ | As in "think".
+F ___άρι (fish) | ψ | "ps".
+T I don't know. | Δεν ξέρω. | **ξ** "ks".
+T Why? | Γιατί; | The question mark looks like a semicolon.
+B θέλω / δεν / γάλα | Δεν θέλω γάλα. | "I don't want milk."
+R γάλα, γεια, γράμμα, γιαγιά | milk, hello, letter, grandmother | gh, y, gh, y.
+@summary
+- **θ** think, **δ** this.
+- **γ**: gh before a, o, u; y before e, i.
+- **χ**: loch, softer before e, i.
+- **σ** is z before **β γ δ μ**.
+
+LESSON 5 | Stress and Orthography | Monotonic accent, dialytika, syllables, stress shifts and basic punctuation.
+@intro
+Every word of two or more syllables carries one accent, the **τόνος**. It shows the stressed syllable, so you always know how to say a new word.
+@rules
+## The accent
+- On one of the last three syllables: **άνθρωπος, γυναίκα, καλός**. Words of one syllable have none: **και, το, ναι**.
+- Exceptions to tell words apart: **ή** (or) and **η** (the); question words **πού, πώς** (where, how) and **που, πως** (that).
+- Capitals in full have no accent: **ΚΑΛΗΜΕΡΑ**; a single capital has it in front: **Έλληνας**.
+- In pairs like **αι, ου** it stands on the second letter: **ούτε**. On the first letter the vowels are separate: **ρολόι**.
+## Meaning
+- **νόμος** law, **νομός** prefecture; **πότε** when?, **ποτέ** never.
+## Dialytika
+- **ϊ, ϋ**: read separately: **μαϊμού** (monkey), **προϊόν** (product).
+## Stress moves
+- Never further back than the third syllable from the end: **το μάθημα, τα μαθήματα**.
+## Punctuation
+- **;** is the question mark. **·** (raised dot) is the semicolon. Quotes: **«Ναι»**.
+@tables
+T Accent and meaning
+Word | English | Word | English
+πότε | when? | ποτέ | never
+νόμος | law | νομός | prefecture
+γέρος | old man | γερός | strong
+πού | where? | που | that, who
+@examples
+Πότε; = When?
+Ποτέ! = Never!
+άνθρωπος = human being, man
+το μάθημα = the lesson
+τα μαθήματα = the lessons
+Πού είναι; = Where is it?
+μαϊμού = monkey
+ρολόι = watch, clock
+ούτε = nor, not even
+τσάι ή καφές = tea or coffee
+Τι ώρα είναι; = What time is it?
+προϊόν = product
+@transform
+> The accent moves
+το όνομα = the name
+τα ονόματα = the names
+> The accent decides
+πότε = when?
+ποτέ = never
+> Statement and question
+Είναι εδώ. = He's here.
+Είναι εδώ; = Is he here?
+@dialogue
+A: Πότε είναι το μάθημα; = When is the lesson?
+B: Στις πέντε. = At five.
+A: Και πού; = And where?
+B: Εδώ! = Here!
+@mistakes
+Καλημερα | Καλημέρα | The accent is part of the spelling.
+καί | και | One syllable: no accent.
+Πού είναι? | Πού είναι; | The Greek question mark.
+@exercises
+M "Ποτέ" means: | when? / never / then | 2 | Stress at the end.
+M Which one asks "where"? | που / πού | 2 | With accent.
+M ";" in Greek is: | a semicolon / a question mark | 2 | Always.
+F το μ___θημα (lesson) | ά | Third syllable from the end.
+F τα μαθ___ματα (lessons) | ή | The accent moves.
+T tea or coffee | τσάι ή καφές | **ή** with accent.
+T Where is it? | Πού είναι; | **πού**.
+B είναι / πότε / μάθημα / το | Πότε είναι το μάθημα; | "When is the lesson?"
+@summary
+- One accent, on one of the last three syllables; none on one-syllable words.
+- **πότε / ποτέ, πού / που, ή / η**.
+- **ϊ, ϋ** separate the vowels. **;** is the question mark.
+
+LESSON 6 | Reading Practice | Names, signs, everyday words, recognition of cognates and handwriting.
+@intro
+Now read. Greek gave English thousands of words, and borrowed some back. Signs use capitals without accents, so they are good practice.
+@rules
+## How to read a new word
+- Look for letter pairs first (**ου, αι, μπ**...), then the accent, then say it in even syllables.
+## Old friends
+- **τηλέφωνο, πρόβλημα, μουσείο, κέντρο, ιδέα, σχολείο**: telephone, problem, museum, centre, idea, school.
+## Signs
+- **ΕΙΣΟΔΟΣ** entrance, **ΕΞΟΔΟΣ** exit, **ΑΝΟΙΧΤΟ** open, **ΚΛΕΙΣΤΟ** closed, **ΦΑΡΜΑΚΕΙΟ** pharmacy, **ΣΤΑΣΗ** stop, **ΠΡΟΣΟΧΗ** attention.
+## Names
+- **Γιώργος, Μαρία, Ελένη, Κώστας, Νίκος, Κατερίνα**. Places: **Αθήνα, Θεσσαλονίκη, Κρήτη**.
+## Handwriting
+- **ν** is pointed, **υ** round. **κ** may look like "u" with a tail, **τ** like a hook. **β** and **θ** are tall loops. Write words with the accent from the start.
+@tables
+T Signs
+Sign | English
+ΕΙΣΟΔΟΣ | entrance
+ΕΞΟΔΟΣ | exit
+ΑΝΟΙΧΤΟ | open
+ΚΛΕΙΣΤΟ | closed
+ΤΑΜΕΙΟ | cash desk
+ΤΟΥΑΛΕΤΕΣ | toilets
+ΑΝΔΡΩΝ | gentlemen
+ΓΥΝΑΙΚΩΝ | ladies
+@examples
+τηλέφωνο = telephone
+πρόβλημα = problem
+μουσείο = museum
+κέντρο = centre
+μηχανή = machine, motorbike
+φωτογραφία = photograph
+σχολείο = school
+Αθήνα = Athens
+Κρήτη = Crete
+ΕΞΟΔΟΣ = EXIT
+ΦΑΡΜΑΚΕΙΟ = PHARMACY
+εστιατόριο = restaurant
+@transform
+> From sign to sentence
+ΚΛΕΙΣΤΟ = CLOSED
+Το μουσείο είναι κλειστό. = The museum is closed.
+> Capitals and accents
+ΑΘΗΝΑ = ATHENS
+Αθήνα = Athens
+@dialogue
+A: Πού είναι το μουσείο; = Where's the museum?
+B: Στο κέντρο. = In the centre.
+A: Είναι ανοιχτό; = Is it open?
+B: Όχι, είναι κλειστό σήμερα. = No, it's closed today.
+@mistakes
+Reading ΕΞΟΔΟΣ as "ezodos" | éxodhos | **Ξ** is "ks".
+Reading ΣΤΑΣΗ as "ctach" | stási | **Σ** s, **Η** ee.
+σχολείο with "sh" | "s" + "ch" as in "loch" | Two sounds.
+@exercises
+M "ΕΙΣΟΔΟΣ" means: | exit / entrance / street | 2 | **ΕΞΟΔΟΣ** is the exit.
+M "ΚΛΕΙΣΤΟ" on a door: | open / closed / push | 2 | Bad luck.
+M "Κρήτη" is: | an island / a food / a woman | 1 | Crete.
+F τηλέ___νο (telephone) | φω | "fo".
+F πρό___ημα (problem) | βλ | "vl".
+T The museum is open. | Το μουσείο είναι ανοιχτό. | Neuter ending.
+T a problem | ένα πρόβλημα | Neuter.
+B κέντρο / μουσείο / είναι / το / στο | Το μουσείο είναι στο κέντρο. | "The museum is in the centre."
+R ΤΑΞΙ, ΣΤΑΣΗ, ΞΕΝΟΔΟΧΕΙΟ | taxi, stop, hotel | Capitals have no accent.
+@summary
+- Pairs first, then the accent, then even syllables.
+- **είσοδος** entrance, **έξοδος** exit, **ανοιχτό** open, **κλειστό** closed.
+- Many words are old friends.
+
+LESSON 7 | Greetings and Introductions | Γεια σου/σας, καλημέρα, ευχαριστώ, apologies, familiar and polite forms.
+@intro
+Greeks greet everybody: neighbours, shop assistants, people in the lift. The key choice is **σου** (one friend) or **σας** (formal, or several people).
+@rules
+## Hello and goodbye
+- **Γεια σου / Γεια σας**: hello and goodbye. **Γεια!** short. **Καλημέρα** until about noon, **καλησπέρα** from the afternoon, **καληνύχτα** good night (leaving). **Αντίο** goodbye, **Τα λέμε!** See you!
+## How are you?
+- **Τι κάνεις; / Τι κάνετε;** Answer: **Καλά, ευχαριστώ. Εσύ; / Εσείς;**
+## Names
+- **Πώς σε λένε; / Πώς σας λένε;** Answer: **Με λένε Άννα.** Pleased to meet you: **Χαίρω πολύ.**
+## Polite words
+- **παρακαλώ** please; you're welcome. **ευχαριστώ** thank you. **συγγνώμη** sorry, excuse me. **ορίστε** here you are; yes, please? **δεν πειράζει** never mind.
+## Wishes
+- **Καλή όρεξη!** enjoy your meal, **Χρόνια πολλά!** many happy returns, **Στην υγειά μας!** cheers.
+@tables
+T To a friend, formal
+Friend | Formal or plural | English
+Γεια σου! | Γεια σας! | Hello!
+Τι κάνεις; | Τι κάνετε; | How are you?
+Πώς σε λένε; | Πώς σας λένε; | What's your name?
+Κι εσύ; | Κι εσείς; | And you?
+@examples
+Καλημέρα! = Good morning!
+Γεια σου, Μαρία! = Hi, Maria!
+Τι κάνεις; = How are you? (informal)
+Καλά, ευχαριστώ. = Fine, thank you.
+Με λένε Νίκο. = My name is Nikos.
+Πώς σας λένε; = What's your name? (formal)
+Χαίρω πολύ! = Pleased to meet you!
+Συγγνώμη! = Sorry! Excuse me!
+Δεν πειράζει. = Never mind.
+Ορίστε. = Here you are.
+Καληνύχτα! = Good night!
+Χρόνια πολλά! = Happy birthday! Many happy returns!
+@transform
+> Friend and stranger
+Γεια σου! Τι κάνεις; = Hi! How are you?
+Γεια σας! Τι κάνετε; = Hello! How are you? (formal)
+> Question and answer
+Πώς σε λένε; = What's your name?
+Με λένε Ελένη. = My name is Eleni.
+@dialogue
+A: Καλησπέρα σας! Με λένε Άννα. = Good evening! My name is Anna.
+B: Χαίρω πολύ! Είμαι ο Γιώργος. = Pleased to meet you! I'm Yorgos.
+A: Τι κάνετε; = How are you?
+B: Πολύ καλά, ευχαριστώ. Εσείς; = Very well, thank you. And you?
+@mistakes
+Γεια σου! (to an older stranger) | Γεια σας! | Formal: **σας**.
+Καληνύχτα! (on arriving) | Καλησπέρα! | **Καληνύχτα** only when leaving.
+Με λένε Νίκος. | Με λένε Νίκο. | Literally "they call me Niko": accusative, without **-ς**.
+@exercises
+F Γεια ___! (formal) | σας | Or several people.
+F Τι ___; (how are you, informal) | κάνεις | Literally "what do you do".
+F ___ λένε Άννα. (my name is) | Με | "They call me."
+F Καλά, ___. (thank you) | ευχαριστώ | With **ευ** "ef".
+M "Παρακαλώ" can mean: | please / you're welcome / both | 3 | It answers "thank you" too.
+M When you leave late at night: | Καλησπέρα! / Καληνύχτα! | 2 | Good night.
+T Good morning! How are you? (formal) | Καλημέρα! Τι κάνετε; | **κάνετε**.
+T Sorry! | Συγγνώμη! | "sighnómi".
+B πολύ / ευχαριστώ / καλά | Πολύ καλά, ευχαριστώ. | "Very well, thank you."
+@summary
+- **Γεια σου / σας, καλημέρα, καλησπέρα, καληνύχτα**.
+- **Τι κάνεις; Με λένε... Χαίρω πολύ.**
+- **παρακαλώ, ευχαριστώ, συγγνώμη, ορίστε**.
+- **σου, -εις** informal; **σας, -ετε** formal.
+
+LESSON 8 | Basic Sentence Structure | Subject–verb–object, flexible order, subject omission and information structure.
+@intro
+A plain Greek sentence runs like an English one: **Η Μαρία πίνει καφέ.** But the subject is often left out, and the order can change to stress something.
+@rules
+## Basic order
+D slots Η Μαρία:subject | πίνει:verb | καφέ:object
+## No subject needed
+- The verb ending says who: **Πίνω καφέ** (I), **Πίνεις καφέ** (you).
+## Free order
+- **Έφυγε ο Νίκος** (Nikos has left): verb first is common with news. **Καφέ θέλω, όχι τσάι** (It's coffee I want): the stressed part first.
+## Who does what?
+- The article shows it: **Ο Νίκος βλέπει τη Μαρία = Τη Μαρία βλέπει ο Νίκος**: Nikos sees Maria. **ο** marks the subject.
+## Negative and question
+- **δεν** before the verb: **Δεν πίνω καφέ.** A question keeps the order, only the voice rises: **Πίνεις καφέ;**
+@tables
+T One sentence, three forms
+Statement | Negative | Question
+Πίνεις καφέ. | Δεν πίνεις καφέ. | Πίνεις καφέ;
+Μένει εδώ. | Δεν μένει εδώ. | Μένει εδώ;
+@examples
+Η Μαρία πίνει καφέ. = Maria is drinking coffee.
+Πίνω νερό. = I'm drinking water.
+Δεν πίνω κρασί. = I don't drink wine.
+Ο Νίκος βλέπει τη Μαρία. = Nikos sees Maria.
+Τη Μαρία βλέπει ο Νίκος. = It's Maria that Nikos sees.
+Μιλάς ελληνικά; = Do you speak Greek?
+Τα παιδιά παίζουν. = The children are playing.
+Καφέ θέλω, όχι τσάι. = It's coffee I want, not tea.
+Μένω στην Αθήνα. = I live in Athens.
+Βλέπω το αγόρι. = I see the boy.
+Το βλέπω. = I see him. (the boy, a neuter word)
+Έφυγε το λεωφορείο! = The bus has left!
+@transform
+> Without the subject
+Εγώ μένω εδώ. = I live here. (I, not others)
+Μένω εδώ. = I live here.
+> Statement, negative, question
+Μιλάς αγγλικά. = You speak English.
+Δεν μιλάς αγγλικά. = You don't speak English.
+Μιλάς αγγλικά; = Do you speak English?
+> The stressed part first
+Θέλω νερό. = I want water.
+Νερό θέλω! = It's water I want!
+@dialogue
+A: Μιλάς ελληνικά; = Do you speak Greek?
+B: Λίγο. Μαθαίνω. = A little. I'm learning.
+A: Μπράβο! Πού μένεις; = Well done! Where do you live?
+B: Μένω στην Αθήνα. = I live in Athens.
+@mistakes
+Όχι πίνω καφέ. | Δεν πίνω καφέ. | Before a verb: **δεν**.
+Κάνεις πίνεις καφέ; | Πίνεις καφέ; | No helping verb "do".
+Εγώ πίνω, εγώ μένω, εγώ θέλω... | Πίνω, μένω, θέλω... | The pronoun only for stress.
+@exercises
+F ___ μένω εδώ. (not) | Δεν | Before the verb.
+F Μιλάς ελληνικά___ (question mark) | ; | Looks like a semicolon.
+F Η Μαρία πίν___ καφέ. | ει | She.
+M "Τη Μαρία βλέπει ο Νίκος": who sees? | Maria / Nikos | 2 | **ο** marks the subject.
+M "Πίνω καφέ": who drinks? | I / you / he | 1 | Ending **-ω**.
+T I don't drink wine. | Δεν πίνω κρασί. | No pronoun.
+T Do you speak Greek? (informal) | Μιλάς ελληνικά; | Only the voice.
+B Αθήνα / στην / μένω | Μένω στην Αθήνα. | "I live in Athens."
+@summary
+- Subject, verb, object; the subject may be missing.
+- Order is flexible: articles and endings show the roles.
+- **δεν** + verb; questions by voice.
+
+LESSON 9 | Subject Pronouns | Εγώ, εσύ, αυτός/αυτή/αυτό, εμείς, εσείς, αυτοί/αυτές/αυτά; emphasis and politeness.
+@intro
+The pronouns exist, but you need them only for emphasis or contrast. What you do need at once is the difference between **εσύ** and **εσείς**.
+@rules
+## The forms
+- **εγώ** I, **εσύ** you, **αυτός** he, **αυτή** she, **αυτό** it, **εμείς** we, **εσείς** you, **αυτοί, αυτές, αυτά** they.
+## They in three genders
+- **αυτοί**: men or a mixed group. **αυτές**: women. **αυτά**: neuter things, children.
+## When to use them
+- Contrast: **Εγώ δουλεύω, εσύ κοιμάσαι.** Alone: **Ποιος; – Εγώ!** With **και**: **κι εγώ** (me too).
+## Politeness
+- **εσείς** with a plural verb for strangers and older people: **Εσείς τι θέλετε;** Among young people **εσύ** comes quickly.
+## Things have gender
+- **Ο καφές είναι ζεστός. Αυτός είναι κρύος** (this one, "he", is cold).
+@tables
+T Subject pronouns
+Singular | English | Plural | English
+εγώ | I | εμείς | we
+εσύ | you | εσείς | you
+αυτός | he | αυτοί | they (men, mixed)
+αυτή | she | αυτές | they (women)
+αυτό | it | αυτά | they (neuter)
+@examples
+Εγώ είμαι η Άννα. = I'm Anna.
+Εσύ πώς είσαι; = And how are you?
+Αυτός μένει εδώ. = He lives here.
+Αυτή είναι γιατρός. = She's a doctor.
+Εμείς πίνουμε τσάι. = We drink tea.
+Εσείς τι θέλετε; = What would you like? (formal)
+Αυτοί είναι φίλοι. = They're friends.
+Αυτές είναι αδελφές. = They're sisters.
+Εγώ δουλεύω, εσύ κοιμάσαι! = I'm working and you're sleeping!
+Κι εγώ! = Me too!
+Ποιος είναι; Εγώ! = Who is it? Me!
+Αυτά είναι δικά μου. = These are mine.
+@transform
+> With and without
+Μένω στην Κρήτη. = I live in Crete.
+Εγώ μένω στην Κρήτη, εσύ πού μένεις; = I live in Crete, where do you live?
+> They
+Ο Νίκος και η Άννα είναι εδώ. = Nikos and Anna are here.
+Αυτοί είναι εδώ. = They are here.
+@dialogue
+A: Ποιος θέλει καφέ; = Who wants coffee?
+B: Εγώ! = Me!
+A: Εσύ, Ελένη; = And you, Eleni?
+B: Κι εγώ, ευχαριστώ. = Me too, thanks.
+@mistakes
+Εσύ είστε ο κύριος Παπάς; | Εσείς είστε ο κύριος Παπάς; | Formal: **εσείς**.
+Αυτοί είναι αδελφές. | Αυτές είναι αδελφές. | Women: **αυτές**.
+Με! (who is it?) | Εγώ! | Alone: subject form.
+@exercises
+F ___ δουλεύω, αυτός παίζει. (I) | Εγώ | Contrast.
+F ___ είναι αδελφές. (they, women) | Αυτές | Feminine.
+F ___ τι θέλετε; (you, formal) | Εσείς | With **-ετε**.
+F Κι ___! (me too) | εγώ | "And I".
+M Nikos and Maria together are: | αυτοί / αυτές / αυτά | 1 | Mixed group.
+M When do you need the pronoun? | always / for emphasis or contrast | 2 | The ending is enough.
+T He lives here. | Αυτός μένει εδώ. | Or just **Μένει εδώ.**
+T We drink tea. (stress on "we") | Εμείς πίνουμε τσάι. | With the pronoun.
+B φίλοι / είναι / αυτοί | Αυτοί είναι φίλοι. | "They're friends."
+@summary
+- **εγώ, εσύ, αυτός / αυτή / αυτό, εμείς, εσείς, αυτοί / αυτές / αυτά**.
+- Only for emphasis and contrast.
+- **εσείς** is the polite form.
+
+LESSON 10 | To Be – Είμαι | Present conjugation, identity, nationality, profession, location and descriptions.
+@intro
+**Είμαι** (I am) is irregular but regular in use: identity, job, origin, place, description. He, she, it and they share one form: **είναι**.
+@rules
+## Present
+- **είμαι, είσαι, είναι, είμαστε, είστε, είναι**. (Also **είσαστε** for "you" in the plural.)
+## Identity and job
+- No article with a job: **Είμαι γιατρός.** With a name there is one: **Είμαι η Άννα.**
+## Nationality
+- Nouns, with gender: **Είμαι Έλληνας / Ελληνίδα, Άγγλος / Αγγλίδα, Αμερικανός / Αμερικανίδα**.
+## Origin and place
+- **Είμαι από την Αγγλία. Είμαι στο σπίτι.**
+## Description
+- The adjective agrees: **Είμαι κουρασμένος / κουρασμένη** (tired).
+## Negative, question
+- **Δεν είμαι... Είσαι έτοιμος;**
+@tables
+T Είμαι
+Person | Form | English
+εγώ | είμαι | I am
+εσύ | είσαι | you are
+αυτός, αυτή, αυτό | είναι | he, she, it is
+εμείς | είμαστε | we are
+εσείς | είστε | you are
+αυτοί, αυτές, αυτά | είναι | they are
+@examples
+Είμαι φοιτητής. = I am a university student (male speaker).
+Είμαι φοιτήτρια. = I'm a university student. (a woman)
+Είσαι Έλληνας; = Are you Greek? (to a man)
+Η Άννα είναι δασκάλα. = Anna is a teacher.
+Είμαστε από την Ιταλία. = We're from Italy.
+Είστε έτοιμοι; = Are you ready? (several people)
+Τα παιδιά είναι στο σχολείο. = The children are at school.
+Δεν είμαι κουρασμένη. = I'm not tired. (a woman)
+Ο καιρός είναι καλός. = The weather is good.
+Πού είναι ο σταθμός; = Where's the station?
+Είμαι τριάντα χρονών. = I'm thirty years old.
+Είναι αργά. = It's late.
+@transform
+> Statement, negative, question
+Είσαι γιατρός. = You're a doctor.
+Δεν είσαι γιατρός. = You're not a doctor.
+Είσαι γιατρός; = Are you a doctor?
+> Man and woman
+Ο Νίκος είναι Έλληνας. = Nikos is Greek.
+Η Ελένη είναι Ελληνίδα. = Eleni is Greek.
+> One, several
+Είμαι εδώ. = I'm here.
+Είμαστε εδώ. = We're here.
+@dialogue
+A: Από πού είστε; = Where are you from?
+B: Είμαι από την Αμερική. Εσείς; = I'm from America. And you?
+A: Εγώ είμαι από την Κρήτη. = I'm from Crete.
+B: Είναι πολύ ωραία η Κρήτη! = Crete is very beautiful!
+@mistakes
+Είμαι ένας γιατρός. | Είμαι γιατρός. | No article with a job.
+Η Άννα είναι Έλληνας. | Η Άννα είναι Ελληνίδα. | Feminine form.
+Όχι είμαι εδώ. | Δεν είμαι εδώ. | **δεν** with verbs.
+@exercises
+F Εγώ ___ γιατρός. | είμαι | I am.
+F Εσύ ___ από την Αθήνα; | είσαι | You are.
+F Εμείς ___ φίλοι. | είμαστε | We are.
+F Εσείς ___ έτοιμοι; | είστε | You are.
+F Τα παιδιά ___ εδώ. | είναι | They are.
+M "Είναι εδώ" cannot mean: | he is here / they are here / we are here | 3 | That is **είμαστε**.
+T I'm not a teacher. (a man, δάσκαλος) | Δεν είμαι δάσκαλος. | No article.
+T Where are you from? (formal) | Από πού είστε; | **από πού**.
+B Ιταλία / είμαστε / την / από | Είμαστε από την Ιταλία. | "We're from Italy."
+@summary
+- **είμαι, είσαι, είναι, είμαστε, είστε, είναι**.
+- No article with jobs; nationalities have a man's and a woman's form.
+- **από** origin, **σε** place.
+
+LESSON 11 | Nouns and Gender | Masculine, feminine and neuter; article as a gender cue, frequent endings and exceptions.
+@intro
+Every Greek noun is masculine (**ο**), feminine (**η**) or neuter (**το**). Learn the noun with its article; the ending helps a lot.
+@rules
+## Masculine: -ος, -ας, -ης
+- **ο φίλος, ο άντρας, ο μαθητής**. They end in **-ς** in the dictionary form.
+## Feminine: -α, -η
+- **η γυναίκα, η πόλη**. A few in **-ος**: **η οδός** (street), **η έξοδος**.
+## Neuter: -ο, -ι, -μα
+- **το βιβλίο, το παιδί, το όνομα**. Some in **-ος**: **το λάθος** (mistake), and foreign words: **το ταξί, το μπαρ**.
+## People
+- Usually by sex, but **το παιδί, το αγόρι, το κορίτσι** (child, boy, girl) are neuter. Some jobs have one form for both: **ο / η γιατρός**.
+## Names have articles
+- **ο Νίκος, η Μαρία, η Ελλάδα, το Παρίσι**.
+@tables
+T Endings and gender
+Gender | Endings | Examples
+masculine ο | -ος, -ας, -ης | ο δρόμος, ο πατέρας, ο χάρτης
+feminine η | -α, -η | η μέρα, η ζωή
+neuter το | -ο, -ι, -μα | το νερό, το σπίτι, το μάθημα
+@examples
+ο φίλος = the friend (male)
+η φίλη = the friend (female)
+το παιδί = the child
+ο πατέρας = the father
+η μητέρα = the mother
+το όνομα = the name
+ο ήλιος = the sun
+η θάλασσα = the sea
+το κορίτσι = the girl
+η γιατρός = the doctor (a woman)
+το λάθος = the mistake
+Ο Γιώργος μένει στο Παρίσι. = Yorgos lives in Paris.
+@transform
+> Pairs of people
+ο μαθητής = the pupil (a boy)
+η μαθήτρια = the pupil (a girl)
+> The article tells
+ο δρόμος = the road
+η οδός = the street
+το δάσος = the forest
+@dialogue
+A: Ποιος είναι ο Νίκος; = Who is Nikos?
+B: Ο αδελφός μου. = My brother.
+A: Και το κορίτσι; = And the girl?
+B: Είναι η κόρη του. = She's his daughter.
+@mistakes
+η κορίτσι | το κορίτσι | A girl, but neuter.
+η πρόβλημα | το πρόβλημα | **-μα** is neuter.
+Μαρία είναι εδώ. | Η Μαρία είναι εδώ. | Names take the article.
+@exercises
+F ___ δρόμος | ο | Masculine **-ος**.
+F ___ ζωή (life) | η | Feminine **-η**.
+F ___ σπίτι | το | Neuter **-ι**.
+F ___ μάθημα | το | **-μα**.
+F ___ πατέρας | ο | Masculine **-ας**.
+M Which is not masculine? | ο ήλιος / το λάθος / ο άντρας | 2 | Neuter in **-ος**.
+M "Το αγόρι" is: | neuter / masculine | 1 | By grammar, not by sex.
+T the sea and the sun | η θάλασσα και ο ήλιος | Two articles.
+T Maria is a doctor. | Η Μαρία είναι γιατρός. | Article with the name.
+B εδώ / Μαρία / είναι / η | Η Μαρία είναι εδώ. | "Maria is here."
+@summary
+- **ο**: -ος, -ας, -ης. **η**: -α, -η. **το**: -ο, -ι, -μα.
+- Children are neuter: **το παιδί, το αγόρι, το κορίτσι**.
+- Names and countries take the article.
+
+LESSON 12 | Nominative Singular and Plural | Basic noun declension groups, regular plurals and stem/stress changes.
+@intro
+The nominative is the dictionary form and the case of the subject. In the plural each group has its own ending; there are only a few to learn.
+@rules
+## Masculine
+- **-ος, -οι**: **ο φίλος, οι φίλοι**. **-ας, -ες**: **ο άντρας, οι άντρες**. **-ης, -ες**: **ο μαθητής, οι μαθητές**.
+## Feminine
+- **-α, -ες; -η, -ες**: **η μέρα, οι μέρες; η φίλη, οι φίλες**. Some in **-η** take **-εις**: **η πόλη, οι πόλεις; η λέξη, οι λέξεις**.
+## Neuter
+- **-ο, -α**: **το βιβλίο, τα βιβλία**. **-ι, -ια**: **το σπίτι, τα σπίτια**. **-μα, -ματα**: **το μάθημα, τα μαθήματα**. **-ος, -η**: **το λάθος, τα λάθη**.
+## An extra syllable
+- **ο παππούς, οι παππούδες; ο μπαμπάς, οι μπαμπάδες; ο καφές, οι καφέδες**.
+## No change
+- Foreign words: **το ταξί, τα ταξί**.
+## Articles
+- **οι** for masculine and feminine, **τα** for neuter.
+@tables
+T Singular and plural
+Ending | Singular | Plural
+-ος | ο δρόμος | οι δρόμοι
+-ας, -ης | ο πατέρας | οι πατέρες
+-α, -η | η γυναίκα | οι γυναίκες
+-η, -εις | η πόλη | οι πόλεις
+-ο | το δέντρο | τα δέντρα
+-ι | το παιδί | τα παιδιά
+-μα | το γράμμα | τα γράμματα
+@examples
+οι φίλοι = the friends
+οι μέρες = the days
+τα βιβλία = the books
+τα παιδιά = the children
+οι άντρες και οι γυναίκες = the men and the women
+τα ονόματα = the names
+οι πόλεις = the cities
+οι καφέδες = the coffees
+τα λάθη = the mistakes
+Οι μαθητές είναι εδώ. = The pupils are here.
+Τα σπίτια είναι άσπρα. = The houses are white.
+Οι λέξεις είναι δύσκολες. = The words are difficult.
+@transform
+> One, many
+Ο φίλος είναι εδώ. = The friend is here.
+Οι φίλοι είναι εδώ. = The friends are here.
+> The accent moves
+το πρόβλημα = the problem
+τα προβλήματα = the problems
+> Neuter
+Το παιδί παίζει. = The child is playing.
+Τα παιδιά παίζουν. = The children are playing.
+@dialogue
+A: Πού είναι τα παιδιά; = Where are the children?
+B: Οι κόρες είναι στο σπίτι. = The daughters are at home.
+A: Και οι γιοι; = And the sons?
+B: Παίζουν στον κήπο. = They're playing in the garden.
+@mistakes
+τα σπίτα | τα σπίτια | **-ι** becomes **-ια**.
+οι πόλες | οι πόλεις | One of the **-εις** group.
+τα πρόβλημα | τα προβλήματα | **-ματα**, and the accent moves.
+@exercises
+F ο φίλος, οι φίλ___ | οι | Masculine **-ος**.
+F η γυναίκα, οι γυναίκ___ | ες | Feminine.
+F το βιβλίο, τα βιβλί___ | α | Neuter **-ο**.
+F το γράμμα, τα γράμμ___ | ατα | Neuter **-μα**.
+F η λέξη, οι λέξ___ | εις | Special group.
+M The plural of "το ταξί" is: | τα ταξιά / τα ταξί / οι ταξί | 2 | Foreign word.
+T the children and the books | τα παιδιά και τα βιβλία | Both neuter.
+T The friends are here. | Οι φίλοι είναι εδώ. | **οι**.
+B άσπρα / σπίτια / είναι / τα | Τα σπίτια είναι άσπρα. | "The houses are white."
+@summary
+- **-ος: -οι; -ας, -ης, -α, -η: -ες; -η: -εις** in some.
+- **-ο: -α; -ι: -ια; -μα: -ματα; -ος (n.): -η**.
+- Articles: **οι, οι, τα**.
+
+LESSON 13 | Definite and Indefinite Articles | Ο/η/το, ένας/μία/ένα, plural articles and contextual indefinite omission.
+@intro
+Greek uses "the" more than English and "a" less. The article also shows gender and case, so it is worth learning as a set.
+@rules
+## The
+- **ο, η, το; οι, οι, τα**.
+## A, an
+- **ένας, μία (μια), ένα**: **ένας φίλος, μία φίλη, ένα παιδί**. It is also the number one. No plural.
+## Use "the" with
+- Names and countries: **ο Κώστας, η Γαλλία**. General statements: **Μου αρέσει η μουσική** (I like music). Days: **την Κυριακή**. Languages often without: **Μιλάω ελληνικά.**
+## Leave "a" out
+- After **είμαι** with jobs: **Είμαι δασκάλα.** With objects of a general kind: **Έχεις αυτοκίνητο;** (Do you have a car?) **Θέλω καφέ.**
+## Use "a" for
+- One certain or new thing: **Ένας φίλος μου μένει εδώ** (A friend of mine lives here).
+@tables
+T Articles in the nominative
+Gender | the (sing.) | a | the (plural)
+masculine | ο δρόμος | ένας δρόμος | οι δρόμοι
+feminine | η μέρα | μία μέρα | οι μέρες
+neuter | το σπίτι | ένα σπίτι | τα σπίτια
+@examples
+Ο Κώστας είναι δάσκαλος. = Kostas is a teacher.
+Η Γαλλία είναι μεγάλη. = France is big.
+Ένας φίλος μου μένει εδώ. = A friend of mine lives here.
+Μία γυναίκα περιμένει. = A woman is waiting.
+Ένα παιδί παίζει. = A child is playing.
+Έχεις αυτοκίνητο; = Do you have a car?
+Θέλω έναν καφέ. = I want a coffee.
+Μου αρέσει η μουσική. = I like music.
+Η ζωή είναι ωραία. = Life is beautiful.
+Τα παιδιά αγαπούν το παγωτό. = Children love ice cream.
+Θέλω ένα εισιτήριο. = I want one ticket.
+Μιλάω ελληνικά. = I speak Greek.
+@transform
+> New, then known
+Ένας άντρας περιμένει. = A man is waiting.
+Ο άντρας περιμένει. = The man is waiting.
+> In general
+Θέλω νερό. = I want water.
+Το νερό είναι κρύο. = The water is cold.
+> One and many
+ένα σπίτι = a house
+σπίτια = houses
+τα σπίτια = the houses
+@dialogue
+A: Έχεις αδέλφια; = Do you have any brothers or sisters?
+B: Έχω έναν αδελφό και μία αδελφή. = I have a brother and a sister.
+A: Τι κάνει ο αδελφός σου; = What does your brother do?
+B: Είναι μάγειρας. = He's a cook.
+@mistakes
+Είμαι μία δασκάλα. | Είμαι δασκάλα. | No "a" with a job.
+Μου αρέσει μουσική. | Μου αρέσει η μουσική. | In general: with "the".
+ένας παιδί | ένα παιδί | Neuter.
+@exercises
+F ___ Αθήνα είναι μεγάλη. (the) | Η | Feminine.
+F ___ φίλος μου μένει στην Κρήτη. (a) | Ένας | Masculine.
+F ___ κορίτσι χορεύει. (a) | Ένα | Neuter.
+F ___ άντρες δουλεύουν. (the) | Οι | Plural.
+M "Do you have a car?" is usually: | Έχεις ένα αυτοκίνητο; / Έχεις αυτοκίνητο; / Έχεις το αυτοκίνητο; | 2 | General kind: no article.
+M "Life is beautiful": | Ζωή είναι ωραία / Η ζωή είναι ωραία | 2 | General statement: "the".
+T A woman is waiting. | Μία γυναίκα περιμένει. | Or **μια**.
+T Kostas is a teacher. (δάσκαλος) | Ο Κώστας είναι δάσκαλος. | Article with the name only.
+B ωραία / ζωή / είναι / η | Η ζωή είναι ωραία. | "Life is beautiful."
+@summary
+- **ο, η, το, οι, οι, τα; ένας, μία, ένα**.
+- "The" with names, countries, general ideas.
+- No "a" with jobs and with things in general.
+
+LESSON 14 | Adjectives | Gender, number, case agreement and position; definite noun phrase patterns.
+@intro
+Adjectives agree with their noun in gender, number and case: **ο καλός φίλος, η καλή φίλη, το καλό παιδί**.
+@rules
+## -ος, -η, -ο
+- **καλός, καλή, καλό; καλοί, καλές, καλά**.
+## -ος, -α, -ο
+- After a vowel (and some others): **ωραίος, ωραία, ωραίο; νέος, νέα, νέο; παλιός, παλιά, παλιό**.
+## Position
+- Before the noun: **ένα ωραίο σπίτι**. After **είμαι**: **Το σπίτι είναι ωραίο.**
+## After the noun, with a second article
+- **το σπίτι το μεγάλο** (the big one): emphatic, contrasting.
+## Colours without change
+- **μπλε, ροζ, γκρι, καφέ**: **μία μπλε μπλούζα**.
+## Much, many
+- **πολύς, πολλή, πολύ; πολλοί, πολλές, πολλά**. As "very" always **πολύ**: **πολύ καλή**.
+@tables
+T Adjective endings, nominative
+Gender | Singular | Plural
+masculine | μεγάλος | μεγάλοι
+feminine | μεγάλη | μεγάλες
+neuter | μεγάλο | μεγάλα
+feminine after a vowel | ωραία | ωραίες
+@examples
+ένας καλός φίλος = a good friend
+μία μικρή πόλη = a small town
+ένα ωραίο βιβλίο = a nice book
+οι καλοί φίλοι = the good friends
+Η θάλασσα είναι ζεστή. = The sea is warm.
+Το ξενοδοχείο είναι ακριβό. = The hotel is expensive.
+Τα εισιτήρια είναι φτηνά. = The tickets are cheap.
+μία μπλε πόρτα = a blue door
+Ο καφές είναι πολύ ζεστός. = The coffee is very hot.
+Οι δρόμοι είναι στενοί. = The streets are narrow.
+Τι ωραία μέρα! = What a lovely day!
+πολλά παιδιά = many children
+@transform
+> Three genders
+ο μικρός αδελφός = the little brother
+η μικρή αδελφή = the little sister
+το μικρό παιδί = the little child
+> Before, after
+το ακριβό εστιατόριο = the expensive restaurant
+Το εστιατόριο είναι ακριβό. = The restaurant is expensive.
+> Plural
+το παλιό σπίτι = the old house
+τα παλιά σπίτια = the old houses
+@dialogue
+A: Πώς είναι το δωμάτιο; = What's the room like?
+B: Μικρό, αλλά καθαρό. = Small but clean.
+A: Και η θέα; = And the view?
+B: Υπέροχη! = Wonderful!
+@mistakes
+η καλός φίλη | η καλή φίλη | Agreement.
+μία ωραίη μέρα | μία ωραία μέρα | After a vowel: **-α**.
+πολλή καλός | πολύ καλός | "Very" never changes.
+@exercises
+F ο καλ___ δάσκαλος | ός | Masculine.
+F μία μεγάλ___ πόλη | η | Feminine.
+F τα μικρ___ παιδιά | ά | Neuter plural.
+F μία ωραί___ μέρα | α | After a vowel.
+F Οι δρόμοι είναι στεν___. | οί | Masculine plural.
+M "Very good" about Maria: | πολλή καλή / πολύ καλή / πολύς καλή | 2 | **πολύ** as "very".
+T The sea is warm. | Η θάλασσα είναι ζεστή. | Feminine.
+T a small house | ένα μικρό σπίτι | Neuter.
+B ακριβό / είναι / ξενοδοχείο / το | Το ξενοδοχείο είναι ακριβό. | "The hotel is expensive."
+@summary
+- **-ος, -η (-α), -ο; -οι, -ες, -α**.
+- Before the noun or after **είμαι**.
+- **μπλε, ροζ, γκρι** never change; **πολύ** "very".
+
+LESSON 15 | Numbers and Ordinals | Cardinals, ordinals, gendered numerals, prices, dates and time.
+@intro
+Numbers for shopping, dates and the clock. **One, three and four** change with the gender: **τρεις μέρες** but **τρία παιδιά**.
+@rules
+## 0 to 12
+- **μηδέν, ένα, δύο, τρία, τέσσερα, πέντε, έξι, επτά (εφτά), οκτώ (οχτώ), εννέα (εννιά), δέκα, έντεκα, δώδεκα**.
+## 13 and more
+- **δεκατρία, δεκατέσσερα...**; **είκοσι, τριάντα, σαράντα, πενήντα, εξήντα, εβδομήντα, ογδόντα, ενενήντα, εκατό, χίλια**. **είκοσι πέντε** 25.
+## With gender
+- **ένας, μία, ένα; τρεις, τρεις, τρία; τέσσερις, τέσσερις, τέσσερα**. Hundreds too: **διακόσιοι, διακόσιες, διακόσια**.
+## Prices
+- **Πόσο κάνει; Κάνει δύο ευρώ και πενήντα λεπτά.**
+## Clock
+- **Τι ώρα είναι; Είναι τρεις** (hours are feminine). **και μισή** half past, **και τέταρτο** quarter past, **παρά δέκα** ten to. **Στις τρεις** at three, **στη μία** at one.
+## Ordinals and dates
+- **πρώτος, δεύτερος, τρίτος, τέταρτος, πέμπτος**: like adjectives. Date: **στις δύο Μαΐου**; the first: **την πρώτη Μαΐου**.
+@tables
+T Tens
+Number | Greek | Number | Greek
+10 | δέκα | 60 | εξήντα
+20 | είκοσι | 70 | εβδομήντα
+30 | τριάντα | 80 | ογδόντα
+40 | σαράντα | 90 | ενενήντα
+50 | πενήντα | 100 | εκατό
+@examples
+Έχω τρία παιδιά. = I have three children.
+Τρεις καφέδες, παρακαλώ. = Three coffees, please.
+Πόσο κάνει; = How much is it?
+Κάνει πέντε ευρώ. = It costs five euros.
+Τι ώρα είναι; = What time is it?
+Είναι τρεις και μισή. = It's half past three.
+Είναι μία και τέταρτο. = It's quarter past one.
+Είναι έξι παρά δέκα. = It's ten to six.
+Το τρένο φεύγει στις οκτώ. = The train leaves at eight.
+ο πρώτος όροφος = the first floor
+η τρίτη πόρτα δεξιά = the third door on the right
+Σήμερα είναι δύο Μαΐου. = Today is the second of May.
+Είμαι είκοσι πέντε χρονών. = I'm twenty-five years old.
+@transform
+> Four with gender
+τέσσερις φίλοι = four friends
+τέσσερα βιβλία = four books
+> The clock
+Είναι πέντε. = It's five o'clock.
+Είναι πέντε και μισή. = It's half past five.
+Είναι πέντε παρά τέταρτο. = It's quarter to five.
+> It is, at
+Είναι δύο. = It's two o'clock.
+Το μάθημα είναι στις δύο. = The lesson is at two.
+@dialogue
+A: Πόσο κάνουν οι ντομάτες; = How much are the tomatoes?
+B: Δύο ευρώ το κιλό. = Two euros a kilo.
+A: Τρία κιλά, παρακαλώ. = Three kilos, please.
+B: Έξι ευρώ. Ορίστε! = Six euros. Here you are!
+@mistakes
+τρία φίλοι | τρεις φίλοι | Masculine: **τρεις**.
+Είναι τρία. (three o'clock) | Είναι τρεις. | The hour is feminine.
+στις μία | στη μία | One is singular.
+@exercises
+F Έχω ___ παιδιά. (4) | τέσσερα | Neuter.
+F ___ μέρες (3) | τρεις | Feminine.
+F Είναι δύο και ___. (half past) | μισή | "Half".
+F Το λεωφορείο φεύγει ___ πέντε. (at) | στις | Feminine plural.
+F ο ___ όροφος (second) | δεύτερος | Agrees.
+M "Οκτώ παρά τέταρτο" is: | 8:15 / 7:45 / 8:45 | 2 | **παρά** "less".
+T How much is it? | Πόσο κάνει; | Singular thing.
+T It's half past one. | Είναι μία και μισή. | **μία**.
+B οκτώ / φεύγει / τρένο / στις / το | Το τρένο φεύγει στις οκτώ. | "The train leaves at eight."
+@summary
+- **ένας / μία / ένα, τρεις / τρία, τέσσερις / τέσσερα**.
+- Clock: **Είναι..., και μισή, και τέταρτο, παρά**; **στις**, but **στη μία**.
+- **πρώτος, δεύτερος, τρίτος**. **Πόσο κάνει;**
+- **Part 1 is done: you can read, greet, count and describe.**

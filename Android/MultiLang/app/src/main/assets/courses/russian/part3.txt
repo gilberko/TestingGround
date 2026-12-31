@@ -1,0 +1,1119 @@
+PART 3 | Present Tense and Core Cases | Lower intermediate
+
+LESSON 19 | Verb Infinitives and Conjugation | Infinitive endings, first/second conjugations and present personal endings.
+@intro
+Russian has one present tense: **я чита́ю** is "I read" and "I'm reading". Verbs follow two patterns, with **е** or with **и** in the endings.
+@rules
+## Infinitive
+- Ends in **-ть** (**чита́ть**), sometimes **-ти** (**идти́**) or **-чь** (**мочь**).
+## First conjugation: е
+- **чита́ть**: **чита́ю, чита́ешь, чита́ет, чита́ем, чита́ете, чита́ют**. Most verbs in **-ать, -ять, -еть**.
+- With stress on the ending: **ё**: **жить: живу́, живёшь, живёт, живём, живёте, живу́т**.
+## Second conjugation: и
+- **говори́ть**: **говорю́, говори́шь, говори́т, говори́м, говори́те, говоря́т**. Most verbs in **-ить**, and some others: **смотре́ть, слы́шать, лежа́ть**.
+## What to learn
+- **я, ты, они**: these three forms give you all six.
+## Verbs in -овать
+- **-ова-** becomes **-у-**: **рисова́ть** (draw)**: рису́ю, рису́ешь**.
+@tables
+T Two conjugations
+Person | читать | жить | говорить
+я | читаю | живу | говорю
+ты | читаешь | живёшь | говоришь
+он, она | читает | живёт | говорит
+мы | читаем | живём | говорим
+вы | читаете | живёте | говорите
+они | читают | живут | говорят
+@examples
+Я читаю газету. = I'm reading the newspaper.
+Ты много работаешь. = You work a lot.
+Она живёт в Омске. = She lives in Omsk.
+Мы говорим по-русски. = We speak Russian.
+Вы понимаете? = Do you understand?
+Они смотрят фильм. = They're watching a film.
+Дети играют в парке. = The children are playing in the park.
+Я не знаю. = I don't know.
+Он рисует кошку. = He's drawing a cat.
+Что ты делаешь? = What are you doing?
+Мы слушаем музыку. = We're listening to music.
+Я учу русский язык. = I'm learning Russian.
+@transform
+> Changing the person
+Я знаю. = I know.
+Ты знаешь. = You know.
+Они знают. = They know.
+> The other pattern
+Я говорю. = I speak.
+Ты говоришь. = You speak.
+Они говорят. = They speak.
+> Statement, negative, question
+Вы работаете. = You work.
+Вы не работаете. = You don't work.
+Вы работаете? = Do you work?
+@dialogue
+A: Что ты делаешь? = What are you doing?
+B: Читаю книгу. А ты? = I'm reading a book. And you?
+A: Я смотрю футбол. = I'm watching football.
+B: Кто играет? = Who's playing?
+@mistakes
+Я читать. | Я читаю. | The verb needs an ending.
+Они говорют. | Они говорят. | Second conjugation: **-ят**.
+Я рисоваю. | Я рисую. | **-ова-** becomes **-у-**.
+@exercises
+F Я ___ (жить) в Москве. | живу | Stem **жив-**.
+F Ты ___ (понимать)? | понимаешь | **-ешь**.
+F Мы ___ (говорить) по-русски. | говорим | **-им**.
+F Они ___ (работать) дома. | работают | **-ют**.
+F Она ___ (смотреть) фильм. | смотрит | **-ит**.
+M "Я читаю" means: | only "I read" / I read, I'm reading / I have read | 2 | One present tense.
+T I don't understand. | Я не понимаю. | **не** first.
+T What are you doing? (informal) | Что ты делаешь? | "shto".
+B музыку / слушаем / мы | Мы слушаем музыку. | "We're listening to music."
+@summary
+- 1st: **-ю/-у, -ешь, -ет, -ем, -ете, -ют/-ут**.
+- 2nd: **-ю/-у, -ишь, -ит, -им, -ите, -ят/-ат**.
+- Learn **я, ты, они**. **-овать: -ую**.
+
+LESSON 20 | Present Tense – Stem Changes | Common consonant changes, stress and irregular verbs.
+@intro
+In many verbs the last consonant of the stem changes, or the stress jumps. The changes follow patterns, and a handful of verbs are irregular.
+@rules
+## Second conjugation: only я changes
+- **д – ж**: **ви́деть: ви́жу, ви́дишь**. **т – ч**: **лете́ть: лечу́, лети́шь**. **с – ш**: **проси́ть: прошу́, про́сишь**. **з – ж**: **вози́ть: вожу́, во́зишь**.
+- After **б, п, в, ф, м** an extra **л**: **люби́ть: люблю́, лю́бишь; гото́вить: гото́влю**.
+## First conjugation: all forms change
+- **писа́ть: пишу́, пи́шешь, пи́шут; иска́ть: ищу́, и́щешь; пла́кать: пла́чу**.
+## The stress moves back
+- From **ты** on: **смотрю́, смо́тришь; пишу́, пи́шешь**.
+## Irregular
+- **хоте́ть: хочу́, хо́чешь, хо́чет, хоти́м, хоти́те, хотя́т**.
+- **мочь: могу́, мо́жешь, мо́гут**. **есть** (eat): **ем, ешь, ест, еди́м, еди́те, едя́т**. **пить: пью, пьёшь**. **брать: беру́, берёшь**.
+- **дава́ть: даю́, даёшь**. **встава́ть: встаю́**.
+@tables
+T Stem changes
+Person | видеть | писать | хотеть
+я | вижу | пишу | хочу
+ты | видишь | пишешь | хочешь
+он, она | видит | пишет | хочет
+мы | видим | пишем | хотим
+вы | видите | пишете | хотите
+они | видят | пишут | хотят
+@examples
+Я вижу море. = I see the sea.
+Ты видишь? = Do you see?
+Я люблю тебя. = I love you.
+Он любит чай. = He likes tea.
+Я пишу письмо. = I'm writing a letter.
+Мама готовит ужин. = Mum is making dinner.
+Я готовлю ужин. = I'm making dinner.
+Что вы хотите? = What do you want?
+Я ищу ключи. = I'm looking for the keys.
+Мы едим суп. = We're eating soup.
+Дети пьют молоко. = The children are drinking milk.
+Я встаю в семь. = I get up at seven.
+Она даёт уроки. = She gives lessons.
+@transform
+> I and you
+Я прошу помощи. = I ask for help.
+Ты просишь помощи. = You ask for help.
+> I and they
+Я люблю кофе. = I love coffee.
+Они любят кофе. = They love coffee.
+> Want, singular and plural
+Я хочу пить. = I'm thirsty.
+Мы хотим пить. = We're thirsty.
+@dialogue
+A: Что ты ищешь? = What are you looking for?
+B: Ищу очки. Ты их видишь? = I'm looking for my glasses. Do you see them?
+A: Вижу. Они у тебя на голове! = I do. They're on your head!
+B: Ой, спасибо! = Oh, thanks!
+@mistakes
+Я видю | Я вижу | **д** becomes **ж**.
+Я любю | Я люблю | Extra **л**.
+Мы хочем | Мы хотим | **хотеть** switches in the plural.
+@exercises
+F Я ___ (любить) музыку. | люблю | Extra **л**.
+F Они ___ (писать) письма. | пишут | **с** becomes **ш** everywhere.
+F Мы ___ (хотеть) есть. | хотим | Plural pattern.
+F Я ___ (видеть) дом. | вижу | **д – ж**.
+F Он ___ (есть) суп. | ест | Irregular.
+M "Я ем" means: | I am / I eat / I have | 2 | From **есть**, to eat.
+T I'm writing a letter. | Я пишу письмо. | **пишу**.
+T What do you want? (informal) | Что ты хочешь? | **хочешь**.
+B ключи / ищу / я | Я ищу ключи. | "I'm looking for the keys."
+@summary
+- **видеть: вижу, видишь; любить: люблю, любишь; писать: пишу, пишешь**.
+- Irregular: **хотеть, мочь, есть, пить, брать, давать**.
+- The stress often moves back from **ты** on.
+
+LESSON 21 | Modal and Impersonal Structures | Мочь, хотеть, должен, нужно, можно and нельзя + infinitive.
+@intro
+Can, want, must, may: some are verbs, some are little words with the person in the dative. All are followed by the infinitive.
+@rules
+## Verbs
+- **мочь** can (able, possible): **Я могу́ помочь.** **уме́ть** know how to: **Я уме́ю плавать.** **хоте́ть** want: **Хочу спать.**
+## Must
+- **до́лжен, должна́, должно́, должны́**: agrees like an adjective: **Она должна работать.** Past: **он был должен**.
+## Impersonal words
+- **ну́жно, на́до**: it is necessary. **мо́жно**: one may, can. **нельзя́**: one must not, cannot.
+- The person in the dative: **Мне нужно идти.** (lesson 24)
+D slots Мне:dative | ну́жно:necessary | рабо́тать:infinitive
+## Asking permission
+- **Мо́жно войти́?** (May I come in?) **Можно!** is a full answer.
+## Past, future
+- **Мне нужно было, мне нужно бу́дет**.
+## Need a thing
+- **Мне ну́жен врач, нужна́ помощь, нужно время, нужны́ деньги**.
+@tables
+T Can, must, may
+Russian | English
+могу | I can
+умею | I know how to
+хочу | I want to
+должен, должна | I must, I'm supposed to
+мне нужно, надо | I need to
+можно | it's allowed, possible
+нельзя | it's forbidden, impossible
+@examples
+Я могу помочь. = I can help.
+Ты умеешь плавать? = Can you swim?
+Она хочет спать. = She wants to sleep.
+Он должен работать. = He has to work.
+Она должна позвонить. = She has to phone.
+Мне нужно идти. = I need to go.
+Нам надо поговорить. = We need to talk.
+Можно войти? = May I come in?
+Здесь нельзя курить. = You can't smoke here.
+Можно мне воды? = May I have some water?
+Мне нужен врач. = I need a doctor.
+Нам нужно было ждать. = We had to wait.
+@transform
+> Adding "can" and "want"
+Я говорю по-русски. = I speak Russian.
+Я хочу говорить по-русски. = I want to speak Russian.
+Я могу говорить по-русски. = I can speak Russian.
+> Allowed, not allowed
+Здесь можно курить. = You may smoke here.
+Здесь нельзя курить. = You may not smoke here.
+> Through the tenses
+Мне нужно работать. = I need to work.
+Мне нужно было работать. = I needed to work.
+Мне нужно будет работать. = I'll need to work.
+@dialogue
+A: Можно открыть окно? = May I open the window?
+B: Можно. Но мне холодно. = You may. But I'm cold.
+A: Тогда не надо. = Then never mind.
+B: Нет-нет, можно! = No, no, go ahead!
+@mistakes
+Я могу плавать. (skill) | Я умею плавать. | A learned skill: **уметь**.
+Я нужно идти. | Мне нужно идти. | The person is dative.
+Она должен работать. | Она должна работать. | Agreement.
+@exercises
+F Я ___ (мочь) прийти. | могу | "I can come."
+F ___ нужно работать. (me) | Мне | Dative.
+F Мы ___ идти. (must) | должны | Plural.
+F Здесь ___ фотографировать. (forbidden) | нельзя | Impersonal.
+F Он ___ играть на гитаре. (knows how) | умеет | Skill.
+M "Можно?" at the door means: | Is it possible to open? / May I? / Must I? | 2 | Asking permission.
+T She wants to sleep. | Она хочет спать. | Infinitive.
+T I need a doctor. | Мне нужен врач. | **нужен** agrees with **врач**.
+B поговорить / надо / нам | Нам надо поговорить. | "We need to talk."
+@summary
+- **мочь** able, **уметь** skill, **хотеть** want.
+- **должен, должна, должны** must.
+- **мне нужно / надо; можно; нельзя** + infinitive.
+- **мне нужен / нужна / нужно / нужны** + thing.
+
+LESSON 22 | Accusative Case | Direct objects, gender/number forms and animate versus inanimate nouns.
+@intro
+The **accusative** marks the direct object: **Я читаю кни́гу**. Only feminine nouns and living beings change visibly, so you can start using it at once.
+@rules
+## Feminine
+- **-а: -у; -я: -ю**: **кни́га, кни́гу; неде́ля, неде́лю**. **-ь** stays: **ночь**.
+## Neuter and lifeless masculine
+- No change: **окно, стол**.
+## Living masculine
+- **-а / -я**, like the genitive: **брат, бра́та; учи́тель, учи́теля; мальчик, ма́льчика**.
+## Plural
+- Lifeless: like the nominative: **книги, столы**. Living (all genders): like the genitive plural: **студе́нтов, сестёр**.
+## Men in -а
+- **папа, папу**.
+## Adjectives
+- Feminine **-ую, -юю**: **новую машину**. Living masculine **-ого**: **нового врача**.
+## Also after
+- Direction: **в Москву**; time: **в суббо́ту, всю ночь** (lessons 48, 51).
+@tables
+T Accusative singular
+Kind | Nominative | Accusative
+feminine | книга | книгу
+feminine soft | неделя | неделю
+masculine thing | стол | стол
+masculine person | брат | брата
+neuter | окно | окно
+@examples
+Я читаю книгу. = I'm reading a book.
+Мы смотрим фильм. = We're watching a film.
+Я вижу мальчика. = I see the boy.
+Она любит брата. = She loves her brother.
+Он покупает машину. = He's buying a car.
+Ты знаешь Анну? = Do you know Anna?
+Я жду учителя. = I'm waiting for the teacher.
+Мы любим музыку. = We love music.
+Я хочу новую куртку. = I want a new jacket.
+Она ест рыбу. = She's eating fish.
+Я люблю кошек. = I love cats.
+Вы знаете этого человека? = Do you know this man?
+@transform
+> Subject and object
+Анна видит Ивана. = Anna sees Ivan.
+Иван видит Анну. = Ivan sees Anna.
+> A thing, a person
+Я вижу дом. = I see a house.
+Я вижу врача. = I see a doctor.
+> With an adjective
+Я читаю книгу. = I'm reading a book.
+Я читаю новую книгу. = I'm reading a new book.
+@dialogue
+A: Кого ты ждёшь? = Who are you waiting for?
+B: Сестру. А ты? = My sister. And you?
+A: Я жду брата. = I'm waiting for my brother.
+B: Вот он! Я вижу твоего брата. = There he is! I see your brother.
+@mistakes
+Я читаю книга. | Я читаю книгу. | Object: **-у**.
+Я вижу брат. | Я вижу брата. | A living being changes.
+Я вижу стола. | Я вижу стол. | A thing does not.
+@exercises
+F Я люблю ___ (музыка). | музыку | **-у**.
+F Мы знаем ___ (Иван). | Ивана | Person.
+F Он читает ___ (газета). | газету | Feminine.
+F Я вижу ___ (окно). | окно | Neuter: no change.
+F Она ждёт ___ (учитель). | учителя | Person, soft.
+M In "Папу любит Анна", who loves? | Dad / Anna | 2 | **папу** is the object.
+T I see the boy. | Я вижу мальчика. | Living.
+T Do you know Anna? (informal) | Ты знаешь Анну? | **-у**.
+B новую / он / машину / покупает | Он покупает новую машину. | "He's buying a new car."
+@summary
+- Feminine **-у / -ю**; living masculine **-а / -я**; the rest unchanged.
+- Living plurals look like the genitive.
+- Adjectives: **-ую, -ого**.
+
+LESSON 23 | Genitive Case | Possession, absence, origin, quantity and negation patterns; basic endings.
+@intro
+The **genitive** is the most frequent case after the nominative. It answers "of what? of whom?", and it comes after **нет**, after quantities and after many prepositions.
+@rules
+## Singular
+- Masculine, neuter: **-а / -я**: **бра́та, окна́, мо́ря**. Feminine: **-ы / -и**: **воды́, кни́ги, неде́ли, но́чи**.
+## Possession
+- After the thing: **машина бра́та** (my brother's car), **центр го́рода**.
+## Absence
+- **нет, не́ было, не бу́дет**: **нет вре́мени**.
+## Quantity
+- **мно́го, ма́ло, немно́го, ско́лько, стака́н, буты́лка**: **стакан воды, много работы**.
+## Origin
+- **из, от, с**: **из Росси́и**. Also after **у, без, для, до, по́сле, о́коло**.
+## Negated objects
+- Often genitive, above all for abstract or indefinite things: **Я не вижу смы́сла**; accusative for definite ones: **Я не читал эту книгу**.
+## Plural, first look
+- Masculine **-ов / -ев**: **столо́в, музе́ев**; soft and hissing **-ей**: **словаре́й, враче́й**. Feminine, neuter: no ending: **книг, слов**; sometimes a vowel appears: **су́мок, о́кон**.
+@tables
+T Genitive
+Kind | Nominative | Singular | Plural
+masculine | студент | студента | студентов
+masculine soft | словарь | словаря | словарей
+feminine | книга | книги | книг
+neuter | слово | слова | слов
+@examples
+Это машина брата. = This is my brother's car.
+У меня нет времени. = I don't have time.
+Стакан воды, пожалуйста. = A glass of water, please.
+Она из России. = She's from Russia.
+В городе много музеев. = There are many museums in the city.
+Чай без сахара. = Tea without sugar.
+Это подарок для мамы. = This is a present for Mum.
+После работы я иду домой. = After work I go home.
+Дома нет молока. = There's no milk at home.
+Центр города очень красивый. = The city centre is very beautiful.
+Сколько стоит килограмм яблок? = How much is a kilo of apples?
+Я не вижу проблемы. = I don't see a problem.
+@transform
+> There is, there is not
+Здесь есть банк. = There's a bank here.
+Здесь нет банка. = There's no bank here.
+> The owner after the thing
+сестра = sister
+дом сестры = my sister's house
+> With, without
+кофе с молоком = coffee with milk
+кофе без молока = coffee without milk
+@dialogue
+A: Вы из Германии? = Are you from Germany?
+B: Нет, я из Австрии. = No, I'm from Austria.
+A: У вас нет акцента! = You don't have an accent!
+B: Спасибо! У меня много русских друзей. = Thank you! I have many Russian friends.
+@mistakes
+машина брат | машина брата | "Of": genitive.
+много вода | много воды | After **много**.
+нет время | нет времени | **время** has its own forms.
+@exercises
+F чашка ___ (чай) | чая | Masculine soft.
+F дом ___ (мама) | мамы | **-ы**.
+F У нас нет ___ (хлеб). | хлеба | After **нет**.
+F Он из ___ (Москва). | Москвы | Origin.
+F много ___ (книга) | книг | Plural without an ending.
+M "Anna's husband" is: | Анна муж / муж Анны / муж Анну | 2 | Genitive after the noun.
+T I don't have a dog. | У меня нет собаки. | After **к**: **-и**.
+T tea without sugar | чай без сахара | **без**.
+B работы / мало / меня / у | У меня мало работы. | "I don't have much work."
+@summary
+- Singular: **-а / -я** (m., n.), **-ы / -и** (f.).
+- Plural: **-ов, -ей**, or no ending.
+- "Of", **нет**, quantities, **из, от, с, у, без, для, до, после**.
+
+LESSON 24 | Dative Case | Recipient, experiencer, age and impersonal expressions; endings.
+@intro
+The **dative** is the case of the receiver: **Я даю́ бра́ту кни́гу**. It is also the case of the person who feels something: **Мне хо́лодно** (I'm cold).
+@rules
+## Endings
+- Masculine, neuter: **-у / -ю**: **бра́ту, учи́телю**. Feminine: **-е**: **сестре́, А́нне**; after **-ия** and **-ь**: **-и**: **Мари́и, ма́тери**. Plural: **-ам / -ям**.
+## Pronouns
+- **мне, тебе́, ему́, ей, нам, вам, им**.
+## Receiver
+- **дава́ть, говори́ть, писа́ть, звони́ть, помога́ть, покупа́ть, отвеча́ть**: **Я звоню маме.** Russian **помогать** (help) and **звонить** (phone) take the dative.
+## Feelings and states
+- **Мне хорошо, ску́чно, интере́сно, жа́рко.** Past: **Мне было скучно.**
+## Age
+- **Мне два́дцать лет** (I'm twenty).
+## Like
+- **нра́виться**: **Мне нра́вится этот город**: "The city is pleasing to me."
+## Prepositions
+- **к** to, towards: **к врачу́**; **по** along, by, on: **по у́лице, по телефо́ну**.
+@tables
+T Dative
+Kind | Nominative | Dative
+masculine | брат | брату
+masculine soft | учитель | учителю
+feminine | сестра | сестре
+feminine -ь | дочь | дочери
+plural | друзья | друзьям
+@examples
+Я даю брату книгу. = I'm giving my brother a book.
+Он пишет Анне письмо. = He's writing Anna a letter.
+Я звоню маме каждый день. = I phone Mum every day.
+Мне холодно. = I'm cold.
+Ей двадцать лет. = She's twenty.
+Сколько вам лет? = How old are you? (formal)
+Мне нравится этот город. = I like this city.
+Нам нравятся эти песни. = We like these songs.
+Я иду к врачу. = I'm going to the doctor.
+Дети помогают бабушке. = The children help Grandma.
+Мы гуляем по парку. = We're walking in the park.
+Ему было скучно. = He was bored.
+Я даю ему книгу. = I give him the book.
+@transform
+> Who gets it?
+Я покупаю подарок. = I'm buying a present.
+Я покупаю сестре подарок. = I'm buying my sister a present.
+> The person who feels
+Холодно. = It's cold.
+Мне холодно. = I'm cold.
+Мне не холодно. = I'm not cold.
+> Love and like
+Я люблю этот фильм. = I love this film.
+Мне нравится этот фильм. = I like this film.
+@dialogue
+A: Тебе нравится суп? = Do you like the soup?
+B: Очень! Мне нравится, как ты готовишь. = Very much! I like the way you cook.
+A: Дать тебе ещё? = Shall I give you some more?
+B: Да, пожалуйста! = Yes, please!
+@mistakes
+Я холодный. (I'm cold) | Мне холодно. | **холодный** would be a cold person.
+Я двадцать лет. | Мне двадцать лет. | Age takes the dative.
+Я помогаю маму. | Я помогаю маме. | **помогать** + dative.
+@exercises
+F Я звоню ___ (сестра). | сестре | Feminine.
+F Он помогает ___ (друг). | другу | Masculine.
+F ___ (я) нравится чай. | Мне | Experiencer.
+F ___ (она) тридцать лет. | Ей | Age.
+F Я иду к ___ (врач). | врачу | After **к**.
+M "We like these books": | Нам нравится эти книги / Нам нравятся эти книги / Мы нравятся эти книги | 2 | The verb agrees with **книги**.
+T I'm bored. | Мне скучно. | Dative.
+T How old are you? (informal) | Сколько тебе лет? | Dative.
+B письмо / Анне / пишет / он | Он пишет Анне письмо. | Receiver, then thing.
+@summary
+- **-у / -ю, -е / -и**, plural **-ам / -ям**.
+- Receiver, feelings, age, **нравиться**.
+- **помогать, звонить** + dative; **к, по**.
+
+LESSON 25 | Instrumental Case | Means, accompaniment, roles and predicates; endings.
+@intro
+The **instrumental** tells what you do something **with**: a tool, a companion, a role. **Я пишу́ ру́чкой** (I write with a pen).
+@rules
+## Endings
+- Masculine, neuter: **-ом / -ем**: **бра́том, учи́телем**. Feminine: **-ой / -ей**: **ма́мой, Та́ней**; **-ь**: **-ью**: **но́чью**. Plural: **-ами / -ями**.
+## Tool: no preposition
+- **писать ручкой, есть ло́жкой**.
+## Company: с
+- **с братом, чай с лимо́ном, кофе с молоко́м**.
+## Role
+- After **был, буду, стать, рабо́тать**: **Он работает врачо́м. Она хочет стать актри́сой.**
+## Verbs
+- **занима́ться** (do, practise), **интересова́ться** (be interested in): **занима́ться спо́ртом**.
+## Place
+- **над, под, пе́ред, за, ме́жду, ря́дом с** (lesson 50).
+## Time
+- **у́тром, днём, ве́чером, но́чью; ле́том, зимо́й**.
+@tables
+T Instrumental
+Kind | Nominative | Instrumental
+masculine | брат | братом
+after ж, ш, ч, ц, stressed | врач | врачом
+feminine | сестра | сестрой
+feminine -ь | соль | солью
+plural | друзья | друзьями
+@examples
+Я пишу ручкой. = I write with a pen.
+Она говорит с братом. = She's talking to her brother.
+Чай с лимоном, пожалуйста. = Tea with lemon, please.
+Он работает врачом. = He works as a doctor.
+Я хочу стать учителем. = I want to become a teacher.
+Мы едем поездом. = We're going by train.
+Летом тепло, зимой холодно. = In summer it's warm, in winter cold.
+Она занимается музыкой. = She does music.
+Я живу с родителями. = I live with my parents.
+Он был хорошим студентом. = He was a good student.
+Рядом с домом парк. = Next to the house there's a park.
+Мы с женой любим театр. = My wife and I love the theatre.
+@transform
+> Alone and together
+Я иду в кино. = I'm going to the cinema.
+Я иду в кино с сестрой. = I'm going to the cinema with my sister.
+> Now and then
+Он врач. = He's a doctor.
+Он был врачом. = He was a doctor.
+Он будет врачом. = He'll be a doctor.
+> Tool and company
+резать ножом = to cut with a knife
+сидеть с ножом = to sit holding a knife
+@dialogue
+A: Кем вы работаете? = What do you do for a living?
+B: Я работаю инженером. А вы? = I work as an engineer. And you?
+A: А я занимаюсь дизайном. = I do design.
+B: Как интересно! = How interesting!
+@mistakes
+Я пишу с ручкой. | Я пишу ручкой. | A tool has no **с**.
+Он работает врач. | Он работает врачом. | A role: instrumental.
+Я говорю с брат. | Я говорю с братом. | After **с**.
+@exercises
+F Я ем суп ___ (ложка). | ложкой | Tool.
+F Кофе с ___ (молоко). | молоком | Neuter.
+F Она работает ___ (учительница). | учительницей | After **ц**, unstressed: **-ей**.
+F Он говорит с ___ (мама). | мамой | Company.
+F ___ (вечер) я дома. | Вечером | Time.
+M "I was a student" (a man) is: | Я был студент / Я был студентом / Я студентом | 2 | Usual after **был**.
+T I live with my sister. | Я живу с сестрой. | **с**.
+T tea with lemon | чай с лимоном | **-ом**.
+B стать / врачом / хочет / она | Она хочет стать врачом. | "She wants to become a doctor."
+@summary
+- **-ом / -ем, -ой / -ей, -ью**, plural **-ами / -ями**.
+- Tool without **с**, company with **с**.
+- Roles after **быть, стать, работать**.
+- **утром, вечером, летом, зимой**.
+
+LESSON 26 | Prepositional Case | Location and topics after selected prepositions; common endings.
+@intro
+The **prepositional** never appears without a preposition. With **в** and **на** it says where, with **о** what about: **Я живу́ в Москве́. Мы говорим о рабо́те.**
+@rules
+## Ending: mostly -е
+- **в го́роде, в Москве́, на столе́, в окне́**.
+- **-и**: feminine **-ь** and nouns in **-ия, -ие, -ий**: **на пло́щади, в Росси́и, в зда́нии**.
+- Plural **-ах / -ях**: **в города́х**.
+## Stressed -у́
+- Some short masculine nouns after **в, на**: **в лесу́, в саду́, на мосту́, в аэропорту́, в году́**.
+## В or на?
+- **в** inside, **на** on a surface. **на** also with events and some places: **на рабо́те, на уро́ке, на вокза́ле, на по́чте, на се́вере**.
+## О
+- About: **о бра́те**; before a vowel sound **об**: **об А́нне**; **обо мне**.
+## Pronouns
+- **обо мне, о тебе́, о нём, о ней, о нас, о вас, о них**.
+## No change
+- **в метро, в кино**.
+@tables
+T Prepositional
+Kind | Nominative | Prepositional
+masculine | город | в городе
+feminine | школа | в школе
+neuter | море | на море
+-ия, -ие | Италия | в Италии
+-ь (f.) | дверь | на двери
+plural | книги | в книгах
+@examples
+Я живу в Москве. = I live in Moscow.
+Книга на столе. = The book is on the table.
+Мы были в России. = We were in Russia.
+Дети в школе. = The children are at school.
+Папа на работе. = Dad is at work.
+Мы говорим о фильме. = We're talking about the film.
+Я думаю о тебе. = I'm thinking about you.
+Она отдыхает на море. = She's on holiday at the seaside.
+Он ждёт на вокзале. = He's waiting at the station.
+Мы гуляем в лесу. = We're walking in the forest.
+В каком городе вы живёте? = Which city do you live in?
+Я читаю об Африке. = I'm reading about Africa.
+@transform
+> From the name to the place
+Это Лондон. = This is London.
+Я живу в Лондоне. = I live in London.
+> In and on
+в столе = in the desk
+на столе = on the desk
+> Object and topic
+Я знаю Анну. = I know Anna.
+Я думаю об Анне. = I'm thinking about Anna.
+@dialogue
+A: Где ты сейчас? = Where are you now?
+B: В автобусе. А ты? = On the bus. And you?
+A: Я уже на площади. = I'm already on the square.
+B: Жди меня у музея! = Wait for me by the museum!
+@mistakes
+в Москва | в Москве | Place needs the prepositional.
+в работе (at work) | на работе | Some places take **на**.
+в лесе | в лесу | Stressed **-у́**.
+@exercises
+F Я живу в ___ (Париж). | Париже | **-е**.
+F Она работает в ___ (школа). | школе | **-е**.
+F Мы были в ___ (Италия). | Италии | **-ия: -ии**.
+F Мы говорим о ___ (музыка). | музыке | Topic.
+F Они гуляют в ___ (сад). | саду | Stressed **-у́**.
+M "At work" is: | в работе / на работе / на работу | 2 | **на**, place.
+T The key is on the table. (ключ) | Ключ на столе. | **на столе**.
+T I'm thinking about you. (informal) | Я думаю о тебе. | **о тебе**.
+B вокзале / он / на / ждёт | Он ждёт на вокзале. | "He's waiting at the station."
+@summary
+- **-е**, **-и** after **-ия, -ие, -ь**; plural **-ах / -ях**.
+- **в** in, **на** on, at; **о, об, обо** about.
+- **в лесу, в саду, в аэропорту, в году**.
+
+LESSON 27 | Case Agreement in Adjectives | Declension by gender, case and number; build tables gradually.
+@intro
+Adjectives change together with their noun. Learn the table row by row; one trick helps: genitive, dative, instrumental and prepositional are the same for every feminine adjective.
+@rules
+## Masculine and neuter
+- Genitive **-ого**, dative **-ому**, instrumental **-ым**, prepositional **-ом**: **но́вого, но́вому, но́вым, о но́вом**.
+## Feminine
+- **-ой** in four cases, accusative **-ую**: **но́вой, но́вую**.
+## Plural
+- **-ых, -ым, -ыми, -ых**.
+## Soft adjectives
+- **-его, -ему, -им, -ем; -ей, -юю; -их, -им, -ими**: **си́него, си́ней, си́них**.
+## Accusative
+- Masculine: a thing like the nominative, a living being like the genitive: **новый дом, нового врача**.
+## Also like this
+- **э́тот: э́того, э́тому, э́тим, э́том; э́той, э́ту**. **мой: моего́, моему́, мои́м, моём; мое́й, мою́**.
+## Remember
+- **-ого, -его** sound "-ovo, -yevo".
+@tables
+T A new house, a new school
+Case | Masculine | Feminine | Plural
+nominative | новый дом | новая школа | новые дома
+genitive | нового дома | новой школы | новых домов
+dative | новому дому | новой школе | новым домам
+accusative | новый дом | новую школу | новые дома
+instrumental | новым домом | новой школой | новыми домами
+prepositional | новом доме | новой школе | новых домах
+@examples
+Я живу в большом доме. = I live in a big house.
+Она работает в новой школе. = She works in a new school.
+Это машина моего брата. = This is my brother's car.
+Я купил красную рубашку. = I bought a red shirt.
+Мы говорим о русской музыке. = We're talking about Russian music.
+Он помогает старому другу. = He's helping an old friend.
+Я знаю этого человека. = I know this man.
+Чай с горячим молоком. = Tea with hot milk.
+В маленьких городах тихо. = It's quiet in small towns.
+У меня нет чёрной ручки. = I don't have a black pen.
+Она пришла с новыми друзьями. = She came with new friends.
+Я жду последнего автобуса. = I'm waiting for the last bus.
+@transform
+> One phrase through the cases
+Это мой старый друг. = This is my old friend.
+Я вижу моего старого друга. = I see my old friend.
+Я звоню моему старому другу. = I'm phoning my old friend.
+Я говорю с моим старым другом. = I'm talking to my old friend.
+> The feminine
+Это красивая улица. = This is a beautiful street.
+Я люблю эту красивую улицу. = I love this beautiful street.
+Я живу на этой красивой улице. = I live on this beautiful street.
+@dialogue
+A: В каком доме вы живёте? = Which house do you live in?
+B: В том высоком, у нового магазина. = In that tall one, by the new shop.
+A: А, рядом с моей старой школой! = Ah, next to my old school!
+B: Точно! = Exactly!
+@mistakes
+в большой доме | в большом доме | **доме** is masculine.
+я вижу новая машина | я вижу новую машину | Both words change.
+с хороший другом | с хорошим другом | Instrumental.
+@exercises
+F в нов___ доме | ом | Masculine, prepositional.
+F в нов___ школе | ой | Feminine.
+F Я вижу краси́в___ девушку. | ую | Accusative.
+F У меня нет син___ ручки. | ей | Soft, genitive.
+F Я звоню хорош___ другу. | ему | After **ш**, unstressed: **е**.
+M Which is right? | моя брата / моего брата / моему брата | 2 | Genitive.
+T I live in a small town. | Я живу в маленьком городе. | Prepositional.
+T I know this man. | Я знаю этого человека. | Living, accusative.
+B музыке / о / русской / говорим / мы | Мы говорим о русской музыке. | "We're talking about Russian music."
+@summary
+- Masculine, neuter: **-ого, -ому, -ым, -ом**.
+- Feminine: **-ой** four times, **-ую**.
+- Plural: **-ых, -ым, -ыми, -ых**.
+- **этот, мой** follow the same idea.
+
+LESSON 28 | Personal Pronouns Across Cases | Меня, мне, мной, его, ему, им etc.; initial н after many prepositions.
+@intro
+Pronouns have their own forms in every case. You have met many already; here is the whole set, plus the little **н** that appears after prepositions.
+@rules
+## The forms
+- **меня́, мне, мной, обо мне; тебя́, тебе́, тобо́й; его́, ему́, им, о нём; её, ей, ей, о ней; нас, нам, на́ми; вас, вам, ва́ми; их, им, и́ми, о них**.
+- Genitive and accusative are the same.
+## The н
+- After a preposition **его, ему, им, её, ей, их** get **н**: **у него́, к ней, с ни́ми, для них**.
+- Not when **его, её, их** mean "his, her, their": **у его́ бра́та**.
+## Longer prepositions
+- **со мной, ко мне, обо мне, передо мной**.
+## Order
+- Short pronouns like to stand early: **Я тебе позвоню. Я его вижу.**
+## Who and what
+- **кто, кого́, кому́, кем, о ком; что, чего́, чему́, чем, о чём**.
+@tables
+T Pronouns in the cases
+Nominative | Genitive, accusative | Dative | Instrumental
+я | меня | мне | мной
+ты | тебя | тебе | тобой
+он, оно | его | ему | им
+она | её | ей | ей
+мы | нас | нам | нами
+вы | вас | вам | вами
+они | их | им | ими
+@examples
+Я вижу его. = I see him.
+Ты меня слышишь? = Can you hear me?
+Я даю ему книгу. = I give him the book.
+Я даю ему её. = I give it to him.
+Позвони мне! = Call me!
+Идём со мной! = Come with me!
+У неё есть брат. = She has a brother.
+Мы были у них. = We were at their place.
+Я думаю о нём. = I'm thinking about him.
+Это для вас. = This is for you. (formal)
+Он живёт с нами. = He lives with us.
+Я скучаю по тебе. = I miss you.
+Кому ты звонишь? = Who are you phoning?
+@transform
+> Noun to pronoun
+Я вижу мальчика. = I see the boy.
+Я вижу его. = I see him.
+> With and without a preposition
+Я помогаю ей. = I help her.
+Я иду к ней. = I'm going to her place.
+> Two pronouns
+Я даю Анне книгу. = I give Anna the book.
+Я даю ей книгу. = I give her the book.
+Я даю её ей. = I give it to her.
+@dialogue
+A: Ты знаешь Марину? = Do you know Marina?
+B: Да, я вчера говорил с ней. = Yes, I talked to her yesterday.
+A: Она говорила обо мне? = Did she talk about me?
+B: Нет, о себе. = No, about herself.
+@mistakes
+у его есть | у него есть | **н** after a preposition.
+Я звоню она. | Я звоню ей. | Dative.
+с мной | со мной | Easier to say.
+@exercises
+F Я люблю ___ (ты). | тебя | Accusative.
+F Он пишет ___ (я). | мне | Dative.
+F Мы идём к ___ (они). | ним | With **н**.
+F Поговори с ___ (она). | ней | With **н**.
+F Это подарок для ___ (мы). | нас | Genitive.
+M "I'm thinking about him": | Я думаю о его / Я думаю о нём / Я думаю о ним | 2 | Prepositional with **н**.
+T I see him. | Я вижу его. | **его** "yivo".
+T Come with me! (идём) | Идём со мной! | **со**.
+B ему / даю / книгу / я | Я даю ему книгу. | "I give him the book."
+@summary
+- **меня, мне, мной; его, ему, им; её, ей; их, им, ими**.
+- **н** after prepositions: **у него, к ней, с ними**.
+- **со мной, ко мне, обо мне**.
+
+LESSON 29 | Negation | Не versus ни, negative pronouns and negative concord.
+@intro
+Russian piles up negatives: **Никто́ ничего́ не зна́ет**, literally "Nobody nothing doesn't know". The **не** at the verb never goes missing.
+@rules
+## Не
+- Before the verb: **Я не знаю.** Before another word: only that word: **Не я!** (Not me!)
+## Negative words
+- **никто́** nobody, **ничто́ / ничего́** nothing, **никогда́** never, **нигде́** nowhere, **никуда́** (to) nowhere, **никако́й** no, not any. Always with **не** at the verb.
+## Ни
+- **ни... ни...** neither... nor: **У меня нет ни времени, ни денег.** Alone: "not a single": **Ни сло́ва!**
+## With cases
+- **никого́, никому́, ниче́м**. A preposition goes in between: **ни с кем, ни о чём**.
+## Not yet, no longer
+- **ещё не**, **уже́ не / бо́льше не**.
+## Nothing to do
+- **не́чего, не́когда, не́где** + infinitive: **Мне не́чего делать** (I have nothing to do). Stress on **не**.
+@tables
+T Negative words
+Russian | English | Example
+никто | nobody | Никто не знает.
+ничего | nothing | Я ничего не вижу.
+никогда | never | Он никогда не курит.
+нигде | nowhere | Её нигде нет.
+никакой | no, any | Никакой проблемы.
+@examples
+Я ничего не знаю. = I don't know anything.
+Никто не пришёл. = Nobody came.
+Он никогда не опаздывает. = He's never late.
+Я нигде не был. = I haven't been anywhere. (a man)
+Мы никого не видим. = We don't see anybody.
+Я ни с кем не говорил. = I didn't talk to anyone.
+Она не ест ни мяса, ни рыбы. = She eats neither meat nor fish.
+Я ещё не готов. = I'm not ready yet.
+Он больше не работает здесь. = He doesn't work here any more.
+Мне нечего делать. = I have nothing to do.
+Не за что! = Don't mention it!
+Это не моя сумка. = This isn't my bag.
+@transform
+> One negative after another
+Я знаю. = I know.
+Я не знаю. = I don't know.
+Я ничего не знаю. = I don't know anything.
+Никто ничего не знает. = Nobody knows anything.
+> Not yet, no longer
+Он ещё не работает. = He isn't working yet.
+Он больше не работает. = He no longer works.
+@dialogue
+A: Ты кого-нибудь видишь? = Do you see anybody?
+B: Нет, никого не вижу. = No, I don't see anybody.
+A: И ничего не слышишь? = And you don't hear anything?
+B: Ничего. Здесь никого нет! = Nothing. There's nobody here!
+@mistakes
+Никто знает. | Никто не знает. | **не** is obligatory.
+Я вижу ничего. | Я ничего не вижу. | Before the verb, with **не**.
+Я говорил с никем. | Я ни с кем не говорил. | The preposition splits the word.
+@exercises
+F Я ___ не понимаю. (nothing) | ничего | With **не**.
+F ___ не отвечает. (nobody) | Никто | Subject.
+F Он ___ не был в Париже. (never) | никогда | Time.
+F У меня нет ни брата, ___ сестры. | ни | "Neither... nor."
+F Я ещё ___ обедал. | не | "Not yet."
+M "I didn't talk to anyone": | Я с никем говорил / Я ни с кем не говорил / Я никто не говорил | 2 | Split, with **не**.
+T I never drink coffee. | Я никогда не пью кофе. | Double negative.
+T Nobody knows. | Никто не знает. | **не** stays.
+B не / ничего / она / ест | Она ничего не ест. | "She isn't eating anything."
+@summary
+- **никто, ничего, никогда, нигде** + **не** + verb.
+- **ни... ни**; **ни с кем, ни о чём**.
+- **ещё не** not yet, **больше не** no longer.
+- **нечего, некогда** + infinitive.
+
+LESSON 30 | Questions and Answers | Кто, что, где, куда, откуда, когда, почему, как, сколько, какой; intonation and ли.
+@intro
+Yes-or-no questions need only a rising voice on the important word. Other questions start with a question word.
+@rules
+## Voice
+- **Анна дома?** The voice jumps up on **дома**. On another word it changes the question: **Анна дома?** with a jump on **Анна**: is it Anna who is at home?
+## Question words
+- **кто** who, **что** what, **где** where, **куда́** where to, **отку́да** where from, **когда́** when, **почему́** why, **заче́м** what for, **как** how, **ско́лько** how much, **како́й** which, **чей** whose.
+- **кто** and **что** change: **Кого́ ты ждёшь? О чём вы говорите?**
+## Three times "where"
+- **Где ты? Куда ты идёшь? Отку́да ты?**
+## Ли
+- "Whether", or a formal question: **Зна́ете ли вы...?** The verb first, then **ли**.
+## Don't you...?
+- **Вы не знаете, где метро?** is the polite way to ask strangers.
+## Short answers
+- Repeat the verb: **Ты понимаешь? – Понимаю.** **Да / Нет.**
+@tables
+T Question words
+Russian | English | Example
+где | where | Где туалет?
+куда | where to | Куда вы идёте?
+откуда | where from | Откуда вы?
+почему | why | Почему ты грустный?
+зачем | what for | Зачем тебе это?
+сколько | how much | Сколько стоит?
+@examples
+Кто это? = Who's this?
+Что ты читаешь? = What are you reading?
+Где ты живёшь? = Where do you live?
+Куда ты идёшь? = Where are you going?
+Откуда вы? = Where are you from?
+Когда начинается фильм? = When does the film start?
+Почему ты не ешь? = Why aren't you eating?
+Как это сказать по-русски? = How do you say this in Russian?
+Какой твой любимый цвет? = What's your favourite colour?
+Кого ты ждёшь? = Who are you waiting for?
+О чём этот фильм? = What is this film about?
+Вы не знаете, где банк? = Do you happen to know where the bank is?
+@transform
+> Statement and question
+Он говорит по-русски. = He speaks Russian.
+Он говорит по-русски? = Does he speak Russian?
+> Three directions
+Где ты? = Where are you?
+Куда ты идёшь? = Where are you going?
+Откуда ты идёшь? = Where are you coming from?
+> Asking about one part
+Анна читает книгу дома. = Anna is reading a book at home.
+Кто читает книгу? = Who's reading a book?
+Что читает Анна? = What is Anna reading?
+Где читает Анна? = Where is Anna reading?
+@dialogue
+A: Извините, вы не знаете, где почта? = Excuse me, do you know where the post office is?
+B: Прямо и направо. = Straight on and to the right.
+A: А когда она закрывается? = And when does it close?
+B: В восемь, кажется. = At eight, I think.
+@mistakes
+Где ты идёшь? | Куда ты идёшь? | Movement: **куда**.
+Кто ты ждёшь? | Кого ты ждёшь? | Object: accusative.
+Что стоит кофе? | Сколько стоит кофе? | Price: **сколько**.
+@exercises
+F ___ вы идёте? (where to) | Куда | Movement.
+F ___ ты работаешь? (where) | Где | Place.
+F ___ стоит билет? | Сколько | Price.
+F ___ ты звонишь? (to whom) | Кому | Dative.
+F О ___ вы говорите? (what) | чём | Prepositional.
+M "What for?" (purpose) is: | почему / зачем / когда | 2 | **почему** asks for the cause.
+T Where are you from? (formal) | Откуда вы? | No verb.
+T Why aren't you sleeping? (informal) | Почему ты не спишь? | From **спать**.
+B фильм / когда / начинается | Когда начинается фильм? | "When does the film start?"
+@summary
+- Yes / no: the voice only.
+- **кто, что, где, куда, откуда, когда, почему, зачем, как, сколько, какой, чей**.
+- **Вы не знаете...?** polite. **ли** formal, or "whether".
+
+LESSON 31 | Adverbs | Time, manner, frequency and degree; placement and formation.
+@intro
+Adverbs never change. Many come from adjectives by swapping the ending for **-о**: **хоро́ший, хорошо́**.
+@rules
+## Formation
+- **бы́стрый: бы́стро; ти́хий: ти́хо; ме́дленный: ме́дленно**. From **-ский**: **по-ру́сски, по-англи́йски**.
+## Place in the sentence
+- Usually before the verb: **Он хорошо́ говорит по-русски.** **о́чень** before what it strengthens: **о́чень хорошо́, очень люблю**.
+## Time
+- **сейча́с** now, **сего́дня, вчера́, за́втра, пото́м** then, **ско́ро** soon, **уже́** already, **ещё** still, yet, **давно́** long ago, for a long time.
+## Frequency
+- **всегда́, обы́чно, ча́сто, иногда́, ре́дко, никогда́**.
+## Degree
+- **о́чень** very, **мно́го** a lot, **ма́ло** little, **немно́го** a bit, **почти́** almost, **сли́шком** too, **совсе́м** quite.
+- **очень** or **много**? **очень люблю** (how strongly), **много работаю** (how much).
+## Place
+- **здесь, тут** here, **там** there; direction **сюда́, туда́**; **домо́й** home(wards), **до́ма** at home.
+@tables
+T Place and direction
+Where? | Where to? | English
+здесь | сюда | here
+там | туда | there
+дома | домой | (at) home
+справа | направо | right
+слева | налево | left
+@examples
+Он хорошо говорит по-русски. = He speaks Russian well.
+Говорите медленно, пожалуйста. = Speak slowly, please.
+Я часто хожу в кино. = I often go to the cinema.
+Мы уже дома. = We're already at home.
+Она ещё спит. = She's still asleep.
+Я очень люблю море. = I love the sea very much.
+Он много работает. = He works a lot.
+Здесь слишком шумно. = It's too noisy here.
+Иди сюда! = Come here!
+Я иду домой. = I'm going home.
+Мы давно знаем друг друга. = We've known each other for a long time.
+Обычно я встаю рано. = I usually get up early.
+@transform
+> Adjective and adverb
+хорошая песня = a good song
+Она хорошо поёт. = She sings well.
+> Where and where to
+Я дома. = I'm at home.
+Я иду домой. = I'm going home.
+> How often?
+Я иногда опаздываю. = I'm sometimes late.
+Я никогда не опаздываю. = I'm never late.
+@dialogue
+A: Ты хорошо говоришь по-русски! = You speak Russian well!
+B: Спасибо, пока только немного. = Thanks, only a little so far.
+A: Давно учишь? = Have you been learning long?
+B: Уже год. Но я редко говорю. = For a year now. But I rarely speak.
+@mistakes
+Он говорит хороший. | Он говорит хорошо. | With a verb: adverb.
+Я много люблю тебя. | Я очень люблю тебя. | Strength: **очень**.
+Я иду дома. | Я иду домой. | Direction.
+@exercises
+F Она ___ поёт. (хороший) | хорошо | Adverb.
+F Я ___ люблю чай. (very much) | очень | Strength.
+F Идите ___! (here) | сюда | Direction.
+F Мы ___ дома. (already) | уже | Time.
+F Он ___ работает. (a lot) | много | Amount.
+M "Я ещё сплю" means: | I already sleep / I'm still asleep / I sleep again | 2 | **ещё** still.
+T Speak slowly, please. (formal) | Говорите медленно, пожалуйста. | Adverb.
+T I'm going home. | Я иду домой. | **домой**.
+B встаю / рано / обычно / я | Обычно я встаю рано. | "I usually get up early." **Я обычно встаю рано** is also right.
+@summary
+- Adjective + **-о**; **по-русски**.
+- **очень** how strongly, **много** how much.
+- **здесь / сюда, там / туда, дома / домой**.
+- **уже** already, **ещё** still.
+
+LESSON 32 | Comparisons | Comparative forms, чем, genitive comparison and superlatives.
+@intro
+To compare, Russian has a short form in **-ее** (**быстре́е**) and a long one with **бо́лее**. "Than" is **чем**, or just the genitive.
+@rules
+## Short form
+- **-ее**: **краси́вый: краси́вее; бы́стрый: быстре́е; интере́снее, тепле́е**. In speech also **-ей**.
+## Irregular
+- **хоро́ший: лу́чше; плохо́й: ху́же; большо́й: бо́льше; ма́ленький: ме́ньше; дорого́й: доро́же; дешёвый: деше́вле; молодо́й: моло́же; ста́рый: ста́рше** (people); **высо́кий: вы́ше; бли́зкий: бли́же; просто́й: про́ще**.
+## Than
+- **Он вы́ше, чем я** = **Он выше меня́** (genitive, no comma).
+## Before a noun
+- **бо́лее** + adjective: **более интересная книга**; **ме́нее** less.
+## Much, a bit
+- **гора́здо / намно́го лучше** much better; **немного лучше**; **чем..., тем...** the... the...
+## As... as
+- **тако́й же..., как; так же..., как**.
+## Superlative
+- **са́мый** + adjective: **самый большой город**. **лу́чший** best. **лу́чше всего́** best of all, **лучше всех** better than anyone.
+@tables
+T Irregular comparatives
+Adjective | Comparative | English
+хороший | лучше | better
+плохой | хуже | worse
+большой | больше | bigger, more
+маленький | меньше | smaller, less
+дорогой | дороже | more expensive
+молодой | моложе | younger
+@examples
+Этот фильм интереснее. = This film is more interesting.
+Москва больше, чем Казань. = Moscow is bigger than Kazan.
+Он выше меня. = He's taller than me.
+Моя сестра старше брата. = My sister is older than my brother.
+Сегодня теплее, чем вчера. = Today is warmer than yesterday.
+Поезд дешевле самолёта. = The train is cheaper than the plane.
+Говорите медленнее! = Speak more slowly!
+Это самый красивый город. = This is the most beautiful city.
+Она поёт лучше всех. = She sings better than anyone.
+Он такой же высокий, как отец. = He's as tall as his father.
+Чем больше, тем лучше. = The more, the better.
+Мне гораздо лучше. = I'm much better.
+@transform
+> Two ways to say "than"
+Анна моложе, чем Иван. = Anna is younger than Ivan.
+Анна моложе Ивана. = Anna is younger than Ivan.
+> Up to the top
+большой город = a big city
+более большой город = a bigger city
+самый большой город = the biggest city
+> With a verb
+Он бегает быстро. = He runs fast.
+Он бегает быстрее меня. = He runs faster than me.
+@dialogue
+A: Какой чай лучше, чёрный или зелёный? = Which tea is better, black or green?
+B: Зелёный полезнее, а чёрный вкуснее. = Green is healthier, but black is tastier.
+A: А какой дешевле? = And which is cheaper?
+B: Чёрный дешевле. = Black is cheaper.
+@mistakes
+более лучше | лучше | One comparative is enough.
+Он выше чем меня. | Он выше меня. / Он выше, чем я. | Genitive without **чем**, nominative with it.
+самый лучше город | самый лучший город | An adjective before the noun.
+@exercises
+F Этот дом ___ (высокий), чем тот. | выше | Irregular.
+F Сегодня ___ (холодный), чем вчера. | холоднее | **-ее**.
+F Иван старше ___ (Анна). | Анны | Genitive.
+F Это ___ дорогой ресторан. (the most) | самый | Superlative.
+F Чем раньше, ___ лучше. | тем | "The... the..."
+M "She's better than me at singing": | Она поёт хорошо меня / Она поёт лучше меня / Она поёт лучше чем меня | 2 | Genitive.
+T The train is cheaper. | Поезд дешевле. | Irregular.
+T He's taller than me. | Он выше меня. | Also **выше, чем я**.
+B город / самый / это / красивый | Это самый красивый город. | "This is the most beautiful city."
+@summary
+- **-ее; лучше, хуже, больше, меньше, дороже, дешевле**.
+- **чем** + nominative, or the genitive alone.
+- **самый** + adjective; **лучше всех**.
+- **чем..., тем...; такой же, как**.
+
+LESSON 33 | Numbers with Cases | Один, два–четыре, пять and higher; counted nouns, dates, age and measure expressions.
+@intro
+Numbers govern the noun: 1 takes the nominative, 2 to 4 the genitive **singular**, 5 and more the genitive **plural**. The last word of the number decides.
+@rules
+## The rule of three
+- **один стол; два, три, четы́ре стола́; пять... два́дцать столо́в**.
+- **21 стол, 22 стола́, 25 столо́в**. But 11 to 14: **столо́в**.
+## Два, две
+- **два** masculine and neuter, **две** feminine: **две кни́ги**.
+## Adjectives after 2 to 4
+- Genitive plural: **два но́вых стола́**; feminine often **-ые**: **две новые книги**.
+## Years
+- **год, го́да, лет**: **21 год, 22 года, 25 лет**. With age the dative: **Ему пять лет.**
+## Also with
+- **ско́лько, мно́го, не́сколько**: genitive plural: **сколько лет? много людей** (but **несколько человек, пять человек**).
+## The verb
+- Often singular, neuter: **Пришло́ пять челове́к.**
+## Dates
+- **пе́рвого ма́я** on the first of May (genitive). Year: **в две тысячи двадцатом году**.
+## Collective
+- **дво́е, тро́е детей; нас четверо** (there are four of us).
+@tables
+T Nouns after numbers
+Number | рубль | год | книга
+1, 21, 31 | рубль | год | книга
+2, 3, 4, 22 | рубля | года | книги
+5 to 20, 25 | рублей | лет | книг
+@examples
+У меня два брата. = I have two brothers.
+У неё две сестры. = She has two sisters.
+Здесь пять стульев. = There are five chairs here.
+Мне двадцать один год. = I'm twenty-one.
+Ему тридцать два года. = He's thirty-two.
+Ей сорок пять лет. = She's forty-five.
+Билет стоит сто рублей. = The ticket costs a hundred roubles.
+Мы ждём уже три часа. = We've been waiting for three hours.
+В группе десять человек. = There are ten people in the group.
+Я родился первого мая. = I was born on the first of May. (a man)
+Сколько у вас детей? = How many children do you have?
+Дайте два килограмма картошки. = Give me two kilos of potatoes.
+@transform
+> 1, 2, 5
+один час = one hour
+два часа = two hours
+пять часов = five hours
+> The last word counts
+двадцать один день = twenty-one days
+двадцать два дня = twenty-two days
+двадцать пять дней = twenty-five days
+> Year after year
+Ему год. = He's one.
+Ему три года. = He's three.
+Ему десять лет. = He's ten.
+@dialogue
+A: Сколько лет вашим детям? = How old are your children?
+B: Сыну семь лет, а дочери три года. = My son is seven and my daughter is three.
+A: А когда у сына день рождения? = And when is your son's birthday?
+B: Второго марта. = On the second of March.
+@mistakes
+пять рубля | пять рублей | From 5: genitive plural.
+двадцать один лет | двадцать один год | Ends in **один**.
+два сестры | две сестры | Feminine **две**.
+@exercises
+F три ___ (брат) | брата | Genitive singular.
+F шесть ___ (билет) | билетов | Genitive plural.
+F двадцать один ___ (рубль) | рубль | Like 1.
+F Мне сорок ___ (year) | лет | Plural of **год** after numbers.
+F ___ книги (2) | две | Feminine.
+F много ___ (друг) | друзей | Special plural.
+M 12 with "год" is: | двенадцать год / двенадцать года / двенадцать лет | 3 | 11 to 14 like 5.
+T I have two brothers. | У меня два брата. | No **есть** needed.
+T She's thirty-two. | Ей тридцать два года. | Dative + **года**.
+B часа / ждём / три / уже / мы | Мы ждём уже три часа. | "We've been waiting for three hours."
+@summary
+- 1: nominative; 2–4: genitive singular; 5+: genitive plural; 11–14: plural.
+- **год, года, лет**.
+- **сколько, много, несколько** + genitive plural.
+- On a date: **первого мая**.

@@ -1,0 +1,794 @@
+PART 2 | Basic Sentences and Nouns | Beginner
+
+LESSON 8 | Greetings and Introductions | Formal/informal greetings, names, politeness and ты/вы.
+@intro
+Two words for "you" run through every meeting: **ты** for family, friends and children, **вы** for strangers, older people and groups. Start with **вы**; the other person will offer **ты**.
+@rules
+## Hello
+- Formal or to several people: **Здра́вствуйте!** Informal: **Приве́т!** By time of day: **До́брое у́тро! До́брый день! До́брый ве́чер!**
+## Goodbye
+- **До свида́ния!** neutral, **Пока́!** informal, **Споко́йной но́чи!** good night.
+## Names
+- **Как вас зову́т?** (formal), **Как тебя́ зову́т?** (informal): literally "How do they call you?" **Меня́ зову́т Анна.**
+- Formal address: first name + father's name: **Иван Петрович**.
+## Politeness
+- **Пожа́луйста** means "please" and "you're welcome". **Спаси́бо. Извини́те. Прости́те.**
+## How are you?
+- **Как дела́?** **Хорошо́. Норма́льно. Непло́хо.** It is a real question among friends, not a greeting to a shop assistant.
+@tables
+T Formal and informal
+Formal | Informal | English
+Здравствуйте! | Привет! | Hello!
+Как вас зовут? | Как тебя зовут? | What's your name?
+Как у вас дела? | Как дела? | How are you?
+До свидания! | Пока! | Goodbye!
+Извините! | Извини! | Excuse me!
+@examples
+Доброе утро! = Good morning!
+Добрый вечер! = Good evening!
+Здравствуйте, Иван Петрович! = Hello, Ivan Petrovich! (formal)
+Меня зовут Мария. = My name is Maria.
+Как вас зовут? = What's your name? (formal)
+Очень приятно. = Pleased to meet you.
+Как дела? = How are you? (informal)
+Спасибо, хорошо. = Fine, thank you.
+Пожалуйста. = Please. / You're welcome.
+Извините, где метро? = Excuse me, where is the metro?
+До завтра! = See you tomorrow!
+Спокойной ночи! = Good night!
+@transform
+> From a friend to a stranger
+Как тебя зовут? = What's your name? (informal)
+Как вас зовут? = What's your name? (formal)
+> Question and answer
+Как дела? = How are you?
+Хорошо, спасибо. А у тебя? = Fine, thanks. And you?
+> Through the day
+Доброе утро! = Good morning!
+Добрый день! = Good afternoon!
+Добрый вечер! = Good evening!
+@dialogue
+A: Здравствуйте! Меня зовут Олег. = Hello! My name is Oleg.
+B: Очень приятно. Я Анна. = Pleased to meet you. I'm Anna.
+A: Вы врач? = Are you a doctor?
+B: Нет, я студентка. = No, I'm a student.
+@mistakes
+Привет! (to a professor) | Здравствуйте! | **Привет** is only for friends.
+Моё имя зовут Анна. | Меня зовут Анна. | Fixed phrase: "Me they call Anna."
+Добрый утро! | Доброе утро! | **у́тро** is neuter.
+@exercises
+F ___ утро! | Доброе | Neuter.
+F Как ___ зовут? (formal) | вас | Informal: **тебя**.
+F ___ зовут Павел. (me) | Меня | "Me they call".
+M To a shop assistant you say: | Привет! / Здравствуйте! / Пока! | 2 | A stranger.
+M "Пожалуйста" after "Спасибо" means: | please / you're welcome / sorry | 2 | One word, two uses.
+T Good evening! | Добрый вечер! | Masculine.
+T Goodbye! (neutral) | До свидания! | Literally "until meeting".
+B зовут / меня / Мария | Меня зовут Мария. | "My name is Maria."
+@summary
+- **Здравствуйте / Привет, До свидания / Пока**.
+- **Как вас / тебя зовут? Меня зовут...**
+- **Спасибо, пожалуйста, извините**.
+- **вы** first, **ты** when invited.
+
+LESSON 9 | Basic Sentence Structure | Subject, verb, object; flexible order, context and information focus.
+@intro
+The basic order is subject, verb, object: **Анна читает книгу** (Anna reads a book). But endings show who does what, so words can move. Moving them changes the **focus**, not the facts.
+@rules
+## Neutral order
+D slots Анна:subject | чита́ет:verb | кни́гу:object
+## New information last
+- **Книгу читает Анна**: "It's Anna who is reading the book." The end of the sentence answers the question.
+## Time and place first
+- **Сего́дня Анна дома.** They set the scene.
+## No "to be", no "do"
+- **Анна дома** (Anna is at home). Questions need only a rising voice: **Анна дома?**
+## Not
+- **не** stands before the word it denies: **Анна не читает. Это не Анна.**
+## Pronoun objects
+- Often before the verb: **Я его вижу** or **Я вижу его**. Both are right.
+@tables
+T Same facts, different focus
+Russian | Answers the question
+Иван любит Анну. | Whom does Ivan love?
+Анну любит Иван. | Who loves Anna?
+Иван Анну любит. | Does Ivan love Anna, or not?
+@examples
+Анна читает книгу. = Anna is reading a book.
+Книгу читает Анна. = It's Anna who's reading the book.
+Я люблю музыку. = I love music.
+Сегодня мы дома. = Today we're at home.
+Брат смотрит телевизор. = My brother is watching TV.
+Я не понимаю. = I don't understand.
+Вы говорите по-русски? = Do you speak Russian?
+Там стоит машина. = There's a car standing over there.
+Машина стоит там. = The car is over there.
+Я вижу мальчика. = I see the boy.
+Это не мой чай. = This is not my tea.
+Утром я пью кофе. = In the morning I drink coffee.
+@transform
+> Statement, negative, question
+Анна работает. = Anna works.
+Анна не работает. = Anna doesn't work.
+Анна работает? = Does Anna work?
+> Moving the news to the end
+Мама готовит обед. = Mum is making lunch.
+Обед готовит мама. = It's Mum who's making lunch.
+@dialogue
+A: Кто готовит обед? = Who's making lunch?
+B: Обед готовит папа. = Dad is making lunch.
+A: А что готовит папа? = And what is Dad making?
+B: Папа готовит суп. = Dad is making soup.
+@mistakes
+Анна есть дома. | Анна дома. | No "is" in the present.
+Я понимаю не. | Я не понимаю. | **не** goes before the verb.
+Делает Анна работать? | Анна работает? | No "do" in questions.
+@exercises
+F Я ___ понимаю. (not) | не | Before the verb.
+F Сегодня Анна ___. (at home) | дома | No verb needed.
+M "Анну любит Иван" means: | Anna loves Ivan / Ivan loves Anna | 2 | **Анну** is the object.
+M Who is new information in "Суп готовит папа"? | the soup / Dad | 2 | It stands at the end.
+T I love music. | Я люблю музыку. | Object in **-у**.
+T Do you speak Russian? (formal) | Вы говорите по-русски? | Only the voice rises.
+B книгу / читает / Анна | Анна читает книгу. | "Anna is reading a book." **Книгу читает Анна** is also right, with another focus.
+@summary
+- Neutral: subject, verb, object.
+- The most important news comes last.
+- No "is", no "do"; **не** before the denied word.
+
+LESSON 10 | Subject Pronouns | Я, ты, он, она, оно, мы, вы, они; subject and gender agreement.
+@intro
+Russian has eight personal pronouns. **Он, она, оно** follow the gender of the noun, so a table is "he" and a book is "she".
+@rules
+## The forms
+- **я** I, **ты** you (one, informal), **он** he, it, **она́** she, it, **оно́** it, **мы** we, **вы** you (formal or several), **они́** they.
+- **я** has a small letter inside a sentence. **Вы** often gets a capital in letters to one person.
+## Things have gender
+- **стол: он; кни́га: она; окно́: оно**.
+## With or without?
+- The verb ending shows the person, but the pronoun is normally said: **Я знаю.** In quick answers it can go: **Знаю.**
+## They without a person
+- "People" in general: no **они**: **Говоря́т, что...** (They say that...).
+## And I
+- "Anna and I" is **мы с Анной**.
+@tables
+T Subject pronouns
+Singular | English | Plural | English
+я | I | мы | we
+ты | you | вы | you
+он | he, it | они | they
+она | she, it | они | they
+оно | it | они | they
+@examples
+Я студент. = I am a student.
+Ты дома? = Are you at home? (informal)
+Он врач. = He's a doctor.
+Она работает. = She works.
+Где книга? Она здесь. = Where's the book? It's here.
+Где стол? Он там. = Where's the table? It's over there.
+Где окно? Оно справа. = Where's the window? It's on the right.
+Мы студенты. = We're students.
+Вы говорите по-английски? = Do you speak English? (formal)
+Они живут в Москве. = They live in Moscow.
+Мы с Анной друзья. = Anna and I are friends.
+Говорят, что он богатый. = They say he's rich.
+@transform
+> Noun to pronoun
+Иван дома. = Ivan is at home.
+Он дома. = He's at home.
+> One and several
+Она студентка. = She's a student.
+Они студентки. = They're students. (women)
+> Friend and stranger
+Ты врач? = Are you a doctor? (informal)
+Вы врач? = Are you a doctor? (formal)
+@dialogue
+A: Где мой телефон? = Where's my phone?
+B: Он здесь, на столе. = It's here, on the table.
+A: А сумка? = And the bag?
+B: Она там. = It's over there.
+@mistakes
+Книга? Оно здесь. | Книга? Она здесь. | A book is feminine.
+Ты врач? (to a stranger) | Вы врач? | Formal.
+Я и Анна друзья. | Мы с Анной друзья. | The natural way to say "Anna and I".
+@exercises
+F Где машина? ___ там. | Она | Feminine in **-а**.
+F Где метро? ___ там. | Оно | Neuter in **-о**.
+F ___ студенты. (we) | Мы | Plural.
+F ___ говорите по-русски? (formal) | Вы | Plural verb.
+M To two friends you say: | ты / вы / они | 2 | More than one person.
+T They live here. (здесь) | Они живут здесь. | **живут**.
+T She's a student. | Она студентка. | No article, no "is".
+B врач / он | Он врач. | "He's a doctor."
+@summary
+- **я, ты, он, она, оно, мы, вы, они**.
+- Things are **он, она, оно** by gender.
+- **вы**: formal or plural. **мы с...**: "... and I".
+
+LESSON 11 | To Be – Быть | Present zero copula, past был/была/было/были and future introduction.
+@intro
+In the present, Russian simply leaves out "to be": **Я студент**. In the past and future you need **быть**.
+@rules
+## Present: nothing
+- **Он дома. Это Москва.** Between two nouns you often write a dash: **Мой брат – врач.**
+## Past: gender and number
+- **был** (he), **была́** (she), **бы́ло** (it), **бы́ли** (we, you, they). A woman says **я была**.
+- Negative: **не́ был, не была́, не́ было, не́ были**: the stress jumps to **не**, except with **была**.
+## Future
+- **я бу́ду, ты бу́дешь, он бу́дет, мы бу́дем, вы бу́дете, они бу́дут**.
+## What somebody was
+- After **был** and **буду** a profession takes the instrumental: **Он был врачо́м** (lesson 25).
+## There is
+- **есть**: lesson 18.
+@tables
+T Быть
+Person | Past | Future
+я | был / была | буду
+ты | был / была | будешь
+он / она | был / была | будет
+оно | было | будет
+мы | были | будем
+вы | были | будете
+они | были | будут
+@examples
+Я дома. = I'm at home.
+Я был дома. = I was at home. (a man)
+Я была дома. = I was at home. (a woman)
+Вчера было холодно. = It was cold yesterday.
+Мы были в театре. = We were at the theatre.
+Завтра я буду дома. = Tomorrow I'll be at home.
+Где вы были? = Where were you?
+Фильм был интересный. = The film was interesting.
+Она не была в Москве. = She hasn't been to Moscow.
+Завтра будет дождь. = Tomorrow there'll be rain.
+Мой брат – врач. = My brother is a doctor.
+Мы будем рады. = We'll be glad.
+@transform
+> Three times
+Он дома. = He's at home.
+Он был дома. = He was at home.
+Он будет дома. = He'll be at home.
+> He, she, they
+Он был занят. = He was busy.
+Она была занята. = She was busy.
+Они были заняты. = They were busy.
+> Yes, no, question
+Вы были дома. = You were at home.
+Вы не были дома. = You weren't at home.
+Вы были дома? = Were you at home?
+@dialogue
+A: Где ты был вчера? = Where were you yesterday?
+B: Я был на работе. А ты? = I was at work. And you?
+A: Я была дома. = I was at home.
+B: А завтра ты будешь дома? = And will you be at home tomorrow?
+@mistakes
+Я есть студент. | Я студент. | Nothing in the present.
+Она был дома. | Она была дома. | The past shows gender.
+Я буду быть дома. | Я буду дома. | **буду** already means "will be".
+@exercises
+F Вчера она ___ дома. | была | Feminine.
+F Они ___ в кино. (past) | были | Plural.
+F Завтра мы ___ в Москве. | будем | Future.
+F Утро ___ холодное. (past) | было | Neuter.
+M A woman says "I was at home": | Я был дома / Я была дома / Я было дома | 2 | Her own gender.
+M "He is a doctor" is: | Он есть врач / Он врач / Он будет врач | 2 | No verb.
+T It was cold yesterday. | Вчера было холодно. | Impersonal: neuter.
+T I'll be at home tomorrow. | Завтра я буду дома. | Future.
+B театре / были / мы / в | Мы были в театре. | "We were at the theatre."
+@summary
+- Present: no verb.
+- Past: **был, была, было, были**.
+- Future: **буду, будешь, будет, будем, будете, будут**.
+
+LESSON 12 | Nouns and Gender | Masculine, feminine and neuter, -ь ambiguity and exceptions.
+@intro
+Every noun is masculine, feminine or neuter. Good news: the last letter nearly always tells you.
+@rules
+## By the ending
+- Masculine: consonant or **-й**: **стол, музе́й**. Feminine: **-а, -я**: **кни́га, неде́ля**. Neuter: **-о, -е, -ё**: **окно́, мо́ре**.
+## -ь: learn it
+- Feminine or masculine: **ночь, дверь, жизнь** (f.); **день, слова́рь, рубль** (m.). Nouns in **-ость, -жь, -шь, -чь, -щь** are feminine.
+## People: sex decides
+- **па́па, дя́дя, де́душка, мужчи́на** end in **-а, -я** but are masculine: **мой папа**.
+## Ten neuter nouns in -мя
+- **вре́мя** time, **и́мя** first name.
+## Loan words in -о, -е, -и, -у
+- Mostly neuter and never change: **метро́, кафе́, такси́**. But **ко́фе** is masculine (neuter is heard too).
+## Professions
+- **врач, дире́ктор** are masculine words also for women: **Она хороший врач.**
+@tables
+T Endings and gender
+Ending | Gender | Examples
+consonant, -й | masculine | дом, чай
+-а, -я | feminine | мама, земля́
+-о, -е | neuter | письмо́, мо́ре
+-ь | m. or f. | день (m.), ночь (f.)
+-мя | neuter | время, имя
+@examples
+стол = table (m.)
+музе́й = museum (m.)
+кни́га = book (f.)
+неде́ля = week (f.)
+окно́ = window (n.)
+мо́ре = sea (n.)
+день = day (m.)
+ночь = night (f.)
+вре́мя = time (n.)
+мой папа = my dad
+моя мама = my mum
+моё имя = my name
+Моя дочь студентка. = My daughter is a student.
+@transform
+> Man and woman
+студент = student (m.)
+студентка = student (f.)
+> My, by gender
+мой дом = my house
+моя машина = my car
+моё пальто = my coat
+> The pronoun follows
+Где словарь? Он здесь. = Where's the dictionary? It's here.
+Где тетрадь? Она здесь. = Where's the exercise book? It's here.
+@dialogue
+A: Это твоя машина? = Is this your car?
+B: Нет, моя машина там. = No, my car is over there.
+A: А чей это дом? = And whose house is this?
+B: Это мой дом. = This is my house.
+@mistakes
+моя папа | мой папа | A man is masculine, whatever the ending.
+моя день | мой день | **день** is masculine.
+моя время | моё время | **-мя** is neuter.
+@exercises
+M "Окно" is: | masculine / feminine / neuter | 3 | **-о**.
+M Which is feminine? | день / ночь / рубль | 2 | **-чь**.
+M Which is masculine? | дедушка / бабушка / неделя | 1 | A man.
+F ___ мама (my) | моя | Feminine.
+F ___ имя (my) | моё | Neuter.
+F ___ чай (my) | мой | **-й**: masculine.
+T my house | мой дом | Masculine.
+T Where's the book? It's here. | Где книга? Она здесь. | Feminine pronoun.
+B студентка / дочь / моя | Моя дочь студентка. | "My daughter is a student."
+@summary
+- Consonant, **-й**: masculine; **-а, -я**: feminine; **-о, -е, -мя**: neuter.
+- **-ь**: learn the gender.
+- **папа, дядя, дедушка**: masculine.
+- **метро, кафе, такси**: neuter, unchanging.
+
+LESSON 13 | Nominative and Singular/Plural | Dictionary forms, regular plurals, spelling and stress changes.
+@intro
+The **nominative** is the dictionary form and the case of the subject. This lesson adds the plural: usually **-ы** or **-и**, for neuter **-а** or **-я**.
+@rules
+## Masculine and feminine
+- **-ы**: **стол, столы́; газе́та, газе́ты**. **-и** after a soft ending: **слова́рь, словари́; неде́ля, неде́ли; музе́й, музе́и**.
+## Spelling rule
+- After **к, г, х, ж, ш, ч, щ** never **ы**, always **и**: **кни́га, кни́ги; врач, врачи́**.
+## Neuter
+- **-о: -а; -е: -я**: **окно́, о́кна; мо́ре, моря́**.
+## The stress may move
+- **рука́, ру́ки; письмо́, пи́сьма**.
+## A vowel may drop
+- **оте́ц, отцы́; день, дни; пода́рок, пода́рки**.
+## Special plurals
+- **-а́** in masculine: **дом, дома́; го́род, города́; глаз, глаза́; по́езд, поезда́**.
+- **друг, друзья́; брат, бра́тья; сын, сыновья́; ребёнок, де́ти; челове́к, лю́ди**.
+## Only plural
+- **де́ньги** money, **часы́** clock, **очки́** glasses, **брю́ки** trousers.
+@tables
+T Regular plural
+Singular | Plural | English
+стол | столы | tables
+словарь | словари | dictionaries
+машина | машины | cars
+неделя | недели | weeks
+письмо | письма | letters
+море | моря | seas
+@examples
+студент, студенты = student, students
+книга, книги = book, books
+окно, окна = window, windows
+город, города = city, cities
+друг, друзья = friend, friends
+ребёнок, дети = child, children
+Мои братья живут в Казани. = My brothers live in Kazan.
+Где мои очки? = Where are my glasses?
+Деньги здесь. = The money is here.
+Это новые дома. = These are new houses.
+Люди ждут. = People are waiting.
+Дни короткие. = The days are short.
+@transform
+> One and many
+Студент читает. = The student is reading.
+Студенты читают. = The students are reading.
+> The spelling rule
+машина, машины = car, cars
+книга, книги = book, books
+> Special plurals
+Мой друг дома. = My friend is at home.
+Мои друзья дома. = My friends are at home.
+@dialogue
+A: Это ваши дети? = Are these your children?
+B: Да, это мои сыновья. = Yes, these are my sons.
+A: А где ваши друзья? = And where are your friends?
+B: Они в парке. = They're in the park.
+@mistakes
+книгы | книги | After **г**: **и**.
+други | друзья | Special plural.
+ребёнки | дети | Another word altogether.
+@exercises
+F газета, ___ | газеты | **-ы**.
+F врач, ___ | врачи | After **ч**: **и**.
+F письмо, ___ | письма | Neuter **-а**.
+F город, ___ | города | Stressed **-а́**.
+F человек, ___ | люди | Special.
+M The plural of "неделя" is: | неделы / недели / неделя | 2 | Soft: **-и**.
+T Where are my glasses? | Где мои очки? | Only plural.
+T These are my friends. | Это мои друзья. | **это** never changes here.
+B Казани / братья / живут / мои / в | Мои братья живут в Казани. | "My brothers live in Kazan."
+@summary
+- **-ы / -и**; neuter **-а / -я**.
+- After **к г х ж ш ч щ**: **и**.
+- **города, дома; друзья, братья; дети, люди**.
+- **деньги, часы, очки**: plural only.
+
+LESSON 14 | Articles and Specificity | No definite/indefinite articles; context, word order and demonstratives.
+@intro
+Russian has no "a" and no "the". **Машина** is "a car", "the car" or "car". Context, word order and small words do the work.
+@rules
+## No articles
+- **Это книга. Книга интересная.** (This is a book. The book is interesting.)
+## Word order
+- Known things come first: **Книга на столе** (The book is on the table). New things come last: **На столе книга** (There's a book on the table).
+## This, that
+- **э́тот, э́та, э́то** make it clear: **эта книга** (this book).
+## A certain, some
+- **оди́н, одна́**: **оди́н мой друг** (a friend of mine). **како́й-то** some (unknown): **какой-то человек**.
+## One
+- **оди́н** counts; it is not an article: **Я студент**, not "один студент".
+## Any
+- In questions nothing: **Есть вопросы?** (Are there any questions?)
+@tables
+T Word order instead of articles
+Russian | English
+В комнату вошёл человек. | A man came into the room.
+Человек вошёл в комнату. | The man came into the room.
+На столе письмо. | There's a letter on the table.
+Письмо на столе. | The letter is on the table.
+@examples
+Это машина. = This is a car.
+Машина новая. = The car is new.
+На столе книга. = There's a book on the table.
+Книга на столе. = The book is on the table.
+Мне нужен врач. = I need a doctor.
+Врач уже здесь. = The doctor is already here.
+Эта книга моя. = This book is mine.
+Один мой друг живёт в Риме. = A friend of mine lives in Rome.
+Вас ждёт какой-то человек. = Some man is waiting for you.
+Там стоит дом. = There's a house over there.
+Дом стоит там. = The house is over there.
+Есть вопросы? = Are there any questions?
+@transform
+> New, then known
+Вот кот. = Here's a cat.
+Кот чёрный. = The cat is black.
+> The place first, the place last
+В парке дети. = There are children in the park.
+Дети в парке. = The children are in the park.
+> More precise
+книга = a book, the book
+эта книга = this book
+@dialogue
+A: На столе письмо. = There's a letter on the table.
+B: Письмо от мамы? = Is the letter from Mum?
+A: Нет, от какой-то фирмы. = No, from some company.
+B: Опять реклама! = Advertising again!
+@mistakes
+Я один студент. (I'm a student) | Я студент. | **один** means "one, alone".
+Книга на столе. (There's a book) | На столе книга. | New things come at the end.
+Это есть машина. | Это машина. | Neither article nor "is".
+@exercises
+M "Письмо на столе" is best translated: | There's a letter on the table / The letter is on the table | 2 | Known thing first.
+M "На столе ключ" is best translated: | There's a key on the table / The key is on the table | 1 | New thing last.
+F ___ книга моя. (this) | Эта | Feminine.
+F ___ мой друг врач. (a friend of mine) | Один | "A certain."
+T The car is new. | Машина новая. | No article.
+T There are children in the park. (use: в парке, дети) | В парке дети. | Place first.
+B здесь / врач / уже | Врач уже здесь. | "The doctor is already here."
+@summary
+- No articles.
+- Known first, new last.
+- **этот** this, **один** a certain, **какой-то** some.
+
+LESSON 15 | Adjectives in Nominative | Agreement, adjective endings, hard/soft stems and predicative forms.
+@intro
+Adjectives agree with the noun: **но́вый дом, но́вая маши́на, но́вое окно́, но́вые дома́**. This lesson gives the dictionary case; the other cases come in part 3.
+@rules
+## Hard endings
+- **-ый** (m.), **-ая** (f.), **-ое** (n.), **-ые** (plural). With stress at the end the masculine is **-о́й**: **большо́й, молодо́й**.
+## Soft endings
+- **-ий, -яя, -ее, -ие**: **си́ний, си́няя, си́нее, си́ние**; also **после́дний, ле́тний**.
+## Spelling rules
+- After **к, г, х, ж, ш, ч, щ**: **и** not **ы**: **ма́ленький, хоро́шие**. After **ж, ш, ч, щ, ц** without stress: **е** not **о**: **хоро́шее**.
+## Position
+- Before the noun, or alone after it: **Дом новый.**
+## Which?
+- **како́й, кака́я, како́е, каки́е**: "what kind of" and "what a...!": **Кака́я краси́вая му́зыка!**
+## Short forms
+- **Он за́нят, она занята́** (busy), **рад, гото́в**: lesson 69.
+@tables
+T Adjectives, nominative
+Noun | Hard | After к, г, х... | Soft
+дом | новый | маленький | синий
+машина | новая | маленькая | синяя
+окно | новое | маленькое | синее
+дома | новые | маленькие | синие
+@examples
+новый дом = a new house
+красивая девушка = a beautiful girl
+большое окно = a big window
+старые книги = old books
+синяя машина = a blue car
+хорошее вино = good wine
+Мой дом маленький. = My house is small.
+Какая сегодня погода? = What's the weather like today?
+Какой красивый город! = What a beautiful city!
+Она молодая и умная. = She's young and clever.
+Это последний автобус. = This is the last bus.
+русский язык = the Russian language
+@transform
+> Four forms
+старый дом = an old house
+старая машина = an old car
+старое пальто = an old coat
+старые дома = old houses
+> Before and after
+интересная книга = an interesting book
+Книга интересная. = The book is interesting.
+> Opposites
+большой город = a big city
+маленький город = a small town
+@dialogue
+A: Какая у тебя машина? = What kind of car do you have?
+B: Красная, старая, но хорошая. = Red, old, but good.
+A: А у меня новая, синяя. = And I have a new, blue one.
+B: Красивая! = Pretty!
+@mistakes
+новый машина | новая машина | Agreement with the feminine.
+маленькый | маленький | After **к**: **и**.
+хорошое вино | хорошее вино | Unstressed after **ш**: **е**.
+@exercises
+F нов___ окно | ое | Neuter.
+F красив___ женщина | ая | Feminine.
+F больш___ дом | ой | Stressed ending.
+F син___ машина | яя | Soft adjective.
+F русск___ книги | ие | After **к**: **и**.
+M "What a beautiful song!" is: | Какой красивая песня! / Какая красивая песня! / Что красивая песня! | 2 | **песня** is feminine.
+T a new car | новая машина | Feminine.
+T The house is old. | Дом старый. | After the noun.
+B город / какой / красивый | Какой красивый город! | "What a beautiful city!"
+@summary
+- **-ый / -ой, -ая, -ое, -ые**; soft **-ий, -яя, -ее, -ие**.
+- **к г х ж ш ч щ + и**; unstressed **е** after **ж ш ч щ ц**.
+- **какой**: which, what kind, what a.
+
+LESSON 16 | Demonstratives and Possessives | Этот, тот, мой, твой, наш, ваш, его, её, их and свой.
+@intro
+**Э́тот** and **тот** point; **мой, твой, наш, ваш** show the owner and agree with the thing owned. **Его, её, их** never change.
+@rules
+## This and that
+- **э́тот дом, э́та кни́га, э́то окно́, э́ти дома́**. Far away or "the other": **тот, та, то, те**.
+## Это, unchanging
+- "This is, these are" is always **э́то**: **Это мой дом. Это мои дети.**
+## My, your, our
+- **мой, моя́, моё, мои́; твой, твоя́...; наш, на́ша, на́ше, на́ши; ваш, ва́ша...**
+## His, her, their
+- **его́** ("yivo"), **её, их**: one form for everything: **его машина, его дом**.
+## Свой
+- "One's own", for the subject of the sentence: **Он любит свою́ жену́** (his own wife). **Он любит его жену** (another man's!).
+## Whose?
+- **чей, чья, чьё, чьи**: **Чья это машина?**
+@tables
+T Possessives
+Owner | m. | f. | n. / plural
+я | мой | моя | моё / мои
+ты | твой | твоя | твоё / твои
+мы | наш | наша | наше / наши
+вы | ваш | ваша | ваше / ваши
+он, она, они | его, её, их | его, её, их | его, её, их
+@examples
+Этот дом новый. = This house is new.
+Эта книга моя. = This book is mine.
+Это мои родители. = These are my parents.
+Тот человек – наш врач. = That man is our doctor.
+Где твоя сумка? = Where's your bag?
+Его жена работает. = His wife works.
+Её брат – студент. = Her brother is a student.
+Их дети в школе. = Their children are at school.
+Чей это телефон? = Whose phone is this?
+Он читает свою книгу. = He's reading his (own) book.
+Ваш паспорт, пожалуйста. = Your passport, please.
+Эти яблоки вкусные. = These apples are tasty.
+@transform
+> "This" and "this is"
+эта машина = this car
+Это машина. = This is a car.
+> The owner changes
+мой дом = my house
+наш дом = our house
+их дом = their house
+> The thing changes
+твой стол = your table
+твоя комната = your room
+твои книги = your books
+@dialogue
+A: Чья это куртка? = Whose jacket is this?
+B: Это моя куртка. = This is my jacket.
+A: А чьи это очки? = And whose glasses are these?
+B: Это не мои. Может быть, его. = Not mine. Maybe his.
+@mistakes
+Эта мой дом. (This is my house) | Это мой дом. | "This is" is always **это**.
+Он любит его жену. (his own) | Он любит свою жену. | **свой** points to the subject.
+ейная книга | её книга | **его, её, их** never change.
+@exercises
+F ___ книга интересная. (this) | Эта | Feminine.
+F ___ мои друзья. (these are) | Это | Never changes.
+F ___ родители живут здесь. (our) | наши | Plural.
+F ___ машина синяя. (her) | её | Unchanging.
+F ___ это сумка? (whose) | Чья | Feminine.
+M "Иван любит его жену" means: | Ivan loves his own wife / Ivan loves another man's wife | 2 | For his own: **свою**.
+T This is my brother. | Это мой брат. | **это**.
+T Where are your books? (informal) | Где твои книги? | Plural.
+B врач / наш / человек / тот | Тот человек наш врач. | "That man is our doctor."
+@summary
+- **этот, эта, это, эти; тот, та, то, те**; unchanging **это** = this is.
+- **мой, твой, наш, ваш** agree; **его, её, их** do not.
+- **свой**: the subject's own. **Чей?** whose?
+
+LESSON 17 | Numbers and Ordinals | Cardinals, ordinal adjective forms, time, dates and prices; preview number agreement.
+@intro
+Numbers, time and prices belong to the first day in any country. How nouns change after numbers is only a preview here; lesson 33 has the full rules.
+@rules
+## 0 to 10
+- **ноль, оди́н, два, три, четы́ре, пять, шесть, семь, во́семь, де́вять, де́сять**.
+- **оди́н, одна́, одно́** and **два, две** show gender: **одна книга, две книги**.
+## 11 to 19
+- **-на́дцать**: **оди́ннадцать, двена́дцать, трина́дцать... девятна́дцать**.
+## Tens
+- **два́дцать, три́дцать, со́рок, пятьдеся́т, шестьдеся́т, се́мьдесят, во́семьдесят, девяно́сто, сто**. **ты́сяча** 1,000.
+- 25: **двадцать пять**.
+## After the number: preview
+- 1 **рубль**; 2–4 **рубля́**; 5–20 **рубле́й**. Same with **час, часа́, часо́в**.
+## Ordinals: adjectives
+- **пе́рвый, второ́й, тре́тий, четвёртый, пя́тый... двадца́тый**. **пе́рвая у́лица**.
+## Time and dates
+- **Ско́лько вре́мени? Два часа.** At: **в два часа**. **Сегодня пе́рвое ма́я** (neuter, because of "number"). Price: **Сколько стоит?**
+@tables
+T Numbers
+Number | Russian | Number | Russian
+1 | один | 11 | одиннадцать
+2 | два | 20 | двадцать
+3 | три | 30 | тридцать
+4 | четыре | 40 | сорок
+5 | пять | 50 | пятьдесят
+10 | десять | 100 | сто
+@examples
+один чай = one tea
+две книги = two books
+пять рублей = five roubles
+Сколько стоит кофе? = How much is a coffee?
+Кофе стоит двести рублей. = The coffee costs two hundred roubles.
+Сколько времени? = What time is it?
+Сейчас три часа. = It's three o'clock now.
+Фильм в семь часов. = The film is at seven o'clock.
+Сегодня второе июня. = Today is the second of June.
+первый этаж = the ground floor (literally "first floor")
+Мой номер – двадцать пять. = My number is twenty-five.
+третья улица направо = the third street on the right
+@transform
+> 1, 2, 5
+один рубль = one rouble
+два рубля = two roubles
+пять рублей = five roubles
+> Number and order
+пять = five
+пятый = fifth
+> Hour and "at"
+Сейчас час. = It's one o'clock now.
+Обед в час. = Lunch is at one.
+@dialogue
+A: Сколько стоит этот билет? = How much is this ticket?
+B: Триста рублей. = Three hundred roubles.
+A: Два билета, пожалуйста. = Two tickets, please.
+B: Шестьсот рублей. = Six hundred roubles.
+@mistakes
+два книги | две книги | Feminine **две**.
+четыредесять | сорок | 40 is irregular.
+первый мая (the date) | первое мая | Neuter in dates.
+@exercises
+F ___ сестра (1) | одна | Feminine.
+F ___ машины (2) | две | Feminine.
+F Сколько ___ хлеб? (costs) | стоит | Price.
+F Сейчас два ___. (hours) | часа | After 2–4.
+F Сейчас шесть ___. (hours) | часов | After 5 and more.
+M 40 is: | четырнадцать / сорок / четыреста | 2 | A word of its own.
+M "Second" is: | два / второй / двойной | 2 | Ordinal.
+T What time is it? | Сколько времени? | Also **Который час?**
+T How much is the coffee? | Сколько стоит кофе? | **стоит**.
+B часов / семь / фильм / в | Фильм в семь часов. | "The film is at seven o'clock."
+@summary
+- **один / одна, два / две**; **-надцать**, **сорок, девяносто, сто**.
+- 1 **рубль**, 2–4 **рубля**, 5+ **рублей**.
+- Ordinals are adjectives; dates in the neuter.
+
+LESSON 18 | Existence and Possession | Есть, нет, у меня есть; distinction between having and being located.
+@intro
+Russian does not "have" things. It says "by me there is": **У меня́ есть брат** (I have a brother). The missing thing goes into the genitive: **У меня нет брата.**
+@rules
+## There is
+- **есть** (does not change): **Здесь есть кафе?** (Is there a café here?)
+## To have
+D slots у меня́:by me | есть:there is | маши́на:thing, nominative
+- **у меня, у тебя, у него́, у неё, у нас, у вас, у них**; with a name: **у Анны**.
+## With or without есть
+- With: does it exist? **У вас есть дети?** Without: what is it like, how many, or illness: **У неё голубые глаза. У меня грипп.**
+## There is not
+- **нет** + genitive: **Нет воды́. У меня нет времени.** Endings: lesson 23.
+## Past and future
+- **У меня была́ машина. У меня бу́дет машина. У меня не́ было / не бу́дет маши́ны.**
+## Having and being located
+- **В городе есть музей** (exists). **Музей в центре** (where it is).
+@tables
+T To have
+Russian | English
+у меня есть | I have
+у тебя есть | you have
+у него / у неё есть | he / she has
+у нас есть | we have
+у вас есть | you have
+у них есть | they have
+@examples
+У меня есть машина. = I have a car.
+У тебя есть время? = Do you have time?
+У Анны есть собака. = Anna has a dog.
+У неё голубые глаза. = She has blue eyes.
+Здесь есть аптека? = Is there a pharmacy here?
+У меня нет машины. = I don't have a car.
+Дома нет хлеба. = There's no bread at home.
+У нас двое детей. = We have two children.
+У него был велосипед. = He had a bicycle.
+Завтра у меня будет время. = Tomorrow I'll have time.
+Анны нет дома. = Anna isn't at home.
+У вас есть кофе? – Нет. = Do you have coffee? – No.
+@transform
+> Have, do not have
+У меня есть брат. = I have a brother.
+У меня нет брата. = I don't have a brother.
+> Three times
+У него есть машина. = He has a car.
+У него была машина. = He had a car.
+У него будет машина. = He'll have a car.
+> Exists, or where?
+В гостинице есть ресторан. = The hotel has a restaurant.
+Ресторан на первом этаже. = The restaurant is on the ground floor.
+@dialogue
+A: У вас есть свободная комната? = Do you have a free room?
+B: Да, есть. Комната с балконом. = Yes, we do. A room with a balcony.
+A: А интернет есть? = And is there internet?
+B: Конечно. А вот лифта нет. = Of course. But there's no lift.
+@mistakes
+Я имею машину. | У меня есть машина. | **име́ть** is for abstract things in formal style.
+У меня нет машина. | У меня нет машины. | Genitive after **нет**.
+У меня есть голубые глаза. | У меня голубые глаза. | Description: no **есть**.
+@exercises
+F У ___ есть брат. (me) | меня | "By me".
+F У ___ есть кошка. (them) | них | With **н**.
+F Здесь ___ банк? (is there) | есть | Exists?
+F У меня ___ времени. (there isn't) | нет | With the genitive.
+F У неё ___ машина. (past) | была | Agrees with **машина**.
+M "Do you have children?" is: | Вы имеете дети? / У вас есть дети? / Вы есть дети? | 2 | **у вас есть**.
+T I have a sister. | У меня есть сестра. | Nominative.
+T I don't have a car. | У меня нет машины. | Genitive.
+B время / есть / тебя / у | У тебя есть время? | "Do you have time?"
+@summary
+- **у меня есть** + nominative; **у меня нет** + genitive.
+- **есть** for existence; left out in descriptions.
+- Past **был, была, было, были / не было**; future **будет / не будет**.

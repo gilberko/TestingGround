@@ -1,0 +1,751 @@
+PART 7 | Conditions, Wishes and Natural Palestinian Speech | Upper intermediate
+
+LESSON 69 | Real Conditions | Iza with appropriate tense/aspect, result clauses and future plans.
+@intro
+**إذا《iza》** is "if" for things that may well happen: **إذا بتشتّي، منضلّ بالبيت《iza bitshatti, minDall bil-bayt》**.
+@rules
+## Patterns
+D slots إذا《iza》:if | بتشتّي《bitshatti》:it rains | منضلّ بالبيت《minDall bil-bayt》:we'll stay in
+- After **iza**: b-present, past or a verbless sentence. The past form here does not mean the past: **إذا شفته، قلّه《iza shufto, 2illo》** If you see him, tell him.
+## The result
+- b-present (plan), **رح《ra7》**, or a command: **إذا بتشوفه، سلّم عليه《iza bitshoofo, sallim 3alayh》**.
+## If you want, can
+- **إذا بدّك《iza biddak》**, **إذا بتقدر《iza bti2dar》**, **إذا ممكن《iza mumkin》**.
+## If not
+- **إذا ما《iza ma》**: **إذا ما بتيجي《iza ma btiji》**. "Otherwise": **ولّا《willa》**. "Unless": **إلّا إذا《illa iza》**.
+## Order
+- Free: **منروح إذا في وقت《minroo7 iza fee wa2it》**.
+@tables
+T If...
+If | Result
+إذا بتدرس،《iza btudrus,》 | بتنجح.《btinja7.》
+إذا شفته،《iza shufto,》 | سلّم عليه.《sallim 3alayh.》
+إذا في وقت،《iza fee wa2it,》 | منروح عالبحر.《minroo7 3al-ba7ar.》
+إذا ما عندك إشي،《iza ma 3indak ishi,》 | تعال لعنّا.《ta3aal la-3inna.》
+@examples
+إذا بتشتّي، منضلّ بالبيت.《iza bitshatti, minDall bil-bayt.》 = If it rains, we'll stay at home.
+إذا بدّك، باجي معك.《iza biddak, baaji ma3ak.》 = If you like, I'll come with you. (to a man)
+إذا شفتي سامي، قوليله يحكي معي.《iza shufti saami, 2ooleelo yi7ki ma3i.》 = If you see Sami, tell him to talk to me. (to a woman)
+إذا ما بتاكلي، بتجوعي.《iza ma btaakli, bitjoo3i.》 = If you don't eat, you'll get hungry. (to a woman)
+شو بتعمل إذا ضاع التلفون؟《shoo bti3mal iza Daa3 it-talafawn?》 = What will you do if the phone gets lost? (to a man)
+إذا في مشكلة، اتّصل فيي.《iza fee mushkile, ttiSil fiyyi.》 = If there's a problem, call me. (to a man)
+منروح عالبحر إذا الطقس حلو.《minroo7 3al-ba7ar iza T-Ta2is 7ilu.》 = We'll go to the sea if the weather is nice.
+إذا بتلفّي عاليمين، بتشوفي البنك.《iza bitliffi 3al-yameen, bitshoofi l-bank.》 = If you turn right, you'll see the bank. (to a woman)
+باجي، إلّا إذا عندي شغل.《baaji, illa iza 3indi shughul.》 = I'll come, unless I have work.
+إذا ممكن، بدّي شبّاك.《iza mumkin, biddi shubbaak.》 = If possible, I'd like a window seat.
+يلّا بسرعة، ولّا منتأخّر!《yalla b-sur3a, willa mnit2a55ar!》 = Come on, quickly, otherwise we'll be late!
+إذا رخيص، بشتريه.《iza r5eeS, bashtreeh.》 = If it's cheap, I'll buy it.
+@transform
+> Two sentences, one condition
+يمكن تشتّي. مناخد تاكسي.《yimkin itshatti. mnaa5ud taksi.》 = Maybe it'll rain. We'll take a taxi.
+إذا بتشتّي، مناخد تاكسي.《iza bitshatti, mnaa5ud taksi.》 = If it rains, we'll take a taxi.
+> If, if not
+إذا بتيجي، بنبسط.《iza btiji, banbsiT.》 = If you come, I'll be happy. (to a man)
+إذا ما بتيجي، بزعل.《iza ma btiji, baz3al.》 = If you don't come, I'll be sad.
+@dialogue
+A: شو رح نعمل يوم الجمعة؟《shoo ra7 ni3mal yawm ij-jum3a?》 = What are we going to do on Friday?
+B: إذا الطقس حلو، منعمل مشاوي.《iza T-Ta2is 7ilu, mni3mal mashaawi.》 = If the weather is nice, we'll have a barbecue.
+A: وإذا بتشتّي؟《w-iza bitshatti?》 = And if it rains?
+B: مناكل بالبيت. المهمّ ناكل!《mnaakul bil-bayt. il-muhimm naakul!》 = We'll eat at home. The main thing is to eat!
+@mistakes
+إذا رح تشتّي《iza ra7 itshatti》 | إذا بتشتّي《iza bitshatti》 | Usually no "will" after "if".
+إذا مش بتيجي《iza mish ibtiji》 | إذا ما بتيجي《iza ma btiji》 | Verb: **ma**.
+لمّا بتشتّي《lamma bitshatti》 for "if it rains" | إذا بتشتّي《iza bitshatti》 | **lamma** is "when": it will happen.
+@exercises
+F ___ بدّك، منروح.《___ biddak, minroo7.》 (if) | إذا《iza》 | Condition.
+F إذا ___ عندك وقت، معليش.《iza ___ 3indak wa2it, ma3laysh.》 (not) | ما《ma》 | Have: **ma**.
+F باجي، ___ إذا عندي شغل.《baaji, ___ iza 3indi shughul.》 (unless) | إلّا《illa》 | Except if.
+M **إذا شفته《iza shufto》** can mean: | because I saw him / if you see him | 2 | The past form after **iza** looks ahead.
+M "Otherwise": | ولّا《willa》 / لأنّه《la2anno》 | 1 | Or else.
+T If you like, we'll go together. (to a woman) | إذا بدّك، منروح سوا.《iza biddik, minroo7 sawa.》 | **biddik**.
+T If it's cheap, I'll buy it. | إذا رخيص، بشتريه.《iza r5eeS, bashtreeh.》 | No "is".
+B احكي《i7ki》 / في《fee》 / بكرا《bukra》 / مشكلة《mushkile》 / إذا《iza》 / معي《ma3i》 | إذا في مشكلة احكي معي بكرا.《iza fee mushkile i7ki ma3i bukra.》 | "If there's a problem, talk to me tomorrow."
+@summary
+- **iza** + b-present, past form or no verb; result with b-, **ra7** or a command.
+- **iza ma, illa iza, willa**.
+
+LESSON 70 | Hypothetical Conditions | Law, kān and contextual unreal conditions; contrasts with iza.
+@intro
+**لو《law》** opens the door to dreams: **لو كنت غني《law kunt ghani》**, if I were rich.
+@rules
+## Unreal now
+D slots لو《law》:if | كنت غني《kunt ghani》:I were rich | كان《kaan》:would | سافرت《saafart》:I travelled
+- Result with **كان《kaan》** + past, or simply **بـ《b-》** present: **لو كنت غني، بسافر《law kunt ghani, basaafir》**.
+## iza or law?
+- **إذا عندي وقت《iza 3indi wa2it》** perhaps I have. **لو عندي وقت《law 3indi wa2it》** I don't have any.
+## In your place
+- **لو كنت محلّك《law kunt ma7allak》** if I were you.
+## Not
+- **لو ما《law ma》**: **لو ما في شغل《law ma fee shughul》**.
+## The unchanging kaan
+- In the result many say **كان《kaan》** for all persons; others make it agree: **كنت سافرت《kunt saafart》**. Both are heard.
+@tables
+T Real and unreal
+Possible: iza | Unreal: law
+إذا معي مصاري، بشتريه.《iza ma3i maSaari, bashtreeh.》 | لو معي مصاري، بشتريه.《law ma3i maSaari, bashtreeh.》
+If I have money, I'll buy it. | If I had money, I'd buy it.
+إذا بعرف، بقلّك.《iza ba3rif, ba2illak.》 | لو بعرف، بقلّك.《law ba3rif, ba2illak.》
+If I know, I'll tell you. | If I knew, I'd tell you.
+@examples
+لو كنت غني، بسافر كلّ السنة.《law kunt ghani, basaafir kull is-sane.》 = If I were rich, I'd travel all year. (a man)
+لو عندي وقت، كان ساعدتك.《law 3indi wa2it, kaan saa3adtak.》 = If I had time, I'd help you. (to a man)
+لو كنت محلّك، بقبل.《law kunt ma7allak, ba2bal.》 = If I were you, I'd accept. (to a man)
+لو بعرف، بقلّك.《law ba3rif, ba2illik.》 = If I knew, I'd tell you. (to a woman)
+شو بتعمل لو ربحت مليون؟《shoo bti3mal law rbi7t malyawn?》 = What would you do if you won a million? (to a man)
+لو كان عندي جنينة، بزرع ورد.《law kaan 3indi jnayne, bazra3 ward.》 = If I had a garden, I'd plant roses.
+لو كان هون، كان ضحك!《law kaan hawn, kaan Di7ik!》 = If he were here, he'd laugh!
+لو ما في شغل، بضلّ نايم.《law ma fee shughul, baDall naayim.》 = If there were no work, I'd stay asleep. (a man)
+لو بيحكي أبطأ، بفهم.《law byi7ki abTa2, bafham.》 = If he spoke more slowly, I'd understand.
+وين بتسكني لو بتقدري تختاري؟《wayn btuskuni law bti2dari ti5taari?》 = Where would you live if you could choose? (to a woman)
+لو كنّا بالصيف، منسبح.《law kunna biS-Sayf, mnisba7.》 = If it were summer, we'd swim.
+حتّى لو كان ببلاش، ما بدّي إيّاه.《7atta law kaan ib-balaash, ma biddi iyyaah.》 = Even if it were free, I don't want it.
+@transform
+> Fact, possibility, dream
+ما عندي سيّارة.《ma 3indi sayyaara.》 = I don't have a car.
+إذا عندي سيّارة، باخدك.《iza 3indi sayyaara, baa5dak.》 = If I have a car (that day), I'll take you. (to a man)
+لو عندي سيّارة، باخدك.《law 3indi sayyaara, baa5dak.》 = If I had a car, I'd take you. (to a man)
+> Dream turned round
+لو كنت غني، بشتري بيت.《law kunt ghani, bashtri bayt.》 = If I were rich, I'd buy a house. (a man)
+بشتري بيت لو كنت غني.《bashtri bayt law kunt ghani.》 = I'd buy a house if I were rich.
+@dialogue
+A: لو ربحت مليون، شو بتعمل؟《law rbi7t malyawn, shoo bti3mal?》 = If you won a million, what would you do? (to a man)
+B: بشتري بيت عالبحر.《bashtri bayt 3al-ba7ar.》 = I'd buy a house by the sea.
+A: وبتترك الشغل؟《w-btutruk ish-shughul?》 = And would you leave your job?
+B: طبعا! نفس اليوم!《Tab3an! nafs il-yawm!》 = Of course! The same day!
+@mistakes
+إذا كنت غني《iza kunt ghani》 for a dream | لو كنت غني《law kunt ghani》 | Unreal: **law**.
+لو رح أكون غني《law ra7 akoon ghani》 | لو كنت غني《law kunt ghani》 | No **ra7** after **law**.
+لو كنت إنت《law kunt inta》 for "if I were you" | لو كنت محلّك《law kunt ma7allak》 | "In your place".
+@exercises
+F ___ كنت غني، بسافر.《___ kunt ghani, basaafir.》 | لو《law》 | A dream.
+F لو كنت ___ك، بقبل.《law kunt ___ak, ba2bal.》 (in your place) | محلّ《ma7all》 | Place.
+F لو كان ___ جنينة...《law kaan ___ jnayne...》 (I had) | عندي《3indi》 | With **kaan**.
+M Which speaker has no money? | إذا معي مصاري...《iza ma3i maSaari...》 / لو معي مصاري...《law ma3i maSaari...》 | 2 | Unreal.
+M **حتّى لو《7atta law》** means: | even if / until | 1 | Lesson 73.
+T If I knew, I'd tell you. (to a man) | لو بعرف، بقلّك.《law ba3rif, ba2illak.》 | **law**.
+T If he were here, he'd laugh. | لو كان هون، كان ضحك.《law kaan hawn, kaan Di7ik.》 | **kaan** twice.
+B لو《law》 / كان《kaan》 / وقت《wa2it》 / عندي《3indi》 / ساعدتك《saa3adtak》 / اليوم《il-yawm》 | لو عندي وقت كان ساعدتك اليوم.《law 3indi wa2it kaan saa3adtak il-yawm.》 | "If I had time, I'd help you today." (to a man)
+@summary
+- **law** + **kunt** or present; result b-present or **kaan** + past.
+- **iza**: possible; **law**: unreal.
+- **law kunt ma7allak** if I were you.
+
+LESSON 71 | Unreal Past and Regret | Law plus past constructions, kān and result clauses; earlier unfulfilled situations.
+@intro
+It is too late now: **لو درست، كان نجحت《law darast, kaan inja7t》** If you had studied, you would have passed.
+@rules
+## Pattern
+D slots لو《law》:if | درست《darast》:you studied | كان《kaan》:would have | نجحت《nja7t》:you passed
+- **law** + past (or **كنت《kunt》** + past), then **كان《kaan》** + past.
+## If not
+- **لو ما《law ma》**: **لو ما ساعدتني، كان ضعت《law ma saa3adtni, kaan Di3t》**. Before a noun **لولا《lawla》**: **لولا إمّي《lawla immi》** if it weren't for my mother.
+## Should have
+- **كان لازم《kaan laazim》** + bare verb: **كان لازم أروح《kaan laazim aroo7》** I should have gone. Not: **ما كان لازم《ma kaan laazim》**.
+## If only
+- **يا ريت《ya rayt》** + past: **يا ريت رحت《ya rayt ru7t》** (lesson 72).
+## Regret
+- **ندمت《ndimt》** I regretted, **للأسف《lal-asaf》** unfortunately.
+@tables
+T Three conditions
+Type | Example
+possible | إذا بتدرس، بتنجح.《iza btudrus, btinja7.》
+unreal now | لو بتدرس، بتنجح.《law btudrus, btinja7.》
+too late | لو درست، كان نجحت.《law darast, kaan inja7t.》
+@examples
+لو درست، كان نجحت.《law darast, kaan inja7t.》 = If you had studied, you would have passed. (to a man)
+لو قلتيلي، كان ساعدتك.《law 2ulteeli, kaan saa3adtik.》 = If you had told me, I would have helped you. (to a woman)
+لو ما كان في أزمة، كان وصلنا.《law ma kaan fee azme, kaan wSilna.》 = If there hadn't been traffic, we would have got there.
+كان لازم أتّصل.《kaan laazim attiSil.》 = I should have called.
+ما كان لازم أحكي هيك.《ma kaan laazim a7ki hayk.》 = I shouldn't have talked like that.
+لولا إنت، كان ضعت!《lawla inta, kaan Di3t!》 = Without you I would have got lost! (to a man)
+لو كنت بعرف، ما كان إجيت.《law kunt ba3rif, ma kaan jeet.》 = If I had known, I wouldn't have come.
+للأسف راح الباص.《lal-asaf raa7 il-baaS.》 = Unfortunately the bus has gone.
+لو طلعنا بكّير، كان لحقناه.《law Tli3na bakkeer, kaan il7i2naa.》 = If we had left early, we would have caught it.
+شو كان صار لو ما كنت هون؟《shoo kaan Saar law ma kunt hawn?》 = What would have happened if you hadn't been here? (to a man)
+ندمت إنّي بعته.《ndimt inni bi3to.》 = I regret selling it.
+كان لازم تلبسي جاكيت.《kaan laazim tilbasi jakayt.》 = You should have worn a jacket. (to a woman)
+@transform
+> From fact to regret
+ما درست. ما نجحت.《ma darast. ma nja7t.》 = I didn't study. I didn't pass.
+لو درست، كان نجحت.《law darast, kaan inja7t.》 = If I had studied, I would have passed.
+> Must, should have
+لازم أروح.《laazim aroo7.》 = I must go.
+كان لازم أروح.《kaan laazim aroo7.》 = I should have gone. / I had to go.
+@dialogue
+A: راح الباص!《raa7 il-baaS!》 = The bus has gone!
+B: لو ما شربت تلات قهوات، كان لحقناه!《law ma shribt talat 2ahwaat, kaan il7i2naa!》 = If you hadn't drunk three coffees, we would have caught it! (to a man)
+A: كان لازم تذكّريني.《kaan laazim itzakkreeni.》 = You should have reminded me. (to a woman)
+B: ذكّرتك! خمس مرّات!《zakkartak! 5amis marraat!》 = I did remind you! Five times!
+@mistakes
+إذا درست، كان نجحت《iza darast, kaan inja7t》 | لو درست، كان نجحت《law darast, kaan inja7t》 | Too late: **law**.
+لو درست، رح تنجح《law darast, ra7 tinja7》 | لو درست، كان نجحت《law darast, kaan inja7t》 | Result: **kaan** + past.
+لو ما إنت《law ma inta》 | لولا إنت《lawla inta》 | Before a noun or pronoun: **lawla**.
+@exercises
+F لو قلتلي، ___ ساعدتك.《law 2ultilli, ___ saa3adtak.》 (would have) | كان《kaan》 | Result.
+F ___ لازم أتّصل.《___ laazim attiSil.》 (should have) | كان《kaan》 | Past of must.
+F ___ إنت، كان ضعت.《___ inta, kaan Di3t.》 (without) | لولا《lawla》 | Before a pronoun.
+M "I shouldn't have come": | ما كان لازم أجي《ma kaan laazim aaji》 / مش لازم أجي《mish laazim aaji》 | 1 | The other one is "I don't have to come".
+M Which one is too late? | إذا بتدرس، بتنجح《iza btudrus, btinja7》 / لو درست، كان نجحت《law darast, kaan inja7t》 | 2 | Past, unreal.
+T If you had told me, I would have come. (to a man) | لو قلتلي، كان إجيت.《law 2ultilli, kaan jeet.》 | Past twice.
+T Unfortunately I forgot. | للأسف نسيت.《lal-asaf inseet.》 | At the beginning.
+B كان《kaan》 / طلعنا《Tli3na》 / بكّير《bakkeer》 / هلّأ《halla2》 / وصلنا《wSilna》 / لو《law》 | لو طلعنا بكّير كان وصلنا هلّأ.《law Tli3na bakkeer kaan wSilna halla2.》 | "If we had left early, we would have arrived by now."
+@summary
+- **law** + past, **kaan** + past.
+- **lawla** if it weren't for; **kaan laazim** should have.
+- **lal-asaf, ndimt**.
+
+LESSON 72 | Wishes, Hopes and Politeness | Yā rēt, inshāllāh, batmanna, biddi, law and polite hypothetical expressions.
+@intro
+Wishes for everything: **يا ريت《ya rayt》** if only, **إن شاء الله《inshaalla》** hopefully, and a set phrase for every occasion.
+@rules
+## If only: ya rayt
+- + bare or b-present: still possible: **يا ريت تيجي!《ya rayt tiji!》**. + past or **كان《kaan》**: unreal or too late: **يا ريت عندي وقت!《ya rayt 3indi wa2it!》**, **يا ريت رحت!《ya rayt ru7t!》**. Alone: **يا ريت!《ya rayt!》** I wish!
+## I hope
+- **إن شاء الله《inshaalla》** + bare: **إن شاء الله تنجح!《inshaalla tinja7!》** I hope you pass!
+- **بتمنّى《batmanna》** I wish, **بتأمّل《bat2ammal》** I hope.
+## God in everyday phrases
+- **الله يعطيك العافية!《alla ya3Teek il-3aafye!》** to somebody working. **الله يخلّيك!《alla y5alleek!》** please; God keep you. **الله يرحمه《alla yir7amo》** may he rest in peace. **بعيد الشرّ!《b3eed ish-sharr!》** God forbid! Everybody uses them, believers or not.
+## Occasions
+- **مبروك!《mabrook!》** congratulations, **ألف مبروك!《alf mabrook!》**; **سلامتك!《salaamtak!》** get well; **كلّ سنة وإنت سالم!《kull sane w-inta saalim!》** birthdays and holidays; **صحتين!《Sa7tayn!》** at meals.
+## Polite "if"
+- **لو سمحت《law sama7t》**, **لو ممكن《law mumkin》**.
+@tables
+T Wish and answer
+Wish | Answer
+مبروك!《mabrook!》 | الله يبارك فيك!《alla ybaarik feek!》
+صحتين!《Sa7tayn!》 | على قلبك!《3ala 2albak!》
+يعطيك العافية!《ya3Teek il-3aafye!》 | الله يعافيك!《alla y3aafeek!》
+سلامتك!《salaamtak!》 | الله يسلّمك!《alla ysallmak!》
+كلّ سنة وإنت سالم!《kull sane w-inta saalim!》 | وإنت سالم!《w-inta saalim!》
+@examples
+يا ريت تيجي معنا!《ya rayt tiji ma3na!》 = I wish you'd come with us! (to a man)
+يا ريت كنت هون!《ya rayt kunt hawn!》 = If only you were here! (to a man)
+يا ريت ما قلت إشي!《ya rayt ma 2ult ishi!》 = If only I hadn't said anything!
+إن شاء الله تكوني منيحة.《inshaalla tkooni mnee7a.》 = I hope you're well. (to a woman)
+مبروك البيت الجديد!《mabrook il-bayt l-ijdeed!》 = Congratulations on the new house!
+سلامتك!《salaamtik!》 = Get well soon! (to a woman)
+بتمنّالك كلّ خير.《batmannaalak kull 5ayr.》 = I wish you all the best. (to a man)
+الله يعطيك العافية!《alla ya3Teek il-3aafye!》 = God give you strength! (to a man at work)
+الله يخلّيك، ساعدني!《alla y5alleek, saa3idni!》 = Please, help me! (to a man)
+يا ريت!《ya rayt!》 = I wish!
+إن شاء الله خير!《inshaalla 5ayr!》 = Let's hope for the best!
+نفسي أشوف التلج.《nafsi ashoof it-talj.》 = I'd love to see snow.
+@transform
+> Hope, wish, regret
+إن شاء الله يجي.《inshaalla yiji.》 = I hope he comes.
+يا ريت يجي!《ya rayt yiji!》 = I wish he'd come!
+يا ريت إجا!《ya rayt aja!》 = If only he had come!
+> Fact and wish
+ما بعرف أسبح.《ma ba3rif asba7.》 = I can't swim.
+يا ريت بعرف أسبح!《ya rayt ba3rif asba7!》 = I wish I could swim!
+@dialogue
+A: مبروك! سمعت إنّك تجوّزت!《mabrook! smi3t innak itjawwazt!》 = Congratulations! I heard you got married! (to a man)
+B: الله يبارك فيك! يا ريت كنت معنا.《alla ybaarik feek! ya rayt kunt ma3na.》 = Thank you! I wish you had been with us.
+A: كنت مسافر. إن شاء الله تكونو مبسوطين!《kunt imsaafir. inshaalla tkoonu mabsooTeen!》 = I was away. I hope you'll both be happy!
+B: وعقبالك!《w-3u2baalak!》 = And may you be next!
+@mistakes
+يا ريت رح تيجي《ya rayt ra7 tiji》 | يا ريت تيجي《ya rayt tiji》 | No **ra7**.
+مبروك《mabrook》 to a sick person | سلامتك《salaamtak》 | One is for joy, the other for illness.
+إن شاء الله كنت منيح《inshaalla kunt imnee7》 | إن شاء الله تكون منيح《inshaalla tkoon imnee7》 | Hope looks forward.
+@exercises
+F يا ___ عندي وقت!《ya ___ 3indi wa2it!》 | ريت《rayt》 | If only.
+F ___ تنجح!《___ tinja7!》 (I hope) | إن شاء الله《inshaalla》 | Hope.
+F ألف ___!《alf ___!》 (to newlyweds) | مبروك《mabrook》 | A thousand times.
+M Your friend has a cold. You say: | سلامتك!《salaamtak!》 / مبروك!《mabrook!》 / صحتين!《Sa7tayn!》 | 1 | Health.
+M To a street cleaner at work: | يعطيك العافية!《ya3Teek il-3aafye!》 / بعيد الشرّ!《b3eed ish-sharr!》 | 1 | Strength.
+T If only I had gone! | يا ريت رحت!《ya rayt ru7t!》 | Past.
+T Congratulations on the new car! | مبروك السيّارة الجديدة!《mabrook is-sayyaara l-ijdeede!》 | No preposition.
+B بالعرس《bil-3urs》 / معنا《ma3na》 / ريت《rayt》 / يا《ya》 / كنت《kunt》 | يا ريت كنت معنا بالعرس.《ya rayt kunt ma3na bil-3urs.》 | "I wish you had been with us at the wedding." (to a man)
+@summary
+- **ya rayt** if only; **inshaalla** I hope; **batmanna**.
+- **mabrook, salaamtak, ya3Teek il-3aafye, Sa7tayn, kull sane w-inta saalim** and their answers.
+
+LESSON 73 | Concession and Alternatives | Ḥatta law, maʿ inn-, bas, aw, walla and choice.
+@intro
+Even if, although, either way: how to admit something and still disagree.
+@rules
+## Even if
+- **حتّى لو《7atta law》**: **حتّى لو بتشتّي، بروح《7atta law bitshatti, baroo7》**.
+## Although
+- **مع إنّه《ma3 inno》** + sentence; with endings **مع إنّي《ma3 inni》**, **مع إنّها《ma3 innha》**: **مع إنّي تعبان، بروح《ma3 inni ta3baan, baroo7》**.
+- **رغم《raghim》** in spite of: **رغم الشتا《raghm ish-shita》**.
+## But still
+- **ومع هيك《w-ma3 hayk》** and yet: **غالي، ومع هيك اشتريته《ghaali, w-ma3 hayk ishtarayto》**.
+## Choice
+- **يا... يا《ya... ya》** either... or; **سواء... أو《sawaa2... aw》** whether... or; **ولا《wala》** nor.
+## All the same
+- **زيّ بعضه《zayy ba3Do》** it's all the same; **على كلّ حال《3ala kull 7aal》** anyway; **بالعكس《bil-3aks》** on the contrary; **بدل ما《badal ma》** instead of.
+@tables
+T Concession
+Arabic | English
+مع إنّي تعبان《ma3 inni ta3baan》 | although I'm tired
+حتّى لو تعبان《7atta law ta3baan》 | even if I'm tired
+ومع هيك《w-ma3 hayk》 | and yet
+بدل ما تحكي《badal ma ti7ki》 | instead of talking
+@examples
+حتّى لو بتشتّي، بروح.《7atta law bitshatti, baroo7.》 = Even if it rains, I'll go.
+مع إنّي تعبان، بدّي أطلع.《ma3 inni ta3baan, biddi aTla3.》 = Although I'm tired, I want to go out. (a man)
+مع إنّها صغيرة، بتفهم كلّ إشي.《ma3 innha zgheere, btifham kull ishi.》 = Although she's little, she understands everything.
+البيت غالي، ومع هيك اشتريناه.《il-bayt ghaali, w-ma3 hayk ishtaraynaa.》 = The house is expensive, and yet we bought it.
+بالعكس، بحبّه كتير!《bil-3aks, ba7ibbo kteer!》 = On the contrary, I like him a lot!
+يا بتاكل يا بتنام!《ya btaakul ya bitnaam!》 = Either you eat or you go to bed! (to a boy)
+بدل ما تحكي، ساعدني!《badal ma ti7ki, saa3idni!》 = Instead of talking, help me! (to a man)
+زيّ بعضه عندي.《zayy ba3Do 3indi.》 = It's all the same to me.
+على كلّ حال، شكرا.《3ala kull 7aal, shukran.》 = Anyway, thank you.
+لا أنا ولا هو بنعرف.《la ana wala huwwi bni3raf.》 = Neither he nor I know.
+رغم كلّ إشي، منحبّ بعض.《raghim kull ishi, min7ibb ba3D.》 = In spite of everything, we love each other.
+حتّى سامي فهم!《7atta saami fihim!》 = Even Sami understood!
+@transform
+> But, although
+الأكل غالي بس طيّب.《il-akil ghaali bas Tayyib.》 = The food is expensive but good.
+مع إنّه الأكل غالي، بس طيّب.《ma3 inno l-akil ghaali, bas Tayyib.》 = Although the food is expensive, it's good.
+> If, even if
+إذا بتشتّي، ما بروح.《iza bitshatti, ma baroo7.》 = If it rains, I won't go.
+حتّى لو بتشتّي، بروح.《7atta law bitshatti, baroo7.》 = Even if it rains, I'll go.
+@dialogue
+A: زعلانة منّي؟《za3laane minni?》 = Are you angry with me? (to a woman)
+B: بالعكس! بس كنت تعبانة.《bil-3aks! bas kunt ta3baane.》 = On the contrary! I was just tired.
+A: على كلّ حال، جبتلك شوكولاتة.《3ala kull 7aal, jibtillik shawkawlaaTa.》 = Anyway, I've brought you chocolate.
+B: مع إنّي مش زعلانة، بقبل!《ma3 inni mish za3laane, ba2bal!》 = Although I'm not angry, I accept!
+@mistakes
+حتّى إذا بتشتّي《7atta iza bitshatti》 | حتّى لو بتشتّي《7atta law bitshatti》 | Even if: with **law**.
+مع أنا تعبان《ma3 ana ta3baan》 | مع إنّي تعبان《ma3 inni ta3baan》 | Although I: **ma3 inni**.
+بدل بتحكي《badal bti7ki》 | بدل ما تحكي《badal ma ti7ki》 | **ma** + bare.
+@exercises
+F ___ لو بتشتّي، بروح.《___ law bitshatti, baroo7.》 (even) | حتّى《7atta》 | Even if.
+F مع إنّ___ تعبانة، طبخت.《ma3 inn___ ta3baane, Tab5at.》 (she) | ها《ha》 | Although she.
+F بدل ___ تنام، ادرس!《badal ___ tnaam, udrus!》 | ما《ma》 | Instead of.
+M **بالعكس《bil-3aks》** means: | on the contrary / in the end | 1 | The opposite is true.
+M "It's all the same to me": | زيّ بعضه عندي《zayy ba3Do 3indi》 / على كلّ حال《3ala kull 7aal》 | 1 | The other one is "anyway".
+T Although I'm tired, I'll come. (a man) | مع إنّي تعبان، باجي.《ma3 inni ta3baan, baaji.》 | **inni**.
+T Anyway, thank you. | على كلّ حال، شكرا.《3ala kull 7aal, shukran.》 | Set phrase.
+B أروح《aroo7》 / لو《law》 / لازم《laazim》 / تعبان《ta3baan》 / حتّى《7atta》 | حتّى لو تعبان لازم أروح.《7atta law ta3baan laazim aroo7.》 | "Even if I'm tired, I have to go." (a man)
+@summary
+- **7atta law** even if; **ma3 inni...** although; **w-ma3 hayk** and yet.
+- **ya... ya, badal ma, bil-3aks, 3ala kull 7aal, zayy ba3Do**.
+
+LESSON 74 | Possibility, Certainty and Stance | Mumkin, yimkin, ʾakīd, shaklo, biẓunn, and degrees of confidence.
+@intro
+Sure, probably, it looks as if... Show how certain you are, and what you think.
+@rules
+## A scale
+- **أكيد《akeed》** certainly, **لازم《laazim》** must be, **غالبا《ghaaliban》** probably, **يمكن《yimkin》** maybe, **مستحيل《musta7eel》** impossible.
+## It looks as if: shakl-
+- **شكله《shaklo》** "his look": **شكله تعبان《shaklo ta3baan》** he looks tired, **شكلها رح تشتّي《shakilha ra7 itshatti》** it looks like rain, **شكلي نسيت《shakli nseet》** I seem to have forgotten.
+- **الظاهر《iZ-Zaahir》**, **مبيّن《mbayyin》** apparently.
+## I think
+- **بظنّ《baZunn》**, **بفكّر《bafakkir》**, **بعتقد《ba3ti2id》** (careful) + **إنّه《inno》**, which may drop. **برأيي《b-ra2yi》** in my opinion.
+## Must be
+- **لازم يكون بالبيت《laazim yikoon bil-bayt》** he must be at home; past: **لازم يكون نسي《laazim yikoon nisi》** he must have forgotten; or **أكيد نسي《akeed nisi》**.
+## By the way of oath
+- **والله《walla》** really, I swear: used constantly.
+@tables
+T How sure?
+Arabic | English
+أكيد بالبيت《akeed bil-bayt》 | he's certainly at home
+لازم يكون بالبيت《laazim yikoon bil-bayt》 | he must be at home
+شكله بالبيت《shaklo bil-bayt》 | it looks as if he's at home
+يمكن بالبيت《yimkin bil-bayt》 | maybe he's at home
+مستحيل يكون بالبيت《musta7eel yikoon bil-bayt》 | he can't possibly be at home
+@examples
+شكلك تعبان.《shaklak ta3baan.》 = You look tired. (to a man)
+شكلها رح تشتّي.《shakilha ra7 itshatti.》 = It looks like rain.
+بظنّ إنّه معك حقّ.《baZunn inno ma3ak 7a22.》 = I think you're right. (to a man)
+برأيي هاد أحسن.《b-ra2yi haad a7san.》 = In my opinion this one is better.
+أكيد نسي.《akeed nisi.》 = He's surely forgotten.
+الظاهر ما في حدا.《iZ-Zaahir ma fee 7ada.》 = Apparently there's nobody here.
+مستحيل!《musta7eel!》 = Impossible!
+والله ما بعرف.《walla ma ba3rif.》 = I really don't know.
+ما بظنّ إنّها بتعرف.《ma baZunn innha bti3raf.》 = I don't think she knows.
+لازم يكون عمره سبعين سنة.《laazim yikoon 3umro sab3een sane.》 = He must be seventy.
+أنا متأكّدة.《ana mit2akkde.》 = I'm sure. (a woman)
+شكلنا ضعنا.《shakilna Di3na.》 = We seem to be lost.
+@transform
+> Fact, impression, guess
+هو تعبان.《huwwi ta3baan.》 = He's tired.
+شكله تعبان.《shaklo ta3baan.》 = He looks tired.
+يمكن تعبان.《yimkin ta3baan.》 = Maybe he's tired.
+> Statement, negative, question
+بتظنّ إنّه صعب.《bitZunn inno Sa3ib.》 = You think it's difficult. (to a man)
+ما بتظنّ إنّه صعب.《ma bitZunn inno Sa3ib.》 = You don't think it's difficult.
+بتظنّ إنّه صعب؟《bitZunn inno Sa3ib?》 = Do you think it's difficult?
+@dialogue
+A: وين سامي؟《wayn saami?》 = Where's Sami?
+B: لازم يكون بالطريق.《laazim yikoon biT-Taree2.》 = He must be on the way.
+A: شكله نسي.《shaklo nisi.》 = He seems to have forgotten.
+B: مستحيل! في أكل!《musta7eel! fee akil!》 = Impossible! There's food!
+@mistakes
+شكله هو تعبانة《shaklo huwwi ta3baane》 | شكلها تعبانة《shakilha ta3baane》 | The ending shows who.
+هو لازم في البيت《huwwi laazim fee l-bayt》 | لازم يكون بالبيت《laazim yikoon bil-bayt》 | With "be": **yikoon**.
+بظنّ لأ إنّه بيعرف《baZunn la2 inno byi3raf》 | ما بظنّ إنّه بيعرف《ma baZunn inno byi3raf》 | **ma** before "think".
+@exercises
+F شكل___ تعبانة.《shakil___ ta3baane.》 (she) | ها《ha》 | Her look.
+F ___ إنّه معك حقّ.《___ inno ma3ak 7a22.》 (I think) | بظنّ《baZunn》 | Or **bafakkir**.
+F لازم ___ بالبيت.《laazim ___ bil-bayt.》 (be, he) | يكون《yikoon》 | Must be.
+M The least certain: | أكيد《akeed》 / يمكن《yimkin》 / لازم يكون《laazim yikoon》 | 2 | Maybe.
+M **معك حقّ《ma3ak 7a22》** means: | you have the bill / you're right | 2 | "With you is right."
+T It looks like rain. | شكلها رح تشتّي.《shakilha ra7 itshatti.》 | She: the weather.
+T In my opinion it's expensive. | برأيي غالي.《b-ra2yi ghaali.》 | No "is".
+B شكله《shaklo》 / بدّه《biddo》 / يحكي《yi7ki》 / ما《ma》 / معنا《ma3na》 | شكله ما بدّه يحكي معنا.《shaklo ma biddo yi7ki ma3na.》 | "He doesn't seem to want to talk to us."
+@summary
+- **akeed, laazim yikoon, ghaaliban, yimkin, musta7eel**.
+- **shaklo, shakilha...** seems; **iZ-Zaahir** apparently.
+- **baZunn (inno), b-ra2yi, walla**.
+
+LESSON 75 | Reported Speech | Ḥaka/ʾāl, inn-, embedded questions and natural time perspective.
+@intro
+He said that... Reporting needs little change: **قال إنّه تعبان《2aal inno ta3baan》**.
+@rules
+## Statements
+- **قال《2aal》** or **حكى《7aka》** + **إنّه《inno》**, often with an ending: **قال إنّه بدّه يجي《2aal inno biddo yiji》**; "that I" **إنّي《inni》**, "that she" **إنّها《innha》**.
+- The tense stays as it was: **أنا تعبان《ana ta3baan》**, **قال إنّه تعبان《2aal inno ta3baan》** (He said he was tired).
+## To whom
+- **قاللي إنّه《2alli inno》** he told me that.
+## Yes-or-no questions
+- **إذا《iza》**: **سألني إذا بدّي قهوة《sa2alni iza biddi 2ahwe》**.
+## Question words
+- Stay: **سألني وين ساكن《sa2alni wayn saakin》**, **ما بعرف شو بدّه《ma ba3rif shoo biddo》**.
+## Commands
+- Bare verb: **قاللي أستنّى《2alli astanna》** he told me to wait; **قاللي ما أروح《2alli ma aroo7》** not to go.
+## Quoting in stories
+- Speech loves direct quotes: **قلتله لأ! قاللي ليش؟《2ultillo la2! 2alli laysh?》**
+@tables
+T Direct and reported
+Direct | Reported
+أنا تعبانة.《ana ta3baane.》 | قالت إنّها تعبانة.《2aalat innha ta3baane.》
+رح أجي.《ra7 aaji.》 | قال إنّه رح يجي.《2aal inno ra7 yiji.》
+بدّك شاي؟《biddak shaay?》 | سألني إذا بدّي شاي.《sa2alni iza biddi shaay.》
+وين ساكن؟《wayn saakin?》 | سألني وين ساكن.《sa2alni wayn saakin.》
+استنّى!《stanna!》 | قاللي أستنّى.《2alli astanna.》
+@examples
+قال إنّه تعبان.《2aal inno ta3baan.》 = He said he was tired.
+قالتلي إنّها رح تتأخّر.《2aalatli innha ra7 tit2a55ar.》 = She told me she'd be late.
+سألوني إذا بحكي عربي.《sa2alooni iza ba7ki 3arabi.》 = They asked me if I speak Arabic.
+ما بعرف وين راح.《ma ba3rif wayn raa7.》 = I don't know where he's gone.
+الدكتور قاللي أشرب مي كتير.《id-daktawr 2alli ashrab mayy ikteer.》 = The doctor told me to drink a lot of water.
+قلتلها ما تخاف.《2ultilha ma t5aaf.》 = I told her not to be afraid.
+سمعت إنّك تجوّزت.《smi3t innak itjawwazt.》 = I heard you got married. (to a man)
+سألني شو اسمي.《sa2alni shoo ismi.》 = He asked me what my name was.
+بيحكو إنّه الفيلم حلو.《byi7ku inno l-film 7ilu.》 = They say the film is good.
+وعدني إنّه يرجع.《wa3adni inno yirja3.》 = He promised me he'd come back.
+بتعرفي إيمتى بيفتح الدكّان؟《bti3rafi aymta byifta7 id-dukkaan?》 = Do you know when the shop opens? (to a woman)
+فكّرت إنّك بعمّان!《fakkart innak ib-3ammaan!》 = I thought you were in Amman! (to a man)
+@transform
+> Statement
+بدّي أنام.《biddi anaam.》 = I want to sleep.
+قال إنّه بدّه ينام.《2aal inno biddo ynaam.》 = He said he wanted to sleep.
+> Question
+بتحبّ الكنافة؟《bit7ibb li-knaafe?》 = Do you like knafeh? (to a man)
+سألتني إذا بحبّ الكنافة.《sa2latni iza ba7ibb li-knaafe.》 = She asked me if I liked knafeh.
+> Command
+اقعد هون!《u23ud hawn!》 = Sit here! (to a man)
+قاللي أقعد هون.《2alli a23ud hawn.》 = He told me to sit here.
+@dialogue
+A: شو قالت ليلى؟《shoo 2aalat layla?》 = What did Layla say?
+B: قالت إنّها ما بتقدر تيجي.《2aalat innha ma bti2dar tiji.》 = She said she can't come.
+A: سألتيها ليش؟《sa2alteeha laysh?》 = Did you ask her why? (to a woman)
+B: آه، وقالتلي ما أسأل!《aah, w-2aalatli ma as2al!》 = Yes, and she told me not to ask!
+@mistakes
+سألني إنّه بدّي قهوة《sa2alni inno biddi 2ahwe》 | سألني إذا بدّي قهوة《sa2alni iza biddi 2ahwe》 | A question: **iza**.
+قاللي إنّه أستنّى《2alli inno astanna》 for an order | قاللي أستنّى《2alli astanna》 | An order: just the bare verb.
+قال إنّ هو تعبان《2aal inn huwwi ta3baan》 | قال إنّه تعبان《2aal inno ta3baan》 | **inno** has the "he" inside.
+@exercises
+F قالت إنّ___ تعبانة.《2aalat inn___ ta3baane.》 | ها《ha》 | That she.
+F سألني ___ بدّي شاي.《sa2alni ___ biddi shaay.》 (if) | إذا《iza》 | Whether.
+F قاللي ___ هون.《2alli ___ hawn.》 (sit, I) | أقعد《a23ud》 | Order: bare.
+F ما بعرف ___ راح.《ma ba3rif ___ raa7.》 (where) | وين《wayn》 | Question word stays.
+M **قلتله ما يروح《2ultillo ma yroo7》** means: | I told him he didn't go / I told him not to go | 2 | Bare verb: an order.
+M "She asked me if I like tea": | سألتني إذا بحبّ الشاي《sa2latni iza ba7ibb ish-shaay》 / سألتني إنّي بحبّ الشاي《sa2latni inni ba7ibb ish-shaay》 | 1 | **iza**.
+T He told me he'd come. | قاللي إنّه رح يجي.《2alli inno ra7 yiji.》 | **ra7** stays.
+T I don't know what he wants. | ما بعرف شو بدّه.《ma ba3rif shoo biddo.》 | Same order as the question.
+B بحبّ《ba7ibb》 / الأكل《il-akil》 / سألوني《sa2alooni》 / إذا《iza》 / العربي《il-3arabi》 | سألوني إذا بحبّ الأكل العربي.《sa2alooni iza ba7ibb il-akil il-3arabi.》 | "They asked me if I like Arabic food."
+@summary
+- **2aal / 7aka inno**; **sa2al iza**; question words stay.
+- Orders: bare verb: **2alli astanna**.
+- Tenses do not shift.
+
+LESSON 76 | Common Discourse Particles | Yaʿni, ṭayyib, hēk, khalāṣ, bala, bass, mā and context-dependent functions.
+@intro
+**يعني《ya3ni》**, **طيّب《Tayyib》**, **خلص《5alaS》**: without these little words no Palestinian conversation is complete.
+@rules
+## ya3ni
+- "It means": I mean, that is, sort of. Alone as an answer: so-so. **كيفك؟ يعني.《kayfak? ya3ni.》**
+## Tayyib, maashi
+- Okay, all right, well then: **طيّب، شو بدّك؟《Tayyib, shoo biddak?》**. **ماشي《maashi》** fine, agreed.
+## 5alaS
+- Done, enough, stop it: **خلص!《5alaS!》**
+## hayk
+- Like this, so: **هيك《hayk》**; **ليش هيك؟《laysh hayk?》** why like that?
+## yalla
+- Come on, let's go, bye: **يلّا باي《yalla baay》**.
+## bala, balaash
+- **بلا حكي!《bala 7aki!》** stop talking!; **بلاش《balaash》** never mind, let's not; free.
+## ma at the start
+- **ما أنا قلتلك!《ma ana 2ultillak!》** But I told you! Not a negative here.
+## Tab, 3ad, wala
+- **طب《Tab》** so, then; **عاد《3aad》** (impatience); **ولك《wlak》**, **يا زلمة《ya zalame》** man!: only to friends.
+@tables
+T One word, many jobs
+Word | Situation | Meaning
+يعني《ya3ni》 | thinking | well, I mean
+يعني《ya3ni》 | How was it? | so-so
+خلص《5alaS》 | children shouting | stop it!
+خلص《5alaS》 | making a plan | that's settled
+طيّب《Tayyib》 | answering | okay
+يلّا《yalla》 | leaving | let's go; bye
+@examples
+يعني... مش عارف.《ya3ni... mish 3aarif.》 = Well... I don't know. (a man)
+يعني ما رح تيجي؟《ya3ni ma ra7 tiji?》 = You mean you're not coming? (to a man)
+طيّب، بشوفك بكرا.《Tayyib, bashoofak bukra.》 = Okay, see you tomorrow. (to a man)
+خلص، فهمت!《5alaS, fhimt!》 = All right, I get it!
+يلّا، قوم!《yalla, 2oom!》 = Come on, get up! (to a man)
+هيك أحسن.《hayk a7san.》 = It's better like this.
+بلاش، مش مهمّ.《balaash, mish muhimm.》 = Never mind, it's not important.
+ما أنا قلتلك!《ma ana 2ultillak!》 = But I told you! (to a man)
+طب ليش ما حكيت؟《Tab laysh ma 7akayt?》 = So why didn't you say? (to a man)
+والله يا زلمة؟《walla ya zalame?》 = Seriously, man? (between friends)
+ماشي الحال.《maashi l-7aal.》 = It's all right. Not bad.
+المهمّ، وصلنا.《il-muhimm, wSilna.》 = Anyway, the main thing is, we got here.
+@transform
+> Plain and with colour
+ما بعرف.《ma ba3rif.》 = I don't know.
+والله ما بعرف.《walla ma ba3rif.》 = I honestly don't know.
+يعني، والله ما بعرف.《ya3ni, walla ma ba3rif.》 = Well, I honestly don't know.
+> The voice decides
+خلص.《5alaS.》 = Done.
+خلص!《5alaS!》 = Enough!
+@dialogue
+A: كيف كان الفيلم؟《kayf kaan il-film?》 = How was the film?
+B: يعني...《ya3ni...》 = So-so...
+A: طيّب، يلّا نروح ناكل؟《Tayyib, yalla nroo7 naakul?》 = Okay, shall we go and eat?
+B: ماشي! بس بلا فلافل.《maashi! bas bala falaafil.》 = Fine! But no falafel.
+A: خلص، بيتزا!《5alaS, beetza!》 = Settled, pizza!
+@mistakes
+يا زلمة《ya zalame》 to your professor | يا دكتور《ya daktawr》 | Friends only.
+خلص!《5alaS!》 sharply to a host | يسلمو، شبعت《yislamu, shbi3t》 | "Enough!" can sound rude.
+ما أنا قلتلك《ma ana 2ultillak》 understood as "I didn't tell you" | it means "But I did tell you!" | **ma** + pronoun at the start stresses.
+@exercises
+F كيف كان؟ ___.《kayf kaan? ___.》 (so-so) | يعني《ya3ni》 | One word is enough.
+F ___، بشوفك بكرا.《___, bashoofak bukra.》 (okay) | طيّب《Tayyib》 | Agreeing.
+F ___ أحسن.《___ a7san.》 (like this) | هيك《hayk》 | This way.
+M **بلاش《balaash》** in a shop can also mean: | free of charge / closed | 1 | **b-balaash** for nothing.
+M To whom may you say **يا زلمة《ya zalame》**? | your boss / a good friend | 2 | Informal.
+M **يلّا باي《yalla baay》** means: | hurry up / right, bye | 2 | Ends a phone call.
+T Never mind, it's not important. | بلاش، مش مهمّ.《balaash, mish muhimm.》 | **balaash**.
+T You mean you're not coming? (to a woman) | يعني ما رح تيجي؟《ya3ni ma ra7 tiji?》 | **tiji** has one form for both.
+B عالبيت《3al-bayt》 / يلّا《yalla》 / نروح《nroo7》 / طيّب《Tayyib》 | طيّب يلّا نروح عالبيت.《Tayyib yalla nroo7 3al-bayt.》 | "Okay, let's go home."
+@summary
+- **ya3ni** I mean, so-so; **Tayyib / maashi** okay; **5alaS** done, enough; **yalla** come on.
+- **hayk, balaash, Tab, il-muhimm; ma ana...!**
+- **ya zalame**: friends only.
+
+LESSON 77 | Stress, Contractions and Spoken Variation | Rapid speech, reduced vowels, regional particles and explicit dialect versus MSA comparisons.
+@intro
+Now listen to real speed. This lesson shows what happens in fast speech, where regions differ, and what changes when somebody switches to Standard Arabic.
+@rules
+## Fast speech
+- Short vowels vanish: **بتعرف إنّه《bti3raf inno》** becomes **bti3raf-no**; **على البيت《3ala l-bayt》**, **عالبيت《3al-bayt》**; **هلّأ《halla2》**, **هلأ《hal2》**.
+## Stress
+- **katabt**, with the stress on **tabt**; **katabna**; **madrase** on **mad**; **m3allme**. With **ma...sh** the stress moves to the end: **ma ba3rifsh**, on **rif**.
+## Regional marks
+- **ق**: 2, k, g, q (lesson 5). "Now": **هلّأ《halla2》** towns, **هسّا《hassa》** Galilee and villages, **إسّا《issa》**. "What": **شو《shoo》**, **إيش《aysh》**. "Him": **-o**, villages also **-a**. "Not": **ma**, **ma...sh**, **-sh**. Gaza sounds closer to Egypt: **دلوقتي《dilwa2ti》** is known there too.
+- Lebanon and Syria: **شو《shoo》**, **بدّي《biddi》**, **منيح《mnee7》** are shared: you will be understood.
+## Dialect and MSA
+- News, books and prayers: MSA. Speakers mix in single MSA words when they talk about politics or work.
+@tables
+T Dialect and Standard Arabic
+English | Palestinian | MSA
+I want to go | بدّي أروح《biddi aroo7》 | أريد أن أذهب《ureed an ath-hab》
+I didn't see | ما شفت《ma shuft》 | لم أرَ《lam ara》
+who, which | اللي《illi》 | الذي《allathee》
+what's this? | شو هاد؟《shoo haad?》 | ما هذا؟《ma haatha?》
+he will come | رح يجي《ra7 yiji》 | سيأتي《sa-ya2tee》
+@examples
+هسّا جاي!《hassa jaay!》 = I'm coming right now! (a man; Galilee, villages)
+إسّا وصلت.《issa wSilt.》 = I've just arrived.
+شو بدّك؟《shoo biddak?》 = What do you want? (to a man; everywhere in the Levant)
+إيش مالك؟《aysh maalik?》 = What's wrong? (to a woman)
+بعرفش.《ba3rifsh.》 = I don't know. (centre, south)
+وين رايح هالقدّ بسرعة؟《wayn raaye7 hal-2add ib-sur3a?》 = Where are you going so fast? (to a man)
+قلتلك، ما سمعت؟《2ultillak, ma smi3t?》 = I told you, didn't you hear? (to a man)
+احكي عالمهل، بليز.《i7ki 3al-mahl, bleez.》 = Speak slowly, please.
+كيف بيحكوها عندكم؟《kayf byi7kooha 3indkum?》 = How do you say it where you come from? (to several)
+هاي بالفصحى ولّا بالعامّي؟《haay bil-fuS7a walla bil-3aammi?》 = Is that Standard Arabic or dialect?
+بنفهم على بعض.《bnifham 3a ba3D.》 = We understand each other.
+كلّ بلد إلها لهجة.《kull balad ilha lahje.》 = Every town has its dialect.
+@transform
+> From MSA to the street
+أريد أن أذهب إلى البيت.《ureed an ath-hab ila l-bayt.》 = I want to go home. (MSA)
+بدّي أروح عالبيت.《biddi aroo7 3al-bayt.》 = I want to go home. (spoken)
+> From town to village
+قلبي《2albi》 = my heart (town)
+قلبي《kalbi》 = my heart (many villages)
+@dialogue
+A: إنتي مش من هون، صحّ؟《inti mish min hawn, Sa77?》 = You're not from here, right? (to a woman)
+B: لأ، من الجليل. كيف عرفت؟《la2, min ij-jaleel. kayf 3rift?》 = No, from the Galilee. How did you know?
+A: قلتي «هسّا»!《2ulti hassa!》 = You said "hassa"!
+B: وإنت بتقول «هلّأ». حلو!《w-inta bit2ool halla2. 7ilu!》 = And you say "halla2". Nice!
+@mistakes
+لم أشوف《lam ashoof》 | ما شفت《ma shuft》 | Don't mix MSA grammar with dialect verbs.
+correcting a villager's **k** | listen and learn | It is their correct pronunciation.
+speaking pure MSA at the market | بدّي كيلو بندورة《biddi keelo banadawra》 | You will be understood, and smiled at.
+@exercises
+M **هسّا《hassa》** means the same as: | هلّأ《halla2》 / هون《hawn》 | 1 | Now.
+M Which sentence is MSA? | بدّي أروح《biddi aroo7》 / أريد أن أذهب《ureed an ath-hab》 | 2 | **ureed an...**
+M **بعرفش《ba3rifsh》** is typical of: | the centre and south / the news | 1 | **-sh** negative.
+F ___ شفت《___ shuft》 (didn't, spoken) | ما《ma》 | MSA uses **lam**.
+F كلّ بلد إلها ___.《kull balad ilha ___.》 (dialect) | لهجة《lahje》 | A way of speaking.
+R هسّا جاي!《hassa jaay!》 | I'm coming right now! | Galilee and villages.
+T How do you say it where you come from? (to several) | كيف بيحكوها عندكم؟《kayf byi7kooha 3indkum?》 | "How do they say it at yours?"
+T Speak slowly, please. (to a man) | احكي عالمهل، لو سمحت.《i7ki 3al-mahl, law sama7t.》 | Useful every day.
+B لهجة《lahje》 / كلّ《kull》 / حلوة《7ilwe》 / إلها《ilha》 / بلد《balad》 | كلّ بلد إلها لهجة حلوة.《kull balad ilha lahje 7ilwe.》 | "Every town has a nice dialect."
+@summary
+- Fast speech drops short vowels.
+- Regions: **halla2 / hassa / issa**, **shoo / aysh**, **ma / ma...sh**, four kinds of **ق**.
+- MSA for reading, dialect for talking; don't mix the grammar.
+
+LESSON 78 | Practical Dialogues and Reading | Coffee shop, family, introductions, work, taxi, markets and text messages using Arabic, Arabizi and Latin pronunciation.
+@intro
+Real situations: the coffee shop, the taxi, the market, a family visit, a chain of messages. Read them aloud with a partner, then change the details.
+@rules
+## In the taxi
+- **ع وين؟《3a wayn?》** Where to? **ع الجامعة، لو سمحت. قدّيش؟《3a j-jaam3a, law sama7t. 2addaysh?》** **نزّلني هون《nazzilni hawn》** Let me out here. **الأجرة《il-ujra》** the fare.
+## At the market
+- **بقدّيش البندورة؟《b-2addaysh il-banadawra?》**, **غالي! في أرخص؟《ghaali! fee ar5aS?》**, **أعطيني نصّ كيلو《a3Teeni nuSS keelo》**.
+## At work
+- **عندي اجتماع《3indi jtimaa3》** I have a meeting. **رح أتأخّر شوي《ra7 at2a55ar ishway》**.
+## With the family
+- **كيف الأهل؟《kayf il-ahil?》** How is the family? **سلّم عليهم《sallim 3alayhum》** Give them my regards.
+## Messages
+- Short, no vowels, mixed with Arabizi: **وينك؟《waynak?》**, **ok**, **خمس دقايق《5amis da2aaye2》**.
+@tables
+T Useful sentences
+Where | Arabic | English
+taxi | وقّفني هون.《wa22ifni hawn.》 | Stop here for me.
+market | كيلو بخمسة.《keelo b-5amse.》 | Five a kilo.
+café | الحساب، لو سمحت.《li-7saab, law sama7t.》 | The bill, please.
+visit | يسلمو إيديكي.《yislamu eedayki.》 | Bless your hands. (to a woman)
+phone | مين معي؟《meen ma3i?》 | Who's speaking?
+@examples
+ع المحطّة، لو سمحت.《3a l-ma7aTTa, law sama7t.》 = To the station, please. (to a man)
+نزّلني عند الإشارة.《nazzilni 3ind il-ishaara.》 = Let me out at the traffic light. (to a man)
+بقدّيش كيلو البرتقان؟《b-2addaysh keelo l-burt2aan?》 = How much is a kilo of oranges?
+غالي كتير! في أرخص؟《ghaali kteer! fee ar5aS?》 = Very expensive! Is there anything cheaper?
+واحد قهوة وواحد شاي بنعنع.《waa7ad 2ahwe w-waa7ad shaay ib-na3na3.》 = One coffee and one tea with mint.
+كيف الأهل؟《kayf il-ahil?》 = How's the family?
+سلّمي عليهم كتير!《sallmi 3alayhum ikteer!》 = Give them my best regards! (to a woman)
+عندي اجتماع عالتسعة.《3indi jtimaa3 3at-tis3a.》 = I have a meeting at nine.
+آسف عالتأخير.《aasif 3at-ta25eer.》 = Sorry for being late. (a man)
+بتقدر تبعتلي العنوان؟《bti2dar tib3atli l-3inwaan?》 = Can you send me the address? (to a man)
+خمس دقايق وبكون عندك.《5amis da2aaye2 w-bakoon 3indak.》 = Five minutes and I'm there. (to a man)
+هاي مرتي، وهدول أولادنا.《haay marti, w-hadawl a^wlaadna.》 = This is my wife, and these are our children.
+@transform
+> At the café: from short to polite
+قهوة.《2ahwe.》 = Coffee.
+بدّي قهوة.《biddi 2ahwe.》 = I want a coffee.
+ممكن قهوة بلا سكّر، لو سمحت؟《mumkin 2ahwe bala sukkar, law sama7t?》 = Could I have a coffee without sugar, please?
+> A message grows
+وينك؟《waynak?》 = Where are you?
+وينك؟ صارلي ساعة بستنّى!《waynak? Saarli saa3a bastanna!》 = Where are you? I've been waiting for an hour!
+@dialogue
+A: تاكسي! ع البلد القديمة، قدّيش؟《taksi! 3a l-balad il-2adeeme, 2addaysh?》 = Taxi! To the old city, how much?
+B: خمسين.《5amseen.》 = Fifty.
+A: كتير! بتلاتين؟《kteer! b-talaateen?》 = That's a lot! Thirty?
+B: يا أختي، البنزين غالي! أربعين.《ya u5ti, il-banzeen ghaali! arb3een.》 = Sister, petrol is expensive! Forty.
+A: ماشي، يلّا. بس بلا سرعة، الله يخلّيك.《maashi, yalla. bas bala sur3a, alla y5alleek.》 = Fine, let's go. But not too fast, please.
+B: على راسي! من وين إنتي؟《3ala raasi! min wayn inti?》 = At your service! Where are you from?
+@mistakes
+الأجرة قدّيش مش كتير《il-ujra 2addaysh mish ikteer》 | قدّيش الأجرة؟《2addaysh il-ujra?》 | Ask the price first, simply.
+answering **كيف الأهل؟《kayf il-ahil?》** with a long report | الحمد لله، كلّهم مناح《il-7amdilla, kullhum imnaa7》 | It is a greeting.
+تفضّل《tfaDDal》 taken as "please give me" | it offers something to you | For a request: **law sama7t**.
+@exercises
+F ___ هون، لو سمحت.《___ hawn, law sama7t.》 (let me out) | نزّلني《nazzilni》 | To the driver.
+F ___ كيلو الموز؟《___ keelo l-mawz?》 (for how much) | بقدّيش《b-2addaysh》 | Price per kilo.
+F سلّم ___!《sallim ___!》 (them) | عليهم《3alayhum》 | Regards: **3ala**.
+M Your friend writes **5 da2aye2**. You: | wait a few minutes / go home | 1 | Five minutes, more or less.
+M **على راسي!《3ala raasi!》** means: | I have a headache / with pleasure | 2 | "On my head."
+R بتقدر تبعتلي العنوان؟《bti2dar tib3atli l-3inwaan?》 | Can you send me the address? | Message or phone.
+T The bill, please. (to a man) | الحساب، لو سمحت.《li-7saab, law sama7t.》 | In any café.
+T Sorry for being late. (a woman) | آسفة عالتأخير.《aasfe 3at-ta25eer.》 | **-e**.
+B قهوة《2ahwe》 / سكّر《sukkar》 / بلا《bala》 / واحد《waa7ad》 / لو《law》 / سمحت《sama7t》 | واحد قهوة بلا سكّر لو سمحت.《waa7ad 2ahwe bala sukkar law sama7t.》 | "One coffee without sugar, please."
+@summary
+- Taxi: **3a wayn, 2addaysh, nazzilni hawn**. Market: **b-2addaysh, fee ar5aS**.
+- Family: **kayf il-ahil, sallim 3alayhum**.
+- Messages: short, with Arabizi.
+
+LESSON 79 | Putting Everything Together | Combine suffixes, verb patterns, temporal meanings, conditionals, questions and dialect-appropriate conversation.
+@intro
+The last lesson: follow one sentence through everything you have learned, read a story, and take a checklist with you.
+@rules
+## Build a sentence
+D slots بدّي《biddi》:want | أعطيـ《a3Tee》:give, bare | ـه《h》:him | إيّاه《iyyaah》:it | بكرا《bukra》:time
+## A short story
+- **مبارح كنت رايح عالبيت لمّا شفت سامي.《mbaari7 kunt raaye7 3al-bayt lamma shuft saami.》** Yesterday I was going home when I saw Sami.
+- **ما كنت شفته من سنتين!《ma kunt shufto min santayn!》** I hadn't seen him for two years!
+- **قاللي إنّه تجوّز وصار عنده بنت.《2alli inno tjawwaz w-Saar 3indo bint.》** He told me he had got married and had a daughter.
+- **قعدنا نشرب قهوة وحكينا ساعتين.《2a3adna nishrab 2ahwe w-7akayna saa3tayn.》** We sat down to have coffee and talked for two hours.
+- **لو ما رحت من هداك الشارع، ما كان شفته!《law ma ru7t min hadaak ish-shaari3, ma kaan shufto!》** If I hadn't taken that street, I wouldn't have seen him!
+## Checklist
+- Man, woman or several? **b-** or bare? **ma** or **mish**? Does the object come back after **illi**? **il-** on the adjective too?
+@tables
+T One idea, many forms
+Arabic | English
+بعطي الكتاب للولد.《ba3Ti li-ktaab lal-walad.》 | I give the book to the boy.
+بعطيه إيّاه.《ba3Teeh iyyaah.》 | I give it to him.
+أعطيته إيّاه.《a3Tayto iyyaah.》 | I gave it to him.
+كنت بعطيه إيّاه.《kunt ba3Teeh iyyaah.》 | I used to give it to him.
+رح أعطيه إيّاه.《ra7 a3Teeh iyyaah.》 | I'll give it to him.
+ما تعطيه إيّاه!《ma ta3Teeh iyyaah!》 | Don't give it to him!
+لو معي، بعطيه إيّاه.《law ma3i, ba3Teeh iyyaah.》 | If I had it on me, I'd give it to him.
+@examples
+صارلي سنة بتعلّم عربي وهلّأ بفهم كتير.《Saarli sane bat3allam 3arabi w-halla2 bafham ikteer.》 = I've been learning Arabic for a year and now I understand a lot.
+الزلمة اللي حكيت معه أخو جارتي.《iz-zalame illi 7akayt ma3o a5oo jaarti.》 = The man I talked to is my neighbour's brother.
+لو قلتلي، كان جبتلك إيّاه.《law 2ultilli, kaan jibtillak iyyaah.》 = If you had told me, I would have brought it for you. (to a man)
+لازم أحكي معها قبل ما تسافر.《laazim a7ki ma3ha 2abl ma tsaafir.》 = I must talk to her before she leaves.
+ما بعرف إذا بدّهم ييجو ولّا لأ.《ma ba3rif iza bidhum yiju walla la2.》 = I don't know if they want to come or not.
+خلّينا نقعد برّا، الطقس أحلى.《5alleena nu23ud barra, iT-Ta2is a7la.》 = Let's sit outside, the weather is nicer.
+كلّ ما بشوفك، بتكوني عم بتضحكي!《kull ma bashoofik, bitkooni 3am btiD7aki!》 = Whenever I see you, you're laughing! (to a woman)
+مع إنّه البيت صغير، بيساع الكلّ.《ma3 inno l-bayt izgheer, bisaa3 il-kull.》 = Although the house is small, there's room for everybody.
+يا ريت أقدر أضلّ أكتر!《ya rayt a2dar aDall aktar!》 = If only I could stay longer!
+قالولي إنّه المطعم بيسكّر عالعشرة.《2aalooli inno l-maT3am bisakkir 3al-3ashara.》 = They told me the restaurant closes at ten.
+أكتر إشي بحبّه هون هو الناس.《aktar ishi ba7ibbo hawn huwwi n-naas.》 = What I like most here is the people.
+كلّ ما بتحكي أكتر، بتتعلّم أسرع.《kull ma bti7ki aktar, btit3allam asra3.》 = The more you talk, the faster you learn. (to a man)
+@transform
+> The whole road
+أنا بشوف الولد.《ana bshoof il-walad.》 = I see the boy.
+بشوفه.《bshoofo.》 = I see him.
+شفت الولد.《shuft il-walad.》 = I saw the boy.
+شفته.《shufto.》 = I saw him.
+بعطيه الكتاب.《ba3Teeh il-ktaab.》 = I give him the book.
+بعطيه إياه.《ba3Teeh iyyaah.》 = I give it to him.
+رح أشوفه.《ra7 ashoofo.》 = I will see him.
+> And beyond
+لو كان هون، كان شفته.《law kaan hawn, kaan shufto.》 = If he were here, I'd see him.
+يا ريت شفته!《ya rayt shufto!》 = If only I had seen him!
+@dialogue
+A: مش معقول! ليلى!《mish ma32ool! layla!》 = Unbelievable! Layla!
+B: كريم! من زمان ما شفتك! إيمتى رجعت؟《kareem! min zamaan ma shuftak! aymta rji3t?》 = Karim! I haven't seen you for ages! When did you come back?
+A: قبل أسبوع. كنت رح أتّصل فيكي، بس ضاع رقمك.《2abl usboo3. kunt ra7 attiSil feeki, bas Daa3 ra2mik.》 = A week ago. I was going to call you, but I lost your number.
+B: دايما هيك! معك وقت نشرب قهوة؟《daayman hayk! ma3ak wa2it nishrab 2ahwe?》 = Always the same! Have you got time for a coffee?
+A: أكيد! بس أنا اللي بدّي أدفع.《akeed! bas ana illi biddi adfa3.》 = Sure! But I'm the one who's paying.
+B: مستحيل! إنت ضيفنا!《musta7eel! inta Dayfna!》 = No way! You're our guest!
+@mistakes
+بدّي بعطيه إيّاه《biddi ba3Teeh iyyaah》 | بدّي أعطيه إيّاه《biddi a3Teeh iyyaah》 | After **biddi**: bare.
+الزلمة اللي حكيت مع《iz-zalame illi 7akayt ma3》 | الزلمة اللي حكيت معه《iz-zalame illi 7akayt ma3o》 | Bring him back.
+السيّارة جديد وما غالية《is-sayyaara jdeed w-ma ghaalye》 | السيّارة جديدة ومش غالية《is-sayyaara jdeede w-mish ghaalye》 | Agreement, and **mish**.
+@exercises
+F الكتاب؟ رح ___ إيّاه.《li-ktaab? ra7 ___ iyyaah.》 (I give her) | أعطيها《a3Teeha》 | Bare verb + her.
+F لمّا كنت صغير، ___ بلعب هون.《lamma kunt izgheer, ___ bal3ab hawn.》 (I used to) | كنت《kunt》 | Habit.
+F البنت ___ حكيت معها أختي.《il-bint ___ 7akayt ma3ha u5ti.》 | اللي《illi》 | Whom.
+F ما تنس___ المفتاح يا سارة!《ma tins___ l-mufta7 ya saara!》 | ي《i》 | To a woman.
+F إذا بدّك، ___ معك.《iza biddak, ___ ma3ak.》 (I'll come) | باجي《baaji》 | b-present.
+M "I'm not here": | ما أنا هون《ma ana hawn》 / أنا مش هون《ana mish hawn》 | 2 | The other one is "But I AM here!"
+M "I used to see him": | كنت بشوفه《kunt bashoofo》 / كنت شفته《kunt shufto》 | 1 | The other one is "I had seen him".
+T I'll give it to him tomorrow. (the book) | رح أعطيه إيّاه بكرا.《ra7 a3Teeh iyyaah bukra.》 | Person, then thing.
+T If I had time, I'd come. | لو عندي وقت، باجي.《law 3indi wa2it, baaji.》 | Unreal: **law**.
+T Why didn't you tell me? (to a woman) | ليش ما قلتيلي؟《laysh ma 2ulteeli?》 | **-ti** + **-li**.
+B تسافر《tsaafir》 / ما《ma》 / قبل《2abl》 / لازم《laazim》 / أحكي《a7ki》 / معها《ma3ha》 | لازم أحكي معها قبل ما تسافر.《laazim a7ki ma3ha 2abl ma tsaafir.》 | "I must talk to her before she leaves."
+@summary
+- Person in the verb, objects at its end, **b-** for facts, bare after want and must.
+- **ma** for verbs, **mish** for the rest.
+- Copy whole sentences from people, and talk. **يلّا، بالتوفيق!《yalla, bit-tawfee2!》** Good luck!

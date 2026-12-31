@@ -2,6 +2,7 @@ package com.example.multilang
 
 import com.example.multilang.script.JapaneseRomanizer
 import com.example.multilang.script.KoreanRomanizer
+import androidx.compose.ui.text.font.FontWeight
 import com.example.multilang.script.Script
 import org.junit.Assert.assertEquals
 import org.junit.Test
@@ -13,6 +14,31 @@ class RomanizerTest {
 
     private fun japanese(vararg pairs: Pair<String, String>) =
         pairs.forEach { (text, latin) -> assertEquals(latin, JapaneseRomanizer.romanize(text)) }
+
+    @Test
+    fun russianLetters() = listOf(
+        "Я вижу мальчика." to "Ya vizhu mal'chika.", "объект" to "ob\"ekt", "Ёлка" to "Yolka", "борщ" to "borshch",
+        "мой" to "moj", "хлеб" to "khleb", "вода\u0301" to "voda\u0301", "моя\u0301" to "moya\u0301",
+        "ЩИ, ЦЕНТР" to "SHCHI, TSENTR", "ВХОДЯ" to "VKHODYA", "Это" to "Eto",
+    ).forEach { (text, latin) -> assertEquals(latin, Script.RUSSIAN.romanize(text)) }
+
+    @Test
+    fun chinesePinyin() = listOf(
+        "你好！" to "Nǐ hǎo!", "我是学生。" to "Wǒ shì xuésheng.", "我喝过这种茶。" to "Wǒ hēguo zhè zhǒng chá.",
+        "如果有时间，我就喝茶。" to "Rúguǒ yǒu shíjiān, wǒ jiù hē chá.", "你有时间吗？" to "Nǐ yǒu shíjiān ma?",
+        "一百零八" to "yībǎi líng bā", "二十五" to "èrshíwǔ", "二零二六年" to "èr líng èr liù nián",
+        "第一天" to "dì-yī tiān", "两千三百" to "liǎngqiān sānbǎi", "十二月" to "shí'èryuè", "看一看" to "kàn yi kàn",
+        "你去不去？" to "Nǐ qù bu qù?", "还《huán》书" to "huán shū", "这是“水”。" to "Zhè shì \"shuǐ\".",
+        "**茶**，咖啡" to "**chá**, kāfēi", "你___什么？" to "Nǐ ___ shénme?", "孩子们" to "háizimen",
+    ).forEach { (text, latin) -> assertEquals(latin, Script.CHINESE.romanize(text)) }
+
+    /** The stress mark belongs to the word, also at its end, but is not read aloud. */
+    @Test
+    fun russianStressMark() {
+        val text = "say **вода\u0301** now"
+        assertEquals(listOf("вода\u0301"), Script.RUSSIAN.stretches(text).map { text.substring(it) })
+        assertEquals("вода", Script.RUSSIAN.spoken("вода\u0301"))
+    }
 
     /** The three-column samples in the Korean syllabus. */
     @Test
@@ -80,5 +106,48 @@ class RomanizerTest {
             "값" to "gap", "삶" to "sam", "꽃이" to "kkochi", "맛있어요" to "masisseoyo", "부엌" to "bueok",
             "시월" to "siwol", "월요일" to "woryoil", "앞" to "ap", "끝" to "kkeut", "한국어" to "hangugeo",
         ).forEach { (hangul, latin) -> assertEquals(latin, Script.KOREAN.romanize(hangul).replace("-", "")) }
+    }
+
+    @Test
+    fun greekSounds() {
+        assertEquals("Kaliméra!", Script.GREEK.romanize("Καλημέρα!"))
+        assertEquals("Íme fititís.", Script.GREEK.romanize("Είμαι φοιτητής."))
+        assertEquals("An ícha chróno, tha tu to édhina.", Script.GREEK.romanize("Αν είχα χρόνο, θα του το έδινα."))
+        assertEquals("Ya su! Ti kánis?", Script.GREEK.romanize("Γεια σου! Τι κάνεις;"))
+        assertEquals("Efcharistó, ávrio to aftokínito", Script.GREEK.romanize("Ευχαριστώ, αύριο το αυτοκίνητο"))
+        assertEquals("éfkolos, avghó, evró, aftós", Script.GREEK.romanize("εύκολος, αυγό, ευρώ, αυτός"))
+        assertEquals("bambás, pénde, domáta, gol", Script.GREEK.romanize("μπαμπάς, πέντε, ντομάτα, γκολ"))
+        assertEquals("angliká, sighnómi, ánchos", Script.GREEK.romanize("αγγλικά, συγγνώμη, άγχος"))
+        assertEquals("yatí, ya, yinéka, gháta, yayá", Script.GREEK.romanize("γιατί, για, γυναίκα, γάτα, γιαγιά"))
+        assertEquals("Eládha, thálasa, kózmos", Script.GREEK.romanize("Ελλάδα, θάλασσα, κόσμος"))
+        assertEquals("maimú, Máios, rolói, proión", Script.GREEK.romanize("μαϊμού, Μάιος, ρολόι, προϊόν"))
+        assertEquals("TAXI, THEATRO, Theós, Psomí", Script.GREEK.romanize("ΤΑΞΙ, ΘΕΑΤΡΟ, Θεός, Ψωμί"))
+        assertEquals("dzámi, tsánda, pedhiá, iyía", Script.GREEK.romanize("τζάμι, τσάντα, παιδιά, υγεία"))
+    }
+
+    /** Bold ends where the ** ends, also when script and romanization come in between. */
+    @Test
+    fun arabicReadings() {
+        listOf(
+            "بيت《bayt》" to "bēt", "يوم《yawm》" to "yōm", "أو《aw》" to "aw", "ميّ《mayy》" to "mayy",
+            "أولاد《a^wlaad》" to "awlād", "أيوه《a^ywa》" to "aywa", "قهوة《2ahwe》" to "ʾahwe", "خمسة《5amse》" to "khamse",
+            "طويل《Taweel》" to "ṭawīl", "أسهل《as^hal》" to "ashal", "جاي《jaay》" to "jāy",
+        ).forEach { (text, sound) -> assertEquals(sound, Script.ARABIC.phonetic(text)) }
+        assertEquals("awlaad", Script.ARABIC.romanize("أولاد《a^wlaad》"))
+        assertEquals("أولاد", Script.ARABIC.display("أولاد《a^wlaad》"))
+        val text = "Say **أنا بشوف《ana bshoof》**, not ب."
+        assertEquals(
+            listOf("أنا بشوف《ana bshoof》", "ب"),
+            Script.ARABIC.stretches(text).map { text.substring(it) },
+        )
+        assertEquals("Say \u2068أنا بشوف\u2069 ana bshoof · ana bshūf, not \u2068ب\u2069.", inline(text, Script.ARABIC, true).text)
+    }
+
+    @Test
+    fun boldStaysOnTheMarkedWords() {
+        val text = inline("**Я иду.** (I go) **дом** and **no** more", Script.RUSSIAN, showRomanization = true)
+        val bold = text.spanStyles.filter { it.item.fontWeight == FontWeight.Bold }
+            .map { text.text.substring(it.start, it.end) }.filter { it.isNotEmpty() }
+        assertEquals(listOf("Я иду", ".", "дом", "no"), bold)
     }
 }

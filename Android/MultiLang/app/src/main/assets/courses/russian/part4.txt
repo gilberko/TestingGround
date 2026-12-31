@@ -1,0 +1,1020 @@
+PART 4 | Past, Future, Aspect and Motion | Intermediate
+
+LESSON 34 | The Past Tense | Л-forms with masculine/feminine/neuter/plural agreement; irregular verbs and negation.
+@intro
+The past tense is the easiest part of Russian verbs: take the infinitive, replace **-ть** by **-л**, and add the gender. There is only one past form per verb.
+@rules
+## Formation
+- **чита́ть: чита́л** (he), **чита́ла** (she), **чита́ло** (it), **чита́ли** (plural, and **вы** always).
+- With **я** and **ты** the speaker's gender decides: a woman says **я читала**.
+## Irregular
+- **идти́: шёл, шла, шло, шли**. **мочь: мог, могла́, могли́**. **есть: ел, е́ла**. **нести́: нёс, несла́**. **умере́ть: у́мер, умерла́**.
+## Stress
+- Often on **-а́** in the feminine: **жил, жила́, жи́ли; был, была́**.
+## Reflexive
+- **-ся** after a consonant, **-сь** after a vowel: **занима́лся, занима́лась**.
+## Negative
+- **Я не читал.**
+## One form, several English ones
+- **Я читал** is "I read, I was reading, I have read, I used to read". Aspect does the rest (lesson 35).
+@tables
+T Past tense
+Subject | читать | идти | заниматься
+он | читал | шёл | занимался
+она | читала | шла | занималась
+оно | читало | шло | занималось
+они, вы | читали | шли | занимались
+@examples
+Я читал книгу. = I was reading a book. (a man)
+Я читала книгу. = I was reading a book. (a woman)
+Вчера шёл дождь. = It rained yesterday.
+Мы жили в Сочи. = We lived in Sochi.
+Она работала в банке. = She worked in a bank.
+Вы смотрели этот фильм? = Have you seen this film?
+Они не знали. = They didn't know.
+Я не мог спать. = I couldn't sleep. (a man)
+Что ты делала вчера? = What did you do yesterday? (to a woman)
+Она родилась в Киеве. = She was born in Kyiv.
+Дети ели мороженое. = The children were eating ice cream.
+Солнце светило. = The sun was shining.
+@transform
+> Present to past
+Он живёт в Туле. = He lives in Tula.
+Он жил в Туле. = He lived in Tula.
+> He, she, they
+Он пришёл. = He came.
+Она пришла. = She came.
+Они пришли. = They came.
+> Yes, no, question
+Ты звонил. = You phoned. (to a man)
+Ты не звонил. = You didn't phone.
+Ты звонил? = Did you phone?
+@dialogue
+A: Где ты была вчера? = Where were you yesterday?
+B: Я была у подруги. Мы готовили пиццу. = I was at a friend's. We made pizza.
+A: А я весь день работал. = And I worked all day.
+B: Бедный! = Poor you!
+@mistakes
+Анна читал. | Анна читала. | Feminine.
+Вы читал? (to one man) | Вы читали? | **вы** always takes the plural.
+Он идёл. | Он шёл. | Irregular.
+@exercises
+F Она ___ (жить) в Риме. | жила | Feminine, stressed **-а́**.
+F Мы ___ (смотреть) кино. | смотрели | Plural.
+F Вчера ___ (идти) снег. | шёл | Masculine **снег**.
+F Они ___ (заниматься) спортом. | занимались | **-сь** after a vowel.
+F Анна не ___ (мочь) прийти. | могла | Feminine.
+M A woman says "I worked": | Я работал / Я работала / Я работало | 2 | Her own gender.
+T They didn't know. | Они не знали. | **не** before the verb.
+T What did you do yesterday? (to a man, informal) | Что ты делал вчера? | Masculine.
+B банке / она / в / работала | Она работала в банке. | "She worked in a bank."
+@summary
+- **-л, -ла, -ло, -ли**; **вы** with **-ли**.
+- Irregular: **шёл, шла; мог, могла**.
+- One past; aspect adds the detail.
+
+LESSON 35 | Introduction to Verb Aspect | Imperfective versus perfective; process, repetition, completion and outcome.
+@intro
+Almost every action has two Russian verbs: an **imperfective** one (the action itself, going on or repeated) and a **perfective** one (the action as a whole, with its limit or result). You choose one every time you speak.
+@rules
+## Two pictures
+D slots чита́л:the process | прочита́л:finished, whole
+## Imperfective
+- Process: **Я чита́л весь вечер.** Repetition: **Я чита́л её пять раз.** Simple fact: **Ты читал «Анну Каренину»?** (Have you ever read it?)
+## Perfective
+- Result or completion: **Я прочита́л книгу** (I've finished it). A single event with a limit: **Он сказа́л, она вста́ла**.
+## Three tenses and two
+- Imperfective: present, past, future. Perfective: past and future only.
+## Signal words
+- Imperfective: **всегда, часто, долго, каждый день**. Perfective: **уже, наконец, вдруг, за час** (within an hour).
+## Not English tenses
+- Aspect is not "progressive" or "perfect". Ask: do I mean the process or the whole with its result?
+@tables
+T Pairs to start with
+Imperfective | Perfective | English
+делать | сделать | do, make
+читать | прочитать | read
+писать | написать | write
+говорить | сказать | speak / say
+покупать | купить | buy
+брать | взять | take
+@examples
+Я читал книгу. = I was reading a book.
+Я прочитал книгу. = I finished the book.
+Она писала письмо час. = She spent an hour writing a letter.
+Она написала письмо. = She wrote the letter. (it's done)
+Мы часто покупали здесь хлеб. = We often bought bread here.
+Сегодня я купил хлеб. = I bought bread today.
+Что ты делал вчера? = What did you do yesterday?
+Ты сделал уроки? = Have you done your homework?
+Он долго думал. = He thought for a long time.
+Он подумал и ответил. = He thought for a moment and answered.
+Ты смотрела этот фильм? = Have you seen this film?
+Вдруг он встал. = Suddenly he stood up.
+@transform
+> Process and result
+Я учил слова. = I was learning the words.
+Я выучил слова. = I have learned the words.
+> Every day, once
+Я каждый день брал такси. = I took a taxi every day.
+Сегодня я взял такси. = Today I took a taxi.
+> How long, how fast
+Я читал книгу неделю. = I read the book for a week.
+Я прочитал книгу за неделю. = I finished the book in a week.
+@dialogue
+A: Ты сделал уроки? = Have you done your homework?
+B: Я делал, но не сделал. = I was doing it, but I haven't finished.
+A: Почему? = Why?
+B: Задача трудная. Я решал её два часа! = The problem is hard. I worked on it for two hours!
+@mistakes
+Я прочитал книгу весь вечер. | Я читал книгу весь вечер. | Duration: imperfective.
+Я сейчас прочитаю. (I'm reading now) | Я сейчас читаю. | A perfective has no present.
+Вчера я наконец решал задачу. | Вчера я наконец решил задачу. | **наконец**: a result.
+@exercises
+M "Я написал письмо" tells us: | the letter is finished / I was busy with it / I write letters often | 1 | Result.
+M Which fits "every day"? | покупал / купил | 1 | Repetition.
+F Она долго ___ (писать / написать) письмо. (past) | писала | Duration.
+F Я уже ___ (делать / сделать) работу. (past, a man) | сделал | Done.
+F Вдруг он ___ (говорить / сказать): «Нет!» | сказал | Single event.
+T I finished the book. (a man) | Я прочитал книгу. | Perfective.
+T We often bought bread here. | Мы часто покупали здесь хлеб. | Repeated.
+B час / письмо / она / писала | Она писала письмо час. | "She spent an hour writing a letter."
+@summary
+- Imperfective: process, repetition, the bare fact.
+- Perfective: the whole, a result, one event.
+- **долго, часто** against **уже, наконец, вдруг, за час**.
+- A perfective verb has no present.
+
+LESSON 36 | Aspect in Past Narratives | Imperfective background/process versus perfective events; contrast context-sensitive uses.
+@intro
+In a story the two aspects share the work: imperfective verbs paint the scene, perfective verbs move the action on.
+@rules
+## Background and events
+D slots Я чита́л:scene, imperfective | когда́:when | позвони́л Иван:event, perfective
+## A chain
+- Perfective one after another: **Он вста́л, оде́лся и вы́шел.**
+## Side by side
+- Two imperfectives: **Она гото́вила, а он чита́л.**
+## The fact counts, not the result
+- Imperfective: **Вы были в Риме? Кто-нибудь звони́л? Я уже́ читал эту книгу.**
+## Undone again
+- Imperfective for a result that is no longer there: **Кто открыва́л окно?** (It is closed again.) **Кто откры́л окно?** (It is still open.) **Ко мне приезжа́л брат** (he has left again).
+## Not finished
+- **реша́л, но не реши́л** (tried, but failed).
+## Negative
+- **Я не чита́л** (not at all), **Я не прочита́л** (did not finish, although expected).
+@tables
+T Same verb, two views
+Imperfective | Perfective
+Он приходил. (He came by and left.) | Он пришёл. (He has come, he is here.)
+Я брал книгу. (I borrowed it, gave it back.) | Я взял книгу. (I took it, I have it.)
+Мы сдавали экзамен. (We sat an exam.) | Мы сдали экзамен. (We passed the exam.)
+@examples
+Я спал, когда ты позвонил. = I was sleeping when you phoned.
+Он встал, оделся и вышел. = He got up, got dressed and went out.
+Она готовила, а он читал. = She was cooking and he was reading.
+Шёл дождь, и мы взяли такси. = It was raining and we took a taxi.
+Кто открывал окно? = Who opened the window? (it's closed again)
+Кто открыл окно? = Who opened the window? (it's open)
+К нам приезжала тётя. = Our aunt came to visit. (and left)
+Он долго сдавал экзамен и наконец сдал. = He kept taking the exam and finally passed.
+Мы ужинали, когда погас свет. = We were having dinner when the lights went out.
+Я не читал эту книгу. = I haven't read this book.
+Я ещё не прочитал эту книгу. = I haven't finished this book yet.
+Когда я жил в Перми, я много работал. = When I lived in Perm, I worked a lot.
+@transform
+> A scene gets an event
+Мы гуляли в парке. = We were walking in the park.
+Мы гуляли в парке, когда начался дождь. = We were walking in the park when it started to rain.
+> Came and is here, came and left
+Анна пришла. = Anna has come.
+Анна приходила. = Anna came by.
+> After each other, at the same time
+Он позвонил и сел. = He phoned and sat down.
+Он звонил и ходил по комнате. = He was phoning and walking up and down the room.
+@dialogue
+A: Кто-нибудь приходил? = Did anyone come by?
+B: Да, приходил сосед. = Yes, the neighbour came by.
+A: Что он хотел? = What did he want?
+B: Он принёс твою почту. = He brought your post.
+@mistakes
+Я поспал, когда ты позвонил. (was sleeping) | Я спал, когда ты позвонил. | Background: imperfective.
+Он вставал, одевался и выходил. (one morning) | Он встал, оделся и вышел. | A chain of single events.
+Я взял книгу и вчера вернул. (only the fact counts) | Я брал эту книгу. | Taken and given back: **брал**.
+@exercises
+M "Анна приходила" suggests that she: | is still here / has left again | 2 | The visit is over.
+M "Мы сдали экзамен" means: | we took the exam / we passed the exam | 2 | Result.
+F Когда я ___ (войти, a man), все молчали. | вошёл | Event.
+F Она ___ (смотреть) телевизор, когда пришёл муж. | смотрела | Scene.
+F Он встал и ___ (уйти). | ушёл | Next event.
+T I was sleeping when you phoned. (a man, to a man) | Я спал, когда ты позвонил. | Scene and event.
+T She was cooking and he was reading. | Она готовила, а он читал. | Two processes.
+B такси / взяли / дождь / мы / шёл / и | Шёл дождь, и мы взяли такси. | "It was raining and we took a taxi."
+@summary
+- Imperfective: scene, side-by-side actions, experience, undone results.
+- Perfective: events in a chain, results that last.
+- **приходил** came and left, **пришёл** is here.
+
+LESSON 37 | Ongoing Present and Past | Imperfective present/past and time adverbs; no separate obligatory progressive form.
+@intro
+Russian has no special form for "I am doing". **Я чита́ю** covers both. Time words and context show that something is going on right now.
+@rules
+## Present
+- **Я сейча́с чита́ю** (I'm reading now). **Я ча́сто чита́ю** (I often read).
+## Past
+- **Я чита́л, когда...** Imperfective past.
+## Helpful words
+- **сейчас** now, **в э́тот моме́нт** at this moment, **как раз** just: **Я как раз готовлю.** **всё ещё** still.
+## For and since
+- Present, as in "I have been doing": **Я учу́ русский два го́да. Я живу здесь с 2015 го́да.**
+## Whole time
+- **весь день, всё у́тро, це́лый час**: imperfective.
+## Verbs without a pair in this sense
+- **знать, жить, рабо́тать, люби́ть, стоя́ть** are states: imperfective.
+@tables
+T One Russian form, several English ones
+Russian | English
+Я работаю. | I work. / I'm working.
+Я работаю здесь год. | I've been working here for a year.
+Я работал. | I worked. / I was working.
+Я как раз работал. | I was just working.
+@examples
+Я сейчас готовлю обед. = I'm making lunch now.
+Что ты делаешь? = What are you doing?
+Мы как раз говорим о тебе. = We're just talking about you.
+Я учу русский два года. = I've been learning Russian for two years.
+Она живёт здесь с детства. = She's lived here since childhood.
+Он всё ещё спит. = He's still asleep.
+Вчера в восемь я смотрел новости. = Yesterday at eight I was watching the news. (a man)
+Весь день шёл снег. = It snowed all day.
+Дети играли, а мы разговаривали. = The children were playing and we were talking.
+Не мешай, я работаю! = Don't disturb me, I'm working!
+Ты долго ждёшь? = Have you been waiting long?
+Мы ждали целый час. = We waited a whole hour.
+@transform
+> Habit and now
+По утрам я пью кофе. = In the mornings I drink coffee.
+Сейчас я пью кофе. = I'm drinking coffee now.
+> Now, then
+Я пишу письмо. = I'm writing a letter.
+Я писал письмо, когда ты пришёл. = I was writing a letter when you came.
+> Still going on, over
+Я живу здесь пять лет. = I've lived here for five years.
+Я жил здесь пять лет. = I lived here for five years.
+@dialogue
+A: Алло! Что делаешь? = Hello! What are you doing?
+B: Готовлю ужин. А что? = I'm making dinner. Why?
+A: Я звонил час назад, ты не отвечала. = I phoned an hour ago, you didn't answer.
+B: Я была в душе! = I was in the shower!
+@mistakes
+Я есть читающий. | Я читаю. | No "to be" + "-ing".
+Я жил здесь два года. (and still do) | Я живу здесь два года. | Still true: present.
+Весь день я прочитал. | Весь день я читал. | Duration: imperfective.
+@exercises
+F Сейчас она ___ (спать). | спит | Present.
+F Вчера в шесть мы ___ (ужинать). | ужинали | Going on at that time.
+F Я ___ (ждать) тебя уже час! | жду | Still waiting: present.
+M "I've been working here for a year" is: | Я работал здесь год / Я работаю здесь год / Я буду работать здесь год | 2 | Still true.
+M "Я как раз обедаю" means: | I always have lunch / I'm just having lunch / I've just had lunch | 2 | At this very moment.
+T What are you doing? (informal) | Что ты делаешь? | One present.
+T It snowed all day. | Весь день шёл снег. | **идти** for rain and snow.
+B русский / года / учу / два / я | Я учу русский два года. | "I've been learning Russian for two years."
+@summary
+- One present for "do" and "am doing".
+- **сейчас, как раз, всё ещё** make it clear.
+- "Have been doing": present + time.
+- Whole stretches of time: imperfective.
+
+LESSON 38 | Future – Imperfective | Буду + infinitive for activities, duration and repeated events.
+@intro
+The imperfective future is easy: **бу́ду** + imperfective infinitive: **Я бу́ду чита́ть** (I'll be reading, I'll read for some time).
+@rules
+## Formation
+D slots Я:who | бу́ду:быть, future | чита́ть:imperfective infinitive | ве́чером:when
+- **буду, будешь, будет, будем, будете, будут**.
+## Use
+- Activity, duration, repetition: **Завтра я буду работать весь день. Я буду звонить каждый вечер.**
+- General question about plans: **Что ты будешь делать завтра?**
+## Never
+- **буду** + perfective.
+## Negative
+- **Я не бу́ду чита́ть**: I won't; often a refusal: **Не буду!**
+## Offers
+- **Вы бу́дете чай?** (Will you have some tea?)
+## Present for plans
+- With verbs of motion: **Завтра я е́ду в Москву** (I'm going to Moscow tomorrow).
+@tables
+T Imperfective future
+Person | Form | English
+я | буду работать | I will work
+ты | будешь работать | you will work
+он, она | будет работать | he, she will work
+мы | будем работать | we will work
+вы | будете работать | you will work
+они | будут работать | they will work
+@examples
+Завтра я буду работать. = Tomorrow I'll be working.
+Что ты будешь делать вечером? = What are you going to do this evening?
+Мы будем смотреть футбол. = We're going to watch football.
+Она будет учиться в Праге. = She's going to study in Prague.
+Они не будут ждать. = They won't wait.
+Я буду звонить каждый день. = I'll phone every day.
+Вы будете кофе? = Will you have coffee?
+Летом дети будут плавать. = In summer the children will swim.
+Я больше не буду курить. = I won't smoke any more.
+Завтра мы едем в Суздаль. = Tomorrow we're going to Suzdal.
+Он будет жить у нас неделю. = He'll be staying with us for a week.
+Кто будет готовить? = Who's going to cook?
+@transform
+> Three times
+Я отдыхал. = I was resting. (a man)
+Я отдыхаю. = I'm resting.
+Я буду отдыхать. = I'll be resting.
+> Yes, no, question
+Ты будешь есть суп. = You'll eat the soup.
+Ты не будешь есть суп. = You won't eat the soup.
+Ты будешь есть суп? = Will you have some soup?
+@dialogue
+A: Что вы будете делать летом? = What are you going to do in the summer?
+B: Будем отдыхать на даче. А вы? = We'll be relaxing at the dacha. And you?
+A: А я буду работать. = I'll be working.
+B: Всё лето? = All summer?
+@mistakes
+Я буду прочитать. | Я буду читать. / Я прочитаю. | Never **буду** + perfective.
+Я буду работаю. | Я буду работать. | Infinitive.
+Я буду быть дома. | Я буду дома. | **буду** alone.
+@exercises
+F Мы ___ отдыхать. | будем | **мы** form.
+F Что ты ___ делать? | будешь | Plans.
+F Они будут ___ (играть). | играть | Infinitive stays.
+F Я ___ звонить каждый день. | буду | Repeated.
+M Which is right? | Я буду купить / Я буду покупать / Я буду покупаю | 2 | Imperfective infinitive.
+M "Вы будете чай?" is: | an offer / a prophecy / an order | 1 | "Will you have some tea?"
+T I won't wait. | Я не буду ждать. | Imperfective.
+T What are you going to do tomorrow? (informal) | Что ты будешь делать завтра? | Plans.
+B футбол / смотреть / мы / будем | Мы будем смотреть футбол. | "We're going to watch football."
+@summary
+- **буду** + imperfective infinitive.
+- Duration, repetition, general plans.
+- Never with a perfective verb.
+- **Вы будете чай?** offer; **еду** for travel plans.
+
+LESSON 39 | Future – Perfective | Conjugated perfective verbs for bounded results; no ordinary perfective present.
+@intro
+Perfective verbs have present-looking endings but a **future** meaning: **Я прочита́ю** means "I'll read it (to the end)".
+@rules
+## Formation
+- Same endings as the present: **прочита́ю, прочита́ешь...; напишу́, напи́шешь...; куплю́, ку́пишь...**
+## Use
+- One bounded action, a result, a promise, a decision: **Я позвоню́ за́втра. Я куплю́ хлеб.**
+## Important verbs
+- **сказа́ть: скажу́; взять: возьму́; дать: дам, дашь, даст, дади́м, дади́те, даду́т; прийти́: приду́; нача́ть: начну́; помо́чь: помогу́; стать: ста́ну; откры́ть: откро́ю**.
+## Two futures
+- **Я бу́ду чита́ть** (spend time reading), **Я прочита́ю** (finish it).
+## A chain
+- **Я приду́ домой, поу́жинаю и позвоню́ тебе.**
+## Can, manage to
+- Negative: "cannot": **Я не найду́ ключи** (I can't find...). **Не поймёшь!** (You can't tell!)
+@tables
+T Perfective future
+Person | сказать | купить | дать
+я | скажу | куплю | дам
+ты | скажешь | купишь | дашь
+он, она | скажет | купит | даст
+мы | скажем | купим | дадим
+вы | скажете | купите | дадите
+они | скажут | купят | дадут
+@examples
+Я позвоню завтра. = I'll phone tomorrow.
+Я дам ему книгу. = I will give him the book.
+Она скоро придёт. = She'll be here soon.
+Мы купим новую машину. = We'll buy a new car.
+Ты мне поможешь? = Will you help me?
+Я возьму кофе. = I'll have a coffee.
+Он скажет правду. = He'll tell the truth.
+Когда ты вернёшься? = When will you be back?
+Они начнут в девять. = They'll start at nine.
+Я прочитаю книгу завтра. = I'll finish the book tomorrow.
+Я не скажу никому. = I won't tell anyone.
+Сейчас открою! = I'll open it right away!
+@transform
+> Two futures
+Я буду писать письмо. = I'll be writing a letter.
+Я напишу письмо. = I'll write the letter. (and finish it)
+> Past, future
+Я дал ему книгу. = I gave him the book. (a man)
+Я дам ему книгу. = I will give him the book.
+> Yes, no, question
+Ты придёшь. = You'll come.
+Ты не придёшь. = You won't come.
+Ты придёшь? = Will you come?
+@dialogue
+A: Что будете заказывать? = What would you like to order?
+B: Я возьму борщ и чай. = I'll have borscht and tea.
+A: Что-нибудь ещё? = Anything else?
+B: Нет, спасибо. А, ещё попробую пирог! = No, thank you. Oh, I'll try the pie too!
+@mistakes
+Я буду позвонить. | Я позвоню. | Perfective: one word.
+Я прочитаю сейчас. (I'm reading) | Я сейчас читаю. | The form is future.
+Он дает завтра книгу. (will give) | Он даст завтра книгу. | From **дать**.
+@exercises
+F Я ___ (купить) хлеб. | куплю | Extra **л**.
+F Она ___ (сказать) правду. | скажет | From **скажу**.
+F Мы ___ (дать) вам ключ. | дадим | Irregular.
+F Они ___ (прийти) в шесть. | придут | From **приду**.
+F Ты ___ (взять) такси? | возьмёшь | From **возьму**.
+M "Я прочитаю" means: | I'm reading / I'll read it to the end / I was reading | 2 | Perfective future.
+M A promise to phone once: | Я буду звонить / Я позвоню / Я звонил | 2 | One bounded act.
+T I'll help you. (informal) | Я тебе помогу. | Dative; **Я помогу тебе** too.
+T When will you be back? (informal) | Когда ты вернёшься? | **вернуться**.
+B книгу / дам / ему / я | Я дам ему книгу. | "I will give him the book."
+@summary
+- Perfective + present endings = future.
+- **скажу, куплю, возьму, дам, приду, начну, помогу**.
+- **буду читать** activity, **прочитаю** result.
+
+LESSON 40 | Aspect Pairs and Prefixes | Suffixes, prefixes, secondary imperfectives and non-paired verbs; avoid mechanical one-to-one pairing.
+@intro
+How do you find the partner of a verb? There are patterns, but no machine: learn each pair together, and expect that a prefix may bring a new meaning.
+@rules
+## Prefix makes perfective
+- **писа́ть / написа́ть, де́лать / сде́лать, чита́ть / прочита́ть, смотре́ть / посмотре́ть, учи́ть / вы́учить, гото́вить / пригото́вить**.
+## Suffix makes imperfective
+- **реши́ть / реша́ть, отве́тить / отвеча́ть, купи́ть / покупа́ть, дать / дава́ть, откры́ть / открыва́ть, рассказа́ть / расска́зывать**.
+## Different words
+- **говори́ть / сказа́ть, брать / взять, класть / положи́ть, лови́ть / пойма́ть**.
+## A prefix with a new meaning
+- **писать: записа́ть** note down, **подписа́ть** sign, **переписа́ть** rewrite. They get their own imperfective: **запи́сывать, подпи́сывать**.
+## A bit, or beginning
+- **по-** a while: **поговори́ть, погуля́ть**. **за-** start: **запла́кать, засмея́ться**.
+## Without a partner
+- **знать, жить, стоя́ть, находи́ться** (imperfective only).
+@tables
+T Prefixes with писать
+Verb | English | Imperfective
+написать | write | писать
+записать | note down | записывать
+подписать | sign | подписывать
+переписать | rewrite, copy | переписывать
+описать | describe | описывать
+@examples
+Я приготовил ужин. = I made dinner. (a man)
+Она выучила стихи. = She learned the poem by heart.
+Он ответил на вопрос. = He answered the question.
+Он всегда отвечает быстро. = He always answers quickly.
+Подпишите здесь, пожалуйста. = Sign here, please.
+Я записал ваш номер. = I've noted down your number. (a man)
+Давай поговорим. = Let's have a talk.
+Мы погуляли и пошли домой. = We walked for a while and went home.
+Ребёнок заплакал. = The child started to cry.
+Положи книгу на стол. = Put the book on the table.
+Она рассказала нам историю. = She told us a story.
+Я пересмотрел этот фильм. = I watched this film again. (a man)
+@transform
+> Prefix pair
+Я смотрел фильм. = I was watching a film. (a man)
+Я посмотрел фильм. = I watched the film.
+> Suffix pair
+Он решал задачу. = He was working on the problem.
+Он решил задачу. = He solved the problem.
+> New meaning, new pair
+Он подписывает документ. = He's signing the document.
+Он подписал документ. = He signed the document.
+@dialogue
+A: Ты уже приготовила обед? = Have you made lunch yet?
+B: Ещё готовлю. Помоги мне! = I'm still making it. Help me!
+A: Хорошо. Что надо сделать? = All right. What needs to be done?
+B: Открой, пожалуйста, банку. = Open the jar, please.
+@mistakes
+Я нарешил задачу. | Я решил задачу. | You cannot guess the prefix.
+Я сказал по-русски час. | Я говорил по-русски час. | An activity: **говорить**.
+Он всегда ответил быстро. | Он всегда отвечал быстро. | Repetition: imperfective.
+@exercises
+M The perfective of "покупать" is: | попокупать / купить / закупать | 2 | Suffix pair.
+M "Подписать" means: | to write / to sign / to describe | 2 | The prefix changes the meaning.
+M "Погулять" means: | to walk for a while / to walk every day / to stop walking | 1 | **по-**.
+F Perfective of "делать": ___ | сделать | **с-**.
+F Imperfective of "открыть": ___ | открывать | Suffix **-ва-**.
+F Perfective of "говорить" (say): ___ | сказать | Another word.
+T Sign here, please. (formal) | Подпишите здесь, пожалуйста. | Command.
+T She told us a story. | Она рассказала нам историю. | Perfective.
+B задачу / наконец / решил / он | Он наконец решил задачу. | "He finally solved the problem." **Наконец он решил задачу** also works.
+@summary
+- Prefix pairs: **писать / написать**. Suffix pairs: **решить / решать**. Different words: **брать / взять**.
+- A prefix may change the meaning and make a new pair.
+- **по-** a while, **за-** start.
+- Learn pairs, do not build them blindly.
+
+LESSON 41 | Past Habits and Earlier Events | Usually contextual time adverbs and aspect, not a dedicated everyday pluperfect.
+@intro
+Russian has no "used to" and no "had done". Aspect, order and small words do the work: **ра́ньше, обы́чно, уже́, до э́того**.
+@rules
+## Used to
+- **ра́ньше** + imperfective past: **Раньше я курил** (I used to smoke). **обычно, всегда, каждое лето**.
+## Быва́ло
+- **Быва́ло, сидим и поём**: "we would sit and sing": storytelling style.
+## Быва́ть
+- "Be, visit from time to time": **Я часто быва́л в Риге.**
+## Had done
+- **уже́** + perfective: **Когда я пришёл, он уже́ ушёл** (he had already left).
+- **до э́того** before that, **пе́ред тем как** before, **по́сле того́ как** after.
+## Was going to, but
+- **было** with a perfective past: **Я пошёл было, но верну́лся** (I started to go, but came back). For recognition.
+## In reported speech
+- No shift: **Он сказал, что купил машину** (He said he had bought a car).
+@tables
+T English forms, Russian means
+English | Russian
+I used to live here. | Раньше я жил здесь.
+I had already eaten. | Я уже поел.
+Before that I had worked. | До этого я работал.
+after he had left | после того как он ушёл
+@examples
+Раньше я жил в деревне. = I used to live in a village. (a man)
+Каждое лето мы ездили на море. = Every summer we used to go to the seaside.
+Она раньше курила, а теперь не курит. = She used to smoke, but now she doesn't.
+Когда мы пришли, фильм уже начался. = When we arrived, the film had already started.
+Я уже поел. = I've already eaten. (a man)
+До этого он работал в школе. = Before that he had worked in a school.
+После того как гости ушли, мы легли спать. = After the guests had left, we went to bed.
+Он сказал, что потерял ключи. = He said he had lost his keys.
+В детстве я часто болел. = As a child I was often ill. (a man)
+Вы бывали в Армении? = Have you ever been to Armenia?
+Никто не знал, что она уехала. = Nobody knew she had left.
+Перед тем как уйти, он закрыл окна. = Before leaving, he closed the windows.
+@transform
+> Now and then
+Я играю в шахматы. = I play chess.
+Раньше я играл в шахматы. = I used to play chess. (a man)
+> Two events in order
+Поезд ушёл. Мы приехали. = The train left. We arrived.
+Когда мы приехали, поезд уже ушёл. = When we arrived, the train had already left.
+> Reported
+«Я купила билет». = "I bought a ticket."
+Она сказала, что купила билет. = She said she had bought a ticket.
+@dialogue
+A: Ты раньше жил в Казани? = Did you use to live in Kazan?
+B: Да, пять лет. Мы часто ходили на Волгу. = Yes, for five years. We often went to the Volga.
+A: А до этого? = And before that?
+B: До этого я жил в Самаре. = Before that I lived in Samara.
+@mistakes
+Раньше я купил здесь хлеб. (used to) | Раньше я покупал здесь хлеб. | Habit: imperfective.
+Когда мы пришли, фильм уже начинался. (had started) | Когда мы пришли, фильм уже начался. | Completed before: perfective.
+Он сказал, что он был купил. | Он сказал, что купил. | No double past.
+@exercises
+F ___ я жил в Омске. (used to) | Раньше | With the imperfective.
+F Когда я позвонил, она ___ ушла. (already) | уже | "Had left."
+F Каждый день мы ___ (ходить / сходить) в парк. | ходили | Habit.
+F После ___ как он ушёл, стало тихо. | того | "After."
+M "He said he had lost his keys": | Он сказал, что теряет ключи / Он сказал, что потерял ключи / Он сказал, что потеряет ключи | 2 | Simple perfective past.
+T I've already eaten. (a woman) | Я уже поела. | **поесть**.
+T I used to smoke. (a man) | Раньше я курил. | Imperfective.
+B начался / пришли / уже / когда / фильм / мы | Когда мы пришли, фильм уже начался. | "When we arrived, the film had already started."
+@summary
+- "Used to": **раньше, обычно** + imperfective.
+- "Had done": **уже** + perfective, **до этого**.
+- **после того как, перед тем как**.
+- No tense shift in reported speech.
+
+LESSON 42 | Motion Verbs – Walking | Идти versus ходить: directed motion, habitual/multidirectional motion.
+@intro
+Russian has two verbs for "go on foot": **идти́** for one trip in one direction, **ходи́ть** for going there and back, often, or around.
+@rules
+## Идти: on the way
+- **иду́, идёшь, иду́т; шёл, шла, шли**. **Я иду́ в школу** (I'm on my way to school).
+D slots Я иду́:one direction | → в парк:goal
+## Ходить: there and back, habit, around
+- **хожу́, хо́дишь, хо́дят; ходи́л**. **Я хожу́ в школу** (I go to school). **Вчера мы ходи́ли в кино** (went and came back). **Ребёнок уже хо́дит** (can walk).
+D slots Я хожу́:there and back, often | ⇄ в парк:goal
+## Set off
+- **пойти́** (perfective): **Я пошёл домой** (I went, set off home). **Пойдём!** (Let's go!) Future: **Завтра я пойду́ в музей.**
+## Other uses of идти
+- **Идёт дождь** it's raining, **Идёт фильм** a film is on, **Вам идёт!** it suits you.
+## Goal
+- **в / на** + accusative; person: **к** + dative.
+@tables
+T Идти and ходить
+Person | идти | ходить
+я | иду | хожу
+ты | идёшь | ходишь
+он, она | идёт | ходит
+мы | идём | ходим
+вы | идёте | ходите
+они | идут | ходят
+@examples
+Куда ты идёшь? = Where are you going?
+Я иду в магазин. = I'm on my way to the shop.
+Я часто хожу в театр. = I often go to the theatre.
+Вчера мы ходили в музей. = Yesterday we went to the museum.
+Когда я шёл домой, пошёл снег. = When I was walking home, it started to snow. (a man)
+Дети ходят в школу. = The children go to school.
+Он ходит по комнате. = He's walking up and down the room.
+Завтра я пойду к врачу. = Tomorrow I'll go to the doctor.
+Пойдём в кино! = Let's go to the cinema!
+Идёт дождь. = It's raining.
+Она пошла домой. = She has gone home.
+Этот цвет тебе идёт. = This colour suits you.
+@transform
+> Now and always
+Сейчас я иду на работу. = I'm going to work now.
+Каждый день я хожу на работу. = I go to work every day.
+> On the way, there and back
+Я шёл в магазин. = I was on my way to the shop. (a man)
+Я ходил в магазин. = I went to the shop. (and came back)
+> Setting off
+Мы идём домой. = We're going home.
+Мы пойдём домой. = We'll go home.
+@dialogue
+A: Привет! Куда идёшь? = Hi! Where are you going?
+B: В бассейн. Я хожу туда по средам. = To the swimming pool. I go there on Wednesdays.
+A: А я вчера ходила на йогу. = I went to yoga yesterday.
+B: Пойдём завтра вместе? = Shall we go together tomorrow?
+@mistakes
+Я каждый день иду в школу. | Я каждый день хожу в школу. | Habit: **ходить**.
+Куда ты ходишь? (meeting someone in the street) | Куда ты идёшь? | On the way now.
+Вчера мы шли в кино. (and saw a film) | Вчера мы ходили в кино. | There and back.
+@exercises
+F Смотри, Анна ___! (is coming, on foot) | идёт | One direction.
+F Я каждый день ___ в парк. | хожу | Habit.
+F Вчера мы ___ в театр. (went and came back) | ходили | Round trip.
+F Завтра я ___ в банк. (will go) | пойду | **пойти**.
+F ___ дождь. (it's raining) | Идёт | Set phrase.
+M "Он уже ходит" about a baby means: | he's leaving / he can walk / he's coming | 2 | Ability.
+T Where are you going? (informal) | Куда ты идёшь? | Now.
+T Let's go home! | Пойдём домой! | **пойдём**.
+B театр / часто / хожу / в / я | Я часто хожу в театр. | "I often go to the theatre."
+@summary
+- **идти**: one direction, now. **ходить**: there and back, habit, around.
+- **пойти**: set off; future **пойду**.
+- **идёт дождь, идёт фильм, тебе идёт**.
+
+LESSON 43 | Motion Verbs – Transport | Ехать versus ездить, transport and movement.
+@intro
+By vehicle the pair is **е́хать** and **е́здить**. The logic is the same as with **идти** and **ходить**: one direction, or there and back.
+@rules
+## Ехать: on the way
+- **е́ду, е́дешь, е́дут; е́хал**. **Мы е́дем в Москву.**
+D slots Мы е́дем:one direction | → в Москву́:goal
+## Ездить: habit, round trip
+- **е́зжу, е́здишь, е́здят; е́здил**. **Я е́зжу на работу на метро. Летом мы е́здили в Грузию.**
+D slots Мы е́здили:there and back | ⇄ в Гру́зию:goal
+## Set off
+- **пое́хать: пое́ду, пое́хал**: **Завтра мы пое́дем на дачу. Пое́хали!** (Let's go!, off we go!)
+## By what?
+- **на** + prepositional: **на маши́не, на по́езде, на авто́бусе**; or the instrumental: **по́ездом**.
+## On foot or by vehicle?
+- Russian must say it. To another city: always **ехать**. Inside the city, "go to the theatre" in general: **ходить**.
+## Commands
+- **Поезжа́й! Поезжа́йте!**
+@tables
+T Ехать and ездить
+Person | ехать | ездить
+я | еду | езжу
+ты | едешь | ездишь
+он, она | едет | ездит
+мы | едем | ездим
+вы | едете | ездите
+они | едут | ездят
+@examples
+Я еду на работу. = I'm on my way to work.
+Я езжу на работу на автобусе. = I go to work by bus.
+Мы едем в Санкт-Петербург. = We're going to Saint Petersburg.
+Летом они ездили в Италию. = In summer they went to Italy.
+Завтра мы поедем на дачу. = Tomorrow we'll go to the dacha.
+Ты ездишь на велосипеде? = Do you cycle?
+Куда едет этот поезд? = Where is this train going?
+Он поехал домой. = He has gone home. (by vehicle)
+Мы ехали три часа. = We travelled for three hours.
+Поехали! = Let's go!
+На чём вы ездите на работу? = How do you get to work?
+Когда мы ехали домой, было темно. = When we were driving home, it was dark.
+@transform
+> On foot, by vehicle
+Я иду в центр. = I'm walking to the centre.
+Я еду в центр. = I'm going to the centre. (by vehicle)
+> Now, always
+Сейчас мы едем на море. = We're on our way to the sea.
+Каждый год мы ездим на море. = Every year we go to the seaside.
+> Went, will go
+Я ездил в Прагу. = I went to Prague. (a man, and came back)
+Я поеду в Прагу. = I'll go to Prague.
+@dialogue
+A: Как ты ездишь на работу? = How do you get to work?
+B: На метро. А ты? = By metro. And you?
+A: Я езжу на велосипеде. Но сегодня еду на автобусе. = I cycle. But today I'm going by bus.
+B: Почему? = Why?
+A: Идёт дождь! = It's raining!
+@mistakes
+Я иду в Москву. (from Paris) | Я еду в Москву. | Not on foot.
+Каждый день я еду на метро. | Каждый день я езжу на метро. | Habit.
+Мы едем с автобусом. | Мы едем на автобусе. | **на** + prepositional.
+@exercises
+F Смотри, это они! Они ___ на машине. | едут | On the way.
+F Летом мы ___ в Сочи. (went, round trip) | ездили | There and back.
+F Завтра я ___ в Тулу. (will go) | поеду | Set off.
+F Я езжу на работу на ___ (поезд). | поезде | Prepositional.
+F Ты часто ___ в Москву? | ездишь | Habit.
+M To go from Moscow to Berlin: | идти / ехать / ходить | 2 | By vehicle.
+T Where is this bus going? | Куда едет этот автобус? | One direction.
+T I go to work by metro. | Я езжу на работу на метро. | Habit.
+B дачу / мы / поедем / завтра / на | Завтра мы поедем на дачу. | "Tomorrow we'll go to the dacha."
+@summary
+- **ехать** one direction, **ездить** habit or round trip, **поехать** set off.
+- **на машине, на поезде, на метро**.
+- Russian always distinguishes foot and vehicle.
+
+LESSON 44 | Motion Verbs – Prefixes | Войти, выйти, прийти, уйти, приехать, уехать and associated imperfective partners.
+@intro
+Prefixes give motion verbs a direction: **при-** arrive, **у-** leave, **в-** in, **вы-** out. With a prefix the verbs form normal aspect pairs.
+@rules
+## On foot
+- **прийти́ / приходи́ть** come, arrive; **уйти́ / уходи́ть** leave; **войти́ / входи́ть** go in; **вы́йти / выходи́ть** go out; **подойти́ / подходи́ть** come up to; **перейти́ / переходи́ть** cross; **зайти́ / заходи́ть** drop in; **дойти́ / доходи́ть** reach.
+## By vehicle
+- **прие́хать / приезжа́ть, уе́хать / уезжа́ть, вы́ехать / выезжа́ть**.
+## The perfective comes from идти, ехать; the imperfective from ходить, -езжать
+- **приду́, придёшь; пришёл**. **прихожу́, прихо́дишь**.
+D slots при-:arriving → | у-:leaving ← | в-:in | вы-:out
+## Prepositions repeat the idea
+- **войти в, выйти из, подойти к, дойти до, уйти с рабо́ты**.
+## Round trip
+- **Он приходи́л** (came and left), **Он пришёл** (is here).
+@tables
+T Prefixes
+Prefix | Direction | Example
+при- | arrive | Он пришёл.
+у- | leave | Он ушёл.
+в- | in | Он вошёл в комнату.
+вы- | out | Он вышел из комнаты.
+под- | up to | Он подошёл к окну.
+пере- | across | Он перешёл улицу.
+@examples
+Анна пришла домой. = Anna has come home.
+Папа уже ушёл на работу. = Dad has already left for work.
+Войдите! = Come in! (formal)
+Она вышла из дома в восемь. = She left the house at eight.
+Он подошёл к нам. = He came up to us.
+Мы перешли улицу. = We crossed the street.
+Когда приезжает поезд? = When does the train arrive?
+Мои родители уехали в отпуск. = My parents have gone on holiday.
+Зайди ко мне завтра! = Drop in tomorrow!
+Я обычно прихожу в девять. = I usually come at nine.
+Как дойти до вокзала? = How do I get to the station? (on foot)
+Вы выходите? = Are you getting off? (on the bus)
+@transform
+> In and out
+Он вошёл в магазин. = He went into the shop.
+Он вышел из магазина. = He came out of the shop.
+> Arrive and leave
+Гости приехали. = The guests have arrived.
+Гости уехали. = The guests have left.
+> Once and usually
+Сегодня я пришёл поздно. = Today I came late. (a man)
+Я часто прихожу поздно. = I often come late.
+@dialogue
+A: Анна дома? = Is Anna at home?
+B: Нет, она вышла. Придёт через час. = No, she's gone out. She'll be back in an hour.
+A: Тогда я зайду позже. = Then I'll drop in later.
+B: Хорошо, приходите! = All right, do come!
+@mistakes
+Он вышел комнату. | Он вышел из комнаты. | **из** + genitive.
+Я прийду. | Я приду. | No **й** in the future of **прийти**.
+Гости пришли из Канады. | Гости приехали из Канады. | A long journey: by vehicle.
+@exercises
+F Он ___ в комнату. (went in) | вошёл | **в-**.
+F Она ___ из дома в семь. (left, went out) | вышла | **вы-**.
+F Поезд ___ в пять. (will arrive) | приедет | Also **придёт** in timetables.
+F Мы подошли ___ окну. | к | **под-** with **к**.
+F Папа уже ___. (has left, on foot) | ушёл | **у-**.
+M "Он приходил" means: | he's here / he came and left / he's coming | 2 | Imperfective.
+T Come in! (formal) | Войдите! | Command.
+T When does the train arrive? | Когда приезжает поезд? | Also **приходит**.
+B улицу / перешли / мы | Мы перешли улицу. | "We crossed the street."
+@summary
+- **при-** arrive, **у-** leave, **в-** in, **вы-** out, **под-** up to, **пере-** across, **за-** drop in, **до-** as far as.
+- Pairs: **прийти / приходить, приехать / приезжать**.
+- Prepositions: **в, из, к, до**.
+
+LESSON 45 | Other Motion Verbs | Нести/носить, вести/водить, лететь/летать and common usage.
+@intro
+The same double system works for carrying, leading, flying, running and swimming: one verb for one direction, one for habit or round trips.
+@rules
+## Carry on foot, lead, transport
+- **нести́ / носи́ть** carry (walking), also wear: **носи́ть очки́**. **вести́ / води́ть** lead, take by the hand; also drive: **води́ть маши́ну**. **везти́ / вози́ть** transport.
+## Fly, run, swim
+- **лете́ть / лета́ть, бежа́ть / бе́гать, плыть / пла́вать**.
+## Forms
+- **несу́, несёшь; нёс, несла́. веду́, ведёшь; вёл, вела́. везу́; вёз. лечу́, лети́шь. бегу́, бежи́шь, бегу́т. плыву́.**
+- **ношу́, но́сишь; вожу́, во́дишь; лета́ю, бе́гаю, пла́ваю**.
+## With prefixes
+- **принести́** bring, **унести́** take away, **привести́** bring a person, **привезти́** bring by vehicle, **прилете́ть** arrive by plane.
+## Lucky!
+- **Мне повезло́!** I was lucky!
+## Ability
+- **уме́ть пла́вать, води́ть, лета́ть**: the "around" verb.
+@tables
+T One direction, many directions
+One direction | Habit, around | English
+несу | ношу | carry
+веду | вожу | lead
+везу | вожу | transport
+лечу | летаю | fly
+бегу | бегаю | run
+плыву | плаваю | swim, sail
+@examples
+Он несёт сумку. = He's carrying a bag.
+Она носит очки. = She wears glasses.
+Мама ведёт сына в школу. = Mum is taking her son to school.
+Ты умеешь водить машину? = Can you drive?
+Мы летим в Стамбул. = We're flying to Istanbul.
+Я часто летаю. = I fly often.
+По утрам он бегает. = He goes running in the mornings.
+Дети бегут к морю. = The children are running to the sea.
+Рыбы плавают в реке. = Fish are swimming in the river.
+Принесите, пожалуйста, меню. = Bring the menu, please.
+Он привёз нам подарки. = He brought us presents. (from a trip)
+Мне повезло! = I was lucky!
+@transform
+> Now, always
+Самолёт летит в Омск. = The plane is flying to Omsk.
+Самолёты летают в Омск. = Planes fly to Omsk.
+> Bring, take away
+Официант принёс суп. = The waiter brought the soup.
+Официант унёс суп. = The waiter took the soup away.
+> A thing, a person, by vehicle
+Он принёс книгу. = He brought a book.
+Он привёл друга. = He brought a friend.
+Он привёз мебель. = He brought furniture. (by vehicle)
+@dialogue
+A: Куда вы летите? = Where are you flying to?
+B: В Ташкент. Везу подарки детям. = To Tashkent. I'm taking presents to the children.
+A: Вы часто летаете? = Do you fly often?
+B: Раз в год. = Once a year.
+@mistakes
+Он несёт очки каждый день. (wears) | Он носит очки. | Wear: **носить**.
+Я умею плыть. | Я умею плавать. | Ability: the "around" verb.
+Она принесла подругу. | Она привела подругу. | A person on foot: **привести**.
+@exercises
+F Он ___ очки. (wears) | носит | Habit.
+F Мы завтра ___ в Рим. (are flying) | летим | One direction.
+F Дети любят ___. (to swim) | плавать | In general.
+F Мама ___ дочь в школу. (is taking, now) | ведёт | One direction.
+F ___ мне воды! (bring, informal) | Принеси | From **принести**.
+M "Мне повезло" means: | I was driven / I was lucky / I brought it | 2 | Set phrase.
+T Can you drive? (informal) | Ты умеешь водить машину? | Skill.
+T Bring the menu, please. (formal) | Принесите, пожалуйста, меню. | **меню** never changes.
+B бегает / утрам / он / по | По утрам он бегает. | "He goes running in the mornings." **Он бегает по утрам** also works.
+@summary
+- **нести / носить, вести / водить, везти / возить, лететь / летать, бежать / бегать, плыть / плавать**.
+- **носить** wear, **водить машину** drive.
+- **принести, привести, привезти** bring.
+
+LESSON 46 | Imperatives | Ты/вы commands, irregular forms and Давай/давайте.
+@intro
+Commands come from the **они** form of the verb: **чита́ют: чита́й! говоря́т: говори́!** Add **-те** for **вы**.
+@rules
+## Formation
+- Take away the ending of **они**. After a vowel add **-й**: **чита́й, рабо́тай**. After a consonant **-и**: **говори́, иди́, пиши́, смотри́**. With stress on the stem, after one consonant: **-ь**: **гото́вь, бу́дь, вста́нь**.
+## Formal, plural
+- **-те**: **чита́йте, говори́те, бу́дьте**.
+## Reflexive
+- **-ся / -сь**: **занима́йся, сади́сь, сади́тесь**.
+## Irregular
+- **дать: дай; дава́ть: дава́й; есть: ешь; пить: пей; е́хать: поезжа́й; лечь: ляг**.
+## Let's
+- **Дава́й(те)** + perfective **мы** form: **Дава́й пойдём!** or + imperfective infinitive: **Дава́й игра́ть!** Without **давай**: **Пойдём!**
+## Let him
+- **Пусть он позвони́т!**
+## Please
+- **Скажи́те, пожа́луйста, ...** opens every question to strangers.
+@tables
+T Commands
+Infinitive | ты | вы
+читать | читай | читайте
+говорить | говори | говорите
+быть | будь | будьте
+дать | дай | дайте
+садиться | садись | садитесь
+@examples
+Читай вслух! = Read aloud!
+Скажите, пожалуйста, где метро? = Could you tell me where the metro is?
+Дай мне ручку. = Give me a pen.
+Садитесь, пожалуйста. = Please sit down. (formal)
+Идите сюда! = Come here! (formal or several people)
+Будь осторожен! = Be careful! (to a man)
+Давай пойдём в парк! = Let's go to the park!
+Давайте говорить по-русски. = Let's speak Russian.
+Пусть он подождёт. = Let him wait.
+Ешь суп! = Eat your soup!
+Напишите ваш адрес. = Write down your address. (formal)
+Позвони мне вечером. = Call me in the evening.
+@transform
+> From "they" to a command
+Они слушают. = They're listening.
+Слушай! = Listen!
+Слушайте! = Listen! (formal)
+> You, we, he
+Начинай! = Start!
+Давай начнём! = Let's start!
+Пусть он начнёт! = Let him start!
+> Softer
+Помоги! = Help!
+Помоги, пожалуйста. = Help me, please.
+Ты можешь помочь? = Can you help?
+@dialogue
+A: Входите, садитесь! = Come in, sit down!
+B: Спасибо. = Thank you.
+A: Пейте чай, берите пирог. = Have some tea, take some pie.
+B: С удовольствием! Давайте вместе! = With pleasure! Let's do it together!
+@mistakes
+Читать! (to a friend) | Читай! | The infinitive as a command sounds like the army.
+Давай пойти! | Давай пойдём! | Perfective **мы** form.
+Скажи, пожалуйста, где банк? (to a stranger) | Скажите, пожалуйста, где банк? | Formal.
+@exercises
+F ___ (слушать, ты) музыку! | Слушай | After a vowel: **-й**.
+F ___ (писать, вы) здесь. | Пишите | **-ите**.
+F ___ (быть, ты) дома в шесть. | Будь | **-ь**.
+F ___ пойдём в кино! (let's) | Давай | **давай** + **мы** form.
+F ___ он придёт завтра. (let him) | Пусть | Third person.
+M "Садитесь!" is said to: | one friend / a stranger or several people | 2 | **-тесь**.
+T Give me the book. (informal) | Дай мне книгу. | Dative, accusative.
+T Let's speak Russian. (давайте) | Давайте говорить по-русски. | Imperfective infinitive.
+B мне / вечером / позвони | Позвони мне вечером. | "Call me in the evening."
+@summary
+- **-й, -и, -ь**; formal **-те**.
+- **давай(те)** let's, **пусть** let him.
+- **дай, ешь, пей, поезжай, будь**.
+- **Скажите, пожалуйста...**
+
+LESSON 47 | Commands and Aspect | Perfective/imperfective requests, prohibitions and politeness; avoid rigid aspect rules.
+@intro
+Which aspect in a command? A single request usually takes the perfective, a prohibition the imperfective. But the tone matters too, so treat this as a guide, not as a law.
+@rules
+## One result: perfective
+- **Откро́й окно! Купи́ хлеб! Скажи́те, пожалуйста...**
+## Don't: imperfective
+- **Не открыва́й окно! Не покупа́й! Не говори́!**
+## Watch out: perfective
+- A warning about an accident: **Не упади́!** (Don't fall!) **Не забу́дь!** (Don't forget!) **Смотри, не опозда́й!**
+## Habit and "go on": imperfective
+- **Звони́ каждый день! Чита́й дальше!**
+## Inviting: imperfective
+- **Заходи́те! Сади́тесь! Бери́те!** sound warmer than the perfective.
+## Impatient
+- **Встава́й!** (Come on, get up!) **Ну, открыва́й!**
+## Politeness
+- **Не могли́ бы вы...?** + perfective infinitive: **Не могли бы вы открыть окно?** The infinitive in signs: **Не кури́ть.**
+@tables
+T Do and don't
+Request | Prohibition | English
+Открой! | Не открывай! | open
+Скажи! | Не говори! | say
+Возьми! | Не бери! | take
+Приди! | Не приходи! | come
+Напиши! | Не пиши! | write
+@examples
+Закрой, пожалуйста, дверь. = Close the door, please.
+Не закрывай дверь! = Don't close the door!
+Не забудь паспорт! = Don't forget your passport!
+Осторожно, не упади! = Careful, don't fall!
+Заходите, пожалуйста! = Do come in! (formal)
+Берите ещё! = Do take some more! (formal)
+Звони мне каждый день. = Phone me every day.
+Не говорите никому! = Don't tell anyone! (formal)
+Не могли бы вы мне помочь? = Could you help me? (formal)
+Не волнуйся! = Don't worry!
+Продолжайте! = Go on! (formal)
+Вставай, уже восемь! = Get up, it's already eight!
+@transform
+> Do it, don't do it
+Купи молоко. = Buy milk.
+Не покупай молоко. = Don't buy milk.
+> Neutral and very polite
+Повторите, пожалуйста. = Repeat that, please.
+Не могли бы вы повторить? = Could you repeat that?
+> Once, every day
+Прими лекарство. = Take the medicine.
+Принимай лекарство каждый день. = Take the medicine every day.
+@dialogue
+A: Не открывай окно, мне холодно! = Don't open the window, I'm cold!
+B: Хорошо. Закрыть дверь? = All right. Shall I close the door?
+A: Да, закрой, пожалуйста. И не забудь про чай! = Yes, please do. And don't forget about the tea!
+B: Не волнуйся, помню. = Don't worry, I remember.
+@mistakes
+Не открой окно! | Не открывай окно! | A prohibition: imperfective.
+Не забывай паспорт! (one trip) | Не забудь паспорт! | A warning about one slip: perfective.
+Возьмите, возьмите! (inviting guests) | Берите, берите! | A warm invitation: imperfective.
+@exercises
+F Не ___ (говорить / сказать, ты) ему! | говори | Prohibition.
+F ___ (покупать / купить, ты) хлеб, пожалуйста. | Купи | One result.
+F Не ___ (забывать / забыть, ты) ключи! (a warning) | забудь | Accident.
+F ___ (звонить / позвонить, вы) каждый день! | Звоните | Repeated.
+M A host invites you in warmly: | Войдите. / Заходите, заходите! / Не заходите! | 2 | Imperfective.
+M "Не могли бы вы...?" is: | rude / very polite / a prohibition | 2 | Like "Could you...?"
+T Don't close the door! (informal) | Не закрывай дверь! | Imperfective.
+T Don't worry! (informal) | Не волнуйся! | Reflexive.
+B окно / пожалуйста / закройте | Закройте, пожалуйста, окно. | "Close the window, please."
+@summary
+- One request: perfective. Prohibition: imperfective.
+- Warning: **Не забудь! Не упади!**
+- Habit, going on, warm invitation: imperfective.
+- **Не могли бы вы + infinitive?**

@@ -1,0 +1,686 @@
+PART 6 | Objects, Reflexive and Derived Verbs | Intermediate
+
+LESSON 59 | Direct Object Suffixes | -ni, -ak/-ik, -o, -ha, -na, -kum, -hum and changes with verb stems; replace the boy with him.
+@intro
+"I see the boy" becomes "I see him": **بشوف الولد《bshoof il-walad》**, **بشوفه《bshoofo》**. The object sits on the end of the verb.
+@rules
+## The endings
+- **-ni** me, **-ak** you (man), **-ik** you (woman), **-o** him, **-ha** her, **-na** us, **-kum** you all, **-hum** them. Only "me" differs from "my": **-ni**, not **-i**.
+D slots بشوف《bashoof》:I see | ـه《o》:him
+## After a vowel
+- Him is only a longer vowel: **نسي《nisi》**, **نسيه《niseeh》** he forgot it; **شافو《shaafu》**, **شافوه《shaafooh》** they saw him. You: **-k**, **-ki**: **بيعطيك《bya3Teek》**, **بيعطيكي《bya3Teeki》**.
+## She-verbs
+- **شافت《shaafat》**, **شافته《shaafato》** she saw him.
+## Vowels drop
+- **بيعرف《byi3raf》**, **بيعرفو《byi3rafu》**. **فتح《fata7》**, **فتحه《fata7o》**.
+## Not
+- **ما بشوفه《ma bshoofo》**. With -sh: **ما بشوفوش《ma bshoofoosh》**.
+## It
+- A thing is him or her: **الكتاب؟ قرأته《li-ktaab? 2arayto》**, **السيّارة؟ بعتها《is-sayyaara? bi3t-ha》**.
+@tables
+T He sees...
+Person | Arabic
+me | بيشوفني《bishoofni》
+you (man) | بيشوفك《bishoofak》
+you (woman) | بيشوفك《bishoofik》
+him | بيشوفه《bishoofo》
+her | بيشوفها《bishoofha》
+us | بيشوفنا《bishoofna》
+you (several) | بيشوفكم《bishoofkum》
+them | بيشوفهم《bishoofhum》
+@examples
+بشوفه كلّ يوم.《bshoofo kull yawm.》 = I see him every day.
+بتعرفني؟《bti3rafni?》 = Do you know me? (to a man)
+بحبّك.《ba7ibbak.》 = I love you. (to a man)
+وين الأولاد؟ ما بشوفهم.《wayn il-a^wlaad? ma bshoofhum.》 = Where are the children? I can't see them.
+ساعدنا، لو سمحت.《saa3idna, law sama7t.》 = Help us, please. (to a man)
+القهوة؟ شربتها.《il-2ahwe? shribtha.》 = The coffee? I drank it.
+فهمتني؟《fhimitni?》 = Did you understand me? (to a man)
+رح أشوفك بكرا.《ra7 ashoofik bukra.》 = I'll see you tomorrow. (to a woman)
+سألته بس ما بيعرف.《sa2alto bas ma byi3raf.》 = I asked him but he doesn't know.
+خلّيها هون.《5alleeha hawn.》 = Leave it here. (a feminine thing)
+شافوه بالسوق.《shaafooh bis-soo2.》 = They saw him at the market.
+بدّي أشتريه.《biddi ashtreeh.》 = I want to buy it.
+@transform
+> The boy becomes him
+أنا بشوف الولد.《ana bshoof il-walad.》 = I see the boy.
+بشوفه.《bshoofo.》 = I see him.
+> In the past
+شفت الولد.《shuft il-walad.》 = I saw the boy.
+شفته.《shufto.》 = I saw him.
+> In the future
+رح أشوف الولد.《ra7 ashoof il-walad.》 = I will see the boy.
+رح أشوفه.《ra7 ashoofo.》 = I will see him.
+@dialogue
+A: وين الكتاب؟《wayn li-ktaab?》 = Where's the book?
+B: أعطيته لسارة.《a3Tayto la-saara.》 = I gave it to Sara.
+A: ليش؟ ما قرأته!《laysh? ma 2arayto!》 = Why? I haven't read it!
+B: بتجيبه بكرا، ما تقلق.《bitjeebo bukra, ma ti2la2.》 = She'll bring it tomorrow, don't worry. (to a man)
+@mistakes
+بشوف هو《bashoof huwwi》 | بشوفه《bshoofo》 | An ending, not a pronoun.
+بيشوفي《bishoofi》 | بيشوفني《bishoofni》 | Me after a verb: **-ni**.
+القهوة؟ شربته《il-2ahwe? shribto》 | القهوة؟ شربتها《il-2ahwe? shribtha》 | Coffee is feminine.
+@exercises
+F بتعرف___؟《bti3raf___?》 (me) | ني《ni》 | After a verb.
+F الأولاد؟ شفت___.《il-a^wlaad? shuft___.》 | هم《hum》 | Them.
+F ساعد___!《saa3id___!》 (us) | نا《na》 | Us.
+F السيّارة؟ بعت___.《is-sayyaara? bi3t___.》 | ها《ha》 | Feminine.
+M "I saw her": | شفته《shufto》 / شفتها《shuftha》 | 2 | **-ha**.
+M **بحبّك** to a woman is said: | ba7ibbak / ba7ibbik | 2 | **-ik**.
+T I will see him. | رح أشوفه.《ra7 ashoofo.》 | Ending on the verb.
+T Do you understand me? (to a woman) | بتفهميني؟《btifhameeni?》 | **-i** becomes long.
+B بالمدرسة《bil-madrase》 / ما《ma》 / اليوم《l-yawm》 / شفتهم《shufthum》 | ما شفتهم بالمدرسة اليوم.《ma shufthum bil-madrase l-yawm.》 | "I didn't see them at school today."
+@summary
+- **-ni, -ak, -ik, -o, -ha, -na, -kum, -hum** on the verb.
+- After a vowel: longer vowel for "him", **-k / -ki** for you.
+- Things: him or her.
+
+LESSON 60 | Indirect Object Constructions | La-/il- plus suffixes, recipients and verbs taking different patterns.
+@intro
+To me, for you: the person who receives. Usually **لـ《la-》**, or a small **-l-** built into the verb: **قال لي《2aal-li》**.
+@rules
+## Free form
+- **إلي《ili》**, **إلك《ilak, ilik》**, **إله《ilo》**, **إلها《ilha》**, **إلنا《ilna》**, **إلكم《ilkum》**, **إلهم《ilhum》**: **هاي إلك《haay ilak》** this is for you.
+## Built into the verb
+- **-li, -lak, -lik, -lo, -lha, -lna, -lkum, -lhum**: **قلتلك《2ultillak》** I told you, **جبتله《jibtillo》** I brought him, **بكتبلها《baktubilha》** I write to her, **احكيلي《i7keeli》** tell me.
+- After two consonants a helping **-il-** or doubled l appears.
+## With a name
+- **قلت لسارة《2ult la-saara》**.
+## Give and show: no l
+- **أعطى《a3Ta》** give: **بعطيه الكتاب《ba3Teeh il-ktaab》** I give him the book. **فرجى《farja》** show: **فرجيني《farjeeni》** show me!
+## Verbs with 3a, ma3, 3an
+- **اتّصل فـ《ttaSal fee》** call: **بتّصل فيك《battiSil feek》**. **سأل《sa2al》** ask: direct: **سألته《sa2alto》**.
+@tables
+T Tell and bring
+Person | He told... | He brought...
+me | قاللي《2alli》 | جابلي《jaabli》
+you (man) | قاللك《2allak》 | جابلك《jaablak》
+him | قالله《2allo》 | جابله《jaablo》
+her | قاللها《2allha》 | جابلها《jaabilha》
+us | قاللنا《2allna》 | جابلنا《jaabilna》
+them | قاللهم《2allhum》 | جابلهم《jaabilhum》
+@examples
+بعطيه الكتاب.《ba3Teeh il-ktaab.》 = I give him the book.
+شو قاللك؟《shoo 2allik?》 = What did he tell you? (to a woman)
+احكيلي قصّة!《i7keeli 2iSSa!》 = Tell me a story!
+جبتلك هديّة.《jibtillak hdiyye.》 = I've brought you a present. (to a man)
+هاي إلك.《haay ilik.》 = This is for you. (to a woman)
+كتبتلها رسالة.《katabtilha risaale.》 = I wrote her a message.
+فرجيني الصور!《farjeeni S-Suwar!》 = Show me the pictures!
+قلت لأمّي.《2ult la-ummi.》 = I told my mother.
+أعطيني المي، لو سمحت.《a3Teeni l-mayy, law sama7t.》 = Give me the water, please. (to a man)
+بقدر أعمللك قهوة؟《ba2dar a3millak 2ahwe?》 = Can I make you some coffee? (to a man)
+افتحلي الباب!《ifta7li l-baab!》 = Open the door for me! (to a man)
+ما قلتلي!《ma 2ultilli!》 = You didn't tell me! (to a man)
+@transform
+> Give the book to whom?
+بعطي الكتاب لأحمد.《ba3Ti li-ktaab la-a7mad.》 = I give the book to Ahmad.
+بعطيه الكتاب.《ba3Teeh il-ktaab.》 = I give him the book.
+> Tell
+قلت لسارة.《2ult la-saara.》 = I told Sara.
+قلتلها.《2ultilha.》 = I told her.
+@dialogue
+A: شو جبتيلي؟《shoo jibteeli?》 = What have you brought me? (to a woman)
+B: جبتلك إشي طيّب.《jibtillak ishi Tayyib.》 = I've brought you something tasty.
+A: فرجيني!《farjeeni!》 = Show me!
+B: أوّل قلّي شكرا!《awwal 2illi shukran!》 = First say thank you to me!
+@mistakes
+قال إيّاي《2aal iyyaay》 | قاللي《2alli》 | Tell takes **-l-**.
+بعطيله الكتاب《ba3Teelo li-ktaab》 | بعطيه الكتاب《ba3Teeh il-ktaab》 | Give: no **l** in the centre.
+قلته《2ulto》 for "I told him" | قلتله《2ultillo》 | **2ulto** is "I said it".
+@exercises
+F احكي___ قصّة!《i7kee___ 2iSSa!》 (me) | لي《li》 | Tell me.
+F شو قال___؟《shoo 2al___?》 (you, a man) | لك《lak》 | Double l.
+F بعطي___ الكتاب.《ba3Tee___ il-ktaab.》 (him) | ه《h》 | No **l**.
+F هاي ___.《haay ___.》 (for us) | إلنا《ilna》 | Free form.
+M "I told her": | قلتها《2ultha》 / قلتلها《2ultilha》 | 2 | The other one is "I said it".
+M "Show me!": | فرجيني《farjeeni》 / فرجيلي《farjeeli》 | 1 | Like "give": no **l**.
+T I've brought you a present. (to a woman) | جبتلك هديّة.《jibtillik hdiyye.》 | **-illik**.
+T Give me the key. (to a man) | أعطيني المفتاح.《a3Teeni l-mufta7.》 | **-ni**.
+B مبارح《mbaari7》 / طويلة《Taweele》 / كتبتلها《katabtilha》 / رسالة《risaale》 | كتبتلها رسالة طويلة مبارح.《katabtilha risaale Taweele mbaari7.》 | "I wrote her a long message yesterday."
+@summary
+- **ili, ilak...** or inside the verb **-li, -lak, -lo, -lha...**.
+- Give, show: direct endings: **ba3Teeh, farjeeni**.
+- With names: **la-**.
+
+LESSON 61 | Combined Objects | Baʿṭīh il-ktāb → baʿṭīh iyyāh; independent object forms iyyā- and suffix choices; distinguish natural alternatives.
+@intro
+"I give it to him": two objects at once. The person stays on the verb, the thing gets its own word: **إيّاه《iyyaah》**.
+@rules
+## Pattern
+D slots بعطيـ《ba3Tee》:I give | ـه《h》:him | إيّاه《iyyaah》:it
+## The carrier iyyaa-
+- **إيّاه《iyyaah》** it, him; **إيّاها《iyyaaha》** it, her; **إيّاهم《iyyaahum》** them.
+## Gender of the thing
+- Book: **بعطيك إيّاه《ba3Teek iyyaah》**; bag: **بعطيك إيّاها《ba3Teek iyyaaha》**; photos: **بعطيك إيّاهم《ba3Teek iyyaahum》**.
+## With tell, bring, make
+- **جبلي إيّاه《jibli iyyaah》** bring it to me; **فرجيني إيّاها《farjeeni iyyaaha》** show it to me.
+## Another way
+- Thing on the verb, person with **la-**: **بعطيه لأحمد《ba3Teeh la-a7mad》** I give it to Ahmad; **جيبه إلي《jeebo ili》** bring it to me. Best with names.
+@tables
+T Give it to...
+Person | book (it, m.) | bag (it, f.)
+to me | أعطيني إيّاه《a3Teeni iyyaah》 | أعطيني إيّاها《a3Teeni iyyaaha》
+to him | أعطيه إيّاه《a3Teeh iyyaah》 | أعطيه إيّاها《a3Teeh iyyaaha》
+to her | أعطيها إيّاه《a3Teeha iyyaah》 | أعطيها إيّاها《a3Teeha iyyaaha》
+to them | أعطيهم إيّاه《a3Teehum iyyaah》 | أعطيهم إيّاها《a3Teehum iyyaaha》
+@examples
+بعطيه إياه.《ba3Teeh iyyaah.》 = I give it to him.
+أعطيني إيّاها!《a3Teeni iyyaaha!》 = Give it to me! (the bag)
+رح أفرجيك إيّاه.《ra7 afarjeek iyyaah.》 = I'll show it to you. (to a man)
+مين أعطاكي إيّاهم؟《meen a3Taaki iyyaahum?》 = Who gave them to you? (to a woman)
+جبتلك إيّاها.《jibtillak iyyaaha.》 = I've brought it for you. (to a man)
+ما بدّي أعطيه إيّاه.《ma biddi a3Teeh iyyaah.》 = I don't want to give it to him.
+الكتاب؟ أعطيته لأحمد.《li-ktaab? a3Tayto la-a7mad.》 = The book? I gave it to Ahmad.
+ممكن تفرجيني إيّاها؟《mumkin itfarjeeni iyyaaha?》 = Could you show it to me? (to a man or a woman)
+بعتلي إيّاهم مبارح.《ba3atli iyyaahum imbaari7.》 = He sent them to me yesterday.
+بعطيكي إيّاه بكرا.《ba3Teeki iyyaah bukra.》 = I'll give it to you tomorrow. (to a woman)
+لا تعطيهم إيّاه!《la ta3Teehum iyyaah!》 = Don't give it to them!
+احكيلي إيّاها كمان مرّة.《i7keeli iyyaaha kamaan marra.》 = Tell it to me once more. (a story)
+@transform
+> Two nouns, one ending, two
+بعطي الكتاب للولد.《ba3Ti li-ktaab lal-walad.》 = I give the book to the boy.
+بعطيه الكتاب.《ba3Teeh il-ktaab.》 = I give him the book.
+بعطيه إياه.《ba3Teeh iyyaah.》 = I give it to him.
+> Statement, negative, question
+أعطيتها إيّاه.《a3Taytha iyyaah.》 = I gave it to her.
+ما أعطيتها إيّاه.《ma a3Taytha iyyaah.》 = I didn't give it to her.
+أعطيتيها إيّاه؟《a3Tayteeha iyyaah?》 = Did you give it to her? (to a woman)
+@dialogue
+A: وين الصور؟《wayn iS-Suwar?》 = Where are the photos?
+B: بالتلفون. بدّك تشوفيهم؟《bit-talafawn. biddik itshoofeehum?》 = On the phone. Do you want to see them? (to a woman)
+A: آه، فرجيني إيّاهم!《aah, farjeeni iyyaahum!》 = Yes, show them to me!
+B: وببعتلك إيّاهم كمان.《w-bab3atlik iyyaahum kamaan.》 = And I'll send them to you too.
+@mistakes
+بعطيهه《ba3Teeho-o》 | بعطيه إيّاه《ba3Teeh iyyaah》 | Only one ending on the verb.
+الشنطة؟ أعطيني إيّاه《ish-shanTa? a3Teeni iyyaah》 | الشنطة؟ أعطيني إيّاها《ish-shanTa? a3Teeni iyyaaha》 | The bag is feminine.
+بعطي إيّاه إيّاه《ba3Ti iyyaah iyyaah》 | بعطيه إيّاه《ba3Teeh iyyaah》 | The person goes on the verb.
+@exercises
+F بعطيه ___.《ba3Teeh ___.》 (it: the book) | إيّاه《iyyaah》 | Masculine.
+F فرجيني ___!《farjeeni ___!》 (it: the picture, f.) | إيّاها《iyyaaha》 | Feminine.
+F أعطي___ إيّاه.《a3Tee___ iyyaah.》 (to her) | ها《ha》 | The person first.
+M In **بعطيك إيّاهم《ba3Teek iyyaahum》**, who receives? | you / they | 1 | The ending on the verb.
+M "I gave it to Ahmad": | أعطيته لأحمد《a3Tayto la-a7mad》 / أعطيت أحمد إيّاه لـ《a3Tayt a7mad iyyaah la》 | 1 | With names: **la-**.
+T Give it to me! (the key) | أعطيني إيّاه!《a3Teeni iyyaah!》 | Key is masculine.
+T I don't want to give it to him. | ما بدّي أعطيه إيّاه.《ma biddi a3Teeh iyyaah.》 | Bare verb.
+B إيّاها《iyyaaha》 / مين《meen》 / سامي《saami》 / يا《ya》 / أعطاك《a3Taak》 | مين أعطاك إيّاها يا سامي؟《meen a3Taak iyyaaha ya saami?》 | "Who gave it to you, Sami?" (a feminine thing)
+@summary
+- Person on the verb, thing with **iyyaa-**: **ba3Teeh iyyaah**.
+- **iyyaah, iyyaaha, iyyaahum** follow the gender of the thing.
+- With names: **a3Tayto la-a7mad**.
+
+LESSON 62 | Pronouns After Prepositions vs Verbs | Compare object, possessive and prepositional suffixes and vowel/stem changes.
+@intro
+The same small endings live on nouns, prepositions and verbs. Here they are side by side, so that the differences stand out.
+@rules
+## Almost identical
+- **بيته《bayto》** his house, **معه《ma3o》** with him, **بشوفه《bshoofo》** I see him.
+## Two differences
+- "Me": nouns and prepositions **-i**, verbs **-ni**: **بيتي، معي، بيشوفني《bayti, ma3i, bishoofni》**.
+- After a long vowel: **-y**, **-k**, **-h**: **أبوي، أبوك، أبوه《abooy, abook, abooh》**; **عليّ، عليك، عليه《3alayy, 3alayk, 3alayh》**; **بيعطيني، بيعطيك، بيعطيه《bya3Teeni, bya3Teek, bya3Teeh》**.
+## Stem changes
+- Noun: **سيّارة، سيّارته《sayyaara, sayyaarto》** (t). Preposition: **من، منّه《min, minno》** (double n). Verb: **نسيت، نسيتها《nseet, nseetha》**; **حكو، حكوه《7aku, 7akooh》** (longer vowel).
+## In-betweens
+- **بدّي《biddi》**, **عندي《3indi》** look like nouns; "she wants me" is **بدّها إيّاي《bidha iyyaay》**.
+## In 3ind-, bidd-
+- "There he is": **هيّو《hayyo》**, **هيّها《hayyha》**, **هيّني《hayyni》** here I am.
+@tables
+T Side by side
+Person | house | on | gives
+me | بيتي《bayti》 | عليّ《3alayy》 | بيعطيني《bya3Teeni》
+you (man) | بيتك《baytak》 | عليك《3alayk》 | بيعطيك《bya3Teek》
+you (woman) | بيتك《baytik》 | عليكي《3alayki》 | بيعطيكي《bya3Teeki》
+him | بيته《bayto》 | عليه《3alayh》 | بيعطيه《bya3Teeh》
+her | بيتها《baytha》 | عليها《3alayha》 | بيعطيها《bya3Teeha》
+us | بيتنا《baytna》 | علينا《3alayna》 | بيعطينا《bya3Teena》
+@examples
+أبوه بيشبهه.《abooh byishbaho.》 = His father looks like him.
+شافني مع أخوي.《shaafni ma3 a5ooy.》 = He saw me with my brother.
+سيّارتي عندهم.《sayyaarti 3indhum.》 = My car is at their place.
+سألوني عنّك.《sa2alooni 3annak.》 = They asked me about you. (to a man)
+أخدته معي.《a5adto ma3i.》 = I took it with me.
+هيّو، شفته؟《hayyo, shufto?》 = There he is, do you see him?
+هيّني!《hayyni!》 = Here I am!
+نسيته ببيتها.《nseeto b-baytha.》 = I forgot it at her house.
+بدّها إيّاي!《bidha iyyaay!》 = She wants me!
+حكتلي عن أمّها.《7akatli 3an ummha.》 = She told me about her mother.
+ما نسيتك.《ma nseetik.》 = I haven't forgotten you. (to a woman)
+خدني معك!《5udni ma3ak!》 = Take me with you! (to a man)
+@transform
+> Names to endings
+سارة شافت أحمد مع ليلى.《saara shaafat a7mad ma3 layla.》 = Sara saw Ahmad with Layla.
+شافته معها.《shaafato ma3ha.》 = She saw him with her.
+> My, me
+بيتي《bayti》 = my house
+معي《ma3i》 = with me
+بيعرفني《byi3rafni》 = he knows me
+@dialogue
+A: وين نضّاراتي؟《wayn naDDaaraati?》 = Where are my glasses?
+B: هيّهم، عليك!《hayyhum, 3alayk!》 = There they are, on you! (to a man)
+A: آه، نسيتهم.《aah, inseethum.》 = Oh, I forgot them.
+B: وأنا نسيت مين إنت!《w-ana nseet meen inta!》 = And I've forgotten who you are!
+@mistakes
+معني《ma3ni》 | معي《ma3i》 | **-ni** only on verbs.
+بيعرفي《byi3rafi》 | بيعرفني《byi3rafni》 | Verb: **-ni**.
+أبوه《abooh》 and أبو هو《aboo huwwi》 | أبوه《abooh》 | The long vowel plus h is enough.
+@exercises
+F شاف___ مع أخو___.《shaaf___ ma3 a5oo___.》 (me; my) | ني، ي《ni, y》 | Verb, then noun.
+F سألو___ عن___.《sa2aloo___ 3an___.》 (him; her) | ه، ها《h, ha》 | Long vowel + h.
+F خد___ معك!《5ud___ ma3ak!》 (me) | ني《ni》 | Verb.
+M "with me": | معني《ma3ni》 / معي《ma3i》 | 2 | Preposition: **-i**.
+M "Here I am!": | هيّني《hayyni》 / هيّي《hayyi》 | 1 | It takes **-ni**.
+T He knows my father. | بيعرف أبوي.《byi3raf abooy.》 | **-y** after oo.
+T I took it with me. (a book) | أخدته معي.《a5adto ma3i.》 | Verb, then preposition.
+B عن《3an》 / أخوي《a5ooy》 / سألوني《sa2alooni》 / الكبير《li-kbeer》 | سألوني عن أخوي الكبير.《sa2alooni 3an a5ooy li-kbeer.》 | "They asked me about my big brother."
+@summary
+- Same endings everywhere; "me" is **-ni** on verbs, **-i** elsewhere.
+- After long vowels: **-y, -k, -ki, -h**.
+- Stems: t in **sayyaarto**, nn in **minno**, long vowel in **7akooh**. **hayyo** there he is.
+
+LESSON 63 | Emphatic and Independent Objects | Iyyāy and other iyyā- forms, emphasis, omission and avoiding artificial repetition.
+@intro
+**إيّاي《iyyaay》**, **إيّاك《iyyaak》**: the independent object. You need it after "want", after a first ending, and for a dash of drama.
+@rules
+## The set
+- **إيّاي《iyyaay》**, **إيّاك《iyyaak》**, **إيّاكي《iyyaaki》**, **إيّاه《iyyaah》**, **إيّاها《iyyaaha》**, **إيّانا《iyyaana》**, **إيّاكم《iyyaakum》**, **إيّاهم《iyyaahum》**.
+## After bidd-
+- **بدّي إيّاه《biddi iyyaah》** I want it. Never an ending on **biddi**.
+## After another object
+- **أعطاني إيّاه《a3Taani iyyaah》** (lesson 61).
+## Emphasis: use the subject pronoun
+- "I love YOU": **بحبّك إنت!《ba7ibbak inta!》** ending + pronoun. "MY house": **بيتي أنا《bayti ana》**.
+- Or in front: **إنت، بحبّك《inta, ba7ibbak》**.
+## Leave it out
+- If the thing is clear, Arabic too can be short: **بتعرف؟ بعرف.《bti3raf? ba3rif.》** Do you know? I do.
+## A warning
+- **إيّاك!《iyyaak!》** + bare verb: Don't you dare! **إيّاك تنسى!《iyyaak tinsa!》**
+@tables
+T I want...
+Arabic | English
+بدّي إيّاه《biddi iyyaah》 | I want it, him
+بدّي إيّاها《biddi iyyaaha》 | I want it, her
+بدّي إيّاكي《biddi iyyaaki》 | I want you (woman)
+بدّك إيّاهم؟《biddak iyyaahum?》 | do you want them? (to a man)
+@examples
+بدّي إيّاه.《biddi iyyaah.》 = I want it.
+بدّك إيّاها؟《biddik iyyaaha?》 = Do you want it? (to a woman; a feminine thing)
+ما بدّنا إيّاهم.《ma bidna iyyaahum.》 = We don't want them.
+بحبّك إنت!《ba7ibbak inta!》 = It's you I love! (to a man)
+هاد بيتي أنا.《haad bayti ana.》 = This is MY house.
+إيّاك تنسى!《iyyaak tinsa!》 = Don't you dare forget! (to a man)
+أنا ما بعرف، اسأله إلو.《ana ma ba3rif, is2alo ilo.》 = I don't know, ask HIM. (to a man)
+شو اللي بدّك إيّاه؟《shoo illi biddak iyyaah?》 = What is it that you want? (to a man)
+أعطيناهم إيّاه.《a3Taynaahum iyyaah.》 = We gave it to them.
+حدا بدّه إيّاي؟《7ada biddo iyyaay?》 = Does anybody want me?
+إحنا بنعرفهم هم، مش إنتو.《i7na bni3rafhum humme, mish intu.》 = It's them we know, not you.
+خد اللي بدّك إيّاه.《5ud illi biddak iyyaah.》 = Take whatever you want. (to a man)
+@transform
+> Noun to iyyaa-
+بدّي الشنطة.《biddi sh-shanTa.》 = I want the bag.
+بدّي إيّاها.《biddi iyyaaha.》 = I want it.
+> Plain and strong
+بحبّك.《ba7ibbik.》 = I love you. (to a woman)
+بحبّك إنتي!《ba7ibbik inti!》 = It's you I love!
+@dialogue
+A: مين بدّه الكعكة الأخيرة؟《meen biddo l-ka3ke l-a5eere?》 = Who wants the last biscuit?
+B: أنا بدّي إيّاها!《ana biddi iyyaaha!》 = I want it!
+C: لأ، أنا!《la2, ana!》 = No, me!
+A: طيّب، نصّ إلك ونصّ إله.《Tayyib, nuSS ilak w-nuSS ilo.》 = Okay, half for you and half for him.
+@mistakes
+بدّيه《biddeeh》 for "I want it" | بدّي إيّاه《biddi iyyaah》 | **bidd-** already has an ending.
+بحبّ إنت《ba7ibb inta》 | بحبّك إنت《ba7ibbak inta》 | Emphasis adds to the ending.
+بشوف إيّاه《bashoof iyyaah》 | بشوفه《bshoofo》 | With one object the ending is enough.
+@exercises
+F بدّي ___.《biddi ___.》 (it: the book) | إيّاه《iyyaah》 | After **bidd-**.
+F ما بدّها ___.《ma bidha ___.》 (them) | إيّاهم《iyyaahum》 | Them.
+F بحبّك ___!《ba7ibbik ___!》 (you!, to a woman) | إنتي《inti》 | Emphasis.
+F ___ تنسى!《___ tinsa!》 (don't you dare, to a man) | إيّاك《iyyaak》 | A warning.
+M "I see it": | بشوف إيّاه《bashoof iyyaah》 / بشوفه《bshoofo》 | 2 | One object: ending.
+M "This is MY house": | هاد بيتي أنا《haad bayti ana》 / هاد بيت إيّاي《haad bayt iyyaay》 | 1 | Add the subject pronoun.
+T Do you want it? (to a man; the coffee) | بدّك إيّاها؟《biddak iyyaaha?》 | Coffee is feminine.
+T We don't want them. | ما بدّنا إيّاهم.《ma bidna iyyaahum.》 | **ma** + **bidna**.
+B هاد《haad》 / إيّاه《iyyaah》 / بدّي《biddi》 / الكتاب《li-ktaab》 / اللي《illi》 | هاد الكتاب اللي بدّي إيّاه.《haad li-ktaab illi biddi iyyaah.》 | "This is the book I want."
+@summary
+- **iyyaay, iyyaak, iyyaaki, iyyaah, iyyaaha, iyyaana, iyyaakum, iyyaahum**.
+- After **bidd-** and after a first object.
+- Emphasis: ending + **inta, ana...**. **iyyaak** + verb: don't you dare.
+
+LESSON 64 | Verbal Roots and Derived Forms | High-frequency patterns I, II, III, V, VI, VII, VIII and X; show meaning tendencies, not guaranteed translations.
+@intro
+From one root Arabic builds up to ten verb patterns ("forms"). You do not have to learn numbers by heart, but the patterns help you guess.
+@rules
+## The useful ones
+- **I** basic: **درس《daras》** study.
+- **II** doubled middle, often "make": **درّس《darras》** teach, **علّم《3allam》** teach, **سكّر《sakkar》** close.
+- **III** long aa, often with a person: **ساعد《saa3ad》** help, **سافر《saafar》** travel.
+- **V** t + II, often "become, do to oneself": **تعلّم《t3allam》** learn, **تجوّز《tjawwaz》** marry.
+- **VI** t + III, often "each other": **تعاون《t3aawan》** cooperate.
+- **VII** n-, often passive: **انكسر《nkasar》** break, be broken.
+- **VIII** t after the first consonant: **اشتغل《shtaghal》** work, **اشترى《shtara》** buy.
+- **X** sta-, often "seek, find": **استعمل《sta3mal》** use, **استنّى《stanna》** wait.
+## Present
+- **يدرّس《ydarris》**, **يساعد《ysaa3id》**, **يتعلّم《yit3allam》**, **ينكسر《yinkisir》**, **يشتغل《yishtghil》**, **يستعمل《yista3mil》**.
+## Only tendencies
+- The meaning often fits, but learn each verb as a word.
+@tables
+T Forms in pairs
+Form | Past | Present | English
+II | درّس《darras》 | يدرّس《ydarris》 | teach
+III | ساعد《saa3ad》 | يساعد《ysaa3id》 | help
+V | تعلّم《t3allam》 | يتعلّم《yit3allam》 | learn
+VII | انبسط《nbasaT》 | ينبسط《yinbsiT》 | enjoy oneself
+VIII | اشتغل《shtaghal》 | يشتغل《yishtghil》 | work
+X | استعمل《sta3mal》 | يستعمل《yista3mil》 | use
+@examples
+أبوي بيدرّس رياضيات.《abooy bidarris riyaaDiyyaat.》 = My father teaches maths.
+بتعلّم عربي.《bat3allam 3arabi.》 = I'm learning Arabic.
+ساعدتني كتير.《saa3adatni kteer.》 = She helped me a lot.
+الكاسة انكسرت.《il-kaase nkasrat.》 = The glass broke.
+انبسطنا كتير!《nbasaTna kteer!》 = We had a great time!
+بشتغل من البيت.《bashtghil min il-bayt.》 = I work from home.
+بقدر أستعمل تلفونك؟《ba2dar asta3mil talafawnak?》 = Can I use your phone? (to a man)
+سكّرت الباب؟《sakkarti l-baab?》 = Did you close the door? (to a woman)
+رح نسافر بالصيف.《ra7 insaafir biS-Sayf.》 = We'll travel in the summer.
+تجوّزو بشهر ستّة.《tjawwazu b-shahir sitte.》 = They got married in June.
+استنّيني!《stannaani!》 = Wait for me! (to a man)
+تعرّفت عليها بالجامعة.《t3arrafit 3alayha bij-jaam3a.》 = I got to know her at university.
+@transform
+> One root, two roles
+درس عربي.《daras 3arabi.》 = He studied Arabic.
+درّس عربي.《darras 3arabi.》 = He taught Arabic.
+> Teach and learn
+علّمني عربي.《3allamni 3arabi.》 = He taught me Arabic.
+تعلّمت عربي.《t3allamt 3arabi.》 = I learned Arabic.
+> Break and be broken
+كسر الكاسة.《kasar il-kaase.》 = He broke the glass.
+الكاسة انكسرت.《il-kaase nkasrat.》 = The glass broke.
+@dialogue
+A: وين تعلّمت عربي؟《wayn it3allamt 3arabi?》 = Where did you learn Arabic? (to a man)
+B: صاحبي علّمني.《Saa7bi 3allamni.》 = My friend taught me.
+A: وبتستعمله بالشغل؟《w-btista3imlo bish-shughul?》 = And do you use it at work?
+B: آه، بساعدني كتير.《aah, bisaa3idni kteer.》 = Yes, it helps me a lot.
+@mistakes
+بدرس أولاد《badrus a^wlaad》 for "I teach children" | بدرّس أولاد《badarris a^wlaad》 | Teach: doubled r.
+علّمت عربي《3allamt 3arabi》 for "I learned" | تعلّمت عربي《t3allamt 3arabi》 | Learn: with **t-**.
+الكاسة كسرت《il-kaase kasrat》 | الكاسة انكسرت《il-kaase nkasrat》 | It did not break something, it broke.
+@exercises
+F أنا بد___ بمدرسة.《ana bad___ ib-madrase.》 (teach) | رّس《arris》 | Double r.
+F بت___ عربي.《bat___ 3arabi.》 (learn, I) | علّم《3allam》 | Form V.
+F الشبّاك ان___.《ish-shubbaak in___.》 (broke) | كسر《kasar》 | Form VII.
+M Doubling the middle consonant often means: | do it to each other / make somebody or something... | 2 | Form II.
+M **انبسطت《nbasaTt》** means: | I had a good time / I slept | 1 | Form VII.
+T Can I use the phone? | بقدر أستعمل التلفون؟《ba2dar asta3mil it-talafawn?》 | Form X.
+T She helped me. | ساعدتني.《saa3adatni.》 | Form III + me.
+B علّمتني《3allamatni》 / مقلوبة《ma2loobe》 / أطبخ《aTbu5》 / صاحبتي《Saa7ibti》 | صاحبتي علّمتني أطبخ مقلوبة.《Saa7ibti 3allamatni aTbu5 ma2loobe.》 | "My friend taught me to cook maqluba." (a woman)
+@summary
+- II make, III with someone, V become / oneself, VI each other, VII be done, VIII various, X seek / use.
+- Pairs: **daras / darras, 3allam / t3allam, kasar / nkasar**.
+- Tendencies, not laws.
+
+LESSON 65 | Reflexive Expressions | Ḥāli/ḥālak, nafsi where natural, derived verbal patterns and verbs with reflexive meanings.
+@intro
+Myself, yourself: **حالي《7aali》**, **حالك《7aalak》**, literally "my state". Many reflexive ideas are simply verbs with **t-** or **n-**.
+@rules
+## 7aal + ending
+- **شفت حالي بالمراية《shuft 7aali bil-mraay》** I saw myself in the mirror. **دير بالك على حالك!《deer baalak 3a 7aalak!》** Take care of yourself!
+## Alone: la-7aal-
+- **لحالي《la-7aali》** alone, by myself; **لحالها《la-7aalha》**.
+## nafs
+- **نفسي《nafsi》** more formal; also: **نفسي أسافر《nafsi asaafir》** I long to travel!
+## Verbs that say it already
+- **تحمّم《t7ammam》** have a wash, a shower, **لبس《libis》** get dressed, **حلق《7ala2》** shave, **ارتاح《rtaa7》** rest, **انبسط《nbasaT》** enjoy oneself, **زعل《zi3il》** get upset. No **7aali** needed.
+## Himself did it
+- **هو بنفسه《huwwi b-nafso》** he himself, or just **هو《huwwi》**.
+@tables
+T Arabic and English
+Arabic | English
+تحمّمت《t7ammamt》 | I had a shower
+لبست《lbist》 | I got dressed
+ارتحت《rta7t》 | I rested
+انبسطت《nbasaTt》 | I enjoyed myself
+شفت حالي《shuft 7aali》 | I saw myself
+@examples
+دير بالك على حالك!《deer baalak 3a 7aalak!》 = Take care of yourself! (to a man)
+ساكنة لحالي.《saakne la-7aali.》 = I live alone. (a woman)
+شاف حاله بالصورة.《shaaf 7aalo biS-Soora.》 = He saw himself in the picture.
+بتحمّم الصبح.《bat7ammam iS-Subu7.》 = I shower in the morning.
+لبسو الأولاد لحالهم.《libsu l-a^wlaad la-7aalhum.》 = The children got dressed by themselves.
+بحكي مع حالي!《ba7ki ma3 7aali!》 = I talk to myself!
+لازم ترتاحي.《laazim tirtaa7i.》 = You must rest. (to a woman)
+نفسي آكل كنافة.《nafsi aakul iknaafe.》 = I'd really love to eat some knafeh.
+كيف حالك؟《kayf 7aalik?》 = How are you? (to a woman)
+عملتها لحالي.《3miltha la-7aali.》 = I did it by myself.
+لا تتعّب حالك!《la tta33ib 7aalak!》 = Don't trouble yourself! (to a man)
+هو مش عارف حاله.《huwwi mish 3aarif 7aalo.》 = He doesn't know what he's about.
+@transform
+> Another person, oneself
+شفت سامي بالمراية.《shuft saami bil-mraay.》 = I saw Sami in the mirror.
+شفت حالي بالمراية.《shuft 7aali bil-mraay.》 = I saw myself in the mirror.
+> With somebody, alone
+رحت مع أصحابي.《ru7t ma3 aS7aabi.》 = I went with my friends.
+رحت لحالي.《ru7t la-7aali.》 = I went alone.
+@dialogue
+A: ساكن لحالك؟《saakin la-7aalak?》 = Do you live alone? (to a man)
+B: آه، وبطبخ لحالي كمان!《aah, w-baTbu5 la-7aali kamaan!》 = Yes, and I cook by myself too!
+A: والله؟ شو بتطبخ؟《walla? shoo btuTbu5?》 = Really? What do you cook?
+B: بيض.《bayD.》 = Eggs.
+@mistakes
+حمّمت حالي《7ammamt 7aali》 | تحمّمت《t7ammamt》 | The verb is enough.
+شفتني بالمراية《shuftni bil-mraay》 | شفت حالي بالمراية《shuft 7aali bil-mraay》 | Myself: **7aali**.
+ساكن وحدي《saakin wa7di》 is fine in the north; ساكن مع حالي《saakin ma3 7aali》 | ساكن لحالي《saakin la-7aali》 | Alone: **la-7aali**.
+@exercises
+F دير بالك على ___!《deer baalak 3a ___!》 (yourself, to a man) | حالك《7aalak》 | Ending for him.
+F ساكنة ل___.《saakne la-___.》 (she, alone) | حالها《7aalha》 | Her.
+F بحكي مع ___.《ba7ki ma3 ___.》 (myself) | حالي《7aali》 | Me.
+M "I had a shower": | تحمّمت《t7ammamt》 / حمّمت حالي《7ammamt 7aali》 | 1 | **t-** is enough.
+M **نفسي أسافر《nafsi asaafir》** means: | I travel alone / I'd love to travel | 2 | "My soul (wants)".
+T I did it by myself. | عملتها لحالي.《3miltha la-7aali.》 | **la-7aali**.
+T Take care of yourself! (to a woman) | ديري بالك على حالك!《deeri baalik 3a 7aalik!》 | **-i, -ik, -ik**.
+B لحالها《la-7aalha》 / تسافر《itsaafir》 / بتحبّ《bit7ibb》 | بتحبّ تسافر لحالها.《bit7ibb itsaafir la-7aalha.》 | "She likes to travel alone."
+@summary
+- **7aali, 7aalak...** myself; **la-7aali** alone.
+- **t7ammam, libis, rtaa7, nbasaT**: no extra word.
+- **nafsi** + verb: I'd love to.
+
+LESSON 66 | Reciprocal Expressions | Baʿḍ, maʿ baʿḍ and reciprocal derived patterns such as Form VI where applicable.
+@intro
+Each other: **بعض《ba3D》**. With prepositions it is just as easy: **مع بعض《ma3 ba3D》** with each other, together.
+@rules
+## ba3D
+D slots بنحبّ《bin7ibb》:we love | بعض《ba3D》:each other
+- **بيعرفو بعض《byi3rafu ba3D》** they know each other. The verb is plural.
+## With prepositions
+- **مع بعض《ma3 ba3D》** together, **لبعض《la-ba3D》** to each other, **عن بعض《3an ba3D》** from each other, **جنب بعض《jamb ba3D》** side by side.
+## Verbs of the kind VI and V
+- **تقابلو《t2aabalu》** they met, **تصالحو《tSaala7u》** they made up, **تفاهمو《tfaahamu》** they came to an understanding.
+- With **مع《ma3》**: **تفاهمت معه《tfaahamt ma3o》**.
+## Together
+- **سوا《sawa》** or **مع بعض《ma3 ba3D》**.
+## One another, one by one
+- **واحد ورا التاني《waa7ad wara t-taani》** one after the other.
+@tables
+T Alone, to one, to each other
+One way | Both ways
+بحبّها《ba7ibbha》 I love her | بنحبّ بعض《bin7ibb ba3D》 we love each other
+حكيت معه《7akayt ma3o》 I talked to him | حكينا مع بعض《7akayna ma3 ba3D》 we talked to each other
+كتبلها《katabilha》 he wrote to her | كتبو لبعض《katabu la-ba3D》 they wrote to each other
+@examples
+بنعرف بعض من زمان.《bni3raf ba3D min zamaan.》 = We've known each other for a long time.
+بيحبّو بعض.《bi7ibbu ba3D.》 = They love each other.
+ساعدو بعض!《saa3du ba3D!》 = Help each other! (to several)
+منحكي مع بعض كلّ يوم.《mni7ki ma3 ba3D kull yawm.》 = We talk to each other every day.
+ساكنين جنب بعض.《saakneen jamb ba3D.》 = They live next to each other.
+وين تقابلتو؟《wayn it2aabaltu?》 = Where did you meet? (to several)
+تصالحو؟《tSaala7u?》 = Have they made up?
+بنشوف بعض بكرا!《binshoof ba3D bukra!》 = We'll see each other tomorrow!
+لا تزعلو من بعض.《la tiz3alu min ba3D.》 = Don't be angry with each other. (to several)
+بيشبهو بعض كتير.《byishbahu ba3D ikteer.》 = They look very much alike.
+طبخنا مع بعض.《Taba5na ma3 ba3D.》 = We cooked together.
+دخلو واحد ورا التاني.《da5alu waa7ad wara t-taani.》 = They came in one after the other.
+@transform
+> One way, both ways
+أنا بساعده وهو بيساعدني.《ana basaa3do w-huwwi bisaa3idni.》 = I help him and he helps me.
+بنساعد بعض.《binsaa3id ba3D.》 = We help each other.
+> Past, negative, question
+حكو مع بعض.《7aku ma3 ba3D.》 = They talked to each other.
+ما حكو مع بعض.《ma 7aku ma3 ba3D.》 = They didn't talk to each other.
+حكو مع بعض؟《7aku ma3 ba3D?》 = Did they talk to each other?
+@dialogue
+A: كيف تعرّفتو على بعض؟《kayf it3arraftu 3a ba3D?》 = How did you get to know each other? (to several)
+B: كنّا ساكنين جنب بعض.《kunna saakneen jamb ba3D.》 = We lived next door to each other.
+A: وحبّيتو بعض على طول؟《w-7abbaytu ba3D 3ala Tool?》 = And did you like each other right away?
+B: لأ! أوّل كنّا نتخانق كلّ يوم!《la2! awwal kunna nit5aana2 kull yawm!》 = No! At first we used to quarrel every day!
+@mistakes
+بيحبّ بعض《bi7ibb ba3D》 | بيحبّو بعض《bi7ibbu ba3D》 | Plural verb.
+بنحكي بعض《bni7ki ba3D》 | بنحكي مع بعض《bni7ki ma3 ba3D》 | Keep the preposition.
+بيحبّو حالهم《bi7ibbu 7aalhum》 for "each other" | بيحبّو بعض《bi7ibbu ba3D》 | The first means "they love themselves".
+@exercises
+F بيعرفو ___.《byi3rafu ___.》 (each other) | بعض《ba3D》 | Reciprocal.
+F حكينا ___ بعض.《7akayna ___ ba3D.》 | مع《ma3》 | Talk: with.
+F هم بيساعد___ بعض.《humme bisaa3d___ ba3D.》 | و《u》 | They.
+M "They love themselves": | بيحبّو بعض《bi7ibbu ba3D》 / بيحبّو حالهم《bi7ibbu 7aalhum》 | 2 | Not each other.
+M **مع بعض《ma3 ba3D》** also means: | together / some of them | 1 | Like **sawa**.
+T We've known each other for a long time. | بنعرف بعض من زمان.《bni3raf ba3D min zamaan.》 | Present in Arabic.
+T Where did you meet? (to several) | وين تقابلتو؟《wayn it2aabaltu?》 | Form VI.
+B نطبخ《nuTbu5》 / منحبّ《min7ibb》 / مع《ma3》 / بعض《ba3D》 | منحبّ نطبخ مع بعض.《min7ibb nuTbu5 ma3 ba3D.》 | "We like cooking together."
+@summary
+- Plural verb + **ba3D**, with the preposition before it.
+- **t2aabalu, tSaala7u, tfaahamu**: built in.
+- **sawa / ma3 ba3D** together.
+
+LESSON 67 | Passive-like and Middle Structures | In-/it- derived forms such as inkasar/inkatab, impersonal alternatives and lexical restrictions; no forced MSA internal passive.
+@intro
+"The window got broken." Spoken Arabic has special verb forms with **in-** or **it-** for this, and often just says "they".
+@rules
+## in-: from basic verbs
+- **كسر《kasar》** break: **انكسر《nkasar》** get broken; **فتح《fata7》**: **انفتح《nfata7》** open; **كتب《katab》**: **انكتب《nkatab》** be written; **سرق《sara2》**: **انسرق《nsara2》** be stolen.
+## it-: from other forms
+- **سكّر《sakkar》** close: **تسكّر《tsakkar》**; **غيّر《ghayyar》** change: **تغيّر《tghayyar》**.
+## Present
+- **بينكسر《byinkisir》**, **بينفتح《byinfti7》**; also "can be": **هاد ما بينشرب《haad ma byinshirib》** that's undrinkable.
+## By whom?
+- Not said here. If you know who, use the active: **سامي كسر الشبّاك《saami kasar ish-shubbaak》**.
+## They
+- **سرقو سيّارتي《sara2u sayyaarti》** my car was stolen; **بيحكو إنّه《byi7ku inno》** it's said that.
+## State: maf3ool
+- **مكسور《maksoor》** broken, **مفتوح《maftoo7》** open, **مسكّر《msakkar》** closed, **ممنوع《mamnoo3》** forbidden, **مكتوب《maktoob》** written.
+## MSA
+- News uses an inner passive, **كُتِبَ《kutiba》**. Do not use it in conversation.
+@tables
+T Action, event, state
+Active | It happened | State
+كسر《kasar》 he broke | انكسر《nkasar》 it broke | مكسور《maksoor》 broken
+فتح《fata7》 he opened | انفتح《nfata7》 it opened | مفتوح《maftoo7》 open
+سرق《sara2》 he stole | انسرق《nsara2》 it was stolen | مسروق《masroo2》 stolen
+كتب《katab》 he wrote | انكتب《nkatab》 it was written | مكتوب《maktoob》 written
+@examples
+الشبّاك انكسر.《ish-shubbaak inkasar.》 = The window got broken.
+الباب انفتح لحاله.《il-baab infata7 la-7aalo.》 = The door opened by itself.
+سيّارتي انسرقت!《sayyaarti nsar2at!》 = My car has been stolen!
+سرقو سيّارتي!《sara2u sayyaarti!》 = My car has been stolen! ("they stole")
+تلفوني مكسور.《talafawni maksoor.》 = My phone is broken.
+ممنوع التدخين.《mamnoo3 it-tad5een.》 = No smoking.
+هالمي ما بتنشرب.《hal-mayy ma btinshirib.》 = This water isn't drinkable.
+الدكّان بيتسكّر عالستّة.《id-dukkaan byitsakkar 3as-sitte.》 = The shop closes at six.
+كلّ إشي تغيّر.《kull ishi tghayyar.》 = Everything has changed.
+اسمك كيف بينكتب؟《ismak kayf byinkitib?》 = How is your name written? (to a man)
+بيحكو إنّه رح تشتّي.《byi7ku inno ra7 itshatti.》 = They say it's going to rain.
+انولدت بيافا.《nwaladt ib-yaafa.》 = I was born in Jaffa.
+@transform
+> Who did it, what happened, how is it?
+سامي كسر الكاسة.《saami kasar il-kaase.》 = Sami broke the glass.
+الكاسة انكسرت.《il-kaase nkasrat.》 = The glass got broken.
+الكاسة مكسورة.《il-kaase maksoora.》 = The glass is broken.
+> Can it be eaten?
+هاد بينأكل؟《haad byin2akil?》 = Is this edible?
+هاد ما بينأكل!《haad ma byin2akil!》 = This is inedible!
+@dialogue
+A: شو صار؟《shoo Saar?》 = What happened?
+B: الشبّاك انكسر.《ish-shubbaak inkasar.》 = The window got broken.
+A: لحاله؟《la-7aalo?》 = By itself?
+B: يعني... الطابة والشبّاك تقابلو.《ya3ni... iT-Taabe w-ish-shubbaak it2aabalu.》 = Well... the ball and the window met.
+@mistakes
+الشبّاك انكسر من سامي《ish-shubbaak inkasar min saami》 | سامي كسر الشبّاك《saami kasar ish-shubbaak》 | With a doer: active.
+كُتِبَ مكتوب《kutiba maktoob》 in talk | انكتب مكتوب《nkatab maktoob》 | The inner passive is MSA.
+الكاسة انكسر《il-kaase nkasar》 | الكاسة انكسرت《il-kaase nkasrat》 | Agreement: she.
+@exercises
+F الكاسة ان___ت.《il-kaase n___at.》 (broke) | كسر《kasr》 | Feminine.
+F ___ التدخين.《___ it-tad5een.》 (forbidden) | ممنوع《mamnoo3》 | On signs.
+F الباب ___.《il-baab ___.》 (open, state) | مفتوح《maftoo7》 | State.
+M "My car was stolen" in everyday speech: | سرقو سيّارتي《sara2u sayyaarti》 / سُرِقَت سيّارتي《suriqat sayyaarati》 | 1 | The other one is MSA.
+M **هاد ما بينشرب《haad ma byinshirib》** means: | he doesn't drink this / this is undrinkable | 2 | "Is not drunk."
+T My phone is broken. | تلفوني مكسور.《talafawni maksoor.》 | State.
+T Everything has changed. | كلّ إشي تغيّر.《kull ishi tghayyar.》 | **t-**.
+B انفتح《infata7》 / الباب《il-baab》 / لحاله《la-7aalo》 / بالليل《bil-layl》 | الباب انفتح لحاله بالليل.《il-baab infata7 la-7aalo bil-layl.》 | "The door opened by itself at night."
+@summary
+- **in-** / **it-** verbs: it got done, it can be done; no doer.
+- "They" verbs do the same job.
+- State: **maksoor, maftoo7, msakkar, mamnoo3**.
+
+LESSON 68 | Causative Structures | Khalla, causative derived forms and dependent verbs; making/letting/helping someone act.
+@intro
+Make somebody laugh, let them go, help them learn. The magic verb is **خلّى《5alla》**.
+@rules
+## 5alla: make, let, leave
+D slots خلّاني《5allaani》:he made, let me | أضحك《aD7ak》:laugh, I
+- Past **خلّى《5alla》**, present **يخلّي《y5alli》**, command **خلّي!《5alli!》**. The second verb is bare and shows its own person.
+- Make or let? The situation decides: **خلّاني أروح《5allaani aroo7》** he let me go, he made me go.
+## Don't let
+- **ما خلّاني أنام《ma 5allaani anaam》** he didn't let me sleep.
+## Built-in "make": doubled middle
+- **ضحك《Di7ik》** laugh: **ضحّك《Da77ak》** make laugh; **فهم《fihim》**: **فهّم《fahham》** explain; **نام《naam》**: **نيّم《nayyam》** put to sleep; **أكل《akal》**: **طعمى《Ta3ma》** feed.
+## Help, ask, tell
+- **ساعدني أطبخ《saa3idni aTbu5》** help me cook; **قاللي أستنّى《2alli astanna》** he told me to wait.
+## Have it done
+- **صلّح《Salla7》** mend: **بدّي أصلّح السيّارة《biddi aSalli7 is-sayyaara》** can also mean "have the car mended".
+@tables
+T Do and make do
+Do | Make do
+ضحك《Di7ik》 laugh | ضحّك《Da77ak》 make laugh
+فهم《fihim》 understand | فهّم《fahham》 explain
+وقف《wi2if》 stop, stand | وقّف《wa22af》 stop something
+نزل《nizil》 go down | نزّل《nazzal》 take down, download
+خاف《5aaf》 fear | خوّف《5awwaf》 frighten
+@examples
+خلّاني أضحك.《5allaani aD7ak.》 = He made me laugh.
+أمّي ما بتخلّيني أطلع.《ummi ma bit5alleeni aTla3.》 = My mother doesn't let me go out.
+خلّيه يحكي!《5alleeh yi7ki!》 = Let him speak!
+خلّيني أساعدك.《5alleeni asaa3dik.》 = Let me help you. (to a woman)
+ضحّكتني!《Da77aktni!》 = You made me laugh! (to a man)
+فهّمني، لو سمحت.《fahhimni, law sama7t.》 = Explain it to me, please. (to a man)
+ساعدني أحمل الشنطة.《saa3idni a7mil ish-shanTa.》 = Help me carry the bag. (to a man)
+قاللي أستنّى هون.《2alli astanna hawn.》 = He told me to wait here.
+وقّف هون!《wa22if hawn!》 = Stop here! (to a driver)
+خوّفتيني!《5awwafteeni!》 = You frightened me! (to a woman)
+خلّي الباب مفتوح.《5alli l-baab maftoo7.》 = Leave the door open.
+نزّلت التطبيق؟《nazzalt it-taTbee2?》 = Have you downloaded the app? (to a man)
+@transform
+> Who laughs, who makes laugh?
+ضحكت.《D7ikt.》 = I laughed.
+خلّاني أضحك.《5allaani aD7ak.》 = He made me laugh.
+ضحّكني.《Da77akni.》 = He made me laugh. (one verb)
+> Let, don't let
+خلّاني أروح.《5allaani aroo7.》 = He let me go.
+ما خلّاني أروح.《ma 5allaani aroo7.》 = He didn't let me go.
+@dialogue
+A: بابا، خلّيني أسوق!《baaba, 5alleeni asoo2!》 = Dad, let me drive!
+B: لأ! آخر مرّة خوّفتني.《la2! aa5ir marra 5awwaftni.》 = No! Last time you frightened me.
+A: طيّب، علّمني!《Tayyib, 3allimni!》 = Then teach me!
+B: ماشي، بسّ بالبلد لأ.《maashi, bass bil-balad la2.》 = All right, but not in town.
+@mistakes
+خلّاني بضحك《5allaani baD7ak》 | خلّاني أضحك《5allaani aD7ak》 | Bare verb.
+خلّاني يضحك《5allaani yiD7ak》 | خلّاني أضحك《5allaani aD7ak》 | I laugh, so "I" form.
+وقف السيّارة《wi2if is-sayyaara》 for "he stopped the car" | وقّف السيّارة《wa22af is-sayyaara》 | Doubled: act on something.
+@exercises
+F خلّيني ___.《5alleeni ___.》 (see, I) | أشوف《ashoof》 | Bare, I.
+F خلّ___ يحكي!《5all___ yi7ki!》 (him) | يه《eeh》 | Let him.
+F ___ هون!《___ hawn!》 (stop, to a driver) | وقّف《wa22if》 | Doubled.
+M **فهّم《fahham》** means: | understand / explain | 2 | Make understand.
+M "My mother doesn't let me go out": | أمّي ما بتخلّيني أطلع《ummi ma bit5alleeni aTla3》 / أمّي ما بتخلّيني تطلع《ummi ma bit5alleeni tiTla3》 | 1 | I go out: "I" form.
+T Let me help you. (to a man) | خلّيني أساعدك.《5alleeni asaa3dak.》 | **5alleeni** + bare.
+T You made me laugh! (to a woman) | ضحّكتيني!《Da77akteeni!》 | Doubled h.
+B برّا《barra》 / خلّيه《5alleeh》 / شوي《shway》 / يستنّى《yistanna》 | خلّيه يستنّى شوي برّا.《5alleeh yistanna shway barra.》 | "Let him wait outside a little."
+@summary
+- **5alla** + person + bare verb: make, let. Not: **ma 5alla**.
+- Doubled middle: **Da77ak, fahham, wa22af, nazzal**.
+- **saa3id, 2aal-l-** + bare verb.

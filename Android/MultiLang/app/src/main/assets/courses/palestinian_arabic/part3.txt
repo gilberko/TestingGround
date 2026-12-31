@@ -1,0 +1,895 @@
+PART 3 | Verbs, Present and Practical Conversation | Lower intermediate
+
+LESSON 25 | Roots and Patterns | Triliteral roots, common derived patterns, verbs versus nouns, and dictionary lookup; introduce through familiar paired examples.
+@intro
+Most Arabic words grow from a **root** of three consonants. K-T-B is about writing: book, writer, office, he wrote. See the root and new words start to look familiar.
+@rules
+## The root
+D slots ك《k》:K | ت《t》:T | ب《b》:B
+- The consonants carry the idea; vowels and extra letters make the word.
+## Some patterns
+- The doer, **-aa-i-**: **كاتب《kaatib》** writer, **طالب《Taalib》** student, **ساكن《saakin》** living.
+- The thing done, **ma--oo-**: **مكتوب《maktoob》** written; a letter, **مفتوح《maftoo7》** open.
+- The place, **ma--a-**: **مكتب《maktab》** office, **ملعب《mal3ab》** playground, **مطبخ《maTba5》** kitchen.
+- The profession, doubled middle: **نجّار《najjaar》** carpenter, **خبّاز《5abbaaz》** baker.
+## In the dictionary
+- Arabic dictionaries are sorted by root. The basic form of a verb is "he" in the past: **كتب《katab》** he wrote.
+## A help, not a law
+- Some families drift apart, and some roots have only two clear letters (lesson 29).
+@tables
+T Families
+Root | Verb (he...) | Related words
+ك ت ب | كتب《katab》 wrote | كتاب《ktaab》 book, مكتب《maktab》 office
+د ر س | درس《daras》 studied | درس《dars》 lesson, مدرسة《madrase》 school
+ط ب خ | طبخ《Taba5》 cooked | مطبخ《maTba5》 kitchen, طبخة《Tab5a》 dish
+ل ع ب | لعب《li3ib》 played | لعبة《li3be》 game, ملعب《mal3ab》 playground
+@examples
+كاتب《kaatib》 = writer
+مكتوب《maktoob》 = written; a letter
+مكتبة《maktabe》 = bookshop, library
+مدرّس《mudarris》 = teacher
+دروس《droos》 = lessons
+مطبخ《maTba5》 = kitchen
+طبّاخ《Tabbaa5》 = a cook
+لعبة《li3be》 = a game, a toy
+مفتاح《mufta7》 = key
+مفتوح《maftoo7》 = open
+سكن《sakan》 = he lived; housing
+ساكن بحيفا.《saakin ib-7ayfa.》 = He lives in Haifa.
+@transform
+> One root, four words
+كتب《katab》 = he wrote
+كاتب《kaatib》 = a writer
+مكتوب《maktoob》 = written
+مكتبة《maktabe》 = a library
+> Guess it
+خبز《5ubz》 = bread
+مخبز《ma5baz》 = a bakery
+@dialogue
+A: وين المكتبة؟《wayn il-maktabe?》 = Where's the library?
+B: جنب المدرسة. إنت طالب؟《jamb il-madrase. inta Taalib?》 = Next to the school. Are you a student?
+A: آه، بدرس عربي.《aah, badrus 3arabi.》 = Yes, I study Arabic.
+B: ممتاز! الدرس اليوم؟《mumtaaz! id-dars il-yawm?》 = Excellent! Is the lesson today?
+@mistakes
+مكتب《maktab》 for "library" | مكتبة《maktabe》 | Office and library differ only in **ة**.
+looking up **مدرسة《madrase》** under م | look under د ر س | In root dictionaries the prefix does not count.
+كاتب《kaatib》 for "he wrote" | كتب《katab》 | Long aa: the doer.
+@exercises
+M The root of **مكتوب《maktoob》** is: | م ك ت / ك ت ب | 2 | **ma-** and **-oo-** belong to the pattern.
+M If **لعب《li3ib》** is "he played", then **ملعب《mal3ab》** is: | a player / a playground | 2 | **ma-** often marks a place.
+M A person who bakes bread: | خبّاز《5abbaaz》 / مخبز《ma5baz》 | 1 | The doubled pattern is a profession.
+F م___وح《ma___oo7》 (open) | فت《ft》 | The root is f-t-7.
+F ___كتب《___ktab》 (office) | م《ma》 | A place.
+T kitchen | مطبخ《maTba5》 | Place of cooking.
+T I study Arabic. | بدرس عربي.《badrus 3arabi.》 | Root d-r-s.
+B المفتاح《il-mufta7》 / الشبّاك《ish-shubbaak》 / بالمطبخ《bil-maTba5》 / جنب《jamb》 | المفتاح بالمطبخ جنب الشبّاك.《il-mufta7 bil-maTba5 jamb ish-shubbaak.》 | "The key is in the kitchen next to the window."
+@summary
+- Three consonants carry the meaning.
+- Patterns: **kaatib** doer, **maktoob** done, **maktab** place, **najjaar** profession.
+- Dictionary form: he, in the past.
+
+LESSON 26 | Past Base and Present Stem | Why present stems differ from past bases; use common pairs such as shāf/yshūf for recognition.
+@intro
+Each verb has two stems: one for the past, one for the present. **كتب《katab》** he wrote, **يكتب《yuktob》** he writes. Learn them as a pair, like "write, wrote".
+@rules
+## Past base
+- "He" in the past: **شرب《shirib》** he drank, **راح《raa7》** he went. Endings are added at the back.
+## Present stem
+- Begins with a prefix: **يشرب《yishrab》**, **يروح《yroo7》**. The prefix shows the person, in front.
+D slots يـ《y》:he | شرب《ishrab》:present stem
+## Vowels move
+- Regular verbs come in three kinds: **يكتب《yuktob》** with o/u, **يشرب《yishrab》** with a, **ينزل《yinzil》** with i.
+- Verbs with a long vowel change it: **شاف《shaaf》**, **يشوف《yshoof》**; **جاب《jaab》**, **يجيب《yjeeb》**; **نام《naam》**, **ينام《ynaam》**.
+## Learn in pairs
+- Say both aloud: **راح، يروح《raa7, yroo7》**.
+@tables
+T Verb pairs
+Past (he) | Present stem (he) | English
+كتب《katab》 | يكتب《yuktob》 | write
+شرب《shirib》 | يشرب《yishrab》 | drink
+درس《daras》 | يدرس《yudrus》 | study
+شاف《shaaf》 | يشوف《yshoof》 | see
+راح《raa7》 | يروح《yroo7》 | go
+جاب《jaab》 | يجيب《yjeeb》 | bring
+نام《naam》 | ينام《ynaam》 | sleep
+حكى《7aka》 | يحكي《yi7ki》 | speak
+حبّ《7abb》 | يحبّ《y7ibb》 | love, like
+@examples
+كتب مكتوب.《katab maktoob.》 = He wrote a letter.
+بيكتب مكتوب.《byuktob maktoob.》 = He's writing a letter.
+شرب قهوة.《shirib 2ahwe.》 = He drank coffee.
+بيشرب قهوة.《byishrab 2ahwe.》 = He drinks coffee.
+راح عالسوق.《raa7 3as-soo2.》 = He went to the market.
+بيروح عالسوق.《biroo7 3as-soo2.》 = He goes to the market.
+نام بكّير.《naam bakkeer.》 = He went to sleep early.
+بينام بكّير.《binaam bakkeer.》 = He goes to sleep early.
+حكى معي.《7aka ma3i.》 = He talked to me.
+بيحكي معي.《byi7ki ma3i.》 = He talks to me.
+جاب خبز.《jaab 5ubz.》 = He brought bread.
+بيجيب خبز.《bijeeb 5ubz.》 = He brings bread.
+@transform
+> Past, present
+شاف الولد.《shaaf il-walad.》 = He saw the boy.
+بيشوف الولد.《bishoof il-walad.》 = He sees the boy.
+> A short a grows an i
+نزل《nizil》 = he went down
+بينزل《byinzil》 = he goes down
+@dialogue
+A: وين أبوكي؟《wayn abooki?》 = Where's your father? (to a woman)
+B: راح عالشغل.《raa7 3ash-shughul.》 = He went to work.
+A: بيروح كلّ يوم؟《biroo7 kull yawm?》 = Does he go every day?
+B: كلّ يوم إلّا الجمعة.《kull yawm illa j-jum3a.》 = Every day except Friday.
+@mistakes
+بيراح《biraa7》 | بيروح《biroo7》 | The present has its own vowel.
+بشاف《bashaaf》 | بشوف《bashoof》 | **shaaf** is only past.
+learning only **يكتب《yuktob》** | learn **كتب، يكتب《katab, yuktob》** | You cannot always guess one from the other.
+@exercises
+M Present of **راح《raa7》**: | يروح《yroo7》 / يراح《yraa7》 | 1 | aa becomes oo.
+M Past of **يجيب《yjeeb》**: | جاب《jaab》 / جيب《jeeb》 | 1 | Long verbs have aa in the past.
+M **حكى《7aka》** means: | he talks / he talked | 2 | No prefix: past.
+F نام، ي___《naam, y___》 | نام《naam》 | This one keeps aa.
+F شاف، يش___ف《shaaf, ysh___f》 | و《oo》 | See.
+T He drank coffee. | شرب قهوة.《shirib 2ahwe.》 | Past base.
+T He drinks coffee. | بيشرب قهوة.《byishrab 2ahwe.》 | Present with **b-**.
+B خبز《5ubz》 / راح《raa7》 / عالسوق《3as-soo2》 / وجاب《w-jaab》 / أبوي《abooy》 | أبوي راح عالسوق وجاب خبز.《abooy raa7 3as-soo2 w-jaab 5ubz.》 | "My father went to the market and brought bread."
+@summary
+- Past: base + ending. Present: prefix + stem.
+- Vowels differ: **katab / yuktob, shirib / yishrab, shaaf / yshoof**.
+- Learn pairs.
+
+LESSON 27 | Present Indicative with B-prefix | Ba-/b(i)-/bi-/bti-/mni-/bni- patterns and person, gender, singular/plural; variation in actual pronunciation.
+@intro
+For what you do now, usually or always, the verb wears a **b-**: **بكتب《baktob》** I write, I'm writing.
+@rules
+## b- + person + stem
+D slots بـ《b》:ordinary present | تـ《tu》:you, she | كتب《ktob》:write | ـي《i》:to a woman
+## The persons
+- **ba-** I, **bt-** you and she, **by-** or **bi-** he, **mn-** we, **bt-...-u** you all, **by-...-u** they.
+- A woman spoken to: **-i**: **بتكتبي《btuktubi》**.
+## You (man) and she
+- The same form: **بتشرب《btishrab》**. The context helps.
+## Verbs with a long vowel
+- **بشوف《bashoof》** or short **بشوف《bshoof》**, **بتشوف《bitshoof》**, **بيشوف《bishoof》**, **منشوف《minshoof》**.
+## Uses
+- Habits, general truths, what is happening now, near plans: **بكرا بروح ع حيفا.《bukra baroo7 3a 7ayfa.》**
+## Variants
+- "We": **منكتب《mnuktob》** or **بنكتب《bnuktob》**. "He": **byuktob**, in the villages also **buktob**.
+@tables
+T write, drink, see
+Person | write | drink | see
+I | بكتب《baktob》 | بشرب《bashrab》 | بشوف《bashoof》
+you (man) | بتكتب《btuktob》 | بتشرب《btishrab》 | بتشوف《bitshoof》
+you (woman) | بتكتبي《btuktubi》 | بتشربي《btishrabi》 | بتشوفي《bitshoofi》
+he | بيكتب《byuktob》 | بيشرب《byishrab》 | بيشوف《bishoof》
+she | بتكتب《btuktob》 | بتشرب《btishrab》 | بتشوف《bitshoof》
+we | منكتب《mnuktob》 | منشرب《mnishrab》 | منشوف《minshoof》
+you (several) | بتكتبو《btuktubu》 | بتشربو《btishrabu》 | بتشوفو《bitshoofu》
+they | بيكتبو《byuktubu》 | بيشربو《byishrabu》 | بيشوفو《bishoofu》
+@examples
+أنا بشوف الولد.《ana bshoof il-walad.》 = I see the boy.
+شو بتشرب؟《shoo btishrab?》 = What are you drinking? What will you have? (to a man)
+سارة بتدرس طبّ.《saara btudrus Tibb.》 = Sara studies medicine.
+منسكن بالقدس.《mnuskun bil-2uds.》 = We live in Jerusalem.
+بيلعبو فطبول.《byil3abu fuTbawl.》 = They play football.
+بتحكي عربي منيح!《bti7ki 3arabi mnee7!》 = You speak Arabic well! (to a man)
+بفهم شوي.《bafham ishway.》 = I understand a little.
+أبوي بيشتغل بالبلد.《abooy byishtghil bil-balad.》 = My father works in town.
+بكرا بروح ع حيفا.《bukra baroo7 3a 7ayfa.》 = Tomorrow I'm going to Haifa.
+وين بتسكني؟《wayn btuskuni?》 = Where do you live? (to a woman)
+بحبّك.《ba7ibbik.》 = I love you. (to a woman)
+شو بتعمل؟《shoo bti3mal?》 = What are you doing? What do you do? (to a man)
+@transform
+> Change the person
+بشرب شاي.《bashrab shaay.》 = I drink tea.
+بتشربي شاي.《btishrabi shaay.》 = You drink tea. (to a woman)
+منشرب شاي.《mnishrab shaay.》 = We drink tea.
+> Statement, negative, question
+بتفهمي عربي.《btifhami 3arabi.》 = You understand Arabic. (to a woman)
+ما بتفهمي عربي.《ma btifhami 3arabi.》 = You don't understand Arabic.
+بتفهمي عربي؟《btifhami 3arabi?》 = Do you understand Arabic?
+@dialogue
+A: شو بتشتغلي؟《shoo btishtighli?》 = What's your job? (to a woman)
+B: بشتغل بمستشفى. وإنت؟《bashtghil ib-mustashfa. w-inta?》 = I work in a hospital. And you?
+A: بدرس بالجامعة.《badrus bij-jaam3a.》 = I study at the university.
+B: شو بتدرس؟《shoo btudrus?》 = What do you study?
+@mistakes
+أنا يشرب《ana yishrab》 | أنا بشرب《ana bashrab》 | The prefix must fit the person.
+بتشرب《btishrab》 to a woman | بتشربي《btishrabi》 | **-i** for a woman.
+هم بيشرب《humme byishrab》 | هم بيشربو《humme byishrabu》 | They: **-u**.
+@exercises
+F أنا ___كتب.《ana ___ktob.》 | ب《ba》 | I.
+F إحنا ___شرب قهوة.《i7na ___ishrab 2ahwe.》 | من《mn》 | We.
+F هم بيكتب___.《humme byuktub___.》 | و《u》 | They.
+F شو بتعمل___؟《shoo bti3mal___?》 (to a woman) | ي《i》 | Woman.
+M **بتدرس《btudrus》** can mean: | I study / she studies / they study | 2 | Also "you study" to a man.
+M "We see": | بيشوفو《bishoofu》 / منشوف《minshoof》 | 2 | **mn-**.
+T I understand a little. | بفهم شوي.《bafham ishway.》 | **ba-**.
+T Where do you live? (to a man) | وين بتسكن؟《wayn btuskun?》 | Or **wayn saakin?**
+B بمستشفى《ib-mustashfa》 / بالقدس《bil-2uds》 / بتشتغل《btishtghil》 / أختي《u5ti》 | أختي بتشتغل بمستشفى بالقدس.《u5ti btishtghil ib-mustashfa bil-2uds.》 | "My sister works in a hospital in Jerusalem."
+@summary
+- **ba-, bt-, bt-...-i, by-/bi-, bt-, mn-, bt-...-u, by-...-u**.
+- You (man) and she: same form.
+- Habits, now, near plans.
+
+LESSON 28 | Bare Imperfect and Dependent Verbs | Forms without ordinary indicative b- after biddi, lāzim, and certain modal/connective expressions; contrast habitual and dependent forms.
+@intro
+After "I want", "must", "can", the **b-** goes away: **بدّي أشرب《biddi ashrab》** I want to drink. This b-less form is called the bare present.
+@rules
+## The forms
+- **أشرب《ashrab》** I, **تشرب《tishrab》** you / she, **تشربي《tishrabi》** you (woman), **يشرب《yishrab》** he, **نشرب《nishrab》** we, **تشربو《tishrabu》**, **يشربو《yishrabu》**.
+## When?
+- After **بدّي《biddi》** want, **لازم《laazim》** must, **ممكن《mumkin》** may, **بقدر《ba2dar》** can, **رح《ra7》** will.
+D slots بدّي《biddi》:I want | أشرب《ashrab》:drink, I
+## Both verbs show the person
+- "I want he drinks": **بدّي يشرب《biddi yishrab》** I want him to drink. "I want I drink": **بدّي أشرب《biddi ashrab》**. There is no "to drink".
+## Let's, shall I
+- Alone: **نروح؟《nroo7?》** Shall we go? **أجيب خبز؟《ajeeb 5ubz?》** Shall I bring bread?
+## With b- it is a fact
+- **بشرب قهوة《bashrab 2ahwe》** (I do), **بدّي أشرب قهوة《biddi ashrab 2ahwe》** (I want to).
+@tables
+T With b- and without
+Person | Fact | After want, must...
+I | بروح《baroo7》 | أروح《aroo7》
+you (man) | بتروح《bitroo7》 | تروح《troo7》
+you (woman) | بتروحي《bitroo7i》 | تروحي《troo7i》
+he | بيروح《biroo7》 | يروح《yroo7》
+she | بتروح《bitroo7》 | تروح《troo7》
+we | منروح《minroo7》 | نروح《nroo7》
+they | بيروحو《biroo7u》 | يروحو《yroo7u》
+@examples
+بدّي أشرب مي.《biddi ashrab mayy.》 = I want to drink water.
+لازم تروح عالدكتور.《laazim itroo7 3ad-daktawr.》 = You must go to the doctor. (to a man)
+ممكن أسأل سؤال؟《mumkin as2al su2aal?》 = May I ask a question?
+بدّي يجي أحمد.《biddi yiji a7mad.》 = I want Ahmad to come.
+بتقدر تساعدني؟《bti2dar itsaa3idni?》 = Can you help me? (to a man)
+نروح؟《nroo7?》 = Shall we go?
+شو بدّك تعمل؟《shoo biddak ti3mal?》 = What do you want to do? (to a man)
+لازم ننام.《laazim innaam.》 = We must sleep.
+بدّها تتعلّم عربي.《bidha tit3allam 3arabi.》 = She wants to learn Arabic.
+أجيب خبز؟《ajeeb 5ubz?》 = Shall I bring bread?
+بحبّ أطبخ.《ba7ibb aTbu5.》 = I like cooking.
+ممكن تفتحي الشبّاك؟《mumkin tifta7i sh-shubbaak?》 = Could you open the window? (to a woman)
+@transform
+> Fact and wish
+بشرب قهوة.《bashrab 2ahwe.》 = I drink coffee.
+بدّي أشرب قهوة.《biddi ashrab 2ahwe.》 = I want to drink coffee.
+> Who does it?
+بدّي أروح.《biddi aroo7.》 = I want to go.
+بدّي تروح.《biddi troo7.》 = I want you to go. (to a man)
+بدّي يروحو.《biddi yroo7u.》 = I want them to go.
+@dialogue
+A: شو بدّك تعملي بكرا؟《shoo biddik ti3mali bukra?》 = What do you want to do tomorrow? (to a woman)
+B: بدّي أنام!《biddi anaam!》 = I want to sleep!
+A: لازم تشوفي البحر.《laazim itshoofi l-ba7ar.》 = You must see the sea.
+B: طيّب، نروح ع يافا؟《Tayyib, nroo7 3a yaafa?》 = Okay, shall we go to Jaffa?
+@mistakes
+بدّي بشرب《biddi bashrab》 | بدّي أشرب《biddi ashrab》 | No **b-** after want.
+لازم روح《laazim roo7》 | لازم أروح《laazim aroo7》 | The person must be shown.
+بدّي إنت تروح《biddi inta troo7》 | بدّي تروح《biddi troo7》 | The verb already says "you".
+@exercises
+F بدّي ___ مي.《biddi ___ mayy.》 (drink) | أشرب《ashrab》 | Bare, I.
+F لازم ___.《laazim ___.》 (go, we) | نروح《nroo7》 | Bare, we.
+F ممكن ___ سؤال؟《mumkin ___ su2aal?》 (ask, I) | أسأل《as2al》 | May I.
+M After **لازم《laazim》** the verb has: | b- / no b- | 2 | Dependent form.
+M "I want him to come": | بدّي أجي《biddi aaji》 / بدّي يجي《biddi yiji》 | 2 | He.
+T Shall we go? | نروح؟《nroo7?》 | Bare form alone.
+T I like cooking. | بحبّ أطبخ.《ba7ibb aTbu5.》 | "I like I cook."
+B تشوفي《itshoofi》 / لازم《laazim》 / بيتنا《baytna》 / الجديد《l-ijdeed》 | لازم تشوفي بيتنا الجديد.《laazim itshoofi baytna l-ijdeed.》 | "You must see our new house." (to a woman)
+@summary
+- After **biddi, laazim, mumkin, ba2dar, ra7**: no **b-**.
+- The verb still shows the person; it can be another one.
+- Alone, as a question: shall I, shall we?
+
+LESSON 29 | Frequent Irregular and Weak Verbs | Shāf, rāḥ, ʾāja, ʾakal, sharib, ʿimil, ḥaka, ʾāl and weak roots; learn as paired forms.
+@intro
+The most used verbs are the odd ones. Here they are in pairs, with the present you need every day.
+@rules
+## Long vowel in the middle
+- **راح، يروح《raa7, yroo7》** go; **شاف، يشوف《shaaf, yshoof》** see; **قال، يقول《2aal, y2ool》** say; **جاب، يجيب《jaab, yjeeb》** bring; **نام، ينام《naam, ynaam》** sleep.
+## Weak at the end
+- **حكى، يحكي《7aka, yi7ki》** speak; **اشترى، يشتري《ishtara, yishtri》** buy; **نسي، ينسى《nisi, yinsa》** forget; **أعطى، يعطي《a3Ta, ya3Ti》** give. "You" to a woman and "they": **بتحكي《bti7ki》**, **بيحكو《byi7ku》**.
+## Eat and take
+- **أكل، ياكل《akal, yaakul》** eat; **أخذ، ياخذ《a5ad, yaa5ud》** take: **باكل《baakul》**, **بتاكل《btaakul》**.
+## Come
+- **إجا، يجي《aja, yiji》**: **باجي《baaji》**, **بتيجي《btiji》**, **بيجي《biji》**, **منيجي《mniji》**, **بيجو《biju》**.
+## Do, drink
+- Regular but needed: **عمل، يعمل《3imil, yi3mal》**, **شرب، يشرب《shirib, yishrab》** (also **sharib**).
+@tables
+T I, he, they
+Verb | I | he | they
+eat | باكل《baakul》 | بياكل《byaakul》 | بياكلو《byaaklu》
+come | باجي《baaji》 | بيجي《biji》 | بيجو《biju》
+say | بقول《ba2ool》 | بيقول《bi2ool》 | بيقولو《bi2oolu》
+speak | بحكي《ba7ki》 | بيحكي《byi7ki》 | بيحكو《byi7ku》
+give | بعطي《ba3Ti》 | بيعطي《bya3Ti》 | بيعطو《bya3Tu》
+forget | بنسى《bansa》 | بينسى《byinsa》 | بينسو《byinsu》
+@examples
+شو بتاكل؟《shoo btaakul?》 = What are you eating? (to a man)
+باخد القهوة بلا سكّر.《baa5ud il-2ahwe bala sukkar.》 = I take my coffee without sugar.
+بيجي كلّ يوم.《biji kull yawm.》 = He comes every day.
+شو بتقولي؟《shoo bit2ooli?》 = What are you saying? (to a woman)
+منحكي عربي بالبيت.《mni7ki 3arabi bil-bayt.》 = We speak Arabic at home.
+دايما بنسى المفتاح.《daayman bansa l-mufta7.》 = I always forget the key.
+بيشترو خضرة من السوق.《byishtru 5uDra min is-soo2.》 = They buy vegetables at the market.
+بدّي آكل.《biddi aakul.》 = I want to eat.
+بدّك تيجي؟《biddik tiji?》 = Do you want to come? (to a woman)
+شو يعني هالكلمة؟《shoo ya3ni hal-kilme?》 = What does this word mean?
+بعطيه الكتاب.《ba3Teeh il-ktaab.》 = I give him the book.
+كيف بتقول بالعربي؟《kayf bit2ool bil-3arabi?》 = How do you say it in Arabic? (to a man)
+@transform
+> With and without b-
+باكل بكّير.《baakul bakkeer.》 = I eat early.
+بدّي آكل بكّير.《biddi aakul bakkeer.》 = I want to eat early.
+> The persons of "come"
+باجي بكرا.《baaji bukra.》 = I'm coming tomorrow.
+بتيجي بكرا.《btiji bukra.》 = She's coming tomorrow.
+بيجو بكرا.《biju bukra.》 = They're coming tomorrow.
+@dialogue
+A: شو بتاكلي عالفطور؟《shoo btaakli 3al-fuToor?》 = What do you eat for breakfast? (to a woman)
+B: باكل خبز وزيت وزعتر.《baakul 5ubz w-zayt w-za3tar.》 = I eat bread, oil and za'atar.
+A: وبتشربي قهوة؟《w-btishrabi 2ahwe?》 = And do you drink coffee?
+B: طبعا! بلا قهوة ما بحكي مع حدا!《Tab3an! bala 2ahwe ma ba7ki ma3 7ada!》 = Of course! Without coffee I don't talk to anybody!
+@mistakes
+بأكل《ba2kul》 | باكل《baakul》 | The hamza becomes a long a.
+بيحكيو《byi7kiyu》 | بيحكو《byi7ku》 | The final ee disappears before **-u**.
+بدّي أجي《biddi a2ji》 | بدّي أجي《biddi aaji》 | Long aa: **aaji**.
+@exercises
+F شو بت___؟《shoo bt___?》 (eat, to a man) | اكل《aakul》 | Long a.
+F هم بيح___ عربي.《humme byi7___ 3arabi.》 | كو《ku》 | They speak.
+F بدّي ___ معك.《biddi ___ ma3ak.》 (come) | أجي《aaji》 | Bare form.
+M "He says": | بيقول《bi2ool》 / بقول《ba2ool》 | 1 | The other one is "I say".
+M "They give": | بيعطي《bya3Ti》 / بيعطو《bya3Tu》 | 2 | **-u**.
+T I always forget. | دايما بنسى.《daayman bansa.》 | **ba-**.
+T How do you say it in Arabic? (to a man) | كيف بتقول بالعربي؟《kayf bit2ool bil-3arabi?》 | A useful question.
+B السوق《is-soo2》 / من《min》 / أشتري《ashtri》 / بدّي《biddi》 / خضرة《5uDra》 | بدّي أشتري خضرة من السوق.《biddi ashtri 5uDra min is-soo2.》 | "I want to buy vegetables at the market."
+@summary
+- Middle: **raa7 / yroo7, jaab / yjeeb, naam / ynaam**.
+- End: **7aka / yi7ki, nisi / yinsa**; they: **-u**.
+- **akal / yaakul, a5ad / yaa5ud, aja / yiji**.
+
+LESSON 30 | Want, Can and Need | Biddi, btiʾdar, fīni where used, lāzim, mumkin, miḥtāj; gender/person suffixes and dependent verb forms.
+@intro
+Want, can, must, need. Three of these are not even verbs in Arabic, and none is hard.
+@rules
+## Want: bidd-
+- A noun with endings: **بدّي《biddi》**, **بدّك《biddak, biddik》**, **بدّه《biddo》**, **بدّها《bidha》**, **بدّنا《bidna》**, **بدّكم《bidkum》**, **بدّهم《bidhum》**.
+- + noun or bare verb: **بدّي قهوة《biddi 2ahwe》**, **بدّي أروح《biddi aroo7》**. Not: **ما بدّي《ma biddi》**.
+## Can
+- **بقدر《ba2dar》**, **بتقدر《bti2dar》**... In the north and Lebanon also **فيني《feeni》**, **فيك《feek》**.
+- Knowing how: **بعرف أسبح《ba3rif asba7》** I can swim.
+## Must
+- **لازم《laazim》** never changes: **لازم أروح、لازم يروح《laazim aroo7, laazim yroo7》**. Not have to: **مش لازم《mish laazim》**.
+## May
+- **ممكن《mumkin》**: **ممكن أدخل؟《mumkin ad5ul?》** May I come in?
+## Need
+- **محتاج《mi7taaj》**, woman **محتاجة《mi7taaje》**: **محتاج مساعدة《mi7taaj musaa3ade》**.
+@tables
+T Want and can
+Person | want | can
+I | بدّي《biddi》 | بقدر《ba2dar》
+you (man) | بدّك《biddak》 | بتقدر《bti2dar》
+you (woman) | بدّك《biddik》 | بتقدري《bti2dari》
+he | بدّه《biddo》 | بيقدر《byi2dar》
+she | بدّها《bidha》 | بتقدر《bti2dar》
+we | بدّنا《bidna》 | منقدر《mni2dar》
+they | بدّهم《bidhum》 | بيقدرو《byi2daru》
+@examples
+شو بدّك؟《shoo biddak?》 = What do you want? (to a man)
+بدّي أحكي معك.《biddi a7ki ma3ak.》 = I want to talk to you. (to a man)
+ما بدّها تاكل.《ma bidha taakul.》 = She doesn't want to eat.
+ما بقدر أجي اليوم.《ma ba2dar aaji l-yawm.》 = I can't come today.
+بتقدري تساعديني؟《bti2dari tsaa3deeni?》 = Can you help me? (to a woman)
+لازم نحكي.《laazim ni7ki.》 = We must talk.
+مش لازم تدفع.《mish laazim tidfa3.》 = You don't have to pay. (to a man)
+ممكن أدخل؟《mumkin ad5ul?》 = May I come in?
+أنا محتاج مساعدة.《ana mi7taaj musaa3ade.》 = I need help. (a man)
+بعرف أسوق.《ba3rif asoo2.》 = I can drive.
+بدّنا الحساب، لو سمحت.《bidna l-i7saab, law sama7t.》 = We'd like the bill, please. (to a man)
+فيك تيجي؟《feek tiji?》 = Can you come? (north, to a man)
+@transform
+> Do, want, can, must
+بنام.《banaam.》 = I sleep.
+بدّي أنام.《biddi anaam.》 = I want to sleep.
+ما بقدر أنام.《ma ba2dar anaam.》 = I can't sleep.
+لازم أنام.《laazim anaam.》 = I must sleep.
+> Must not, need not
+لازم ما تحكي.《laazim ma ti7ki.》 = You mustn't talk. (to a man)
+مش لازم تحكي.《mish laazim ti7ki.》 = You don't have to talk. (to a man)
+@dialogue
+A: بدّك تيجي معنا عالبحر؟《biddik tiji ma3na 3al-ba7ar?》 = Do you want to come to the sea with us? (to a woman)
+B: بدّي، بس ما بقدر. لازم أشتغل.《biddi, bas ma ba2dar. laazim ashtghil.》 = I'd like to, but I can't. I have to work.
+A: بتقدري تيجي يوم السبت؟《bti2dari tiji yawm is-sabt?》 = Can you come on Saturday?
+B: آه، السبت ممكن.《aah, is-sabt mumkin.》 = Yes, Saturday is possible.
+@mistakes
+أنا بدّي بروح《ana biddi baroo7》 | بدّي أروح《biddi aroo7》 | Bare verb.
+هي بدّي《hiyyi biddi》 | هي بدّها《hiyyi bidha》 | The ending shows who wants.
+بلازم أروح《ba-laazim aroo7》 | لازم أروح《laazim aroo7》 | **laazim** has no forms.
+@exercises
+F هم بدّ___ ياكلو.《humme bid___ yaaklu.》 | هم《hum》 | They.
+F ___ أدخل؟《___ ad5ul?》 (may) | ممكن《mumkin》 | Permission.
+F ما ب___ أجي.《ma ba___ aaji.》 (can) | قدر《2dar》 | I can't.
+M "You don't have to pay": | لازم ما تدفع《laazim ma tidfa3》 / مش لازم تدفع《mish laazim tidfa3》 | 2 | No duty.
+M "She wants": | بدّها《bidha》 / بدّه《biddo》 | 1 | **-ha**.
+T I need help. (a woman) | أنا محتاجة مساعدة.《ana mi7taaje musaa3ade.》 | Feminine.
+T We want to go. | بدّنا نروح.《bidna nroo7.》 | Both "we".
+B أحكي《a7ki》 / بقدر《ba2dar》 / ما《ma》 / هلّأ《halla2》 / معك《ma3ak》 | ما بقدر أحكي معك هلّأ.《ma ba2dar a7ki ma3ak halla2.》 | "I can't talk to you now." (to a man)
+@summary
+- **biddi, biddak, biddik, biddo, bidha, bidna, bidkum, bidhum**.
+- **ba2dar** can, **ba3rif** know how, **laazim** must, **mumkin** may, **mi7taaj** need.
+- After all of them the bare verb.
+
+LESSON 31 | Negation of Verbs | Mā before verb, common Palestinian mā…sh variants, negative forms and register/region distinctions.
+@intro
+To say no to a verb, put **ما《ma》** in front. Many Palestinians add **-sh** at the end, and you will hear both all day.
+@rules
+## ma + verb
+D slots ما《ma》:not | بعرف《ba3rif》:I know
+- **ما بعرف《ma ba3rif》** I don't know. In the past the same: **ما شفت《ma shuft》** I didn't see.
+## ma ... sh
+- **ما بعرفش《ma ba3rifsh》**: same meaning, very common in the centre, the south and the villages.
+## Only -sh
+- With the b-present **ma** may even drop: **بعرفش《ba3rifsh》**, **بحبّش《ba7ibbish》**.
+## In this course
+- We mainly write **ma** alone, which everybody understands. Use what the people around you use.
+## Nobody, nothing, never
+- **ما حدا《ma 7ada》** nobody, **ولا إشي《wala ishi》** nothing, **أبدا《abadan》** never: with **ma**: **ما بشرب أبدا《ma bashrab abadan》**.
+## Not yet, no longer
+- **لسّا ما《lissa ma》** not yet, **ما عاد《ma 3aad》** no longer.
+@tables
+T Three ways
+English | ma | ma...sh | -sh
+I don't know | ما بعرف《ma ba3rif》 | ما بعرفش《ma ba3rifsh》 | بعرفش《ba3rifsh》
+I don't want | ما بدّي《ma biddi》 | ما بدّيش《ma biddeesh》 | بدّيش《biddeesh》
+I didn't see | ما شفت《ma shuft》 | ما شفتش《ma shuftish》 | not used
+@examples
+ما بعرف.《ma ba3rif.》 = I don't know.
+ما بفهم.《ma bafham.》 = I don't understand.
+ما بدّي أروح.《ma biddi aroo7.》 = I don't want to go.
+ما شفت أحمد.《ma shuft a7mad.》 = I didn't see Ahmad.
+بعرفش.《ba3rifsh.》 = I don't know. (centre, south)
+ما بدّيش قهوة.《ma biddeesh 2ahwe.》 = I don't want coffee.
+ما بشرب شاي أبدا.《ma bashrab shaay abadan.》 = I never drink tea.
+ما في حدا بالبيت.《ma fee 7ada bil-bayt.》 = There's nobody at home.
+ما بدّي ولا إشي.《ma biddi wala ishi.》 = I don't want anything.
+لسّا ما أكلت.《lissa ma akalt.》 = I haven't eaten yet.
+ما بيحكي إنجليزي.《ma byi7ki ingleezi.》 = He doesn't speak English.
+ما حدا بيعرف.《ma 7ada byi3raf.》 = Nobody knows.
+@transform
+> Yes, no, no with -sh
+بحبّ السمك.《ba7ibb is-samak.》 = I like fish.
+ما بحبّ السمك.《ma ba7ibb is-samak.》 = I don't like fish.
+ما بحبّش السمك.《ma ba7ibbish is-samak.》 = I don't like fish. (with -sh)
+> Past
+شفته.《shufto.》 = I saw him.
+ما شفته.《ma shufto.》 = I didn't see him.
+@dialogue
+A: بتعرفي وين سامي؟《bti3rafi wayn saami?》 = Do you know where Sami is? (to a woman)
+B: لأ، ما بعرف. ما شفته اليوم.《la2, ma ba3rif. ma shufto l-yawm.》 = No, I don't. I haven't seen him today.
+A: ما حدا بيعرف!《ma 7ada byi3raf!》 = Nobody knows!
+B: لسّا نايم، أكيد.《lissa naayim, akeed.》 = Still asleep, surely.
+@mistakes
+مش بعرف《mish ba3rif》 | ما بعرف《ma ba3rif》 | Verbs take **ma** in ordinary statements.
+لا بعرف《la ba3rif》 | ما بعرف《ma ba3rif》 | **la** is only "no" and in some commands.
+بشرب أبدا《bashrab abadan》 | ما بشرب أبدا《ma bashrab abadan》 | **abadan** needs **ma**.
+@exercises
+F ___ بفهم.《___ bafham.》 (not) | ما《ma》 | Before the verb.
+F ما بعرف___.《ma ba3rif___.》 (add the ending) | ش《sh》 | Centre and south.
+F ما في ___ بالبيت.《ma fee ___ bil-bayt.》 (nobody) | حدا《7ada》 | Anybody.
+M **بعرفش《ba3rifsh》** means: | I know / I don't know | 2 | **-sh** alone is negative.
+M "I haven't eaten yet": | لسّا ما أكلت《lissa ma akalt》 / ما عاد أكلت《ma 3aad akalt》 | 1 | Still not.
+T I don't want to go. | ما بدّي أروح.《ma biddi aroo7.》 | Or **ma biddeesh aroo7**.
+T Nobody knows. | ما حدا بيعرف.《ma 7ada byi3raf.》 | **ma 7ada**.
+B بحبّ《ba7ibb》 / سكّر《sukkar》 / القهوة《il-2ahwe》 / ما《ma》 / بلا《bala》 | ما بحبّ القهوة بلا سكّر.《ma ba7ibb il-2ahwe bala sukkar.》 | "I don't like coffee without sugar."
+@summary
+- **ma** + verb, present and past.
+- **ma...sh** or **-sh**: same meaning, regional.
+- **ma 7ada, wala ishi, abadan, lissa ma, ma 3aad**.
+
+LESSON 32 | Negation of Nominal Sentences | Mish/mush, mā fī, mā ʿindi and contrast with verbal negation.
+@intro
+Two kinds of "not": **ما《ma》** for verbs, **مش《mish》** for everything else. This lesson keeps them apart.
+@rules
+## mish
+- Before adjectives, nouns, places: **مش تعبان《mish ta3baan》**, **مش هون《mish hawn》**, **مش أنا《mish ana》**. Also **mush**.
+- With **رح《ra7》** (will) you hear both: **مش رح أروح《mish ra7 aroo7》**, **ما رح أروح《ma ra7 aroo7》**.
+## ma with verb-like words
+- **ما في《ma fee》**, **ما عندي《ma 3indi》**, **ما معي《ma ma3i》**, **ما بدّي《ma biddi》**. With -sh: **ما فيش《ma feesh》**, **ما عنديش《ma 3indeesh》**.
+## Isn't it?
+- **مش هيك؟《mish hayk?》** at the end: isn't it, don't you...
+## Not this but that
+- **مش قهوة، شاي!《mish 2ahwe, shaay!》**
+## Neither, nor
+- **لا... ولا《la... wala》**: **لا سخن ولا بارد《la su5un wala baarid》**.
+@tables
+T ma or mish?
+With mish | With ma
+مش كبير《mish ikbeer》 not big | ما بكبر《ma bikbar》 doesn't grow
+مش هون《mish hawn》 not here | ما في《ma fee》 there isn't
+مش أنا《mish ana》 not me | ما عندي《ma 3indi》 I don't have
+مش لازم《mish laazim》 not necessary | ما بدّي《ma biddi》 I don't want
+@examples
+أنا مش جوعان.《ana mish jaw3aan.》 = I'm not hungry. (a man)
+هي مش من هون.《hiyyi mish min hawn.》 = She's not from here.
+ما في وقت.《ma fee wa2it.》 = There's no time.
+ما عندي سيّارة.《ma 3indi sayyaara.》 = I don't have a car.
+مش مشكلة.《mish mushkile.》 = It doesn't matter.
+مش هاد، التاني!《mish haad, it-taani!》 = Not this one, the other one!
+البيت مش بعيد، مش هيك؟《il-bayt mish ib3eed, mish hayk?》 = The house isn't far, is it?
+ما فيش خبز.《ma feesh 5ubz.》 = There's no bread. (centre, south)
+الشاي لا سخن ولا بارد.《ish-shaay la su5un wala baarid.》 = The tea is neither hot nor cold.
+مش عارف.《mish 3aarif.》 = I don't know. (a man)
+هاد مش كتابي.《haad mish iktaabi.》 = This isn't my book.
+ما معي مصاري.《ma ma3i maSaari.》 = I've got no money on me.
+@transform
+> Two sentences, two words
+أنا تعبان وبدّي أنام.《ana ta3baan w-biddi anaam.》 = I'm tired and I want to sleep.
+أنا مش تعبان وما بدّي أنام.《ana mish ta3baan w-ma biddi anaam.》 = I'm not tired and I don't want to sleep.
+> To be, to have
+هاد مش بيتي.《haad mish bayti.》 = This isn't my house.
+ما عندي بيت.《ma 3indi bayt.》 = I don't have a house.
+@dialogue
+A: إنت من نابلس، مش هيك؟《inta min naablus, mish hayk?》 = You're from Nablus, aren't you?
+B: لأ، مش من نابلس. من جنين.《la2, mish min naablus. min jineen.》 = No, not from Nablus. From Jenin.
+A: وعندك أهل هون؟《w-3indak ahil hawn?》 = And do you have family here?
+B: لأ، ما عندي حدا.《la2, ma 3indi 7ada.》 = No, I don't have anybody.
+@mistakes
+ما تعبان《ma ta3baan》 | مش تعبان《mish ta3baan》 | Adjective: **mish**.
+مش عندي وقت《mish 3indi wa2it》 | ما عندي وقت《ma 3indi wa2it》 | "Have": **ma**.
+مش في مشكلة《mish fee mushkile》 | ما في مشكلة《ma fee mushkile》 | "There is": **ma**.
+@exercises
+M "I'm not hungry": | ما جوعان《ma jaw3aan》 / مش جوعان《mish jaw3aan》 | 2 | No verb.
+M "I don't have time": | ما عندي وقت《ma 3indi wa2it》 / مش عندي وقت《mish 3indi wa2it》 | 1 | Verb-like.
+F هو ___ هون.《huwwi ___ hawn.》 | مش《mish》 | Place.
+F ___ بعرف.《___ ba3rif.》 | ما《ma》 | Verb.
+F لا سخن ___ بارد《la su5un ___ baarid》 | ولا《wala》 | Nor.
+T This isn't my house. | هاد مش بيتي.《haad mish bayti.》 | **mish**.
+T There's no time. | ما في وقت.《ma fee wa2it.》 | **ma**.
+B البيت《il-bayt》 / بعيد《ib3eed》 / المدرسة《il-madrase》 / عن《3an》 / مش《mish》 | البيت مش بعيد عن المدرسة.《il-bayt mish ib3eed 3an il-madrase.》 | "The house isn't far from the school."
+@summary
+- **mish**: adjective, noun, place, pronoun.
+- **ma**: verbs, **fee, 3ind-, ma3-, bidd-**.
+- **mish hayk?** isn't it? **la... wala** neither, nor.
+
+LESSON 33 | Questions and Answers | Shū/ēsh, mīn, wēn, ēmta, lēsh, kēf, ʾaddēsh, yā…walla…; intonation and natural replies.
+@intro
+Question words come first, and the rest of the sentence does not change: **وين بتسكن؟《wayn btuskun?》** "Where you-live?"
+@rules
+## The words
+- **شو《shoo》** what (also **إيش《aysh》**), **مين《meen》** who, **وين《wayn》** where, **إيمتى《aymta》** when, **ليش《laysh》** why, **كيف《kayf》** how, **قدّيش《2addaysh》** how much, **كم《kam》** how many (+ singular!), **أيّ《ayy》** which.
+## With prepositions in front
+- **من وين《min wayn》** from where, **لوين《la-wayn》** where to, **مع مين《ma3 meen》** with whom, **لمين《la-meen》** whose, for whom, **ع شو《3a shoo》** about what.
+## Yes or no
+- Just the voice: **بدّك شاي؟《biddak shaay?》**
+## Or?
+- **ولّا《walla》** in questions: **شاي ولّا قهوة؟《shaay walla 2ahwe?》** Either... or: **يا... يا《ya... ya》**: **يا شاي يا قهوة《ya shaay ya 2ahwe》**.
+## Answers
+- **آه《aah》** yes, **أيوه《a^ywa》** yes, **لأ《la2》** no, **أكيد《akeed》** sure, **يمكن《yimkin》** maybe, **ولا مرّة《wala marra》** never. A verb is a good answer too: **بدّك؟ بدّي!《biddak? biddi!》**
+@tables
+T Question words
+Arabic | Example | English
+شو، إيش《shoo, aysh》 | شو هاد؟《shoo haad?》 | what
+مين《meen》 | مين إجا؟《meen aja?》 | who
+وين《wayn》 | وينك؟《waynak?》 | where
+إيمتى《aymta》 | إيمتى بتيجي؟《aymta btiji?》 | when
+ليش《laysh》 | ليش لأ؟《laysh la2?》 | why
+كم《kam》 | كم يوم؟《kam yawm?》 | how many
+@examples
+شو بدّك تشربي؟《shoo biddik tishrabi?》 = What would you like to drink? (to a woman)
+مين هاد؟《meen haad?》 = Who's this?
+وين رايح؟《wayn raaye7?》 = Where are you going? (to a man)
+إيمتى بتفتحو؟《aymta btifta7u?》 = When do you open? (to several)
+ليش ما إجيت؟《laysh ma jeet?》 = Why didn't you come? (to a man)
+كيف بروح عالمحطّة؟《kayf baroo7 3al-ma7aTTa?》 = How do I get to the station?
+قدّيش الأجرة؟《2addaysh il-ujra?》 = How much is the fare?
+كم كيلو بدّك؟《kam keelo biddak?》 = How many kilos do you want? (to a man)
+شاي ولّا قهوة؟《shaay walla 2ahwe?》 = Tea or coffee?
+مع مين بتحكي؟《ma3 meen bti7ki?》 = Who are you talking to? (to a man)
+أيّ باص بيروح عالقدس؟《ayy baaS biroo7 3al-2uds?》 = Which bus goes to Jerusalem?
+إيش مالك؟《aysh maalak?》 = What's the matter with you? (to a man)
+@transform
+> Ask about each part
+ليلى راحت ع حيفا مبارح.《layla raa7at 3a 7ayfa mbaari7.》 = Layla went to Haifa yesterday.
+مين راح ع حيفا؟《meen raa7 3a 7ayfa?》 = Who went to Haifa?
+لوين راحت ليلى؟《la-wayn raa7at layla?》 = Where did Layla go?
+إيمتى راحت؟《aymta raa7at?》 = When did she go?
+> Question and natural answer
+بتحبّي السمك؟《bit7ibbi s-samak?》 = Do you like fish? (to a woman)
+بحبّه كتير!《ba7ibbo kteer!》 = I like it a lot!
+@dialogue
+A: من وين إنتو؟《min wayn intu?》 = Where are you from? (to several)
+B: من إيطاليا.《min iTaalya.》 = From Italy.
+A: وليش بتتعلّمو عربي؟《w-laysh btit3allamu 3arabi?》 = And why are you learning Arabic?
+B: عشان نحكي مع الناس!《3ashaan ni7ki ma3 in-naas!》 = So that we can talk to people!
+@mistakes
+كم أيّام؟《kam iyyaam?》 | كم يوم؟《kam yawm?》 | **kam** + singular.
+شاي أو قهوة؟《shaay aw 2ahwe?》 as a choice | شاي ولّا قهوة؟《shaay walla 2ahwe?》 | In a choice question: **walla**.
+مين بتحكي مع؟《meen bti7ki ma3?》 | مع مين بتحكي؟《ma3 meen bti7ki?》 | The preposition goes first.
+@exercises
+F ___ بتسكن؟《___ btuskun?》 (where) | وين《wayn》 | Place.
+F ___ ما بتيجي؟《___ ma btiji?》 (why) | ليش《laysh》 | Reason.
+F كم ___ عندك؟《kam ___ 3indak?》 (children) | ولد《walad》 | Singular after **kam**.
+F شاي ___ قهوة؟《shaay ___ 2ahwe?》 | ولّا《walla》 | Choose!
+M **إيمتى《aymta》** asks about: | time / place / person | 1 | When.
+M "Whose is this?": | مين هاد؟《meen haad?》 / لمين هاد؟《la-meen haad?》 | 2 | For whom.
+T When are you coming? (to a man) | إيمتى بتيجي؟《aymta btiji?》 | b-present for plans.
+T Why not? | ليش لأ؟《laysh la2?》 | Two words.
+B عالجامعة《3aj-jaam3a》 / بيروح《biroo7》 / أيّ《ayy》 / باص《baaS》 | أيّ باص بيروح عالجامعة؟《ayy baaS biroo7 3aj-jaam3a?》 | "Which bus goes to the university?"
+@summary
+- **shoo / aysh, meen, wayn, aymta, laysh, kayf, 2addaysh, kam, ayy**.
+- Prepositions before the question word.
+- Yes-no by voice; choice with **walla**.
+
+LESSON 34 | Adverbs and Frequency | Kull yōm, dāyman, ʾaḥyānan, hallaʾ, baʿd, ktīr, shwayy, bil-marra and placement.
+@intro
+How often, when, how much: small words that go almost anywhere, usually at the end or the beginning.
+@rules
+## How often
+- **دايما《daayman》** always, **كلّ يوم《kull yawm》** every day, **عادة《3aadatan》** usually, **أحيانا《a7yaanan》** sometimes, **مرّات《marraat》** sometimes, **نادرا《naadiran》** rarely, **أبدا《abadan》** never (with **ma**).
+## Now and later
+- **هلّأ《halla2》** now, **بعدين《ba3dayn》** later, then, **بعد شوي《ba3d ishway》** in a while, **لسّا《lissa》** still, just now, **بكّير《bakkeer》** early, **متأخّر《mit2a55ir》** late.
+## How much
+- **كتير《kteer》** much, very, **شوي《shway》** a bit, **شوي شوي《shway shway》** slowly, **بالمرّة《bil-marra》** at all (with a negative), **تقريبا《ta2reeban》** about, **بسّ《bass》** only.
+## How
+- **منيح《mnee7》** well, **بسرعة《b-sur3a》** quickly, **عالمهل《3al-mahl》** slowly.
+## Place
+- Time first or last: **كلّ يوم بشرب قهوة《kull yawm bashrab 2ahwe》** or **بشرب قهوة كلّ يوم《bashrab 2ahwe kull yawm》**. **kteer** after the word it strengthens.
+@tables
+T How often?
+Arabic | English
+دايما《daayman》 | always
+كلّ أسبوع《kull usboo3》 | every week
+مرّتين بالشهر《marritayn bish-shahr》 | twice a month
+أحيانا《a7yaanan》 | sometimes
+نادرا《naadiran》 | rarely
+ما... أبدا《ma... abadan》 | never
+@examples
+دايما بفطر بالبيت.《daayman bafTar bil-bayt.》 = I always have breakfast at home.
+أحيانا منطلع عالجبل.《a7yaanan mniTla3 3aj-jabal.》 = Sometimes we go up the mountain.
+بشوفها مرّتين بالأسبوع.《bashoofha marritayn bil-usboo3.》 = I see her twice a week.
+احكي شوي شوي، لو سمحت.《i7ki shway shway, law sama7t.》 = Speak slowly, please. (to a man)
+لسّا نايم.《lissa naayim.》 = He's still asleep.
+بحكي معك بعدين.《ba7ki ma3ik ba3dayn.》 = I'll talk to you later. (to a woman)
+هو بيشتغل كتير.《huwwi byishtghil ikteer.》 = He works a lot.
+مش فاهم بالمرّة.《mish faahim bil-marra.》 = I don't understand at all. (a man)
+بصحى بكّير.《baS7a bakkeer.》 = I wake up early.
+البيت بعيد شوي.《il-bayt ib3eed ishway.》 = The house is a bit far.
+بيسوق بسرعة.《bisoo2 ib-sur3a.》 = He drives fast.
+عندي بسّ خمس دقايق.《3indi bass 5amis da2aaye2.》 = I only have five minutes.
+@transform
+> More and less often
+بروح عالسوق.《baroo7 3as-soo2.》 = I go to the market.
+بروح عالسوق كلّ جمعة.《baroo7 3as-soo2 kull jum3a.》 = I go to the market every Friday.
+ما بروح عالسوق أبدا.《ma baroo7 3as-soo2 abadan.》 = I never go to the market.
+> Stronger
+الأكل طيّب.《il-akil Tayyib.》 = The food is good.
+الأكل طيّب كتير.《il-akil Tayyib ikteer.》 = The food is very good.
+@dialogue
+A: بتتمرّني؟《btitmarrani?》 = Do you exercise? (to a woman)
+B: أحيانا. وإنت؟《a7yaanan. w-inta?》 = Sometimes. And you?
+A: كلّ يوم!《kull yawm!》 = Every day!
+B: والله؟《walla?》 = Really?
+A: لأ... تقريبا ولا مرّة.《la2... ta2reeban wala marra.》 = No... almost never.
+@mistakes
+بشرب أبدا قهوة《bashrab abadan 2ahwe》 | ما بشرب قهوة أبدا《ma bashrab 2ahwe abadan》 | With **ma**, at the end.
+كتير بحبّه《kteer ba7ibbo》 is fine, but بحبّ كتيره《ba7ibb ikteero》 | بحبّه كتير《ba7ibbo kteer》 | Endings go on the verb.
+هلّأ《halla2》 for "later" | بعدين《ba3dayn》 | Now and later.
+@exercises
+F ___ بنسى.《___ bansa.》 (always) | دايما《daayman》 | At the beginning.
+F احكي ___ ___!《i7ki ___ ___!》 (slowly) | شوي شوي《shway shway》 | Twice.
+F هو ___ نايم.《huwwi ___ naayim.》 (still) | لسّا《lissa》 | Still.
+M **بعد شوي《ba3d ishway》** means: | a little further / in a little while | 2 | "After a bit."
+M "Twice a week": | مرّتين بالأسبوع《marritayn bil-usboo3》 / أسبوعين《usboo3ayn》 | 1 | The other one is "two weeks".
+T I wake up early. | بصحى بكّير.《baS7a bakkeer.》 | **bakkeer**.
+T Sometimes I drink tea. | أحيانا بشرب شاي.《a7yaanan bashrab shaay.》 | Or at the end.
+B يوم《yawm》 / بشوف《bashoof》 / كلّ《kull》 / جمعة《jum3a》 / أمّي《ummi》 | بشوف أمّي كلّ يوم جمعة.《bashoof ummi kull yawm jum3a.》 | "I see my mother every Friday."
+@summary
+- **daayman, a7yaanan, naadiran, abadan (ma)**.
+- **halla2, ba3dayn, lissa, bakkeer**.
+- **kteer, shway, bass, bil-marra, ta2reeban**.
+
+LESSON 35 | Present Continuous | ʿAm + verb where natural, b-prefix with immediate context and active participles; regional differences and no one-to-one English tense.
+@intro
+"I'm eating" right now. The ordinary **b-** present can say it; to make it clear, add **عم《3am》**.
+@rules
+## 3am + verb
+D slots عم《3am》:right now | باكل《baakul》:I eat
+- **عم باكل《3am baakul》** I'm eating. In the centre with the **b-** form; in the north and Lebanon also **عم آكل《3am aakul》** without it.
+## b- alone
+- **شو بتعمل؟《shoo bti3mal?》** can mean "What are you doing?" or "What do you do?"
+- In the centre and the south many people use just this, or **قاعد《2aa3id》** ("sitting") + verb: **قاعد باكل《2aa3id baakul》**.
+## Going, sitting, sleeping
+- Such states use the participle: **رايح《raaye7》** going, **قاعد《2aa3id》** sitting, **نايم《naayim》** sleeping (lesson 36). Not **3am**.
+## Negative
+- **مش عم باكل《mish 3am baakul》** or **ما عم باكل《ma 3am baakul》**.
+## Not English
+- Future plans do not take **3am**: "I'm working tomorrow" is **بكرا بشتغل《bukra bashtghil》**.
+@tables
+T Usually and now
+Usually | Right now
+بشرب قهوة《bashrab 2ahwe》 | عم بشرب قهوة《3am bashrab 2ahwe》
+بيدرس《byudrus》 | عم بيدرس《3am byudrus》
+منحكي《mni7ki》 | عم منحكي《3am mni7ki》
+بينام بكّير《binaam bakkeer》 | نايم《naayim》
+@examples
+شو عم بتعمل؟《shoo 3am bti3mal?》 = What are you doing? (to a man)
+عم باكل.《3am baakul.》 = I'm eating.
+عم بتدرس لامتحان.《3am btudrus la-mti7aan.》 = She's studying for an exam.
+الأولاد عم بيلعبو برّا.《il-a^wlaad 3am byil3abu barra.》 = The children are playing outside.
+عم بتشتّي.《3am bitshatti.》 = It's raining.
+مش عم بفهم.《mish 3am bafham.》 = I'm not following.
+قاعد بكتب رسالة.《2aa3id baktob risaale.》 = I'm writing a message. (a man)
+لمين عم بتكتبي؟《la-meen 3am btuktubi?》 = Who are you writing to? (to a woman)
+أمّي عم بتطبخ.《ummi 3am btuTbu5.》 = Mum is cooking.
+عم بحكي بالتلفون.《3am ba7ki bit-talafawn.》 = I'm on the phone.
+عم نستنّى الباص.《3am nistanna l-baaS.》 = We're waiting for the bus. (north)
+مع مين عم بتحكي؟《ma3 meen 3am bti7ki?》 = Who are you talking to? (to a man)
+@transform
+> Habit and now
+بيلعبو كلّ يوم.《byil3abu kull yawm.》 = They play every day.
+عم بيلعبو هلّأ.《3am byil3abu halla2.》 = They're playing now.
+> Statement, negative, question
+عم بتشتّي.《3am bitshatti.》 = It's raining.
+مش عم بتشتّي.《mish 3am bitshatti.》 = It isn't raining.
+عم بتشتّي؟《3am bitshatti?》 = Is it raining?
+@dialogue
+A: ألو، شو عم بتعملي؟《aloo, shoo 3am bti3mali?》 = Hello, what are you doing? (to a woman)
+B: عم بطبخ. وإنتي؟《3am baTbu5. w-inti?》 = I'm cooking. And you?
+A: عم بحضر مسلسل. شو عم بتطبخي؟《3am ba7Dar musalsal. shoo 3am btuTbu5i?》 = I'm watching a series. What are you cooking?
+B: مقلوبة. تعالي!《ma2loobe. ta3aali!》 = Maqluba. Come over!
+@mistakes
+أنا عم آكل كلّ يوم《ana 3am aakul kull yawm》 | باكل كلّ يوم《baakul kull yawm》 | Habit: no **3am**.
+بكرا عم بشتغل《bukra 3am bashtghil》 | بكرا بشتغل《bukra bashtghil》 | Not for plans.
+هو عم بينام《huwwi 3am binaam》 for "He's asleep" | هو نايم《huwwi naayim》 | A state: participle.
+@exercises
+F ___ باكل.《___ baakul.》 (right now) | عم《3am》 | Ongoing.
+F الأولاد عم بيلعب___.《il-a^wlaad 3am byil3ab___.》 | و《u》 | They.
+M "I work every day": | عم بشتغل كلّ يوم《3am bashtghil kull yawm》 / بشتغل كلّ يوم《bashtghil kull yawm》 | 2 | Habit.
+M "He's asleep": | نايم《naayim》 / عم بينام《3am binaam》 | 1 | State.
+T It's raining. | عم بتشتّي.《3am bitshatti.》 | "She is raining."
+T What are you doing? (to a woman) | شو عم بتعملي؟《shoo 3am bti3mali?》 | Or without **3am**.
+B عم《3am》 / بيحكي《byi7ki》 / أبوي《abooy》 / بالتلفون《bit-talafawn》 | أبوي عم بيحكي بالتلفون.《abooy 3am byi7ki bit-talafawn.》 | "My father is on the phone."
+@summary
+- **3am** + present: right now. Also **2aa3id** or just **b-**.
+- States: participle. Plans and habits: no **3am**.
+- Not: **mish 3am**.
+
+LESSON 36 | Active Participles as States | Rāyeḥ, jāy, ʿārif, shāyif, ʾāʿid and gender/number forms; state, ongoing or imminent readings.
+@intro
+**رايح《raaye7》** "going", **عارف《3aarif》** "knowing": these forms behave like adjectives and describe the state you are in now.
+@rules
+## Form
+- Pattern **-aa-i-**: **عارف《3aarif》**, **ساكن《saakin》**, **فاهم《faahim》**. Woman + **ة《e》**: **عارفة《3aarfe》**; several + **-een**: **عارفين《3aarfeen》**.
+## Use
+- State: **ساكن بنابلس《saakin ib-naablus》** I live in Nablus. **فاهم《faahim》** I understand.
+- On the way, about to: **رايح عالبيت《raaye7 3al-bayt》** I'm going home. **جاي بكرا《jaay bukra》** I'm coming tomorrow.
+- Result, "have done": **أكلت؟ آه، ماكل《akalt? aah, maakil》** Yes, I've eaten. **مش شايف《mish shaayif》** I can't see.
+## Who?
+- The form does not show I, you, he. Add a pronoun if needed: **أنا رايح《ana raaye7》**.
+## Not
+- **مش《mish》**: **مش عارفة《mish 3aarfe》** I don't know (woman).
+## With endings
+- **شايفك《shaayfak》** I see you, **عارفه《3aarfo》** I know him.
+@tables
+T Common participles
+Man | Woman | Several | English
+رايح《raaye7》 | رايحة《raay7a》 | رايحين《raay7een》 | going
+جاي《jaay》 | جاية《jaaye》 | جايين《jaayeen》 | coming
+عارف《3aarif》 | عارفة《3aarfe》 | عارفين《3aarfeen》 | knowing
+شايف《shaayif》 | شايفة《shaayfe》 | شايفين《shaayfeen》 | seeing
+قاعد《2aa3id》 | قاعدة《2aa3de》 | قاعدين《2aa3deen》 | sitting
+ساكن《saakin》 | ساكنة《saakne》 | ساكنين《saakneen》 | living
+@examples
+وين رايحة؟《wayn raay7a?》 = Where are you going? (to a woman)
+أنا جاي!《ana jaay!》 = I'm coming! (a man)
+ساكنين بحيفا.《saakneen ib-7ayfa.》 = We live in Haifa.
+مش عارفة شو أعمل.《mish 3aarfe shoo a3mal.》 = I don't know what to do. (a woman)
+شايف هداك البيت؟《shaayif hadaak il-bayt?》 = Do you see that house? (to a man)
+هي قاعدة بالجنينة.《hiyyi 2aa3de bij-jnayne.》 = She's sitting in the garden.
+فاهمين؟《faahmeen?》 = Do you understand? (to several)
+ناسي المفتاح بالبيت.《naasi l-mufta7 bil-bayt.》 = I've left the key at home. (a man)
+الأولاد نايمين.《il-a^wlaad naaymeen.》 = The children are asleep.
+إيمتى راجع؟《aymta raaji3?》 = When are you coming back? (to a man)
+سامعني؟《saami3ni?》 = Can you hear me? (to a man)
+لابسة قميص أحمر.《laabse 2ameeS a7mar.》 = She's wearing a red shirt.
+@transform
+> Man, woman, several
+أحمد رايح عالبيت.《a7mad raaye7 3al-bayt.》 = Ahmad is going home.
+سارة رايحة عالبيت.《saara raay7a 3al-bayt.》 = Sara is going home.
+إحنا رايحين عالبيت.《i7na raay7een 3al-bayt.》 = We're going home.
+> Habit and state
+بلبس نضّارات.《balbis naDDaaraat.》 = I wear glasses.
+لابس نضّارات.《laabis naDDaaraat.》 = I'm wearing glasses. (a man)
+@dialogue
+A: وينك؟《waynik?》 = Where are you? (to a woman)
+B: جاية، جاية!《jaaye, jaaye!》 = Coming, coming!
+A: إنتي لسّا قاعدة بالبيت؟《inti lissa 2aa3de bil-bayt?》 = Are you still sitting at home?
+B: لأ... بس ناسية التلفون.《la2... bass naasye t-talafawn.》 = No... I've just forgotten my phone.
+@mistakes
+هي رايح《hiyyi raaye7》 | هي رايحة《hiyyi raay7a》 | Agree with the person.
+ما عارف《ma 3aarif》 | مش عارف《mish 3aarif》 | Like an adjective: **mish**.
+برايح《baraaye7》 | رايح《raaye7》 | No **b-**.
+@exercises
+F سارة ساكن___ بيافا.《saara saakn___ ib-yaafa.》 | ة《e》 | Woman.
+F إحنا راي___ين.《i7na raay___een.》 (going) | ح《7》 | Several.
+F ___ عارف.《___ 3aarif.》 (not) | مش《mish》 | Not **ma**.
+M A woman says "I'm coming!": | جاي《jaay》 / جاية《jaaye》 | 2 | Feminine.
+M **لابس قميص《laabis 2ameeS》** means: | he's wearing a shirt / he usually wears shirts | 1 | State now.
+T Where are you going? (to a man) | وين رايح؟《wayn raaye7?》 | No verb form needed.
+T The children are asleep. | الأولاد نايمين.《il-a^wlaad naaymeen.》 | **-een**.
+B بدّك《biddak》 / أنا《ana》 / مش《mish》 / فاهم《faahim》 / شو《shoo》 | أنا مش فاهم شو بدّك.《ana mish faahim shoo biddak.》 | "I don't understand what you want." (to a man)
+@summary
+- **-aa-i-**, + **-e**, + **-een**.
+- State, on the way, result.
+- Not: **mish**. No **b-**.
+
+LESSON 37 | Comparisons and Superlatives | Akbar, aḥsan, aktar, aʾall, min, nafs and comparative constructions.
+@intro
+Bigger, better, the most beautiful: one pattern, **aCCaC**, does it all: **كبير《kbeer》**, **أكبر《akbar》**.
+@rules
+## The form
+- **كبير《kbeer》**: **أكبر《akbar》**; **صغير《zgheer》**: **أصغر《azghar》**; **رخيص《r5eeS》**: **أرخص《ar5aS》**. With a weak or double root: **حلو《7ilu》**: **أحلى《a7la》**; **غالي《ghaali》**: **أغلى《aghla》**; **قليل《2aleel》**: **أقلّ《a2all》**.
+- One form for all genders and numbers.
+## Than: min
+D slots حيفا《7ayfa》:Haifa | أكبر《akbar》:bigger | من《min》:than | نابلس《naablus》:Nablus
+## Irregular
+- **منيح《mnee7》**: **أحسن《a7san》** better; **كتير《kteer》**: **أكتر《aktar》** more. Worse: **أسوأ《aswa2》**.
+## Long adjectives
+- + **أكتر《aktar》**: **تعبان أكتر《ta3baan aktar》** more tired.
+## The most
+- Before the noun: **أكبر بيت《akbar bayt》** the biggest house. Or with **il-**: **البيت الأكبر《il-bayt il-akbar》**.
+## The same, as ... as
+- **نفس الإشي《nafs il-ishi》** the same thing. **زيّ《zayy》** like, **قدّ《2add》** as big as: **هو قدّي《huwwi 2addi》** he's as big as me.
+@tables
+T Comparing
+Basic | More, most | English
+كبير《kbeer》 | أكبر《akbar》 | bigger, older
+صغير《zgheer》 | أصغر《azghar》 | smaller, younger
+حلو《7ilu》 | أحلى《a7la》 | nicer
+طويل《Taweel》 | أطول《aTwal》 | longer, taller
+رخيص《r5eeS》 | أرخص《ar5aS》 | cheaper
+منيح《mnee7》 | أحسن《a7san》 | better
+سهل《sahil》 | أسهل《as^hal》 | easier
+@examples
+حيفا أكبر من نابلس.《7ayfa akbar min naablus.》 = Haifa is bigger than Nablus.
+هاد أرخص.《haad ar5aS.》 = This one is cheaper.
+أختي أصغر منّي.《u5ti azghar minni.》 = My sister is younger than me.
+أحلى مدينة《a7la madeene》 = the most beautiful city
+اليوم أحسن من مبارح.《il-yawm a7san min imbaari7.》 = Today is better than yesterday.
+بدّي أكتر.《biddi aktar.》 = I want more.
+مين أطول، إنت ولّا أخوك؟《meen aTwal, inta walla a5ook?》 = Who's taller, you or your brother?
+منسكن بنفس الشارع.《mnuskun ib-nafs ish-shaari3.》 = We live in the same street.
+هو زيّ أبوه.《huwwi zayy abooh.》 = He's like his father.
+أكتر إشي بحبّه《aktar ishi ba7ibbo》 = the thing I like most
+أنا تعبان أكتر منّك.《ana ta3baan aktar minnak.》 = I'm more tired than you. (to a man)
+العربي أسهل من ما بتفكّر!《il-3arabi as^hal min ma bitfakkir!》 = Arabic is easier than you think! (to a man)
+@transform
+> Good, better, best
+هالمطعم منيح.《hal-maT3am mnee7.》 = This restaurant is good.
+هالمطعم أحسن.《hal-maT3am a7san.》 = This restaurant is better.
+هاد أحسن مطعم بالبلد.《haad a7san maT3am bil-balad.》 = This is the best restaurant in town.
+> One like yours, the same one
+عندي سيّارة زيّ سيّارتك.《3indi sayyaara zayy sayyaartak.》 = I have a car like yours. (to a man)
+عندي نفس السيّارة.《3indi nafs is-sayyaara.》 = I have the same car.
+@dialogue
+A: أيّ واحد أحسن؟《ayy waa7ad a7san?》 = Which one is better?
+B: الأحمر أحلى، بس الأسود أرخص.《il-a7mar a7la, bas il-aswad ar5aS.》 = The red one is nicer, but the black one is cheaper.
+A: وقدّيش الفرق؟《w-2addaysh il-far2?》 = And what's the difference?
+B: عشرين شيكل.《3ishreen shaykil.》 = Twenty shekels.
+@mistakes
+كبير أكتر《kbeer aktar》 | أكبر《akbar》 | Short adjectives have their own form.
+أختي أصغرة《u5ti azghara》 | أختي أصغر《u5ti azghar》 | One form for all.
+أكبر عن نابلس《akbar 3an naablus》 | أكبر من نابلس《akbar min naablus》 | Than: **min**.
+@exercises
+F حيفا ___ من نابلس.《7ayfa ___ min naablus.》 (bigger) | أكبر《akbar》 | aCCaC.
+F أختي أطول ___ي.《u5ti aTwal ___i.》 (than me) | منّ《minn》 | **min** doubles its n.
+F ___ مطعم《___ maT3am》 (the best) | أحسن《a7san》 | Before the noun.
+F بـ___ الشارع《b-___ ish-shaari3》 (the same) | نفس《nafs》 | Same.
+M Comparative of **حلو《7ilu》**: | أحلى《a7la》 / أحلو《a7lu》 | 1 | Weak ending.
+M **أكتر《aktar》** is from: | كبير《kbeer》 / كتير《kteer》 | 2 | More.
+T This one is cheaper. | هاد أرخص.《haad ar5aS.》 | No "one".
+T the most beautiful city | أحلى مدينة《a7la madeene》 | No **il-**.
+B الصيني《is-Seeni》 / أسهل《as^hal》 / العربي《il-3arabi》 / من《min》 | العربي أسهل من الصيني.《il-3arabi as^hal min is-Seeni.》 | "Arabic is easier than Chinese."
+@summary
+- **aCCaC** + **min**: bigger than. Before a noun: the biggest.
+- **a7san, aktar, a2all, a7la, aghla**.
+- **nafs** same, **zayy** like, **2add** as big as.

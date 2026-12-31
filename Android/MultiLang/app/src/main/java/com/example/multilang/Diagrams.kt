@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -30,11 +31,13 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.graphics.vector.PathParser
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.drawText
 import androidx.compose.ui.text.rememberTextMeasurer
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.multilang.course.Block
@@ -42,9 +45,19 @@ import com.example.multilang.course.DiagramKind
 import com.example.multilang.script.KoreanRomanizer
 import com.example.multilang.script.Script
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun DiagramView(diagram: Block.Diagram) {
+    val rightToLeft = LocalScriptStyle.current.script?.rightToLeft == true
+    val direction = if (rightToLeft) LayoutDirection.Rtl else LocalLayoutDirection.current
+    CompositionLocalProvider(LocalLayoutDirection provides direction) { DiagramItems(diagram) }
+    if (diagram.kind == DiagramKind.STROKES) {
+        Text("Stroke data: KanjiVG, CC BY-SA 3.0", style = MaterialTheme.typography.labelSmall)
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun DiagramItems(diagram: Block.Diagram) {
     FlowRow(
         modifier = Modifier.fillMaxWidth(),
         horizontalArrangement = Arrangement.spacedBy(12.dp),
@@ -59,9 +72,6 @@ fun DiagramView(diagram: Block.Diagram) {
             }
         }
     }
-    if (diagram.kind == DiagramKind.STROKES) {
-        Text("Stroke data: KanjiVG, CC BY-SA 3.0", style = MaterialTheme.typography.labelSmall)
-    }
 }
 
 /** One box of a row: a word or part of a word, and what it is. */
@@ -73,7 +83,7 @@ private fun Slot(word: String, label: String) {
             .padding(horizontal = 10.dp, vertical = 6.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        ScriptText(word)
+        ScriptText(word, fillWidth = false)
         Text(inline(label), style = MaterialTheme.typography.bodySmall)
     }
 }

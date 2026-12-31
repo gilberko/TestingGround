@@ -1,0 +1,641 @@
+PART 4 | Prepositions and Linking Sentences | Lower intermediate
+
+LESSON 48 | Basic Prepositions | Σε, από, με, για, χωρίς, μέχρι, προς, κατά and context; most take accusative.
+@intro
+Greek has few prepositions, and nearly all take the accusative. Three of them, **σε, από, με**, do most of the work.
+@rules
+## The big five
+- **σε** in, at, to, on: **σε ένα νησί**. **από** from, by, than: **από την Αθήνα**. **με** with, by: **με το τρένο**. **για** for, about, to: **για σένα**. **χωρίς** without: **χωρίς ζάχαρη**.
+## Others
+- **μέχρι / ως** until, as far as; **προς** towards; **κατά** around, against: **κατά τις πέντε** around five; **μετά** after: **μετά το μάθημα**; **πριν (από)** before; **αντί για** instead of; **παρά** despite: **παρά τη βροχή**; **ανάμεσα σε** between.
+## One Greek word, several English ones
+- **σε**: in the city, at the station, to Greece, on the table.
+## With pronouns
+- **μαζί μου** with me; **με μένα, για σένα, από αυτόν**.
+## Genitive
+- Only in set phrases: **εναντίον του** against him, **μέσω** via, **λόγω** because of: **λόγω βροχής**.
+@tables
+T The main prepositions
+Greek | English | Example
+σε | in, at, to, on | σε μία πόλη
+από | from, by | από το χωριό
+με | with, by | με φίλους
+για | for, about | για το παιδί
+χωρίς | without | χωρίς εσένα
+μέχρι | until | μέχρι αύριο
+@examples
+Μένω σε ένα νησί. = I live on an island.
+Είμαι από τη Γερμανία. = I'm from Germany.
+Πάω με το λεωφορείο. = I go by bus.
+Αυτό είναι για σένα. = This is for you.
+Καφέ χωρίς ζάχαρη, παρακαλώ. = Coffee without sugar, please.
+Δουλεύω μέχρι τις πέντε. = I work until five.
+Περπατάμε προς τη θάλασσα. = We're walking towards the sea.
+Θα έρθω κατά τις οκτώ. = I'll come around eight.
+Μετά το φαγητό κοιμάμαι. = After the meal I sleep.
+Παρά τη βροχή, βγήκαμε. = Despite the rain, we went out.
+Θέλω τσάι αντί για καφέ. = I want tea instead of coffee.
+Έλα μαζί μου! = Come with me!
+@transform
+> With and without
+τσάι με λεμόνι = tea with lemon
+τσάι χωρίς λεμόνι = tea without lemon
+> To, from
+Πάω στο χωριό. = I'm going to the village.
+Έρχομαι από το χωριό. = I'm coming from the village.
+> A person as a pronoun
+Μιλάω για τον Νίκο. = I'm talking about Nikos.
+Μιλάω για αυτόν. = I'm talking about him.
+@dialogue
+A: Πώς πας στη δουλειά; = How do you get to work?
+B: Με το μετρό. Εσύ; = By metro. And you?
+A: Με τα πόδια. Είναι κοντά στο σπίτι μου. = On foot. It's close to my house.
+B: Τυχερός! = Lucky you! (to a man)
+@mistakes
+από ο Νίκος | από τον Νίκο | Accusative.
+για εγώ | για μένα | Strong form (lesson 59).
+με πόδια | με τα πόδια | Set phrase with article.
+@exercises
+F Είμαι ___ την Ιταλία. | από | Origin.
+F Πάω ___ το τρένο. | με | Means.
+F Το δώρο είναι ___ τη Μαρία. (for) | για | Receiver.
+F Ένα τσάι ___ γάλα. (without) | χωρίς | No article.
+F Θα μείνω ___ την Κυριακή. (until) | μέχρι | Time limit.
+M "Κατά τις πέντε" means: | exactly at five / around five / against five | 2 | Approximate.
+T This is for you. (informal) | Αυτό είναι για σένα. | Strong pronoun.
+T I'm coming with you. (informal) | Έρχομαι μαζί σου. | **μαζί σου**.
+B μέχρι / έξι / δουλεύω / τις | Δουλεύω μέχρι τις έξι. | "I work until six."
+@summary
+- **σε, από, με, για, χωρίς, μέχρι, προς, μετά** + accusative.
+- **μαζί μου, για μένα**.
+- **λόγω, μέσω, εναντίον** + genitive.
+
+LESSON 49 | Place and Direction | Στο/στη/στον, από, προς, μέσα, πάνω, κάτω, δίπλα and σε + article contractions.
+@intro
+**Σε** melts together with the article: **στον, στη(ν), στο**. "Where" and "where to" look the same; the verb makes the difference.
+@rules
+## σε + article
+- **στον δρόμο, στη θάλασσα, στην πόλη, στο σπίτι; στους φίλους, στις πόλεις, στα νησιά**. But **σε ένα, σε μία**: no melting with "a".
+## Place and direction
+- **Είμαι στο σπίτι** (at home), **Πάω στο σπίτι** (home). Same form.
+## Exact place: adverb + σε or από
+- **πάνω σε** on, **μέσα σε** inside, **δίπλα σε** next to, **κοντά σε** near, **μπροστά σε** in front of, **ανάμεσα σε** between.
+- **πάνω από** above, **κάτω από** under, **πίσω από** behind, **μακριά από** far from, **έξω από** outside, **απέναντι από** opposite.
+D slots πάνω στο τραπέζι:touching, on
+D slots πάνω από το τραπέζι:not touching, above
+## With pronouns
+- **δίπλα μου, πίσω σου, μπροστά του**.
+## Towards
+- **προς τα δεξιά** to the right; **αριστερά, δεξιά, ευθεία**.
+@tables
+T σε + the
+Gender | Singular | Plural
+masculine | στον | στους
+feminine | στη, στην | στις
+neuter | στο | στα
+@examples
+Είμαστε στην Αθήνα. = We're in Athens.
+Πάμε στην παραλία. = We're going to the beach.
+Το βιβλίο είναι πάνω στο τραπέζι. = The book is on the table.
+Η γάτα κοιμάται κάτω από το κρεβάτι. = The cat is sleeping under the bed.
+Η τράπεζα είναι δίπλα στο φαρμακείο. = The bank is next to the pharmacy.
+Περίμενε μπροστά στην είσοδο. = Wait in front of the entrance.
+Μένουν μακριά από το κέντρο. = They live far from the centre.
+Ποιος κάθεται δίπλα σου; = Who's sitting next to you?
+Τα παιδιά είναι μέσα στο αυτοκίνητο. = The children are inside the car.
+Πίσω από το σπίτι υπάρχει κήπος. = Behind the house there's a garden.
+Στρίψτε δεξιά στα φανάρια. = Turn right at the traffic lights. (formal)
+Ήρθα από το αεροδρόμιο. = I've come from the airport.
+@transform
+> With "a", with "the"
+Μένω σε ένα νησί. = I live on an island.
+Μένω στο νησί. = I live on the island.
+> There and from there
+Πάω στη δουλειά. = I'm going to work.
+Γυρίζω από τη δουλειά. = I'm coming back from work.
+> Noun, pronoun
+δίπλα στον Κώστα = next to Kostas
+δίπλα του = next to him
+@dialogue
+A: Πού είναι τα γυαλιά μου; = Where are my glasses?
+B: Πάνω στο ψυγείο. = On top of the fridge.
+A: Δεν τα βλέπω! = I can't see them!
+B: Μέσα στην τσάντα σου τότε. = In your bag then.
+@mistakes
+σε το σπίτι | στο σπίτι | They melt.
+πάνω από το τραπέζι (lying on it) | πάνω στο τραπέζι | Touching: **σε**.
+δίπλα από μου | δίπλα μου | Pronoun without a preposition.
+@exercises
+F Πάω ___ Κρήτη. | στην | **σε + την**.
+F Είμαι ___ γραφείο. | στο | Neuter.
+F Η γάτα είναι κάτω ___ το τραπέζι. | από | Under.
+F Μένω κοντά ___ σταθμό. | στον | Masculine.
+F Κάθομαι πίσω ___. (you, informal) | σου | Pronoun only.
+M "Above the house" is: | πάνω στο σπίτι / πάνω από το σπίτι | 2 | Not touching.
+T The keys are on the table. | Τα κλειδιά είναι πάνω στο τραπέζι. | Or just **στο τραπέζι**.
+T The bank is opposite the museum. | Η τράπεζα είναι απέναντι από το μουσείο. | **από**.
+B παραλία / πάμε / στην | Πάμε στην παραλία. | "We're going to the beach."
+@summary
+- **στον, στη(ν), στο, στους, στις, στα**.
+- **πάνω, μέσα, δίπλα, κοντά, μπροστά** + **σε**; **κάτω, πίσω, μακριά, έξω, απέναντι** + **από**.
+- **δίπλα μου, πίσω σου**.
+
+LESSON 50 | Time and Duration | Στις, από, μέχρι, πριν, μετά, εδώ και, για and event timing.
+@intro
+Days and parts of the day stand in the bare accusative: **τη Δευτέρα, το πρωί**. For hours and dates you need **στις**.
+@rules
+## No preposition
+- **τη Δευτέρα** on Monday, **το πρωί** in the morning, **το βράδυ**, **το καλοκαίρι**, **τον Μάιο**, **το 2020**, **αυτή την εβδομάδα**.
+## With σε
+- Hours and dates: **στις οκτώ, στη μία, στις δέκα Ιουνίου**. "In" from now: **σε μία ώρα**.
+## From, to
+- **από τις εννέα μέχρι / ως τις πέντε**.
+## Before, after, ago
+- **πριν από δύο μέρες** two days ago, before two days; **πριν φύγω** before I leave. **μετά το μάθημα; μετά από δύο μέρες** two days later.
+## For how long
+- Bare: **Έμεινα δύο μέρες.** Planned: **για δύο μέρες**. Since: **από το πρωί**. **εδώ και δύο χρόνια** for two years now + present.
+## Every
+- **κάθε Τρίτη; την Τρίτη** this Tuesday; **τις Τρίτες** on Tuesdays.
+@tables
+T When?
+Greek | English
+το πρωί | in the morning
+το απόγευμα | in the afternoon
+το Σάββατο | on Saturday
+τον Αύγουστο | in August
+στις δύο | at two
+σε δύο ώρες | in two hours
+πριν από δύο ώρες | two hours ago
+@examples
+Τη Δευτέρα δουλεύω. = I'm working on Monday.
+Το καλοκαίρι πάμε στο νησί. = In summer we go to the island.
+Το μάθημα αρχίζει στις εννέα. = The lesson starts at nine.
+Θα γυρίσω σε μία ώρα. = I'll be back in an hour.
+Τον είδα πριν από δύο μέρες. = I saw him two days ago.
+Μένω στην Πάτρα εδώ και πέντε χρόνια. = I've been living in Patras for five years now.
+Δουλεύω από τις οκτώ μέχρι τις τρεις. = I work from eight to three.
+Μετά το μάθημα πάμε για καφέ. = After class we go for a coffee.
+Θα μείνουμε για δύο εβδομάδες. = We're staying for two weeks.
+Πλύνε τα χέρια σου πριν φας. = Wash your hands before you eat.
+Γεννήθηκα το 1990. = I was born in 1990.
+Κάθε Τρίτη έχω χορό. = I have dancing every Tuesday.
+@transform
+> Ago and in
+πριν από μία εβδομάδα = a week ago
+σε μία εβδομάδα = in a week
+> Noun and verb
+πριν από το φαγητό = before the meal
+πριν φάω = before I eat
+> Finished and going on
+Έμεινα στην Πάτρα δύο χρόνια. = I lived in Patras for two years.
+Μένω στην Πάτρα εδώ και δύο χρόνια. = I've lived in Patras for two years.
+@dialogue
+A: Πότε φεύγει το πλοίο; = When does the ship leave?
+B: Το Σάββατο, στις επτά το πρωί. = On Saturday, at seven in the morning.
+A: Και πότε γυρίζετε; = And when are you coming back?
+B: Σε δέκα μέρες. = In ten days.
+@mistakes
+στο Σάββατο | το Σάββατο | Days: no **σε**.
+δύο μέρες πριν από (ago) | πριν από δύο μέρες | **πριν από** first.
+Έχω μείνει στην Πάτρα από δύο χρόνια. | Μένω στην Πάτρα εδώ και δύο χρόνια. | Still true: present.
+@exercises
+F ___ Κυριακή κοιμάμαι πολύ. (on) | Την | Bare accusative.
+F Θα φύγουμε ___ έξι. (at) | στις | Hour.
+F Θα έρθω ___ δέκα λεπτά. (in) | σε | From now.
+F Τον γνώρισα ___ από έναν χρόνο. (ago) | πριν | **πριν από**.
+F Δουλεύω ___ το πρωί. (since) | από | Still going on.
+M "Εδώ και δύο χρόνια" is used with: | the present, if it is still true / always the future | 1 | "For two years now."
+T I'll be back in an hour. | Θα γυρίσω σε μία ώρα. | **σε**.
+T In summer we go to the island. | Το καλοκαίρι πάμε στο νησί. | Bare accusative.
+B εννέα / αρχίζει / στις / μάθημα / το | Το μάθημα αρχίζει στις εννέα. | "The lesson starts at nine."
+@summary
+- Bare: **τη Δευτέρα, το πρωί, τον Μάιο, το 1990**.
+- **στις** hour, date; **σε** in; **πριν από** ago; **μετά** after.
+- **εδώ και** + present; **για** planned.
+
+LESSON 51 | Verb–Preposition Combinations | Μιλάω με/για, σκέφτομαι, περιμένω, εξαρτώμαι από, ασχολούμαι με.
+@intro
+Many verbs go with a fixed preposition, and some that need one in English have none in Greek: **περιμένω το λεωφορείο** (wait for the bus).
+@rules
+## No preposition
+- **περιμένω** wait for, **ψάχνω** look for, **ακούω** listen to, **κοιτάζω** look at, **πληρώνω** pay for: + accusative.
+## Με
+- **μιλάω με** talk to, **ασχολούμαι με** be busy with, **παντρεύομαι** (+ accusative) marry, **θυμώνω με** get angry with, **συμφωνώ με** agree with.
+## Για
+- **μιλάω για** talk about, **ενδιαφέρομαι για** be interested in, **ευχαριστώ για** thank for, **ρωτάω για** ask about, **φεύγω για** leave for.
+## Από
+- **εξαρτάται από** it depends on, **φοβάμαι** (+ accusative) fear, **γεμίζω από / με** fill with, **ζητάω από** ask somebody for.
+## Σε
+- **απαντάω σε** answer, **πιστεύω σε** believe in, **μοιάζω σε / με** look like, **συμμετέχω σε** take part in.
+## Think
+- **σκέφτομαι** + accusative: **Σε σκέφτομαι** (I'm thinking of you).
+@tables
+T Verb and preposition
+Greek | English
+μιλάω με τον Νίκο | talk to Nikos
+μιλάω για τον Νίκο | talk about Nikos
+περιμένω τον Νίκο | wait for Nikos
+απαντάω στον Νίκο | answer Nikos
+συμφωνώ με τον Νίκο | agree with Nikos
+@examples
+Περιμένω το λεωφορείο. = I'm waiting for the bus.
+Ψάχνω τα κλειδιά μου. = I'm looking for my keys.
+Μιλάμε για τις διακοπές. = We're talking about the holidays.
+Σε σκέφτομαι συχνά. = I often think of you.
+Εξαρτάται από τον καιρό. = It depends on the weather.
+Με τι ασχολείσαι; = What do you do?
+Συμφωνώ με τη Μαρία. = I agree with Maria.
+Ενδιαφέρομαι για την ιστορία. = I'm interested in history.
+Απάντησε στην ερώτηση. = Answer the question.
+Σας ευχαριστώ για τη βοήθεια. = Thank you for your help. (formal)
+Ζήτησα από τον πατέρα μου λεφτά. = I asked my father for money.
+Μοιάζεις στη μητέρα σου. = You look like your mother.
+@transform
+> To and about
+Μιλάω με τον γιατρό. = I'm talking to the doctor.
+Μιλάω για τον γιατρό. = I'm talking about the doctor.
+> Statement, question
+Περιμένεις τον Κώστα. = You're waiting for Kostas.
+Ποιον περιμένεις; = Who are you waiting for?
+> Noun, pronoun
+Σκέφτομαι την Άννα. = I'm thinking of Anna.
+Τη σκέφτομαι. = I'm thinking of her.
+@dialogue
+A: Θα πάμε εκδρομή αύριο; = Are we going on a trip tomorrow?
+B: Εξαρτάται από τον καιρό. = It depends on the weather.
+A: Μίλησες με τον Νίκο; = Have you talked to Nikos?
+B: Ναι, συμφωνεί με το σχέδιο. = Yes, he agrees with the plan.
+@mistakes
+Περιμένω για το λεωφορείο. | Περιμένω το λεωφορείο. | No preposition.
+Εξαρτάται στον καιρό. | Εξαρτάται από τον καιρό. | **από**.
+Ακούω στη μουσική. | Ακούω μουσική. | Direct object.
+@exercises
+F Εξαρτάται ___ σένα. | από | "It depends on you."
+F Μιλάω ___ τη μητέρα μου στο τηλέφωνο. (to) | με | Talking partner.
+F Ευχαριστώ ___ το δώρο. | για | Thanks for.
+F Απαντάω ___ γράμμα. | στο | **σε + το**.
+F Συμφωνείς ___ μένα; | με | Agree with.
+M "Ψάχνω ένα ξενοδοχείο" means: | I have a hotel / I'm looking for a hotel | 2 | No preposition.
+T I'm waiting for Maria. | Περιμένω τη Μαρία. | Accusative.
+T We're talking about the film. (ταινία) | Μιλάμε για την ταινία. | **για**.
+B καιρό / από / εξαρτάται / τον | Εξαρτάται από τον καιρό. | "It depends on the weather."
+@summary
+- No preposition: **περιμένω, ψάχνω, ακούω, κοιτάζω, σκέφτομαι**.
+- **μιλάω με / για, συμφωνώ με, ενδιαφέρομαι για, εξαρτάται από, απαντάω σε**.
+
+LESSON 52 | Coordination | Και/κι, ή, αλλά, όμως, ούτε, οπότε and common changes.
+@intro
+Join words and sentences: **και** and, **ή** or, **αλλά** but. Greeks love starting a sentence with **και**.
+@rules
+## And
+- **και**, before a vowel often **κι**: **κι εγώ, κι άλλο** (some more). **και... και...** both... and.
+## Or
+- **ή**, with accent. **ή... ή..., είτε... είτε...** either... or.
+## But
+- **αλλά** before the second part. **όμως** (however) likes the second place: **Θέλω, δεν μπορώ όμως.** **μα** is lively speech.
+## Not... but
+- **όχι... αλλά...: όχι καφέ, αλλά τσάι. όχι μόνο... αλλά και** not only... but also.
+## Neither
+- **ούτε... ούτε...** (with **δεν** at the verb).
+## So
+- **οπότε, άρα, γι' αυτό**: **Βρέχει, οπότε μένουμε σπίτι.**
+## Και for other links
+- **Έλα και θα δεις!** (Come and you'll see.)
+@tables
+T Joining
+Greek | English | Example
+και | and | ψωμί και τυρί
+ή | or | σήμερα ή αύριο
+αλλά | but | μικρό αλλά ωραίο
+όμως | however | Είναι ακριβό όμως.
+οπότε | so | Βρέχει, οπότε...
+ούτε... ούτε | neither... nor | ούτε εγώ ούτε εσύ
+@examples
+Θέλω ψωμί και τυρί. = I want bread and cheese.
+Τσάι ή καφέ; = Tea or coffee?
+Το σπίτι είναι μικρό αλλά ωραίο. = The house is small but nice.
+Κι εσύ; = And you?
+Βρέχει, οπότε μένουμε σπίτι. = It's raining, so we're staying at home.
+Θέλω να έρθω, δεν έχω όμως χρόνο. = I want to come, but I don't have time.
+Μιλάει και ελληνικά και τουρκικά. = She speaks both Greek and Turkish.
+Δεν τρώω ούτε κρέας ούτε ψάρι. = I eat neither meat nor fish.
+Όχι σήμερα, αλλά αύριο. = Not today but tomorrow.
+Είναι όχι μόνο όμορφη αλλά και έξυπνη. = She's not only beautiful but also clever.
+Ή έρχεσαι ή φεύγω! = Either you come or I'm leaving!
+Ήμουν άρρωστη, γι' αυτό δεν ήρθα. = I was ill, that's why I didn't come. (a woman)
+@transform
+> Linking two sentences
+Είμαι κουρασμένος. Θα έρθω. = I'm tired. I'll come. (a man)
+Είμαι κουρασμένος, αλλά θα έρθω. = I'm tired but I'll come.
+> Reason and result
+Είναι αργά. Φεύγουμε. = It's late. We're leaving.
+Είναι αργά, οπότε φεύγουμε. = It's late, so we're leaving.
+> Both, neither
+Θέλω και γλυκό και παγωτό. = I want both cake and ice cream.
+Δεν θέλω ούτε γλυκό ούτε παγωτό. = I want neither cake nor ice cream.
+@dialogue
+A: Θέλεις ταβέρνα ή πίτσα; = Do you fancy a taverna or a pizza?
+B: Ταβέρνα, αλλά όχι ακριβή! = A taverna, but not an expensive one!
+A: Ξέρω μία φτηνή και καλή. = I know a cheap and good one.
+B: Οπότε πάμε! = So let's go!
+@mistakes
+τσάι η καφέ | τσάι ή καφέ | "Or" has an accent.
+Όμως θέλω και δεν μπορώ. | Θέλω, δεν μπορώ όμως. | **όμως** likes second place, near the contrast.
+όχι τσάι, και καφέ | όχι τσάι, αλλά καφέ | "Not... but."
+@exercises
+F Θέλεις κόκκινο ___ άσπρο κρασί; (or) | ή | With accent.
+F Είναι ακριβό ___ καλό. (but) | αλλά | Contrast.
+F ___ εγώ θέλω! (me too) | Κι | Before a vowel.
+F Δεν έχω ούτε χρόνο ___ λεφτά. | ούτε | Neither... nor.
+F Είναι αργά, ___ φεύγω. (so) | οπότε | Result.
+M "Είναι όμως ακριβό" means: | it's also expensive / it is expensive, though | 2 | However.
+T bread and cheese | ψωμί και τυρί | **και**.
+T Not today but tomorrow. | Όχι σήμερα, αλλά αύριο. | **όχι... αλλά**.
+B αλλά / είναι / ωραίο / σπίτι / μικρό / το | Το σπίτι είναι μικρό αλλά ωραίο. | "The house is small but nice."
+@summary
+- **και / κι, ή, αλλά, όμως, οπότε, γι' αυτό**.
+- **και... και, ή... ή, ούτε... ούτε, όχι μόνο... αλλά και**.
+
+LESSON 53 | Subordination | Ότι/πως, γιατί, επειδή, όταν, ενώ, αν, παρόλο που and purpose/time clauses.
+@intro
+Put one sentence inside another: that, because, when, while, although. The order of the words stays free and the verb keeps its person.
+@rules
+## That
+- **ότι** or **πως** (no accent): **Ξέρω ότι έχεις δίκιο.** After feelings often **που**: **Χαίρομαι που ήρθες.**
+## Because
+- **γιατί** (also "why"), **επειδή** (may come first): **Επειδή βρέχει, μένω σπίτι.** **αφού** since.
+## Time
+- **όταν** when, **μόλις** as soon as, **ενώ / καθώς** while, **αφού** after, **πριν** before, **μέχρι να** until, **κάθε φορά που** every time.
+- About the future: perfective without **θα**: **Όταν φτάσεις, πάρε με.**
+## Although
+- **αν και, παρόλο που, μολονότι**: **Αν και είναι αργά, ...**. **ενώ** also contrasts: **Εγώ δουλεύω, ενώ εσύ κοιμάσαι.**
+## If, whether
+- **αν**: **Δεν ξέρω αν θα έρθει.**
+@tables
+T Connecting words
+Greek | English
+ότι, πως | that
+γιατί, επειδή | because
+όταν | when
+μόλις | as soon as
+ενώ | while, whereas
+αν και, παρόλο που | although
+αφού | after, since
+@examples
+Νομίζω ότι έχεις δίκιο. = I think you're right.
+Χαίρομαι που ήρθες! = I'm glad you came!
+Δεν ήρθα γιατί ήμουν άρρωστος. = I didn't come because I was ill. (a man)
+Επειδή βρέχει, θα πάρουμε ταξί. = Because it's raining, we'll take a taxi.
+Όταν φτάσεις, πάρε με. = When you arrive, call me.
+Μόλις τελειώσω, θα έρθω. = As soon as I finish, I'll come.
+Αν και είναι αργά, δεν νυστάζω. = Although it's late, I'm not sleepy.
+Εγώ δουλεύω, ενώ εσύ κοιμάσαι. = I'm working while you're sleeping.
+Αφού φάγαμε, βγήκαμε. = After we had eaten, we went out.
+Δεν ξέρω αν θα έρθει. = I don't know if he'll come.
+Κάθε φορά που σε βλέπω, γελάω. = Every time I see you, I laugh.
+Περίμενε μέχρι να γυρίσω. = Wait until I come back.
+@transform
+> Two sentences to one
+Δεν βγήκα. Έβρεχε. = I didn't go out. It was raining.
+Δεν βγήκα γιατί έβρεχε. = I didn't go out because it was raining.
+Επειδή έβρεχε, δεν βγήκα. = Because it was raining, I didn't go out.
+> Past, habit, future
+Όταν ήρθε, φάγαμε. = When he came, we ate.
+Όταν έρχεται, τρώμε. = When he comes, we eat. (each time)
+Όταν έρθει, θα φάμε. = When he comes, we'll eat.
+@dialogue
+A: Γιατί δεν πήρες τηλέφωνο; = Why didn't you phone?
+B: Γιατί δεν είχα μπαταρία. = Because my battery was flat.
+A: Νόμιζα ότι με ξέχασες. = I thought you'd forgotten me.
+B: Ποτέ! Μόλις έφτασα σπίτι, σε πήρα. = Never! As soon as I got home, I called you.
+@mistakes
+Όταν θα φτάσεις, πάρε με. | Όταν φτάσεις, πάρε με. | No **θα**.
+Νομίζω έχεις δίκιο. (in writing) | Νομίζω ότι έχεις δίκιο. | **ότι** links.
+Ξέρω ό,τι έχεις δίκιο. | Ξέρω ότι έχεις δίκιο. | **ό,τι** with comma means "whatever".
+@exercises
+F Νομίζω ___ είναι εδώ. (that) | ότι | Or **πως**.
+F Δεν τρώω ___ δεν πεινάω. (because) | γιατί | Reason.
+F ___ γυρίσω, θα σε πάρω. (as soon as) | Μόλις | Without **θα**.
+F ___ και βρέχει, θα βγω. (although) | Αν | **αν και**.
+F Χαίρομαι ___ σε βλέπω. | που | After a feeling.
+M "Δεν ξέρω αν θα έρθει" means: | if he comes, I don't know / I don't know whether he'll come | 2 | "Whether" is **αν**.
+T I think you're right. (informal) | Νομίζω ότι έχεις δίκιο. | **έχω δίκιο**.
+T When you come, we'll eat. (informal) | Όταν έρθεις, θα φάμε. | Perfective.
+B βρέχει / σπίτι / επειδή / μένω | Επειδή βρέχει, μένω σπίτι. | "Because it's raining, I'm staying at home."
+@summary
+- **ότι / πως** that, **που** after feelings.
+- **γιατί, επειδή, αφού** reason; **όταν, μόλις, ενώ, αφού, πριν** time.
+- Future: perfective without **θα**. **αν και, παρόλο που** although.
+
+LESSON 54 | Relative Clauses | Που, ο οποίος declined, όπου and possessive patterns; compare person/object referents.
+@intro
+One little word covers who, which and that: **που**. It never changes. The bookish alternative **ο οποίος** does.
+@rules
+## Που
+- **ο άντρας που μένει εδώ; το βιβλίο που διαβάζω**. No comma if the clause is needed. Never left out.
+D slots η γυναίκα:noun | που:who | ξέρω:clause
+## With a preposition
+- Speech: **που** + pronoun: **η φίλη που πάω μαζί της** (the friend I go with). Careful: **με την οποία πάω**.
+- Place: **το σπίτι που μένω** or **όπου μένω** (where).
+## Ο οποίος
+- **ο οποίος, η οποία, το οποίο** + case: **ο φίλος με τον οποίο μιλούσα**. Writing, and after prepositions.
+## Whose
+- **που** + possessive: **η γυναίκα που ο γιος της είναι γιατρός**; formal **της οποίας ο γιος**.
+## Whoever, whatever
+- **όποιος** whoever, **ό,τι** whatever, **όπου** wherever, **όσοι** all who: **Πάρε ό,τι θέλεις.**
+@tables
+T Relative words
+Greek | English | Style
+που | who, which, that | everyday
+ο οποίος | who, which | careful, written
+όπου | where | neutral
+ό,τι | what, whatever | neutral
+όποιος | whoever | neutral
+@examples
+Ο άντρας που μένει εδώ είναι γιατρός. = The man who lives here is a doctor.
+Το βιβλίο που διαβάζω είναι καλό. = The book I'm reading is good.
+Αυτή είναι η γυναίκα που σου έλεγα. = This is the woman I was telling you about.
+Ο φίλος με τον οποίο μιλούσα είναι Ιταλός. = The friend I was talking to is Italian.
+Το χωριό όπου γεννήθηκα είναι μικρό. = The village where I was born is small.
+Πάρε ό,τι θέλεις. = Take whatever you want.
+Όποιος θέλει, ας έρθει. = Whoever wants to may come.
+Έχω έναν φίλο που ο πατέρας του είναι ψαράς. = I have a friend whose father is a fisherman.
+Όλοι όσοι ήρθαν χόρεψαν. = Everybody who came danced.
+Η μέρα που σε γνώρισα ήταν Κυριακή. = The day I met you was a Sunday.
+Δεν είναι αυτό που θέλω. = That's not what I want.
+Τα λεφτά που μου έδωσες τελείωσαν. = The money you gave me is gone.
+@transform
+> Two sentences to one
+Έχω έναν γείτονα. Παίζει πιάνο. = I have a neighbour. He plays the piano.
+Έχω έναν γείτονα που παίζει πιάνο. = I have a neighbour who plays the piano.
+> Subject and object
+η κοπέλα που με ξέρει = the girl who knows me
+η κοπέλα που ξέρω = the girl I know
+> Speech and writing
+το ξενοδοχείο που μείναμε = the hotel we stayed at
+το ξενοδοχείο στο οποίο μείναμε = the hotel in which we stayed
+@dialogue
+A: Ποια είναι η γυναίκα που χορεύει; = Who's the woman who's dancing?
+B: Είναι η δασκάλα που σου έλεγα. = She's the teacher I was telling you about.
+A: Και ο άντρας που κάθεται δίπλα της; = And the man sitting next to her?
+B: Αυτός δουλεύει στο σχολείο όπου πήγαινα. = He works at the school I used to go to.
+@mistakes
+το βιβλίο διαβάζω | το βιβλίο που διαβάζω | Never left out.
+ο άντρας πού μένει εδώ | ο άντρας που μένει εδώ | No accent: not a question.
+ο φίλος με που μιλούσα | ο φίλος με τον οποίο μιλούσα | After a preposition **ο οποίος**.
+@exercises
+F Η ταινία ___ είδα ήταν καλή. | που | Object.
+F Ο φίλος με ___ οποίο μένω είναι Γάλλος. | τον | Accusative.
+F Κάνε ___ θέλεις! (whatever) | ό,τι | With comma.
+F Το χωριό ___ μένουμε είναι ήσυχο. (where) | όπου | Or **που**.
+F ___ θέλει καφέ, ας σηκώσει το χέρι! (whoever) | Όποιος | Subject.
+M "Που" (without accent) means: | where? / who, which, that | 2 | **πού** asks.
+T The book I'm reading is good. | Το βιβλίο που διαβάζω είναι καλό. | **που** stays.
+T Take whatever you want. (informal) | Πάρε ό,τι θέλεις. | **ό,τι**.
+B εδώ / γιατρός / μένει / άντρας / είναι / που / ο | Ο άντρας που μένει εδώ είναι γιατρός. | "The man who lives here is a doctor."
+@summary
+- **που** for everybody and everything; never omitted, no accent.
+- After prepositions **ο οποίος, η οποία, το οποίο**.
+- **όπου, όποιος, ό,τι, όσοι**.
+
+LESSON 55 | Purpose and Να Clauses | Για να, ώστε να, χωρίς να, πριν να, καθώς and dependent forms.
+@intro
+"In order to, without -ing, before, so that": Greek uses **να** clauses, always with a person.
+@rules
+## In order to
+- **για να** + verb: **Πάω στην Ελλάδα για να μάθω ελληνικά.** After "go, come" simply **να**: **Πάω να αγοράσω ψωμί.**
+- Not: **για να μην**: **Μιλάω σιγά για να μην ξυπνήσει.**
+## So that, so... that
+- **ώστε να** (aim), **τόσο... που / ώστε** (result): **Είμαι τόσο κουρασμένη που δεν βλέπω.**
+## Without, instead
+- **χωρίς να** without -ing; **αντί να** instead of -ing.
+## Before, until
+- **πριν (να)** before, **μέχρι να** until: + perfective.
+## While, as
+- **καθώς** + present or imperfect.
+## Which stem?
+- One result: perfective. Habit: imperfective: **για να μιλάω καλά**.
+@tables
+T Να clauses
+Greek | English | Example
+για να | in order to | για να δω
+για να μην | so as not to | για να μην αργήσω
+χωρίς να | without -ing | χωρίς να πληρώσω
+αντί να | instead of -ing | αντί να κλαις
+πριν (να) | before | πριν φύγω
+μέχρι να | until | μέχρι να έρθεις
+@examples
+Μαθαίνω ελληνικά για να μιλάω με τη γιαγιά μου. = I'm learning Greek to talk to my grandmother.
+Πάω να αγοράσω γάλα. = I'm going to buy milk.
+Έφυγε χωρίς να πει τίποτα. = He left without saying anything.
+Τρέχω για να μην αργήσω. = I'm running so as not to be late.
+Πριν φύγεις, κλείσε τα φώτα. = Before you leave, turn off the lights.
+Αντί να διαβάζει, παίζει. = Instead of studying, he's playing.
+Θα περιμένω μέχρι να έρθεις. = I'll wait until you come.
+Είμαι τόσο κουρασμένος που δεν μπορώ να μιλήσω. = I'm so tired that I can't speak. (a man)
+Ήρθα για να σε βοηθήσω. = I came to help you.
+Καθώς έβγαινα, τον είδα. = As I was going out, I saw him.
+Σου το λέω για να ξέρεις. = I'm telling you so that you know.
+Μίλα πιο δυνατά, ώστε να ακούνε όλοι. = Speak louder so that everybody can hear.
+@transform
+> Why?
+Πήγα στην τράπεζα. = I went to the bank.
+Πήγα στην τράπεζα για να βγάλω λεφτά. = I went to the bank to get some money.
+> With and without
+Έφυγε και πλήρωσε. = He left and paid.
+Έφυγε χωρίς να πληρώσει. = He left without paying.
+> I, you
+Ήρθα για να μάθω. = I came to learn.
+Ήρθα για να μάθεις. = I came so that you may learn.
+@dialogue
+A: Γιατί σηκώθηκες τόσο νωρίς; = Why did you get up so early?
+B: Για να προλάβω το πλοίο. = To catch the ship.
+A: Θα φύγεις χωρίς να φας; = Are you going to leave without eating?
+B: Θα πάρω έναν καφέ πριν μπω. = I'll get a coffee before I go on board.
+@mistakes
+Πάω στην Ελλάδα να για μάθω. | Πάω στην Ελλάδα για να μάθω. | **για να**.
+χωρίς πληρώσει | χωρίς να πληρώσει | With **να**.
+για να δεν αργήσω | για να μην αργήσω | After **να**: **μην**.
+@exercises
+F Δουλεύω ___ να ζω. | για | Purpose.
+F Έφυγε ___ να με χαιρετήσει. (without) | χωρίς | No goodbye.
+F Τρέχω για να ___ αργήσω. | μην | Negative purpose.
+F ___ φας, πλύνε τα χέρια σου. (before) | Πριν | Perfective.
+F ___ να κλαις, κάνε κάτι! (instead of) | Αντί | **αντί να**.
+M "Είναι τόσο ζεστό που δεν πίνεται" means: | it's as hot as you drink it / it's so hot that you can't drink it | 2 | Result.
+T I came to help you. (informal) | Ήρθα για να σε βοηθήσω. | Pronoun between **να** and the verb.
+T I'll wait until you come. (informal) | Θα περιμένω μέχρι να έρθεις. | **μέχρι να**.
+B να / έφυγε / τίποτα / χωρίς / πει | Έφυγε χωρίς να πει τίποτα. | "He left without saying anything."
+@summary
+- **για να, για να μην; χωρίς να, αντί να, μέχρι να, πριν**.
+- **τόσο... που** result, **ώστε να** aim.
+- Every verb has a person; one result: perfective.
+
+LESSON 56 | Contractions and Word Changes | Σε + definite article, κι, απ’ and other elision, movable final ν and standard spelling.
+@intro
+Greek words lean on each other: vowels drop, **ν** comes and goes. Some of it is written, some is only heard.
+@rules
+## σε + article
+- Always written: **στον, στη(ν), στο**...
+## κι and apostrophes
+- **κι** before a vowel: **κι αυτός**. **απ' το, απ' όλους** (= **από**), **γι' αυτό** (= **για**), **σ' αγαπώ** (= **σε**), **μ' αρέσει** (= **μου**), **θ' αργήσω** (= **θα**), **ν' ανοίξω** (= **να**), **τ' αφεντικό**. Common in speech and songs; the full forms are always correct.
+## The movable ν
+- **την, δεν, μην** keep **ν** before a vowel and **κ π τ ξ ψ μπ ντ γκ τσ τζ**. School rule: **δεν** always with **ν**; **τη(ν), μη(ν)** as above; **τον, έναν** always.
+## In fast speech
+- **ν** colours the next sound: **την πόρτα** sounds "tim bórta", **τον καφέ** "tong gafé", **δεν ξέρω** "dheng gzéro". We write the careful form.
+## Short commands
+- **δώσ' μου** (= **δώσε μου**), **φέρ' το** (= **φέρε το**), **κόψ' το**.
+@tables
+T Full and short
+Full | Short | English
+από το σπίτι | απ' το σπίτι | from the house
+σε αγαπώ | σ' αγαπώ | I love you
+μου αρέσει | μ' αρέσει | I like it
+δώσε μου | δώσ' μου | give me
+για αυτό | γι' αυτό | that's why
+@examples
+Σ' αγαπώ! = I love you!
+Μ' αρέσει πολύ. = I like it a lot.
+Γι' αυτό ήρθα. = That's why I came.
+Βγήκε απ' το σπίτι. = He came out of the house.
+Κι αυτός ξέρει. = He knows too.
+Δώσ' μου το αλάτι. = Give me the salt.
+Απ' όλα τα νησιά, προτιμώ την Τήνο. = Of all the islands I prefer Tinos.
+Φέρ' το εδώ! = Bring it here!
+Την Τρίτη θα είμαι εκεί. = I'll be there on Tuesday.
+Τη Δευτέρα δεν μπορώ. = I can't on Monday.
+Δεν μ' ακούς; = Can't you hear me?
+Έλα απ' εδώ! = Come this way!
+@transform
+> Full and short
+Σε ευχαριστώ. = Thank you.
+Σ' ευχαριστώ. = Thank you.
+> The ν comes and goes
+Βλέπω την Άννα. = I see Anna.
+Βλέπω τη Βάσω. = I see Vaso.
+> And
+Εγώ και αυτός. = He and I.
+Εγώ κι αυτός. = He and I.
+@dialogue
+A: Σ' αρέσει το κρασί; = Do you like the wine?
+B: Μ' αρέσει, δώσ' μου λίγο ακόμα! = I do, give me a little more!
+A: Είναι απ' το χωριό μου. = It's from my village.
+B: Γι' αυτό είναι τόσο καλό! = That's why it's so good!
+@mistakes
+σε το χωριό | στο χωριό | Always melted.
+τη Άννα | την Άννα | Before a vowel: **ν**.
+Βλέπω το Νίκο. (masculine; old school rule) | Βλέπω τον Νίκο. | Today's rule keeps **ν** for men.
+@exercises
+F Ξέρω τ___ Ελένη. | ην | Before a vowel.
+F Βλέπω τ___ θάλασσα. | η | Before **θ**: no **ν**.
+F Έρχομαι ___ το σπίτι. (short form of από) | απ' | Apostrophe.
+F ___ εσύ εδώ; (and) | Κι | Before a vowel.
+F Αύριο πάω στ___ γιατρό. | ον | Masculine keeps **ν**.
+M "Γι' αυτό" means: | this too / that's why / for whom | 2 | **για αυτό**.
+T I love you. (short form) | Σ' αγαπώ. | **σε**.
+T Give me the salt. (informal) | Δώσε μου το αλάτι. | Or **Δώσ' μου το αλάτι.**
+B ήρθα / αυτό / γι' | Γι' αυτό ήρθα. | "That's why I came."
+@summary
+- **στο, στη**: always. **κι, απ', σ', μ', γι'**: before vowels, mostly speech.
+- **τη(ν), μη(ν)** drop **ν** before soft consonants; **τον, έναν, δεν** keep it.
+- Full forms are never wrong.

@@ -1,0 +1,654 @@
+PART 1 | Sounds, Pinyin and Chinese Characters | Beginner
+
+LESSON 1 | The Mandarin Writing System | Hanzi, simplified versus traditional characters, syllables and morphemes, and the role of Pinyin.
+@intro
+Chinese is written with **characters** (汉字), and each character is one syllable with a meaning. The Latin spelling next to them is **Pinyin**: it tells you how to say them. You can hide it at the top with **Hide abc**.
+@rules
+## One character, one syllable
+- **人** person, **大** big, **水** water. A character does not show its sound the way letters do; you learn it.
+## Words
+- Many words have two characters: **中国** China ("middle country"), **学生** student ("study" + "born"). There are no spaces between words.
+## Simplified and traditional
+- Mainland China and Singapore write **simplified** characters: **学**. Taiwan and Hong Kong write **traditional** ones: **學**. Same word, same sound in Mandarin. This course uses simplified.
+## Pinyin
+- The official Latin spelling with tone marks: **mā, má, mǎ, mà**. It is for learning, dictionaries and typing, not a replacement for characters.
+## Good news
+- No verb endings, no cases, no genders, no plural forms.
+## Punctuation
+- A full stop is a small circle: **。** A comma in a list is **、**
+@tables
+T Simplified and traditional
+Simplified | Traditional | English
+学 | 學 | study
+马 | 馬 | horse
+中国 | 中國 | China
+汉语 | 漢語 | Chinese (language)
+人 | 人 | person (the same)
+@examples
+人 = person
+大 = big
+水 = water
+中国 = China
+中国人 = Chinese person
+学生 = student
+你好！ = Hello!
+谢谢！ = Thank you!
+茶 = tea
+我喝茶。 = I drink tea.
+汉字 = Chinese characters
+北京 = Beijing
+@transform
+> Characters build words
+中 = middle
+中国 = China
+中国人 = a Chinese person
+> A sentence grows
+茶 = tea
+喝茶 = drink tea
+我喝茶。 = I drink tea.
+@dialogue
+A: 你好！ = Hello!
+B: 你好！ = Hello!
+A: 茶？ = Tea?
+B: 谢谢！ = Thank you!
+@mistakes
+looking for the letters inside **茶** | learn it as one picture with the sound chá | Characters are not spelled.
+中 国 with a space | 中国 | No spaces between characters.
+writing messages to Chinese friends in Pinyin | write characters | Pinyin is hard to read for them: many words sound alike.
+@exercises
+M How many syllables has **中国人**? | two / three / six | 2 | One for each character.
+M Which is simplified? | 學 / 学 | 2 | The simpler one.
+M What is Pinyin for? | showing the sound / replacing characters | 1 | Learning, typing, dictionaries.
+F 中国___ (a Chinese person) | 人 | Person.
+F ___好！ (hello) | 你 | "You good."
+R 学生 | student | Two characters, one word.
+R 大人 | adult | "Big person."
+T Thank you! | 谢谢！ | The same character twice.
+T I drink tea. | 我喝茶。 | No ending on the verb.
+B 中国人 / 茶 / 喝 | 中国人喝茶。 | "Chinese people drink tea."
+@summary
+- One character, one syllable; words of one, two or more characters.
+- Simplified (mainland) and traditional (Taiwan, Hong Kong).
+- Pinyin shows the sound. No endings, no genders.
+
+LESSON 2 | Pinyin – Initials | Consonant initials including aspirated contrasts, retroflex zh/ch/sh/r and j/q/x.
+@intro
+A Mandarin syllable begins with an **initial**, a consonant. Most are easy; three little families need care.
+@rules
+## A puff of air
+- **p, t, k** with a strong puff, **b, d, g** without: hold your hand before your mouth. **爸** has no puff, **怕** has one. Neither is a voiced English "b".
+## Tongue curled back: zh ch sh r
+- The tip points up to the roof of the mouth. **中**, **茶**, **书**, **人**. zh without a puff, ch with one; r is a soft buzz, not an English r.
+## Tongue flat, lips smiling: j q x
+- Say "ee" and put the consonant before it. **鸡** like "jeep" without voice, **七** with a puff ("cheese"), **西** between "see" and "she".
+## Teeth: z c s
+- z is like "ds" in "kids", c like "ts" in "cats" with a puff, s as in English: **字**, **菜**, **三**.
+## h
+- **h** is a little rough, as in Scottish "loch": **好**.
+## Vowel after zh, z...
+- In **zhi, chi, shi, ri, zi, ci, si** the "i" is only a buzz that continues the consonant, not "ee".
+@tables
+T Initials
+Group | Without puff | With puff | Others
+lips | b | p | m, f
+tongue tip | d | t | n, l
+back | g | k | h
+smiling | j | q | x
+curled back | zh | ch | sh, r
+teeth | z | c | s
+@examples
+爸爸 = dad
+跑 = run
+大 = big
+他 = he
+高 = tall, high
+看 = look
+七 = seven
+西 = west
+中 = middle
+吃 = eat
+书 = book
+人 = person
+菜 = dish, vegetable
+@transform
+> Add a puff
+大 = big
+他 = he
+> From teeth to curled tongue
+四 = four
+是 = to be
+> From curled to smiling
+吃 = eat
+七 = seven
+@dialogue
+A: 吃菜！ = Have some of the food!
+B: 谢谢！七个菜！ = Thank you! Seven dishes!
+A: 是，七个。 = Yes, seven.
+@mistakes
+**七** said like "key" | "chee" with a smile | q is never k.
+**菜** said with a k | "ts" + "eye" | c is always "ts".
+**吃** said "chee" | a buzz after ch | After zh, ch, sh, r the i is not "ee".
+@exercises
+M Which has a puff of air? | b / p | 2 | Try it with your hand.
+M **西** begins with: | x / sh / s | 1 | Smile.
+M c in Pinyin sounds like: | k / ts / ch | 2 | As in "cats".
+M For which is the tongue curled back? | j / zh / z | 2 | zh, ch, sh, r.
+F ___ī 七 (which initial?) | q | Smiling, with a puff.
+R 三, 四, 七 | three, four, seven | Two teeth sounds, then a smile.
+R 吃 | eat | Curled tongue, then a buzz.
+T book | 书 | sh.
+T dad | 爸爸 | No puff.
+B 菜 / 他 / 吃 | 他吃菜。 | "He eats the dish."
+@summary
+- Puff: p t k q ch c. No puff: b d g j zh z.
+- Curled: zh ch sh r. Smiling: j q x. Teeth: z c s.
+- c is "ts", q is "ch" with a smile, x between s and sh.
+
+LESSON 3 | Pinyin – Finals | Vowels, diphthongs, nasal finals, ü and the spelling conventions for y and w.
+@intro
+After the initial comes the **final**: a vowel, often with n or ng. The spelling has a few tricks.
+@rules
+## Simple vowels
+- **a** as in "father", **o** as "aw", **e** like "uh" further back (**喝**), **i** "ee", **u** "oo" with round lips, **ü** say "ee" with rounded lips (**女**).
+## Glides
+- **ai** eye, **ei** as in "day", **ao** as in "now", **ou** as in "go". **ie** "yeh", **üe** "ü-eh", **uo** "waw", **iu** "yo", **ui** "way".
+## n and ng
+- **an** and **ang**, **en** and **eng**, **in** and **ing** are different: **山** ends at the front of the mouth, **上** at the back.
+- **ian** is said "yen": **天**.
+## y and w
+- A syllable without an initial is written with y or w: i becomes yi, u becomes wu, ü becomes yu: **一, 五, 雨**.
+## The hidden ü
+- After j, q, x, y the letter u always means **ü**: **去** is qü. After n and l the dots are written: **女, 绿**.
+@tables
+T Similar finals
+Front n | Back ng
+山 mountain | 上 up, on
+分 minute | 风 wind
+金 gold | 京 capital
+船 boat | 床 bed
+@examples
+喝 = drink
+女 = woman
+去 = go
+雨 = rain
+五 = five
+买 = buy
+好 = good
+狗 = dog
+月 = moon, month
+天 = sky, day
+山 = mountain
+上 = up, on
+六 = six
+@transform
+> Move to the back
+山 = mountain
+上 = up
+> Round your lips
+一 = one
+雨 = rain
+> The lips again
+里 = inside
+绿 = green
+@dialogue
+A: 雨！ = Rain!
+B: 好大的雨！ = What heavy rain!
+A: 去不去？ = Shall we go or not?
+B: 不去！ = No!
+@mistakes
+**去** said "choo" | "ch" + ü | After j, q, x, y: ü.
+**天** said "tee-an" | "tyen" | ian sounds "yen".
+**山** and **上** said alike | n in front, ng at the back | They are different words.
+@exercises
+M In **去** the letter u sounds like: | oo / ü | 2 | After q.
+M Which ends in ng? | 山 / 上 | 2 | At the back.
+M **六** is spelled liù and said: | "lee-oo" / "lyo" | 2 | iu is short for iou.
+M "wu" is how you write: | u without an initial / v | 1 | **五**.
+F y___ 雨 (rain) | u | Said ü.
+R 五, 六 | five, six | wǔ, liù.
+R 女, 绿 | woman, green | Both with ü.
+T go | 去 | Lips round.
+T mountain | 山 | n.
+B 买 / 去 / 我 / 狗 | 我去买狗。 | "I'm going to buy a dog."
+@summary
+- a, o, e, i, u, ü; ai ei ao ou, ie üe uo iu ui.
+- n and ng differ; ian is "yen".
+- yi, wu, yu; after j q x y the u is ü.
+
+LESSON 4 | Four Tones and Neutral Tone | Tone contours, identical syllables with different meanings, and listening discrimination.
+@intro
+The melody of a syllable is part of the word. **妈** is mum, **马** is a horse: only the **tone** differs.
+@rules
+## Four tones
+- **1st** high and level: **妈**, like holding a note.
+- **2nd** rising, like a surprised "What?": **茶**.
+- **3rd** low, with a dip: **马**; in a sentence simply stay low.
+- **4th** falling sharply, like "No!": **是**.
+## Neutral tone
+- Short and light, without a mark: the second syllable of **妈妈** and **谢谢**.
+## Where the mark stands
+- On a, o or e if there is one; in iu and ui on the last letter: **六, 水**.
+## Practise
+- Learn each word together with its tone. Exaggerate at first, and move your hand along.
+## Will they understand me?
+- Context helps a lot, but wrong tones make listening hard work. Pairs of tones (lesson 9) are the best training.
+@tables
+T The same syllable
+Tone | Character | English
+1st | 妈 | mum
+2nd | 麻 | hemp; numb
+3rd | 马 | horse
+4th | 骂 | scold
+neutral | 吗 | question word
+T More pairs
+Low | Falling
+买 buy | 卖 sell
+@examples
+妈妈 = mum
+马 = horse
+买 = buy
+卖 = sell
+茶 = tea
+书 = book
+是 = to be
+水 = water
+糖 = sugar, sweets
+汤 = soup
+四 = four
+十 = ten
+妈妈骂马。 = Mum is scolding the horse.
+@transform
+> Only the tone changes
+买 = buy
+卖 = sell
+> Soup or sugar?
+汤 = soup
+糖 = sugar
+> Four and ten
+四 = four
+十 = ten
+@dialogue
+A: 你买马吗？ = Are you buying a horse?
+B: 不，我卖马。 = No, I'm selling a horse.
+A: 妈妈买吗？ = Is mum buying it?
+B: 妈妈骂我！ = Mum is scolding me!
+@mistakes
+**买** with a falling voice | keep it low: **买** | Falling is **卖**, sell!
+a rising voice on every question | the tones stay | The word **吗** makes the question.
+marking the tone on i in **六** | liù: on the last letter | In iu and ui the last one takes the mark.
+@exercises
+M Which tone falls? | 1st / 2nd / 4th | 3 | Like "No!"
+M Which word is "sell"? | 买 / 卖 | 2 | 4th tone.
+M **茶** has the: | 2nd tone / 4th tone | 1 | It rises.
+M A syllable without a mark is: | a mistake / neutral, short and light | 2 | As in **妈妈**.
+F 妈___ (mum) | 妈 | The second one is neutral.
+R 汤, 糖 | soup, sugar | High; rising.
+R 四, 十 | four, ten | Falling; rising.
+T horse | 马 | Low.
+T I'm buying tea. | 我买茶。 | Low, low, rising.
+B 买 / 书 / 妈妈 | 妈妈买书。 | "Mum buys books."
+@summary
+- 1 high, 2 rising, 3 low, 4 falling, neutral short.
+- The tone is part of the word.
+- **买** buy, **卖** sell; **汤** soup, **糖** sugar.
+
+LESSON 5 | Tone Sandhi and Natural Speech | Third-tone changes, 一 and 不 changes, neutral tone and connected speech.
+@intro
+Some tones change next to others. Pinyin keeps the dictionary tone, so you have to know the rules and apply them when you speak.
+@rules
+## Two third tones
+- The first one rises: **你好** is written nǐ hǎo and said "ní hǎo". **很好** hěn hǎo: "hén hǎo".
+## Third tone before another tone
+- Only the low half, no rise at the end: **我是** wǒ shì.
+## 不
+- 4th tone; before another 4th tone it rises: **不是** is said "bú shì", **不要** "bú yào". Otherwise bù: **不好**, **不吃**.
+## 一
+- Alone and in numbers 1st tone: **一**, **第一**. Before a 4th tone "yí": **一样**, **一个** "yí gè". Before the other tones "yì": **一天**, **一年**, **一起**.
+## What we write
+- We follow the usual practice: dictionary tones for **不** and **一** and for third tones. Some textbooks write the changed tone for 不 and 一.
+## Neutral
+- In the middle of **好不好**, **看一看** the 不 and 一 are light.
+@tables
+T Written and said
+Characters | Say | Because
+你好 | ní hǎo | 3rd before 3rd
+不对 | bú duì | 不 before 4th
+不来 | bù lái | 不 before 2nd
+一样 | yí yàng | 一 before 4th
+一天 | yì tiān | 一 before 1st
+@examples
+你好！ = Hello!
+很好。 = Very good.
+我很好。 = I'm fine.
+不是。 = No, it isn't.
+不要。 = I don't want it.
+不好。 = Not good.
+一个人 = one person
+一天 = one day
+一起 = together
+一样 = the same
+第一 = first
+好不好？ = Okay?
+@transform
+> 不 before different tones
+不吃。 = I don't eat it.
+不来。 = I'm not coming.
+不去。 = I'm not going.
+> Third tones meet
+好 = good
+很好 = very good
+我很好。 = I'm fine.
+@dialogue
+A: 你好！你去不去？ = Hello! Are you going or not?
+B: 不去。你呢？ = No. And you?
+A: 我去。一起去，好不好？ = I am. Let's go together, okay?
+B: 很好！ = Very good!
+@mistakes
+two low tones in **你好** | rise on the first | "ní hǎo".
+**不是** with two falling tones | "bú shì" | 不 rises before a 4th tone.
+yī everywhere | yí or yì before another word | Only alone, in counting and in ordinals it stays yī.
+@exercises
+M How is **不去** said? | bù qù / bú qù | 2 | Before a 4th tone.
+M How is **很好** said? | hén hǎo / hěn hào | 1 | The first third tone rises.
+M In **第一** the 一 is said: | yī / yí / yì | 1 | In ordinals no change.
+M **一起** is said: | yí qǐ / yì qǐ | 2 | Before a 3rd tone: falling.
+F 好___好？ (okay?) | 不 | Light in the middle.
+R 不好, 不对 | not good, not right | bù hǎo, bú duì.
+R 一天, 一样 | one day, the same | yì tiān, yí yàng.
+T I'm not going. | 我不去。 | bú qù.
+T I'm fine. | 我很好。 | Several third tones: group them, "wó hén hǎo" or "wǒ hén hǎo".
+B 一起 / 我们 / 中国 / 去 | 我们一起去中国。 | "We're going to China together."
+@summary
+- 3rd + 3rd: the first one rises.
+- 不: bú before a 4th tone. 一: yí before a 4th, yì before the others.
+- Pinyin here shows the dictionary tone.
+
+LESSON 6 | Character Strokes and Stroke Order | Basic strokes, left-to-right and top-to-bottom principles, handwriting and recognition.
+@intro
+Characters are built from a small set of strokes, written in a fixed order. The order makes writing faster, helps memory, and lets you write on the phone screen.
+@rules
+## Basic strokes
+- **一** horizontal, left to right. **丨** vertical, downward. **丿** falling to the left. **丶** dot. There are also strokes that press down to the right, hooks and turns.
+## The order
+- **Top before bottom**: **三**, three lines from the top.
+- **Left before right**: **你**, first the person on the left.
+- **Horizontal before vertical**: **十**, first across, then down.
+- **Left-falling before right-falling**: **人**.
+- **Outside before inside**, and close the box last: **国**, **日**.
+- **Middle before the sides** in symmetrical shapes: **小**, **水**.
+## Even squares
+- Every character fills the same imaginary square, however many strokes it has.
+## Step by step
+- **大**: 1 across, 2 the long stroke falling to the left, 3 the stroke to the right.
+- **中**: 1 the left side of the box, 2 top and right in one turn, 3 the bottom, 4 the long line down through the middle.
+## By hand or by phone?
+- Today most people type. Still, writing thirty or forty characters by hand teaches you to see the others.
+@tables
+T Counting strokes
+Character | Strokes | English
+一 | 1 | one
+人 | 2 | person
+大 | 3 | big
+中 | 4 | middle
+你 | 7 | you
+国 | 8 | country
+@examples
+一 = one
+二 = two
+三 = three
+十 = ten
+人 = person
+大 = big
+小 = small
+中 = middle
+日 = sun, day
+水 = water
+木 = wood, tree
+口 = mouth
+@transform
+> Add one stroke
+人 = person
+大 = big
+天 = sky
+> One more line
+木 = tree
+本 = root; a measure word for books
+> Trees
+木 = tree
+林 = woods
+森 = forest
+@dialogue
+A: 你写什么？ = What are you writing?
+B: 我写汉字。 = I'm writing characters.
+A: 这是什么字？ = What character is this?
+B: 这是“水”。 = This is "water".
+@mistakes
+closing the box of **国** first | outside, inside, then the bottom line | Go in before you close the door.
+**十** from top to bottom first | first across | Horizontal before vertical.
+drawing **口** as a circle or with four strokes | three strokes | Top and right side are one stroke with a turn.
+@exercises
+M Which stroke comes first in **十**? | the horizontal one / the vertical one | 1 | Across, then down.
+M How many strokes has **口**? | 3 / 4 | 1 | One of them turns a corner.
+M In **你** you begin: | on the right / on the left | 2 | Left before right.
+M Which has the most strokes? | 人 / 国 / 大 | 2 | Eight.
+F 木, 林, ___ (forest) | 森 | Three trees.
+R 大, 天 | big, sky | One line makes the difference.
+R 口, 日 | mouth, sun | An extra line inside.
+T three | 三 | From the top.
+T small | 小 | The middle first.
+B 汉字 / 个 / 三 / 我 / 写 | 我写三个汉字。 | "I'm writing three characters."
+@summary
+- Top to bottom, left to right, across before down.
+- Outside before inside, close the box last; middle before sides.
+- All characters fill the same square.
+
+LESSON 7 | Radicals and Components | Semantic and phonetic components, how to look up characters, and limits of component clues.
+@intro
+Most characters are puzzles of two parts: one hints at the **meaning**, the other at the **sound**. Learn the parts, and new characters are no longer strangers.
+@rules
+## Meaning parts (radicals)
+- **氵** water: **河** river, **海** sea, **汤** soup. **亻** person: **你**, **他**. **女** woman: **妈**, **姐**. **口** mouth: **吃**, **喝**. **木** tree: **林**, **杯**. **讠** speech: **说**, **语**. **饣** food: **饭**.
+## Sound parts
+- **马** gives its sound to **妈** and **吗**. **青** to **请**, **清**, **情**.
+D slots 女:meaning, woman | 马:sound, ma | 妈:mum
+## Two meanings together
+- **明** bright: sun and moon. **休** rest: a person at a tree. **好** good: woman and child.
+## Limits
+- Sounds have changed over the centuries: the hint is often only similar, and some characters give no clue at all. The clue helps you remember, not guess with certainty.
+## Looking up
+- In paper dictionaries by radical and number of strokes. On the phone: write with your finger, take a photo, or type Pinyin.
+@tables
+T Meaning parts
+Part | Meaning | Examples
+氵 | water | 河, 海, 酒
+亻 | person | 你, 他, 做
+口 | mouth | 吃, 喝, 吗
+讠 | speech | 说, 语, 请
+木 | tree, wood | 林, 杯, 椅
+@examples
+河 = river
+海 = sea
+你 = you
+妈 = mum
+吃 = eat
+喝 = drink
+说 = speak
+饭 = rice, meal
+明 = bright
+休 = to rest
+请 = please
+林 = woods
+@transform
+> One sound, other meanings
+马 = horse
+妈 = mum
+吗 = question word
+> Sun and moon
+日 = sun
+月 = moon
+明 = bright
+@dialogue
+A: 这个字是什么？ = What's this character?
+B: 左边是水。 = On the left is water.
+A: 是“河”吗？ = Is it "river"?
+B: 不是，是“海”。 = No, it's "sea".
+@mistakes
+reading **海** by its right part | learn the sound: hǎi | The right part alone is **每**, měi.
+thinking all parts have a sound | often it is only a rough hint | Check with Pinyin.
+taking **氵** as three separate dots | it is a form of **水** | Water on the left side.
+@exercises
+M **氵** tells you the word has to do with: | fire / water / speech | 2 | River, sea, soup.
+M Which one is about talking? | 说 / 河 / 林 | 1 | Speech part on the left.
+M In **妈**, which part gives the sound? | 女 / 马 | 2 | Horse, only for the sound.
+M **休** shows a person beside: | a house / a tree | 2 | Taking a rest.
+F 日 + 月: ___ | 明 | Bright.
+R 河, 海 | river, sea | Both with water.
+R 吃, 喝 | eat, drink | Both with a mouth.
+T mum | 妈 | Woman + ma.
+T please | 请 | Speech + qing.
+B 他 / 汤 / 喝 | 他喝汤。 | "He's having soup." (Chinese "drinks" soup.)
+@summary
+- Many characters: meaning part + sound part.
+- **氵** water, **亻** person, **口** mouth, **讠** speech, **木** tree, **女** woman.
+- Hints, not rules.
+
+LESSON 8 | Reading First Words | High-frequency standalone characters and two-character words; practice Pinyin alongside Hanzi.
+@intro
+Your first real words. Read each with Pinyin, then hide it with **Hide abc** and read again.
+@rules
+## One-character words
+- **我** I, **你** you, **是** am, is, are, **有** have, **去** go, **来** come, **好** good.
+## Two-character words
+- Often two related ideas: **朋友** friend, **老师** teacher ("old master"), **电话** telephone ("electric talk"), **电脑** computer ("electric brain").
+D slots 电:electric | 脑:brain
+## Guess
+- **电** electric + **影** shadow: **电影** film. **火** fire + **车** vehicle: **火车** train. **飞** fly + **机** machine: **飞机** plane.
+## Reading in groups
+- As there are no spaces, look for known pairs: **我是老师** is 我, 是, 老师.
+## Learn with cards
+- Look at the characters, say the word, check the Pinyin. A few every day, and old ones again: the Review tab of each lesson brings them back.
+@tables
+T Parts that come back
+Part | Words
+电 electric | 电话 telephone, 电脑 computer, 电影 film
+学 study | 学生 student, 学校 school, 大学 university
+车 vehicle | 火车 train, 汽车 car, 出租车 taxi
+人 person | 中国人 Chinese person, 大人 adult
+@examples
+我 = I
+朋友 = friend
+老师 = teacher
+学校 = school
+电话 = telephone
+电脑 = computer
+火车 = train
+飞机 = plane
+今天 = today
+明天 = tomorrow
+家 = home, family
+饭店 = restaurant, hotel
+@transform
+> One part, many words
+电 = electricity
+电话 = telephone
+电影 = film
+> From small to big
+学 = study
+学生 = student
+大学生 = university student
+@dialogue
+A: 你是老师吗？ = Are you a teacher?
+B: 不是，我是学生。 = No, I'm a student.
+A: 大学生？ = A university student?
+B: 是。 = Yes.
+@mistakes
+reading **大学** as "big study" | university | The parts help, the word has its own meaning.
+**车火** | 火车 | The describing part comes first.
+learning only Pinyin lists | learn character, sound and meaning together | Otherwise signs stay silent.
+@exercises
+M **电脑** is: | a telephone / a computer / a film | 2 | Electric brain.
+M How do you divide **我是大学生**? | 我 / 是 / 大学生 or 我是 / 大 / 学生 | 1 | "I, am, university student".
+M Which is a means of transport? | 飞机 / 电影 | 1 | Flying machine.
+F ___天 (tomorrow) | 明 | Bright + day.
+F 老___ (teacher) | 师 | Master.
+R 学校 | school | Study + school building.
+R 朋友 | friend | The second syllable is neutral.
+T train | 火车 | Fire vehicle.
+T I'm a teacher. | 我是老师。 | No "a".
+B 我 / 老师 / 朋友 / 是 | 我朋友是老师。 | "My friend is a teacher."
+@summary
+- **我, 你, 是, 有, 去, 来, 好**.
+- Compounds explain themselves: **电话, 电脑, 火车, 飞机**.
+- Read in groups; repeat a little every day.
+
+LESSON 9 | Pronunciation and Reading Review | Minimal pairs, tone combinations, character recognition and input with a Pinyin keyboard.
+@intro
+Time to put sound, tone and character together, and to type your first Chinese message.
+@rules
+## Pairs that differ by one sound
+- **买 / 卖**, **四 / 十**, **山 / 上**, **女 / 绿**, **七 / 吃**, **请问 / 亲吻**: "May I ask" and "kiss"!
+## Tones in pairs
+- Practise two syllables as one melody: 1+1 **今天**, 2+2 **明年**, 3+3 **你好**, 4+4 **再见**, 1+4 **工作**, 4+3 **汉语**.
+## Typing
+- Choose the Pinyin keyboard, type **nihao** without tones, and pick **你好** from the list. For ü type v: **nv** gives **女**.
+- Type whole words or sentences: the phone chooses better.
+## Same sound
+- **他, 她, 它** (he, she, it) are all tā. **是, 事, 市** are all shì. The characters tell them apart.
+## Your check list
+- Can you hear n and ng? Puff or no puff? Do you know the tone of each word you learned?
+@tables
+T Tone pairs
+Pair | Word | English
+1 + 1 | 今天 | today
+1 + 2 | 中国 | China
+2 + 3 | 苹果 | apple
+3 + 1 | 老师 | teacher
+4 + 4 | 再见 | goodbye
+4 + 1 | 大家 | everybody
+@examples
+今天 = today
+明年 = next year
+再见！ = Goodbye!
+工作 = work
+汉语 = Chinese (language)
+苹果 = apple
+请问… = Excuse me, may I ask...
+他是我朋友。 = He's my friend.
+她是老师。 = She's a teacher.
+大家好！ = Hello, everybody!
+十四 = fourteen
+四十 = forty
+@transform
+> Order matters
+十四 = fourteen
+四十 = forty
+> Type and choose
+你好 = hello
+你好吗？ = How are you?
+> One sound, two characters
+他 = he
+她 = she
+@dialogue
+A: 请问，你是中国人吗？ = Excuse me, are you Chinese?
+B: 是。你说汉语！ = Yes. You speak Chinese!
+A: 不，不，我是学生。 = No, no, I'm a student.
+B: 很好！再见！ = Very good! Goodbye!
+@mistakes
+**请问** with falling + falling | qǐng is low | The falling version sounds like "please kiss".
+choosing the first suggestion on the phone blindly | check the character | Many words share one Pinyin.
+**四十** for 14 | 十四 | Ten-four is 14, four-ten is 40.
+@exercises
+M You type "nihao" and get a list. You: | pick 你好 / add tone numbers | 1 | Tones are not needed for typing.
+M 40 is: | 十四 / 四十 | 2 | Four tens.
+M **他** and **她** differ: | in sound / only in writing | 2 | Both tā.
+M For **女** you type: | nu / nv | 2 | v stands for ü.
+F 再___！ (goodbye) | 见 | "Again see."
+R 苹果 | apple | Rising, then low.
+R 大家好！ | Hello, everybody! | "Big family good."
+T She's a teacher. | 她是老师。 | With the woman part.
+T today | 今天 | Two high tones.
+B 是 / 她 / 我 / 朋友 | 她是我朋友。 | "She's my friend."
+@summary
+- Practise tones in pairs.
+- Type Pinyin without tones, choose the characters; v for ü.
+- Same sound, different characters: **他, 她, 它**.

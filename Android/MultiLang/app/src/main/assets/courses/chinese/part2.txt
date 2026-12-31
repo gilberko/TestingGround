@@ -1,0 +1,856 @@
+PART 2 | Everyday Sentences and Nouns | Beginner
+
+LESSON 10 | Greetings and Introductions | Common greetings, thanks, apologies, names and polite forms of address.
+@intro
+Greetings, thanks, sorry, and what to call people. In Chinese a name or title is itself a greeting.
+@rules
+## Hello
+- **你好** to one person, **您好** politely, **大家好** to a group, **老师好** to a teacher. Friends rather say **早！** (morning!) or **吃了吗？** ("Have you eaten?").
+## How are you?
+- **你好吗？** is less common than in English; **最近怎么样？** How have things been? Answer: **挺好的**, **还不错**.
+## Names
+- **你叫什么名字？** What's your name? **我叫安娜。** Politely **您贵姓？** (your honourable surname?): **我姓王。**
+- The family name comes first: **王芳**: Wang is the family name.
+## Titles
+- Name + title: **王老师** Teacher Wang, **李先生** Mr Li, **张女士** Ms Zhang. Young colleagues: **小李**.
+## Thanks and sorry
+- **谢谢**, answer **不客气** or **不用谢**. **对不起** sorry, answer **没关系**. **不好意思** excuse me, a little embarrassed.
+## Goodbye
+- **再见**, **明天见**, **拜拜**.
+@tables
+T Say and answer
+You hear | You say
+你好！ | 你好！
+谢谢！ | 不客气！
+对不起！ | 没关系。
+您贵姓？ | 我姓李。
+认识你很高兴。 | 我也很高兴。
+@examples
+您好！ = Hello! (polite)
+早上好！ = Good morning!
+你叫什么名字？ = What's your name?
+我叫大卫。 = My name is David.
+您贵姓？ = What's your surname? (polite)
+我姓王，叫王芳。 = My surname is Wang, my name is Wang Fang.
+认识你很高兴。 = Pleased to meet you.
+最近怎么样？ = How have you been?
+谢谢你！ = Thank you!
+不客气。 = You're welcome.
+对不起，我来晚了。 = Sorry, I'm late.
+没关系。 = It doesn't matter.
+明天见！ = See you tomorrow!
+@transform
+> Informal and polite
+你好！ = Hello!
+您好！ = Hello! (polite)
+> Two ways to ask a name
+你叫什么名字？ = What's your name?
+您贵姓？ = What's your surname? (polite)
+> From name to title
+王芳 = Wang Fang
+王老师 = Ms Wang (a teacher)
+@dialogue
+A: 你好！我叫安娜。你叫什么名字？ = Hello! My name is Anna. What's your name?
+B: 你好！我叫李明。 = Hello! I'm Li Ming.
+A: 认识你很高兴。 = Pleased to meet you.
+B: 我也很高兴。你是学生吗？ = Me too. Are you a student?
+A: 是，我是大学生。 = Yes, I'm a university student.
+@mistakes
+芳王 | 王芳 | Family name first.
+老师王 | 王老师 | Title after the name.
+我是叫安娜。 | 我叫安娜。 | **叫** is the verb, without **是**.
+@exercises
+M Li Ming's family name is: | 李 / 明 | 1 | It comes first.
+M To an elderly stranger: | 你好！ / 您好！ | 2 | Polite.
+M Somebody says **对不起**. You answer: | 不客气。 / 没关系。 | 2 | It doesn't matter.
+F 你___什么名字？ | 叫 | To be called.
+F 认识你很___。 | 高兴 | Pleased.
+F 明天___！ | 见 | See you.
+T Thank you! You're welcome. | 谢谢！不客气。 | A pair.
+T My surname is Li. | 我姓李。 | **姓** is a verb.
+B 名字 / 叫 / 你 / 什么 | 你叫什么名字？ | "What's your name?"
+@summary
+- **你好, 您好, 大家好; 谢谢 / 不客气; 对不起 / 没关系**.
+- **我叫…, 我姓…, 您贵姓？**
+- Family name first; title after the name.
+
+LESSON 11 | Sentence Structure | Subject–verb–object, topic–comment constructions, typical time and place order, omitted subjects and objects.
+@intro
+Chinese order is like English, subject, verb, object, with one big difference: time and place come **before** the verb.
+@rules
+## Basic order
+D slots 我:who | 今天:when | 在家:where | 吃:does | 饭:what
+- **我今天在家吃饭。** I'm eating at home today.
+## Time
+- Before or after the subject, never at the end: **明天我去北京** or **我明天去北京**.
+## Topic first
+- What you talk about can go to the front: **茶，我喝；咖啡，我不喝。** Tea I drink, coffee I don't.
+## Leave out what is clear
+- **你喝茶吗？喝。** Do you drink tea? I do. No pronoun, no object.
+## Big before small
+- **2026年5月3日**; **中国北京** China, Beijing.
+## No changes
+- **我喝, 他喝, 我们喝**: the verb never changes.
+@tables
+T Order
+Subject | Time | Place | Verb + object
+我 | 今天 | 在家 | 吃饭。
+他 | 每天 | 在学校 | 学汉语。
+我们 | 晚上 | 在朋友家 | 看电影。
+@examples
+我喝茶。 = I drink tea.
+他学汉语。 = He's learning Chinese.
+我今天在家吃饭。 = I'm eating at home today.
+明天我去北京。 = Tomorrow I'm going to Beijing.
+她在学校工作。 = She works at a school.
+我每天喝咖啡。 = I drink coffee every day.
+这本书我看了。 = This book I've read.
+茶我喝，咖啡我不喝。 = I drink tea, but not coffee.
+你喝吗？喝！ = Will you have some? Yes!
+我们晚上看电影。 = We're watching a film in the evening.
+妈妈做饭。 = Mum is cooking.
+他不吃肉。 = He doesn't eat meat.
+@transform
+> Add time and place
+我吃饭。 = I eat.
+我今天吃饭。 = I'm eating today.
+我今天在家吃饭。 = I'm eating at home today.
+> Topic to the front
+我不喝咖啡。 = I don't drink coffee.
+咖啡我不喝。 = Coffee I don't drink.
+> Statement, negative, question
+他学汉语。 = He's learning Chinese.
+他不学汉语。 = He isn't learning Chinese.
+他学汉语吗？ = Is he learning Chinese?
+@dialogue
+A: 你明天做什么？ = What are you doing tomorrow?
+B: 我明天在家看书。你呢？ = I'm reading at home tomorrow. And you?
+A: 我去朋友家吃饭。 = I'm going to eat at a friend's.
+B: 真好！ = How nice!
+@mistakes
+我吃饭今天。 | 我今天吃饭。 | Time before the verb.
+我工作在学校。 | 我在学校工作。 | Place before the verb.
+我喝茶吗？ to ask "Do you...?" and 你喝你茶吗？ | 你喝茶吗？ | One subject, one object.
+@exercises
+M "I work at home": | 我工作在家。 / 我在家工作。 | 2 | Place first.
+M Where can **明天** stand? | at the end / before the verb | 2 | Before or after the subject.
+F 我___家吃饭。 (at) | 在 | Place.
+F 茶我喝，咖啡我___喝。 | 不 | Contrast of topics.
+T He's learning Chinese. | 他学汉语。 | No ending.
+T I'm going to Beijing tomorrow. | 我明天去北京。 | Or **明天我去北京**.
+B 在 / 茶 / 喝 / 每天 / 家 / 我 | 我每天在家喝茶。 | "I drink tea at home every day."
+B 朋友 / 我们 / 家 / 明天 / 去 | 我们明天去朋友家。 | "We're going to a friend's tomorrow."
+@summary
+- Who, when, where, does, what.
+- Topic may go first; clear things are left out.
+- Big before small; the verb never changes.
+
+LESSON 12 | Personal Pronouns | 我、你、他、她、它、我们、你们、他们、您 and the shared pronunciation of spoken third-person singular forms.
+@intro
+I, me and my friends: the pronouns never change, whether they are subject or object.
+@rules
+## The set
+- **我** I, me; **你** you; **您** you, polite; **他** he, him; **她** she, her; **它** it.
+- Several: add **们**: **我们** we, **你们** you all, **他们** they; only women: **她们**.
+## One sound
+- **他, 她, 它** are all said tā. In speech you cannot hear "he" or "she".
+## Subject and object
+- **我爱你。你爱我。** I love you. You love me. Only the order changes.
+## it
+- **它** is used for animals and things, but often left out: **我买。** I'll buy it.
+## we
+- **咱们** in the north: you and I together.
+## Everybody
+- **大家** everybody, **自己** oneself, **谁** who.
+@tables
+T Pronouns
+One | Several
+我 I, me | 我们 we, us
+你 you | 你们 you all
+您 you (polite) | 你们 you all
+他 he, him | 他们 they, them
+她 she, her | 她们 they (women)
+它 it | 它们 they (things, animals)
+@examples
+我爱你。 = I love you.
+他认识我。 = He knows me.
+我不认识她。 = I don't know her.
+我们是朋友。 = We're friends.
+你们去哪儿？ = Where are you all going?
+他们是中国人。 = They're Chinese.
+您喝什么？ = What would you like to drink? (polite)
+这是我的狗，它叫小白。 = This is my dog, it's called Xiaobai.
+谁是老师？ = Who's the teacher?
+咱们走吧！ = Let's go! (north)
+大家都来了。 = Everybody has come.
+她们是姐妹。 = They are sisters.
+@transform
+> One, several
+我是学生。 = I'm a student.
+我们是学生。 = We're students.
+> Subject and object change places
+我爱你。 = I love you.
+你爱我吗？ = Do you love me?
+> He and him
+他认识我。 = He knows me.
+我认识他。 = I know him.
+@dialogue
+A: 他是谁？ = Who's he?
+B: 他是我爸爸。 = He's my dad.
+A: 她呢？ = And she?
+B: 她是我姐姐。我们都是老师。 = She's my elder sister. We're all teachers.
+@mistakes
+我们们 | 我们 | **们** only once.
+三个学生们 | 三个学生 | No **们** after a number (lesson 13).
+writing **他** for a woman | 她 | Same sound, but **女** on the left.
+@exercises
+M "They" (all women): | 他们 / 她们 | 2 | Mixed groups: **他们**.
+M "Him" in "I know him": | 他 / 他的 | 1 | No special object form.
+F 我___是朋友。 (we) | 们 | Plural.
+F ___喝什么？ (you, polite) | 您 | Respect.
+F 他认识___。 (me) | 我 | The same as "I".
+T I love you. | 我爱你。 | Three characters.
+T Who's she? | 她是谁？ | **谁** at the end.
+B 都 / 我们 / 他 / 认识 | 我们都认识他。 | "We all know him."
+@summary
+- **我 你 您 他 她 它** + **们**.
+- No difference between I and me.
+- **他, 她, 它**: one sound, three characters.
+
+LESSON 13 | Nouns, Gender and Plural | No grammatical gender or articles; contextual number, 们 for people, and specificity.
+@intro
+**书** can be "a book", "the book", "books" or "the books". Chinese nouns have no gender, no article and usually no plural.
+@rules
+## No articles, no gender
+- **我买书。** I'm buying a book, or books.
+## Number from context
+- **三本书** three books, **很多书** many books: the noun stays the same.
+## 们: only people
+- **老师们** the teachers, **孩子们** the children, **朋友们** friends (when you address them). Not after a number.
+## A or the?
+- Before the verb a noun is usually known: **书在这儿。** The book is here. After the verb often new: **我有书。** I have a book.
+D slots 客人:the guest | 来了:has come
+- **来客人了。** Some guests have come. **客人来了。** The guests have come.
+## Man, woman
+- If needed: **男** and **女**: **女老师** woman teacher, **男朋友** boyfriend.
+@tables
+T One word, many meanings
+Chinese | English
+一本书 | one book, a book
+三本书 | three books
+很多书 | many books
+这本书 | this book
+书 | book(s), the book(s)
+@examples
+我有书。 = I have a book. / I have books.
+书在这儿。 = The book is here.
+三个学生 = three students
+很多人 = many people
+孩子们在家。 = The children are at home.
+客人来了。 = The guests have come.
+来客人了。 = Some guests have come.
+她是女老师。 = She's a woman teacher.
+他有女朋友。 = He has a girlfriend.
+同学们好！ = Hello, class!
+我喜欢猫。 = I like cats.
+猫喜欢鱼。 = Cats like fish.
+@transform
+> More and more
+一个人 = one person
+三个人 = three people
+很多人 = many people
+> New and known
+我有车。 = I have a car.
+车在外面。 = The car is outside.
+@dialogue
+A: 你有孩子吗？ = Do you have children?
+B: 有，两个。 = Yes, two.
+A: 孩子们在哪儿？ = Where are the children?
+B: 在学校。 = At school.
+@mistakes
+三本书们 | 三本书 | Things never take **们**.
+五个朋友们 | 五个朋友 | No **们** after a number.
+一个书 for every "a book" | 书 | No article needed: **我买书**.
+@exercises
+M **客人来了** means: | the guests have come / some guest has come | 1 | Before the verb: known.
+M Which is right? | 很多朋友们 / 很多朋友 | 2 | A quantity: no **们**.
+F 三个孩子___ or nothing? 三个___ (children) | 孩子 | Only the noun.
+F 同学___好！ (class) | 们 | Addressing people.
+F 他有___朋友。 (girl) | 女 | Woman.
+T I like cats. | 我喜欢猫。 | In general: just the noun.
+T The book is here. | 书在这儿。 | Known: before the verb.
+B 喜欢 / 多 / 学生 / 很 / 猫 | 很多学生喜欢猫。 | "Many students like cats."
+@summary
+- No gender, no article, usually no plural.
+- **们** for groups of people, not after numbers.
+- Before the verb: known; after it: often new.
+
+LESSON 14 | The Copula 是 | Identification and classification, 不是, and why descriptive predicates usually do not use 是.
+@intro
+**是** links two nouns: A is B. It never changes, and it is needed less often than English "to be".
+@rules
+## A is B
+D slots 我:A | 是:is | 学生:B
+## Not
+- **不是**: **我不是老师。**
+## Question
+- **你是学生吗？** or **你是不是学生？** Answer **是** or **不是**.
+## Not with adjectives
+- "I'm tired" is **我很累**, without **是** (lesson 15).
+## Not for places
+- "He's at home" is **他在家** (lesson 16).
+## It is... that
+- **是** also stresses: **他是不来。** He really isn't coming. More in lesson 59.
+## Where are you from?
+- **你是哪国人？我是法国人。** Country + **人**.
+@tables
+T Which "is"?
+English | Chinese
+He is a doctor. | 他是医生。
+He is tall. | 他很高。
+He is at home. | 他在家。
+@examples
+我是学生。 = I am a student.
+他是医生。 = He's a doctor.
+这是茶。 = This is tea.
+她不是中国人。 = She isn't Chinese.
+你是哪国人？ = What nationality are you?
+我是英国人。 = I'm British.
+今天是星期一。 = Today is Monday.
+这是我的手机。 = This is my mobile.
+那是什么？ = What's that?
+你是不是王老师？ = Are you Ms Wang, the teacher?
+是，我是。 = Yes, I am.
+我们不是同学。 = We aren't classmates.
+@transform
+> Statement, negative, question
+她是老师。 = She's a teacher.
+她不是老师。 = She isn't a teacher.
+她是老师吗？ = Is she a teacher?
+她是不是老师？ = Is she a teacher?
+> Noun and adjective
+他是学生。 = He's a student.
+他很忙。 = He's busy.
+@dialogue
+A: 你是哪国人？ = What nationality are you?
+B: 我是意大利人。你呢？ = I'm Italian. And you?
+A: 我是中国人。这是你朋友吗？ = I'm Chinese. Is this your friend?
+B: 不是，他是我哥哥。 = No, he's my elder brother.
+@mistakes
+我是很累。 | 我很累。 | No **是** with adjectives.
+他是在家。 | 他在家。 | Place: **在** alone.
+他不学生。 | 他不是学生。 | Before a noun **是** is needed.
+@exercises
+M "I'm tired": | 我是累。 / 我很累。 | 2 | Adjective.
+M "He is a doctor": | 他是医生。 / 他医生。 | 1 | Noun: with **是**.
+F 这___什么？ (is) | 是 | A is what?
+F 她___是老师。 (not) | 不 | Before **是**.
+F 你是哪国___？ | 人 | Nationality.
+T Is he Chinese? | 他是中国人吗？ | Or **他是不是中国人？**
+T This isn't tea. | 这不是茶。 | **不是**.
+B 不 / 朋友 / 医生 / 是 / 我 | 我朋友不是医生。 | "My friend isn't a doctor."
+@summary
+- **是** between nouns; **不是**; never changes.
+- Not with adjectives, not for places.
+- Country + **人**: nationality.
+
+LESSON 15 | Adjectival Predicates | 大、小、好 and 很; adjective predicates, negation and the nonliteral degree use of 很.
+@intro
+In Chinese "big" can be a verb on its own: "to be big". A sentence with an adjective needs no **是**, but usually a little **很**.
+@rules
+## Subject + 很 + adjective
+D slots 她:she | 很:(very) | 忙:busy
+- **很** often only fills the place and hardly means "very". Say it strongly for "very", or use **非常** (very, extremely), **真** (really).
+## Without 很: a comparison
+- **他高。** sounds like "He is the taller one".
+## Not
+- **不**: **她不忙。** Without **很**. **不太忙** not very busy.
+## Question
+- **你忙吗？** or **你忙不忙？** Answer: **很忙**, **不忙**.
+## Too
+- **太…了**: **太贵了！** Too expensive!
+## Before a noun
+- **大房子** a big house, **很大的房子** a very big house (lesson 36).
+@tables
+T Opposites
+One | The other
+大 big | 小 small
+多 many | 少 few
+好 good | 坏 bad
+贵 expensive | 便宜 cheap
+冷 cold | 热 hot
+高 tall | 矮 short
+快 fast | 慢 slow
+@examples
+今天很冷。 = It's cold today.
+他很高。 = He's tall.
+我不累。 = I'm not tired.
+中国很大。 = China is big.
+汉字难吗？ = Are characters difficult?
+不太难。 = Not very difficult.
+太贵了！ = Too expensive!
+这个菜非常好吃。 = This dish is extremely good.
+你的房间真大！ = Your room is really big!
+咖啡很热。 = The coffee is hot.
+你忙不忙？ = Are you busy?
+他高，我矮。 = He's tall, I'm short.
+@transform
+> Statement, negative, question
+她很忙。 = She's busy.
+她不忙。 = She isn't busy.
+她忙吗？ = Is she busy?
+> Stronger
+很贵。 = It's expensive.
+非常贵。 = It's extremely expensive.
+太贵了！ = It's too expensive!
+@dialogue
+A: 你累吗？ = Are you tired?
+B: 不累。你呢？ = No. And you?
+A: 我很累。今天太热了！ = I'm tired. It's too hot today!
+B: 喝水吧。 = Have some water.
+@mistakes
+今天是冷。 | 今天很冷。 | No **是**.
+我不很累。 for "I'm not tired" | 我不累。 | **很** drops out in a plain negative.
+你很忙吗？ as the neutral question | 你忙吗？ | **很** in a question means "very".
+@exercises
+M "China is big": | 中国是大。 / 中国很大。 | 2 | **很**.
+M "I'm not tired": | 我不累。 / 我不是累。 | 1 | **不** directly.
+M **太贵了！** means: | very cheap / too expensive | 2 | **太…了**.
+F 今天___冷。 | 很 | Fills the place.
+F 你忙___忙？ | 不 | A-not-A question.
+F 这个菜非常___。 (tasty) | 好吃 | "Good to eat."
+T It's hot today. | 今天很热。 | No "it".
+T Is Chinese difficult? | 汉语难吗？ | **吗**.
+B 房间 / 你 / 太 / 不 / 的 / 大 | 你的房间不太大。 | "Your room isn't very big."
+@summary
+- Subject + **很** + adjective; no **是**.
+- Not: **不** + adjective. Question: **吗** or A-not-A.
+- **太…了, 非常, 真, 不太**.
+
+LESSON 16 | Existence and Possession | 有、没有 and 在 for location; have versus there is.
+@intro
+**有** means both "have" and "there is". **在** tells where a known thing is.
+@rules
+## Have
+- **我有车。** I have a car. Not: always **没有**, never "bù yǒu": **我没有车。**
+## There is
+D slots 桌子上:on the table | 有:there is | 一本书:a book
+- Place first, then **有**, then the new thing.
+## Be somewhere
+D slots 书:the book | 在:is at | 桌子上:on the table
+- Known thing first. Not: **不在**: **他不在家。**
+## Have or be?
+- **他有二十岁** is wrong: age has no "have": **他二十岁**.
+## Questions
+- **你有时间吗？** or **你有没有时间？** Answer **有** or **没有**.
+- **洗手间在哪儿？** Where's the toilet? **这儿有洗手间吗？** Is there a toilet here?
+@tables
+T 有 or 在
+New thing: 有 | Known thing: 在
+桌子上有书。 There's a book on the table. | 书在桌子上。 The book is on the table.
+家里有人。 There's somebody at home. | 爸爸在家。 Dad is at home.
+@examples
+我有一个弟弟。 = I have a younger brother.
+他没有钱。 = He has no money.
+你有时间吗？ = Do you have time?
+桌子上有一本书。 = There's a book on the table.
+书在桌子上。 = The book is on the table.
+这儿有洗手间吗？ = Is there a toilet here?
+洗手间在哪儿？ = Where's the toilet?
+他不在家。 = He isn't at home.
+北京有很多人。 = There are many people in Beijing.
+冰箱里没有牛奶。 = There's no milk in the fridge.
+你有没有手机？ = Do you have a mobile?
+银行在学校旁边。 = The bank is next to the school.
+@transform
+> Have, not have, have?
+我有车。 = I have a car.
+我没有车。 = I don't have a car.
+你有车吗？ = Do you have a car?
+> New and known
+这儿有一个银行。 = There's a bank here.
+银行在这儿。 = The bank is here.
+@dialogue
+A: 请问，这儿有洗手间吗？ = Excuse me, is there a toilet here?
+B: 有。在楼上。 = Yes. It's upstairs.
+A: 谢谢！有没有咖啡？ = Thank you! Is there any coffee?
+B: 对不起，没有。 = Sorry, there isn't.
+@mistakes
+我不有车。 | 我没有车。 | **有** is negated with **没**.
+有一本书在桌子上。 | 桌子上有一本书。 | Place first.
+我有二十岁。 | 我二十岁。 | Age without **有**.
+@exercises
+M "There's a bank here": | 银行在这儿。 / 这儿有一个银行。 | 2 | A new thing.
+M "He isn't at home": | 他不在家。 / 他没有家。 | 1 | The other one means "He has no home".
+F 我___有钱。 (not) | 没 | Never **不**.
+F 洗手间___哪儿？ | 在 | Known thing.
+F 家里___人。 (there is) | 有 | New.
+T Do you have time? | 你有时间吗？ | Or **有没有**.
+T The phone is on the table. | 手机在桌子上。 | Known.
+B 冰箱 / 很 / 有 / 水果 / 多 / 里 | 冰箱里有很多水果。 | "There's a lot of fruit in the fridge."
+@summary
+- **有** have, there is; not **没有**.
+- Place + **有** + new thing; known thing + **在** + place.
+- Age without **有**.
+
+LESSON 17 | Demonstratives and Possessives | 这、那、哪, classifier combinations and 的 for possession.
+@intro
+This, that, which, and whose. With a noun you need a small counting word in between: **这个人**.
+@rules
+## This, that, which
+- **这** this, **那** that, **哪** which? Alone before **是**: **这是什么？**
+## With a noun
+D slots 这:this | 本:measure word | 书:book
+- **这本书**, **那个人**, **哪杯茶？** Several: **这些书** these books, **那些人** those people.
+## Here, there, where
+- **这儿 / 这里**, **那儿 / 那里**, **哪儿 / 哪里**. The forms with **儿** are northern, those with **里** are common in the south.
+## Whose: 的
+D slots 我:I | 的:'s | 书:book
+- **我的书** my book, **老师的车** the teacher's car. Without the noun: **这是我的。** It's mine.
+## 的 may drop
+- With family and close people: **我妈妈**, **我朋友**, **我们学校**.
+@tables
+T This, that, which
+Near | Far | Question
+这 this | 那 that | 哪 which
+这个 this one | 那个 that one | 哪个 which one
+这些 these | 那些 those | 哪些 which ones
+这儿 here | 那儿 there | 哪儿 where
+@examples
+这是什么？ = What's this?
+这本书很有意思。 = This book is interesting.
+那个人是谁？ = Who's that person?
+你要哪个？ = Which one do you want?
+我要这个。 = I want this one.
+这些苹果多少钱？ = How much are these apples?
+这是我的手机。 = This is my mobile.
+那是老师的车。 = That's the teacher's car.
+这是谁的？ = Whose is this?
+是我的。 = It's mine.
+我妈妈在那儿。 = My mum is over there.
+你家在哪儿？ = Where's your home?
+@transform
+> This is, this
+这是书。 = This is a book.
+这本书很好。 = This book is good.
+> Whose?
+这是谁的书？ = Whose book is this?
+这是我的书。 = It's my book.
+这是我的。 = It's mine.
+@dialogue
+A: 这是谁的杯子？ = Whose cup is this?
+B: 是安娜的。 = It's Anna's.
+A: 哪个是我的？ = Which one is mine?
+B: 那个红的。 = That red one.
+@mistakes
+这书 | 这本书 | A measure word in between.
+我的的书 | 我的书 | One **的**.
+书的我 | 我的书 | Owner first.
+@exercises
+M "This person": | 这人个 / 这个人 | 2 | This + measure word + noun.
+M "Mine": | 我 / 我的 | 2 | With **的**.
+M **哪儿** asks: | where / there | 1 | Third tone; **那儿** has a falling tone.
+F 这是___的书？ (whose) | 谁 | Who + **的**.
+F ___些人是谁？ (those) | 那 | Plural.
+F 你要___个？ (which) | 哪 | Question.
+T This is my friend. | 这是我朋友。 | **的** may drop.
+T Whose car is that? | 那是谁的车？ | **谁的**.
+B 本 / 书 / 的 / 是 / 老师 / 那 | 那本书是老师的。 | "That book is the teacher's."
+@summary
+- **这, 那, 哪** + measure word + noun; plural **些**.
+- **这儿, 那儿, 哪儿**.
+- Owner + **的** + thing; **的** drops with family.
+
+LESSON 18 | Numbers and Ordinals | 零 through larger numbers, 两 versus 二, and 第 for ordinals.
+@intro
+Chinese numbers are pure logic: 11 is "ten one", 20 is "two ten". Only one thing needs care: there are two words for two.
+@rules
+## 0 to 10
+- **零 一 二 三 四 五 六 七 八 九 十**.
+## Up to 99
+- **十一** 11, **二十** 20, **二十五** 25, **九十九** 99.
+## Hundreds and more
+- **百** 100, **千** 1,000, **万** 10,000. **一百二十** 120, **一百零五** 105: say the zero in the middle.
+- 10,000 has its own word: **十万** is 100,000, **一百万** a million, **一亿** a hundred million.
+## 二 or 两?
+- **二** when counting and in 12, 20, 22; **两** before a measure word: **两个人**, **两点**. Before 百 both, before 千 and 万 usually **两**.
+## Ordinals
+- **第** + number: **第一** first, **第二** second.
+## On the phone
+- Digit by digit; 1 is often said "yāo".
+@tables
+T Numbers
+Number | Chinese
+12 | 十二
+20 | 二十
+35 | 三十五
+100 | 一百
+108 | 一百零八
+200 | 两百
+1,000 | 一千
+10,000 | 一万
+@examples
+十二 = twelve
+二十 = twenty
+三十五 = thirty-five
+一百 = a hundred
+一百零八 = a hundred and eight
+两千 = two thousand
+一万 = ten thousand
+两个人 = two people
+第一天 = the first day
+第二课 = lesson two
+三十五个学生 = thirty-five students
+你的电话号码是多少？ = What's your phone number?
+@transform
+> Ten and more
+五 = five
+十五 = fifteen
+五十 = fifty
+五十五 = fifty-five
+> Count, order
+三 = three
+第三 = third
+> Two of them
+二 = two
+两本书 = two books
+@dialogue
+A: 你们有多少学生？ = How many students do you have?
+B: 两百五十个。 = Two hundred and fifty.
+A: 这么多！老师呢？ = That many! And teachers?
+B: 十二个。 = Twelve.
+@mistakes
+二个人 | 两个人 | Before a measure word: **两**.
+十两 | 十二 | In counting: **二**.
+一百五 for 105 | 一百零五 | **一百五** is 150 in speech.
+@exercises
+M 40 is: | 十四 / 四十 | 2 | Four tens.
+M "two books": | 二本书 / 两本书 | 2 | Measure word.
+M 100,000 is: | 十万 / 一百千 | 1 | Ten ten-thousands.
+F 三百___八 (308) | 零 | The empty place.
+F ___一 (first) | 第 | Ordinal.
+F 二___ (20) | 十 | Two tens.
+T ninety-nine | 九十九 | Nine ten nine.
+T two cups of tea | 两杯茶 | **两**.
+B 学生 / 三十五 / 我们 / 个 / 有 | 我们有三十五个学生。 | "We have thirty-five students."
+@summary
+- 11 **十一**, 20 **二十**, 105 **一百零五**, 10,000 **一万**.
+- **两** before measure words, **二** in counting.
+- **第** makes ordinals.
+
+LESSON 19 | Measure Words | 个、本、张、杯、位, number–classifier–noun order and demonstrative classifiers.
+@intro
+You can't say "three book" but "three volume book". Every counted noun has its **measure word**. English does it too: two sheets of paper, a pair of shoes.
+@rules
+## The pattern
+D slots 三:number | 本:measure word | 书:noun
+## The most useful ones
+- **个** people and most things, **本** books, **张** flat things (paper, tables, tickets), **杯** cups, **瓶** bottles, **位** people, polite, **只** animals, **条** long things (roads, trousers, fish), **件** clothes, matters, **辆** cars, **口** family members, **块** pieces; money.
+## With this, that, which, how many
+- **这张票**, **那只猫**, **哪本书**, **几个人？**
+## In doubt: 个
+- It is always understood.
+## Leave the noun out
+- **你要几张？两张。** How many (tickets)? Two.
+## Not with these
+- **年, 天, 岁** need none: **三天**, **两年**. But **三个月**, **两个星期**.
+@tables
+T Measure words
+Word | For | Example
+个 | people, things | 一个朋友
+本 | books | 两本书
+张 | flat things | 三张票
+杯 | cups, glasses | 一杯茶
+瓶 | bottles | 一瓶水
+位 | people, polite | 一位老师
+只 | animals | 一只《zhī》猫
+件 | clothes | 一件衣服
+辆 | vehicles | 一辆车
+@examples
+我要一杯咖啡。 = I'd like a coffee.
+两张票，谢谢。 = Two tickets, please.
+他有三本中文书。 = He has three Chinese books.
+这件衣服很漂亮。 = This piece of clothing is beautiful.
+我家有四口人。 = There are four people in my family.
+请给我一瓶水。 = Please give me a bottle of water.
+那位老师姓李。 = That teacher's surname is Li.
+这条裤子太长了。 = These trousers are too long.
+他买了一辆新车。 = He bought a new car.
+你们几位？ = How many are you? (in a restaurant)
+我去三天。 = I'm going for three days.
+两个星期 = two weeks
+@transform
+> Number, this, which
+一本书 = one book
+这本书 = this book
+哪本书？ = which book?
+> Without the noun
+你要几杯茶？ = How many teas do you want?
+两杯。 = Two.
+@dialogue
+A: 欢迎！几位？ = Welcome! How many?
+B: 三位。 = Three.
+A: 喝什么？ = What would you like to drink?
+B: 两杯茶，一瓶啤酒。 = Two teas and a bottle of beer.
+@mistakes
+三书 | 三本书 | Always a measure word.
+一个本书 | 一本书 | Only one of them.
+三个天 | 三天 | Days and years need none.
+@exercises
+M Three tickets: | 三张票 / 三本票 | 1 | Flat things.
+M A cup of tea: | 一瓶茶 / 一杯茶 | 2 | The other one is a bottle.
+M Which one is polite for people? | 只 / 位 | 2 | The other one is for animals.
+F 两___书 | 本 | Books.
+F 这___衣服 | 件 | Clothes.
+F 你要几___票？ | 张 | Paper.
+T one friend | 一个朋友 | **个**.
+T two bottles of water | 两瓶水 | **两** + **瓶**.
+B 咖啡 / 请 / 我 / 给 / 两 / 杯 | 请给我两杯咖啡。 | "Please give me two coffees."
+@summary
+- Number + measure word + noun; also after **这, 那, 哪, 几**.
+- **个 本 张 杯 瓶 位 只 条 件 辆**; in doubt **个**.
+- None with **天, 年, 岁**.
+
+LESSON 20 | Dates, Time and Prices | Years, months, days, clock time, money and telephone numbers.
+@intro
+Dates run from big to small, the clock is simple, and prices are a good place to practise numbers.
+@rules
+## Date
+- **2026年5月3号**: year, month, day. Months are numbers: **一月** January, **十二月** December. In writing **日** for **号**.
+- Years digit by digit: **二零二六年**.
+## Week
+- **星期一** Monday to **星期六** Saturday; Sunday **星期天** or **星期日**. Also **周一**.
+## Clock
+- **三点** 3:00, **三点十分** 3:10, **三点半** 3:30, **三点一刻** 3:15, **差五分三点** 2:55. **两点** 2:00.
+- **早上** early morning, **上午** morning, **中午** noon, **下午** afternoon, **晚上** evening, before the time: **下午三点**.
+## Money
+- **块** (yuan, spoken; written **元**), **毛** (a tenth). **多少钱？** **三十五块。**
+## Day words
+- **昨天, 今天, 明天, 后天**; **上个星期** last week, **下个月** next month; **去年, 今年, 明年**.
+@tables
+T Time words
+Before | Now | After
+昨天 yesterday | 今天 today | 明天 tomorrow
+上个星期 last week | 这个星期 this week | 下个星期 next week
+上个月 last month | 这个月 this month | 下个月 next month
+去年 last year | 今年 this year | 明年 next year
+@examples
+现在几点？ = What time is it now?
+现在三点半。 = It's half past three.
+今天几号？ = What's the date today?
+今天五月三号。 = Today is the third of May.
+明天星期几？ = What day is tomorrow?
+我早上七点起床。 = I get up at seven in the morning.
+下午两点见！ = See you at two in the afternoon!
+这个多少钱？ = How much is this?
+三十五块。 = Thirty-five yuan.
+太贵了，便宜一点儿吧！ = Too expensive, make it a bit cheaper!
+我的生日是十月一号。 = My birthday is the first of October.
+下个星期我去上海。 = I'm going to Shanghai next week.
+@transform
+> Around the clock
+三点 = three o'clock
+三点半 = half past three
+下午三点半 = half past three in the afternoon
+> When does it stand?
+我起床。 = I get up.
+我七点起床。 = I get up at seven.
+我每天早上七点起床。 = I get up at seven every morning.
+@dialogue
+A: 电影几点开始？ = What time does the film start?
+B: 晚上八点。 = At eight in the evening.
+A: 票多少钱？ = How much is a ticket?
+B: 四十块。 = Forty yuan.
+@mistakes
+二点 | 两点 | Two o'clock: **两**.
+3号5月2026年 | 2026年5月3号 | Big to small.
+我起床七点。 | 我七点起床。 | Time before the verb.
+@exercises
+M 2:30 in the afternoon: | 下午两点半 / 两点半下午 | 1 | Part of the day first.
+M August is: | 八月 / 八个月 | 1 | The other one is "eight months".
+M Sunday is: | 星期七 / 星期天 | 2 | There is no "week seven".
+F 现在几___？ | 点 | Hours.
+F 这个多少___？ | 钱 | Price.
+F 今天五月三___。 | 号 | Day of the month.
+T It's six o'clock. | 现在六点。 | No **是** needed.
+T Tomorrow is Friday. | 明天星期五。 | Week five.
+B 每天 / 我 / 七 / 起床 / 早上 / 点 | 我每天早上七点起床。 | "I get up at seven every morning."
+@summary
+- Year, month, day, part of day, hour: big to small.
+- **星期一… 星期天; 三点半, 两点**.
+- **多少钱？ 三十五块**.
+
+LESSON 21 | Basic Questions and Answers | 吗、呢, question words in situ, A-not-A questions and natural yes/no replies.
+@intro
+Three ways to ask: add **吗**, put a question word where the answer will be, or offer yes and no together.
+@rules
+## 吗
+- Statement + **吗**: **你是学生吗？** The order does not change.
+## Question words stay in place
+D slots 你:you | 喝:drink | 什么:what?
+D slots 我:I | 喝:drink | 茶:tea
+- **谁** who, **什么** what, **哪儿** where, **什么时候** when, **为什么** why, **怎么** how, **几** how many (few), **多少** how much, how many, **哪** which. Never with **吗**.
+## A-not-A
+- **你去不去？**, **好不好？**, **有没有？** Neutral. Also never with **吗**.
+## 呢: and you?
+- **我很好，你呢？** Also "where is...?": **我的手机呢？**
+## Yes and no
+- Repeat the verb: **你去吗？去。/ 不去。** General: **对** right, **是** yes, **不** no.
+## Guessing: 吧
+- **你是老师吧？** You're a teacher, aren't you?
+@tables
+T Question words
+Word | Example | English
+谁 | 他是谁？ | who
+什么 | 你吃什么？ | what
+哪儿 | 你去哪儿？ | where
+什么时候 | 你什么时候去？ | when
+为什么 | 你为什么学汉语？ | why
+怎么 | 这个字怎么写？ | how
+@examples
+你吃什么？ = What are you eating?
+他去哪儿？ = Where is he going?
+你什么时候来？ = When are you coming?
+你为什么学汉语？ = Why are you learning Chinese?
+这个字怎么写？ = How do you write this character?
+你有几个孩子？ = How many children do you have?
+你喜不喜欢中国菜？ = Do you like Chinese food?
+我很好，你呢？ = I'm fine, and you?
+我的钱包呢？ = Where's my wallet?
+你是老师吧？ = You're a teacher, aren't you?
+对，我是。 = Yes, I am.
+“谢谢”英语怎么说？ = How do you say "xièxie" in English?
+@transform
+> From statement to question
+他是医生。 = He's a doctor.
+他是医生吗？ = Is he a doctor?
+他是不是医生？ = Is he a doctor?
+> Answer in the same place
+你喝什么？ = What are you drinking?
+我喝茶。 = I'm drinking tea.
+> Where and when
+你什么时候去北京？ = When are you going to Beijing?
+我明天去北京。 = I'm going to Beijing tomorrow.
+@dialogue
+A: 你周末做什么？ = What are you doing at the weekend?
+B: 我去看电影。你去不去？ = I'm going to see a film. Are you coming?
+A: 去！什么电影？ = Yes! What film?
+B: 中国电影。 = A Chinese film.
+@mistakes
+什么你喝？ | 你喝什么？ | The question word stays in place.
+你去哪儿吗？ | 你去哪儿？ | No **吗** with a question word.
+你去不去吗？ | 你去不去？ | Nor with A-not-A.
+@exercises
+M "Where are you going?": | 哪儿你去？ / 你去哪儿？ | 2 | In place.
+M **你去吗？** Yes: | 去。 / 吗。 | 1 | Repeat the verb.
+M How many children (you expect few)? | 几个孩子？ / 多少个孩子？ | 1 | **几** for small numbers.
+F 他是___？ (who) | 谁 | In place.
+F 我很好，你___？ | 呢 | And you?
+F 你___学汉语？ (why) | 为什么 | Before the verb.
+T When are you coming? | 你什么时候来？ | Time place.
+T Do you have a pen? | 你有笔吗？ | Or **你有没有笔？**
+B 菜 / 你 / 喜欢 / 中国 / 为什么 | 你为什么喜欢中国菜？ | "Why do you like Chinese food?"
+@summary
+- **吗** at the end; question words in place; A-not-A. Only one of them at a time.
+- **呢** and you? **吧** isn't it?
+- Answer with the verb.
