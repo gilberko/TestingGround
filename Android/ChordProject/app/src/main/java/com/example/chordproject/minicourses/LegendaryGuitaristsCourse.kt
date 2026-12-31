@@ -17,7 +17,7 @@ fun legendaryGuitaristsCourse() = MiniCourse(
 )
 
 /** Three lessons with the same outline; everything specific to the player is passed in. */
-private fun artist(
+internal fun artist(
     part: Int,
     name: String,
     style: LessonBuilder.() -> Unit,

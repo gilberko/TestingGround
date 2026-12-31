@@ -15,8 +15,8 @@ android {
         applicationId = "com.example.chordproject"
         minSdk = 33
         targetSdk = 36
-        versionCode = 2
-        versionName = "1.8"
+        versionCode = 3
+        versionName = "1.9"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

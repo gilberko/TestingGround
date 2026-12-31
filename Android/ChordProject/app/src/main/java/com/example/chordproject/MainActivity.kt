@@ -360,7 +360,7 @@ fun SplashScreen() {
             )
             Spacer(modifier = Modifier.height(8.dp))
             Text(
-                "v1.8",
+                "v1.9",
                 fontSize = 13.sp,
                 color = Color(0xFF888888)
             )
@@ -615,7 +615,7 @@ fun AudioRecorderScreen(modifier: Modifier = Modifier, onBack: () -> Unit = {}) 
                 Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back", tint = Color(0xFF888888))
             }
             Text(
-                "v1.8",
+                "v1.9",
                 modifier = Modifier.align(Alignment.Center),
                 style = MaterialTheme.typography.labelSmall,
                 color = Color(0xFF888888)
@@ -1385,7 +1385,7 @@ private fun ChordFingeringDialog(
 }
 
 @Composable
-fun ChordDiagram(voicing: ChordVoicing) {
+fun ChordDiagram(voicing: ChordVoicing, stringNames: List<String> = listOf("E", "A", "D", "G", "B", "e")) {
     Column(horizontalAlignment = Alignment.CenterHorizontally) {
         if (voicing.baseFret > 1) {
             Text(
@@ -1476,7 +1476,6 @@ fun ChordDiagram(voicing: ChordVoicing) {
             }
 
             // String name labels below grid
-            val stringNames = listOf("E", "A", "D", "G", "B", "e")
             drawIntoCanvas { canvas ->
                 val p = android.graphics.Paint().apply {
                     color = markerColor.toArgb()

@@ -120,9 +120,22 @@ private fun Caption(text: String) {
 }
 
 @Composable
+private fun TuningNote(tuning: Tuning) {
+    tuning.note?.let {
+        Text(
+            it,
+            color = Color(0xFFFFB74D),
+            style = MaterialTheme.typography.bodySmall,
+            modifier = Modifier.padding(bottom = 4.dp)
+        )
+    }
+}
+
+@Composable
 private fun TabView(tab: LessonBlock.Tab) {
     Column(Modifier.padding(bottom = 10.dp)) {
         Caption(tab.caption)
+        TuningNote(tab.tuning)
         Text(
             tab.lines.joinToString("\n"),
             color = Color(0xFFFFE082),
@@ -177,9 +190,11 @@ private fun ChordChartView(chart: LessonBlock.ChordChart) {
 private fun ChordsView(block: LessonBlock.Chords) {
     Column(Modifier.padding(bottom = 10.dp)) {
         Caption(block.caption)
+        TuningNote(block.tuning)
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             block.chords.forEach { chord ->
                 val base = if (chord.frets.max() <= 5) 1 else chord.frets.filter { it > 0 }.min()
+                val stringNames = block.tuning.strings.asReversed()
                 Column(Modifier.width(144.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                     Text(chord.name, color = Color.White, fontWeight = FontWeight.Bold)
                     ChordDiagram(
@@ -187,7 +202,8 @@ private fun ChordsView(block: LessonBlock.Chords) {
                             chordNotes(chord.name).joinToString(" "),
                             chord.frets.toIntArray(),
                             baseFret = base
-                        )
+                        ),
+                        stringNames
                     )
                 }
             }
@@ -197,14 +213,16 @@ private fun ChordsView(block: LessonBlock.Chords) {
 
 @Composable
 private fun FretboardView(neck: LessonBlock.Fretboard) {
-    val positions = neckNotes(neck.notes, neck.frets)
-    val description = TAB_STRINGS.withIndex().joinToString(". ") { (i, s) ->
-        val name = if (i == 0) "high e" else s
+    val positions = neckNotes(neck.notes, neck.frets, neck.tuning)
+    val strings = neck.tuning.strings
+    val description = strings.withIndex().joinToString(". ") { (i, s) ->
+        val name = if (i == 0) "high $s" else s
         "$name string: " + positions.filter { it.string == i }.joinToString { "${it.name} at fret ${it.fret}" }
     }
     val hasOpen = neck.frets.first == 0
     Column(Modifier.padding(bottom = 10.dp)) {
         Caption(neck.caption)
+        TuningNote(neck.tuning)
         BoxWithConstraints(Modifier.fillMaxWidth()) {
             val columns = neck.frets.count()
             val neededWidth = 28.dp + 40.dp * columns
@@ -239,7 +257,7 @@ private fun FretboardView(neck: LessonBlock.Fretboard) {
                         val isNut = neck.frets.first <= 1 && x - gridLeft < 1f
                         drawLine(LineColor, Offset(x, top), Offset(x, bottom), (if (isNut) 4 else 1).dp.toPx())
                     }
-                    TAB_STRINGS.forEachIndexed { i, s ->
+                    strings.forEachIndexed { i, s ->
                         val y = top + i * stringGap
                         drawLine(LineColor, Offset(gridLeft, y), Offset(size.width, y), 1.dp.toPx())
                         label(s, 8.dp.toPx(), y, Muted)
