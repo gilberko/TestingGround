@@ -1,0 +1,1010 @@
+PART 3 | Past, Future, Aspect and Motion | Lower intermediate
+
+LESSON 33 | Past Tense | Past participle with jsem/jsi/jsme/jste, no auxiliary in ordinary third-person past, gender/number agreement.
+@intro
+I did, you did, she did: the past is made with an **-l** form and a small **jsem**. The **-l** form shows whether a man or a woman is speaking.
+@rules
+## The -l form
+- Infinitive without **-t** + **-l**: **dělat: dělal**, **mluvit: mluvil**, **pracovat: pracoval**.
+D slots dělal:did | jsem:I
+- **dělal jsem** (man), **dělala jsem** (woman).
+## The helper
+- **jsem, jsi, –, jsme, jste, –**: he, she and they have **none**: **Petr dělal. Eva dělala.**
+## Gender and number
+- **dělal** he, **dělala** she, **dělalo** it; **dělali** they (men, mixed), **dělaly** (women, things), **dělala** (neuter).
+- Polite **vy** to one person: **dělal jste** (man), **dělala jste** (woman).
+## Not
+- **ne-** on the **-l** form: **nedělal jsem**.
+## Irregular
+- **být: byl**, **mít: měl**, **jít: šel, šla, šli**, **chtít: chtěl**, **číst: četl**, **jíst: jedl**, **pít: pil**, **moct: mohl**, **říct: řekl**, **vědět: věděl**.
+@tables
+T dělat in the past
+Person | man | woman
+já | dělal jsem | dělala jsem
+ty | dělal jsi | dělala jsi
+on / ona | dělal | dělala
+my | dělali jsme | dělaly jsme
+vy | dělali jste | dělaly jste
+oni / ony | dělali | dělaly
+@examples
+Včera jsem pracoval. = I worked yesterday. (a man)
+Včera jsem pracovala. = I worked yesterday. (a woman)
+Eva byla doma. = Eva was at home.
+Petr měl hlad. = Petr was hungry.
+Co jsi dělal? = What did you do? (to a man)
+Šli jsme do kina. = We went to the cinema.
+Děti hrály fotbal. = The children played football.
+Nevěděl jsem to. = I didn't know that. (a man)
+Četla jsem celý den. = I read all day. (a woman)
+Kde jste byla? = Where were you? (polite, to a woman)
+Pršelo. = It rained.
+Jedli jsme knedlíky. = We ate dumplings.
+@transform
+> Now and then
+Pracuji. = I'm working.
+Pracoval jsem. = I was working. (a man)
+Pracovala jsem. = I was working. (a woman)
+> Statement, negative, question
+Eva byla doma. = Eva was at home.
+Eva nebyla doma. = Eva wasn't at home.
+Byla Eva doma? = Was Eva at home?
+@dialogue
+A: Kde jsi byl včera? = Where were you yesterday? (to a man)
+B: Byl jsem doma. Bolela mě hlava. = I was at home. I had a headache.
+A: A co jsi dělal? = And what did you do?
+B: Spal jsem a díval jsem se na fotbal. = I slept and watched football.
+@mistakes
+Petr je dělal. | Petr dělal. | He, she, they: no helper.
+Eva pracoval. | Eva pracovala. | A woman: **-la**.
+Jsem nepracoval ne. | Nepracoval jsem. | **ne-** on the **-l** form.
+@exercises
+F Včera jsem prac___. (worked, a woman) | ovala | **-la**.
+F Co ___ dělal? (you, to a friend) | jsi | Helper.
+F Petr ___ doma. (was) | byl | No helper.
+F My ___ byli v kině. | jsme | We.
+M A woman writes "I went home": | Šel jsem domů. / Šla jsem domů. | 2 | **jít: šla**.
+M "Eva worked": | Eva je pracovala. / Eva pracovala. | 2 | Third person.
+T I didn't know that. (a man) | Nevěděl jsem to. | **ne-** first.
+T Where were you? (polite, to a man) | Kde jste byl? | Singular **-l** with **jste**.
+B jsme / Praze / byli / v | Byli jsme v Praze. | "We were in Prague."
+@summary
+- **-l, -la, -lo, -li, -ly, -la** + **jsem jsi – jsme jste –**.
+- The ending shows man, woman, several.
+- **byl, měl, šel, chtěl, četl, jedl, mohl, řekl**.
+
+LESSON 34 | Past Auxiliary Placement | Jsem, jsi, jsme, jste as clitics; common spoken variants and standard forms.
+@intro
+**Jsem** in the past is a lazy little word: it never goes first, it wants the second place.
+@rules
+## Second place
+D slots Včera:first unit | jsem:helper, second | pracoval:worked
+- **Pracoval jsem včera. Včera jsem pracoval. Já jsem včera pracoval.**
+- "First" means one unit, not one word: **Můj starý kamarád Petr a já jsme pracovali.**
+## Question words
+- **Kde jsi byl? Co jste dělali?**
+## After že, když...
+- **Vím, že jsi tam byl.** The linking word is first, the helper second. **a, i, ale** don't count: **a včera jsem…**
+## jsi can shrink
+- After words ending in a vowel in speech: **Tys to viděl?** (**ty jsi**), **Cos dělal?** (**co jsi**). Friendly speech.
+## Colloquial
+- With **já** Czechs often drop **jsem**: **Já to neviděl.** Spoken; write **Já jsem to neviděl.**
+@tables
+T The place of jsem
+First unit | Second | Rest
+Pracoval | jsem | celý den.
+Celý den | jsem | pracoval.
+Proč | jsi | nepřišel?
+Vím, že | jste | měli čas.
+@examples
+Včera jsem byl v kině. = Yesterday I was at the cinema. (a man)
+Celý den jsme spali. = We slept all day.
+Proč jsi nepřišel? = Why didn't you come? (to a man)
+Vím, že jsi tam byla. = I know you were there. (to a woman)
+Minulý rok jsem studoval v Brně. = Last year I studied in Brno. (a man)
+Kde jste bydleli? = Where did you live?
+V Praze jsem nikdy nebyla. = I've never been to Prague. (a woman)
+Kávu jsem už pil. = I've already had coffee. (a man)
+Když jsem byl malý, bydlel jsem tady. = When I was little, I lived here. (a man)
+Cos říkal? = What did you say? (colloquial, to a man)
+Eva a já jsme šly domů. = Eva and I went home. (two women)
+Koupil jsem chléb a potom jsem šel domů. = I bought bread and then went home. (a man)
+@transform
+> Move the first unit
+Byl jsem včera doma. = I was at home yesterday. (a man)
+Včera jsem byl doma. = Yesterday I was at home. (a man)
+Doma jsem byl včera. = It was yesterday that I was at home. (a man)
+> With a question word
+Koupil jsi chléb. = You bought bread. (to a man)
+Kde jsi koupil chléb? = Where did you buy the bread? (to a man)
+@dialogue
+A: Co jste dělali o víkendu? = What did you do at the weekend?
+B: V sobotu jsme byli na chatě. = On Saturday we were at our cottage.
+A: A v neděli? = And on Sunday?
+B: V neděli jsme celý den spali. = On Sunday we slept all day.
+@mistakes
+Jsem včera pracoval. | Včera jsem pracoval. | Never first.
+Včera pracoval jsem doma celý den. | Včera jsem pracoval doma celý den. | Second place.
+Kde byl jsi? | Kde jsi byl? | After the question word.
+@exercises
+F Včera ___ byl doma. (I) | jsem | Second.
+F Proč ___ nepřišla? (you, friendly) | jsi | After **proč**.
+F V sobotu ___ byli na chatě. (we) | jsme | Second.
+M Which is right? | Můj bratr a já jsme pracovali. / Můj jsme bratr a já pracovali. | 1 | A unit is not cut.
+M **Tys to viděl?** stands for: | Ty jsi to viděl? / Ty se to viděl? | 1 | Spoken.
+T Yesterday I was at the cinema. (a woman) | Včera jsem byla v kině. | **jsem** second.
+T Where did you live? (several) | Kde jste bydleli? | **jste** second.
+B jsi / Prahy / kdy / do / přijel | Kdy jsi přijel do Prahy? | "When did you come to Prague?" (to a man)
+@summary
+- **jsem, jsi, jsme, jste** in second place, after the first unit.
+- After question words and **že, když**.
+- Spoken: **tys, cos**.
+
+LESSON 35 | Verb Aspect – Introduction | Imperfective and perfective processes/results, repeated events and completion.
+@intro
+Czech verbs come in pairs: one shows the action, the other the result. **Psal jsem dopis** I was writing a letter; **napsal jsem dopis** I wrote it, it's finished.
+@rules
+## Two looks at one action
+D slots psát:in progress, repeated | napsat:once, to the end
+- **Imperfective**: going on, repeated, in general. **Perfective**: one completed whole.
+## Tenses
+- Imperfective: present, past, future. Perfective: past and future only: **napíšu** means "I'll write", never "I'm writing".
+## Pairs
+- With a prefix: **psát / napsat, číst / přečíst, dělat / udělat, vařit / uvařit**. With another ending: **kupovat / koupit, dávat / dát, vracet se / vrátit se**. Different words: **brát / vzít, říkat / říct**.
+## Signals
+- Imperfective: **často, každý den, celý den, dlouho**. Perfective: **najednou, hned, konečně, už**.
+## After "begin, stop"
+- Only imperfective: **začal pracovat**, **přestal kouřit**.
+@tables
+T Common pairs
+Imperfective | Perfective | Meaning
+psát | napsat | write
+číst | přečíst | read
+dělat | udělat | do
+kupovat | koupit | buy
+dávat | dát | give
+brát | vzít | take
+říkat | říct | say
+@examples
+Psal jsem dopis. = I was writing a letter. (a man)
+Napsal jsem dopis. = I wrote a letter (and finished it). (a man)
+Každý den čtu noviny. = I read the newspaper every day.
+Už jsem tu knihu přečetla. = I've read that book already. (a woman)
+Eva vařila dvě hodiny. = Eva was cooking for two hours.
+Eva uvařila oběd. = Eva has cooked lunch.
+Co děláš? = What are you doing?
+Udělal jsem chybu. = I made a mistake. (a man)
+Kupujeme chléb každé ráno. = We buy bread every morning.
+Koupil jsi mléko? = Did you buy milk? (to a man)
+Začala jsem se učit česky. = I've started learning Czech. (a woman)
+Konečně jsem to pochopil. = At last I've understood it. (a man)
+@transform
+> Process and result
+Četl jsem knihu. = I was reading a book. (a man)
+Přečetl jsem knihu. = I've read the book. (a man)
+> Every day, today
+Každý den kupuji chléb. = I buy bread every day.
+Dnes jsem koupil chléb. = I bought bread today. (a man)
+Zítra koupím chléb. = I'll buy bread tomorrow.
+@dialogue
+A: Psal jsi úkol? = Were you doing your homework? (to a boy)
+B: Psal. = Yes, I was.
+A: A napsal jsi ho? = And did you finish it?
+B: To ne… = Well, no...
+@mistakes
+Teď napíšu dopis. for "I'm writing now" | Teď píšu dopis. | Perfective is never "now".
+Každý den jsem koupil chléb. | Každý den jsem kupoval chléb. | Repeated: imperfective.
+Začal jsem napsat. | Začal jsem psát. | After **začít**: imperfective.
+@exercises
+F Včera jsem ___ celou knihu. (read to the end, a man) | přečetl | Result.
+F Každý den ___ noviny. (I read) | čtu | Repeated.
+F Začal jsem ___. (to work) | pracovat | Imperfective.
+M **Napíšu ti** means: | I'm writing to you / I'll write to you | 2 | Perfective: future.
+M "She was cooking for two hours": | Vařila dvě hodiny. / Uvařila dvě hodiny. | 1 | Duration.
+T Did you buy bread? (to a woman) | Koupila jsi chléb? | Result.
+T What were you doing? (to a man) | Co jsi dělal? | Process.
+B jsem / dopis / už / napsal | Už jsem napsal dopis. | "I've already written the letter." (a man)
+@summary
+- Imperfective: process, repetition. Perfective: one completed event.
+- Pairs: prefix, ending or another word.
+- Perfective has no present.
+
+LESSON 36 | Aspect in Past Narratives | Ongoing background and completed events; context-sensitive contrasts.
+@intro
+In a story the imperfective paints the background, the perfective moves the action on.
+@rules
+## Background + event
+D slots Četl jsem:background, imperfective | a najednou:and suddenly | zazvonil telefon:event, perfective
+## A chain of events
+- Perfective after perfective: **Vstal, oblékl se a odešel.** He got up, got dressed and left.
+## At the same time
+- Imperfective + imperfective: **Eva četla a Petr vařil.**
+## Only the fact
+- Did you ever...? General question about experience: imperfective: **Viděl jsi ten film?** or **Četl jsi tu knihu?** Have you read that book?
+## Didn't
+- **Nekoupil jsem to.** I didn't buy it (this time). **Nekupoval jsem nic.** I wasn't buying anything at all.
+@tables
+T Story roles
+Role | Aspect | Example
+background | imperfective | Pršelo.
+event | perfective | Přišel Petr.
+habit | imperfective | Chodil jsem tam často.
+chain | perfective | Otevřel dveře a vešel.
+@examples
+Když jsem vařila, zazvonil telefon. = While I was cooking, the phone rang. (a woman)
+Vstal, oblékl se a odešel. = He got up, got dressed and left.
+Eva četla a Petr vařil. = Eva was reading and Petr was cooking.
+Pršelo, když jsme přijeli. = It was raining when we arrived.
+Četl jsi tu knihu? = Have you read that book? (to a man)
+Otevřela okno a podívala se ven. = She opened the window and looked out.
+Najednou zhaslo světlo. = Suddenly the light went out.
+Šel jsem domů a potkal jsem Evu. = I was walking home and met Eva. (a man)
+Nic jsem neviděl. = I didn't see anything. (a man)
+Dlouho čekala, ale on nepřišel. = She waited a long time, but he didn't come.
+Zaplatili jsme a šli jsme domů. = We paid and went home.
+Celý večer mlčel. = He was silent all evening.
+@transform
+> Add an event
+Spal jsem. = I was asleep. (a man)
+Spal jsem, když jsi volala. = I was asleep when you phoned. (to a woman)
+> From background to chain
+Oblékal se a poslouchal rádio. = He was getting dressed and listening to the radio.
+Oblékl se a zapnul rádio. = He got dressed and turned on the radio.
+@dialogue
+A: Co se stalo? = What happened?
+B: Šla jsem po ulici a najednou mi někdo vzal kabelku. = I was walking along the street and suddenly somebody took my handbag.
+A: Viděla jste ho? = Did you see him?
+B: Ano. Měl červenou čepici a běžel k metru. = Yes. He had a red cap and was running to the underground.
+@mistakes
+Když jsem uvařila, zazvonil telefon. for "while I was cooking" | Když jsem vařila, zazvonil telefon. | Background: imperfective.
+Najednou pršelo for "suddenly it started to rain" | Najednou začalo pršet. | An event.
+Vstával, oblékal se a odcházel for a simple chain | Vstal, oblékl se a odešel. | Chain: perfective.
+@exercises
+F Když jsem ___, přišla Eva. (was reading, a man) | četl | Background.
+F Vstal, oblékl se a ___. (left) | odešel | Chain.
+F Najednou ___ telefon. (rang) | zazvonil | Event.
+M "It was raining" sets: | the scene / an event | 1 | Imperfective.
+M "Have you read Kafka?" (at any time) | Četl jste Kafku? / Přečetl jste Kafku? | 1 | Experience in general.
+T She opened the door. | Otevřela dveře. | Completed.
+T We were waiting for an hour. | Čekali jsme hodinu. | Duration.
+B domů / když / pršelo / šel / jsem | Když jsem šel domů, pršelo. | "When I was walking home, it was raining."
+@summary
+- Background, duration, habit: imperfective.
+- Events and chains: perfective.
+- **najednou** + perfective; "have you ever": imperfective.
+
+LESSON 37 | Present and Past Continuous Meanings | Imperfective verbs and time expressions; no separate obligatory continuous conjugation.
+@intro
+I read, I am reading, I have been reading: one Czech form for all three. Time words do the rest.
+@rules
+## Now
+- Imperfective present + **teď, právě**: **Právě obědvám.** I'm just having lunch.
+## In the past
+- **Právě jsem obědval, když…** I was just having lunch when...
+## Still going on: already
+D slots Bydlím:I live, present | tady:here | už:already | dva roky:two years
+- **Bydlím tady už dva roky.** I've lived here for two years. Present tense! Since: **od roku 2020**, **od pondělí**.
+## How long?
+- **Jak dlouho se učíte česky?** How long have you been learning Czech?
+## Busy doing
+- **Zrovna** just now (spoken): **Zrovna vařím.**
+@tables
+T Three English forms, one Czech
+English | Czech
+I read a lot. | Hodně čtu.
+I'm reading now. | Teď čtu.
+I've been reading for an hour. | Čtu už hodinu.
+@examples
+Právě obědvám. = I'm just having lunch.
+Co teď děláš? = What are you doing now?
+Bydlím tady už dva roky. = I've been living here for two years.
+Jak dlouho se učíte česky? = How long have you been learning Czech?
+Učím se česky od ledna. = I've been learning Czech since January.
+Zrovna jsem ti volal. = I was just phoning you. (a man)
+Čekáme už hodinu. = We've been waiting for an hour.
+Včera v osm jsem se dívala na film. = Yesterday at eight I was watching a film. (a woman)
+Děti si hrají na zahradě. = The children are playing in the garden.
+Celé dopoledne pršelo. = It was raining all morning.
+Pořád spí. = He's still asleep.
+Známe se deset let. = We've known each other for ten years.
+@transform
+> Habit, now, for some time
+Učím se česky. = I'm learning Czech.
+Teď se učím česky. = I'm learning Czech at the moment.
+Učím se česky už rok. = I've been learning Czech for a year.
+> Now and yesterday
+Právě vařím. = I'm just cooking.
+Právě jsem vařila. = I was just cooking. (a woman)
+@dialogue
+A: Ahoj, ruším? = Hi, am I disturbing you?
+B: Trochu. Právě vařím. = A little. I'm just cooking.
+A: Jak dlouho už vaříš? = How long have you been cooking?
+B: Dvě hodiny. A pořád to není hotové! = Two hours. And it still isn't ready!
+@mistakes
+Jsem vařím. | Vařím. | No **jsem** in the present.
+Bydlel jsem tady dva roky. if you still live there | Bydlím tady už dva roky. | Still true: present.
+Učím se česky pro rok. | Učím se česky už rok. | No preposition.
+@exercises
+F Bydlím tady ___ pět let. (already) | už | Still going on.
+F Učím se česky ___ ledna. (since) | od | + genitive.
+F ___ obědvám. (just now) | Právě | Or **zrovna**.
+M "I've been waiting for an hour": | Čekal jsem hodinu. / Čekám už hodinu. | 2 | Present.
+M "He's still asleep": | Pořád spí. / Už spí. | 1 | The other one is "already asleep".
+T What are you doing now? (friendly) | Co teď děláš? | Present.
+T It was raining all day. | Celý den pršelo. | Imperfective past.
+B se / dlouho / česky / jak / učíš | Jak dlouho se učíš česky? | "How long have you been learning Czech?"
+@summary
+- One present for "do", "am doing", "have been doing".
+- **právě, teď, zrovna** now; **už** + time: for; **od** since.
+- Past: imperfective + time word.
+
+LESSON 38 | Imperfective Future | Budu + infinitive, exceptions including some motion verbs.
+@intro
+I will be working: **budu pracovat**. This is the future of the imperfective verbs.
+@rules
+## budu + infinitive
+D slots budu:I will | pracovat:work, imperfective
+- **budu, budeš, bude, budeme, budete, budou**. Only with **imperfective** verbs.
+## Alone: will be
+- **Zítra budu doma.** I'll be at home tomorrow.
+## Not
+- **nebudu**: **Nebudu pracovat.**
+## Exceptions: go, travel
+- **jít: půjdu, půjdeš, půjde…**; **jet: pojedu, pojedeš…**; also **poletím** I'll fly, **poběžím** I'll run. Not "budu jít".
+## mít
+- **budu mít**: **Budeš mít čas?**
+## Present for plans
+- **Zítra jedu do Brna.** I'm going to Brno tomorrow.
+@tables
+T Future
+Person | být | jít | jet
+já | budu | půjdu | pojedu
+ty | budeš | půjdeš | pojedeš
+on, ona | bude | půjde | pojede
+my | budeme | půjdeme | pojedeme
+vy | budete | půjdete | pojedete
+oni | budou | půjdou | pojedou
+@examples
+Zítra budu pracovat. = I'll be working tomorrow.
+Budeš doma? = Will you be at home?
+Nebudu čekat. = I won't wait.
+Půjdeme do kina. = We'll go to the cinema.
+V létě pojedeme k moři. = In summer we'll go to the seaside.
+Bude pršet. = It's going to rain.
+Budete mít čas? = Will you have time?
+Co budeš dělat o víkendu? = What will you be doing at the weekend?
+Děti budou spát. = The children will be asleep.
+Budu se učit každý den. = I'll study every day.
+Poletíme do Londýna. = We'll fly to London.
+Kdy budete obědvat? = When will you be having lunch?
+@transform
+> Today, tomorrow
+Dnes pracuji. = I'm working today.
+Zítra budu pracovat. = I'll be working tomorrow.
+Zítra nebudu pracovat. = I won't be working tomorrow.
+Budeš zítra pracovat? = Will you be working tomorrow?
+> Going
+Jdu do kina. = I'm going to the cinema.
+Půjdu do kina. = I'll go to the cinema.
+@dialogue
+A: Co budeš dělat večer? = What will you be doing this evening?
+B: Budu se dívat na televizi. = I'll be watching TV.
+A: Nepůjdeš se mnou na pivo? = Won't you come for a beer with me?
+B: Půjdu! Televize počká. = I will! The TV can wait.
+@mistakes
+Budu jít domů. | Půjdu domů. | **jít** has its own future.
+Budu napsat dopis. | Napíšu dopis. | **budu** only with imperfective verbs.
+Budu být doma. | Budu doma. | **budu** alone means "I'll be".
+@exercises
+F Zítra ___ pracovat. (I) | budu | Imperfective.
+F My ___ do kina. (jít) | půjdeme | Own future.
+F V létě ___ do Itálie. (jet, we) | pojedeme | Own future.
+F ___ pršet. (it will) | Bude | Third person.
+M Which verb goes with **budu**? | koupit / kupovat | 2 | Imperfective.
+T Will you be at home? (friendly) | Budeš doma? | **být** alone.
+T I won't wait. | Nebudu čekat. | **ne-** on **budu**.
+B dělat / co / víkendu / budete / o | Co budete dělat o víkendu? | "What will you be doing at the weekend?"
+@summary
+- **budu budeš bude budeme budete budou** + imperfective infinitive.
+- **půjdu** (on foot), **pojedu** (by vehicle), **poletím**.
+- **budu** alone: I will be.
+
+LESSON 39 | Perfective Future | Perfective personal forms with future meaning; no ordinary perfective present.
+@intro
+**Koupím chléb.** I'll buy bread. The perfective verb looks like a present but speaks of the future.
+@rules
+## Present endings, future meaning
+D slots napíšu:I'll write | dopis:a letter
+- **koupím, udělám, přečtu, řeknu, dám, vezmu, přijdu**.
+## No "now"
+- For "now" you need the partner: **Teď kupuji.** Now I'm buying.
+## Perfective or budu?
+- **Napíšu dopis.** One letter, finished. **Budu psát dopisy.** I'll be writing letters (activity).
+## If, when, until
+- Czech uses the future where English has the present: **Až přijdeš, zavolej.** When you come, call. **Když budeš mít čas…**
+## Offers and requests
+- **Pomůžu ti.** I'll help you. **Dáte si kávu?** Will you have a coffee? **Otevřeš okno?** Will you open the window?
+@tables
+T Now and in the future
+Infinitive | Now | Future
+kupovat / koupit | kupuji | koupím
+psát / napsat | píšu | napíšu
+brát / vzít | beru | vezmu
+říkat / říct | říkám | řeknu
+přicházet / přijít | přicházím | přijdu
+@examples
+Zítra koupím chléb. = I'll buy bread tomorrow.
+Napíšu ti. = I'll write to you.
+Kdy přijdeš? = When will you come?
+Pomůžu vám. = I'll help you.
+Hned to udělám. = I'll do it right away.
+Dáte si kávu? = Will you have a coffee?
+Až přijdeš, zavolej mi. = When you come, call me.
+Nikomu to neřeknu. = I won't tell anybody.
+Vezmeme si taxi. = We'll take a taxi.
+Zavřeš dveře, prosím? = Will you close the door, please?
+Přečtu si to zítra. = I'll read it tomorrow.
+Vrátíme se v neděli. = We'll come back on Sunday.
+@transform
+> Now, later
+Píšu dopis. = I'm writing a letter.
+Napíšu dopis. = I'll write a letter.
+> Activity and result
+Budu číst. = I'll be reading.
+Přečtu tu knihu. = I'll read that book (to the end).
+> Statement, negative, question
+Přijdeš zítra. = You'll come tomorrow.
+Nepřijdeš zítra. = You won't come tomorrow.
+Přijdeš zítra? = Will you come tomorrow?
+@dialogue
+A: Kdy se vrátíš? = When will you be back?
+B: Vrátím se v šest. = I'll be back at six.
+A: Koupíš cestou mléko? = Will you buy milk on the way?
+B: Koupím. A co uvaříš? = Yes, I will. And what will you cook?
+@mistakes
+Budu koupit chléb. | Koupím chléb. | Perfective: no **budu**.
+Teď koupím. for "I'm buying now" | Teď kupuji. | Now: imperfective.
+Až přicházíš, zavolej. | Až přijdeš, zavolej. | Future after **až**.
+@exercises
+F Zítra ___ chléb. (I'll buy) | koupím | Result.
+F Kdy ___? (will you come, friendly) | přijdeš | **přijít**.
+F ___ ti. (I'll help) | Pomůžu | **pomoct**.
+F Až ___ domů, zavolám. (I come) | přijdu | Future after **až**.
+M **Řeknu ti to** means: | I'm telling you / I'll tell you | 2 | Perfective.
+M "I'll be reading all day": | Budu číst celý den. / Přečtu celý den. | 1 | Activity.
+T I'll do it tomorrow. | Udělám to zítra. | **udělat**.
+T Will you have some tea? (polite) | Dáte si čaj? | **dát si**.
+B v / se / neděli / vrátíme | Vrátíme se v neděli. | "We'll come back on Sunday."
+@summary
+- Perfective + present endings: future.
+- **budu** + imperfective: activity; perfective: result.
+- After **až, když**: future.
+
+LESSON 40 | Aspect Pairs and Prefixes | Suffixes, prefixes, secondary imperfectives and meaning changes; z-/s-/vy-/do-/pře-/na-.
+@intro
+One small prefix can finish an action or change the word: **psát** write, **napsat** write (done), **podepsat** sign, **přepsat** rewrite.
+@rules
+## Prefix that only completes
+- **na-, u-, z-, s-, za-, po-, vy-, pře-**: **napsat, udělat, zničit, sníst, zaplatit, poděkovat, vypít, přečíst**. Which one? Learn it with the verb.
+## Prefix with a new meaning
+- **vy-** out: **vypsat** write out; **pře-** over again, across: **přepsat**; **do-** to the end: **dopsat**; **při-** add: **připsat**; **za-** down: **zapsat** note down; **od-** away: **odepsat** reply; **pode-** under: **podepsat** sign.
+## New partner
+D slots podepsat:sign, once | podepisovat:sign, in progress
+- The new verb needs its own imperfective: **-ovat, -ávat**: **podepisovat, přepisovat, vydělávat**.
+## Suffix pairs
+- **-nout** once: **mávat / mávnout** wave; **-it / -ovat**: **koupit / kupovat**; **-it / -et**: **vrátit / vracet**.
+@tables
+T dělat with prefixes
+Verb | Partner | Meaning
+udělat | dělat | do
+vydělat | vydělávat | earn
+předělat | předělávat | redo
+dodělat | dodělávat | finish off
+oddělat | oddělávat | remove (coll.)
+@examples
+Podepište to, prosím. = Sign it, please.
+Zapsala si adresu. = She wrote down the address.
+Dopsal jsem knihu. = I've finished writing the book. (a man)
+Kolik vyděláváš? = How much do you earn?
+Vypil celou láhev. = He drank the whole bottle.
+Snědl jsi můj dort! = You ate my cake! (to a man)
+Musím to předělat. = I have to redo it.
+Odepsala mi hned. = She replied to me at once.
+Zaplatíme kartou. = We'll pay by card.
+Přečti si to. = Read it through.
+Často podepisuji smlouvy. = I often sign contracts.
+Vlak projel stanicí. = The train passed through the station.
+@transform
+> A new prefix, a new meaning
+Píšu. = I'm writing.
+Napíšu to. = I'll write it.
+Podepíšu to. = I'll sign it.
+Přepíšu to. = I'll rewrite it.
+> New pairs
+Podepsal smlouvu. = He signed the contract.
+Podepisoval smlouvy celý den. = He was signing contracts all day.
+@dialogue
+A: Dodělal jsi ten projekt? = Have you finished that project?
+B: Dodělal, ale musím ho předělat. = Yes, but I have to redo it.
+A: Proč? = Why?
+B: Šéf ho nepodepsal. = The boss didn't sign it.
+@mistakes
+ujíst for "eat up" | sníst | Every verb has its own prefix.
+Podepisuji to zítra a hotovo. | Podepíšu to zítra a hotovo. | Once, finished: perfective.
+Vydělám málo. for a habit | Vydělávám málo. | Habit: **-ávat**.
+@exercises
+F ___psat: sign | pode | Under the text.
+F ___psat: rewrite | pře | Again.
+F ___psat: finish writing | do | To the end.
+F Každý měsíc vyděl___ víc. (I earn) | ávám | Habit.
+M **vypít** means: | drink up / drink again | 1 | To the bottom.
+M The partner of **podepsat**: | psát / podepisovat | 2 | Same meaning, imperfective.
+T Sign here, please. | Podepište se tady, prosím. | **podepsat se**: sign one's name.
+T I ate the soup. (a man) | Snědl jsem polévku. | **sníst**.
+B předělat / to / musíme | Musíme to předělat. | "We have to redo it."
+@summary
+- Some prefixes only complete, others change the meaning: **vy-, pře-, do-, za-, od-, pode-, při-**.
+- The changed verb gets a new partner in **-ovat, -ávat**.
+- Learn verbs in pairs.
+
+LESSON 41 | Earlier Past and Habits | Temporal context, už, předtím, dříve; historical pluperfect is not everyday standard usage.
+@intro
+I had already left; I used to go there: Czech has one past. Words like **už**, **předtím** and **dřív** put things in order.
+@rules
+## Earlier than the past
+D slots Když jsem přišel:when I came | už odešla:she had already left
+- Simple past for both; **už**, **předtím** before that, **dřív** earlier.
+## Ever, never
+- **Byl jsi někdy v Praze?** Have you ever been to Prague? **Nikdy jsem tam nebyl.**
+## Used to
+- **Dřív jsem kouřil.** I used to smoke. Special habit verbs in **-vat**: **říkávat, chodívat, bývat**: **Babička říkávala…** Grandma used to say...
+## An old form
+- **Byl jsem přišel** (pluperfect) is found only in old books. Recognise it, don't use it.
+## Just now
+- **Právě jsem přišel.** I've just come.
+@tables
+T Order in the past
+Word | Example | English
+už | Už odešla. | She had already left.
+předtím | Předtím bydlel v Brně. | Before that he lived in Brno.
+dřív | Dřív tu byl park. | There used to be a park here.
+nikdy | Nikdy jsem ho neviděl. | I had never seen him.
+@examples
+Když jsem přišel, Eva už odešla. = When I came, Eva had already left. (a man)
+Dřív jsem kouřila. = I used to smoke. (a woman)
+Byl jste někdy v Praze? = Have you ever been to Prague? (polite, to a man)
+Nikdy jsem neletěl letadlem. = I've never flown in a plane. (a man)
+Předtím jsme bydleli v Olomouci. = Before that we lived in Olomouc.
+Právě jsem přišla. = I've just come. (a woman)
+Babička říkávala: Ráno moudřejší večera. = Grandma used to say: Morning is wiser than evening.
+Bývali jsme dobří přátelé. = We used to be good friends.
+Už jsem to slyšel. = I've already heard it. (a man)
+Vlak už odjel. = The train had already left.
+Jako dítě jsem chodil plavat. = As a child I used to go swimming. (a man)
+Ještě nikdy jsem nejedl tak dobré knedlíky. = I've never eaten such good dumplings. (a man)
+@transform
+> Two events in order
+Eva odešla. Já jsem přišel. = Eva left. I came. (a man)
+Když jsem přišel, Eva už odešla. = When I came, Eva had already left.
+> Then and now
+Kouřím. = I smoke.
+Dřív jsem kouřil. = I used to smoke. (a man)
+Už nekouřím. = I don't smoke any more.
+@dialogue
+A: Kde jste bydleli dřív? = Where did you live before?
+B: Dřív jsme bydleli na vesnici. = We used to live in a village.
+A: A líbilo se vám tam? = And did you like it there?
+B: Ano, ale nejezdil tam žádný autobus. = Yes, but there was no bus.
+@mistakes
+Měl jsem odešel. | Už jsem odešel. | No "had" + form.
+Byl jsem přišel. in a letter to a friend | Přišel jsem. | Only in old texts.
+Použil jsem kouřit. for "I used to smoke" | Dřív jsem kouřil. | "Used to": **dřív** + imperfective.
+@exercises
+F Když jsem přišel, film ___ začal. (already) | už | Earlier.
+F ___ jsem bydlel v Brně. (formerly) | Dřív | Used to.
+F Byl jsi ___ v Itálii? (ever) | někdy | Experience.
+F ___ jsem tam nebyla. (never) | Nikdy | With **ne-**.
+M **Babička říkávala** is: | something she said once / something she often said | 2 | **-ávat**.
+T I've just come. (a man) | Právě jsem přišel. | **právě**.
+T The bus had already left. | Autobus už odjel. | **už**.
+B nikdy / v / nebyla / jsem / Praze | Nikdy jsem nebyla v Praze. | "I've never been to Prague." (a woman)
+@summary
+- One past; order with **už, předtím, dřív**.
+- **někdy** ever, **nikdy** never, **právě** just.
+- Habits: **dřív** + imperfective, **říkávat, bývat**.
+
+LESSON 42 | Motion Verbs – Walking | Jít versus chodit; direction, repeated movements and idiomatic usage.
+@intro
+Going on foot: **jdu** now, in one direction; **chodím** often, there and back, around.
+@rules
+## jít: one way, now
+- **Jdu do školy.** I'm on my way to school. Past **šel, šla, šli**; future **půjdu**.
+## chodit: again and again
+- **Chodím do školy.** I go to school (regularly), I'm a pupil. Past **chodil jsem**; future **budu chodit**.
+D slots jdu:now, one way | chodím:often, around
+## Walking as an ability or without goal
+- **Dítě už chodí.** The child can already walk. **Chodí po pokoji.** He's walking up and down the room.
+## Idioms
+- **To nejde.** That won't work. **Jde to?** Is it all right? **Jak to jde?** How's it going? **Jde o peníze.** It's about money. **Chodí s Evou.** He's going out with Eva.
+## na or do
+- **jít do kina, do obchodu**; **jít na oběd, na pivo, na koncert**.
+@tables
+T jít and chodit
+Now, once | Often, regularly
+Jdu do práce. | Chodím do práce pěšky.
+Kam jdeš? | Kam chodíš do školy?
+Šel do kina. | Chodil často do kina.
+Půjdu tam. | Budu tam chodit.
+@examples
+Kam jdeš? = Where are you going?
+Jdu na oběd. = I'm going for lunch.
+Chodím do práce pěšky. = I walk to work.
+Syn chodí do školy. = My son goes to school.
+Včera jsme šli do divadla. = Yesterday we went to the theatre.
+Dřív jsme chodili tancovat. = We used to go dancing.
+Dítě už chodí. = The child can already walk.
+To nejde. = That's not possible.
+Jak to jde? = How's it going?
+Petr chodí s Evou. = Petr is going out with Eva.
+Pojď sem! = Come here!
+Šli jsme pěšky přes most. = We walked across the bridge.
+@transform
+> Now and every day
+Jdu do školy. = I'm on my way to school.
+Každý den chodím do školy. = I go to school every day.
+> Past
+Včera jsem šel do kina. = Yesterday I went to the cinema. (a man)
+Dřív jsem chodil do kina každý týden. = I used to go to the cinema every week. (a man)
+@dialogue
+A: Ahoj, kam jdeš? = Hi, where are you going?
+B: Jdu na jógu. Chodím tam každé úterý. = To yoga. I go there every Tuesday.
+A: Můžu jít s tebou? = Can I come with you?
+B: Jasně, pojď! = Sure, come on!
+@mistakes
+Každý den jdu do školy pěšky. as a pure habit | Každý den chodím do školy pěšky. | Regular: **chodit**.
+Teď chodím domů. | Teď jdu domů. | Now, one way: **jít**.
+Budu jít na pivo. | Půjdu na pivo. | Future: **půjdu**.
+@exercises
+F Teď ___ domů. (I) | jdu | One way.
+F Každou středu ___ plavat. (I) | chodím | Regularly.
+F Včera jsem ___ do divadla. (went, a woman) | šla | From **jít**.
+M **To nejde** means: | That won't work. / That doesn't walk. | 1 | Idiom.
+M **Naše dcera už chodí** can mean: | she can walk now / she is walking home now | 1 | Ability.
+T Where are you going? (friendly) | Kam jdeš? | Now.
+T My son goes to school. | Syn chodí do školy. | He's a pupil.
+B kina / do / chodíme / často | Často chodíme do kina. | "We often go to the cinema."
+@summary
+- **jít** now, one way; **chodit** often, around, ability.
+- **šel, šla, šli; půjdu; pojď!**
+- **To nejde, Jak to jde? Jde o…, chodit s…**
+
+LESSON 43 | Motion Verbs – Transport | Jet versus jezdit and transport vocabulary.
+@intro
+The same pair on wheels: **jedu** now, **jezdím** regularly.
+@rules
+## jet: one trip
+- **Jedu do Brna vlakem.** Past **jel, jela, jeli**; future **pojedu**.
+## jezdit: regularly, around
+- **Jezdím do práce autem.** Past **jezdil**; future **budu jezdit**.
+D slots jedu:this trip | jezdím:regularly
+## By what: instrumental
+- **autem, vlakem, autobusem, tramvají, metrem, lodí, na kole** by bike.
+## Things that run
+- **Autobus jede v osm.** The bus goes at eight. **Vlaky jezdí každou hodinu.** Trains run every hour.
+## In town
+- **jízdenka** ticket, **zastávka** stop, **nástupiště** platform, **přestoupit** change, **nastoupit** get on, **vystoupit** get off.
+## jít or jet?
+- Czech insists: to another town you always **jet**, unless you walk.
+@tables
+T jet and jezdit
+This time | Regularly
+Jedu do Prahy. | Jezdím do Prahy každý týden.
+Jeli jsme na kole. | Jezdili jsme na kole každé léto.
+Pojedu vlakem. | Budu jezdit vlakem.
+@examples
+Jedeme na dovolenou. = We're going on holiday.
+Jezdím do práce metrem. = I go to work by underground.
+Umíš jezdit na kole? = Can you ride a bike?
+Vlak jede v devět. = The train goes at nine.
+Autobusy jezdí každých deset minut. = Buses run every ten minutes.
+Kde mám přestoupit? = Where do I have to change?
+Vystupujete na příští zastávce? = Are you getting off at the next stop?
+Minulé léto jsme jeli do Chorvatska. = Last summer we went to Croatia.
+Jednu jízdenku do Plzně, prosím. = One ticket to Plzeň, please.
+Jak dlouho jede vlak do Brna? = How long does the train to Brno take?
+Pojedeme taxíkem. = We'll go by taxi.
+Tenhle autobus nejede na letiště. = This bus doesn't go to the airport.
+@transform
+> This trip and always
+Dnes jedu autem. = I'm going by car today.
+Obvykle jezdím autobusem. = I usually go by bus.
+> In three times
+Jedu do Brna. = I'm going to Brno.
+Jel jsem do Brna. = I went to Brno. (a man)
+Pojedu do Brna. = I'll go to Brno.
+@dialogue
+A: Promiňte, jede tahle tramvaj na hlavní nádraží? = Excuse me, does this tram go to the main station?
+B: Nejede. Musíte přestoupit na Karlově náměstí. = No. You have to change at Karlovo náměstí.
+A: A jak často jezdí? = And how often does it run?
+B: Každých osm minut. = Every eight minutes.
+@mistakes
+Jdu do Brna vlakem. | Jedu do Brna vlakem. | By vehicle.
+Jezdím teď domů. | Jedu teď domů. | Now, one way.
+Jedu s vlakem. | Jedu vlakem. | Means without **s**.
+@exercises
+F Zítra ___ do Prahy. (we, future of jet) | pojedeme | **po-**.
+F Každý den ___ metrem. (I) | jezdím | Regularly.
+F Jedu do Brna vlak___. | em | Instrumental.
+M "Can you ride a bike?": | Umíš jet na kole? / Umíš jezdit na kole? | 2 | Ability.
+M **vystoupit** is: | get on / get off / change | 2 | Out.
+T We're going on holiday. | Jedeme na dovolenou. | This trip.
+T Trains run every hour. | Vlaky jezdí každou hodinu. | Regularly.
+B práce / jezdím / do / autem | Jezdím do práce autem. | "I go to work by car."
+@summary
+- **jet** one trip, **jezdit** regularly, ability.
+- **autem, vlakem, tramvají, na kole**.
+- **nastoupit, vystoupit, přestoupit; jízdenka, zastávka**.
+
+LESSON 44 | Prefixed Motion Verbs | Přijít, odejít, vyjít, dojít, přijet, odjet and imperfective counterparts.
+@intro
+Arrive, leave, go in, go out: put a prefix on **jít** and **jet**, and you have a whole map.
+@rules
+## Prefixes
+D slots při:to here | jít:go
+- **při-** arrive, come: **přijít, přijet**. **od-** leave: **odejít, odjet**. **v-** in: **vejít**. **vy-** out: **vyjít**. **do-** reach: **dojít**. **pře-** across: **přejít**. **ob-** around: **obejít**.
+## They are perfective
+- **přijdu** I'll come. For now and for habits: **přicházet, odcházet, vcházet, vycházet**; with vehicles **přijíždět, odjíždět**.
+## Forms
+- **přijít: přijdu, přišel, přišla**; **odejít: odejdu, odešel, odešla**; **přijet: přijedu, přijel**.
+## Other meanings
+- **najít** find, **sejít se** meet, **vyjít** come out, work out: **To vyjde!** **dojít** run out: **Došel cukr.** The sugar has run out. **přijít o** lose: **Přišel o práci.**
+@tables
+T Coming and going
+On foot | By vehicle | Meaning
+přijít / přicházet | přijet / přijíždět | come, arrive
+odejít / odcházet | odjet / odjíždět | leave
+vejít / vcházet | vjet / vjíždět | go in
+vyjít / vycházet | vyjet / vyjíždět | go out
+přejít / přecházet | přejet / přejíždět | cross
+@examples
+Kdy přijdeš domů? = When will you come home?
+Vlak přijel pozdě. = The train arrived late.
+Eva už odešla. = Eva has already left.
+Odjíždíme zítra ráno. = We're leaving tomorrow morning.
+Vešel do pokoje. = He came into the room.
+Vyšla z domu. = She went out of the house.
+Přejděte ulici. = Cross the street.
+Našel jsem klíče! = I've found the keys! (a man)
+Sejdeme se v šest. = We'll meet at six.
+Došlo nám mléko. = We've run out of milk.
+Přišel o práci. = He lost his job.
+Slunce vychází v šest. = The sun rises at six.
+@transform
+> In and out
+Vešel do domu. = He went into the house.
+Vyšel z domu. = He came out of the house.
+> Once and always
+Dnes přišel pozdě. = Today he came late.
+Vždycky přichází pozdě. = He always comes late.
+@dialogue
+A: V kolik přijede babička? = What time will grandma arrive?
+B: Přijede v pět a odjede v neděli. = She'll arrive at five and leave on Sunday.
+A: Půjdeš na nádraží? = Will you go to the station?
+B: Půjdu. Sejdeme se před nádražím. = Yes. We'll meet in front of the station.
+@mistakes
+Přijdu právě. for "I'm just coming" | Právě přicházím. | Now: imperfective.
+Vlak přišel do Brna | Vlak přijel do Brna | Vehicles: **přijet**.
+Vyšel do domu. | Vešel do domu. | In: **ve-**.
+@exercises
+F Vlak ___jel v osm. (arrived) | při | To here.
+F Eva už ___ešla. (left) | od | Away.
+F ___šel z domu. (went out) | Vy | Out.
+F Sej___ se v šest. (we'll meet) | deme | Future.
+M **Došel cukr** means: | the sugar arrived / there's no sugar left | 2 | Run out.
+M "He always comes late": | Vždycky přijde pozdě. / Vždycky přichází pozdě. | 2 | Habit; in speech both are heard.
+T When will you come? (friendly) | Kdy přijdeš? | On foot or in general.
+T I've found the key. (a woman) | Našla jsem klíč. | **najít**.
+B sejdeme / v / se / centru | Sejdeme se v centru. | "We'll meet in the centre."
+@summary
+- **při-** arrive, **od-** leave, **v-** in, **vy-** out, **pře-** across, **do-** reach.
+- Perfective **-jít, -jet**; imperfective **-cházet, -jíždět**.
+- **najít, sejít se, dojít, přijít o**.
+
+LESSON 45 | Other Motion Verbs | Nést/nosit, vést/vodit, letět/létat and common distinctions.
+@intro
+Carry, lead, fly, run: other verbs of motion have the same pairs: one way or again and again.
+@rules
+## Pairs
+- Carry: **nést / nosit**. Lead, take a person: **vést / vodit**. Take by vehicle: **vézt / vozit**. Fly: **letět / létat**. Run: **běžet / běhat**.
+D slots nesu:I'm carrying, now | nosím:I carry, wear, always
+## Extra meanings
+- **nosit** also wear: **Nosím brýle.** I wear glasses. **vést** also run, manage: **vede firmu**. **běhat** go running as a sport.
+## With prefixes
+- **přinést** bring, **odnést** take away; **přivézt** bring by vehicle; **odvézt**; **přivést** bring a person; **přiletět**, **odletět**. Imperfective: **přinášet, přivážet, přivádět, přilétat**.
+## Forms
+- **nesu, nesl; vedu, vedl; vezu, vezl; letím, letěl; běžím, běžel**.
+@tables
+T Pairs of motion
+One way | Often, around | Meaning
+nesu | nosím | carry
+vedu | vodím | lead, take
+vezu | vozím | transport
+letím | létám | fly
+běžím | běhám | run
+@examples
+Co neseš? = What are you carrying?
+Nosím brýle. = I wear glasses.
+Vedu dítě do školky. = I'm taking the child to nursery school.
+Každý den vodím dceru do školy. = I take my daughter to school every day.
+Letíme do Říma. = We're flying to Rome.
+Ptáci létají. = Birds fly.
+Běžím na autobus! = I'm running for the bus!
+Ráno běhám v parku. = In the morning I go running in the park.
+Přinesu ti čaj. = I'll bring you some tea.
+Odvezu vás na letiště. = I'll drive you to the airport.
+Letadlo přiletělo včas. = The plane arrived on time.
+Přivedla kamarádku. = She brought a friend along.
+@transform
+> Now and always
+Nesu tašku. = I'm carrying a bag.
+Vždycky nosím tašku. = I always carry a bag.
+> On foot, by car
+Vedu syna do školy. = I'm walking my son to school.
+Vezu syna do školy. = I'm driving my son to school.
+@dialogue
+A: Kam běžíš? = Where are you running to?
+B: Na nádraží! Přiletěla teta a vezu ji do hotelu. = To the station! My aunt has flown in and I'm taking her to the hotel.
+A: Na nádraží? Letadla létají na letiště! = To the station? Planes fly to the airport!
+B: Ale ne! = Oh no!
+@mistakes
+Nesu brýle každý den. for "wear" | Nosím brýle. | Wear: **nosit**.
+Vedu auto s dětmi do školy. | Vezu děti do školy. | By car: **vézt**.
+Ráno běžím v parku. as a habit | Ráno běhám v parku. | Sport: **běhat**.
+@exercises
+F ___ brýle. (I wear) | Nosím | Always.
+F Přines___ ti kávu. (I'll) | u | Perfective, future.
+F Ptáci ___. (fly) | létají | In general.
+F ___ na autobus! (I'm running) | Běžím | Now.
+M To the airport by car: "I'll take you": | Odvedu vás. / Odvezu vás. | 2 | **vézt**: by vehicle.
+T We're flying to London. | Letíme do Londýna. | One way.
+T Will you bring me some water? (friendly) | Přineseš mi vodu? | **přinést**.
+B parku / v / běhám / ráno | Ráno běhám v parku. | "In the morning I go running in the park."
+@summary
+- **nést/nosit, vést/vodit, vézt/vozit, letět/létat, běžet/běhat**.
+- **nosit** also wear; **vézt** by vehicle.
+- **přinést, odvézt, přivést, přiletět**.
+
+LESSON 46 | Imperative Forms | Singular, plural and inclusive -me, irregular forms and stem changes.
+@intro
+Come! Wait! Let's go! The command form is short: take the "they" form and cut the end.
+@rules
+## Making it
+D slots mluví:they speak | Mluv!:speak!
+- "They" form without the ending: **mluví: Mluv!**, **pracují: Pracuj!**, **čekají: Čekej!** (**-ají: -ej**).
+- After two consonants **-i**: **čtou: Čti!**, **jdou: Jdi!**
+## Several or polite: -te
+- **Mluvte! Pracujte! Čekejte!** After **-i**: **-ěte / -ete**: **Čtěte! Jděte!**
+## Let's: -me
+- **Pojďme! Počkejme! Jděme!**
+## Irregular
+- **být: buď, buďte**; **mít: měj, mějte**; **jíst: jez, jezte**; **vědět: věz**; **přijít: přijď**; **stát: stůj**; **pomoct: pomoz**. Come (with me): **pojď, pojďte**.
+## Length and softness
+- **koupit: kup**, **vrátit se: vrať se**, **zaplatit: zaplať**, **sednout si: sedni si**.
+@tables
+T Commands
+Verb | ty | vy | we
+mluvit | mluv | mluvte | mluvme
+čekat | čekej | čekejte | čekejme
+číst | čti | čtěte | čtěme
+být | buď | buďte | buďme
+přijít | přijď | přijďte | –
+@examples
+Počkej! = Wait!
+Mluvte pomalu, prosím. = Please speak slowly.
+Pojď sem! = Come here!
+Pojďme domů! = Let's go home!
+Buď zticha! = Be quiet!
+Kup chléb! = Buy some bread!
+Podívejte se! = Look!
+Sedni si. = Sit down. (friendly)
+Posaďte se, prosím. = Please take a seat.
+Měj se hezky! = Take care! (friendly)
+Pomoz mi! = Help me!
+Přijďte zítra. = Come tomorrow.
+@transform
+> One, several, all of us
+Počkej! = Wait! (to one)
+Počkejte! = Wait! (to several, or polite)
+Počkejme! = Let's wait!
+> From statement to command
+Mluvíš pomalu. = You speak slowly.
+Mluv pomalu! = Speak slowly!
+@dialogue
+A: Pojďte dál! Posaďte se. = Come in! Take a seat.
+B: Děkuji. = Thank you.
+A: Dejte si kávu. A vezměte si dort! = Have some coffee. And take some cake!
+B: Mějte se mnou slitování, držím dietu! = Have mercy on me, I'm on a diet!
+@mistakes
+Čekat! to a friend | Počkej! | The infinitive sounds like the army.
+Mluví! for "Speak!" | Mluv! | Cut the ending.
+Pojďte domů! for "Let's go home!" | Pojďme domů! | We: **-me**.
+@exercises
+F Počk___! (to a friend) | ej | **-ej**.
+F Mluv___ pomalu, prosím. (polite) | te | **-te**.
+F Poj___ domů! (let's) | ďme | **-me**.
+F ___ zticha! (be, friendly) | Buď | **být**.
+F ___ mi! (help, friendly) | Pomoz | **pomoct**.
+M **Kup!** comes from: | koupit / kupovat | 1 | Perfective, once.
+T Come here! (friendly) | Pojď sem! | **pojď**.
+T Read! (several) | Čtěte! | After two consonants.
+B se / tam / podívejte | Podívejte se tam! | "Look over there!"
+@summary
+- "They" form without the ending; **-ej, -i**; **-te** polite, **-me** let's.
+- **buď, měj, jez, pojď, přijď, pomoz**.
+- **Posaďte se. Mějte se hezky!**
+
+LESSON 47 | Commands, Requests and Aspect | Prosím, můžete, negativized imperatives and formal/informal politeness.
+@intro
+Commands can be polite or rude, and the aspect decides more than you think: **Zavři okno!** but **Nezavírej okno!**
+@rules
+## Yes: usually perfective
+- One action: **Otevři okno! Zavolej mi!**
+## No: usually imperfective
+D slots Zavři:close it, perfective | Nezavírej:don't close, imperfective
+- **Neotvírej! Nekupuj to! Nechoď tam!** Perfective with **ne-** is a warning about an accident: **Nespadni!** Don't fall! **Nezapomeň!** Don't forget!
+## Yes with imperfective
+- General advice or start of an activity: **Čtěte! Jezte ovoce!** or an invitation: **Berte si!** Help yourselves!
+## Polite requests
+- **Prosím.** Question: **Můžete mi pomoct?** Softer: **Mohl byste mi pomoct?** Negative question: **Neměl byste tužku?**
+## Signs
+- Infinitive or **Zákaz**: **Nekouřit! Zákaz vjezdu.** **Prosíme, nevstupujte.**
+@tables
+T Do and don't
+Do (perfective) | Don't (imperfective)
+Zavři dveře! | Nezavírej dveře!
+Řekni mu to! | Neříkej mu to!
+Kup to! | Nekupuj to!
+Přijď! | Nechoď!
+@examples
+Zavřete dveře, prosím. = Please close the door.
+Nezavírejte dveře. = Don't close the door.
+Neříkej to nikomu! = Don't tell anybody!
+Nezapomeň klíče! = Don't forget your keys!
+Nebojte se. = Don't be afraid. (polite)
+Můžete mi pomoct? = Can you help me?
+Mohla byste to zopakovat? = Could you repeat that? (to a woman)
+Nespadni! = Don't fall!
+Nechoď tam! = Don't go there!
+Berte si, prosím! = Please help yourselves!
+Nedělej si starosti. = Don't worry.
+Zavolejte mi zítra. = Call me tomorrow.
+@transform
+> Do, don't
+Otevři okno! = Open the window!
+Neotvírej okno! = Don't open the window!
+> More and more polite
+Pomozte mi! = Help me!
+Můžete mi pomoct? = Can you help me?
+Mohl byste mi pomoct, prosím? = Could you help me, please? (to a man)
+@dialogue
+A: Promiňte, mohl byste otevřít okno? = Excuse me, could you open the window?
+B: Jistě. = Certainly.
+C: Neotvírejte ho, prosím! Je mi zima. = Please don't open it! I'm cold.
+B: Tak se dohodněte! = Then you two agree!
+@mistakes
+Neotevři okno! | Neotvírej okno! | Don't: imperfective.
+Nezapomínej klíče! for one time | Nezapomeň klíče! | Warning: perfective.
+Dej mi vodu! to a waiter | Přineste mi vodu, prosím. | Polite **-te** and **prosím**.
+@exercises
+F Ne___ to! (buy, friendly) | kupuj | Imperfective.
+F Neza___ klíče! (forget, friendly) | pomeň | A warning.
+F ___ byste mi pomoct? (to a man) | Mohl | Politely.
+F Neříkej___ to nikomu. (polite) | te | **-te**.
+M "Don't go there!": | Nejdi tam! / Nechoď tam! | 2 | The other one is possible, but rare.
+M On a sign: | Nekouřit! / Nekuř! | 1 | Infinitive.
+T Don't be afraid! (friendly) | Neboj se! | **bát se**.
+T Call me tomorrow! (friendly) | Zavolej mi zítra! | Once: perfective.
+B to / nikomu / neříkej | Neříkej to nikomu! | "Don't tell anybody!"
+@summary
+- Do: perfective; don't: imperfective; warnings **Nezapomeň! Nespadni!**
+- Polite: **prosím, můžete…?, mohl(a) byste…?**
+- Signs: infinitive, **zákaz**.

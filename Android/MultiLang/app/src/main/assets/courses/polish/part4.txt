@@ -1,0 +1,893 @@
+PART 4 | Prepositions and Connecting Sentences | Intermediate
+
+LESSON 46 | Location and Direction | W/na + locative or accusative, do + genitive and movement goals.
+@intro
+At school, to school; at the post office, to the post office: place and goal need different cases.
+@rules
+## Where: w, na + locative
+- **w** inside: **w szkole, w Polsce**. **na** surfaces, open places, events: **na stole, na ulicy, na dworcu, na poczcie, na koncercie**.
+## Where to
+D slots do:to, into | szkoły:school, genitive
+- Partner of **w**: **do** + genitive: **do szkoły, do Polski**. Partner of **na**: **na** + accusative: **na pocztę, na koncert**.
+## Countries with na
+- **na Węgrzech / na Węgry** Hungary, **na Litwie / na Litwę** Lithuania. Ukraine: today many say **w Ukrainie / do Ukrainy**, traditionally **na Ukrainie / na Ukrainę**.
+## w + accusative
+- Mountains: **w góry** to the mountains. Seaside: **nad morze** (to), **nad morzem** (at).
+## Home, here, there
+- **w domu / do domu**; **tu, tutaj, tam**; **na górze / na górę** up, **na dole / na dół** down.
+@tables
+T Where and where to
+Where? | Where to?
+w kinie | do kina
+w Polsce | do Polski
+na poczcie | na pocztę
+w górach | w góry
+nad morzem | nad morze
+w domu | do domu
+@examples
+Dzieci są w szkole. = The children are at school.
+Dzieci idą do szkoły. = The children are going to school.
+Jestem na poczcie. = I'm at the post office.
+Idę na pocztę. = I'm going to the post office.
+Spotkamy się na rynku. = We'll meet in the market square.
+Jedziemy w góry. = We're going to the mountains.
+Byliśmy na koncercie. = We were at a concert.
+Latem jedziemy nad morze. = In summer we're going to the seaside.
+Połóż to na stole. = Put it on the table.
+Wracam do domu. = I'm going back home.
+Pociąg jest na dworcu. = The train is at the station.
+Idziemy na spacer? = Shall we go for a walk?
+@transform
+> Where and where to
+Jestem w pracy. = I'm at work.
+Idę do pracy. = I'm going to work.
+> With na
+Jesteśmy na wycieczce. = We're on a trip.
+Jedziemy na wycieczkę. = We're going on a trip.
+> Seaside
+Mieszkam nad morzem. = I live by the sea.
+Jadę nad morze. = I'm going to the seaside.
+@dialogue
+A: Gdzie jest Marek? = Where's Marek?
+B: Poszedł na pocztę, a potem do banku. = He's gone to the post office and then to the bank.
+A: A dzieci? = And the children?
+B: Na podwórku. Chodźmy też na spacer! = In the yard. Let's go for a walk too!
+@mistakes
+Idę w szkołę. | Idę do szkoły. | Into: **do**.
+Jestem na pocztę. | Jestem na poczcie. | Where: locative.
+Idę do poczty. | Idę na pocztę. | **na** both ways.
+@exercises
+F Idę ___ kina. | do | Goal.
+F Jestem ___ dworcu. | na | Station.
+F Idę na poczt___. | ę | Accusative.
+F Jestem na pocz___. | cie | Locative.
+F Jedziemy ___ góry. (to the mountains) | w | Accusative.
+M "at the seaside": | nad morze / nad morzem | 2 | Where: instrumental.
+T We're going to Poland. | Jedziemy do Polski. | **do**.
+T I'm at a concert. | Jestem na koncercie. | Event.
+B Anna / Krakowa / do / jedzie | Anna jedzie do Krakowa. | "Anna is going to Cracow."
+@summary
+- **w** + locative / **do** + genitive; **na** + locative / **na** + accusative.
+- **na poczcie, na dworcu, na koncercie**.
+- **w góry, nad morze; do domu**.
+
+LESSON 47 | Origin and Limits | Z/ze, od, do, przez, obok, koło and case government.
+@intro
+From, through, past, as far as: the route in prepositions.
+@rules
+## From
+- **z / ze** out of + genitive (partner of **w, do, na**): **z Polski, z poczty**. **od** from a person or point: **od lekarza, od okna**.
+D slots z:from | Krakowa:Cracow | do:to | Warszawy:Warsaw
+## To a person
+- **do** + genitive: **do lekarza, do Anny**. At someone's: **u** + genitive: **u lekarza, u Anny**.
+## Through, across, because of
+- **przez** + accusative: **przez most, przez park**.
+## Near
+- **obok, koło** + genitive next to, near; **naprzeciwko** opposite; **niedaleko** not far from; **wokół** around.
+## From... to
+- **od poniedziałku do piątku**. As far as: **aż do**.
+@tables
+T Three directions
+Where | Where to | Where from
+w Polsce | do Polski | z Polski
+na poczcie | na pocztę | z poczty
+u lekarza | do lekarza | od lekarza
+nad morzem | nad morze | znad morza
+@examples
+Jestem z Londynu. = I'm from London.
+Wracam od lekarza. = I'm coming back from the doctor's.
+Idę do lekarza. = I'm going to the doctor's.
+Jestem u Anny. = I'm at Anna's.
+Pociąg z Krakowa jest opóźniony. = The train from Cracow is late.
+Idziemy przez park. = We're walking through the park.
+Bank jest obok hotelu. = The bank is next to the hotel.
+Mieszkam niedaleko dworca. = I live not far from the station.
+Pracuję od poniedziałku do piątku. = I work from Monday to Friday.
+To list od Anny. = This is a letter from Anna.
+Proszę iść aż do mostu. = Please go as far as the bridge.
+Apteka jest naprzeciwko szkoły. = The chemist's is opposite the school.
+@transform
+> There and back
+Jadę do Krakowa. = I'm going to Cracow.
+Wracam z Krakowa. = I'm coming back from Cracow.
+> People
+Idę do babci. = I'm going to grandma's.
+Jestem u babci. = I'm at grandma's.
+Wracam od babci. = I'm coming back from grandma's.
+@dialogue
+A: Przepraszam, jak dojść do dworca? = Excuse me, how do I get to the station?
+B: Proszę iść prosto, przez most i w lewo. = Go straight on, across the bridge and left.
+A: Czy to daleko stąd? = Is it far from here?
+B: Dziesięć minut. Obok jest dobra kawiarnia! = Ten minutes. There's a good café next to it!
+@mistakes
+list z Anny | list od Anny | From a person: **od**.
+Jestem do lekarza. | Jestem u lekarza. | At somebody's: **u**.
+przez parku | przez park | Accusative.
+@exercises
+F Jestem ___ Polski. | z | Origin.
+F list ___ Jana | od | From a person.
+F Jestem ___ babci. (at) | u | At her place.
+F Idziemy ___ most. | przez | Across.
+F obok hotel___ | u | Genitive.
+M "from the post office": | z poczty / od poczty | 1 | Partner of **na**.
+T I'm going to the doctor's. | Idę do lekarza. | **do** + genitive.
+T from Monday to Friday | od poniedziałku do piątku | Genitive twice.
+B obok / jest / szkoły / bank | Bank jest obok szkoły. | "The bank is next to the school."
+@summary
+- **z** places, **od** people; **do** to, **u** at a person's.
+- **przez** + accusative; **obok, koło, naprzeciwko, niedaleko** + genitive.
+
+LESSON 48 | Accompaniment, Means and Position | Z + instrumental, bez + genitive, nad/pod/przed/za/między and direction/location.
+@intro
+With and without; above, below, in front, behind: instrumental for position, accusative for movement.
+@rules
+## With, without
+- **z** + instrumental: **z Anną**. **bez** + genitive: **bez Anny**.
+## Tool, transport: no preposition
+- **Piszę ołówkiem. Jadę autem.**
+## Position: instrumental
+- **nad** above, **pod** under, **przed** in front of, **za** behind, **między** between: **pod stołem, przed domem**.
+## Direction: accusative
+D slots Połóż to:put it | pod:under | stół:the table, accusative
+## Careful with z
+- **z** + genitive from, out of; **z** + instrumental with: **z Polski**, **z Polakiem**.
+@tables
+T Position and direction
+Where? | Where to?
+Pies leży pod stołem. | Pies wszedł pod stół.
+Auto stoi przed domem. | Podjechał przed dom.
+Lampa wisi nad łóżkiem. | Powieś lampę nad łóżko.
+@examples
+Kot śpi pod łóżkiem. = The cat is sleeping under the bed.
+Kot wszedł pod łóżko. = The cat went under the bed.
+Spotkamy się przed kinem. = We'll meet in front of the cinema.
+Ogród jest za domem. = The garden is behind the house.
+Bank jest między pocztą a hotelem. = The bank is between the post office and the hotel.
+Idę na zakupy z mamą. = I'm going shopping with mum.
+Nie idę bez ciebie. = I'm not going without you.
+Kawa bez mleka, proszę. = Coffee without milk, please.
+Lampa wisi nad stołem. = The lamp hangs above the table.
+Kroję chleb nożem. = I cut bread with a knife.
+Jestem z Anną w kinie. = I'm at the cinema with Anna.
+Schowałem prezent za szafę. = I hid the present behind the wardrobe. (a man)
+@transform
+> Lying and moving
+Książka leży pod łóżkiem. = The book is under the bed.
+Książka spadła pod łóżko. = The book fell under the bed.
+> With and without
+z cukrem = with sugar
+bez cukru = without sugar
+@dialogue
+A: Gdzie są moje okulary? = Where are my glasses?
+B: Nie ma ich pod gazetą? = Aren't they under the newspaper?
+A: Nie. Za telewizorem też nie. = No. Not behind the TV either.
+B: Spójrz w lustro. Masz je na nosie! = Look in the mirror. They're on your nose!
+@mistakes
+Kot śpi pod łóżko. | Kot śpi pod łóżkiem. | Where: instrumental.
+bez Anną | bez Anny | Genitive.
+Kroję z nożem. | Kroję nożem. | Tool: no **z**.
+@exercises
+F Auto stoi przed dom___. | em | Position.
+F Kot wszedł pod st___. (stół) | ół | Direction: no change.
+F bez mlek___ | a | Genitive.
+F Idę z mam___. | ą | Instrumental.
+F między Krakowem a Warszaw___ | ą | Instrumental.
+M **z Polakiem** means: | from a Pole / with a Pole | 2 | Instrumental: with.
+T The dog is under the table. | Pies jest pod stołem. | Position.
+T tea without sugar | herbata bez cukru | Genitive.
+B kinem / się / przed / spotkamy | Spotkamy się przed kinem. | "We'll meet in front of the cinema."
+@summary
+- **z** + instrumental with, **bez** + genitive without.
+- **nad pod przed za między**: where + instrumental, where to + accusative.
+- Tools without preposition.
+
+LESSON 49 | Time Prepositions | W, o, od, do, przez, za, po, przed and durations.
+@intro
+On Monday, at five, for a week, a year ago, in an hour: the prepositions of time.
+@rules
+## On, at, in
+- Day: **w** + accusative: **w poniedziałek, we wtorek**. Hour: **o** + locative: **o piątej**. Month: **w** + locative: **w maju**. Year: **w 2026 roku**. Season: **wiosną, latem, jesienią, zimą** or **w lecie, w zimie**.
+## Ago, in
+D slots rok:a year | temu:ago
+- **rok temu, tydzień temu**: **temu** after the noun. **za** + accusative: **za godzinę** in an hour.
+## From, until
+- **od** + genitive, **do** + genitive: **od piątej do siódmej, do piątku**.
+## Before, after
+- **przed** + instrumental: **przed obiadem**; **po** + locative: **po obiedzie**.
+## How long?
+- **przez** + accusative or just accusative: **(przez) dwie godziny**. For a stay to come: **na tydzień**.
+## Every
+- **co** + nominative / accusative: **co tydzień, co godzinę**; **codziennie**.
+@tables
+T Time
+Polish | English
+w poniedziałek | on Monday
+o piątej | at five
+w maju | in May
+rok temu | a year ago
+za tydzień | in a week
+na tydzień | for a week (planned)
+przez tydzień | for a week (duration)
+@examples
+Zaczynamy o ósmej. = We start at eight.
+W sobotę nie pracuję. = I don't work on Saturday.
+Urodziłam się w maju. = I was born in May. (a woman)
+Byłem tam rok temu. = I was there a year ago. (a man)
+Wrócę za godzinę. = I'll be back in an hour.
+Jedziemy tam na tydzień. = We're going there for a week.
+Czekałam przez dwie godziny. = I waited for two hours. (a woman)
+Muszę to zrobić do piątku. = I have to do it by Friday.
+Przed obiadem myję ręce. = I wash my hands before lunch.
+Po pracy idę na basen. = After work I go to the pool.
+Co tydzień dzwonię do mamy. = I phone mum every week.
+Sklep jest otwarty od ósmej do dwudziestej. = The shop is open from eight till eight in the evening.
+@transform
+> Back and forward
+tydzień temu = a week ago
+za tydzień = in a week
+> How long?
+Byłem tam tydzień. = I was there for a week. (a man)
+Jadę tam na tydzień. = I'm going there for a week.
+@dialogue
+A: O której zaczyna się film? = What time does the film start?
+B: O ósmej. Spotkamy się za pół godziny? = At eight. Shall we meet in half an hour?
+A: Przyjdę po kolacji. = I'll come after supper.
+B: Ale przed ósmą! = But before eight!
+@mistakes
+na poniedziałek for "on Monday" | w poniedziałek | Day: **w**.
+temu tydzień | tydzień temu | **temu** at the end.
+za tydzień for "for a week" | na tydzień | **za**: from now.
+@exercises
+F ___ poniedziałek | w | Day.
+F ___ piątej | o | Hour.
+F dwa dni ___ | temu | Ago.
+F Wrócę ___ godzinę. | za | From now.
+F Jedziemy tam ___ tydzień. | na | Planned.
+M "after lunch": | po obiedzie / po obiad | 1 | Locative; **po obiad** is "to fetch lunch".
+T I'll be back at six. | Wrócę o szóstej. | **o**.
+T by Friday | do piątku | Limit.
+B maju / Polski / w / jedziemy / do | W maju jedziemy do Polski. | "In May we're going to Poland."
+@summary
+- **w** day, month; **o** hour; **temu** ago, **za** in, **na** for, **do** by, until.
+- **przed** + instrumental, **po** + locative.
+- **co tydzień, codziennie**.
+
+LESSON 50 | Verb–Preposition Combinations | Czekać na, interesować się, myśleć o, zależeć od and selected cases.
+@intro
+Wait for, think about, depend on: the preposition and its case belong to the verb.
+@rules
+## na + accusative
+- **czekać na** wait for, **patrzeć na** look at, **odpowiadać na** answer, **mieć ochotę na** feel like, **zgadzać się na** agree to.
+## o
+- + locative: **myśleć o** think about, **mówić o** talk about, **marzyć o** dream of, **pamiętać o** remember. + accusative: **pytać o** ask about, **prosić o** ask for, **martwić się o** worry about.
+D slots proszę:I ask | o:for | rachunek:the bill
+## No preposition in Polish
+- **interesować się** + instrumental; **szukać, słuchać, potrzebować** + genitive.
+## Others
+- **zależeć od** + genitive depend on; **bać się** + genitive; **dziękować za** + accusative; **śmiać się z** + genitive laugh at; **cieszyć się z** be glad about; **tęsknić za** + instrumental miss; **zgadzać się z** + instrumental agree with; **dzwonić do** + genitive phone.
+@tables
+T Verb, preposition, case
+Verb | Case | English
+czekać na | accusative | wait for
+myśleć o | locative | think about
+prosić o | accusative | ask for
+zależeć od | genitive | depend on
+interesować się | instrumental | be interested in
+dzwonić do | genitive | phone
+@examples
+Czekam na ciebie. = I'm waiting for you.
+O czym myślisz? = What are you thinking about?
+Proszę o rachunek. = The bill, please.
+Interesuję się historią. = I'm interested in history.
+To zależy od pogody. = That depends on the weather.
+Dzwonię do mamy. = I'm phoning mum.
+Dziękuję za pomoc. = Thank you for your help.
+Tęsknię za tobą. = I miss you.
+Patrzy na zegarek. = He's looking at his watch.
+Zgadzam się z panem. = I agree with you. (to a man)
+Z czego się śmiejesz? = What are you laughing at?
+Pytał o ciebie. = He asked about you.
+@transform
+> Statement and question
+Czekam na autobus. = I'm waiting for the bus.
+Na co czekasz? = What are you waiting for?
+Na kogo czekasz? = Who are you waiting for?
+> Noun and pronoun
+Myślę o Annie. = I'm thinking about Anna.
+Myślę o niej. = I'm thinking about her.
+@dialogue
+A: O czym myślisz? = What are you thinking about?
+B: O wakacjach. Marzę o morzu. = The holidays. I'm dreaming of the sea.
+A: A kiedy jedziesz? = And when are you going?
+B: To zależy od szefa. = That depends on my boss.
+@mistakes
+Czekam dla ciebie. | Czekam na ciebie. | Wait for: **na**.
+Interesuję się w historii. | Interesuję się historią. | No preposition.
+Co czekasz na? | Na co czekasz? | Preposition first.
+@exercises
+F Czekam ___ autobus. | na | Accusative.
+F Myślę ___ tobie. | o | Locative.
+F To zależy ___ ciebie. | od | Genitive.
+F Dzwonię ___ mamy. | do | Genitive.
+F Interesuję się muzyk___. | ą | Instrumental.
+F Proszę ___ rachunek. | o | Ask for.
+M **Tęsknię za tobą** means: | I miss you / I'm standing behind you | 1 | Feeling.
+T What are you waiting for? (friendly) | Na co czekasz? | Preposition first.
+T Thank you for the coffee. | Dziękuję za kawę. | Accusative.
+B od / to / pogody / zależy | To zależy od pogody. | "That depends on the weather."
+@summary
+- **na** + accusative: wait, look; **o** + locative: think, talk; **o** + accusative: ask.
+- **od, do, z** + genitive; **za** + instrumental: miss.
+- **interesować się** without preposition.
+
+LESSON 51 | Coordinating Conjunctions | I, oraz, ale, a, albo, lub, więc and contrasts.
+@intro
+And, but, or, so. Polish has two words for "and" when things differ.
+@rules
+## and: i, oraz, a
+- **i** adds. **oraz** the same, more formal. **a** contrasts: **Ja pracuję, a on śpi.** "and, while".
+D slots Ja pracuję:I work | a:and, but | on śpi:he sleeps
+## but: ale
+- **Jest mały, ale silny.** Correction: **nie… tylko / lecz**: **Nie Jan, tylko Marek.**
+## or: albo, lub, czy
+- **albo** one or the other, **lub** or (possibly both, formal), **czy** in questions: **Kawa czy herbata?** Either... or: **albo… albo**.
+## so: więc
+- **Padało, więc zostaliśmy w domu.** **dlatego** that's why.
+## Both, not only
+- **zarówno… jak i, nie tylko… ale też; ani… ani**.
+## Commas
+- Before **a, ale, więc**; none before **i, oraz, albo, lub**.
+@tables
+T Linkers
+Polish | English
+i, oraz | and
+a | and, while (contrast)
+ale | but
+albo, lub | or
+czy | or (in questions)
+więc | so
+@examples
+Mam brata i siostrę. = I have a brother and a sister.
+Ja gotuję, a on zmywa. = I cook and he washes up.
+To drogie, ale dobre. = It's expensive but good.
+Kawa czy herbata? = Coffee or tea?
+Pojedziemy pociągiem albo autem. = We'll go by train or by car.
+Padało, więc zostaliśmy w domu. = It was raining, so we stayed at home.
+Nie dzisiaj, tylko jutro. = Not today but tomorrow.
+Mówi nie tylko po polsku, ale też po niemiecku. = He speaks not only Polish but also German.
+Nie mam ani czasu, ani pieniędzy. = I have neither time nor money.
+A ty? = And you?
+Albo dzisiaj, albo nigdy! = Either today or never!
+Jest chora, dlatego nie przyszła. = She's ill, that's why she didn't come.
+@transform
+> Adding and contrasting
+Anna i Jan pracują. = Anna and Jan are working.
+Anna pracuje, a Jan śpi. = Anna is working and Jan is asleep.
+> Two sentences, one
+Pada. Zostajemy w domu. = It's raining. We're staying at home.
+Pada, więc zostajemy w domu. = It's raining, so we're staying at home.
+@dialogue
+A: Pierogi czy zupa? = Pierogi or soup?
+B: Pierogi i zupa! = Pierogi and soup!
+A: A sałatka? = And salad?
+B: Jestem głodny, ale nie na sałatkę. = I'm hungry, but not for salad.
+@mistakes
+Ja pracuję i on śpi. for contrast | Ja pracuję, a on śpi. | Contrast: **a**.
+Kawa albo herbata? as a choice question | Kawa czy herbata? | Question: **czy**.
+To drogie ale dobre. | To drogie, ale dobre. | Comma.
+@exercises
+F Anna ___ Jan są w domu. (and) | i | Adding.
+F Ja pracuję, ___ on śpi. | a | Contrast.
+F Kawa ___ herbata? | czy | Question.
+F Padało, ___ zostaliśmy w domu. | więc | Result.
+F Nie Jan, ___ Marek. (but) | tylko | Correction.
+M A comma stands before: | i / ale | 2 | Contrast.
+T I'm tired, but I'm working. (a man) | Jestem zmęczony, ale pracuję. | Comma.
+T Tea or coffee? | Herbata czy kawa? | **czy**.
+B śpi / Anna / a / pracuje / Jan | Anna pracuje, a Jan śpi. | "Anna is working and Jan is asleep." The names can also change places.
+@summary
+- **i** adds, **a** contrasts, **ale** but, **tylko** but rather.
+- **albo, lub; czy** in questions; **więc, dlatego** so.
+- Comma before **a, ale, więc**.
+
+LESSON 52 | Subordinating Conjunctions | Że, bo, ponieważ, kiedy, zanim, chociaż, żeby and related structures.
+@intro
+That, because, when, before, although: linking words that always bring a comma.
+@rules
+## that: że
+- **Wiem, że masz rację.** Never dropped.
+## because
+- **bo** (speech, never first), **ponieważ, dlatego że** (neutral). First in the sentence: **Ponieważ…**
+## when: kiedy, gdy
+- **Kiedy byłem mały…** Future: **Kiedy przyjdziesz…**
+## before, after, until, while
+- **zanim** before, **po tym, jak** after, **gdy tylko / jak tylko** as soon as, **podczas gdy** while, **dopóki** as long as, **dopóki nie** until.
+D slots Poczekaj:wait | dopóki nie:until | wrócę:I come back
+## although
+- **chociaż, choć, mimo że**.
+## so that: żeby
+- Lesson 54.
+@tables
+T Linkers
+Polish | English
+że | that
+bo, ponieważ | because
+kiedy, gdy | when
+zanim | before
+jak tylko | as soon as
+dopóki nie | until
+chociaż | although
+@examples
+Wiem, że masz rację. = I know you're right.
+Nie przyszedł, bo był chory. = He didn't come because he was ill.
+Kiedy byłam mała, bałam się psów. = When I was little, I was afraid of dogs. (a woman)
+Umyj ręce, zanim zjesz. = Wash your hands before you eat.
+Zadzwonię, jak tylko przyjadę. = I'll phone as soon as I arrive.
+Chociaż pada, idziemy na spacer. = Although it's raining, we're going for a walk.
+Poczekaj, dopóki nie wrócę. = Wait until I come back.
+Myślę, że będzie padać. = I think it's going to rain.
+Ponieważ nie mam auta, jeżdżę autobusem. = Because I have no car, I go by bus.
+Cieszę się, że jesteś. = I'm glad you're here.
+Mimo że był zmęczony, pracował. = Although he was tired, he was working.
+Szkoda, że nie możesz przyjść. = It's a pity you can't come.
+@transform
+> Two sentences, one
+Był chory. Nie przyszedł. = He was ill. He didn't come.
+Nie przyszedł, ponieważ był chory. = He didn't come because he was ill.
+> Because, although
+Pada, więc zostaję w domu. = It's raining, so I'm staying at home.
+Chociaż pada, wychodzę. = Although it's raining, I'm going out.
+@dialogue
+A: Dlaczego nie przyszłaś na imprezę? = Why didn't you come to the party? (to a woman)
+B: Bo nie wiedziałam, o której się zaczyna. = Because I didn't know what time it started.
+A: Myślałem, że Marek ci powiedział. = I thought Marek had told you.
+B: Nie powiedział. Kiedy go zobaczę… = He didn't. When I see him...
+@mistakes
+Wiem masz rację. | Wiem, że masz rację. | **że**.
+Bo pada, zostaję w domu. | Ponieważ pada, zostaję w domu. | **bo** never first.
+Wiem że masz rację. | Wiem, że masz rację. | Comma.
+@exercises
+F Myślę, ___ masz rację. | że | That.
+F Nie przyszła, ___ była chora. (short word) | bo | Because.
+F Umyj ręce, ___ zjesz. | zanim | Before.
+F ___ pada, idziemy na spacer. | Chociaż | Although.
+F Poczekaj, dopóki ___ wrócę. | nie | Until.
+M Which can start a sentence? | bo / ponieważ | 2 | **bo** follows.
+T I think he's at home. | Myślę, że jest w domu. | Comma, **że**.
+T Call me when you arrive. (friendly) | Zadzwoń, kiedy przyjedziesz. | Future.
+B że / jesteś / się / cieszę | Cieszę się, że jesteś. | "I'm glad you're here."
+@summary
+- **że, bo / ponieważ, kiedy / gdy, zanim, jak tylko, dopóki nie, chociaż**.
+- Always a comma; **że** never dropped; **bo** never first.
+
+LESSON 53 | Relative Clauses | Który declined for its clause role, co, gdzie and whose constructions.
+@intro
+The man who lives here, the book I'm reading: **który** in the case its own sentence asks for.
+@rules
+## który, która, które
+D slots kobieta:the woman | którą:whom | znam:I know
+- Gender and number from the noun; case from its job: **pan, którego znam**; **koledzy, którzy** (men), **książki, które** (others).
+## Preposition first
+- **dom, w którym mieszkam; dziewczyna, z którą pracuję**.
+## Never dropped
+- **książka, którą czytam** the book I'm reading.
+## co, kto, gdzie
+- **wszystko, co wiem** all I know; **ten, kto** the one who; **miasto, gdzie mieszkam**.
+## Whose
+- **którego, której, których**: **autor, którego książki lubię** the author whose books I like. Formal **czyj** is different: a question word.
+## Comma
+- Always before the clause.
+@tables
+T który in the clause
+Role | Man | Woman
+who does it | pan, który dzwonił | pani, która dzwoniła
+I know | pan, którego znam | pani, którą znam
+I help | pan, któremu pomagam | pani, której pomagam
+I work with | pan, z którym pracuję | pani, z którą pracuję
+@examples
+Pan, który tu mieszka, jest lekarzem. = The man who lives here is a doctor.
+Książka, którą czytam, jest ciekawa. = The book I'm reading is interesting.
+Kobieta, z którą rozmawiam, to moja szefowa. = The woman I'm talking to is my boss.
+To jest dom, w którym mieszkam. = This is the house I live in.
+Wszystko, co mówisz, to prawda. = Everything you say is true.
+Film, który widzieliśmy, był długi. = The film we saw was long.
+Ludzie, którzy tu pracują, są mili. = The people who work here are nice.
+Szukam mieszkania, które ma dwa pokoje. = I'm looking for a flat that has two rooms.
+Autor, którego książki lubię, mieszka w Łodzi. = The author whose books I like lives in Łódź.
+Kto późno przychodzi, ten sam sobie szkodzi. = He who comes late does himself harm. (saying)
+Miasto, gdzie się urodziłem, jest małe. = The town where I was born is small. (a man)
+To coś, o czym nic nie wiem. = That's something I know nothing about.
+@transform
+> Join two sentences
+To jest książka. Czytam ją. = This is a book. I'm reading it.
+To jest książka, którą czytam. = This is the book I'm reading.
+> With a preposition
+To jest kolega. Mieszkam z nim. = This is a friend. I live with him.
+To jest kolega, z którym mieszkam. = This is the friend I live with.
+@dialogue
+A: Kim jest ta pani, która stoi przy oknie? = Who's the lady standing by the window?
+B: To Ewa, z którą studiowałem. = That's Ewa, I studied with her.
+A: A ten pan, którego trzyma za rękę? = And the man whose hand she's holding?
+B: Tego nie wiem! = That I don't know!
+@mistakes
+książka czytam | książka, którą czytam | Never dropped.
+pani, która znam | pani, którą znam | Object inside.
+dom, który mieszkam w | dom, w którym mieszkam | Preposition first.
+@exercises
+F Pan, ___ tu mieszka, jest lekarzem. | który | Subject.
+F Książka, któr___ czytam… | ą | Object, feminine.
+F Pan, któr___ znam… | ego | Object, a man.
+F Ludzie, któr___ tu pracują… | zy | Men, plural.
+F Wszystko, ___ wiem. | co | After **wszystko**.
+M "the women who work here": | kobiety, którzy tu pracują / kobiety, które tu pracują | 2 | Not men.
+T the film I saw (a man) | film, który widziałem | A thing.
+T This is the house I live in. | To jest dom, w którym mieszkam. | Locative.
+B jest / czytam / książka / którą / to | To jest książka, którą czytam. | "This is the book I'm reading."
+@summary
+- **który** agrees with the noun, case from the clause; comma; never dropped.
+- Preposition before it.
+- **co** after **wszystko, coś, to**; whose: **którego, której, których**.
+
+LESSON 54 | Purpose and Infinitive Clauses | Aby/żeby, infinitives, subject differences and purpose.
+@intro
+In order to, so that, I want you to: **żeby**, with the past-looking **-ł** form when there are two people.
+@rules
+## Same person: infinitive
+- **Uczę się, żeby zdać egzamin.** I study to pass the exam.
+## Different people: -ł form
+D slots Chcę:I want | żebyś:that you | przyszedł:come
+- **żebym, żebyś, żeby, żebyśmy, żebyście, żeby**. The meaning is present or future.
+## I want you to
+- **Chcę, żebyś przyszedł.** Never "chcę cię przyjść". Same person: **Chcę przyjść.**
+## Verbs with żeby
+- **chcieć, prosić, powiedzieć** (tell to), **woleć** prefer, **życzyć**: **Powiedział, żebym poczekał.**
+## aby
+- The same, more formal.
+## After verbs of going
+- Just infinitive: **Idę kupić chleb.**
+@tables
+T żeby
+Person | Form | Example
+ja | żebym | żebym wiedział
+ty | żebyś | żebyś wiedział
+on, ona | żeby | żeby wiedział
+my | żebyśmy | żebyśmy wiedzieli
+wy | żebyście | żebyście wiedzieli
+oni | żeby | żeby wiedzieli
+@examples
+Uczę się polskiego, żeby pracować w Polsce. = I'm learning Polish to work in Poland.
+Chcę, żebyś przyszedł. = I want you to come. (to a man)
+Mów wolno, żebym zrozumiał. = Speak slowly so that I understand. (a man)
+Powiedziała mi, żebym poczekał. = She told me to wait. (a man)
+Proszę, żeby pan tu podpisał. = Please sign here. (to a man)
+Idę kupić chleb. = I'm going to buy bread.
+Nie chce, żeby mama wiedziała. = He doesn't want mum to know.
+Otwórz okno, żeby było chłodniej. = Open the window so that it's cooler.
+Wolę, żebyśmy zostali w domu. = I'd rather we stayed at home.
+Ważne, żeby dzieci spały. = It's important that the children sleep.
+Dzwonię, żeby zapytać o pokój. = I'm calling to ask about a room.
+Życzę ci, żebyś był szczęśliwy. = I wish you to be happy. (to a man)
+@transform
+> Who should do it?
+Chcę przyjść. = I want to come.
+Chcę, żebyś przyszła. = I want you to come. (to a woman)
+Chcę, żeby Anna przyszła. = I want Anna to come.
+> Order reported
+Poczekaj! = Wait!
+Powiedział, żebym poczekała. = He told me to wait. (a woman)
+@dialogue
+A: Dlaczego uczysz się polskiego? = Why are you learning Polish?
+B: Żeby rozumieć teściową. = To understand my mother-in-law.
+A: A ona chce, żebyś ją rozumiał? = And does she want you to understand her?
+B: Właśnie nie wiem! = That's just what I don't know!
+@mistakes
+Chcę cię przyjść. | Chcę, żebyś przyszedł. | Two people.
+Chcę, że przyjdziesz. | Chcę, żebyś przyszedł. | Wanting: **żeby**.
+Uczę się dla zdać egzamin. | Uczę się, żeby zdać egzamin. | Purpose: **żeby**.
+@exercises
+F Uczę się, ___ zdać egzamin. | żeby | Same person.
+F Chcę, żeby___ przyszedł. (you) | ś | You.
+F Mów wolno, żeby___ zrozumiał. (I) | m | I.
+F Chcę, żeby Anna przysz___. | ła | **-ł** form.
+F Powiedział nam, żeby___ poczekali. | śmy | We.
+M "I want to go home": | Chcę iść do domu. / Chcę, żebym szedł do domu. | 1 | Same person.
+T I want you to wait. (friendly, to a man) | Chcę, żebyś poczekał. | **żebyś**.
+T I'm going to buy milk. | Idę kupić mleko. | Infinitive.
+B Anna / chcę / przyszła / żeby | Chcę, żeby Anna przyszła. | "I want Anna to come."
+@summary
+- Same person: **żeby** + infinitive; two people: **żebym, żebyś…** + **-ł** form.
+- **chcę, żebyś; proszę, żeby; powiedział, żebym**.
+- After going: plain infinitive.
+
+LESSON 55 | Direct and Indirect Object Pronouns | Case roles, replacing repeated nouns, short/stressed pronouns and noun/pronoun order.
+@intro
+**Daję mu ją.** I give it to him. Replacing nouns, choosing short or long, and putting the small words in order.
+@rules
+## Direct and indirect
+- Direct **go, ją, je, ich**; indirect **mu, jej, im**.
+D slots Daję:I give | mu:to him | ją:it
+## Order
+- Usually dative first: **Daję mu ją. Dałem mu to.**
+## Nouns
+- Person first, then thing: **Daję chłopcu książkę.** The other order puts weight on the person.
+## Place
+- Not first; best right after the first important word or the verb: **Dałem mu ją wczoraj. Wczoraj mu ją dałem.**
+## After nie
+- Accusative becomes genitive: **Nie daję mu jej. Nie widzę go.**
+## Long forms
+- Stress: **Daj to jemu, nie mnie!**
+@tables
+T Step by step
+Polish | English
+Daję chłopcu książkę. | I give the boy a book.
+Daję mu książkę. | I give him the book.
+Daję ją chłopcu. | I give it to the boy.
+Daję mu ją. | I give it to him.
+Dałem mu ją. | I gave it to him.
+@examples
+Daję mu książkę. = I give him the book.
+Daję mu ją. = I give it to him.
+Dałem mu ją. = I gave it to him (male speaker).
+Dałam mu ją. = I gave it to him (female speaker).
+Powiedz mi to! = Tell me!
+Pokażę ci je. = I'll show them to you.
+Nie powiedział nam tego. = He didn't tell us that.
+Pożyczysz mi go? = Will you lend it to me? (the pen)
+Kto ci to powiedział? = Who told you that?
+Nie dawaj jej tego! = Don't give it to her!
+Daj to jemu, nie mnie. = Give it to him, not to me.
+Kupiłem im prezenty. = I bought them presents. (a man)
+@transform
+> From nouns to pronouns
+Daję chłopcu książkę. = I give the boy a book.
+Daję mu książkę. = I give him the book.
+Daję mu ją. = I give it to him.
+> Yes and no
+Daję mu ją. = I give it to him.
+Nie daję mu jej. = I don't give it to him.
+> Past
+Dałem mu książkę. = I gave him the book. (a man)
+Dałem mu ją. = I gave it to him (male speaker).
+@dialogue
+A: Pożyczysz mi samochód? = Will you lend me the car?
+B: Nie pożyczę ci go. = I won't lend it to you.
+A: Markowi pożyczyłeś! = You lent it to Marek!
+B: I oddał mi go bez drzwi! = And he gave it back to me without a door!
+@mistakes
+Daję ją mu. in neutral speech | Daję mu ją. | Dative first.
+Nie daję mu ją. | Nie daję mu jej. | After **nie**: genitive.
+Mu daję książkę. | Daję mu książkę. | Short forms never first.
+@exercises
+F Daję ___ książkę. (him) | mu | Dative.
+F Dałem mu książkę. Dałem mu ___. | ją | **książka**.
+F Nie daję mu ___. (the book) | jej | Genitive.
+F Powiedz ___ to! (me) | mi | Short.
+F Kupiłem ___ lody. (them) | im | Dative.
+M Neutral order: | Dałem mu to. / Dałem to mu. | 1 | Dative first.
+T I'll show it to you. (the house; friendly) | Pokażę ci go. | **dom: go**.
+T Who told you that? (friendly) | Kto ci to powiedział? | **ci to**.
+B ją / mu / dałam | Dałam mu ją. | "I gave it to him." (a woman)
+@summary
+- **mu, jej, im** + **go, ją, je, ich, to**: dative first.
+- Never at the beginning; after **nie** genitive: **go, jej, ich, tego**.
+- Contrast: long forms.
+
+LESSON 56 | Reflexive Pronouns and Swój | Siebie, sobie, sobą and swój; subject reference.
+@intro
+Oneself in all the cases: **siebie, sobie, sobą**, the same for all persons. And one's own: **swój**.
+@rules
+## The forms
+- Genitive, accusative **siebie** (short **się**), dative and locative **sobie**, instrumental **sobą**.
+D slots Kupiłam:I bought | sobie:for myself | buty:shoes
+## Uses
+- **Myśli tylko o sobie.** He thinks only of himself. **Weź to ze sobą.** Take it with you. **Jestem u siebie.** I'm in my own place.
+## Same for everyone
+- **ja, ty, my… sobie**.
+## swój
+- Owner is the subject: **Piję swoją kawę.** Possible for all persons. With **mój** also understood, but **swój** is natural.
+## Not with swój
+- In the subject: **Mój brat…**; after **to jest**: **To jest mój dom.** With "there is, have" of ownership: **Mam swój pokój** is fine: a room of my own.
+@tables
+T siebie
+Case | Form | Example
+of | siebie | Nie widzę siebie.
+to | sobie | Kupuję sobie kawę.
+with | sobą | Rozmawia ze sobą.
+about | sobie | Mówi o sobie.
+@examples
+Kupiłam sobie nowe buty. = I bought myself new shoes. (a woman)
+Myśli tylko o sobie. = He thinks only of himself.
+Weź parasol ze sobą. = Take an umbrella with you.
+Opowiedz coś o sobie. = Tell me something about yourself.
+Jan kocha swoją żonę. = Jan loves his wife.
+Zrobiłem sobie herbatę. = I made myself some tea. (a man)
+Czuj się jak u siebie! = Make yourself at home!
+Mam swój pokój. = I have my own room.
+Szukam swoich kluczy. = I'm looking for my keys.
+Wyobraź sobie! = Just imagine!
+Każdy ma swoje problemy. = Everybody has their own problems.
+Jestem z siebie dumna. = I'm proud of myself. (a woman)
+@transform
+> For others, for oneself
+Kupiłem Annie kwiaty. = I bought Anna flowers. (a man)
+Kupiłem sobie kwiaty. = I bought myself flowers. (a man)
+> Own, another's
+Anna czyta swoją książkę. = Anna is reading her (own) book.
+Anna czyta jej książkę. = Anna is reading her (another woman's) book.
+@dialogue
+A: Opowiedz coś o sobie! = Tell me something about yourself!
+B: Mam swoją firmę, swój dom… = I have my own company, my own house...
+A: A co robisz dla innych? = And what do you do for others?
+B: Opowiadam im o sobie! = I tell them about myself!
+@mistakes
+Kupiłem mnie kawę. | Kupiłem sobie kawę. | To oneself: **sobie**.
+Swój brat jest lekarzem. | Mój brat jest lekarzem. | Not in the subject.
+Jan kocha jego żonę. for his own | Jan kocha swoją żonę. | **swój**.
+@exercises
+F Kupiłam ___ buty. (myself) | sobie | Dative.
+F Myśli tylko o ___. | sobie | Locative.
+F Weź to ze ___. | sobą | Instrumental.
+F Anna szuka ___ kluczy. (her own) | swoich | Genitive plural.
+F Czuj się jak u ___! | siebie | Genitive.
+M "This is my house": | To jest swój dom. / To jest mój dom. | 2 | After **to jest**.
+T He talks only about himself. | Mówi tylko o sobie. | **o sobie**.
+T I'm looking for my keys. | Szukam swoich kluczy. | Or **moich**.
+B parasol / ze / weź / sobą | Weź parasol ze sobą. | "Take an umbrella with you."
+@summary
+- **siebie, sobie, sobą**: all persons.
+- **swój**: belongs to the subject, never in the subject.
+- **u siebie, ze sobą, wyobraź sobie**.
+
+LESSON 57 | Reflexive Verbs with Się | Myć się, uczyć się, bać się; placement, lexical meanings and non-reflexive uses.
+@intro
+**Się** makes "wash" into "have a wash", and many verbs can't live without it.
+@rules
+## Same for all persons
+- **myję się, myjesz się, myje się…**
+## Real reflexive
+D slots Myję:I wash | się:myself
+- **ubierać się** get dressed, **golić się** shave, **czesać się** comb. With another object: no się: **Myję ręce.**
+## Always with się
+- **bać się** be afraid, **śmiać się** laugh, **uczyć się** learn, **cieszyć się** be glad, **nazywać się** be called, **spotykać się** meet, **podobać się**.
+## Change of meaning
+- **uczyć** teach / **uczyć się** learn; **nazywać** name; **zgubić** lose / **zgubić się** get lost; **spieszyć się** hurry.
+## Place
+- Free: after the first word or after the verb, never first: **Jak się masz? Bardzo się cieszę. Uczę się polskiego.** Better not at the very end of a long sentence.
+@tables
+T With and without się
+Without | With
+myć (wash something) | myć się (have a wash)
+uczyć (teach) | uczyć się (learn)
+zgubić (lose) | zgubić się (get lost)
+bawić (amuse) | bawić się (play, have fun)
+@examples
+Myję się rano. = I wash in the morning.
+Myję ręce. = I'm washing my hands.
+Boisz się? = Are you afraid?
+Uczę się polskiego. = I'm learning Polish.
+Bardzo się cieszę! = I'm very glad!
+Jak się pani nazywa? = What's your name? (to a woman)
+Zgubiliśmy się. = We've got lost.
+Dzieci się bawią. = The children are playing.
+Dlaczego się śmiejesz? = Why are you laughing?
+Musimy się spieszyć. = We have to hurry.
+Ubieram się i wychodzę. = I'm getting dressed and going out.
+Dobrze się bawiłeś? = Did you have fun? (to a man)
+@transform
+> Teach and learn
+Uczę polskiego. = I teach Polish.
+Uczę się polskiego. = I'm learning Polish.
+> się moves
+Cieszę się. = I'm glad.
+Bardzo się cieszę. = I'm very glad.
+@dialogue
+A: Jak się masz? = How are you?
+B: Boję się egzaminu. = I'm afraid of the exam.
+A: Uczyłaś się? = Have you studied?
+B: Nie. Dlatego się boję. = No. That's why I'm afraid.
+@mistakes
+Uczę polskiego. for "I'm learning" | Uczę się polskiego. | **się**.
+Się boję. | Boję się. | Never first.
+Myję się ręce. | Myję ręce. | One object.
+@exercises
+F Uczę ___ polskiego. | się | Learn.
+F Boję ___ psów. | się | Always.
+F Jak ___ pan nazywa? | się | Second place.
+F Ubiera___ się. (I) | m | First person.
+M "I'm washing my hair": | Myję się włosy. / Myję włosy. | 2 | No **się**.
+M **Zgubiłem się**: | I got lost / I lost it | 1 | With **się**.
+T Are you afraid? (friendly) | Boisz się? | **bać się**.
+T We have to hurry. | Musimy się spieszyć. | **się** after the first verb.
+B się / dlaczego / śmiejesz | Dlaczego się śmiejesz? | "Why are you laughing?"
+@summary
+- One **się** for all persons, never first.
+- **uczyć się, bać się, śmiać się, cieszyć się, spieszyć się**.
+- It can change the meaning.
+
+LESSON 58 | Reciprocal and Impersonal Expressions | Się, nawzajem, jeden drugiego and impersonal constructions.
+@intro
+Each other, and "one does": two more jobs of **się**.
+@rules
+## Each other
+- **Znamy się.** We know each other. With dative verbs **sobie**: **Pomagamy sobie.** With others **ze sobą**: **Rozmawiają ze sobą.** They talk to each other.
+## For clarity
+- **nawzajem, wzajemnie**; **jeden drugiego**, women **jedna drugą**.
+## Likewise!
+- **Nawzajem!** The same to you!
+## One does: się + "he" form
+D slots Jak:how | się:one | to robi:does it
+- **Tu się nie pali.** No smoking here. **Jak się to pisze?** How do you spell it? **Mówi się, że…** They say.
+## Object stays accusative
+- **Tu buduje się nową szkołę.** or **Buduje się nowa szkoła.** both are heard.
+## Past: neuter
+- **Kiedyś żyło się inaczej.** Life used to be different.
+@tables
+T Which form?
+Verb | Each other | Example
+znać + accusative | się | Znamy się.
+pomagać + dative | sobie | Pomagamy sobie.
+rozmawiać z | ze sobą | Rozmawiamy ze sobą.
+myśleć o | o sobie | Myślimy o sobie.
+@examples
+Znamy się od lat. = We've known each other for years.
+Pomagamy sobie nawzajem. = We help each other.
+Nie rozmawiają ze sobą. = They're not on speaking terms.
+Kochają się. = They love each other.
+Kiedy się zobaczymy? = When will we see each other?
+Jak się to mówi po polsku? = How do you say that in Polish?
+Tu się nie pali. = No smoking here.
+Mówi się, że zima będzie ciężka. = They say the winter will be hard.
+Wesołych Świąt! Nawzajem! = Merry Christmas! The same to you!
+Tak się nie robi! = One doesn't do that!
+Dobrze się tu mieszka. = It's nice living here.
+Piszą do siebie codziennie. = They write to each other every day.
+@transform
+> One way, both ways
+Marek zna Annę. = Marek knows Anna.
+Marek i Anna się znają. = Marek and Anna know each other.
+> Person and nobody
+Mówimy tu po polsku. = We speak Polish here.
+Tu się mówi po polsku. = Polish is spoken here.
+@dialogue
+A: Jak się poznaliście? = How did you meet?
+B: W pociągu. Potem pisaliśmy do siebie. = On the train. Then we wrote to each other.
+A: Jak się mówi „love” po polsku? = How do you say "love" in Polish?
+B: O tym się nie mówi! = One doesn't talk about that!
+@mistakes
+Pomagamy się. | Pomagamy sobie. | Dative verb: **sobie**.
+Jak to mówi po polsku? | Jak się to mówi po polsku? | One: **się**.
+Znamy nas. | Znamy się. | Each other: **się**.
+@exercises
+F Znamy ___ od lat. | się | Accusative.
+F Pomagamy ___. | sobie | Dative.
+F Rozmawiają ze ___. | sobą | Instrumental.
+F Jak ___ to pisze? | się | One.
+F Wesołych Świąt! ___! (the same to you) | Nawzajem | Reply.
+M **Mówi się, że…** means: | they say that / he speaks to himself | 1 | Impersonal.
+T They love each other. | Kochają się. | **się**.
+T How do you say that in Polish? | Jak się to mówi po polsku? | Or **Jak to się mówi**.
+B się / tu / polsku / po / mówi | Tu się mówi po polsku. | "Polish is spoken here."
+@summary
+- Each other: **się, sobie, ze sobą, do siebie**, by the verb.
+- **nawzajem** mutually, the same to you.
+- One: **się** + "he" form; past neuter **-ło się**.

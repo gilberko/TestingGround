@@ -23,6 +23,12 @@ class RomanizerTest {
     ).forEach { (text, latin) -> assertEquals(latin, Script.RUSSIAN.romanize(text)) }
 
     @Test
+    fun bulgarianLetters() = listOf(
+        "Ще му я дам." to "Shte mu ya dam.", "Аз съм студент." to "Az sam student.", "мой" to "moy",
+        "шофьор" to "shofyor", "Казах ѝ." to "Kazah i.", "ЩАСТИЕ" to "SHTASTIE", "къ\u0301ща" to "ka\u0301shta",
+    ).forEach { (text, latin) -> assertEquals(latin, Script.BULGARIAN.romanize(text)) }
+
+    @Test
     fun chinesePinyin() = listOf(
         "你好！" to "Nǐ hǎo!", "我是学生。" to "Wǒ shì xuésheng.", "我喝过这种茶。" to "Wǒ hēguo zhè zhǒng chá.",
         "如果有时间，我就喝茶。" to "Rúguǒ yǒu shíjiān, wǒ jiù hē chá.", "你有时间吗？" to "Nǐ yǒu shíjiān ma?",

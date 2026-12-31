@@ -1,0 +1,1110 @@
+PART 1 | Cyrillic, Pronunciation and Fundamentals | Beginner
+
+LESSON 1 | The Bulgarian Cyrillic Alphabet | All 30 letters, printed and handwritten forms, letters that look like Latin letters with different sounds.
+@intro
+Cyrillic was born in Bulgaria more than a thousand years ago. The Bulgarian alphabet has 30 letters, nearly every one with a single sound, so you can read soon.
+@rules
+## Friends: look and sound familiar
+- **А, Е, К, М, О, Т**: as in "a, e, k, m, o, t".
+## False friends
+- **В** is "v", **Н** is "n", **Р** is "r", **С** is "s", **У** is "oo", **Х** is "h".
+## New shapes, known sounds
+- **Б** b, **Г** g, **Д** d, **З** z, **И** ee, **Й** y, **Л** l, **П** p, **Ф** f, **Ю** yu, **Я** ya.
+## Special sounds
+- **Ж** zh, **Ц** ts, **Ч** ch, **Ш** sh, **Щ** sht, **Ъ** as "u" in "but". **Ь** only softens, before **о**.
+## Print and handwriting
+- Handwritten **т** may look like "m", **д** like "g", **и** like "u", **п** like "n", **в** like a tall loop. Many Bulgarian fonts look the same way.
+## The Latin line
+- It is only a help. **а** and **ъ** are both written "a": look at the Cyrillic to know which one it is.
+@tables
+T False friends
+Letter | Sound | Example
+В | v | вода́
+Н | n | нос
+Р | r | ра́дио
+С | s | сок
+У | oo | су́па
+Х | h | хляб
+T Special letters
+Letter | Sound | Example
+Ж | zh | жена́
+Ц | ts | цена́
+Ч | ch | чай
+Ш | sh | шокола́д
+Щ | sht | къ́ща
+Ъ | u in "but" | ъ́гъл
+@examples
+кафе́ = coffee
+вода́ = water
+хляб = bread
+чай = tea
+сок = juice
+нос = nose
+къ́ща = house
+жена́ = woman
+мъж = man
+су́па = soup
+ъ́гъл = corner
+Това е кафе. = This is coffee.
+@transform
+> One letter, another word
+сок = juice
+сол = salt
+> Capital and small letters
+СОФИЯ = SOFIA
+София = Sofia
+@dialogue
+A: Това е чай? = Is this tea?
+B: Не, това е кафе. = No, this is coffee.
+A: А това? = And this?
+B: Това е вода. = This is water.
+@mistakes
+Reading **Р** as "p" | радио is "radio" | **Р** is "r"; "p" is **П**.
+Reading **Н** as "h" | нос is "nos" | **Н** is "n"; "h" is **Х**.
+Reading **Ъ** like **А** | къща with "u" of "but" | Two letters, two sounds.
+@exercises
+M Which letter sounds like "v"? | В / Б | 1 | It looks like a Latin B.
+M **Щ** sounds like: | sh / sht | 2 | **къща**: "kushta".
+M How do you read **сок**? | sok / cok | 1 | **С** is "s".
+F ___ай (tea) | ч | "ch".
+F хл___б (bread) | я | "ya".
+T This is water. | Това е вода. | **е** is "is".
+T coffee | кафе | Stress on the last syllable.
+B е / това / кафе | Това е кафе. | "This is coffee."
+R ТАКСИ, ХОТЕЛ, БАНКА, МЕТРО | taxi, hotel, bank, underground | International words are the best reading practice.
+@summary
+- Familiar: **А Е К М О Т**. False friends: **В Н Р С У Х**.
+- Special: **Ж Ц Ч Ш Щ Ъ Ь**.
+- The Latin line can't show the difference between **а** and **ъ**.
+
+LESSON 2 | Vowels and Word Stress | А, е, и, о, у, ъ and vowel stress; unstressed vowel reduction and differences from Russian.
+@intro
+Six vowels: **а, е, и, о, у, ъ**. The star is **ъ**, a vowel of its own. And one syllable in each word is **stressed**: louder and clearer.
+@rules
+## Six vowels
+- **а** as in "father", **е** as in "bed", **и** as in "see", **о** as in "pot", **у** as in "boot", **ъ** as in "but".
+## ъ is a normal vowel
+- **съм** am, **път** road, **ъ́гъл** corner: it can also be stressed.
+## Stress
+- Free, and not written in normal texts. Lessons mark it on new words: **къ́ща**. It can tell words apart: **па́ра** steam, **пара́** coin.
+D slots во:– | да:stressed
+## Without stress
+- **а** and **ъ** come close together; **о** moves a little towards **у**. Only slightly: in careful speech **о** stays **о**.
+## Not like Russian
+- Unstressed **о** never becomes "a": **вода́** is "voda", not "vada". **е** has no "y" before it: **не** is "ne".
+@tables
+T Vowels
+Letter | Sound | Example
+а | father | ма́ма
+е | bed | дете́
+и | see | и́ме
+о | pot | око́
+у | boot | ху́бав
+ъ | but | път
+@examples
+ма́ма = mum
+дете́ = child
+и́ме = name
+око́ = eye
+ху́бав = beautiful, nice
+път = road
+съм = am
+въпро́с = question
+мля́ко = milk
+сестра́ = sister
+бъ́лгарин = Bulgarian (man)
+па́ра = steam
+пара́ = coin
+@transform
+> а and ъ
+пат = stalemate
+път = road
+> The stress moves
+па́ра = steam
+пара́ = coin
+@dialogue
+A: Име? = Name?
+B: Ива́н. = Ivan.
+A: Въпроси? = Questions?
+B: Не. = No.
+@mistakes
+вода as "vada" | "voda" | That is Russian.
+път like "pat" | "put" with a short u | **ъ** is not **а**.
+не as "nye" | "ne" | No "y" before **е**.
+@exercises
+M **ъ** sounds like: | a in "father" / u in "but" | 2 | A vowel of its own.
+M Where is the stress in **вода́**? | во / да | 2 | The mark shows it.
+M Unstressed **о** in Bulgarian: | becomes a / stays close to o | 2 | Not like Russian.
+F п___т (road) | ъ | "put".
+F ___ме (name) | и | "ee".
+F мл___ко (milk) | я | "ya".
+T child | дете | Stress at the end.
+T milk | мляко | Stress on **мля**.
+B кафе / и / мляко | кафе и мляко | "coffee and milk"
+@summary
+- **а е и о у ъ**; **ъ** as in "but".
+- Free stress, not written; it can change the meaning.
+- Unstressed **о** stays nearly **о**.
+
+LESSON 3 | Consonant Sounds | Ж, ш, щ, ч, ц, х, р, soft consonants, voiced/unvoiced contrasts and final devoicing.
+@intro
+Most consonants are as in English. Five need attention: **ж, ш, щ, ч, ц**, and at the end of a word voice disappears.
+@rules
+## Hissing sounds
+- **ш** sh, **ж** "s" in "pleasure", **ч** ch, **ц** ts, **щ** always sh + t: **о́ще** still, more.
+## х and р
+- **х** a light h, never silent: **хо́ра** people. **р** a rolled r: **риба** fish.
+## Voiced and unvoiced pairs
+- **б/п, в/ф, г/к, д/т, ж/ш, з/с**.
+## At the end: unvoiced
+- **хляб** is said "hlyap", **град** "grat", **мъж** "mush", **нож** "nosh". The spelling stays.
+D slots хляб:written with б | hlyap:said with p
+## Soft consonants
+- Before **я, ю, ьо**: **ля́то** summer, **бюро́** office.
+## дж, дз
+- **джоб** pocket, as in "job".
+@tables
+T At the end of a word
+Written | Said | Meaning
+хляб | hlyap | bread
+град | grat | town
+мъж | mush | man
+нож | nosh | knife
+сняг | snyak | snow
+@examples
+о́ще = more, still
+шокола́д = chocolate
+жена́ = woman, wife
+цена́ = price
+град = town
+нож = knife
+ри́ба = fish
+хо́ра = people
+ля́то = summer
+сняг = snow
+джоб = pocket
+бюро́ = office
+борш = borscht
+@transform
+> The voice comes back
+град = town
+градове́ = towns
+> Another pair
+нож = knife
+ножо́ве = knives
+@dialogue
+A: Още хляб? = More bread?
+B: Да, моля. = Yes, please.
+A: И риба? = And fish?
+B: Не, супа. = No, soup.
+@mistakes
+щ as a long "sh" | "sht" | Russian habit; Bulgarian has a clear t.
+хляб with a clear b | "hlyap" | End of the word.
+хора as "ora" | "hora" | **х** is always heard.
+@exercises
+M At the end of **град** you hear: | d / t | 2 | Voiceless.
+M **още** is: | "oshe" / "oshte" | 2 | **щ** is sht.
+M Which pair belongs together? | б and п / б and м | 1 | Voiced and unvoiced.
+F мъ___ (man) | ж | Said "mush".
+F гра___ (town) | д | Said "grat".
+F ___иба (fish) | р | Rolled.
+T people | хора | With **х**.
+T more bread | още хляб | **щ**.
+B хляб / риба / и | риба и хляб | "fish and bread"
+@summary
+- **ш ж ч ц**, **щ** sht, **х** always heard, **р** rolled.
+- Final **б в г д ж з** sound like **п ф к т ш с**.
+- **дж** as in "job".
+
+LESSON 4 | Й, Ь, Ю and Я | Glides, palatalizing combinations, ьо and spelling/reading patterns; Щ as sht.
+@intro
+Four letters around the sound "y": **й, ь, ю, я**. Each has its own place.
+@rules
+## й: short y
+- After a vowel or at the start: **чай** tea, **мой** my, **йо́га** yoga.
+## я, ю
+- At the start or after a vowel "ya, yu": **я́бълка** apple, **юг** south. After a consonant they soften it: **ля́то, бюро́**.
+## ьо and йо
+D slots йо:start, after a vowel | ьо:after a consonant
+- **йо́га, майоне́за**, but **шофьо́р** driver, **актьо́р** actor. **ь** exists only in **ьо**.
+## No ё, no ы, no э
+- Those are Russian letters.
+## щ
+- One letter for two sounds: **шт** is only written in a few foreign words: **щанд** stand.
+## я under stress
+- Sometimes changes to **е** in related words: **бял** white: **бе́ли**; **хляб: хле́бче** (lesson 11).
+@tables
+T The sound y
+Spelling | Where | Example
+й | after a vowel | чай
+йо | start of a word | йо́га
+ьо | after a consonant | шофьо́р
+я | "ya" or soft + a | я́бълка, ля́то
+ю | "yu" or soft + u | юг, бюро́
+@examples
+чай = tea
+мой = my
+я́бълка = apple
+юг = south
+шофьо́р = driver
+актьо́р = actor
+йо́га = yoga
+ля́то = summer
+бюро́ = office, desk
+камио́н = lorry
+бял = white
+май = May
+@transform
+> я and е
+бял = white
+бе́ли = white (plural)
+> With and without й
+мой = my
+мои = my (plural)
+@dialogue
+A: Ябълка? = An apple?
+B: Не, чай. = No, tea.
+A: Чай с мляко? = Tea with milk?
+B: Да! = Yes!
+@mistakes
+шофёр | шофьор | **ё** is Russian.
+ьога | йога | At the start **йо**.
+чаи for one tea | чай | **й** after the vowel.
+@exercises
+M After a consonant you write: | йо / ьо | 2 | **шофьор**.
+M Which letter does Bulgarian not have? | ъ / ы | 2 | Russian only.
+M **я** in **лято**: | "l-ya", soft l / a separate word | 1 | It softens.
+F ча___ (tea) | й | After a vowel.
+F ___бълка (apple) | я | "ya".
+F шоф___ор (driver) | ь | Before **о**.
+T driver | шофьор | **ьо**.
+T south | юг | "yu".
+B чай / мляко / с | чай с мляко | "tea with milk"
+@summary
+- **й** short y; **я, ю** "ya, yu" or softening.
+- **йо** at the start, **ьо** after consonants.
+- No **ё ы э**.
+
+LESSON 5 | Connected Speech and Reading | Assimilation, stress, vowel reduction, word boundaries, signs, names and typing.
+@intro
+Now whole phrases: words run together, neighbours influence each other. Then signs, names and typing.
+@rules
+## Neighbours adapt
+- Voiced before voiceless becomes voiceless: **в ста́ята** is "f stayata", **изпи́т** exam "ispit". The other way: **сгра́да** building "zgrada".
+## Small words lean on their neighbour
+- **на ма́сата** on the table, **не знам** I don't know: one breath.
+## Signs
+- **ВХОД** entrance, **ИЗХОД** exit, **ОТВОРЕНО** open, **ЗАТВОРЕНО** closed, **БУТНИ** push, **ДРЪПНИ** pull, **ВНИМАНИЕ** attention, **ТОАЛЕТНА** toilet.
+## Names
+- **Со́фия** the city, **Софи́я** the girl's name. **Пло́вдив, Ва́рна, Бурга́с**.
+## Typing
+- Phone: add the keyboard "Bulgarian". The phonetic layout puts **а** on a, **б** on b.
+## Chat Latin
+- Friends may write **ч** as "4", **ш** as "6", **ъ** as "y" or "a": recognise it, don't learn it.
+@tables
+T Signs
+Sign | English
+ВХОД | ENTRANCE
+ИЗХОД | EXIT
+ОТВОРЕНО | OPEN
+ЗАТВОРЕНО | CLOSED
+БУТНИ | PUSH
+ДРЪПНИ | PULL
+@examples
+вход = entrance
+и́зход = exit
+отво́рено = open
+затво́рено = closed
+сгра́да = building
+изпи́т = exam
+в ста́ята = in the room
+внима́ние = attention
+апте́ка = chemist's
+га́ра = station
+Со́фия = Sofia (the city)
+Къде е гарата? = Where's the station?
+@transform
+> In and out
+вход = entrance
+изход = exit
+> City and girl
+Со́фия = Sofia (the city)
+Софи́я = Sofia (a girl's name)
+@dialogue
+A: Отворено ли е? = Is it open?
+B: Не, затворено е. = No, it's closed.
+A: А аптеката? = And the chemist's?
+B: Аптеката е отворена. = The chemist's is open.
+@mistakes
+в стаята with a clear v | "f stayata" | Before **с**.
+БУТНИ and then pulling | push! | **ДРЪПНИ** is pull.
+София with the stress on **и** for the city | Со́фия | The city has it on **о**.
+@exercises
+M **ИЗХОД** is: | exit / entrance | 1 | **из-**: out.
+M In **изпит** you hear: | z / s | 2 | Before **п**.
+M **ЗАТВОРЕНО** on a shop: | open / closed | 2 | Come back later.
+F в___од (entrance) | х | Sign.
+F ___ворено (open) | от | Sign.
+F г___ра (station) | а | "gara".
+T Where's the station? | Къде е гарата? | **къде** where.
+T closed | затворено | Sign.
+B гарата / къде / е | Къде е гарата? | "Where's the station?"
+R МУЗЕЙ, ТЕАТЪР, РЕСТОРАНТ, ПОЩА | museum, theatre, restaurant, post office | **щ** in the last one.
+@summary
+- Voiced and voiceless neighbours adapt.
+- Signs: **вход, изход, отворено, затворено, бутни, дръпни**.
+- **Со́фия** the city, **Софи́я** the name.
+
+LESSON 6 | Greetings and Introductions | Здравей/здравейте, добър ден, thanks, apologies, ти/Вие and polite forms.
+@intro
+Hello, thanks, sorry: and when to say **ти** or **Вие**. Careful: in Bulgaria a shake of the head can mean yes!
+@rules
+## Hello
+- Friends **Здраве́й!**, several or polite **Здраве́йте!**, short **Здра́сти!** Formal **Добъ́р ден!**, morning **Добро́ у́тро!**, evening **Добъ́р ве́чер!**
+## Goodbye
+- **Дови́ждане!**, friends **Ча́о!** Night: **Ле́ка нощ!**
+## Please, thanks, sorry
+- **мо́ля** please, you're welcome; **благодаря́** thank you, everyday **мерси́**; **извине́те** excuse me (friend **извиня́вай**); **съжаля́вам** I'm sorry.
+## Name
+D slots Ка́звам се:my name is | Ива́н:Ivan
+- **Как се ка́зваш?** to a friend, **Как се ка́звате?** polite.
+## How are you?
+- **Как си? Как сте?** **Добре́ съм.**
+## ти or Вие
+- **Ви́е** with a capital letter in writing for one person, politely.
+## Yes and no
+- **да** yes, **не** no. Traditionally a side-to-side shake means yes and a nod upwards no. Listen to the word!
+@tables
+T Friend or stranger
+Situation | ти | Вие
+hello | Здравей! | Здравейте! Добър ден!
+How are you? | Как си? | Как сте?
+What's your name? | Как се казваш? | Как се казвате?
+excuse me | Извинявай! | Извинете!
+@examples
+Добро утро! = Good morning!
+Добър ден! = Good day! Hello!
+Здравей! = Hi!
+Как се казвате? = What's your name? (polite)
+Казвам се Мария. = My name is Maria.
+Приятно ми е. = Pleased to meet you.
+Благодаря! = Thank you!
+Моля. = You're welcome. / Please.
+Извинете! = Excuse me!
+Как си? = How are you?
+Добре съм, а ти? = I'm fine, and you?
+Довиждане! = Goodbye!
+@transform
+> Friend and stranger
+Здравей! Как си? = Hi! How are you?
+Здравейте! Как сте? = Hello! How are you? (polite)
+> Question and answer
+Как се казваш? = What's your name?
+Казвам се Петър. = My name is Petar.
+@dialogue
+A: Добър ден! Казвам се Иван Петров. = Hello! My name is Ivan Petrov.
+B: Приятно ми е. Мария Иванова. = Pleased to meet you. Maria Ivanova.
+A: Как сте? = How are you?
+B: Добре, благодаря! = Fine, thank you!
+@mistakes
+Здравей! to an old lady | Добър ден! | Polite.
+Как си? to your boss | Как сте? | **Вие** form.
+Извини ме! to a stranger | Извинете! | Ending **-те**.
+@exercises
+F ___ ден! | Добър | Good day.
+F Как ___ казваш? | се | Fixed.
+F Казвам ___ Анна. | се | "I call myself".
+M To a stranger: | Как си? / Как сте? | 2 | Polite.
+M **моля** can mean: | hello and goodbye / please and you're welcome | 2 | Two uses.
+T Good morning! | Добро утро! | Until about ten.
+T Thank you! | Благодаря! | Stress on the last syllable.
+B се / казвате / как | Как се казвате? | "What's your name?" (polite)
+@summary
+- **Здравей / Здравейте, Добър ден, Довиждане**.
+- **моля, благодаря, извинете**.
+- **Казвам се…; Как си? Как сте?**
+
+LESSON 7 | Basic Sentence Structure | Subject–verb–object, subject omission, flexible word order and context.
+@intro
+Subject, verb, object, and no case endings to learn: Bulgarian is the easy-going cousin among the Slavic languages. The subject can stay at home.
+@rules
+## Basic order
+D slots Мари́я:subject | пи́е:verb | кафе́:object
+## No subject needed
+- **Пи́я кафе́.** I drink coffee: the ending **-я** says "I".
+## No cases on nouns
+- **Кафе́то е то́пло. И́скам кафе́.** The noun stays the same; order and small words show the role.
+## Moving for emphasis
+- **Кафе́ пи́е Мари́я.** It's coffee that Maria drinks.
+## Not and question
+- **не** before the verb: **Мари́я не пи́е кафе́.** Question: **ли** after the verb: **Пи́е ли Мари́я кафе́?**
+## Is
+- Always there: **Това́ е кафе́.** (Not like Russian.)
+@tables
+T One sentence, three ways
+Kind | Bulgarian | English
+statement | Мария пие кафе. | Maria drinks coffee.
+negative | Мария не пие кафе. | Maria doesn't drink coffee.
+question | Пие ли Мария кафе? | Does Maria drink coffee?
+@examples
+Мария пие кафе. = Maria drinks coffee.
+Пия чай. = I'm drinking tea.
+Иван чете книга. = Ivan is reading a book.
+Живея в София. = I live in Sofia.
+Не разбирам. = I don't understand.
+Говорите ли английски? = Do you speak English?
+Това е къща. = This is a house.
+Днес работя. = I'm working today.
+Имаме куче. = We have a dog.
+Детето спи. = The child is asleep.
+Обичам България. = I love Bulgaria.
+Къде живееш? = Where do you live?
+@transform
+> Statement, negative, question
+Иван работи. = Ivan is working.
+Иван не работи. = Ivan isn't working.
+Работи ли Иван? = Is Ivan working?
+> With and without subject
+Аз пия чай. = I drink tea. (I, not somebody else)
+Пия чай. = I'm drinking tea.
+@dialogue
+A: Спи ли Иван? = Is Ivan asleep?
+B: Не, чете книга. = No, he's reading a book.
+A: А Мария? = And Maria?
+B: Мария работи. = Maria's working.
+@mistakes
+Това къща. | Това е къща. | **е** is needed.
+Мария пие не кафе. | Мария не пие кафе. | **не** before the verb.
+Аз пия, аз чета, аз спя | Пия, чета, спя | Endings are enough.
+@exercises
+F Това ___ кафе. | е | Is.
+F Мария ___ пие кафе. (not) | не | Before the verb.
+F Пие ___ Мария кафе? | ли | Question word.
+M "I drink tea": | Пия чай. / Пие чай. | 1 | **-я**: I.
+M Bulgarian nouns: | stay the same in the sentence / have six cases | 1 | No cases.
+T I don't understand. | Не разбирам. | One verb.
+T Ivan is reading a book. | Иван чете книга. | Subject, verb, object.
+B кафе / Мария / пие | Мария пие кафе. | "Maria drinks coffee."
+@summary
+- Subject, verb, object; the subject pronoun is usually dropped.
+- Nouns have no cases.
+- **не** before the verb; **ли** after it for a question; **е** is never dropped.
+
+LESSON 8 | Subject Pronouns | Аз, ти, той, тя, то, ние, вие, те; polite Вие and agreement.
+@intro
+I, you, he, she: mostly left out, but good for contrast. And the polite **Вие**.
+@rules
+## The pronouns
+- **аз, ти, той, тя, то; ни́е, ви́е, те**.
+D slots аз:I | рабо́тя:work | а той:and he | спи:sleeps
+## When to say them
+- For contrast or stress.
+## it
+- **то** for neuter; things take the gender of their noun: **кни́гата: тя**, **градъ́т: той**.
+## Polite Вие
+- Verb in the plural: **Ви́е рабо́тите ли?** The adjective is plural by the norm: **Ви́е сте мно́го любе́зни**; in speech you also hear **любе́зен / любе́зна**. A noun stays singular: **Ви́е сте ле́кар.**
+## they
+- **те** for all genders.
+@tables
+T Pronouns
+Person | One | Several
+I, we | аз | ние
+you | ти | вие
+he, she, it / they | той, тя, то | те
+polite you | Вие | вие
+@examples
+Аз работя, а той спи. = I'm working and he's asleep.
+Тя е от Варна. = She's from Varna.
+Те са вкъщи. = They're at home.
+Вие ли сте господин Петров? = Are you Mr Petrov?
+Ние отиваме, а вие? = We're going, and you?
+Ти знаеш. = You know.
+Той е лекар. = He's a doctor.
+Къде е книгата? Тя е тук. = Where's the book? It's here.
+Откъде сте? = Where are you from? (polite)
+Вие сте много любезни. = You're very kind. (polite)
+Кой? Аз ли? = Who? Me?
+То спи. = It's asleep. (the child)
+@transform
+> Friend and stranger
+Ти говориш български. = You speak Bulgarian.
+Вие говорите български. = You speak Bulgarian. (polite)
+> Noun and pronoun
+Мария е тук. = Maria is here.
+Тя е тук. = She's here.
+@dialogue
+A: Вие ли сте госпожа Иванова? = Are you Mrs Ivanova?
+B: Да, аз съм. А Вие? = Yes, I am. And you?
+A: Аз съм Иван Петров. = I'm Ivan Petrov.
+B: Приятно ми е. = Pleased to meet you.
+@mistakes
+Вие си лекар? | Вие сте лекар? | **Вие** + plural verb.
+Книгата е тук. То е нова. | Тя е нова. | **книга** is feminine.
+Той и тя спи. | Те спят. | Several: **те**.
+@exercises
+F ___ съм Иван. (I) | Аз | For stress.
+F Мария? ___ е тук. | Тя | She.
+F Иван и Мария? ___ са тук. | Те | They.
+F Детето? ___ спи. | То | Neuter.
+M Politely to one person: | Откъде си? / Откъде сте? | 2 | Plural verb.
+M **кафето** is: | той / то | 2 | Neuter.
+T I'm working and he's asleep. | Аз работя, а той спи. | Contrast: **а**.
+T She's a doctor. | Тя е лекар. | Also **лекарка**.
+B тук / те / са | Те са тук. | "They're here."
+@summary
+- **аз ти той тя то ние вие те**, said for contrast.
+- Things are **той, тя** or **то** by gender.
+- **Вие** politely, with plural verb.
+
+LESSON 9 | To Be – Съм | Съм, си, е, сме, сте, са; identity, profession, origin, states and location.
+@intro
+**Съм**, to be: a small verb that likes the second place.
+@rules
+## Forms
+- **съм, си, е, сме, сте, са**.
+## Never first
+D slots Аз:first | съм:am, second | студе́нт:a student
+- With **аз**: **Аз съм студе́нт.** Without: **Студе́нт съм.** Not "Съм студент".
+## Not
+- **не съм, не си, не е…**
+## Question
+- **Студе́нт ли си?** Are you a student? **Ти бъ́лгарин ли си?**
+## Uses
+- Who: **Аз съм Ива́н.** Job, no article: **Тя е ле́карка.** From: **от**: **От Бълга́рия съм.** How: **Уморе́н съм** (man), **Уморе́на съм** (woman). Where: **Вкъ́щи съм.**
+## No infinitive
+- Dictionaries give the "I" form: **съм**.
+@tables
+T съм
+Person | Yes | No
+аз | съм | не съм
+ти | си | не си
+той, тя, то | е | не е
+ние | сме | не сме
+вие | сте | не сте
+те | са | не са
+@examples
+Аз съм студент. = I am a student (male speaker).
+Аз съм студентка. = I am a student (female speaker).
+Ти си уморен. = You're tired. (to a man)
+Мария е лекарка. = Maria is a doctor.
+Вкъщи сме. = We're at home.
+От Англия съм. = I'm from England.
+Те са от Пловдив. = They're from Plovdiv.
+Не съм гладен. = I'm not hungry. (a man)
+Вие българин ли сте? = Are you Bulgarian? (polite, to a man)
+Къде си? = Where are you?
+Това е моят брат. = This is my brother.
+Студено е. = It's cold.
+@transform
+> Statement, negative, question
+Ти си студент. = You're a student.
+Ти не си студент. = You're not a student.
+Студент ли си? = Are you a student?
+> With and without pronoun
+Аз съм вкъщи. = I'm at home.
+Вкъщи съм. = I'm at home.
+@dialogue
+A: Студентка ли си? = Are you a student?
+B: Не, лекарка съм. А ти? = No, I'm a doctor. And you?
+A: Аз съм студент. И съм болен! = I'm a student. And I'm ill!
+B: Добре, че съм тук. = Good thing I'm here.
+@mistakes
+Съм студент. | Студент съм. | Never first.
+Аз студент. | Аз съм студент. | **съм** is needed.
+Мария е уморен. | Мария е уморена. | Feminine **-а**.
+@exercises
+F Аз ___ студент. | съм | I.
+F Те ___ вкъщи. | са | They.
+F Ние ___ от София. | сме | We.
+F Студент ли ___? (you, friendly) | си | You.
+M Which is right? | От Варна съм. / Съм от Варна. | 1 | Second place.
+M A woman says "I'm tired": | Уморена съм. / Уморен съм. | 1 | **-а**.
+T I'm not a student. (a man) | Не съм студент. | **не съм** may stand first.
+T Where are you? (friendly) | Къде си? | **си**.
+B Мария / лекарка / е | Мария е лекарка. | "Maria is a doctor."
+@summary
+- **съм си е сме сте са**, never first in the sentence.
+- **не съм** may start; question with **ли**: **Студент ли си?**
+- **от** from; jobs without article.
+
+LESSON 10 | Nouns and Gender | Masculine, feminine and neuter; typical endings and common exceptions.
+@intro
+Three genders, and the last letter tells you which. No case endings, so this is all you need to learn about a noun.
+@rules
+## By the ending
+D slots град:consonant, masculine | кни́га:-а, feminine | село́:-о, neuter
+- Masculine: consonant, **-й**: **мъж, чай**. Feminine: **-а, -я**: **жена́, ста́я**. Neuter: **-о, -е**: **дете́, море́**.
+## Exceptions
+- Feminine with a consonant: **нощ** night, **ве́чер** evening, words in **-ост**: **ра́дост** joy, **сол** salt. Men in **-а, -я**: **баща́** father, **коле́га** colleague, **съди́я** judge.
+- Foreign words in **-и, -у, -ю**: neuter: **такси́, меню́**.
+## Why it matters
+- Adjectives, articles, pronouns and past forms follow the gender.
+## Women's jobs
+- **-ка**: **студе́нтка, учи́телка**; for titles often the masculine: **Тя е дире́ктор.**
+@tables
+T Gender
+Gender | Endings | Examples
+masculine | consonant, -й | град, мъж, чай
+feminine | -а, -я | жена́, ста́я
+neuter | -о, -е, -и, -у, -ю | село́, дете́, такси́
+@examples
+нов град = a new town
+нова книга = a new book
+ново село = a new village
+добър баща = a good father
+лека нощ = good night
+малко дете = a small child
+топъл чай = hot tea
+голяма радост = great joy
+синьо море = blue sea
+моята стая = my room
+добра учителка = a good teacher (woman)
+едно такси = one taxi
+@transform
+> Three genders
+добър ден = good day
+добра идея = a good idea
+добро утро = good morning
+> Man and woman
+студент = student (man)
+студентка = student (woman)
+@dialogue
+A: Това твоето куче ли е? = Is this your dog?
+B: Не, моята е котка. = No, mine is a cat.
+A: Котка? Много е голяма! = A cat? She's very big!
+B: И много гладна. = And very hungry.
+@mistakes
+добра баща | добър баща | A man.
+нов нощ | нова нощ | **нощ** is feminine.
+нова такси | ново такси | **-и**: neuter.
+@exercises
+M **море** is: | feminine / neuter | 2 | **-е**.
+M **вечер** is: | masculine / feminine | 2 | An exception; but the greeting is **Добър вечер!**
+M **колега** (a man): | добра колега / добър колега | 2 | A man.
+F нов___ книга | а | Feminine.
+F нов___ село | о | Neuter.
+F добр___ утро | о | Neuter.
+T a new town | нов град | Masculine.
+T a small child | малко дете | Neuter.
+B добра / това / идея / е | Това е добра идея. | "This is a good idea."
+@summary
+- Consonant masculine, **-а, -я** feminine, **-о, -е, -и** neuter.
+- Exceptions **нощ, вечер, радост, сол; баща, колега, съдия**.
+
+LESSON 11 | Singular and Plural | Common plural endings, vowel alternations, irregular plurals and collective distinctions.
+@intro
+One and many. Short masculine words get **-ове**, longer ones **-и**: syllables decide.
+@rules
+## Masculine
+- One syllable: **-ове**: **град: градове́, стол: сто́лове**. Longer: **-и**: **студе́нт: студе́нти, хоте́л: хоте́ли**. **-к, -г, -х: -ци, -зи, -си**: **ези́к: ези́ци, прия́тел: прия́тели**.
+## Feminine
+- **-и**: **жена́: жени́, кни́га: кни́ги, нощ: но́щи**.
+## Neuter
+D slots село́:one | села́:several
+- **-о: -а**: **село́: села́**. **-е: -ета**: **дете́** is irregular: **деца́**; **море́: море́та, кафе́: кафе́та**. **-ие: -ия**: **упражне́ние: упражне́ния**.
+## Irregular
+- **мъж: мъже́, чове́к: хо́ра** people, **брат: бра́тя, ръка́: ръце́, крак: крака́, око́: очи́, ухо́: уши́, ден: дни**.
+## Vowels move
+- **-е-, -ъ-** may drop: **теа́тър: теа́три**. **я: е**: **бял: бе́ли**.
+## Only plural
+- **пари́** money, **очила́** glasses, **пантало́ни** trousers.
+@tables
+T Plural
+Kind | One | Several
+short masculine | град | градове́
+long masculine | студе́нт | студе́нти
+feminine | кни́га | кни́ги
+neuter -о | село́ | села́
+neuter -е | кафе́ | кафе́та
+irregular | дете́ | деца́
+@examples
+Книгите са тук. = The books are here.
+Имаме деца. = We have children.
+Хората чакат. = The people are waiting.
+Две кафета, моля. = Two coffees, please.
+Българите обичат кисело мляко. = Bulgarians like yoghurt.
+Нямам пари. = I have no money.
+Градовете са стари. = The towns are old.
+Очите ѝ са сини. = Her eyes are blue.
+Къде са очилата ми? = Where are my glasses?
+Дните са дълги. = The days are long.
+Мъже и жени = men and women
+много езици = many languages
+@transform
+> One and several
+книга = book
+книги = books
+> Short and long masculine
+град = town
+градове = towns
+студент = student
+студенти = students
+> Irregular
+дете = child
+деца = children
+@dialogue
+A: Къде са децата? = Where are the children?
+B: В парка. = In the park.
+A: А кучетата? = And the dogs?
+B: И те. И очилата ми! = Them too. And my glasses!
+@mistakes
+гради for towns | градове | One syllable: **-ове**.
+езики | езици | **к: ц**.
+човеки in everyday speech | хора | Another word.
+@exercises
+F книга: книг___ | и | Feminine.
+F стол: стол___ | ове | One syllable.
+F село: сел___ | а | Neuter.
+F студент: студент___ | и | Longer.
+F език: ези___ | ци | **к: ц**.
+M Plural of **дете**: | детета / деца | 2 | Irregular.
+M Plural of **човек**: | хора / човекове | 1 | People.
+T two coffees | две кафета | **-ета**.
+T I have no money. | Нямам пари. | Only plural.
+B чакат / децата / вкъщи | Децата чакат вкъщи. | "The children are waiting at home."
+@summary
+- Short masculine **-ове**, long **-и** (**к: ц**), feminine **-и**, neuter **-а, -та**.
+- **хора, деца, мъже, братя, ръце, очи, дни**.
+- **пари, очила** only plural.
+
+LESSON 12 | Indefiniteness | No obligatory indefinite article; един/една/едно/едни when used for specific indefinite meaning and bare nouns.
+@intro
+"A" has no word of its own: **Искам кафе.** I want a coffee. But **един** can mean "a certain".
+@rules
+## Nothing for a, an
+D slots Това́ е:this is | кни́га:a book
+## един, една, едно, едни
+- "One", and "a certain, some" for something you have in mind but haven't named: **Еди́н мъж те тъ́рси.** A man is looking for you.
+- Not needed: **Иван е студе́нт**, never "един студент" for the job.
+## някакъв, няколко
+- **ня́какъв, ня́каква, ня́какво** some (or other), **ня́колко** a few: **ня́колко кни́ги**.
+## In general
+- Bare plural for "books": **Чета́ кни́ги.** For a whole class often the article: **Ку́четата са у́мни.** Dogs are clever.
+@tables
+T A, some, the
+English | Bulgarian
+a man | мъж
+a certain man | еди́н мъж
+some man or other | ня́какъв мъж
+the man | мъжъ́т
+@examples
+Искам кафе. = I want a coffee.
+Един мъж те търси. = A man is looking for you.
+Имам една идея. = I have an idea.
+Търся хотел. = I'm looking for a hotel.
+Иван е студент. = Ivan is a student.
+Някакво куче лае. = Some dog is barking.
+Имам няколко въпроса. = I have a few questions.
+Чета книги. = I read books.
+Познавам едни хора във Варна. = I know some people in Varna.
+Това е дете. = This is a child.
+Един чай, моля. = One tea, please.
+Кучетата са умни. = Dogs are clever.
+@transform
+> Any, certain, known
+Търся лекар. = I'm looking for a doctor.
+Търся един лекар. = I'm looking for a certain doctor.
+Търся лекаря. = I'm looking for the doctor.
+> One and some
+едно дете = one child, a child
+едни деца = some children
+@dialogue
+A: Един мъж те търси. = A man is looking for you.
+B: Какъв мъж? = What kind of man?
+A: Някакъв мъж с цветя. = Some man with flowers.
+B: Цветя? Не е за мен! = Flowers? That's not for me!
+@mistakes
+Иван е един студент. | Иван е студент. | Job: no word.
+Искам едно кафе for "some coffee" as a drink in general | Искам кафе. | **едно** counts.
+един идея | една идея | Feminine.
+@exercises
+F Имам ___ идея. | една | Feminine.
+F ___ дете те търси. | Едно | Neuter.
+F ___ мъж чака. | Един | Masculine.
+F ___ хора чакат. (some) | Едни | Plural.
+M "I'm a doctor": | Аз съм лекар. / Аз съм един лекар. | 1 | No "a".
+M **няколко** means: | a few / nobody | 1 | Quantity.
+T I'm looking for a hotel. | Търся хотел. | No article.
+T I have an idea. | Имам една идея. | Or just **идея**.
+B мъж / един / те / търси | Един мъж те търси. | "A man is looking for you."
+@summary
+- No word for "a".
+- **един, една, едно, едни**: one, a certain, some.
+- **някакъв** some or other, **няколко** a few.
+
+LESSON 13 | Definite Articles – Postposed Forms | Attach definite articles to nouns, e.g., книга → книгата, момче → момчето; gender, number and noun patterns.
+@intro
+The most Bulgarian of all: "the" sticks to the **end** of the word: **книга** book, **книгата** the book.
+@rules
+## The endings
+D slots кни́га:book | та:the
+- Feminine **-та**: **жена́та, нощта́**. Neuter **-то**: **дете́то, село́то**. Masculine **-ът / -а** or **-ят / -я** (lesson 14): **градъ́т, чаят**.
+## Plural
+- After **-и, -е**: **-те**: **кни́гите, градове́те, мъже́те**. After **-а, -я**: **-та**: **деца́та, села́та, бра́тята**.
+## By the sound
+- Men in **-а** take **-та**: **баща́та** the father. So the last letter decides.
+## When?
+- Known things: **Къде е ключъ́т?** Also with "my": **мо́ята кни́га**, and for things in general: **Живо́тът е ху́бав.** Life is good.
+## Not
+- With names: **Со́фия, Ива́н**; after **този, еди́н**: **та́зи кни́га**.
+@tables
+T The
+Kind | Word | With "the"
+feminine | кни́га | кни́гата
+neuter | дете́ | дете́то
+masculine | град | градъ́т / града́
+plural -и, -е | кни́ги | кни́гите
+plural -а, -я | деца́ | деца́та
+@examples
+Книгата е нова. = The book is new.
+Детето спи. = The child is asleep.
+Виждам момчето. = I see the boy.
+Жената е тук. = The woman is here.
+Децата играят. = The children are playing.
+Книгите са на масата. = The books are on the table.
+Къде е ключът? = Where's the key?
+Животът е хубав. = Life is good.
+Затвори вратата! = Close the door!
+Бащата е лекар. = The father is a doctor.
+Нощта е тиха. = The night is quiet.
+Кафето е студено. = The coffee is cold.
+@transform
+> A and the
+книга = a book
+книгата = the book
+> Three genders
+мъжът = the man
+жената = the woman
+детето = the child
+> Several
+деца = children
+децата = the children
+@dialogue
+A: Къде е книгата? = Where's the book?
+B: На масата. = On the table.
+A: А ключовете? = And the keys?
+B: В чантата. = In the bag.
+@mistakes
+та книга | книгата | At the end.
+тази книгата | тази книга | No article after "this".
+децате | децата | After **-а**: **-та**.
+@exercises
+F книга___ (the) | та | Feminine.
+F дете___ (the) | то | Neuter.
+F книги___ (the) | те | Plural **-и**.
+F деца___ (the) | та | Plural **-а**.
+F баща___ (the) | та | By the sound.
+M "Close the door!": | Затвори врата! / Затвори вратата! | 2 | Known door.
+M "this child": | това дете / това детето | 1 | No article.
+T The coffee is cold. | Кафето е студено. | **-то**.
+T The children are at home. | Децата са вкъщи. | **-та**.
+B масата / на / е / книгата | Книгата е на масата. | "The book is on the table."
+@summary
+- **-та, -то, -ът/-а, -те** at the end of the word.
+- The last letter decides: **-и, -е: -те; -а, -я: -та**.
+- Not with names, **този, един**.
+
+LESSON 14 | Full vs Short Masculine Article | Пълен/кратък член in formal written Bulgarian, subject versus non-subject roles, and spoken versus written distinctions.
+@intro
+Masculine "the" has two forms in writing: **студентът** and **студента**. In speech people hardly notice.
+@rules
+## Full: -ът, -ят
+D slots Студе́нтът:the student, subject | чете́:is reading
+- For the **subject**, and after **съм**: **Това́ е учи́телят.**
+## Short: -а, -я
+D slots Ви́ждам:I see | студе́нта:the student, not subject
+- For everything else: object, after prepositions: **с учи́теля, в града́**.
+## -ят / -я
+- After **-й** and in words in **-тел, -ар** and a few more: **ча́ят, учи́телят, ле́карят, деня́т, пъ́тят**.
+## In speech
+- Both usually sound like the short form, the **-т** is dropped: **студе́нта чете́**. Nobody minds. In writing it is a mistake.
+## A test
+- Can you say **той** for it? Full. **Него**? Short.
+@tables
+T Full and short
+Word | Subject | Other
+град | градъ́т | града́
+студе́нт | студе́нтът | студе́нта
+учи́тел | учи́телят | учи́теля
+чай | ча́ят | ча́я
+ден | деня́т | деня́
+@examples
+Студентът чете. = The student is reading.
+Виждам студента. = I see the student.
+Учителят е тук. = The teacher is here.
+Говоря с учителя. = I'm talking to the teacher.
+Градът е стар. = The town is old.
+Живея в града. = I live in the town.
+Чаят е горещ. = The tea is hot.
+Пия чая. = I'm drinking the tea.
+Хлябът е пресен. = The bread is fresh.
+Купувам хляба. = I'm buying the bread.
+Денят е дълъг. = The day is long.
+Лекарят говори с Иван. = The doctor is talking to Ivan.
+@transform
+> Subject and object
+Лекарят е добър. = The doctor is good.
+Познавам лекаря. = I know the doctor.
+> After a preposition
+Паркът е голям. = The park is big.
+Децата са в парка. = The children are in the park.
+@dialogue
+A: Къде е лекарят? = Where's the doctor?
+B: Говори с учителя. = He's talking to the teacher.
+A: А учителят болен ли е? = And is the teacher ill?
+B: Не, лекарят е болен! = No, the doctor's ill!
+@mistakes
+Студента чете. in writing | Студентът чете. | Subject: full.
+Виждам студентът. | Виждам студента. | Object: short.
+учителът | учителят | **-тел: -ят**.
+@exercises
+F Студент___ чете. | ът | Subject.
+F Виждам студент___. | а | Object.
+F Учител___ е тук. | ят | Subject.
+F Живея в град___. | а | After a preposition.
+F Пия ча___. | я | Object.
+M "The teacher is reading" in writing: | Учителя чете. / Учителят чете. | 2 | Full form.
+M In everyday speech **-т** is: | usually dropped / always strong | 1 | Normal.
+T The bread is on the table. | Хлябът е на масата. | Subject.
+T I know the doctor. | Познавам лекаря. | Object.
+B студента / учителят / вижда | Учителят вижда студента. | "The teacher sees the student."
+@summary
+- Subject **-ът, -ят**; everything else **-а, -я**.
+- **-ят / -я** after **-й, -тел, -ар** and in **ден, път**.
+- A rule for writing; speech uses the short form.
+
+LESSON 15 | Adjectives | Gender/number agreement, adjective before noun, definite article on first relevant modifier and common forms.
+@intro
+The adjective agrees with the noun and, when there is a "the", takes it over: **новата книга** the new book.
+@rules
+## Endings
+- **нов, но́ва, но́во, но́ви**.
+D slots но́ва:new | та:the | кни́га:book
+## With "the"
+- Masculine **-ият / -ия**: **но́вият град** (subject), **в но́вия град**. Feminine **но́вата**, neuter **но́вото**, plural **но́вите**. The article stands once, on the first word: **мо́ята но́ва кни́га**.
+## Changes
+- **добъ́р: добра́, добро́, добри́; голя́м: голя́ма, голе́ми; ма́лък: ма́лка; бял: бя́ла, бе́ли; то́пъл: то́пла**.
+## In -ски
+- **бъ́лгарски, бъ́лгарска, бъ́лгарско, бъ́лгарски**.
+## Place
+- Before the noun; after **съм**: **Кни́гата е но́ва.** Here no article.
+@tables
+T The new...
+Kind | A new... | The new...
+masculine | нов град | но́вият град / но́вия град
+feminine | но́ва кни́га | но́вата кни́га
+neuter | но́во село́ | но́вото село́
+plural | но́ви хо́ра | но́вите хо́ра
+@examples
+Новата книга е тук. = The new book is here.
+Старият град е красив. = The old town is beautiful.
+Живея в стария град. = I live in the old town.
+Кафето е горещо. = The coffee is hot.
+Обичам българската кухня. = I love Bulgarian food.
+Малкото дете спи. = The small child is asleep.
+Големите деца са на училище. = The big children are at school.
+Това е добра идея. = That's a good idea.
+Моята нова кола е бяла. = My new car is white.
+червено вино = red wine
+Къде е голямата чанта? = Where's the big bag?
+Хората са добри. = The people are good.
+@transform
+> A and the
+добра идея = a good idea
+добрата идея = the good idea
+> Before the noun, after съм
+Топлият чай е на масата. = The hot tea is on the table.
+Чаят е топъл. = The tea is hot.
+@dialogue
+A: Коя чанта е твоята? = Which bag is yours?
+B: Малката червена чанта. = The small red bag.
+A: А голямата черна чанта? = And the big black bag?
+B: Тя е на брат ми. = That's my brother's.
+@mistakes
+нова книгата | новата книга | The article goes to the first word.
+новата книгата | новата книга | Only once.
+Книгата е новата. for "is new" | Книгата е нова. | After **съм** no article.
+@exercises
+F нов___ книга (the new) | ата | On the adjective.
+F малко___ дете (the) | то | Neuter.
+F добри___ хора (the) | те | Plural.
+F Стар___ град е красив. (the, subject) | ият | Full form.
+F в стар___ град (the) | ия | Short form.
+M "my new car": | моята нова кола / моята новата кола | 1 | Once.
+T The coffee is hot. | Кафето е горещо. | Neuter.
+T the big bag | голямата чанта | First word.
+B тук / книга / е / новата | Новата книга е тук. | "The new book is here."
+@summary
+- **нов, нова, ново, нови**; with the article **новият/новия, новата, новото, новите**.
+- "The" once, on the first word.
+- **добър: добра; малък: малка; голям: големи**.
+
+LESSON 16 | Numbers and Ordinals | Cardinals, ordinals, money, dates, time and count-form introduction.
+@intro
+Numbers, prices, the clock and the date. Since January 2026 Bulgaria pays in euros.
+@rules
+## 0 to 20
+- **ну́ла, едно́, две, три, че́тири, пет, шест, се́дем, о́сем, де́вет, де́сет**; then **едина́йсет, двана́йсет, трина́йсет…** (written also **едина́десет**).
+## Tens
+- **два́йсет, три́йсет, чети́рийсет, петдесе́т, шейсе́т, седемдесе́т… сто, две́ста, три́ста, хиля́да**. 25: **два́йсет и пет**.
+## one, two
+- **еди́н, една́, едно́**; **два** masculine, **две** feminine and neuter.
+## After numbers
+D slots два:two | хоте́ла:hotels, count form
+- Masculine things have a special form in **-а**: **два хоте́ла, пет це́нта** (lesson 30). **евро** never changes: **пет е́вро**.
+## Ordinals
+- **пъ́рви, вто́ри, тре́ти, четвъ́рти, пе́ти, ше́сти, се́дми, о́сми, деве́ти, десе́ти**: like adjectives.
+## Time, date
+- **Ко́лко е часъ́т? Часъ́т е пет.** at: **в пет часа́**. **пет и полови́на** half past five, **пет без де́сет** ten to five. **пъ́рви май**.
+@tables
+T Clock
+Time | Bulgarian
+5:00 | пет часа́
+5:15 | пет и петна́йсет
+5:30 | пет и полови́на
+5:50 | шест без де́сет
+@examples
+едно, две, три = one, two, three
+Колко струва това? = How much is this?
+Струва пет евро. = It costs five euros.
+Две кафета, моля. = Two coffees, please.
+Колко е часът? = What time is it?
+Часът е осем. = It's eight o'clock.
+в три и половина = at half past three
+шест без десет = ten to six
+първи май = the first of May
+Живея на третия етаж. = I live on the third floor.
+два хотела = two hotels
+хиляда евро = a thousand euros
+@transform
+> One, two, five
+един хотел = one hotel
+два хотела = two hotels
+пет хотела = five hotels
+> Clock
+Часът е седем. = It's seven o'clock.
+Филмът е в седем. = The film is at seven.
+@dialogue
+A: Колко струва кафето? = How much is the coffee?
+B: Две евро. = Two euros.
+A: Две кафета, моля. = Two coffees, please.
+B: Четири евро. = Four euros.
+@mistakes
+два кафета | две кафета | Neuter: **две**.
+пет евра | пет евро | **евро** stays.
+шест и десет for 5:50 | шест без десет | **без**: minus.
+@exercises
+F едно, две, ___ | три | Three.
+F ___ кафета (two) | две | Neuter.
+F два хотел___ | а | Count form.
+F двайсет ___ пет | и | 25.
+F ___ етаж (first) | първи | Ordinal.
+M **пет и половина** is: | 4:30 / 5:30 | 2 | Five and a half.
+M "thirteen": | тринайсет / трийсет | 1 | **-найсет**: teen.
+T How much is this? | Колко струва това? | Fixed.
+T It's three o'clock. | Часът е три. | **Часът е…**
+B часът / колко / е | Колко е часът? | "What time is it?"
+@summary
+- **-найсет** teens, **-йсет, -десет** tens; **и** before the last one.
+- **два** masculine, **две** the rest; **пет евро, два цента**.
+- **Часът е…, в пет часа, и половина, без десет**.

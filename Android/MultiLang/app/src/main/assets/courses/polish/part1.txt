@@ -1,0 +1,956 @@
+PART 1 | Alphabet, Pronunciation and Fundamentals | Beginner
+
+LESSON 1 | Polish Alphabet and Diacritics | Ą, ć, ę, ł, ń, ó, ś, ź, ż and ordinary Latin letters.
+@intro
+Polish uses the Latin alphabet with nine extra letters: **ą ć ę ł ń ó ś ź ż**. Polish spelling looks wild but is very regular: learn the signs, and you can read any word.
+@rules
+## Nine extra letters
+- **ł** is "w" in "water". **ó** is "oo", exactly like **u**.
+- **ą** is "on" in French "bon", **ę** a nasal "e" (lesson 2).
+- **ć ś ź ń** are soft: "ch", "sh", "zh", "ny" said with a smile. **ż** is "s" in "pleasure".
+## Ordinary letters with a different sound
+- **w** is "v": **woda** water. **c** is "ts": **cena** price. **j** is "y": **ja** I. **ch** and **h** are both a rough "h".
+## Letters you won't find
+- **q, v, x** appear only in foreign words.
+## Order
+- **ą** comes after a, **ć** after c, **ł** after l: they are letters of their own.
+@tables
+T New letters
+Letter | Sounds like | Example
+ł | w in "water" | ławka (bench)
+ó | oo in "boot" | góra (mountain)
+ż | s in "pleasure" | żona (wife)
+ś | soft sh | środa (Wednesday)
+ć | soft ch | być (to be)
+ń | ny in "canyon" | koń (horse)
+w | v in "very" | woda (water)
+@examples
+woda = water
+żona = wife
+góra = mountain
+koń = horse
+ławka = bench
+środa = Wednesday
+cena = price
+ja = I
+herbata = tea
+dom = house
+słowo = word
+źle = badly
+@transform
+> A stroke changes the word
+laska = walking stick
+łaska = grace
+> A dot changes the word
+zebra = zebra
+żebra = ribs
+@dialogue
+A: Kawa? = Coffee?
+B: Nie, herbata. = No, tea.
+A: Woda? = Water?
+B: Tak. = Yes.
+@mistakes
+"w" in **woda** as in "water" | "voda" | **w** is "v".
+lawka | ławka | **ł** and **l** are two letters.
+cena with a "k" | "tsena" | **c** is "ts".
+@exercises
+M **ł** sounds like: | l in "love" / w in "water" | 2 | **ławka** "wafka".
+M Which letter sounds like **u**? | ó / o | 1 | **góra** "goora".
+M How is **w** said? | w / v | 2 | **woda** "voda".
+F g___ra (mountain) | ó | With an accent.
+F ___ona (wife) | ż | With a dot.
+F ko___ (horse) | ń | Soft n.
+R woda, żona, koń | water, wife, horse | voda, zhona, kony.
+T tea | herbata | Said as written.
+T water | woda | With **w**.
+B woda / i / herbata | herbata i woda | "tea and water"
+@summary
+- Extra: **ą ć ę ł ń ó ś ź ż**.
+- **w** v, **c** ts, **j** y, **ł** w, **ó** oo.
+- The signs are part of the word.
+
+LESSON 2 | Polish Vowels and Stress | Vowel sounds, nasal vowels ą/ę, penultimate stress and common exceptions.
+@intro
+Six plain vowels, two nasal ones, and stress that nearly always falls on the last syllable but one.
+@rules
+## Plain vowels, always short
+- **a** as in "father", **e** as in "bed", **i** as in "see", **o** as in "pot", **u / ó** as in "boot", **y** as in "bit".
+## i and y are different
+- **bić** to beat, **być** to be.
+## Nasal ą, ę
+- Before s, z, sz, ch...: nasal: **mąż** husband, **język** tongue.
+- Before b, p: "om, em": **ząb** tooth "zomp"; before d, t, c, k, g: "on, en": **kąt** corner "kont", **ręka** hand "renka".
+- **ę** at the end is nearly plain "e": **idę** I go "ide". **ą** at the end stays nasal: **są** they are.
+## Stress
+D slots her:– | ba:stressed | ta:last
+- Last but one: her**BA**ta, **WO**da, dzię**KU**ję.
+- Exceptions, on the third from last: words in **-yka**, mate**MA**tyka, and past forms with **-śmy, -ście**, zro**BI**liśmy (we did).
+@tables
+T Nasal vowels
+Position | ą | ę
+before s, z, ż, sz | nasal: mąż | nasal: język
+before b, p | om: ząb | em: tępy (blunt)
+before d, t, c, k, g | on: kąt | en: ręka
+end of word | nasal: są | nearly e: idę
+@examples
+być = to be
+mąż = husband
+język = tongue, language
+ręka = hand
+ząb = tooth
+są = they are
+idę = I'm going
+kawa = coffee
+rower = bicycle
+dziękuję = thank you
+pięć = five
+matematyka = mathematics
+@transform
+> i and y
+bić = to beat
+być = to be
+> One and many
+ząb = tooth
+zęby = teeth
+@dialogue
+A: Dziękuję. = Thank you.
+B: Proszę. = You're welcome.
+A: Pięć? = Five?
+B: Tak, pięć. = Yes, five.
+@mistakes
+idę with a strong nasal "en" | "ide" | Final **ę** is almost plain.
+herba**TA** | her**BA**ta | Last but one.
+być like "beach" | a short sound, as in "bit" | **y** is not **i**.
+@exercises
+M Where is the stress in **telefon**? | te / le / fon | 2 | Last but one: teLEfon.
+M **ręka** is said: | "reka" / "renka" | 2 | **ę** before k is "en".
+M **ząb** is said: | "zomp" / "zab" | 1 | **ą** before b; final b sounds like p.
+F m___ż (husband) | ą | Nasal o.
+F j___zyk (tongue) | ę | Nasal e.
+F b___ć (to be) | y | Short.
+R idę, są, ząb | I go, they are, tooth | ide, son (nasal), zomp.
+T coffee | kawa | KAwa.
+T thank you | dziękuję | Stress on **ku**.
+B kawa / i / rower | rower i kawa | "a bicycle and coffee"
+@summary
+- **a e i o u/ó y**; **i** and **y** differ.
+- **ą ę**: nasal, or on / om, en / em before other consonants; final **ę** nearly e.
+- Stress: last but one.
+
+LESSON 3 | Consonant Digraphs and Contrasts | Sz, cz, rz, ch, dz, dź, dż; compare ś/si, ć/ci, ź/zi, ń/ni.
+@intro
+Two letters, one sound: **sz, cz, rz, ch, dz, dź, dż**. And two families of "sh" that Poles never mix up.
+@rules
+## Hard family: tongue back
+- **sz** sh, **cz** ch, **ż / rz** zh, **dż** j in "jam".
+## Soft family: tongue forward, smile
+- **ś / si**, **ć / ci**, **ź / zi**, **dź / dzi**.
+## Two spellings of the soft sounds
+D slots ś:before a consonant or at the end | si:before a vowel
+- **śnieg** snow, but **siostra** sister ("shostra"): here **i** is only a sign of softness.
+## Others
+- **ch** rough h, **dz** as in "ads". **ń / ni**: **koń, nie**.
+## trz, strz
+- **trzy** three "tshi", close to **czy**, but slower.
+@tables
+T Hard and soft
+Hard | Example | Soft | Example
+sz | szkoła (school) | ś / si | siostra (sister)
+cz | czas (time) | ć / ci | ciasto (cake)
+ż / rz | rzeka (river) | ź / zi | zima (winter)
+dż | dżem (jam) | dź / dzi | dziecko (child)
+@examples
+szkoła = school
+siostra = sister
+czas = time
+ciasto = cake
+rzeka = river
+zima = winter
+dżem = jam
+dziecko = child
+chleb = bread
+trzy = three
+kasza = groats
+Kasia = Kasia (a woman's name)
+@transform
+> Hard and soft
+kasza = groats
+Kasia = Kasia (a name)
+> Another pair
+czy = whether
+ci = to you
+@dialogue
+A: Dżem czy ser? = Jam or cheese?
+B: Dżem i chleb. = Jam and bread.
+A: Trzy kanapki? = Three sandwiches?
+B: Trzy! = Three!
+@mistakes
+siostra as "si-ostra" | "shostra" | **i** only softens.
+szkoła with **ś** | szkoła, hard | Two different sounds.
+r + z in **rzeka** | "zheka" | **rz** is one sound.
+@exercises
+M **rz** sounds like: | rs / ż | 2 | **rzeka, żona**.
+M Before a vowel the soft sh is written: | si / ś | 1 | **siostra**.
+M Which word is hard? | Kasia / kasza | 2 | **sz**.
+F ___koła (school) | sz | Hard.
+F ___ostra (sister) | si | Soft, before a vowel.
+F ___as (time) | cz | Hard.
+F dzie___ko (child) | c | "djetsko".
+R trzy, rzeka, zima | three, river, winter | tshi, zheka, zhima (soft).
+T bread | chleb | **ch**.
+T child | dziecko | **dzi**.
+B dżem / chleb / i | chleb i dżem | "bread and jam"
+@summary
+- Hard **sz cz ż/rz dż**; soft **ś/si ć/ci ź/zi dź/dzi**.
+- Before a vowel **si, ci, zi, ni, dzi**.
+- **ch** h, **dz** ads.
+
+LESSON 4 | Hard and Soft Consonants | Palatalization, final devoicing, assimilation and cluster drills.
+@intro
+Polish loves clusters: **źdźbło**, **chrząszcz**. Four habits make them easier.
+@rules
+## Voiced at the end becomes voiceless
+- **chleb** "hlep", **sad** "sat", **mąż** "monsh", **krew** "kref".
+## Neighbours adapt
+- **wódka** "vutka", **babka** "bapka", **w szkole** "f shkole", **prośba** "prozhba".
+## After p, t, k, ch: rz and w lose their voice
+- **przepraszam** "psheprasham", **trzy** "tshi", **kwiat** "kfiat".
+D slots prze:pshe | pra:pra | szam:sham
+## Soft consonants everywhere
+- **i** softens the letter before it: **nie** "nye", **pies** "pyes", **miasto** "myasto".
+## Silent helpers
+- **jabłko** "yapko", **sześćdziesiąt** "sheshdzheshont" in normal speech.
+@tables
+T As written, as said
+Word | Said | Meaning
+chleb | hlep | bread
+wódka | vutka | vodka
+przepraszam | psheprasham | sorry
+kwiat | kfiat | flower
+jabłko | yapko | apple
+@examples
+przepraszam = sorry
+chleb = bread
+kwiat = flower
+pies = dog
+miasto = town
+jabłko = apple
+w szkole = at school
+wódka = vodka
+nie = no
+przystanek = bus stop
+chrząszcz = beetle
+sześć = six
+@transform
+> Voice comes back
+chleb = bread
+chleby = loaves
+> And again
+mąż = husband
+mężowie = husbands
+@dialogue
+A: Przepraszam! = Excuse me!
+B: Tak? = Yes?
+A: Przystanek? = The bus stop?
+B: Tam. = Over there.
+@mistakes
+chleb with a clear b | "hlep" | Final consonants lose their voice.
+przepraszam with "prz" as p-r-z | "psheprasham" | **rz** after p is "sh".
+pies as "pi-es" | "pyes" | One syllable.
+@exercises
+M **kwiat** starts with: | kv / kf | 2 | After k.
+M At the end of **mąż** you hear: | zh / sh | 2 | Voiceless.
+M How many syllables has **pies**? | one / two | 1 | **i** only softens.
+F ___epraszam (sorry) | prz | "psh".
+F w szk___le (at school) | o | "f shkole".
+F kw___at (flower) | i | Soft.
+R wódka, jabłko, sześć | vodka, apple, six | vutka, yapko, sheshch.
+T dog | pies | One syllable.
+T town | miasto | "myasto".
+B pies / i / kwiat | kwiat i pies | "a flower and a dog"
+@summary
+- Final **b d g w z** become p t k f s.
+- **prz, trz, krz**: "psh, tsh, ksh"; **kw** "kf".
+- **i** before a vowel only softens.
+
+LESSON 5 | Reading and Spelling Practice | Ó/u, rz/ż, ch/h, signs, names and everyday words.
+@intro
+Same sound, two spellings: **ó/u**, **rz/ż**, **ch/h**. You read them the same way, but must learn to write them.
+@rules
+## Why two?
+- History. A related word often shows it: **stół** table: **stoły** (ó: o); **morze** sea: **morski** (rz: r).
+D slots stół:table | stoły:tables
+## Typical places
+- **-ów** endings: **Kraków**. **rz** after p, t, k, b, d, g, ch: **przy, drzewo**.
+- **ż** alone: **żona, już**; **u** at the end: **domu**.
+## Signs
+- **Wejście** entrance, **Wyjście** exit, **Pchać** push, **Ciągnąć** pull, **Otwarte** open, **Zamknięte** closed, **Zakaz palenia** no smoking, **Uwaga** caution.
+## Names
+- **Wrocław** "Vrotswaf", **Łódź** "Wooch", **Kraków** "Krakoof", **Lech Wałęsa** "Lekh Vawensa".
+## Typing
+- **ą** is right Alt + a; **ź** right Alt + x.
+@tables
+T Signs
+Polish | English
+Wejście | Entrance
+Wyjście | Exit
+Otwarte | Open
+Zamknięte | Closed
+Pchać / Ciągnąć | Push / Pull
+Toaleta | Toilet
+@examples
+wejście = entrance
+wyjście = exit
+otwarte = open
+zamknięte = closed
+Kraków = Cracow
+Łódź = Łódź (a city)
+morze = sea
+stół = table
+apteka = chemist's
+dworzec = station
+już = already
+Zakaz palenia. = No smoking.
+@transform
+> ó and o
+stół = table
+stoły = tables
+> rz and r
+morze = sea
+morski = of the sea
+@dialogue
+A: Otwarte? = Open?
+B: Nie, zamknięte. = No, closed.
+A: A apteka? = And the chemist's?
+B: Apteka jest otwarta. = The chemist's is open.
+@mistakes
+Krakuw | Kraków | Towns in **-ów**.
+może for the sea | morze | **może** means "maybe".
+"Lodz" for **Łódź** | "Wooch" | Every sign counts.
+@exercises
+M **wyjście** is: | entrance / exit | 2 | **wy-**: out.
+M **Pchać** on a door: | push / pull | 1 | Lean on it.
+M **morze** and **może** sound: | the same / different | 1 | Sea, and maybe.
+F Krak___w | ó | Town.
+F st___ł (table) | ó | **stoły**.
+F mo___e (sea) | rz | **morski**.
+F ___amknięte (closed) | z | Sign.
+R Wrocław, Łódź | two cities | Vrotswaf, Wooch.
+T entrance | wejście | **we-**: in.
+T station | dworzec | **rz**.
+B jest / apteka / otwarta | Apteka jest otwarta. | "The chemist's is open."
+@summary
+- **ó/u, rz/ż, ch/h** sound the same; related words show the spelling.
+- Signs: **wejście, wyjście, otwarte, zamknięte**.
+- Read the names letter by letter.
+
+LESSON 6 | Greetings and Introductions | Formal/informal greetings, thanks, apologies, Pan/Pani and basic etiquette.
+@intro
+Greet, thank, apologise. Polish politeness runs on **Pan** (sir) and **Pani** (madam).
+@rules
+## Hello and goodbye
+- Formal **Dzień dobry**, evening **Dobry wieczór**, leaving **Do widzenia**. Friends **Cześć** (hello and bye), **Hej**, **Na razie**. At night **Dobranoc**.
+## Please, thank you, sorry
+- **proszę** please, here you are, you're welcome. **dziękuję**, friends **dzięki**. **przepraszam** sorry, excuse me.
+## Name
+D slots Mam na imię:my first name is | Anna:Anna
+- **Nazywam się…** I'm called (surname or full name).
+- **Jak masz na imię?** to a friend; **Jak się pan / pani nazywa?** formal.
+## Pan, Pani
+- Use **pan / pani** with strangers, older people, in offices. First names only after an offer.
+## How are you?
+- **Co słychać?**, **Jak się masz?** Only to people you know; they may really tell you.
+@tables
+T Formal and informal
+Situation | Formal | Informal
+hello | Dzień dobry | Cześć
+goodbye | Do widzenia | Cześć, na razie
+thanks | Dziękuję | Dzięki
+What's your name? | Jak się pan nazywa? | Jak masz na imię?
+@examples
+Dzień dobry! = Good morning!/Good day!
+Dobry wieczór! = Good evening!
+Do widzenia! = Goodbye!
+Cześć! = Hi! / Bye!
+Mam na imię Anna. = My name is Anna.
+Nazywam się Jan Kowalski. = My name is Jan Kowalski.
+Miło mi. = Nice to meet you.
+Dziękuję bardzo. = Thank you very much.
+Proszę bardzo. = You're welcome.
+Przepraszam. = Sorry.
+Co słychać? = How are things?
+Wszystko w porządku. = Everything's fine.
+@transform
+> Formal and informal
+Dzień dobry! Jak się pani nazywa? = Hello! What's your name? (to a woman)
+Cześć! Jak masz na imię? = Hi! What's your name?
+> Thanks and answer
+Dziękuję! = Thank you!
+Nie ma za co! = Don't mention it!
+@dialogue
+A: Dzień dobry! Nazywam się Anna Nowak. = Hello! My name is Anna Nowak.
+B: Dzień dobry! Jan Kowalski. Miło mi. = Hello! Jan Kowalski. Nice to meet you.
+A: Mnie również. = Likewise.
+B: Do widzenia! = Goodbye!
+@mistakes
+Cześć! to the doctor | Dzień dobry! | **Cześć** is for friends.
+Dobranoc! on arriving in the evening | Dobry wieczór! | **Dobranoc** is for going to bed.
+Jak masz na imię? to an old lady | Jak się pani nazywa? | Formal **pani**.
+@exercises
+F Dzień ___! | dobry | Formal greeting.
+F Do ___! | widzenia | Goodbye.
+F ___ na imię Anna. | Mam | "I have as first name."
+M To your boss: | Cześć! / Dzień dobry! | 2 | Formal.
+M **proszę** can't mean: | please / here you are / sorry | 3 | Sorry: **przepraszam**.
+T Thank you very much. | Dziękuję bardzo. | Or **bardzo dziękuję**.
+T Nice to meet you. | Miło mi. | Fixed.
+B imię / na / masz / jak | Jak masz na imię? | "What's your name?" (friendly)
+@summary
+- **Dzień dobry, Dobry wieczór, Do widzenia; Cześć**.
+- **proszę, dziękuję, przepraszam**.
+- **Mam na imię… Nazywam się…**; strangers **pan, pani**.
+
+LESSON 7 | Basic Sentence Structure | Subject–verb–object, omitted subjects and flexible word order for focus.
+@intro
+Subject, verb, object, as in English, but the subject is often left out and the order can move.
+@rules
+## Basic order
+D slots Anna:subject | pije:verb | kawę:object
+## The ending shows the person
+- **Piję kawę.** I drink coffee. No **ja** needed.
+## Free order for focus
+- The news comes last. **Kawę pije Anna.** It's Anna who drinks coffee. The ending **-ę** keeps coffee the object.
+## Questions
+- **Czy** at the front: **Czy Anna pije kawę?** or just the voice.
+## Not
+- **nie** right before the verb: **Anna nie pije kawy.** (The object changes: lesson 20.)
+## No "a", no "the"
+- **kawa**: coffee, a coffee, the coffee.
+@tables
+T One sentence, different focus
+Sentence | Focus
+Anna pije kawę. | neutral
+Kawę pije Anna. | Anna, not somebody else
+Anna kawę pije. | she does drink it
+@examples
+Anna pije kawę. = Anna drinks coffee.
+Piję herbatę. = I'm drinking tea.
+Jan czyta książkę. = Jan is reading a book.
+Mieszkam w Krakowie. = I live in Cracow.
+Czy Jan pracuje? = Is Jan working?
+Nie rozumiem. = I don't understand.
+Kawę pije Anna. = It's Anna who drinks coffee.
+To jest mój dom. = This is my house.
+Dzisiaj pracuję. = I'm working today.
+Mamy psa. = We have a dog.
+Dziecko śpi. = The child is asleep.
+Lubię Polskę. = I like Poland.
+@transform
+> Statement, negative, question
+Jan pracuje. = Jan is working.
+Jan nie pracuje. = Jan isn't working.
+Czy Jan pracuje? = Is Jan working?
+> Moving the focus
+Anna pije kawę. = Anna drinks coffee.
+Kawę pije Anna. = It's Anna who drinks coffee.
+@dialogue
+A: Czy Jan śpi? = Is Jan asleep?
+B: Nie śpi. Czyta książkę. = No. He's reading a book.
+A: A Anna? = And Anna?
+B: Anna śpi! = Anna's asleep!
+@mistakes
+Ja piję kawę i ja czytam. | Piję kawę i czytam. | The endings are enough.
+Jan pracuje nie. | Jan nie pracuje. | **nie** before the verb.
+Czyta Jan? in careful speech | Czy Jan czyta? | **czy** makes the question clear.
+@exercises
+F ___ Jan pracuje? | Czy | Question word for yes-or-no.
+F Anna ___ śpi. (not) | nie | Before the verb.
+F Piję kaw___. | ę | Object.
+M "I'm reading": | Czytam. / Czyta. | 1 | Ending **-m**: I.
+M **Kawę pije Anna** stresses: | Anna / the coffee | 1 | The end.
+T I don't understand. | Nie rozumiem. | No **ja**.
+T This is my house. | To jest mój dom. | **To jest**.
+B książkę / Jan / czyta | Jan czyta książkę. | "Jan is reading a book."
+@summary
+- Subject + verb + object; the subject pronoun is usually dropped.
+- The news goes last; endings keep the roles.
+- **czy** asks, **nie** before the verb negates.
+
+LESSON 8 | Subject Pronouns | Ja, ty, on, ona, ono, my, wy, oni, one; formal third-person address.
+@intro
+I, you, he: you need them mostly for contrast. And the polite "you" is **pan, pani**, with the verb of "he, she".
+@rules
+## The pronouns
+- **ja, ty, on, ona, ono; my, wy, oni, one**.
+## oni or one?
+- **oni**: a group with at least one man. **one**: only women, children, animals, things.
+## Polite you: third person
+D slots Czy:question | pan:you, sir | mówi:speaks | po polsku:Polish
+- **pan** (man), **pani** (woman), **państwo** (couple, mixed group), **panowie**, **panie**.
+## When to say the pronoun
+- Contrast: **Ja pracuję, a on śpi.** I work and he sleeps.
+## wy
+- Several friends. For strangers: **państwo**.
+@tables
+T Pronouns
+Person | One | Several
+I, we | ja | my
+you | ty | wy
+he, she, it / they | on, ona, ono | oni, one
+polite you | pan, pani | panowie, panie, państwo
+@examples
+Ja pracuję, a on śpi. = I'm working and he's asleep.
+Ona jest z Polski. = She's from Poland.
+Oni są w domu. = They're at home.
+One są siostrami. = They are sisters.
+Czy pan mówi po polsku? = Do you speak Polish? (to a man)
+Czy pani jest z Warszawy? = Are you from Warsaw? (to a woman)
+Czy państwo mają czas? = Do you have time? (to a couple)
+My idziemy, a wy? = We're going, and you?
+To on! = It's him!
+Kto? Ja? = Who? Me?
+Ty wiesz. = You know.
+Skąd pan jest? = Where are you from? (to a man)
+@transform
+> Friend and stranger
+Mówisz po polsku? = Do you speak Polish?
+Czy pan mówi po polsku? = Do you speak Polish? (to a man)
+Czy pani mówi po polsku? = Do you speak Polish? (to a woman)
+> Who are they?
+Jan i Anna? Oni są w domu. = Jan and Anna? They're at home.
+Anna i Ewa? One są w domu. = Anna and Ewa? They're at home.
+@dialogue
+A: Czy pani jest z Polski? = Are you from Poland?
+B: Tak, a pan? = Yes, and you?
+A: Ja jestem z Anglii. = I'm from England.
+B: Pan dobrze mówi po polsku! = You speak Polish well!
+@mistakes
+Czy pan mówisz po polsku? | Czy pan mówi po polsku? | **pan** + third person.
+Anna i Ewa? Oni są tutaj. | One są tutaj. | Only women: **one**.
+Czy wy macie czas? to a strange couple | Czy państwo mają czas? | Polite.
+@exercises
+F ___ jest z Polski. (she) | Ona | Third person.
+F Czy ___ mówi po polsku? (to a woman) | pani | Polite.
+F Jan i Ewa? ___ są tutaj. | Oni | A man in the group.
+F Książki? ___ są na stole. | One | Things.
+M To an unknown man: | Skąd jesteś? / Skąd pan jest? | 2 | Polite.
+M **państwo** is used for: | two women / a mixed group | 2 | Women: **panie**.
+T Do you have time? (to a man, polite) | Czy pan ma czas? | Third person.
+T I'm working and he's asleep. | Ja pracuję, a on śpi. | Contrast.
+B polsku / pani / po / mówi / czy | Czy pani mówi po polsku? | "Do you speak Polish?" (to a woman)
+@summary
+- **ja ty on ona ono my wy oni one**, mostly dropped.
+- **oni** with a man, **one** without.
+- **pan, pani, państwo** + third person.
+
+LESSON 9 | To Be – Być | Present forms, identity, location and profession; instrumental predicate introduced.
+@intro
+**Być**, to be: **jestem, jesteś, jest**. After it the profession takes a new ending: **Jestem studentem.**
+@rules
+## Forms
+- **jestem, jesteś, jest, jesteśmy, jesteście, są**.
+## Not
+- **nie jestem, nie jesteś, nie jest…**: two words.
+## Who, what you are: instrumental
+D slots Jestem:I am | studentem:a student
+- Men **-em**: **studentem, lekarzem**; women **-ą**: **studentką, lekarką** (lesson 22).
+## How you are: nominative
+- **Jestem zmęczony** (man), **zmęczona** (woman). Adjectives don't change.
+## To jest: nominative
+- **To jest student.** This is a student.
+## Where, from where
+- **Jestem w domu. Jestem z Londynu.**
+@tables
+T być
+Person | Yes | No
+ja | jestem | nie jestem
+ty | jesteś | nie jesteś
+on, ona, ono | jest | nie jest
+my | jesteśmy | nie jesteśmy
+wy | jesteście | nie jesteście
+oni, one | są | nie są
+@examples
+Jestem studentem. = I am a student (male speaker).
+Jestem studentką. = I am a student (female speaker).
+Jesteś zmęczony? = Are you tired? (to a man)
+Anna jest lekarką. = Anna is a doctor.
+Jesteśmy w domu. = We're at home.
+To jest mój brat. = This is my brother.
+Oni są z Krakowa. = They're from Cracow.
+Nie jestem głodna. = I'm not hungry. (a woman)
+Czy pan jest lekarzem? = Are you a doctor? (to a man)
+Gdzie jesteście? = Where are you? (to several)
+To są moje dzieci. = These are my children.
+Jest zimno. = It's cold.
+@transform
+> Statement, negative, question
+Jesteś w domu. = You're at home.
+Nie jesteś w domu. = You're not at home.
+Jesteś w domu? = Are you at home?
+> This is, he is
+To jest lekarz. = This is a doctor.
+On jest lekarzem. = He's a doctor.
+@dialogue
+A: Czy pani jest studentką? = Are you a student?
+B: Nie, jestem lekarką. A pan? = No, I'm a doctor. And you?
+A: Ja jestem studentem. I jestem chory! = I'm a student. And I'm ill!
+B: Dobrze, że tu jestem. = Good thing I'm here.
+@mistakes
+Jestem student. | Jestem studentem. | Instrumental after **jestem**.
+To jest studentem. | To jest student. | After **to jest**: nominative.
+On jest zmęczonym. | On jest zmęczony. | Adjective alone: nominative.
+@exercises
+F ja ___ | jestem | I.
+F oni ___ | są | They.
+F Jestem student___. (a man) | em | Instrumental.
+F Anna jest lekark___. | ą | Instrumental, feminine.
+F My ___ w domu. | jesteśmy | We.
+M "This is a student": | To jest student. / To jest studentem. | 1 | Nominative.
+M A woman says "I'm tired": | Jestem zmęczony. / Jestem zmęczona. | 2 | **-a**.
+T I'm not a doctor. (a man) | Nie jestem lekarzem. | **-em**.
+T They're at home. | Są w domu. | Pronoun not needed.
+B jest / Anna / studentką | Anna jest studentką. | "Anna is a student."
+@summary
+- **jestem jesteś jest jesteśmy jesteście są**; **nie** separately.
+- Noun after it: instrumental **-em, -ą**; adjective: nominative.
+- **To jest, to są** + nominative.
+
+LESSON 10 | Nouns and Gender | Masculine, feminine, neuter; animate and masculine-personal distinctions.
+@intro
+Every noun is masculine, feminine or neuter, and the ending usually tells. Masculine words also care whether they are alive.
+@rules
+## By the ending
+D slots dom:consonant, masculine | kawa:-a, feminine | okno:-o, neuter
+- Neuter also **-e, -ę, -um**: **morze** sea, **imię** first name, **muzeum**.
+## Exceptions
+- Feminine with a consonant: **noc** night, **rzecz** thing, words in **-ość**: **miłość** love. Men in **-a**: **kolega** colleague, **tata** dad, **dentysta**.
+## Masculine: three kinds
+- Man: **student**; animal: **pies**; thing: **dom**. This matters in the accusative (animals and men change) and in the plural (men are special).
+## Grammar is not nature
+- **dziecko** child is neuter, **dziewczyna** girl feminine. A table, **stół**, is "he".
+## Replace it
+- **dom: on**, **kawa: ona**, **okno: ono**.
+@tables
+T Gender
+Gender | Endings | Examples
+masculine | consonant | dom, pies, brat
+feminine | -a, -i, some consonants | kawa, pani, noc
+neuter | -o, -e, -ę, -um | okno, morze, imię, muzeum
+@examples
+To jest dom. On jest duży. = This is a house. It is big.
+To jest kawa. Ona jest dobra. = This is coffee. It is good.
+To jest okno. Ono jest małe. = This is a window. It is small.
+dobry kolega = a good colleague
+ciemna noc = a dark night
+małe dziecko = a small child
+piękne imię = a beautiful name
+nowe muzeum = a new museum
+wielka miłość = great love
+mój tata = my dad
+czarny pies = a black dog
+młoda dziewczyna = a young girl
+@transform
+> Three genders
+nowy dom = a new house
+nowa książka = a new book
+nowe okno = a new window
+> Man and woman
+student = student (man)
+studentka = student (woman)
+@dialogue
+A: To twój pies? = Is that your dog?
+B: Nie, to moja kotka. = No, that's my cat (female).
+A: Kotka? Jest bardzo duża! = A cat? She's very big!
+B: I bardzo głodna. = And very hungry.
+@mistakes
+dobra kolega | dobry kolega | A man, in spite of **-a**.
+ciemny noc | ciemna noc | **noc** is feminine.
+moja imię | moje imię | **-ę** is neuter.
+@exercises
+M **okno** is: | masculine / feminine / neuter | 3 | **-o**.
+M **miłość** is: | masculine / feminine | 2 | **-ość**.
+M **dentysta** is: | masculine / feminine | 1 | A man; a woman is **dentystka**.
+F now___ dom | y | Masculine.
+F now___ książka | a | Feminine.
+F now___ okno | e | Neuter.
+T a good coffee | dobra kawa | Feminine.
+T my name | moje imię | Neuter.
+B duży / jest / dom | Dom jest duży. | "The house is big."
+@summary
+- Consonant masculine, **-a** feminine, **-o -e -ę -um** neuter.
+- Exceptions: **noc, rzecz, -ość**; **kolega, tata, dentysta**.
+- Masculine: man, animal or thing.
+
+LESSON 11 | Singular and Plural | Common endings, stem changes, masculine-personal plurals and irregular nouns.
+@intro
+One and many. Men get their own plural: **studenci**, while everything else is simpler.
+@rules
+## Not men
+- Hard consonant and **-a**: **-y**: **dom: domy**, **kobieta: kobiety**. After **k, g**: **-i**: **książka: książki**. Soft: **-e**: **noc: noce, ulica: ulice**.
+- Neuter: **-a**: **okno: okna, morze: morza**.
+## Men
+D slots student:one | studenci:several, masculine-personal
+- **-i / -y** with a softened consonant: **student: studenci**, **Polak: Polacy**, **sąsiad: sąsiedzi**. Soft **-e**: **lekarz: lekarze**. **-owie**: **pan: panowie, syn: synowie**.
+## Vowels change
+- **stół: stoły**, **pies: psy**, **dzień: dni**.
+## Irregular
+- **człowiek: ludzie** people, **dziecko: dzieci**, **brat: bracia**, **rok: lata**, **ręka: ręce**, **oko: oczy**.
+## Only plural
+- **drzwi** door, **spodnie** trousers, **okulary** glasses.
+@tables
+T Plural
+Kind | One | Several
+thing | dom | domy
+feminine | kobieta | kobiety
+after k, g | książka | książki
+neuter | okno | okna
+man | student | studenci
+man, -owie | pan | panowie
+@examples
+Mam dwa koty. = I have two cats.
+Książki są na stole. = The books are on the table.
+Studenci są w domu. = The students are at home.
+Te kobiety są z Polski. = These women are from Poland.
+Dzieci śpią. = The children are asleep.
+Ludzie czekają. = People are waiting.
+Polacy lubią pierogi. = Poles like pierogi.
+Okna są otwarte. = The windows are open.
+Drzwi są zamknięte. = The door is closed.
+Moi bracia są w Krakowie. = My brothers are in Cracow.
+dwa lata = two years
+Gdzie są moje okulary? = Where are my glasses?
+@transform
+> One and several
+kobieta = woman
+kobiety = women
+> A man
+student = student
+studenci = students
+> Irregular
+człowiek = person
+ludzie = people
+@dialogue
+A: Gdzie są dzieci? = Where are the children?
+B: Są w parku. = They're in the park.
+A: A psy? = And the dogs?
+B: Psy też. I moje okulary! = The dogs too. And my glasses!
+@mistakes
+studenty for students | studenci | Men: softened **-ci**.
+człowieki | ludzie | Another word.
+książky | książki | After **k** always **i**.
+@exercises
+F dom: dom___ | y | Hard.
+F książka: książk___ | i | After k.
+F okno: okn___ | a | Neuter.
+F student: studen___ | ci | Men.
+F ___ są zamknięte. (door) | Drzwi | Only plural.
+M Plural of **dziecko**: | dziecka / dzieci | 2 | Irregular.
+M Plural of **pan**: | pany / panowie | 2 | Polite address.
+T people | ludzie | Irregular.
+T two years | dwa lata | **rok: lata**.
+B stole / książki / na / są | Książki są na stole. | "The books are on the table."
+@summary
+- Not men: **-y, -i** after k g, **-e** soft, neuter **-a**.
+- Men: **-i/-y** softened, **-e, -owie**.
+- **ludzie, dzieci, bracia, lata, oczy, ręce**.
+
+LESSON 12 | Articles and Specificity | No definite or indefinite articles; demonstratives, context and word order.
+@intro
+**Kot śpi.** A cat sleeps, or the cat sleeps. Polish has no articles; context and word order do the job.
+@rules
+## Nothing in front
+D slots Kot:a cat, the cat | śpi:is sleeping
+## Known first, new last
+- **Kot jest w kuchni.** The cat is in the kitchen. **W kuchni jest kot.** There's a cat in the kitchen.
+## Pointing: ten, ta, to
+- **ten dom** this, that house. Use it when you mean "that very one", not for every "the".
+## One, some
+- **jeden** a certain, **jakiś** some: **Jakiś pan dzwonił.** Some gentleman called.
+## Any
+- **jakikolwiek**, **każdy** every.
+@tables
+T A or the?
+Polish | English
+Książka jest na stole. | The book is on the table.
+Na stole jest książka. | There's a book on the table.
+Ta książka jest dobra. | This book is good.
+Jakaś książka… | Some book...
+@examples
+Kot jest w kuchni. = The cat is in the kitchen.
+W kuchni jest kot. = There's a cat in the kitchen.
+Mam samochód. = I have a car.
+Samochód jest stary. = The car is old.
+Ten samochód jest stary. = This car is old.
+Jakiś pan czeka. = A gentleman is waiting.
+Szukam hotelu. = I'm looking for a hotel.
+Gdzie jest hotel? = Where's the hotel?
+Każdy dzień jest inny. = Every day is different.
+To dobry pomysł. = That's a good idea.
+Pies lubi mięso. = Dogs like meat.
+Znam jednego Polaka. = I know a certain Pole.
+@transform
+> New and known
+Na stole jest list. = There's a letter on the table.
+List jest na stole. = The letter is on the table.
+> Pointing
+Dom jest ładny. = The house is pretty.
+Ten dom jest ładny. = This house is pretty.
+@dialogue
+A: Jakiś pan czeka. = A gentleman is waiting.
+B: Jaki pan? = What gentleman?
+A: Pan z kwiatami. = The gentleman with flowers.
+B: Kwiaty? To nie do mnie! = Flowers? That's not for me!
+@mistakes
+Jeden kot jest w kuchni. for "a cat" | W kuchni jest kot. | **jeden** means "one".
+Ten kot for every "the" | Kot | Only for pointing.
+To jest jeden dom. | To jest dom. | Nothing for "a".
+@exercises
+M **W kuchni jest kot** means: | the cat is in the kitchen / there's a cat in the kitchen | 2 | New at the end.
+M "The" in Polish: | usually nothing / ten, always | 1 | No article.
+F ___ samochód jest nowy. (this) | Ten | Masculine.
+F ___ kawa jest dobra. (this) | Ta | Feminine.
+F ___ pan dzwonił. (some) | Jakiś | Unknown.
+T I have a car. | Mam samochód. | No article.
+T The car is new. | Samochód jest nowy. | No article.
+B jest / stole / na / list | Na stole jest list. | "There's a letter on the table." With **List** first: "The letter is on the table."
+@summary
+- No "a", no "the".
+- Known things first, new ones last.
+- **ten, ta, to** point; **jakiś** some.
+
+LESSON 13 | Adjectives in Nominative | Gender/number agreement and predicative adjectives.
+@intro
+Good, new, big: the adjective takes its ending from the noun.
+@rules
+## Singular
+D slots dobry:masculine | dobra:feminine | dobre:neuter
+- After **k, g**: **-i, -a, -ie**: **wysoki, wysoka, wysokie**. Soft: **tani, tania, tanie** cheap.
+## Plural
+- Not men: **-e**: **dobre kobiety, nowe domy**. Men: **-i / -y** with a softened consonant: **dobry: dobrzy**, **młody: młodzi**, **wysoki: wysocy**, **mały: mali**.
+## Place
+- Before the noun: **nowy dom**. After it when it names a type: **język polski** the Polish language, **dworzec główny** main station.
+## After być
+- **Dom jest nowy. Kawa jest dobra.**
+## Asking
+- **Jaki? Jaka? Jakie?** What kind of?
+@tables
+T Endings
+Form | dobry | wysoki
+masculine | dobry | wysoki
+feminine | dobra | wysoka
+neuter | dobre | wysokie
+plural, not men | dobre | wysokie
+plural, men | dobrzy | wysocy
+@examples
+To jest nowy samochód. = This is a new car.
+Kawa jest gorąca. = The coffee is hot.
+Mają małe dziecko. = They have a small child.
+To są dobre książki. = These are good books.
+Moi koledzy są mili. = My colleagues are nice.
+Jan jest wysoki. = Jan is tall.
+Anna jest wysoka. = Anna is tall.
+Oni są młodzi. = They're young.
+język polski = the Polish language
+Jaki jest ten hotel? = What's that hotel like?
+Hotel jest tani. = The hotel is cheap.
+czerwone wino = red wine
+@transform
+> Three genders
+dobry chleb = good bread
+dobra zupa = good soup
+dobre piwo = good beer
+> Women and men in the plural
+młode kobiety = young women
+młodzi ludzie = young people
+@dialogue
+A: Jaki jest ten hotel? = What's that hotel like?
+B: Jest mały, ale czysty. = It's small but clean.
+A: A pokoje? = And the rooms?
+B: Tanie i zimne. = Cheap and cold.
+@mistakes
+Oni są młode. | Oni są młodzi. | Men: masculine-personal form.
+wysoky | wysoki | After **k**: **i**.
+dobry kawa | dobra kawa | Feminine.
+@exercises
+F dobr___ zupa | a | Feminine.
+F now___ okno | e | Neuter.
+F Jan jest wysok___. | i | After k.
+F Studenci są mło___. | dzi | Men.
+F Kobiety są młod___. | e | Not men.
+M "the Polish language": | polski język / język polski | 2 | A type: after the noun.
+T The coffee is good. | Kawa jest dobra. | **-a**.
+T new cars | nowe samochody | Not men.
+B czerwone / to / wino / jest | To jest czerwone wino. | "This is red wine."
+@summary
+- **-y/-i, -a, -e**; plural **-e**, men **-i/-y** softened.
+- Before the noun; types after it.
+- **Jaki? Jaka? Jakie?**
+
+LESSON 14 | Numbers and Ordinals | Cardinals, ordinal forms, dates, time and prices; preview numeral patterns.
+@intro
+Numbers for shops, clocks and calendars, and a first look at what they do to the noun.
+@rules
+## 0 to 20
+- **zero, jeden, dwa, trzy, cztery, pięć, sześć, siedem, osiem, dziewięć, dziesięć**, then **jedenaście, dwanaście, trzynaście, czternaście, piętnaście… dziewiętnaście**.
+## Tens and more
+- **dwadzieścia, trzydzieści, czterdzieści, pięćdziesiąt, sześćdziesiąt… sto, dwieście, trzysta, pięćset, tysiąc**. 25: **dwadzieścia pięć**.
+## What follows
+D slots 2, 3, 4:plural | 5 and more:genitive plural
+- **jeden złoty, dwa złote, pięć złotych**.
+- **jeden, jedna, jedno**; **dwa** masculine, neuter, **dwie** feminine.
+## Ordinals
+- **pierwszy, drugi, trzeci, czwarty, piąty, szósty, siódmy, ósmy, dziewiąty, dziesiąty**.
+## Time and date
+- Ordinals, feminine: **Jest piąta.** It's five. **o piątej** at five. **wpół do szóstej** half past five ("half to six"). Date in the genitive: **pierwszego maja**.
+@tables
+T Counting money
+Number | Noun
+1 | jeden złoty
+2, 3, 4 | dwa złote, trzy złote
+5 to 21 | pięć złotych
+22, 23, 24 | dwadzieścia dwa złote
+@examples
+jeden, dwa, trzy = one, two, three
+Ile to kosztuje? = How much is it?
+To kosztuje pięć złotych. = It costs five zlotys.
+Dwa bilety, proszę. = Two tickets, please.
+dwie kawy = two coffees
+Która godzina? = What time is it?
+Jest ósma. = It's eight o'clock.
+o drugiej = at two o'clock
+wpół do szóstej = half past five
+pierwszy maja = the first of May
+mój numer telefonu = my telephone number
+Mieszkam na trzecim piętrze. = I live on the third floor.
+@transform
+> One, two, five
+jeden złoty = one zloty
+dwa złote = two zlotys
+pięć złotych = five zlotys
+> Clock
+Jest piąta. = It's five o'clock.
+Spotkanie jest o piątej. = The meeting is at five.
+@dialogue
+A: Ile kosztuje kawa? = How much is a coffee?
+B: Dziesięć złotych. = Ten zlotys.
+A: Dwie kawy, proszę. = Two coffees, please.
+B: Dwadzieścia złotych. = Twenty zlotys.
+@mistakes
+dwa kawy | dwie kawy | Feminine: **dwie**.
+pięć złote | pięć złotych | From five: genitive plural.
+wpół do szóstej for 6:30 | wpół do siódmej | Half **to** the next hour.
+@exercises
+F jeden, dwa, ___ | trzy | Three.
+F ___ kawy (two) | dwie | Feminine.
+F pięć zło___ | tych | From five.
+F dwa zło___ | te | Two to four.
+F Jest siódm___. | a | Feminine: **godzina**.
+M **wpół do piątej** is: | 4:30 / 5:30 | 1 | Half to five.
+M "Thirteen": | trzynaście / trzydzieści | 1 | **-naście**: teen.
+T How much is it? | Ile to kosztuje? | Fixed.
+T Three tickets, please. | Trzy bilety, proszę. | Plural.
+B godzina / jest / która / teraz | Która jest teraz godzina? | "What time is it now?"
+@summary
+- **-naście** teens, **-dzieścia, -dzieści, -dziesiąt** tens.
+- 2 to 4 plural, 5 and more genitive plural.
+- Time and date with ordinals: **piąta, o piątej, pierwszego maja**.

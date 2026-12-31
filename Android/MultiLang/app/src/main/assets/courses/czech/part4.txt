@@ -1,0 +1,695 @@
+PART 4 | Prepositions and Conjunctions | Intermediate
+
+LESSON 48 | Location and Direction | V/ve, na + locative or accusative; do + genitive, movement and position.
+@intro
+In the school, to the school; at the station, to the station. Czech uses different prepositions and cases for "where" and "where to".
+@rules
+## Where: v, na + locative
+- **v** in closed places: **ve škole, v Praze**. **na** open places, events, some buildings: **na náměstí, na poště, na koncertě, na nádraží**.
+## Where to: do, na
+D slots kam:where to | do:into | školy:genitive
+- Partner of **v** is **do** + genitive: **do školy, do Prahy**. Partner of **na** is **na** + accusative: **na poštu, na koncert**.
+## Countries
+- **v Čechách / do Čech**, **na Moravě / na Moravu**, **na Slovensku / na Slovensko**. Others with **v / do**: **v Itálii / do Itálie**.
+## Home
+- **doma** at home, **domů** home (direction).
+## Here and there
+- **tady / sem**, **tam / tam**, **nahoře / nahoru** up, **dole / dolů** down, **venku / ven** outside.
+@tables
+T Where and where to
+Where? | Where to?
+v kině | do kina
+v Praze | do Prahy
+na poště | na poštu
+na horách | na hory
+doma | domů
+tady | sem
+@examples
+Děti jsou ve škole. = The children are at school.
+Děti jdou do školy. = The children are going to school.
+Jsem na poště. = I'm at the post office.
+Jdu na poštu. = I'm going to the post office.
+Sejdeme se na náměstí. = We'll meet in the square.
+Jedeme na hory. = We're going to the mountains.
+Byli jsme na koncertě. = We were at a concert.
+Pojď sem! = Come here!
+Bydlí na Moravě. = They live in Moravia.
+Jdeme ven? = Shall we go out?
+Dej to na stůl. = Put it on the table.
+Je to na stole. = It's on the table.
+@transform
+> Where and where to
+Jsem v práci. = I'm at work.
+Jdu do práce. = I'm going to work.
+> With na
+Jsme na výletě. = We're on a trip.
+Jedeme na výlet. = We're going on a trip.
+> Home
+Jsem doma. = I'm at home.
+Jdu domů. = I'm going home.
+@dialogue
+A: Kde je Petr? = Where's Petr?
+B: Šel na poštu a potom do banky. = He's gone to the post office and then to the bank.
+A: A kde jsou děti? = And where are the children?
+B: Na zahradě. Pojďme taky ven! = In the garden. Let's go out too!
+@mistakes
+Jdu v školu. | Jdu do školy. | Into: **do** + genitive.
+Jsem na poštu. | Jsem na poště. | Where: locative.
+Jdu doma. | Jdu domů. | Direction.
+@exercises
+F Jdu ___ kina. | do | Into.
+F Jsem ___ nádraží. | na | Station.
+F Jdu na pošt___. | u | Accusative.
+F Jsem na pošt___. | ě | Locative.
+F Jdu ___. (home) | domů | Direction.
+M The partner of **do Itálie** is: | na Itálii / v Itálii | 2 | Most countries.
+T We're going to the mountains. | Jedeme na hory. | **na** + accusative.
+T I'm at the concert. | Jsem na koncertě. | Event: **na**.
+B jede / do / Brna / Eva | Eva jede do Brna. | "Eva is going to Brno."
+@summary
+- **v** + locative / **do** + genitive; **na** + locative / **na** + accusative.
+- **na**: open places, events, **pošta, nádraží**.
+- **doma / domů, tady / sem, venku / ven**.
+
+LESSON 49 | Origin, Destination and Limits | Z/ze, od, k/ke, do, přes, až and case government.
+@intro
+From, to, through, as far as: the way from start to goal.
+@rules
+## From
+- **z / ze** out of + genitive, the opposite of **v / do** and **na**: **z Prahy, ze školy, z pošty**. **od** from a person or point + genitive: **od lékaře, od okna**.
+D slots z:out of | Prahy:Prague | do:to | Brna:Brno
+## To
+- **do** + genitive into; **k / ke** + dative towards, to a person: **k lékaři, k oknu, ke mně**.
+## Through, across
+- **přes** + accusative: **přes most**; also via: **přes Vídeň**. **skrz** right through.
+## As far as
+- **až do**, **až k**, **až na**: **až na konec** to the very end.
+## From... to
+- **od pondělí do pátku**, **od rána do večera**.
+@tables
+T Three directions
+Where | Where to | Where from
+v Praze | do Prahy | z Prahy
+na poště | na poštu | z pošty
+u lékaře | k lékaři | od lékaře
+u Petra | k Petrovi | od Petra
+@examples
+Jsem z Londýna. = I'm from London.
+Vlak z Brna přijede v pět. = The train from Brno arrives at five.
+Jdu od lékaře. = I'm coming from the doctor's.
+Jdu k lékaři. = I'm going to the doctor's.
+Přejdeme přes most. = We'll cross the bridge.
+Pojedeme přes Vídeň. = We'll go via Vienna.
+Pracuji od pondělí do pátku. = I work from Monday to Friday.
+Jděte až na konec ulice. = Go to the end of the street.
+Dopis od Evy. = A letter from Eva.
+Přišel ke mně. = He came up to me.
+Kniha spadla ze stolu. = The book fell off the table.
+Jak daleko je to do centra? = How far is it to the centre?
+@transform
+> There and back
+Jedu do Prahy. = I'm going to Prague.
+Jedu z Prahy. = I'm coming from Prague.
+> People
+Jdu k babičce. = I'm going to grandma's.
+Jsem u babičky. = I'm at grandma's.
+Jdu od babičky. = I'm coming from grandma's.
+@dialogue
+A: Prosím vás, jak se dostanu na nádraží? = Excuse me, how do I get to the station?
+B: Jděte rovně až k mostu a potom přes most. = Go straight on as far as the bridge and then across it.
+A: Je to daleko odsud? = Is it far from here?
+B: Od mostu je to pět minut. = It's five minutes from the bridge.
+@mistakes
+Jdu do lékaře. | Jdu k lékaři. | A person: **k** + dative.
+dopis z Evy | dopis od Evy | From a person: **od**.
+Jdu z lékaře. | Jdu od lékaře. | From a person: **od**.
+@exercises
+F Jsem ___ Prahy. | z | Out of.
+F dopis ___ Petra | od | From a person.
+F Jdu ___ lékaři. | k | To a person.
+F Jdeme ___ most. | přes | Across.
+F ___ rána do večera | od | From... to.
+M "from the post office": | z pošty / od pošty | 1 | Partner of **na poště**.
+T I'm at Petr's. | Jsem u Petra. | **u** + genitive.
+T from Monday to Friday | od pondělí do pátku | Genitive twice.
+B jedeme / z / Prahy / Brna / do | Jedeme z Brna do Prahy. | "We're going from Brno to Prague." The other way round is possible too.
+@summary
+- **z** places, **od** people and points: genitive.
+- **do** into, **k** towards and to people.
+- **přes** across, via; **od… do…; až**.
+
+LESSON 50 | Position and Accompaniment | Pod, nad, před, za, mezi, s/se, bez; locative/directional distinctions.
+@intro
+Above, below, in front, behind, between: the instrumental says where it is, the accusative where it goes.
+@rules
+## Where: instrumental
+- **nad stolem** above the table, **pod stolem, před domem, za domem, mezi domy**.
+## Where to: accusative
+D slots Dej to:put it | pod:under | stůl:the table, accusative
+- **Dej to pod stůl. Postav auto před dům.**
+## With and without
+- **s / se** + instrumental: **s Evou**. **bez** + genitive: **bez Evy**.
+## Next to, around, opposite
+- + genitive: **vedle** next to, **kolem, okolo** around, **blízko** near, **uprostřed** in the middle of, **naproti** + dative opposite: **naproti škole**.
+## Figurative
+- **před týdnem** a week ago, **za týden** in a week, **pod dvacet let** under twenty.
+@tables
+T Position and direction
+Where? instrumental | Where to? accusative
+Pes je pod stolem. | Pes běží pod stůl.
+Auto je před domem. | Postav auto před dům.
+Lampa je nad postelí. | Pověs lampu nad postel.
+@examples
+Kočka spí pod stolem. = The cat is sleeping under the table.
+Kočka vlezla pod stůl. = The cat crept under the table.
+Lampa visí nad stolem. = The lamp hangs above the table.
+Sejdeme se před kinem. = We'll meet in front of the cinema.
+Zahrada je za domem. = The garden is behind the house.
+Banka je mezi poštou a hotelem. = The bank is between the post office and the hotel.
+Jdu tam s Petrem. = I'm going there with Petr.
+Bez tebe nejdu. = I'm not going without you.
+Sedím vedle Evy. = I'm sitting next to Eva.
+Obchod je naproti škole. = The shop is opposite the school.
+Cestovali jsme kolem světa. = We travelled around the world.
+Byla jsem tam před týdnem. = I was there a week ago. (a woman)
+@transform
+> Lying and putting
+Kniha je pod postelí. = The book is under the bed.
+Dal jsem knihu pod postel. = I put the book under the bed. (a man)
+> With, without
+s cukrem = with sugar
+bez cukru = without sugar
+@dialogue
+A: Kde jsou moje brýle? = Where are my glasses?
+B: Nejsou pod novinami? = Aren't they under the newspaper?
+A: Ne. Ani za televizí. = No. Nor behind the TV.
+B: Tak se podívej do zrcadla. Máš je na nose! = Then look in the mirror. They're on your nose!
+@mistakes
+Kočka spí pod stůl. | Kočka spí pod stolem. | Where: instrumental.
+Dej to pod stolem. | Dej to pod stůl. | Where to: accusative.
+bez s cukrem | bez cukru | **bez** + genitive.
+@exercises
+F Auto je před dom___. | em | Where.
+F Pes běží pod st___. (stůl) | ůl | Where to: no change.
+F mezi Prah___ a Brnem | ou | Instrumental.
+F Sedím vedle Ev___. | y | Genitive.
+M "opposite the school": | naproti škole / naproti školy | 1 | Dative.
+M **za domem** or **za dům**: "Go behind the house!" | Jdi za domem! / Jdi za dům! | 2 | Direction.
+T The dog is under the table. | Pes je pod stolem. | Position.
+T without milk | bez mléka | Genitive.
+B kinem / se / před / sejdeme | Sejdeme se před kinem. | "We'll meet in front of the cinema."
+@summary
+- **nad pod před za mezi**: where + instrumental, where to + accusative.
+- **s** + instrumental, **bez** + genitive.
+- **vedle, kolem, blízko** + genitive; **naproti** + dative.
+
+LESSON 51 | For, Against and Purpose | Pro + accusative, proti + dative, kvůli + dative, za and contextual alternatives.
+@intro
+For, against, because of, thanks to: whom it serves and why.
+@rules
+## pro + accusative: for
+D slots dárek:a present | pro:for | tebe:you
+- Also "to fetch": **Jdu pro chléb.** I'm going to get bread.
+## proti + dative: against
+- **Nemám nic proti tomu.** I have nothing against it.
+## za + accusative: in return for
+- **Děkuji za pomoc.** Thanks for your help. **Koupil jsem to za sto korun.** I bought it for a hundred crowns.
+## Reason
+- **kvůli** + dative because of: **kvůli dešti**. **díky** + dative thanks to: **díky tobě**. **z** out of (feeling): **ze strachu** out of fear.
+## Purpose with na
+- **na** + accusative: **nůž na chléb** bread knife, **peníze na cestu** money for the journey.
+## Instead of
+- **místo** + genitive: **místo kávy**.
+@tables
+T Which "for"?
+English | Czech
+a present for Eva | dárek pro Evu
+thanks for the present | děkuji za dárek
+for a hundred crowns | za sto korun
+money for a car | peníze na auto
+wait for Eva | čekat na Evu
+@examples
+To je pro vás. = This is for you.
+Děkuji za pomoc. = Thank you for your help.
+Koupila jsem to za padesát korun. = I bought it for fifty crowns. (a woman)
+Jdu pro děti do školy. = I'm going to fetch the children from school.
+Kvůli dešti zůstaneme doma. = Because of the rain we'll stay at home.
+Díky tobě to vím. = Thanks to you I know it.
+Jsem proti. = I'm against it.
+Kdo je pro? = Who's in favour?
+Hrajeme proti Slovensku. = We're playing against Slovakia.
+Dám si čaj místo kávy. = I'll have tea instead of coffee.
+Šetřím na dovolenou. = I'm saving up for a holiday.
+Udělal to z lásky. = He did it out of love.
+@transform
+> For whom, for what
+To je dárek. = This is a present.
+To je dárek pro Evu. = This is a present for Eva.
+Eva děkuje za dárek. = Eva says thank you for the present.
+> Bad and good reasons
+Kvůli tobě jsem přišel pozdě. = I came late because of you. (a man)
+Díky tobě jsem přišel včas. = Thanks to you I came on time. (a man)
+@dialogue
+A: Pro koho je ta kytka? = Who are those flowers for?
+B: Pro tebe. Děkuji za všechno! = For you. Thanks for everything!
+A: A kolik jsi za ni dal? = And how much did you pay for them?
+B: To se neříká! = One doesn't say that!
+@mistakes
+Děkuji pro pomoc. | Děkuji za pomoc. | Thanks for: **za**.
+dárek za Evu | dárek pro Evu | Intended for: **pro**.
+kvůli dešť | kvůli dešti | Dative.
+@exercises
+F Děkuji ___ dárek. | za | In return.
+F To je ___ maminku. | pro | For her.
+F ___ tobě jsem šťastný. (thanks to) | Díky | Good reason.
+F Nemám nic proti t___. | omu | Dative.
+F Jdu ___ chléb. (to fetch) | pro | Go for.
+M "I bought it for 100 crowns": | za sto korun / pro sto korun | 1 | Price.
+T Thank you for the coffee. | Děkuji za kávu. | **za** + accusative.
+T Because of the weather we're staying at home. | Kvůli počasí zůstáváme doma. | **počasí**: no visible change.
+B dopis / je / pro / ten / vás | Ten dopis je pro vás. | "That letter is for you."
+@summary
+- **pro** for, to fetch; **za** in return, price; **na** purpose.
+- **proti, kvůli, díky** + dative; **místo** + genitive.
+
+LESSON 52 | Time Expressions and Prepositions | V, na, od, do, za, před, po, během, přes and durations.
+@intro
+At five, on Monday, in May, for a week, a year ago: time needs its own set of prepositions.
+@rules
+## At, on, in
+- Hour and day: **v** + accusative: **v pět hodin, v pondělí, ve středu**. Month and year: **v** + locative: **v květnu, v roce 2026**. Seasons: **na jaře, v létě, na podzim, v zimě**.
+## Ago, in
+D slots před:ago | týdnem:a week
+- **před** + instrumental: **před rokem**. **za** + accusative: **za hodinu** in an hour.
+## From, to, until
+- **od** + genitive, **do** + genitive: **od pěti do sedmi**, **do pátku** by Friday, until Friday.
+## During, after
+- **během** + genitive, **po** + locative: **po obědě**, **při práci**. Before a meal: **před obědem**.
+## How long?
+- Accusative without preposition: **celý týden**, **hodinu**. For a planned stay: **na**: **Jedu tam na týden.** Over: **přes víkend**.
+## Every
+- **každý den, každou hodinu**.
+@tables
+T Time
+Czech | English
+v pět hodin | at five
+v pondělí | on Monday
+v květnu | in May
+před týdnem | a week ago
+za týden | in a week
+na týden | for a week (planned)
+do pátku | by / until Friday
+@examples
+Začínáme v osm. = We start at eight.
+V sobotu nepracuji. = I don't work on Saturday.
+Narodila jsem se v květnu. = I was born in May. (a woman)
+Přišel před hodinou. = He came an hour ago.
+Vrátím se za hodinu. = I'll be back in an hour.
+Jedeme tam na týden. = We're going there for a week.
+Musím to udělat do pátku. = I have to do it by Friday.
+Po obědě spím. = After lunch I sleep.
+Během filmu usnul. = He fell asleep during the film.
+Přes víkend budeme na chatě. = We'll be at the cottage over the weekend.
+Čekala jsem dvě hodiny. = I waited for two hours. (a woman)
+Na jaře je Praha nejhezčí. = Prague is prettiest in spring.
+@transform
+> Back and forward
+před rokem = a year ago
+za rok = in a year
+> How long?
+Byl jsem tam týden. = I was there for a week. (a man)
+Pojedu tam na týden. = I'll go there for a week.
+@dialogue
+A: Kdy začíná film? = When does the film start?
+B: V osm. Sejdeme se před kinem za půl hodiny? = At eight. Shall we meet outside the cinema in half an hour?
+A: Přijdu po večeři. = I'll come after dinner.
+B: Ale do osmi, ano? = But by eight, okay?
+@mistakes
+na pondělí for "on Monday" | v pondělí | Day: **v**.
+za týden for "for a week" | na týden | **za**: in a week's time.
+týden před for "a week ago" | před týdnem | **před** + instrumental.
+@exercises
+F ___ pondělí | v | Day.
+F ___ rokem (ago) | před | Instrumental.
+F Vrátím se ___ hodinu. (in) | za | From now.
+F Jedu tam ___ týden. (for) | na | Planned.
+F ___ létě | v | Season.
+M "by Friday": | do pátku / v pátek | 1 | Limit.
+M **během** takes the: | genitive / dative | 1 | **během dne**.
+T I'll be back at six. | Vrátím se v šest. | **v**.
+T two days ago | před dvěma dny | Instrumental.
+B v / na / pojedeme / hory / zimě | V zimě pojedeme na hory. | "In winter we'll go to the mountains."
+@summary
+- **v** hour, day (accusative), month (locative); **na jaře, na podzim**.
+- **před** ago, **za** in, **na** for, **do** until, by; **během, po, přes**.
+- Duration: plain accusative.
+
+LESSON 53 | Verb–Preposition Combinations | Čekat na, myslet na/o, mluvit o, záviset na, zajímat se o and case government.
+@intro
+Wait for, think about, look forward to: verb and preposition belong together, and the case comes with them.
+@rules
+## na + accusative
+- **čekat na** wait for, **myslet na** think of, **dívat se na** look at, **těšit se na** look forward to, **zeptat se na** ask about, **zapomenout na** forget about, **odpovědět na** answer.
+## o
+- + locative: **mluvit o** talk about, **přemýšlet o** think over, **vědět o** know about, **snít o** dream of. + accusative: **zajímat se o** be interested in, **starat se o** look after, **prosit o** ask for, **bát se o** worry about.
+D slots zajímám se:I'm interested | o:in | hudbu:music
+## Others
+- **záležet / záviset na** + locative depend on; **souhlasit s** + instrumental agree with; **věřit v** + accusative believe in; **smát se** + dative laugh at; **bát se** + genitive be afraid of.
+## myslet na or o?
+- **Myslím na tebe.** I'm thinking of you. **Co si o tom myslíš?** What do you think about it?
+@tables
+T Verb + preposition + case
+Verb | Case | English
+čekat na | accusative | wait for
+mluvit o | locative | talk about
+zajímat se o | accusative | be interested in
+záležet na | locative | depend on
+souhlasit s | instrumental | agree with
+@examples
+Čekám na tebe. = I'm waiting for you.
+Těším se na víkend. = I'm looking forward to the weekend.
+O čem mluvíte? = What are you talking about?
+Zajímám se o hudbu. = I'm interested in music.
+Myslím na tebe. = I'm thinking of you.
+Co si o tom myslíte? = What do you think about it?
+Dívá se na televizi. = He's watching TV.
+Starám se o babičku. = I look after my grandma.
+To záleží na počasí. = That depends on the weather.
+Souhlasím s vámi. = I agree with you.
+Na co čekáš? = What are you waiting for?
+Zapomněl na schůzku. = He forgot about the meeting.
+@transform
+> Statement and question
+Čekám na autobus. = I'm waiting for the bus.
+Na co čekáš? = What are you waiting for?
+Na koho čekáš? = Who are you waiting for?
+> People and things
+Mluvíme o Evě. = We're talking about Eva.
+Mluvíme o ní. = We're talking about her.
+@dialogue
+A: Na co myslíš? = What are you thinking of?
+B: Na dovolenou. Moc se na ni těším. = My holiday. I'm really looking forward to it.
+A: A kam pojedeš? = And where will you go?
+B: To záleží na penězích! = That depends on money!
+@mistakes
+Čekám pro tebe. | Čekám na tebe. | Wait for: **na**.
+Zajímám se v hudbě. | Zajímám se o hudbu. | **o** + accusative.
+Co čekáš na? | Na co čekáš? | Preposition first.
+@exercises
+F Čekám ___ vlak. | na | Accusative.
+F Mluvíme ___ práci. | o | Locative.
+F Těším se na dovolen___. | ou | Accusative of an adjective-like noun.
+F Souhlasím ___ tebou. | s | Instrumental.
+F Záleží to ___ tobě. | na | Locative.
+M **starat se o** means: | start with / look after | 2 | Care.
+T What are you talking about? (friendly) | O čem mluvíš? | Preposition first.
+T I'm interested in history. | Zajímám se o historii. | Accusative.
+B se / na / děti / těší / prázdniny | Děti se těší na prázdniny. | "The children are looking forward to the holidays."
+@summary
+- **na** + accusative: wait, look forward, look at. **o** + locative: talk; + accusative: be interested, look after.
+- **záležet na** + locative, **souhlasit s** + instrumental.
+- In questions the preposition goes first.
+
+LESSON 54 | Coordinating Conjunctions | A, i, ale, nebo, anebo, nýbrž, proto and clause links.
+@intro
+And, but, or, so: joining equals.
+@rules
+## and: a, i
+- **a** and. **i** and also, even: **Petr i Eva** both Petr and Eva; **I já!** Me too!
+## but: ale
+- **Je malý, ale silný.** After a negative "but rather": **ale**, written **nýbrž**.
+## or: nebo
+- **nebo**, **anebo**; **buď… nebo…** either... or.
+D slots buď:either | čaj:tea | nebo:or | kávu:coffee
+## so: proto, tak
+- **Pršelo, proto jsme zůstali doma.** **tak** in speech.
+## Not only
+- **nejen… ale i…** not only... but also; **ani… ani…** neither... nor.
+## Commas
+- A comma before **ale, proto, tak**; none before **a, i, nebo** when they simply add.
+## and second place
+- **a, i, ale** don't count as first: **a včera jsem…**. After **proto** the little words follow at once: **proto jsem…**
+@tables
+T Linkers
+Czech | English
+a | and
+i | and also, even
+ale | but
+nebo | or
+proto | that's why, so
+buď… nebo | either... or
+nejen… ale i | not only... but also
+@examples
+Mám bratra a sestru. = I have a brother and a sister.
+Přišel Petr i Eva. = Both Petr and Eva came.
+Je to drahé, ale dobré. = It's expensive but good.
+Chceš čaj, nebo kávu? = Do you want tea or coffee?
+Pršelo, proto jsme zůstali doma. = It was raining, so we stayed at home.
+Buď pojedeme vlakem, nebo autem. = We'll go either by train or by car.
+Umí nejen anglicky, ale i německy. = He can speak not only English but also German.
+Nemám ani čas, ani peníze. = I have neither time nor money.
+Byla jsem unavená, tak jsem šla spát. = I was tired, so I went to bed. (a woman)
+I dítě to ví. = Even a child knows that.
+Není hloupý, ale líný. = He isn't stupid but lazy.
+Nejdřív jíme a pak pijeme kávu. = First we eat and then we have coffee.
+@transform
+> Two sentences, one
+Prší. Zůstaneme doma. = It's raining. We'll stay at home.
+Prší, proto zůstaneme doma. = It's raining, so we'll stay at home.
+> And, both, neither
+Petr a Eva přišli. = Petr and Eva came.
+Přišel Petr i Eva. = Both Petr and Eva came.
+Nepřišel ani Petr, ani Eva. = Neither Petr nor Eva came.
+@dialogue
+A: Dáš si knedlíky, nebo brambory? = Will you have dumplings or potatoes?
+B: Knedlíky i brambory! = Dumplings and potatoes!
+A: A salát? = And salad?
+B: Mám hlad, ale ne na salát. = I'm hungry, but not for salad.
+@mistakes
+Je malý ale silný. | Je malý, ale silný. | Comma before **ale**.
+Mám čas ani peníze. | Nemám ani čas, ani peníze. | With **ne-**.
+Pršelo, proto zůstali jsme doma. | Pršelo, proto jsme zůstali doma. | **jsme** right after **proto**.
+@exercises
+F Mám bratra ___ sestru. | a | And.
+F Je hezká, ___ drahá. (but) | ale | Comma before it.
+F Buď dnes, ___ zítra. | nebo | Either... or.
+F Pršelo, ___ jsme nešli ven. (so) | proto | Result.
+M **I já!** means: | And I? / Me too! | 2 | **i**: also.
+M **ani… ani…** needs: | a negative verb / a positive verb | 1 | Double negative.
+T Do you want tea or coffee? (friendly) | Chceš čaj, nebo kávu? | A choice: comma.
+T I'm tired, but I'm working. (a man) | Jsem unavený, ale pracuji. | **ale**.
+B Eva / i / přišel / Petr | Přišel Petr i Eva. | "Both Petr and Eva came."
+@summary
+- **a, i, ale, nebo, proto, tak**.
+- **buď… nebo, nejen… ale i, ani… ani**.
+- Comma before **ale, proto, tak**.
+
+LESSON 55 | Subordinating Conjunctions | Že, protože, když, až, zatímco, ačkoli, jestli, pokud and protože clauses.
+@intro
+That, because, when, although, if: linking a smaller sentence to the main one. Always with a comma.
+@rules
+## that: že
+- **Vím, že máš pravdu.** Never left out.
+## because
+- **protože**; at the beginning **Protože…** or **Jelikož** (formal).
+## when: three words
+D slots když:when, past or always | až:when, in the future | kdy:when?
+- **Když jsem byl malý…** **Až přijdeš…** **Nevím, kdy přijde.** (question)
+## while, before, after, until
+- **zatímco** while, whereas; **než** before; **potom co, až** after; **dokud** as long as, **dokud ne-** until: **Počkej, dokud nepřijdu.**
+## although
+- **ačkoli**, **i když**: **I když prší, jdeme ven.**
+## if
+- Condition **jestli, pokud, když**; whether **jestli, zda**.
+## The little words
+- They stand right after the linker: **protože jsem byl nemocný**.
+@tables
+T Linkers
+Czech | English
+že | that
+protože | because
+když | when (past, repeated), if
+až | when (future)
+než | before; than
+i když, ačkoli | although
+dokud | as long as; until (with ne-)
+@examples
+Vím, že máš pravdu. = I know you're right.
+Nepřišel, protože byl nemocný. = He didn't come because he was ill.
+Když jsem byl malý, bál jsem se psů. = When I was little, I was afraid of dogs. (a man)
+Až přijdeš, zavolej mi. = When you come, call me.
+Umyj si ruce, než budeš jíst. = Wash your hands before you eat.
+I když prší, jdeme ven. = Although it's raining, we're going out.
+Počkej, dokud nepřijdu. = Wait until I come.
+Zatímco Eva vaří, Petr čte. = While Eva is cooking, Petr is reading.
+Pokud máte otázky, zavolejte. = If you have questions, call.
+Nevím, jestli přijde. = I don't know whether he'll come.
+Myslím, že bude pršet. = I think it's going to rain.
+Protože nemám auto, jezdím vlakem. = Because I have no car, I go by train.
+@transform
+> Two sentences, one
+Byl nemocný. Nepřišel. = He was ill. He didn't come.
+Nepřišel, protože byl nemocný. = He didn't come because he was ill.
+> Past and future "when"
+Když přišel, jedli jsme. = When he came, we were eating.
+Až přijde, budeme jíst. = When he comes, we'll eat.
+@dialogue
+A: Proč jsi nepřišla na oslavu? = Why didn't you come to the party? (to a woman)
+B: Protože jsem nevěděla, kdy začíná. = Because I didn't know when it started.
+A: Myslela jsem, že ti to Petr řekl. = I thought Petr had told you.
+B: Neřekl. Až ho uvidím… = He didn't. When I see him...
+@mistakes
+Vím máš pravdu. | Vím, že máš pravdu. | **že** is never dropped.
+Když přijdeš zítra, zavolej. for certain "when" | Až přijdeš zítra, zavolej. | Future "when": **až**.
+protože byl jsem nemocný | protože jsem byl nemocný | Second place.
+@exercises
+F Myslím, ___ má pravdu. | že | That.
+F Nepřišla, ___ byla nemocná. | protože | Reason.
+F ___ jsem byla malá, bydleli jsme v Brně. | Když | Past.
+F ___ budu velký, budu hasič. | Až | Future.
+F Počkej, dokud ne___! (I come) | přijdu | Until.
+M **I když prší** means: | when it rains / although it's raining | 2 | **i když**.
+T I know (that) he's at home. | Vím, že je doma. | Comma and **že**.
+T Call me when you arrive. (friendly) | Zavolej mi, až přijedeš. | Future.
+B že / myslím / pršet / bude | Myslím, že bude pršet. | "I think it's going to rain."
+@summary
+- **že, protože, když, až, než, zatímco, i když, dokud, pokud, jestli**, always with a comma.
+- **když** past and habit, **až** future, **kdy** question.
+- **jsem, se, by** right after the linker.
+
+LESSON 56 | Relative Clauses | Který, kdo, co, kde, jehož and agreement/case in dependent clauses.
+@intro
+The man who lives here, the book I'm reading: **který** joins them, and takes its case from its own job.
+@rules
+## který, která, které
+D slots muž:the man | který:who | tady bydlí:lives here
+- Gender and number from the noun before; case from the role inside: **muž, kterého znám** the man I know; **žena, se kterou pracuji** the woman I work with.
+## Preposition first
+- **dům, ve kterém bydlím**. Or **kde**: **dům, kde bydlím**.
+## Never left out
+- **kniha, kterou čtu** the book I'm reading.
+## kdo, co
+- After **ten, všichni, někdo**: **ten, kdo…**; after **to, všechno, něco**: **všechno, co vím** all I know.
+## Whose
+- **jehož** (his), **jejíž** (her), **jejichž** (their): written. Speech often finds another way: **muž, který má bílé auto**.
+## Colloquial co
+- **ten kluk, co tam stojí**: spoken.
+@tables
+T který in the clause
+Role | Man | Woman
+who does it | muž, který volal | žena, která volala
+I know | muž, kterého znám | žena, kterou znám
+I help | muž, kterému pomáhám | žena, které pomáhám
+I work with | muž, se kterým pracuji | žena, se kterou pracuji
+@examples
+Muž, který tady bydlí, je lékař. = The man who lives here is a doctor.
+Kniha, kterou čtu, je zajímavá. = The book I'm reading is interesting.
+Žena, se kterou mluvím, je moje šéfová. = The woman I'm talking to is my boss.
+To je dům, ve kterém bydlím. = This is the house I live in.
+To je dům, kde bydlím. = This is the house where I live.
+Všechno, co říkáš, je pravda. = Everything you say is true.
+Film, který jsme viděli, byl dlouhý. = The film we saw was long.
+Lidé, kteří tu pracují, jsou milí. = The people who work here are nice.
+Ten, kdo přijde pozdě, platí. = Whoever comes late pays.
+Hledám byt, který má dva pokoje. = I'm looking for a flat with two rooms.
+Autor, jehož knihy miluji, je Čapek. = The author whose books I love is Čapek.
+To je něco, o čem nic nevím. = That's something I know nothing about.
+@transform
+> Join two sentences
+To je kniha. Čtu ji. = This is a book. I'm reading it.
+To je kniha, kterou čtu. = This is the book I'm reading.
+> With a preposition
+To je kamarád. Bydlím s ním. = This is a friend. I live with him.
+To je kamarád, se kterým bydlím. = This is the friend I live with.
+@dialogue
+A: Kdo je ta žena, která stojí u okna? = Who's the woman standing by the window?
+B: To je Jana, se kterou jsem studoval. = That's Jana, I studied with her.
+A: A ten muž, kterého drží za ruku? = And the man whose hand she's holding?
+B: To je něco, co nevím! = That's something I don't know!
+@mistakes
+kniha čtu | kniha, kterou čtu | Never left out.
+žena, která znám | žena, kterou znám | Object inside: accusative.
+dům, který bydlím v | dům, ve kterém bydlím | Preposition first.
+@exercises
+F Muž, ___ tady bydlí, je lékař. | který | Subject.
+F Kniha, kter___ čtu, je dobrá. | ou | Object, feminine.
+F Muž, kter___ znám… | ého | Object, living.
+F Dům, ve kter___ bydlím… | ém | Locative.
+F Všechno, ___ vím. | co | After **všechno**.
+M "the people who work here": | lidé, které tu pracují / lidé, kteří tu pracují | 2 | Men, plural.
+T the film I saw (a man) | film, který jsem viděl | A thing: no change.
+T This is the house where I live. | To je dům, kde bydlím. | **kde**.
+B je / to / čtu / kniha / kterou | To je kniha, kterou čtu. | "This is the book I'm reading."
+@summary
+- **který** agrees with the noun, takes its case from the clause.
+- Preposition before it; never dropped; comma.
+- **kdo, co, kde; jehož** (written).
+
+LESSON 57 | Purpose Clauses | Aby + conditional person forms, for example abych, abys, aby, abychom, abyste.
+@intro
+So that, in order to, I want you to: **aby**, with endings of its own: **abych, abys, aby, abychom, abyste**.
+@rules
+## aby + -l form
+D slots Učím se:I study | abych:so that I | uměl česky:can speak Czech
+- **abych, abys, aby, abychom, abyste, aby** + **-l** form. The meaning is present or future, not past.
+## I want you to
+- Two different people: **Chci, abys přišel.** I want you to come. Same person: infinitive: **Chci přijít.**
+## Verbs with aby
+- **chtít, prosit, říct** (tell to), **poradit, přát si**: **Řekl mi, abych počkal.** He told me to wait.
+## Purpose with the same person
+- **Jdu do obchodu koupit chléb.** After verbs of going a plain infinitive.
+## se and si
+- **aby ses, aby sis** for "you": **Chci, aby ses učil.** Not "abys se".
+@tables
+T aby
+Person | Form | Example
+já | abych | abych věděl
+ty | abys | abys věděl
+on, ona | aby | aby věděl
+my | abychom | abychom věděli
+vy | abyste | abyste věděli
+oni | aby | aby věděli
+@examples
+Učím se česky, abych mohl pracovat v Praze. = I'm learning Czech so that I can work in Prague. (a man)
+Chci, abys přišel. = I want you to come. (to a man)
+Mluv pomalu, abych ti rozuměla. = Speak slowly so that I understand you. (a woman)
+Řekl mi, abych počkal. = He told me to wait. (a man)
+Přeji si, abyste byli šťastní. = I wish you to be happy.
+Prosím tě, abys mi pomohl. = I'm asking you to help me. (to a man)
+Vstaň, abychom nepřišli pozdě! = Get up so that we aren't late!
+Nechce, aby to maminka věděla. = He doesn't want mum to know.
+Chci, aby ses učil. = I want you to study. (to a boy)
+Jdu koupit chléb. = I'm going to buy bread.
+Je důležité, aby děti spaly. = It's important that children sleep.
+Potřebuji, abyste to podepsal. = I need you to sign it. (polite, to a man)
+@transform
+> Who should do it?
+Chci přijít. = I want to come.
+Chci, abys přišel. = I want you to come. (to a man)
+Chci, aby Eva přišla. = I want Eva to come.
+> Order reported
+Počkej! = Wait!
+Řekla mi, abych počkal. = She told me to wait. (a man)
+@dialogue
+A: Proč se učíš česky? = Why are you learning Czech?
+B: Abych rozuměl tchyni. = So that I understand my mother-in-law.
+A: A ona chce, abys jí rozuměl? = And does she want you to understand her?
+B: To právě nevím! = That's just what I don't know!
+@mistakes
+Chci tě přijít. | Chci, abys přišel. | Two people: **aby**.
+aby jsem věděl | abych věděl | **abych**, one word. (**aby jsem** is a common mistake of Czechs too.)
+Chci, abys se učil. | Chci, aby ses učil. | You + **se**: **ses**.
+@exercises
+F Učím se, ___ uměl česky. (so that I) | abych | I.
+F Chci, ___ přišla. (you, friendly) | abys | You.
+F Řekl nám, ___ počkali. | abychom | We.
+F Chci, aby ___ učil. (you + se) | ses | Split form.
+M "I want to go home": | Chci jít domů. / Chci, abych šel domů. | 1 | Same person.
+M After **aby** the **-l** form speaks of: | the past / present or future | 2 | A goal.
+T I want you to wait. (friendly, to a man) | Chci, abys počkal. | **abys**.
+T Speak slowly so that we understand. (polite) | Mluvte pomalu, abychom rozuměli. | **abychom**.
+B chci / Eva / aby / přišla | Chci, aby Eva přišla. | "I want Eva to come."
+@summary
+- **abych abys aby abychom abyste aby** + **-l** form.
+- Two people: **aby**; same person: infinitive.
+- **aby ses, aby sis**; never **aby jsem**.

@@ -1,0 +1,547 @@
+PART 5 | Objects, Reflexives and Clitic Placement | Intermediate
+
+LESSON 58 | Direct and Indirect Object Pronouns | Replace repeated nouns with case forms; ho, ji, mu, jí and full variants.
+@intro
+Instead of repeating "the book": him, her, it, them. The short forms sit in second place.
+@rules
+## Direct object
+- **ho** him, it (masculine, neuter); **ji** her, it (feminine); **je** them.
+D slots Vidím:I see | ho:him
+## Indirect object
+- **mu** to him, **jí** to her, **jim** to them.
+## Careful
+- **ji** (short) sees her: **Vidím ji.** **jí** (long) gives to her: **Pomáhám jí.**
+## Gender of things
+- **klíč: Hledám ho. kniha: Hledám ji. auto: Hledám ho** (or **je**, formal).
+## Full variants
+- **jeho, jemu** only with stress; after prepositions **něho, němu**.
+## Place
+- **Včera jsem ho viděl.** After **jsem**.
+@tables
+T Object pronouns
+Noun | I see... | I help...
+Petr | Vidím ho. | Pomáhám mu.
+Eva | Vidím ji. | Pomáhám jí.
+děti | Vidím je. | Pomáhám jim.
+@examples
+Vidím ho. = I see him.
+Neznám ji. = I don't know her.
+Kde máš klíče? Hledám je. = Where are your keys? I'm looking for them.
+Pomáhám jí s úkolem. = I'm helping her with her homework.
+Zavolám mu zítra. = I'll phone him tomorrow.
+Včera jsem ho viděla. = I saw him yesterday. (a woman)
+Ta káva je studená, nechci ji. = This coffee is cold, I don't want it.
+Dali jsme jim dárek. = We gave them a present.
+Kup si to auto, když ho chceš. = Buy that car if you want it.
+Řekni jí to! = Tell her!
+Mám je moc ráda. = I like them a lot. (a woman)
+Víš to? = Do you know that?
+@transform
+> Replace the noun
+Čtu knihu. = I'm reading a book.
+Čtu ji. = I'm reading it.
+> Statement, negative, past
+Znám ho. = I know him.
+Neznám ho. = I don't know him.
+Neznal jsem ho. = I didn't know him. (a man)
+> Two kinds of her
+Vidím ji. = I see her.
+Pomáhám jí. = I'm helping her.
+@dialogue
+A: Viděl jsi Evu? = Have you seen Eva?
+B: Viděl jsem ji ráno. = I saw her this morning.
+A: Řekl jsi jí to? = Did you tell her?
+B: Neřekl. Bojím se jí! = No. I'm afraid of her!
+@mistakes
+Vidím jí. | Vidím ji. | Seeing: accusative, short.
+Pomáhám ho. | Pomáhám mu. | **pomáhat** + dative.
+Hledám knihu. Hledám ho. | Hledám ji. | **kniha** is feminine.
+@exercises
+F Znáš Petra? Znám ___. | ho | Him.
+F Znáš Evu? Znám ___. | ji | Her.
+F Pomáháš dětem? Pomáhám ___. | jim | To them.
+F Voláš Evě? Volám ___. | jí | Long í: to her.
+F Kde jsou klíče? Nevidím ___. | je | Them.
+M "I see her": | Vidím ji. / Vidím jí. | 1 | Accusative.
+T I don't know him. | Neznám ho. | Short.
+T I'll phone her tomorrow. | Zavolám jí zítra. | Dative.
+B ho / jsem / včera / viděl | Včera jsem ho viděl. | "I saw him yesterday." (a man)
+@summary
+- **ho, ji, je** direct; **mu, jí, jim** indirect.
+- **ji** sees, **jí** gives.
+- Second place, after **jsem**.
+
+LESSON 59 | Short vs Stressed Pronouns | Mi/mně, ti/tobě, mu/jemu, ho/jeho, tě/tebe; contrast, placement and prepositions.
+@intro
+**Mi** or **mně**? **Tě** or **tebe**? Short in the flow, long when it counts.
+@rules
+## Short: normal
+- **mi, ti, mu, ho, tě, mě**. Never first, never after a preposition, never alone.
+## Long: stress, contrast, first place, alone
+D slots Tebe:you, stressed | miluji:I love | jeho:him | ne:not
+- **Komu? Mně!** To whom? To me!
+## After prepositions
+- **pro tebe, k tobě, bez něho, na mě / na mne**.
+## mě or mně?
+- They sound the same. **mě**: genitive, accusative. **mně**: dative, locative. A trick: if **tobě** fits, write **mně**; if **tebe** fits, **mě**.
+## No difference
+- **ji, jí, nás, nám, vás, vám, jim, je** have only one form (with **n-** after prepositions).
+@tables
+T Short and long
+Person | short | long
+to me | mi | mně
+to you | ti | tobě
+to him | mu | jemu
+me | mě | mne, mě
+you | tě | tebe
+him | ho | jeho
+@examples
+Dej mi to. = Give it to me.
+Dej to mně, ne jemu! = Give it to me, not to him!
+Miluji tě. = I love you.
+Miluji jen tebe. = I love only you.
+Mně se to líbí. = I like it. (others may not)
+To je pro mě? = Is that for me?
+Komu to dáš? Tobě. = Who will you give it to? To you.
+Mluvili o mně? = Did they talk about me?
+Bez tebe nemůžu žít. = I can't live without you.
+Jeho neznám, ale ji ano. = Him I don't know, but her I do.
+Je mi zima. = I'm cold.
+Půjdu k němu. = I'll go to his place.
+@transform
+> Neutral and stressed
+Vidím tě. = I see you.
+Vidím tebe, ne jeho. = It's you I see, not him.
+> First place
+Chutná mi to. = I like the taste.
+Mně to chutná. = I do like the taste.
+@dialogue
+A: Komu patří to auto? Tobě? = Whose car is it? Yours?
+B: Mně ne. Patří jemu. = Not mine. It's his.
+A: A dá mi klíče? = And will he give me the keys?
+B: Tobě určitě ne! = You? Certainly not!
+@mistakes
+Mi to chutná. | Mně to chutná. | Never first.
+pro tě | pro tebe | After a preposition: long.
+Dej to mě. | Dej to mně. | Dative: **tobě** fits, so **mně**.
+@exercises
+F To je pro ___. (you, friendly) | tebe | After a preposition.
+F ___ se to líbí. (I, stressed) | Mně | First place.
+F Dej ___ to. (me) | mi | Neutral.
+F Komu? ___! (to him) | Jemu | Alone.
+M "about me" in writing: | o mě / o mně | 2 | Locative.
+M Which is neutral? | Miluji tě. / Miluji tebe. | 1 | Short.
+T Give it to him, not to me. (friendly) | Dej to jemu, ne mně. | Contrast.
+T Is that for me? | To je pro mě? | Or **pro mne**.
+B líbí / mně / to / se | Mně se to líbí. | "I like it."
+@summary
+- Short **mi ti mu ho tě mě**: neutral, second place.
+- Long **mně tobě jemu jeho tebe**: first, alone, contrast, after prepositions.
+- **mě** like **tebe**, **mně** like **tobě**.
+
+LESSON 60 | Two Objects | Dávám chlapci knihu → Dávám mu ji; dative versus accusative and clitic order.
+@intro
+**Dávám mu ji.** I'm giving it to him. Two small words, one fixed order: person, then thing.
+@rules
+## Nouns
+- Usually person first: **Dávám chlapci knihu.**
+## Pronouns: dative before accusative
+D slots Dávám:I give | mu:to him | ji:it
+- **mi ho, ti ji, mu je, jí to, nám ho**.
+## With jsem, se
+- Order of the little words: **jsem / by** + **se / si** + dative + accusative: **Dal jsem mu ji.** **Koupil jsem si ho.**
+## to
+- **to** comes last: **Řekni mi to. Dal jsem jí to.**
+## One noun, one pronoun
+- **Dávám mu knihu.** **Dávám ji Petrovi.**
+@tables
+T Step by step
+Sentence | English
+Dávám chlapci knihu. | I give the boy a book.
+Dávám mu knihu. | I give him the book.
+Dávám ji chlapci. | I give it to the boy.
+Dávám mu ji. | I give it to him.
+Dal jsem mu ji. | I gave it to him.
+@examples
+Dávám mu knihu. = I give him the book.
+Dávám mu ji. = I give it to him.
+Dal jsem mu ji. = I gave it to him (male speaker).
+Dala jsem mu ji. = I gave it to him (female speaker).
+Řekni mi to! = Tell me!
+Ukážu ti ho. = I'll show it to you. (the house)
+Neřekl nám to. = He didn't tell us.
+Půjčíš mi ho? = Will you lend it to me? (the pen)
+Posílám vám je. = I'm sending them to you.
+Koupil jsem si ho. = I bought it for myself. (a man)
+Kdo ti to řekl? = Who told you that?
+Nedávej jí to! = Don't give it to her!
+@transform
+> From nouns to pronouns
+Dávám chlapci knihu. = I give the boy a book.
+Dávám mu knihu. = I give him the book.
+Dávám mu ji. = I give it to him.
+> In the past
+Dal jsem mu knihu. = I gave him the book. (a man)
+Dal jsem mu ji. = I gave it to him (male speaker).
+@dialogue
+A: Půjčíš mi auto? = Will you lend me the car?
+B: Nepůjčím ti ho. = I won't lend it to you.
+A: Proč ne? Petrovi jsi ho půjčil! = Why not? You lent it to Petr!
+B: A on mi ho vrátil bez dveří! = And he gave it back to me without a door!
+@mistakes
+Dávám ji mu. | Dávám mu ji. | Person first.
+Dal mu jsem ji. | Dal jsem mu ji. | **jsem** before the pronouns.
+Řekni to mi. | Řekni mi to. | **to** last.
+@exercises
+F Dávám ___ ji. (him) | mu | Dative.
+F Řekni mi ___! (it) | to | Last.
+F Dal ___ mu ji. (I) | jsem | First of the small words.
+F Ukážeš mi tu knihu? Ukážu ti ___. | ji | Feminine.
+M Which order is right? | Dal jsem mu ho. / Dal jsem ho mu. | 1 | Dative first.
+T I'll show it to you. (the car, friendly) | Ukážu ti ho. | **auto: ho**.
+T Who told you that? (friendly) | Kdo ti to řekl? | **ti to**.
+B mu / dala / ji / jsem | Dala jsem mu ji. | "I gave it to him." (a woman)
+@summary
+- Little words: **jsem / by, se / si, dative, accusative**.
+- **Dávám mu ji. Dal jsem mu ji.**
+- **to** at the end of the group.
+
+LESSON 61 | Reflexive Pronouns Se and Si | Accusative se versus dative si, sebe/sobě/sebou, lexical reflexive verbs.
+@intro
+**Myju se** I wash myself; **myju si ruce** I wash my hands. **Se** is "myself" as the object, **si** "to or for myself".
+@rules
+## se: accusative
+D slots myju:I wash | se:myself
+## si: dative
+D slots myju:I wash | si:for myself | ruce:hands
+- If there is another object, it is **si**: **Koupil jsem si auto.** I bought myself a car.
+## Same word for all persons
+- **já se myju, ty se myješ, my se myjeme**.
+## Verbs that always have se or si
+- **bát se** be afraid, **smát se** laugh, **učit se** learn, **ptát se** ask, **dívat se** watch, **jmenovat se**; **vzpomenout si** remember, **stěžovat si** complain, **hrát si** play, **všimnout si** notice. Learn them together.
+## Change of meaning
+- **učit** teach / **učit se** learn; **vrátit** give back / **vrátit se** come back; **zeptat se**.
+## Long forms
+- **sebe** (accusative, genitive), **sobě** (dative, locative), **sebou** (instrumental): **pro sebe, o sobě, s sebou** with oneself.
+@tables
+T se or si?
+se | si
+Myju se. I'm having a wash. | Myju si ruce. I'm washing my hands.
+Oblékám se. I'm getting dressed. | Oblékám si kabát. I'm putting on my coat.
+Dívám se. I'm looking. | Prohlížím si obraz. I'm looking at a picture.
+@examples
+Myju se studenou vodou. = I wash with cold water.
+Myju si vlasy. = I'm washing my hair.
+Učím se česky. = I'm learning Czech.
+Koupila si nové boty. = She bought herself new shoes.
+Bojíš se? = Are you afraid?
+Dáme si pivo. = We'll have a beer.
+Čemu se směješ? = What are you laughing at?
+Vzal jsem si deštník. = I took an umbrella with me. (a man)
+Děti si hrají. = The children are playing.
+Pamatuješ si to? = Do you remember it?
+Jídlo s sebou, prosím. = Food to take away, please.
+Mluví jen o sobě. = He talks only about himself.
+@transform
+> se and si
+Oblékám se. = I'm getting dressed.
+Oblékám si svetr. = I'm putting on a jumper.
+> With and without se
+Učím češtinu. = I teach Czech.
+Učím se češtinu. = I'm learning Czech.
+@dialogue
+A: Co si dáš? = What will you have?
+B: Dám si kávu. A ty? = I'll have a coffee. And you?
+A: Já si dám dort. = I'll have cake.
+B: Ty se nebojíš? Držíš dietu! = Aren't you afraid? You're on a diet!
+@mistakes
+Myju se ruce. | Myju si ruce. | Another object: **si**.
+Učím česky. for "I'm learning" | Učím se česky. | Learn: **učit se**.
+Bojím psů. | Bojím se psů. | **bát se**, always.
+@exercises
+F Myju ___ ruce. | si | There is an object.
+F Učím ___ česky. | se | Learn.
+F Dám ___ kávu. | si | For myself.
+F Bojím ___ tmy. | se | Always **se**.
+F To je pro ___. (himself) | sebe | After a preposition.
+M "I'm putting on my coat": | Oblékám se kabát. / Oblékám si kabát. | 2 | Object: coat.
+M **vrátit se** means: | come back / give back | 1 | With **se**.
+T We'll have a soup. | Dáme si polévku. | **dát si**.
+T Are you afraid of dogs? (friendly) | Bojíš se psů? | Genitive.
+B si / nové / koupil / auto / Petr | Petr si koupil nové auto. | "Petr bought himself a new car."
+@summary
+- **se**: myself as object; **si**: for myself, when there's another object.
+- Same for all persons; many verbs always have one.
+- Long: **sebe, sobě, sebou**.
+
+LESSON 62 | Reciprocal and Reflexive Possession | Navzájem, jeden druhého, svůj and context-dependent interpretations.
+@intro
+Each other, one another, and "one's own": small words that say who belongs to whom.
+@rules
+## se, si: each other
+- **Známe se.** We know each other. **Píšeme si.** We write to each other. Which one? By the verb: **vidět koho: vidíme se**; **psát komu: píšeme si**.
+## navzájem, jeden druhého
+- For clarity: **Pomáháme si navzájem.** **Jeden druhému nevěří.** They don't trust each other.
+D slots Pomáháme:we help | si:each other | navzájem:mutually
+## Two meanings
+- **Vidí se v zrcadle.** They see themselves, or each other, in the mirror. The context tells.
+## svůj again
+- Belongs to the subject: **Petr hledá svůj klíč.** With "my" and "your" too: **Hledám svůj klíč** is better than "můj klíč".
+## Where svůj can't stand
+- In the subject: **Jeho klíč je tady.** Fixed: **svého času** in its day, **být svůj** to be one's own person.
+@tables
+T Each other
+Verb | With | Example
+vidět | accusative: se | Vidíme se každý den.
+psát | dative: si | Píšeme si.
+pomáhat | dative: si | Pomáhají si.
+milovat | accusative: se | Milují se.
+@examples
+Známe se deset let. = We've known each other for ten years.
+Píšeme si každý týden. = We write to each other every week.
+Pomáháme si navzájem. = We help each other.
+Milují se. = They love each other.
+Kdy se uvidíme? = When will we see each other?
+Zavoláme si zítra. = We'll talk on the phone tomorrow.
+Nerozumí si. = They don't get on.
+Mají rádi jeden druhého. = They are fond of each other.
+Petr hledá svůj klíč. = Petr is looking for his key.
+Máme svůj dům. = We have our own house.
+Každý má svůj názor. = Everybody has their own opinion.
+Vezmi si svou tašku. = Take your bag.
+@transform
+> One way, both ways
+Petr zná Evu. = Petr knows Eva.
+Petr a Eva se znají. = Petr and Eva know each other.
+> Own or not
+Petr miluje svou ženu. = Petr loves his wife.
+Jeho žena je lékařka. = His wife is a doctor.
+@dialogue
+A: Jak se znáte? = How do you know each other?
+B: Seznámili jsme se ve vlaku. = We met on the train.
+A: A pak jste si psali? = And then you wrote to each other?
+B: Ne, vzala jsem si jeho kufr místo svého! = No, I took his suitcase instead of mine!
+@mistakes
+Píšeme se. | Píšeme si. | Write to somebody: dative, **si**.
+Hledám můj klíč. | Hledám svůj klíč. | Own: **svůj**.
+Svůj bratr je tady. | Můj bratr je tady. | Not in the subject.
+@exercises
+F Vidíme ___ každý den. | se | See: accusative.
+F Píšeme ___. | si | Write: dative.
+F Pomáhají si ___. (mutually) | navzájem | For clarity.
+F Eva hledá ___ brýle. (her own) | své | Or **svoje**.
+M **Nerozumí si** means: | they don't get on / they don't understand Czech | 1 | Each other.
+M "His dog is here": | Svůj pes je tady. / Jeho pes je tady. | 2 | Subject.
+T They love each other. | Milují se. | **se**.
+T We'll see each other tomorrow. | Uvidíme se zítra. | **uvidět**.
+B se / dlouho / už / známe | Už se dlouho známe. | "We've known each other for a long time."
+@summary
+- **se** or **si** by the verb: **vidíme se, píšeme si**.
+- **navzájem, jeden druhého** for clarity.
+- **svůj**: the subject's own, never in the subject.
+
+LESSON 63 | Second-position Clitics | Placement after the first syntactic constituent; jsem, by, se, si, short pronouns and clusters.
+@intro
+The most Czech of rules: all little words stand together in second place, in a fixed order, like carriages of a train.
+@rules
+## The train
+D slots 1:jsem, jsi, bych, by | 2:se, si | 3:mi, ti, mu, jí, nám | 4:ho, ji, je, to
+- **Včera jsem se jí na to zeptal.** **Koupil bych si ho.**
+## What is first place?
+- One unit: a word (**Včera…**), a group (**Můj starý kamarád…**), a clause (**Když jsem přišel, …**), a linker (**že, protože, když**).
+## What doesn't count
+- **a, i, ale**: **ale on se smál**.
+## With an infinitive
+- They climb to the main verb: **Musím se učit. Chci ti to říct.**
+## Never first
+- Not even in questions: **Bojíš se? Líbí se ti to?** Only colloquially, when something is left out: **Se ví!** Of course!
+@tables
+T Trains
+First | 1 | 2, 3, 4 | Rest
+Včera | jsem | se jí | zeptal.
+Koupil | bych | si ho | hned.
+Proč | jsi | mi to | neřekl?
+Vím, že | – | se ti to | líbí.
+@examples
+Včera jsem se učil celý den. = Yesterday I studied all day. (a man)
+Proč jsi mi to neřekl? = Why didn't you tell me? (to a man)
+Líbí se ti to? = Do you like it?
+Chci ti to říct. = I want to tell you.
+Můj kamarád se jmenuje Jan. = My friend's name is Jan.
+Vím, že se bojíš. = I know you're afraid.
+Zeptala jsem se ho na to. = I asked him about it. (a woman)
+Když jsem ho viděl, smál se. = When I saw him, he was laughing. (a man)
+Musíme se sejít. = We have to meet.
+Koupil jsem si ho včera. = I bought it yesterday. (a man)
+Eva se mi líbí. = I like Eva.
+Dnes se mi nechce pracovat. = I don't feel like working today.
+@transform
+> The train moves
+Díval jsem se na film. = I was watching a film. (a man)
+Včera jsem se díval na film. = Yesterday I was watching a film. (a man)
+Celý večer jsem se díval na film. = I was watching a film all evening. (a man)
+> Longer and longer
+Koupil jsem auto. = I bought a car. (a man)
+Koupil jsem si auto. = I bought myself a car. (a man)
+Koupil jsem si ho. = I bought it for myself. (a man)
+@dialogue
+A: Proč ses mi neozval? = Why didn't you get in touch with me? (to a man)
+B: Chtěl jsem ti zavolat, ale ztratil jsem mobil. = I wanted to phone you, but I lost my phone.
+A: A našel jsi ho? = And did you find it?
+B: Našel se mi v pračce. = It turned up in the washing machine.
+@mistakes
+Včera učil jsem se. | Včera jsem se učil. | Second place.
+Zeptal se jsem ho. | Zeptal jsem se ho. | **jsem** before **se**.
+Se bojíš? | Bojíš se? | Never first.
+@exercises
+F Včera ___ se učil. (I) | jsem | Carriage 1.
+F Chci ___ to říct. (you, friendly) | ti | Carriage 3.
+F Zeptal jsem ___ ho. | se | Carriage 2.
+F Vím, že se ___ to líbí. (to you, friendly) | ti | After **se**.
+M Which is right? | Koupil jsem si ho. / Koupil jsem ho si. | 1 | **si** before **ho**.
+M In **Můj bratr se směje** the first place is: | Můj / Můj bratr | 2 | One unit.
+T Do you like it? (friendly) | Líbí se ti to? | **se ti to**.
+T I want to tell you. (friendly) | Chci ti to říct. | Climb to **chci**.
+B jsi / mi / proč / to / neřekl | Proč jsi mi to neřekl? | "Why didn't you tell me?" (to a man)
+@summary
+- **jsem/bych, se/si, mi/ti/mu, ho/ji/to**: this order, second place.
+- First place: one unit, a clause or a linker; **a, i, ale** don't count.
+- With modals they go to the front verb.
+
+LESSON 64 | Past Reflexive Forms | Umyl jsem se, umyl ses, koupil sis; distinguish jsi, ses and sis.
+@intro
+You washed, you bought yourself: **jsi** and **se** melt into **ses**, **jsi** and **si** into **sis**.
+@rules
+## I, we, you all: normal
+- **Umyl jsem se. Umyli jsme se. Umyli jste se.**
+## You (friendly): ses, sis
+D slots umyl:washed | ses:you + yourself
+- **se + jsi = ses**: **Umyl ses?** **si + jsi = sis**: **Co sis koupil?** Not "jsi se".
+## He, she, they
+- **Umyl se. Umyla se. Umyli se.** No helper.
+## Three that look alike
+- **jsi** you are; **ses** (se + jsi); **sis** (si + jsi).
+## Place
+- Second: **Kdy ses vrátil? Proč sis to nekoupila?**
+## Not
+- **Neumyl ses.**
+@tables
+T Past with se and si
+Person | umýt se | koupit si
+já | umyl jsem se | koupil jsem si
+ty | umyl ses | koupil sis
+on | umyl se | koupil si
+my | umyli jsme se | koupili jsme si
+vy | umyli jste se | koupili jste si
+oni | umyli se | koupili si
+@examples
+Umyl jsem se. = I had a wash. (a man)
+Umyl ses? = Have you washed? (to a boy)
+Co sis koupila? = What did you buy yourself? (to a woman)
+Kdy ses narodil? = When were you born? (to a man)
+Bál ses? = Were you afraid? (to a man)
+Vrátila jsem se pozdě. = I came back late. (a woman)
+Jak ses vyspala? = How did you sleep? (to a woman)
+Dal sis kávu? = Did you have a coffee? (to a man)
+Seznámili jsme se v Brně. = We met in Brno.
+Všiml sis toho? = Did you notice that? (to a man)
+Smáli se nám. = They laughed at us.
+Nebál jsem se. = I wasn't afraid. (a man)
+@transform
+> Through the persons
+Bál jsem se. = I was afraid. (a man)
+Bál ses. = You were afraid. (to a man)
+Bál se. = He was afraid.
+Báli jsme se. = We were afraid.
+> Present to past
+Učíš se. = You're studying.
+Učil ses. = You studied. (to a man)
+@dialogue
+A: Kde ses naučil tak dobře česky? = Where did you learn Czech so well? (to a man)
+B: Naučil jsem se to od babičky. = I learned it from my grandma.
+A: A koupil sis nějakou učebnici? = And did you buy a textbook?
+B: Koupil jsem si tři. A žádnou jsem neotevřel. = I bought three. And I haven't opened any of them.
+@mistakes
+Umyl jsi se? | Umyl ses? | **jsi + se = ses**.
+Co jsi si koupil? | Co sis koupil? | **jsi + si = sis**.
+On ses vrátil. | On se vrátil. | **ses** only for "you".
+@exercises
+F Kdy ___ vrátil? (you, friendly, se) | ses | **se + jsi**.
+F Co ___ dal? (you, friendly, si) | sis | **si + jsi**.
+F Bál jsem ___. | se | I.
+F Eva ___ vrátila. | se | She: no helper.
+M **sis** contains: | si + jsi / se + jsi | 1 | For yourself.
+M Polite: "Did you wash?" (to a man) | Umyl jste se? / Umyl ses? | 1 | **vy**.
+T How did you sleep? (friendly, to a man) | Jak ses vyspal? | **vyspat se**.
+T What did you buy yourself? (friendly, to a man) | Co sis koupil? | **sis**.
+B ses / kde / narodila | Kde ses narodila? | "Where were you born?" (to a woman)
+@summary
+- **umyl jsem se, umyl ses, umyl se, umyli jsme se…**
+- **ses** = se + jsi, **sis** = si + jsi.
+- Only with friendly "you".
+
+LESSON 65 | Possessive/Reflexive Sentence Transformations | Replace repeated nouns and use svůj versus jeho/její; practical dialogues.
+@intro
+Take a sentence and make it lighter, step by step: nouns become pronouns, owners become **svůj**.
+@rules
+## Step 1: replace the objects
+- **Eva dala bratrovi knihu: Eva mu ji dala.**
+## Step 2: put them in second place
+D slots Eva:first | mu:to him | ji:it | dala:gave
+## Step 3: whose?
+- Belongs to the subject: **svůj**: **Eva mu dala svou knihu.** her own. To somebody else: **jeho, její**.
+## Whose is what?
+- **Petr řekl Janovi, že našel jeho klíče.** Petr told Jan he'd found his keys (Jan's). **…že našel svoje klíče**: his own.
+## With modals
+- **Musím mu to říct. Chci si ho koupit.**
+## A trick for checking
+- Say the sentence aloud. All light words after the first unit? Then it sounds Czech.
+@tables
+T Four steps
+Step | Sentence
+nouns | Petr ukázal kamarádce svůj byt.
+one pronoun | Petr jí ukázal svůj byt.
+two pronouns | Petr jí ho ukázal.
+as a wish | Petr jí ho chce ukázat.
+@examples
+Eva mu ji dala. = Eva gave it to him.
+Petr jí ukázal svůj byt. = Petr showed her his flat.
+Ukázal jí ho včera. = He showed it to her yesterday.
+Eva půjčila Janě svůj svetr. = Eva lent Jana her (Eva's) jumper.
+Jana si její svetr oblékla. = Jana put on her (Eva's) jumper.
+Chci si ho koupit. = I want to buy it for myself.
+Musím mu to říct. = I have to tell him.
+Neukázal mi svou novou kancelář. = He didn't show me his new office.
+Vrátil jsem jim jejich klíče. = I gave them back their keys. (a man)
+Prodal své auto a koupil si kolo. = He sold his car and bought a bike.
+Dáš jí to, nebo jí to mám dát já? = Will you give it to her, or should I?
+Vezmu si s sebou svůj deštník. = I'll take my umbrella with me.
+@transform
+> Nouns to pronouns
+Petr dal Evě květiny. = Petr gave Eva flowers.
+Petr jí dal květiny. = Petr gave her flowers.
+Petr jí je dal. = Petr gave them to her.
+> His own or hers
+Petr hledá svou tašku. = Petr is looking for his bag.
+Petr hledá její tašku. = Petr is looking for her bag.
+@dialogue
+A: Kde máš svůj deštník? = Where's your umbrella?
+B: Půjčil jsem ho Petrovi. = I lent it to Petr.
+A: A vrátil ti ho? = And did he give it back to you?
+B: Vrátil mi svůj. Je hezčí! = He gave me back his own. It's nicer!
+@mistakes
+Eva dala mu ji. | Eva mu ji dala. | Second place.
+Petr ukázal jí jeho byt. for his own flat | Petr jí ukázal svůj byt. | **svůj**, and second place.
+Chci koupit si ho. | Chci si ho koupit. | Climb to the first verb.
+@exercises
+F Petr dal Evě knihu. Petr ___ ji dal. | jí | To her.
+F Eva půjčila Petrovi auto. Eva mu ___ půjčila. | ho | **auto**.
+F Prodal ___ dům. (his own) | svůj | Subject's.
+F Musím ___ to říct. (them) | jim | Dative.
+M **Petr viděl jeho ženu**: whose wife? | Petr's / another man's | 2 | Otherwise **svou**.
+T Eva showed me her photos. (her own) | Eva mi ukázala svoje fotky. | Or **své**.
+T I want to give it to her. | Chci jí to dát. | **jí to**.
+B jim / Petr / ho / ukázal | Petr jim ho ukázal. | "Petr showed it to them."
+@summary
+- Replace nouns, move the light words to second place, choose **svůj** or **jeho / její**.
+- Order: person, thing: **mu ji, jí ho, jim to**.

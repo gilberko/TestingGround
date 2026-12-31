@@ -1,0 +1,1118 @@
+PART 2 | Present Tense and Core Everyday Grammar | Beginner
+
+LESSON 17 | To Have – Имам | Possession, common expressions, нямам and distinction from existential има/няма.
+@intro
+**Имам** I have, **нямам** I haven't, and the very useful pair **има** there is, **няма** there isn't.
+@rules
+## Forms
+- **и́мам, и́маш, и́ма, и́маме, и́мате, и́мат**.
+## Not: one word
+D slots ня́мам:I don't have | вре́ме:time
+- **ня́мам, ня́маш, ня́ма…**, not "не имам".
+## There is: има, never changes
+- **В ста́ята и́ма ма́са.** There's a table in the room. **На ма́сата ня́ма хляб.**
+## Useful
+- **и́мам вре́ме** I have time, **и́маш пра́во** you're right, **и́мам ну́жда от** I need, **и́мам температу́ра** I have a temperature.
+## Age: съм на
+- **На два́йсет годи́ни съм.** I'm twenty.
+## Hungry, thirsty: съм
+- **Гла́ден съм, жа́ден съм.**
+@tables
+T имам
+Person | Yes | No
+аз | имам | нямам
+ти | имаш | нямаш
+той, тя | има | няма
+ние | имаме | нямаме
+вие | имате | нямате
+те | имат | нямат
+@examples
+Имам брат и сестра. = I have a brother and a sister.
+Имаш ли време? = Do you have time?
+Нямам пари. = I have no money.
+Имаш право. = You're right.
+В стаята има маса. = There's a table in the room.
+Няма проблем. = No problem.
+Имате ли свободна стая? = Do you have a free room?
+Мария има две деца. = Maria has two children.
+На колко години си? = How old are you?
+На трийсет години съм. = I'm thirty.
+Имам нужда от помощ. = I need help.
+Гладна съм. = I'm hungry. (a woman)
+@transform
+> Statement, negative, question
+Имаш кола. = You have a car.
+Нямаш кола. = You don't have a car.
+Имаш ли кола? = Do you have a car?
+> I have, there is
+Имам хляб. = I have bread.
+На масата има хляб. = There's bread on the table.
+@dialogue
+A: Имаш ли време за кафе? = Do you have time for a coffee?
+B: Имам време, но нямам пари. = I have time, but I have no money.
+A: Няма проблем. Аз имам. = No problem. I have some.
+B: Тогава имам много време! = Then I have lots of time!
+@mistakes
+Не имам време. | Нямам време. | One word.
+Имам двайсет години. | На двайсет години съм. | Age: **на… съм**.
+Е маса в стаята. | В стаята има маса. | There is: **има**.
+@exercises
+F Аз ___ брат. | имам | I.
+F Те ___ кола. (don't have) | нямат | One word.
+F В стаята ___ маса. (there is) | има | Never changes.
+F ___ проблем. | Няма | There isn't.
+M "I'm twenty": | Имам двайсет години. / На двайсет години съм. | 2 | **на**.
+M **Имаш право** means: | you have the right side / you're right | 2 | Idiom.
+T Do you have a car? (friendly) | Имаш ли кола? | **ли** after the verb.
+T I need help. | Имам нужда от помощ. | **нужда от**.
+B ли / стая / свободна / имате | Имате ли свободна стая? | "Do you have a free room?"
+@summary
+- **имам имаш има имаме имате имат**; **нямам…**
+- **има / няма** there is, there isn't: one form.
+- Age **на … години съм**; **имам нужда от**.
+
+LESSON 18 | Present Tense – Verb Conjugations | Three conjugation classes, verb stems, personal endings and stress shifts.
+@intro
+Three groups of verbs. Look at the "he, she" form: **-е, -и** or **-а** tells you the group.
+@rules
+## No infinitive
+- The dictionary form is "I": **чета́, гово́ря, гле́дам**.
+## Group 1: -е
+- **чета́, чете́ш, чете́, чете́м, чете́те, чета́т**. Also **пи́я: пи́еш, живе́я: живе́еш, пи́ша: пи́шеш**.
+## Group 2: -и
+- **гово́ря, гово́риш, гово́ри, гово́рим, гово́рите, гово́рят**. Also **рабо́тя, у́ча**.
+## Group 3: -а
+- **гле́дам, гле́даш, гле́да, гле́даме, гле́дате, гле́дат**. Also **разби́рам, купу́вам, оби́чам, ча́кам**. The easiest: always **-ам**.
+D slots гле́да:stem | ме:we
+## Stressed -а, -я
+- **чета́, чета́т, спя** are said with "u" of "but": "chetu, chetut".
+## One present
+- **Чета́.** I read, I'm reading.
+@tables
+T Three groups
+Person | чета́ | гово́ря | гле́дам
+аз | чета | говоря | гледам
+ти | четеш | говориш | гледаш
+той, тя | чете | говори | гледа
+ние | четем | говорим | гледаме
+вие | четете | говорите | гледате
+те | четат | говорят | гледат
+@examples
+Говоря малко български. = I speak a little Bulgarian.
+Какво четеш? = What are you reading?
+Работим в София. = We work in Sofia.
+Мария пише писмо. = Maria is writing a letter.
+Не разбирам. = I don't understand.
+Живея в Пловдив. = I live in Plovdiv.
+Децата гледат телевизия. = The children are watching TV.
+Обичаш ли баница? = Do you like banitsa?
+Уча български. = I'm learning Bulgarian.
+Те купуват хляб. = They're buying bread.
+Чакате ли автобуса? = Are you waiting for the bus?
+Какво правите? = What are you doing?
+@transform
+> Persons
+Говоря български. = I speak Bulgarian.
+Говориш български. = You speak Bulgarian.
+Говорят български. = They speak Bulgarian.
+> Statement, negative, question
+Мария работи. = Maria works.
+Мария не работи. = Maria doesn't work.
+Работи ли Мария? = Does Maria work?
+@dialogue
+A: Какво правиш? = What are you doing?
+B: Уча български. = I'm learning Bulgarian.
+A: Разбираш ли всичко? = Do you understand everything?
+B: Нищо не разбирам, но говоря! = I don't understand anything, but I talk!
+@mistakes
+Съм чета. | Чета. | No **съм**.
+Те чете. | Те четат. | They: **-ат, -ят**.
+Ние гледам. | Ние гледаме. | Group 3: **-ме**.
+@exercises
+F Аз глед___. | ам | Group 3.
+F Ти говор___. | иш | Group 2.
+F Ние чет___. | ем | Group 1.
+F Те работ___. | ят | They.
+F Вие разбира___ ли? | те | You.
+M **чете** belongs to group: | 1 (-е) / 2 (-и) | 1 | He reads.
+T I don't understand. | Не разбирам. | **-ам**.
+T We live in Varna. | Живеем във Варна. | Group 1.
+B български / малко / говоря | Говоря малко български. | "I speak a little Bulgarian."
+@summary
+- Group 1 **-а/-я, -еш, -е**; group 2 **-я, -иш, -и**; group 3 **-ам, -аш, -а**.
+- We **-м**, group 3 **-ме**; they **-ат, -ят**.
+- One present for "do" and "am doing".
+
+LESSON 19 | Present Tense – Irregular and Frequent Verbs | Съм, имам, знам, искам, мога, дам, ям, пия, ходя and common patterns; note perfective present usage.
+@intro
+Can, want, know, eat, drink, go: the verbs you'll use from the first day.
+@rules
+## искам, знам: group 3
+- **и́скам, и́скаш, и́ска**; **знам, зна́еш, зна́е, зна́ем, зна́ете, зна́ят** (group 1).
+## мога
+- **мо́га, мо́жеш, мо́же, мо́жем, мо́жете, мо́гат**.
+## ям, пия
+- **ям, яде́ш, яде́, яде́м, яде́те, яда́т**; **пи́я, пи́еш, пи́е**.
+## Going
+- **хо́дя** go often, **оти́вам** be going (now), **и́двам** be coming: **Оти́вам на рабо́та. Хо́дя на рабо́та все́ки ден.**
+## Give: two verbs
+D slots да́вам:I'm giving, I give | дам:only after ще, да, ако
+- **дам** (**даде́ш, даде́**) is perfective: it can't mean "I'm giving". More in part 3.
+## знам or познавам
+- **знам** a fact, **позна́вам** a person, a place.
+@tables
+T Frequent verbs
+Person | мо́га | ям | знам
+аз | мога | ям | знам
+ти | можеш | ядеш | знаеш
+той, тя | може | яде | знае
+ние | можем | ядем | знаем
+вие | можете | ядете | знаете
+те | могат | ядат | знаят
+@examples
+Искам кафе. = I want a coffee.
+Не знам. = I don't know.
+Познаваш ли Иван? = Do you know Ivan?
+Не ям месо. = I don't eat meat.
+Какво пиеш? = What are you drinking?
+Отивам на работа. = I'm going to work.
+Ходя на работа пеша. = I walk to work.
+Идваш ли? = Are you coming?
+Децата искат сладолед. = The children want ice cream.
+Не мога днес. = I can't today.
+Знаеш ли къде е Мария? = Do you know where Maria is?
+Давам книгата на Иван. = I'm giving Ivan the book.
+@transform
+> Now and always
+Отивам на училище. = I'm going to school. (now)
+Ходя на училище. = I go to school. (every day)
+> Statement, negative, question
+Знаеш. = You know.
+Не знаеш. = You don't know.
+Знаеш ли? = Do you know?
+@dialogue
+A: Къде отиваш? = Where are you going?
+B: В магазина. Искаш ли нещо? = To the shop. Do you want anything?
+A: Не знам… Шоколад! = I don't know... Chocolate!
+B: Знам. Винаги искаш шоколад. = I know. You always want chocolate.
+@mistakes
+Знам Иван. | Познавам Иван. | A person.
+Дам книгата на Иван. for "I'm giving" | Давам книгата на Иван. | **дам** can't be the present.
+Аз може. | Аз мога. | I: **мога**.
+@exercises
+F Аз ___ кафе. (want) | искам | Group 3.
+F Ти ___ ли? (can) | можеш | **мога: можеш**.
+F Те ___ риба. (eat) | ядат | **ям**.
+F Не ___. (I know) | знам | Fact.
+F ___ ли Мария? (do you know, friendly) | Познаваш | A person.
+M "I go to work every day": | Отивам на работа всеки ден. / Ходя на работа всеки ден. | 2 | Habit.
+T What do you want? (friendly) | Какво искаш? | **какво**.
+T We don't eat meat. | Не ядем месо. | **ядем**.
+B сладолед / искат / децата | Децата искат сладолед. | "The children want ice cream."
+@summary
+- **искам, знам, мога, ям, пия, отивам, ходя, идвам**.
+- **знам** facts, **познавам** people.
+- **давам** is the present; **дам** needs **ще** or **да**.
+
+LESSON 20 | Да Constructions – Replacing the Infinitive | Искам да, мога да, започвам да; finite personal forms, same/different subjects and absence of productive infinitives.
+@intro
+Bulgarian has no infinitive. "I want to drink" is **Искам да пия**: "I want that I drink".
+@rules
+## да + personal form
+D slots И́скам:I want | да:that | пи́я:I drink
+- The second verb takes its own person: **И́скаш да пи́еш. И́скаме да пи́ем.**
+## Two people
+- **И́скам да до́йдеш.** I want you to come. Just change the second person.
+## After which verbs?
+- **и́скам, мо́га, тря́бва, оби́чам, запо́чвам** begin, **опи́твам се** try, **уме́я** know how.
+## Aspect
+- One time, whole: perfective: **И́скам да ку́пя хляб.** In general, or after "begin": imperfective: **Запо́чвам да у́ча.**
+## Not
+- **Не и́скам да хо́дя.** I don't want to go. **И́скам да не хо́диш.** I want you not to go.
+@tables
+T I want to, I want you to
+Bulgarian | English
+Искам да спя. | I want to sleep.
+Искам да спиш. | I want you to sleep.
+Иска да спя. | He wants me to sleep.
+Искат да спим. | They want us to sleep.
+@examples
+Искам да пия вода. = I want to drink water.
+Искаш ли да дойдеш? = Do you want to come?
+Мога да плувам. = I can swim.
+Обичам да чета. = I like to read.
+Започвам да разбирам. = I'm beginning to understand.
+Искам да купя хляб. = I want to buy bread.
+Искам да дойдеш. = I want you to come.
+Не искам да чакам. = I don't want to wait.
+Можем да отидем на кино. = We can go to the cinema.
+Иван иска да говори с теб. = Ivan wants to talk to you.
+Опитвам се да спя. = I'm trying to sleep.
+Какво искате да ядете? = What would you like to eat?
+@transform
+> Persons
+Искам да ям. = I want to eat.
+Искаш да ядеш. = You want to eat.
+Искаме да ядем. = We want to eat.
+> Who does it?
+Искам да дойда. = I want to come.
+Искам да дойдеш. = I want you to come.
+@dialogue
+A: Искаш ли да отидем на кино? = Do you want us to go to the cinema?
+B: Искам, но трябва да уча. = I do, but I have to study.
+A: Можеш да учиш утре. = You can study tomorrow.
+B: Утре искам да спя! = Tomorrow I want to sleep!
+@mistakes
+Искам пия вода. | Искам да пия вода. | **да** is needed.
+Искам да пие вода. for "I want to drink" | Искам да пия вода. | I: both verbs.
+Започвам да науча. | Започвам да уча. | After "begin": imperfective.
+@exercises
+F Искам ___ спя. | да | Link.
+F Искаш ли да ___? (eat, you) | ядеш | Your form.
+F Искам да дойд___. (you) | еш | Two people.
+F Не искаме да чак___. | аме | We.
+M "I want you to wait": | Искам да чакам. / Искам да чакаш. | 2 | You wait.
+M **Обичам да чета**: | I like to read / I like that he reads | 1 | I, I.
+T I can swim. | Мога да плувам. | **да** + I.
+T Do you want to drink coffee? (friendly) | Искаш ли да пиеш кафе? | Two forms for you.
+B хляб / да / искам / купя | Искам да купя хляб. | "I want to buy bread."
+@summary
+- No infinitive: **да** + personal form.
+- Same or other person: only the ending changes.
+- Once: perfective; habit and "begin": imperfective.
+
+LESSON 21 | Modal and Impersonal Expressions | Мога, трябва, може, бива, искам and не трябва; obligation, permission and advice.
+@intro
+Must, may, should: some words have a person, others never change.
+@rules
+## Personal
+- **мо́га да** can; **и́скам да** want.
+## Impersonal
+D slots Тря́бва:it's necessary | да:that | рабо́тя:I work
+- **тря́бва да** must, have to; **мо́же да** may, might, it's allowed. The person is only on the second verb: **Тря́бва да рабо́тиш.**
+## Not
+- **не тря́бва да** must not, shouldn't; **ня́ма ну́жда да** needn't; **не мо́же** not allowed; **не би́ва да** one shouldn't.
+## мога or може
+- **Мо́га да до́йда.** I'm able. **Мо́же да до́йда.** Maybe I'll come. **Мо́же ли?** May I? Is it possible?
+## Should
+- **би тря́бвало да**: softer: **Би тря́бвало да спиш по́вече.**
+## Need
+- **тря́бва ми** I need: **Тря́бва ми ключ.** **Тря́бват ми пари́.**
+@tables
+T Impersonal
+Bulgarian | English
+трябва да | must, have to
+не трябва да | must not
+може да | may, might
+не може да | is not allowed to, can't
+няма нужда да | needn't
+@examples
+Трябва да работя. = I have to work.
+Може ли да вляза? = May I come in?
+Не трябва да пушиш. = You mustn't smoke.
+Може да вали. = It might rain.
+Мога да плувам. = I can swim.
+Тук не може да се паркира. = You can't park here.
+Няма нужда да чакаш. = You needn't wait.
+Трябва ми помощ. = I need help.
+Би трябвало да спиш повече. = You should sleep more.
+Може ли сметката? = Could we have the bill?
+Трябва да тръгваме. = We have to go.
+Не бива да говориш така. = You shouldn't talk like that.
+@transform
+> Different modals
+Отивам вкъщи. = I'm going home.
+Трябва да отида вкъщи. = I have to go home.
+Мога да отида вкъщи. = I can go home.
+Може да отида вкъщи. = I might go home.
+> Must not, needn't
+Не трябва да чакаш. = You mustn't wait.
+Няма нужда да чакаш. = You needn't wait.
+@dialogue
+A: Може ли да седна? = May I sit down?
+B: Да, моля. = Yes, please do.
+A: А може ли да пуша? = And may I smoke?
+B: Не, не може. Трябва да излезете. = No, you can't. You have to go outside.
+@mistakes
+Аз трябвам да работя. | Трябва да работя. | **трябва** never takes a person here.
+Може да плувам. for "I can swim" | Мога да плувам. | Ability: **мога**.
+Трябва работя. | Трябва да работя. | **да**.
+@exercises
+F ___ да работя. (I must) | Трябва | Impersonal.
+F ___ ли да вляза? (may I) | Може | Permission.
+F ___ да плувам. (I can, skill) | Мога | Personal.
+F Трябва ___ помощ. (I need) | ми | "To me".
+M **Може да дойда** means: | I can come / I might come | 2 | Possibility.
+M "You needn't": | не трябва да / няма нужда да | 2 | No necessity.
+T We have to wait. | Трябва да чакаме. | Person on the second verb.
+T May I have the bill? | Може ли сметката? | Politely.
+B да / не / тук / пушите / може | Тук не може да пушите. | "You can't smoke here."
+@summary
+- **мога да** personal; **трябва да, може да** impersonal.
+- **не трябва** mustn't, **няма нужда** needn't, **не бива** shouldn't.
+- **Може ли…?** May I? **Трябва ми…** I need.
+
+LESSON 22 | Negation | Не, няма, никога, никой, нищо, никакъв and negative concord.
+@intro
+**Не** before the verb; and nobody, nothing, never need it as well.
+@rules
+## не
+- **Не знам. Не рабо́тя.** Unstressed, one breath with the verb.
+## One word: ня-
+- **ня́мам** I haven't, **ня́ма** there isn't, will not.
+## Double negative
+D slots Ни́кой:nobody | не:not | зна́е:knows
+- **ни́кой** nobody, **ни́що** nothing, **ни́кога** never, **ни́къде** nowhere, **ни́какъв, ни́каква** no, none.
+## Object
+- **ни́кого** nobody (object, careful style): **Не позна́вам ни́кого.** In speech often **ни́кой**.
+## Neither, no longer, not yet
+- **ни́то… ни́то…** neither... nor; **ве́че не** no longer; **о́ще не** not yet.
+## Don't!
+- **Не** + command or **неде́й да** (lesson 49).
+@tables
+T Pairs
+Some | None
+някой somebody | никой nobody
+нещо something | нищо nothing
+някога once | никога never
+някъде somewhere | никъде nowhere
+някакъв some | никакъв no
+@examples
+Никой не знае. = Nobody knows.
+Нищо не виждам. = I can't see anything.
+Никога не пия кафе. = I never drink coffee.
+Нямам никакви пари. = I have no money at all.
+Не познавам никого тук. = I don't know anybody here.
+Вече не пуша. = I don't smoke any more.
+Още не съм готов. = I'm not ready yet. (a man)
+Не пия нито чай, нито кафе. = I drink neither tea nor coffee.
+Няма хляб. = There's no bread.
+Не искам нищо. = I don't want anything.
+Никъде не отивам. = I'm not going anywhere.
+Не работи. = It doesn't work.
+@transform
+> Some and none
+Някой чука. = Somebody is knocking.
+Никой не чука. = Nobody is knocking.
+> More and more negative
+Не говори. = He doesn't speak.
+Нищо не говори. = He says nothing.
+Никога нищо не говори. = He never says anything.
+@dialogue
+A: Има ли някой вкъщи? = Is anybody at home?
+B: Няма никой! = There's nobody!
+A: А кой говори? = And who's speaking?
+B: Никой не говори! = Nobody's speaking!
+@mistakes
+Никой знае. | Никой не знае. | **не** too.
+Не имам. | Нямам. | One word.
+още не пуша for "no longer" | Вече не пуша. | **още не** is "not yet".
+@exercises
+F Никой ___ знае. | не | Double negative.
+F ___ не виждам. (nothing) | Нищо | With **не**.
+F ___ не пуша. (never) | Никога | With **не**.
+F ___ не пуша. (any more) | Вече | No longer.
+F Не пия ___ чай, нито кафе. | нито | Neither.
+M "not yet": | вече не / още не | 2 | Still to come.
+T I don't know anybody. | Не познавам никого. | Object.
+T There's no bread. | Няма хляб. | **няма**.
+B нищо / Иван / разбира / не | Иван нищо не разбира. | "Ivan doesn't understand anything." **Иван не разбира нищо** is also right.
+@summary
+- **не** before the verb; **нямам, няма** one word.
+- **никой, нищо, никога, никъде, никакъв** + **не**.
+- **вече не, още не, нито… нито**.
+
+LESSON 23 | Questions and Answers | Question intonation, ли, кой, какво, къде, кога, защо, как and колко; placement and replies.
+@intro
+Yes-or-no questions use the little word **ли**; the others start with a question word.
+@rules
+## ли after the verb
+D slots Рабо́тиш:you work | ли:question | днес:today
+## ли after another word
+- It asks about just that word: **Днес ли рабо́тиш?** Is it today you're working?
+## With не
+- **Не рабо́тиш ли?** Aren't you working?
+## In speech
+- **Нали́?** isn't it? **Днес рабо́тиш, нали́?** Only the voice: surprised questions.
+## Question words
+- **кой** who, **какво́** what, **къде́** where, **кога́** when, **защо́** why, **как** how, **ко́лко** how much, how many.
+- **кой, коя́, кое́, кои́** also "which": **Коя́ кни́га?** **какъ́в, каква́, какво́** what kind.
+## With prepositions
+- First the preposition: **С кого́ гово́риш? За какво́ ми́слиш? Откъде́ си?**
+@tables
+T Question words
+Bulgarian | English
+кой, кого | who, whom
+какво | what
+къде, откъде | where, where from
+кога | when
+защо | why
+колко | how much, how many
+@examples
+Работиш ли днес? = Are you working today?
+Кой е това? = Who's that?
+Какво правиш? = What are you doing?
+Къде живеете? = Where do you live?
+Кога тръгваш? = When are you leaving?
+Защо се смееш? = Why are you laughing?
+Как се казва тя? = What's her name?
+Колко струва? = How much is it?
+С кого говориш? = Who are you talking to?
+Коя книга четеш? = Which book are you reading?
+Откъде сте? = Where are you from?
+Не искаш ли чай? = Don't you want tea?
+@transform
+> From statement to question
+Мария живее във Варна. = Maria lives in Varna.
+Мария живее ли във Варна? = Does Maria live in Varna?
+Къде живее Мария? = Where does Maria live?
+> ли moves
+Работиш ли утре? = Are you working tomorrow?
+Утре ли работиш? = Is it tomorrow that you're working?
+@dialogue
+A: Къде отиваш? = Where are you going?
+B: Защо питаш? = Why do you ask?
+A: С кого отиваш? = Who are you going with?
+B: Ти полицай ли си? = Are you a policeman?
+@mistakes
+Ли работиш? | Работиш ли? | Never first.
+Кого говориш с? | С кого говориш? | Preposition first.
+Къде си? for "where from" | Откъде си? | **от-**: from.
+@exercises
+F Искаш ___ кафе? | ли | After the verb.
+F ___ живееш? | Къде | Where.
+F ___ струва това? | Колко | Price.
+F С ___ говориш? | кого | Whom.
+F ___ книга четеш? (which) | Коя | Feminine.
+M **Днес ли работиш?** asks about: | the day / the work | 1 | The word before **ли**.
+T Why aren't you eating? (friendly) | Защо не ядеш? | **не** before the verb.
+T Where are you from? (polite) | Откъде сте? | One word.
+B ли / английски / говорите | Говорите ли английски? | "Do you speak English?"
+@summary
+- **ли** after the verb, or after the word you ask about.
+- **кой, какво, къде, кога, защо, как, колко; коя, какъв**.
+- Preposition first: **с кого, за какво, откъде**.
+
+LESSON 24 | Adverbs | Time, place, manner, frequency, degree; adjective-based -о forms and positioning.
+@intro
+Slowly, well, always, here, very: words that tell how, when and where.
+@rules
+## From adjectives: -о
+D slots ба́вен:slow | ба́вно:slowly
+- The neuter form: **бъ́рзо** quickly, **ти́хо** quietly, **ху́баво** nicely. In **-ски**: no change: **гово́ря бъ́лгарски**. Irregular **добре́** well, **зле** badly.
+## Time
+- **сега́** now, **днес** today, **у́тре** tomorrow, **вче́ра** yesterday, **по́сле** then, **ра́но** early, **къ́сно** late.
+## Place
+- **тук** here, **там** there, **го́ре** up, **до́лу** down, **въ́тре** inside, **навъ́н** outside, **вкъ́щи** at home, home.
+## How often
+- **ви́наги** always, **че́сто** often, **поня́кога** sometimes, **ря́дко** seldom, **ни́кога** never.
+## How much
+- **мно́го** very, much, a lot; **ма́лко** a little; **твъ́рде** too; **доста́тъчно** enough; **почти́** nearly.
+## Place in the sentence
+- Usually before the verb or at the end: **Че́сто хо́дя на ки́но.**
+@tables
+T Adjective and adverb
+Adjective | Adverb | English
+бърз | бързо | fast, quickly
+тих | тихо | quiet, quietly
+добър | добре | good, well
+лош | лошо, зле | bad, badly
+@examples
+Говорете бавно, моля. = Speak slowly, please.
+Говориш добре български. = You speak Bulgarian well.
+Често ходя на кино. = I often go to the cinema.
+Много е студено. = It's very cold.
+Понякога работя вкъщи. = Sometimes I work at home.
+Късно е. = It's late.
+Децата играят навън. = The children are playing outside.
+Винаги става рано. = He always gets up early.
+Малко съм уморена. = I'm a little tired. (a woman)
+Това е твърде скъпо. = That's too expensive.
+Почти съм готов. = I'm nearly ready. (a man)
+Сега не мога. = I can't now.
+@transform
+> Adjective to adverb
+Иван е бърз. = Ivan is fast.
+Иван тича бързо. = Ivan runs fast.
+> How often?
+Винаги пия кафе. = I always drink coffee.
+Рядко пия кафе. = I seldom drink coffee.
+Никога не пия кафе. = I never drink coffee.
+@dialogue
+A: Често ли идвате тук? = Do you often come here?
+B: Почти всеки ден. = Nearly every day.
+A: Кафето добро ли е? = Is the coffee good?
+B: Не, но е много топло. = No, but it's very hot.
+@mistakes
+Говориш добър български for "well" | Говориш добре български. | How: adverb.
+много мляко топло | много топло мляко | **много** before its word.
+Никога пия кафе. | Никога не пия кафе. | **не**.
+@exercises
+F Говорете бавн___. | о | Adverb.
+F Говориш ___ български. (well) | добре | Irregular.
+F ___ ходя на кино. (often) | Често | Frequency.
+F ___ е студено. (very) | Много | Degree.
+M **вкъщи** can mean: | at home and home / only at home | 1 | Place and direction.
+M "He sings badly": | Пее лош. / Пее лошо. | 2 | Neuter form.
+T I can't now. | Сега не мога. | Time first.
+T It's too late. | Твърде късно е. | **твърде**.
+B рано / винаги / ставам | Винаги ставам рано. | "I always get up early."
+@summary
+- Adverb = neuter adjective in **-о**; **добре, зле**.
+- **сега, днес, утре, вчера; тук, там, горе, долу, вкъщи**.
+- **винаги, често, понякога, рядко, никога не**.
+
+LESSON 25 | Possessive Adjectives | Мой, твой, негов, неин, наш, ваш, техен, свой; agreement and definite forms.
+@intro
+My, your, his: long forms that agree like adjectives and like to carry the article: **моята книга**.
+@rules
+## Forms
+- **мой, мо́я, мо́е, мо́и**; **твой, тво́я, тво́е, тво́и**; **не́гов** his, **не́ин** her; **наш, ваш, те́хен** their.
+## With "the"
+D slots мо́я:my | та:the | кни́га:book
+- **мо́ят / мо́я, мо́ята, мо́ето, мо́ите**. Used when you say "my book" about a definite one.
+## Without "the"
+- After **съм**: **Кни́гата е мо́я.** The book is mine. And "a ... of mine": **еди́н мой прия́тел** a friend of mine.
+## свой
+- The subject's own: **Ива́н оби́ча сво́ята жена́.** With **не́говата** another man's.
+## In everyday speech
+- The short forms (**книгата ми**) are more frequent: next lesson. The long ones stress the owner.
+## Polite
+- **Ваш** with a capital.
+@tables
+T With the article
+Owner | masculine | feminine | neuter
+I | моят | моята | моето
+you | твоят | твоята | твоето
+he | неговият | неговата | неговото
+she | нейният | нейната | нейното
+we | нашият | нашата | нашето
+you | вашият | вашата | вашето
+they | техният | тяхната | тяхното
+@examples
+Моята книга е тук. = My book is here.
+Това е моят брат. = This is my brother.
+Къде е твоята чанта? = Where's your bag?
+Книгата е моя. = The book is mine.
+Един мой приятел живее в Русе. = A friend of mine lives in Ruse.
+Нашите деца са на училище. = Our children are at school.
+Неговата кола е нова. = His car is new.
+Нейният мъж е лекар. = Her husband is a doctor.
+Тяхната къща е голяма. = Their house is big.
+Иван обича своята жена. = Ivan loves his wife.
+Това Вашият чадър ли е? = Is this your umbrella? (polite)
+Моите очила са на масата. = My glasses are on the table.
+@transform
+> My book, mine
+Това е моята книга. = This is my book.
+Книгата е моя. = The book is mine.
+> Own or another's
+Мария търси своя ключ. = Maria is looking for her (own) key.
+Мария търси нейния ключ. = Maria is looking for her (another woman's) key.
+@dialogue
+A: Чия е тази чанта? = Whose bag is this?
+B: Моята е черна. = Mine is black.
+A: Значи не е твоя? = So it isn't yours?
+B: Не. Но е по-хубава от моята! = No. But it's nicer than mine!
+@mistakes
+моя книга е тук for "my book" | моята книга е тук | Definite: article.
+Книгата е моята. for "is mine" | Книгата е моя. | After **съм** without.
+Иван обича неговата жена. for his own | Иван обича своята жена. | **свой**.
+@exercises
+F Мо___ книга е тук. | ята | Feminine.
+F Книгата е ___. (mine) | моя | No article.
+F Това е ___ брат. (my) | моят | Subject form.
+F ___ деца са вкъщи. (our) | Нашите | Plural.
+F ___ кола е нова. (his) | Неговата | Feminine car.
+M "a friend of mine": | моят приятел / един мой приятел | 2 | Indefinite.
+T Where's your bag? (friendly) | Къде е твоята чанта? | **-та**.
+T Their house is big. | Тяхната къща е голяма. | **техен: тяхна**.
+B тук / моята / е / чанта | Моята чанта е тук. | "My bag is here."
+@summary
+- **мой твой негов неин наш ваш техен** + article: **моят, моята, моето, моите**.
+- Without article after **съм**: **моя е**.
+- **свой**: the subject's own.
+
+LESSON 26 | Short Possessive Forms | Ми, ти, му, ѝ, ни, ви, им after the definite noun phrase; мой versus ми and reflexive си.
+@intro
+**Книгата ми**: "the book to me". The everyday way of saying "my book" is short and comes after.
+@rules
+## The forms
+- **ми** my, **ти** your, **му** his, **ѝ** her, **ни** our, **ви** your, **им** their.
+D slots кни́га:book | та:the | ми:my
+## The article stays
+- **къ́щата ни** our house, **прия́телят ми** my friend.
+## Family, one person: no article
+- **ма́йка ми, баща́ ми, брат ми, сестра́ ми, дъщеря́ ми, жена́ ми**. But with article **синъ́т ми, мъжъ́т ми**. Plural always with: **бра́тята ми, роди́телите ми**.
+## With an adjective
+- After the first word: **но́вата ми кни́га**.
+## ѝ
+- "Her" has a mark: **ѝ**. Without it **и** means "and".
+## си: own
+- **Ива́н оби́ча жена́ си.** Ivan loves his (own) wife.
+@tables
+T Short and long
+Long | Short | English
+моята книга | книгата ми | my book
+твоят брат | брат ти | your brother
+неговата къща | къщата му | his house
+нейният мъж | мъжът ѝ | her husband
+нашите деца | децата ни | our children
+@examples
+Книгата ми е тук. = My book is here.
+Майка ми е учителка. = My mother is a teacher.
+Как се казва брат ти? = What's your brother's name?
+Къщата им е голяма. = Their house is big.
+Мъжът ѝ е лекар. = Her husband is a doctor.
+Децата ни са малки. = Our children are small.
+Новата ми кола е бяла. = My new car is white.
+Иван обича жена си. = Ivan loves his wife.
+Родителите ми живеят на село. = My parents live in the country.
+Синът му е студент. = His son is a student.
+Къде е чантата ти? = Where's your bag?
+Приятелите ми са тук. = My friends are here.
+@transform
+> Long and short
+моята чанта = my bag
+чантата ми = my bag
+> With an adjective
+колата ми = my car
+новата ми кола = my new car
+> His own, another's
+Иван търси ключа си. = Ivan is looking for his (own) key.
+Иван търси ключа му. = Ivan is looking for his (another man's) key.
+@dialogue
+A: Това сестра ти ли е? = Is this your sister?
+B: Не, това е майка ми! = No, that's my mother!
+A: Много е млада! = She's very young!
+B: Ще ѝ кажа. = I'll tell her.
+@mistakes
+книга ми | книгата ми | Article needed.
+майката ми, in neutral style | майка ми | Family: no article.
+новата кола ми | новата ми кола | After the first word.
+@exercises
+F книгата ___ (my) | ми | Short.
+F къщата ___ (their) | им | Short.
+F мъжът ___ (her) | ѝ | With the mark.
+F майка ___ (your, friendly) | ти | Family.
+F Иван обича жена ___. (his own) | си | Own.
+M "my new book": | новата ми книга / новата книга ми | 1 | After the first word.
+M "my brother": | братът ми / брат ми | 2 | Family without article.
+T My mother is at home. | Майка ми е вкъщи. | No article.
+T Where's our car? | Къде е колата ни? | **-та ни**.
+B е / чантата / къде / ми | Къде е чантата ми? | "Where's my bag?"
+@summary
+- Noun + article + **ми ти му ѝ ни ви им**.
+- Family singular without article: **майка ми**; but **синът ми, мъжът ми**.
+- **си** own; after the first word with an adjective.
+
+LESSON 27 | Demonstratives | Този/тая/тази/това/тези, онзи equivalents and colloquial variants.
+@intro
+This and that: **този, тази, това, тези**, with shorter cousins in speech.
+@rules
+## This
+- **то́зи** (m), **та́зи** (f), **това́** (n), **те́зи** (plural): **та́зи кни́га**. The noun has no article.
+D slots та́зи:this | кни́га:book, no article
+## Colloquial
+- **то́я, та́я, туй, ти́я**: speech; write the standard forms.
+## That over there
+- **о́нзи, она́зи, оно́ва, оне́зи**; colloquial **о́ня, она́я**.
+## това for everything
+- **Това́ е…** this is, these are: **Това́ са мо́ите деца́.** Also "that": **Това́ не знам.**
+## Such, same
+- **такъ́в, така́ва, такова́, таки́ва** such; **съ́щият, съ́щата** the same.
+@tables
+T This and that
+Gender | this | that | colloquial this
+masculine | този | онзи | тоя
+feminine | тази | онази | тая
+neuter | това | онова | туй
+plural | тези | онези | тия
+@examples
+Тази книга е моя. = This book is mine.
+Този мъж е лекар. = This man is a doctor.
+Това дете плаче. = This child is crying.
+Тези хора са от Русе. = These people are from Ruse.
+Онази къща е стара. = That house over there is old.
+Какво е това? = What's this?
+Това са моите деца. = These are my children.
+Искам този. = I want this one.
+Не съм виждала такова нещо. = I've never seen such a thing. (a woman)
+Живеем на същата улица. = We live in the same street.
+Кой е онзи човек? = Who's that person over there?
+Тая чанта е скъпа. = This bag is expensive. (colloquial)
+@transform
+> The and this
+Книгата е добра. = The book is good.
+Тази книга е добра. = This book is good.
+> Near and far
+Този хотел е скъп. = This hotel is expensive.
+Онзи хотел е евтин. = That hotel over there is cheap.
+@dialogue
+A: Коя торта искате? Тази ли? = Which cake would you like? This one?
+B: Не, онази с ягодите. = No, that one with the strawberries.
+A: Нещо друго? = Anything else?
+B: Това, това и това. = This, this and this.
+@mistakes
+тази книгата | тази книга | No article.
+Тези са моите деца. to introduce | Това са моите деца. | Introducing: **това**.
+този жена | тази жена | Feminine.
+@exercises
+F ___ жена (this) | тази | Feminine.
+F ___ мъж (this) | този | Masculine.
+F ___ хора (these) | тези | Plural.
+F ___ са моите родители. | Това | Introducing.
+F ___ къща (that over there) | онази | Far.
+M **тая** is: | colloquial / standard | 1 | Speech.
+T What's this? | Какво е това? | **това**.
+T I want this book. | Искам тази книга. | No article.
+B хотел / скъп / този / е | Този хотел е скъп. | "This hotel is expensive."
+@summary
+- **този тази това тези**; far **онзи онази онова онези**.
+- No article after them.
+- **Това е, Това са** introduce.
+
+LESSON 28 | Existence and Location | Има, няма, съм, намирам се; distinguish possession, location and existence.
+@intro
+There is, it is, it is located: three verbs you shouldn't mix.
+@rules
+## има: does it exist?
+D slots В ста́ята:place first | и́ма:there is | ма́са:a table, new
+- One form for all: **и́ма хо́ра**. Not: **ня́ма**.
+## съм: where is the known thing?
+- **Ма́сата е в ста́ята.** The table is in the room.
+## намирам се: is located
+- For places, a little formal: **Хоте́лът се нами́ра в це́нтъра.**
+## имам: who owns?
+- **И́маме ма́са.**
+## Where?
+- **тук, там, в, на, до** next to, **бли́зо до** near, **срещу́** opposite, **в це́нтъра** in the centre.
+## Was, will be
+- **и́маше** there was, **ще и́ма** there will be, **ня́маше, ня́ма да и́ма**.
+@tables
+T Three questions
+Question | Verb | Example
+Is there a...? | има | Има ли аптека тук?
+Where is the...? | съм | Къде е аптеката?
+Where is it located? | намирам се | Аптеката се намира до пощата.
+Do you have a...? | имам | Имате ли аспирин?
+@examples
+Има ли аптека наблизо? = Is there a chemist's nearby?
+Къде е аптеката? = Where's the chemist's?
+Аптеката е до пощата. = The chemist's is next to the post office.
+Хотелът се намира в центъра. = The hotel is in the centre.
+Няма места. = There are no seats.
+На улицата има много хора. = There are a lot of people in the street.
+Имаше едно време един цар. = Once upon a time there was a king.
+Къде се намира музеят? = Where is the museum located?
+В хладилника няма мляко. = There's no milk in the fridge.
+Банката е срещу хотела. = The bank is opposite the hotel.
+Утре ще има концерт. = There will be a concert tomorrow.
+Иван го няма. = Ivan isn't here.
+@transform
+> Is there one? Where is it?
+Има ли банка тук? = Is there a bank here?
+Къде е банката? = Where's the bank?
+> There is, there isn't
+Има хляб. = There's bread.
+Няма хляб. = There's no bread.
+@dialogue
+A: Извинете, има ли банкомат тук? = Excuse me, is there a cash machine here?
+B: Да, до пощата. = Yes, next to the post office.
+A: А къде е пощата? = And where's the post office?
+B: До банкомата! = Next to the cash machine!
+@mistakes
+Има аптеката до пощата. | Аптеката е до пощата. | Known thing: **съм**.
+Е ли банка тук? | Има ли банка тук? | Existence: **има**.
+Имат много хора на улицата. | Има много хора на улицата. | One form.
+@exercises
+F ___ ли хотел тук? | Има | Existence.
+F Къде ___ хотелът? | е | Known.
+F Хотелът се ___ в центъра. | намира | Location.
+F ___ мляко. (there's no) | Няма | One word.
+M "There were many people": | Имаше много хора. / Бяха много хора. | 1 | **имаше**.
+M **Иван го няма** means: | Ivan isn't here / Ivan doesn't have it | 1 | Idiom.
+T Is there a bank nearby? | Има ли банка наблизо? | **има ли**.
+T The bank is next to the hotel. | Банката е до хотела. | **до**.
+B музеят / се / къде / намира | Къде се намира музеят? | "Where is the museum located?"
+@summary
+- **има / няма** existence; **съм** place of known things; **намирам се** location; **имам** owning.
+- **имаше, ще има**.
+
+LESSON 29 | Comparisons and Superlatives | По-, най-, отколкото, от and толкова…колкото; adjective and adverb comparison.
+@intro
+Comparing is a gift: put **по-** or **най-** in front, and you're done.
+@rules
+## по-, най-
+D slots по-:more | голя́м:big
+- **по-голя́м** bigger, **най-голя́м** biggest. With a hyphen. For adverbs too: **по-бъ́рзо**. Both parts are stressed.
+## Irregular
+- **мно́го: по́вече, най-мно́го**; **ма́лко: по-ма́лко**. **добър: по-добъ́р** regular!
+## Than
+- **от** before a noun or pronoun: **Ива́н е по-висо́к от Мари́я.** **отко́лкото** before a clause or preposition: **По-добре́ къ́сно, отко́лкото ни́кога.**
+## The biggest
+- With the article: **най-голе́мият град, най-добра́та кни́га**.
+## As... as
+- **то́лкова… ко́лкото**: **Той е то́лкова висо́к, ко́лкото и ти.** Also **като**: **висо́к като теб**.
+## With verbs
+- **По́вече оби́чам чай.** I prefer tea. **Най оби́чам…** I like best.
+@tables
+T Comparison
+Basic | More | Most
+голям | по-голям | най-голям
+добър | по-добър | най-добър
+лош | по-лош | най-лош
+бързо | по-бързо | най-бързо
+много | повече | най-много
+@examples
+Иван е по-висок от Мария. = Ivan is taller than Maria.
+Това е най-добрият ресторант. = This is the best restaurant.
+Говорете по-бавно, моля. = Speak more slowly, please.
+Днес е по-топло от вчера. = It's warmer today than yesterday.
+Искам по-голяма стая. = I want a bigger room.
+Аз съм по-млад от теб. = I'm younger than you. (a man)
+Мусала е най-високият връх в България. = Musala is the highest peak in Bulgaria.
+Повече обичам чай. = I prefer tea.
+Тя е толкова висока, колкото и той. = She is as tall as he is.
+По-добре късно, отколкото никога. = Better late than never.
+Най-много обичам лятото. = I like summer best.
+Влакът е по-бавен от автобуса. = The train is slower than the bus.
+@transform
+> Up the scale
+Хотелът е добър. = The hotel is good.
+Хотелът е по-добър. = The hotel is better.
+Хотелът е най-добрият. = The hotel is the best.
+> Than
+Кафето е скъпо. = The coffee is expensive.
+Кафето е по-скъпо от чая. = The coffee is more expensive than the tea.
+@dialogue
+A: Коя рокля е по-хубава? = Which dress is nicer?
+B: Червената, но е по-скъпа. = The red one, but it's more expensive.
+A: А най-евтината? = And the cheapest?
+B: Тя е най-грозната. = That's the ugliest.
+@mistakes
+повече голям | по-голям | **по-**.
+по-голям колкото Иван | по-голям от Иван | Than: **от**.
+най-голям град в България for "the biggest" | най-големият град в България | With the article.
+@exercises
+F Иван е ___-висок от Мария. | по | More.
+F Това е ___-добрият хотел. | най | Most.
+F Аз съм по-млад ___ теб. | от | Than.
+F Говорете ___-бавно. | по | Adverb too.
+M "more" of **много**: | по-много / повече | 2 | Irregular.
+M "Better late than never" uses: | от / отколкото | 2 | Before an adverb.
+T I want a bigger room. | Искам по-голяма стая. | **по-**.
+T This is the best coffee. | Това е най-доброто кафе. | Article.
+B по-висок / от / е / Мария / Иван | Иван е по-висок от Мария. | "Ivan is taller than Maria."
+@summary
+- **по-** more, **най-** most, hyphen; **повече** more of **много**.
+- **от** than; **отколкото** before clauses, adverbs, prepositions.
+- "The most": article on the adjective.
+
+LESSON 30 | Numerals and Count Form | Два/две, двама/трима, non-person masculine count forms (два стола), ordinary plurals and numeral agreement.
+@intro
+Two for men, two for women, two for groups of people, and a special plural just for counting things.
+@rules
+## два or две
+- Masculine things **два**, feminine and neuter **две**.
+## The count form
+D slots два:two | сто́ла:chairs, only after numbers
+- Masculine non-persons after any number, **ко́лко** and **ня́колко**: **-а / -я**: **два сто́ла, пет гра́да, ня́колко часа́**. Without a number the normal plural: **сто́лове**.
+## Men: двама, трима
+- **два́ма, три́ма, чети́рима, пети́ма, шести́ма** for men and mixed groups + normal plural: **два́ма студе́нти, три́ма прия́тели**. Women: **две студе́нтки**.
+## Other nouns
+- Normal plural: **две кни́ги, пет деца́**.
+## много
+- Normal plural: **мно́го сто́лове**. In speech you may hear the count form.
+## The two, all three
+- **два́та, две́те, три́те, два́мата**: **Две́те кни́ги са мо́и.**
+@tables
+T Counting
+Noun | Two | Many
+стол (thing) | два стола | много столове
+книга | две книги | много книги
+село | две села | много села
+студент (man) | двама студенти | много студенти
+@examples
+Имаме два стола. = We have two chairs.
+Имаме много столове. = We have many chairs.
+Двама студенти чакат. = Two students are waiting.
+Имам трима братя. = I have three brothers.
+Две кафета и три чая, моля. = Two coffees and three teas, please.
+Колко евро искаш? = How many euros do you want?
+Пет дни = five days
+Няколко часа = a few hours
+Двете книги са мои. = Both books are mine.
+Ние сме четирима. = There are four of us.
+Имат три деца. = They have three children.
+Колко града познаваш в България? = How many towns do you know in Bulgaria?
+@transform
+> Things and people
+два хотела = two hotels
+двама мъже = two men
+две жени = two women
+> With and without number
+пет хотела = five hotels
+много хотели = many hotels
+@dialogue
+A: Маса за колко души? = A table for how many?
+B: За петима. = For five.
+A: Има само четири стола. = There are only four chairs.
+B: Няма проблем, едното е бебе! = No problem, one's a baby!
+@mistakes
+два столове | два стола | Count form.
+два студенти | двама студенти | Men: **двама**.
+много стола, in writing | много столове | **много**: normal plural.
+@exercises
+F два стол___ | а | Count form.
+F ___ студенти (two men) | двама | Persons.
+F ___ книги (two) | две | Feminine.
+F пет хотел___ | а | Count form.
+F много хотел___ | и | Normal plural.
+M "three brothers": | три братя / трима братя | 2 | Men.
+M "how many chairs": | колко столове / колко стола | 2 | After **колко** too.
+T two towns | два града | Count form.
+T We have three children. | Имаме три деца. | Neuter: normal.
+B студенти / чакат / трима | Трима студенти чакат. | "Three students are waiting."
+@summary
+- **два** things (m), **две** f and n, **двама, трима** men.
+- Masculine things after numbers: **-а, -я**.
+- **много** + normal plural.
+
+LESSON 31 | Residual Case Forms | Nouns lack a productive general case declension; pronoun object forms, vocative forms, and limited lexical remnants.
+@intro
+Nouns lost their cases, but pronouns kept some: **аз, мен, ми**. Plus a few fossils in fixed phrases.
+@rules
+## Nouns: prepositions do the job
+- **на Ива́н** of Ivan, to Ivan; **с Ива́н** with Ivan. The noun never changes.
+D slots кни́гата:the book | на:of | Ива́н:Ivan
+## What is left
+- 1. Pronouns: **аз: мен, ме, ми** (part 5). 2. **кой: кого́, кому́**. 3. The vocative: **Ива́не! ма́мо!** (next lesson). 4. The masculine article: full and short.
+## Object form of some men's names and words
+- Old style, now rare: **Ива́на, баща́ си** in songs, dialects.
+## Fossils
+- **сбо́гом** farewell ("with God"), **вкъ́щи** at home, **но́щем** at night, **де́нем** by day, **сла́ва Бо́гу** thank God.
+## Learned another Slavic language?
+- Forget its endings: **Живе́я в Со́фия**, always **Со́фия**.
+@tables
+T Pronoun cases
+Person | subject | object | to, short
+I | аз | мен, ме | ми
+you | ти | теб, те | ти
+he | той | него, го | му
+she | тя | нея, я | ѝ
+who | кой | кого | на кого (old: кому)
+@examples
+Това е книгата на Иван. = This is Ivan's book.
+Давам книгата на Иван. = I'm giving the book to Ivan.
+Говоря с Иван. = I'm talking to Ivan.
+Живея в София. = I live in Sofia.
+Виждам го. = I see him.
+Кого чакаш? = Who are you waiting for?
+На кого е тази чанта? = Whose bag is this?
+Денем работя, нощем спя. = I work by day and sleep at night.
+Слава Богу! = Thank God!
+Сбогом! = Farewell!
+Отивам вкъщи. = I'm going home.
+Мен ли търсиш? = Is it me you're looking for?
+@transform
+> The noun never changes
+София е голяма. = Sofia is big.
+Живея в София. = I live in Sofia.
+Идвам от София. = I come from Sofia.
+> The pronoun does
+Той е тук. = He's here.
+Виждам го. = I see him.
+Говоря с него. = I'm talking to him.
+@dialogue
+A: На кого е тази чанта? = Whose bag is this?
+B: На Мария. = Maria's.
+A: А кого чакаш? = And who are you waiting for?
+B: Мария, с чантата. = Maria, with the bag.
+@mistakes
+Живея в Софии. | Живея в София. | No endings, that's Russian.
+Говоря с той. | Говоря с него. | Pronoun after a preposition.
+книгата Иван | книгата на Иван | Of: **на**.
+@exercises
+F книгата ___ Иван | на | Of.
+F Говоря с ___. (him) | него | Object form.
+F ___ чакаш? (whom) | Кого | Object of **кой**.
+F Живея в Софи___. | я | No change.
+M Which part of speech still has cases? | nouns / pronouns | 2 | **аз, мен, ми**.
+M **нощем** means: | at night / good night | 1 | A fossil.
+T I'm talking to Maria. | Говоря с Мария. | No change.
+T Whose bag is this? | На кого е тази чанта? | Or **Чия е…**
+B Иван / на / това / книгата / е | Това е книгата на Иван. | "This is Ivan's book."
+@summary
+- Nouns: no cases; **на** for "of" and "to".
+- Pronouns and **кой** keep object forms.
+- Fossils: **денем, нощем, слава Богу, сбогом**.
+
+LESSON 32 | Vocative and Forms of Address | Господине, госпожо, names, familiar vocatives and modern alternatives.
+@intro
+Calling people: **Иване! Мамо! Госпожо!** The vocative is alive for some words and old-fashioned for others.
+@rules
+## Titles: always
+- **господи́не!** sir, **госпо́жо!** madam, **госпо́жице!** miss, **до́кторе!** doctor, **профе́соре!** With the name: **господи́н Петро́в, госпожа́ Ива́нова**: here the plain form is also usual.
+D slots Господи́н:Mr | Петро́в:Petrov
+## Family, friends: always
+- **ма́мо! та́тко! ба́бо! дя́до! прия́телю!**
+## Men's names: often
+- **-е**: **Ива́не! Пе́тре!**; **Гео́рги!** no change. The plain name is fine too.
+## Women's names: careful
+- **-о** (**Мари́йо, Ива́но**) sounds rough or rural today. Say the plain name: **Мари́я!** Names in **-ка** take **-е**: **Ра́дке!**
+## Strangers
+- **Извине́те!** Excuse me! is best.
+## Letters
+- **Уважа́еми господи́н Петро́в,** Dear Mr Petrov; **Скъ́па Мари́я,** Dear Maria.
+@tables
+T Calling
+Word | Calling | Use
+господин | господине! | normal
+госпожа | госпожо! | normal
+мама | мамо! | normal
+Иван | Иване! / Иван! | both
+Мария | Мария! | plain form
+@examples
+Мамо, къде си? = Mum, where are you?
+Иване, ела тук! = Ivan, come here!
+Извинете, господине! = Excuse me, sir!
+Госпожо, това Ваше ли е? = Madam, is this yours?
+Докторе, боли ме главата. = Doctor, I have a headache.
+Бабо, гладен съм! = Grandma, I'm hungry! (a boy)
+Уважаеми господин Петров, … = Dear Mr Petrov, ...
+Скъпа Мария, … = Dear Maria, ...
+Дами и господа! = Ladies and gentlemen!
+Приятелю, как си? = How are you, my friend?
+Добър ден, госпожо Иванова! = Hello, Mrs Ivanova!
+Деца, на масата! = Children, dinner's ready!
+@transform
+> About him, to him
+Това е Иван. = This is Ivan.
+Иване, ела! = Ivan, come!
+> With a title
+Това е госпожа Иванова. = This is Mrs Ivanova.
+Добър ден, госпожо Иванова! = Hello, Mrs Ivanova!
+@dialogue
+A: Господине, това Вашето куче ли е? = Sir, is this your dog?
+B: Не, госпожо. = No, madam.
+A: Но то Ви познава! = But it knows you!
+B: Всички кучета ме познават. Аз съм пощальон. = All dogs know me. I'm a postman.
+@mistakes
+Марийо! to a colleague | Мария! | **-о** on names sounds rough.
+Мама, ела! | Мамо, ела! | Family: vocative.
+Господин! alone, to call a stranger | Господине! | Vocative.
+@exercises
+F Мам___, къде си? | о | Mum.
+F Извинете, господин___! | е | Sir.
+F Госпож___, моля! | о | Madam.
+F ___ господин Петров, (Dear, in a letter) | Уважаеми | Formal.
+M To your colleague Maria: | Марийо! / Мария! | 2 | Plain name.
+M **Скъпа** is used for: | a friend / an office | 1 | Dear.
+T Mum, I'm hungry! (a girl) | Мамо, гладна съм! | **мамо**.
+T Excuse me, madam! | Извинете, госпожо! | **госпожо**.
+B тук / ела / Иване | Иване, ела тук! | "Ivan, come here!"
+@summary
+- Always: **господине, госпожо, докторе, мамо, татко, приятелю**.
+- Men's names **-е** or plain; women's names plain.
+- Letters: **Уважаеми…, Скъпа…**

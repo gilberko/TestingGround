@@ -90,6 +90,7 @@ class CourseTest(private val language: Language) {
                 check(it.kind != ExerciseKind.BUILD || pieces(it.question) == pieces(it.answer), "words differ: ${it.question} -> ${it.answer}")
             }
             check(blocks.none { it.toString().split("**").size % 2 == 0 }, "unbalanced **")
+            check(blocks.none { "^" in (script?.display(it.toString()) ?: it.toString()) }, "^ would be shown")
             check(blocks.none { Regex("\\{[^}]*\\}").findAll(it.toString()).any { m -> m.value == plain(m.value) } }, "unknown {} markup")
         }
         assertTrue(problems.joinToString("\n", "\n"), problems.isEmpty())

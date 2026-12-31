@@ -1,0 +1,1368 @@
+PART 2 | Present Tense and Seven Cases | Beginner
+
+LESSON 14 | To Have – Mít | Possession, age and idioms; mám versus je/jsou.
+@intro
+**Mít**, to have: brothers, time, hunger, and even "how are you".
+@rules
+## Forms
+D slots mám:I have | dva:two | bratry:brothers
+- **mám, máš, má, máme, máte, mají**.
+## Not
+- **nemám, nemáš, nemá…**
+## What you have: accusative
+- **Mám bratra.** **Mám knihu.** Feminine **-a** becomes **-u**: lesson 18.
+## Idioms
+- **Mám hlad.** I'm hungry. **Mám žízeň.** I'm thirsty. **Mám čas.** I have time. **Mám rád…** I like... **Jak se máš?** How are you?
+## Age: být, not mít
+- **Je mi dvacet let.** I'm twenty ("it is to me twenty years").
+## There is: být
+- **V pokoji je stůl.** Not **mít**.
+@tables
+T mít
+Person | Yes | No
+já | mám | nemám
+ty | máš | nemáš
+on, ona | má | nemá
+my | máme | nemáme
+vy | máte | nemáte
+oni | mají | nemají
+@examples
+Mám psa. = I have a dog.
+Máš čas? = Do you have time?
+Eva má dva bratry. = Eva has two brothers.
+Nemáme auto. = We don't have a car.
+Máte volný pokoj? = Do you have a free room?
+Mají velký dům. = They have a big house.
+Mám hlad. = I'm hungry.
+Děti mají žízeň. = The children are thirsty.
+Mám rád čaj. = I like tea. (a man)
+Mám ráda čaj. = I like tea. (a woman)
+Je mi třicet let. = I'm thirty.
+Máš pravdu. = You're right.
+@transform
+> Statement, negative, question
+Petr má čas. = Petr has time.
+Petr nemá čas. = Petr has no time.
+Má Petr čas? = Does Petr have time?
+> I have, there is
+Mám kávu. = I have coffee.
+Na stole je káva. = There's coffee on the table.
+@dialogue
+A: Máš hlad? = Are you hungry?
+B: Ne, ale mám žízeň. = No, but I'm thirsty.
+A: Mám pivo a vodu. = I've got beer and water.
+B: Vodu, prosím. = Water, please.
+@mistakes
+Jsem hlad. | Mám hlad. | "I have hunger."
+Mám dvacet let. | Je mi dvacet let. | Age with **být** and **mi**.
+Má stůl v pokoji for "there is a table" | V pokoji je stůl. | There is: **být**.
+@exercises
+F ___ čas? (you, friendly) | Máš | **mít**.
+F Oni ___ psa. | mají | They.
+F Já ___ auto. (don't have) | nemám | **ne-**.
+F Je ___ dvacet let. (to me) | mi | Age.
+M A woman says "I like coffee": | Mám rád kávu. / Mám ráda kávu. | 2 | Female speaker: **ráda**.
+M **Máš pravdu** means: | you're right / you're on the right | 1 | "You have truth."
+T I'm thirsty. | Mám žízeň. | **mít**.
+T We don't have time. | Nemáme čas. | One word.
+B bratra / mám / sestru / a | Mám bratra a sestru. | "I have a brother and a sister."
+@summary
+- **mám máš má máme máte mají**; **ne-**.
+- **mám hlad, žízeň, čas, pravdu; mám rád(a)**.
+- Age: **je mi … let**.
+
+LESSON 15 | Present Tense – Regular Verbs | Main conjugation patterns, infinitive -t and personal endings.
+@intro
+Four patterns cover nearly all Czech verbs. The endings show the person, so learn them well.
+@rules
+## Infinitive in -t
+- **dělat** to do, **mluvit** to speak, **pracovat** to work, **číst** to read.
+## Pattern -á-: dělat
+- **dělám, děláš, dělá, děláme, děláte, dělají**.
+## Pattern -í-: mluvit
+- **mluvím, mluvíš, mluví, mluvíme, mluvíte, mluví**. "They" is like "he"; some have **-ejí**: **umí** or **umějí**.
+## Pattern -uje-: pracovat
+- **pracuji, pracuješ, pracuje, pracujeme, pracujete, pracují**. In speech **pracuju, pracujou**.
+## Pattern -e-: číst, psát
+- **čtu, čteš, čte, čteme, čtete, čtou**; **píšu, píšeš, píše, píšeme, píšete, píšou**.
+D slots mluv:stem | íte:you, several or polite
+## One present for two in English
+- **Čtu.** I read, I'm reading.
+@tables
+T Four patterns
+Person | dělat | mluvit | pracovat
+já | dělám | mluvím | pracuji
+ty | děláš | mluvíš | pracuješ
+on, ona | dělá | mluví | pracuje
+my | děláme | mluvíme | pracujeme
+vy | děláte | mluvíte | pracujete
+oni | dělají | mluví | pracují
+@examples
+Co děláš? = What are you doing?
+Mluvím česky. = I speak Czech.
+Pracujeme v Brně. = We work in Brno.
+Eva čte knihu. = Eva is reading a book.
+Píšu dopis. = I'm writing a letter.
+Děti hrají fotbal. = The children are playing football.
+Vaříte rád? = Do you like cooking? (to a man)
+Hledáme hotel. = We're looking for a hotel.
+Kupuji chléb. = I'm buying bread.
+Kde studuješ? = Where do you study?
+Oni nemluví česky. = They don't speak Czech.
+Bydlíme v Praze. = We live in Prague.
+@transform
+> Six persons in three steps
+Mluvím česky. = I speak Czech.
+Mluvíš česky? = Do you speak Czech?
+Mluvíme česky. = We speak Czech.
+> Statement, negative, question
+Eva pracuje. = Eva is working.
+Eva nepracuje. = Eva isn't working.
+Pracuje Eva? = Is Eva working?
+@dialogue
+A: Mluvíte česky? = Do you speak Czech?
+B: Trochu. Studuji češtinu. = A little. I'm studying Czech.
+A: A co děláte v Praze? = And what do you do in Prague?
+B: Pracuji v bance. = I work in a bank.
+@mistakes
+já mluví | mluvím | The ending for I: **-m** or **-u, -i**.
+Jsem čtu. for "I'm reading" | Čtu. | No **být** in the present.
+pracovám | pracuji | **-ovat** becomes **-uji**.
+@exercises
+F Co děl___? (you, friendly) | áš | Pattern **-á-**.
+F Mluv___ česky. (we) | íme | Pattern **-í-**.
+F Eva prac___ v bance. | uje | **-ovat**.
+F Děti hraj___ fotbal. | í | They.
+F Já čt___ knihu. | u | Pattern **-e-**.
+M **Oni mluví** or **on mluví**: | the same form / different forms | 1 | Pattern **-í-**.
+T We're looking for a hotel. | Hledáme hotel. | **hledat**, without a preposition.
+T I don't work. | Nepracuji. | In speech **nepracuju**.
+B česky / mluvíte / dobře | Mluvíte dobře česky. | "You speak Czech well."
+@summary
+- **-ám** dělat, **-ím** mluvit, **-uji** pracovat, **-u** číst, psát.
+- No separate "am doing".
+- Negative: **ne-** in front.
+
+LESSON 16 | Present Tense – Irregular Verbs | Být, mít, jít, jet, chtít, moct/moci, vědět, jíst, dát and common variants.
+@intro
+The most frequent verbs go their own way. Take them one by one: go, want, can, know, eat, give.
+@rules
+## jít, jet: go
+- On foot **jít: jdu, jdeš, jde, jdeme, jdete, jdou**. By vehicle **jet: jedu, jedeš, jede, jedeme, jedete, jedou**. **jdu** is said "du".
+## chtít: want
+- **chci, chceš, chce, chceme, chcete, chtějí**.
+## moct: can
+- **můžu** (**mohu** formal), **můžeš, může, můžeme, můžete, můžou** (**mohou**).
+## vědět: know
+- **vím, víš, ví, víme, víte, vědí**. **vím** a fact, **znám** a person or a place.
+## jíst, pít: eat, drink
+- **jím, jíš, jí, jíme, jíte, jedí**; **piju, piješ…**
+## dát
+- **dám** I'll give: it is perfective, so it means the future (lesson 39). "I'm giving": **dávám**.
+D slots vím:a fact | znám:a person, place
+@tables
+T Irregular verbs
+Person | jít | chtít | vědět
+já | jdu | chci | vím
+ty | jdeš | chceš | víš
+on, ona | jde | chce | ví
+my | jdeme | chceme | víme
+vy | jdete | chcete | víte
+oni | jdou | chtějí | vědí
+@examples
+Jdu domů. = I'm going home.
+Jedeme do Prahy. = We're going to Prague. (by vehicle)
+Co chceš? = What do you want?
+Chci kávu. = I want a coffee.
+Můžeš mi pomoct? = Can you help me?
+Nevím. = I don't know.
+Znáte Evu? = Do you know Eva?
+Nejím maso. = I don't eat meat.
+Co pijete? = What are you drinking?
+Víš, kde je Petr? = Do you know where Petr is?
+Děti chtějí zmrzlinu. = The children want ice cream.
+Dáš mi to? = Will you give it to me?
+@transform
+> On foot, by vehicle
+Jdu do školy. = I'm going to school. (on foot)
+Jedu do školy. = I'm going to school. (by bus, car...)
+> Statement, negative, question
+Víš to. = You know it.
+Nevíš to. = You don't know it.
+Víš to? = Do you know it?
+@dialogue
+A: Kam jdeš? = Where are you going?
+B: Jdu do obchodu. Chceš něco? = I'm going to the shop. Do you want anything?
+A: Chci čokoládu. = I want chocolate.
+B: Nevím, jestli mám peníze! = I don't know if I have any money!
+@mistakes
+Vím Petra. | Znám Petra. | A person: **znát**.
+Jdu do Prahy autem. | Jedu do Prahy autem. | By vehicle: **jet**.
+Oni chcou, in standard Czech | Oni chtějí | **chcou** is regional.
+@exercises
+F Já ___ domů. (go on foot) | jdu | **jít**.
+F My ___ do Brna vlakem. | jedeme | By train.
+F Ty ___ kávu? (want) | chceš | **chtít**.
+F Oni to ___. (know) | vědí | A fact.
+M "I know Eva": | Vím Evu. / Znám Evu. | 2 | A person.
+M **Nejím** means: | I'm not / I don't eat | 2 | From **jíst**.
+T I don't know. | Nevím. | One word.
+T Can you help me? (friendly) | Můžeš mi pomoct? | **moct** + infinitive.
+B chtějí / děti / zmrzlinu | Děti chtějí zmrzlinu. | "The children want ice cream."
+@summary
+- **jdu** on foot, **jedu** by vehicle.
+- **chci, můžu, vím, jím, piju**.
+- **vědět** facts, **znát** people and places.
+
+LESSON 17 | Modal and Infinitive Structures | Moct, muset, chtít, smět, mít + infinitive and umět.
+@intro
+Can, must, may, should: a modal verb plus the infinitive.
+@rules
+## Pattern
+D slots musím:must | jít:go | domů:home
+## The verbs
+- **moct** can, be able: **můžu**. **muset** must: **musím**. **chtít** want: **chci**. **smět** may, be allowed: **smím**. **umět** can, have learned: **umím**. **mít** should: **mám**.
+## Can: three verbs
+- **Umím plavat.** I can swim (learned). **Dnes nemůžu plavat.** I can't swim today. **Tady se nesmí plavat.** Swimming isn't allowed here.
+## Don't have to, must not
+- **Nemusíš.** You don't have to. **Nesmíš!** You must not!
+## Should
+- **Máš jít domů.** You're supposed to go home. Softer **měl bys** you should (lesson 66).
+## Where do little words go?
+- **Musím se učit.** **Chci ti pomoct.** In second place.
+@tables
+T Modal verbs
+Verb | I | They | Meaning
+moct | můžu | můžou | can
+muset | musím | musejí / musí | must
+smět | smím | smějí / smí | may
+umět | umím | umějí / umí | know how to
+mít | mám | mají | be supposed to
+@examples
+Musím pracovat. = I have to work.
+Můžu tady sedět? = Can I sit here?
+Umíš vařit? = Can you cook?
+Chci spát. = I want to sleep.
+Nemusíš čekat. = You don't have to wait.
+Tady nesmíte kouřit. = You mustn't smoke here.
+Co mám dělat? = What am I to do?
+Eva umí německy. = Eva can speak German.
+Chceme jít do kina. = We want to go to the cinema.
+Nemůžu spát. = I can't sleep.
+Musíme se učit. = We have to study.
+Smím se zeptat? = May I ask?
+@transform
+> Different modals
+Jdu domů. = I'm going home.
+Musím jít domů. = I have to go home.
+Můžu jít domů. = I can go home.
+Chci jít domů. = I want to go home.
+> Not have to, not be allowed
+Nemusíš to jíst. = You don't have to eat it.
+Nesmíš to jíst. = You mustn't eat it.
+@dialogue
+A: Umíš plavat? = Can you swim?
+B: Umím, ale dnes nemůžu. Mám rýmu. = Yes, but I can't today. I've got a cold.
+A: Tak musíš jít domů. = Then you have to go home.
+B: Nemusím, můžu sedět na slunci! = No, I don't have to, I can sit in the sun!
+@mistakes
+Můžu plavat for a learned skill | Umím plavat. | Learned: **umět**.
+Nemusíš kouřit! for "don't smoke!" | Nesmíš kouřit! | Forbidden: **nesmět**.
+Musím pracuji. | Musím pracovat. | Infinitive after a modal.
+@exercises
+F ___ pracovat. (I must) | Musím | **muset**.
+F ___ plavat? (can you, skill) | Umíš | **umět**.
+F Tady ___ kouřit. (you mustn't, polite) | nesmíte | Forbidden.
+M **Nemusíš** means: | you mustn't / you needn't | 2 | Not necessary.
+M You have a broken arm and say: | Neumím psát. / Nemůžu psát. | 2 | Not possible now.
+T I want to sleep. | Chci spát. | Infinitive.
+T Can I sit here? | Můžu tady sedět? | Possibility.
+B do / jít / chceme / kina | Chceme jít do kina. | "We want to go to the cinema."
+@summary
+- **můžu, musím, chci, smím, umím, mám** + infinitive.
+- **umět** skill, **moct** possibility, **smět** permission.
+- **nemusím** needn't, **nesmím** mustn't.
+
+LESSON 18 | Nominative and Accusative | Subjects/direct objects, gender and animacy, common endings.
+@intro
+Cases at last. The **nominative** is who does it; the **accusative** is what it is done to: **Kočka vidí psa.** The cat sees the dog.
+@rules
+## Accusative singular
+D slots vidím:I see | ženu:woman, accusative
+- Feminine **-a: -u**: **káva: kávu**; **-e: -i**: **růže: růži**; consonant: no change: **píseň**.
+- Masculine living: **-a** or **-e**: **student: studenta**, **muž: muže**, **pes: psa**. Not living: no change: **hrad**. Neuter: no change: **město**.
+## Adjectives
+- Feminine **-ou**: **novou knihu**. Living masculine **-ého**: **dobrého studenta**. Others as in the nominative.
+## Plural
+- Living masculine **-y / -e**: **studenty, muže**. Others as in the nominative: **ženy, hrady, města**.
+## When?
+- After most verbs: **mám, vidím, chci, kupuji, čtu**. After **na** (for), **pro**, **za**, **přes**.
+## Free order
+- **Psa vidí kočka.** is still "The cat sees the dog".
+@tables
+T Nominative and accusative
+Gender | Who, what? | I see...
+living masculine | nový student | nového studenta
+thing, masculine | nový hrad | nový hrad
+feminine | nová kniha | novou knihu
+neuter | nové město | nové město
+@examples
+Vidím chlapce. = I see the boy.
+Mám sestru. = I have a sister.
+Eva čte knihu. = Eva is reading a book.
+Znám toho muže. = I know that man.
+Kupuji chléb a mléko. = I'm buying bread and milk.
+Hledám nového kolegu. = I'm looking for my new colleague.
+Chci černou kávu. = I want black coffee.
+Kočka vidí psa. = The cat sees the dog.
+Psa vidí kočka. = It's the cat that sees the dog.
+Máme dobré učitele. = We have good teachers.
+Čekám na autobus. = I'm waiting for the bus.
+To je dárek pro maminku. = This is a present for mum.
+@transform
+> From subject to object
+Moje sestra je tady. = My sister is here.
+Vidím svou sestru. = I see my sister.
+> Living or not
+Vidím hrad. = I see the castle.
+Vidím studenta. = I see the student.
+> Statement, negative, question
+Vidíš toho psa. = You see that dog.
+Nevidíš toho psa. = You don't see that dog.
+Vidíš toho psa? = Do you see that dog?
+@dialogue
+A: Co si dáte? = What would you like?
+B: Dám si polévku a černou kávu. = I'll have a soup and a black coffee.
+A: A pán? = And the gentleman?
+B: On chce pivo. Jako vždycky! = He wants a beer. As always!
+@mistakes
+Vidím žena. | Vidím ženu. | Feminine: **-u**.
+Vidím student. | Vidím studenta. | A living being: **-a**.
+Vidím hrada. | Vidím hrad. | A thing does not change.
+@exercises
+F Mám sestr___. | u | Feminine.
+F Vidím ps___. (pes) | a | Living.
+F Chci čern___ kávu. | ou | Adjective.
+F Znám nov___ studenta. | ého | Living masculine.
+M "The dog sees the cat": | Psa vidí kočka. / Kočku vidí pes. | 2 | **pes** is the doer.
+M No change in the accusative: | město / kniha | 1 | Neuter.
+T I'm reading a new book. | Čtu novou knihu. | Two endings.
+T I know that man. | Znám toho muže. | Living.
+B hledá / nového / Eva / učitele | Eva hledá nového učitele. | "Eva is looking for a new teacher."
+@summary
+- Feminine **-a: -u, -e: -i**; living masculine **-a, -e**; the rest unchanged.
+- Adjective: **-ou**, **-ého**.
+- The object after most verbs; endings, not order, show it.
+
+LESSON 19 | Genitive Case | Possession, absence, quantities, origin and case government.
+@intro
+The **genitive** says "of": the window of the house, a cup of coffee, a kilo of potatoes. Also "from" and "without".
+@rules
+## Singular
+D slots auto:the car | bratra:of my brother
+- Masculine living **-a / -e**: **bratra, muže**. Things **-u**, some **-a**: **hradu, vlaku; lesa, chleba, sýra**; soft **-e**: **čaje**. Feminine **-y / -e / -i**: **ženy, růže, věci**. Neuter **-a / -e**: **města, moře**.
+## Adjectives
+- **-ého** masculine and neuter, **-é** feminine: **nového domu, nové školy**.
+## Plural
+- Masculine **-ů**: **studentů, hradů**. Feminine and neuter: no ending: **žen, měst**. Soft feminine **-í**: **růží**. Adjectives **-ých**.
+## When?
+- Of: **okno pokoje**. Amounts: **kilo brambor, hodně lidí, pět korun**. Prepositions **do** to, into; **z** from; **bez** without; **od** from; **u** at, near; **vedle** next to; **podle** according to.
+- Verbs: **bát se** be afraid of, **ptát se** ask, **zeptat se**, **všimnout si** notice.
+@tables
+T Genitive
+Nominative | Singular | Plural
+student | studenta | studentů
+hrad | hradu | hradů
+žena | ženy | žen
+růže | růže | růží
+město | města | měst
+@examples
+To je auto mého bratra. = That's my brother's car.
+Dáme si šálek kávy. = We'll have a cup of coffee.
+Kilo brambor, prosím. = A kilo of potatoes, please.
+Jdu do školy. = I'm going to school.
+Jsem z Anglie. = I'm from England.
+Káva bez cukru. = Coffee without sugar.
+Bydlím u rodičů. = I live at my parents'.
+Hodně lidí mluví anglicky. = Many people speak English.
+Bojím se psů. = I'm afraid of dogs.
+Banka je vedle hotelu. = The bank is next to the hotel.
+centrum města = the centre of the town
+sklenice vody = a glass of water
+@transform
+> Whose?
+Petr má auto. = Petr has a car.
+auto mého kamaráda = my friend's car
+> With and without
+káva s cukrem = coffee with sugar
+káva bez cukru = coffee without sugar
+> How many?
+dvě ženy = two women
+pět žen = five women
+@dialogue
+A: Odkud jste? = Where are you from?
+B: Jsem z Londýna. = I'm from London.
+A: A kam jedete? = And where are you going?
+B: Do Prahy, do hotelu vedle nádraží. = To Prague, to a hotel next to the station.
+@mistakes
+Jdu do škola. | Jdu do školy. | **do** + genitive.
+kilo brambory | kilo brambor | Amount: genitive plural.
+káva bez cukr | káva bez cukru | **bez** + genitive.
+@exercises
+F Jdu do škol___. | y | Feminine.
+F bez cukr___ | u | A thing, masculine.
+F Jsem z Londýn___. | a | Many towns take **-a**.
+F pět stud___ (students) | entů | Plural **-ů**.
+F mnoho ___ (women) | žen | No ending.
+M After **do** comes the: | accusative / genitive | 2 | Always.
+T a cup of tea | šálek čaje | Soft: **-e**.
+T I'm from Prague. | Jsem z Prahy. | **Praha: Prahy**.
+B vedle / je / hotelu / banka | Banka je vedle hotelu. | "The bank is next to the hotel."
+@summary
+- **-a/-e** living, **-u** things, **-y/-e** feminine, **-a** neuter; plural **-ů**, no ending, **-í**.
+- Of, amounts, **do z bez od u vedle**.
+- **bát se, ptát se** + genitive.
+
+LESSON 20 | Dative Case | Recipients, experiencers, common verbs and prepositions.
+@intro
+The **dative** is the one who receives or feels: **Dávám dárek mamince.** I'm giving mum a present. **Je mi zima.** I'm cold.
+@rules
+## Singular
+D slots pomáhám:I help | kamarádovi:my friend
+- Masculine living **-ovi** or **-u, -i**: **bratrovi, muži**. Things **-u / -i**: **hradu, čaji**. Feminine **-ě / -i**: **ženě, růži, věci**. Neuter **-u / -i**: **městu, moři**.
+- Before **-ě**: **k: c** (**matka: matce**), **h: z** (**Praha: Praze**), **r: ř** (**sestra: sestře**), **ch: š**.
+## Adjectives
+- **-ému** masculine and neuter, **-é** feminine.
+## Plural
+- **-ům** masculine and hard neuter, **-ám / -ím** feminine: **studentům, ženám, růžím**. Adjectives **-ým**.
+## When?
+- To whom: **dát, říct, psát, volat, ukázat**. Verbs: **pomáhat** help, **rozumět** understand, **věřit** believe, **děkovat** thank. **Líbí se mi** I like (it pleases me), **chutná mi** I like the taste. Prepositions: **k** to, towards; **proti** against; **kvůli** because of; **díky** thanks to.
+@tables
+T Dative
+Nominative | Singular | Plural
+student | studentovi | studentům
+žena | ženě | ženám
+matka | matce | matkám
+město | městu | městům
+@examples
+Dávám dárek mamince. = I'm giving mum a present.
+Píšu kamarádovi. = I'm writing to a friend.
+Pomáháme babičce. = We're helping grandma.
+Nerozumím tomu slovu. = I don't understand that word.
+Volám sestře. = I'm phoning my sister.
+Praha se mi líbí. = I like Prague.
+Chutná vám polévka? = Do you like the soup?
+Děkuji vám. = Thank you. (polite)
+Jdu k lékaři. = I'm going to the doctor's.
+Je mi špatně. = I feel sick.
+Věřím studentům. = I believe the students.
+Ukážu ti město. = I'll show you the town.
+@transform
+> Add the receiver
+Kupuji dárek. = I'm buying a present.
+Kupuji dárek sestře. = I'm buying my sister a present.
+> I like it
+Mám ráda Prahu. = I love Prague. (a woman)
+Praha se mi líbí. = I like Prague.
+> One, several
+Pomáhám kamarádovi. = I'm helping a friend.
+Pomáhám kamarádům. = I'm helping friends.
+@dialogue
+A: Líbí se ti Brno? = Do you like Brno?
+B: Ano, moc se mi líbí. = Yes, I like it a lot.
+A: A chutná ti české jídlo? = And do you like Czech food?
+B: Knedlíky mi chutnají nejvíc! = I like dumplings best!
+@mistakes
+Pomáhám babičku. | Pomáhám babičce. | **pomáhat** + dative.
+Já líbím Prahu. | Praha se mi líbí. | "Prague pleases me."
+Volám sestru for "I'm phoning my sister" | Volám sestře. | Phone somebody: dative. (With the accusative: call over.)
+@exercises
+F Volám sest___. (sestra) | ře | **r: ř**.
+F Píšu kamarád___. | ovi | Living masculine.
+F Praha se ___ líbí. (to me) | mi | Who likes it.
+F Pomáhám mat___. (matka) | ce | **k: c**.
+M **Chutná mi to** is said about: | food / a film | 1 | Taste.
+M After **k** comes the: | dative / genitive | 1 | Towards.
+T I'm helping a friend. (man) | Pomáhám kamarádovi. | Dative.
+T I don't understand. | Nerozumím. | **rozumět** + dative.
+B se / Praha / vám / líbí | Praha se vám líbí? | "Do you like Prague?"
+@summary
+- **-ovi/-u/-i** masculine, **-ě/-i** feminine (**k: c, h: z, r: ř**), **-u/-i** neuter; plural **-ům, -ám, -ím**.
+- To whom; **pomáhat, rozumět, děkovat, volat**.
+- **Líbí se mi, chutná mi, je mi zima**.
+
+LESSON 21 | Vocative Case | Addressing people, names and titles; common endings and everyday use.
+@intro
+Calling somebody needs its own case, the **vocative**: **Petře! Evo! Pane doktore!** Leaving it out sounds foreign or rude.
+@rules
+## Women
+- **-a: -o**: **Eva: Evo!**, **Jana: Jano!** Others do not change: **Marie!**, **Dagmar!**
+## Men
+- Consonant **-e**: **Jan: Jane!**; **r** after a consonant: **-ře**: **Petr: Petře!** After **k, h, ch**: **-u**: **Marek: Marku!** Soft: **-i**: **Tomáš: Tomáši!**
+- Men in **-a**: **-o**: **Honza: Honzo!**
+## Titles
+D slots Pane:Mr | doktore:doctor
+- **pan: pane**; **paní** stays: **Paní Nováková!** (surnames in **-ová** do not change). **Pane Nováku!**, **Pane profesore!**, **Dámy a pánové!**
+## Family
+- **mami, tati** mum, dad; **babi, dědo**.
+## Plural
+- As in the nominative: **Děti! Kamarádi!**
+@tables
+T Vocative
+Name | Calling
+Eva | Evo!
+Petr | Petře!
+Marek | Marku!
+Tomáš | Tomáši!
+pan Novák | Pane Nováku!
+kamarád | kamaráde!
+@examples
+Evo, kde jsi? = Eva, where are you?
+Petře, pojď sem! = Petr, come here!
+Ahoj, Tomáši! = Hi, Tomáš!
+Dobrý den, pane Nováku. = Hello, Mr Novák.
+Paní Nováková, máte čas? = Mrs Nováková, do you have a moment?
+Pane doktore, bolí mě hlava. = Doctor, I have a headache.
+Mami, mám hlad! = Mum, I'm hungry!
+Milá Jano, … = Dear Jana, ...
+Vážený pane řediteli, … = Dear Sir, ... (to a director)
+Děti, večeře! = Children, dinner!
+Díky, kamaráde! = Thanks, mate!
+Pane vrchní, zaplatím! = Waiter, the bill, please!
+@transform
+> About him, to him
+To je Petr. = That's Petr.
+Petře, pojď sem! = Petr, come here!
+> With a title
+To je pan Novák. = That's Mr Novák.
+Dobrý den, pane Nováku! = Hello, Mr Novák!
+@dialogue
+A: Honzo! Pojď domů! = Honza! Come home!
+B: Mami, ještě pět minut! = Mum, five more minutes!
+A: Jane Nováku! Okamžitě! = Jan Novák! At once!
+B: Už jdu… = I'm coming...
+@mistakes
+Petr, pojď sem! | Petře, pojď sem! | Calling: vocative.
+Pan Novák, prosím vás… | Pane Nováku, prosím vás… | Title and name.
+Milá Jana, in a letter | Milá Jano, | Letters too.
+@exercises
+F Ahoj, Ev___! | o | **-a: -o**.
+F Pan___ Nováku! | e | **pan: pane**.
+F Tomáš___, kde jsi? | i | Soft.
+F Pet___, pojď! | ře | After a consonant.
+M In a letter to Marek: | Milý Marku / Milý Marek | 1 | Vocative.
+M **Paní Nováková** when calling: | does not change / Paní Novákovo | 1 | **-ová** stays.
+T Good evening, doctor! (to a man) | Dobrý večer, pane doktore! | With **pane**.
+T Mum, where are you? | Mami, kde jsi? | Family form.
+B den / pane / dobrý / Nováku | Dobrý den, pane Nováku. | "Hello, Mr Novák."
+@summary
+- Women **-a: -o**; men **-e, -ře, -u, -i**; men in **-a: -o**.
+- **pane** + vocative; **paní** and **-ová** stay.
+- For names, titles and letters.
+
+LESSON 22 | Locative Case | Location and topic with prepositions; stem changes.
+@intro
+Where? About what? The **locative** never stands alone: it always follows a preposition, **v, na, o, po, při**.
+@rules
+## Singular
+D slots v:in | Praze:Prague, locative
+- Things **-ě / -u**: **v Brně, na stole, v parku, ve vlaku**. Living **-ovi / -i**: **o bratrovi**. Feminine as the dative **-ě / -i**: **ve škole, v Praze, o růži**. Neuter **-ě / -u / -i**: **ve městě, v autě, u moře** (genitive!), **na moři**.
+## Changes before -ě
+- **k: c** (**Amerika: v Americe**), **h: z**, **ch: š** (**střecha: na střeše**), **r: ř** (**hora: na hoře**).
+## Adjectives
+- **-ém**, feminine **-é**: **v novém domě, v nové škole**.
+## Plural
+- **-ech / -ách / -ích**: **v hotelech, v knihách, v ulicích**. Adjectives **-ých**.
+## When?
+- **v** in, **na** on, at; **o** about; **po** after, around; **při** during.
+## v or ve
+- **ve** before difficult groups: **ve škole, ve vlaku** (lesson 78).
+@tables
+T Locative
+Nominative | Where?
+Praha | v Praze
+Brno | v Brně
+škola | ve škole
+park | v parku
+stůl | na stole
+hotely | v hotelech
+@examples
+Bydlím v Praze. = I live in Prague.
+Děti jsou ve škole. = The children are at school.
+Kniha je na stole. = The book is on the table.
+Sedíme v parku. = We're sitting in the park.
+Mluvíme o práci. = We're talking about work.
+Po obědě spím. = After lunch I sleep.
+Jsem na nádraží. = I'm at the station.
+Byli jsme v Americe. = We were in America.
+V autě je zima. = It's cold in the car.
+Myslíš na mě, nebo na práci? = Are you thinking of me or of work?
+Bydlí v novém domě. = They live in a new house.
+Co víš o Češích? = What do you know about the Czechs?
+@transform
+> To where, where
+Jdu do školy. = I'm going to school.
+Jsem ve škole. = I'm at school.
+> And again
+Jedu do Prahy. = I'm going to Prague.
+Bydlím v Praze. = I live in Prague.
+@dialogue
+A: Kde jsi? = Where are you?
+B: Ve vlaku. A ty? = On the train. And you?
+A: Já jsem na nádraží. Na kterém nástupišti budeš? = I'm at the station. Which platform will you be on?
+B: Na prvním! = On number one!
+@mistakes
+Bydlím v Praha. | Bydlím v Praze. | **h: z**.
+Jsem do školy. for "at school" | Jsem ve škole. | Where: **v** + locative.
+Mluvíme o práce. | Mluvíme o práci. | **o** + locative.
+@exercises
+F Bydlím v Pra___. | ze | **h: z**.
+F Kniha je na stol___. | e | **stůl: stole**.
+F Děti jsou ve škol___. | e | After **l** a plain **-e**.
+F Mluvíme o prác___. | i | Soft feminine.
+M The locative: | always has a preposition / can stand alone | 1 | Hence its name in other languages, "prepositional".
+M "in a new house": | v nový dům / v novém domě | 2 | Both endings.
+T I'm on the train. | Jsem ve vlaku. | "In the train."
+T We're in Brno. | Jsme v Brně. | Neuter.
+B o / mluvíme / filmu | Mluvíme o filmu. | "We're talking about the film."
+@summary
+- **v, na, o, po, při** + locative.
+- **-ě/-u** things and neuter, **-ě/-i** feminine; **k: c, h: z, ch: š, r: ř**.
+- Plural **-ech, -ách, -ích**.
+
+LESSON 23 | Instrumental Case | Means, accompaniment and predicative roles; common endings.
+@intro
+With a hammer, by train, with a friend, as a teacher: the **instrumental** is the case of tools and company.
+@rules
+## Singular
+D slots jedu:I go | autem:by car
+- Masculine and neuter **-em**: **vlakem, autem, bratrem, mužem**; **nádražím**. Feminine **-ou / -í**: **ženou, tramvají, růží**.
+## Adjectives
+- **-ým**, feminine **-ou**: **s dobrým kamarádem, s dobrou kamarádkou**.
+## Plural
+- Masculine **-y / -i**, feminine **-ami / -emi**: **s kamarády, s ženami**. Adjectives **-ými**. In speech all end in **-ma**: colloquial **s kamarádama**.
+## When?
+- Means, without a preposition: **píšu perem, jedu vlakem**. Company with **s**: **s Petrem**. Position: **nad** above, **pod** below, **před** in front of, **za** behind, **mezi** between.
+- After **být / stát se** for a role: **Stal se lékařem.** He became a doctor. In the present mostly the nominative: **Je lékař.**
+- Verbs: **zabývat se** deal with, **stát se** become.
+@tables
+T Instrumental
+Nominative | Singular | Plural
+kamarád | kamarádem | kamarády
+vlak | vlakem | vlaky
+žena | ženou | ženami
+tramvaj | tramvají | tramvajemi
+auto | autem | auty
+@examples
+Jedu do práce autem. = I go to work by car.
+Jezdíme vlakem. = We travel by train.
+Píšu tužkou. = I'm writing with a pencil.
+Jdu do kina s Evou. = I'm going to the cinema with Eva.
+Chléb s máslem, prosím. = Bread and butter, please.
+Pes je pod stolem. = The dog is under the table.
+Auto stojí před domem. = The car is in front of the house.
+Stal se učitelem. = He became a teacher.
+Mluvím s novým kolegou. = I'm talking to my new colleague.
+Cestuji s kamarády. = I travel with friends.
+Zmrzlina se šlehačkou. = Ice cream with whipped cream.
+Kdo je za dveřmi? = Who's behind the door?
+@transform
+> With and without
+čaj s cukrem = tea with sugar
+čaj bez cukru = tea without sugar
+> By what?
+Jedu autem. = I'm going by car.
+Jedu tramvají. = I'm going by tram.
+Jedu novým autem. = I'm going in my new car.
+@dialogue
+A: Čím jedeš do práce? = How do you go to work?
+B: Metrem a potom tramvají. = By underground and then by tram.
+A: A s kým obědváš? = And who do you have lunch with?
+B: S kolegy, nebo s mobilem. = With colleagues, or with my phone.
+@mistakes
+Jedu s autem. | Jedu autem. | Means: no preposition.
+s Eva | s Evou | **s** + instrumental.
+káva s mléko | káva s mlékem | **-em**.
+@exercises
+F Jedu vlak___. | em | Means.
+F Jdu s Ev___. | ou | Feminine.
+F Pes je pod stol___. | em | Under.
+F Jedeme tramvaj___. | í | Soft feminine.
+M "I write with a pen": | Píšu s perem. / Píšu perem. | 2 | Tool without **s**.
+M **Stal se lékařem**: | He became a doctor. / He stood by the doctor. | 1 | Role.
+T bread with cheese | chléb se sýrem | **se** before **s**.
+T I'm talking to Petr. | Mluvím s Petrem. | "With Petr."
+B před / auto / je / domem | Auto je před domem. | "The car is in front of the house."
+@summary
+- **-em** masculine, neuter; **-ou, -í** feminine; plural **-y/-i, -ami/-emi**.
+- Tools and transport without **s**; company with **s**.
+- **nad, pod, před, za, mezi** for position; roles after **stát se**.
+
+LESSON 24 | Declension Patterns and Case Agreement | Model noun patterns such as pán/hrad/muž/stroj, žena/růže/píseň/kost and město/moře/kuře/stavení.
+@intro
+All cases together. Czech nouns follow model words; find the model, and you know every ending.
+@rules
+## Hard and soft
+- Hard consonants (**h, ch, k, r, d, t, n**) take **-u, -y, -ě**; soft ones (**ž, š, č, ř, c, j, ď, ť, ň**) take **-e, -i**.
+## Masculine models
+- **pán** (living, hard), **muž** (living, soft), **hrad** (thing, hard), **stroj** (thing, soft); men in **-a**: **předseda**.
+## Feminine models
+- **žena** (-a), **růže** (-e), **píseň** (consonant), **kost** (consonant, **-ost**).
+## Neuter models
+- **město** (-o), **moře** (-e), **stavení** (-í), **kuře** chicken: grows: **kuřete, kuřata**.
+D slots kuře:one | kuřete:genitive | kuřata:plural
+## How to use the table
+- Read down for one word through the cases, across to compare models. Learn one whole column a week, aloud.
+@tables
+T Masculine models, singular
+Case | pán | hrad | stroj
+who | pán | hrad | stroj
+of | pána | hradu | stroje
+to | pánovi | hradu | stroji
+I see | pána | hrad | stroj
+about | pánovi | hradě / hradu | stroji
+with | pánem | hradem | strojem
+T Feminine models, singular
+Case | žena | růže | kost
+who | žena | růže | kost
+of | ženy | růže | kosti
+to | ženě | růži | kosti
+I see | ženu | růži | kost
+about | ženě | růži | kosti
+with | ženou | růží | kostí
+T Neuter models, singular
+Case | město | moře | stavení
+who | město | moře | stavení
+of | města | moře | stavení
+to | městu | moři | stavení
+I see | město | moře | stavení
+about | městě | moři | stavení
+with | městem | mořem | stavením
+T Plural
+Case | páni | ženy | města
+who | páni | ženy | města
+of | pánů | žen | měst
+to | pánům | ženám | městům
+I see | pány | ženy | města
+about | pánech | ženách | městech
+with | pány | ženami | městy
+@examples
+To je nová kniha. = This is a new book.
+Hledám knihu. = I'm looking for the book.
+Obal knihy je červený. = The cover of the book is red.
+V knize je mapa. = There's a map in the book.
+Mluvíme o moři. = We're talking about the sea.
+Bez muže a bez psa. = Without her husband and without the dog.
+Jedeme k moři. = We're going to the seaside.
+Kuře je na stole. = The chicken is on the table.
+Kuřata běhají po dvoře. = The chicks are running around the yard.
+Nemám radost. = I'm not happy about it.
+S radostí! = With pleasure!
+Mluvím s muži. = I'm talking to the men.
+@transform
+> One word through the cases
+Praha je krásná. = Prague is beautiful.
+Jedu do Prahy. = I'm going to Prague.
+Blížíme se k Praze. = We're getting near Prague.
+Mám ráda Prahu. = I love Prague. (a woman)
+Bydlím v Praze. = I live in Prague.
+Kousek za Prahou. = Just outside Prague.
+@dialogue
+A: Komu píšeš? = Who are you writing to?
+B: Učiteli. Bojím se učitele. = To the teacher. I'm afraid of the teacher.
+A: Mluvil jsi s učitelem? = Have you talked to the teacher?
+B: Ne, jen o učiteli! = No, only about the teacher!
+@mistakes
+stroju for "of the machine" | stroje | Soft: **-e**.
+s kostou | s kostí | Model **kost**: **-í**.
+dvě kuře | dvě kuřata | The stem grows.
+@exercises
+F model hrad: bez vlak___ | u | Genitive, hard thing.
+F model růže: do restaurac___ | e | Genitive.
+F model kost: s radost___ | í | Instrumental.
+F model město: v měst___ | ě | Locative.
+M **tramvaj** (feminine, consonant): "by tram" is: | tramvajem / tramvají | 2 | Like **píseň**.
+M Genitive plural of **město**: | měst / městů | 1 | No ending.
+T without a man | bez muže | Soft, living.
+T about the sea | o moři | Soft neuter.
+B do / s / jedu / Prahy / ženou | Jedu do Prahy s ženou. | "I'm going to Prague with my wife."
+@summary
+- Models: **pán muž hrad stroj; žena růže píseň kost; město moře stavení kuře**.
+- Hard **-u -y -ě**, soft **-e -i**.
+- Learn one column at a time, with whole phrases.
+
+LESSON 25 | Adjective Declension | Hard/soft adjective endings across cases, genders and plurals.
+@intro
+Adjectives follow their noun through all the cases. The good news: far fewer endings than nouns.
+@rules
+## Hard: nový
+- Masculine and neuter: **nového, novému, novém, novým**. Feminine: **nové** (of, to, about), **novou** (I see, with).
+D slots do:into | nového:new | domu:house
+## Living or not
+- Accusative: **vidím nového studenta**, but **vidím nový dům**.
+## Plural, all genders
+- **nových** (of, about), **novým** (to), **novými** (with). Accusative **nové**, neuter **nová**.
+## Soft: moderní
+- **moderního, modernímu, moderním**; feminine **moderní** throughout. Plural **moderních, moderním, moderními**.
+## Same endings elsewhere
+- **který, jaký, žádný, každý, první** and surnames in **-ová, -ský**: **s paní Novákovou**.
+@tables
+T Singular
+Case | masculine / neuter | feminine
+of | nového | nové
+to | novému | nové
+I see | nového / nový / nové | novou
+about | novém | nové
+with | novým | novou
+T Plural
+Case | all genders
+of | nových
+to | novým
+I see | nové (neuter nová)
+about | nových
+with | novými
+@examples
+Bydlíme v novém bytě. = We live in a new flat.
+Hledám dobrého lékaře. = I'm looking for a good doctor.
+Mám hezkou sestru. = I have a pretty sister.
+Jdu do nové práce. = I'm going to my new job.
+Pomáhám starému pánovi. = I'm helping an old gentleman.
+Mluvím s mladou ženou. = I'm talking to a young woman.
+Jsme ve velkém městě. = We're in a big town.
+Mám hodně dobrých přátel. = I have many good friends.
+Jedu posledním vlakem. = I'm taking the last train.
+Čekám na hlavním nádraží. = I'm waiting at the main station.
+S novými kolegy je legrace. = It's fun with my new colleagues.
+Volám paní Novákové. = I'm phoning Mrs Nováková.
+@transform
+> Through the cases
+To je nový soused. = This is the new neighbour.
+Znám nového souseda. = I know the new neighbour.
+Mluvím s novým sousedem. = I'm talking to the new neighbour.
+Mluvíme o novém sousedovi. = We're talking about the new neighbour.
+> Feminine
+nová škola = a new school
+do nové školy = to the new school
+před novou školou = in front of the new school
+@dialogue
+A: Znáš tu novou kavárnu? = Do you know the new café?
+B: V té malé ulici? = In that little street?
+A: Ano, vedle starého kina. = Yes, next to the old cinema.
+B: Znám! Mají tam výbornou kávu s domácím dortem. = I do! They have excellent coffee with home-made cake there.
+@mistakes
+v nový byt | v novém bytě | Adjective and noun in the same case.
+s dobrou kamarád | s dobrým kamarádem | Masculine: **-ým**.
+hodně dobré přátel | hodně dobrých přátel | Genitive plural: **-ých**.
+@exercises
+F v nov___ bytě | ém | Locative.
+F s mlad___ ženou | ou | Instrumental.
+F Hledám dobr___ lékaře. | ého | Living, accusative.
+F bez nov___ knihy | é | Genitive feminine.
+F posledn___ vlakem | ím | Soft.
+M Plural "with good friends": | s dobrými přáteli / s dobrých přáteli | 1 | **-ými**.
+T I live in an old house. | Bydlím ve starém domě. | **-ém**.
+T I see a new student. (man) | Vidím nového studenta. | **-ého**.
+B s / mluvím / kolegou / novým | Mluvím s novým kolegou. | "I'm talking to my new colleague."
+@summary
+- **-ého -ému -ém -ým**; feminine **-é, -ou**; plural **-ých -ým -ými**.
+- Soft: **-ího -ímu -ím**, feminine **-í**.
+- Adjective and noun share the case.
+
+LESSON 26 | Personal Pronouns and Cases | Mě/mne, mně/mi, tebe/tě, tobě/ti, jeho/ho, jemu/mu and prepositional forms.
+@intro
+Me, you, him in all cases. Many have a short everyday form and a long form for stress and prepositions.
+@rules
+## I and you
+- **mě** me (genitive, accusative), **mi** to me; long **mne, mně**. **tě**, long **tebe**; **ti**, long **tobě**. With: **se mnou, s tebou**.
+## He, she
+- **ho** him, **mu** to him; long **jeho, jemu**. **ji** her, **jí** to her.
+## We, you, they
+- **nás, nám, námi**; **vás, vám, vámi**; **je** them, **jim** to them, **jimi**.
+## After a preposition: n-
+D slots bez:without | něho:him
+- **bez něho / něj, k němu, s ním, o něm; bez ní, s ní; pro ně, s nimi**.
+## Short forms are never first
+- **Vidím ho.** With stress: **Jeho vidím, ale ji ne.** Him I can see, but not her.
+@tables
+T Pronouns
+Case | já | ty | on
+of | mě / mne | tě / tebe | ho / jeho
+to | mi / mně | ti / tobě | mu / jemu
+I see | mě / mne | tě / tebe | ho / jeho
+about | o mně | o tobě | o něm
+with | se mnou | s tebou | s ním
+T More pronouns
+Case | ona | my | oni
+of | jí | nás | jich
+to | jí | nám | jim
+I see | ji | nás | je
+about | o ní | o nás | o nich
+with | s ní | s námi | s nimi
+@examples
+Vidím ho. = I see him.
+Slyšíš mě? = Can you hear me?
+Miluji tě. = I love you.
+Dej mi to. = Give it to me.
+Znám ji dobře. = I know her well.
+Pojď se mnou! = Come with me!
+To je pro tebe. = This is for you.
+Mluvíme o něm. = We're talking about him.
+Bez ní nejdu. = I'm not going without her.
+Pomůžete nám? = Will you help us?
+Bydlím u nich. = I live at their place.
+Mně se to líbí, tobě ne. = I like it, you don't.
+@transform
+> From noun to pronoun
+Vidím chlapce. = I see the boy.
+Vidím ho. = I see him.
+> After a preposition
+Jdu s Petrem. = I'm going with Petr.
+Jdu s ním. = I'm going with him.
+> Short and long
+Vidím tě. = I see you.
+Tebe vidím, ale jeho ne. = You I can see, but not him.
+@dialogue
+A: Znáš Evu? = Do you know Eva?
+B: Znám ji. Pracuji s ní. = Yes, I do. I work with her.
+A: Dáš jí tenhle dopis? = Will you give her this letter?
+B: Dám. Je od tebe? = I will. Is it from you?
+@mistakes
+Vidím jeho. in neutral speech | Vidím ho. | Long form only for stress.
+s jím | s ním | After a preposition **n-**.
+Mi se to líbí. | Mně se to líbí. | At the beginning the long form.
+@exercises
+F Vidím ___. (him) | ho | Short.
+F Jdu s ___. (her) | ní | After a preposition.
+F To je pro ___. (you, friendly) | tebe | Long after a preposition.
+F Pomůžeš ___? (me) | mi | Dative.
+F Pojď se ___! (me) | mnou | Instrumental.
+M "about him": | o něm / o ho | 1 | **n-**.
+T I don't know them. | Neznám je. | Accusative.
+T I love you. (friendly) | Miluji tě. | In speech **miluju tě**.
+B se / pojď / kina / do / mnou | Pojď se mnou do kina. | "Come to the cinema with me."
+@summary
+- Short **mě, mi, tě, ti, ho, mu**; long **mne, mně, tebe, tobě, jeho, jemu**.
+- After prepositions **n-**: **něho, němu, ním, ní, nich**.
+- First in the sentence or stressed: long.
+
+LESSON 27 | Negation | Ne- prefixes, nikdo, nic, nikdy, žádný and negative concord.
+@intro
+**Ne-** in front of the verb, and then as many negatives as you like: **Nikdy nikomu nic neříkám.** I never tell anybody anything.
+@rules
+## ne- on the verb
+- **nevím, nemám, nejsem**; **není**. Written together.
+## Negative words + negative verb
+D slots nikdo:nobody | nic:nothing | neví:doesn't know
+- **nikdo** nobody, **nic** nothing, **nikdy** never, **nikde** nowhere, **nikam** to nowhere, **žádný** no, none, **ani** not even.
+## With cases and prepositions
+- **nikoho, nikomu, s nikým**; **ničeho, ničemu**; the preposition splits nothing: **o nikom, o ničem**.
+## No!
+- **Ne, děkuji.** No, thank you.
+## Part of the sentence
+- **ne** before the word: **Ne Petr, ale Eva.** **ani… ani…** neither... nor.
+## Already, still
+- **už ne-** no longer: **Už nekouřím.** **ještě ne-** not yet: **Ještě nevím.**
+@tables
+T Pairs
+Some | None
+někdo somebody | nikdo nobody
+něco something | nic nothing
+někdy sometimes | nikdy never
+někde somewhere | nikde nowhere
+nějaký some | žádný no
+@examples
+Nevím. = I don't know.
+Nikdo není doma. = Nobody is at home.
+Nic nevidím. = I can't see anything.
+Nikdy nepiju kávu. = I never drink coffee.
+Nemám žádné peníze. = I have no money.
+Nikoho tady neznám. = I don't know anybody here.
+Nikdy nikomu nic neříkám. = I never tell anybody anything.
+Už nekouřím. = I don't smoke any more.
+Ještě nejsem hotová. = I'm not ready yet. (a woman)
+Nechci ani čaj, ani kávu. = I want neither tea nor coffee.
+S nikým nemluví. = He doesn't talk to anybody.
+Ne dnes, zítra. = Not today, tomorrow.
+@transform
+> Some, none
+Někdo volá. = Somebody is phoning.
+Nikdo nevolá. = Nobody is phoning.
+> Add negatives
+Nevím. = I don't know.
+Nic nevím. = I know nothing.
+Nikdy nic nevím. = I never know anything.
+@dialogue
+A: Je někdo doma? = Is anybody at home?
+B: Nikdo! = Nobody!
+A: A kdo mluví? = And who's speaking?
+B: Nikdo nemluví. Neslyšíš nic! = Nobody's speaking. You can't hear anything!
+@mistakes
+Nikdo je doma. | Nikdo není doma. | Negative verb too.
+Mám ne čas. | Nemám čas. | **ne-** on the verb.
+Nevidím něco. for "anything" | Nic nevidím. | With a negative: **nic**.
+@exercises
+F Nikdo ___ doma. (is) | není | Double negative.
+F ___ nevidím. (nothing) | Nic | With **ne-**.
+F ___ nepiju pivo. (never) | Nikdy | With **ne-**.
+F Nemám ___ čas. (no) | žádný | Agrees with the noun.
+M "I don't smoke any more": | Ještě nekouřím. / Už nekouřím. | 2 | The other one is "not yet".
+M How many negatives are allowed in one sentence? | one / as many as you need | 2 | All of them.
+T I don't know anybody here. | Nikoho tady neznám. | **nikoho**.
+T We have no money. | Nemáme peníze. | Or **žádné peníze**.
+B nikdy / nic / neříká / Petr | Petr nikdy nic neříká. | "Petr never says anything."
+@summary
+- **ne-** on the verb, always, also with **nikdo, nic, nikdy, žádný**.
+- **už ne-** no longer, **ještě ne-** not yet.
+- **ani… ani…** neither... nor.
+
+LESSON 28 | Questions and Answers | Kdo, co, kde, kam, odkud, kdy, proč, jak, který, jaký, čí and kolik.
+@intro
+Who, what, where, when, why: and three different words for "where", because Czech cares about direction.
+@rules
+## Yes-or-no
+- With the voice, often verb first: **Máte čas?**
+## Where: three words
+D slots kde:where at | kam:where to | odkud:where from
+- **Kde bydlíš? Kam jdeš? Odkud jsi?**
+## The rest
+- **kdo** who, **co** what, **kdy** when, **proč** why, **jak** how, **kolik** how much, how many, **čí** whose.
+## který or jaký
+- **který** which one (of these), **jaký** what kind, what... like.
+## With cases
+- **koho** whom, **komu** to whom, **s kým** with whom; **čeho, čemu, čím** with what. The preposition goes first: **S kým mluvíš?** Never at the end.
+## Why? Because
+- **Proč? Protože…**
+@tables
+T Question words
+Czech | English
+kdo, koho, komu, s kým | who, whom, to whom, with whom
+co, čeho, čím | what, of what, with what
+kde / kam / odkud | where / where to / where from
+kdy, odkdy, dokdy | when, since when, until when
+který / jaký | which / what kind of
+kolik | how much, how many
+@examples
+Kdo je to? = Who is it?
+Co děláš? = What are you doing?
+Kde bydlíte? = Where do you live?
+Kam jdeš? = Where are you going?
+Odkud jste? = Where are you from?
+Kdy přijdeš? = When will you come?
+Proč se směješ? = Why are you laughing?
+S kým mluvíš? = Who are you talking to?
+Který vlak jede do Brna? = Which train goes to Brno?
+Jaké je dnes počasí? = What's the weather like today?
+Kolik to stojí? = How much is it?
+Čí je ten pes? = Whose dog is that?
+@transform
+> From statement to question
+Eva bydlí v Praze. = Eva lives in Prague.
+Bydlí Eva v Praze? = Does Eva live in Prague?
+Kde bydlí Eva? = Where does Eva live?
+> Three times where
+Kde jsi? = Where are you?
+Kam jdeš? = Where are you going?
+Odkud jsi? = Where are you from?
+@dialogue
+A: Kam jedete na dovolenou? = Where are you going on holiday?
+B: Do Itálie. = To Italy.
+A: S kým? = Who with?
+B: S dětmi a s tchyní. Proč se směješ? = With the children and my mother-in-law. Why are you laughing?
+@mistakes
+Kde jdeš? | Kam jdeš? | Direction: **kam**.
+Kdo mluvíš s? | S kým mluvíš? | Preposition first.
+Jaký vlak jede do Brna? to choose from a list | Který vlak jede do Brna? | Which one: **který**.
+@exercises
+F ___ jdeš? (where to) | Kam | Direction.
+F ___ bydlíš? | Kde | Position.
+F S ___ mluvíš? (whom) | kým | Instrumental.
+F ___ je dnes počasí? (what... like) | Jaké | Neuter.
+F ___ je ten pes? (whose) | Čí | Never changes here.
+M "Where are you from?": | Odkud jste? / Kam jste? | 1 | From where.
+T Why don't you eat? (friendly) | Proč nejíš? | **ne-** on the verb.
+T How much is it? | Kolik to stojí? | **stát**.
+B do / jede / který / Prahy / vlak | Který vlak jede do Prahy? | "Which train goes to Prague?"
+@summary
+- **kde** at, **kam** to, **odkud** from.
+- **kdo, koho, komu, s kým**; preposition first.
+- **který** which, **jaký** what kind.
+
+LESSON 29 | Possessives | Můj, tvůj, jeho, její, náš, váš, jejich, svůj and possessive adjectives.
+@intro
+My, your, his: some change like adjectives, some never. And there is a special word for "one's own": **svůj**.
+@rules
+## Changing
+- **můj, moje (má), moje (mé)**; **tvůj, tvoje**; **náš, naše**; **váš, vaše**.
+## Never changing
+- **jeho** his, its; **jejich** their. **její** her: like a soft adjective: **jejího, jejím**.
+## In other cases
+- **mého, mému, mém, mým**; feminine **mé / mojí, mou / moji**; **našeho, našemu, našem, naším; naší, naši**.
+## svůj: the subject's own
+D slots Petr:he | má:has | svůj:his own | byt:flat
+- **Petr miluje svou ženu.** Petr loves his (own) wife. **Petr miluje jeho ženu.** ...another man's wife! Not for the subject itself: **Moje žena je tady.**
+## Possessive adjectives
+- From a person: **Petrův byt** Petr's flat, **Evina kniha** Eva's book, **bratrovo auto** my brother's car.
+@tables
+T Possessives
+Owner | masculine | feminine | neuter
+I | můj | moje | moje
+you | tvůj | tvoje | tvoje
+he | jeho | jeho | jeho
+she | její | její | její
+we | náš | naše | naše
+you | váš | vaše | vaše
+they | jejich | jejich | jejich
+@examples
+To je můj bratr. = This is my brother.
+Kde je moje kniha? = Where's my book?
+Jak se jmenuje vaše dcera? = What's your daughter's name?
+To je jeho auto. = That's his car.
+Její byt je malý. = Her flat is small.
+Naše děti jsou ve škole. = Our children are at school.
+Petr miluje svou ženu. = Petr loves his wife.
+Mám svůj pokoj. = I have my own room.
+To je Petrův byt. = This is Petr's flat.
+Evina sestra je lékařka. = Eva's sister is a doctor.
+Bydlím u svých rodičů. = I live with my parents.
+Mluvím o tvém bratrovi. = I'm talking about your brother.
+@transform
+> Whose?
+To je auto mého bratra. = That's my brother's car.
+To je bratrovo auto. = That's my brother's car.
+To je jeho auto. = That's his car.
+> Own or somebody else's
+Eva hledá svůj klíč. = Eva is looking for her (own) key.
+Eva hledá její klíč. = Eva is looking for her key. (another woman's)
+@dialogue
+A: Čí je ten deštník? = Whose umbrella is that?
+B: To je můj deštník. = It's my umbrella.
+A: Ne, to je Evin! = No, it's Eva's!
+B: Tak kde je můj? = Then where's mine?
+@mistakes
+Petr má jeho byt. for his own | Petr má svůj byt. | The subject's own: **svůj**.
+Svůj bratr je tady. | Můj bratr je tady. | Not as part of the subject.
+jejího auto for "their car" | jejich auto | **jejich** never changes.
+@exercises
+F To je ___ bratr. (my) | můj | Masculine.
+F ___ kniha (your, friendly) | tvoje | Feminine; also **tvá**.
+F Eva má ___ byt. (her own) | svůj | The subject's.
+F Petr___ auto (Petr's) | ovo | Neuter.
+F To jsou ___ děti. (our) | naše | Plural.
+M **Petr zná jeho bratra** speaks of: | Petr's own brother / another man's brother | 2 | Otherwise **svého**.
+T Where's her room? | Kde je její pokoj? | **její**.
+T I love my wife. | Miluji svou ženu. | Or **svoji ženu**.
+B rodičů / bydlím / svých / u | Bydlím u svých rodičů. | "I live with my parents."
+@summary
+- **můj tvůj náš váš** change; **jeho, jejich** never.
+- **svůj**: belongs to the subject.
+- **Petrův, Evin**: Petr's, Eva's.
+
+LESSON 30 | Demonstratives | Ten, ta, to, tento, tamten and case agreement.
+@intro
+This one, that one, the one over there: **ten** and its relatives.
+@rules
+## ten, ta, to
+- **ten muž, ta žena, to auto**. Plural **ti muži**, **ty ženy, ty domy**, **ta auta**.
+## This here, that there
+- **tento, tato, toto** this (writing); in speech **tenhle, tahle, tohle**. **tamten, tamta, tamto** that over there.
+## In other cases
+- **toho, tomu, tom, tím**; feminine **té, tu, tou**; plural **těch, těm, těmi**. The second part stays: **tohohle, tomuhle; tohoto**.
+D slots v:in | tom:that | domě:house
+## to for everything
+- **To je…** this is, **To jsou…** these are. **To nevím.** That I don't know.
+## The same
+- **stejný** same kind, **týž / tentýž** the very same (formal).
+@tables
+T ten
+Case | masculine / neuter | feminine | plural
+who | ten / to | ta | ti, ty / ta
+of | toho | té | těch
+to | tomu | té | těm
+I see | toho, ten / to | tu | ty / ta
+about | tom | té | těch
+with | tím | tou | těmi
+@examples
+Ten dům je starý. = That house is old.
+Znám toho muže. = I know that man.
+Chci tuhle knihu. = I want this book.
+V tom domě bydlím. = That's the house I live in.
+Tahle káva je studená. = This coffee is cold.
+Kdo jsou ti lidé? = Who are those people?
+Ty boty se mi líbí. = I like those shoes.
+Co je tohle? = What's this?
+Tamten je lepší. = That one over there is better.
+S tím souhlasím. = I agree with that.
+O tom nic nevím. = I know nothing about that.
+Od té doby nekouřím. = I haven't smoked since then.
+@transform
+> This and that
+Tenhle hotel je drahý. = This hotel is expensive.
+Tamten hotel je levný. = That hotel over there is cheap.
+> Through the cases
+Ta žena je lékařka. = That woman is a doctor.
+Znám tu ženu. = I know that woman.
+Mluvím s tou ženou. = I'm talking to that woman.
+@dialogue
+A: Který dort chcete? Tenhle? = Which cake would you like? This one?
+B: Ne, tamten s jahodami. = No, that one over there with strawberries.
+A: A ještě něco? = Anything else?
+B: Tohle, tohle a tohle. = This, this and this.
+@mistakes
+Vidím ta žena. | Vidím tu ženu. | Accusative.
+To lidé jsou hodní. | Ti lidé jsou hodní. | Living masculine plural: **ti**.
+v ten dům for "in that house" | v tom domě | Locative.
+@exercises
+F Znám t___ ženu. | u | Accusative.
+F v t___ domě | om | Locative.
+F t___ lidé (those) | i | People.
+F s t___ mužem | ím | Instrumental.
+M In a letter to an office you write: | tohle auto / toto auto | 2 | Written style.
+M **To jsou moje boty** points to: | one shoe / shoes | 2 | Plural.
+T This coffee is good. | Tahle káva je dobrá. | Or **tato** in writing.
+T I agree with that. | S tím souhlasím. | **souhlasit s**.
+B nic / o / nevím / tom | Nic o tom nevím. | "I know nothing about it."
+@summary
+- **ten ta to, ti ty ta**; **tenhle** spoken, **tento** written; **tamten** over there.
+- **toho tomu tom tím; té tu tou; těch těm těmi**.
+- **to** for anything.
+
+LESSON 31 | Adverbs and Comparison | Manner, frequency, time, comparative/superlative adjective and adverb forms.
+@intro
+Quickly, more quickly, the quickest: adverbs and comparison.
+@rules
+## Adverbs
+- From adjectives with **-ě / -e**: **krásný: krásně**, **rychlý: rychle**, **dobrý: dobře**, **špatný: špatně**. **-ský: -sky**: **český: česky**. Some in **-o**: **dlouho** long, **daleko** far, **často** often.
+## Comparative
+- Adjective **-ější / -ejší / -ší**: **nový: novější**, **mladý: mladší**, **drahý: dražší**. It is soft: one form for all genders.
+- Adverb **-ěji / -eji**: **rychleji**.
+## Superlative: nej-
+D slots nej:most | novější:newer
+- **nejnovější, nejmladší, nejrychleji**.
+## Irregular
+- **dobrý: lepší: nejlepší**; **špatný: horší**; **velký: větší**; **malý: menší**; **dlouhý: delší**. Adverbs **dobře: lépe (líp)**, **špatně: hůře (hůř)**, **hodně: více (víc)**, **málo: méně (míň)**.
+## Than, as
+- **než** + nominative: **Petr je starší než Eva.** Or genitive in writing. As... as: **stejně… jako**, **tak… jako**.
+## Frequency
+- **vždycky** always, **často** often, **někdy** sometimes, **málokdy** seldom, **nikdy** never.
+@tables
+T Comparison
+Basic | More | Most
+nový | novější | nejnovější
+mladý | mladší | nejmladší
+dobrý | lepší | nejlepší
+špatný | horší | nejhorší
+velký | větší | největší
+malý | menší | nejmenší
+@examples
+Petr je starší než Eva. = Petr is older than Eva.
+Mluvíte dobře česky. = You speak Czech well.
+Vlak je rychlejší než autobus. = The train is faster than the bus.
+To je nejlepší pivo na světě. = This is the best beer in the world.
+Mluvte pomaleji, prosím. = Speak more slowly, please.
+Dnes je tepleji než včera. = It's warmer today than yesterday.
+Často chodím do kina. = I often go to the cinema.
+Eva je stejně vysoká jako Petr. = Eva is as tall as Petr.
+Čím dál, tím líp. = Better and better.
+Potřebuji větší pokoj. = I need a bigger room.
+Nejvíc mi chutná svíčková. = I like svíčková (beef in cream sauce) best.
+Je to horší, než jsem myslel. = It's worse than I thought. (a man)
+@transform
+> Up the scale
+Ten hotel je dobrý. = That hotel is good.
+Ten hotel je lepší. = That hotel is better.
+Ten hotel je nejlepší. = That hotel is the best.
+> Adjective and adverb
+Petr je rychlý. = Petr is fast.
+Petr běhá rychle. = Petr runs fast.
+@dialogue
+A: Který svetr je lepší? = Which jumper is better?
+B: Ten modrý je hezčí, ale dražší. = The blue one is nicer but more expensive.
+A: A ten nejlevnější? = And the cheapest?
+B: Ten je nejhorší. = That one's the worst.
+@mistakes
+více dobrý | lepší | Irregular.
+starší jako Eva | starší než Eva | After the comparative **než**.
+Mluvíte dobrý česky. | Mluvíte dobře česky. | With a verb the adverb.
+@exercises
+F Petr je star___ než Eva. | ší | Comparative.
+F ___lepší pivo (the best) | nej | Superlative.
+F Vlak je rychlejší ___ autobus. | než | Than.
+F Mluvíte dob___ česky. | ře | Adverb.
+F velký: vět___ | ší | Irregular.
+M "worse": | horší / špatnější | 1 | Irregular.
+T Speak more slowly, please. | Mluvte pomaleji, prosím. | Polite command.
+T I'm as tall as you. (a man, to a friend) | Jsem stejně vysoký jako ty. | **stejně… jako**.
+B než / je / Brno / větší / Praha | Praha je větší než Brno. | "Prague is bigger than Brno."
+@summary
+- Adverb **-ě, -e, -sky, -o**.
+- **-ější, -ší**; **nej-**; irregular **lepší, horší, větší, menší, delší**.
+- **než** than; **stejně… jako** as... as.
+
+LESSON 32 | Numerals and Case Agreement | Jeden, dva/dvě, tři, čtyři, pět+, counted nouns and date/age constructions.
+@intro
+One coffee, two coffees, five "of coffees": numbers decide the case, and even the verb.
+@rules
+## 1 to 4: normal plural
+- **jeden, jedna, jedno** agree. **dva muži, dvě ženy, tři hrady, čtyři města**. Verb in the plural: **Přišli dva muži.**
+## 5 and more: genitive plural
+D slots pět:five | studentů:of students | spí:sleeps, singular
+- Verb in the singular, past neuter: **Pět studentů přišlo.** Five students came. Same after **kolik, několik, mnoho, málo, hodně**.
+## Age
+- **rok, dva roky, pět let**: **Je mi dvacet let.**
+## In other cases
+- **dvou, dvěma**; **tří, třem, třemi**; **pěti** for 5 and more: **s pěti kamarády**.
+## Date
+- Ordinal in the genitive: **pátého května**. Month in the genitive: **ledna, února, března, dubna, května, června, července, srpna, září, října, listopadu, prosince**.
+## Years
+- **rok dva tisíce dvacet šest**; **v roce 2026**.
+@tables
+T Number, noun, verb
+Number | Noun | Verb
+1 | jeden student | spí / přišel
+2, 3, 4 | dva studenti | spí / přišli
+5 and more | pět studentů | spí / přišlo
+how many | kolik studentů | spí / přišlo
+@examples
+Mám tři sestry. = I have three sisters.
+Pět studentů přišlo pozdě. = Five students came late.
+Kolik je ti let? = How old are you?
+Je mi dvacet pět let. = I'm twenty-five.
+Synovi jsou dva roky. = My son is two.
+Hodně lidí čeká. = Many people are waiting.
+Dvě piva a šest párků. = Two beers and six sausages.
+Přišli čtyři hosté. = Four guests came.
+Mluvím dvěma jazyky. = I speak two languages.
+Narodil jsem se pátého května. = I was born on the fifth of May. (a man)
+Bylo tam mnoho dětí. = There were many children there.
+Máme jen několik minut. = We have only a few minutes.
+@transform
+> Two and five
+Dva vlaky jedou do Brna. = Two trains go to Brno.
+Pět vlaků jede do Brna. = Five trains go to Brno.
+> Age
+Je mi jeden rok. = I'm one year old.
+Jsou mi tři roky. = I'm three.
+Je mi pět let. = I'm five.
+@dialogue
+A: Kolik máte dětí? = How many children do you have?
+B: Dvě dcery a jednoho syna. = Two daughters and a son.
+A: A kolik jim je let? = And how old are they?
+B: Dcerám je pět a sedm a synovi dva roky. = My daughters are five and seven and my son is two.
+@mistakes
+pět studenti | pět studentů | From five: genitive plural.
+Pět studentů přišli. | Pět studentů přišlo. | Verb: singular, neuter.
+pět roky | pět let | **let** from five on.
+@exercises
+F dva stud___ (students) | enti | 2 to 4.
+F deset kor___ | un | 5 and more.
+F Je mi dvacet ___. (years) | let | Age.
+F Pět vlaků ___ do Brna. (jet) | jede | Singular.
+F čtvrtého květ___ | na | Month in the genitive.
+M "Many people came": | Mnoho lidí přišli. / Mnoho lidí přišlo. | 2 | Neuter singular.
+T I have two brothers. | Mám dva bratry. | Accusative.
+T six women | šest žen | No ending.
+B lidí / kolik / čeká | Kolik lidí čeká? | "How many people are waiting?"
+@summary
+- 1 to 4: plural noun, plural verb. 5+, **kolik, mnoho, několik**: genitive plural, singular verb.
+- **rok, roky, let**.
+- Dates: ordinal and month in the genitive.

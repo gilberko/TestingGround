@@ -1,0 +1,1225 @@
+PART 3 | Aspect, Past Tenses, Future and Imperatives | Lower intermediate
+
+LESSON 33 | Introduction to Verb Aspect | Несвършен and свършен вид, process/repetition versus bounded events; aspect pairing and lexical restrictions.
+@intro
+Most Bulgarian verbs come in pairs: **пи́ша** to be writing, **напи́ша** to write and finish. This choice is called aspect, and it is made in every sentence.
+@rules
+## Two views
+D slots пи́ша:process, repeated | напи́ша:one whole event
+- **Imperfective** (**несвъ́ршен вид**): going on, repeated, general. **Perfective** (**свъ́ршен вид**): one event seen as complete.
+## Pairs
+- Prefix: **пи́ша / напи́ша, чета́ / прочета́, пра́вя / напра́вя**. Ending: **купу́вам / ку́пя, да́вам / дам, връ́щам се / въ́рна се**. Another word: **взи́мам / взе́ма, ка́звам / ка́жа**.
+## The big rule
+- The perfective can't be a plain present: **Пи́ша писмо́** I'm writing. **Напи́ша** needs **да, ще, ако́, кога́то**.
+## Signals
+- Imperfective: **ви́наги, че́сто, все́ки ден**. Perfective: **ведна́га** at once, **веднъ́ж** once, **изведнъ́ж** suddenly.
+## Without a partner
+- **съм, и́мам, знам, живе́я, мо́га**: only imperfective.
+@tables
+T Pairs
+Imperfective | Perfective | Meaning
+пи́ша | напи́ша | write
+чета́ | прочета́ | read
+пра́вя | напра́вя | do, make
+купу́вам | ку́пя | buy
+да́вам | дам | give
+ка́звам | ка́жа | say
+взи́мам | взе́ма | take
+@examples
+Пиша писмо. = I'm writing a letter.
+Искам да напиша писмо. = I want to write a letter.
+Всеки ден чета вестник. = I read a newspaper every day.
+Трябва да прочета тази книга. = I have to read this book.
+Винаги купувам хляб тук. = I always buy bread here.
+Ще купя хляб. = I'll buy bread.
+Какво правиш? = What are you doing?
+Можеш ли да направиш кафе? = Can you make some coffee?
+Давам му книгата. = I give him the book.
+Искам да му дам книгата. = I want to give him the book.
+Обичам да чета. = I like reading.
+Изведнъж телефонът звънна. = Suddenly the phone rang.
+@transform
+> Process and whole
+Чета книга. = I'm reading a book.
+Искам да прочета книгата. = I want to read the book (to the end).
+> Always, today
+Винаги взимам автобуса. = I always take the bus.
+Днес ще взема такси. = Today I'll take a taxi.
+@dialogue
+A: Пишеш ли домашното? = Are you doing your homework?
+B: Пиша го. = I'm doing it.
+A: Кога ще го напишеш? = When will you finish it?
+B: Когато свърши филмът! = When the film's over!
+@mistakes
+Сега напиша писмо. | Сега пиша писмо. | Now: imperfective.
+Всеки ден купя хляб. | Всеки ден купувам хляб. | Repeated.
+Започвам да прочета. | Започвам да чета. | After "begin": imperfective.
+@exercises
+F Сега ___ писмо. (I'm writing) | пиша | Process.
+F Искам да ___ хляб. (buy, once) | купя | One event.
+F Всеки ден ___ вестник. (I read) | чета | Repeated.
+F Трябва да ___ книгата. (read to the end) | прочета | Whole.
+M Which one can be a plain present? | дам / давам | 2 | Imperfective.
+M The partner of **казвам**: | кажа / говоря | 1 | "Say", once.
+T I'm making coffee. | Правя кафе. | Process.
+T I want to write a letter. | Искам да напиша писмо. | One whole.
+B дам / искам / книгата / му / да | Искам да му дам книгата. | "I want to give him the book."
+@summary
+- Imperfective: process, habit; perfective: one whole event.
+- Perfective only after **да, ще, ако, когато** (or in the past).
+- Learn verbs in pairs.
+
+LESSON 34 | Aspect in the Nonpast | Ordinary present generally uses imperfective forms; perfective nonpast forms occur in future, да clauses and other licensed environments.
+@intro
+Where may the perfective appear when we're not in the past? After a small set of words. And there the choice changes the meaning.
+@rules
+## Plain present: imperfective only
+- **Купу́вам хляб.**
+## Licensed places
+D slots ще:will | ку́пя:buy, perfective | хляб:bread
+- **ще** (future), **да** (want, must, can), **ако́** if, **кога́то** when, **щом** as soon as, **докато́ не** until, **не́ка** let.
+## Both are possible there
+- **Ще чета́.** I'll be reading. **Ще прочета́ кни́гата.** I'll read the book (finish it).
+- **И́скам да ку́пя хляб** today. **И́скам да купу́вам хляб тук** regularly.
+## In stories and jokes: habits
+- With **кога́то** and repetition you may meet the perfective present: **Ка́то до́йде, все не́що ще ка́же.** Recognise it.
+## Ability and phases
+- **мо́га** general ability: imperfective: **Мо́га да плу́вам.** One event: **Мо́га да до́йда у́тре.**
+@tables
+T Which one?
+Situation | Aspect | Example
+now | imperfective | Купувам хляб.
+once, future | perfective | Ще купя хляб.
+often, future | imperfective | Ще купувам хляб тук.
+if, when, once | perfective | Ако купиш хляб, …
+@examples
+Ще му дам книгата. = I'll give him the book.
+Ако дойдеш, ще ядем. = If you come, we'll eat.
+Когато пристигна, ще ти се обадя. = When I arrive, I'll call you.
+Искам да уча български. = I want to learn Bulgarian.
+Искам да науча тези думи. = I want to learn these words (completely).
+Щом свърша, тръгваме. = As soon as I've finished, we're leaving.
+Мога да дойда утре. = I can come tomorrow.
+Мога да плувам. = I can swim.
+Чакай, докато не се върна. = Wait until I come back.
+Ще чета цяла вечер. = I'll be reading all evening.
+Трябва да тръгна в пет. = I have to leave at five.
+Всеки ден трябва да тръгвам в пет. = Every day I have to leave at five.
+@transform
+> Once and regularly
+Искам да дойда. = I want to come.
+Искам да идвам всяка седмица. = I want to come every week.
+> Activity and result
+Ще пиша писма. = I'll be writing letters.
+Ще напиша писмо. = I'll write a letter.
+@dialogue
+A: Кога ще дойдеш? = When will you come?
+B: Щом свърша работа. = As soon as I finish work.
+A: Можеш ли да купиш вино? = Can you buy some wine?
+B: Мога. Винаги аз купувам виното! = I can. It's always me who buys the wine!
+@mistakes
+Днес купя хляб. | Днес ще купя хляб. | **ще** is missing.
+Когато пристигам, ще ти се обадя. for one time | Когато пристигна, ще ти се обадя. | Once: perfective.
+Искам да дам уроци всеки ден. | Искам да давам уроци всеки ден. | Repeated.
+@exercises
+F Ако ___, ще ядем. (you come) | дойдеш | Perfective.
+F Ще ти се ___. (I'll call, once) | обадя | Perfective.
+F Искам да ___ български. (learn, in general) | уча | Process.
+F Щом ___, тръгваме. (I finish) | свърша | Once.
+M "I'll be reading all evening": | Ще прочета цяла вечер. / Ще чета цяла вечер. | 2 | Duration.
+M Which needs **ще** or **да**? | купя / купувам | 1 | Perfective.
+T I'll give him the book. | Ще му дам книгата. | Once.
+T I can come tomorrow. | Мога да дойда утре. | One event.
+B хляб / ще / купя / утре | Утре ще купя хляб. | "I'll buy bread tomorrow."
+@summary
+- Plain present: imperfective.
+- After **ще, да, ако, когато, щом**: once perfective, repeated or lasting imperfective.
+
+LESSON 35 | Aorist – Минало Свършено Време | Synthetic past endings, completed bounded past events and frequent irregular forms; both aspects can have aorist forms.
+@intro
+**Ка́зах, оти́дох, ку́пих**: the aorist tells what happened, one step after another. It is the normal past of stories.
+@rules
+## Endings
+D slots каза:stem | х:I
+- I **-х**, you and he, she: the bare vowel, we **-хме**, you **-хте**, they **-ха**.
+## By group
+- Group 3: **гле́дам: гле́дах, гле́да, гле́да, гле́дахме, гле́дахте, гле́даха**. Group 2: **гово́ря: гово́рих, гово́ри**; **ку́пя: ку́пих**. Group 1: **чета́: че́тох, че́те, че́те, че́тохме**; **пи́ша: пи́сах, пи́са**.
+## Frequent, irregular
+- **съм: бях, бе́ше, бе́ше, бя́хме, бя́хте, бя́ха**; **дам: да́дох, да́де**; **до́йда: дойдо́х, дойде́**; **оти́да: оти́дох, оти́де**; **ка́жа: ка́зах, ка́за**; **ви́дя: видя́х, видя́**; **взе́ма: взех, взе**; **пи́я: пих, пи**; **ям: я́дох, я́де**.
+## Use
+- Finished, at a definite time: **Вче́ра ку́пих хляб.** Mostly perfective; imperfective for a duration: **Живя́х там две годи́ни.**
+@tables
+T Aorist
+Person | гле́дам | ку́пя | дам
+аз | гледах | купих | дадох
+ти | гледа | купи | даде
+той, тя | гледа | купи | даде
+ние | гледахме | купихме | дадохме
+вие | гледахте | купихте | дадохте
+те | гледаха | купиха | дадоха
+@examples
+Вчера купих хляб. = Yesterday I bought bread.
+Дадох му я. = I gave it to him.
+Отидохме на кино. = We went to the cinema.
+Какво каза? = What did you say?
+Видях Иван в парка. = I saw Ivan in the park.
+Мария дойде късно. = Maria came late.
+Те изпиха виното. = They drank up the wine.
+Живях в Лондон две години. = I lived in London for two years.
+Къде беше вчера? = Where were you yesterday?
+Написах писмото. = I wrote the letter.
+Взех такси. = I took a taxi.
+Не разбрах. = I didn't understand.
+@transform
+> Today, yesterday
+Купувам хляб. = I'm buying bread.
+Вчера купих хляб. = Yesterday I bought bread.
+> Statement, negative, question
+Видя филма. = You saw the film.
+Не видя филма. = You didn't see the film.
+Видя ли филма? = Did you see the film?
+@dialogue
+A: Какво прави вчера? = What did you do yesterday?
+B: Станах рано, пих кафе и отидох на работа. = I got up early, had coffee and went to work.
+A: Вчера беше неделя! = Yesterday was Sunday!
+B: Да. Разбрах го там. = Yes. I realised it there.
+@mistakes
+Аз купи хляб. | Аз купих хляб. | I: **-х**.
+Вчера купувам хляб. | Вчера купих хляб. | Past form.
+Те отиде. | Те отидоха. | They: **-ха**.
+@exercises
+F Вчера купи___ хляб. (I) | х | **-х**.
+F Ние гледа___ филм. | хме | We.
+F Те дойдо___ късно. | ха | They.
+F Мария ка___ „да“. (said) | за | **кажа: каза**.
+F Аз ___ Иван. (saw) | видях | **видя**.
+M **Той чете книгата вчера** with **вчера** is: | aorist / present | 1 | Same letters as "he reads", but said **че́те**.
+T We went to the cinema. | Отидохме на кино. | **отида**.
+T What did you say? (friendly) | Какво каза? | No ending for you.
+B писмо / написах / вчера | Вчера написах писмо. | "Yesterday I wrote a letter."
+@summary
+- **-х, –, –, -хме, -хте, -ха**.
+- **бях, дадох, дойдох, отидох, казах, видях, взех, пих, ядох**.
+- Finished events at a definite time.
+
+LESSON 36 | Imperfect – Минало Несвършено Време | Past background, repeated or ongoing actions, imperfect endings and both-aspect possibilities in suitable contexts.
+@intro
+**Четя́х, гово́рех**: the imperfect is the camera running: what was going on, what used to be.
+@rules
+## Endings
+D slots гово́ре:stem | ше:you, he, she
+- I **-х**, you, he **-ше**, we **-хме**, you **-хте**, they **-ха**.
+## By group
+- Group 1 and 2: **чета́: четя́х, чете́ше, чете́ше, четя́хме, четя́хте, четя́ха**; **гово́ря: гово́рех, гово́реше, гово́рехме, гово́реха**. Group 3: **гле́дах, гле́даше, гле́даше, гле́дахме**.
+## съм, имам, искам
+- **бях, бе́ше**: the same for both pasts; **и́мах, и́маше; и́сках, и́скаше; мо́жех, мо́жеше**.
+## Use
+- Background: **Вале́ше.** It was raining. Habit: **Все́ки ден пи́ехме кафе́.** Going on: **Кога́то дойде́, аз спях.**
+## Mostly imperfective verbs
+- Perfective in the imperfect only for repeated chains: **Щом дойде́ше, ся́даше.** Whenever he came, he would sit down. Recognise.
+@tables
+T Imperfect
+Person | чета́ | гово́ря | гле́дам
+аз | четях | говорех | гледах
+ти | четеше | говореше | гледаше
+той, тя | четеше | говореше | гледаше
+ние | четяхме | говорехме | гледахме
+вие | четяхте | говорехте | гледахте
+те | четяха | говореха | гледаха
+@examples
+Валеше. = It was raining.
+Четях, когато ти дойде. = I was reading when you came.
+Живеехме в Пловдив. = We used to live in Plovdiv.
+Иван винаги закъсняваше. = Ivan was always late.
+Имах куче. = I had a dog.
+Какво правеше? = What were you doing?
+Децата играеха навън. = The children were playing outside.
+Беше студено. = It was cold.
+Исках да те питам нещо. = I wanted to ask you something.
+Всяко лято ходехме на море. = Every summer we used to go to the seaside.
+Не знаех това. = I didn't know that.
+Тя говореше бързо. = She was speaking fast.
+@transform
+> Now and then
+Живея в Пловдив. = I live in Plovdiv.
+Живеех в Пловдив. = I used to live in Plovdiv.
+> Statement, negative, question
+Спеше. = You were asleep.
+Не спеше. = You weren't asleep.
+Спеше ли? = Were you asleep?
+@dialogue
+A: Какво правеше в осем часа? = What were you doing at eight?
+B: Гледах телевизия. = I was watching TV.
+A: А аз чаках пред киното! = And I was waiting in front of the cinema!
+B: О, не! Мислех, че е утре. = Oh no! I thought it was tomorrow.
+@mistakes
+Тя говорех. | Тя говореше. | She: **-ше**.
+Валя, когато излязох. for background | Валеше, когато излязох. | Background: imperfect.
+Аз говореше. | Аз говорех. | I: **-х**.
+@exercises
+F Вале___. (it was raining) | ше | Background.
+F Аз чет___, когато ти дойде. | ях | I.
+F Ние живе___ в Русе. (used to) | ехме | We.
+F Децата игра___ навън. | еха | They.
+F Какво прав___? (you) | еше | **-еше**.
+M The habit "we used to go to the seaside": | отидохме на море / ходехме на море | 2 | Repeated.
+T It was cold. | Беше студено. | **беше**.
+T I had a dog. | Имах куче. | **имах**.
+B спеше / ти / когато / Мария / дойде | Мария спеше, когато ти дойде. | "Maria was asleep when you came."
+@summary
+- **-х, -ше, -ше, -хме, -хте, -ха**.
+- Background, habit, going on; mostly imperfective verbs.
+- **беше, имах, исках, можех, знаех**.
+
+LESSON 37 | Aorist vs Imperfect and Aspect | Tense/aspect interactions; event foreground/background, completed versus habitual narratives and paired examples.
+@intro
+Two pasts side by side: the imperfect paints the picture, the aorist moves the story on.
+@rules
+## Background and event
+D slots Четя́х:background, imperfect | кога́то:when | ти дойде́:event, aorist
+## Where they look alike
+- Group 3 with I, we, you, they: **гле́дах** is both. The third person shows it: **гле́да** (aorist), **гле́даше** (imperfect).
+## Tense and aspect: four boxes
+- Aorist + perfective: event: **проче́те кни́гата**. Aorist + imperfective: a finished stretch: **че́те два часа́**. Imperfect + imperfective: going on, habit: **чете́ше**. Imperfect + perfective: repeated chains (rare).
+## Same facts, another view
+- **Вче́ра валя́ два часа́.** It rained for two hours: finished. **Вче́ра вале́ше.** It was raining: the scene.
+## Wanted, could, knew
+- State: **и́сках, мо́жех, зна́ех**. Event: **пои́сках** asked for, **успя́х** managed, **разбра́х** found out.
+@tables
+T Four boxes
+Form | Aspect | Example
+aorist | perfective | Прочетох книгата.
+aorist | imperfective | Четох два часа.
+imperfect | imperfective | Четях, когато влезе.
+@examples
+Четях, когато ти дойде. = I was reading when you came.
+Вчера четох два часа. = Yesterday I read for two hours.
+Прочетох книгата. = I read the book (to the end).
+Валеше, когато излязох. = It was raining when I went out.
+Отвори вратата и влезе. = He opened the door and came in.
+Докато готвех, телефонът звънна. = While I was cooking, the phone rang.
+Не знаех, че си тук. = I didn't know you were here.
+Разбрах го вчера. = I found out yesterday.
+Исках да дойда, но не можах. = I wanted to come, but I couldn't.
+Успях да взема влака. = I managed to catch the train.
+Мария пееше, а ние слушахме. = Maria was singing and we were listening.
+Живя в Париж пет години. = She lived in Paris for five years.
+@transform
+> From scene to event
+Мария готвеше. = Maria was cooking.
+Мария готвеше, когато Иван влезе. = Maria was cooking when Ivan came in.
+Мария сготви. = Maria cooked (and finished).
+> Habit and one time
+Всеки ден пиех кафе. = I used to drink coffee every day.
+Вчера пих кафе. = Yesterday I had a coffee.
+@dialogue
+A: Какво стана? = What happened?
+B: Вървях по улицата и някой ми открадна чантата. = I was walking down the street and somebody stole my bag.
+A: Видяхте ли го? = Did you see him?
+B: Да. Носеше червена шапка и избяга към метрото. = Yes. He was wearing a red hat and ran off towards the underground.
+@mistakes
+Докато готвих, телефонът звънеше. for one ring | Докато готвех, телефонът звънна. | Scene, then event.
+Вчера четях два часа. for the finished stretch | Вчера четох два часа. | Whole stretch: aorist.
+Знаех го вчера. for "found out" | Разбрах го вчера. | Event verb.
+@exercises
+F Докато гот___, телефонът звънна. (I) | вех | Scene.
+F Отвори вратата и вле___. (came in) | зе | Event.
+F Вал___, когато излязох. | еше | Scene.
+F Вчера ___ два часа. (I read, stretch) | четох | Aorist.
+M **гледаше** is: | imperfect / aorist | 1 | **-ше**.
+M "I managed to come": | можех да дойда / успях да дойда | 2 | Event.
+T I was reading when he came. | Четях, когато той дойде. | Scene + event.
+T I didn't know. | Не знаех. | State.
+B когато / спях / звънна / телефонът | Спях, когато телефонът звънна. | "I was asleep when the phone rang."
+@summary
+- Imperfect: scene, habit, state. Aorist: events and finished stretches.
+- **докато** + imperfect; chain + aorist.
+- Third person tells them apart: **гледа / гледаше**.
+
+LESSON 38 | Present and Past Continuous Meanings | Imperfective verbs plus сега, в момента, тогава; no obligatory separate continuous conjugation.
+@intro
+"I am reading" and "I read" are both **чета**. If you want to say "right now", add a word.
+@rules
+## Now
+D slots В моме́нта:at the moment | чета́:I'm reading
+- **сега́** now, **в моме́нта** at the moment, **то́чно** just, exactly: **То́чно обя́двам.**
+## Then
+- Imperfect + **тога́ва** then, **то́чно тога́ва**, **в о́сем часа́**: **В о́сем часа́ гле́дах филм.**
+## For some time: от
+- Present + **от**: **Живе́я тук от две годи́ни.** I've been living here for two years. **от януа́ри** since January.
+## How long?
+- **От кога́?** Since when? **Откога́ у́чиш бъ́лгарски?**
+## Still
+- **о́ще, все о́ще**: **Все о́ще вали́.**
+## Near future too
+- **У́тре пъту́вам за Ва́рна.** I'm travelling to Varna tomorrow.
+@tables
+T One form, several Englishes
+English | Bulgarian
+I read a lot. | Много чета.
+I'm reading now. | Сега чета.
+I've been reading for an hour. | Чета от един час.
+I was reading at eight. | В осем часа четях.
+@examples
+В момента обядвам. = I'm having lunch at the moment.
+Живея тук от две години. = I've been living here for two years.
+Откога учиш български? = How long have you been learning Bulgarian?
+Уча български от януари. = I've been learning Bulgarian since January.
+Все още вали. = It's still raining.
+Какво правиш сега? = What are you doing now?
+В осем часа гледах филм. = At eight I was watching a film.
+Чакаме от един час. = We've been waiting for an hour.
+Точно излизах, когато ти звънна. = I was just leaving when you rang.
+Утре пътувам за Варна. = I'm travelling to Varna tomorrow.
+Децата спят. = The children are asleep.
+Познаваме се от десет години. = We've known each other for ten years.
+@transform
+> General, now, since
+Уча български. = I'm learning Bulgarian.
+В момента уча български. = I'm learning Bulgarian at the moment.
+Уча български от една година. = I've been learning Bulgarian for a year.
+> Now and then
+Сега готвя. = I'm cooking now.
+Тогава готвех. = I was cooking then.
+@dialogue
+A: Здравей, преча ли ти? = Hi, am I disturbing you?
+B: Малко. Точно готвя. = A little. I'm just cooking.
+A: Откога готвиш? = How long have you been cooking?
+B: От два часа. И още не е готово! = For two hours. And it still isn't ready!
+@mistakes
+Съм чета сега. | Сега чета. | No **съм**.
+Живях тук от две години. if you still do | Живея тук от две години. | Present.
+Уча български за една година. for "for a year now" | Уча български от една година. | **от**.
+@exercises
+F Живея тук ___ две години. | от | Still true.
+F В ___ обядвам. (at the moment) | момента | Now.
+F Все ___ вали. (still) | още | **все още**.
+F В осем часа гледа___ филм. (I) | х | Imperfect.
+M "I've been waiting for an hour": | Чаках един час. / Чакам от един час. | 2 | Present.
+T What are you doing now? (friendly) | Какво правиш сега? | Present.
+T It's still raining. | Все още вали. | **все още**.
+B български / от / уча / януари | Уча български от януари. | "I've been learning Bulgarian since January."
+@summary
+- One present for "do", "am doing", "have been doing".
+- **сега, в момента, точно; от** since, for; **все още** still.
+- Past: imperfect + **тогава**.
+
+LESSON 39 | Perfect – Минало Неопределено Време | Present auxiliary съм + l-participle, person plus gender/number agreement, past experience or current relevance.
+@intro
+**Чел съм та́зи кни́га.** I have read this book. The perfect speaks of experience and results, not of a moment in the past.
+@rules
+## съм + -л form
+D slots чел:read | съм:I have
+- **чел, че́ла, че́ло, че́ли**: agrees with the subject like an adjective: a man **чел съм**, a woman **че́ла съм**, several **че́ли сме**.
+## Making it
+- From the aorist: **ка́зах: ка́зал**, **ку́пих: ку́пил**, **видя́х: видя́л, видя́ла, виде́ли**. Irregular: **бил, била́, били́** (съм); **дошъ́л, дошла́, дошли́**; **оти́шъл, оти́шла**; **ял, я́ла, я́ли**; **взел**.
+## Use
+- Experience: **Била́ съм в Рим.** Result now: **Ива́н е замина́л.** Ivan has left (he's gone). When is not said.
+## Not with a date
+- **Вче́ра ку́пих**, aorist.
+## he has / they have
+- **Той е чел. Те са че́ли.**
+@tables
+T Perfect
+Person | man | woman
+аз | чел съм | чела съм
+ти | чел си | чела си
+той, тя | чел е | чела е
+ние | чели сме | чели сме
+вие | чели сте | чели сте
+те | чели са | чели са
+@examples
+Чел съм тази книга. = I've read this book. (a man)
+Чела съм тази книга. = I've read this book. (a woman)
+Била съм в Рим. = I've been to Rome. (a woman)
+Иван е заминал. = Ivan has left.
+Виждал ли си морето? = Have you ever seen the sea? (to a man)
+Никога не съм ял баница. = I've never eaten banitsa. (a man)
+Мария е отишла на пазар. = Maria has gone to the market.
+Забравил съм ключа. = I've forgotten my key. (a man)
+Били ли сте в България? = Have you been to Bulgaria? (polite)
+Децата са заспали. = The children have fallen asleep.
+Не съм го виждала. = I haven't seen him. (a woman)
+Купили сме къща. = We've bought a house.
+@transform
+> When? Aorist. Ever? Perfect.
+Вчера ядох баница. = I ate banitsa yesterday.
+Ял съм баница. = I've eaten banitsa (before). (a man)
+> Statement, negative, question
+Бил си в Рим. = You've been to Rome. (to a man)
+Не си бил в Рим. = You haven't been to Rome. (to a man)
+Бил ли си в Рим? = Have you been to Rome? (to a man)
+@dialogue
+A: Била ли си в Пловдив? = Have you been to Plovdiv?
+B: Да, била съм два пъти. = Yes, I've been twice.
+A: Кога? = When?
+B: Първо бях там през 2010 година, после миналото лято. = First I was there in 2010, then last summer.
+@mistakes
+Вчера съм купил хляб. in a plain report | Вчера купих хляб. | A date: aorist.
+Аз чела съм, said by a man | Чел съм | Agrees with the speaker.
+Мария е чел. | Мария е чела. | Feminine.
+@exercises
+F Чел___ съм тази книга. (a woman) | а | Feminine.
+F Иван ___ заминал. | е | He.
+F Никога не ___ ял риба. (I) | съм | I.
+F Ние сме би___ там. | ли | Plural.
+F Мария е отиш___. | ла | Feminine.
+M "Yesterday I saw Ivan": | Вчера видях Иван. / Вчера съм виждал Иван. | 1 | A date.
+T Have you ever been to Sofia? (friendly, to a man) | Бил ли си в София? | Experience.
+T The children have fallen asleep. | Децата са заспали. | Result.
+B книга / чел / тази / съм | Чел съм тази книга. | "I've read this book." (a man)
+@summary
+- **-л, -ла, -ло, -ли** + **съм**: experience, result.
+- No date; with a date the aorist.
+- **бил, дошъл, отишъл, видял, ял, взел**.
+
+LESSON 40 | Past Perfect – Минало Предварително Време | Past auxiliary бях + l-participle; earlier past actions.
+@intro
+**Бях чел**: I had read. One step further back in the past.
+@rules
+## бях + -л form
+D slots бях:had | чел:read
+- **бях, бе́ше, бе́ше, бя́хме, бя́хте, бя́ха** + **-л** form: **бях ку́пил, бе́ше дошла́, бя́хме оти́шли**.
+## Use
+- Before another past event: **Кога́то дойдо́х, Мари́я ве́че бе́ше замина́ла.**
+## Signals
+- **ве́че** already, **преди́ това́** before that, **о́ще не** not yet.
+## Not and question
+- **не бях чел; Бе́ше ли чел?**
+## In everyday speech
+- When the order is clear, the aorist is enough: **Ку́пих хляб и се въ́рнах.**
+@tables
+T Past perfect
+Person | man | woman
+аз | бях чел | бях чела
+ти | беше чел | беше чела
+той, тя | беше чел | беше чела
+ние | бяхме чели | бяхме чели
+вие | бяхте чели | бяхте чели
+те | бяха чели | бяха чели
+@examples
+Когато дойдох, Мария вече беше заминала. = When I came, Maria had already left.
+Бях чел книгата преди филма. = I had read the book before the film. (a man)
+Не бях яла цял ден. = I hadn't eaten all day. (a woman)
+Влакът вече беше тръгнал. = The train had already left.
+Бяхме забравили ключовете. = We had forgotten the keys.
+Те не бяха виждали море. = They had never seen the sea.
+Беше ли идвал преди това? = Had you come before? (to a man)
+Бях ти казала! = I had told you! (a woman)
+Филмът още не беше започнал. = The film hadn't started yet.
+Преди това бяхме живели в Русе. = Before that we had lived in Ruse.
+Беше валяло през нощта. = It had rained in the night.
+Знаех, че е добра книга: бях я чела. = I knew it was a good book: I had read it. (a woman)
+@transform
+> Two events, then the order
+Мария замина. Аз дойдох. = Maria left. I came.
+Когато дойдох, Мария беше заминала. = When I came, Maria had left.
+> Have, had
+Чел съм книгата. = I've read the book. (a man)
+Бях чел книгата. = I had read the book. (a man)
+@dialogue
+A: Защо не влязохте в хотела? = Why didn't you go into the hotel?
+B: Бяхме забравили ключа. = We had forgotten the key.
+A: А рецепцията? = And reception?
+B: Човекът беше заспал! = The man had fallen asleep!
+@mistakes
+Имах чел. | Бях чел. | "Had": **бях**.
+Когато дойдох, Мария е заминала. for "had left" in a story | Когато дойдох, Мария беше заминала. | Before a past event.
+бяхме чел | бяхме чели | Plural.
+@exercises
+F Аз ___ чел книгата. (had) | бях | I.
+F Мария вече ___ заминала. | беше | She.
+F Ние бяхме забрави___ ключа. | ли | Plural.
+F Влакът ___ беше тръгнал. (already) | вече | Before that.
+M **Бях ти казала!** is said by: | a man / a woman | 2 | **-ла**.
+T I hadn't eaten. (a man) | Не бях ял. | **не бях**.
+T The film had already started. | Филмът вече беше започнал. | **започнал**.
+B беше / вече / влакът / тръгнал | Влакът вече беше тръгнал. | "The train had already left."
+@summary
+- **бях / беше / бяхме / бяхте / бяха** + **-л** form.
+- An event before another past event; **вече, преди това, още не**.
+
+LESSON 41 | Auxiliary and Participle Word Order | Чел съм, аз съм чел, не съм чел and agreement; contrast with aorist sentences.
+@intro
+**Чел съм**, but **аз съм чел**: the little **съм** slides to second place. And **не** pulls it forward.
+@rules
+## Second place
+D slots Аз:first | съм:second | чел:read | кни́гата:the book
+- Nothing before: **Чел съм кни́гата.** Something before: **Аз съм чел, Ве́че съм чел, Кни́гата съм чел.**
+## With не
+- **Не съм чел.** Now **съм** may stand before: **не** is first and gives it stress.
+## Questions
+- **Чел ли си? Ти чел ли си я? Не си ли чел?** **ли** comes right after the **-л** form, or after **не си**.
+## бях is free
+- It is a full word: **Бях чел. Аз бях чел.**
+## Aorist or perfect?
+- **Проче́тох я вче́ра.** when. **Чел съм я.** whether.
+## Agreement again
+- **-л** agrees with the subject: **Мари́я е че́ла, деца́та са че́ли**.
+@tables
+T Places
+Start | Sentence
+nothing | Чел съм я.
+pronoun | Аз съм я чел.
+time word | Вече съм я чел.
+not | Не съм я чел.
+question | Чел ли си я?
+@examples
+Аз съм чел тази книга. = I have read this book. (a man)
+Вече съм ял. = I've already eaten. (a man)
+Не съм спала. = I haven't slept. (a woman)
+Чел ли си вестника? = Have you read the paper? (to a man)
+Не си ли гладен? = Aren't you hungry? (to a man)
+Мария не е идвала. = Maria hasn't come.
+Книгата съм я чел. = The book I've read. (a man)
+Къде си бил? = Where have you been? (to a man)
+Ние вече сме поръчали. = We've already ordered.
+Аз бях чел книгата. = I had read the book. (a man)
+Те не са ни писали. = They haven't written to us.
+Кой е пял? = Who's been singing?
+@transform
+> съм moves
+Чел съм книгата. = I've read the book. (a man)
+Аз съм чел книгата. = I've read the book. (a man)
+Не съм чел книгата. = I haven't read the book. (a man)
+Чел ли си книгата? = Have you read the book? (to a man)
+> Aorist and perfect
+Прочетох я вчера. = I read it yesterday.
+Чел съм я. = I've read it. (a man)
+@dialogue
+A: Ял ли си? = Have you eaten?
+B: Още не съм. = Not yet.
+A: Ние вече сме поръчали. = We've already ordered.
+B: И за мен ли? = For me too?
+A: Не сме те чакали! = We haven't waited for you!
+@mistakes
+Съм чел книгата. | Чел съм книгата. | Never first.
+Аз чел съм книгата. | Аз съм чел книгата. | Second place.
+Съм не чел. | Не съм чел. | **не** first.
+@exercises
+F Аз ___ чел книгата. | съм | Second.
+F Не ___ спала. (I) | съм | After **не**.
+F Чел ___ си вестника? | ли | Question.
+F Вече ___ поръчали. (we) | сме | Second.
+M Which is right? | Вече съм ял. / Съм вече ял. | 1 | Never first.
+M After **Не** comes: | съм / чел | 1 | **Не съм чел**.
+T Where have you been? (friendly, to a woman) | Къде си била? | **си** second.
+T I haven't eaten. (a man) | Не съм ял. | **не съм**.
+B не / идвала / е / Мария | Мария не е идвала. | "Maria hasn't come."
+@summary
+- **съм, си, е…**: second place: **Чел съм, Аз съм чел**.
+- **Не съм чел**; **Чел ли си?**
+- **бях** can stand first.
+
+LESSON 42 | Future – Бъдеще Време | Ще + personal nonpast form, aspect contrast, negative няма да.
+@intro
+**Ще дойда.** I'll come. One unchanging word, **ще**, and the verb with its own ending. The negative is a surprise: **няма да дойда**.
+@rules
+## Yes
+D slots Ще:will | до́йда:I come
+- **ще до́йда, ще до́йдеш, ще до́йде…**
+## No: няма да
+- **Ня́ма да до́йда.** One form for all persons. **Не ще** is bookish.
+## Question
+- **Ще до́йдеш ли?**
+## Aspect
+- Once, complete: **Ще напи́ша писмо́.** Lasting, repeated: **Ще пи́ша ця́ла ве́чер.**
+## съм
+- **ще съм** or **ще бъ́да**: **Ще съм вкъ́щи.** **ще бъ́деш, ще бъ́де**.
+## there will be
+- **ще и́ма**; there won't be **ня́ма да и́ма**.
+## Pronouns stand between
+- **Ще му я дам.** (part 5)
+@tables
+T Future
+Person | Yes | No
+аз | ще дойда | няма да дойда
+ти | ще дойдеш | няма да дойдеш
+той, тя | ще дойде | няма да дойде
+ние | ще дойдем | няма да дойдем
+вие | ще дойдете | няма да дойдете
+те | ще дойдат | няма да дойдат
+@examples
+Ще му я дам. = I will give it to him.
+Утре ще работя. = I'll be working tomorrow.
+Ще дойдеш ли? = Will you come?
+Няма да чакам. = I won't wait.
+Ще отидем на кино. = We'll go to the cinema.
+Ще вали. = It's going to rain.
+Ще бъда вкъщи. = I'll be at home.
+Какво ще правиш в събота? = What will you be doing on Saturday?
+Ще ти се обадя. = I'll call you.
+Няма да има концерт. = There won't be a concert.
+Кога ще се върнете? = When will you come back?
+Те ще купят къща. = They'll buy a house.
+@transform
+> Today, tomorrow
+Днес работя. = I'm working today.
+Утре ще работя. = I'll be working tomorrow.
+Утре няма да работя. = I won't be working tomorrow.
+Ще работиш ли утре? = Will you be working tomorrow?
+> Lasting and complete
+Ще чета. = I'll be reading.
+Ще прочета книгата. = I'll read the book (to the end).
+@dialogue
+A: Какво ще правиш довечера? = What will you be doing tonight?
+B: Ще гледам мача. = I'll be watching the match.
+A: Няма ли да дойдеш на концерта? = Won't you come to the concert?
+B: Ще дойда, ако загубим! = I'll come if we lose!
+@mistakes
+Не ще дойда. in speech | Няма да дойда. | Negative: **няма да**.
+Ще да дойда. | Ще дойда. | No **да** after **ще**.
+Нямам да дойда. | Няма да дойда. | One form.
+@exercises
+F ___ дойда утре. | Ще | Future.
+F ___ да чакам. (I won't) | Няма | Negative.
+F Ще дойде___ ли? (you) | ш | Your ending.
+F Няма ___ вали. | да | Link.
+F Ще ___ вкъщи. (I'll be) | бъда | Or **съм**.
+M "I'll write the letter (and finish)": | Ще пиша писмото. / Ще напиша писмото. | 2 | Perfective.
+T We won't go. | Няма да отидем. | **няма да**.
+T Will you wait? (friendly) | Ще чакаш ли? | **ли** after the verb.
+B обадя / ще / ти / утре / се | Утре ще ти се обадя. | "I'll call you tomorrow."
+@summary
+- **ще** + personal form; negative **няма да** + personal form.
+- **ще бъда / ще съм; ще има**.
+- Perfective once, imperfective lasting.
+
+LESSON 43 | Future in the Past | Щях да + personal verb, plans from a past viewpoint and negative нямаше да.
+@intro
+**Щях да до́йда.** I was going to come. The future seen from the past, usually because it didn't happen.
+@rules
+## щях да
+D slots щях:was going | да:to | до́йда:I come
+- **щях, ще́ше, ще́ше, щя́хме, щя́хте, щя́ха** + **да** + personal form.
+## Not
+- **ня́маше да**: one form for all: **Ня́маше да до́йда.**
+## Uses
+- A plan that failed: **Щях да ти се оба́дя, но забра́вих.** Nearly: **Щях да па́дна!** I nearly fell! Reported plan: **Ка́за, че ще́ше да до́йде.** Everyday: **Ка́за, че ще до́йде.** (lesson 81)
+## would have
+- With **ако́**: **Ако́ зна́ех, щях да до́йда.** (lesson 77)
+@tables
+T Future in the past
+Person | Yes | No
+аз | щях да дойда | нямаше да дойда
+ти | щеше да дойдеш | нямаше да дойдеш
+той, тя | щеше да дойде | нямаше да дойде
+ние | щяхме да дойдем | нямаше да дойдем
+вие | щяхте да дойдете | нямаше да дойдете
+те | щяха да дойдат | нямаше да дойдат
+@examples
+Щях да ти се обадя, но забравих. = I was going to call you, but I forgot.
+Щяхме да ходим на море. = We were going to go to the seaside.
+Щях да падна! = I nearly fell!
+Мария щеше да дойде, но се разболя. = Maria was going to come, but she fell ill.
+Нямаше да идвам. = I wasn't going to come.
+Какво щеше да кажеш? = What were you going to say?
+Щяха да купят къща. = They were going to buy a house.
+Влакът щеше да тръгне в пет. = The train was to leave at five.
+Нямаше да стане така. = It wouldn't have happened like that.
+Щяхме да закъснеем! = We nearly came late!
+Щеше ли да ми кажеш? = Were you going to tell me?
+Тъкмо щях да излизам. = I was just about to go out.
+@transform
+> Plan now, plan then
+Ще дойда. = I'll come.
+Щях да дойда. = I was going to come.
+> Yes and no
+Щяхме да чакаме. = We were going to wait.
+Нямаше да чакаме. = We weren't going to wait.
+@dialogue
+A: Защо не ми се обади? = Why didn't you call me?
+B: Щях да ти се обадя, но телефонът ми падна. = I was going to call you, but my phone fell.
+A: Къде? = Where?
+B: В супата. = In the soup.
+@mistakes
+Щях дойда. | Щях да дойда. | **да**.
+Не щях да дойда. for the plain negative | Нямаше да дойда. | **нямаше да**.
+Нямахме да дойдем. | Нямаше да дойдем. | One form.
+@exercises
+F ___ да ти се обадя. (I was going) | Щях | I.
+F Мария ___ да дойде. | щеше | She.
+F ___ да падна! (I nearly) | Щях | Nearly.
+F Ние ня___ да дойдем. (weren't going to) | маше | One form.
+M **Щях да падна!** Did I fall? | yes / no | 2 | Nearly.
+T What were you going to say? (friendly) | Какво щеше да кажеш? | **щеше**.
+T They were going to come. | Щяха да дойдат. | **щяха**.
+B къща / купим / да / щяхме | Щяхме да купим къща. | "We were going to buy a house."
+@summary
+- **щях щеше щеше щяхме щяхте щяха да** + personal form.
+- Negative **нямаше да**.
+- Failed plans, "nearly", "about to", later also "would have".
+
+LESSON 44 | Future Perfect and Future Perfect in the Past | Ще съм/ще бъда + l-participle, щях да съм/бъда + l-participle; completion and recognition of less frequent forms.
+@intro
+By five I'll have finished: **Ще съм свъ́ршил.** Rare, but you'll meet it.
+@rules
+## Future perfect
+D slots ще:will | съм:be | свъ́ршил:finished
+- **ще съм** or **ще бъ́да** + **-л** form: **ще съм проче́л, ще си проче́л, ще е проче́л**. Negative **ня́ма да съм проче́л**.
+## Use
+- Done before a point in the future: **До пет часа́ ще съм свъ́ршил.** Also a guess: **Ще е забра́вил.** He'll have forgotten.
+## In speech
+- Mostly the simple future: **До пет ще свъ́рша.**
+## Future perfect in the past
+- **щях да съм** + **-л** form: **До пет щях да съм свъ́ршил.** I would have finished by five. Mainly in unreal sentences; recognise it.
+@tables
+T Four futures
+Form | Example | English
+future | ще свърша | I'll finish
+future perfect | ще съм свършил | I'll have finished
+future in the past | щях да свърша | I was going to finish
+its perfect | щях да съм свършил | I would have finished
+@examples
+До пет часа ще съм свършил. = I'll have finished by five. (a man)
+До утре ще сме пристигнали. = We'll have arrived by tomorrow.
+Иван ще е забравил. = Ivan will have forgotten.
+Когато дойдеш, ще съм сготвила. = When you come, I'll have cooked. (a woman)
+Няма да съм готов до петък. = I won't be ready by Friday. (a man)
+До пет ще свърша. = I'll finish by five.
+Влакът вече ще е тръгнал. = The train will already have left.
+Те ще са си легнали. = They'll have gone to bed.
+Без теб нямаше да съм успяла. = Without you I wouldn't have managed. (a woman)
+До лятото ще сме научили много думи. = By the summer we'll have learned many words.
+Ще е било отдавна. = It must have been long ago.
+Щях да съм свършила до пет. = I would have finished by five. (a woman)
+@transform
+> Finish, have finished
+Ще свърша в пет. = I'll finish at five.
+До пет ще съм свършил. = By five I'll have finished. (a man)
+> Fact and guess
+Иван е забравил. = Ivan has forgotten.
+Иван ще е забравил. = Ivan will have forgotten, I suppose.
+@dialogue
+A: Да се обадя ли на Иван? = Shall I call Ivan?
+B: Късно е, ще си е легнал. = It's late, he'll have gone to bed.
+A: А утре сутрин? = And tomorrow morning?
+B: Ще е излязъл! = He'll have gone out!
+@mistakes
+Ще имам свършил. | Ще съм свършил. | "Have": **съм**.
+Ще свършил съм. | Ще съм свършил. | Order.
+ще съм свърша | ще съм свършил | **-л** form.
+@exercises
+F До пет ще ___ свършил. (I) | съм | **съм**.
+F Когато дойдеш, ще съм сготви___. (a woman) | ла | Agrees.
+F Влакът вече ще ___ тръгнал. | е | It.
+F ___ пет часа ще съм свършил. (by) | До | Limit.
+M **Иван ще е забравил** is often: | a guess / an order | 1 | "I suppose".
+M In everyday speech you'd rather hear: | До пет ще свърша. / До пет ще съм свършил. | 1 | Simple future.
+T We'll have arrived by tomorrow. | До утре ще сме пристигнали. | **ще сме**.
+T I'll finish by five. | До пет ще свърша. | Simple.
+B е / вече / ще / влакът / тръгнал | Влакът вече ще е тръгнал. | "The train will already have left."
+@summary
+- **ще съм / ще бъда** + **-л** form: done by then, or a guess.
+- **щях да съм** + **-л**: would have; mostly in conditions.
+- Speech prefers the simple future.
+
+LESSON 45 | Past Habits and Narration | Imperfect, aspect and temporal adverbs; compare with perfect and aorist.
+@intro
+When I was little... Telling about the past means choosing among imperfect, aorist and perfect. Here they are together.
+@rules
+## Habit: imperfect
+D slots Вся́ко ля́то:every summer | хо́дехме:we used to go | на море́:to the seaside
+## Words for habits
+- **поня́кога, че́сто, все́ки ден, ня́кога** once, long ago, **едно́ вре́ме** in the old days.
+## Used to: no special verb
+- **Ня́кога пу́шех.** I used to smoke. Also **и́мах на́вик да**, "had the habit of".
+## Events: aorist
+- **Еди́н ден се загу́бихме.** One day we got lost.
+## Bridge to now: perfect
+- **От тога́ва не съм се загу́бвал.** Since then I haven't got lost.
+## Story starters
+- **Едно́ вре́ме и́маше…** Once upon a time there was. **Еди́н ден… По́сле… Накра́я…** in the end.
+@tables
+T Which past?
+Question | Tense | Example
+What was it like? | imperfect | Беше топло.
+What did we do every year? | imperfect | Ходехме на море.
+What happened then? | aorist | Загубихме се.
+What about now? | perfect | Не съм бил там оттогава.
+@examples
+Всяко лято ходехме на море. = Every summer we used to go to the seaside.
+Някога пушех. = I used to smoke.
+Баба ми правеше баница. = My grandma used to make banitsa.
+Един ден се загубихме в гората. = One day we got lost in the forest.
+Понякога спяхме на палатка. = Sometimes we slept in a tent.
+Едно време имаше един цар. = Once upon a time there was a king.
+Когато бях малък, живеехме на село. = When I was little, we lived in the country. (a man)
+Накрая намерихме пътя. = In the end we found the way.
+Оттогава не съм бил там. = I haven't been there since. (a man)
+Дядо разказваше приказки. = Grandpa used to tell fairy tales.
+Тогава нямаше телефони. = There were no phones then.
+После се върнахме вкъщи. = Then we went back home.
+@transform
+> Once and always
+Отидохме на море. = We went to the seaside.
+Всяко лято ходехме на море. = We used to go to the seaside every summer.
+> Then and now
+Някога пушех. = I used to smoke.
+Сега не пуша. = I don't smoke now.
+@dialogue
+A: Къде ходехте, когато беше малка? = Where did you go when you were little?
+B: При баба на село. Имаше кон! = To grandma's in the country. She had a horse!
+A: Яздеше ли го? = Did you ride it?
+B: Веднъж. Паднах и оттогава обичам котки. = Once. I fell off, and since then I've liked cats.
+@mistakes
+Всяко лято отидохме на море. | Всяко лято ходехме на море. | Habit.
+Един ден се губехме. for one event | Един ден се загубихме. | Event.
+Използвах да пуша. | Някога пушех. | "Used to": imperfect.
+@exercises
+F Всяко лято ход___ на море. (we) | ехме | Habit.
+F Един ден се загуби___. (we) | хме | Event.
+F Някога пуш___. (I) | ех | Used to.
+F Едно време има___ един цар. | ше | Story start.
+F Оттогава не ___ бил там. (I) | съм | Until now.
+M For what happened next you use: | the aorist / the imperfect | 1 | Events.
+T My grandma used to make bread. | Баба ми правеше хляб. | **-ше**.
+T In the end we found the hotel. | Накрая намерихме хотела. | Event.
+B живеехме / малка / когато / село / на / бях | Когато бях малка, живеехме на село. | "When I was little, we lived in the country." (a woman)
+@summary
+- Habit and scene: imperfect; event: aorist; link to now: perfect.
+- **някога, едно време, един ден, после, накрая, оттогава**.
+
+LESSON 46 | Forming Aspect Pairs | Prefixes, suffixes, secondary imperfectives, stress and changes of lexical meaning.
+@intro
+How pairs are built: a prefix makes a verb perfective, a suffix brings it back.
+@rules
+## Prefix only for completion
+- **на-, про-, с-, из-, по-, у-**: **напи́ша, прочета́, сго́твя, изпи́я, поча́кам**.
+## Prefix with new meaning
+D slots под-:under | пи́ша:write
+- **подпи́ша** sign, **препи́ша** copy, **запи́ша** note down, **опи́ша** describe.
+## Back again: secondary imperfective
+- With **-вам, -авам, -явам, -увам**: **подпи́свам, запи́свам, опи́свам; изпи́вам; прочи́там**.
+## Suffix pairs
+- **-на** for one quick time: **се́дна** sit down, **ста́на** get up, **ле́гна** lie down. Imperfective **ся́дам, ста́вам, ля́гам**.
+## Stress
+- The suffix often pulls it: **ку́пя: купу́вам, ка́жа: ка́звам, ре́ша: реша́вам** decide.
+@tables
+T Triples
+Simple | With prefix | Back to imperfective
+пи́ша write | подпи́ша sign | подпи́свам
+пи́я drink | изпи́я drink up | изпи́вам
+чета́ read | прочета́ read through | прочи́там
+ка́жа say | разка́жа tell | разка́звам
+@examples
+Подпишете тук, моля. = Sign here, please.
+Запиши си адреса. = Write down the address.
+Изпих кафето. = I drank up the coffee.
+Всеки ден подписвам документи. = I sign documents every day.
+Седни! = Sit down!
+Ставам в седем. = I get up at seven.
+Утре ще стана в шест. = Tomorrow I'll get up at six.
+Разкажи ми! = Tell me about it!
+Баба разказва приказки. = Grandma tells fairy tales.
+Опишете къщата. = Describe the house.
+Решихме да останем. = We decided to stay.
+Почакай малко! = Wait a moment!
+@transform
+> New prefix, new meaning
+Ще пиша. = I'll be writing.
+Ще подпиша. = I'll sign.
+Ще запиша. = I'll note it down.
+> Once and always
+Днес станах рано. = Today I got up early.
+Винаги ставам рано. = I always get up early.
+@dialogue
+A: Подписа ли договора? = Have you signed the contract?
+B: Още не. Първо ще го прочета. = Not yet. First I'll read it.
+A: Целия? Сто страници са! = All of it? It's a hundred pages!
+B: Тогава ще подпиша утре. = Then I'll sign tomorrow.
+@mistakes
+Всеки ден подпиша документи. | Всеки ден подписвам документи. | Habit: **-свам**.
+Ще седам. for one time | Ще седна. | Once: **седна**.
+опиша for "sign" | подпиша | The prefix changes the word.
+@exercises
+F ___пиша: sign | под | Under the text.
+F ___пиша: describe | о | About.
+F Винаги ста___ рано. (I) | вам | Habit.
+F Утре ще ста___ рано. (I) | на | Once.
+F Изпи___ кафето. (I drank up) | х | Aorist.
+M The partner of **решавам**: | реша / решавах | 1 | Perfective.
+T Sit down! (friendly) | Седни! | **седна**.
+T I sign documents every day. | Всеки ден подписвам документи. | Imperfective.
+B останем / да / решихме | Решихме да останем. | "We decided to stay."
+@summary
+- Prefix: perfective, sometimes a new meaning; **-вам** and friends: imperfective again.
+- **-на**: once: **седна, стана, легна**.
+- Learn the pair and its stress together.
+
+LESSON 47 | Movement and Direction Verbs | Идвам/дойда, тръгвам/тръгна, влизам/вляза, отивам/отида, ходя and other high-frequency pairs.
+@intro
+Come, go, leave, arrive, enter, go out: seven pairs that move the world.
+@rules
+## The pairs
+- **и́двам / до́йда** come, **оти́вам / оти́да** go to, **тръ́гвам / тръ́гна** set off, leave, **присти́гам / присти́гна** arrive, **вли́зам / вля́за** go in, **изли́зам / изля́за** go out, **връ́щам се / въ́рна се** come back.
+D slots оти́вам:I'm going, now | ще оти́да:I'll go, once
+## ходя
+- **хо́дя** go regularly: **Хо́дя на учи́лище.** Past experience: **Хо́дил съм в Рим.** Also "walk".
+## On foot or by vehicle?
+- The same verbs. By: **с**: **с влак, с кола́, с автобу́с**; on foot **пеша́**. **пъту́вам** travel.
+## Aorist
+- **дойдо́х, оти́дох, тръ́гнах, присти́гнах, вля́зох, изля́зох, въ́рнах се**.
+## Where to
+- **в, на, за**: **Тръ́гвам за Ва́рна.**
+@tables
+T Movement pairs
+Imperfective | Perfective | Meaning
+идвам | дойда | come
+отивам | отида | go
+тръгвам | тръгна | leave, set off
+пристигам | пристигна | arrive
+влизам | вляза | enter
+излизам | изляза | go out
+връщам се | върна се | return
+@examples
+Отивам на работа. = I'm going to work.
+Ходя на работа с метрото. = I go to work by underground.
+Кога ще дойдеш? = When will you come?
+Влакът пристига в пет. = The train arrives at five.
+Тръгваме за Варна. = We're leaving for Varna.
+Влезте, моля! = Come in, please!
+Мария излезе преди малко. = Maria went out a short while ago.
+Ще се върна в неделя. = I'll come back on Sunday.
+Ходил ли си в Гърция? = Have you been to Greece? (to a man)
+Пристигнахме късно. = We arrived late.
+Отидох пеша. = I went on foot.
+Хайде, тръгваме! = Come on, we're off!
+@transform
+> Now, always, once
+Отивам на пазар. = I'm going to the market.
+Всяка събота ходя на пазар. = I go to the market every Saturday.
+Утре ще отида на пазар. = Tomorrow I'll go to the market.
+> In and out
+Влязох в хотела. = I went into the hotel.
+Излязох от хотела. = I came out of the hotel.
+@dialogue
+A: Кога пристига баба? = When is grandma arriving?
+B: В пет, с влака. = At five, by train.
+A: Ще отидеш ли на гарата? = Will you go to the station?
+B: Вече тръгвам! = I'm just leaving!
+@mistakes
+Всеки ден отивам на училище. as a pure habit | Всеки ден ходя на училище. | Habit: **ходя**.
+Утре ще отивам на лекар. for one visit | Утре ще отида на лекар. | Once: **отида**.
+Отивам от влак. | Отивам с влак. | By: **с**.
+@exercises
+F Сега ___ на работа. (I'm going) | отивам | Now.
+F Утре ще ___ на кино. (I go, once) | отида | Perfective.
+F Кога ще ___? (you come) | дойдеш | **дойда**.
+F Влакът прист___ в пет. (arrives) | ига | Timetable.
+F Пътувам ___ влак. | с | By.
+M "I've been to Rome": | Отивам в Рим. / Ходил съм в Рим. | 2 | Experience.
+T Come in, please! (polite) | Влезте, моля! | **вляза**.
+T We're leaving for Plovdiv. | Тръгваме за Пловдив. | **за**.
+B неделя / се / ще / в / върна | Ще се върна в неделя. | "I'll come back on Sunday."
+@summary
+- **идвам/дойда, отивам/отида, тръгвам/тръгна, пристигам/пристигна, влизам/вляза, излизам/изляза, връщам се/върна се**.
+- **ходя** regularly; **с** by vehicle, **пеша** on foot.
+
+LESSON 48 | Imperative – Affirmative | Second-person singular/plural forms, endings -й/-и and plural forms; irregular examples such as ела/елате.
+@intro
+Come! Wait! Tell me! Two endings: **-й / -йте** after a vowel, **-и / -ете** after a consonant.
+@rules
+## Group 3: -ай
+D slots чака:stem | й:! to one | те:several, polite
+- **ча́кай, ча́кайте; гле́дай, гле́дайте**.
+## Groups 1 and 2: -и, -ете
+- **чета́: чети́, чете́те**; **гово́ря: говори́, говоре́те**; **ку́пя: купи́, купе́те**; **ка́жа: кажи́, каже́те**; **се́дна: седни́, седне́те**. Stress on the ending.
+- After a vowel: **пи́я: пий, пи́йте**.
+## Irregular
+- **ела́, ела́те** come; **виж, ви́жте** look; **яж, я́жте** eat; **дай, да́йте** give; **иди́, иде́те** go; **бъди́, бъде́те** be; **дръж, дръ́жте** hold; **вле́з, вле́зте** come in; **изле́з, изле́зте**.
+## Pronouns after
+- **Кажи́ ми! Дай ми го!**
+## Which aspect?
+- One action: perfective: **Купи́ хляб!** In general: **Чети́ по́вече!**
+@tables
+T Commands
+Verb | ти | вие, polite
+чакам | чакай | чакайте
+говоря | говори | говорете
+кажа | кажи | кажете
+дойда | ела | елате
+видя | виж | вижте
+ям | яж | яжте
+@examples
+Чакай! = Wait!
+Ела тук! = Come here!
+Кажи ми! = Tell me!
+Говорете бавно, моля. = Speak slowly, please.
+Виж! = Look!
+Дай ми водата. = Give me the water.
+Седнете, моля. = Sit down, please.
+Купи хляб! = Buy some bread!
+Яжте, докато е топло! = Eat while it's hot!
+Затвори вратата! = Close the door!
+Бъди внимателен! = Be careful! (to a man)
+Отидете до пощата. = Go to the post office.
+@transform
+> One, several
+Ела! = Come!
+Елате! = Come! (to several, or polite)
+> From statement to command
+Говориш бавно. = You speak slowly.
+Говори бавно! = Speak slowly!
+@dialogue
+A: Елате, седнете! = Come, sit down!
+B: Благодаря. = Thank you.
+A: Вземете си баница! = Have some banitsa!
+B: Не мога повече! = I can't eat any more!
+A: Яжте, яжте! = Eat, eat!
+@mistakes
+Дойди тук! | Ела тук! | Come: **ела**.
+Чакаш! | Чакай! | Command form.
+Кажи, to your boss | Кажете | Polite **-ете**.
+@exercises
+F Чака___! (to one) | й | Group 3.
+F Говор___ бавно! (polite) | ете | **-ете**.
+F ___ тук! (come, friendly) | Ела | Irregular.
+F Каж___ ми! (friendly) | и | **-и**.
+F ___ ми водата! (give, friendly) | Дай | **дай**.
+M "Look!" to several: | виждате / вижте | 2 | **виж + те**.
+T Sit down, please. (polite) | Седнете, моля. | **-ете**.
+T Buy some bread! (friendly) | Купи хляб! | Once.
+B ми / водата / дай | Дай ми водата! | "Give me the water!"
+@summary
+- **-й, -йте** after a vowel; **-и, -ете** after a consonant.
+- **ела, виж, яж, дай, иди, бъди, влез**.
+- Pronouns follow: **Кажи ми!**
+
+LESSON 49 | Imperative – Negative | Не + imperfective imperative, недей/недейте да, avoid rigid one-to-one aspect rules.
+@intro
+Don't! Either **не** with the imperfective, or the friendly **недей да**.
+@rules
+## не + imperfective
+D slots Не:don't | купу́вай:buy, imperfective
+- **Не ка́звай! Не ча́кай! Не пу́шете!** Perfective is not used here: not "не купи".
+## недей да
+- **Неде́й да ча́каш! Неде́йте да пу́шите!** Softer, very common. After it also a perfective is possible: **Неде́й да забра́виш!**
+## Don't forget
+- **Не забра́вяй!** Imperfective, though it's one time.
+## Strict: да не
+- **Да не закъсне́еш!** Mind you don't come late! A warning, perfective is fine.
+## Signs
+- **Не пи́пай! Пу́шенето забране́но. Не вли́зайте!**
+## Pronouns now before
+- **Не ми ка́звай! Не го купу́вай!**
+@tables
+T Do and don't
+Do | Don't | Softer
+Купи! | Не купувай! | Недей да купуваш!
+Кажи ми! | Не ми казвай! | Недей да ми казваш!
+Чакай! | Не чакай! | Недей да чакаш!
+Влезте! | Не влизайте! | Недейте да влизате!
+@examples
+Не купувай това! = Don't buy that!
+Недей да чакаш! = Don't wait!
+Не ми казвай! = Don't tell me!
+Не забравяй ключа! = Don't forget the key!
+Недейте да пушите тук. = Please don't smoke here.
+Не се притеснявай! = Don't worry!
+Да не закъснееш! = Mind you're not late!
+Не влизайте! = Do not enter!
+Не говори толкова бързо. = Don't speak so fast.
+Недей да плачеш. = Don't cry.
+Не го прави! = Don't do it!
+Не пипай, горещо е! = Don't touch, it's hot!
+@transform
+> Do, don't
+Затвори вратата! = Close the door!
+Не затваряй вратата! = Don't close the door!
+Недей да затваряш вратата! = Please don't close the door!
+> Pronoun moves
+Кажи му! = Tell him!
+Не му казвай! = Don't tell him!
+@dialogue
+A: Да му кажа ли? = Shall I tell him?
+B: Не, не му казвай! = No, don't tell him!
+A: Защо? = Why?
+B: Изненада е. И недей да се смееш! = It's a surprise. And don't laugh!
+@mistakes
+Не купи това! | Не купувай това! | Imperfective.
+Недей чакаш! | Недей да чакаш! | **да**.
+Не казвай му! | Не му казвай! | After **не** the pronoun comes first.
+@exercises
+F Не купу___ това! (friendly) | вай | Imperfective.
+F ___ да чакаш! (don't) | Недей | Softer.
+F Не ___ казвай! (him) | му | Before the verb.
+F Недейте ___ пушите. | да | Link.
+F Да ___ закъснееш! | не | Warning.
+M After **не** use the: | perfective / imperfective | 2 | **не казвай**.
+T Don't worry! (friendly) | Не се притеснявай! | **се** after **не**.
+T Don't tell her! (friendly) | Не ѝ казвай! | **ѝ**.
+B да / недей / плачеш | Недей да плачеш! | "Don't cry!"
+@summary
+- **Не** + imperfective command; **Недей / Недейте да** + personal form.
+- Warnings: **Да не…!**
+- Pronouns between **не** and the verb.
+
+LESSON 50 | Suggestions and Polite Requests | Нека, хайде да, моля, бихте ли, може ли, polite plural and common conversational formulas.
+@intro
+Let's go! Shall we? Could you? The friendly and polite ways of getting things done.
+@rules
+## Let's
+D slots Ха́йде:come on | да:let | оти́дем:we go
+- **Да оти́дем!** or **Ха́йде да оти́дем!**
+## Let him: нека (да)
+- **Не́ка да до́йде.** Let him come. **Не́ка ви́дим.** Let's see.
+## Shall I? Shall we?
+- **Да отво́ря ли прозо́реца?** Shall I open the window?
+## Could you?
+- **Мо́же ли…?** Is it possible? **Би́хте ли ми помо́гнали?** Would you help me? **Мо́жете ли да…?** Can you...?
+## I'd like
+- **Бих и́скал / и́скала…**, everyday **И́скам…, мо́ля.**
+## Little words
+- **мо́ля** please; **ако́ оби́чате** if you please (in a shop, to a waiter); **заповя́дайте** here you are, come in, help yourself.
+@tables
+T From direct to polite
+Bulgarian | English
+Дай ми вода! | Give me water!
+Може ли една вода? | Can I have some water?
+Бихте ли ми дали вода? | Would you give me some water?
+Една вода, ако обичате. | A water, please.
+@examples
+Хайде да отидем на кино! = Let's go to the cinema!
+Нека да дойде. = Let him come.
+Да отворя ли прозореца? = Shall I open the window?
+Може ли сметката, моля? = Could we have the bill, please?
+Бихте ли ми помогнали? = Would you help me?
+Можете ли да повторите? = Can you repeat that?
+Заповядайте! = Here you are! / Come in!
+Бих искала да попитам нещо. = I'd like to ask something. (a woman)
+Едно кафе, ако обичате. = A coffee, please.
+Да тръгваме! = Let's go!
+Нека видим. = Let's see.
+Моля, седнете. = Please sit down.
+@transform
+> Command, request, polite request
+Помогни ми! = Help me!
+Можеш ли да ми помогнеш? = Can you help me?
+Бихте ли ми помогнали? = Would you help me? (polite)
+> Statement and offer
+Отварям прозореца. = I'm opening the window.
+Да отворя ли прозореца? = Shall I open the window?
+@dialogue
+A: Извинете, може ли да седна тук? = Excuse me, may I sit here?
+B: Заповядайте! = Please do!
+A: Да поръчаме ли? = Shall we order?
+B: Хайде! Две кафета, ако обичате! = Let's! Two coffees, please!
+@mistakes
+Нека отидем да на кино. | Нека да отидем на кино. | **нека да**.
+Дайте ми сметка! to a waiter | Може ли сметката, моля? | Polite.
+Да отворя прозореца. as a question | Да отворя ли прозореца? | **ли**.
+@exercises
+F ___ да отидем! (come on) | Хайде | Let's.
+F ___ да дойде. (let him) | Нека | Third person.
+F Да отворя ___ прозореца? | ли | Offer.
+F ___ ли сметката, моля? | Може | Request.
+F Бих___ ли ми помогнали? (polite) | те | **бихте**.
+M **Заповядайте!** is said when: | giving something / saying goodbye | 1 | Here you are.
+T Let's wait! | Да почакаме! | Or **Хайде да почакаме**.
+T A tea, please. (to a waiter) | Един чай, ако обичате. | Or **моля**.
+B повторите / ли / можете / да | Можете ли да повторите? | "Can you repeat that?"
+@summary
+- **Да / Хайде да** + we; **Нека да** + he, they; **Да … ли?** shall I.
+- **Може ли, Можете ли да, Бихте ли** + **-ли** form.
+- **моля, ако обичате, заповядайте**.

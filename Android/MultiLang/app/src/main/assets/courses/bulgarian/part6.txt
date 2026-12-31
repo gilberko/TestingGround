@@ -1,0 +1,680 @@
+PART 6 | Conditions, Wishes, Mood and Advanced Tenses | Upper intermediate
+
+LESSON 74 | Real Conditions | Ако with nonpast forms, ще results, possible conditions and imperative results.
+@intro
+If it rains, we'll stay at home: a real possibility, with **ако́**.
+@rules
+## Pattern
+D slots Ако́ вали́:if it rains, present | ще оста́нем:we'll stay, future
+- No **ще** after **ако́**.
+## Aspect
+- One event: perfective present: **Ако́ до́йдеш…** Lasting or repeated: imperfective: **Ако́ и́маш вре́ме…**
+## Result
+- **ще**, a command, **мо́же, тря́бва** or plain present: **Ако́ и́скаш, ела́!**
+## If not
+- **ако́ не**; or else **ина́че**.
+## Order
+- Both ways: **Ще се оба́дя, ако́ закъсне́я.** Comma between them.
+## In case, provided
+- **в слу́чай че** in case; **сти́га да** provided that; **осве́н ако́ не** unless.
+@tables
+T Real conditions
+Condition | Result
+Ако дойдеш, | ще ядем заедно.
+Ако имаш време, | ела!
+Ако не ядеш, | ще си гладен.
+Ако вали, | винаги взимам чадър.
+@examples
+Ако вали, ще останем вкъщи. = If it rains, we'll stay at home.
+Ако искаш, ела! = Come if you like!
+Ако дойдеш, ще се радвам. = If you come, I'll be glad.
+Ако имаш време, обади ми се. = If you have time, call me.
+Ще закъснеем, ако не побързаш. = We'll be late if you don't hurry.
+Побързай, иначе ще закъснеем! = Hurry up, or else we'll be late!
+Ако не знаеш, питай! = If you don't know, ask!
+Какво ще правим, ако загубим? = What will we do if we lose?
+Ако си уморен, почини си. = If you're tired, have a rest. (to a man)
+Ако видиш Иван, кажи му. = If you see Ivan, tell him.
+Вземи чадър, в случай че вали. = Take an umbrella in case it rains.
+Ще дойда, стига да мога. = I'll come, provided I can.
+@transform
+> Two sentences, one condition
+Може да вали. Ще останем вкъщи. = It might rain. We'll stay at home.
+Ако вали, ще останем вкъщи. = If it rains, we'll stay at home.
+> Yes and no
+Ако дойдеш, ще ядем. = If you come, we'll eat.
+Ако не дойдеш, няма да ядем. = If you don't come, we won't eat.
+@dialogue
+A: Ако времето е хубаво, ще отидем на планина. = If the weather's nice, we'll go to the mountains.
+B: А ако вали? = And if it rains?
+A: Тогава ще отидем на кино. = Then we'll go to the cinema.
+B: Дано да вали! = I hope it rains!
+@mistakes
+Ако ще дойдеш, ще ядем. | Ако дойдеш, ще ядем. | No **ще** after **ако**.
+Ако вали ще останем. | Ако вали, ще останем. | Comma.
+Ако ти идваш утре for one visit | Ако дойдеш утре | Once: perfective.
+@exercises
+F ___ вали, ще останем вкъщи. | Ако | If.
+F Ако дойдеш, ___ се радвам. | ще | Result.
+F Побързай, ___ ще закъснеем! | иначе | Or else.
+F Ако искаш, ___! (come, friendly) | ела | Command.
+M After **ако** comes: | the present / ще + verb | 1 | No **ще**.
+M If one visit is meant: | Ако дойдеш / Ако идваш | 1 | Perfective.
+T If you see Maria, tell her. (friendly) | Ако видиш Мария, кажи ѝ. | Command as a result.
+T If it doesn't rain, we'll go out. | Ако не вали, ще излезем. | **ако не**.
+B ще / закъснеем / ако / побързаш / не | Ако не побързаш, ще закъснеем. | "If you don't hurry, we'll be late."
+@summary
+- **ако** + present (perfective for once), result with **ще** or a command.
+- **иначе** or else, **в случай че, стига да, освен ако не**.
+
+LESSON 75 | Conditional Mood | Бих, би, бихме, бихте, биха + l-participle; person auxiliary and gender/number of participle.
+@intro
+**Бих дошъ́л.** I would come. A little helper with five forms, plus the **-л** form.
+@rules
+## Forms
+D slots бих:would | дал:given, a man
+- **бих, би, би, би́хме, би́хте, би́ха** + **-л, -ла, -ло, -ли**.
+## Agreement
+- The **-л** form agrees with the speaker: a man **бих ка́зал**, a woman **бих ка́зала**, several **би́хме ка́зали**.
+## Use
+- Willingness: **Бих ти помо́гнал.** Polite request: **Би́хте ли ми ка́зали…?** Wish: **Бих и́скал да…** Advice: **Аз не бих оти́шъл.**
+## Not and question
+- **не бих ка́зал; Би ли ми помо́гнал?**
+## Pronouns
+- After **бих**: **Бих му я дал. Не бих му я дал.**
+## би or щеше да
+- Both can translate "would"; next lessons.
+@tables
+T бих + -л form
+Person | man | woman
+аз | бих дал | бих дала
+ти | би дал | би дала
+той, тя | би дал | би дала
+ние | бихме дали | бихме дали
+вие | бихте дали | бихте дали
+те | биха дали | биха дали
+@examples
+Бих ти помогнал, но нямам време. = I'd help you, but I have no time. (a man)
+Бих искала една маса за двама. = I'd like a table for two. (a woman)
+Бихте ли ми казали колко е часът? = Could you tell me what time it is? (polite)
+Би ли отворил прозореца? = Would you open the window? (to a man)
+Аз не бих отишъл там. = I wouldn't go there. (a man)
+Какво би направила ти? = What would you do? (to a woman)
+Бихме се радвали да дойдете. = We'd be glad if you came.
+Кой би повярвал? = Who would believe it?
+Те биха ни помогнали. = They would help us.
+Бих му я дал. = I would give it to him. (a man)
+Не бих казала това. = I wouldn't say that. (a woman)
+С удоволствие бих дошла. = I'd love to come. (a woman)
+@transform
+> From wish to polite wish
+Искам кафе. = I want a coffee.
+Бих искал кафе. = I'd like a coffee. (a man)
+Бих искала кафе. = I'd like a coffee. (a woman)
+> Command and polite request
+Помогни ми! = Help me!
+Би ли ми помогнал? = Would you help me? (to a man)
+@dialogue
+A: Би ли ми заел сто евро? = Would you lend me a hundred euros?
+B: Бих ти заел, но нямам. = I would, but I haven't got it.
+A: А петдесет? = And fifty?
+B: И петдесет бих ти заел! = I'd lend you fifty too!
+@mistakes
+Бих дам. | Бих дал. | **-л** form.
+Бих искал, said by a woman | Бих искала | Agreement.
+Бихме дал. | Бихме дали. | Plural.
+@exercises
+F Аз ___ дошъл. (would) | бих | I.
+F Тя ___ дошла. | би | She.
+F Ние ___ се радвали. | бихме | We.
+F ___ ли ми помогнали? (polite) | Бихте | You, polite.
+F Бих искал___ вода. (a woman) | а | Agreement.
+M "They would help": | биха помогнали / бихте помогнали | 1 | They: **биха**.
+T I'd like a tea. (a man) | Бих искал чай. | **-л**.
+T I wouldn't go. (a woman) | Не бих отишла. | **отишла**.
+B бих / искала / резервирам / да / маса | Бих искала да резервирам маса. | "I'd like to book a table." (a woman)
+@summary
+- **бих би би бихме бихте биха** + **-л / -ла / -ли**.
+- Polite wishes and requests, willingness, advice.
+- Pronouns after **бих**: **Бих му я дал**.
+
+LESSON 76 | Hypothetical Conditions | Ако имах… бих дал, conditional forms and ordinary hypothetical context.
+@intro
+If I had time, I would give it to him. Past form after **ако́**, "would" in the other half.
+@rules
+## Pattern
+D slots Ако́ и́мах вре́ме:if I had time, imperfect | бих му я дал:I would give it to him
+## Two ways to say "would"
+- **бих + -л**: careful, polite, willingness. **щях да + verb**: very common: **Ако́ и́мах вре́ме, щях да до́йда.** Negative **ня́маше да**.
+## съм
+- **ако́ бях** if I were: **Ако́ бях на тво́е мя́сто…** in your place.
+## Really unreal?
+- Yes: I have no time. Compare **Ако́ и́мам вре́ме, ще до́йда**: maybe I will.
+## Perfective imperfect
+- For a single unlikely event you may see **ако́ дойде́ше**: a perfective verb in the imperfect. Recognise it.
+@tables
+T Real and hypothetical
+Condition | Result | Meaning
+Ако имам време, | ще дойда. | perhaps I will
+Ако имах време, | щях да дойда. | but I have no time
+Ако имах време, | бих дошъл. | the same, more careful
+@examples
+Ако имах време, бих му я дал. = If I had time, I would give it to him (male speaker).
+Ако имах пари, щях да купя къща. = If I had money, I'd buy a house.
+Ако бях на твое място, щях да изчакам. = If I were you, I'd wait.
+Какво щеше да направиш, ако спечелеше милион? = What would you do if you won a million?
+Ако живеех в София, щях да ходя на театър. = If I lived in Sofia, I'd go to the theatre.
+Ако знаех отговора, щях да ти кажа. = If I knew the answer, I'd tell you.
+Ако беше тук, щяхме да се смеем. = If you were here, we'd be laughing.
+Ако можех, бих ти помогнала. = If I could, I'd help you. (a woman)
+Ако не валеше, щяхме да излезем. = If it weren't raining, we'd go out.
+Нямаше да питам, ако знаех. = I wouldn't ask if I knew.
+Ако имахме кола, щяхме да пътуваме повече. = If we had a car, we'd travel more.
+Ако говорех български, щях да те разбирам. = If I spoke Bulgarian, I'd understand you.
+@transform
+> Real, hypothetical
+Ако имам време, ще му я дам. = If I have time, I'll give it to him.
+Ако имах време, щях да му я дам. = If I had time, I'd give it to him.
+Ако имах време, бих му я дал. = If I had time, I would give it to him (male speaker).
+> Fact and dream
+Нямам пари, затова не пътувам. = I have no money, so I don't travel.
+Ако имах пари, щях да пътувам. = If I had money, I'd travel.
+@dialogue
+A: Какво щеше да правиш, ако имаше един милион? = What would you do if you had a million?
+B: Щях да си купя остров. = I'd buy myself an island.
+A: А аз щях да дойда на гости! = And I'd come and visit!
+B: Тогава щях да си купя два острова. = Then I'd buy two islands.
+@mistakes
+Ако бих имал време, бих дошъл. | Ако имах време, бих дошъл. | After **ако**: past form.
+Ако имах време, ще дойда. | Ако имах време, щях да дойда. | Both halves unreal.
+Ако съм на твое място, щях да чакам. | Ако бях на твое място, щях да чакам. | **бях**.
+@exercises
+F Ако има___ време, щях да дойда. (I) | х | Past form.
+F Ако имах пари, ___ да купя къща. | щях | Would.
+F Ако ___ на твое място… (I were) | бях | **съм**.
+F Ако имах време, ___ му я дал. | бих | Would, careful.
+F ___ да питам, ако знаех. (I wouldn't) | Нямаше | Negative.
+M "But I have no time" fits: | Ако имах време, щях да дойда. / Ако имам време, ще дойда. | 1 | Unreal.
+T If I knew, I'd tell you. (friendly) | Ако знаех, щях да ти кажа. | **щях да**.
+T If you were here, we'd be laughing. (friendly) | Ако беше тук, щяхме да се смеем. | **беше**.
+B щяхме / ако / кола / да / пътуваме / имахме | Ако имахме кола, щяхме да пътуваме. | "If we had a car, we'd travel."
+@summary
+- **ако** + imperfect; result **щях да** (common) or **бих + -л** (careful).
+- **ако бях на твое място**; negative **нямаше да**.
+
+LESSON 77 | Unreal Past and Mixed Conditions | Ако бях… щях да… or бих constructions, context, regret and mixed temporal reference.
+@intro
+If I had known... Too late now. The past perfect after **ако́** and "would have" with **щях да**.
+@rules
+## Pattern
+D slots Ако́ бях зна́ел:if I had known | щях да до́йда:I would have come
+- **ако́ бях** + **-л** form; result **щях да** + verb, or **щях да съм** + **-л**, or **бих** + **-л**.
+## Simpler in speech
+- The imperfect may do for both: **Ако́ зна́ех, щях да до́йда.** Context tells: now or then.
+## Mixed
+- Past cause, present result: **Ако́ бях у́чил, сега́ щях да съм ле́кар.** If I had studied, I'd be a doctor now.
+## Regret and reproach
+- **Тря́бваше да ми ка́жеш!** You should have told me! **Мо́жеше да се оба́диш.** You could have called.
+## Nearly
+- **За ма́лко да изпу́сна вла́ка.** I nearly missed the train.
+@tables
+T Three levels
+Level | Condition | Result
+real | Ако дойда, | ще ти кажа.
+hypothetical | Ако идвах, | щях да ти кажа.
+past, unreal | Ако бях дошъл, | щях да ти кажа.
+@examples
+Ако бях знаел, щях да дойда. = If I had known, I'd have come. (a man)
+Ако беше ми казала, щях да ти помогна. = If you had told me, I'd have helped you. (to a woman)
+Ако бяхме тръгнали по-рано, нямаше да изпуснем влака. = If we had left earlier, we wouldn't have missed the train.
+Ако бях учил, сега щях да съм лекар. = If I had studied, I'd be a doctor now. (a man)
+Трябваше да ми кажеш! = You should have told me!
+Можеше да се обадиш. = You could have called.
+Не трябваше да го купувам. = I shouldn't have bought it.
+За малко да изпусна влака. = I nearly missed the train.
+Ако не беше ти, нямаше да успея. = If it hadn't been for you, I wouldn't have managed.
+Ако не бях ял толкова, сега нямаше да ме боли стомахът. = If I hadn't eaten so much, my stomach wouldn't hurt now. (a man)
+Какво щеше да стане, ако не бяхте дошли? = What would have happened if you hadn't come?
+Ако бях имала пари, щях да го купя. = If I'd had money, I'd have bought it. (a woman)
+@transform
+> Fact, regret
+Не знаех, затова не дойдох. = I didn't know, so I didn't come.
+Ако бях знаел, щях да дойда. = If I had known, I'd have come. (a man)
+> Now and then
+Ако имах време, щях да дойда. = If I had time, I'd come.
+Ако бях имал време, щях да дойда. = If I'd had time, I'd have come. (a man)
+@dialogue
+A: Защо не ми каза, че си болен? = Why didn't you tell me you were ill?
+B: Ако ти бях казал, щеше да дойдеш. = If I had told you, you'd have come.
+A: Разбира се! Със супа! = Of course! With soup!
+B: Точно затова не ти казах. = That's exactly why I didn't tell you.
+@mistakes
+Ако бих знаел | Ако бях знаел | **бях**, not **бих**.
+Ако бях знаел, ще дойда. | Ако бях знаел, щях да дойда. | Unreal result.
+Трябва да ми кажеш! for "should have" | Трябваше да ми кажеш! | Past: **трябваше**.
+@exercises
+F Ако ___ знаел, щях да дойда. | бях | Past perfect.
+F Ако бях знаел, щях ___ дойда. | да | Would have.
+F Трябва___ да ми кажеш! (should have) | ше | Past.
+F Ако бяхме тръгнали, ___ да изпуснем влака. (wouldn't) | нямаше | Negative.
+F За ___ да падна! (nearly) | малко | Fixed.
+M **Ако бях учил, сега щях да съм лекар** is about: | past cause, present result / two past events | 1 | Mixed.
+T You could have called! (friendly) | Можеше да се обадиш! | **можеше да**.
+T If I had known... (a woman) | Ако бях знаела… | **-ла**.
+B дойда / бях / щях / ако / да / знаел | Ако бях знаел, щях да дойда. | "If I had known, I'd have come." (a man)
+@summary
+- **ако бях + -л**, result **щях да**; speech also **ако знаех**.
+- Mixed: past cause, result now.
+- **трябваше да** should have, **можеше да** could have.
+
+LESSON 78 | Wishes, Hopes and Regrets | Искам да, дано, нека, да бях, ако само and съжалявам, че; ordinary and impossible wishes.
+@intro
+I hope, if only, may it be: **дано́** is the little word of hope.
+@rules
+## Hope
+D slots Дано́:I hope | до́йде:he comes
+- **дано́ (да)** + present: **Дано́ да не вали́!** Also **Надя́вам се, че ще…**
+## Wish for others
+- **Да си здрав!** Be healthy! **Да живе́еш сто годи́ни! Прия́тен ден! Наздра́ве! Чести́то!**
+## Impossible wishes
+- **Да и́мах вре́ме!** If only I had time! **Да бях зна́ел!** If only I had known! **Ако́ са́мо зна́ех!**
+## Would like
+- **И́ска ми се да…** I'd love to.
+## Regret
+- **Съжаля́вам, че…** I'm sorry that; **Жа́лко, че…** it's a pity.
+## Let him
+- **не́ка** (lesson 50).
+@tables
+T Possible or not?
+Kind | Example | English
+possible | Дано дойде! | I hope he comes!
+now, not true | Да беше тук! | If only you were here!
+too late | Да бях знаел! | If only I had known!
+@examples
+Дано да не вали! = I hope it doesn't rain!
+Дано успееш! = I hope you succeed!
+Надявам се, че ще дойдеш. = I hope you'll come.
+Да имах време! = If only I had time!
+Да бях знаела! = If only I had known! (a woman)
+Ако само можех да летя! = If only I could fly!
+Съжалявам, че закъснях. = I'm sorry I'm late.
+Жалко, че не дойде. = It's a pity you didn't come.
+Иска ми се да живея на море. = I'd love to live by the sea.
+Честит рожден ден! Да си жива и здрава! = Happy birthday! Good health to you! (to a woman)
+Искам да си щастлив. = I want you to be happy. (to a man)
+Наздраве! = Cheers!
+@transform
+> Hope, unreal wish, regret
+Дано дойде! = I hope he comes!
+Да беше дошъл! = If only he had come!
+Жалко, че не дойде. = It's a pity he didn't come.
+> Fact and wish
+Нямам време. = I have no time.
+Да имах време! = If only I had time!
+@dialogue
+A: Утре имам изпит. = I have an exam tomorrow.
+B: Дано е лесен! Успех! = I hope it's easy! Good luck!
+A: Да бях учила повече… = If only I had studied more...
+B: Имаш още цяла нощ! = You still have the whole night!
+@mistakes
+Дано ще дойде. | Дано дойде. | No **ще**.
+Да имам време! for the unreal wish | Да имах време! | Past form.
+На здраве for the toast, in modern spelling | Наздраве! | One word as a toast; **на здраве** "in good health".
+@exercises
+F ___ да не вали! (I hope) | Дано | Hope.
+F Да има___ време! (if only I) | х | Unreal.
+F Съжалявам, ___ закъснях. | че | Regret.
+F Иска ___ се да спя. | ми | I'd love to.
+F Жалко, ___ не дойде. | че | Pity.
+M **Да бях знаел!** the speaker: | knew / didn't know | 2 | Regret.
+T I hope you come. (friendly, with **дано**) | Дано дойдеш! | Present.
+T It's a pity it's raining. | Жалко, че вали. | **че**.
+B че / закъснях / съжалявам | Съжалявам, че закъснях. | "I'm sorry I'm late."
+@summary
+- **дано** + present; **надявам се, че**.
+- Unreal: **Да имах…! Да бях знаел! Ако само…**
+- **съжалявам, че; жалко, че; иска ми се да**.
+
+LESSON 79 | Да and Irrealis Meanings | Desire, necessity, command, purpose and hypothetical uses of да with finite verbs, not an infinitive.
+@intro
+**Да** is everywhere: want, must, before, so that, let's. What they share: the event isn't a fact yet.
+@rules
+## да or че?
+D slots Знам, че и́два:fact | И́скам да до́йде:not a fact, a wish
+- **че** reports facts, **да** opens possibilities.
+## All its jobs
+- Wish **и́скам да**, necessity **тря́бва да**, ability **мо́га да**, purpose **за да**, before **преди́ да**, without **без да**, instead of **вме́сто да**, order **Да мълчи́ш!**, proposal **Да върви́м!**, unreal wish **Да и́мах!**
+## Condition
+- **да** can mean "if": **Да бе́ше ми ка́зал, щях да до́йда.** If you'd told me.
+## Always a personal form
+- Never an infinitive: **без да ми́сля** without (my) thinking.
+## Same verb, two links
+- **ка́звам, че** say that; **ка́звам да** tell to. **Забра́вих, че…** a fact; **Забра́вих да…** an omission.
+@tables
+T да and че
+With че: fact | With да: not a fact
+Каза, че чака. He said he was waiting. | Каза да чакам. He told me to wait.
+Забравих, че е тук. I forgot he was here. | Забравих да се обадя. I forgot to call.
+Мисля, че знае. I think he knows. | Не мисля да ходя. I don't intend to go.
+@examples
+Каза да чакам. = He told me to wait.
+Каза, че чака. = He said he was waiting.
+Забравих да се обадя. = I forgot to call.
+Излезе, без да каже нищо. = He left without saying anything.
+Вместо да учи, той спи. = Instead of studying, he's asleep.
+Преди да влезеш, почукай. = Knock before you come in.
+Да мълчиш! = Keep quiet!
+Имам нужда да поговоря с теб. = I need to talk to you.
+Време е да тръгваме. = It's time to go.
+Лесно е да се каже. = It's easy to say.
+Да беше ми казал, щях да дойда. = If you'd told me, I'd have come. (to a man)
+Няма какво да правя. = There's nothing for me to do.
+@transform
+> Fact and request
+Каза, че Мария чака. = He said Maria was waiting.
+Каза на Мария да чака. = He told Maria to wait.
+> With and without
+Мисли и говори. = He thinks and talks.
+Говори, без да мисли. = He talks without thinking.
+@dialogue
+A: Какво каза шефът? = What did the boss say?
+B: Каза да работим повече. = He told us to work more.
+A: А за парите? = And about the money?
+B: Каза, че ще мисли. = He said he'd think about it.
+@mistakes
+Искам че дойдеш. | Искам да дойдеш. | Wish: **да**.
+без мисля | без да мисля | **без да**.
+Забравих че се обадя. | Забравих да се обадя. | Omission: **да**.
+@exercises
+F Каза ___ чакам. (told me to) | да | Request.
+F Каза, ___ чака. (said that) | че | Fact.
+F Излезе, без ___ каже нищо. | да | Without.
+F Вместо ___ учи, спи. | да | Instead.
+F Знам, ___ е тук. | че | Fact.
+M "I forgot to call": | Забравих, че се обаждам. / Забравих да се обадя. | 2 | Omission.
+T It's time to eat. (we) | Време е да ядем. | **да** + we.
+T He told me to come. | Каза ми да дойда. | Request.
+B без / излезе / нищо / каже / да | Излезе, без да каже нищо. | "He left without saying anything."
+@summary
+- **че** facts, **да** what isn't a fact yet.
+- **без да, вместо да, преди да, за да, време е да**.
+- Always with a personal form.
+
+LESSON 80 | Possibility and Inference | Може би, вероятно, сигурно, трябва да, би трябвало and conversational probability.
+@intro
+Maybe, probably, surely: how sure are you? Bulgarian has a scale.
+@rules
+## The scale
+- **си́гурно** surely, probably; **вероя́тно** probably; **мо́же би** maybe; **едва́ ли** hardly; **май** I think, colloquial.
+D slots Май:I think, seems | ще вали́:it'll rain
+## Must be
+- **Тря́бва да е вкъ́щи.** He must be at home. Past: **Тря́бва да е бил вкъ́щи.**
+## Should be
+- **Би тря́бвало да е гото́в.** It should be ready.
+## Might
+- **Мо́же да е бо́лен.** He may be ill.
+## Can't be
+- **Не мо́же да е той!** It can't be him!
+## The future of guessing
+- **Ще е към пет часа́.** It'll be about five.
+## може би or може да
+- **мо́же би** + any tense: **Мо́же би спи.** **мо́же да** + present: **Мо́же да спи.**
+@tables
+T How sure?
+Bulgarian | English
+Сигурно е вкъщи. | He's surely at home.
+Трябва да е вкъщи. | He must be at home.
+Вероятно е вкъщи. | He's probably at home.
+Може би е вкъщи. | Maybe he's at home.
+Едва ли е вкъщи. | He's hardly likely to be at home.
+@examples
+Може би ще дойда. = Maybe I'll come.
+Сигурно е уморена. = She's surely tired.
+Трябва да е болен. = He must be ill.
+Вероятно ще вали. = It'll probably rain.
+Може да е изпуснал влака. = He may have missed the train.
+Едва ли ще дойде. = He'll hardly come.
+Май забравих ключа. = I think I've forgotten the key. (colloquial)
+Не може да е толкова скъпо! = It can't be that expensive!
+Би трябвало да е готово. = It should be ready.
+Ще е към осем часа. = It'll be about eight.
+Сигурен съм, че е тук. = I'm sure he's here. (a man)
+Изглежда уморен. = He looks tired.
+@transform
+> Less and less sure
+Той е вкъщи. = He's at home.
+Сигурно е вкъщи. = He's surely at home.
+Може би е вкъщи. = Maybe he's at home.
+> Must do, must be
+Трябва да работи. = He has to work. / He must be working.
+Трябва да е на работа. = He must be at work.
+@dialogue
+A: Кой звъни? = Who's ringing?
+B: Сигурно е пощальонът. = It must be the postman.
+A: В неделя? Едва ли. = On Sunday? Hardly.
+B: Тогава може би е тъща ми. Няма ни! = Then maybe it's my mother-in-law. We're not in!
+@mistakes
+Може да би дойда. | Може би ще дойда. | **може би** + tense.
+Сигурен е вкъщи. for "surely" | Сигурно е вкъщи. | Adverb.
+Може би да дойда. | Може да дойда. | Don't mix.
+@exercises
+F ___ би ще дойда. | Може | Maybe.
+F Трябва ___ е болен. | да | Must be.
+F ___ е уморена. (surely) | Сигурно | Adverb.
+F Едва ___ ще дойде. | ли | Hardly.
+M Least sure: | сигурно / може би | 2 | Maybe.
+M **май** is: | colloquial / formal | 1 | Speech.
+T Maybe he's asleep. | Може би спи. | Or **Може да спи**.
+T It can't be true! | Не може да е вярно! | **не може да**.
+B вали / ще / вероятно | Вероятно ще вали. | "It'll probably rain."
+@summary
+- **сигурно, вероятно, може би, едва ли, май**.
+- **трябва да е** must be, **може да е** may be, **не може да е** can't be.
+- **може би** + any tense, **може да** + present.
+
+LESSON 81 | Reported Speech and Indirect Questions | Каза че, попита дали, commands with да, time and viewpoint.
+@intro
+He said that..., he asked whether...: and good news: the tense doesn't have to shift.
+@rules
+## Statements: че
+D slots Ка́за:he said | че:that | и́два:he's coming
+- The original tense stays: „И́двам“: **Ка́за, че и́два.** „Ще до́йда“: **Ка́за, че ще до́йде.**
+## Questions: дали, or the question word
+- **Попи́та дали́ и́двам. Попи́та къде́ живе́я.** Also **Попи́та и́двам ли.**
+## Commands: да
+- „Ча́кай!“: **Ка́за ми да ча́кам.**
+## Person, time, place
+- change by sense: **аз: той; у́тре: на дру́гия ден; тук: там**.
+## With a past form
+- **Ка́за, че и́двал.** The special reported form (next lesson).
+## Verbs
+- **ка́звам, пи́там, отгова́рям, обясня́вам, мо́ля, обеща́вам** promise.
+@tables
+T From direct to reported
+Direct | Reported
+„Уморен съм.“ | Каза, че е уморен.
+„Ще дойда.“ | Каза, че ще дойде.
+„Къде си?“ | Попита къде съм.
+„Гладна ли си?“ | Попита дали съм гладна.
+„Чакай!“ | Каза ми да чакам.
+@examples
+Каза, че е уморен. = He said he was tired.
+Каза, че ще дойде. = He said he'd come.
+Попита къде живея. = He asked where I lived.
+Попита дали съм гладна. = She asked whether I was hungry. (a woman)
+Каза ми да чакам. = He told me to wait.
+Мария казва, че е добре. = Maria says she's fine.
+Не знам дали е отворено. = I don't know whether it's open.
+Обеща да се обади. = He promised to call.
+Попитах я как се казва. = I asked her what her name was.
+Помоли ме да му помогна. = He asked me to help him.
+Отговори, че не знае. = She answered that she didn't know.
+Попитай кога тръгва влакът! = Ask when the train leaves!
+@transform
+> Statement
+„Ще закъснея.“ = "I'll be late."
+Каза, че ще закъснее. = He said he'd be late.
+> Question
+„Искаш ли чай?“ = "Do you want tea?"
+Попита ме дали искам чай. = He asked me whether I wanted tea.
+> Command
+„Седни!“ = "Sit down!"
+Каза ми да седна. = He told me to sit down.
+@dialogue
+A: Какво каза лекарят? = What did the doctor say?
+B: Каза, че съм здрав. = He said I was healthy.
+A: А попита ли те дали пушиш? = And did he ask whether you smoke?
+B: Попита. И ми каза да спра. = He did. And he told me to stop.
+@mistakes
+Попита ако съм гладна. | Попита дали съм гладна. | Whether: **дали**.
+Каза, че беше уморен. for "I'm tired" | Каза, че е уморен. | The tense stays.
+Каза чакам. | Каза да чакам. | Command: **да**.
+@exercises
+F Каза, ___ е уморен. | че | Statement.
+F Попита ___ съм гладна. | дали | Yes-or-no question.
+F Каза ми ___ чакам. | да | Command.
+F Каза, че ___ дойде. (would) | ще | Future stays.
+F Попита ___ живея. (where) | къде | Question word.
+M „Идвам“ becomes: | Каза, че идва. / Каза, че дойде. | 1 | Same tense.
+T He asked me to help. | Помоли ме да помогна. | **моля** + **да**.
+T I don't know whether she's here. | Не знам дали е тук. | **дали**.
+B дойде / че / каза / ще | Каза, че ще дойде. | "He said he'd come."
+@summary
+- **че** statements, **дали** or question word, **да** commands.
+- The tense stays; person and time change by sense.
+
+LESSON 82 | Evidential Forms – Renarrative | Learn common reported/nonwitnessed forms built around participles and auxiliaries; e.g., той дошъл versus той е дошъл, with contextual qualifications.
+@intro
+Did you see it, or were you told? Bulgarian can show it in the verb: **Той дойде́** I saw him come. **Той дошъ́л** so they say.
+@rules
+## Not a beginner's worry
+- You'll be understood without it. Learn to recognise it first.
+## The idea
+D slots Той дойде́:I witnessed it | Той дошъ́л:I was told
+## The form
+- **-л** form, and in the third person without **е, са**: **Той дошъ́л. Те дошли́.** In other persons with **съм**: **Аз съм бил…** I'm said to have...
+## Compare
+- **Той е дошъ́л.** He has come: perfect, a result. **Той дошъ́л.** It's said he came.
+- In practice the border isn't always sharp: usage and grammar books differ.
+## Present and future reported
+- A special **-л** form from the imperfect: **Той рабо́тел в ба́нка.** He works / worked in a bank, they say. Future: **щял да до́йде**; negative **ня́мало да до́йде**.
+## Where?
+- Gossip, history, fairy tales: **Живя́л еди́н цар…**
+@tables
+T Seen and told
+I saw it, or a plain fact | I was told
+Той дойде. | Той дошъл.
+Тя работи в банка. | Тя работела в банка.
+Той беше богат. | Той бил богат.
+Ще дойде. | Щял да дойде.
+@examples
+Той дошъл вчера. = They say he came yesterday.
+Той е дошъл. = He has come. (he's here)
+Иван бил болен. = Ivan is ill, I hear.
+Тя работела в банка. = She works in a bank, they say.
+Живял някога един цар. = Once upon a time there lived a king.
+Царят имал три дъщери. = The king had three daughters.
+Щели да се женят! = They're going to get married, I'm told!
+Филмът бил много хубав. = The film is said to be very good.
+Не знаел нищо. = He says he knows nothing.
+Те се развели. = They got divorced, so I hear.
+Казаха, че нямало билети. = They said there were no tickets.
+Имало едно време една баба. = Once upon a time there was an old woman.
+@transform
+> Witnessed and reported
+Мария замина за Рим. = Maria left for Rome. (I know, I saw it)
+Мария заминала за Рим. = Maria left for Rome. (I was told)
+> Result and report
+Иван е купил кола. = Ivan has bought a car.
+Иван купил кола. = Ivan bought a car, they say.
+@dialogue
+A: Чу ли? Мария и Иван се развели! = Have you heard? Maria and Ivan have split up!
+B: Кой ти каза? = Who told you?
+A: Съседката. Той имал друга. = The neighbour. He has somebody else, she says.
+B: Странно, видях ги снощи. Танцуваха! = Strange, I saw them last night. They were dancing!
+@mistakes
+Вчера съм бил на кино, той дошъл с мен. for your own evening | Вчера бях на кино и той дойде с мен. | You were there: plain aorist.
+Той дошъл. for "he's here now" | Той е дошъл. | Result: with **е**.
+Царят имаше, in a fairy tale | Царят имал | Tales use the reported form; the plain past isn't impossible.
+@exercises
+F Иван ___ болен. (I hear) | бил | Reported **съм**.
+F Живя___ някога един цар. | л | Fairy tale.
+F Те се разве___. (I hear) | ли | Plural.
+F Той ___ дошъл. (he's here) | е | Perfect.
+M **Тя работела в банка** says: | I saw it myself / somebody told me | 2 | Reported.
+M For your own evening you'd say: | Бях на кино. / Бил на кино. | 1 | Witnessed.
+T The film is good, they say. | Филмът бил хубав. | **бил**.
+T They got married, I hear. | Те се оженили. | **-ли**.
+B цар / имало / един / време / едно | Имало едно време един цар. | "Once upon a time there was a king."
+@summary
+- Reported: **-л** form, third person without **е, са**: **дошъл, бил, имал, щял да**.
+- Perfect with **е**: **е дошъл**. The border can be fuzzy.
+- Gossip, history, fairy tales; recognise it first.
+
+LESSON 83 | Evidential Forms – Inferential and Dubitative | Recognition of inference and doubt/stance patterns; explain discourse context and competing grammatical descriptions rather than rigid translation.
+@intro
+"So it has rained!" "He's supposed to be a doctor? Yeah, right." Conclusions and doubts can also show in the verb.
+@rules
+## Conclusion: with е
+D slots У́лицата е мо́кра:the clue | Валя́ло е:so it has rained
+- You didn't see it, but you see the traces: **Валя́ло е.** Here **е** stays.
+- For something going on or a state: **Той е зна́ел!** So he knew!
+## Doubt: бил + -л
+- Repeating with distance: **Бил рабо́тел мно́го!** He works a lot, he claims! **Той бил ле́кар!** Him, a doctor!
+## Surprise
+- **Ти си гово́рел бъ́лгарски!** Why, you speak Bulgarian! (I didn't know.)
+## No rigid translation
+- The same form can report, conclude or wonder; voice and situation decide. Grammar books name and count these forms differently.
+## Safer in your own speech
+- **си́гурно, изгле́жда, ка́зват, че; уж** supposedly.
+@tables
+T What is the speaker's attitude?
+Sentence | Attitude
+Валя. | I saw the rain
+Валяло е. | I conclude it from the wet street
+Валяло. | somebody told me
+Бил валял дъжд! | they say so, I doubt it
+@examples
+Валяло е. = It has rained, I see.
+Някой е идвал. = Somebody has been here (I see the traces).
+Ти си знаел! = So you knew! (to a man)
+Ти си говорела български! = Why, you speak Bulgarian! (to a woman)
+Бил работел много! = He works a lot, he claims!
+Той бил лекар! = Him, a doctor? So he says!
+Уж ще дойде в пет. = He's supposed to come at five.
+Казват, че било опасно. = They say it's dangerous.
+Изглежда, че са заминали. = It seems they've left.
+Котката е изяла рибата! = The cat has eaten the fish! (the plate is empty)
+Аз съм бил виновен! = I'm to blame, they say! (a man)
+Значи си бил тук! = So you've been here! (to a man)
+@transform
+> Four attitudes
+Валя цяла нощ. = It rained all night. (I heard it)
+Валяло е цяла нощ. = It must have rained all night. (wet street)
+Валяло цяла нощ. = It rained all night, they say.
+> From special form to safe words
+Той бил болен. = He's ill, he says.
+Казва, че е болен. = He says he's ill.
+@dialogue
+A: Иван не дойде. Бил болен! = Ivan didn't come. He's ill, he says!
+B: Болен? Видях го на мача. = Ill? I saw him at the match.
+A: Значи е излъгал! = So he lied!
+B: Може би лекарят му е казал да диша въздух! = Maybe the doctor told him to get some air!
+@mistakes
+Валяло. when you conclude it yourself | Валяло е. | Conclusion: with **е**.
+Той бил лекар! as a neutral introduction | Той е лекар. | **бил** sounds doubtful or reported.
+Using **бил** about what you saw | plain aorist | You are the witness.
+@exercises
+F Улицата е мокра. Валяло ___. | е | Conclusion.
+F ___ работел много! (so he claims) | Бил | Doubt.
+F Ти си зна___! (so you knew, to a man) | ел | Surprise.
+F ___ ще дойде в пет. (supposedly) | Уж | Safe word.
+M You see footprints on the floor. You say: | Някой е идвал. / Някой дойде. | 1 | Conclusion.
+M These forms have: | one fixed translation / a meaning that depends on the situation | 2 | Context.
+T It seems he has left. | Изглежда, че е заминал. | Safe words.
+T They say it's expensive. (with **казват**) | Казват, че е скъпо. | Or **било скъпо**.
+B изяла / рибата / е / котката | Котката е изяла рибата. | "The cat has eaten the fish."
+@summary
+- Conclusion: **-л + е**; surprise: **Ти си знаел!**; doubt: **бил + -л**.
+- Meaning depends on voice and situation.
+- Safe: **сигурно, изглежда, казват, че, уж**.

@@ -1,0 +1,967 @@
+PART 5 | Conditions, Wishes and Advanced Structures | Upper intermediate
+
+LESSON 59 | Real Conditions | Jeśli/jeżeli with indicative, time, future and possible consequences.
+@intro
+If it rains, we'll stay at home: a condition that may really happen.
+@rules
+## jeśli, jeżeli, jak
+- **jeśli** neutral, **jeżeli** a little more formal, **jak** in speech.
+D slots Jeśli będzie padać:if it rains | zostaniemy:we'll stay | w domu:at home
+## Future in both halves
+- **Jeśli przyjdziesz, zjemy razem.** Perfective future too.
+## Always true
+- Present, present: **Jeśli pada, biorę parasol.**
+## With a command
+- **Jeśli nie wiesz, zapytaj.**
+## then: to
+- **Jeśli chcesz, to idź.** Optional **to**.
+## Unless, otherwise
+- **chyba że** unless: **Przyjdę, chyba że będzie padać.** **inaczej, bo** otherwise: **Pospiesz się, bo się spóźnimy!**
+@tables
+T Real conditions
+Kind | If | Result
+future | Jeśli będę miał czas, | przyjdę.
+always | Jeśli pada, | biorę parasol.
+command | Jeśli nie wiesz, | zapytaj.
+unless | …, chyba że będzie padać. | Pójdziemy na spacer…
+@examples
+Jeśli będzie padać, zostaniemy w domu. = If it rains, we'll stay at home.
+Jeśli będziesz miał czas, zadzwoń. = If you have time, call. (to a man)
+Jeśli chcesz, pójdę z tobą. = If you like, I'll go with you.
+Jeśli pada, jadę autobusem. = If it's raining, I go by bus.
+Jeżeli ma pani pytania, proszę dzwonić. = If you have questions, please call. (to a woman)
+Przyjdę, chyba że będzie padać. = I'll come unless it rains.
+Pospiesz się, bo się spóźnimy! = Hurry up, or we'll be late!
+Jeśli nie wiesz, zapytaj. = If you don't know, ask.
+O ile wiem, sklep jest zamknięty. = As far as I know, the shop is closed.
+Co zrobisz, jeśli nie przyjdzie? = What will you do if he doesn't come?
+Jak chcesz, to idź. = If you want to, go. (spoken)
+Jeśli zdam egzamin, zrobimy imprezę. = If I pass the exam, we'll have a party.
+@transform
+> Two sentences, one condition
+Będzie padać. Zostaniemy w domu. = It will rain. We'll stay at home.
+Jeśli będzie padać, zostaniemy w domu. = If it rains, we'll stay at home.
+> The other way round
+Jeśli masz czas, zadzwoń. = If you have time, call.
+Zadzwoń, jeśli masz czas. = Call if you have time.
+@dialogue
+A: Pojedziemy jutro nad jezioro? = Shall we go to the lake tomorrow?
+B: Jeśli będzie ładnie, pojedziemy. = If the weather's nice, we will.
+A: A jeśli będzie padać? = And if it rains?
+B: To pojedziemy na basen. = Then we'll go to the swimming pool.
+@mistakes
+Jeśli jutro pada, zostaniemy w domu. | Jeśli jutro będzie padać, zostaniemy w domu. | Future in both.
+Gdybym masz czas, zadzwoń. | Jeśli masz czas, zadzwoń. | **gdyby** is unreal.
+Jeśli chcesz pójdę z tobą. | Jeśli chcesz, pójdę z tobą. | Comma.
+@exercises
+F ___ będzie padać, zostaniemy w domu. | Jeśli | Condition.
+F Jeśli będę ___ czas, przyjdę. (have, a man) | miał | Future.
+F Przyjdę, ___ że będzie padać. (unless) | chyba | Fixed.
+F Pospiesz się, ___ się spóźnimy! | bo | Otherwise.
+M **O ile wiem** means: | as far as I know / how much I know | 1 | Phrase.
+T If you want, I'll help you. (friendly) | Jeśli chcesz, pomogę ci. | Future result.
+T If you don't know, ask! (friendly) | Jeśli nie wiesz, zapytaj! | Command.
+B pada / autobusem / jeśli / jadę | Jeśli pada, jadę autobusem. | "If it's raining, I go by bus."
+@summary
+- **jeśli, jeżeli** (spoken **jak**) + real tense; future in both halves.
+- **chyba że** unless; **bo** or else.
+
+LESSON 60 | Conditional Forms | Past stem + bym/byś/by/byśmy/byście; spelling and mobile conditional elements.
+@intro
+I would do: put **bym, byś, by** on the **-ł** form: **zrobiłbym**. The piece can also move.
+@rules
+## Forms
+D slots zrobił:did | bym:would, I
+- Man **zrobiłbym, zrobiłbyś, zrobiłby**; woman **zrobiłabym, zrobiłabyś, zrobiłaby**; **zrobilibyśmy, zrobilibyście, zrobiliby**; women **zrobiłybyśmy…**
+## Written together
+- With the verb. After **nie**: **nie zrobiłbym**.
+## It can move
+- To the front part, then written apart from the verb: **Chętnie bym to zrobił.** Gladly I'd do it.
+## Useful
+- **Chciałbym / chciałabym** I'd like, **mógłby pan** could you, **powinien** should (no **by**), **wolałbym** I'd rather.
+## Impersonal
+- **można by, trzeba by, warto by**: written apart.
+## Stress
+- On the syllable it had before: **zro**bił, **zro**biłbym. The added piece doesn't count.
+@tables
+T zrobić in the conditional
+Person | man | woman
+ja | zrobiłbym | zrobiłabym
+ty | zrobiłbyś | zrobiłabyś
+on, ona | zrobiłby | zrobiłaby
+my | zrobilibyśmy | zrobiłybyśmy
+wy | zrobilibyście | zrobiłybyście
+oni, one | zrobiliby | zrobiłyby
+@examples
+Dałbym mu ją. = I would give it to him (male speaker).
+Dałabym mu ją. = I would give it to him (female speaker).
+Chciałbym kawę. = I'd like a coffee. (a man)
+Chciałabym zapytać o pokój. = I'd like to ask about a room. (a woman)
+Czy mógłby pan mi pomóc? = Could you help me? (to a man)
+Chętnie bym poszła. = I'd gladly go. (a woman)
+Co byś zrobił? = What would you do? (to a man)
+Nie kupiłbym tego. = I wouldn't buy it. (a man)
+Anna by to wiedziała. = Anna would know that.
+Wolałbym zostać w domu. = I'd rather stay at home. (a man)
+Poszlibyśmy do kina. = We'd go to the cinema.
+Można by zadzwonić. = One could phone.
+@transform
+> Past and conditional
+Dałem mu ją. = I gave it to him (male speaker).
+Dałbym mu ją. = I would give it to him (male speaker).
+> More polite
+Chcę kawę. = I want a coffee.
+Chciałbym kawę. = I'd like a coffee. (a man)
+> by moves
+Kupiłbym to. = I'd buy it. (a man)
+Chętnie bym to kupił. = I'd gladly buy it. (a man)
+@dialogue
+A: Dzień dobry, co chciałaby pani zamówić? = Hello, what would you like to order?
+B: Chciałabym zupę. A mąż wolałby pierogi. = I'd like soup. And my husband would prefer pierogi.
+A: Coś do picia? = Anything to drink?
+B: Ja bym wypiła wino, ale prowadzę. = I'd drink wine, but I'm driving.
+@mistakes
+Ja by zrobił. | Zrobiłbym. | Person on **by**: **bym**.
+zrobił bym | zrobiłbym | Together with the verb.
+Chciałbym, said by a woman | Chciałabym | **-ła-**.
+@exercises
+F Chciał___ kawę. (I, a man) | bym | I'd like.
+F Chciała___ zapytać. (I, a woman) | bym | **-łabym**.
+F Co by___ zrobił? (you) | ś | Moved.
+F Czy mog___ pani mi pomóc? (could) | łaby | To a woman.
+F Chętnie ___ poszedł. (I) | bym | Moved: written apart.
+M Correct spelling: | kupiłbym / kupił bym | 1 | Together.
+M **można by**: | together / apart | 2 | Impersonal.
+T I'd like a tea. (a woman) | Chciałabym herbatę. | Politely.
+T I wouldn't buy it. (a man) | Nie kupiłbym tego. | Genitive after **nie**.
+B chętnie / poszła / bym | Chętnie bym poszła. | "I'd gladly go." (a woman)
+@summary
+- **-ł** form + **bym byś by byśmy byście by**, together with the verb.
+- It may move forward: **Chętnie bym…**
+- **chciałbym / chciałabym, mógłby, wolałbym**.
+
+LESSON 61 | Hypothetical Conditions | Gdyby/jeśliby with person forms, conditional results and hypothetical situations.
+@intro
+If I had time, I would...: **gdybym**. The person sits on **gdyby**, and both halves use the **-ł** form.
+@rules
+## gdyby
+D slots Gdybym:if I | miał czas:had time | dałbym:I'd give | mu ją:it to him
+- **gdybym, gdybyś, gdyby, gdybyśmy, gdybyście, gdyby** + **-ł** form. **jeślibym** is possible but rare.
+## Result: conditional
+- **dałbym, przyszłabym**.
+## Real or unreal?
+- **Jeśli będę miał czas** (maybe) – **Gdybym miał czas** (I don't have it).
+## If I were you
+- **Na twoim miejscu…**: **Na twoim miejscu poczekałbym.** or **Gdybym był tobą**.
+## Politely
+- **Byłoby miło, gdyby pan przyszedł.** It would be nice if you came.
+@tables
+T gdyby
+Person | If | Example
+ja | gdybym | gdybym miał czas
+ty | gdybyś | gdybyś miał czas
+on, ona | gdyby | gdyby miał czas
+my | gdybyśmy | gdybyśmy mieli czas
+wy | gdybyście | gdybyście mieli czas
+oni | gdyby | gdyby mieli czas
+@examples
+Gdybym miał czas, dałbym mu ją. = If I had time, I would give it to him (male speaker).
+Gdybym miała czas, dałabym mu ją. = If I had time, I would give it to him (female speaker).
+Gdybym był bogaty, kupiłbym dom. = If I were rich, I'd buy a house. (a man)
+Co byś zrobiła, gdybyś wygrała milion? = What would you do if you won a million? (to a woman)
+Gdyby nie padało, poszlibyśmy na spacer. = If it weren't raining, we'd go for a walk.
+Na twoim miejscu nie szłabym tam. = In your place I wouldn't go there. (a woman)
+Byłoby miło, gdyby pani przyszła. = It would be nice if you came. (to a woman)
+Gdybyśmy mieszkali w Krakowie, chodzilibyśmy do teatru. = If we lived in Cracow, we'd go to the theatre.
+Kupiłabym to, gdyby nie było takie drogie. = I'd buy it if it weren't so expensive. (a woman)
+Gdyby Anna tu była, wiedziałaby. = If Anna were here, she'd know.
+Gdybyś się uczył, zdałbyś. = If you studied, you'd pass. (to a man)
+Co by było, gdyby…? = What if...?
+@transform
+> Real and unreal
+Jeśli będę miał czas, przyjdę. = If I have time, I'll come. (a man)
+Gdybym miał czas, przyszedłbym. = If I had time, I'd come. (a man)
+> From fact to dream
+Nie mam auta. Jeżdżę autobusem. = I have no car. I go by bus.
+Gdybym miała auto, nie jeździłabym autobusem. = If I had a car, I wouldn't go by bus. (a woman)
+@dialogue
+A: Co byś zrobił, gdybyś wygrał milion? = What would you do if you won a million?
+B: Nie pracowałbym. = I wouldn't work.
+A: Teraz też nie pracujesz! = You don't work now either!
+B: Ale wtedy miałbym powód! = But then I'd have a reason!
+@mistakes
+Jeśli miałbym czas, in careful style | Gdybym miał czas | Unreal: **gdyby**.
+Gdybym mam czas | Gdybym miał czas | **-ł** form.
+Gdybym miał czas, przyjdę. | Gdybym miał czas, przyszedłbym. | Conditional in the result.
+@exercises
+F Gdy___ miał czas, przyszedłbym. (I) | bym | I.
+F Gdybym był bogaty, kupił___ dom. | bym | Result.
+F Gdy___ nie padało… | by | It.
+F Gdybyś się uczył, zdał___. | byś | You.
+M "...but I haven't any time" fits: | Jeśli będę miał czas / Gdybym miał czas | 2 | Unreal.
+T If I had money, I'd buy a car. (a man) | Gdybym miał pieniądze, kupiłbym samochód. | Both halves.
+T What would you do? (friendly, to a woman) | Co byś zrobiła? | **byś** moved.
+B czas / przyszłabym / miała / gdybym | Gdybym miała czas, przyszłabym. | "If I had time, I'd come." (a woman)
+@summary
+- **gdybym gdybyś gdyby gdybyśmy gdybyście gdyby** + **-ł** form; result conditional.
+- **jeśli** real, **gdyby** unreal.
+- **na twoim miejscu** if I were you.
+
+LESSON 62 | Unreal Past and Regret | Counterfactual contexts, gdybym wtedy, żałuję and temporal markers.
+@intro
+If I had known...: Polish uses the same form for the past, and lets **wtedy, wczoraj, wcześniej** do the work.
+@rules
+## Same form, past context
+D slots Gdybym wiedział:if I had known | przyszedłbym:I would have come
+- **Gdybym wczoraj wiedział, przyszedłbym.**
+## The old full form
+- **byłbym przyszedł**: bookish; recognise it. **Gdybym był wiedział…**
+## Mixed
+- **Gdybym się uczył, miałbym teraz lepszą pracę.**
+## I regret
+- **Żałuję, że…** + real tense: **Żałuję, że nie przyszedłem.** **Szkoda, że…** It's a pity that.
+## Should have, could have
+- **Powinienem był zadzwonić.** (woman **powinnam była**) I should have called. **Mogłem przyjść wcześniej.** I could have come earlier.
+## Nearly
+- **o mało nie, prawie**: **O mało nie upadłem.** I nearly fell.
+@tables
+T Looking back
+Meaning | Polish
+if I had known | gdybym wiedział
+I would have come | przyszedłbym
+I should have called | powinienem był zadzwonić
+I could have called | mogłem zadzwonić
+I regret that I didn't call | żałuję, że nie zadzwoniłem
+@examples
+Gdybym wiedział, przyszedłbym. = If I had known, I would have come. (a man)
+Gdybyś wtedy zadzwoniła, pomógłbym ci. = If you'd called then, I'd have helped you. (a man to a woman)
+Gdybyśmy wstali wcześniej, zdążylibyśmy na pociąg. = If we'd got up earlier, we'd have caught the train.
+Gdyby wczoraj nie padało, pojechalibyśmy nad jezioro. = If it hadn't rained yesterday, we'd have gone to the lake.
+Gdybym studiowała, miałabym teraz lepszą pracę. = If I'd studied, I'd have a better job now. (a woman)
+Żałuję, że nie przyszłam. = I regret not coming. (a woman)
+Szkoda, że cię nie było. = It's a pity you weren't there.
+Powinieneś był mi powiedzieć. = You should have told me. (to a man)
+Mogliśmy pojechać pociągiem. = We could have gone by train.
+O mało nie zapomniałem! = I nearly forgot! (a man)
+Gdyby nie ty, nie byłoby mnie tutaj. = If it weren't for you, I wouldn't be here.
+Mogło być gorzej. = It could have been worse.
+@transform
+> From facts
+Nie wiedziałem. Nie przyszedłem. = I didn't know. I didn't come. (a man)
+Gdybym wiedział, przyszedłbym. = If I'd known, I'd have come. (a man)
+Żałuję, że nie wiedziałem. = I'm sorry I didn't know. (a man)
+> Should and could
+Powinnam była zadzwonić. = I should have called. (a woman)
+Mogłam zadzwonić. = I could have called. (a woman)
+@dialogue
+A: Spóźniliśmy się na pociąg! Gdybyś wstał wcześniej… = We've missed the train! If you'd got up earlier...
+B: Gdybyś mnie obudziła, wstałbym. = If you'd woken me, I would have.
+A: Budziłam cię trzy razy! = I woke you three times!
+B: Powinnaś była cztery. = You should have done it four times.
+@mistakes
+Gdybym miał wiedział | Gdybym wiedział | No "had".
+Powinienem zadzwoniłem. | Powinienem był zadzwonić. | **był** + infinitive.
+Żałuję, żebym nie przyszedł. | Żałuję, że nie przyszedłem. | Regret: **że**.
+@exercises
+F Gdybym wczoraj ___, przyszedłbym. (known, a man) | wiedział | **-ł** form.
+F Powinnaś ___ zadzwonić. (should have) | była | To a woman.
+F Żałuję, ___ nie przyszedłem. | że | Real past.
+F Gdyby nie ___, … (you, friendly) | ty | If it weren't for you.
+M What shows the past in **Gdybym wczoraj wiedział**? | wczoraj / gdybym | 1 | The time word.
+M **O mało nie upadłem**: did he fall? | yes / no | 2 | Nearly.
+T It could have been worse. | Mogło być gorzej. | Fixed.
+T It's a pity you didn't come. (friendly, to a man) | Szkoda, że nie przyszedłeś. | **szkoda, że**.
+B zadzwonić / był / powinieneś / wcześniej | Powinieneś był zadzwonić wcześniej. | "You should have called earlier." (to a man)
+@summary
+- **gdybym wiedział, przyszedłbym**: now or past; time words decide.
+- **powinienem był / powinnam była**, **mogłem / mogłam** + infinitive.
+- **żałuję, że; szkoda, że; o mało nie**.
+
+LESSON 63 | Wishes and Hopes | Chciałbym/chciałabym, oby, mam nadzieję, żeby and polite desires.
+@intro
+I'd like, I hope, if only: from polite wishes to impossible ones.
+@rules
+## I'd like
+- **Chciałbym / chciałabym** + infinitive or thing: **Chciałabym zamówić stolik.**
+## I'd like you to
+- **Chciałbym, żebyś przyszedł.**
+## I hope
+D slots Mam nadzieję:I hope | że:that | przyjdziesz:you'll come
+- Real tense after **że**.
+## I wish you
+- **Życzę ci** + genitive: **Życzę ci szczęścia.** Set wishes in the genitive: **Wszystkiego najlepszego! Miłego dnia! Smacznego! Szczęśliwej podróży!**
+## If only
+- **Oby** + future or **-ł** form: **Oby nie padało!** Let's hope it doesn't rain! **Gdybym tylko miał czas!** If only I had time! **Żeby tak…**
+## May
+- **Niech ci się uda!** May you succeed!
+@tables
+T Set wishes
+Polish | English
+Wszystkiego najlepszego! | All the best! Happy birthday!
+Miłego dnia! | Have a nice day!
+Smacznego! | Enjoy your meal!
+Szczęśliwej podróży! | Have a good journey!
+Powodzenia! | Good luck!
+Zdrowia! | Good health!
+@examples
+Chciałbym zamówić stolik. = I'd like to book a table. (a man)
+Mam nadzieję, że przyjdziesz. = I hope you'll come.
+Życzę państwu miłego dnia. = I wish you a nice day.
+Oby nie padało! = Let's hope it doesn't rain!
+Gdybym tylko miała czas! = If only I had time! (a woman)
+Wszystkiego najlepszego! = All the best!
+Chciałabym, żebyś był szczęśliwy. = I'd like you to be happy. (a woman to a man)
+Powodzenia na egzaminie! = Good luck in your exam!
+Niech żyje młoda para! = Long live the bride and groom!
+Marzę o podróży do Japonii. = I dream of a trip to Japan.
+Chcielibyśmy zapłacić. = We'd like to pay.
+Szczęśliwego Nowego Roku! = Happy New Year!
+@transform
+> Want and would like
+Chcę zamówić stolik. = I want to book a table.
+Chciałabym zamówić stolik. = I'd like to book a table. (a woman)
+> Fact, regret, dream
+Nie ma cię tu. = You're not here.
+Szkoda, że cię tu nie ma. = It's a pity you're not here.
+Gdybyś tylko tu był! = If only you were here! (to a man)
+@dialogue
+A: Wszystkiego najlepszego! = Happy birthday!
+B: Dziękuję! Szkoda, że Marek nie przyszedł. = Thank you! It's a pity Marek didn't come.
+A: Jest chory. Życzy ci zdrowia. = He's ill. He wishes you good health.
+B: Jemu też życzę zdrowia! = I wish him good health too!
+@mistakes
+Mam nadzieję, żebyś przyjdziesz. | Mam nadzieję, że przyjdziesz. | Hope: **że**.
+Życzę ci szczęście. | Życzę ci szczęścia. | Genitive.
+Miły dzień! as a wish | Miłego dnia! | Genitive.
+@exercises
+F Chciał___ zamówić kawę. (I, a woman) | abym | Politely.
+F Mam nadzieję, ___ przyjdziesz. | że | Real.
+F Mił___ dnia! | ego | Genitive.
+F ___ nie padało! (let's hope) | Oby | If only.
+F Życzę ci szczęści___. | a | Genitive.
+M Before a meal: | Smacznego! / Powodzenia! | 1 | Enjoy your meal.
+T If only I knew! (a man) | Gdybym tylko wiedział! | Unreal.
+T I hope you're well. (friendly) | Mam nadzieję, że dobrze się czujesz. | Or **że u ciebie wszystko dobrze**.
+B zapłacić / chciałbym / kartą | Chciałbym zapłacić kartą. | "I'd like to pay by card." (a man)
+@summary
+- **chciałbym / chciałabym; chciałbym, żebyś; mam nadzieję, że**.
+- Wishes in the genitive: **Miłego dnia! Smacznego! Wszystkiego najlepszego!**
+- **oby, gdybym tylko**.
+
+LESSON 64 | Reported Speech and Embedded Questions | Że, czy, question words, no automatic English-style backshift.
+@intro
+He said he was tired. Polish keeps the tense of the original words: **Powiedział, że jest zmęczony.**
+@rules
+## No backshift
+D slots Powiedział:he said | że:that | jest zmęczony:is tired
+- "Jestem zmęczony" → **że jest zmęczony**. "Przyjdę" → **że przyjdzie**. "Byłem tam" → **że tam był**.
+## Questions
+- With **czy**: **Zapytał, czy mam czas.** With question words: **Zapytała, gdzie mieszkam.** Never "jeśli".
+## Orders
+- **Powiedział, żebym poczekał.**
+## Person changes
+- "Kocham cię" → **Powiedział, że mnie kocha.**
+## Polite embedded questions
+- **Nie wie pan, gdzie jest dworzec?** Do you happen to know where the station is? **Chciałbym wiedzieć, czy…**
+@tables
+T Direct and reported
+Direct | Reported
+„Jestem w domu.” | Powiedziała, że jest w domu.
+„Byłam w domu.” | Powiedziała, że była w domu.
+„Przyjdę.” | Powiedziała, że przyjdzie.
+„Masz czas?” | Zapytała, czy mam czas.
+„Poczekaj!” | Powiedziała, żebym poczekał.
+@examples
+Powiedział, że jest zmęczony. = He said he was tired.
+Powiedziała, że przyjdzie. = She said she would come.
+Powiedział, że był w Krakowie. = He said he had been in Cracow.
+Zapytał, gdzie mieszkam. = He asked where I lived.
+Zapytała mnie, czy mam czas. = She asked me if I had time.
+Powiedział mi, żebym poczekał. = He told me to wait. (a man)
+Myślałam, że jesteś w domu. = I thought you were at home. (a woman)
+Obiecał, że zadzwoni. = He promised he would call.
+Nie wiedziałem, że palisz. = I didn't know you smoked. (a man)
+Czy wie pani, gdzie jest poczta? = Do you know where the post office is? (to a woman)
+Nie wiem, czy przyjdę. = I don't know if I'll come.
+Zastanawiam się, ile to kosztuje. = I wonder how much it costs.
+@transform
+> Statement
+Anna powiedziała: „Jestem chora”. = Anna said: "I'm ill."
+Anna powiedziała, że jest chora. = Anna said she was ill.
+> Question
+Marek zapytał: „Kiedy przyjdziesz?” = Marek asked: "When will you come?"
+Marek zapytał, kiedy przyjdę. = Marek asked when I would come.
+> Order
+Mama powiedziała: „Kup chleb!” = Mum said: "Buy some bread!"
+Mama powiedziała, żebym kupiła chleb. = Mum told me to buy some bread. (a woman)
+@dialogue
+A: Co powiedział lekarz? = What did the doctor say?
+B: Że mam więcej spać i mniej pracować. = That I should sleep more and work less.
+A: Powiedziałeś to szefowi? = Did you tell your boss?
+B: Tak. Zapytał, czy mam innego lekarza. = Yes. He asked if I had another doctor.
+@mistakes
+Powiedział, że był zmęczony. for "I'm tired" at that moment | Powiedział, że jest zmęczony. | Original tense.
+Zapytał, jeśli mam czas. | Zapytał, czy mam czas. | Whether: **czy**.
+Powiedział mi poczekać. | Powiedział mi, żebym poczekał. | Order: **żeby**.
+@exercises
+F Powiedział, ___ przyjdzie. | że | That.
+F Zapytał, ___ mam czas. | czy | Whether.
+F Powiedziała, żeby___ poczekał. (I) | m | Order.
+F „Jestem w domu.” Powiedział, że ___ w domu. | jest | Same tense.
+M "She said she would call": | Powiedziała, że zadzwoni. / Powiedziała, że zadzwoniła. | 1 | Her words: "I'll call".
+T He asked where I worked. | Zapytał, gdzie pracuję. | Present.
+T I don't know if he's at home. | Nie wiem, czy jest w domu. | **czy**.
+B że / chora / powiedziała / jest / Anna | Anna powiedziała, że jest chora. | "Anna said she was ill."
+@summary
+- Keep the original tense; change only the person.
+- **że** statements, **czy** and question words, **żeby** orders.
+
+LESSON 65 | Passive Voice | Być/zostać + passive participle, agent przez and state/process distinction.
+@intro
+The house was built, the house is built, the house was being built: **być** and **zostać** share the passive.
+@rules
+## Event: zostać + perfective participle
+D slots Dom:the house | został:became | zbudowany:built
+- **został zbudowany** was built (it happened).
+## State: być + perfective participle
+- **Dom jest zbudowany z drewna.** The house is built of wood.
+## Process: być + imperfective participle
+- **Dom jest budowany.** The house is being built. **był budowany**.
+## The participle
+- **-ny, -ony, -ty**: **pisać: pisany, zrobić: zrobiony, otworzyć: otwarty, zamknąć: zamknięty**. It agrees like an adjective; men **-ni, -eni, -ci**: **zaproszeni**.
+## By whom
+- **przez** + accusative: **przez studentów**.
+## Everyday Polish
+- Prefers active, **-no/-to** (next lesson) or **się**.
+@tables
+T Three passives
+Kind | Example | English
+event | Dom został zbudowany. | The house was built.
+state | Dom jest zbudowany. | The house is built.
+process | Dom jest budowany. | The house is being built.
+@examples
+Dom został zbudowany w 1900 roku. = The house was built in 1900.
+Sklep jest zamknięty. = The shop is closed.
+Książka została napisana przez znaną autorkę. = The book was written by a well-known author (woman).
+Most jest teraz budowany. = The bridge is being built now.
+Zostaliśmy zaproszeni na ślub. = We were invited to a wedding.
+Nikt nie został ranny. = Nobody was hurt.
+Drzwi są otwarte. = The door is open.
+List został wysłany wczoraj. = The letter was sent yesterday.
+Miasto było zniszczone. = The town was destroyed.
+Złodziej został zatrzymany. = The thief was caught.
+Tę książkę napisała Olga Tokarczuk. = This book was written by Olga Tokarczuk.
+Wstęp wzbroniony. = No entry.
+@transform
+> Active and passive
+Znana autorka napisała tę książkę. = A well-known author wrote this book.
+Ta książka została napisana przez znaną autorkę. = This book was written by a well-known author.
+> Process, event, state
+Most jest budowany. = The bridge is being built.
+Most został zbudowany. = The bridge was built.
+Most jest zbudowany. = The bridge is built (finished).
+@dialogue
+A: Kiedy został zbudowany ten zamek? = When was this castle built?
+B: W czternastym wieku. = In the fourteenth century.
+A: Przez kogo? = By whom?
+B: Przez króla. To znaczy, przez jego robotników! = By the king. That is, by his workers!
+@mistakes
+Dom był zbudował. | Dom został zbudowany. | Participle in **-ny**.
+napisana od autorki | napisana przez autorkę | By: **przez**.
+Dom został budowany. | Dom był budowany. | **zostać** only with perfective.
+@exercises
+F Dom ___ zbudowany w 1900 roku. | został | Event.
+F Sklep jest zamknię___. | ty | State.
+F Książka została napisa___. | na | Feminine.
+F napisana ___ autora | przez | By.
+F Zostaliśmy zaprosz___. | eni | Men.
+M "is being built": | jest zbudowany / jest budowany | 2 | Imperfective.
+T The letter was sent. | List został wysłany. | Event.
+T The door is closed. | Drzwi są zamknięte. | State, plural word.
+B wczoraj / został / list / wysłany | List został wysłany wczoraj. | "The letter was sent yesterday."
+@summary
+- **zostać** + perfective: event; **być** + perfective: state; **być** + imperfective: process.
+- **-ny, -ony, -ty**; men **-ni, -eni, -ci**; by **przez**.
+
+LESSON 66 | Impersonal Verb Forms | No/-to forms, indefinite subjects and impersonal się.
+@intro
+**Zbudowano dom.** They built a house: a Polish speciality without any subject.
+@rules
+## -no, -to
+D slots Zbudowano:somebody built | nową szkołę:a new school, accusative
+- From the participle: **zrobiony: zrobiono, napisany: napisano, otwarty: otwarto, zamknięty: zamknięto**. Never changes; always past; object in the accusative.
+## Who?
+- People, not named. Never for rain or machines.
+## Where?
+- News, history, official texts: **Znaleziono klucze.** Keys have been found.
+## się: all tenses
+- **Buduje się dom. Tu się pracuje.** Past **-ło się**: **Pracowało się długo.**
+## In speech: they
+- **Zbudowali nową szkołę.** They've built a new school.
+## Not
+- After **nie** the genitive: **Nie znaleziono kluczy.**
+@tables
+T No subject
+Form | Example | Use
+-no, -to | Zbudowano dom. | past, written
+się | Buduje się dom. | all tenses
+they | Budują dom. | speech
+@examples
+Zbudowano nową szkołę. = A new school has been built.
+Znaleziono klucze. = Keys have been found.
+Nie znaleziono kluczy. = No keys have been found.
+W Polsce pije się dużo herbaty. = A lot of tea is drunk in Poland.
+Zamknięto drogę. = The road has been closed.
+Mówiono o tym wczoraj. = People were talking about it yesterday.
+Jak się tam jedzie? = How do you get there?
+Otwarto nowe muzeum. = A new museum has been opened.
+Ukradli mi rower! = My bike's been stolen!
+Nie podano przyczyny. = No reason was given.
+Zaproszono wielu gości. = Many guests were invited.
+Kiedyś żyło się wolniej. = Life used to be slower.
+@transform
+> Named and unnamed
+Robotnicy zbudowali most. = Workers built the bridge.
+Zbudowano most. = The bridge was built.
+> Yes and no
+Znaleziono dokumenty. = Documents were found.
+Nie znaleziono dokumentów. = No documents were found.
+@dialogue
+A: Słyszałaś? Zamknięto naszą kawiarnię! = Have you heard? They've closed our café!
+B: Dlaczego? = Why?
+A: Nie podano przyczyny. = No reason was given.
+B: Piło się tam złą kawę. = One drank bad coffee there.
+@mistakes
+Zbudowano nowa szkoła. | Zbudowano nową szkołę. | Accusative.
+Szkoła zbudowano. | Szkołę zbudowano. | Still the object.
+Jutro zbudowano most. | Jutro zbudują most. | **-no** is past only.
+@exercises
+F Zbudowa___ nową szkołę. | no | Without a subject.
+F Zamknię___ drogę. | to | **-ty: -to**.
+F Znaleziono now___ dokument. | y | A thing: no change.
+F W Polsce pije ___ herbatę. | się | One.
+F Nie znaleziono klucz___. | y | Genitive plural.
+M **Mówiono o tym** is: | present / past | 2 | Always past.
+T A new museum has been opened. | Otwarto nowe muzeum. | **-to**.
+T My phone's been stolen! (in speech) | Ukradli mi telefon! | "They".
+B drogę / wczoraj / zamknięto | Wczoraj zamknięto drogę. | "The road was closed yesterday."
+@summary
+- **-no, -to**: past, people unnamed, object in the accusative (genitive after **nie**).
+- **się** for all tenses; "they" in speech.
+
+LESSON 67 | Participles as Adjectives | Active and passive participles, adjective agreement, aspect and written usage.
+@intro
+A sleeping child, an open book: participles that behave like adjectives.
+@rules
+## Doing: -ący
+- "They" form + **-cy**: **czytają: czytający, śpią: śpiący, mówią: mówiący**. Only imperfective.
+D slots śpiące:sleeping | dziecko:child
+## Done: -ny, -ony, -ty
+- **czytany** being read, **przeczytany** read (finished), **otwarty** open.
+## Agreement
+- Like adjectives in all cases: **śpiącego dziecka, z otwartym oknem**; men in the plural **czytający, zaproszeni**.
+## nie together
+- **niepalący** non-smoker, **nieznany** unknown.
+## In speech
+- Better a clause: **dziecko, które śpi**.
+## Nouns from verbs
+- **-anie, -enie, -cie**: **czytanie** reading, **palenie** smoking, **życie** life, **picie** drinking.
+@tables
+T From a verb
+Verb | Doing | Done | Noun
+czytać | czytający | czytany | czytanie
+palić | palący | palony | palenie
+pić | pijący | pity | picie
+gotować | gotujący | gotowany | gotowanie
+@examples
+śpiące dziecko = a sleeping child
+otwarte okno = an open window
+Lubię czytanie. = I like reading.
+Palenie zabronione. = No smoking.
+gotowane jajko = a boiled egg
+Ludzie czekający na autobus marzli. = The people waiting for the bus were freezing.
+Jestem niepaląca. = I'm a non-smoker. (a woman)
+Zgubione klucze leżały pod łóżkiem. = The lost keys were lying under the bed.
+smażona ryba = fried fish
+Książka przeczytana w jeden dzień. = A book read in one day.
+Śpiewające ptaki budzą mnie rano. = Singing birds wake me in the morning.
+Dziękuję za zaproszenie. = Thank you for the invitation.
+@transform
+> Clause and participle
+kobieta, która czyta = a woman who is reading
+czytająca kobieta = a reading woman
+> Verb and noun
+Lubię gotować. = I like to cook.
+Lubię gotowanie. = I like cooking.
+@dialogue
+A: Co pan poleca? = What do you recommend?
+B: Pieczony kurczak albo smażona ryba. = Roast chicken or fried fish.
+A: A coś lekkiego? = And something light?
+B: Gotowana marchewka. Ale nikt jej nie zamawia. = Boiled carrots. But nobody orders them.
+@mistakes
+śpiany dziecko | śpiące dziecko | Doing: **-ący**.
+smażąca ryba for "fried fish" | smażona ryba | Done to it.
+z otwarty oknem | z otwartym oknem | All endings.
+@exercises
+F śpi___ dziecko (sleeping) | ące | Neuter.
+F smaż___ ryba (fried) | ona | Done.
+F Pal___ zabronione. | enie | Noun.
+F otwar___ okno | te | Neuter.
+M **-ący** is made from: | imperfective verbs / perfective verbs | 1 | In progress.
+M In everyday speech: | dziecko, które śpi / śpiące dziecko | 1 | A clause sounds natural.
+T boiled potatoes | gotowane ziemniaki | Done.
+T I like reading. | Lubię czytanie. | Or **lubię czytać**.
+B klucze / są / zgubione / tutaj | Zgubione klucze są tutaj. | "The lost keys are here."
+@summary
+- **-ący** doing, **-ny / -ony / -ty** done; endings like adjectives.
+- **-anie, -enie, -cie** nouns: **czytanie, palenie, życie**.
+
+LESSON 68 | Adverbial Participles | -ąc and -wszy/-łszy, simultaneous/prior action, shared subject and register.
+@intro
+**Idąc do domu, spotkałem Annę.** Walking home, I met Anna: short clauses for written Polish.
+@rules
+## -ąc: at the same time
+D slots Czytając:while reading | pił kawę:he drank coffee
+- "They" form + **-c**: **czytają: czytając, idą: idąc**. **być: będąc**. Imperfective only. Never changes.
+## -wszy, -łszy: before that
+- From the perfective past: **przeczytał: przeczytawszy**, **wyszedł: wyszedłszy**: having done. Bookish: recognise it.
+## Same subject!
+- **Idąc do domu, zaczął padać deszcz** is wrong: the rain wasn't walking. Say **Kiedy szedłem do domu, zaczął padać deszcz.**
+## Comma
+- Always.
+## Not
+- **nie czytając** without reading.
+## In speech
+- **kiedy, jak, i**.
+## Fixed phrases
+- **prawdę mówiąc** to tell the truth, **ogólnie mówiąc** generally speaking, **nie licząc** not counting.
+@tables
+T Two forms
+Form | Example | English
+-ąc | Idąc ulicą, śpiewał. | Walking down the street, he sang.
+-wszy | Przeczytawszy list, wyszedł. | Having read the letter, he left.
+speech | Kiedy szedł ulicą, śpiewał. | When he walked down the street, he sang.
+@examples
+Idąc do domu, spotkałem Annę. = Walking home, I met Anna. (a man)
+Czytając gazetę, pił kawę. = Reading the paper, he drank coffee.
+Prawdę mówiąc, nie wiem. = To tell the truth, I don't know.
+Będąc dzieckiem, mieszkała na wsi. = As a child she lived in the country.
+Wyszedł, nie mówiąc ani słowa. = He left without saying a word.
+Przeczytawszy list, zadzwoniła do matki. = Having read the letter, she phoned her mother. (written)
+Ucząc się codziennie, zrobisz postępy. = If you study every day, you'll make progress.
+Słuchając radia, gotuję. = I cook while listening to the radio.
+Nie licząc dzieci, było nas dziesięcioro. = Not counting the children, there were ten of us.
+Wyszedłszy z domu, zobaczył psa. = Having left the house, he saw a dog. (written)
+Śmiejąc się, otworzyła drzwi. = Laughing, she opened the door.
+Krótko mówiąc, nie. = In short, no.
+@transform
+> Clause and participle
+Kiedy szedłem do domu, spotkałem Annę. = When I was walking home, I met Anna. (a man)
+Idąc do domu, spotkałem Annę. = Walking home, I met Anna. (a man)
+> Before that
+Kiedy przeczytała list, wyszła. = When she had read the letter, she left.
+Przeczytawszy list, wyszła. = Having read the letter, she left.
+@dialogue
+A: Jak się nauczyłeś polskiego? = How did you learn Polish?
+B: Oglądając filmy i słuchając radia. = By watching films and listening to the radio.
+A: Nie czytając książek? = Without reading books?
+B: Prawdę mówiąc, książki mnie usypiają. = To tell the truth, books send me to sleep.
+@mistakes
+Idąc do domu, padał deszcz. | Kiedy szedłem do domu, padał deszcz. | Different subjects.
+Przeczytając list for "having read" | Przeczytawszy list | **-ąc** only imperfective.
+Czytająca gazetę, piła kawę. | Czytając gazetę, piła kawę. | Never changes.
+@exercises
+F Id___ do domu (walking), spotkałem Annę. | ąc | At the same time.
+F Prawdę ___, nie wiem. | mówiąc | Phrase.
+F Czytaj___ gazetę, pił kawę. | ąc | Imperfective.
+F Wyszedł, ___ mówiąc ani słowa. | nie | Without.
+M **Przeczytawszy** means: | having read / while reading | 1 | Before.
+M Right or wrong: **Idąc do domu, zaczęło padać**? | right / wrong | 2 | Two subjects.
+T To tell the truth, I don't know. | Prawdę mówiąc, nie wiem. | Fixed.
+T Listening to the radio, I cook. | Słuchając radia, gotuję. | Genitive after **słuchać**.
+B słowa / ani / wyszła / mówiąc / nie | Wyszła, nie mówiąc ani słowa. | "She left without saying a word."
+@summary
+- **-ąc** at the same time (imperfective), **-wszy / -łszy** before (perfective, bookish).
+- One and the same subject; comma; no endings.
+- **prawdę mówiąc, krótko mówiąc**.
+
+LESSON 69 | Word Formation and Diminutives | Prefixes, suffixes, aspect changes, diminutives and common alternations.
+@intro
+Polish builds words like Lego: a teacher, a little cat, a tiny coffee, an unfriendly answer.
+@rules
+## People
+- **-arz, -ik, -iciel, -acz**: **piekarz** baker, **nauczyciel** teacher. Women **-ka**: **nauczycielka, studentka**. People from: **-anin / -ak**: **krakowianin, Polak: Polka**.
+## Small and dear
+D slots kot:cat | ek:little
+- Masculine **-ek, -ik**: **kotek, stolik**; feminine **-ka**: **książeczka, kawka**; neuter **-ko**: **okienko**. Double: **koteczek**. Often just friendly: **kawka, chwileczka** a moment.
+## Names
+- **Anna: Ania, Katarzyna: Kasia, Jan: Janek, Małgorzata: Gosia**.
+## Places, abstract
+- **-arnia**: **kawiarnia, piekarnia, księgarnia**; **-ość**: **miłość, radość**; **-stwo**.
+## Prefixes
+- **nie-** un-, **bez-** -less, **prze-** very / over, **przed-** pre-, **pod-**. **bezpieczny** safe.
+## Changes
+- **k: cz**, **g: ż**, **r: rz**: **ręka: rączka, książka: książeczka, noga: nóżka**.
+@tables
+T Word families
+Base | Word | English
+kawa | kawiarnia | café
+kawa | kawka | a nice little coffee
+księga | księgarnia | bookshop
+uczyć | nauczyciel, nauczycielka | teacher
+piec | piekarz, piekarnia | baker, bakery
+@examples
+Mały kotek śpi. = The little kitten is asleep.
+Poproszę kawkę. = A nice coffee, please. (friendly)
+Chwileczkę! = Just a moment!
+Jestem nauczycielką. = I'm a teacher. (a woman)
+W piekarni kupuję chleb. = I buy bread at the bakery.
+Kasia i Janek są w domu. = Kasia and Janek are at home.
+Stolik dla dwóch osób, proszę. = A table for two, please.
+To niemożliwe! = That's impossible!
+Babcia zrobiła herbatkę. = Grandma has made a nice cup of tea.
+Moja córeczka ma dwa lata. = My little daughter is two.
+Lubię tę księgarnię. = I like this bookshop.
+Mieszka w małym domku. = He lives in a small cottage.
+@transform
+> Bigger to smaller
+kot = cat
+kotek = kitten, little cat
+koteczek = sweet little kitty
+> Man and woman
+nauczyciel = teacher (man)
+nauczycielka = teacher (woman)
+@dialogue
+A: Kawka, herbatka? = A little coffee, a little tea?
+B: Herbatka, proszę. = Tea, please.
+A: Z ciasteczkiem? = With a biscuit?
+B: Z dwoma ciasteczkami! = With two!
+@mistakes
+Poproszę małą kawkę, in a formal letter | kawę | Diminutives are for warm speech.
+książekka | książeczka | **k: cz**.
+nauczycielna | nauczycielka | Women: **-ka**.
+@exercises
+F kot: kot___ (little) | ek | Masculine.
+F nauczyciel: nauczyciel___ (woman) | ka | Feminine.
+F kawa: kaw___ (place) | iarnia | **-arnia**.
+F ___możliwe (im-) | nie | Un-.
+F Chwilecz___! | kę | Accusative.
+M **Gosia** is short for: | Katarzyna / Małgorzata | 2 | Pet name.
+M A waiter says **herbatka**: the tea is | necessarily small / just friendly | 2 | Warm tone.
+T a table for two, please | stolik dla dwóch osób, proszę | **stół: stolik**.
+T bookshop | księgarnia | **-arnia**.
+B dwa / ma / lata / córeczka | Córeczka ma dwa lata. | "The little daughter is two."
+@summary
+- People **-arz, -iciel, -ka**; places **-arnia**; abstract **-ość**.
+- Diminutives **-ek, -ik, -ka, -ko**: small or friendly.
+- **k: cz, g: ż** in the stem.
+
+LESSON 70 | Shortened Forms and Connected Speech | W/we, z/ze, contraction-like spelling, enclitic by and sound assimilation.
+@intro
+**W** or **we**, **z** or **ze**, **zrobiłbym** or **bym zrobił**: where Polish joins and separates.
+@rules
+## w / we, z / ze
+D slots we:in | Wrocławiu:Wrocław
+- **we** before w, f + consonant: **we Wrocławiu, we wtorek, we Francji**. **ze** before s, z, sz, ś + consonant: **ze szkoły, ze Szwecji, ze mną**. Also **ode mnie, przede mną, beze mnie, we mnie**.
+## by
+- Together with **-ł** forms and with **aby, żeby, gdyby**; apart after impersonal words and when moved: **można by, chętnie by**.
+## Moved endings
+- **Gdzieś był?** for **Gdzie byłeś?**, **Cóż to?**: the past ending can move in speech.
+## doń, dlań
+- For **do niego, dla niego**: old, literary.
+## How it's said
+- **w Polsce** "f polsce", **od Tomka** "ot tomka", **z Polski** "s polski", **jest** often "jes" in fast speech.
+## Shortened words
+- **np.** e.g., **itd.** etc., **ul.** street, **godz.** hour, **zł**.
+@tables
+T Longer prepositions
+Short | Long | Example
+w | we | we wtorek
+z | ze | ze szkoły
+od | ode | ode mnie
+przed | przede | przede mną
+bez | beze | beze mnie
+@examples
+Spotkamy się we wtorek. = We'll meet on Tuesday.
+Mieszkam we Wrocławiu. = I live in Wrocław.
+Wracam ze szkoły. = I'm coming back from school.
+Chodź ze mną! = Come with me!
+To prezent ode mnie. = This is a present from me.
+Nie idźcie beze mnie! = Don't go without me!
+Gdzieś ty był? = Where on earth have you been? (spoken, to a man)
+Można by pojechać do Francji. = One could go to France.
+Kto stoi przede mną? = Who's standing in front of me?
+Chętnie byśmy zostali. = We'd gladly stay.
+owoce, np. jabłka = fruit, e.g. apples
+ul. Długa 5 = 5 Długa Street
+@transform
+> Easy or hard group
+w Warszawie = in Warsaw
+we Wrocławiu = in Wrocław
+> by, joined and apart
+Zostalibyśmy. = We'd stay.
+Chętnie byśmy zostali. = We'd gladly stay.
+@dialogue
+A: Skąd wracasz? = Where are you coming back from?
+B: Ze Szwecji. Byłem tam we wrześniu. = From Sweden. I was there in September.
+A: Beze mnie? = Without me?
+B: Mam prezent ode mnie… to znaczy, dla ciebie! = I've got a present from me... I mean, for you!
+@mistakes
+w wtorek | we wtorek | Before w + consonant.
+z szkoły | ze szkoły | Before sz + consonant.
+możnaby | można by | Apart.
+@exercises
+F ___ wtorek | we | Two consonants with w.
+F Wracam ___ szkoły. | ze | Before **szk**.
+F prezent od___ mnie | e | **ode**.
+F Chodź z___ mną! | e | **ze mną**.
+F Można ___ zapytać. (could) | by | Apart.
+M "in Warsaw": | we Warszawie / w Warszawie | 2 | w + vowel: easy.
+M **np.** means: | for example / and so on | 1 | **na przykład**.
+T I live in Wrocław. | Mieszkam we Wrocławiu. | **we**.
+T Don't go without me! (friendly) | Nie idź beze mnie! | **beze**.
+B się / wtorek / spotkamy / we | Spotkamy się we wtorek. | "We'll meet on Tuesday."
+@summary
+- **we, ze, ode, przede, beze** before hard groups and **mnie, mną**.
+- **by**: with the verb or after **że-, gdy-**; apart when moved, and after **można, trzeba**.
+- **np., itd., ul., zł**.
+
+LESSON 71 | Word Order and Natural Conversation | Theme/focus, unstressed pronouns, particles and discourse markers.
+@intro
+Word order is free, not random: known first, new last, small words in the middle. And particles give the tone.
+@rules
+## Known, then new
+D slots Tę książkę:known | napisała:wrote | Olga Tokarczuk:new
+## Small words
+- **mi, go, się** never first, not at the end if it can be avoided: **Bardzo mi się podoba.**
+## Weight at the front
+- **Pięknie śpiewasz!** You sing beautifully! **Nic nie wiem.**
+## Particles
+- **no** well, yeah: **No dobrze.** Well, all right. **przecież** after all: **Przecież wiesz!** You know that! **właśnie** exactly, just. **chyba** probably, I think: **Chyba śpi.** **że** at the start in speech. **też** also, after or before the word. **nawet** even, **tylko** only: right before the word they stress.
+## Discourse markers
+- **więc, zresztą** besides, **w każdym razie** anyway, **jednak** however, **a propos**.
+## Tags
+- **prawda?, nie?, co?**
+@tables
+T Particles
+Polish | Tone | Example
+no | well, encouragement | No chodź!
+przecież | you know that | Przecież mówiłem!
+chyba | I think, probably | Chyba tak.
+właśnie | exactly | No właśnie!
+nawet | even | Nawet dziecko to wie.
+@examples
+Bardzo mi się podoba. = I like it very much.
+Tę książkę napisała Olga Tokarczuk. = This book was written by Olga Tokarczuk.
+No dobrze, idziemy. = Well, all right, let's go.
+Przecież mówiłam! = But I told you! (a woman)
+Chyba masz rację. = I think you're right.
+No właśnie! = Exactly!
+Nawet dziecko to wie. = Even a child knows that.
+Tylko ja tu pracuję. = Only I work here.
+Pracuję tylko tutaj. = I work only here.
+Pięknie śpiewasz! = You sing beautifully!
+W każdym razie dziękuję. = Thank you anyway.
+Ładna pogoda, prawda? = Nice weather, isn't it?
+@transform
+> New information last
+Marek kupił ten dom. = Marek bought this house.
+Ten dom kupił Marek. = It was Marek who bought this house.
+> tylko moves
+Tylko Anna pije kawę. = Only Anna drinks coffee.
+Anna pije tylko kawę. = Anna drinks only coffee.
+@dialogue
+A: Idziesz czy nie? = Are you coming or not?
+B: No idę, idę. = All right, I'm coming.
+A: Przecież film już się zaczął! = But the film has already started!
+B: Chyba znam ten film. = I think I know this film.
+A: No właśnie, a ja nie! = Exactly, and I don't!
+@mistakes
+Mi się bardzo podoba. | Bardzo mi się podoba. | Short forms never first.
+Pracuję tutaj tylko. for "only here" | Pracuję tylko tutaj. | **tylko** before its word.
+"no" understood as "no" | "yes, well" | A false friend: "no" is **nie**.
+@exercises
+F Bardzo ___ się podoba. (to me) | mi | In the middle.
+F ___ masz rację. (I think) | Chyba | Particle.
+F ___ dziecko to wie. | Nawet | Even.
+F ___ mówiłem! (after all) | Przecież | You should know.
+M **No tak** means: | well, yes / no, not so | 1 | False friend.
+M **Ten dom kupił Marek** answers: | Who bought it? / What did Marek buy? | 1 | New last.
+T Exactly! | No właśnie! | Agreement.
+T I speak only Polish. | Mówię tylko po polsku. | **tylko** before its word.
+B rację / chyba / masz | Chyba masz rację. | "I think you're right."
+@summary
+- Known first, new last; short pronouns and **się** in the middle.
+- **no, przecież, chyba, właśnie, nawet, tylko**.
+- **no** is not "no".
+
+LESSON 72 | Putting Everything Together | Dialogues and narratives with case, aspect, conditions, motion and pronouns.
+@intro
+From **Widzę chłopca** to **Gdybym miał czas, dałbym mu ją**: the whole course on one ladder, then a little story.
+@rules
+## The ladder
+D slots Gdybym miał czas:if I had time | dałbym:I'd give | mu:to him | ją:it
+## Check your sentence
+- 1. Which case does the verb want? Is there a **nie**? 2. Aspect: process or result? 3. Man or woman speaking? A man in the group? 4. Small words not first. 5. **pan / pani** or **ty**?
+## A story
+- **Wczoraj Anna wyszła z domu i poszła na dworzec. Czekała na brata, ale pociąg się spóźnił. Gdyby miała książkę, czytałaby. Kiedy brat w końcu przyjechał, dał jej kwiaty.**
+- Yesterday Anna left the house and went to the station. She was waiting for her brother, but the train was late. If she had had a book, she would have read. When her brother finally arrived, he gave her flowers.
+## How to go on
+- Read aloud, learn verbs in pairs and with their case, listen to Polish radio, talk to people: they'll be delighted.
+@tables
+T The ladder
+Step | Sentence
+case | Widzę chłopca.
+pronoun | Widzę go.
+two objects | Daję mu ją.
+past | Dałem mu ją.
+conditional | Dałbym mu ją.
+@examples
+Widzę chłopca. = I see the boy.
+Widzę go. = I see him.
+Daję mu książkę. = I give him the book.
+Daję mu ją. = I give it to him.
+Dałem mu ją. = I gave it to him (male speaker).
+Dałbym mu ją. = I would give it to him (male speaker).
+Gdybym miał czas, dałbym mu ją. = If I had time, I would give it to him (male speaker).
+Powiedziałam mu, że dam mu ją jutro. = I told him I'd give it to him tomorrow. (a woman)
+Chce, żebym mu ją dał. = He wants me to give it to him. (a man)
+Książka, którą mu dałam, jest nowa. = The book I gave him is new. (a woman)
+Uczę się polskiego od roku i bardzo mi się podoba. = I've been learning Polish for a year and I like it a lot.
+Nie dałem mu jej, bo go nie było. = I didn't give it to him because he wasn't there. (a man)
+@transform
+> The whole ladder
+Daję chłopcu książkę. = I give the boy a book.
+Daję mu książkę. = I give him the book.
+Daję mu ją. = I give it to him.
+Dałem mu ją. = I gave it to him (male speaker).
+Dałbym mu ją. = I would give it to him (male speaker).
+Gdybym miał czas, dałbym mu ją. = If I had time, I would give it to him (male speaker).
+> A woman speaks
+Dałam mu ją. = I gave it to him (female speaker).
+Gdybym miała czas, dałabym mu ją. = If I had time, I would give it to him (female speaker).
+@dialogue
+A: Świetnie pan mówi po polsku! Od kiedy się pan uczy? = Your Polish is excellent! Since when have you been learning?
+B: Od roku. Przypadki są trudne. = For a year. The cases are hard.
+A: Dla nas też! = For us too!
+B: Gdybym to wiedział, nie bałbym się ich! = If I'd known that, I wouldn't have been afraid of them!
+@mistakes
+Nie dałem mu ją. | Nie dałem mu jej. | Genitive after **nie**.
+Jeśli miałbym czas, dam mu ją. | Gdybym miał czas, dałbym mu ją. | Unreal in both halves.
+Wczoraj kupię chleb. | Wczoraj kupiłem chleb. | Perfective present is future.
+@exercises
+F Widzę chłop___. | ca | Accusative, a person.
+F Dałem ___ ją. (him) | mu | Dative.
+F Dał___ mu ją. (I would, a man) | bym | Conditional.
+F Gdy___ miała czas, dałabym mu ją. | bym | Unreal.
+F Nie dałem mu ___. (the book) | jej | Genitive.
+F Mieszkam w Krakow___. | ie | Locative.
+M "I'll write the letter (and finish it)": | Będę pisać list. / Napiszę list. | 2 | Perfective.
+M "I've been learning for a year": | Uczyłem się rok. / Uczę się od roku. | 2 | Present.
+T I gave it to him. (the book, a woman) | Dałam mu ją. | **-łam**.
+T If I had time, I'd come. (a man) | Gdybym miał czas, przyszedłbym. | Both halves.
+B mu / gdybym / ją / czas / dałbym / miał | Gdybym miał czas, dałbym mu ją. | "If I had time, I would give it to him." (a man)
+@summary
+- Case, aspect, person and politeness carry every Polish sentence.
+- **Daję mu ją. Dałem mu ją. Dałbym mu ją. Gdybym miał czas, dałbym mu ją.**
+- Well done: **Gratulacje!**

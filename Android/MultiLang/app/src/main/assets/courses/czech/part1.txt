@@ -1,0 +1,874 @@
+PART 1 | Alphabet, Pronunciation and Fundamentals | Beginner
+
+LESSON 1 | Czech Alphabet and Diacritics | Č, ď, ě, ň, ř, š, ť, ž, long vowels, ů and ch as an alphabetic unit.
+@intro
+Czech uses the Latin alphabet with two small signs: the hook (**háček**), as in **č**, and the length mark (**čárka**), as in **á**. Once you know them, you can read any Czech word aloud.
+@rules
+## The hook changes the sound
+- **č** "ch" in "church", **š** "sh", **ž** as in "pleasure", **ř** a sound of its own (lesson 3). **ň** as in "canyon", **ď** and **ť** soft d and t.
+- On the small letters **ď** and **ť** the hook looks like an apostrophe.
+## ě
+- **ě** softens the letter before it: **ně** "nye", **dě** "dye", **tě** "tye"; after b, p, v it is "ye": **pět** five.
+## Long vowels
+- **á é í ý ó ú ů** are simply longer. The mark is not the stress.
+## ch is one letter
+- It sounds like "ch" in Scottish "loch" and comes after h in the dictionary: look for **chléb** after **hudba**.
+## Other letters
+- **c** is always "ts": **cena** price. **j** is "y": **já** I. **h** is voiced: **hrad** castle.
+@tables
+T Letters with signs
+Letter | Sounds like | Example
+č | ch in "church" | čaj (tea)
+š | sh in "ship" | škola (school)
+ž | s in "pleasure" | žena (woman)
+ň | ny in "canyon" | kůň (horse)
+c | ts in "cats" | cukr (sugar)
+j | y in "yes" | jablko (apple)
+@examples
+čaj = tea
+škola = school
+žena = woman
+kůň = horse
+pět = five
+chléb = bread
+cukr = sugar
+jablko = apple
+děkuji = thank you
+ťuk, ťuk = knock, knock
+hrad = castle
+náměstí = square
+@transform
+> Add a hook
+sek = cut (noun)
+šek = cheque
+> Add length
+dal = he gave
+dál = further; come in!
+@dialogue
+A: Čaj? = Tea?
+B: Ano, děkuji. = Yes, thank you.
+A: Cukr? = Sugar?
+B: Ne, děkuji. = No, thank you.
+@mistakes
+cena with a "k" | "tsena" | **c** is always "ts".
+děkuji without the hook: dekuji | děkuji | The hook changes the sound.
+looking for **chléb** under c | after h | **ch** counts as one letter.
+@exercises
+M How is **c** said in **cukr**? | k / ts / ch | 2 | Always "ts".
+M Which letter follows h in a Czech dictionary? | ch / i | 1 | One letter: **ch**.
+M What does the mark in **á** show? | stress / length | 2 | Stress is always on the first syllable.
+F ___kola (school) | š | "sh".
+F p___t (five) | ě | "pyet".
+F d___kuji (thank you) | ě | Soft d.
+R žena, škola, čaj | woman, school, tea | zh, sh, ch.
+T tea | čaj | Hook on the c.
+T bread | chléb | One letter **ch**.
+B škola / a / hrad | škola a hrad | "school and castle"
+@summary
+- Hook: **č š ž ř ň ď ť ě**. Length mark: **á é í ý ó ú**, and the ring **ů**.
+- **c** ts, **j** y, **ch** one letter.
+- Marks are part of the word: never leave them out.
+
+LESSON 2 | Vowels and Length | Short/long vowels, ú/ů spelling, diphthongs and fixed initial stress.
+@intro
+Short or long: in Czech this can change the word. And the stress? Always the first syllable, a gift to the learner.
+@rules
+## Short vowels
+- **a** as in "cut", **e** "bed", **i / y** "bit", **o** "hot", **u** "put". They never weaken, even without stress.
+## Long vowels
+- About twice as long: **á, é, í / ý, ó, ú / ů**. **i** and **y** sound the same, and so do **í** and **ý**.
+## ú or ů?
+- Same sound. **ú** at the beginning of a word: **úterý** Tuesday. **ů** elsewhere: **dům** house, **stůl** table.
+## Two vowels together
+- **ou** as in "go": **dobrou noc**. **au** in **auto**, **eu** in **euro**.
+## Stress
+- Always on the first syllable: **ná**městí, **res**taurace. Length and stress are separate: in **dobrý** the first syllable is stressed, the second is long.
+@tables
+T Length changes meaning
+Short | Long
+byt (flat) | být (to be)
+pas (passport) | pás (belt)
+rada (advice) | ráda (glad, woman)
+dal (he gave) | dál (further)
+@examples
+byt = flat
+být = to be
+dům = house
+stůl = table
+úterý = Tuesday
+dobrý = good
+auto = car
+káva = coffee
+mouka = flour
+máma = mum
+dobrou noc = good night
+restaurace = restaurant
+@transform
+> Short to long
+byt = flat
+být = to be
+> Short to long again
+pas = passport
+pás = belt
+@dialogue
+A: Káva? = Coffee?
+B: Ano, prosím. = Yes, please.
+A: Mléko a cukr? = Milk and sugar?
+B: Jen mléko. = Just milk.
+@mistakes
+restauRAce | REstaurace | Stress on the first syllable.
+úterý written ůterý | úterý | At the beginning **ú**.
+byt for "to be" | být | Length counts.
+@exercises
+M Where is the stress in **náměstí**? | first syllable / last syllable | 1 | Always the first.
+M **ú** and **ů** differ: | in sound / only in spelling | 2 | Position in the word.
+M "To be" is: | být / byt | 1 | Long.
+F st___l (table) | ů | Inside the word.
+F ___terý (Tuesday) | ú | At the beginning.
+F k___va (coffee) | á | Long a.
+R pas, pás | passport, belt | Hold the second one.
+T house | dům | With the ring.
+T good night | dobrou noc | **ou** as in "go".
+B dům / je / starý | Dům je starý. | "The house is old."
+@summary
+- Vowels are clear, short or long; length changes the meaning.
+- **ú** at the start, **ů** inside.
+- Stress: always the first syllable.
+
+LESSON 3 | Consonants and Special Sounds | Ř, ch, voiced/unvoiced contrasts, soft consonants and dě/tě/ně.
+@intro
+Yes, there is **ř**. But most consonants are easy, and Czechs forgive a poor **ř**.
+@rules
+## ř
+- Say a trilled r and "zh" at the same time: **řeka** river, **tři** three. If it doesn't work, a quick "rzh" is understood.
+## r
+- Trilled with the tip of the tongue: **ruka** hand.
+## h and ch
+- **h** voiced, breathy: **hora** mountain. **ch** rough, voiceless: **ucho** ear.
+## Pairs with and without voice
+- **b/p, d/t, ď/ť, g/k, v/f, z/s, ž/š, h/ch**. **p, t, k** without a puff of air.
+## Soft d, t, n
+- Before **i, í, ě** the letters **d, t, n** are soft: **děti** children, **ticho** silence, **nic** nothing. Before **y** and **ý** they are hard: **ty** you, **mladý** young.
+@tables
+T Hard and soft
+Hard | Soft
+ty (you) | ticho (silence)
+dým (smoke) | díky (thanks)
+noviny (newspaper) | nic (nothing)
+@examples
+řeka = river
+tři = three
+řidič = driver
+hora = mountain
+ucho = ear
+ticho = silence
+děti = children
+nic = nothing
+ty = you
+ruka = hand
+moře = sea
+dveře = door
+@transform
+> Hard to soft
+dým = smoke
+díky = thanks
+> Listen: r and ř
+hora = mountain
+moře = sea
+@dialogue
+A: Dobrý den! Tři kávy, prosím. = Hello! Three coffees, please.
+B: Tři? = Three?
+A: Ano, tři. Díky! = Yes, three. Thanks!
+B: Není zač. = You're welcome.
+@mistakes
+děti with a hard d | "dyeti" | **dě, tě, ně** are always soft.
+ticho with "ti" as in "tick" | soft t | Before **i** the t is soft.
+hora with an English h | a voiced, breathy h | It hums.
+@exercises
+M In which word is **t** soft? | ticho / ty | 1 | Before **i**.
+M **ř** combines: | r and zh / r and k | 1 | Both at once.
+M Which one is voiced? | h / ch | 1 | **ch** is voiceless.
+F ___eka (river) | ř | The special letter.
+F u___o (ear) | ch | One letter, two signs.
+F t___i (three) | ř | After t.
+R děti, nic, ticho | children, nothing, silence | All soft.
+R tři řeky | three rivers | Two times ř.
+T sea | moře | **ř**.
+T thanks | díky | Soft d.
+B tři / děti / jsou / tady | Tři děti jsou tady. | "Three children are here."
+@summary
+- **ř** is r and zh together; **r** is trilled; **h** voiced, **ch** rough.
+- **di, ti, ni, dě, tě, ně** soft; **dy, ty, ny** hard.
+- No puff of air after p, t, k.
+
+LESSON 4 | Connected Speech and Reading | Final devoicing, assimilation, syllabic r/l, preposition stress and reading practice.
+@intro
+Letters influence their neighbours. And yes, there are words without vowels: **prst** finger, **vlk** wolf.
+@rules
+## At the end of a word
+- Voiced consonants lose their voice: **hrad** is said "hrat", **led** (ice) "let", **muž** "mush".
+## Next to each other
+- The last consonant decides: **kde** where, said "gde"; **obchod** shop, said "opchot"; **včera** yesterday, said "fchera".
+## r and l as vowels
+- Between consonants they make a syllable: **pr-st**, **vl-k**, **čtvr-tek** Thursday.
+## Preposition + noun: one word
+- The stress goes to a one-syllable preposition: **NA stole** on the table, **DO školy** to school.
+## Small tongue twister
+- **Strč prst skrz krk.** Stick a finger through your throat. Not one vowel!
+@tables
+T Written and said
+Written | Said | English
+hrad | hrat | castle
+kde | gde | where
+včera | fčera | yesterday
+obchod | opchot | shop
+v Praze | fpraze | in Prague
+@examples
+prst = finger
+vlk = wolf
+krk = neck, throat
+čtvrtek = Thursday
+kde = where
+včera = yesterday
+obchod = shop
+muž = man
+na stole = on the table
+do školy = to school
+v Praze = in Prague
+Strč prst skrz krk. = Stick a finger through your throat.
+@transform
+> The voice comes back
+hrad = castle
+hrady = castles
+> Preposition takes the stress
+škola = school
+do školy = to school
+@dialogue
+A: Kde je obchod? = Where is the shop?
+B: Obchod je tam. = The shop is there.
+A: A kde je hrad? = And where is the castle?
+B: Hrad je tady! = The castle is here!
+@mistakes
+do ŠKOly | DO školy | The preposition carries the stress.
+perst for **prst** | prst | No extra vowel.
+včera with a "v" | "fchera" | Before a voiceless consonant **v** is "f".
+@exercises
+M **hrad** ends in the sound: | t / d | 1 | Voice goes at the end.
+M In **vlk** the syllable is carried by: | l / an unwritten vowel | 1 | **l** acts as a vowel.
+M In **na stole** you stress: | sto / na | 2 | One unit.
+F v___era (yesterday) | č | Said "fchera".
+F p___st (finger) | r | The vowel of the word.
+R kde, včera, obchod | where, yesterday, shop | gde, fchera, opchot.
+R na stole, do školy | on the table, to school | Stress on **na**, **do**.
+T wolf | vlk | No vowel.
+T Where is the castle? | Kde je hrad? | "gde ye hrat".
+B obchod / je / kde | Kde je obchod? | "Where is the shop?"
+@summary
+- At the end: no voice. Next to each other: the last one decides.
+- **r** and **l** can make a syllable.
+- One-syllable prepositions take the stress.
+
+LESSON 5 | Greetings and Introductions | Dobrý den, ahoj, thanks, apologies, ty versus vy and names.
+@intro
+Say hello and thank you, and choose between **ty** and **vy**: friends or strangers?
+@rules
+## Hello
+- **Dobrý den** at any time of day, polite. **Dobré ráno** early morning, **Dobrý večer** evening. **Ahoj** and **Čau** to friends, for hello and goodbye.
+## Goodbye
+- **Na shledanou** polite, **Nashle** shorter; **Dobrou noc** at bedtime.
+## ty and vy
+- **ty** to friends, family, children, God and animals. **vy** to strangers, at work, to older people. The older person or the woman offers **ty**.
+## Name
+- **Jmenuji se Eva.** My name is Eva. **Jak se jmenujete?** polite, **Jak se jmenuješ?** friendly. **Těší mě.** Pleased to meet you.
+## Mr, Mrs
+- **pan Novák**, **paní Nováková**: women's surnames usually end in **-ová**. When you call them: **Pane Nováku!** (lesson 21).
+## Thanks, sorry
+- **Děkuji**, **Díky**; answer **Prosím** or **Není zač**. **Promiňte** (polite), **Promiň** (friendly).
+@tables
+T Friendly and polite
+Friendly | Polite | English
+Ahoj! | Dobrý den! | Hello!
+Jak se máš? | Jak se máte? | How are you?
+Promiň! | Promiňte! | Sorry!
+Čau! | Na shledanou! | Goodbye!
+@examples
+Dobré ráno! = Good morning!
+Dobrý den! = Hello!
+Ahoj! = Hi! / Bye!
+Jmenuji se Petr. = My name is Petr.
+Jak se jmenujete? = What's your name? (polite)
+Těší mě. = Pleased to meet you.
+Jak se máš? = How are you? (friendly)
+Dobře, děkuji. = Fine, thank you.
+Promiňte, kde je metro? = Excuse me, where is the underground?
+Není zač. = You're welcome.
+Na shledanou! = Goodbye!
+Dobrou noc! = Good night!
+@transform
+> Friendly to polite
+Jak se máš? = How are you? (friendly)
+Jak se máte? = How are you? (polite)
+> The same with the name
+Jak se jmenuješ? = What's your name? (friendly)
+Jak se jmenujete? = What's your name? (polite)
+@dialogue
+A: Dobrý den. Jmenuji se Jana Nováková. = Hello. My name is Jana Nováková.
+B: Těší mě. Já jsem Tom Smith. = Pleased to meet you. I'm Tom Smith.
+A: Jak se máte? = How are you?
+B: Děkuji, dobře. A vy? = Fine, thank you. And you?
+@mistakes
+Ahoj! to a shop assistant you don't know | Dobrý den! | **Ahoj** is for friends.
+Jsem jméno Petr. | Jmenuji se Petr. | "I name myself Petr."
+Jak jsi? | Jak se máš? | "How do you have yourself?"
+@exercises
+F Jmenuji ___ Eva. | se | Always with **se**.
+F Jak se ___? (are, polite) | máte | You, polite.
+F ___ se jmenujete? | Jak | How.
+M To your doctor you say: | Ahoj! / Dobrý den! | 2 | Polite.
+M **Prosím** can mean: | please / you're welcome / both | 3 | Also "pardon?" and "here you are".
+M Mr Novák's wife is usually called paní: | Novák / Nováková | 2 | **-ová**.
+T Good evening! | Dobrý večer! | From about six o'clock.
+T Sorry! (to a friend) | Promiň! | Polite: **Promiňte**.
+B se / jak / jmenujete | Jak se jmenujete? | "What's your name?"
+@summary
+- **Dobrý den, Ahoj, Na shledanou, Děkuji, Prosím, Promiňte**.
+- **ty** friends, **vy** everybody else.
+- **Jmenuji se…, Jak se máte? Těší mě.**
+
+LESSON 6 | Basic Sentence Structure | Subject–verb–object, context, flexible word order and omitted subjects.
+@intro
+The endings show who does what, so Czech can move words around. What is new or important goes to the end.
+@rules
+## Basic order
+D slots Petr:subject | čte:verb | knihu:object
+- **Petr čte knihu.** Petr is reading a book.
+## No pronoun needed
+- The verb shows the person: **Čtu.** I'm reading. **Mluvíte anglicky?** Do you speak English?
+## Known first, new last
+- **Knihu čte Petr.** It's Petr who is reading the book. Same facts, other news.
+## Questions
+- With the voice only: **Petr čte knihu?** Often the verb goes first: **Čte Petr knihu?** No "do".
+## Little words in second place
+- **se**, **si**, **jsem**, **ho** and others stand in second position: **Jak se máš?**, **Jmenuji se Eva.** More in lesson 63.
+@tables
+T Same words, other news
+Sentence | It answers
+Petr čte knihu. | What is Petr reading?
+Knihu čte Petr. | Who is reading the book?
+Petr knihu čte. | What does Petr do with the book?
+@examples
+Petr čte knihu. = Petr is reading a book.
+Čtu. = I'm reading.
+Eva pije kávu. = Eva is drinking coffee.
+Kávu pije Eva. = It's Eva who is drinking coffee.
+Mluvíte anglicky? = Do you speak English?
+Bydlím v Praze. = I live in Prague.
+V Praze bydlí Petr. = The one who lives in Prague is Petr.
+Dnes pracuji. = Today I'm working.
+Máma vaří oběd. = Mum is cooking lunch.
+Čte Eva noviny? = Is Eva reading the newspaper?
+Pes spí. = The dog is asleep.
+Kde bydlíš? = Where do you live?
+@transform
+> Drop the pronoun
+Já čtu. = I'm the one reading.
+Čtu. = I'm reading.
+> New information last
+Petr kupuje auto. = Petr is buying a car.
+Auto kupuje Petr. = It's Petr who is buying the car.
+> Statement and question
+Eva spí. = Eva is asleep.
+Spí Eva? = Is Eva asleep?
+@dialogue
+A: Kdo pije kávu? = Who's drinking coffee?
+B: Kávu pije Eva. = Eva is.
+A: A co piješ ty? = And what are you drinking?
+B: Piju čaj. = I'm drinking tea.
+@mistakes
+Děláš ty čteš? for "Do you read?" | Čteš? | No "do" in questions.
+Já čtu a já píšu a já spím. | Čtu, píšu a spím. | Pronouns only for emphasis.
+Se jmenuji Eva. | Jmenuji se Eva. | **se** never comes first in a sentence like this.
+@exercises
+M Who? is answered by: | Knihu čte Petr. / Petr čte knihu. | 1 | News at the end.
+M "I live in Prague": | Já bydlí v Praze. / Bydlím v Praze. | 2 | The ending says "I".
+F Jak ___ máš? | se | Second position.
+F ___ v Praze. (I live) | Bydlím | Without **já**.
+T Eva is drinking coffee. | Eva pije kávu. | Subject, verb, object.
+T Do you speak English? (polite) | Mluvíte anglicky? | Only the voice.
+B vaří / oběd / máma | Máma vaří oběd. | "Mum is cooking lunch."
+B čte / knihu / kdo | Kdo čte knihu? | "Who is reading a book?"
+@summary
+- Endings show the roles, order shows the news: new things last.
+- Pronoun only for emphasis; questions by voice.
+- **se, si, jsem** in second place.
+
+LESSON 7 | Subject Pronouns | Já, ty, on, ona, ono, my, vy, oni, ony, ona; formal vy.
+@intro
+I, you, he: you will hear them less than in English, but you need them for contrast and when you point at people.
+@rules
+## The set
+- **já** I, **ty** you, **on** he, **ona** she, **ono** it; **my** we, **vy** you (several, or polite), **oni, ony, ona** they.
+## They: three words
+- **oni** men or mixed groups, **ony** women and things of feminine or inanimate masculine gender, **ona** neuter. In everyday speech **oni** (or **voni**, colloquial) is used for all.
+## Polite vy
+- One person, but the verb in the plural: **Pane Nováku, jste doma?**
+## it
+- For things use **on** or **ona** according to gender, but mostly nothing or **to**: **Kde je klíč? Je tady.**
+## When to say them
+- Contrast: **Já pracuji a ty spíš.** I'm working and you're asleep.
+@tables
+T Pronouns
+One | Several
+já (I) | my (we)
+ty (you) | vy (you)
+on (he) | oni (they: men, mixed)
+ona (she) | ony (they: women)
+ono (it) | ona (they: neuter)
+@examples
+Já jsem Petr. = I'm Petr.
+Ty jsi Eva? = Are you Eva?
+On je doma. = He's at home.
+Ona je v práci. = She's at work.
+My jsme tady. = We're here.
+Vy jste pan Novák? = Are you Mr Novák?
+Oni jsou z Prahy. = They're from Prague.
+Já pracuji a ty spíš. = I'm working and you're asleep.
+Kdo je to? To jsem já. = Who is it? It's me.
+On čte, ona píše. = He's reading, she's writing.
+Pijeme kávu. = We're drinking coffee.
+Kde je klíč? Je tady. = Where's the key? It's here.
+@transform
+> Friendly and polite
+Jsi doma? = Are you at home? (friendly)
+Jste doma? = Are you at home? (polite)
+> With and without stress
+Jsem doma. = I'm at home.
+Já jsem doma, ale on je v práci. = I'm at home, but he's at work.
+@dialogue
+A: Kdo je tam? = Who's there?
+B: To jsem já, Petr! = It's me, Petr!
+A: A kdo je to? = And who's that?
+B: To je Eva. My jsme kamarádi. = That's Eva. We're friends.
+@mistakes
+To je já. | To jsem já. | "That am I": the verb follows **já**.
+Vy je pan Novák? | Vy jste pan Novák? | **vy** with the plural verb.
+Ono je můj klíč. | To je můj klíč. | Pointing: **to**.
+@exercises
+F ___ jsem Eva. (I) | Já | For emphasis.
+F To jsem ___. (me) | já | It's me.
+F ___ jste pan Novák? (you, polite) | Vy | Plural verb.
+M "They" for two women: | ony / oni | 1 | In writing; in speech often **oni**.
+M **Čtu.** Who is reading? | I / he | 1 | The ending **-u**.
+T She's at home. | Ona je doma. | Or simply **Je doma.**
+T We're here. | My jsme tady. | Or **Jsme tady.**
+B kávu / my / a / pijeme / čaj | My pijeme kávu a čaj. | "We drink coffee and tea."
+@summary
+- **já ty on ona ono my vy oni/ony/ona**.
+- **vy** also polite for one person.
+- Say them only for contrast; pointing: **to**.
+
+LESSON 8 | To Be – Být | Jsem, jsi, je, jsme, jste, jsou; identification, states and location.
+@intro
+**Být**, to be: who you are, how you are, where you are. Short, irregular and used all day.
+@rules
+## Forms
+D slots já:I | jsem:am | student:student
+- **jsem, jsi, je, jsme, jste, jsou**. The **j** of **jsem** is normally silent: "sem".
+## Not
+- **nejsem, nejsi, není, nejsme, nejste, nejsou**. Only "is not" is special: **není**.
+## Uses
+- Who: **Jsem student.** How: **Jsem unavený.** (man), **Jsem unavená.** (woman). Where: **Jsem doma.**
+## This is
+- **To je…** this is; **To jsou…** these are.
+## There is
+- **V pokoji je stůl.** There is a table in the room. No extra word for "there".
+## Cold, hot, late
+- **Je zima.** It's cold. **Je mi zima.** I'm cold ("it is to me cold").
+@tables
+T být
+Person | Yes | No
+já | jsem | nejsem
+ty | jsi | nejsi
+on, ona, ono | je | není
+my | jsme | nejsme
+vy | jste | nejste
+oni | jsou | nejsou
+@examples
+Jsem student. = I am a student (male speaker).
+Jsem studentka. = I am a student (female speaker).
+Jsi doma? = Are you at home?
+Eva je lékařka. = Eva is a doctor.
+To je můj bratr. = This is my brother.
+Nejsme z Brna. = We aren't from Brno.
+Jste unavený? = Are you tired? (polite, to a man)
+Kde jsou děti? = Where are the children?
+Není doma. = He isn't at home.
+Je zima. = It's cold.
+Je mi zima. = I'm cold.
+V pokoji je stůl. = There is a table in the room.
+@transform
+> Statement, negative, question
+Petr je doma. = Petr is at home.
+Petr není doma. = Petr isn't at home.
+Je Petr doma? = Is Petr at home?
+> One, several
+Jsem doma. = I'm at home.
+Jsme doma. = We're at home.
+@dialogue
+A: Dobrý den, je pan Novák doma? = Hello, is Mr Novák at home?
+B: Není, je v práci. Kdo jste? = No, he's at work. Who are you?
+A: Jsem jeho kolega. = I'm his colleague.
+B: Já jsem jeho žena. Těší mě. = I'm his wife. Pleased to meet you.
+@mistakes
+neje doma | není doma | The one irregular negative.
+Jsem studený for "I'm cold" | Je mi zima. | **studený** is cold to the touch.
+To je děti. | To jsou děti. | Several: **jsou**.
+@exercises
+F Já ___ student. | jsem | I am.
+F Ty ___ unavená? | jsi | You are.
+F Oni ___ doma. | jsou | They are.
+F Eva ___ doma. (isn't) | není | Not **neje**.
+M "It's me who is cold": | Je mi zima. / Jsem zima. | 1 | "To me."
+M **To jsou** goes with: | one thing / several things | 2 | Plural.
+T Where are you? (friendly) | Kde jsi? | **jsi**.
+T We aren't at home. | Nejsme doma. | **ne-** attached.
+B je / můj / to / bratr | To je můj bratr. | "This is my brother."
+@summary
+- **jsem jsi je jsme jste jsou**; negative **ne-**, but **není**.
+- Who, how, where; **to je / to jsou**.
+- **Je mi zima** I'm cold.
+
+LESSON 9 | Nouns and Gender | Masculine animate/inanimate, feminine and neuter; common patterns and exceptions.
+@intro
+Every noun is masculine, feminine or neuter, and the ending usually shows it. Masculine has two groups: living beings and things.
+@rules
+## Masculine: ends in a consonant
+- **muž** man, **hrad** castle. Living (**animate**): **muž, student, pes**. Not living (**inanimate**): **hrad, vlak, stůl**. The difference matters from lesson 10 on.
+## Feminine: -a, -e/-ě, some consonants
+- **žena**, **růže** rose, **píseň** song, **věc** thing, **noc** night.
+## Neuter: -o, -e/-ě, -í, -um
+- **město** town, **moře** sea, **nádraží** station, **muzeum**.
+## A test with "this"
+D slots ten:masculine | ta:feminine | to:neuter
+- **ten hrad, ta žena, to město**. Learn new words together with it.
+## Exceptions
+- Men in **-a**: **kolega, táta, turista** are masculine: **ten táta**. **ta kost** bone, **ta radost** joy: words in **-ost** are feminine.
+@tables
+T Gender by ending
+Gender | Ending | Examples
+masculine | consonant | muž, pes, hrad, stůl
+feminine | -a, -e, -ost | žena, růže, radost
+neuter | -o, -e, -í, -um | město, moře, nádraží, muzeum
+@examples
+ten muž = this man
+ten hrad = this castle
+ta žena = this woman
+ta růže = this rose
+to město = this town
+to moře = this sea
+to nádraží = this station
+ten kolega = this colleague (man)
+ta radost = this joy
+ta píseň = this song
+ten vlak = this train
+to auto = this car
+@transform
+> Man and woman
+učitel = teacher (man)
+učitelka = teacher (woman)
+> Another pair
+Čech = Czech man
+Češka = Czech woman
+@dialogue
+A: Co je to? = What's this?
+B: To je hrad. = It's a castle.
+A: A ta žena je kdo? = And who is that woman?
+B: To je moje učitelka. = That's my teacher.
+@mistakes
+ta táta | ten táta | Men in **-a** are masculine.
+ten město | to město | **-o**: neuter.
+to radost | ta radost | **-ost**: feminine.
+@exercises
+F ___ žena | ta | Feminine.
+F ___ město | to | Neuter.
+F ___ kolega (a man) | ten | A man in spite of **-a**.
+F ___ nádraží | to | **-í**: neuter.
+M Which is animate? | pes / stůl | 1 | A living being.
+M Words in **-ost** are: | masculine / feminine | 2 | **ta radost**.
+T this train | ten vlak | Consonant: masculine.
+T this rose | ta růže | Feminine in **-e**.
+B je / to / město / krásné | To je krásné město. | "It's a beautiful town."
+@summary
+- Consonant: mostly masculine; **-a**: mostly feminine; **-o, -í, -um**: neuter; **-e**: feminine or neuter.
+- **ten, ta, to** show the gender.
+- Masculine: animate or inanimate.
+
+LESSON 10 | Singular and Plural | Noun endings, stem changes, masculine animacy and common irregular forms.
+@intro
+More than one: the ending changes, and with men and animals sometimes the consonant too.
+@rules
+## Things and feminine: -y
+- **hrad: hrady**, **žena: ženy**, **vlak: vlaky**. After soft consonants **-e**: **stroj: stroje** machines, **růže: růže**.
+## Living masculine: -i
+D slots student:one | studenti:several
+- **student: studenti**. Often **-ové** or **-é**: **syn: synové**, **učitel: učitelé**, **soused: sousedé**.
+- The consonant changes: **k: c** (**kluk: kluci** boys), **h: z** (**vrah: vrazi**), **r: ř** (**doktor: doktoři**), **ch: š** (**Čech: Češi**).
+## Neuter: -a
+- **město: města**, **auto: auta**; **moře: moře**, **nádraží: nádraží** (no change).
+## Vowel out
+- **pes: psi** dogs, **den: dny** days, **stůl: stoly** (ů: o).
+## Irregular
+- **člověk: lidé** people, **dítě: děti** children, **ruka: ruce** hands, **oko: oči** eyes, **přítel: přátelé**.
+## Only plural
+- **dveře** door, **noviny** newspaper, **peníze** money, **kalhoty** trousers.
+@tables
+T Plural
+One | Several | English
+student | studenti | students
+hrad | hrady | castles
+žena | ženy | women
+růže | růže | roses
+město | města | towns
+člověk | lidé | people
+@examples
+studenti = students
+kluci = boys
+ženy = women
+hrady = castles
+města = towns
+auta = cars
+lidé = people
+děti = children
+Češi = Czechs
+psi = dogs
+Dveře jsou otevřené. = The door is open.
+Noviny jsou na stole. = The newspaper is on the table.
+@transform
+> One, several
+To je student. = This is a student.
+To jsou studenti. = These are students.
+> With a change of consonant
+Kluk je doma. = The boy is at home.
+Kluci jsou doma. = The boys are at home.
+@dialogue
+A: Kdo jsou ti lidé? = Who are these people?
+B: To jsou turisté. = They're tourists.
+A: A ty děti? = And those children?
+B: To jsou naše děti! = Those are our children!
+@mistakes
+studenty jsou tady | studenti jsou tady | Living masculine as subject: **-i**.
+kluki | kluci | **k** becomes **c**.
+Dveře je zavřená. | Dveře jsou zavřené. | **dveře** is plural.
+@exercises
+F jedna žena, dvě žen___ | y | Feminine.
+F jeden hrad, dva hrad___ | y | A thing.
+F město: měst___ | a | Neuter.
+F kluk: klu___ | ci | **k: c**.
+M The plural of **člověk**: | člověci / lidé | 2 | Another word.
+M **Dveře** goes with: | je / jsou | 2 | Only plural.
+T cars | auta | **-o: -a**.
+T These are students. | To jsou studenti. | **jsou**.
+B lidé / tady / jsou / kdo / ti | Kdo jsou ti lidé tady? | "Who are these people here?"
+@summary
+- **-y** things and feminine, **-e** soft, **-a** neuter, **-i/-ové/-é** living masculine.
+- **k: c, h: z, ch: š, r: ř** before **-i**.
+- **lidé, děti, oči, ruce**; only plural: **dveře, noviny, peníze**.
+
+LESSON 11 | Articles and Specificity | No definite/indefinite articles; context, demonstratives and word order.
+@intro
+No "a", no "the". **Pes spí** can be "A dog is asleep" or "The dog is asleep". So how do Czechs know?
+@rules
+## Context
+- What has been mentioned is known. Usually nobody misses the article.
+## Word order
+- Known at the beginning, new at the end: **Na stole je kniha.** There's a book on the table. **Kniha je na stole.** The book is on the table.
+## ten, ta, to
+- "This, that", and in speech often close to "the": **Ten film byl dobrý.** That film was good.
+## one, some
+- **jeden** one, a certain: **Znám jednoho Čecha.** I know a (certain) Czech. **nějaký** some, any: **Máte nějakou otázku?**
+D slots Na stole:known | je:is | kniha:new
+@tables
+T A or the?
+English | Czech
+There's a dog in the garden. | Na zahradě je pes.
+The dog is in the garden. | Pes je na zahradě.
+that dog | ten pes
+some dog | nějaký pes
+@examples
+Na stole je kniha. = There's a book on the table.
+Kniha je na stole. = The book is on the table.
+Pes spí. = The dog is asleep.
+To je auto. = This is a car.
+Ten muž je můj soused. = That man is my neighbour.
+Mám otázku. = I have a question.
+Volal nějaký muž. = Some man phoned.
+Přišel dopis. = A letter has come.
+Dopis přišel včera. = The letter came yesterday.
+Kde je klíč? = Where is the key?
+Máte nějakou otázku? = Do you have any questions?
+Ten film je výborný. = That film is excellent.
+@transform
+> New and known
+V parku je kavárna. = There's a café in the park.
+Kavárna je v parku. = The café is in the park.
+> Which one exactly?
+Pes spí. = The dog is asleep.
+Ten pes spí. = That dog is asleep.
+Nějaký pes spí. = Some dog is asleep.
+@dialogue
+A: Je tady nějaká kavárna? = Is there a café here?
+B: Ano, v parku je kavárna. = Yes, there's a café in the park.
+A: A je dobrá? = And is it good?
+B: Ta kavárna je výborná! = That café is excellent!
+@mistakes
+Jeden pes spí for "A dog is asleep" | Spí tam pes. | **jeden** is mostly the number.
+Ten Petr je doma, in careful Czech | Petr je doma. | No **ten** with names, except in relaxed speech.
+Kniha je na stole for "There's a book on the table" | Na stole je kniha. | New things last.
+@exercises
+M "There's a letter here": | Tady je dopis. / Dopis je tady. | 1 | New at the end.
+M Czech has a word for "the": | yes / no | 2 | **ten** means "that".
+F Na stole je ___. (a key) | klíč | New: last.
+F ___ kavárna je dobrá. (that) | Ta | Feminine.
+T I have a question. | Mám otázku. | No article.
+T The key is on the table. | Klíč je na stole. | Known first.
+B zahradě / je / na / pes | Na zahradě je pes. | "There's a dog in the garden."
+@summary
+- No articles. Known first, new last.
+- **ten, ta, to** that; **nějaký** some; **jeden** one, a certain.
+
+LESSON 12 | Adjectives in Nominative | Hard and soft adjective patterns, gender and number agreement.
+@intro
+A good man, a good woman, a good beer: the adjective follows the gender. A second group never changes.
+@rules
+## Hard adjectives: -ý, -á, -é
+D slots dobrý:muž | dobrá:žena | dobré:město
+- **nový dům, nová kniha, nové auto**.
+## Soft adjectives: -í for all
+- **moderní dům, moderní kniha, moderní auto**. Also **hlavní** main, **poslední** last, **zimní** winter.
+## Plural
+- Things and feminine **-é**: **nové domy, nové knihy**. Neuter **-á**: **nová auta**. Living masculine **-í** with changes: **dobrý: dobří**, **český: čeští**, **velký: velcí**.
+## Place
+- Before the noun; after **být** the same endings: **Kniha je nová.**
+## Everyday spoken Czech
+- In Bohemia you hear **dobrej, dobrý pivo**: colloquial (lesson 79). Write **dobrý, dobré**.
+@tables
+T Hard and soft
+Gender | Hard | Soft
+masculine | nový dům | moderní dům
+feminine | nová kniha | moderní kniha
+neuter | nové auto | moderní auto
+things, plural | nové domy | moderní domy
+men, plural | noví studenti | moderní lidé
+@examples
+To je dobré pivo. = This is good beer.
+Mám nové auto. = I have a new car.
+Eva je mladá. = Eva is young.
+Petr je vysoký. = Petr is tall.
+starý hrad = an old castle
+krásná žena = a beautiful woman
+velké město = a big town
+poslední vlak = the last train
+hlavní nádraží = the main station
+Knihy jsou drahé. = The books are expensive.
+Studenti jsou dobří. = The students are good.
+Jaký je ten film? = What's that film like?
+@transform
+> Change the gender
+nový dům = a new house
+nová škola = a new school
+nové auto = a new car
+> One, several
+velký hrad = a big castle
+velké hrady = big castles
+@dialogue
+A: Jaký je tvůj nový byt? = What's your new flat like?
+B: Je malý, ale krásný. = It's small but beautiful.
+A: A drahý? = And expensive?
+B: Bohužel ano. = Unfortunately yes.
+@mistakes
+dobrý žena | dobrá žena | Feminine: **-á**.
+moderná kniha | moderní kniha | Soft: **-í** for all.
+Studenti jsou dobré. | Studenti jsou dobří. | Living masculine, plural.
+@exercises
+F nov___ auto | é | Neuter.
+F star___ hrad | ý | Masculine.
+F krásn___ žena | á | Feminine.
+F hlavn___ nádraží | í | Soft.
+M "The books are new": | Knihy jsou nová. / Knihy jsou nové. | 2 | Feminine plural.
+M Which adjective never changes in the nominative? | velký / poslední | 2 | Soft.
+T good beer | dobré pivo | Neuter.
+T a big house | velký dům | Masculine.
+B je / nová / moje / kniha / drahá | Moje nová kniha je drahá. | "My new book is expensive."
+@summary
+- Hard **-ý -á -é**; plural **-é -á**, men **-í** with changes.
+- Soft **-í** everywhere.
+- The same endings after **být**.
+
+LESSON 13 | Numbers and Ordinals | Cardinals, ordinals, prices, clock time and dates; preview declension.
+@intro
+Count, pay and tell the time. Numbers change the noun after them: a first look.
+@rules
+## 0 to 20
+- **nula, jeden/jedna/jedno, dva/dvě, tři, čtyři, pět, šest, sedm, osm, devět, deset, jedenáct, dvanáct, třináct, čtrnáct, patnáct, šestnáct, sedmnáct, osmnáct, devatenáct, dvacet**.
+- **dva** masculine, **dvě** feminine and neuter.
+## Tens
+- **dvacet, třicet, čtyřicet, padesát, šedesát, sedmdesát, osmdesát, devadesát, sto**. **25: dvacet pět** or **pětadvacet**.
+## The noun after it
+D slots dvě:2 | koruny:2 to 4 | pět:5 | korun:5 and more
+- 1 **koruna**, 2 to 4 **koruny**, 5 and more **korun** (genitive plural, lesson 32).
+## Ordinals
+- **první, druhý, třetí, čtvrtý, pátý**; in writing with a full stop: **5. patro**.
+## Time
+- **Je jedna hodina. Jsou dvě hodiny. Je pět hodin.** Half past looks ahead: **půl třetí** is 2:30.
+## Date
+- **Dnes je pátého května.** Today is the fifth of May.
+@tables
+T Numbers and nouns
+Number | Crowns | Hours
+1 | jedna koruna | jedna hodina
+2, 3, 4 | dvě koruny | tři hodiny
+5 and more | pět korun | deset hodin
+@examples
+Kolik to stojí? = How much is it?
+Stojí to sto korun. = It costs a hundred crowns.
+Dvě piva, prosím. = Two beers, please.
+Je jedna hodina. = It's one o'clock.
+Jsou tři hodiny. = It's three o'clock.
+Je osm hodin. = It's eight o'clock.
+Je půl třetí. = It's half past two.
+V kolik hodin? = At what time?
+První ulice vlevo. = The first street on the left.
+Bydlím ve třetím patře. = I live on the third floor.
+Mám dva bratry. = I have two brothers.
+Dnes je prvního května. = Today is the first of May.
+@transform
+> One, two, five
+jedna káva = one coffee
+dvě kávy = two coffees
+pět káv = five coffees
+> The clock
+Jsou dvě hodiny. = It's two o'clock.
+Je půl třetí. = It's half past two.
+@dialogue
+A: Kolik stojí ta kniha? = How much is this book?
+B: Dvě stě padesát korun. = Two hundred and fifty crowns.
+A: A kolik je hodin? = And what's the time?
+B: Je pět hodin. Zavíráme! = It's five o'clock. We're closing!
+@mistakes
+dva kávy | dvě kávy | Feminine: **dvě**.
+pět koruny | pět korun | From five on another form.
+půl třetí for 3:30 | půl čtvrté | "Half of the fourth hour."
+@exercises
+F ___ piva (2) | dvě | Neuter.
+F pět kor___ | un | Five and more.
+F Je půl ___. (2:30) | třetí | Half of the third.
+F Jsou čtyři hodin___. | y | 2 to 4.
+M **Je půl šesté** is: | 5:30 / 6:30 | 1 | Looks ahead.
+M "the second street": | dvě ulice / druhá ulice | 2 | Ordinal.
+T How much is it? | Kolik to stojí? | **stát**: cost.
+T It's seven o'clock. | Je sedm hodin. | From five on **je**.
+B prosím / kávy / dvě | Dvě kávy, prosím. | "Two coffees, please."
+@summary
+- 1 **koruna**, 2 to 4 **koruny**, 5+ **korun**.
+- **dva** masculine, **dvě** the rest.
+- **půl třetí** is half past two; **Kolik je hodin? Kolik to stojí?**

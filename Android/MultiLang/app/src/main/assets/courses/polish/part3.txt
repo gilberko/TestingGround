@@ -1,0 +1,889 @@
+PART 3 | Past, Future, Aspect and Imperatives | Lower intermediate
+
+LESSON 33 | Past Tense | Ł-forms, person endings, speaker gender and masculine-personal plurals.
+@intro
+The past is built on an **-ł** form with personal endings. It always shows whether a man or a woman did it.
+@rules
+## Take off -ć, add -ł-
+- **robić: robił** he did, **robiła** she did, **robiło** it did.
+D slots robi:stem | ł:past | em:I, a man
+## I and you
+- Man **robiłem, robiłeś**; woman **robiłam, robiłaś**.
+## Plural: men or not
+- With at least one man: **robiliśmy, robiliście, robili**. Without: **robiłyśmy, robiłyście, robiły**.
+## Verbs in -eć
+- **mieć: miał, miała, mieli**; **chcieć: chciał, chcieli**; **wiedzieć: wiedział**.
+## Irregular
+- **iść: szedł, szła, szli, szły**; **móc: mógł, mogła, mogli**; **jeść: jadł, jedli**; **być: był, byli**.
+## Polite
+- **Czy pan był…? Czy pani była…?**
+@tables
+T robić in the past
+Person | man | woman
+ja | robiłem | robiłam
+ty | robiłeś | robiłaś
+on, ona | robił | robiła
+my | robiliśmy | robiłyśmy
+wy | robiliście | robiłyście
+oni, one | robili | robiły
+@examples
+Wczoraj pracowałem. = I worked yesterday. (a man)
+Wczoraj pracowałam. = I worked yesterday. (a woman)
+Anna była w domu. = Anna was at home.
+Co robiłeś? = What were you doing? (to a man)
+Byliśmy w kinie. = We were at the cinema.
+Dzieci bawiły się w parku. = The children were playing in the park.
+Nie wiedziałam. = I didn't know. (a woman)
+Jan miał psa. = Jan had a dog.
+Padał deszcz. = It was raining.
+Czy pani była w Krakowie? = Were you in Cracow? (to a woman)
+One mieszkały w Łodzi. = They lived in Łódź. (women)
+Szedłem do domu. = I was walking home. (a man)
+@transform
+> Now and then
+Pracuję. = I'm working.
+Pracowałem. = I was working. (a man)
+Pracowałam. = I was working. (a woman)
+> Statement, negative, question
+Anna była w domu. = Anna was at home.
+Anny nie było w domu. = Anna wasn't at home.
+Czy Anna była w domu? = Was Anna at home?
+@dialogue
+A: Gdzie byłeś wczoraj? = Where were you yesterday? (to a man)
+B: Byłem w pracy. A ty? = I was at work. And you?
+A: Ja byłam w kinie. = I was at the cinema.
+B: Miałaś szczęście! = You were lucky!
+@mistakes
+Ja był w domu. | Byłem w domu. | The ending shows I.
+Ja robiłem, said by a woman | robiłam | **-am**.
+Studenci robiły | Studenci robili | Men: **-li**.
+@exercises
+F Wczoraj pracowa___. (I, a woman) | łam | **-łam**.
+F Co robi___? (you, to a man) | łeś | **-łeś**.
+F Anna ___ w domu. (was) | była | She.
+F My by___ w kinie. (men and women) | liśmy | **-liśmy**.
+F Kobiety czeka___. | ły | Women.
+M "The students (men) were waiting": | Studenci czekały. / Studenci czekali. | 2 | **-li**.
+M "He went (walked)": | Szedł. / Szła. | 1 | **iść: szedł**.
+T I had a dog. (a man) | Miałem psa. | **mieć: miał**.
+T Were you at home? (to a man, polite) | Czy był pan w domu? | Or **Czy pan był…**
+B Krakowie / byliśmy / wczoraj / w | Wczoraj byliśmy w Krakowie. | "Yesterday we were in Cracow."
+@summary
+- **-łem -łam, -łeś -łaś, -ł -ła -ło, -liśmy -łyśmy, -liście -łyście, -li -ły**.
+- Men in the group: **-li**; otherwise **-ły**.
+- **był, miał, chciał, szedł, mógł, jadł**.
+
+LESSON 34 | Verb Aspect – Introduction | Imperfective and perfective, process, repetition and bounded completion.
+@intro
+Nearly every action has two verbs: **pisać** to be writing, **napisać** to write and finish. This is aspect.
+@rules
+## Two looks at an action
+D slots pisać:process, repetition | napisać:one finished whole
+- **Imperfective** (NDK): going on, repeated, in general. **Perfective** (DK): completed once.
+## Tenses
+- Imperfective: present, past, future. Perfective: past and future only: **napiszę** I'll write.
+## How pairs look
+- Prefix: **robić / zrobić, czytać / przeczytać, pić / wypić**. Ending: **kupować / kupić, dawać / dać, wracać / wrócić**. Other word: **brać / wziąć, mówić / powiedzieć, widzieć / zobaczyć**.
+## Signals
+- Imperfective: **często, codziennie, długo, zawsze**. Perfective: **nagle, już, w końcu, raz**.
+## After begin, stop
+- Imperfective: **zacząć pracować, przestać palić**.
+@tables
+T Common pairs
+Imperfective | Perfective | Meaning
+robić | zrobić | do, make
+pisać | napisać | write
+czytać | przeczytać | read
+kupować | kupić | buy
+dawać | dać | give
+brać | wziąć | take
+mówić | powiedzieć | say
+@examples
+Pisałem list. = I was writing a letter. (a man)
+Napisałem list. = I've written the letter. (a man)
+Codziennie czytam gazetę. = I read the paper every day.
+Przeczytałam całą książkę. = I've read the whole book. (a woman)
+Anna gotowała dwie godziny. = Anna was cooking for two hours.
+Anna ugotowała obiad. = Anna has cooked dinner.
+Zawsze kupuję tu chleb. = I always buy bread here.
+Kupiłeś mleko? = Did you buy milk? (to a man)
+Zaczęłam uczyć się polskiego. = I've started learning Polish. (a woman)
+Co powiedział? = What did he say?
+W końcu zrozumiałem! = At last I've understood! (a man)
+Musisz to zrobić dzisiaj. = You have to do it today.
+@transform
+> Process and result
+Robiłem kolację. = I was making supper. (a man)
+Zrobiłem kolację. = I've made supper. (a man)
+> Every day, today, tomorrow
+Codziennie kupuję chleb. = I buy bread every day.
+Dzisiaj kupiłem chleb. = I bought bread today. (a man)
+Jutro kupię chleb. = I'll buy bread tomorrow.
+@dialogue
+A: Czytałaś tę książkę? = Were you reading that book?
+B: Czytałam. = Yes, I was.
+A: I przeczytałaś? = And did you finish it?
+B: Nie. Zasnęłam. = No. I fell asleep.
+@mistakes
+Teraz napiszę list. for "I'm writing now" | Teraz piszę list. | Perfective is never now.
+Zacząłem napisać. | Zacząłem pisać. | After "begin": imperfective.
+Codziennie kupiłem chleb. | Codziennie kupowałem chleb. | Repeated.
+@exercises
+F Wczoraj ___ całą książkę. (I read, a man; to the end) | przeczytałem | Result.
+F Codziennie ___ gazetę. (I read) | czytam | Repeated.
+F Zacząłem ___. (to work) | pracować | Imperfective.
+M **Napiszę do ciebie** means: | I'll write to you / I'm writing to you | 1 | Future.
+M The partner of **brać**: | zabrać / wziąć | 2 | Another word.
+T What were you doing? (to a woman) | Co robiłaś? | Process.
+T I've bought milk. (a woman) | Kupiłam mleko. | Result.
+B dwie / Anna / godziny / gotowała | Anna gotowała dwie godziny. | "Anna was cooking for two hours."
+@summary
+- Imperfective: process, habit; perfective: finished once.
+- Perfective: no present.
+- Learn verbs in pairs.
+
+LESSON 35 | Aspect in the Past | Narration, ongoing events, completed results and habitual background.
+@intro
+Telling a story: the imperfective sets the scene, the perfective makes things happen.
+@rules
+## Scene and event
+D slots Spałem:background | kiedy:when | zadzwonił telefon:event
+## Chain of events
+- Perfective verbs in a row: **Wstał, ubrał się i wyszedł.**
+## Two processes
+- Imperfective + imperfective: **Anna czytała, a Jan gotował.**
+## The bare fact
+- "Have you ever...?" often imperfective: **Czytałeś tę książkę?**
+## Tried and managed
+- **zdawać egzamin** take an exam, **zdać** pass it: **Zdawał, ale nie zdał.** He took it but didn't pass.
+@tables
+T Roles in a story
+Role | Aspect | Example
+scene | imperfective | Padał deszcz.
+event | perfective | Przyszedł Jan.
+habit | imperfective | Często tam chodziłem.
+chain | perfective | Otworzył drzwi i wszedł.
+@examples
+Spałem, kiedy zadzwonił telefon. = I was asleep when the phone rang. (a man)
+Wstał, ubrał się i wyszedł. = He got up, got dressed and left.
+Anna czytała, a Jan gotował. = Anna was reading and Jan was cooking.
+Padał deszcz, kiedy przyjechaliśmy. = It was raining when we arrived.
+Nagle zgasło światło. = Suddenly the light went out.
+Otworzyła okno i zawołała psa. = She opened the window and called the dog.
+Zdawał egzamin, ale nie zdał. = He took the exam but didn't pass.
+Długo czekałam, ale nikt nie przyszedł. = I waited a long time, but nobody came. (a woman)
+Szedłem do domu i spotkałem Annę. = I was walking home and met Anna. (a man)
+Zapłaciliśmy i wyszliśmy. = We paid and left.
+Cały wieczór milczał. = He was silent all evening.
+Czytałeś „Lalkę”? = Have you read "The Doll"? (to a man)
+@transform
+> Add an event
+Gotowałam obiad. = I was cooking dinner. (a woman)
+Gotowałam obiad, kiedy przyszłaś. = I was cooking dinner when you came. (between women)
+> Process and result
+Rozwiązywał problem. = He was working on the problem.
+Rozwiązał problem. = He solved the problem.
+@dialogue
+A: Co się stało? = What happened?
+B: Szłam ulicą i ktoś ukradł mi torebkę. = I was walking down the street and somebody stole my handbag.
+A: Widziała go pani? = Did you see him?
+B: Tak. Miał czerwoną czapkę i uciekł do metra. = Yes. He had a red cap and ran off into the underground.
+@mistakes
+Kiedy ugotowałam, zadzwonił telefon. for "while I was cooking" | Kiedy gotowałam, zadzwonił telefon. | Scene: imperfective.
+Nagle gasło światło. | Nagle zgasło światło. | Event: perfective.
+Wstawał, ubierał się i wychodził. for one morning | Wstał, ubrał się i wyszedł. | Chain.
+@exercises
+F Kiedy ___, przyszła Anna. (I was reading, a man) | czytałem | Scene.
+F Wstał, ubrał się i ___. (left) | wyszedł | Chain.
+F Nagle ___ telefon. (rang) | zadzwonił | Event.
+M **Zdawał, ale nie zdał**: did he pass? | yes / no | 2 | He only tried.
+M Which sets the scene? | Padał deszcz. / Spadł deszcz. | 1 | Imperfective.
+T She opened the door. | Otworzyła drzwi. | Completed.
+T We waited an hour. | Czekaliśmy godzinę. | Duration.
+B kiedy / telefon / spałem / zadzwonił | Spałem, kiedy zadzwonił telefon. | "I was asleep when the phone rang." (a man)
+@summary
+- Scene, duration, habit: imperfective; events: perfective.
+- **zdawać** take, **zdać** pass: attempt and result.
+
+LESSON 36 | Ongoing Actions and Past Habits | Imperfective forms and time adverbs; no obligatory separate progressive or imperfect tense.
+@intro
+I'm reading, I read, I used to read: Polish needs only one imperfective verb and the right time word.
+@rules
+## Now
+- **teraz, właśnie, w tej chwili**: **Właśnie jem obiad.** I'm just having lunch.
+## For some time: od, już
+D slots Mieszkam:I live, present | tu:here | od roku:for a year
+- **od** + genitive: since, for: **od maja, od dwóch lat**. Present tense, because it still goes on.
+## In progress then
+- **Wczoraj o ósmej oglądałem film.** At eight yesterday I was watching a film.
+## Used to
+- **kiedyś, dawniej** + imperfective: **Kiedyś paliłem.** I used to smoke.
+## Still
+- **wciąż, nadal, jeszcze**: **Wciąż pada.** It's still raining.
+@tables
+T One verb, many Englishes
+English | Polish
+I read a lot. | Dużo czytam.
+I'm reading now. | Teraz czytam.
+I've been reading for an hour. | Czytam od godziny.
+I used to read a lot. | Kiedyś dużo czytałem.
+@examples
+Właśnie jem obiad. = I'm just having lunch.
+Mieszkam tu od roku. = I've been living here for a year.
+Od kiedy uczysz się polskiego? = Since when have you been learning Polish?
+Uczę się od stycznia. = I've been learning since January.
+Kiedyś paliłam. = I used to smoke. (a woman)
+Wczoraj o ósmej oglądałem film. = At eight yesterday I was watching a film. (a man)
+Wciąż pada. = It's still raining.
+Czekamy już godzinę. = We've been waiting for an hour.
+W dzieciństwie często chorowałem. = As a child I was often ill. (a man)
+Co teraz robisz? = What are you doing now?
+Znamy się od dziesięciu lat. = We've known each other for ten years.
+Latem jeździliśmy nad morze. = In summer we used to go to the seaside.
+@transform
+> Habit, now, since
+Uczę się polskiego. = I'm learning Polish.
+Teraz uczę się polskiego. = I'm learning Polish at the moment.
+Uczę się polskiego od roku. = I've been learning Polish for a year.
+> Then and now
+Kiedyś paliłem. = I used to smoke. (a man)
+Teraz nie palę. = I don't smoke now.
+@dialogue
+A: Przeszkadzam? = Am I disturbing you?
+B: Trochę. Właśnie gotuję. = A little. I'm just cooking.
+A: Kiedyś nie gotowałeś! = You didn't use to cook!
+B: Kiedyś mieszkałem z mamą. = I used to live with my mum.
+@mistakes
+Jestem jem obiad. | Właśnie jem obiad. | No **być**.
+Mieszkałem tu od roku. if you still do | Mieszkam tu od roku. | Present.
+Uczę się dla roku. | Uczę się od roku. | For, since: **od**.
+@exercises
+F Mieszkam tu ___ roku. | od | Still going on.
+F ___ jem obiad. (just now) | Właśnie | Now.
+F Kiedyś pali___. (I, a man) | łem | Used to.
+F ___ pada. (still) | Wciąż | Or **nadal**.
+M "I've been waiting for an hour": | Czekałem godzinę. / Czekam od godziny. | 2 | Present.
+T What are you doing now? (friendly) | Co teraz robisz? | Present.
+T I've been living here since May. | Mieszkam tu od maja. | **od** + genitive.
+B od / polskiego / się / kiedy / uczysz | Od kiedy uczysz się polskiego? | "Since when have you been learning Polish?"
+@summary
+- One imperfective: "do", "am doing", "have been doing", "used to".
+- **właśnie, od, kiedyś, wciąż** make it precise.
+
+LESSON 37 | Future – Imperfective | Będę + infinitive or past-form construction, person and gender.
+@intro
+I'll be working: **będę pracować** or **będę pracował / pracowała**. Two ways, same meaning.
+@rules
+## będę
+- **będę, będziesz, będzie, będziemy, będziecie, będą**. Alone: I'll be: **Jutro będę w domu.**
+## Way 1: infinitive
+D slots będę:I will | pracować:work, imperfective
+## Way 2: past form
+- **będę pracował** (man), **będę pracowała** (woman), **będziemy pracowali / pracowały**.
+- Very common in speech. With modal verbs only this way: **będę mógł, będę musiała, będę chciał**.
+## Only imperfective
+- Not "będę zrobić".
+## Not
+- **nie będę**: **Nie będę czekać.**
+## Present for plans
+- **Jutro jadę do Łodzi.**
+@tables
+T Future of pracować
+Person | infinitive | man / woman
+ja | będę pracować | będę pracował / pracowała
+ty | będziesz pracować | będziesz pracował / pracowała
+on, ona | będzie pracować | będzie pracował / pracowała
+my | będziemy pracować | będziemy pracowali / pracowały
+wy | będziecie pracować | będziecie pracowali / pracowały
+oni, one | będą pracować | będą pracowali / pracowały
+@examples
+Jutro będę pracować. = I'll be working tomorrow.
+Będziesz w domu? = Will you be at home?
+Nie będę czekać. = I won't wait.
+Będę mogła przyjść. = I'll be able to come. (a woman)
+Co będziesz robić w weekend? = What will you be doing at the weekend?
+Będzie padać. = It's going to rain.
+Dzieci będą spały. = The children will be asleep.
+Będziemy mieszkali w Gdańsku. = We'll be living in Gdańsk.
+Będę musiał zadzwonić. = I'll have to phone. (a man)
+Czy będą państwo jedli zupę? = Will you be having soup?
+Jutro jadę do Łodzi. = I'm going to Łódź tomorrow.
+Będę się uczyć codziennie. = I'll study every day.
+@transform
+> Two ways
+Będę czytać. = I'll be reading.
+Będę czytał. = I'll be reading. (a man)
+Będę czytała. = I'll be reading. (a woman)
+> Statement, negative, question
+Będziesz pracować. = You'll be working.
+Nie będziesz pracować. = You won't be working.
+Będziesz pracować? = Will you be working?
+@dialogue
+A: Co będziesz robił wieczorem? = What will you be doing this evening?
+B: Będę oglądał mecz. = I'll be watching the match.
+A: A ja będę tańczyła! = And I'll be dancing!
+B: Przed telewizorem? = In front of the TV?
+@mistakes
+Będę zrobić obiad. | Zrobię obiad. | Perfective: no **będę**.
+Będę móc przyjść. | Będę mógł przyjść. | Modals: past form.
+Będę być w domu. | Będę w domu. | **będę** alone.
+@exercises
+F Jutro ___ pracować. (I) | będę | Imperfective.
+F ___ w domu? (will you be, friendly) | Będziesz | **być** alone.
+F Będę ___ przyjść. (be able, a man) | mógł | Past form.
+F Będzie ___. (rain) | padać | Or **padało**.
+M A woman: | Będę czytał. / Będę czytała. | 2 | **-ła**.
+M Which verb fits after **będę**? | kupić / kupować | 2 | Imperfective.
+T We'll be waiting. | Będziemy czekać. | Or **czekali / czekały**.
+T I won't be at home. | Nie będę w domu. | **nie będę**.
+B weekend / robić / w / co / będziesz | Co będziesz robić w weekend? | "What will you be doing at the weekend?"
+@summary
+- **będę** + imperfective infinitive or past form.
+- Modals: only **będę mógł / mogła, musiał / musiała**.
+- **będę** alone: I'll be.
+
+LESSON 38 | Future – Perfective | Perfective personal forms expressing future events; no ordinary perfective present.
+@intro
+**Kupię chleb.** I'll buy bread. Perfective verbs with present endings speak of the future.
+@rules
+## Form: present endings
+D slots zrobię:I'll do | to:it | jutro:tomorrow
+- **zrobię, kupię, napiszę, powiem, dam, wezmę, przyjdę, pójdę**.
+## No "now"
+- "Now" needs the partner: **Teraz kupuję.**
+## będę or perfective?
+- Activity: **Będę pisać listy.** One result: **Napiszę list.**
+## When, if
+- Polish has the future in both halves: **Kiedy przyjdziesz, zjemy obiad.** When you come, we'll eat.
+## Offers, requests
+- **Pomogę ci.** I'll help you. **Pomożesz mi?** **Napije się pan kawy?** Would you like some coffee?
+@tables
+T Now and later
+Verbs | Now | Later
+kupować / kupić | kupuję | kupię
+pisać / napisać | piszę | napiszę
+mówić / powiedzieć | mówię | powiem
+brać / wziąć | biorę | wezmę
+dawać / dać | daję | dam
+iść / pójść | idę | pójdę
+@examples
+Jutro kupię chleb. = I'll buy bread tomorrow.
+Zadzwonię do ciebie. = I'll phone you.
+Kiedy przyjdziesz? = When will you come?
+Pomogę panu. = I'll help you. (to a man)
+Zaraz to zrobię. = I'll do it right away.
+Nikomu nie powiem. = I won't tell anybody.
+Kiedy przyjdziesz, zjemy obiad. = When you come, we'll have dinner.
+Weźmiemy taksówkę. = We'll take a taxi.
+Pójdziemy do kina? = Shall we go to the cinema?
+Napijesz się herbaty? = Would you like some tea?
+Dam ci mój numer. = I'll give you my number.
+Wrócimy w niedzielę. = We'll be back on Sunday.
+@transform
+> Now and later
+Piszę list. = I'm writing a letter.
+Napiszę list. = I'll write a letter.
+> Activity and result
+Będę czytać. = I'll be reading.
+Przeczytam tę książkę. = I'll read this book (to the end).
+> Statement, negative, question
+Przyjdziesz. = You'll come.
+Nie przyjdziesz. = You won't come.
+Przyjdziesz? = Will you come?
+@dialogue
+A: Kiedy wrócisz? = When will you be back?
+B: Wrócę o szóstej. = I'll be back at six.
+A: Kupisz mleko? = Will you buy milk?
+B: Kupię. A ty zrobisz kolację? = I will. And will you make supper?
+@mistakes
+Będę kupić chleb. | Kupię chleb. | Perfective alone.
+Teraz kupię chleb. for "I'm buying" | Teraz kupuję chleb. | Now: imperfective.
+Kiedy przychodzisz, zjemy obiad. | Kiedy przyjdziesz, zjemy obiad. | Future after **kiedy**.
+@exercises
+F Jutro ___ chleb. (I'll buy) | kupię | Result.
+F ___ ci. (I'll help) | Pomogę | **pomóc**.
+F Kiedy ___? (will you come, friendly) | przyjdziesz | **przyjść**.
+F ___ taksówkę. (we'll take) | Weźmiemy | **wziąć**.
+M **Powiem ci** means: | I'm telling you / I'll tell you | 2 | Perfective.
+M "I'll be writing letters all day": | Będę pisać listy cały dzień. / Napiszę listy cały dzień. | 1 | Activity.
+T I'll do it tomorrow. | Zrobię to jutro. | **zrobić**.
+T Would you like some coffee? (friendly) | Napijesz się kawy? | Genitive.
+B w / wrócimy / niedzielę | Wrócimy w niedzielę. | "We'll be back on Sunday."
+@summary
+- Perfective + present endings: future result.
+- **będę** for activities.
+- Future in both halves after **kiedy, jeśli**.
+
+LESSON 39 | Aspect Pairs and Prefixes | Prefix/suffix formation, secondary imperfectives, semantic changes and unpaired verbs.
+@intro
+**Pisać, napisać, podpisać, przepisać**: one root, many prefixes. Some just finish the action, others change the word.
+@rules
+## Prefix that only completes
+- **z-, na-, u-, po-, wy-, prze-, za-**: **zrobić, napisać, ugotować, pomyśleć, wypić, przeczytać, zapłacić**. Learn it with the verb.
+## Prefix that changes the meaning
+D slots pod:under | pisać:write
+- **podpisać** sign, **przepisać** copy out, prescribe, **zapisać** write down, **dopisać** add, **opisać** describe, **odpisać** reply.
+## A new partner
+- The new verb needs its own imperfective: **-ywać / -iwać**: **podpisywać (podpisuję), opisywać, zapisywać**.
+## Suffix pairs
+- **kupować / kupić, wracać / wrócić, otwierać / otworzyć, spotykać / spotkać**. Once: **-nąć**: **krzyczeć / krzyknąć**.
+## Verbs without a partner
+- Imperfective only: **mieć, wiedzieć, musieć, leżeć, mieszkać**.
+@tables
+T pisać with prefixes
+Perfective | Imperfective | Meaning
+napisać | pisać | write
+podpisać | podpisywać | sign
+zapisać | zapisywać | note down
+opisać | opisywać | describe
+odpisać | odpisywać | reply
+@examples
+Proszę to podpisać. = Please sign this.
+Zapisałam pana numer. = I've noted your number. (a woman to a man)
+Lekarz przepisał mi lekarstwo. = The doctor prescribed me some medicine.
+Dlaczego nie odpisujesz? = Why don't you reply?
+Wypił całe mleko. = He drank all the milk.
+Codziennie podpisuję dokumenty. = I sign documents every day.
+Sklep otwierają o ósmej. = They open the shop at eight.
+Otworzył okno. = He opened the window.
+Opisz ten obraz. = Describe this picture.
+Spotkaliśmy się w kawiarni. = We met in a café.
+Zapłacę kartą. = I'll pay by card.
+Ktoś krzyknął. = Somebody shouted.
+@transform
+> New prefix, new meaning
+Piszę. = I'm writing.
+Podpiszę. = I'll sign.
+Opiszę. = I'll describe.
+> New pairs
+Podpisał umowę. = He signed the contract.
+Podpisywał umowy cały dzień. = He was signing contracts all day.
+@dialogue
+A: Podpisała pani umowę? = Have you signed the contract?
+B: Jeszcze nie. Najpierw ją przeczytam. = Not yet. First I'll read it.
+A: Całą? Ma sto stron! = All of it? It has a hundred pages!
+B: To podpiszę jutro. = Then I'll sign tomorrow.
+@mistakes
+uczytać for "read to the end" | przeczytać | Every verb has its own prefix.
+Codziennie podpiszę dokumenty. for a habit | Codziennie podpisuję dokumenty. | Imperfective.
+zamieszkać for "to live somewhere" | mieszkać | **zamieszkać** is "move in".
+@exercises
+F ___pisać: sign | pod | Under the text.
+F ___pisać: reply | od | Back.
+F ___pisać: describe | o | About.
+F Codziennie podpis___ listy. (I) | uję | **-ywać: -uję**.
+M The partner of **otwierać**: | otworzyć / zawierać | 1 | Pair by ending.
+M Which verb has no perfective partner? | mieć / robić | 1 | A state.
+T Please sign here. | Proszę tu podpisać. | **podpisać**.
+T He drank the coffee (to the end). | Wypił kawę. | **wypić**.
+B kartą / zapłacimy / jutro | Jutro zapłacimy kartą. | "Tomorrow we'll pay by card."
+@summary
+- Some prefixes finish, others change: **pod-, za-, o-, od-, prze-, do-**.
+- New partners in **-ywać / -iwać**.
+- States have no pair.
+
+LESSON 40 | Earlier Past and Experience | Context, już, wcześniej, nigdy and aspect; pluperfect is not a productive everyday tense.
+@intro
+I had already eaten; I've never been there: Polish says it with the simple past and small words.
+@rules
+## Earlier
+D slots Kiedy przyszedłem:when I came | Anna już wyszła:Anna had already left
+- **już** already, **wcześniej** earlier, **przedtem** before that.
+## Ever, never
+- **Czy był pan kiedyś w Polsce?** Have you ever been to Poland? **Nigdy tam nie byłem.**
+## Just
+- **właśnie, dopiero co**: **Właśnie przyszłam.** I've just come.
+## How many times
+- **raz, dwa razy, pięć razy**: **Byłem tam dwa razy.**
+## The old pluperfect
+- **był zrobił**: only in old books. Recognise, don't use.
+@tables
+T Small words of time
+Polish | English
+już | already
+jeszcze nie | not yet
+wcześniej | earlier, before
+kiedyś | ever, once
+nigdy | never
+dopiero co | only just
+@examples
+Kiedy przyszedłem, Anna już wyszła. = When I came, Anna had already left. (a man)
+Czy była pani kiedyś w Polsce? = Have you ever been to Poland? (to a woman)
+Nigdy nie leciałem samolotem. = I've never flown in a plane. (a man)
+Właśnie przyszłam. = I've just come. (a woman)
+Już jadłem. = I've already eaten. (a man)
+Jeszcze nie skończyliśmy. = We haven't finished yet.
+Byłam tam dwa razy. = I've been there twice. (a woman)
+Wcześniej mieszkali w Łodzi. = Before that they lived in Łódź.
+Pociąg już odjechał. = The train had already left.
+Nigdy nie widziałem tak dużego psa. = I've never seen such a big dog. (a man)
+Dopiero co wstałem. = I've only just got up. (a man)
+Znałam go wcześniej. = I had known him before. (a woman)
+@transform
+> Two events in order
+Anna wyszła. Ja przyszedłem. = Anna left. I came. (a man)
+Kiedy przyszedłem, Anna już wyszła. = When I came, Anna had already left.
+> Yes, not yet
+Już zjadłam. = I've already eaten. (a woman)
+Jeszcze nie zjadłam. = I haven't eaten yet. (a woman)
+@dialogue
+A: Był pan kiedyś w Zakopanem? = Have you ever been to Zakopane?
+B: Tak, dwa razy. A pani? = Yes, twice. And you?
+A: Nigdy. Zawsze pada, kiedy mam urlop. = Never. It always rains when I'm on holiday.
+B: Tam też padało! = It rained there too!
+@mistakes
+Miałem wyszedłem. | Już wyszedłem. | No "had".
+Byłem nigdy w Polsce. | Nigdy nie byłem w Polsce. | **nigdy nie**.
+Byłem tam dwie razy. | Byłem tam dwa razy. | **raz** is masculine.
+@exercises
+F Kiedy przyszedłem, film ___ się zaczął. (already) | już | Earlier.
+F Byłaś ___ w Krakowie? (ever) | kiedyś | Experience.
+F Byłem tam dwa ___. | razy | Twice.
+F Jeszcze ___ skończyłem. | nie | Not yet.
+M **Dopiero co przyszedł**: | he's only just come / he came long ago | 1 | Just now.
+T I've never been there. (a man) | Nigdy tam nie byłem. | Double negative.
+T I've already eaten. (a woman) | Już jadłam. | Or **zjadłam**.
+B odjechał / pociąg / już | Pociąg już odjechał. | "The train had already left."
+@summary
+- One past; order with **już, wcześniej, przedtem**.
+- **kiedyś** ever, **nigdy nie** never, **właśnie** just.
+- **raz, dwa razy**.
+
+LESSON 41 | Motion Verbs – Walking | Iść/chodzić: directional versus habitual or multidirectional movement.
+@intro
+On foot: **idę** now, one way; **chodzę** often, or around.
+@rules
+## iść: now, one direction
+- **Idę do szkoły.** I'm on my way to school. Past **szedłem, szłam, szli**.
+## chodzić: habit, around, ability
+D slots idę:now, one way | chodzę:often, to and fro
+- **Chodzę do szkoły.** I go to school. **Dziecko już chodzi.** The child can walk.
+## pójść: set off, go once
+- **Pójdę do kina.** I'll go. **Poszedł do domu.** He's gone home. **poszłam, poszli**.
+## "I went to the cinema"
+- **Wczoraj poszedłem do kina** or **byłem w kinie**. **Szedłem** is only "I was on my way".
+## Idioms
+- **Chodźmy!** Let's go! **Jak ci idzie?** How are you getting on? **O co chodzi?** What's the matter? **Chodzi z Anną.** He's going out with Anna.
+@tables
+T Three verbs
+Verb | Use | Example
+iść | now, one way | Idę do pracy.
+chodzić | often, around | Chodzę do pracy pieszo.
+pójść | once, set off | Pójdę do pracy jutro.
+@examples
+Dokąd idziesz? = Where are you going?
+Idę na obiad. = I'm going for lunch.
+Chodzę do pracy pieszo. = I walk to work.
+Córka chodzi do przedszkola. = My daughter goes to nursery school.
+Wczoraj poszliśmy do teatru. = Yesterday we went to the theatre.
+Dziecko już chodzi. = The child can already walk.
+Anna poszła do domu. = Anna has gone home.
+Szłam ulicą i śpiewałam. = I was walking down the street singing. (a woman)
+O co chodzi? = What's the matter?
+Jak ci idzie polski? = How's your Polish going?
+Chodźmy na kawę! = Let's go for a coffee!
+Kiedyś chodziłem na basen. = I used to go to the swimming pool. (a man)
+@transform
+> Now and every day
+Idę do kina. = I'm going to the cinema.
+Często chodzę do kina. = I often go to the cinema.
+> Tomorrow, yesterday
+Jutro pójdę do kina. = I'll go to the cinema tomorrow.
+Wczoraj poszłam do kina. = I went to the cinema yesterday. (a woman)
+@dialogue
+A: Cześć! Dokąd idziesz? = Hi! Where are you going?
+B: Idę na jogę. Chodzę we wtorki. = To yoga. I go on Tuesdays.
+A: Pójdę z tobą! = I'll come with you!
+B: W garniturze? = In a suit?
+@mistakes
+Codziennie idę do szkoły pieszo. | Codziennie chodzę do szkoły pieszo. | Habit.
+Teraz chodzę do domu. | Teraz idę do domu. | Now, one way.
+Wczoraj szedłem do kina. for "I went" | Wczoraj poszedłem do kina. | Whole event.
+@exercises
+F Teraz ___ do domu. (I) | idę | One way.
+F Codziennie ___ na basen. (I) | chodzę | Habit.
+F Jutro ___ do lekarza. (I'll go) | pójdę | Once.
+F Anna ___ do domu. (has gone) | poszła | **pójść**.
+M **O co chodzi?** means: | What's it about? / Who's walking? | 1 | Idiom.
+M **Dziecko już chodzi**: | can walk / is walking home | 1 | Ability.
+T Where are you going? (friendly) | Dokąd idziesz? | Now.
+T Let's go to the park! | Chodźmy do parku! | **chodźmy**.
+B teatru / poszliśmy / wczoraj / do | Wczoraj poszliśmy do teatru. | "Yesterday we went to the theatre."
+@summary
+- **iść** now, one way; **chodzić** often; **pójść** once.
+- **szedł / szła; poszedł / poszła**.
+- **Chodźmy! O co chodzi? Jak ci idzie?**
+
+LESSON 42 | Motion Verbs – Transport and Other Motion | Jechać/jeździć, lecieć/latać, nieść/nosić and related meanings.
+@intro
+On wheels, in the air, with things in your hands: the same pairs, one way or often.
+@rules
+## jechać / jeździć
+- **Jadę do Łodzi.** This trip. **Jeżdżę do Łodzi co tydzień.** Every week. Once, future: **pojadę**, past **pojechałem**.
+## By what: instrumental
+- **autem, pociągiem, tramwajem, rowerem**.
+## Others
+- Fly **lecieć / latać**, carry **nieść / nosić** (also wear), lead **prowadzić** (also drive), transport **wieźć / wozić**, run **biec / biegać**, swim, sail **płynąć / pływać**.
+D slots lecę:I'm flying now | latam:I fly often
+## Things on timetables
+- **Autobus jedzie do centrum.** **Pociągi jeżdżą co godzinę.**
+## In town
+- **bilet** ticket, **przystanek** stop, **peron** platform, **przesiąść się** change, **wsiąść** get on, **wysiąść** get off.
+@tables
+T Pairs
+One way | Often | Meaning
+jadę | jeżdżę | go by vehicle
+lecę | latam | fly
+niosę | noszę | carry (wear)
+wiozę | wożę | drive, transport
+biegnę | biegam | run
+płynę | pływam | swim, sail
+@examples
+Jedziemy na wakacje. = We're going on holiday.
+Jeżdżę do pracy rowerem. = I go to work by bike.
+Umiesz jeździć na rowerze? = Can you ride a bike?
+Pociąg jedzie do Gdańska. = The train goes to Gdańsk.
+Autobusy jeżdżą co dziesięć minut. = Buses run every ten minutes.
+Lecimy do Londynu. = We're flying to London.
+Często latam do Polski. = I often fly to Poland.
+Noszę okulary. = I wear glasses.
+Co niesiesz? = What are you carrying?
+Rano biegam w parku. = In the morning I go running in the park.
+Gdzie mam się przesiąść? = Where do I have to change?
+Pojechał do Warszawy. = He's gone to Warsaw.
+@transform
+> This trip, always
+Dzisiaj jadę autobusem. = I'm going by bus today.
+Zwykle jeżdżę autobusem. = I usually go by bus.
+> Carry and wear
+Niosę kurtkę. = I'm carrying a jacket.
+Noszę kurtkę. = I wear a jacket.
+@dialogue
+A: Przepraszam, czy ten tramwaj jedzie na dworzec? = Excuse me, does this tram go to the station?
+B: Nie, trzeba się przesiąść. = No, you have to change.
+A: A jak często jeżdżą tramwaje? = And how often do the trams run?
+B: Co pięć minut. Ale pieszo będzie szybciej! = Every five minutes. But it'll be quicker on foot!
+@mistakes
+Idę do Łodzi pociągiem. | Jadę do Łodzi pociągiem. | By vehicle.
+Codziennie jadę rowerem. as a habit | Codziennie jeżdżę rowerem. | Habit.
+Jadę z autobusem. | Jadę autobusem. | Instrumental alone.
+@exercises
+F Jutro ___ do Krakowa. (we'll go, by train) | pojedziemy | Once.
+F Codziennie ___ rowerem. (I) | jeżdżę | Habit.
+F ___ okulary. (I wear) | Noszę | Always.
+F Jadę pociąg___. | iem | Instrumental.
+F Ptaki ___. (fly) | latają | In general.
+M "I can swim": | Umiem płynąć. / Umiem pływać. | 2 | Ability.
+M **wysiąść** is: | get on / get off | 2 | Out.
+T We're flying to Poland. | Lecimy do Polski. | One way.
+T Trains run every hour. | Pociągi jeżdżą co godzinę. | **co** + accusative.
+B pracy / do / jeżdżę / tramwajem | Jeżdżę do pracy tramwajem. | "I go to work by tram."
+@summary
+- **jechać / jeździć / pojechać; lecieć / latać; nieść / nosić; biec / biegać; płynąć / pływać**.
+- One way now; often, ability the second.
+- **wsiąść, wysiąść, przesiąść się**.
+
+LESSON 43 | Prefixed Motion Verbs | Przyjść, wyjść, wejść, dojść, przyjechać and their aspectual counterparts.
+@intro
+Arrive, leave, enter, exit, reach: prefixes on the verbs of motion.
+@rules
+## Prefixes
+D slots przy:to here | jść:go
+- **przy-** arrive: **przyjść, przyjechać**. **wy-** out, leave: **wyjść, wyjechać**. **w(e)-** in: **wejść, wjechać**. **do-** reach: **dojść, dojechać**. **od(e)-** go away: **odejść, odjechać**. **prze-** across: **przejść**. **ob-** around.
+## Aspect
+- On foot **-jść** (perfective) / **-chodzić** (imperfective): **przyjść / przychodzić**. By vehicle **-jechać / -jeżdżać**: **przyjechać / przyjeżdżać**.
+## Forms
+- **przyjdę, przyszedłem, przyszłam**; **wyjdę, wyszedł**; **wejdę, wszedł**.
+## Other meanings
+- **znaleźć** find, **zejść** go down, **spotkać się** meet. **Wychodzi za mąż.** She's getting married. **Co z tego wyjdzie?** What will come of it?
+@tables
+T Pairs
+Perfective | Imperfective | Meaning
+przyjść | przychodzić | come (on foot)
+przyjechać | przyjeżdżać | arrive (by vehicle)
+wyjść | wychodzić | go out
+wejść | wchodzić | go in
+odjechać | odjeżdżać | depart
+dojść | dochodzić | get as far as
+@examples
+Kiedy przyjdziesz? = When will you come?
+Pociąg przyjechał o czasie. = The train arrived on time.
+Anna już wyszła. = Anna has already left.
+Proszę wejść! = Please come in!
+Pociąg odjeżdża z peronu drugiego. = The train leaves from platform two.
+Jak dojść do rynku? = How do I get to the market square?
+Zawsze przychodzi za późno. = He always comes too late.
+Wyjeżdżamy w piątek. = We're leaving on Friday.
+Przeszliśmy przez most. = We walked across the bridge.
+Wyszła z domu o siódmej. = She left the house at seven.
+Znalazłam klucze! = I've found the keys! (a woman)
+Kiedy przyjechali państwo do Polski? = When did you arrive in Poland?
+@transform
+> In and out
+Wszedł do sklepu. = He went into the shop.
+Wyszedł ze sklepu. = He came out of the shop.
+> Once and always
+Dzisiaj przyszedł za późno. = Today he came too late.
+Zawsze przychodzi za późno. = He always comes too late.
+@dialogue
+A: O której przyjeżdża babcia? = What time is grandma arriving?
+B: O piątej. Wyjeżdża w niedzielę. = At five. She's leaving on Sunday.
+A: Pójdziesz na dworzec? = Will you go to the station?
+B: Już wychodzę! = I'm just leaving!
+@mistakes
+Pociąg przyszedł o piątej, in careful style | Pociąg przyjechał o piątej. | Vehicle: **przyjechać**.
+Zawsze przyjdzie za późno. for a habit | Zawsze przychodzi za późno. | Imperfective.
+Wyszedł do sklepu. for "into the shop" | Wszedł do sklepu. | In: **we-**.
+@exercises
+F Anna już ___szła. (went out) | wy | Out.
+F Pociąg ___jechał o czasie. (arrived) | przy | To here.
+F Proszę ___! (come in) | wejść | **we-**.
+F Zawsze przy___ za późno. (he comes) | chodzi | Habit.
+M **Jak dojść do rynku?** is asked by somebody: | on foot / by car | 1 | By car: **dojechać**.
+M "The train leaves at six": | Pociąg odjeżdża o szóstej. / Pociąg wejdzie o szóstej. | 1 | **od-**.
+T She left the house. | Wyszła z domu. | **wyjść z**.
+T When did you arrive? (friendly, to a man, by train) | Kiedy przyjechałeś? | **przyjechać**.
+B z / odjeżdża / peronu / drugiego / pociąg | Pociąg odjeżdża z peronu drugiego. | "The train leaves from platform two."
+@summary
+- **przy-** come, **wy-** out, **we-** in, **do-** reach, **od-** away, **prze-** across.
+- **-jść / -chodzić, -jechać / -jeżdżać**.
+- **Wejść / wyjść** are on every door.
+
+LESSON 44 | Imperative Forms | Ty/wy singular and plural commands, -my, spelling changes and irregular forms.
+@intro
+Do it! Wait! Let's go! Commands to friends are short; to strangers Polish uses other means (next lesson).
+@rules
+## Making it
+D slots pisz:from "he writes", pisze | cie:several
+- Take the "he, she" form and drop **-e / -i / -y**: **pisze: Pisz!**, **robi: Rób!**, **uczy się: Ucz się!**
+- Verbs in **-am, -em**: take "they" without **-ą**: **czytają: Czytaj!**, **jedzą: Jedz!**
+- After a difficult group **-ij / -yj**: **Śpij! Zamknij! Weź!**
+## Several, let's
+- **-cie**: **Czytajcie!** **-my**: **Chodźmy! Zróbmy to!**
+## Softening
+- **idzie: Idź!**, **siedzi: Siedź!**, **robi: Rób!** (**o: ó**).
+## Irregular
+- **być: bądź**; **mieć: miej**; **wziąć: weź**; **dać: daj**; **wiedzieć: wiedz**; **powiedzieć: powiedz**; **przyjść: przyjdź**. Come: **chodź**.
+@tables
+T Commands
+Verb | ty | wy | my
+czytać | czytaj | czytajcie | czytajmy
+robić | rób | róbcie | róbmy
+iść | idź | idźcie | idźmy
+być | bądź | bądźcie | bądźmy
+dać | daj | dajcie | dajmy
+@examples
+Czekaj! = Wait!
+Chodź tutaj! = Come here!
+Zrób to teraz! = Do it now!
+Weź parasol! = Take an umbrella!
+Zamknij drzwi! = Close the door!
+Bądź cicho! = Be quiet!
+Chodźmy do domu! = Let's go home!
+Powiedz mi prawdę! = Tell me the truth!
+Usiądźcie! = Sit down! (to several)
+Daj mi spokój! = Leave me alone!
+Śpij dobrze! = Sleep well!
+Uważajcie! = Be careful! (to several)
+@transform
+> One, several, all of us
+Zaczekaj! = Wait!
+Zaczekajcie! = Wait! (to several)
+Zaczekajmy! = Let's wait!
+> From statement to command
+Mówisz wolno. = You speak slowly.
+Mów wolno! = Speak slowly!
+@dialogue
+A: Chodź, spóźnimy się! = Come on, we'll be late!
+B: Poczekaj, szukam butów. = Wait, I'm looking for my shoes.
+A: Weź te czarne! = Take the black ones!
+B: To są twoje! = Those are yours!
+@mistakes
+Robij to! | Rób to! | Drop the vowel.
+Idzie do domu! as a command | Idź do domu! | Command form.
+Chodź do domu! for "let's go home" | Chodźmy do domu! | **-my**.
+@exercises
+F ___ to! (do, once, friendly) | Zrób | **zrobić**.
+F Czyt___! (friendly) | aj | **-aj**.
+F Chodź___ do parku! (let's) | my | **-my**.
+F ___ cicho! (be, friendly) | Bądź | **być**.
+F Zamknij___ okna! (to several) | cie | **-cie**.
+M **Weź!** comes from: | wziąć / brać | 1 | Perfective.
+T Come here! (friendly) | Chodź tutaj! | **chodź**.
+T Tell me! (friendly) | Powiedz mi! | **powiedzieć**.
+B mi / daj / spokój | Daj mi spokój! | "Leave me alone!"
+@summary
+- "He" form without the vowel: **pisz, rób, ucz się**; **-aj, -ij**.
+- **-cie** several, **-my** let's.
+- **bądź, weź, daj, powiedz, chodź, przyjdź**.
+
+LESSON 45 | Polite Requests and Aspect | Proszę, niech, formal Pan/Pani, prohibited actions and aspect-dependent nuance.
+@intro
+To strangers you don't say "rób!". You say **proszę** + infinitive, or **niech pan zrobi**.
+@rules
+## Three polite ways
+D slots Niech:let | pan:you, sir | usiądzie:sits down
+- **Proszę usiąść.** Please sit down. **Niech pan usiądzie.** the same, warmer. **Czy może pan…? Czy mógłby pan / mogłaby pani…?** Could you...?
+## niech for others too
+- **Niech Jan to zrobi.** Let Jan do it. **Niech żyje!** Long live...!
+## Aspect: do
+- One action: perfective: **Zamknij okno! Proszę zadzwonić jutro.**
+## Aspect: don't
+- Usually imperfective: **Nie zamykaj okna! Proszę nie palić.**
+- Perfective with **nie** warns of an accident: **Nie spadnij!** Don't fall! **Nie zapomnij!**
+## Imperfective without nie
+- Invitation, "go on": **Proszę wchodzić! Częstuj się!** Help yourself!
+## Signs
+- **Nie dotykać! Zakaz wstępu. Nie wolno.**
+@tables
+T Do and don't
+Do | Don't
+Otwórz okno! | Nie otwieraj okna!
+Kup to! | Nie kupuj tego!
+Proszę usiąść. | Proszę nie siadać.
+Niech pan powie. | Niech pan nie mówi.
+@examples
+Proszę usiąść. = Please sit down.
+Niech pani wejdzie! = Do come in! (to a woman)
+Proszę nie palić. = Please don't smoke.
+Czy mógłby pan mi pomóc? = Could you help me? (to a man)
+Czy mogłaby pani powtórzyć? = Could you repeat that? (to a woman)
+Nie zapomnij kluczy! = Don't forget your keys!
+Nie martw się! = Don't worry!
+Nie mów nikomu! = Don't tell anybody!
+Niech Jan to zrobi. = Let Jan do it.
+Proszę się częstować! = Please help yourself!
+Nie dotykać! = Do not touch!
+Proszę zadzwonić jutro. = Please call tomorrow.
+@transform
+> To a friend, to a stranger
+Usiądź! = Sit down!
+Proszę usiąść. = Please sit down.
+Niech pan usiądzie. = Do sit down. (to a man)
+> Do and don't
+Zamknij okno! = Close the window!
+Nie zamykaj okna! = Don't close the window!
+@dialogue
+A: Dzień dobry, proszę wejść. = Hello, please come in.
+B: Dziękuję. Czy mógłby pan zamknąć okno? = Thank you. Could you close the window?
+A: Oczywiście. Niech pani usiądzie. = Of course. Do sit down.
+B: Na tym krześle? = On this chair?
+A: Nie, proszę tam nie siadać! Śpi tam kot. = No, please don't sit there! The cat's asleep there.
+@mistakes
+Usiądź! to an old gentleman | Proszę usiąść. | Polite.
+Nie zamknij okna! | Nie zamykaj okna! | Don't: imperfective.
+Niech pan usiądź. | Niech pan usiądzie. | **niech** + "he" form.
+@exercises
+F ___ pan usiądzie. | Niech | Politely.
+F Proszę ___ palić. | nie | Don't.
+F Nie zapom___! (friendly, warning) | nij | Perfective.
+F Czy ___ pan mi pomóc? (could) | mógłby | To a man.
+F Nie mart___ się! | w | Friendly.
+M "Don't buy it!": | Nie kup tego! / Nie kupuj tego! | 2 | Imperfective.
+M On a museum sign: | Nie dotykaj! / Nie dotykać! | 2 | Infinitive.
+T Please come in. | Proszę wejść. | Infinitive.
+T Let Anna do it. | Niech Anna to zrobi. | **niech**.
+B jutro / proszę / zadzwonić | Proszę zadzwonić jutro. | "Please call tomorrow."
+@summary
+- **Proszę** + infinitive, **Niech pan / pani** + "he, she" form, **Czy mógłby pan / mogłaby pani**.
+- Do: perfective; don't: imperfective; warnings **nie zapomnij, nie spadnij**.

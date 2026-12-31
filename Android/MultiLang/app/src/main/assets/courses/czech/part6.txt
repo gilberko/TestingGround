@@ -1,0 +1,1043 @@
+PART 6 | Conditions, Wishes and Advanced Structure | Upper intermediate
+
+LESSON 66 | Present Conditional | Bych, bys, by, bychom, byste + past participle; gender, number and standard forms.
+@intro
+I would, you would: the **-l** form plus **bych, bys, by**. The same past-looking form, a completely different meaning.
+@rules
+## Forms
+D slots dal:gave | bych:would, I | mu ji:it to him
+- **bych, bys, by, bychom, byste, by** + **-l** form: **dělal bych** I would do (man), **dělala bych** (woman).
+## Second place
+- **Rád bych šel domů.** **Já bych to nekoupil.** The little word is never first.
+## Compare the past
+- **Dělal jsem** I did; **dělal bych** I would do.
+## Not
+- **ne-** on the **-l** form: **nedělal bych**.
+## Polite and useful
+- **Chtěl bych kávu.** I'd like a coffee. **Mohl byste…?** Could you...? **Měl bys…** You should...
+## I'd like to
+- **Rád bych…** (man), **Ráda bych…** (woman).
+@tables
+T dělat in the conditional
+Person | man | woman
+já | dělal bych | dělala bych
+ty | dělal bys | dělala bys
+on / ona | dělal by | dělala by
+my | dělali bychom | dělaly bychom
+vy | dělali byste | dělaly byste
+oni / ony | dělali by | dělaly by
+@examples
+Dal bych mu ji. = I would give it to him (male speaker).
+Dala bych mu ji. = I would give it to him (female speaker).
+Chtěl bych kávu. = I'd like a coffee. (a man)
+Chtěla bych se zeptat. = I'd like to ask something. (a woman)
+Mohl byste mi pomoct? = Could you help me? (to a man)
+Měl bys víc spát. = You should sleep more. (to a man)
+Rád bych s vámi mluvil. = I'd like to talk to you. (a man)
+Co byste si dali? = What would you like to have?
+To bych neřekl. = I wouldn't say so. (a man)
+Eva by to koupila. = Eva would buy it.
+Šli bychom do kina. = We would go to the cinema.
+Nevěřila bych tomu. = I wouldn't believe it. (a woman)
+@transform
+> Past and conditional
+Dal jsem mu ji. = I gave it to him (male speaker).
+Dal bych mu ji. = I would give it to him (male speaker).
+> More polite
+Chci kávu. = I want a coffee.
+Chtěl bych kávu. = I'd like a coffee. (a man)
+> Statement, negative, question
+Koupil bys to. = You would buy it. (to a man)
+Nekoupil bys to. = You wouldn't buy it. (to a man)
+Koupil bys to? = Would you buy it? (to a man)
+@dialogue
+A: Dobrý den, co byste si přál? = Hello, what would you like? (to a man)
+B: Chtěl bych dva lístky do divadla. = I'd like two theatre tickets.
+A: Na který den byste je chtěl? = For which day would you like them?
+B: Na pátek. Manželka by se zlobila, kdybych zase zapomněl! = For Friday. My wife would be cross if I forgot again!
+@mistakes
+Bych chtěl kávu. | Chtěl bych kávu. | Never first.
+Já by šel domů. | Já bych šel domů. | I: **bych**.
+Chtěl jsem bych kávu. | Chtěl bych kávu. | No **jsem** with **bych**.
+@exercises
+F Chtěl ___ kávu. (I) | bych | I.
+F Mohla ___ mi pomoct? (polite, to a woman) | byste | You, polite.
+F My ___ šli do kina. | bychom | We; spoken often **bysme**.
+F Měl ___ víc spát. (you, friendly) | bys | Should.
+M "I would do it" (a woman): | Dělala jsem to. / Udělala bych to. | 2 | Conditional.
+M **Měl bys jít** means: | you should go / you had to go | 1 | Advice.
+T I'd like a tea. (a woman) | Chtěla bych čaj. | **-la**.
+T Would you buy it? (friendly, to a man) | Koupil bys to? | **bys**.
+B by / to / Eva / neřekla | Eva by to neřekla. | "Eva wouldn't say that."
+@summary
+- **-l** form + **bych bys by bychom byste by**, second place.
+- **chtěl(a) bych, mohl(a) byste, měl(a) bys, rád(a) bych**.
+- **jsem**: did; **bych**: would.
+
+LESSON 67 | Past Conditional | Byl bych + past participle in marked/formal usage; ordinary conditional plus past context is often natural.
+@intro
+I would have done: **byl bych to udělal**. The form exists, but in speech Czechs mostly do without it.
+@rules
+## Form
+D slots Byl:was | bych:would | to:it | udělal:done
+- **byl bych udělal** (man), **byla bych udělala** (woman), **byli bychom udělali**.
+## In everyday Czech
+- The present conditional does both jobs when the time is clear: **Včera bych to neudělal.** I wouldn't have done it yesterday.
+## When to use it
+- In writing, and when you want to stress that the chance is gone.
+## Not
+- **nebyl bych to udělal** or **byl bych to neudělal**; the first is more usual.
+## Should have, could have
+- **Měl jsi mi to říct.** You should have told me. **Mohl jsem přijít dřív.** I could have come earlier. Plain past, no **by** needed.
+@tables
+T Would, would have
+Meaning | Czech
+I would do it | udělal bych to
+I would have done it | byl bych to udělal
+I would have done it (spoken) | udělal bych to
+I should have done it | měl jsem to udělat
+I could have done it | mohl jsem to udělat
+@examples
+Byl bych to udělal. = I would have done it. (a man)
+Byla bych přišla. = I would have come. (a woman)
+Na tvém místě bych to neřekl. = In your place I wouldn't have said it. (a man)
+Měl jsi mi zavolat. = You should have phoned me. (to a man)
+Mohli jsme jet vlakem. = We could have gone by train.
+Byli bychom rádi zůstali. = We would have liked to stay.
+Neměla jsem to říkat. = I shouldn't have said that. (a woman)
+Kdo by si to byl myslel! = Who would have thought it!
+To bych od něj nečekala. = I wouldn't have expected that of him. (a woman)
+Málem jsem zapomněl. = I nearly forgot. (a man)
+Mohlo to být horší. = It could have been worse.
+Byl bych ti pomohl. = I would have helped you. (a man)
+@transform
+> Now and then
+Přišel bych. = I would come. (a man)
+Byl bych přišel. = I would have come. (a man)
+> Would, should, could have
+Byl bych zavolal. = I would have phoned. (a man)
+Měl jsem zavolat. = I should have phoned. (a man)
+Mohl jsem zavolat. = I could have phoned. (a man)
+@dialogue
+A: Proč jsi nic neřekl? Byla bych ti pomohla. = Why didn't you say anything? I would have helped you.
+B: Měl jsem ti zavolat, já vím. = I should have phoned you, I know.
+A: Mohli jsme to udělat spolu. = We could have done it together.
+B: Příště zavolám. Slibuji! = Next time I'll call. I promise!
+@mistakes
+Byl jsem bych přišel. | Byl bych přišel. | No **jsem**.
+Měl bys mi zavolat. for "you should have" | Měl jsi mi zavolat. | Past: **měl jsi**.
+Byl bych přijít. | Byl bych přišel. | Second **-l** form, not infinitive.
+@exercises
+F Byl ___ přišel. (I) | bych | Conditional.
+F ___ bych přišla. (a woman) | Byla | Both forms agree.
+F Měl ___ mi to říct. (you should have) | jsi | Past.
+M In speech "I wouldn't have done it yesterday" is usually: | Včera bych to neudělal. / Včera jsem to neudělal. | 1 | The other one is "I didn't do it".
+M **Mohlo to být horší**: | it could have been worse / it will be worse | 1 | Past chance.
+T We could have gone by train. | Mohli jsme jet vlakem. | **mohli jsme**.
+T I would have helped you. (friendly, a man) | Byl bych ti pomohl. | Second place.
+B zavolat / mi / jsi / měl | Měl jsi mi zavolat. | "You should have phoned me." (to a man)
+@summary
+- **byl bych udělal** would have done: written or stressed.
+- Speech: **udělal bych** + time word.
+- **měl jsem** should have, **mohl jsem** could have + infinitive.
+
+LESSON 68 | Real Conditional Sentences | Jestli, pokud, když with indicative and future meaning.
+@intro
+If it rains, we'll stay at home: a condition that may really come true. No **by** here.
+@rules
+## If: když, jestli, pokud
+D slots Když:if | bude pršet:it rains, future | zůstaneme:we'll stay | doma:at home
+- Future in **both** halves.
+## Which word?
+- **když** general, spoken; **jestli** open question; **pokud** neutral and in writing; **jestliže** formal.
+## Always true
+- Present in both: **Když prší, beru si deštník.** If it rains, I take an umbrella.
+## With a command
+- **Pokud máte otázky, zavolejte.**
+## Unless
+- **pokud ne-, když ne-**: **Pokud nepřijdeš, půjdu sám.** If you don't come, I'll go alone.
+## Threat or advice
+- **Jinak** otherwise: **Pospěš si, jinak nám to ujede.**
+@tables
+T Real conditions
+Kind | If | Result
+future | Když budeš mít čas, | půjdeme ven.
+always | Když mám čas, | čtu.
+command | Pokud nevíš, | zeptej se.
+negative | Jestli nepřijdeš, | půjdu sám.
+@examples
+Když bude pršet, zůstaneme doma. = If it rains, we'll stay at home.
+Pokud budeš mít čas, zavolej mi. = If you have time, call me.
+Jestli chceš, půjdu s tebou. = If you like, I'll go with you.
+Když prší, jezdím autobusem. = When it rains, I go by bus.
+Pokud nepřijdeš, půjdu sama. = If you don't come, I'll go alone. (a woman)
+Když nevíš, zeptej se. = If you don't know, ask.
+Pokud vím, je zavřeno. = As far as I know, it's closed.
+Jestli to neuděláš, budu se zlobit. = If you don't do it, I'll be cross.
+Pospěš si, jinak nám vlak ujede. = Hurry up, otherwise we'll miss the train.
+Když se budeš učit, zkoušku uděláš. = If you study, you'll pass the exam.
+Pokud mě paměť neklame, jmenuje se Jan. = If my memory is right, his name is Jan.
+Co uděláš, když nepřijde? = What will you do if he doesn't come?
+@transform
+> Two sentences, one condition
+Bude pršet. Zůstaneme doma. = It will rain. We'll stay at home.
+Když bude pršet, zůstaneme doma. = If it rains, we'll stay at home.
+> The other way round
+Pokud máš čas, zavolej. = If you have time, call.
+Zavolej, pokud máš čas. = Call if you have time.
+@dialogue
+A: Pojedeme zítra na výlet? = Shall we go on a trip tomorrow?
+B: Když bude hezky, pojedeme. = If the weather's nice, we will.
+A: A když bude pršet? = And if it rains?
+B: Tak pojedeme do hospody. = Then we'll go to the pub.
+@mistakes
+Když prší zítra, zůstaneme doma. | Když bude zítra pršet, zůstaneme doma. | Future in both halves.
+Kdybys máš čas, zavolej. | Pokud máš čas, zavolej. | **kdyby** is for unreal cases.
+Když bude pršet zůstaneme doma. | Když bude pršet, zůstaneme doma. | Comma.
+@exercises
+F Když ___ pršet, zůstaneme doma. (it will) | bude | Future.
+F Pokud ___ otázky, zavolejte. (you have, polite) | máte | Real.
+F Pospěš si, ___ nám vlak ujede. | jinak | Otherwise.
+F Jestli ne___, půjdu sám. (you come, friendly) | přijdeš | Future.
+M In a letter from an office you'd expect: | pokud / když | 1 | More formal.
+M **Pokud vím** means: | if I knew / as far as I know | 2 | Fixed phrase.
+T If you want, I'll help you. (friendly) | Jestli chceš, pomůžu ti. | Or **pokud, když**.
+T If you don't know, ask! (friendly) | Když nevíš, zeptej se! | Command.
+B čas / když / budu / přijdu / mít | Když budu mít čas, přijdu. | "If I have time, I'll come."
+@summary
+- **když, jestli, pokud** + real tense; future in both halves.
+- Always true: present, present.
+- **pokud ne-** unless, **jinak** otherwise.
+
+LESSON 69 | Hypothetical Conditional Sentences | Kdybych, kdybys, kdyby, kdybychom, kdybyste and conditional result clauses.
+@intro
+If I had time, I would...: the unreal "if" is **kdyby**, and it changes with the person.
+@rules
+## kdyby + -l form
+D slots Kdybych:if I | měl čas:had time | dal bych:I would give | mu ji:it to him
+- **kdybych, kdybys, kdyby, kdybychom, kdybyste, kdyby**.
+## Both halves conditional
+- **kdybych měl** ..., **dal bych**. The **-l** form speaks of now or the future, not the past.
+## Real or not?
+- **Když budu mít čas** (may happen) – **Kdybych měl čas** (I don't have it).
+## se and si
+- **kdyby ses, kdyby sis** for "you".
+## I in your place
+- **Kdybych byl tebou…** or **Na tvém místě bych…** If I were you...
+## Polite
+- **Byl bych rád, kdybyste přišli.** I'd be glad if you came.
+@tables
+T kdyby
+Person | If | Example
+já | kdybych | kdybych měl čas
+ty | kdybys | kdybys měl čas
+on, ona | kdyby | kdyby měl čas
+my | kdybychom | kdybychom měli čas
+vy | kdybyste | kdybyste měli čas
+oni | kdyby | kdyby měli čas
+@examples
+Kdybych měl čas, dal bych mu ji. = If I had time, I would give it to him (male speaker).
+Kdybych měla čas, dala bych mu ji. = If I had time, I would give it to him (female speaker).
+Kdybych byl bohatý, koupil bych dům. = If I were rich, I'd buy a house. (a man)
+Co bys dělal, kdybys vyhrál milion? = What would you do if you won a million? (to a man)
+Kdyby nepršelo, šli bychom ven. = If it weren't raining, we'd go out.
+Kdybych byla tebou, nešla bych tam. = If I were you, I wouldn't go there. (a woman)
+Na tvém místě bych počkal. = In your place I'd wait. (a man)
+Byla bych ráda, kdybyste přišli. = I'd be glad if you came. (a woman)
+Kdybychom bydleli v Praze, chodili bychom do divadla. = If we lived in Prague, we'd go to the theatre.
+Kdyby ses učil, uměl bys to. = If you studied, you'd know it. (to a man)
+Kdyby tu byla Eva, věděla by to. = If Eva were here, she'd know.
+Koupila bych to, kdyby to nebylo tak drahé. = I'd buy it if it weren't so expensive. (a woman)
+@transform
+> Real and unreal
+Když budu mít čas, přijdu. = If I have time, I'll come.
+Kdybych měl čas, přišel bych. = If I had time, I'd come. (a man)
+> From fact to dream
+Nemám auto. Jezdím autobusem. = I have no car. I go by bus.
+Kdybych měl auto, nejezdil bych autobusem. = If I had a car, I wouldn't go by bus. (a man)
+@dialogue
+A: Co bys dělala, kdybys vyhrála milion? = What would you do if you won a million? (to a woman)
+B: Kdybych vyhrála milion, nepracovala bych. = If I won a million, I wouldn't work.
+A: A co kdybys vyhrála dva? = And what if you won two?
+B: Pak by nemusel pracovat ani můj muž. = Then my husband wouldn't have to work either.
+@mistakes
+Kdyby jsem měl čas | Kdybych měl čas | **kdybych**, one word.
+Kdybych mám čas | Kdybych měl čas | **-l** form.
+Kdybych měl čas, přijdu. | Kdybych měl čas, přišel bych. | Conditional in both halves.
+@exercises
+F Kdy___ měl čas, přišel bych. (I) | bych | I.
+F Kdybych byl bohatý, koupil ___ dům. | bych | Second half.
+F Kdy___ nepršelo, šli bychom ven. | by | Third person.
+F Kdyby ___ učil, uměl bys to. (you + se) | ses | Split form.
+M **Když budu mít čas** or **kdybych měl čas**: which says "but I haven't"? | the one with když / the one with kdybych | 2 | Unreal.
+M After **kdybych** you find: | the -l form / the infinitive | 1 | **měl, byl, věděl**.
+T If I had money, I'd buy a car. (a man) | Kdybych měl peníze, koupil bych auto. | Both halves.
+T What would you do? (friendly, to a man) | Co bys dělal? | **bys** second.
+B bych / čas / kdybych / přišla / měla | Kdybych měla čas, přišla bych. | "If I had time, I'd come." (a woman)
+@summary
+- **kdybych kdybys kdyby kdybychom kdybyste kdyby** + **-l** form; conditional in the other half.
+- **když** real, **kdyby** unreal.
+- **kdyby ses**; never **kdyby jsem**.
+
+LESSON 70 | Unreal Past and Mixed Conditions | Kdybych býval… in appropriate contexts, time adverbs and ordinary conditional alternatives.
+@intro
+If I had known, I would have come: the chance is gone. Speech again takes a short cut.
+@rules
+## Full form
+D slots Kdybych byl věděl:if I had known | byl bych přišel:I would have come
+- **kdybych byl** + **-l**, **byl bych** + **-l**. Written, careful Czech.
+## Everyday form
+- **Kdybych to věděl, přišel bych.** The context says "past": **Kdybych to včera věděl…**
+## Half and half
+- Full in one part is enough: **Kdybych to byl věděl, přišel bych.**
+## Mixed: then and now
+- **Kdybych studoval, měl bych teď lepší práci.** If I had studied, I'd have a better job now.
+## být twice?
+- "If I had been": **kdybych byl býval doma**: **býval** instead of a second **byl**.
+@tables
+T Three ways
+Style | Sentence
+written | Kdybych to byl věděl, byl bych přišel.
+usual | Kdybych to byl věděl, přišel bych.
+spoken | Kdybych to věděl, přišel bych.
+mixed | Kdybych se učil, uměl bych teď česky.
+@examples
+Kdybych to byl věděl, byl bych přišel. = If I had known, I would have come. (a man)
+Kdybych to věděla, přišla bych. = If I'd known, I'd have come. (a woman)
+Kdybys mi zavolal, pomohl bych ti. = If you'd phoned me, I'd have helped you. (between men)
+Kdybychom vstali dřív, stihli bychom vlak. = If we'd got up earlier, we'd have caught the train.
+Kdyby včera nepršelo, byli bychom šli ven. = If it hadn't rained yesterday, we'd have gone out.
+Kdybych studoval, měl bych teď lepší práci. = If I'd studied, I'd have a better job now. (a man)
+Kdybych byl býval doma, slyšel bych telefon. = If I'd been at home, I'd have heard the phone. (a man)
+Kdyby nebylo tebe, nebyla bych tady. = If it weren't for you, I wouldn't be here. (a woman)
+Nestalo by se to, kdybys dával pozor. = It wouldn't have happened if you'd paid attention. (to a man)
+Kdyby mi to řekla včas, mohl jsem jí pomoct. = If she'd told me in time, I could have helped her. (a man)
+Byla by zkoušku udělala, kdyby se byla učila. = She would have passed the exam if she had studied.
+Kdybychom se nepotkali, žil bych sám. = If we hadn't met, I'd be living alone. (a man)
+@transform
+> Now unreal, past unreal
+Kdybych to věděl, řekl bych ti to. = If I knew, I'd tell you. (a man)
+Kdybych to byl věděl, byl bych ti to řekl. = If I had known, I would have told you. (a man)
+> From facts
+Nevěděl jsem to. Nepřišel jsem. = I didn't know. I didn't come. (a man)
+Kdybych to věděl, přišel bych. = If I'd known, I'd have come. (a man)
+@dialogue
+A: Zmeškali jsme vlak! Kdybys vstal dřív… = We've missed the train! If you'd got up earlier...
+B: Kdybys mě vzbudila, vstal bych. = If you'd woken me, I would have.
+A: Budila jsem tě třikrát! = I woke you three times!
+B: Kdybys mě budila čtyřikrát… = If you'd woken me four times...
+@mistakes
+Kdyby jsem věděl | Kdybych věděl | Never **kdyby jsem**.
+Kdybych byl byl doma | Kdybych byl býval doma | **býval** for the second.
+Kdybych byl vědět | Kdybych byl věděl | Two **-l** forms.
+@exercises
+F Kdybych to byl ___, byl bych přišel. (known, a man) | věděl | **-l** form.
+F Kdybychom vstali dřív, stihli ___ vlak. | bychom | We.
+F Kdybych se učil, uměl ___ teď česky. | bych | Mixed.
+M The spoken version of "If I'd known, I'd have come": | Kdybych to věděl, přišel bych. / Když to vím, přijdu. | 1 | Context shows the past.
+M **Kdybych studoval, měl bych teď lepší práci** joins: | past and present / future and future | 1 | Mixed.
+T If you had phoned, I'd have come. (friendly; both men) | Kdybys zavolal, přišel bych. | Everyday form.
+T If it weren't for you... (friendly) | Kdyby nebylo tebe… | Fixed phrase.
+B by / kdybys / pozor / dával / nestalo / to / se | Kdybys dával pozor, nestalo by se to. | "If you'd paid attention, it wouldn't have happened." (to a man)
+@summary
+- Written: **kdybych byl věděl, byl bych přišel**; spoken: **kdybych věděl, přišel bych**.
+- Mixed: past condition, present result.
+- **byl býval** for "had been".
+
+LESSON 71 | Wishes, Hopes and Regrets | Kéž, přál bych si, chtěl bych, doufám, škoda že and aby clauses.
+@intro
+Hopes and regrets: **doufám**, **přeji si, aby**, **kéž by**, **škoda, že**.
+@rules
+## Hope
+- **Doufám, že přijdeš.** I hope you'll come. With a real tense.
+## I wish: for others
+D slots Přeji ti:I wish you | hodně štěstí:lots of luck
+- **přát** + dative + accusative: **Přeji vám hezký den.** Wish that: **přeji si, abys…**
+## If only
+- **Kéž by** + **-l** form: **Kéž by nepršelo!** Everyday: **Kdyby tak…**: **Kdybych tak měl čas!**
+## Regret
+- **Škoda, že…** a pity that: with the real tense: **Škoda, že jsi nepřišel.** **Lituji, že…** I regret; **mrzí mě, že…** I'm sorry that.
+## May it be so
+- **Ať** + present: **Ať se ti daří!** All the best! **Ať přijde!** Let him come!
+## Congratulations
+- **Všechno nejlepší! Gratuluji! Šťastnou cestu! Brzy se uzdrav!**
+@tables
+T Wishes
+Czech | English
+Doufám, že… | I hope that...
+Přeji ti… | I wish you...
+Kéž by… | If only...
+Škoda, že… | It's a pity that...
+Ať… | May..., let...
+@examples
+Doufám, že přijdeš. = I hope you'll come.
+Přeji vám hezký den. = I wish you a nice day.
+Kéž by nepršelo! = If only it weren't raining!
+Kdybych tak měl víc času! = If only I had more time! (a man)
+Škoda, že jsi nepřišla. = It's a pity you didn't come. (to a woman)
+Mrzí mě, že jsem ti nezavolal. = I'm sorry I didn't phone you. (a man)
+Ať se ti daří! = All the best to you!
+Všechno nejlepší k narozeninám! = Happy birthday!
+Šťastnou cestu! = Have a good trip!
+Kéž bych uměla česky jako ty! = I wish I could speak Czech like you! (a woman)
+Přál bych si, aby byl klid. = I wish there was some peace. (a man)
+Ať děti přijdou domů. = The children should come home.
+@transform
+> Fact, regret, wish
+Nejsi tady. = You're not here.
+Škoda, že tu nejsi. = It's a pity you're not here.
+Kéž bys tu byl! = If only you were here! (to a man)
+> Good wishes
+Měj hezký den! = Have a nice day!
+Přeji ti hezký den. = I wish you a nice day.
+@dialogue
+A: Všechno nejlepší! = Happy birthday!
+B: Děkuji! Škoda, že Petr nepřišel. = Thank you! It's a pity Petr didn't come.
+A: Mrzí ho to. Je nemocný. = He's sorry about it. He's ill.
+B: Tak ať se brzy uzdraví! = Then may he get well soon!
+@mistakes
+Doufám, aby přijdeš. | Doufám, že přijdeš. | Hope: **že**.
+Přeji tě hezký den. | Přeji ti hezký den. | Dative.
+Kéž nepršelo! | Kéž by nepršelo! | **by**.
+@exercises
+F Doufám, ___ přijdeš. | že | Real tense.
+F Přeji ___ hezký den. (you, polite) | vám | Dative.
+F Kéž ___ nepršelo! | by | If only.
+F ___ se ti daří! (may) | Ať | + present.
+M "It's a pity you can't come": | Škoda, že nemůžeš přijít. / Kéž nemůžeš přijít. | 1 | Regret.
+M **přát si** takes: | že / aby | 2 | A wish.
+T If only I knew! (a man) | Kéž bych věděl! | Or **Kdybych tak věděl!**
+T Have a good trip! | Šťastnou cestu! | Accusative: we wish it.
+B jsi / že / nepřišel / škoda | Škoda, že jsi nepřišel. | "It's a pity you didn't come." (to a man)
+@summary
+- **doufám, že** + real; **přeji si, aby**; **kéž by, kdybych tak**.
+- **škoda, že; mrzí mě, že; lituji**.
+- **Ať…! Všechno nejlepší! Šťastnou cestu!**
+
+LESSON 72 | Conditional Reflexive Forms | By ses/by sis, e.g. chtěl by sis; distinguish bys, jsi and nonstandard by jsem.
+@intro
+**Umyl by ses.** You would wash. When **by** meets **se**, "you" splits in its own way: **by ses, by sis**.
+@rules
+## All persons
+D slots umyl:washed | by:would | ses:you + yourself
+- **umyl bych se, umyl by ses, umyl by se, umyli bychom se, umyli byste se, umyli by se**.
+- **koupil bych si, koupil by sis, koupil by si…**
+## Why?
+- **bys + se** becomes **by ses**: the **-s** of "you" moves to **se**. Not "bys se".
+## Also with aby, kdyby
+- **aby ses, aby sis, kdyby ses, kdyby sis**.
+## With object pronouns
+- **by + se/si + mi/mu + ho/ji**: **Koupil by sis ho?** Would you buy it for yourself?
+## Three small words with s
+- **ses** (past: se + jsi; conditional: after **by**), **sis** the same with **si**, **bys** without se or si.
+@tables
+T Conditional with se and si
+Person | se | si
+já | bál bych se | koupil bych si
+ty | bál by ses | koupil by sis
+on | bál by se | koupil by si
+my | báli bychom se | koupili bychom si
+vy | báli byste se | koupili byste si
+oni | báli by se | koupili by si
+@examples
+Bál by ses? = Would you be afraid? (to a man)
+Co by sis dal? = What would you have? (to a man)
+Já bych se nebál. = I wouldn't be afraid. (a man)
+Koupila by sis to auto? = Would you buy that car? (to a woman)
+Kdyby ses učila, uměla bys to. = If you studied, you'd know it. (to a woman)
+Chci, aby sis odpočinul. = I want you to have a rest. (to a man)
+Líbilo by se ti tam. = You'd like it there.
+Měl by ses oholit. = You should have a shave. (to a man)
+Vrátili bychom se v neděli. = We'd come back on Sunday.
+Nesmál by ses, kdyby se to stalo tobě. = You wouldn't laugh if it happened to you. (to a man)
+Dala bych si zmrzlinu. = I'd have an ice cream. (a woman)
+Kdyby sis vzal deštník, nebyl bys mokrý. = If you'd taken an umbrella, you wouldn't be wet. (to a man)
+@transform
+> Past and conditional
+Bál ses. = You were afraid. (to a man)
+Bál by ses. = You would be afraid. (to a man)
+> Without and with se
+Měl bys jít domů. = You should go home. (to a man)
+Měl by ses vrátit domů. = You should come back home. (to a man)
+> aby and kdyby
+Chci, aby ses vrátil. = I want you to come back. (to a man)
+Kdyby ses vrátil… = If you came back... (to a man)
+@dialogue
+A: Co by sis dala k pití? = What would you like to drink? (to a woman)
+B: Dala bych si víno. A ty? = I'd have wine. And you?
+A: Já si dám vodu, řídím. = I'll have water, I'm driving.
+B: Kdyby sis dal víno, řídila bych já! = If you had wine, I'd drive!
+@mistakes
+Bál bys se? | Bál by ses? | **by ses**.
+Co bys si dal? | Co by sis dal? | **by sis**.
+Chci, abys se vrátil. | Chci, aby ses vrátil. | Same split.
+@exercises
+F Bál by ___? (you, friendly, se) | ses | Split form.
+F Co by ___ dal? (you, friendly, si) | sis | Split form.
+F Já ___ se nebál. | bych | I.
+F Chci, aby ___ odpočinul. (you, si) | sis | **odpočinout si**.
+F Vrátili ___ se v neděli. (we) | bychom | We.
+M With **jít domů** (no se) you say: | měl bys / měl by ses | 1 | Nothing to split.
+T You should come back. (friendly, to a man) | Měl by ses vrátit. | **vrátit se**.
+T I'd have a coffee. (a man) | Dal bych si kávu. | **dát si**.
+B by / to / sis / koupil | Koupil by sis to? | "Would you buy it?" (to a man)
+@summary
+- **bych se, by ses, by se, bychom se, byste se, by se**; the same with **si**.
+- **bys** alone; with se, si: **by ses, by sis**; also **aby ses, kdyby sis**.
+
+LESSON 73 | Passive Voice | Být + short passive participle; passive formation, agreement and agent instrumental.
+@intro
+The house was built in 1900: Czech has a passive with **být**, mainly in writing.
+@rules
+## být + short participle
+D slots Dům:the house | byl:was | postaven:built
+- **-n / -t**: **postavit: postaven**, **napsat: napsán**, **otevřít: otevřen**, **zabít: zabit**. **-en, -án, -t**.
+## Agreement
+- **postaven, postavena, postaveno, postaveni, postaveny, postavena**: like the **-l** form.
+## By whom: instrumental
+- **Kniha byla napsána slavným autorem.**
+## Tenses
+- **je postaven, byl postaven, bude postaven**.
+## Short and long form
+- Short **-en** in the passive; long **-ený** as an adjective: **otevřený obchod**. In speech the long one also after **být**: **Je otevřeno / otevřené.**
+## Everyday Czech prefers
+- Active: **Dům postavili v roce 1900.** They built..., or word order: **Tu knihu napsal Čapek.**
+@tables
+T Participles
+Verb | Short | Long
+napsat | napsán, -a, -o | napsaný
+postavit | postaven, -a, -o | postavený
+otevřít | otevřen, -a, -o | otevřený
+zavřít | zavřen, -a, -o | zavřený
+pozvat | pozván, -a, -o | pozvaný
+@examples
+Dům byl postaven v roce 1900. = The house was built in 1900.
+Kniha byla napsána slavným autorem. = The book was written by a famous author.
+Obchod je zavřen. = The shop is closed.
+Byli jsme pozváni na svatbu. = We were invited to a wedding.
+Město bylo zničeno. = The town was destroyed.
+Zločinec byl zatčen. = The criminal was arrested.
+Most bude otevřen v květnu. = The bridge will be opened in May.
+Tu knihu napsal Čapek. = That book was written by Čapek.
+Dům postavili v roce 1900. = The house was built in 1900. (they built it)
+Vstup zakázán. = No entry.
+Je otevřeno. = We're open.
+Nikdo nebyl zraněn. = Nobody was hurt.
+@transform
+> Active to passive
+Slavný autor napsal knihu. = A famous author wrote the book.
+Kniha byla napsána slavným autorem. = The book was written by a famous author.
+> Three tenses
+Dům je postaven. = The house is built.
+Dům byl postaven. = The house was built.
+Dům bude postaven. = The house will be built.
+@dialogue
+A: Kdy byl ten hrad postaven? = When was this castle built?
+B: Byl postaven ve čtrnáctém století. = It was built in the fourteenth century.
+A: A kým? = And by whom?
+B: Karlem IV. Vlastně jeho dělníky! = By Charles IV. By his workers, actually!
+@mistakes
+Kniha byl napsán. | Kniha byla napsána. | Both agree with **kniha**.
+napsána od autora in good style | napsána autorem | By whom: instrumental.
+Dům byl postavil. | Dům byl postaven. | Participle in **-n**.
+@exercises
+F Dům byl postav___. | en | Masculine.
+F Kniha byla naps___. | ána | Feminine.
+F Město bylo zniče___. | no | Neuter.
+F napsáno slavn___ autorem | ým | Instrumental.
+M In conversation you'd rather hear: | Dům byl postaven roku 1900. / Dům postavili v roce 1900. | 2 | Active, "they".
+M **Vstup zakázán** is: | a sign / a question | 1 | No entry.
+T We were invited. | Byli jsme pozváni. | Plural.
+T The shop is closed. | Obchod je zavřen. | In speech **zavřený, má zavřeno**.
+B květnu / v / bude / otevřen / most | Most bude otevřen v květnu. | "The bridge will be opened in May."
+@summary
+- **být** + **-n / -t** participle, agreeing: **postaven, -a, -o**.
+- By: instrumental without preposition.
+- Written; speech: active or word order.
+
+LESSON 74 | Reflexive Passive and Impersonal Se | Prodávají se knihy, tady se pracuje, indefinite subjects and agreement.
+@intro
+**Tady se mluví česky.** Czech is spoken here. With **se** the doer disappears.
+@rules
+## se + third person
+D slots Tady:here | se:se | mluví:speaks | česky:Czech
+- **Jak se to dělá?** How is it done? **To se nesmí.** That's not allowed. **Říká se, že…** They say that...
+## With a subject: agree
+- **Dům se staví.** The house is being built. **Domy se stavějí.** **Lístky se prodávají u vchodu.**
+## No subject: neuter singular
+- **Včera se tancovalo.** There was dancing yesterday.
+## One, you, people
+- **Jak se tam dostanu?** How does one get there? **Tak se to neříká.** You don't say it like that.
+## For feelings
+- **Dobře se mi spí.** I sleep well. **Nechce se mi.** I don't feel like it.
+## No "by whom"
+- With **se** the doer can't be named. For that: active or **byl** + participle.
+@tables
+T Who does it?
+Form | Example | English
+active | Petr staví dům. | Petr is building a house.
+with se | Dům se staví. | The house is being built.
+with být | Dům byl postaven Petrem. | The house was built by Petr.
+no subject | Tady se nekouří. | No smoking here.
+@examples
+Tady se mluví česky. = Czech is spoken here.
+Jak se to řekne česky? = How do you say that in Czech?
+Tady se nekouří. = No smoking here.
+Říká se, že bude tuhá zima. = They say it will be a hard winter.
+Lístky se prodávají u vchodu. = Tickets are sold at the entrance.
+Jak se to píše? = How do you spell it?
+Obchod se otevírá v osm. = The shop opens at eight.
+To se nedělá! = One doesn't do that!
+Nechce se mi vstávat. = I don't feel like getting up.
+Včera se u nás tancovalo. = There was dancing at our place yesterday.
+Co se stalo? = What happened?
+Dobře se tu žije. = Life is good here.
+@transform
+> Somebody, nobody named
+Mluvíme tady česky. = We speak Czech here.
+Tady se mluví česky. = Czech is spoken here.
+> Present, past, future
+Dům se staví. = The house is being built.
+Dům se stavěl dva roky. = The house took two years to build.
+Dům se bude stavět dva roky. = The house will take two years to build.
+@dialogue
+A: Jak se to řekne česky? = How do you say this in Czech?
+B: Řekne se to „dobrou chuť“. = You say "dobrou chuť".
+A: A kdy se to říká? = And when do you say it?
+B: Před jídlem. A pak se nemluví, pak se jí! = Before a meal. And then you don't talk, you eat!
+@mistakes
+Tady mluví česky. for "is spoken" | Tady se mluví česky. | **se**.
+Lístky se prodává u vchodu. | Lístky se prodávají u vchodu. | Plural subject.
+Dům se staví Petrem. | Dům staví Petr. | No doer with **se**.
+@exercises
+F Jak ___ to řekne česky? | se | Impersonal.
+F Lístky se prodáv___ tady. | ají | Plural.
+F Tady se nek___. (no smoking) | ouří | Third person.
+F Nechce ___ mi. | se | Don't feel like.
+M **Říká se, že…** means: | he tells himself / people say | 2 | Impersonal.
+M "There was dancing": | Tancoval se. / Tancovalo se. | 2 | Neuter.
+T How do you spell it? | Jak se to píše? | "How is it written?"
+T That's not allowed. | To se nesmí. | **smět**.
+B osm / otevírá / v / se / obchod | Obchod se otevírá v osm. | "The shop opens at eight."
+@summary
+- **se** + third person: "is done, one does, people do".
+- Agrees with a subject; without one neuter: **tancovalo se**.
+- No named doer; **nechce se mi, dobře se mi spí**.
+
+LESSON 75 | Causative and Infinitive Constructions | Nechat + infinitive, přimět and dovolit; subject and object roles.
+@intro
+**Nechat** is a verb with many jobs: let, leave, have something done.
+@rules
+## Let somebody do
+D slots Nech:let | mě:me, accusative | spát:sleep
+- **nechat** + accusative + infinitive: **Nechala děti hrát si.**
+## Have something done
+- **nechat si** + infinitive: **Nechám si ostříhat vlasy.** I'll have my hair cut. **Nechal jsem opravit auto.** I had the car repaired. In speech also **dát si**: **Dal jsem auto opravit.**
+## Leave
+- **Nechal jsem klíče doma.** I left my keys at home. **Nech to být!** Leave it! **Nech mě!** Leave me alone!
+## Stop doing
+- **nechat** + genitive: **Nech toho!** Stop it!
+## Pair
+- **nechávat** (imperfective) / **nechat** (perfective): **Nechávám dveře otevřené.**
+## Leave, abandon a person
+- **opustit**: **Opustil rodinu.**
+@tables
+T Uses of nechat
+Pattern | Example | English
++ person + infinitive | Nech ho mluvit. | Let him speak.
+si + infinitive | Nechám si ušít šaty. | I'll have a dress made.
++ thing | Nechal jsem to doma. | I left it at home.
++ genitive | Nech toho! | Stop it!
+@examples
+Nech mě spát! = Let me sleep!
+Nechám si ostříhat vlasy. = I'll have my hair cut.
+Nechali jsme opravit auto. = We had the car repaired.
+Nechala jsem klíče doma. = I left my keys at home. (a woman)
+Nech toho! = Stop it!
+Nechte mě domluvit. = Let me finish speaking.
+Nech to na mně. = Leave it to me.
+Nechávám okno otevřené. = I leave the window open.
+Rodiče ho nenechají jít ven. = His parents won't let him go out.
+Kde sis nechal ostříhat vlasy? = Where did you have your hair cut? (to a man)
+Nech si to! = Keep it!
+Nechme to na zítra. = Let's leave it for tomorrow.
+@transform
+> Do it, have it done
+Opravím auto. = I'll repair the car.
+Nechám opravit auto. = I'll have the car repaired.
+> Let, not let
+Nechal ho mluvit. = He let him speak.
+Nenechal ho mluvit. = He didn't let him speak.
+@dialogue
+A: Ty jsi byla u kadeřníka? = Have you been to the hairdresser's?
+B: Ano, nechala jsem si ostříhat vlasy. Líbí se ti to? = Yes, I had my hair cut. Do you like it?
+A: Moc! Kolik to stálo? = A lot! How much was it?
+B: Nech to být! = Leave it!
+@mistakes
+Ostříhal jsem si vlasy. if the barber did it | Nechal jsem si ostříhat vlasy. | Somebody else did it.
+Nech mi spát. | Nech mě spát. | Accusative.
+Nech to! for "stop it!" | Nech toho! | Genitive.
+@exercises
+F Nech ___ spát! (me) | mě | Accusative.
+F Nechám ___ ostříhat vlasy. | si | For myself.
+F Nech t___! (stop it) | oho | Genitive.
+F Nechali jsme ___ auto. (repair, once) | opravit | Infinitive.
+M **Nech si to!** means: | Keep it! / Stop it! | 1 | With **si**.
+M "I left my umbrella on the train": | Nechal jsem deštník ve vlaku. / Opustil jsem deštník ve vlaku. | 1 | Things: **nechat**.
+T Let him speak! (friendly) | Nech ho mluvit! | Accusative.
+T I had the car repaired. (a man) | Nechal jsem opravit auto. | Or **si … opravit**.
+B na / to / nech / mně | Nech to na mně. | "Leave it to me."
+@summary
+- **nechat** + person + infinitive: let; **nechat si** + infinitive: have done.
+- Leave a thing; **Nech toho!** stop it; **Nech si to!** keep it.
+
+LESSON 76 | Reported Speech | Řekl, že; questions with jestli/zda, and contextual tense/time changes.
+@intro
+He said he was tired: English moves the tense back, Czech keeps the one that was really used.
+@rules
+## No tense shift
+D slots Řekl:he said | že:that | je unavený:is tired
+- "Jsem unavený." → **Řekl, že je unavený.** He said he was tired. "Přijdu." → **Řekl, že přijde.** He said he would come.
+## Past stays past
+- "Byl jsem tam." → **Řekl, že tam byl.** He said he had been there.
+## Questions
+- With the question word: **Zeptal se, kde bydlím.** Yes-or-no: **jestli, zda**: **Zeptal se, jestli mám čas.** Never "když".
+## Orders: aby
+- "Počkej!" → **Řekl mi, abych počkal.**
+## Person changes
+- "Mám tě rád." → **Řekl, že mě má rád.**
+## Verbs
+- **říct, říkat, odpovědět, zeptat se, napsat, myslet si, slíbit**.
+@tables
+T Direct and reported
+Direct | Reported
+„Jsem doma.“ | Řekla, že je doma.
+„Byla jsem doma.“ | Řekla, že byla doma.
+„Přijdu.“ | Řekla, že přijde.
+„Máš čas?“ | Zeptala se, jestli mám čas.
+„Počkej!“ | Řekla, abych počkal.
+@examples
+Řekl, že je unavený. = He said he was tired.
+Řekla, že přijde. = She said she would come.
+Řekl, že byl v Praze. = He said he had been in Prague.
+Zeptal se, kde bydlím. = He asked where I lived.
+Zeptala se mě, jestli mám čas. = She asked me if I had time.
+Řekl mi, abych počkal. = He told me to wait. (a man)
+Myslel jsem, že jsi doma. = I thought you were at home. (a man)
+Slíbil, že zavolá. = He promised he would call.
+Nevěděla jsem, že kouříš. = I didn't know you smoked. (a woman)
+Napsal, že se vrátí v květnu. = He wrote that he'd come back in May.
+Petr říká, že nemá peníze. = Petr says he has no money.
+Zajímalo by mě, kolik to stojí. = I'd like to know how much it costs.
+@transform
+> Statement
+Eva řekla: „Jsem nemocná.“ = Eva said: "I'm ill."
+Eva řekla, že je nemocná. = Eva said she was ill.
+> Question
+Petr se zeptal: „Kdy přijdeš?“ = Petr asked: "When will you come?"
+Petr se zeptal, kdy přijdu. = Petr asked when I would come.
+> Order
+Maminka řekla: „Kup chléb!“ = Mum said: "Buy some bread!"
+Maminka řekla, abych koupil chléb. = Mum told me to buy some bread. (a man)
+@dialogue
+A: Co říkal doktor? = What did the doctor say?
+B: Že mám víc spát a méně pracovat. = That I should sleep more and work less.
+A: A řekl jsi to šéfovi? = And did you tell your boss?
+B: Ano. Zeptal se, jestli mám ještě jiného doktora. = Yes. He asked if I had another doctor.
+@mistakes
+Řekl, že byl unavený. for "I'm tired" at that moment | Řekl, že je unavený. | Keep the original tense.
+Zeptal se, když mám čas. | Zeptal se, jestli mám čas. | Whether: **jestli**.
+Řekl mi počkat. | Řekl mi, abych počkal. | Orders: **aby**.
+@exercises
+F Řekl, ___ přijde. | že | That.
+F Zeptal se, ___ mám čas. (whether) | jestli | Or **zda**.
+F Řekla mi, ___ počkal. (that I) | abych | Order.
+F „Jsem doma.“ Řekl, že ___ doma. | je | Same tense, new person.
+M "She said she would call": | Řekla, že zavolá. / Řekla, že by volala. | 1 | Her words were "I'll call".
+M "He said he had been ill": | Řekl, že je nemocný. / Řekl, že byl nemocný. | 2 | His words were in the past.
+T I thought you were at home. (friendly, a woman) | Myslela jsem, že jsi doma. | Present after **že**.
+T He asked where I worked. | Zeptal se, kde pracuji. | Present.
+B že / Eva / unavená / řekla / je | Eva řekla, že je unavená. | "Eva said she was tired."
+@summary
+- Czech keeps the tense of the original words.
+- **že** statements, **jestli** and question words, **aby** orders.
+- Change only the person.
+
+LESSON 77 | Participles and Verbal Adjectives | Active/passive-derived adjectives, short forms, and transgressives mainly for recognition.
+@intro
+An open door, a reading child, the boy who came: participles turned into adjectives.
+@rules
+## Done: -ný, -tý
+- **otevřít: otevřený**, **zavřít: zavřený**, **vařit: vařený** boiled, **smažit: smažený** fried, **rozbít: rozbitý** broken. Full adjective endings.
+D slots smažený:fried | sýr:cheese
+## Doing: -cí
+- "They" form + **cí**: **čtou: čtoucí**, **spí: spící**, **pracují: pracující**. Soft adjective: **spící dítě**, for all genders.
+## In speech
+- **dítě, které spí** is more natural than **spící dítě** in long sentences.
+## -lý
+- State reached: **zmrzlý** frozen, **unavený** tired, **dospělý** adult, **minulý** past.
+## Verbal nouns: -ní, -tí
+- **čtení** reading, **pití** drinking, **kouření** smoking: neuter like **stavení**: **Kouření zakázáno.**
+## Written only
+- **čta, čtouc** (while reading): old form, only to recognise.
+@tables
+T From verb to adjective and noun
+Verb | Done | Doing | Noun
+číst | čtený | čtoucí | čtení
+vařit | vařený | vařící | vaření
+kouřit | – | kouřící | kouření
+zavírat | zavíraný | zavírající | zavírání
+@examples
+Smažený sýr s bramborem, prosím. = Fried cheese with potatoes, please.
+Okno je rozbité. = The window is broken.
+Nevzbuď to spící dítě! = Don't wake that sleeping child!
+Otevřené dveře = open doors
+Čtení mě baví. = I enjoy reading.
+Kouření zakázáno. = No smoking.
+vařená voda = boiled water
+vařící voda = boiling water
+Ztracené klíče se našly. = The lost keys have turned up.
+Vstupné pro dospělé je sto korun. = Admission for adults is a hundred crowns.
+Děkuji za pozvání. = Thank you for the invitation.
+Lidé čekající na autobus mokli. = The people waiting for the bus were getting wet.
+@transform
+> Clause and participle
+dítě, které spí = a child who is sleeping
+spící dítě = a sleeping child
+> Verb and noun
+Rád čtu. = I like to read. (a man)
+Mám rád čtení. = I like reading. (a man)
+@dialogue
+A: Co doporučujete? = What do you recommend?
+B: Pečené kuře nebo smažený řízek. = Roast chicken or fried schnitzel.
+A: A něco lehkého? = And something light?
+B: Vařenou mrkev. Ale tu si ještě nikdo neobjednal. = Boiled carrots. But nobody has ever ordered them.
+@mistakes
+smažící sýr for "fried cheese" | smažený sýr | Done to it: **-ný**.
+vařená voda for "boiling" | vařící voda | Doing: **-cí**.
+s otevřený dveře | s otevřenými dveřmi | Endings through all cases.
+@exercises
+F smaž___ sýr | ený | Done.
+F sp___ dítě (sleeping) | ící | Doing.
+F Kouř___ zakázáno. | ení | Noun.
+F Okno je rozbi___. | té | Neuter.
+M **vařící voda** is: | boiled water / boiling water | 2 | Doing.
+M **-cí** adjectives have: | one form for all genders / three forms | 1 | Soft.
+T I enjoy reading. | Čtení mě baví. | "Reading amuses me."
+T a closed shop | zavřený obchod | Long form.
+B klíče / našly / ztracené / se | Ztracené klíče se našly. | "The lost keys have turned up."
+@summary
+- **-ný, -tý** done; **-cí** doing (soft); **-ní, -tí** noun.
+- **vařený / vařící**.
+- In speech clauses with **který**.
+
+LESSON 78 | Contractions and Word Changes | K/ke, v/ve, s/se, z/ze, two-word clitics and consonant changes.
+@intro
+**V** or **ve**, **s** or **se**, **kniha** but **v knize**: Czech smooths its sounds. The rules are few.
+@rules
+## Prepositions with -e
+D slots ve:in | škole:school
+- Before the same or a similar sound, or a hard group: **ve vodě, ve škole, se sestrou, ze Slovenska, ke kolegovi, přede mnou**.
+## Consonants change
+- Before **-ě / -e** and **-i** (plural people): **k: c** (**kluk: kluci**), **h: z** (**Praha: v Praze**), **ch: š** (**Čech: Češi**), **r: ř** (**doktor: doktoři**).
+## Vowels come and go
+- **-e-** disappears: **pes: psa, otec: otce, den: dne**; or appears: **sestra: sester, okno: oken**.
+## Long and short
+- **ů: o**: **dům: domu, stůl: stolu**; **í: ě**: **vítr: větru**; **á: a**: **mráz: mrazu**. In verbs **psát: píšu**.
+## Joined words
+- **ses, sis, abych, kdybych**; **oč, nač** (o co, na co, written).
+@tables
+T Sound changes
+Change | Base form | Changed
+k: c | matka | matce
+h: z | kniha | v knize
+ch: š | střecha | na střeše
+r: ř | sestra | sestře
+ů: o | dům | domy
+fleeting e | pes | psi
+@examples
+Děti jsou ve škole. = The children are at school.
+Jdu tam se sestrou. = I'm going there with my sister.
+Jsem ze Slovenska. = I'm from Slovakia.
+Psi běhají po parku. = The dogs are running around the park.
+Češi mají rádi pivo. = Czechs like beer.
+Dva kluci hrají fotbal. = Two boys are playing football.
+Kočka je na střeše. = The cat is on the roof.
+Dej to matce. = Give it to your mother.
+Nemáme dost oken. = We don't have enough windows.
+Vedle domu je zahrada. = Next to the house there's a garden.
+Doktoři mají málo času. = Doctors have little time.
+Přijď ke mně. = Come to my place.
+@transform
+> One and many
+To je pes. = This is a dog.
+To jsou psi. = These are dogs.
+> Case and sound
+Praha je krásná. = Prague is beautiful.
+Bydlím v Praze. = I live in Prague.
+> House
+nový dům = a new house
+v novém domě = in a new house
+@dialogue
+A: Kde je tvůj pes? = Where's your dog?
+B: Mám dva psy. Jsou na zahradě. = I have two dogs. They're in the garden.
+A: A kočka? = And the cat?
+B: Na střeše. Psi ji nemají rádi. = On the roof. The dogs don't like her.
+@mistakes
+v škole | ve škole | A hard group: **ve**.
+bez pesa | bez psa | The **e** drops out.
+v Prahe | v Praze | **h: z**.
+@exercises
+F Jdu ___ sestrou. | se | Before **s**.
+F Jsou ___ škole. | ve | Before **šk**.
+F v kni___ (kniha) | ze | **h: z**.
+F dva klu___ (kluk) | ci | **k: c**.
+F bez ___ (pes) | psa | No **e**.
+F vedle d___ (dům) | omu | **ů: o**.
+M Plural of **doktor**: | doktori / doktoři | 2 | **r: ř**.
+T The Czechs like beer. | Češi mají rádi pivo. | **ch: š**.
+T I'm from Slovakia. | Jsem ze Slovenska. | **ze** before **s**.
+B střeše / je / kočka / na | Kočka je na střeše. | "The cat is on the roof."
+@summary
+- **ve, se, ze, ke** before hard groups and similar sounds.
+- **k: c, h: z, ch: š, r: ř**; fleeting **e**; **ů: o**.
+
+LESSON 79 | Standard vs Everyday Spoken Czech | Obecná čeština forms, other regional variety, formal writing and polite phrasing.
+@intro
+What you learn is **spisovná čeština**, the standard. In Bohemia people chat in **obecná čeština**: you should understand it, not be surprised by it.
+@rules
+## Endings
+- **-ý: -ej**: **dobrý: dobrej** (colloquial); **-é: -ý**: **dobré pivo: dobrý pivo** (colloquial). Plural for all: **-ý, -ejch**: **dobrý lidi**.
+D slots dobrý den:standard | dobrej den:colloquial
+## Instrumental plural -ma
+- **s kamarády: s kamarádama** (colloquial).
+## v- before o-
+- **okno: vokno**, **on: von** (colloquial).
+## Verbs
+- **píšu, pracuju, děkuju** (accepted in speech); **oni pracujou**; **mohl: moh**, **řekl: řek** (colloquial); **bychom: bysme** (colloquial).
+## Regions
+- Moravia speaks otherwise: more standard forms, and its own words. Silesia has its own dialect.
+## When to use what
+- Office, letter, school, strangers: standard. Friends: people will still understand your standard, and nobody minds.
+@tables
+T Standard and colloquial
+Standard | Colloquial | English
+dobrý | dobrej | good
+děkuji | děkuju | thank you
+s dětmi | s dětma | with the children
+okno | vokno | window
+bychom | bysme | we would
+malé auto | malý auto | small car
+@examples
+Dobrý den, děkuji vám. = Hello, thank you. (standard)
+Děkuju, to je dobrý. = Thanks, that's fine. (colloquial)
+Je to dobré pivo. = It's a good beer. (standard)
+Je to dobrý pivo. = It's a good beer. (colloquial)
+Jdu tam s kamarády. = I'm going there with friends. (standard)
+Jdu tam s kamarádama. = I'm going there with friends. (colloquial)
+Otevři okno. = Open the window. (standard)
+Votevři vokno. = Open the window. (colloquial)
+Čau, jak je? = Hi, how's things? (colloquial)
+Mohli bychom jít. = We could go. (standard)
+Mohli bysme jít. = We could go. (colloquial)
+Nemám prachy. = I'm out of cash. (slang)
+@transform
+> From standard to colloquial
+Pracuji s mladými lidmi. = I work with young people. (standard)
+Pracuju s mladejma lidma. = I work with young people. (colloquial)
+> From colloquial to standard
+Vokno je malý. = The window is small. (colloquial)
+Okno je malé. = The window is small. (standard)
+@dialogue
+A: Čau! Jdeš na pivo? = Hi! Coming for a beer?
+B: Nemůžu, musím psát mail šéfovi. = I can't, I have to write an email to my boss.
+A: Tak mu napiš, že máš velkej hlad! = Then write that you're really hungry!
+B: „Vážený pane řediteli, mám velký hlad.“ To nepůjde. = "Dear Sir, I am very hungry." That won't work.
+@mistakes
+Dobrej den, in a letter to an office | Dobrý den, | Written: standard.
+s dětma, in an essay | s dětmi | Written: standard **-mi**.
+bychme | bychom / colloquial bysme | A mix of both.
+@exercises
+F Standard: dobr___ den | ý | Colloquial **dobrej**.
+F Standard: s dět___ | mi | Colloquial **dětma**.
+F Standard: my ___ šli (we would) | bychom | Colloquial **bysme**.
+F Standard: Otevři ___. (vokno) | okno | No **v-**.
+M In a job application you write: | děkuji / děkuju | 1 | Formal style.
+M **s kamarádama** is: | standard / colloquial | 2 | **-ma**.
+T Standard: "with friends" | s kamarády | Instrumental plural.
+T Standard: "a small window" | malé okno | Neuter **-é**.
+B s / jdu / na / kamarády / pivo | Jdu na pivo s kamarády. | "I'm going for a beer with friends." (standard)
+@summary
+- Colloquial (Bohemia): **-ej, -ý, -ma, vo-, bysme, řek**.
+- Understand it; write and speak the standard.
+- Moravia and Silesia differ again.
+
+LESSON 80 | Putting Everything Together | Dialogues, narration, case selection, clitics, motion, conditions and natural speech.
+@intro
+One sentence grows through the whole course: from **Vidím chlapce** to **Kdybych měl čas, dal bych mu ji**. Then a look back.
+@rules
+## The ladder
+D slots Kdybych měl čas:if I had time | dal:give | bych:would | mu:to him | ji:it
+- Case, pronoun, past, conditional, condition.
+## Check your sentence
+- 1. Who does what? Nominative, accusative. 2. Which aspect? Process or result. 3. Little words in second place: **jsem / bych, se / si, mu, ji**. 4. Man or woman speaking? 5. Standard or colloquial?
+## Three things to repeat for ever
+- Cases with prepositions, aspect pairs, the order of the little words.
+## How to go on
+- Read aloud daily, collect whole phrases, learn verbs in pairs, listen to Czech radio.
+@tables
+T The ladder
+Step | Sentence
+case | Vidím chlapce.
+pronoun | Vidím ho.
+two objects | Dávám mu ji.
+past | Dal jsem mu ji.
+conditional | Dal bych mu ji.
+@examples
+Vidím chlapce. = I see the boy.
+Vidím ho. = I see him.
+Dávám mu knihu. = I give him the book.
+Dávám mu ji. = I give it to him.
+Dal jsem mu ji. = I gave it to him (male speaker).
+Dal bych mu ji. = I would give it to him (male speaker).
+Kdybych měl čas, dal bych mu ji. = If I had time, I would give it to him (male speaker).
+Řekl jsem mu, že mu ji dám zítra. = I told him I'd give it to him tomorrow. (a man)
+Chce, abych mu ji dal. = He wants me to give it to him. (a man)
+Kniha, kterou jsem mu dal, je nová. = The book I gave him is new. (a man)
+Učím se česky už rok a baví mě to. = I've been learning Czech for a year and I enjoy it.
+Kdybych se neučila, nerozuměla bych vám. = If I weren't learning, I wouldn't understand you. (a woman)
+@transform
+> The whole ladder
+Dávám chlapci knihu. = I give the boy a book.
+Dávám mu knihu. = I give him the book.
+Dávám mu ji. = I give it to him.
+Dal jsem mu ji. = I gave it to him (male speaker).
+Dal bych mu ji. = I would give it to him (male speaker).
+Kdybych měl čas, dal bych mu ji. = If I had time, I would give it to him (male speaker).
+> A woman speaks
+Dala jsem mu ji. = I gave it to him (female speaker).
+Kdybych měla čas, dala bych mu ji. = If I had time, I would give it to him (female speaker).
+@dialogue
+A: Mluvíte výborně česky! Jak dlouho se učíte? = Your Czech is excellent! How long have you been learning?
+B: Už rok. Pády mi pořád dělají potíže. = For a year. The cases still give me trouble.
+A: To nevadí, nám taky! = Never mind, us too!
+B: Kdybych to byl věděl, nebál bych se jich! = If I'd known that, I wouldn't have been afraid of them!
+@mistakes
+Dal jsem ji mu. | Dal jsem mu ji. | Dative first.
+Kdyby jsem měl čas | Kdybych měl čas | One word.
+Včera koupím chléb. | Včera jsem koupil chléb. | Perfective present is future.
+@exercises
+F Vidím chlap___. | ce | Accusative, living.
+F Dal jsem ___ ji. (him) | mu | Dative.
+F Dal ___ mu ji. (I would) | bych | Conditional.
+F Kdy___ měla čas, dala bych mu ji. (I) | bych | Unreal.
+F Bydlím v Pra___. | ze | Locative.
+M "I'll write the letter (and finish it)": | Budu psát dopis. / Napíšu dopis. | 2 | Perfective.
+M "How long have you been learning?": | Jak dlouho se učíš? / Jak dlouho ses učil? | 1 | Still going on.
+T I gave it to him. (the book, a woman) | Dala jsem mu ji. | **-la**.
+T If I had time, I'd come. (a man) | Kdybych měl čas, přišel bych. | Both halves.
+B bych / mu / kdybych / ji / dal / měl / čas | Kdybych měl čas, dal bych mu ji. | "If I had time, I would give it to him." (a man)
+@summary
+- Cases, aspect and second-place words carry Czech.
+- **Dávám mu ji. Dal jsem mu ji. Dal bych mu ji. Kdybych měl čas, dal bych mu ji.**
+- Well done: **Gratulujeme!**

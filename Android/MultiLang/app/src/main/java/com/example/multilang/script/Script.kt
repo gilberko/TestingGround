@@ -10,6 +10,7 @@ enum class Script(val locale: Locale, val romanizationName: String, private val 
     KOREAN(Locale.KOREA, "romanization", KoreanRomanizer),
     JAPANESE(Locale.JAPAN, "rōmaji", JapaneseRomanizer),
     RUSSIAN(Locale.forLanguageTag("ru-RU"), "transcription", RussianRomanizer),
+    BULGARIAN(Locale.forLanguageTag("bg-BG"), "transcription", BulgarianRomanizer),
     GREEK(Locale.forLanguageTag("el-GR"), "transcription", GreekRomanizer),
     ARABIC(Locale.forLanguageTag("ar-PS"), "Arabizi", ArabicReader),
     CHINESE(Locale.SIMPLIFIED_CHINESE, "Pinyin", ChineseRomanizer);

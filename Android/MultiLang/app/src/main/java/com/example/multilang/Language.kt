@@ -17,9 +17,9 @@ enum class Language(
     val courseFolder: String? = null,
     val script: Script? = null,
 ) {
-    BULGARIAN("Bulgarian", "bg-BG"),
+    BULGARIAN("Bulgarian", "bg-BG", courseFolder = "bulgarian", script = Script.BULGARIAN),
     CHINESE("Chinese", "zh-CN", courseFolder = "chinese", script = Script.CHINESE),
-    CZECH("Czech", "cs-CZ"),
+    CZECH("Czech", "cs-CZ", courseFolder = "czech"),
     DANISH("Danish", "da-DK"),
     EUROPEAN_PORTUGUESE("European Portuguese", "pt-PT", courseFolder = "european_portuguese"),
     FINNISH("Finnish", "fi-FI"),
@@ -33,7 +33,7 @@ enum class Language(
     MALTESE("Maltese", "mt-MT"),
     // Phone voices read Standard Arabic, not the Palestinian dialect.
     PALESTINIAN_ARABIC("Palestinian Arabic", null, courseFolder = "palestinian_arabic", script = Script.ARABIC),
-    POLISH("Polish", "pl-PL"),
+    POLISH("Polish", "pl-PL", courseFolder = "polish"),
     ROMANIAN("Romanian", "ro-RO"),
     RUSSIAN("Russian", "ru-RU", courseFolder = "russian", script = Script.RUSSIAN),
     SPANISH("Spanish", "es-ES", courseFolder = "spanish"),

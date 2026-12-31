@@ -1,0 +1,625 @@
+PART 7 | Passive and Natural Bulgarian | Upper intermediate
+
+LESSON 84 | Passive Voice with Participles | Съм + passive participle, written/result states and agent phrases with от.
+@intro
+The book is written, the door is closed: **съм** plus a participle in **-н** or **-т**.
+@rules
+## The form
+D slots кни́гата:the book | е:is | напи́сана:written
+- **-н**: **напи́сан, напра́вен, ку́пен, затво́рен**; **-т**: **взет, изпи́т, откри́т**. Agrees: **напи́сан, напи́сана, напи́сано, напи́сани**.
+## State
+- **Врата́та е затво́рена.** The door is closed.
+## Event
+- **Къ́щата бе́ше постро́ена през 1900 годи́на.** The house was built in 1900.
+## By whom: от
+- **Кни́гата е напи́сана от Ва́зов.**
+## In speech: active
+- **Ня́кой счу́пи прозо́реца.** or they-form **Откра́днаха ми ча́нтата.** My bag was stolen.
+## As an adjective
+- **затво́рената врата́** the closed door.
+@tables
+T Participles
+Verb | Participle | English
+напиша | написан | written
+направя | направен | made
+затворя | затворен | closed
+взема | взет | taken
+открия | открит | discovered
+@examples
+Вратата е затворена. = The door is closed.
+Книгата е написана от Вазов. = The book was written by Vazov.
+Къщата беше построена през 1900 година. = The house was built in 1900.
+Откраднаха ми чантата. = My bag was stolen.
+Всичко е платено. = Everything is paid for.
+Масата е резервирана. = The table is reserved.
+Това е забранено. = This is forbidden.
+Хлябът е изяден. = The bread has been eaten.
+Родена съм в Лондон. = I was born in London. (a woman)
+Магазинът е отворен от девет до шест. = The shop is open from nine to six.
+Счупеният стол е в мазето. = The broken chair is in the cellar.
+Писмото ще бъде изпратено утре. = The letter will be sent tomorrow.
+@transform
+> Active and passive
+Вазов написа книгата. = Vazov wrote the book.
+Книгата е написана от Вазов. = The book was written by Vazov.
+> Action and state
+Затворих вратата. = I closed the door.
+Вратата е затворена. = The door is closed.
+@dialogue
+A: Масата свободна ли е? = Is the table free?
+B: Не, резервирана е. = No, it's reserved.
+A: А онази? = And that one?
+B: Тя е счупена! = That one's broken!
+@mistakes
+Книгата е написан. | Книгата е написана. | Agreement.
+написана с Вазов | написана от Вазов | By: **от**.
+Вратата е затворила. for "is closed" | Вратата е затворена. | **-н**, not **-л**.
+@exercises
+F Вратата е затворен___. | а | Feminine.
+F Книгата е написана ___ Вазов. | от | By.
+F Всичко е платен___. | о | Neuter.
+F Къщата ___ построена през 1900 година. (was) | беше | Past.
+F Откраднаха ___ чантата. (my) | ми | They-form.
+M In speech "My bag was stolen": | Чантата ми е открадната от някого. / Откраднаха ми чантата. | 2 | They-form.
+T The table is reserved. | Масата е резервирана. | Feminine.
+T I was born in Sofia. (a man) | Роден съм в София. | **роден**.
+B отворен / е / магазинът | Магазинът е отворен. | "The shop is open."
+@summary
+- **съм** + **-н / -т** participle, agreeing; by **от**.
+- State and event; speech prefers "they": **Откраднаха ми…**
+
+LESSON 85 | Passive and Impersonal Се | Книгата се чете, тук се говори български, and alternatives with indefinite subjects.
+@intro
+**Тук се гово́ри англи́йски.** English spoken here: the everyday passive with **се**.
+@rules
+## Things as the subject
+D slots Биле́тите:the tickets | се прода́ват:are sold | тук:here
+- The verb agrees: **Биле́тът се прода́ва. Биле́тите се прода́ват.**
+## One, people
+- No subject, third person singular: **Тук се гово́ри бъ́лгарски.** Not allowed: **Тук не се вли́за.**
+## Which verbs?
+- Mostly imperfective: general rules, processes: **Това́ не се ка́зва.** One doesn't say that.
+## With съм or with се?
+- Result: **Врата́та е затво́рена.** Process: **Врата́та се затва́ря автома́тично.**
+## Other ways to say "one"
+- **чове́к**: **Чове́к ни́кога не зна́е.** You never know. **ти**: **Ни́кога не зна́еш.** They: **Ка́зват, че…**
+## No "by"
+- With **се** the doer normally isn't named.
+@tables
+T Four ways without a doer
+Way | Example | English
+се | Тук се говори английски. | English is spoken here.
+they | Казват, че е скъпо. | They say it's expensive.
+човек | Човек никога не знае. | You never know.
+you | Никога не знаеш. | You never know.
+@examples
+Книгата се чете лесно. = The book is easy to read.
+Тук се говори български. = Bulgarian is spoken here.
+Билетите се продават на касата. = Tickets are sold at the ticket office.
+Как се прави баница? = How is banitsa made?
+Това не се казва! = One doesn't say that!
+Вратата се затваря автоматично. = The door closes automatically.
+Човек никога не знае. = You never know.
+Как се пише името ти? = How is your name spelled?
+Продава се къща. = House for sale.
+Дава се под наем. = To let.
+Търси се готвач. = Cook wanted.
+Виното се пие студено. = The wine is drunk cold.
+@transform
+> People, passive with се
+Тук продават билети. = They sell tickets here.
+Тук се продават билети. = Tickets are sold here.
+> Process and result
+Къщата се строи. = The house is being built.
+Къщата е построена. = The house is built.
+@dialogue
+A: Как се яде това? = How do you eat this?
+B: Яде се с ръце. = You eat it with your hands.
+A: А това? = And this?
+B: Това не се яде. Това е салфетка! = You don't eat that. It's a napkin!
+@mistakes
+Тук се продава билети. | Тук се продават билети. | Agreement.
+Как прави се баница? | Как се прави баница? | **се** before the verb.
+Книгата се чете от Иван. | Иван чете книгата. | A doer: active.
+@exercises
+F Тук ___ говори английски. | се | One.
+F Билетите се продава___ тук. | т | Agreement.
+F Как ___ пише това? | се | Spelling.
+F ___ се къща. (for sale) | Продава | Advert.
+F ___ никога не знае. (one) | Човек | "A person".
+M "The house is being built": | Къщата се строи. / Къщата е построена. | 1 | Process.
+T How is this said in Bulgarian? | Как се казва това на български? | **се**.
+T Tickets are sold here. | Тук се продават билети. | Plural.
+B се / баница / прави / как | Как се прави баница? | "How is banitsa made?"
+@summary
+- **се** + third person: things agree, "one" is singular.
+- Processes and rules; results with **съм + -н**.
+- Also **казват, човек, ти**.
+
+LESSON 86 | Causatives and Permission | Карам/накарам някого да, оставям/позволявам някому да and participant roles.
+@intro
+To make somebody do, to let somebody do, to have something done.
+@rules
+## Make: карам / накарам
+D slots Тя ме ка́ра:she makes me | да:to | рабо́тя:I work
+- Person as **direct** object: **Нака́ра го да ча́ка.** The second verb takes that person's form.
+## Let, leave: оставям / оставя
+- Direct: **Оста́ви ме да спя!** Let me sleep!
+## Allow: позволявам / позволя, разрешавам
+- **Receiver**: **Позволи́ ми да до́йда.** Forbid: **забраня́вам на**.
+## Help, ask, advise
+- **пома́гам на… да, мо́ля … да, съве́твам … да**.
+## Have something done
+- Often just the active: **Подстри́гах се.** I had a haircut. **Попра́вих си кола́та.** I had my car repaired. Or **да́вам … на по́правка**.
+## Causing a feeling
+- **разсми́вам** make laugh, **разпла́квам** make cry.
+@tables
+T Who is what?
+Verb | Person | Example
+карам | direct: го, я | Карам го да учи.
+оставям | direct | Оставям го да спи.
+позволявам | receiver: му, ѝ | Позволявам му да играе.
+помагам | receiver | Помагам му да учи.
+@examples
+Майка ми ме кара да уча. = My mother makes me study.
+Остави ме да спя! = Let me sleep!
+Позволи ми да ти помогна. = Allow me to help you.
+Накара ме да чакам. = He made me wait.
+Филмът ме разплака. = The film made me cry.
+Не ми позволяват да пуша. = They don't let me smoke.
+Подстригах се. = I had my hair cut.
+Дадох колата на поправка. = I took the car to be repaired.
+Помогни ми да го отворя! = Help me open it!
+Лекарят ми забрани да пия кафе. = The doctor forbade me to drink coffee.
+Той винаги ме разсмива. = He always makes me laugh.
+Не ме карай да се смея! = Don't make me laugh!
+@transform
+> Doing, making, letting
+Иван учи. = Ivan is studying.
+Мария кара Иван да учи. = Maria makes Ivan study.
+Мария оставя Иван да спи. = Maria lets Ivan sleep.
+> Noun and pronoun
+Позволявам на Иван да играе. = I allow Ivan to play.
+Позволявам му да играе. = I allow him to play.
+@dialogue
+A: Мамо, позволяваш ли ми да изляза? = Mum, may I go out?
+B: Първо подреди стаята си. = First tidy your room.
+A: Татко ме остави да изляза вчера! = Dad let me go out yesterday!
+B: А аз накарах татко да подреди стаята ти! = And I made Dad tidy your room!
+@mistakes
+Кара ми да уча. | Кара ме да уча. | **карам**: direct.
+Позволи ме да дойда. | Позволи ми да дойда. | **позволявам**: receiver.
+Карам го да уча. for "he studies" | Карам го да учи. | His form.
+@exercises
+F Майка ми ___ кара да уча. (me) | ме | Direct.
+F Позволи ___ да дойда! (me) | ми | Receiver.
+F Остави го ___ спи! | да | Link.
+F Карам го да уч___. | и | His form.
+F Не ___ карай да се смея! (me) | ме | Direct.
+M "The film made me cry": | Филмът ме разплака. / Филмът ми разплака. | 1 | Direct.
+T Let him sleep! (friendly) | Остави го да спи! | Direct.
+T Help me open the door! (friendly) | Помогни ми да отворя вратата! | Receiver.
+B чакам / ме / да / накара | Накара ме да чакам. | "He made me wait."
+@summary
+- **карам, оставям** + direct; **позволявам, помагам, забранявам** + receiver.
+- **да** + the other person's form.
+- **Подстригах се**: I had a haircut.
+
+LESSON 87 | Participles and Adverbial Participles | Past active l-participles, passive and present active participles, -йки forms and register restrictions.
+@intro
+Read, reading, having read: Bulgarian participles, from the everyday to the bookish.
+@rules
+## Everyday: -л
+- In the perfect: **чел съм**. As an adjective: **ми́налата се́дмица** last week, **пора́снало дете́** a grown child.
+## Everyday: -н, -т
+- **затво́рена врата́, пече́но пи́ле** roast chicken.
+## Bookish: -щ
+D slots четя́щ:reading, who reads | чове́к:person
+- **рабо́тещ** working, **спя́щ** sleeping. Many are plain adjectives: **сле́дващ** next, **горе́щ** hot, **подхо́дящ** suitable. In speech **ко́йто чете́**.
+## While doing: -йки
+- **чете́йки** reading, **рабо́тейки, зна́ейки**: same subject, only from imperfective verbs: **Върве́йки към къ́щи, сре́щнах Ива́н.** Mostly written; in speech **докато́ вървя́х**. Never changes.
+## The famous mistake
+- The two subjects must be the same: not "Вървейки, заваля дъжд".
+@tables
+T Four participles
+Form | Example | Where
+-л | чел, минал | everywhere
+-н, -т | написан, взет | everywhere
+-щ | работещ, спящ | written; some are adjectives
+-йки | четейки | mostly written
+@examples
+миналата седмица = last week
+печено пиле с картофи = roast chicken with potatoes
+следващата спирка = the next stop
+Спящото дете се усмихна. = The sleeping child smiled. (written)
+Вървейки към къщи, срещнах Иван. = Walking home, I met Ivan. (written)
+Докато вървях към къщи, срещнах Иван. = While I was walking home, I met Ivan.
+Търсим работещи решения. = We're looking for solutions that work.
+Изгубена чанта = lost bag
+Честно казано, не знам. = Frankly speaking, I don't know.
+Не е подходящо за деца. = It isn't suitable for children.
+Гледайки филма, заспах. = Watching the film, I fell asleep. (written)
+Хора, говорещи български = people who speak Bulgarian (written)
+@transform
+> Written and spoken
+Живеещите тук хора са добри. = The people living here are good. (written)
+Хората, които живеят тук, са добри. = The people who live here are good.
+> While
+Пътувайки, четях. = While travelling, I was reading. (written)
+Докато пътувах, четях. = While I was travelling, I was reading.
+@dialogue
+A: Коя е следващата спирка? = What's the next stop?
+B: Централна гара. = The central station.
+A: Изгубих си билета, докато се качвах. = I lost my ticket while getting on.
+B: Не този ли? = Isn't it this one?
+@mistakes
+Вървейки, заваля дъжд. | Докато вървях, заваля дъжд. | Two subjects: no **-йки**.
+напишейки | пишейки | Only imperfective.
+говорещ български човек съм, in chat | говоря български | Bookish.
+@exercises
+F минал___ седмица (last) | ата | Adjective with article.
+F следващ___ спирка (the next) | ата | Adjective.
+F Чете___, заспах. (while reading) | йки | Written.
+F печен___ пиле | о | Neuter.
+M In speech you say: | вървейки към къщи / докато вървях към къщи | 2 | Everyday.
+M **-йки** needs: | the same subject in both halves / two different subjects | 1 | One person.
+T last week | миналата седмица | Everyday.
+T the people who live here | хората, които живеят тук | Everyday.
+B е / спирка / коя / следващата | Коя е следващата спирка? | "What's the next stop?"
+@summary
+- Everyday: **-л** (**минал**), **-н, -т** (**печен**).
+- Bookish: **-щ** (**работещ**), **-йки** (**четейки**, same subject).
+- Speech: **който…, докато…**
+
+LESSON 88 | Verbal Nouns | Четене, писане, строителство and other nominalizations; articles and modifiers.
+@intro
+Reading, writing, smoking: turn a verb into a noun with **-не**.
+@rules
+## -не: from imperfective verbs
+D slots пу́ше:smok- | не:-ing | то:the
+- **чета́: че́тене, пи́ша: пи́сане, пу́ша: пу́шене, плу́вам: плу́ване, пъту́вам: пъту́ване**. Always neuter.
+## With article
+- **Пу́шенето е забране́но.** Smoking is forbidden: in general usually with the article.
+## Of what: на
+- **че́тенето на кни́ги** reading books.
+## -ние, -ство: results, abstract
+- **реше́ние** decision, **упражне́ние** exercise, **строи́телство** building trade, **прия́телство** friendship.
+## Without an ending
+- **ход** walk, **вход** entrance, **разгово́р** conversation, **рабо́та** work.
+## Verb or noun?
+- "I like reading": **Оби́чам да чета́** is more natural than the noun.
+@tables
+T Verb and noun
+Verb | Noun | English
+чета | четене | reading
+пиша | писане | writing
+пътувам | пътуване | journey
+реша | решение | decision
+говоря | говорене | speaking
+@examples
+Пушенето е забранено. = Smoking is forbidden.
+Четенето е полезно. = Reading is good for you.
+Приятно пътуване! = Have a good journey!
+курс по плуване = swimming course
+Имам нужда от решение. = I need a decision.
+Писането на писма отнема време. = Writing letters takes time.
+Обичам да чета. = I like reading.
+Благодаря за разбирането. = Thank you for your understanding.
+Това е добро упражнение. = This is a good exercise.
+Работи в строителството. = He works in construction.
+Готвенето му е страст. = Cooking is his passion.
+Писна ми от чакане! = I'm fed up with waiting!
+@transform
+> Verb and noun
+Тук не се пуши. = No smoking here.
+Пушенето е забранено. = Smoking is forbidden.
+> Two ways
+Обичам да пътувам. = I like to travel.
+Обичам пътуванията. = I like journeys.
+@dialogue
+A: Какво обичаш да правиш? = What do you like doing?
+B: Готвенето и четенето. = Cooking and reading.
+A: Едновременно? = At the same time?
+B: Да, затова всичко загаря! = Yes, that's why everything burns!
+@mistakes
+Пушене е забранено. | Пушенето е забранено. | In general: article.
+прочитане for "reading" as a hobby | четене | From the imperfective.
+четенето книги | четенето на книги | Of: **на**.
+@exercises
+F Пушене___ е забранено. | то | Article.
+F Приятно ___! (journey) | пътуване | Noun.
+F четенето ___ книги | на | Of.
+F курс по плува___ | не | **-не**.
+M Nouns in **-не** are: | neuter / feminine | 1 | Always.
+M More natural for "I like reading": | Обичам да чета. / Обичам четенето. | 1 | Verb.
+T Thank you for waiting. (use the noun) | Благодаря за чакането. | **-то**.
+T I need a decision. | Имам нужда от решение. | **-ние**.
+B полезно / е / четенето | Четенето е полезно. | "Reading is good for you."
+@summary
+- **-не** neuter, from imperfective verbs; article in general statements; **на** for "of".
+- **-ние, -ство** results and abstracts.
+- For "like doing" rather **обичам да**.
+
+LESSON 89 | Particles and Conversational Nuance | Нали, пък, ли, де, май, уж, чак, дори and politeness; standard and colloquial forms.
+@intro
+**Нали́, пък, де, май, уж, чак, дори́**: tiny words that make you sound alive.
+@rules
+## нали
+- Right? **Ще до́йдеш, нали́?** Also "since, as you know": **Нали́ ти ка́зах!** I told you, didn't I!
+## пък
+- Contrast: **Аз пък оби́чам зи́мата.** Surprise: **Къде́ пък е той?**
+## де
+D slots Ха́йде:come on | де:please, impatient
+- Impatience, friendly pressure: **Ела́ де!** Do come! **Да, де!** Well, yes!
+## май, уж
+- **май** I think, seems; **уж** supposedly: **Уж е бо́лен.**
+## чак, дори, даже
+- **чак** only, not until; as far as: **чак у́тре, чак до море́то**. **дори́, да́же** even.
+## ами, ей, бе, ма
+- **ами́** well...; **ей** hey. **бе** (to men), **ма** (to women): very familiar, can be rude: understand, don't use.
+## Polite ones
+- **мо́ля, ако́ оби́чате, извиня́вайте, за съжале́ние** unfortunately.
+@tables
+T Little words
+Word | Idea | Example
+нали | right? | Топло е, нали?
+де | come on! | Кажи де!
+май | I think | Май вали.
+уж | supposedly | Уж спи.
+чак | not until | чак утре
+дори | even | дори аз
+@examples
+Ще дойдеш, нали? = You'll come, won't you?
+Нали ти казах! = I told you, didn't I!
+Аз пък обичам зимата. = Me, I like winter.
+Хайде де! = Oh, come on!
+Май ще вали. = I think it's going to rain.
+Уж е на диета! = He's supposed to be on a diet!
+Той се върна чак в полунощ. = He didn't come back until midnight.
+Дори децата го знаят. = Even the children know it.
+Ами… не знам. = Well... I don't know.
+Само един въпрос, ако обичате. = Just one question, please.
+За съжаление нямаме места. = Unfortunately we have no seats.
+Кажи де! = Go on, tell me!
+@transform
+> Neutral and coloured
+Кажи ми! = Tell me!
+Кажи ми де! = Go on, tell me!
+> How sure?
+Спи. = He's asleep.
+Май спи. = I think he's asleep.
+Уж спи. = He's supposed to be asleep.
+@dialogue
+A: Хайде де, закъсняваме! = Come on, we're late!
+B: Идвам, идвам! = I'm coming!
+A: Нали беше готов? = I thought you were ready?
+B: Ами… почти! = Well... nearly!
+@mistakes
+Бе, господине! | Извинете, господине! | **бе** is rude to strangers.
+Ще дойдеш, не е ли? | Ще дойдеш, нали? | Always **нали**.
+Нали? at the start with the voice of a question for "really?" | Наистина ли? | Really: **наистина ли**.
+@exercises
+F Топло е, ___? | нали | Right?
+F Хайде ___! | де | Impatience.
+F ___ ще вали. (I think) | Май | Colloquial.
+F Върна се ___ в полунощ. (not until) | чак | Late.
+F ___ децата го знаят. (even) | Дори | Or **даже**.
+M **Уж е болен** means: | he really is ill / he's supposed to be ill | 2 | Doubt.
+M **бе** to a stranger is: | friendly / rude | 2 | Avoid.
+T You're coming, aren't you? (friendly, future) | Ще дойдеш, нали? | **нали**.
+B пък / кафе / искам / аз | Аз пък искам кафе. | "Me, I want a coffee."
+@summary
+- **нали** right?, **де** come on, **пък** contrast, **май** I think, **уж** supposedly, **чак** not until, **дори** even.
+- **бе, ма**: understand, don't use.
+
+LESSON 90 | Word Formation | Diminutives, prefixes/suffixes, productive noun and adjective formations and common lexical pairs.
+@intro
+A little house, a baker, unhappy: word families help you guess new words.
+@rules
+## Small and dear
+- **-че, -чка, -ка, -енце, -ица**: **къ́ща: къ́щичка, ма́са: ма́сичка, стол: сто́лче, дете́: дете́нце, кни́га: кни́жка**. Those in **-че, -нце** are neuter. In the café **кафе́нце**: a friendly tone, not a small cup.
+## People
+- **-ар, -тел, -ач, -ист, -ец**: **хлеба́р** baker, **учи́тел, готва́ч** cook. Women **-ка**: **учи́телка**.
+## Abstract
+D slots добр:good | ота́:-ness
+- **-ост, -ота, -ство**: **ра́дост** joy, **доброта́** goodness, **прия́телство** friendship.
+## Places
+- **-ница, -ня**: **книжа́рница** bookshop, **сладка́рница** pastry shop.
+## Adjectives
+- **-ен, -ски, -ов**: **ле́тен** summer, **гра́дски** town, **я́бълков** apple.
+## Opposites
+- **не-, без-**: **нещастли́в** unhappy, **безопа́сен** safe.
+@tables
+T Families
+Root | Family
+хляб | хлебар baker, хлебарница bakery, хлебче bread roll
+уча | учител teacher, училище school, ученик pupil
+книга | книжка little book, книжарница bookshop
+приятел | приятелка (woman), приятелство friendship
+@examples
+Живеят в малка къщичка. = They live in a small little house.
+Искаш ли кафенце? = Fancy a nice coffee?
+Хлебарят става рано. = The baker gets up early.
+Къде има книжарница? = Where is there a bookshop?
+Детенцето спи. = The little child is asleep.
+ябълков сок = apple juice
+Това място е безопасно. = This place is safe.
+Приятелството е важно. = Friendship is important.
+Нещастлив ли си? = Are you unhappy? (to a man)
+градският транспорт = city transport
+Купи ми сладолед, татенце! = Buy me an ice cream, Daddy dear!
+Учителката на сина ми е млада. = My son's teacher is young. (a woman)
+@transform
+> Big and small
+стол = chair
+столче = little chair
+> Adjective, noun
+добър = good
+доброта = goodness
+> Opposite
+щастлив = happy
+нещастлив = unhappy
+@dialogue
+A: Искате ли кафенце? = Would you like a nice coffee?
+B: С удоволствие! = With pleasure!
+A: И едно малко сладкишче? = And a little cake?
+B: Не малко. Голямо! = Not a little one. A big one!
+@mistakes
+малкият столче | малкото столче | **-че** is neuter.
+не щастлив | нещастлив | Together.
+книжарница for "library" | библиотека | **книжарница** sells books.
+@exercises
+F стол: стол___ (little chair) | че | Small.
+F учител: учител___ (woman) | ка | Woman.
+F ___щастлив: unhappy | не | Opposite.
+F приятел___: friendship | ство | Abstract.
+M **книжарница** is a: | bookshop / library | 1 | Books for sale.
+M **столче** is: | masculine / neuter | 2 | **-че**.
+T apple juice | ябълков сок | **-ов**.
+T Would you like a coffee? (friendly tone, small form) | Искаш ли кафенце? | Dear, not small.
+B безопасно / място / това / е | Това място е безопасно. | "This place is safe."
+@summary
+- Small: **-че, -чка, -енце**; people **-ар, -тел, -ач, -ка**; abstract **-ост, -ота, -ство**; places **-ница**.
+- **не-, без-** opposites.
+- Small forms also show friendliness.
+
+LESSON 91 | Practical Dialogues and Reading | Menus, signs, transport, shopping, introductions, messages and everyday stories.
+@intro
+Out and about: menu, train, shop, message, a little story. Read first, then check the English.
+@rules
+## In the restaurant
+- **сала́та, су́па, основно́, десе́рт, напи́тки**; **Наздра́ве!** cheers; **сме́тката** the bill.
+## Transport
+- **биле́т за Ва́рна, оти́ване и връ́щане** return, **колово́з** track, platform, **закъсне́ние** delay.
+## Shopping
+- **Мо́же ли да про́бвам?** May I try it on? **разме́р** size, **с ка́рта** by card, **в брой** cash.
+D slots Мо́же ли:may I | да:that | про́бвам:I try on
+## Messages
+- **Здраве́й! / Здраве́йте, … По́здрави,** Regards. Between friends **Целу́вки!** Kisses.
+## Reading a story
+- Watch the tenses: imperfect scene, aorist events, maybe reported forms.
+@tables
+T A small menu
+Bulgarian | English
+шопска салата | Shopska salad
+таратор | cold yoghurt and cucumber soup
+кебапчета | grilled minced meat rolls
+баница със сирене | cheese banitsa
+кисело мляко с мед | yoghurt with honey
+@examples
+Една шопска салата и две бири, моля. = A Shopska salad and two beers, please.
+Може ли сметката? = Could we have the bill?
+Билет за Варна, отиване и връщане. = A ticket to Varna, return.
+Влакът има десет минути закъснение. = The train is ten minutes late.
+Може ли да пробвам тази риза? = May I try on this shirt?
+С карта ли ще платите? = Will you pay by card? (polite)
+Имате ли по-голям размер? = Do you have a bigger size?
+Внимание! Затварят се вратите. = Attention! The doors are closing.
+Здравей! Ще закъснея с десет минути. = Hi! I'll be ten minutes late.
+Уважаема госпожо Петрова, … Поздрави, Анна = Dear Mrs Petrova, ... Regards, Anna
+Вчера валеше. Изведнъж една котка влезе през прозореца. = It was raining yesterday. Suddenly a cat came in through the window.
+Седна на стола ми и заспа. = It sat down on my chair and fell asleep.
+@transform
+> From direct to polite
+Искам сметката. = I want the bill.
+Може ли сметката, моля? = Could we have the bill, please?
+> Friend and office
+Здравей, Ани! Целувки, Мария = Hi Ani! Love, Maria
+Уважаеми господин Иванов, … С уважение, Мария Петрова = Dear Mr Ivanov, ... Yours sincerely, Maria Petrova
+@dialogue
+A: Добър вечер! Избрахте ли? = Good evening! Have you chosen?
+B: Какво ще ни препоръчате? = What would you recommend?
+A: Кебапчетата са много хубави. = The kebapcheta are very good.
+B: Аз не ям месо. Може ли една баница? = I don't eat meat. Could I have a banitsa?
+A: Разбира се. А за господина кебапчета? = Of course. And kebapcheta for the gentleman?
+B: За господина и моите! = For the gentleman, mine too!
+@mistakes
+Искам сметка! | Може ли сметката, моля? | Polite, and the bill.
+Билет на Варна | Билет за Варна | Destination: **за**.
+Целувки to an office | С уважение | Register.
+@exercises
+F Може ___ сметката? | ли | Polite.
+F билет ___ Варна | за | Destination.
+F Може ли ___ пробвам? | да | Try on.
+F Имате ли ___-голям размер? | по | Bigger.
+M At the end of a letter to an office: | С уважение / Целувки | 1 | Formal.
+M **отиване и връщане** is a: | return ticket / single ticket | 1 | There and back.
+T Can I pay by card? | Може ли да платя с карта? | **с карта**.
+T The train is late. | Влакът закъснява. | Or **има закъснение**.
+B бири / моля / две | Две бири, моля. | "Two beers, please."
+R Вчера валеше. Една котка влезе през прозореца, седна на стола ми и заспа. | It was raining yesterday. A cat came in through the window, sat down on my chair and fell asleep. | Scene **валеше**, then three events.
+@summary
+- **Може ли сметката? Билет за… Може ли да пробвам?**
+- **С уважение / Поздрави / Целувки**.
+- Stories: imperfect scene, aorist events.
+
+LESSON 92 | Putting Everything Together | Combine aspect, article placement, clitics, да clauses, conditions, evidence and register in practical dialogues.
+@intro
+Aspect, articles, little words, **да**, conditions and who-told-you: everything in one lesson.
+@rules
+## Your check list
+- 1. Known thing? Article at the end: **кни́гата**. 2. Whole or process? Aspect: **дам / да́вам**. 3. To whom, what: **му я**. 4. Never first: **Да́вам му я**, but **Аз му я да́вам**. 5. Two verbs: **да**. 6. Real or unreal: **ако́ и́мам… ще / ако́ и́мах… бих**. 7. Seen or heard: **дойде́ / дошъ́л**. 8. **ти** or **Ви́е**.
+## One sentence grows
+D slots Ще:future | му:to him | я:it | дам:give, once
+## Register
+- Speech: short article, **май, нали́, де**. Writing: **-ът** for the subject, **-йки**, passive.
+## What next?
+- Radio, songs, series with subtitles: listen for stress and the little words. Speak with people: they'll be delighted.
+@tables
+T One idea, all the forms
+Form | Bulgarian
+present | Давам му я.
+past | Дадох му я.
+future | Ще му я дам.
+perfect | Дал съм му я.
+command | Дай му я!
+negative command | Не му я давай!
+condition | Бих му я дал.
+@examples
+Ако го видиш, дай му я. = If you see him, give it to him.
+Казах му, че ще му я дам. = I told him I'd give it to him.
+Книгата я дадох на Иван. = The book I gave to Ivan.
+Искам да ти кажа нещо. = I want to tell you something.
+Докато чаках, прочетох цялата книга. = While I was waiting, I read the whole book.
+Мария щяла да се мести в Рим. = Maria is going to move to Rome, I hear.
+Можете ли да ми помогнете, моля? = Can you help me, please? (polite)
+Ако знаех по-рано, щях да ти се обадя. = If I had known earlier, I'd have called you.
+Градът, в който живея, е малък. = The town I live in is small.
+Вече съм я чела, но пак ще я прочета. = I've already read it, but I'll read it again. (a woman)
+Не го купувай, по-евтино е на пазара. = Don't buy it, it's cheaper at the market.
+Радвам се, че научих толкова много! = I'm glad I've learned so much!
+@transform
+> The whole journey
+Давам му книгата. = I give him the book.
+Давам му я. = I give it to him.
+Дадох му я. = I gave it to him.
+Ще му я дам. = I will give it to him.
+Ако имах време, бих му я дал. = If I had time, I would give it to him (male speaker).
+> Seen and heard
+Мария замина. = Maria has left. (I saw it)
+Мария заминала. = Maria has left, they say.
+@dialogue
+A: Здравей! Чух, че си се преместил. = Hi! I heard you've moved.
+B: Да, в малка къща до морето. Ела да я видиш! = Yes, to a small house by the sea. Come and see it!
+A: Ако имах време, щях да дойда още утре. = If I had time, I'd come tomorrow.
+B: Ще ти дам ключа. Стой колкото искаш. = I'll give you the key. Stay as long as you like.
+A: Сериозно ли? Дай ми го веднага! = Seriously? Give it to me right away!
+@mistakes
+Искам да давам му книгата днес. | Искам да му дам книгата днес. | Aspect and place.
+Ако ще го видиш, дай я му. | Ако го видиш, дай му я. | No **ще**; whom before what.
+Новата книгата я дадох. | Новата книга му я дадох. | One article.
+@exercises
+F Ако го видиш, дай му ___. (the book) | я | Feminine.
+F Ще му я ___. (I give, once) | дам | Perfective.
+F Ако имах време, ___ му я дал. | бих | Unreal.
+F Градът, в ___ живея, е малък. | който | Relative.
+F Искам ___ ти кажа нещо. | да | Two verbs.
+M "I hear she's leaving": | Щяла да замине. / Щеше да замине. | 1 | Reported.
+M Which is right? | Аз му я давам. / Аз давам му я. | 1 | Before the verb.
+T Don't give it to her! (the key, friendly) | Не ѝ го давай! | Imperfective, before the verb.
+T I'm glad you came. (friendly, past) | Радвам се, че дойде. | Fact: **че**.
+B книгата / на / я / дадох / Иван | Книгата я дадох на Иван. | "The book I gave to Ivan."
+R Живея в малък град до морето. Сутрин пия кафе и чета. Ако дойдеш, ще ти покажа плажа. | I live in a small town by the sea. In the morning I drink coffee and read. If you come, I'll show you the beach. | Everything together. Congratulations!
+@summary
+- Article, aspect, little words, **да**, conditions, reported forms: you know them all.
+- Listen to stress, talk to people. **Успе́х!** Good luck!

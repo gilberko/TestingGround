@@ -1,0 +1,753 @@
+PART 4 | Prepositions, Conjunctions and Modifiers | Intermediate
+
+LESSON 51 | Basic Prepositions | В/във, на, от, до, за, със/с, без, към, през, по and common meanings.
+@intro
+Without cases, prepositions do all the work: ten small words you need every minute.
+@rules
+## The ten
+- **в** in, to; **на** on, at, to, of; **от** from, of, by; **до** next to, until, to; **за** for, about, to (a destination); **с** with, by; **без** without; **към** towards; **през** through, during; **по** along, on, by.
+## във, със
+D slots във:before в, ф | Ва́рна:Varna
+- **в** becomes **във** before **в, ф**: **във Ва́рна, във фи́рмата**. **с** becomes **със** before **с, з**: **със Со́ня, със за́хар**.
+## The noun never changes
+- Only the masculine article is short: **в града́**. Pronouns take the long object form: **с не́го, за мен**.
+## на has two big jobs
+- Place: **на ма́сата**. Of, to: **кни́гата на Ива́н** (lesson 54).
+@tables
+T Prepositions
+Preposition | Main meaning | Example
+в | in, to | в стаята
+на | on, at, of, to | на масата
+от | from | от София
+за | for, about | за теб
+с | with, by | с влак
+без | without | без захар
+@examples
+Кафе със захар, моля. = Coffee with sugar, please.
+Чай без мляко. = Tea without milk.
+Живея във Варна. = I live in Varna.
+Книгата е на масата. = The book is on the table.
+Идвам от работа. = I'm coming from work.
+Това е за теб. = This is for you.
+Говорим за филма. = We're talking about the film.
+Пътувам с влак. = I'm travelling by train.
+Вървим през парка. = We're walking through the park.
+Разхождаме се по плажа. = We're walking along the beach.
+Вървя към гарата. = I'm walking towards the station.
+До утре! = See you tomorrow!
+@transform
+> With and without
+кафе с мляко = coffee with milk
+кафе без мляко = coffee without milk
+> Easy or doubled
+в София = in Sofia
+във Варна = in Varna
+@dialogue
+A: Кафето с мляко ли го пиеш? = Do you take your coffee with milk?
+B: Без мляко, но със захар. = Without milk, but with sugar.
+A: Колко захар? = How much sugar?
+B: Три лъжички. На диета съм от утре. = Three spoons. I'm on a diet from tomorrow.
+@mistakes
+в Варна | във Варна | Before **в, ф**.
+с захар | със захар | Before **с, з**.
+с той | с него | Pronoun: object form.
+@exercises
+F кафе ___ захар (with) | със | Before **з**.
+F Живея ___ Варна. | във | Before **в**.
+F Това е ___ теб. (for) | за | For.
+F чай ___ мляко (without) | без | Without.
+F Идвам ___ работа. (from) | от | From.
+M **Говорим за филма**: | for the film / about the film | 2 | **говоря за**.
+T I'm travelling by bus. | Пътувам с автобус. | **с**.
+T This is for me. | Това е за мен. | Object form.
+B парка / през / вървим | Вървим през парка. | "We're walking through the park."
+@summary
+- **в на от до за с без към през по**.
+- **във** before **в, ф**; **със** before **с, з**.
+- Pronouns: **мен, теб, него**.
+
+LESSON 52 | Location and Direction | В, на, към, до, от, из, пред, зад, върху, под and movement versus location contexts.
+@intro
+Where and where to use the same prepositions in Bulgarian. The verb tells whether you're moving.
+@rules
+## в or на?
+- **в**: inside, towns, countries: **в ста́ята, в Со́фия, в Бълга́рия**. **на**: surfaces, events, open places: **на ма́сата, на у́лицата, на конце́рт, на море́, на планина́, на рабо́та, на учи́лище, на го́сти**.
+## Same for both
+D slots Оти́вам:I'm going | в:to, in | Со́фия:Sofia
+- **В Со́фия съм. Оти́вам в Со́фия.**
+## Position
+- **пред** in front of, **зад** behind, **над** above, **под** under, **върху́** on top of, **между́** between, **до** next to, **срещу́** opposite, **из** around in, all over.
+## From
+- **от**: **от Со́фия, от ма́сата**.
+## At a person's
+- **при**: **при Ива́н, при ле́каря**: at and to.
+## Destination
+- **за**: **вла́кът за Ва́рна**.
+@tables
+T Place words
+Bulgarian | English
+пред хотела | in front of the hotel
+зад хотела | behind the hotel
+до хотела | next to the hotel
+срещу хотела | opposite the hotel
+под масата | under the table
+между къщите | between the houses
+@examples
+Котката е под масата. = The cat is under the table.
+Чакам те пред киното. = I'm waiting for you in front of the cinema.
+Паркингът е зад хотела. = The car park is behind the hotel.
+Отиваме на море. = We're going to the seaside.
+Децата са на училище. = The children are at school.
+Бях при лекаря. = I was at the doctor's.
+Влакът за Варна тръгва в шест. = The train to Varna leaves at six.
+Банката е между пощата и аптеката. = The bank is between the post office and the chemist's.
+Разхождаме се из града. = We're strolling around the town.
+Лампата е над масата. = The lamp is above the table.
+Ела при мен! = Come to me!
+Живеем в планината. = We live in the mountains.
+@transform
+> Being and going
+В София съм. = I'm in Sofia.
+Отивам в София. = I'm going to Sofia.
+Идвам от София. = I'm coming from Sofia.
+> People
+При баба съм. = I'm at grandma's.
+Отивам при баба. = I'm going to grandma's.
+@dialogue
+A: Къде са ми очилата? = Where are my glasses?
+B: До телевизора? = Next to the TV?
+A: Не. И под вестника не са. = No. And they're not under the newspaper.
+B: На носа ти са! = They're on your nose!
+@mistakes
+Отивам до лекаря. for a visit | Отивам при лекаря. | A person: **при**.
+в работа for "at work" | на работа | **на**.
+Чакам пред на киното. | Чакам пред киното. | One preposition.
+@exercises
+F Котката е ___ масата. (under) | под | Position.
+F Децата са ___ училище. | на | Fixed.
+F Отивам ___ баба. | при | A person.
+F влакът ___ Варна | за | Destination.
+F Банката е ___ хотела. (next to) | до | Near.
+M "I'm in Sofia" and "I'm going to Sofia" both use: | в / при | 1 | Same preposition.
+T The car is in front of the house. | Колата е пред къщата. | **пред**.
+T We're going to the seaside. | Отиваме на море. | **на**.
+B зад / е / хотела / паркингът | Паркингът е зад хотела. | "The car park is behind the hotel."
+@summary
+- **в** inside, **на** surfaces, events, **при** people; same for place and goal.
+- **пред, зад, над, под, до, срещу, между, из**.
+- **от** from, **за** destination.
+
+LESSON 53 | Time and Duration | От, до, след, преди, през, за, по, в and duration/starting points.
+@intro
+At five, on Monday, in May, two days ago, in an hour, for a week.
+@rules
+## в, през
+- Hours and days: **в пет часа́, в понеде́лник**. Months, seasons, years: **през май, през ля́тото, през 2026 годи́на**.
+## Ago, in
+D slots преди́:ago | два дни:two days
+- **преди́ два дни** two days ago; **след два дни** in two days.
+## Before, after
+- **преди́ обя́д** before lunch, **след обя́д** after lunch.
+## From, to, by
+- **от пет до се́дем; до пе́тък** by, until Friday.
+## How long?
+- No preposition: **Ча́ках два часа́.** Planned stay, or time needed: **за**: **Оти́вам за се́дмица. Сти́гам за два часа́.** For two hours already: **от два часа́**.
+## Per, each
+- **по три пъ́ти на ден** three times a day; **все́ки ден**.
+@tables
+T Time
+Bulgarian | English
+в понеделник | on Monday
+през май | in May
+преди седмица | a week ago
+след седмица | in a week
+за седмица | for a week
+от седмица | for a week already
+до петък | by, until Friday
+@examples
+Започваме в девет часа. = We start at nine.
+През лятото ходим на море. = In summer we go to the seaside.
+Пристигнах преди два дни. = I arrived two days ago.
+Ще се върна след един час. = I'll be back in an hour.
+Отиваме там за една седмица. = We're going there for a week.
+Чаках два часа. = I waited for two hours.
+Работя от девет до пет. = I work from nine to five.
+Трябва да го направя до петък. = I have to do it by Friday.
+След работа ходя на фитнес. = After work I go to the gym.
+По три пъти на ден. = Three times a day.
+Родена съм през май. = I was born in May. (a woman)
+Стигам до работа за двайсет минути. = I get to work in twenty minutes.
+@transform
+> Back and forward
+преди един месец = a month ago
+след един месец = in a month
+> How long?
+Бях там една седмица. = I was there for a week.
+Отивам там за една седмица. = I'm going there for a week.
+@dialogue
+A: Кога започва филмът? = When does the film start?
+B: В осем. Среща след половин час? = At eight. Shall we meet in half an hour?
+A: Ще дойда след вечеря. = I'll come after dinner.
+B: Но до осем, нали? = But by eight, okay?
+@mistakes
+на понеделник for "on Monday" | в понеделник | Day: **в**.
+два дни преди for "two days ago" | преди два дни | **преди** first.
+след два часа for "it took two hours" | за два часа | Time needed: **за**.
+@exercises
+F ___ понеделник | в | Day.
+F ___ лятото | през | Season.
+F ___ два дни (ago) | преди | Back.
+F Ще се върна ___ един час. (in) | след | Forward.
+F Работя от девет ___ пет. | до | To.
+M "I've been waiting for an hour": | Чакам за един час. / Чакам от един час. | 2 | Since.
+T by Friday | до петък | Limit.
+T after lunch | след обяд | **след**.
+B май / София / отиваме / през / в | През май отиваме в София. | "In May we're going to Sofia."
+@summary
+- **в** hours, days; **през** months, seasons, years.
+- **преди** ago, before; **след** in, after; **до** by, until; **за** for, within; **от** since.
+
+LESSON 54 | Recipient and Possession Phrases | На + noun for recipient/possession, distinction from short dative/possessive forms.
+@intro
+**На** says both "of" and "to": **къ́щата на Ива́н** Ivan's house, **да́вам на Ива́н** I give to Ivan.
+@rules
+## Of
+D slots къ́щата:the house | на:of | Ива́н:Ivan
+- The owned thing has the article: **кола́та на ма́йка ми**.
+## To
+- **да́вам, ка́звам, пи́ша, пока́звам, пома́гам** help, **оба́ждам се** call: **Пома́гам на ба́ба.**
+## Short pronouns replace it
+- Owner: **къ́щата му** his house. Receiver: **да́вам му** I give him.
+## Two "на" in one sentence
+- **Да́вам ключа́ на кола́та на Ива́н.** I give Ivan the car key; or: the key of Ivan's car. Context decides; the short **му** makes it clear: **Да́вам му ключа́.**
+## Of without на
+- Quantity: **ча́ша вода́** a glass of water, **кило́ я́бълки**. Material: **от**: **ма́са от дърво́**. One of: **еди́н от нас**.
+@tables
+T Two jobs of на
+Job | With noun | With pronoun
+owner | колата на Иван | колата му
+receiver | казвам на Иван | казвам му
+owner | къщата на Мария | къщата ѝ
+receiver | пиша на Мария | пиша ѝ
+@examples
+Това е колата на брат ми. = This is my brother's car.
+Давам книгата на Иван. = I'm giving Ivan the book.
+Помагам на баба. = I'm helping grandma.
+Обаждам се на Мария. = I'm calling Maria.
+центърът на града = the centre of the town
+Кажи на Иван! = Tell Ivan!
+Чаша вода, моля. = A glass of water, please.
+Един от нас трябва да остане. = One of us has to stay.
+Името на хотела е „Рила“. = The hotel's name is Rila.
+Пиша писмо на леля ми. = I'm writing a letter to my aunt.
+Масата е от дърво. = The table is made of wood.
+Столицата на България е София. = The capital of Bulgaria is Sofia.
+@transform
+> Owner: noun, pronoun
+къщата на Мария = Maria's house
+къщата ѝ = her house
+> Receiver: noun, pronoun
+Пиша на Мария. = I'm writing to Maria.
+Пиша ѝ. = I'm writing to her.
+@dialogue
+A: На кого се обаждаш? = Who are you calling?
+B: На сестрата на Иван. = Ivan's sister.
+A: Защо? = Why?
+B: Търся телефона на Иван! = I'm looking for Ivan's phone!
+@mistakes
+Иван къща | къщата на Иван | Of: **на**, thing first.
+чаша на вода | чаша вода | Quantity without **на**.
+Помагам баба. | Помагам на баба. | Receiver: **на**.
+@exercises
+F колата ___ Иван | на | Owner.
+F Помагам ___ баба. | на | Receiver.
+F чаша ___: a glass of water | вода | No **на**.
+F Масата е ___ дърво. | от | Material.
+F Пиша на Иван. Пиша ___. | му | Pronoun.
+M **Обаждам се на Мария**: | I'm calling Maria / I'm answering for Maria | 1 | Phone: **на**.
+T Tell Maria! (friendly) | Кажи на Мария! | **на**.
+T Ivan's sister | сестрата на Иван | Article.
+B майка / на / колата / е / ми / това | Това е колата на майка ми. | "This is my mother's car."
+@summary
+- **на**: of and to.
+- Short: **му, ѝ** for both jobs.
+- Quantity: nothing; material, one of: **от**.
+
+LESSON 55 | Verb–Preposition Combinations | Чакам, мисля за, говоря с/за, завися от, интересувам се от, грижа се за; lexical choices.
+@intro
+Wait for, think about, depend on: each verb has its favourite preposition, or none.
+@rules
+## No preposition in Bulgarian
+- **ча́кам** wait for, **тъ́рся** look for, **слу́шам** listen to, **гле́дам** look at.
+## за
+- **ми́сля за** think about, **гово́ря за** talk about, **гри́жа се за** look after, **мо́ля за** ask for, **благодаря́ за** thank for.
+D slots Интересу́вам се:I'm interested | от:in | му́зика:music
+## от
+- **интересу́вам се от** be interested in, **зави́ся от** depend on, **страху́вам се от** be afraid of, **и́мам ну́жда от** need.
+## с
+- **гово́ря с** talk to, **запозна́вам се с** meet, **занима́вам се с** do, deal with.
+## на
+- **оба́ждам се на** phone, **пома́гам на** help, **сме́я се на** laugh at, **надя́вам се на** hope for, **отгова́рям на** answer.
+## Question
+- Preposition first: **За какво́ ми́слиш? С кого́ гово́риш?**
+@tables
+T Verb and preposition
+Verb | Bulgarian | English
+чакам | – | wait for
+мисля | за | think about
+завися | от | depend on
+говоря | с / за | talk to / about
+помагам | на | help
+@examples
+Чакам те. = I'm waiting for you.
+За какво мислиш? = What are you thinking about?
+Интересувам се от история. = I'm interested in history.
+Това зависи от времето. = That depends on the weather.
+Говоря с Иван за работа. = I'm talking to Ivan about work.
+Тя се грижи за децата. = She looks after the children.
+Благодаря за помощта. = Thank you for the help.
+Страхувам се от кучета. = I'm afraid of dogs.
+Слушам музика. = I'm listening to music.
+Търся си ключовете. = I'm looking for my keys.
+С какво се занимаваш? = What do you do?
+Отговори на въпроса! = Answer the question!
+@transform
+> Statement and question
+Мисля за морето. = I'm thinking about the sea.
+За какво мислиш? = What are you thinking about?
+За кого мислиш? = Who are you thinking about?
+> With and about
+Говоря с Мария. = I'm talking to Maria.
+Говоря за Мария. = I'm talking about Maria.
+@dialogue
+A: За какво мислиш? = What are you thinking about?
+B: За почивката. = The holiday.
+A: Къде ще ходиш? = Where will you go?
+B: Зависи от парите! = That depends on the money!
+@mistakes
+Чакам за теб. | Чакам те. | No preposition.
+Интересувам се в музика. | Интересувам се от музика. | **от**.
+Какво мислиш за? | За какво мислиш? | Preposition first.
+@exercises
+F Мисля ___ теб. | за | About.
+F Това зависи ___ теб. | от | Depend.
+F Говоря ___ Иван. (to) | с | With.
+F Помагам ___ сестра ми. | на | Receiver.
+F Интересувам се ___ спорт. | от | Interest.
+M "I'm looking for my key": | Търся ключа си. / Търся за ключа си. | 1 | No preposition.
+T I'm afraid of dogs. | Страхувам се от кучета. | **от**.
+T Thank you for the coffee. | Благодаря за кафето. | **за**.
+B зависи / времето / това / от | Това зависи от времето. | "That depends on the weather."
+@summary
+- None: **чакам, търся, слушам, гледам**.
+- **за** about, for; **от** depend, interest, fear; **с** talk to; **на** help, call, answer.
+- Learn the verb with its preposition.
+
+LESSON 56 | Coordinating Conjunctions | И, или, а, но, обаче, пък, затова and clause relationships.
+@intro
+And, or, but: Bulgarian has two words for "but" and a special "and" for contrast.
+@rules
+## and
+- **и** adds. **а** contrasts two things: **Аз рабо́тя, а той спи.** **и… и…** both... and.
+## but
+- **но**; also **оба́че** however, after the first word: **Той оба́че не дойде́.** After a negative **а**: **Не чай, а кафе́.**
+D slots Не чай:not tea | а:but | кафе́:coffee
+## or
+- **и́ли; и́ли… и́ли…** either... or; **ни́то… ни́то…** neither... nor.
+## so
+- **зато́ва** that's why: **Вали́, зато́ва си стои́м вкъ́щи.**
+## пък
+- Light contrast in speech: **Аз пък не знам.** As for me, I don't know.
+## not only
+- **не са́мо… но и…**
+## Commas
+- Before **а, но, зато́ва**; not before a single **и, и́ли**.
+@tables
+T Linkers
+Bulgarian | English
+и | and
+а | and, but (contrast)
+но | but
+обаче | however
+или | or
+затова | that's why
+@examples
+Имам брат и сестра. = I have a brother and a sister.
+Аз готвя, а той мие чиниите. = I cook and he washes the dishes.
+Скъпо е, но е хубаво. = It's expensive but nice.
+Не чай, а кафе. = Not tea but coffee.
+Чай или кафе? = Tea or coffee?
+Вали, затова си стоим вкъщи. = It's raining, so we're staying at home.
+Говоря не само английски, но и немски. = I speak not only English but also German.
+Не ям нито месо, нито риба. = I eat neither meat nor fish.
+Аз пък не знам. = As for me, I don't know. (spoken)
+Той обаче не дойде. = He didn't come, however.
+И Иван, и Мария са тук. = Both Ivan and Maria are here.
+А ти? = And you?
+@transform
+> Adding, contrasting
+Иван и Мария работят. = Ivan and Maria are working.
+Иван работи, а Мария спи. = Ivan is working and Maria is asleep.
+> Two sentences, one
+Вали. Оставаме вкъщи. = It's raining. We're staying at home.
+Вали, затова оставаме вкъщи. = It's raining, so we're staying at home.
+@dialogue
+A: Супа или салата? = Soup or salad?
+B: И супа, и салата! = Both soup and salad!
+A: А за Мария? = And for Maria?
+B: Тя не е гладна, но ще яде от моето! = She isn't hungry, but she'll eat some of mine!
+@mistakes
+Аз работя и той спи. for contrast | Аз работя, а той спи. | Contrast: **а**.
+Не чай, но кафе. | Не чай, а кафе. | Correction: **а**.
+Скъпо е но е хубаво. | Скъпо е, но е хубаво. | Comma.
+@exercises
+F Иван ___ Мария са тук. (and) | и | Adding.
+F Аз работя, ___ той спи. | а | Contrast.
+F Скъпо е, ___ е хубаво. | но | But.
+F Вали, ___ оставаме вкъщи. | затова | Result.
+F Не чай, ___ кафе. | а | Correction.
+M A comma stands before: | и / но | 2 | Contrast.
+T Tea or coffee? | Чай или кафе? | **или**.
+T I'm tired, but I'm working. (a man) | Уморен съм, но работя. | Comma.
+B спи / а / работя / той / аз | Аз работя, а той спи. | "I'm working and he's asleep."
+@summary
+- **и** adds, **а** contrasts and corrects, **но** but, **обаче** however.
+- **или, затова; и… и, нито… нито, не само… но и**.
+
+LESSON 57 | Subordinating Conjunctions | Че, защото, понеже, когато, докато, въпреки че, ако and subordinate structures.
+@intro
+That, because, when, while, although, if: connecting a whole clause.
+@rules
+## че: that
+D slots Знам:I know | че:that | си тук:you're here
+- Never left out. (With wishes **да**: lesson 20.)
+## because
+- **защо́то** (after the main clause), **поне́же, тъй ка́то** (also at the start). **защо́** is only the question.
+## when, while
+- **кога́то** when, **докато́** while, **докато́ не** until, **щом** as soon as.
+## although, if
+- **въ́преки че, мака́р че** although; **ако́** if; whether **дали́**.
+## Tense
+- Future in English is future here: **Кога́то до́йдеш** needs no **ще**: like English "when you come".
+## Comma
+- Before **че, защо́то, кога́то, ако́** when they follow.
+@tables
+T Linkers
+Bulgarian | English
+че | that
+защото, понеже | because
+когато | when
+докато | while
+щом | as soon as
+въпреки че | although
+дали | whether
+@examples
+Знам, че си тук. = I know you're here.
+Не дойде, защото беше болен. = He didn't come because he was ill.
+Когато бях малка, живеехме в Русе. = When I was little, we lived in Ruse. (a woman)
+Докато готвя, слушам радио. = While I cook, I listen to the radio.
+Понеже нямам кола, пътувам с автобус. = Because I have no car, I go by bus.
+Въпреки че вали, излизаме. = Although it's raining, we're going out.
+Ако искаш, ела! = If you like, come!
+Мисля, че ще вали. = I think it's going to rain.
+Обади се, щом пристигнеш. = Call as soon as you arrive.
+Не знам дали ще дойде. = I don't know whether he'll come.
+Радвам се, че си добре. = I'm glad you're well.
+Чакай, докато не ти кажа. = Wait until I tell you.
+@transform
+> Two sentences, one
+Беше болен. Не дойде. = He was ill. He didn't come.
+Не дойде, защото беше болен. = He didn't come because he was ill.
+> Because, although
+Вали, затова не излизам. = It's raining, so I'm not going out.
+Въпреки че вали, излизам. = Although it's raining, I'm going out.
+@dialogue
+A: Защо не дойде вчера? = Why didn't you come yesterday?
+B: Защото не знаех кога започва. = Because I didn't know when it started.
+A: Мислех, че Иван ти е казал. = I thought Ivan had told you.
+B: Не ми каза. Когато го видя… = He didn't. When I see him...
+@mistakes
+Знам си тук. | Знам, че си тук. | **че** never dropped.
+Не дойде, защо беше болен. | Не дойде, защото беше болен. | Because: **защото**.
+Когато ще дойдеш, обади се. | Когато дойдеш, обади се. | No **ще** after **когато**.
+@exercises
+F Мисля, ___ ще вали. | че | That.
+F Не дойде, ___ беше болен. | защото | Reason.
+F ___ бях малък, живеехме на село. | Когато | When.
+F ___ че вали, излизаме. | Въпреки | Although.
+F Не знам ___ ще дойде. (whether) | дали | Embedded question.
+M At the start of a sentence "because" is better: | защото / понеже | 2 | **Понеже…**
+T I think he's at home. | Мисля, че е вкъщи. | **че**.
+T Call me when you arrive. (friendly) | Обади ми се, когато пристигнеш. | No **ще**.
+B че / добре / се / си / радвам | Радвам се, че си добре. | "I'm glad you're well."
+@summary
+- **че, защото / понеже, когато, докато, щом, въпреки че, ако, дали**.
+- **че** is never dropped.
+- After **когато, щом** no **ще**.
+
+LESSON 58 | Relative Clauses | Който, която, което, които; когото/комуто and other formal personal forms, където, чийто and relative modifiers.
+@intro
+The man who, the book that: **който, която, което, които**.
+@rules
+## By gender and number
+D slots жена́та:the woman | коя́то:who | рабо́ти тук:works here
+- **ко́йто** (m), **коя́то** (f), **кое́то** (n), **кои́то** (plural).
+## As an object
+- Men, careful style: **кого́то**: **мъжъ́т, кого́то видя́х**; in speech **ко́йто** is common. Others unchanged: **кни́гата, коя́то чета́**.
+## With prepositions
+- First the preposition: **къ́щата, в коя́то живе́я; мъжъ́т, с кого́то рабо́тя**. To whom: **на кого́то** (old **кому́то**).
+## Never dropped
+- **кни́гата, коя́то чета́** the book I'm reading.
+## Where, what, whose
+- **къде́то** where; **какво́то** what: **какво́то и́скаш** whatever you like; **ко́йто** he who; **чи́йто, чия́то, чие́то, чии́то** whose, agrees with the owned thing.
+## Speech: дето
+- **чове́кът, де́то дойде́**: colloquial for all of them.
+@tables
+T Relatives
+Kind | who, which | with a preposition
+man | който | с когото
+woman, feminine | която | с която
+neuter | което | с което
+several | които | с които
+@examples
+Жената, която работи тук, е от Варна. = The woman who works here is from Varna.
+Книгата, която чета, е интересна. = The book I'm reading is interesting.
+Мъжът, с когото говоря, е шефът ми. = The man I'm talking to is my boss.
+Това е къщата, в която живея. = This is the house I live in.
+Хората, които чакат, са уморени. = The people who are waiting are tired.
+Мястото, където се срещнахме = the place where we met
+Прави каквото искаш. = Do what you like.
+Филмът, който гледахме, беше дълъг. = The film we watched was long.
+Писателят, чиито книги обичам = the writer whose books I love
+Това е всичко, което знам. = That's all I know.
+Който търси, намира. = He who seeks finds.
+Има хотел, който е по-евтин. = There's a hotel that is cheaper.
+@transform
+> Join two sentences
+Това е книга. Чета я. = This is a book. I'm reading it.
+Това е книгата, която чета. = This is the book I'm reading.
+> With a preposition
+Това е къща. Живея в нея. = This is a house. I live in it.
+Това е къщата, в която живея. = This is the house I live in.
+@dialogue
+A: Коя е жената, която стои до прозореца? = Who's the woman standing by the window?
+B: Мария, с която учих. = Maria, I studied with her.
+A: А мъжът, когото държи за ръка? = And the man whose hand she's holding?
+B: Това не го знам! = That I don't know!
+@mistakes
+книгата чета | книгата, която чета | Never dropped.
+къщата, която живея в | къщата, в която живея | Preposition first.
+жената, който работи тук | жената, която работи тук | Feminine.
+@exercises
+F Жената, ___ работи тук… | която | Feminine.
+F Хората, ___ чакат… | които | Plural.
+F Филмът, ___ гледахме… | който | Masculine thing.
+F Къщата, в ___ живея… | която | Feminine.
+F мястото, ___ се срещнахме (where) | където | Place.
+M "the man I work with": | мъжът, с когото работя / мъжът, когото работя с | 1 | Preposition first.
+M **дето** is: | formal / colloquial | 2 | Speech.
+T That's all I know. | Това е всичко, което знам. | Neuter.
+T the book I'm reading | книгата, която чета | **която**.
+B живея / къщата / която / е / в / това | Това е къщата, в която живея. | "This is the house I live in."
+@summary
+- **който която което които**; careful object for men **когото**.
+- Preposition before it; never dropped; comma.
+- **където, каквото, чийто**; speech **дето**.
+
+LESSON 59 | Time Clauses and Sequence | Преди да, след като, щом, докато, когато and temporal/aspect relations.
+@intro
+Before, after, as soon as, while: putting events in order.
+@rules
+## before: преди да
+D slots преди́ да:before | изля́за:I go out
+- **Преди́ да изля́за, пи́я кафе́.** With **да** + perfective; past main verb, still **да**: **Преди́ да изля́за, пих кафе́.**
+## after: след като
+- + tense: **След ка́то обя́двах, заспа́х.** After I had lunch, I fell asleep.
+## as soon as: щом
+- **Щом се въ́рна, ще ти се оба́дя.**
+## while, until: докато
+- While: imperfective: **докато́ го́твех**. Until: **докато́ (не)** + perfective: **Ще ча́кам, докато́ до́йдеш.**
+## when: когато
+- + imperfect: scene; + aorist: event.
+## First, then
+- **пъ́рво, по́сле, след това́, накра́я; преди́ това́**.
+@tables
+T Order in time
+Linker | Follows | Example
+преди да | да + verb | преди да изляза
+след като | tense | след като ядох
+щом | tense | щом дойде
+докато | imperfective: while | докато спях
+докато | perfective: until | докато дойдеш
+@examples
+Преди да изляза, пия кафе. = Before I go out, I have coffee.
+След като обядвах, заспах. = After I had lunch, I fell asleep.
+Щом се върна, ще ти се обадя. = As soon as I'm back, I'll call you.
+Докато готвех, децата играеха. = While I was cooking, the children were playing.
+Ще чакам, докато дойдеш. = I'll wait until you come.
+Измий си ръцете, преди да ядеш. = Wash your hands before you eat.
+Когато влязох, той говореше по телефона. = When I came in, he was on the phone.
+Първо ще ядем, после ще говорим. = First we'll eat, then we'll talk.
+След като прочетеш книгата, дай ми я. = When you've read the book, give it to me.
+Преди това бяхме в Рим. = Before that we were in Rome.
+Щом чух новината, се обадих. = As soon as I heard the news, I called.
+Седнете, докато чакате. = Take a seat while you're waiting.
+@transform
+> Two events, two views
+Пих кафе. Излязох. = I had coffee. I went out.
+Преди да изляза, пих кафе. = Before I went out, I had coffee.
+След като пих кафе, излязох. = After I had coffee, I went out.
+@dialogue
+A: Кога ще ми се обадиш? = When will you call me?
+B: Щом пристигна. = As soon as I arrive.
+A: А преди да тръгнеш? = And before you leave?
+B: И тогава, мамо! = Then too, Mum!
+@mistakes
+Преди излизам, пия кафе. | Преди да изляза, пия кафе. | **преди да**.
+След да обядвах | След като обядвах | **след като**.
+Щом ще се върна | Щом се върна | No **ще**.
+@exercises
+F Преди ___ изляза, пия кафе. | да | Before.
+F След ___ обядвах, заспах. | като | After.
+F ___ се върна, ще ти се обадя. (as soon as) | Щом | Immediately.
+F Ще чакам, ___ дойдеш. (until) | докато | Until.
+M After **преди да** comes the: | personal form / past form | 1 | Even in past stories.
+T Before you go out, close the window! (friendly) | Преди да излезеш, затвори прозореца! | **да** + you.
+T After I ate, I slept. | След като ядох, спах. | Aorist.
+B ядем / после / първо / говорим / ще / ще | Първо ще ядем, после ще говорим. | "First we'll eat, then we'll talk."
+@summary
+- **преди да** + verb, **след като** + tense, **щом**, **докато** while / until.
+- **първо, после, след това, накрая**.
+
+LESSON 60 | Purpose and Result | За да, така че, затова, понеже; purpose versus cause.
+@intro
+What for? So that. What's the result? So. Don't mix **за да** and **затова**.
+@rules
+## Purpose: за да
+D slots У́ча:I study | за да:in order to | разби́рам:I understand
+- **за да** + personal form; the person may differ: **Гово́ря ба́вно, за да разбере́ш.**
+## After going
+- Just **да**: **Оти́вам да ку́пя хляб.**
+## Not to
+- **за да не**: **Бъ́рзам, за да не закъсне́я.**
+## With a noun: за
+- **нож за хляб** bread knife; **пари́ за пъ́тя**.
+## Result
+- **зато́ва** that's why, **така́ че** so (that): **Къ́сно е, така́ че тръ́гвам.** **то́лкова…, че** so... that: **То́лкова съм уморе́н, че спя прав.**
+## Cause
+- **защо́то, поне́же; зара́ди** + noun because of; **благодаре́ние на** thanks to.
+@tables
+T Why and what for
+Question | Word | Example
+What for? | за да | Уча, за да работя тук.
+Why? | защото | Уча, защото ми харесва.
+With what result? | затова | Харесва ми, затова уча.
+Because of what? | заради | Заради дъжда съм тук.
+@examples
+Уча български, за да говоря с тъща си. = I'm learning Bulgarian to talk to my mother-in-law.
+Говоря бавно, за да ме разбереш. = I speak slowly so that you understand me.
+Отивам да купя хляб. = I'm going to buy bread.
+Бързам, за да не закъснея. = I'm hurrying so as not to be late.
+Късно е, така че тръгвам. = It's late, so I'm leaving.
+Толкова съм уморен, че не мога да мисля. = I'm so tired that I can't think. (a man)
+Останахме вкъщи заради дъжда. = We stayed at home because of the rain.
+Благодарение на теб успях. = Thanks to you I managed.
+Затова те питам. = That's why I'm asking you.
+Тук съм, за да помогна. = I'm here to help.
+Отвори прозореца, за да влезе въздух. = Open the window to let in some air.
+Понеже е неделя, магазинът е затворен. = Because it's Sunday, the shop is closed.
+@transform
+> Cause, result, purpose
+Не разбирам, защото говориш бързо. = I don't understand because you speak fast.
+Говориш бързо, затова не разбирам. = You speak fast, that's why I don't understand.
+Говори бавно, за да разбера! = Speak slowly so that I understand!
+@dialogue
+A: Защо учиш български? = Why are you learning Bulgarian?
+B: За да разбирам тъща си. = To understand my mother-in-law.
+A: И разбираш ли я вече? = And do you understand her now?
+B: Да. И затова спрях! = Yes. And that's why I've stopped!
+@mistakes
+Уча, за говоря. | Уча, за да говоря. | **за да**.
+Уча, затова да говоря. | Уча, за да говоря. | Purpose, not result.
+заради вали | защото вали | **заради** + noun.
+@exercises
+F Уча, за ___ работя тук. | да | Purpose.
+F Късно е, така ___ тръгвам. | че | Result.
+F Бързам, за да ___ закъснея. | не | Not to.
+F Отивам ___ купя хляб. | да | After going.
+F ___ дъжда останахме вкъщи. (because of) | Заради | + noun.
+M "That's why": | защото / затова | 2 | Result.
+T I'm here to help. | Тук съм, за да помогна. | Purpose.
+T I'm so tired that I can't sleep. (a woman) | Толкова съм уморена, че не мога да спя. | **толкова…, че**.
+B хляб / купя / да / отивам | Отивам да купя хляб. | "I'm going to buy bread."
+@summary
+- Purpose **за да** (after going **да**), result **затова, така че, толкова… че**.
+- Cause **защото, понеже, заради** + noun.
+
+LESSON 61 | Word Order and Information Structure | Topic, focus, definite object placement and placement of noninitial clitics.
+@intro
+Word order is a tool: what comes first is the topic, what gets the voice is the news.
+@rules
+## Neutral
+- Subject, verb, object: **Ива́н ку́пи хляб.**
+## Topic first
+D slots Кни́гата:topic | я:it | ку́пи:bought | Ива́н:news
+- A definite object at the front usually takes a small pronoun: **Кни́гата я ку́пи Ива́н.** (lesson 65)
+## News last, or stressed
+- **Хляб ку́пи Ива́н.** Ivan bought bread (not milk): with stress on **хляб**.
+## Verb first
+- For news: **Дойде́ Мари́я.** Maria has come. In stories: **Живя́л еди́н цар…**
+## Small words are never first
+- **съм, си, е, ми, му, го, я, се**: second place, or right before the verb: **Мари́я ми ка́за. Ка́за ми Мари́я.**
+## ли marks the question's point
+- **Ива́н ли ку́пи хляб? Хляб ли ку́пи Ива́н?**
+@tables
+T One event, several sentences
+Sentence | What it answers
+Иван купи хляб. | What happened?
+Хляба го купи Иван. | Who bought the bread?
+Хляб купи Иван. | What did he buy?
+Купи ли Иван хляб? | Did he buy bread?
+@examples
+Иван купи хляб. = Ivan bought bread.
+Хляба го купи Иван. = It was Ivan who bought the bread.
+Дойде Мария. = Maria has come.
+Мария ми каза. = Maria told me.
+Каза ми Мария. = It was Maria who told me.
+Иван ли купи хляба? = Was it Ivan who bought the bread?
+Тук се чувствам добре. = Here I feel good.
+Днес е студено. = Today it's cold.
+Кафе искам, не чай! = It's coffee I want, not tea!
+На Мария ѝ харесва тук. = Maria likes it here.
+Това не го разбирам. = That I don't understand.
+Звъни телефонът. = The phone's ringing.
+@transform
+> Topic moves to the front
+Иван купи книгата. = Ivan bought the book.
+Книгата я купи Иван. = It was Ivan who bought the book.
+> ли moves
+Мария ли дойде? = Was it Maria who came?
+Дойде ли Мария? = Did Maria come?
+@dialogue
+A: Кой счупи чашата? = Who broke the glass?
+B: Чашата я счупи котката. = It was the cat that broke the glass.
+A: А вазата? = And the vase?
+B: И вазата котката. Много е активна! = The vase was the cat too. She's very active!
+@mistakes
+Ми каза Мария. | Каза ми Мария. | Never first.
+Книгата купи я Иван. | Книгата я купи Иван. | Before the verb.
+Ли дойде Мария? | Дойде ли Мария? | **ли** second.
+@exercises
+F Книгата ___ купи Иван. (it) | я | Topic object.
+F Каза ___ Мария. (me) | ми | After the verb.
+F Мария ___ дойде? (was it Maria) | ли | On the word.
+F Това не ___ разбирам. (it) | го | Topic object.
+M In **Дойде Мария** the news is: | that somebody came: Maria / where Maria is | 1 | News last.
+M Which is wrong? | Се чувствам добре. / Чувствам се добре. | 1 | Never first.
+T It's coffee I want! | Кафе искам! | Stressed first.
+T Was it Ivan who called? | Иван ли се обади? | **ли** after Ivan.
+B Мария / ми / каза | Мария ми каза. | "Maria told me." Or **Каза ми Мария**.
+@summary
+- Topic first, news last or stressed.
+- Fronted definite object + small pronoun.
+- Small words never first; **ли** after what you ask.

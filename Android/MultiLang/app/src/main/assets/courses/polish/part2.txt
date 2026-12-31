@@ -1,0 +1,1282 @@
+PART 2 | Present Tense, Cases and Everyday Grammar | Beginner
+
+LESSON 15 | To Have – Mieć | Possession, age and common expressions; existential jest/są versus ma.
+@intro
+**Mieć**, to have: family, time, even your age. And how it differs from "there is".
+@rules
+## Forms
+- **mam, masz, ma, mamy, macie, mają**.
+D slots Mam:I have | dwadzieścia lat:twenty years
+## Age: with mieć
+- **Mam dwadzieścia lat.** I'm twenty.
+## The object: accusative
+- **Mam brata, siostrę, dom** (lesson 19).
+## Not: genitive
+- **Nie mam czasu.** I have no time (lesson 20).
+## There is: jest, są
+- **W pokoju jest stół.** There's a table in the room. Negative **nie ma**: **Nie ma stołu.** There's no table.
+## Idioms
+- **mieć rację** be right, **mieć ochotę na** feel like, **mieć nadzieję** hope. Hunger with być: **Jestem głodny.** Must, be supposed to: **Mam to zrobić.**
+@tables
+T mieć
+Person | Yes | No
+ja | mam | nie mam
+ty | masz | nie masz
+on, ona | ma | nie ma
+my | mamy | nie mamy
+wy | macie | nie macie
+oni, one | mają | nie mają
+@examples
+Mam brata i siostrę. = I have a brother and a sister.
+Ile masz lat? = How old are you?
+Mam trzydzieści lat. = I'm thirty.
+Nie mam czasu. = I have no time.
+Czy ma pan bilet? = Do you have a ticket? (to a man)
+Mają duży dom. = They have a big house.
+Masz rację. = You're right.
+Mam ochotę na lody. = I feel like ice cream.
+W pokoju jest stół. = There's a table in the room.
+Nie ma problemu. = No problem.
+Mamy dwa koty. = We have two cats.
+Mam nadzieję. = I hope so.
+@transform
+> Statement, negative, question
+Masz czas. = You have time.
+Nie masz czasu. = You don't have time.
+Masz czas? = Do you have time?
+> I have, there is
+Mam wino. = I have wine.
+W domu jest wino. = There's wine at home.
+@dialogue
+A: Masz ochotę na kawę? = Do you feel like a coffee?
+B: Tak, ale nie mam pieniędzy. = Yes, but I have no money.
+A: Nie ma problemu. Ja mam. = No problem. I have some.
+B: To mam ochotę na dwie! = Then I feel like two!
+@mistakes
+Jestem dwadzieścia lat. | Mam dwadzieścia lat. | Age: **mieć**.
+Nie mam czas. | Nie mam czasu. | After **nie**: genitive.
+Ma stół w pokoju. for "there is" | W pokoju jest stół. | There is: **jest**.
+@exercises
+F Ja ___ brata. | mam | I.
+F Oni ___ dom. | mają | They.
+F Ile ___ lat? (you, friendly) | masz | Age.
+F Nie mam czas___. | u | Genitive.
+M "There's no milk": | Nie ma mleka. / Nie jest mleka. | 1 | **nie ma**.
+M "You're right": | Jesteś rację. / Masz rację. | 2 | **mieć rację**.
+T We have two children. | Mamy dwoje dzieci. | Children: **dwoje**.
+T I'm forty. | Mam czterdzieści lat. | "I have forty years."
+B lat / Anna / ma / ile | Ile lat ma Anna? | "How old is Anna?"
+@summary
+- **mam masz ma mamy macie mają**.
+- Age, **mam rację, mam ochotę na, mam nadzieję**.
+- There is **jest, są**; there isn't **nie ma** + genitive.
+
+LESSON 16 | Present Tense – Regular Patterns | Common conjugation patterns, stem and person endings.
+@intro
+Three patterns cover most verbs. Look at the "I" and "you" forms: they give the rest.
+@rules
+## Pattern -am: czytać
+- **czytam, czytasz, czyta, czytamy, czytacie, czytają**.
+## Pattern -ę, -isz / -ysz: mówić, uczyć się
+- **mówię, mówisz, mówi, mówimy, mówicie, mówią**.
+## Pattern -ę, -esz: pracować, pisać
+- **-ować: -uję**: **pracuję, pracujesz, pracuje, pracujemy, pracujecie, pracują**. **pisać: piszę, piszesz**.
+## Small group -em: rozumieć, wiedzieć
+- **rozumiem, rozumiesz, rozumie… rozumieją**.
+D slots pracuj:stem | esz:you
+## One present
+- **Czytam.** I read, I'm reading.
+## Which pattern?
+- Learn each verb with two forms: **mówić: mówię, mówisz**.
+@tables
+T Three patterns
+Person | czytać | mówić | pracować
+ja | czytam | mówię | pracuję
+ty | czytasz | mówisz | pracujesz
+on, ona | czyta | mówi | pracuje
+my | czytamy | mówimy | pracujemy
+wy | czytacie | mówicie | pracujecie
+oni | czytają | mówią | pracują
+@examples
+Mówię trochę po polsku. = I speak a little Polish.
+Co czytasz? = What are you reading?
+Pracujemy w Warszawie. = We work in Warsaw.
+Anna pisze list. = Anna is writing a letter.
+Nie rozumiem. = I don't understand.
+Mieszkam w Krakowie. = I live in Cracow.
+Dzieci oglądają telewizję. = The children are watching TV.
+Lubisz pierogi? = Do you like pierogi?
+Uczę się polskiego. = I'm learning Polish.
+Oni kupują chleb. = They're buying bread.
+Czekacie na autobus? = Are you waiting for the bus?
+Gotuję obiad. = I'm cooking dinner.
+@transform
+> Persons
+Mówię po polsku. = I speak Polish.
+Mówisz po polsku. = You speak Polish.
+Mówią po polsku. = They speak Polish.
+> Statement, negative, question
+Anna pracuje. = Anna works.
+Anna nie pracuje. = Anna doesn't work.
+Czy Anna pracuje? = Does Anna work?
+@dialogue
+A: Co robisz? = What are you doing?
+B: Uczę się polskiego. = I'm learning Polish.
+A: Rozumiesz wszystko? = Do you understand everything?
+B: Nic nie rozumiem, ale mówię! = I don't understand anything, but I talk!
+@mistakes
+Jestem czytam. | Czytam. | No **być**.
+pracowam | pracuję | **-ować: -uję**.
+oni mówi | oni mówią | They: **-ą**.
+@exercises
+F Ja czyt___. | am | Pattern **-am**.
+F Ty mów___. | isz | Pattern **-isz**.
+F Anna prac___. | uje | **-ować**.
+F Oni mów___. | ią | They.
+F My mieszk___ w Łodzi. | amy | We.
+M **Kupuję chleb** comes from: | kupować / kupić | 1 | **-uję**.
+T I don't understand. | Nie rozumiem. | **-em**.
+T Do you speak Polish? (friendly) | Mówisz po polsku? | **po polsku**.
+B Warszawie / w / pracujemy | Pracujemy w Warszawie. | "We work in Warsaw."
+@summary
+- **-am -asz**, **-ę -isz**, **-ę -esz (-uję)**, **-em -esz**.
+- They: **-ają, -ą, -eją**.
+- Learn "I" and "you" with each verb.
+
+LESSON 17 | Present Tense – Irregular Verbs | Iść, jeść, wiedzieć, chcieć, móc, brać and other frequent forms.
+@intro
+The verbs you use most are the irregular ones: go, eat, know, want, can, take.
+@rules
+## iść, jechać: go
+- On foot **idę, idziesz, idzie, idziemy, idziecie, idą**. By vehicle **jadę, jedziesz, jedzie, jedziemy, jedziecie, jadą**.
+## jeść, wiedzieć
+- **jem, jesz, je, jemy, jecie, jedzą**; **wiem, wiesz, wie, wiemy, wiecie, wiedzą**.
+## chcieć, móc
+- **chcę, chcesz, chce… chcą**; **mogę, możesz, może, możemy, możecie, mogą**.
+## brać, pić, spać
+- **biorę, bierzesz, bierze… biorą**; **piję, pijesz**; **śpię, śpisz… śpią**.
+## wiedzieć or znać?
+D slots wiem:a fact | znam:a person, a place
+@tables
+T Irregular verbs
+Person | iść | chcieć | móc
+ja | idę | chcę | mogę
+ty | idziesz | chcesz | możesz
+on, ona | idzie | chce | może
+my | idziemy | chcemy | możemy
+wy | idziecie | chcecie | możecie
+oni | idą | chcą | mogą
+@examples
+Idę do domu. = I'm going home.
+Jedziemy do Gdańska. = We're going to Gdańsk.
+Co chcesz? = What do you want?
+Nie wiem. = I don't know.
+Znasz Annę? = Do you know Anna?
+Nie jem mięsa. = I don't eat meat.
+Mogę wejść? = May I come in?
+Biorę prysznic. = I'm having a shower.
+Co pijesz? = What are you drinking?
+Dziecko śpi. = The child is asleep.
+Wiesz, gdzie jest Jan? = Do you know where Jan is?
+Dzieci chcą lody. = The children want ice cream.
+@transform
+> On foot, by vehicle
+Idę do pracy. = I'm going to work. (on foot)
+Jadę do pracy. = I'm going to work. (by car, bus...)
+> Statement, negative, question
+Wiesz. = You know.
+Nie wiesz. = You don't know.
+Wiesz? = Do you know?
+@dialogue
+A: Dokąd idziesz? = Where are you going?
+B: Do sklepu. Chcesz coś? = To the shop. Do you want anything?
+A: Nie wiem… Czekoladę! = I don't know... Chocolate!
+B: Wiem. Zawsze chcesz czekoladę. = I know. You always want chocolate.
+@mistakes
+Wiem Annę. | Znam Annę. | A person: **znać**.
+Idę do Gdańska pociągiem. | Jadę do Gdańska pociągiem. | By train: **jechać**.
+ja może | mogę | I: **mogę**.
+@exercises
+F Ja ___ do domu. (iść) | idę | I.
+F My ___ do Gdańska. (jechać) | jedziemy | We.
+F Ty ___ kawę? (chcieć) | chcesz | You.
+F Oni nie ___. (know) | wiedzą | They.
+F ___ wejść? (may I) | Mogę | **móc**.
+M "I know Cracow": | Wiem Kraków. / Znam Kraków. | 2 | A place.
+T What are you eating? (friendly) | Co jesz? | **jeść**.
+T I don't know. | Nie wiem. | A fact.
+B jest / gdzie / wiesz / Jan | Wiesz, gdzie jest Jan? | "Do you know where Jan is?"
+@summary
+- **idę / jadę, jem, wiem, chcę, mogę, biorę, piję, śpię**.
+- **wiedzieć** facts, **znać** people and places.
+- They: **idą, jedzą, wiedzą, chcą, mogą**.
+
+LESSON 18 | Modal and Infinitive Structures | Móc, chcieć, musieć, powinien, trzeba, można and wolno.
+@intro
+Can, must, should, may: a personal verb, or an impersonal word that never changes, plus the infinitive.
+@rules
+## Personal
+D slots Muszę:I must | iść:go | do domu:home
+- **mogę** can, may; **muszę** must (**musisz, musi… muszą**); **chcę** want; **umiem** know how to; **potrafię** be able to.
+## powinien: should
+- By gender: **powinienem** (man), **powinnam** (woman); **powinieneś, powinnaś**; **powinien, powinna**; **powinniśmy, powinnyśmy**.
+## Impersonal
+- **można** one can, is allowed; **trzeba** one must, it's necessary; **wolno** is permitted; **nie wolno** is forbidden; **warto** it's worth.
+## Not
+- **nie muszę** I don't have to; **nie mogę** I can't; **nie trzeba** no need.
+## Can: three ways
+- **Umiem pływać** (I've learned). **Mogę iść** (possible). **Tu można palić** (allowed).
+@tables
+T Impersonal words
+Polish | English
+można | you can, may
+nie można | you can't
+trzeba | you have to
+nie trzeba | there's no need
+nie wolno | it's forbidden
+warto | it's worth
+@examples
+Muszę pracować. = I have to work.
+Umiesz gotować? = Can you cook?
+Nie mogę spać. = I can't sleep.
+Czy tu można palić? = Can one smoke here?
+Tu nie wolno parkować. = Parking is forbidden here.
+Trzeba czekać. = One has to wait.
+Powinieneś odpocząć. = You should have a rest. (to a man)
+Powinnam zadzwonić. = I should make a call. (a woman)
+Nie musisz się spieszyć. = You don't have to hurry.
+Chcemy iść do kina. = We want to go to the cinema.
+Warto zobaczyć Kraków. = Cracow is worth seeing.
+Czy mogę zapłacić kartą? = Can I pay by card?
+@transform
+> Different modals
+Idę do domu. = I'm going home.
+Muszę iść do domu. = I have to go home.
+Powinienem iść do domu. = I should go home. (a man)
+> Personal and impersonal
+Musimy czekać. = We have to wait.
+Trzeba czekać. = One has to wait.
+@dialogue
+A: Przepraszam, czy tu można usiąść? = Excuse me, may one sit here?
+B: Tak, oczywiście. = Yes, of course.
+A: A palić? = And smoke?
+B: Nie wolno. Trzeba wyjść na zewnątrz. = It's not allowed. You have to go outside.
+@mistakes
+Ja trzeba iść. | Muszę iść. | **trzeba** has no person.
+Mogę pływać for a learned skill | Umiem pływać. | Learned: **umieć**.
+Powinnam said by a man | Powinienem | By gender.
+@exercises
+F ___ pracować. (I must) | Muszę | **musieć**.
+F Tu nie ___ palić. (forbidden) | wolno | Impersonal.
+F ___ czekać. (one must) | Trzeba | Impersonal.
+F Powinna___ zadzwonić. (I, a woman) | m | **-am**.
+M "I can swim": | Umiem pływać. / Mogę pływać. | 1 | Skill.
+M **Nie musisz** means: | you mustn't / you don't have to | 2 | Forbidden: **nie wolno ci**.
+T Can I pay by card? | Czy mogę zapłacić kartą? | **mogę**.
+T I want to sleep. | Chcę spać. | Infinitive.
+B można / czy / palić / tu | Czy tu można palić? | "Can one smoke here?"
+@summary
+- **mogę, muszę, chcę, umiem, powinienem / powinnam** + infinitive.
+- **można, trzeba, wolno, warto**: no person.
+- **nie muszę** needn't, **nie wolno** mustn't.
+
+LESSON 19 | Nominative and Accusative | Subjects and direct objects; masculine animacy and adjective agreement.
+@intro
+Who does it: **nominative**. What it is done to: **accusative**. **Kot widzi psa.** The cat sees the dog.
+@rules
+## Accusative singular
+D slots widzę:I see | kawę:coffee
+- Feminine **-a: -ę**: **kawa: kawę**; consonant: no change: **noc**. Men and animals **-a**: **brat: brata**, **pies: psa**. Things: no change: **dom**. Neuter: no change: **okno**.
+## Adjectives
+- Feminine **-ą**: **dobrą kawę**. Men, animals **-ego**: **dobrego lekarza**. Others as in the nominative.
+## Plural
+- Men **-ów, -y / -i** as in the genitive: **studentów, lekarzy**, with **-ych**: **dobrych studentów**. Everything else as in the nominative: **dobre książki**.
+## Some things act alive
+- **jeść banana, mieć fiata**, everyday speech; learn case by case.
+## When?
+- After most verbs, and **na, przez, w** (time), **za**.
+@tables
+T Accusative
+Gender | Who, what? | I see...
+man, animal | nowy student | nowego studenta
+thing | nowy dom | nowy dom
+feminine | nowa książka | nową książkę
+neuter | nowe okno | nowe okno
+men, plural | nowi studenci | nowych studentów
+@examples
+Widzę chłopca. = I see the boy.
+Mam siostrę. = I have a sister.
+Piję czarną kawę. = I drink black coffee.
+Anna czyta nową książkę. = Anna is reading a new book.
+Znam tego pana. = I know that gentleman.
+Kupuję chleb i mleko. = I'm buying bread and milk.
+Kot widzi psa. = The cat sees the dog.
+Mamy dobrego lekarza. = We have a good doctor.
+Lubię polskie piwo. = I like Polish beer.
+Czekam na autobus. = I'm waiting for the bus.
+Znam tych studentów. = I know those students.
+Oglądam film. = I'm watching a film.
+@transform
+> Subject and object
+Moja siostra jest tutaj. = My sister is here.
+Widzę moją siostrę. = I see my sister.
+> Thing or living
+Widzę dom. = I see a house.
+Widzę studenta. = I see a student.
+> Statement, question
+Znasz Annę. = You know Anna.
+Znasz Annę? = Do you know Anna?
+@dialogue
+A: Co państwo zamawiają? = What would you like to order?
+B: Proszę zupę i czarną kawę. = Soup and a black coffee, please.
+A: A dla pana? = And for you, sir?
+B: On zawsze zamawia piwo. = He always orders beer.
+@mistakes
+Widzę siostra. | Widzę siostrę. | **-ę**.
+Mam brat. | Mam brata. | A person: **-a**.
+Czytam nowę książkę. | Czytam nową książkę. | Adjective **-ą**, noun **-ę**.
+@exercises
+F Mam siostr___. | ę | Feminine noun.
+F Piję czarn___ kawę. | ą | Feminine adjective.
+F Widzę ps___. (pies) | a | Animal.
+F Znam now___ studenta. | ego | A man.
+M No change in the accusative: | brat / dom | 2 | A thing.
+M "I know those students": | tych studentów / te studenci | 1 | Men, plural.
+T I'm reading a book. | Czytam książkę. | **-ę**.
+T I have a brother. | Mam brata. | **-a**.
+B psa / kot / widzi | Kot widzi psa. | "The cat sees the dog."
+@summary
+- Feminine noun **-ę**, adjective **-ą**; men, animals **-a, -ego**; the rest unchanged.
+- Plural: men as in the genitive, others as in the nominative.
+
+LESSON 20 | Genitive Case | Possession, absence, quantities, negated direct objects and declension.
+@intro
+The **genitive**: of, from, without, how much, and everything you don't have. A very busy case.
+@rules
+## Singular
+D slots nie mam:I don't have | czasu:time, genitive
+- Men, animals **-a**: **brata, psa**. Things **-u** or **-a**: **domu, czasu; chleba, telefonu**. Feminine **-y / -i**: **kawy, książki, nocy**. Neuter **-a**: **okna, mleka**.
+## Adjectives
+- **-ego**, feminine **-ej**: **nowego domu, nowej książki**.
+## Plural
+- Masculine **-ów**, soft **-y / -i**: **domów, lekarzy**. Feminine and neuter: no ending: **kobiet, okien**. Adjectives **-ych**.
+## When?
+- Of: **dom brata**. Not having, not doing: **Nie mam psa. Nie lubię kawy.** The object of a negative verb. Amounts: **kilo jabłek, dużo ludzi, szklanka wody**. Prepositions **do, z, od, bez, u, dla, obok, koło**. Verbs **szukać** look for, **potrzebować** need, **słuchać** listen to, **uczyć się** learn, **bać się** be afraid of.
+@tables
+T Genitive
+Nominative | Singular | Plural
+brat | brata | braci
+dom | domu | domów
+kobieta | kobiety | kobiet
+książka | książki | książek
+okno | okna | okien
+@examples
+To jest dom mojego brata. = This is my brother's house.
+Nie mam czasu. = I have no time.
+Nie lubię kawy. = I don't like coffee.
+Szukam hotelu. = I'm looking for a hotel.
+Kilo jabłek, proszę. = A kilo of apples, please.
+Herbata bez cukru. = Tea without sugar.
+Idę do szkoły. = I'm going to school.
+Jestem z Anglii. = I'm from England.
+Dużo ludzi czeka. = A lot of people are waiting.
+Potrzebuję pomocy. = I need help.
+Prezent dla mamy. = A present for mum.
+Słucham muzyki. = I'm listening to music.
+@transform
+> Yes and no
+Mam psa. = I have a dog.
+Nie mam psa. = I don't have a dog.
+Mam nową książkę. = I have a new book.
+Nie mam nowej książki. = I don't have a new book.
+> Whose?
+brat Anny = Anna's brother
+samochód mojego brata = my brother's car
+@dialogue
+A: Czego szukasz? = What are you looking for?
+B: Kluczy. Nie ma ich w torbie. = My keys. They're not in the bag.
+A: A telefonu nie szukasz? = And aren't you looking for your phone?
+B: O nie! Telefonu też nie ma! = Oh no! The phone's gone too!
+@mistakes
+Nie lubię kawę. | Nie lubię kawy. | Negative verb: genitive.
+Szukam hotel. | Szukam hotelu. | **szukać** + genitive.
+dużo ludzie | dużo ludzi | Amount: genitive.
+@exercises
+F Nie mam czas___. | u | Negated.
+F herbata bez cukr___ | u | **bez**.
+F Nie lubię kaw___. | y | Negated.
+F Idę do szkoł___. | y | **do**.
+F Kilo jabł___. (jabłko) | ek | Plural, no ending.
+F dom now___ kolegi | ego | Adjective.
+M "I don't have a sister": | Nie mam siostrę. / Nie mam siostry. | 2 | Genitive.
+T I need help. | Potrzebuję pomocy. | Genitive.
+T a glass of water | szklanka wody | Amount.
+B hotelu / szukam / taniego | Szukam taniego hotelu. | "I'm looking for a cheap hotel."
+@summary
+- **-a, -u; -y/-i; -a**; plural **-ów, -y/-i**, no ending.
+- Of, without, amounts, **do z od bez u dla**.
+- A negated object: accusative becomes genitive.
+
+LESSON 21 | Dative Case | Recipients and experiencers, common governing verbs and endings.
+@intro
+The **dative** is for the receiver: **Pomagam mamie.** It is the rarest case, but some very common phrases need it.
+@rules
+## Singular
+D slots Pomagam:I help | mamie:mum, dative
+- Masculine **-owi**: **bratu, panu** (short **-u**), **studentowi, Janowi**. Feminine **-e / -i / -y**, with changes: **mama: mamie, siostra: siostrze, Anna: Annie, babcia: babci**. Neuter **-u**: **dziecku**.
+## Adjectives
+- **-emu**, feminine **-ej**.
+## Plural
+- **-om**, adjectives **-ym**: **dobrym studentom, dzieciom**.
+## Who feels it
+- **Jest mi zimno.** I'm cold. **Smutno mi.** I'm sad. **Podoba mi się** I like (the look of) it.
+## Verbs
+- **dać** give, **pomagać** help, **dziękować** thank, **mówić** tell, **życzyć** wish, **wierzyć** believe, **przeszkadzać** disturb.
+## Prepositions
+- **dzięki** thanks to, **przeciwko** against, **ku** towards (rare).
+@tables
+T Dative
+Nominative | Singular | Plural
+student | studentowi | studentom
+brat | bratu | braciom
+siostra | siostrze | siostrom
+dziecko | dziecku | dzieciom
+@examples
+Pomagam mamie. = I'm helping mum.
+Daję Annie prezent. = I'm giving Anna a present.
+Dziękuję panu. = Thank you, sir.
+Podoba mi się Kraków. = I like Cracow.
+Jest mi zimno. = I'm cold.
+Nie wierzę Janowi. = I don't believe Jan.
+Życzę wam szczęścia. = I wish you happiness.
+Czy to panu przeszkadza? = Does that disturb you? (to a man)
+Kupiłem dzieciom lody. = I bought the children ice cream. (a man)
+Smutno mi. = I'm sad.
+Dzięki lekarzowi jestem zdrowy. = Thanks to the doctor I'm healthy. (a man)
+Powiedz siostrze! = Tell your sister!
+@transform
+> Add the receiver
+Daję prezent. = I'm giving a present.
+Daję siostrze prezent. = I'm giving my sister a present.
+> I like it
+Lubię ten film. = I like this film.
+Podoba mi się ten film. = This film appeals to me.
+@dialogue
+A: Podoba ci się moje mieszkanie? = Do you like my flat?
+B: Bardzo mi się podoba! Ale jest mi zimno. = I like it a lot! But I'm cold.
+A: Pomożesz mi zamknąć okno? = Will you help me close the window?
+B: To drzwi są otwarte! = It's the door that's open!
+@mistakes
+Pomagam mamę. | Pomagam mamie. | **pomagać** + dative.
+Podobam Kraków. | Podoba mi się Kraków. | "Cracow pleases me."
+Jestem zimno. | Jest mi zimno. | "It is cold to me."
+@exercises
+F Pomagam mam___. | ie | Feminine.
+F Daję student___ książkę. | owi | Masculine.
+F Podoba ___ się ten dom. (to me) | mi | Who likes it.
+F Dziękuję pan___. (to a man) | u | Short **-u**.
+F Kupuję dziec___ lody. (children) | iom | Plural.
+M **Smutno mi** means: | I'm sad / I'm a sad person | 1 | A feeling now.
+T I'm helping my brother. | Pomagam bratu. | **bratu**.
+T I'm cold. | Jest mi zimno. | Dative.
+B się / Kraków / podoba / mi | Kraków mi się podoba. | "I like Cracow." **Podoba mi się Kraków** is just as good.
+@summary
+- **-owi, -u; -e/-i/-y; -u**; plural **-om**.
+- **pomagać, dziękować, wierzyć, życzyć, podobać się**.
+- **Jest mi zimno, smutno mi**.
+
+LESSON 22 | Instrumental Case | With tools/companions, identity after być, roles and adjective endings.
+@intro
+The **instrumental**: with whom, with what, and what you are.
+@rules
+## Singular
+D slots jadę:I'm going | tramwajem:by tram
+- Masculine and neuter **-em**, after k, g **-iem**: **bratem, autem, pociągiem**. Feminine **-ą**: **kawą, siostrą**.
+## Adjectives
+- **-ym / -im**, feminine **-ą**: **z dobrym kolegą, z dobrą koleżanką**.
+## Plural
+- **-ami**, adjectives **-ymi / -imi**: **z dobrymi kolegami**. Short **-mi**: **dziećmi, ludźmi, pieniędzmi**.
+## When?
+- With: **z / ze**: **z Anną**. Tool, transport: no preposition: **piszę długopisem, jadę pociągiem**. Being something: **Jestem lekarzem.** Position: **nad, pod, przed, za, między**. Verbs: **interesować się** be interested in, **zajmować się** deal with.
+## Time of day
+- **rano** in the morning, **wieczorem** in the evening, **latem / zimą** in summer / winter.
+@tables
+T Instrumental
+Nominative | Singular | Plural
+kolega | kolegą | kolegami
+pociąg | pociągiem | pociągami
+siostra | siostrą | siostrami
+dziecko | dzieckiem | dziećmi
+@examples
+Jadę do pracy tramwajem. = I go to work by tram.
+Kawa z mlekiem, proszę. = Coffee with milk, please.
+Idę do kina z Anną. = I'm going to the cinema with Anna.
+Jestem lekarzem. = I'm a doctor. (a man)
+Piszę długopisem. = I'm writing with a pen.
+Interesuję się muzyką. = I'm interested in music.
+Kot jest pod stołem. = The cat is under the table.
+Rozmawiam z nowym kolegą. = I'm talking to my new colleague.
+Wieczorem czytam. = In the evening I read.
+Wakacje z dziećmi = holidays with the children
+Ona jest dobrą lekarką. = She's a good doctor.
+Zimą jeździmy na nartach. = In winter we ski.
+@transform
+> With and without
+herbata z cukrem = tea with sugar
+herbata bez cukru = tea without sugar
+> This is, he is
+To jest dobry lekarz. = This is a good doctor.
+On jest dobrym lekarzem. = He's a good doctor.
+@dialogue
+A: Czym jedziesz do Gdańska? = How are you going to Gdańsk?
+B: Pociągiem, z całą rodziną. = By train, with the whole family.
+A: Z psem też? = With the dog too?
+B: Z psem i z teściową. = With the dog and with my mother-in-law.
+@mistakes
+Jadę z pociągiem. | Jadę pociągiem. | Transport: no **z**.
+kawa z mleko | kawa z mlekiem | After k: **-iem**.
+Jestem dobry lekarz. | Jestem dobrym lekarzem. | Instrumental after **jestem**.
+@exercises
+F Jadę tramwaj___. | em | Transport.
+F Idę z Ann___. | ą | Feminine.
+F kawa z mlek___ | iem | After k.
+F Interesuję się muzyk___. | ą | Verb + instrumental.
+F Idę z dzie___. (children) | ćmi | Short **-mi**.
+M "She's a good student": | Ona jest dobra studentka. / Ona jest dobrą studentką. | 2 | Instrumental.
+T I'm going by train. | Jadę pociągiem. | No preposition.
+T bread with cheese | chleb z serem | **z**.
+B kina / z / idę / do / bratem | Idę do kina z bratem. | "I'm going to the cinema with my brother."
+@summary
+- **-em/-iem, -ą**; plural **-ami, -mi**; adjectives **-ym, -ą, -ymi**.
+- **z** company; tools and transport without **z**.
+- **jestem** + noun; **interesować się**; **pod, nad, przed, za**.
+
+LESSON 23 | Locative Case | Location or subject matter after prepositions; common stem alternations.
+@intro
+Where, about what: the **locative**, always after **w, na, o, po, przy**.
+@rules
+## Hard consonants: -e with a change
+D slots miasto:town | w mieście:in town
+- **t: ci** (**kot: o kocie**), **d: dzi** (**sad: w sadzie**), **r: rz** (**teatr: w teatrze**), **ł: l** (**stół: na stole**), **s: si** (**las: w lesie**), **st: ści**. Others **-ie**: **Kraków: w Krakowie, zima: o zimie**.
+- Feminine **k: c** (**Polska: w Polsce**), **g: dz** (**noga: na nodze**).
+## Soft, and k, g, ch: -u
+- Masculine and neuter: **w pokoju, w parku, w łóżku, w słońcu**. Feminine soft **-i / -y**: **w kuchni, na ulicy**.
+## Special
+- **w domu** at home, **o panu, o synu**.
+## Adjectives and plural
+- **-ym / -im**, feminine **-ej**; plural **-ach**, adjectives **-ych**: **w nowych domach**.
+## When?
+- **w** in, **na** on, **o** about, **po** after, **przy** by, next to.
+@tables
+T Locative
+Nominative | Where, about what?
+Kraków | w Krakowie
+Warszawa | w Warszawie
+Polska | w Polsce
+stół | na stole
+park | w parku
+ulica | na ulicy
+miasta | w miastach
+@examples
+Mieszkam w Warszawie. = I live in Warsaw.
+Jestem w domu. = I'm at home.
+Książka jest na stole. = The book is on the table.
+Dzieci są w szkole. = The children are at school.
+Mówimy o pracy. = We're talking about work.
+W Polsce jest zimno. = It's cold in Poland.
+Spotykamy się w parku. = We meet in the park.
+Po obiedzie śpię. = After lunch I sleep.
+Siedzę przy oknie. = I'm sitting by the window.
+Myślę o wakacjach. = I'm thinking about the holidays.
+Mieszkamy w małym mieście. = We live in a small town.
+Byłem w teatrze. = I was at the theatre. (a man)
+@transform
+> Name and place
+Kraków jest piękny. = Cracow is beautiful.
+Mieszkam w Krakowie. = I live in Cracow.
+> Where to, where
+Idę do szkoły. = I'm going to school.
+Jestem w szkole. = I'm at school.
+@dialogue
+A: Gdzie jesteś? = Where are you?
+B: W pociągu. A ty? = On the train. And you?
+A: W domu, w łóżku. = At home, in bed.
+B: O tej godzinie? Myślałam, że w pracy! = At this hour? I thought at work!
+@mistakes
+w Kraków | w Krakowie | Where: locative.
+w Polske | w Polsce | **k: c**.
+na stołe | na stole | **ł: l**.
+@exercises
+F Mieszkam w Krakow___. | ie | Hard.
+F Jestem w dom___. | u | Special.
+F w Pol___ (Polska) | sce | **k: c**.
+F w teat___ (teatr) | rze | **r: rz**.
+F Siedzę w park___. | u | After k.
+M "about the film" (**film**): | o filmie / o filmu | 1 | Hard consonant.
+T The cat is on the table. | Kot jest na stole. | **ł: l**.
+T I live in Warsaw. | Mieszkam w Warszawie. | **-ie**.
+B pracy / o / mówimy | Mówimy o pracy. | "We're talking about work."
+@summary
+- Hard: **-(i)e** with changes; soft and k g ch: **-u**; soft feminine **-i/-y**; plural **-ach**.
+- **t:ci d:dzi r:rz ł:l k:c g:dz**.
+- After **w, na, o, po, przy**.
+
+LESSON 24 | Vocative Case | Direct address, names, titles and everyday alternatives.
+@intro
+Calling somebody: the **vocative**. With titles it is a must, with first names people now often use the plain form.
+@rules
+## Women
+- **-a: -o**: **Anna: Anno!**, **mama: mamo!** Pet names **-u**: **Kasia: Kasiu!** **pani** stays: **Pani Anno!**
+## Men
+- **-e** with changes: **Jan: Janie!**, **Piotr: Piotrze!**; **-u**: **Marek: Marku!**, **tata: tato!**, **synu!**
+## Titles
+D slots Panie:Mr | doktorze:doctor
+- **Panie doktorze! Pani doktor! Panie profesorze! Panie Janie!** first name with pan: friendly and polite.
+- Surname with **panie** sounds harsh; just **proszę pana, proszę pani** to call a stranger.
+## In letters
+- **Szanowny Panie! Szanowna Pani! Droga Aniu!**
+## Everyday
+- Among friends **Marek! Anna!** are common too; **mamo, tato, panie…** always vocative.
+@tables
+T Vocative
+Name | Calling
+Anna | Anno!
+Kasia | Kasiu!
+Marek | Marku!
+mama | mamo!
+pan doktor | Panie doktorze!
+pani doktor | Pani doktor!
+@examples
+Mamo, gdzie jesteś? = Mum, where are you?
+Kasiu, chodź tutaj! = Kasia, come here!
+Dzień dobry, panie doktorze. = Hello, doctor. (to a man)
+Dzień dobry, pani doktor. = Hello, doctor. (to a woman)
+Panie Janie, telefon! = Mr Jan, telephone!
+Proszę pana! = Excuse me, sir!
+Proszę pani! = Excuse me, madam!
+Szanowni Państwo! = Ladies and gentlemen!
+Droga Aniu! = Dear Ania!
+Tato, jestem głodny! = Dad, I'm hungry! (a boy)
+Marku, co robisz? = Marek, what are you doing?
+Boże mój! = My God!
+@transform
+> About her, to her
+To jest Kasia. = This is Kasia.
+Kasiu, chodź! = Kasia, come!
+> With a title
+To jest pan doktor. = This is the doctor.
+Panie doktorze, boli mnie głowa. = Doctor, I have a headache.
+@dialogue
+A: Proszę pana! Zgubił pan portfel! = Excuse me, sir! You've lost your wallet!
+B: O Boże! Dziękuję pani! = Oh God! Thank you!
+A: Nie ma za co, panie Kowalski. = Don't mention it, Mr Kowalski.
+B: Skąd pani wie? Aha, portfel! = How do you know? Ah, the wallet!
+@mistakes
+Pan doktor, boli mnie głowa. | Panie doktorze, boli mnie głowa. | Title: vocative.
+Droga Ania! | Droga Aniu! | In letters always.
+Pani! alone to call a stranger | Proszę pani! | **Pani!** alone is rude.
+@exercises
+F Mam___! | o | Mum.
+F Kasi___! | u | Pet name.
+F Pani___ doktorze! | e | **pan: panie**.
+F Szanown___ Pani! | a | Letter.
+F Proszę pan___! (to a man) | a | Calling a stranger.
+M To a woman doctor: | Pani doktorze! / Pani doktor! | 2 | **doktor** stays.
+T Dad, where are you? | Tato, gdzie jesteś? | **tato**.
+T Excuse me, madam! | Proszę pani! | Politely.
+B dobry / doktorze / dzień / panie | Dzień dobry, panie doktorze. | "Hello, doctor."
+@summary
+- **-o** (Anno, mamo), **-u** (Kasiu, Marku), **-e** (Janie, doktorze).
+- **Panie doktorze, Pani doktor, Panie Janie**.
+- Strangers: **proszę pana, proszę pani**.
+
+LESSON 25 | Case Agreement Across Genders | Noun and adjective declension by gender, number and case; masculine-personal plurals.
+@intro
+All cases in one place, adjective and noun side by side. Come back to this lesson often.
+@rules
+## Read the table by question
+- Who? What? Of what? To whom? Whom? With what? About what?
+## Three patterns hidden in it
+- Masculine accusative: men and animals as the genitive, things as the nominative.
+- Feminine adjectives: only four endings: **-a, -ej, -ą, -ą**.
+- Plural dative **-om**, instrumental **-ami**, locative **-ach**: the same for all genders.
+## Masculine-personal plural
+D slots dobrzy studenci:men, nominative | dobre studentki:all others
+- Men: nominative **-i / -y**, accusative like the genitive. Others: nominative and accusative the same.
+## Step by step
+- 1. Which case does the verb or preposition want? 2. Which gender? 3. Adjective ending, noun ending.
+@tables
+T Masculine
+Case | person | thing
+who, what | dobry student | nowy dom
+of | dobrego studenta | nowego domu
+to | dobremu studentowi | nowemu domowi
+I see | dobrego studenta | nowy dom
+with | dobrym studentem | nowym domem
+about | dobrym studencie | nowym domu
+T Feminine and neuter
+Case | feminine | neuter
+who, what | nowa szkoła | nowe okno
+of | nowej szkoły | nowego okna
+to | nowej szkole | nowemu oknu
+I see | nową szkołę | nowe okno
+with | nową szkołą | nowym oknem
+about | nowej szkole | nowym oknie
+T Plural
+Case | men | others
+who, what | dobrzy studenci | nowe szkoły
+of | dobrych studentów | nowych szkół
+to | dobrym studentom | nowym szkołom
+I see | dobrych studentów | nowe szkoły
+with | dobrymi studentami | nowymi szkołami
+about | dobrych studentach | nowych szkołach
+@examples
+To jest nowa szkoła. = This is a new school.
+Nie ma nowej szkoły. = There's no new school.
+Widzę nową szkołę. = I see the new school.
+Dzieci są w nowej szkole. = The children are at the new school.
+Stoję przed nową szkołą. = I'm standing in front of the new school.
+Dobrzy studenci dużo czytają. = Good students read a lot.
+Znam dobrych studentów. = I know good students.
+Rozmawiam z dobrymi studentami. = I'm talking to good students.
+Pomagam starszemu panu. = I'm helping an elderly gentleman.
+Mówimy o nowych filmach. = We're talking about new films.
+Szukam taniego mieszkania. = I'm looking for a cheap flat.
+Jestem w małym sklepie. = I'm in a small shop.
+@transform
+> One phrase through the cases
+Mój brat jest w domu. = My brother is at home.
+Nie ma mojego brata. = My brother isn't here.
+Pomagam mojemu bratu. = I'm helping my brother.
+Idę z moim bratem. = I'm going with my brother.
+Mówię o moim bracie. = I'm talking about my brother.
+@dialogue
+A: Szukam mojego brata. = I'm looking for my brother.
+B: Wysokiego pana z czarnym psem? = A tall gentleman with a black dog?
+A: Tak! Widziała go pani? = Yes! Have you seen him?
+B: Jest w tej nowej kawiarni. Bez psa. = He's in that new café. Without the dog.
+@mistakes
+Znam dobre studenci. | Znam dobrych studentów. | Men: accusative like genitive.
+w nowa szkoła | w nowej szkole | Both words change.
+z dobrymi studentów | z dobrymi studentami | Same case for both.
+@exercises
+F w now___ szkole | ej | Locative feminine.
+F z dobr___ studentem | ym | Instrumental.
+F Pomagam mo___ bratu. | jemu | Dative.
+F Mówię o now___ filmach. | ych | Plural.
+F Nie ma now___ domu. | ego | Genitive.
+M "good students" (men), subject: | dobre studenci / dobrzy studenci | 2 | Masculine-personal.
+M "I see new houses": | nowe domy / nowych domów | 1 | Things.
+T I'm going with my new colleague. (man) | Idę z moim nowym kolegą. | Three words, one case.
+T I'm looking for a good doctor. | Szukam dobrego lekarza. | Genitive.
+B kawiarni / nowej / w / jesteśmy | Jesteśmy w nowej kawiarni. | "We're in the new café."
+@summary
+- Verb or preposition chooses the case; adjective and noun follow together.
+- Plural **-om, -ami, -ach** for everyone.
+- Men in the plural: **dobrzy studenci, dobrych studentów**.
+
+LESSON 26 | Personal Pronouns Across Cases | Mnie/mi, ciebie/ci, jego/go, jemu/mu; stressed forms and preposition forms.
+@intro
+Me, you, him through the cases: short forms in the flow, long ones for stress, **n-** after a preposition.
+@rules
+## I, you
+- **mnie** me, **mi** to me; **cię** you, **ci** to you; long **mnie, ciebie, tobie**; **ze mną, z tobą; o mnie, o tobie**.
+## He
+- **go** him, **mu** to him; long **jego, jemu**; after a preposition **niego, niemu; z nim, o nim**.
+## She
+- Accusative **ją** (after preposition **nią**), genitive and dative **jej** (**niej**), **z nią, o niej**.
+## They
+- Men **ich**, others **je**; to them **im**; **z nimi, o nich**.
+D slots dla:for | niego:him
+## Place
+- Short forms never start a sentence and avoid the very end: **Bardzo go lubię.**
+@tables
+T I, you, he
+Case | ja | ty | on
+of, not | mnie | cię / ciebie | go / jego
+to | mi / mnie | ci / tobie | mu / jemu
+I see | mnie | cię / ciebie | go / jego
+with | mną | tobą | nim
+about | mnie | tobie | nim
+T She, they
+Case | ona | oni | one
+of, not | jej | ich | ich
+to | jej | im | im
+I see | ją | ich | je
+with | nią | nimi | nimi
+about | niej | nich | nich
+T We, you
+Case | my | wy
+of, not | nas | was
+to | nam | wam
+I see | nas | was
+with | nami | wami
+about | nas | was
+@examples
+Widzę go. = I see him.
+Kocham cię. = I love you.
+Daj mi to! = Give me that!
+Znasz ją? = Do you know her?
+Nie znam jej. = I don't know her.
+To jest dla ciebie. = This is for you.
+Idę z nim do kina. = I'm going to the cinema with him.
+Mówimy o tobie. = We're talking about you.
+Pomożesz nam? = Will you help us?
+Chodź ze mną! = Come with me!
+Jego lubię, a jej nie. = Him I like, but not her.
+Czekam na nich. = I'm waiting for them.
+@transform
+> Noun to pronoun
+Widzę chłopca. = I see the boy.
+Widzę go. = I see him.
+> Yes and no
+Znam ją. = I know her.
+Nie znam jej. = I don't know her.
+> Short, long, after a preposition
+Widzę go. = I see him.
+Widzę jego, nie ją. = It's him I see, not her.
+Czekam na niego. = I'm waiting for him.
+@dialogue
+A: Znasz Marka? = Do you know Marek?
+B: Znam go. Pracuję z nim. = Yes, I do. I work with him.
+A: A jego żonę? = And his wife?
+B: Jej nie znam. = I don't know her.
+@mistakes
+Idę z on. | Idę z nim. | Instrumental with **n-**.
+dla go | dla niego | After a preposition: long with **n-**.
+Mi to się podoba. at the start, stressed | Mnie się to podoba. | First place: long form.
+@exercises
+F Widzę ___. (him) | go | Short.
+F To jest dla ___. (you, friendly) | ciebie | After a preposition.
+F Idę z ___. (her) | nią | **n-**.
+F Nie znam ___. (her) | jej | Genitive after **nie**.
+F Daj ___ to! (me) | mi | Short dative.
+F Mówimy o ___. (them) | nich | **n-**.
+M "I see them" (women): | Widzę je. / Widzę ich. | 1 | Not men.
+T I love you. (friendly) | Kocham cię. | Short.
+T Come with me! (friendly) | Chodź ze mną! | **ze mną**.
+B na / czekam / niego | Czekam na niego. | "I'm waiting for him."
+@summary
+- Short **mi ci mu go cię**; long **mnie tobie jemu jego ciebie**.
+- After prepositions **niego, nim, nią, niej, nich, nimi**.
+- **ją** becomes **jej** after **nie**.
+
+LESSON 27 | Negation | Nie, nigdy, nic, nikt, żaden; negative concord and genitive of negation.
+@intro
+**Nie** before the verb, double negatives, and an object that changes its case.
+@rules
+## nie before the verb
+- **Nie wiem. Nie pracuję.** Two words. With adjectives together: **niedobry**.
+## Object: accusative becomes genitive
+D slots Nie lubię:I don't like | kawy:coffee, genitive
+- **Mam czas: Nie mam czasu. Widzę Annę: Nie widzę Anny.** Dative and instrumental stay: **Nie pomagam bratu.**
+## Negative words + nie
+- **nikt** nobody, **nic** nothing, **nigdy** never, **nigdzie** nowhere, **żaden, żadna, żadne** no: **Nikt nie wie. Nigdy nic nie mówi.**
+## With cases
+- **nikogo, nikomu, z nikim; niczego, niczemu; o niczym**.
+## There isn't
+- **nie ma** + genitive: **Nie ma mleka. Nie ma Jana.**
+## Already, yet, neither
+- **już nie** no longer, **jeszcze nie** not yet, **ani… ani…** neither... nor.
+@tables
+T Pairs
+Some | None
+ktoś somebody | nikt nobody
+coś something | nic nothing
+kiedyś once | nigdy never
+gdzieś somewhere | nigdzie nowhere
+jakiś some | żaden no
+@examples
+Nie wiem. = I don't know.
+Nikt nie wie. = Nobody knows.
+Nic nie widzę. = I can't see anything.
+Nigdy nie piję kawy. = I never drink coffee.
+Nie mam psa. = I don't have a dog.
+Nie ma mleka. = There's no milk.
+Jana nie ma w domu. = Jan isn't at home.
+Nikogo tu nie znam. = I don't know anybody here.
+Już nie palę. = I don't smoke any more.
+Jeszcze nie śpię. = I'm not asleep yet.
+Nie mam żadnych pytań. = I have no questions.
+Nie piję ani kawy, ani herbaty. = I drink neither coffee nor tea.
+@transform
+> Yes and no
+Lubię tę książkę. = I like this book.
+Nie lubię tej książki. = I don't like this book.
+> More and more negative
+Nie mówi. = He doesn't speak.
+Nic nie mówi. = He says nothing.
+Nigdy nic nie mówi. = He never says anything.
+@dialogue
+A: Jest ktoś w domu? = Is anybody at home?
+B: Nie ma nikogo! = There's nobody!
+A: A kto mówi? = And who's speaking?
+B: Nikt! Nic nie mówię! = Nobody! I'm not saying anything!
+@mistakes
+Nikt wie. | Nikt nie wie. | **nie** as well.
+Nie mam pies. | Nie mam psa. | Genitive.
+Nie jest mleka. | Nie ma mleka. | There isn't: **nie ma**.
+@exercises
+F Nikt ___ wie. | nie | Double negative.
+F Nie lubię kaw___. | y | Genitive.
+F ___ nie widzę. (nothing) | Nic | With **nie**.
+F Nie ___ mleka. (there isn't) | ma | **nie ma**.
+F ___ nie piję piwa. (never) | Nigdy | With **nie**.
+M "I don't smoke any more": | Jeszcze nie palę. / Już nie palę. | 2 | No longer.
+T Anna isn't here. | Anny tu nie ma. | Genitive of the absent person.
+T I don't have a car. | Nie mam samochodu. | Genitive.
+B nic / mówi / nigdy / nie / Jan | Jan nigdy nic nie mówi. | "Jan never says anything."
+@summary
+- **nie** before the verb; **nikt, nic, nigdy, żaden** need it too.
+- Object after **nie**: genitive.
+- **nie ma** + genitive; **już nie, jeszcze nie; ani… ani**.
+
+LESSON 28 | Questions and Answers | Czy, kto, co, gdzie, dokąd, skąd, kiedy, dlaczego, jak, który and ile.
+@intro
+Ask yes-or-no with **czy**, everything else with **kto, co, gdzie, kiedy, dlaczego**.
+@rules
+## Yes-or-no
+- **Czy** at the front; in speech often only the voice: **(Czy) masz czas?**
+## Where: three words
+D slots gdzie:where at | dokąd:where to | skąd:where from
+- In speech **gdzie** also for "where to": **Gdzie idziesz?**
+## The rest
+- **kto** who, **co** what, **kiedy** when, **dlaczego / czemu** why, **jak** how, **ile** how much, how many, **czyj** whose.
+## który or jaki
+- **który** which one, **jaki** what kind.
+## In cases
+- **kogo, komu, z kim; czego, czemu, z czym**: **Czego szukasz? Z kim idziesz?** Preposition first.
+## Tag
+- **prawda?**, colloquial **nie?**: **Jesteś z Polski, prawda?**
+@tables
+T Question words
+Polish | English
+kto, kogo, komu, z kim | who, whom, to whom, with whom
+co, czego, czym | what, (of) what, with what
+gdzie, dokąd, skąd | where, where to, where from
+kiedy, o której | when, at what time
+który, jaki | which, what kind of
+ile | how much, how many
+@examples
+Kto to jest? = Who's that?
+Co robisz? = What are you doing?
+Gdzie mieszkasz? = Where do you live?
+Dokąd pan jedzie? = Where are you going? (to a man)
+Skąd jesteś? = Where are you from?
+Dlaczego się śmiejesz? = Why are you laughing?
+O której zaczyna się film? = What time does the film start?
+Z kim rozmawiasz? = Who are you talking to?
+Czego szukasz? = What are you looking for?
+Ile to kosztuje? = How much is it?
+Jaka jest dziś pogoda? = What's the weather like today?
+Który autobus jedzie do centrum? = Which bus goes to the centre?
+@transform
+> From statement to question
+Anna mieszka w Łodzi. = Anna lives in Łódź.
+Czy Anna mieszka w Łodzi? = Does Anna live in Łódź?
+Gdzie mieszka Anna? = Where does Anna live?
+> Three times where
+Gdzie jesteś? = Where are you?
+Dokąd idziesz? = Where are you going?
+Skąd wracasz? = Where are you coming back from?
+@dialogue
+A: Kiedy wracasz? = When are you coming back?
+B: W piątek. Dlaczego pytasz? = On Friday. Why do you ask?
+A: Kto będzie gotował? = Who's going to cook?
+B: A kto ma ręce? = Who's got hands?
+@mistakes
+Co szukasz? | Czego szukasz? | **szukać** + genitive.
+Kto rozmawiasz z? | Z kim rozmawiasz? | Preposition first.
+Czy gdzie mieszkasz? | Gdzie mieszkasz? | **czy** only for yes-or-no.
+@exercises
+F ___ masz czas? | Czy | Yes-or-no.
+F ___ jesteś? (where from) | Skąd | Origin.
+F ___ to kosztuje? | Ile | Price.
+F Z ___ idziesz? (whom) | kim | Instrumental.
+F ___ szukasz? (what) | Czego | Genitive.
+M To choose from three buses: | Który autobus? / Jaki autobus? | 1 | Which one.
+T Why aren't you eating? (friendly) | Dlaczego nie jesz? | **nie** before the verb.
+T Where do you live? (to a woman, polite) | Gdzie pani mieszka? | Third person.
+B film / której / o / zaczyna / się | O której zaczyna się film? | "What time does the film start?"
+@summary
+- **czy** yes-or-no; **gdzie, dokąd, skąd**.
+- **kto, co** change: **kogo, komu, kim; czego, czym**.
+- **który** which, **jaki** what kind.
+
+LESSON 29 | Possessives and Demonstratives | Mój, twój, jego, jej, nasz, wasz, ich, swój; ten, tamten and agreement.
+@intro
+My, your, his, and this, that: they agree with the noun, except **jego, jej, ich**. And **swój** points back to the subject.
+@rules
+## Changing
+- **mój, moja, moje; moi** (men), **moje** (others). **twój, nasz, wasz** the same way.
+## Never changing
+- **jego** his, **jej** her, **ich** their.
+## swój
+D slots Jan:he | kocha:loves | swoją:his own | żonę:wife
+- **Jan kocha jego żonę** would be another man's wife.
+## Polite "your"
+- **pana, pani, państwa**: **Czy to pana samochód?** Is this your car?
+## ten, ta, to
+- **ten pan, ta pani, to okno; ci panowie, te panie**. Over there **tamten**. Accusative feminine **tę** (in speech **tą**): **tę książkę**.
+## In the cases: like adjectives
+- **mojego, mojemu, moim; mojej, moją; tego, temu, tym; tej, tą; moich, tych**.
+@tables
+T Forms
+Case | mój brat | moja siostra | ten dom
+who, what | mój | moja | ten
+of | mojego | mojej | tego
+to | mojemu | mojej | temu
+I see | mojego | moją | ten
+with | moim | moją | tym
+about | moim | mojej | tym
+@examples
+To jest mój brat. = This is my brother.
+Gdzie są moje klucze? = Where are my keys?
+Moi rodzice są w Polsce. = My parents are in Poland.
+To jest jej samochód. = That's her car.
+Jan kocha swoją żonę. = Jan loves his wife.
+Czy to pana parasol? = Is this your umbrella? (to a man)
+Ten film jest dobry. = This film is good.
+Czytam tę książkę. = I'm reading this book.
+Znam tych ludzi. = I know those people.
+Ich dom jest duży. = Their house is big.
+Tamta pani jest lekarką. = That lady over there is a doctor.
+Jestem w swoim pokoju. = I'm in my room.
+@transform
+> His own, another's
+Marek szuka swojego psa. = Marek is looking for his (own) dog.
+Marek szuka jego psa. = Marek is looking for his (another man's) dog.
+> Men and others
+mój kolega = my colleague
+moi koledzy = my colleagues (men)
+moje koleżanki = my colleagues (women)
+@dialogue
+A: Czy to pani torba? = Is this your bag?
+B: Nie, moja jest czarna. = No, mine's black.
+A: To czyja jest ta torba? = Then whose bag is this?
+B: Tego pana, który biegnie! = That gentleman's, the one who's running!
+@mistakes
+Jan kocha jego żonę. for his own | Jan kocha swoją żonę. | **swój**.
+moje rodzice | moi rodzice | Persons with a man: **moi**.
+Swój brat jest tutaj. | Mój brat jest tutaj. | Not in the subject.
+@exercises
+F To jest ___ siostra. (my) | moja | Feminine.
+F ___ rodzice (my) | moi | Men in the group.
+F To jest ___ dom. (their) | ich | Never changes.
+F Czytam ___ książkę. (this) | tę | Accusative.
+F Anna kocha ___ męża. (her own) | swojego | Accusative, man.
+M "Is this your car?" to a man, politely: | Czy to twój samochód? / Czy to pana samochód? | 2 | **pana**.
+T Where are my glasses? | Gdzie są moje okulary? | Things.
+T I know this man. | Znam tego pana. | Or **tego mężczyznę**.
+B ludzi / tych / znam / nie | Nie znam tych ludzi. | "I don't know those people."
+@summary
+- **mój twój nasz wasz** agree; **jego jej ich** don't; **pana, pani** politely.
+- **swój**: the subject's own.
+- **ten ta to, ci te; tamten; tę książkę**.
+
+LESSON 30 | Adverbs and Comparison | Adverb formation, frequency and manner, comparatives and naj- superlatives.
+@intro
+Well, quickly, more quickly, best of all: adverbs and comparison.
+@rules
+## Adverbs
+- **-o** or **-e**: **szybki: szybko, tani: tanio; dobry: dobrze, zły: źle, ładny: ładnie**. Languages: **po polsku**.
+## Comparative
+- Adjective **-szy / -ejszy**: **nowy: nowszy, młody: młodszy, ładny: ładniejszy**, with changes **drogi: droższy**. Long words: **bardziej**: **bardziej zmęczony**.
+- Adverb **-ej**: **szybciej, taniej**.
+## Superlative: naj-
+D slots naj:most | nowszy:newer
+## Irregular
+- **dobry: lepszy, zły: gorszy, duży: większy, mały: mniejszy**; **dobrze: lepiej, źle: gorzej, dużo: więcej, mało: mniej**.
+## Than, as
+- **niż** + nominative or **od** + genitive: **Jan jest starszy niż Anna / od Anny.** As... as **tak… jak**, **taki sam jak**.
+## How often
+- **zawsze, często, czasami, rzadko, nigdy**.
+@tables
+T Comparison
+Basic | More | Most
+nowy | nowszy | najnowszy
+ładny | ładniejszy | najładniejszy
+dobry | lepszy | najlepszy
+zły | gorszy | najgorszy
+duży | większy | największy
+dobrze | lepiej | najlepiej
+@examples
+Jan jest starszy od Anny. = Jan is older than Anna.
+Dobrze mówisz po polsku. = You speak Polish well.
+Pociąg jest szybszy niż autobus. = The train is faster than the bus.
+To najlepsza restauracja w mieście. = This is the best restaurant in town.
+Proszę mówić wolniej. = Please speak more slowly.
+Dzisiaj jest cieplej niż wczoraj. = It's warmer today than yesterday.
+Często chodzę do kina. = I often go to the cinema.
+Anna jest tak wysoka jak Jan. = Anna is as tall as Jan.
+Potrzebuję większego pokoju. = I need a bigger room.
+Czuję się lepiej. = I feel better.
+Najbardziej lubię pierogi. = I like pierogi best.
+Coraz lepiej! = Better and better!
+@transform
+> Up the scale
+Ten hotel jest dobry. = This hotel is good.
+Ten hotel jest lepszy. = This hotel is better.
+Ten hotel jest najlepszy. = This hotel is the best.
+> Two ways of saying than
+Marek jest wyższy niż ja. = Marek is taller than me.
+Marek jest wyższy ode mnie. = Marek is taller than me.
+@dialogue
+A: Który płaszcz jest ładniejszy? = Which coat is prettier?
+B: Ten czerwony, ale jest droższy. = The red one, but it's more expensive.
+A: A który jest najcieplejszy? = And which is the warmest?
+B: Ten najbrzydszy. = The ugliest one.
+@mistakes
+bardziej dobry | lepszy | Irregular.
+starszy jak Anna | starszy niż Anna | Careful speech: **niż**.
+Mówisz dobry po polsku. | Mówisz dobrze po polsku. | Adverb with a verb.
+@exercises
+F Jan jest star___ od Anny. | szy | Comparative.
+F ___lepszy film (the best) | naj | Superlative.
+F Pociąg jest szybszy ___ autobus. | niż | Than.
+F Mówisz dob___ po polsku. | rze | Adverb.
+F duży: więk___ | szy | Irregular.
+M "worse" (adverb): | gorszy / gorzej | 2 | **źle: gorzej**.
+T Please speak more slowly. | Proszę mówić wolniej. | Polite.
+T This is the best beer. | To jest najlepsze piwo. | Neuter.
+B od / większa / jest / Krakowa / Warszawa | Warszawa jest większa od Krakowa. | "Warsaw is bigger than Cracow."
+@summary
+- Adverbs **-o, -e**; **po polsku**.
+- **-szy, -ejszy, bardziej; naj-**; **lepszy, gorszy, większy, mniejszy**.
+- **niż** + nominative, **od** + genitive.
+
+LESSON 31 | Existence, Location and Quantity | Jest/są, nie ma, znajdować się, dużo/mało and genitive quantities.
+@intro
+There is, there isn't, a lot of, a little: talking about what exists and how much of it.
+@rules
+## There is, there are
+D slots Na stole:place first | jest:is | list:a letter, nominative
+- **jest** one, **są** several: **W parku są dzieci.**
+## There isn't
+D slots Na stole:place | nie ma:there isn't | listu:genitive
+- One form for all: **Nie ma dzieci.** Past **nie było**, future **nie będzie**.
+## Be located
+- **znajdować się**: formal: **Hotel znajduje się w centrum.** People and things in speech: **jest**.
+## Quantities + genitive
+- **dużo** much, many, **mało** little, few, **trochę** a little, **kilka** a few, **więcej** more, **za dużo** too much, **dość** enough: **dużo czasu, kilka osób**.
+## Verb in the singular
+- **Dużo ludzi czeka.** Many people are waiting. Past neuter: **Dużo ludzi czekało.**
+@tables
+T Existence
+Meaning | Now | Past | Future
+there is | jest | był, była, było | będzie
+there are | są | były, byli | będą
+there isn't, aren't | nie ma | nie było | nie będzie
+@examples
+Na stole jest list. = There's a letter on the table.
+W lodówce nie ma mleka. = There's no milk in the fridge.
+W parku są dzieci. = There are children in the park.
+Hotel znajduje się w centrum. = The hotel is located in the centre.
+Mam dużo pracy. = I have a lot of work.
+Dużo ludzi czeka. = Many people are waiting.
+Mamy mało czasu. = We have little time.
+Kilka osób pyta o ciebie. = A few people are asking about you.
+Poproszę trochę wody. = A little water, please.
+Nie było biletów. = There were no tickets.
+Czy jest tu bankomat? = Is there a cash machine here?
+Za dużo cukru! = Too much sugar!
+@transform
+> There is, there isn't, is there?
+Jest chleb. = There's bread.
+Nie ma chleba. = There's no bread.
+Czy jest chleb? = Is there any bread?
+> Now and yesterday
+Nie ma pociągu. = There's no train.
+Nie było pociągu. = There was no train.
+@dialogue
+A: Przepraszam, czy jest tu apteka? = Excuse me, is there a chemist's here?
+B: Tak, znajduje się obok poczty. = Yes, it's next to the post office.
+A: A jest otwarta? = And is it open?
+B: Dzisiaj nie. Dzisiaj nic nie jest otwarte. = Not today. Nothing's open today.
+@mistakes
+Nie są dzieci w parku. | W parku nie ma dzieci. | **nie ma** for one and many.
+Dużo ludzi czekają. | Dużo ludzi czeka. | Singular verb.
+mało czas | mało czasu | Genitive.
+@exercises
+F Na stole ___ list. | jest | One.
+F Nie ___ mleka. | ma | There isn't.
+F W parku ___ dzieci. | są | Several.
+F dużo czas___ | u | Genitive.
+F Wczoraj nie ___ biletów. (there weren't) | było | Neuter.
+M "Many people are waiting": | Dużo ludzi czeka. / Dużo ludzie czekają. | 1 | Genitive, singular.
+T Is there a hotel here? | Czy jest tu hotel? | **czy jest**.
+T I have a little time. | Mam trochę czasu. | Genitive.
+B stole / na / chleba / nie / ma | Na stole nie ma chleba. | "There's no bread on the table."
+@summary
+- **jest, są** + nominative; **nie ma, nie było, nie będzie** + genitive.
+- **dużo, mało, trochę, kilka** + genitive, verb singular.
+- **znajdować się**: formal location.
+
+LESSON 32 | Numeral Declension and Agreement | Dwa/dwie, masculine-personal forms, 2–4 versus 5+, counted noun and verb agreement; collective numbers.
+@intro
+The hardest corner of Polish: numbers. Men count differently, five changes the verb, and children have numbers of their own.
+@rules
+## 2, 3, 4: not men
+- **dwa domy, dwie kobiety, trzy koty**, plural verb: **Trzy koty śpią.**
+## 5 and more: genitive plural, singular verb
+D slots pięć:five | kobiet:of women | czeka:waits, singular
+- 22 to 24 behave like 2 to 4: **dwadzieścia dwie kobiety**. But 12 to 14 like five: **dwanaście kobiet**.
+## Men
+- **dwóch, trzech, czterech, pięciu studentów** + singular verb: **Dwóch studentów czeka.** Or **dwaj, trzej, czterej studenci** + plural verb.
+## Children, mixed groups: collective
+- **dwoje, troje, czworo, pięcioro** + genitive: **dwoje dzieci, pięcioro ludzi**. Also **drzwi: dwoje drzwi**.
+## In the cases
+- **dwóch, dwóm, dwoma / dwiema; trzech, trzem, trzema; pięciu**: **z dwiema siostrami, o pięciu godzinach**.
+## Years
+- **rok, dwa lata, pięć lat**.
+@tables
+T Counting
+Number | women, things | men | children
+2 | dwie kobiety | dwóch studentów | dwoje dzieci
+3 | trzy kobiety | trzech studentów | troje dzieci
+5 | pięć kobiet | pięciu studentów | pięcioro dzieci
+@examples
+Mam dwie siostry. = I have two sisters.
+Mam dwóch braci. = I have two brothers.
+Pięć kobiet czeka. = Five women are waiting.
+Trzy koty śpią. = Three cats are asleep.
+Dwaj studenci rozmawiają. = Two students are talking.
+Pięciu studentów czeka. = Five students are waiting.
+Mamy troje dzieci. = We have three children.
+Mam dwadzieścia dwa lata. = I'm twenty-two.
+Mam dwadzieścia pięć lat. = I'm twenty-five.
+Idę z dwiema koleżankami. = I'm going with two friends (women).
+Było nas pięcioro. = There were five of us.
+Poproszę sześć jajek. = Six eggs, please.
+@transform
+> Two and five
+Dwa pociągi jadą do Łodzi. = Two trains go to Łódź.
+Pięć pociągów jedzie do Łodzi. = Five trains go to Łódź.
+> Women, men, children
+trzy siostry = three sisters
+trzech braci = three brothers
+troje dzieci = three children
+@dialogue
+A: Ile masz rodzeństwa? = How many brothers and sisters do you have?
+B: Dwóch braci i trzy siostry. = Two brothers and three sisters.
+A: Sześcioro dzieci! = Six children!
+B: I tylko jedna łazienka. = And only one bathroom.
+@mistakes
+dwa kobiety | dwie kobiety | Feminine.
+Pięć kobiety czekają. | Pięć kobiet czeka. | Genitive, singular verb.
+dwa dzieci | dwoje dzieci | Collective.
+@exercises
+F ___ siostry (two) | dwie | Feminine.
+F ___ braci (two) | dwóch | Men.
+F ___ dzieci (two) | dwoje | Children.
+F pięć kobie___ | t | No ending.
+F Pięć kobiet czek___. | a | Singular.
+F Mam dwa la___. (years) | ta | 2 to 4.
+M "Three students (men) are waiting": | Trzy studenci czekają. / Trzech studentów czeka. | 2 | Also **trzej studenci czekają**.
+T I have two brothers. | Mam dwóch braci. | Men.
+T Six beers, please. | Sześć piw, proszę. | No ending.
+B czeka / studentów / pięciu | Pięciu studentów czeka. | "Five students are waiting."
+@summary
+- 2 to 4 plural; 5 and more genitive + singular verb.
+- Men **dwóch, trzech, pięciu**; children **dwoje, troje**.
+- **dwa lata, pięć lat**.

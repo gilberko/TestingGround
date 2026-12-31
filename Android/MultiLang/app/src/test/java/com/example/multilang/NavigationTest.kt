@@ -159,6 +159,37 @@ class NavigationTest {
     }
 
     @Test
+    fun showsBulgarian() {
+        openLesson("Bulgarian", "Part 5 – Object Pronouns, Reflexives and Clitics", "67. Clitic Placement")
+        click("Rules")
+        picture("bg_rules")
+        click("Tables")
+        picture("bg_tables")
+        click("Examples")
+        picture("bg_examples")
+        click("Exercises")
+        picture("bg_exercises")
+    }
+
+    @Test
+    fun showsCzech() {
+        openLesson("Czech", "Part 2 – Present Tense and Seven Cases", "15. Present Tense – Regular Verbs")
+        click("Rules")
+        picture("cs_rules")
+        click("Tables")
+        picture("cs_tables")
+    }
+
+    @Test
+    fun showsPolish() {
+        openLesson("Polish", "Part 2 – Present Tense, Cases and Everyday Grammar", "20. Genitive Case")
+        click("Rules")
+        picture("pl_rules")
+        click("Tables")
+        picture("pl_tables")
+    }
+
+    @Test
     fun showsGreek() {
         openLesson("Greek", "Part 1 – Alphabet, Pronunciation and Fundamentals", "3. Vowel and Consonant Combinations")
         click("Rules")

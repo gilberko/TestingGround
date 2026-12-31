@@ -1,0 +1,822 @@
+PART 5 | Object Pronouns, Reflexives and Clitics | Intermediate
+
+LESSON 62 | Direct Object Pronouns | Мен/мене, теб/тебе, него, нея, нас, вас, тях; short ме, те, го, я, ни, ви, ги.
+@intro
+Me, you, him, her: every object pronoun comes in two sizes, a long one and a short one.
+@rules
+## Short: the normal choice
+- **ме, те, го, я, ни, ви, ги**.
+D slots Ви́ждам:I see | го:him, short
+## Long: after prepositions and for stress
+- **мен (ме́не), теб (те́бе), не́го, не́я, нас, вас, тях**: **с не́го, за тях**.
+## Things too
+- **кни́гата: я**, **градъ́т: го**, **писмо́то: го**, **ключо́вете: ги**.
+## Place
+- Before the verb, but never first: **Мари́я го ви́жда. Ви́жда го Мари́я.**
+## Not
+- **Не го ви́ждам.** After **не** the short pronoun is stressed.
+## Polite
+- **Ви** with a capital: **Мо́га ли да Ви попи́там?**
+@tables
+T Direct object
+Person | Short | Long
+аз | ме | мен
+ти | те | теб
+той, то | го | него
+тя | я | нея
+ние | ни | нас
+вие | ви | вас
+те | ги | тях
+@examples
+Виждам го. = I see him.
+Обичам те. = I love you.
+Чуваш ли ме? = Can you hear me?
+Не я познавам. = I don't know her.
+Къде са ключовете? Не ги виждам. = Where are the keys? I can't see them.
+Мария ни чака. = Maria is waiting for us.
+Кафето е топло. Искаш ли го? = The coffee is hot. Do you want it?
+Това е за теб. = This is for you.
+Говорим за тях. = We're talking about them.
+Искам да го купя. = I want to buy it.
+Не ви разбирам. = I don't understand you. (several people)
+Познавам я от училище. = I know her from school.
+@transform
+> Noun and pronoun
+Виждам момчето. = I see the boy.
+Виждам го. = I see him.
+> Statement, negative, question
+Познаваш я. = You know her.
+Не я познаваш. = You don't know her.
+Познаваш ли я? = Do you know her?
+@dialogue
+A: Къде е книгата ми? = Where's my book?
+B: Не я виждам. = I can't see it.
+A: А очилата ми? = And my glasses?
+B: И тях не ги виждам. Но аз съм без очила! = I can't see them either. But I haven't got my glasses on!
+@mistakes
+Го виждам. | Виждам го. | Never first.
+Виждам него. without stress | Виждам го. | Short is normal.
+за го | за него | After a preposition: long.
+@exercises
+F Виждам ___. (him) | го | Short.
+F Обичам ___. (you, friendly) | те | Short.
+F Това е за ___. (her) | нея | After a preposition.
+F Книгата? Чета ___. | я | Feminine.
+F Ключовете? Не ___ виждам. | ги | Plural.
+M Which is right? | Мария го вижда. / Го вижда Мария. | 1 | Never first.
+T I don't understand her. | Не я разбирам. | After **не**.
+T Can you hear us? (friendly) | Чуваш ли ни? | **ли**, then pronoun.
+B ме / чака / Иван | Иван ме чака. | "Ivan is waiting for me."
+@summary
+- Short **ме те го я ни ви ги**: normal, never first.
+- Long **мен теб него нея нас вас тях**: prepositions, stress.
+
+LESSON 63 | Indirect Object Pronouns | На мен, на теб, на него etc.; short ми, ти, му, ѝ, ни, ви, им.
+@intro
+To me, to you, to him: **ми, ти, му, ѝ, ни, ви, им**. The same little words as in "my book".
+@rules
+## Short
+- **ми, ти, му, ѝ, ни, ви, им**.
+D slots Да́вам:I give | му:to him | кни́гата:the book
+## Long: на + long pronoun
+- **на мен, на теб, на не́го, на не́я, на нас, на вас, на тях**.
+## Verbs with a receiver
+- **да́вам, ка́звам, пи́ша, пома́гам, пока́звам, но́ся** bring, **оба́ждам се**: **Пома́гам ѝ.**
+## Feelings
+- **харе́сва ми** I like it, **студе́но ми е** I'm cold, **ну́жно ми е** I need, **боли́ ме** hurts (direct!), **ли́псваш ми** I miss you.
+## ни, ви: two jobs
+- "us" and "to us" are the same: **ни**.
+## ѝ with a mark
+- **Ка́звам ѝ.** I tell her.
+@tables
+T Receiver
+Person | Short | Long
+аз | ми | на мен
+ти | ти | на теб
+той, то | му | на него
+тя | ѝ | на нея
+ние | ни | на нас
+вие | ви | на вас
+те | им | на тях
+@examples
+Давам му книгата. = I give him the book.
+Кажи ми! = Tell me!
+Помагам ѝ. = I'm helping her.
+Харесва ми. = I like it.
+Студено ми е. = I'm cold.
+Липсваш ми. = I miss you.
+Пиша им всяка седмица. = I write to them every week.
+Боли ме главата. = I have a headache.
+Какво ти каза? = What did he tell you?
+Не ни показа снимките. = He didn't show us the photos.
+Мария му се обади. = Maria called him.
+Харесват ли ти обувките? = Do you like the shoes?
+@transform
+> Noun and pronoun
+Помагам на Мария. = I'm helping Maria.
+Помагам ѝ. = I'm helping her.
+> One like, several likes
+Харесва ми филмът. = I like the film.
+Харесват ми филмите. = I like the films.
+@dialogue
+A: Харесва ли ти супата? = Do you like the soup?
+B: Много ми харесва! = I like it very much!
+A: Да ти дам ли още? = Shall I give you some more?
+B: Не, благодаря, боли ме стомахът. = No, thank you, my stomach hurts.
+@mistakes
+Аз харесва филма. | Филмът ми харесва. | "To me it pleases".
+Помагам я. | Помагам ѝ. | Receiver.
+Кажи на мен! without stress | Кажи ми! | Short is normal.
+@exercises
+F Давам ___ книгата. (him) | му | Receiver.
+F Помагам ___. (her) | ѝ | With the mark.
+F Кажи ___! (me) | ми | Receiver.
+F Студено ___ е. (I'm cold) | ми | Feeling.
+F Пиша ___. (them) | им | Receiver.
+M "My head hurts": | Боли ми главата. / Боли ме главата. | 2 | **боли** + direct.
+T I like the city. | Градът ми харесва. | Or **Харесва ми градът**.
+T I miss you. (friendly) | Липсваш ми. | "You are lacking to me".
+B книгата / му / давам | Давам му книгата. | "I give him the book."
+@summary
+- **ми ти му ѝ ни ви им**; long **на мен, на теб…**
+- **харесва ми, студено ми е, липсваш ми**; but **боли ме**.
+
+LESSON 64 | Stressed vs Short Pronouns | Emphasis, contrast, prepositions, doubling and contexts for short forms.
+@intro
+Me? You! The long pronouns are for the spotlight.
+@rules
+## Long only
+- After a preposition: **без теб**. Alone as an answer: **Кого́? Мен.** After **ка́то** and **от** in comparing: **ка́то теб, по-висо́к от не́го**.
+## Long for contrast
+D slots Мен:ME, stressed | ме:me, short repeat | ча́кат:they wait for
+- Together with the short form: **Мен ме ча́кат, а не теб.** **На мен ми харе́сва.**
+## Short everywhere else
+- **Ча́кат ме.**
+## Short alone is impossible
+- Not as an answer, never first.
+## Мен or мене
+- Both correct; **мен** is more usual.
+@tables
+T Short or long?
+Situation | Form | Example
+neutral | short | Чакат ме.
+preposition | long | Говорят за мен.
+answer | long | Кого? Мен.
+contrast | long + short | Мен ме чакат.
+@examples
+Чакат ме. = They're waiting for me.
+Мен ме чакат. = It's me they're waiting for.
+На мен ми харесва. = I (for one) like it.
+Кого търсиш? Теб! = Who are you looking for? You!
+Без теб не отивам. = I'm not going without you.
+Той е по-висок от мен. = He's taller than me.
+На теб ти е лесно! = It's easy for you!
+Искам да говоря с нея. = I want to talk to her.
+Нас ни няма в списъка. = We aren't on the list.
+На кого да се обадя? На него? = Who shall I call? Him?
+И на мен ми е студено. = I'm cold too.
+Него го познавам, а нея не. = Him I know, but not her.
+@transform
+> Neutral, stressed
+Харесва ми. = I like it.
+На мен ми харесва. = I (for one) like it.
+> Question and answer
+Кого чакаш? = Who are you waiting for?
+Чакам него. = I'm waiting for HIM.
+@dialogue
+A: На мен ми е студено. А на теб? = I'm cold. And you?
+B: На мен ми е топло. = I'm warm.
+A: Дай ми якето си тогава! = Give me your jacket, then!
+B: Сега и на мен ми е студено! = Now I'm cold too!
+@mistakes
+Кого търсиш? Те! | Кого търсиш? Теб! | Alone: long.
+На мен харесва. in neutral standard style | На мен ми харесва. | Short form repeated.
+без те | без теб | Preposition.
+@exercises
+F ___ ме чакат, а не теб. | Мен | Contrast.
+F На мен ___ харесва. | ми | Repeated short.
+F Той е по-висок от ___. (me) | мен | After **от**.
+F Кого търсиш? ___! (her) | Нея | Alone.
+F На теб ___ е лесно. | ти | Repeated short.
+M Neutral "They're waiting for me": | Чакат ме. / Мен ме чакат. | 1 | Short.
+T I'm not going without him. | Без него не отивам. | Long.
+T I'm cold too. | И на мен ми е студено. | Contrast.
+B чакат / ме / мен | Мен ме чакат. | "It's me they're waiting for."
+@summary
+- Short: neutral. Long: preposition, alone, comparison, contrast.
+- Contrast: long and short together: **Мен ме чакат, На мен ми харесва**.
+
+LESSON 65 | Clitic Doubling | Виждам го момчето in appropriate topicalized/colloquial contexts, На Иван му дадох книгата; distinguish standard natural use from overgeneralization.
+@intro
+**Кни́гата я проче́тох.** The book, I've read it. Bulgarian often says the object twice: sometimes that's required, sometimes just colloquial.
+@rules
+## Natural: object at the front
+D slots На Ива́н:to Ivan | му:him, repeated | да́дох:I gave | кни́гата:the book
+- A known object as the topic: **Кни́гата я проче́тох. На Ива́н му да́дох кни́гата.**
+## Required
+- With **боли́, студе́но е, харе́сва, ли́псва, ня́ма го** and the like: **Ива́н го боли́ глава́та. На Мари́я ѝ харе́сва. Ива́н го ня́ма.**
+## It shows who does what
+- **Ива́н го видя́ Мари́я.** Ivan (object) was seen by Maria.
+## Colloquial: object after the verb
+- **Ви́ждам го момче́то.** Spoken, "I see him, the boy". Neutral: **Ви́ждам момче́то.**
+## Don't
+- Not with new, indefinite things: not "Купих я една книга". In formal writing it is used less.
+@tables
+T Double or not?
+Sentence | Style
+Виждам момчето. | neutral
+Момчето го виждам. | natural, topic first
+Виждам го момчето. | colloquial
+Купих една книга. | new thing: never doubled
+@examples
+На Иван му дадох книгата. = To Ivan I gave the book.
+Книгата я прочетох вчера. = The book I read yesterday.
+Момчето го виждам. = The boy I can see.
+Виждам го момчето. = I see him, the boy. (colloquial)
+Иван го боли главата. = Ivan has a headache.
+На Мария ѝ харесва тук. = Maria likes it here.
+Мария я няма. = Maria isn't here.
+На децата им е студено. = The children are cold.
+Виното го купи Петър. = It was Petar who bought the wine.
+Тази песен я знам. = This song I know.
+На баба ще ѝ се обадя утре. = I'll call grandma tomorrow.
+Купих една книга. = I bought a book.
+@transform
+> Neutral and topic
+Прочетох книгата. = I read the book.
+Книгата я прочетох. = The book, I've read it.
+> Receiver first
+Дадох книгата на Иван. = I gave the book to Ivan.
+На Иван му дадох книгата. = To Ivan I gave the book.
+@dialogue
+A: Къде е Иван? = Where's Ivan?
+B: Няма го. Боли го главата. = He isn't here. He has a headache.
+A: А тортата? = And the cake?
+B: Тортата я изяде той! Затова го боли. = It was he who ate the cake! That's why it hurts.
+@mistakes
+Иван боли главата. | Иван го боли главата. | Required.
+Купих я една книга. | Купих една книга. | New thing: no doubling.
+Книгата го прочетох. | Книгата я прочетох. | Same gender.
+@exercises
+F На Иван ___ дадох книгата. | му | Topic.
+F Книгата ___ прочетох. | я | Feminine.
+F Мария ___ боли главата. | я | Required.
+F На децата ___ е студено. | им | Required.
+F Иван ___ няма. | го | Required.
+M **Виждам го момчето** is: | colloquial / formal | 1 | Speech.
+M Doubling a new thing ("a book"): | fine / wrong | 2 | Only known things.
+T Maria likes the film: start with "На Мария" | На Мария ѝ харесва филмът. | **ѝ**.
+B прочетох / книгата / я / вчера | Книгата я прочетох вчера. | "The book I read yesterday."
+@summary
+- Known object at the front: repeat it with a short pronoun.
+- Required with **боли, харесва, студено е, няма го**.
+- After the verb: colloquial. New things: never.
+
+LESSON 66 | Combined Direct and Indirect Pronouns | Давам му я, давам ти го; dative before accusative in ordinary combinations.
+@intro
+**Да́вам му я.** I give it to him. Two little words, one fixed order: first to whom, then what.
+@rules
+## Order
+D slots Да́вам:I give | му:to him | я:it
+- Receiver (**ми, ти, му, ѝ, ни, ви, им**) before thing (**го, я, ги**).
+## Which "it"?
+- By the noun: **кни́гата: я; ключъ́т: го; пари́те: ги**.
+## Only the third person as the thing
+- **го, я, ги** combine freely. For "introduce you to him" use the long form: **Ще те предста́вя на не́го.**
+## Before the verb the same order
+- **Аз му я да́вам. Не му я да́вам.**
+@tables
+T Pairs
+To | it (m, n) | it (f) | them
+me | ми го | ми я | ми ги
+you | ти го | ти я | ти ги
+him | му го | му я | му ги
+her | ѝ го | ѝ я | ѝ ги
+@examples
+Давам му я. = I give it to him.
+Давам ти го. = I'm giving it to you.
+Дай ми го! = Give it to me!
+Той ми я показа. = He showed it to me.
+Купих ѝ го. = I bought it for her.
+Кой ти го каза? = Who told you that?
+Не му ги давам. = I'm not giving them to him.
+Ще ви го донеса. = I'll bring it to you. (several, or polite)
+Искам да ти я подаря. = I want to give it to you as a present.
+Обяснявам им го всеки ден. = I explain it to them every day.
+Прати ли ми ги? = Did you send them to me?
+Мария ни го препоръча. = Maria recommended it to us.
+@transform
+> Step by step
+Давам книгата на Иван. = I give the book to Ivan.
+Давам му книгата. = I give him the book.
+Давам му я. = I give it to him.
+> Now and past
+Давам му я. = I give it to him.
+Дадох му я. = I gave it to him.
+@dialogue
+A: Къде е колата ти? = Where's your car?
+B: Дадох я на брат ми. = I gave it to my brother.
+A: Защо му я даде? = Why did you give it to him?
+B: Той ми я върна вчера. Без бензин! = He gave it back to me yesterday. Without petrol!
+@mistakes
+Давам я му. | Давам му я. | Receiver first.
+Давам му го. about the book | Давам му я. | **книга** is feminine.
+Представям му те. | Представям те на него. | **те** doesn't combine.
+@exercises
+F Книгата? Давам му ___. | я | Feminine.
+F Ключът? Дай ___ го! (to me) | ми | Receiver first.
+F Парите? Не му ___ давам. | ги | Plural.
+F Чаят? Купих ___ го. (for her) | ѝ | Receiver.
+M Which order? | му я / я му | 1 | Whom, then what.
+M "Who told you that?" | Кой го ти каза? / Кой ти го каза? | 2 | Receiver first.
+T Give it to me! (the bag, friendly) | Дай ми я! | **чанта** is feminine.
+T I'm giving it to you. (the key, friendly) | Давам ти го. | **ключ** is masculine.
+B я / му / дадох | Дадох му я. | "I gave it to him."
+@summary
+- Receiver, then thing: **му я, ти го, ми ги**.
+- "It" follows the noun's gender.
+- **ме, те** don't combine: use **на него**.
+
+LESSON 67 | Clitic Placement | Давам му я, аз му я давам, не му я давам; noninitial clitics and first-constituent context.
+@intro
+Where do the little words live? Next to the verb, but never at the very beginning.
+@rules
+## The two rules
+- 1. They touch the verb. 2. They are never the first word.
+## Something before the verb: they go before it
+D slots Аз:first word | му я:cluster | да́вам:verb
+## Nothing before: they go after it
+- **Да́вам му я.**
+## не counts as something
+- **Не му я да́вам.**
+## Not simply "second place"
+- **Вче́ра Мари́я му я да́де.** Two words before; the cluster still stands at the verb.
+## и, но, а at the start
+- After **и** the pronoun may stand right away: **И му я да́дох.** After **а, но** also possible: **Но ми ка́за…**
+## Neighbour Macedonian
+- There **Го гле́дам** is fine. In Bulgarian it is not.
+@tables
+T Place of the cluster
+Start | Sentence
+verb | Давам му я.
+subject | Аз му я давам.
+time word | Днес му я давам.
+not | Не му я давам.
+question word | Защо му я даваш?
+@examples
+Аз му я давам. = I'm giving it to him.
+Не му я давам. = I'm not giving it to him.
+Защо му я даваш? = Why are you giving it to him?
+Вчера Мария му я даде. = Yesterday Maria gave it to him.
+Казах му всичко. = I told him everything.
+Вече му казах. = I've already told him.
+Днес те чаках. = I waited for you today.
+Чаках те днес. = I waited for you today. (verb first)
+И му я дадох. = And I gave it to him.
+Кой ги видя? = Who saw them?
+Никога не го виждам. = I never see him.
+Много ми харесва. = I like it a lot.
+@transform
+> The cluster moves
+Давам му я. = I give it to him.
+Аз му я давам. = I give it to him. (it's me)
+Не му я давам. = I don't give it to him.
+> Last night
+Видях го. = I saw him.
+Снощи го видях. = I saw him last night.
+@dialogue
+A: Каза ли му? = Did you tell him?
+B: Казах му. = I told him.
+A: И какво ти каза? = And what did he say to you?
+B: Нищо не ми каза. = He said nothing to me.
+@mistakes
+Му я давам. | Давам му я. | Never first.
+Аз давам му я. | Аз му я давам. | Before the verb.
+Не давам му я. | Не му я давам. | After **не** at once.
+@exercises
+F Аз ___ давам книгата. (him) | му | Before the verb.
+F Не ___ виждам. (her) | я | After **не**.
+F Защо ___ чакаш? (me) | ме | Before the verb.
+F Казах ___ всичко. (them) | им | Verb first.
+M Which is right? | Мария ми каза. / Мария каза ми. | 1 | Before the verb.
+M Which is right? | Го видях. / Видях го. | 2 | Never first.
+T I saw them yesterday. (start with "Yesterday") | Вчера ги видях. | Before the verb.
+T I never see her. | Никога не я виждам. | After **не**.
+B давам / не / я / му | Не му я давам. | "I'm not giving it to him."
+@summary
+- At the verb, never first.
+- Something before: **Аз му я давам, Не му я давам**; nothing: **Давам му я**.
+
+LESSON 68 | Clitics with Ще, Да and Auxiliaries | Ще му я дам, да му я дам, дал съм му я/аз съм му я дал; teach common cluster ordering.
+@intro
+**Ще му я дам. Да му я дам. Дал съм му я.** The cluster meets the helpers, and everybody has a fixed place.
+@rules
+## ще and да
+D slots Ще:will | му я:it to him | дам:give
+- Between **ще / да** and the verb: nothing else fits there. **И́скам да му я дам.**
+## няма да
+- **Ня́ма да му я дам.**
+## съм: before the pronouns
+- **Аз съм му я дал. Дал съм му я. Не съм му я дал.** Order: **съм, си, сме, сте, са** + receiver + thing.
+## е: after them
+- **Той му я е дал. Дал му я е.** The third person singular **е** closes the cluster.
+## бях, щях да
+- **Бях му я дал. Щях да му я дам.**
+## With се
+- **Ще му се оба́дя.** Receiver before **се**.
+@tables
+T Everyone in place
+Tense | Sentence
+present | Давам му я.
+future | Ще му я дам.
+negative future | Няма да му я дам.
+perfect, I | Дал съм му я.
+perfect, he | Дал му я е.
+past perfect | Бях му я дал.
+@examples
+Ще му я дам. = I will give it to him.
+Искам да му я дам. = I want to give it to him.
+Няма да му я дам. = I won't give it to him.
+Дал съм му я. = I've given it to him. (a man)
+Аз съм му я дал. = I've given it to him. (a man)
+Той му я е дал. = He has given it to him.
+Не съм му я дала. = I haven't given it to him. (a woman)
+Бях ти го казал. = I had told you so. (a man)
+Щях да ти се обадя. = I was going to call you.
+Трябва да ѝ го кажа. = I have to tell her.
+Мария ни го е показвала. = Maria has shown it to us.
+Ще ви ги донеса утре. = I'll bring them to you tomorrow.
+@transform
+> Through the tenses
+Давам му я. = I give it to him.
+Дадох му я. = I gave it to him.
+Ще му я дам. = I will give it to him.
+Дал съм му я. = I've given it to him. (a man)
+> I and he
+Аз съм му го казал. = I've told him. (a man)
+Той му го е казал. = He has told him.
+@dialogue
+A: Дала ли си му ключа? = Have you given him the key?
+B: Още не съм му го дала. = I haven't given it to him yet.
+A: Кога ще му го дадеш? = When will you give it to him?
+B: Щом го намеря! = As soon as I find it!
+@mistakes
+Ще дам му я. | Ще му я дам. | Between.
+Аз му я съм дал. | Аз съм му я дал. | **съм** before.
+Той е му я дал. | Той му я е дал. | **е** last.
+@exercises
+F Ще ___ я дам. (to him) | му | Receiver first.
+F Искам да ти ___ дам. (the key) | го | Masculine.
+F Аз ___ му я дал. | съм | Before the pronouns.
+F Той му я ___ дал. | е | After the pronouns.
+F Няма ___ му я дам. | да | Then the cluster.
+M "He has told me": | Той ми е казал. / Той е ми казал. | 1 | **е** last.
+T I'll tell her. | Ще ѝ кажа. | Between.
+T I have to give it to him. (the book) | Трябва да му я дам. | After **да**.
+B му / ще / дам / я / утре | Утре ще му я дам. | "I'll give it to him tomorrow."
+@summary
+- **ще / да** + receiver + thing + verb.
+- **съм, си, сме, сте, са** before the pronouns, **е** after them.
+- **Дал съм му я; Дал му я е**.
+
+LESSON 69 | Object Pronouns in Commands and Questions | Дай му я, не му я давай, даваш ли му я; placement and intonation.
+@intro
+Give it to him! Don't give it to him! Are you giving it to him? Where the pair stands in each.
+@rules
+## Command: after the verb
+D slots Дай:give | му:to him | я:it
+## Negative command: before
+- **Не му я да́вай!** With **неде́й**: **Неде́й да му я да́ваш!**
+## Question with ли
+- Verb, **ли**, cluster: **Да́ваш ли му я?** With **ще**: **Ще му я даде́ш ли?** With **не**: **Не му ли я да́ваш?** Here **ли** slips in after **не** and the first pronoun.
+## Perfect
+- **Дал ли си му я?** (**ли**, then **си**, then pronouns.)
+## Question word
+- **Защо́ му я да́ваш?**
+## Voice
+- With **ли** the voice falls after a peak on the word before **ли**. It isn't English rising intonation.
+@tables
+T The pair in every kind of sentence
+Kind | Sentence
+command | Дай му я!
+negative command | Не му я давай!
+question | Даваш ли му я?
+future question | Ще му я дадеш ли?
+perfect question | Дал ли си му я?
+@examples
+Дай му я! = Give it to him!
+Не му я давай! = Don't give it to him!
+Даваш ли му я? = Are you giving it to him?
+Ще му я дадеш ли? = Will you give it to him?
+Дал ли си му я? = Have you given it to him? (to a man)
+Покажи ми го! = Show it to me!
+Не ми го показвай! = Don't show it to me!
+Донеси ни ги, моля. = Bring them to us, please.
+Каза ли ѝ го? = Did you tell her?
+Кажете му да чака. = Tell him to wait. (polite)
+Защо не му я дадеш? = Why don't you give it to him?
+Недей да му казваш! = Don't tell him!
+@transform
+> Do and don't
+Дай му я! = Give it to him!
+Не му я давай! = Don't give it to him!
+> Statement and question
+Ще му я дадеш. = You'll give it to him.
+Ще му я дадеш ли? = Will you give it to him?
+@dialogue
+A: Да му я дам ли? = Shall I give it to him?
+B: Не, не му я давай! = No, don't give it to him!
+A: Но тя е негова! = But it's his!
+B: А, добре. Дай му я тогава. = Oh, right. Give it to him then.
+@mistakes
+Не дай му я! | Не му я давай! | Before, and imperfective.
+Му я дай! | Дай му я! | Never first.
+Даваш му я ли? | Даваш ли му я? | **ли** after the verb.
+@exercises
+F Дай ___ го! (me) | ми | After the verb.
+F Не ___ го давай! (him) | му | Before the verb.
+F Даваш ___ му я? | ли | After the verb.
+F Ще му я дадеш ___? | ли | End here.
+M Which is right? | Не ми го показвай! / Не показвай ми го! | 1 | After **не**.
+T Show them to me! (friendly) | Покажи ми ги! | After the verb.
+T Don't tell her! (friendly) | Не ѝ казвай! | Before the verb.
+B ли / я / каза / му | Каза ли му я? | "Did you tell it to him?" (a story, for instance)
+@summary
+- Command **Дай му я!**, negative **Не му я давай!**
+- Question **Даваш ли му я? Ще му я дадеш ли? Дал ли си му я?**
+
+LESSON 70 | Reflexive Pronouns Се and Си | Се as reflexive accusative and си as reflexive dative/possessive; себе си, свой and subject reference.
+@intro
+**Се** oneself, **си** to oneself, and one's own. Both point back to the subject, whoever it is.
+@rules
+## се: direct
+D slots Ми́я:I wash | се:myself
+- One form for all: **ми́я се, ми́еш се, ми́е се**.
+## си: receiver
+- **Ми́я си ръце́те.** I wash my hands. **Ку́пих си кола́.** I bought myself a car.
+## си: own
+- **Оби́ча жена́ си.** (lesson 26)
+## Long: себе си
+- For stress and after prepositions: **Ми́слиш са́мо за се́бе си.** You only think of yourself.
+## свой
+- **сво́ята кни́га, сво́ите деца́**: own, long form.
+## Not for the subject itself
+- **Ива́н и жена́ му са тук.** "His wife" is part of the subject: **му**, not **си**.
+## Order
+- Receiver before **се**: **оба́ждам ти се**; **си** before the thing: **Ку́пих си я.**
+@tables
+T Back to the subject
+Form | Job | Example
+се | oneself | Мия се.
+си | to, for oneself | Купих си кола.
+си | own | Обича жена си.
+себе си | stressed, after a preposition | Говори за себе си.
+свой | own, long | Чете своята книга.
+@examples
+Мия се. = I'm washing (myself).
+Мия си ръцете. = I'm washing my hands.
+Купих си кола. = I bought myself a car.
+Обичам си работата. = I like my job.
+Мислиш само за себе си. = You only think of yourself.
+Иван се обади на жена си. = Ivan called his wife.
+Иван и жена му са тук. = Ivan and his wife are here.
+Вземи си чадъра! = Take your umbrella!
+Видя се в огледалото. = She saw herself in the mirror.
+Купих си я вчера. = I bought it for myself yesterday.
+Всеки има свое мнение. = Everybody has their own opinion.
+Къде си оставих телефона? = Where did I leave my phone?
+@transform
+> Him, himself
+Мария го мие. = Maria is washing him.
+Мария се мие. = Maria is washing (herself).
+> Another's, own
+Иван взе чадъра му. = Ivan took his (another man's) umbrella.
+Иван си взе чадъра. = Ivan took his (own) umbrella.
+@dialogue
+A: Изми ли си ръцете? = Have you washed your hands?
+B: Измих си ги. = I've washed them.
+A: А лицето? = And your face?
+B: Лицето се изми само, в дъжда! = My face washed itself, in the rain!
+@mistakes
+Мия ме. | Мия се. | Same person: **се**.
+Иван и жена си са тук. | Иван и жена му са тук. | Inside the subject: **му**.
+Мия моите ръце. | Мия си ръцете. | Body: **си**.
+@exercises
+F Мия ___. (myself) | се | Direct.
+F Мия ___ ръцете. | си | For oneself.
+F Купих ___ кола. | си | For myself.
+F Мислиш само за ___ си. | себе | Long.
+F Иван обича жена ___. (own) | си | Own.
+M "Ivan and his wife": | Иван и жена си / Иван и жена му | 2 | Part of the subject.
+T Take your bag! (friendly) | Вземи си чантата! | **си**.
+T She only talks about herself. | Говори само за себе си. | After a preposition.
+B ръцете / си / мия | Мия си ръцете. | "I'm washing my hands."
+@summary
+- **се** oneself, **си** for oneself, own; one form for every person.
+- **себе си** after prepositions; **свой** own.
+- Inside the subject: **му, ѝ**.
+
+LESSON 71 | Reflexive and Pronominal Verbs | Мия се, интересувам се, спомням си, отивам си and meaning changes.
+@intro
+Many verbs simply come with **се** or **си**, and some change their meaning with it.
+@rules
+## Everyday routine
+- **ми́я се** wash, **обли́чам се** dress, **къ́пя се** bathe, **събу́ждам се** wake up, **ка́звам се** be called.
+## Always with се
+- **сме́я се** laugh, **страху́вам се** be afraid, **надя́вам се** hope, **интересу́вам се** be interested, **оба́ждам се** call, **ра́двам се** be glad, **стара́я се** try hard.
+## Always with си
+- **спо́мням си** remember, **почи́вам си** rest, **ля́гам си** go to bed.
+D slots Оти́вам:I'm going | си:home, away
+## New meaning
+- **оти́вам** go: **оти́вам си** go home, leave; **ка́звам** say: **ка́звам се**; **нами́рам** find: **нами́рам се** be located; **запозна́вам** introduce: **запозна́вам се** meet; **у́ча** study: **у́ча се** learn how.
+## Place
+- As other little words: **Ра́двам се. Аз се ра́двам. Ще се ра́двам. Ра́двай се!**
+@tables
+T With and without
+Without | With
+отивам go | отивам си go home, leave
+казвам say | казвам се be called
+намирам find | намирам се be located
+обличам dress somebody | обличам се get dressed
+връщам give back | връщам се come back
+@examples
+Интересувам се от музика. = I'm interested in music.
+Не си спомням името му. = I don't remember his name.
+Отивам си. = I'm leaving, going home.
+Лягам си рано. = I go to bed early.
+Събуждам се в седем. = I wake up at seven.
+Защо се смееш? = Why are you laughing?
+Радвам се да те видя. = I'm glad to see you.
+Облечи се, студено е! = Get dressed, it's cold!
+Почивам си. = I'm having a rest.
+Надявам се, че ще дойдеш. = I hope you'll come.
+Запознахме се в Пловдив. = We met in Plovdiv.
+Не се страхувай! = Don't be afraid!
+@transform
+> Going, leaving
+Отивам на работа. = I'm going to work.
+Отивам си. = I'm leaving.
+> Through the tenses
+Радвам се. = I'm glad.
+Ще се радвам. = I'll be glad.
+Радвах се. = I was glad.
+@dialogue
+A: Помниш ли ме? = Do you remember me?
+B: Разбира се! Но не си спомням името ти. = Of course! But I don't remember your name.
+A: Казвам се Петър. Запознахме се вчера! = I'm Petar. We met yesterday!
+B: Радвам се да се запознаем пак! = I'm glad to meet you again!
+@mistakes
+Се радвам. | Радвам се. | Never first.
+Отивам се вкъщи. for "leaving" | Отивам си. | **си**.
+Интересувам от музика. | Интересувам се от музика. | **се** belongs to it.
+@exercises
+F Радвам ___. | се | Fixed.
+F Не ___ спомням. | си | **спомням си**.
+F Отивам ___. (I'm leaving) | си | New meaning.
+F Как ___ казваш? | се | Be called.
+F Лягам ___ рано. | си | Fixed.
+M **намирам се** means: | find / be located | 2 | Place.
+T I wake up at six. | Събуждам се в шест. | **се**.
+T Don't laugh! (friendly) | Не се смей! | After **не**.
+B спомням / името / си / не / ѝ | Не си спомням името ѝ. | "I don't remember her name."
+@summary
+- Fixed **се**: **смея се, надявам се, интересувам се, радвам се**; fixed **си**: **спомням си, почивам си, лягам си**.
+- **отивам си** leave; **казвам се, намирам се**.
+
+LESSON 72 | Reciprocal and Impersonal Uses | Виждат се, пишат си, един друг, generic се and passive-like structures.
+@intro
+Each other, one, and "it is done": more jobs for the little **се**.
+@rules
+## Each other
+D slots Ви́ждат:they see | се:each other | че́сто:often
+- **ви́ждаме се, оби́чат се, позна́ваме се**. Receiver: **пи́шат си, пома́гат си**.
+## Clearer
+- **еди́н друг** (men or mixed, also **еди́н на друг** to each other), **една́ дру́га** (women): **Пома́гат си еди́н на друг.**
+## One, people, you
+- **Тук не се пу́ши.** No smoking here. **Как се ка́зва това́ на бъ́лгарски?** How do you say this in Bulgarian?
+## Things done
+- **Кни́гата се чете́ ле́сно. Биле́ти се прода́ват тук.** (more in lesson 85)
+## Mood: спи ми се
+- Person as receiver + **се**: **Спи ми се.** I feel sleepy. **Не ми се хо́ди.** I don't feel like going. **Пи́е ми се кафе́.**
+@tables
+T Jobs of се and си
+Job | Example | English
+each other | Виждаме се. | We see each other.
+to each other | Пишем си. | We write to each other.
+one, people | Тук не се пуши. | No smoking here.
+mood | Спи ми се. | I'm sleepy.
+@examples
+Виждаме се всеки ден. = We see each other every day.
+Пишат си отдавна. = They've been writing to each other for a long time.
+Помагаме си един на друг. = We help each other.
+Как се казва това на български? = What's this called in Bulgarian?
+Тук не се пуши. = No smoking here.
+Спи ми се. = I'm sleepy.
+Не ми се ходи на работа. = I don't feel like going to work.
+Пие ми се вода. = I feel like some water.
+Познаваме се от училище. = We know each other from school.
+Как се стига до гарата? = How do you get to the station?
+Обичат се много. = They love each other very much.
+До скоро, ще се чуем! = See you soon, we'll be in touch!
+@transform
+> One way, both ways
+Иван обича Мария. = Ivan loves Maria.
+Иван и Мария се обичат. = Ivan and Maria love each other.
+> Fact and mood
+Пия кафе. = I'm drinking coffee.
+Пие ми се кафе. = I feel like a coffee.
+@dialogue
+A: Ходи ли ти се на кино? = Do you feel like going to the cinema?
+B: Не, спи ми се. = No, I'm sleepy.
+A: А яде ли ти се пица? = And do you feel like pizza?
+B: Вече не ми се спи! = I'm not sleepy any more!
+@mistakes
+Аз се спи. | Спи ми се. | Person as receiver.
+Те виждат. for "each other" | Те се виждат. | **се**.
+Пишат се for "write to each other" | Пишат си. | Receiver: **си**.
+@exercises
+F Виждаме ___ всеки ден. | се | Each other.
+F Пишем ___. (to each other) | си | Receiver.
+F Спи ___ се. (I'm sleepy) | ми | Mood.
+F Как ___ казва това? | се | One.
+F Помагаме си един на ___. | друг | Each other.
+M **Не ми се ходи** means: | I can't walk / I don't feel like going | 2 | Mood.
+T No smoking here. | Тук не се пуши. | One.
+T They love each other. | Обичат се. | **се**.
+B се / кафе / ми / пие | Пие ми се кафе. | "I feel like a coffee."
+@summary
+- **се** each other, **си** to each other; **един друг**.
+- **се** for "one": **Тук не се пуши**.
+- **Спи ми се, пие ми се**: feeling like it.
+
+LESSON 73 | Contractions and Spelling Changes | В/във, с/със, ѝ versus и, hyphenation with по-/най-, spelling with не and spoken reductions.
+@intro
+Small spelling points that even Bulgarians get wrong. Then a short review of the little words.
+@rules
+## във, със
+- Before **в, ф**: **във**; before **с, з**: **със**. Stressed they are also doubled: **със и́ли без за́хар?**
+## ѝ or и
+- **ѝ** her, to her; **и** and.
+D slots Ка́зах:I told | ѝ:her | и:and | той дойде́:he came
+## по-, най-
+- With a hyphen: **по-голя́м, най-добре́**. But **по́вече** in one word.
+## не
+- With verbs apart: **не знам**; **ня́мам, неде́й** together. With adjectives and nouns together: **непозна́т** unknown, **неща́стие** misfortune. **ни́то, ни́кой** in one word.
+## Capital Вие
+- For one person, politely; also **Ви, Ваш**.
+## Heard and written
+- Spoken **тря'а, ше до́йда, к'во**: write **тря́бва, ще до́йда, какво́**. No apostrophes in normal writing.
+## Full article
+- **-ът** subject (lesson 14).
+@tables
+T Together or apart?
+Right | Wrong
+не знам | незнам
+нямам | не имам
+по-добър | по добър
+повече | по-вече
+със захар | с захар
+@examples
+Казах ѝ и тя се засмя. = I told her and she laughed.
+Кафе със или без захар? = Coffee with or without sugar?
+във вторник = on Tuesday
+Не знам. = I don't know.
+Това е непозната дума. = This is an unknown word.
+Днес съм по-добре. = I'm better today.
+Искаш ли повече? = Do you want more?
+Мога ли да Ви помогна? = Can I help you? (polite)
+Влакът е във Варна. = The train is in Varna.
+Говоря със Стефан. = I'm talking to Stefan.
+Какво става? = What's going on? (often said "kvo stava")
+Нищо особено. = Nothing special.
+@transform
+> Easy and doubled
+с Мария = with Maria
+със Симона = with Simona
+> Review: from noun to cluster
+Показвам снимката на Мария. = I'm showing the photo to Maria.
+Показвам ѝ снимката. = I'm showing her the photo.
+Показвам ѝ я. = I'm showing it to her.
+@dialogue
+A: Каза ли ѝ? = Did you tell her?
+B: Казах ѝ и тя се зарадва. = I told her and she was glad.
+A: Ще дойде ли със Стефан? = Will she come with Stefan?
+B: Не знам. Не ми каза. = I don't know. She didn't tell me.
+@mistakes
+незнам | не знам | Two words; a famous mistake.
+Казах и. | Казах ѝ. | "Her": with a mark.
+по голям | по-голям | Hyphen.
+@exercises
+F Живея ___ Франция. (in) | във | Before **ф**.
+F чай ___ захар (with) | със | Before **з**.
+F Казах ___. (her) | ѝ | Mark.
+F Не ___ я давай! (him) | му | Review: receiver first.
+M Which is right? | незнам / не знам | 2 | Two words.
+M Which is right? | непознат човек / не познат човек | 1 | Adjective: together.
+T This hotel is better. | Този хотел е по-добър. | Hyphen.
+T I'll give it to her tomorrow. (the book; start with "Tomorrow") | Утре ще ѝ я дам. | Review.
+B знам / къде / е / не | Не знам къде е. | "I don't know where it is."
+@summary
+- **във** before **в ф**, **със** before **с з**; **ѝ** her.
+- **по-, най-** hyphen; **не** apart from verbs, together with adjectives.
+- Review: **Показвам ѝ я; Ще ѝ я дам; Не ѝ я давай!**
