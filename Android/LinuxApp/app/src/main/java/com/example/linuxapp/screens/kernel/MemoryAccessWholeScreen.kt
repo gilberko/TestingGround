@@ -108,7 +108,7 @@ CPU: saves register state, switches to kernel mode
                     BodyText("For an anonymous fault, the kernel allocates a physical page frame using the buddy allocator — Linux's physical memory manager.")
                     CodeBlock("""alloc_page(GFP_USER)
   → buddy allocator: maintains free lists of 2^n page blocks
-    (order-0 = 1 page, order-1 = 2 pages, ... order-11 = 2048)
+    (order-0 = 1 page, order-1 = 2 pages, ... order-10 = 1024)
   → finds a free block, splits if needed
   → returns a struct page * representing the physical frame""")
                     Spacer(modifier = Modifier.height(8.dp))
@@ -127,8 +127,10 @@ CPU: saves register state, switches to kernel mode
                 SectionCard(title = "The SLUB Allocator — Kernel's kmalloc") {
                     BodyText("The buddy allocator works in pages (4 KB). For smaller kernel allocations (struct task_struct, socket buffers, etc.) the kernel uses the SLUB allocator on top of buddy.")
                     CodeBlock("""kmalloc(256, GFP_KERNEL)
-  → SLUB: looks in per-CPU cache (slab) for a free 256-byte slot
-  → If cache empty: pulls a new page from buddy, carves it up
+  → SLUB: takes a free 256-byte object from this CPU's cache
+    (a "sheaf" of ready objects in 7.x kernels)
+  → If empty: refills from partly used slabs, or gets new
+    pages from buddy and carves them up
   → Returns pointer immediately
 
 Advantages:

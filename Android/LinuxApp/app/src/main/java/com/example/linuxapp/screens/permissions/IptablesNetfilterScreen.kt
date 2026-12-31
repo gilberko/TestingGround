@@ -22,11 +22,12 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.linuxapp.screens.kernel.BodyText
 import com.example.linuxapp.screens.kernel.CodeBlock
+import com.example.linuxapp.screens.kernel.RelatedScreensCard
 import com.example.linuxapp.screens.kernel.SectionCard
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun IptablesNetfilterScreen(onBack: () -> Unit) {
+fun IptablesNetfilterScreen(onBack: () -> Unit, onNetfilterModule: () -> Unit) {
     Scaffold(
         containerColor = Color.Black,
         topBar = {
@@ -158,17 +159,17 @@ fun IptablesNetfilterScreen(onBack: () -> Unit) {
                     CodeBlock(
                         "// Returns 0 on success, negative errno on failure\n" +
                         "int nf_register_net_hook(struct net *net,\n" +
-                        "                         struct nf_hook_ops *ops);\n\n" +
+                        "                         const struct nf_hook_ops *ops);\n\n" +
                         "void nf_unregister_net_hook(struct net *net,\n" +
-                        "                            struct nf_hook_ops *ops);"
+                        "                            const struct nf_hook_ops *ops);"
                     )
                     BodyText("Register / unregister multiple hooks at once:")
                     CodeBlock(
                         "int  nf_register_net_hooks(struct net *net,\n" +
-                        "                           struct nf_hook_ops *reg,\n" +
+                        "                           const struct nf_hook_ops *reg,\n" +
                         "                           unsigned int n);\n\n" +
                         "void nf_unregister_net_hooks(struct net *net,\n" +
-                        "                             struct nf_hook_ops *reg,\n" +
+                        "                             const struct nf_hook_ops *reg,\n" +
                         "                             unsigned int n);"
                     )
                     BodyText("Pass &init_net as the net argument for the default network namespace.")
@@ -183,7 +184,7 @@ fun IptablesNetfilterScreen(onBack: () -> Unit) {
                         "                                 //   NFPROTO_IPV4, NFPROTO_IPV6\n" +
                         "    unsigned int       hooknum;  // hook point (see next section)\n" +
                         "    int                priority; // order among hooks at the same point\n" +
-                        "                                 //   NF_IP_PRI_DEFAULT (0) is typical\n" +
+                        "                                 //   NF_IP_PRI_FILTER (0) is typical\n" +
                         "};"
                     )
                     BodyText("Hook callback signature:")
@@ -258,7 +259,9 @@ fun IptablesNetfilterScreen(onBack: () -> Unit) {
                         "  Queue the packet to userspace via nfnetlink_queue for further\n" +
                         "  processing or verdict by a userspace daemon.\n\n" +
                         "NF_REPEAT\n" +
-                        "  Call this same hook again on the same packet."
+                        "  Call this same hook again on the same packet. Meant as an answer\n" +
+                        "  from a userspace queue: in 7.4 a hook function that returns it\n" +
+                        "  directly only causes a kernel warning."
                     )
                     Spacer(Modifier.height(6.dp))
                     BodyText(
@@ -324,11 +327,11 @@ fun IptablesNetfilterScreen(onBack: () -> Unit) {
                         "    nf_ops[0].hook     = block_input;\n" +
                         "    nf_ops[0].pf       = NFPROTO_IPV4;\n" +
                         "    nf_ops[0].hooknum  = NF_INET_LOCAL_IN;\n" +
-                        "    nf_ops[0].priority = NF_IP_PRI_DEFAULT;\n\n" +
+                        "    nf_ops[0].priority = NF_IP_PRI_FILTER;\n\n" +
                         "    nf_ops[1].hook     = block_output;\n" +
                         "    nf_ops[1].pf       = NFPROTO_IPV4;\n" +
                         "    nf_ops[1].hooknum  = NF_INET_LOCAL_OUT;\n" +
-                        "    nf_ops[1].priority = NF_IP_PRI_DEFAULT;\n\n" +
+                        "    nf_ops[1].priority = NF_IP_PRI_FILTER;\n\n" +
                         "    return nf_register_net_hooks(&init_net, nf_ops,\n" +
                         "                                 ARRAY_SIZE(nf_ops));\n" +
                         "}\n\n" +
@@ -351,6 +354,7 @@ fun IptablesNetfilterScreen(onBack: () -> Unit) {
                 }
             }
 
+            item { RelatedScreensCard("Writing a Netfilter Module" to onNetfilterModule) }
             item { Spacer(Modifier.height(16.dp)) }
         }
     }

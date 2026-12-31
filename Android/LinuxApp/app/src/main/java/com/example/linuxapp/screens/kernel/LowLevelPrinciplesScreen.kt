@@ -24,7 +24,7 @@ import androidx.compose.ui.unit.sp
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun LowLevelPrinciplesScreen(onBack: () -> Unit) {
+fun LowLevelPrinciplesScreen(onBack: () -> Unit, onTimers: () -> Unit) {
     Scaffold(
         topBar = {
             TopAppBar(
@@ -442,6 +442,7 @@ for (i = 0; i < n - 1; i++) {
                     )
                 }
             }
+            item { RelatedScreensCard("Timers: API, Rearming and Cancelling" to onTimers) }
             item { Spacer(modifier = Modifier.height(24.dp)) }
         }
     }

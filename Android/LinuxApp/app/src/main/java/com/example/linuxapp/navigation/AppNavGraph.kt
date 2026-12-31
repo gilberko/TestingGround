@@ -40,6 +40,7 @@ import com.example.linuxapp.screens.kernel.KernelDebuggingScreen
 import com.example.linuxapp.screens.kernel.LoadableKernelModuleScreen
 import com.example.linuxapp.screens.kernel.LowLevelPrinciplesScreen
 import com.example.linuxapp.screens.kernel.LowLevelPrinciplesPart2Screen
+import com.example.linuxapp.screens.kernel.OS_STRUCTS_SKB_TAB
 import com.example.linuxapp.screens.kernel.OsStructsScreen
 import com.example.linuxapp.screens.usermode.UserModeFilesScreen
 import com.example.linuxapp.screens.usermode.UserModeNetworkingScreen
@@ -50,6 +51,11 @@ import com.example.linuxapp.screens.usermode.UserModeIpcScreen
 import com.example.linuxapp.screens.usermode.UserModeSignalsScreen
 import com.example.linuxapp.screens.usermode.UserModeTunScreen
 import com.example.linuxapp.screens.kernel.KernelDataStructuresScreen
+import com.example.linuxapp.screens.kernel.DriverMmapScreen
+import com.example.linuxapp.screens.kernel.ModuleNetfilterScreen
+import com.example.linuxapp.screens.kernel.ModulePerCpuScreen
+import com.example.linuxapp.screens.kernel.ModulePnpScreen
+import com.example.linuxapp.screens.kernel.ModuleTimersScreen
 import com.example.linuxapp.screens.kernel.KernelVfsScreen
 import com.example.linuxapp.screens.kernel.BlockDeviceScreen
 import com.example.linuxapp.screens.kernel.NetDeviceScreen
@@ -193,7 +199,9 @@ sealed class Screen(val route: String) {
     object KernelCharDevice  : Screen("kernel_char_device")
     object KernelLowLevel    : Screen("kernel_low_level")
     object KernelLowLevel2   : Screen("kernel_low_level_2")
-    object KernelOsStructs   : Screen("kernel_os_structs")
+    object KernelOsStructs   : Screen("kernel_os_structs?tab={tab}") {
+        fun createRoute(tab: Int = 0) = "kernel_os_structs?tab=$tab"
+    }
     object KernelDebugging   : Screen("kernel_debugging")
     object LinuxUsage        : Screen("linux_usage")
     object UserModeHub       : Screen("user_mode_hub")
@@ -250,6 +258,11 @@ sealed class Screen(val route: String) {
     object EbpfHelpersKfuncs         : Screen("ebpf_helpers_kfuncs")
     object DeviceTypesHub            : Screen("device_types_hub")
     object KernelMemoryAccess        : Screen("kernel_memory_access")
+    object KernelDriverMmap          : Screen("kernel_driver_mmap")
+    object ModulePnp                 : Screen("module_pnp")
+    object ModuleNetfilter           : Screen("module_netfilter")
+    object ModuleTimers              : Screen("module_timers")
+    object ModulePerCpu              : Screen("module_per_cpu")
     object KernelThreading           : Screen("kernel_threading")
     object LinuxUsage2               : Screen("linux_usage_2")
     object LinuxUsage3               : Screen("linux_usage_3")
@@ -412,7 +425,7 @@ fun AppNavGraph(navController: NavHostController) {
                 onWritingKernelModules = { navController.navigate(Screen.WritingKernelModulesHub.route) },
                 onSymbolsTracingDebugging = { navController.navigate(Screen.SymbolsTracingDebuggingHub.route) },
                 onLowLevel = { navController.navigate(Screen.KernelLowLevel.route) },
-                onOsStructs = { navController.navigate(Screen.KernelOsStructs.route) },
+                onOsStructs = { navController.navigate(Screen.KernelOsStructs.createRoute()) },
                 onLowLevel2 = { navController.navigate(Screen.KernelLowLevel2.route) },
                 onDataStructures = { navController.navigate(Screen.KernelDataStructures.route) },
                 onVfs = { navController.navigate(Screen.KernelVfs.route) },
@@ -474,13 +487,23 @@ fun AppNavGraph(navController: NavHostController) {
             CharDeviceScreen(onBack = { navController.popBackStack() })
         }
         composable(Screen.KernelLowLevel.route) {
-            LowLevelPrinciplesScreen(onBack = { navController.popBackStack() })
+            LowLevelPrinciplesScreen(
+                onBack = { navController.popBackStack() },
+                onTimers = { navController.navigate(Screen.ModuleTimers.route) }
+            )
         }
         composable(Screen.KernelLowLevel2.route) {
             LowLevelPrinciplesPart2Screen(onBack = { navController.popBackStack() })
         }
-        composable(Screen.KernelOsStructs.route) {
-            OsStructsScreen(onBack = { navController.popBackStack() })
+        composable(
+            route = Screen.KernelOsStructs.route,
+            arguments = listOf(navArgument("tab") { type = NavType.IntType; defaultValue = 0 })
+        ) { entry ->
+            OsStructsScreen(
+                onBack = { navController.popBackStack() },
+                onNetfilter = { navController.navigate(Screen.ModuleNetfilter.route) },
+                initialTab = entry.arguments?.getInt("tab") ?: 0
+            )
         }
         composable(Screen.KernelDebugging.route) {
             KernelDebuggingScreen(onBack = { navController.popBackStack() })
@@ -554,7 +577,10 @@ fun AppNavGraph(navController: NavHostController) {
             BlockDeviceScreen(onBack = { navController.popBackStack() })
         }
         composable(Screen.KernelNetDevice.route) {
-            NetDeviceScreen(onBack = { navController.popBackStack() })
+            NetDeviceScreen(
+                onBack = { navController.popBackStack() },
+                onPnpDriver = { navController.navigate(Screen.ModulePnp.route) }
+            )
         }
         composable(Screen.UserModeDebugging.route) {
             UserModeDebuggingScreen(onBack = { navController.popBackStack() })
@@ -738,7 +764,10 @@ fun AppNavGraph(navController: NavHostController) {
             UserModeGraphicalScreen(onBack = { navController.popBackStack() })
         }
         composable(Screen.AdvancedAffinity.route) {
-            AffinityScreen(onBack = { navController.popBackStack() })
+            AffinityScreen(
+                onBack = { navController.popBackStack() },
+                onPerCpu = { navController.navigate(Screen.ModulePerCpu.route) }
+            )
         }
         composable(Screen.AdvancedProcessScheduling.route) {
             ProcessSchedulingScreen(onBack = { navController.popBackStack() })
@@ -819,19 +848,64 @@ fun AppNavGraph(navController: NavHostController) {
             KernelProcessSchedulingScreen(onBack = { navController.popBackStack() })
         }
         composable(Screen.KernelMemoryManagement.route) {
-            KernelMemoryScreen(onBack = { navController.popBackStack() })
+            KernelMemoryScreen(
+                onBack = { navController.popBackStack() },
+                onDriverMmap = { navController.navigate(Screen.KernelDriverMmap.route) }
+            )
+        }
+        composable(Screen.ModulePnp.route) {
+            ModulePnpScreen(
+                onBack = { navController.popBackStack() },
+                onPlugAndPlay = { navController.navigate(Screen.AdvancedPlugAndPlay.route) },
+                onNetDevice = { navController.navigate(Screen.KernelNetDevice.route) },
+                onSkBuff = { navController.navigate(Screen.KernelOsStructs.createRoute(OS_STRUCTS_SKB_TAB)) }
+            )
+        }
+        composable(Screen.ModuleNetfilter.route) {
+            ModuleNetfilterScreen(
+                onBack = { navController.popBackStack() },
+                onIptables = { navController.navigate(Screen.AdvancedIptablesNetfilter.route) },
+                onMonitorExample = { navController.navigate(Screen.ExampleNetfilterMonitor.route) },
+                onSkBuff = { navController.navigate(Screen.KernelOsStructs.createRoute(OS_STRUCTS_SKB_TAB)) },
+                onPerCpu = { navController.navigate(Screen.ModulePerCpu.route) },
+                onExecutionContext = { navController.navigate(Screen.ExecutionContext.route) }
+            )
+        }
+        composable(Screen.ModuleTimers.route) {
+            ModuleTimersScreen(
+                onBack = { navController.popBackStack() },
+                onLowLevel = { navController.navigate(Screen.KernelLowLevel.route) },
+                onDeferredWork = { navController.navigate(Screen.KernelDeferredWork.route) },
+                onExecutionContext = { navController.navigate(Screen.ExecutionContext.route) }
+            )
+        }
+        composable(Screen.ModulePerCpu.route) {
+            ModulePerCpuScreen(
+                onBack = { navController.popBackStack() },
+                onAffinity = { navController.navigate(Screen.AdvancedAffinity.route) },
+                onTimers = { navController.navigate(Screen.ModuleTimers.route) }
+            )
+        }
+        composable(Screen.KernelDriverMmap.route) {
+            DriverMmapScreen(onBack = { navController.popBackStack() })
         }
         composable(Screen.AdvancedMakefileCmake.route) {
             MakefileCMakeScreen(onBack = { navController.popBackStack() })
         }
         composable(Screen.AdvancedIptablesNetfilter.route) {
-            IptablesNetfilterScreen(onBack = { navController.popBackStack() })
+            IptablesNetfilterScreen(
+                onBack = { navController.popBackStack() },
+                onNetfilterModule = { navController.navigate(Screen.ModuleNetfilter.route) }
+            )
         }
         composable(Screen.AdvancedDeviceTrees.route) {
             DeviceTreesScreen(onBack = { navController.popBackStack() })
         }
         composable(Screen.AdvancedPlugAndPlay.route) {
-            PlugAndPlayScreen(onBack = { navController.popBackStack() })
+            PlugAndPlayScreen(
+                onBack = { navController.popBackStack() },
+                onPnpDriver = { navController.navigate(Screen.ModulePnp.route) }
+            )
         }
         composable(Screen.AdvancedStackFrames.route) {
             StackFramesScreen(onBack = { navController.popBackStack() })
@@ -914,6 +988,7 @@ fun AppNavGraph(navController: NavHostController) {
                 onBuildingLoadingTracing = { navController.navigate(Screen.BuildingLoadingTracing.route) },
                 onDeviceTypes        = { navController.navigate(Screen.DeviceTypesHub.route) },
                 onKernelMemoryAccess = { navController.navigate(Screen.KernelMemoryAccess.route) },
+                onDriverMmap         = { navController.navigate(Screen.KernelDriverMmap.route) },
                 onKernelThreading    = { navController.navigate(Screen.KernelThreading.route) },
                 onPendOperations     = { navController.navigate(Screen.KernelPendOperations.route) },
                 onDeferredWork       = { navController.navigate(Screen.KernelDeferredWork.route) },
@@ -927,6 +1002,10 @@ fun AppNavGraph(navController: NavHostController) {
                 onErrorInjection     = { navController.navigate(Screen.KernelErrorInjection.route) },
                 onKprobes            = { navController.navigate(Screen.KernelKprobes.route) },
                 onTracepoints        = { navController.navigate(Screen.KernelTracepoints.route) },
+                onPnp               = { navController.navigate(Screen.ModulePnp.route) },
+                onNetfilter         = { navController.navigate(Screen.ModuleNetfilter.route) },
+                onTimers            = { navController.navigate(Screen.ModuleTimers.route) },
+                onPerCpu            = { navController.navigate(Screen.ModulePerCpu.route) },
                 onModuleExamples     = { navController.navigate(Screen.KernelModuleExamplesHub.route) }
             )
         }
@@ -999,7 +1078,10 @@ fun AppNavGraph(navController: NavHostController) {
             ExampleCharDeviceCAltScreen(onBack = { navController.popBackStack() })
         }
         composable(Screen.ExampleNetfilterMonitor.route) {
-            ExampleNetfilterMonitorScreen(onBack = { navController.popBackStack() })
+            ExampleNetfilterMonitorScreen(
+                onBack = { navController.popBackStack() },
+                onNetfilterModule = { navController.navigate(Screen.ModuleNetfilter.route) }
+            )
         }
         composable(Screen.ExampleTracepoint.route) {
             ExampleTracepointScreen(onBack = { navController.popBackStack() })

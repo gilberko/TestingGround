@@ -123,7 +123,7 @@ netmon_ipv6(void *priv, struct sk_buff *skb,
     },"""
 
 @Composable
-fun ExampleNetfilterMonitorScreen(onBack: () -> Unit) {
+fun ExampleNetfilterMonitorScreen(onBack: () -> Unit, onNetfilterModule: () -> Unit) {
     ModuleExampleScaffold(title = "Netfilter Network Monitoring", onBack = onBack) {
         item {
             SectionCard(title = "What This Module Does") {
@@ -244,5 +244,6 @@ sudo rmmod netmon
                 BodyText("• Packets that this machine only forwards are not shown. A router would also need the NF_INET_FORWARD hook.\n\n• ARP is not IP, so it never reaches these hooks.\n\n• For real monitoring, use tcpdump, nftables logging or eBPF. They need no module of your own and handle heavy traffic better.")
             }
         }
+        item { RelatedScreensCard("Netfilter: Filters, Context and Performance" to onNetfilterModule) }
     }
 }

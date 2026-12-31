@@ -22,11 +22,12 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.linuxapp.screens.kernel.BodyText
 import com.example.linuxapp.screens.kernel.CodeBlock
+import com.example.linuxapp.screens.kernel.RelatedScreensCard
 import com.example.linuxapp.screens.kernel.SectionCard
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun PlugAndPlayScreen(onBack: () -> Unit) {
+fun PlugAndPlayScreen(onBack: () -> Unit, onPnpDriver: () -> Unit) {
     Scaffold(
         topBar = {
             TopAppBar(
@@ -235,6 +236,7 @@ Thunderbolt / USB4
                 }
             }
 
+            item { RelatedScreensCard("Writing a Driver: PNP" to onPnpDriver) }
             item { Spacer(Modifier.height(24.dp)) }
         }
     }

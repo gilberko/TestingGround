@@ -24,7 +24,7 @@ import androidx.compose.ui.unit.sp
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun NetDeviceScreen(onBack: () -> Unit) {
+fun NetDeviceScreen(onBack: () -> Unit, onPnpDriver: () -> Unit) {
     Scaffold(
         topBar = {
             TopAppBar(
@@ -234,6 +234,7 @@ rmmod mynet"""
                     BodyText("For a real hardware driver, replace mynet_xmit with DMA to the NIC's TX ring, and call netif_rx() (or the NAPI poll function) from the interrupt handler when packets arrive.")
                 }
             }
+            item { RelatedScreensCard("PNP: Driver for a Real Network Card" to onPnpDriver) }
             item { Spacer(modifier = Modifier.height(24.dp)) }
         }
     }

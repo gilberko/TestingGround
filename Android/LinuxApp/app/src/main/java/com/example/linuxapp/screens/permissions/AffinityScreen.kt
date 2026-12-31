@@ -21,11 +21,12 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import com.example.linuxapp.screens.kernel.BodyText
 import com.example.linuxapp.screens.kernel.CodeBlock
+import com.example.linuxapp.screens.kernel.RelatedScreensCard
 import com.example.linuxapp.screens.kernel.SectionCard
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun AffinityScreen(onBack: () -> Unit) {
+fun AffinityScreen(onBack: () -> Unit, onPerCpu: () -> Unit) {
     Scaffold(
         topBar = {
             TopAppBar(
@@ -171,7 +172,8 @@ if (!IS_ERR(t)) {
 #include <linux/sched.h>
 
 cpumask_var_t mask;
-alloc_cpumask_var(&mask, GFP_KERNEL);
+if (!zalloc_cpumask_var(&mask, GFP_KERNEL))  // starts empty
+    return -ENOMEM;
 cpumask_set_cpu(0, mask);
 cpumask_set_cpu(1, mask);
 
@@ -183,6 +185,7 @@ free_cpumask_var(mask);
                     BodyText("Common use: workqueue \"bound\" workers are pinned per-CPU by the workqueue subsystem itself, ensuring a worker always handles the queue of its assigned CPU.")
                 }
             }
+            item { RelatedScreensCard("Per CPU: Data, Migration and Choosing CPUs" to onPerCpu) }
             item { Spacer(Modifier.height(24.dp)) }
         }
     }

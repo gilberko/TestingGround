@@ -1,5 +1,6 @@
 package com.example.linuxapp.screens.kernel
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
@@ -15,12 +16,14 @@ import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.PrimaryScrollableTabRow
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Tab
@@ -36,6 +39,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
@@ -96,6 +100,27 @@ fun CodeBlock(code: String) {
     Spacer(modifier = Modifier.height(6.dp))
 }
 
+/** A button that opens another screen of the app. */
+@Composable
+fun RelatedScreenButton(label: String, onClick: () -> Unit) {
+    OutlinedButton(
+        onClick = onClick,
+        modifier = Modifier.fillMaxWidth(),
+        border = BorderStroke(1.dp, Color(0xFF00FF41)),
+        colors = ButtonDefaults.outlinedButtonColors(containerColor = Color.Black, contentColor = Color.White)
+    ) {
+        Text(label, fontFamily = FontFamily.Monospace, textAlign = TextAlign.Center)
+    }
+}
+
+/** A card with buttons to related screens: each link is a label and what it opens. */
+@Composable
+fun RelatedScreensCard(vararg links: Pair<String, () -> Unit>) {
+    SectionCard(title = "Related Screens") {
+        links.forEach { (label, onClick) -> RelatedScreenButton(label, onClick) }
+    }
+}
+
 /** One tab of a [TabbedSectionScreen]. */
 class SectionTab(val title: String, val content: LazyListScope.() -> Unit)
 
@@ -128,11 +153,11 @@ fun SectionTabRow(titles: List<String>, selected: Int, onSelect: (Int) -> Unit) 
     }
 }
 
-/** A long screen split into tabs. Each tab shows only its own cards and opens at the top. */
+/** A long screen split into tabs. Each tab shows only its own cards and opens at the top. [initialTab] is shown first. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun TabbedSectionScreen(title: String, onBack: () -> Unit, tabs: List<SectionTab>) {
-    var selected by rememberSaveable { mutableIntStateOf(0) }
+fun TabbedSectionScreen(title: String, onBack: () -> Unit, tabs: List<SectionTab>, initialTab: Int = 0) {
+    var selected by rememberSaveable { mutableIntStateOf(initialTab.coerceIn(tabs.indices)) }
     val listState = rememberSaveable(selected, saver = LazyListState.Saver) { LazyListState() }
     Scaffold(
         topBar = {

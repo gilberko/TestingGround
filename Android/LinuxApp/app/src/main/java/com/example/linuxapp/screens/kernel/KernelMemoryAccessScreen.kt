@@ -177,6 +177,7 @@ Free with         kfree()     vfree()     kvfree()
 
 *  with 4 KB pages and the default configuration"""
             )
+            BodyText("What happens inside these calls (SLUB, the buddy allocator, memory reclaim, fragmentation) is explained in Linux Kernel Mode Programming → Memory Management.")
         }
     }
 }
