@@ -211,6 +211,27 @@ class NavigationTest {
     }
 
     @Test
+    fun showsFinnish() {
+        openLesson("Finnish", "Part 2 – Noun Cases and Present Tense", "19. Negation")
+        click("Rules")
+        picture("fi_rules")
+    }
+
+    @Test
+    fun showsHungarian() {
+        openLesson("Hungarian", "Part 2 – Noun Suffixes, Present and Everyday Grammar", "18. Present – Definite Conjugation")
+        click("Rules")
+        picture("hu_rules")
+    }
+
+    @Test
+    fun showsMaltese() {
+        openLesson("Maltese", "Part 5 – Objects, Reflexives and Verb Derivation", "61. Combined Object Suffixes")
+        click("Rules")
+        picture("mt_rules")
+    }
+
+    @Test
     fun showsYiddish() {
         openLesson("Yiddish", "Part 2 – Basic Sentences and Nouns", "10. Greetings and Introductions")
         click("Rules")
@@ -290,13 +311,5 @@ class NavigationTest {
         openPart("Part 8 – Advanced Sentence Construction")
         click("64. Putting Everything Together")
         app.onNodeWithText("Next Lesson").assertIsNotEnabled()
-    }
-
-    @Test
-    fun otherLanguagesAreNotAvailable() {
-        click("Finnish")
-        see("Not Available Yet")
-        app.onNodeWithText("Back").performClick()
-        see("Italian")
     }
 }

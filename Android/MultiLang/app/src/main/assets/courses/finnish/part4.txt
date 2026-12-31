@@ -1,0 +1,770 @@
+PART 4 | Postpositions, Conjunctions and Objects | Intermediate
+
+LESSON 46 | Postpositions and Prepositions | Takana, edessä, vieressä, kanssa, ilman, ennen, jälkeen and governed case.
+@intro
+Under the table is "of-the-table under": **pöydän alla**. Finnish mostly puts these words after the noun.
+@rules
+## Noun in -n + word
+D slots pöydän:of the table | alla:under
+- **päällä** on top of, **takana** behind, **edessä** in front of, **vieressä** beside, **välissä** between, **luona** at somebody's, **kanssa** with, **jälkeen** after, **takia** because of.
+## Most have three forms
+- where, from, to: **alla, alta, alle; takana, takaa, taakse; edessä, edestä, eteen; vieressä, vierestä, viereen; luona, luota, luo**.
+## With my, your
+- **kanssani, vieressäsi**; spoken **mun kanssa**.
+## A few with the partitive
+- **ennen** before, **ilman** without: in front: **ennen joulua, ilman sinua**. **kohti** towards, **vastaan** against, **varten** for: **sinua varten**.
+@tables
+T Where, from, to
+Where | From | To | English
+alla | alta | alle | under
+takana | takaa | taakse | behind
+edessä | edestä | eteen | in front
+luona | luota | luo | at somebody's
+@examples
+Kissa on pöydän alla. = The cat is under the table.
+Auto on talon takana. = The car is behind the house.
+Istu minun viereeni! = Sit beside me!
+Asun vanhempieni luona. = I live with my parents.
+Tulen Ainon kanssa. = I'm coming with Aino.
+ruoan jälkeen = after the meal
+ennen joulua = before Christmas
+En voi elää ilman sinua. = I can't live without you.
+Kissa meni sängyn alle. = The cat went under the bed.
+Tämä on sinua varten. = This is for you.
+Talo on koulun ja kirkon välissä. = The house is between the school and the church.
+Sateen takia jäimme kotiin. = Because of the rain we stayed at home.
+@transform
+> Where, from, to
+Kissa on sohvan takana. = The cat is behind the sofa.
+Kissa tulee sohvan takaa. = The cat comes from behind the sofa.
+Kissa menee sohvan taakse. = The cat goes behind the sofa.
+> Before, after
+ennen ruokaa = before the meal
+ruoan jälkeen = after the meal
+@dialogue
+A: Missä kissa on? = Where's the cat?
+B: Sängyn alla. = Under the bed.
+A: Ja koira? = And the dog?
+B: Kissan takana. Siksi kissa on sängyn alla! = Behind the cat. That's why the cat is under the bed!
+@mistakes
+alla pöytä | pöydän alla | After, with **-n**.
+joulua ennen as the normal order | ennen joulua | **ennen** in front.
+kanssa Ainon | Ainon kanssa | After.
+@exercises
+F pöydä___ alla | n | "Of".
+F Tulen Ainon ___. (with) | kanssa | After.
+F ennen joulu___ | a | Partitive.
+F ilman sinu___ | a | Partitive.
+F Kissa meni sängyn al___. (to under) | le | Where to.
+M "behind the house" (position): | talon taakse / talon takana | 2 | Where.
+M "after the meal": | ruoan jälkeen / jälkeen ruokaa | 1 | **-n** + after.
+T under the table | pöydän alla | Position.
+T with you (one person, written) | sinun kanssasi | Spoken **sun kanssa**.
+B on / vanhan / talon / takana / auto | Auto on vanhan talon takana. | "The car is behind the old house."
+@summary
+- **-n** + **alla, takana, edessä, vieressä, luona, kanssa, jälkeen**.
+- **ennen, ilman** + partitive, in front.
+- Three forms: where, from, to.
+
+LESSON 47 | Time and Place Expressions | Case choice, dates, durations, asti/saakka, lähtien and movement.
+@intro
+On Monday, in the morning, in May, for two hours, two hours ago: which case for which time?
+@rules
+## Points
+- day, date, year: **-na**: **maanantaina, jouluna, viime vuonna**. Part of the day, season: **-lla**: **aamulla, kesällä**. Month, century: **-ssa**: **toukokuussa**. Hour: **-lta** or **kello**: **viideltä, kello viisi**. Week: **ensi viikolla**.
+## How long?
+- total object: **Odotin tunnin. Asuin siellä vuoden.** With numbers: **kaksi tuntia**.
+D slots Odotin:I waited | kaksi tuntia:for two hours
+## Ago, in
+- **kaksi vuotta sitten; kahden vuoden päästä / kuluttua**.
+## From, until
+- **aamusta iltaan; viidestä seitsemään; asti, saakka**: **iltaan asti; lähtien**: **maanantaista lähtien** since Monday.
+## Planned length
+- **-ksi**: **viikoksi**.
+## Every
+- **joka päivä; maanantaisin** on Mondays.
+@tables
+T Which case?
+Time | Case | Example
+day | -na | perjantaina
+part of day | -lla | illalla
+month | -ssa | kesäkuussa
+hour | -lta | kuudelta
+planned length | -ksi | viikoksi
+@examples
+Tulen maanantaina. = I'm coming on Monday.
+Herään aamulla kuudelta. = I wake up at six in the morning.
+Synnyin toukokuussa. = I was born in May.
+Odotin kaksi tuntia. = I waited for two hours.
+Muutin tänne vuosi sitten. = I moved here a year ago.
+Tunnin päästä! = In an hour!
+Kauppa on auki yhdeksästä kuuteen. = The shop is open from nine to six.
+Odota iltaan asti! = Wait until the evening!
+Olen ollut sairas maanantaista lähtien. = I've been ill since Monday.
+Lauantaisin käymme saunassa. = On Saturdays we go to the sauna.
+Lähden Lappiin viikoksi. = I'm going to Lapland for a week.
+Viime vuonna asuin Oulussa. = Last year I lived in Oulu.
+@transform
+> Ago, for, in
+viikko sitten = a week ago
+viikon = for a week
+viikon päästä = in a week
+> Once and always
+maanantaina = on Monday
+maanantaisin = on Mondays
+@dialogue
+A: Milloin bussi tulee? = When does the bus come?
+B: Viideltä. = At five.
+A: Kello on jo kuusi. = It's already six.
+B: Sitten se tuli tunti sitten! = Then it came an hour ago!
+@mistakes
+toukokuuna | toukokuussa | Month: **-ssa**.
+kaksi vuotta päästä | kahden vuoden päästä | "Of" form.
+aamussa for "in the morning" | aamulla | **-lla**.
+@exercises
+F Tulen maanantai___. | na | Day.
+F Synnyin touko___ssa. | kuu | Month.
+F Herään kuude___. | lta | Hour.
+F vuosi ___ (ago) | sitten | Ago.
+F iltaan ___ (until) | asti | Or **saakka**.
+M "on Saturdays": | lauantaina / lauantaisin | 2 | Every.
+M "in an hour": | tunnin päästä / tunti sitten | 1 | **sitten**: ago.
+T I waited for an hour. | Odotin tunnin. | Total.
+T from nine to six | yhdeksästä kuuteen | Out of, into.
+B sitten / muutin / Suomeen / kaksi / vuotta | Muutin Suomeen kaksi vuotta sitten. | "I moved to Finland two years ago."
+@summary
+- **-na** day, **-lla** part of day, **-ssa** month, **-lta** hour.
+- **sitten** ago, **päästä** in, **asti** until, **lähtien** since.
+- **-sin**: every.
+
+LESSON 48 | Verb Government and Case Selection | Pitää jostakin, odottaa jotakuta, auttaa, luottaa, rakastaa and lexical case patterns.
+@intro
+You like "out of", wait for "some", trust "into". Each verb has its case; learn them together.
+@rules
+## -sta
+- **pitää** like, **puhua, kertoa** tell about, **tykätä** (spoken) like, **unelmoida** dream of, **kiinnostua** get interested in.
+D slots Pidän:I like | musiikista:out of music
+## Partitive
+- **odottaa** wait for, **auttaa** help, **rakastaa, pelätä** fear, **etsiä** look for, **katsoa** watch, **ajatella** think of, **harrastaa** have as a hobby, **soittaa** play (an instrument).
+## Into (-Vn)
+- **luottaa** trust, **tutustua** get to know, **rakastua, uskoa** believe in, **vastata** answer, **osallistua** take part in.
+## -lta: ask somebody
+- **kysyä, pyytää**: **Kysyn opettajalta.**
+## -lle
+- **soittaa** ring, **antaa, kertoa, nauraa** laugh at.
+@tables
+T Verbs and cases
+Verb | Case | Example
+pitää | -sta | Pidän sinusta.
+odottaa | partitive | Odotan sinua.
+luottaa | into | Luotan sinuun.
+kysyä | -lta | Kysyn sinulta.
+soittaa | -lle | Soitan sinulle.
+@examples
+Pidän musiikista. = I like music.
+Odotan bussia. = I'm waiting for the bus.
+Voitko auttaa minua? = Can you help me?
+Luotan sinuun. = I trust you.
+Rakastan tätä kaupunkia. = I love this city.
+Etsin avaimia. = I'm looking for the keys.
+Tutustuin Ainoon kesällä. = I got to know Aino in the summer.
+Kysy opettajalta! = Ask the teacher!
+Vastaa kysymykseen! = Answer the question!
+Pelkään ukkosta. = I'm afraid of thunder.
+Hän soittaa pianoa. = She plays the piano.
+Olen kiinnostunut historiasta. = I'm interested in history.
+@transform
+> One "you", four cases
+Pidän sinusta. = I like you.
+Rakastan sinua. = I love you.
+Luotan sinuun. = I trust you.
+Soitan sinulle. = I'll ring you.
+> Ask, answer
+Kysyn häneltä. = I ask him.
+Vastaan hänelle. = I answer him.
+@dialogue
+A: Pidätkö minusta? = Do you like me?
+B: Pidän. = Yes.
+A: Rakastatko minua? = Do you love me?
+B: Rakastan. Suomalainen sanoo sen vain kerran! = Yes. A Finn says it only once!
+@mistakes
+Pidän musiikki. | Pidän musiikista. | **-sta**.
+Kysyn opettajaa. | Kysyn opettajalta. | **-lta**.
+Luotan sinua. | Luotan sinuun. | Into.
+@exercises
+F Pidän musiiki___. | sta | Like.
+F Odotan bussi___. | a | Wait.
+F Luotan sinu___. | un | Trust: into.
+F Kysy opettaja___! | lta | Ask.
+F Voitko auttaa minu___? | a | Help.
+M "I love you": | Rakastan sinusta. / Rakastan sinua. | 2 | Partitive.
+M "Answer the question!": | Vastaa kysymykseen! / Vastaa kysymystä! | 1 | Into.
+T I'm looking for the key. | Etsin avainta. | Partitive.
+T I like this city. | Pidän tästä kaupungista. | Both **-sta**.
+B voitko / huomenna / minua / auttaa | Voitko auttaa minua huomenna? | "Can you help me tomorrow?"
+@summary
+- **-sta**: pitää, puhua. Partitive: odottaa, auttaa, rakastaa, etsiä. Into: luottaa, vastata. **-lta**: kysyä.
+- Learn verb + case together.
+
+LESSON 49 | Conjunctions | Ja, tai/vai, mutta, vaan, koska, joten, vaikka and choice/contrast.
+@intro
+And, or, but, because: and two words each for "or" and "but".
+@rules
+## and
+- **ja; sekä … että** both … and.
+## or: tai, vai
+- **tai**: either is fine: **kahvia tai teetä**. **vai**: choose! (questions): **Kahvia vai teetä?**
+## but: mutta, vaan
+- **vaan** after "not", correcting.
+D slots Ei teetä:not tea | vaan:but | kahvia:coffee
+## because, so
+- **koska** because, **sillä** for (written), **joten** so, **siksi** therefore.
+## although
+- **vaikka**.
+## neither, either
+- **ei … eikä** neither … nor: **En juo kahvia enkä teetä.** (**enkä, etkä, eikä …**); **joko … tai** either … or.
+## Comma
+- before **mutta, koska, että, joten**; between clauses.
+@tables
+T Pairs
+Finnish | English
+sekä … että | both … and
+joko … tai | either … or
+ei … eikä | neither … nor
+ei … vaan | not … but
+@examples
+Kahvia vai teetä? = Coffee or tea? (choose)
+Voit juoda kahvia tai teetä. = You can drink coffee or tea.
+Hän on rikas mutta yksinäinen. = He's rich but lonely.
+Ei teetä vaan kahvia. = Not tea but coffee.
+Jään kotiin, koska olen sairas. = I'm staying at home because I'm ill.
+Satoi, joten jäimme kotiin. = It was raining, so we stayed at home.
+Vaikka satoi, menimme ulos. = Although it was raining, we went out.
+En juo kahvia enkä teetä. = I drink neither coffee nor tea.
+Hän puhuu sekä suomea että ruotsia. = She speaks both Finnish and Swedish.
+Joko tulet nyt tai jäät tänne. = Either you come now or you stay here.
+Minä luen ja hän nukkuu. = I'm reading and he's asleep.
+Onko se koira vai kissa? = Is it a dog or a cat?
+@transform
+> tai and vai
+Syön kalaa tai lihaa. = I eat fish or meat.
+Syötkö kalaa vai lihaa? = Are you having fish or meat?
+> because and so
+Lähden, koska olen väsynyt. = I'm leaving because I'm tired.
+Olen väsynyt, joten lähden. = I'm tired, so I'm leaving.
+@dialogue
+A: Haluatko kahvia vai teetä? = Would you like coffee or tea?
+B: Joo. = Yes.
+A: Kumpaa? = Which one?
+B: Sekä kahvia että pullaa! = Both coffee and a bun!
+@mistakes
+Kahvia tai teetä? for "choose one" | Kahvia vai teetä? | **vai**.
+Ei teetä mutta kahvia. | Ei teetä vaan kahvia. | Correcting: **vaan**.
+En juo kahvia eikä teetä. | En juo kahvia enkä teetä. | "Nor" shows the person.
+@exercises
+F Kahvia ___ teetä? (choose) | vai | Question.
+F Ei teetä ___ kahvia. | vaan | Correcting.
+F Jään kotiin, ___ olen sairas. | koska | Reason.
+F En juo kahvia ___ teetä. (nor) | enkä | I.
+F sekä suomea ___ ruotsia | että | Both … and.
+M "It was raining, so we stayed": | Satoi, joten jäimme. / Satoi, koska jäimme. | 1 | Result.
+M "He's rich but lonely": | rikas vaan yksinäinen / rikas mutta yksinäinen | 2 | Contrast.
+T Is it a dog or a cat? | Onko se koira vai kissa? | **vai**.
+T Although it was raining, we went out. | Vaikka satoi, menimme ulos. | **vaikka**.
+B suomea / puhuu / ruotsia / hän / että / sekä | Hän puhuu sekä suomea että ruotsia. | "She speaks both Finnish and Swedish."
+@summary
+- **tai** any, **vai** choose; **mutta** contrast, **vaan** correcting.
+- **koska, joten, vaikka**.
+- **en … enkä, sekä … että, joko … tai**.
+
+LESSON 50 | Subordinate Clauses | Että, kun, jos, jotta, ennen kuin, sen jälkeen kun; word order and comma basics.
+@intro
+That, when, if, before: the word order stays calm. No verb jumping.
+@rules
+## että
+D slots Tiedän,:I know | että:that | hän:she | tulee:comes
+- never left out. Joined with "not": **etten, ettet, ettei**: **Toivon, ettei sada.**
+## when: kun
+- **Kun tulin, hän nukkui.** Question "when": **milloin**.
+## if: jos; whether: -ko
+- **Jos sataa, jään kotiin.** But: **En tiedä, tuleeko hän.**
+## before, after
+- **ennen kuin; sen jälkeen kun**.
+## so that
+- **jotta**: + would-form often: **jotta ymmärtäisit**.
+## until, while, as soon as
+- **kunnes; samalla kun; heti kun**.
+## Comma
+- before and after every clause.
+## Order
+- the same as in a main clause.
+@tables
+T Link words
+Finnish | English
+että | that
+kun | when
+jos | if
+ennen kuin | before
+sen jälkeen kun | after
+kunnes | until
+@examples
+Tiedän, että hän tulee. = I know that she's coming.
+Kun tulin kotiin, lapset nukkuivat. = When I got home, the children were asleep.
+Jos sataa, jään kotiin. = If it rains, I'll stay at home.
+Toivon, ettei sada. = I hope it doesn't rain.
+Soita, ennen kuin tulet! = Ring before you come!
+Odota, kunnes olen valmis! = Wait until I'm ready!
+Sen jälkeen kun söimme, lähdimme. = After we had eaten, we left.
+Luulen, että hän on sairas. = I think he's ill.
+Puhun hitaasti, jotta ymmärrät. = I speak slowly so that you understand.
+En tiedä, tuleeko hän. = I don't know whether he's coming.
+Soitan heti kun voin. = I'll ring as soon as I can.
+Hän sanoi, ettei tiedä. = She said she doesn't know.
+@transform
+> Main clause, that-clause
+Hän ei tule. = He isn't coming.
+Tiedän, ettei hän tule. = I know he isn't coming.
+> Clause last, first
+Lähdemme, kun hän tulee. = We'll leave when she comes.
+Kun hän tulee, lähdemme. = When she comes, we'll leave.
+@dialogue
+A: Kun olin nuori, kävelin kouluun. = When I was young, I walked to school.
+B: Tiedän, isoisä. = I know, Grandpa.
+A: Lumessa! = In the snow!
+B: Tiedän, että asuit koulun vieressä! = I know that you lived next to the school!
+@mistakes
+Tiedän hän tulee. | Tiedän, että hän tulee. | **että** stays.
+Milloin tulin kotiin, hän nukkui. | Kun tulin kotiin, hän nukkui. | Link: **kun**.
+En tiedä, jos hän tulee. | En tiedä, tuleeko hän. | Whether: **-ko**.
+@exercises
+F Tiedän, ___ hän tulee. | että | That.
+F ___ sataa, jään kotiin. | Jos | If.
+F ___ tulin kotiin, hän nukkui. | Kun | When.
+F Toivon, ___ sada. (that not) | ettei | Joined.
+F Soita, ennen ___ tulet! | kuin | Before.
+M "I don't know whether she's coming": | En tiedä, tuleeko hän. / En tiedä, jos hän tulee. | 1 | **-ko**.
+M "Wait until I'm ready!": | Odota, kun olen valmis! / Odota, kunnes olen valmis! | 2 | **kunnes**.
+T I think she's at home. | Luulen, että hän on kotona. | **että**.
+T When I was a child, I lived in Turku. | Kun olin lapsi, asuin Turussa. | **kun**.
+B ei / hän / tiedän / että / nuku | Tiedän, että hän ei nuku. | "I know that he isn't asleep."
+@summary
+- **että, kun, jos, ennen kuin, kunnes, jotta**, normal order, comma.
+- **ettei** = että ei.
+- Whether: verb + **-ko**.
+
+LESSON 51 | Relative Clauses | Joka case forms and mikä; relative antecedents and examples.
+@intro
+Who, which, that: **joka**, and it takes cases like everything else.
+@rules
+## joka
+D slots mies,:the man | joka:who | asuu täällä:lives here
+- **jonka** (of, whole object), **jota** (partitive), **jossa, josta, johon, jolla, jolta, jolle**. Several: **jotka, joiden, joita, joissa**.
+## Case = job inside the clause
+- **talo, jossa asun** the house in which I live; **ystävä, jolle soitan** the friend I ring.
+## mikä
+- after **se, kaikki, jokin** and whole sentences: **Se, mitä sanoit. Kaikki, mitä minulla on. Hän ei tullut, mikä oli outoa.**
+## Never left out
+- **kirja, jonka luin** the book I read.
+## Comma
+- always.
+@tables
+T joka
+Case | One | Several
+subject | joka | jotka
+of, whole object | jonka | joiden / jotka
+partitive | jota | joita
+in | jossa | joissa
+to | jolle | joille
+@examples
+Mies, joka asuu täällä, on lääkäri. = The man who lives here is a doctor.
+Kirja, jonka luin, oli hyvä. = The book I read was good.
+Talo, jossa asun, on vanha. = The house where I live is old.
+Tyttö, jota rakastan, on Ruotsissa. = The girl I love is in Sweden.
+Ystävä, jolle soitin, ei vastannut. = The friend I rang didn't answer.
+Lapset, jotka leikkivät pihalla, ovat meidän. = The children who are playing in the yard are ours.
+Se, mitä sanoit, on totta. = What you said is true.
+Tässä on kaikki, mitä minulla on. = Here's everything I have.
+Mies, jonka auto on rikki, odottaa. = The man whose car is broken is waiting.
+Kaupunki, josta tulen, on pieni. = The town I come from is small.
+Hän ei tullut, mikä oli outoa. = He didn't come, which was strange.
+Onko täällä joku, joka puhuu englantia? = Is there anybody here who speaks English?
+@transform
+> Two sentences, one
+Minulla on ystävä. Hän asuu Oulussa. = I have a friend. She lives in Oulu.
+Minulla on ystävä, joka asuu Oulussa. = I have a friend who lives in Oulu.
+> The case follows the job
+Asun talossa. = I live in a house.
+talo, jossa asun = the house in which I live
+@dialogue
+A: Kuka on mies, joka istuu tuolla? = Who's the man sitting over there?
+B: Se on mies, jolle myin auton. = That's the man I sold the car to.
+A: Auton, joka oli rikki? = The car that was broken?
+B: Niin. Lähdetään! = Yes. Let's go!
+@mistakes
+kirja luin | kirja, jonka luin | Never left out.
+talo, joka asun | talo, jossa asun | In which.
+Kaikki, joka minulla on | Kaikki, mitä minulla on | After **kaikki**: **mikä**.
+@exercises
+F Mies, ___ asuu täällä | joka | Subject.
+F Kirja, ___ luin | jonka | Whole object.
+F Talo, jo___ asun | ssa | In.
+F Ystävä, jo___ soitin | lle | Ring.
+F Kaikki, ___ minulla on | mitä | After **kaikki**.
+M "the children who play": | lapset, jotka leikkivät / lapset, joka leikkivät | 1 | Several.
+M "the girl I love": | tyttö, jonka rakastan / tyttö, jota rakastan | 2 | Feelings: partitive.
+T the town I come from | kaupunki, josta tulen | Out of.
+T I have a friend who speaks Finnish. | Minulla on ystävä, joka puhuu suomea. | Subject.
+B vanha / talo / on / asun / jossa | Talo, jossa asun, on vanha. | "The house I live in is old."
+@summary
+- **joka, jonka, jota, jossa, jolle; jotka**.
+- Its case shows its job in the clause.
+- **mikä** after **se, kaikki** and whole sentences.
+
+LESSON 52 | Personal Object Pronouns | Minut/minua, sinut/sinua, hänet/häntä etc.; total versus partitive object and case alternatives.
+@intro
+**Näen sinut**, but **rakastan sinua**: me, you, him have a whole form in **-t** and a partitive.
+@rules
+## Whole: -t
+- **minut, sinut, hänet, meidät, teidät, heidät**.
+D slots Näen:I see | hänet:him or her, whole
+## Partitive
+- **minua, sinua, häntä, meitä, teitä, heitä**: after "not", feelings, helping, waiting.
+## Things: se, ne
+- whole: **sen, ne**; partitive: **sitä, niitä**. In speech also for people.
+## Commands and must
+- persons keep **-t**: **Vie minut kotiin!** Things: **Osta se!**
+## Other cases
+- **minusta, sinuun, hänelle, meillä**.
+## Who?
+- **kenet, ketä**.
+@tables
+T Object forms
+Subject | Whole | Partitive
+minä | minut | minua
+sinä | sinut | sinua
+hän | hänet | häntä
+me | meidät | meitä
+te | teidät | teitä
+he | heidät | heitä
+se | sen | sitä
+@examples
+Näen hänet. = I see him. I see her.
+En näe häntä. = I don't see her.
+Rakastan sinua. = I love you.
+Tunnetko minut? = Do you know me?
+Hän odottaa meitä. = She's waiting for us.
+Vie minut kotiin! = Take me home!
+Autatko heitä? = Are you helping them?
+Näin teidät eilen. = I saw you yesterday. (several)
+Ostin sen. = I bought it.
+En osta sitä. = I'm not buying it.
+Kenet tapasit? = Who did you meet?
+Kutsuin heidät kahville. = I invited them for coffee.
+@transform
+> Yes and no
+Tunnen hänet. = I know her.
+En tunne häntä. = I don't know her.
+> Noun and pronoun
+Näen pojan. = I see the boy.
+Näen hänet. = I see him.
+@dialogue
+A: Muistatko minut? = Do you remember me?
+B: En muista sinua. = I don't remember you.
+A: Olen sinun hammaslääkärisi! = I'm your dentist!
+B: Nyt muistan. Au! = Now I remember. Ouch!
+@mistakes
+Rakastan sinut. | Rakastan sinua. | Feelings.
+En näe hänet. | En näe häntä. | After "not".
+Näen hän. | Näen hänet. | Whole: **-t**.
+@exercises
+F Näen hän___. | et | Whole.
+F En näe hän___. | tä | "Not".
+F Rakastan sinu___. | a | Feelings.
+F Vie minu___ kotiin! | t | Persons keep **-t**.
+F Ostin se___. | n | Thing, whole.
+M "She's waiting for us": | Hän odottaa meitä. / Hän odottaa meidät. | 1 | Waiting.
+M "Do you know me?": | Tunnetko minua? / Tunnetko minut? | 2 | Whole.
+T I saw them yesterday. (people) | Näin heidät eilen. | **-t**.
+T I don't know her. | En tunne häntä. | Partitive.
+B eilen / kutsuin / heidät / kahville | Kutsuin heidät eilen kahville. | "I invited them for coffee yesterday."
+@summary
+- Whole: **minut, sinut, hänet, meidät, teidät, heidät; sen**.
+- Partitive: **minua, sinua, häntä, meitä, teitä, heitä; sitä**.
+
+LESSON 53 | Indirect Objects and Giving | Hänelle, minulle, annatko minulle kirjan; allative recipient and object marking.
+@intro
+Give, tell, show, send: to whom? **-lle**. What? the object.
+@rules
+## Pattern
+D slots Annan:I give | hänelle:to her | kirjan:a book
+- Either order: **Annan kirjan hänelle.** The last thing is the news.
+## Persons
+- **minulle, sinulle, hänelle, meille, teille, heille**.
+## Object as always
+- whole **-n**: **kirjan**; "not": **En anna hänelle kirjaa.** Command: **Anna minulle kirja!**
+## Question
+- **Annatko minulle kirjan?**
+## Verbs
+- **antaa, kertoa, näyttää** show, **lähettää** send, **lainata** lend, **ostaa, sanoa, opettaa** teach, **myydä** sell.
+## From: -lta
+- **saada, lainata, kysyä, ostaa**: **Sain kirjan häneltä.**
+@tables
+T Object and command
+Sentence | Object
+Annan hänelle kirjan. | whole: -n
+En anna hänelle kirjaa. | partitive
+Anna hänelle kirja! | basic form
+Annan hänelle rahaa. | some
+@examples
+Annan hänelle kirjan. = I give her a book.
+Annatko minulle kirjan? = Will you give me the book?
+Anna minulle suola! = Give me the salt!
+En anna hänelle rahaa. = I won't give him any money.
+Hän näytti meille kuvan. = She showed us a picture.
+Lähetän sinulle viestin. = I'll send you a message.
+Kerro minulle totuus! = Tell me the truth!
+Voitko lainata minulle kympin? = Can you lend me ten euros?
+Sain kirjan häneltä. = I got the book from her.
+Hän opettaa meille suomea. = He teaches us Finnish.
+Ostin äidille kukkia. = I bought Mum flowers.
+Mitä annat hänelle? = What are you giving him?
+@transform
+> Noun and pronoun
+Annan pojalle kirjan. = I give the boy a book.
+Annan hänelle kirjan. = I give him a book.
+> Yes, no, command
+Annat hänelle avaimen. = You give her the key.
+Et anna hänelle avainta. = You don't give her the key.
+Anna hänelle avain! = Give her the key!
+@dialogue
+A: Mitä annat isälle lahjaksi? = What are you giving Dad as a present?
+B: Annan hänelle kirjan. = I'm giving him a book.
+A: Annoit hänelle kirjan viime vuonna. = You gave him a book last year.
+B: Hän lukee sitä vielä! = He's still reading it!
+@mistakes
+Annan hänet kirjan. | Annan hänelle kirjan. | To: **-lle**.
+Anna minulle kirjan! | Anna minulle kirja! | Command.
+En anna hänelle kirjan. | En anna hänelle kirjaa. | "Not".
+@exercises
+F Annan häne___ kirjan. | lle | To her.
+F Annan hänelle kirja___. | n | Whole.
+F Anna minu___ suola! | lle | To me.
+F Sain sen häne___. | ltä | From.
+F En anna hänelle raha___. | a | Partitive.
+M "Give me the key!": | Anna minulle avaimen! / Anna minulle avain! | 2 | Basic form.
+M "I'll send you a message": | Lähetän sinulle viestin. / Lähetän sinut viestin. | 1 | **-lle**.
+T Will you give me the book? (one person) | Annatko minulle kirjan? | Whole.
+T She showed us a picture. | Hän näytti meille kuvan. | **meille**.
+B ostin / kauniita / kukkia / äidille | Ostin äidille kauniita kukkia. | "I bought Mum beautiful flowers."
+@summary
+- To: **-lle**; from: **-lta**.
+- Object: **-n**, partitive after "not", basic form in commands.
+
+LESSON 54 | Replacing Repeated Objects | Annan pojalle kirjan → annan sen hänelle; pronoun order and omission.
+@intro
+I give the boy a book, I give it to him: **Annan sen hänelle.**
+@rules
+## The replacement
+- person: **hänelle**; thing: **sen** (whole), **sitä** (partitive); several: **ne, niitä**.
+D slots Annan:I give | sen:it | hänelle:to him
+## Order
+- pronoun thing first is normal: **Annan sen hänelle.** But both orders work; news goes last: **Annan hänelle kirjan.**
+## Leave it out
+- When it's clear, Finnish drops "it": **Annatko kirjan? Annan.** Will you give the book? I will. **Otatko kahvia? Otan.**
+## Not
+- **En anna sitä hänelle.**
+## Commands
+- **Anna se hänelle!** Basic form **se**.
+## Past
+- **Annoin sen hänelle.**
+@tables
+T Step by step
+Finnish | English
+Annan pojalle kirjan. | I give the boy a book.
+Annan hänelle kirjan. | I give him a book.
+Annan sen pojalle. | I give it to the boy.
+Annan sen hänelle. | I give it to him.
+@examples
+Annan sen hänelle. = I give it to her.
+Annoin sen hänelle. = I gave it to him.
+En anna sitä hänelle. = I'm not giving it to him.
+Anna se minulle! = Give it to me!
+Älä anna sitä koiralle! = Don't give it to the dog!
+Näytän ne sinulle. = I'll show them to you. (things)
+Kerroin sen Ainolle. = I told it to Aino.
+Otatko kahvia? Otan. = Will you have coffee? Yes.
+Lähetätkö sen meille? = Will you send it to us?
+Hän ei kertonut sitä minulle. = She didn't tell me that.
+Sain sen häneltä. = I got it from her.
+Olen jo antanut sen hänelle. = I've already given it to him.
+@transform
+> The whole journey
+Annan pojalle kirjan. = I give the boy a book.
+Annan hänelle kirjan. = I give him a book.
+Annan sen hänelle. = I give it to him.
+Annoin sen hänelle. = I gave it to him.
+> Command, yes and no
+Anna se hänelle! = Give it to him!
+Älä anna sitä hänelle! = Don't give it to him!
+@dialogue
+A: Annoitko avaimen Mikolle? = Did you give Mikko the key?
+B: Annoin sen hänelle eilen. = I gave it to him yesterday.
+A: Hän sanoo, ettei saanut sitä. = He says he didn't get it.
+B: Sitten hän on jo kadottanut sen! = Then he's already lost it!
+@mistakes
+En anna sen hänelle. | En anna sitä hänelle. | "Not": partitive.
+Anna sen minulle! | Anna se minulle! | Command.
+Annan sitä hänelle. for the whole book | Annan sen hänelle. | Whole.
+@exercises
+F Annan ___ hänelle. (it) | sen | Whole.
+F En anna si___ hänelle. | tä | Partitive.
+F Anna ___ minulle! (it) | se | Command.
+F Annoin sen hän___. | elle | To.
+F Näytän ___ sinulle. (them, things) | ne | Several.
+M "Don't give it to the dog!": | Älä anna se koiralle! / Älä anna sitä koiralle! | 2 | Partitive.
+M Short "Yes" to **Otatko kahvia?**: | Otan. / Sen. | 1 | Repeat the verb.
+T I gave it to her. | Annoin sen hänelle. | Past.
+T I've already told it to Aino. | Olen jo kertonut sen Ainolle. | Perfect.
+B eilen / hänelle / illalla / annoin / sen | Annoin sen hänelle eilen illalla. | "I gave it to her last night."
+@summary
+- **sen / sitä / se!** + **hänelle**.
+- "Yes" = verb: **Annan. Otan.**
+- News comes last.
+
+LESSON 55 | Reflexive and Reciprocal Expressions | Itse, itseni, toisensa, toinen toistaan and reflexive-like verbs; no general reflexive conjugation.
+@intro
+Myself, each other; and many verbs that need no "self" at all.
+@rules
+## itse
+- alone, in person: **Tein sen itse.** I did it myself.
+## itse + ending
+D slots itse:self | -ä-:partitive | -ni:my | itseäni:myself
+- **itseni** (whole), **itseäni, itsellesi, itsestään**.
+## Verbs with "self" inside
+- **-utua, -ytyä**: **pukeutua** get dressed, **peseytyä** wash, **valmistautua** prepare, **rentoutua** relax. No extra word: **Pukeudun.**
+## Each other
+- **toisensa, toisiaan, toisilleen**: **He rakastavat toisiaan.** One word per person: **toisiamme** (we), **toisianne** (you all). Also **toinen toistaan** (careful style).
+## Alone
+- **yksin**.
+@tables
+T Self and each other
+Finnish | English
+Tein sen itse. | I did it myself.
+Näen itseni peilissä. | I see myself in the mirror.
+He auttavat toisiaan. | They help each other.
+Pukeudun. | I get dressed.
+@examples
+Tein sen itse. = I made it myself.
+Hän puhuu itselleen. = He's talking to himself.
+Pukeudun nopeasti. = I'm getting dressed quickly.
+He rakastavat toisiaan. = They love each other.
+Autamme toisiamme. = We help each other.
+Näin itseni peilissä. = I saw myself in the mirror.
+Lapset peseytyvät. = The children are washing.
+Pidä huolta itsestäsi! = Take care of yourself!
+Tunnetteko toisenne? = Do you know each other?
+Haluan rentoutua. = I want to relax.
+Asun yksin. = I live alone.
+He eivät puhu toisilleen. = They aren't speaking to each other.
+@transform
+> Somebody else, oneself
+Puen lapsen. = I dress the child.
+Pukeudun. = I get dressed.
+> One way, both ways
+Aino auttaa Mikkoa. = Aino helps Mikko.
+Aino ja Mikko auttavat toisiaan. = Aino and Mikko help each other.
+@dialogue
+A: Kenelle puhut? = Who are you talking to?
+B: Itselleni. = To myself.
+A: Miksi? = Why?
+B: Haluan puhua viisaalle ihmiselle! = I want to talk to a wise person!
+@mistakes
+Pesen itse. for "I'm washing" | Peseydyn. | **-ytyä**.
+He rakastavat itseään. for "each other" | He rakastavat toisiaan. | **itse**: themselves.
+Tein sen itseni. | Tein sen itse. | Without help.
+@exercises
+F Tein sen ___. (myself) | itse | Alone.
+F He rakastavat toisi___. | aan | Each other.
+F Autamme toisia___. | mme | We.
+F Pukeu___n. | du | **pukeutua**: weak.
+F Pidä huolta itse___! (yourself) | stäsi | **-sta-si**.
+M "He's talking to himself": | Hän puhuu itselleen. / Hän puhuu toisilleen. | 1 | Self.
+M "I live alone": | Asun itse. / Asun yksin. | 2 | **yksin**.
+T They help each other. | He auttavat toisiaan. | Partitive.
+T I want to relax. | Haluan rentoutua. | One verb.
+B aino / Mikko / rakastavat / toisiaan / ja | Aino ja Mikko rakastavat toisiaan. | "Aino and Mikko love each other."
+@summary
+- **itse** without help; **itseni, itsellesi**.
+- **-utua / -ytyä**: self inside the verb.
+- **toisiaan, toisiamme, toisianne**.
+
+LESSON 56 | Clitic Particles | -kin, -kaan/-kään, -han/-hän, -pa/-pä, -ko/-kö; scope, emphasis and suffix ordering.
+@intro
+Too, either, you know: tiny syllables at the very end of a word. And a review of Part 4.
+@rules
+## -kin: too, even
+D slots minä:I | -kin:too | minäkin:me too
+## -kaan / -kään: either, with "not"
+- **En minäkään.** Me neither.
+## -han / -hän: as you know, or softening
+- **Onhan se kallista.** It IS expensive, you know. **Sinähän osaat suomea!** But you know Finnish!
+## -pa / -pä: emphasis, friendly
+- **Onpa kylmä!** How cold it is! **Tulepa tänne!**
+## -ko / -kö: question
+## Order
+- very last, after case and "my": **talossanikin**. Several: **-ko-han, -pa-s**: **Tuleekohan hän?** I wonder if she's coming.
+## Where?
+- on the word they are about: **Mikkokin tuli** Mikko too; **Mikko tulikin** he did come after all.
+@tables
+T Little endings
+Ending | Meaning | Example
+-kin | too | minäkin
+-kaan | either (not) | en minäkään
+-han | you know | onhan se
+-pa | how …! | onpa kylmä
+-kohan | I wonder | onkohan
+@examples
+Minäkin tulen. = I'm coming too.
+En minäkään tiedä. = I don't know either.
+Onpa kylmä! = How cold it is!
+Sinähän puhut suomea! = Why, you speak Finnish!
+Tuleekohan hän? = I wonder if she's coming.
+Mikkokin oli siellä. = Mikko was there too.
+Sataahan täällä aina. = Well, it's always raining here.
+Tulepa tänne! = Come here, will you!
+Suomessakin on kesä. = There's a summer in Finland, too.
+Otatko sinäkin kahvia? = Will you have coffee too?
+Hän tulikin! = He came after all!
+Ei se mitään! = Never mind!
+@transform
+> Too, either
+Minä tulen. Minäkin tulen. = I'm coming. I'm coming too.
+Minä en tule. En minäkään tule. = I'm not coming. I'm not coming either.
+> Review: relative
+Talo on vanha. = The house is old.
+Talo, jossa asun, on vanha. = The house I live in is old.
+@dialogue
+A: Onpa kaunis ilma! = What lovely weather!
+B: Onhan se. = It is, isn't it.
+A: Tuleekohan huomennakin kaunis ilma? = I wonder if the weather will be lovely tomorrow, too.
+B: Ei tule. Tämä oli kesä. = It won't. That was summer.
+@mistakes
+Minäkin en tiedä. | En minäkään tiedä. | "Not": **-kaan**.
+talokinssa | talossakin | At the very end.
+Onpä kylmä! | Onpa kylmä! | Back vowels.
+@exercises
+F Minä___ tulen. (too) | kin | Too.
+F En minä___ tiedä. (either) | kään | With "not".
+F On___ kylmä! (how) | pa | Emphasis.
+F Tuleeko___ hän? (I wonder) | han | Wonder.
+M "in Finland, too": | Suomikinssa / Suomessakin | 2 | Last.
+M Review, "I give it to him": | Annan sen hänelle. / Annan sitä hänet. | 1 | **sen**, **-lle**.
+M Review, "under the table": | alla pöydän / pöydän alla | 2 | After.
+T Me neither. | En minäkään. | **-kään**.
+T Review: Coffee or tea? (choose) | Kahvia vai teetä? | **vai**.
+T Review: I trust you. (one person) | Luotan sinuun. | Into.
+B huomenna / mikkokin / tulee / meille | Mikkokin tulee huomenna meille. | "Mikko is coming to our place tomorrow, too."
+@summary
+- **-kin** too, **-kaan** either, **-han** you know, **-pa** how!, **-kohan** I wonder.
+- Always last in the word.
+- Part 4: **-n** + postposition, verbs and their case, **joka**, **sen / sitä**.

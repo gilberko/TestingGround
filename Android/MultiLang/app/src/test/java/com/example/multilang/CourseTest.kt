@@ -21,7 +21,7 @@ class CourseTest(private val language: Language) {
     companion object {
         @JvmStatic
         @Parameterized.Parameters(name = "{0}")
-        fun languages() = Language.entries.filter { it.courseFolder != null }
+        fun languages() = Language.entries
     }
 
     private val script = language.script

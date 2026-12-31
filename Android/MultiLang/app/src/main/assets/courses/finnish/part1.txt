@@ -1,0 +1,821 @@
+PART 1 | Alphabet, Sounds and Simple Sentences | Beginner
+
+LESSON 1 | Finnish Alphabet and Spelling | Latin alphabet, ä, ö, y, å in names/loans and loan consonants.
+@intro
+Finnish is written the way it sounds: one letter, one sound, nothing silent. Learn the letters once and you can read everything aloud.
+@rules
+## The letters
+- English letters plus **ä** and **ö**. They are letters of their own, at the very end of the alphabet: **… z, å, ä, ö**.
+## The new vowels
+- **ä** as in "cat": **äiti** mother. **ö** as in German "schön": **yö** night. **y** is a vowel, like German **ü**: say "ee" with round lips: **kyllä** yes.
+D mouth tongue:as for "ee" | lips:round | result:y
+## å
+- "o", only in names from Swedish: **Åbo** (the Swedish name of Turku).
+## Consonants to watch
+- **j** = y in "yes": **ja** and. **h** is always heard: **ihminen** person. **r** is rolled. **v** as in English.
+## Loan letters
+- **b, c, f, q, w, x, z, š, ž** only in loans and names: **banaani, filmi**.
+## Alphabetical order
+- **ä** and **ö** aren't "a and o with dots": **sää** weather, **saa** gets.
+@tables
+T Letters with a surprise
+Letter | Sound | Example
+ä | a in "cat" | äiti (mother)
+ö | like German ö | yö (night)
+y | like German ü | hyvä (good)
+j | y in "yes" | ja (and)
+@examples
+äiti = mother
+isä = father
+yö = night
+hyvä = good
+kyllä = yes
+ja = and
+talo = house
+kala = fish
+ihminen = person
+banaani = banana
+Suomi = Finland, Finnish
+Hyvää päivää! = Good day!
+@transform
+> One letter, another word
+saa = gets
+sää = weather
+> a and ä
+hana = tap
+hän = he, she
+@dialogue
+A: Hyvää päivää! = Good day!
+B: Päivää! = Hello!
+A: Kahvia? = Coffee?
+B: Kyllä, kiitos! = Yes, please!
+@mistakes
+**hyvä** with English y | round lips, like German ü | **y** is a vowel.
+**ja** with English j | "ya" | **j** = y in "yes".
+aiti | äiti | Dots change the sound and the word.
+@exercises
+M **y** in **hyvä** is: | a vowel / a consonant | 1 | Like German **ü**.
+M In a dictionary **ä** stands: | after a / near the end | 2 | A letter of its own.
+F ___iti (mother) | ä | As in "cat".
+F h___vä (good) | y | Round lips.
+T night | yö | Two vowels.
+T and | ja | Sounds like "ya".
+B äiti / päivää / hyvää | Hyvää päivää, äiti! | "Good day, Mother!"
+@summary
+- One letter, one sound; nothing silent.
+- **ä** cat, **ö** and **y** with round lips, **j** as in "yes".
+- **ä, ö** come last in the alphabet.
+
+LESSON 2 | Vowels and Vowel Harmony | Front, back and neutral vowels; suffix variants such as -ssa/-ssä and compound-word exceptions.
+@intro
+Finnish vowels form two teams that don't mix in one word: **a o u** and **ä ö y**. Endings choose the same team.
+@rules
+## Two teams
+- Back: **a, o, u**: **talo**. Front: **ä, ö, y**: **kylä** village.
+## Neutral
+- **e** and **i** go with both: **kivi** stone, **meri** sea. Words with only **e, i** take front endings.
+## Endings come in pairs
+D slots talo:house | -ssa:in, back | talossa:in the house
+D slots kylä:village | -ssä:in, front | kylässä:in the village
+- Also **-lla / -llä, -ko / -kö, -sta / -stä**.
+## Neutral words
+- **Helsinki: Helsingissä**. But some old words act differently: **meri: meressä**, yet **merta** (partitive).
+## Compounds
+- Each part keeps its team; the last part decides: **työpaikka** (**työ + paikka**) workplace: **työpaikassa**.
+## Loans
+- may mix: **olympia**.
+@tables
+T Which ending?
+Vowels | Word | "in"
+a, o, u | auto (car) | autossa
+ä, ö, y | metsä (forest) | metsässä
+only e, i | tie (road) | tiessä
+compound | työpaikka (workplace) | työpaikassa
+@examples
+talossa = in the house
+kylässä = in the village
+autossa = in the car
+metsässä = in the forest
+Suomessa = in Finland
+Helsingissä = in Helsinki
+pöydällä = on the table
+tuolilla = on the chair
+Onko? = Is it?
+Kyllä hän on. = Yes, he is.
+keittiössä = in the kitchen
+työpaikassa = in the workplace
+@transform
+> Same meaning, other team
+auto, autossa = car, in the car
+kylä, kylässä = village, in the village
+> Question ending
+Asutko täällä? = Do you live here?
+Syötkö täällä? = Do you eat here?
+@dialogue
+A: Oletko kotona? = Are you at home?
+B: En, olen metsässä. = No, I'm in the forest.
+A: Metsässä? = In the forest?
+B: Niin, kylässä on liian kova melu! = Yes, it's too noisy in the village!
+@mistakes
+kylässa | kylässä | Front team.
+talossä | talossa | Back team.
+työpaikassä | työpaikassa | The last part decides.
+@exercises
+F auto___ (in the car) | ssa | Back team.
+F metsä___ (in the forest) | ssä | Front team.
+F Helsingi___ (in Helsinki) | ssä | Neutral: front.
+M Which vowels are neutral? | e, i / a, o | 1 | They go with both.
+M "in the workplace": | työpaikassä / työpaikassa | 2 | **paikka**: back.
+T in the house | talossa | **-ssa**.
+T in the village | kylässä | **-ssä**.
+B olen / tai / kylässä / metsässä | Olen metsässä tai kylässä. | "I'm in the forest or in the village."
+@summary
+- **a o u** / **ä ö y**, neutral **e i**.
+- Endings come in pairs: **-ssa / -ssä, -ko / -kö**.
+- In compounds the last part decides.
+
+LESSON 3 | Vowel Length and Diphthongs | Short/long vowels, common diphthongs and spelling; meaning contrasts.
+@intro
+Long or short? In Finnish that is a different word: **tuli** is fire, **tuuli** is wind.
+@rules
+## Two letters = long
+- **tuli** fire, **tuuli** wind. Hold it about twice as long, same sound.
+D slots tuli:short u, fire | tuuli:long u, wind
+## Long never changes the stress
+- Stress stays on the first syllable, even with a long vowel later: **TA-loon** into the house, **PU-helin** telephone.
+## Diphthongs: two vowels in one glide
+- **ai, ei, oi, ui, yi, äi, öi, au, ou, eu, iu, äy, öy, ie, uo, yö**: **aika** time, **tie** road, **suo** swamp, **työ** work.
+## Two syllables
+- Other pairs are separate: **lu-en** I read, **ha-lu-an** I want.
+## Endings can be long too
+- **taloon** into the house; **talon** of the house.
+@tables
+T One length, one word
+Short | Long
+tuli (fire) | tuuli (wind)
+muta (mud) | muuta (other)
+sika (pig) | siika (whitefish)
+puro (stream) | puuro (porridge)
+@examples
+tuli = fire
+tuuli = wind
+puro = stream
+puuro = porridge
+maa = land, country
+puu = tree
+tie = road
+työ = work
+suo = swamp
+aika = time
+koira = dog
+Tuuli on kova. = The wind is strong.
+@transform
+> Stretch the vowel
+tuli = fire
+tuuli = wind
+> At the end of a word
+talon = of the house
+taloon = into the house
+@dialogue
+A: Mikä tuo on? = What's that?
+B: Se on puuro. = It's porridge.
+A: Puro? = A stream?
+B: Ei, puuro! Syö! = No, porridge! Eat!
+@mistakes
+**tuuli** said short | long uu | Otherwise it's fire.
+**tie** as in English "tie" | ti-e in one glide | Every letter counts.
+**puhelin** stressed on the second syllable | PU-helin | Always the first.
+@exercises
+M "wind" is: | tuli / tuuli | 2 | Long.
+M **puuro** is: | porridge / a stream | 1 | Long **uu**.
+F t___li (wind) | uu | Two letters.
+F t___ (road) | ie | Diphthong.
+F ty___ (work) | ö | Glide **yö**.
+T tree | puu | Long.
+T The wind is strong. | Tuuli on kova. | **uu**.
+B puuroa / syö / koira | Koira syö puuroa. | "The dog is eating porridge."
+@summary
+- Two letters = a long vowel = another word.
+- Diphthongs glide: **ai, ei, ie, uo, yö**.
+- Stress always at the start.
+
+LESSON 4 | Consonants, Length and Stress | Single/double consonants, initial stress, syllable boundaries and basic pronunciation.
+@intro
+Consonants can be long as well: **tuli** fire, **tulli** customs. Hold it, then let go.
+@rules
+## Double = hold
+D blocks tuk:tuk- | ka:-ka | tukka:hair, hold the k
+- **kuka** who, **kukka** flower.
+## All three
+- **tuli** fire, **tuuli** wind, **tulli** customs. **tapan** I kill, **tapaan** I meet.
+## Stress
+- The first syllable, always, also in foreign words: **HEL-sinki, PO-liisi**. Long words have a weaker beat on the third or so: **O-pis-ke-li-ja**.
+## Syllables
+- Split before one consonant + vowel: **ka-la, kuk-ka, met-sä**.
+## p, t, k
+- Without a puff of air: **pata** pot.
+## ng and nk
+- **nk** as in "ink": **Helsinki**. **ng** as in "sing", held long: **Helsingin** of Helsinki.
+## h before a consonant
+- is heard: **lahti** bay, **vihko** notebook.
+@tables
+T Hold it or not
+Short | Long
+kuka (who) | kukka (flower)
+mato (worm) | matto (carpet)
+kisa (contest) | kissa (cat)
+tuli (fire) | tulli (customs)
+@examples
+kukka = flower
+kuka = who
+kissa = cat
+matto = carpet
+mato = worm
+tulli = customs
+tapaan = I meet
+lahti = bay
+kengät = shoes
+Helsinki = Helsinki
+opiskelija = student
+Kuka tuo on? = Who is that?
+@transform
+> Hold the consonant
+mato = worm
+matto = carpet
+> Vowel or consonant
+tuuli = wind
+tulli = customs
+@dialogue
+A: Kuka siellä? = Who's there?
+B: Kissa. = The cat.
+A: Kissa ei puhu! = Cats don't talk!
+B: Miau! = Meow!
+@mistakes
+**kukka** like **kuka** | hold the k | Flower, not who.
+**opiskelija** with stress in the middle | O-piskelija | First syllable.
+**lahti** without h | lah-ti | The h is heard.
+@exercises
+M "flower": | kukka / kuka | 1 | Long k.
+M The stress in **Helsinki** is on: | Hel / sin | 1 | First syllable.
+F ki___a (cat) | ss | Hold it.
+F ma___o (carpet) | tt | Hold it.
+F ku___a (who) | k | Short.
+T customs | tulli | Long l.
+T Who is that? | Kuka tuo on? | Short k.
+B matolla / kissa / istuu | Kissa istuu matolla. | "The cat is sitting on the carpet."
+@summary
+- Double consonants are held: **mato, matto**.
+- Stress on the first syllable, always.
+- **ng** as in "sing", **h** always heard.
+
+LESSON 5 | Greetings and Introductions | Hei, moi, hyvää huomenta, thanks, apologies, formal and informal speech.
+@intro
+**Hei!** works with everybody, also to say goodbye. And "please"? Finnish hardly has a word for it.
+@rules
+## Hello
+- **hei, moi** (friendly), **terve**; **päivää** (more formal). Day: **hyvää huomenta, päivää, iltaa, yötä**.
+D slots Hyvää:good | huomenta:morning
+## Goodbye
+- **hei hei, moi moi, moikka; näkemiin** (formal), **nähdään** see you.
+## Thanks
+- **kiitos, kiitti** (casual), **paljon kiitoksia**. Answer: **ole hyvä, eipä kestä**.
+## Please
+- Add **kiitos**: **Kahvi, kiitos.** Here you are: **ole hyvä** (one), **olkaa hyvä** (polite, several).
+## Sorry
+- **anteeksi**: excuse me and sorry.
+## Names
+- **Mikä sinun nimesi on? Nimeni on …** or **Minä olen …**. **Hauska tavata.** Nice to meet you.
+## Informal by default
+- **sinä** (**sä**) is normal, even in shops; **te** to one person is very polite.
+## How are you?
+- **Mitä kuuluu?** What's heard? **Hyvää, kiitos.**
+@tables
+T Friendly and formal
+Friendly | Formal | English
+Moi! | Päivää! | Hello!
+Moi moi! | Näkemiin! | Goodbye!
+Kiitti! | Kiitos! | Thanks!
+Ole hyvä. | Olkaa hyvä. | Here you are.
+@examples
+Hyvää huomenta! = Good morning!
+Hei! = Hi!
+Moi, mitä kuuluu? = Hi, how are you?
+Kiitos, hyvää. = Fine, thanks.
+Mikä sinun nimesi on? = What's your name?
+Nimeni on Aino. = My name is Aino.
+Hauska tavata! = Nice to meet you!
+Anteeksi! = Sorry! Excuse me!
+Paljon kiitoksia! = Many thanks!
+Ole hyvä. = Here you are. You're welcome.
+Kahvi, kiitos. = A coffee, please.
+Hyvää yötä! = Good night!
+@transform
+> One person, several
+Ole hyvä! = Here you are! (one person)
+Olkaa hyvä! = Here you are! (several or polite)
+> Hello and goodbye
+Moi! = Hi!
+Moi moi! = Bye!
+@dialogue
+A: Hei! Minä olen Mikko. = Hi! I'm Mikko.
+B: Hei, minä olen Aino. Hauska tavata. = Hi, I'm Aino. Nice to meet you.
+A: Mitä kuuluu? = How are you?
+B: Hyvää, kiitos. Entä sinulle? = Fine, thanks. And you?
+@mistakes
+Looking for a word for "please" | Kahvi, kiitos. | "Thanks" does the job.
+Miten sinä olet? for "How are you?" | Mitä kuuluu? | Fixed phrase.
+Hyvä huomenta! | Hyvää huomenta! | A wish: **hyvää**.
+@exercises
+F Hyvää ___! (morning) | huomenta | Greeting.
+F Mitä ___? (how are you) | kuuluu | "What's heard?"
+F Hauska ___! | tavata | Nice to meet you.
+M "Please" in a café is: | kiitos / ole hyvä | 1 | **Kahvi, kiitos.**
+M To several people: | Ole hyvä! / Olkaa hyvä! | 2 | **olkaa**.
+T Good night! | Hyvää yötä! | **hyvää**.
+T My name is Mikko. | Nimeni on Mikko. | Or **Minä olen Mikko**.
+B sinun / on / nimesi / mikä | Mikä sinun nimesi on? | "What's your name?"
+@summary
+- **hei, moi; kiitos, ole hyvä, anteeksi**.
+- **Mitä kuuluu? Hyvää, kiitos.**
+- No real "please": **kiitos**.
+
+LESSON 6 | Basic Sentence Structure | Subject–verb–object, flexible order, topic and focus; statements.
+@intro
+I love you: **Minä rakastan sinua.** The order is friendly and flexible, because endings show who does what.
+@rules
+## Normal order
+D slots Aino:subject | juo:verb, drinks | kahvia:object, coffee
+## Known first, new last
+- **Pöydällä on kirja.** There's a book on the table. **Kirja on pöydällä.** The book is on the table. Order does the work of "a" and "the".
+## Other orders: weight
+- **Kahvia minä juon!** Coffee is what I drink.
+## Leave out I and you
+- The ending is enough: **Juon kahvia.** But **hän** and **he** stay.
+## No a, no the
+- **talo**: a house, the house.
+## Yes, no
+- "No" is a verb: **En juo.** I don't drink (lesson 19).
+@tables
+T What the order says
+Finnish | English
+Kirja on pöydällä. | The book is on the table.
+Pöydällä on kirja. | There's a book on the table.
+Kissan näen minä. | It's me who sees the cat.
+@examples
+Aino juo kahvia. = Aino is drinking coffee.
+Juon teetä. = I'm drinking tea.
+Kirja on pöydällä. = The book is on the table.
+Pöydällä on kirja. = There's a book on the table.
+Mikko asuu Turussa. = Mikko lives in Turku.
+Tänään sataa. = It's raining today.
+Hän puhuu suomea. = He speaks Finnish. She speaks Finnish.
+Rakastan sinua. = I love you.
+Koira syö. = The dog is eating.
+Kahvia minä juon! = Coffee is what I drink!
+Huomenna menen kotiin. = Tomorrow I'm going home.
+Lapset leikkivät. = The children are playing.
+@transform
+> a and the by order
+Pihalla on koira. = There's a dog in the yard.
+Koira on pihalla. = The dog is in the yard.
+> With and without I
+Minä asun Suomessa. = I live in Finland.
+Asun Suomessa. = I live in Finland.
+@dialogue
+A: Missä kissa on? = Where's the cat?
+B: Kissa on pihalla. = The cat's in the yard.
+A: Mikä sohvalla on? = What's on the sofa?
+B: Sohvalla on koira. = There's a dog on the sofa.
+@mistakes
+Looking for "a / the" | talo | No articles.
+Se kirja on pöydällä for any "the" | Kirja on pöydällä. | Order is enough.
+Puhuu suomea. for "she speaks" | Hän puhuu suomea. | **hän** stays.
+@exercises
+F Pöydällä ___ kirja. | on | There is.
+F ___ puhuu suomea. (she) | Hän | Not left out.
+F Rakastan ___. (you) | sinua | Object form.
+M "There's a dog in the yard": | Koira on pihalla. / Pihalla on koira. | 2 | New thing last.
+M "I live in Finland" can be: | Asun Suomessa. / Asuu Suomessa. | 1 | **-n**: I.
+T Today it's raining. | Tänään sataa. | No "it".
+T The book is on the table. | Kirja on pöydällä. | Known first.
+B mikko / Turussa / juo / kahvia | Mikko juo kahvia Turussa. | "Mikko is drinking coffee in Turku."
+@summary
+- Subject, verb, object, but flexible.
+- Known first, new last: that's "the" and "a".
+- **minä, sinä** may go; **hän, he** stay.
+
+LESSON 7 | Subject Pronouns | Minä, sinä, hän, me, te, he; gender-neutral hän and te as politeness.
+@intro
+One word for he and she: **hän**. Finnish doesn't tell, and nobody misses it.
+@rules
+## The list
+- **minä, sinä, hän, me, te, he**.
+D slots hän:he or she | asuu:lives | täällä:here
+## Things and animals
+- **se** it, **ne** they. In speech also for people: **se tulee** he's coming.
+## te
+- several people, or very polite to one; the verb is plural: **Te olette ystävällinen.**
+## Leave out
+- **minä, sinä, me, te** when there's no stress.
+## Spoken
+- **mä, sä**; **minä** is written and careful.
+@tables
+T Subject pronouns
+One | Several
+minä (I) | me (we)
+sinä (you) | te (you)
+hän (he, she) | he (they)
+se (it) | ne (they, things)
+@examples
+Minä olen Aino. = I'm Aino.
+Sinä olet Mikko. = You're Mikko.
+Hän on lääkäri. = She's a doctor. He's a doctor.
+Se on kissa. = It's a cat.
+Me asumme täällä. = We live here.
+Te puhutte hyvin suomea. = You speak good Finnish. (several or polite)
+He ovat kotona. = They're at home.
+Ne ovat kalliita. = They're expensive. (things)
+Kuka sinä olet? = Who are you?
+Minä en tiedä. = I don't know.
+Asumme Tampereella. = We live in Tampere.
+Mä oon kotona. = I'm at home. (spoken)
+@transform
+> With and without
+Me asumme täällä. = We live here.
+Asumme täällä. = We live here.
+> One, several
+Hän on kotona. = She's at home.
+He ovat kotona. = They're at home.
+@dialogue
+A: Kuka hän on? = Who's that?
+B: Hän on minun lääkärini. = That's my doctor.
+A: Mies vai nainen? = A man or a woman?
+B: Hän on nainen. = She's a woman.
+@mistakes
+Looking for "he" and "she" | hän | One word.
+Hän on auto. | Se on auto. | Things: **se**.
+Te on ystävällinen. | Te olette ystävällinen. | Plural verb.
+@exercises
+F ___ on lääkäri. (she) | Hän | He or she.
+F ___ on kissa. (it) | Se | Animals, things.
+F ___ asumme täällä. | Me | Verb in **-mme**.
+F ___ ovat kotona. (they, people) | He | People.
+M "They are expensive" (shoes): | He ovat kalliita. / Ne ovat kalliita. | 2 | Things.
+M Spoken **mä** is: | minä / me | 1 | I.
+T We are at home. | Olemme kotona. | Or **Me olemme**.
+T Who are you? (one person) | Kuka sinä olet? | **sinä**.
+B hyvin / puhutte / te / suomea | Te puhutte hyvin suomea. | "You speak good Finnish."
+@summary
+- **minä sinä hän me te he**, things **se, ne**.
+- **hän**: he and she.
+- I, you, we are often left out.
+
+LESSON 8 | To Be – Olla | Present conjugation, identity, location, description and irregular forms.
+@intro
+To be: **olla**. Six forms, the most used verb in the language.
+@rules
+## Forms
+- **olen, olet, on, olemme, olette, ovat**.
+D slots ole-:be | -n:I | olen:I am
+## Uses
+- identity: **Olen opiskelija.** place: **Olen kotona.** description: **Talo on vanha.**
+## Not
+- **en ole, et ole, ei ole, emme ole, ette ole, eivät ole**.
+## Question
+- **Oletko? Onko?**
+## Weather
+- **On kylmä.** It's cold: no "it".
+## Spoken
+- **mä oon, sä oot, me ollaan, ne on**.
+@tables
+T olla
+Person | Yes | No
+minä | olen | en ole
+sinä | olet | et ole
+hän, se | on | ei ole
+me | olemme | emme ole
+te | olette | ette ole
+he, ne | ovat | eivät ole
+@examples
+Olen opiskelija. = I am a student.
+Olet ystäväni. = You're my friend.
+Hän on kotona. = She's at home.
+Olemme valmiita. = We're ready.
+Oletteko te suomalaisia? = Are you Finnish? (several)
+He ovat Helsingissä. = They're in Helsinki.
+En ole väsynyt. = I'm not tired.
+Onko tämä vapaa? = Is this free?
+Talo on vanha. = The house is old.
+On kylmä. = It's cold.
+Missä sinä olet? = Where are you?
+Se ei ole totta. = That's not true.
+@transform
+> Statement, negative, question
+Olet kotona. = You're at home.
+Et ole kotona. = You aren't at home.
+Oletko kotona? = Are you at home?
+> One, several
+Hän on täällä. = She's here.
+He ovat täällä. = They're here.
+@dialogue
+A: Oletko sinä opettaja? = Are you a teacher?
+B: En ole. Olen opiskelija. = No, I'm not. I'm a student.
+A: Oletko väsynyt? = Are you tired?
+B: Aina! = Always!
+@mistakes
+Minä on opiskelija. | Olen opiskelija. | I: **olen**.
+Se on kylmä. for the weather | On kylmä. | No "it".
+Ei olen väsynyt. | En ole väsynyt. | The "not" word changes.
+@exercises
+F ___ opiskelija. (I am) | Olen | I.
+F Hän ___ kotona. | on | She.
+F He ___ täällä. | ovat | They.
+F ___ te suomalaisia? (are you) | Oletteko | Question.
+F En ___ väsynyt. | ole | After **en**.
+M "It's cold": | Se on kylmää. / On kylmä. | 2 | No subject.
+M "We are": | olemme / olette | 1 | **-mme**.
+T I am a student. | Olen opiskelija. | No "a".
+T Is she at home? | Onko hän kotona? | **-ko**.
+B nyt / te / olette / missä | Missä te olette nyt? | "Where are you now?" (several)
+@summary
+- **olen, olet, on, olemme, olette, ovat**.
+- Not: **en ole**; question: **oletko**.
+- Weather without "it": **On kylmä.**
+
+LESSON 9 | Nouns and No Grammatical Gender | No grammatical gender or articles, learn basic noun stems and contextual definiteness.
+@intro
+No genders, no "a", no "the". Instead, each noun has a dictionary form and a stem that carries the endings.
+@rules
+## One noun for all
+- **poika** boy, **tyttö** girl, **talo** house: all behave alike; **iso poika, iso tyttö**.
+## Stem
+D slots talo:house | talo-:stem | talossa:in the house
+- Often the same as the word: **talo, kissa, tyttö**.
+## Sometimes different
+- **ihminen: ihmise-; kieli: kiele-** language; **vesi: vede-** water; **huone: huonee-** room.
+## How to learn
+- word + "of" form: **talo, talon; ihminen, ihmisen; vesi, veden**. The stem is the "of" form without **-n**.
+## a or the?
+- Order and context; "this, that" when needed: **se mies** that man, the man.
+## People
+- **-ja / -jä**: doer: **opettaja** teacher, men and women. **-nainen, -mies** sometimes.
+@tables
+T Word and stem
+Word | of … | Stem
+talo (house) | talon | talo-
+ihminen (person) | ihmisen | ihmise-
+kieli (language) | kielen | kiele-
+vesi (water) | veden | vede-
+huone (room) | huoneen | huonee-
+@examples
+talo = a house, the house
+poika = boy
+tyttö = girl
+opettaja = teacher
+ihminen = person
+kieli = language, tongue
+vesi = water
+huone = room
+iso poika = a big boy
+iso tyttö = a big girl
+Vesi on kylmää. = The water is cold.
+Huoneessa on tuoli. = There's a chair in the room.
+@transform
+> Word and stem
+ihminen = person
+ihmisen = of the person
+> Again
+huone = room
+huoneen = of the room
+@dialogue
+A: Onko opettaja mies vai nainen? = Is the teacher a man or a woman?
+B: Nainen. = A woman.
+A: Onko hän hyvä opettaja? = Is she a good teacher?
+B: On! Se olen minä! = She is! It's me!
+@mistakes
+ihminenssä | ihmisessä | Endings go on the stem.
+Learning only **vesi** | vesi, veden | Learn both.
+yksi talo for every "a house" | talo | **yksi** is the number one.
+@exercises
+F ihminen: ihmi___n (of the person) | se | Stem **ihmise-**.
+F vesi: ___n (of the water) | vede | Stem **vede-**.
+F kieli: kiel___n | e | Stem **kiele-**.
+M Finnish has: | three genders / no genders | 2 | None at all.
+M The stem of **huone** is: | huone- / huonee- | 2 | **huoneen**.
+T teacher | opettaja | Man or woman.
+T a big girl | iso tyttö | No article.
+B huoneessa / on / tuoli / iso | Huoneessa on iso tuoli. | "There's a big chair in the room."
+@summary
+- No gender, no articles.
+- Learn word + **-n** form: **ihminen, ihmisen**.
+- Endings go on the stem.
+
+LESSON 10 | Nominative Singular and Plural | Basic dictionary forms, plural -t, common stem alternations and noun groups.
+@intro
+Houses: **talot**. The plural "the" form is a simple **-t**, on the stem.
+@rules
+## -t
+D slots talo:house | -t:several | talot:the houses
+- **kissa: kissat, tyttö: tytöt, poika: pojat**.
+## On the stem
+- **ihminen: ihmiset, kieli: kielet, huone: huoneet, vesi: vedet**.
+## Changes inside
+- **kukka: kukat, matto: matot, kenkä: kengät** (lesson 14).
+## When?
+- **-t** for known things, "the": **Kissat nukkuvat.** The cats are asleep. "Some cats": another case (lesson 30).
+## After numbers: no -t!
+- **kaksi kissaa** (partitive singular).
+## Verb
+- plural: **ovat, nukkuvat**.
+@tables
+T One and several
+Word | Several | English
+talo | talot | house
+tyttö | tytöt | girl
+ihminen | ihmiset | person
+huone | huoneet | room
+kukka | kukat | flower
+mies | miehet | man
+@examples
+talot = the houses
+kissat = the cats
+tytöt = the girls
+pojat = the boys
+ihmiset = the people
+miehet = the men
+naiset = the women
+lapset = the children
+Kissat nukkuvat. = The cats are asleep.
+Kengät ovat uudet. = The shoes are new.
+Huoneet ovat pieniä. = The rooms are small.
+kaksi kissaa = two cats
+@transform
+> One and several
+Kissa nukkuu. = The cat is asleep.
+Kissat nukkuvat. = The cats are asleep.
+> Stem changes
+nainen = woman
+naiset = the women
+@dialogue
+A: Missä lapset ovat? = Where are the children?
+B: Lapset ovat pihalla. = The children are in the yard.
+A: Ja missä kengät ovat? = And where are the shoes?
+B: Kengät ovat puussa! = The shoes are in the tree!
+@mistakes
+ihminent | ihmiset | On the stem.
+kaksi kissat | kaksi kissaa | After numbers no **-t**.
+Kissat nukkuu. in writing | Kissat nukkuvat. | Plural verb.
+@exercises
+F talo___ (the houses) | t | **-t**.
+F ihmis___ (the people) | et | Stem **ihmise-**.
+F Lapset ___ pihalla. (are) | ovat | Plural.
+F mieh___ (the men) | et | Irregular stem.
+M "two cats": | kaksi kissat / kaksi kissaa | 2 | Partitive.
+M "the girls": | tytöt / tyttöt | 1 | **tt** becomes **t**.
+T the cats | kissat | **-t**.
+T The children are at home. | Lapset ovat kotona. | Plural verb.
+B ovat / kengät / uudet / kotona | Uudet kengät ovat kotona. | "The new shoes are at home."
+@summary
+- Known plural: stem + **-t**.
+- After numbers another form: **kaksi kissaa**.
+- Verb in the plural: **ovat**.
+
+LESSON 11 | Adjectives | Agreement in number and case, basic predicate and attributive forms.
+@intro
+Adjectives copy the noun: same case, same number. **Iso talo, isossa talossa.**
+@rules
+## Before the noun
+D slots isossa:in the big | talossa:in the house
+- The ending is said twice: **pienet kissat, pienessä talossa**.
+## After "is"
+- **Talo on iso. Talot ovat isoja / isot.**
+## Stems
+- **pieni: piene-, punainen: punaise-, kaunis: kaunii-, uusi: uude-**.
+## Never changes
+- a few: **ensi** next, **viime** last, **eri** different, **joka** every, **pikku** little: **viime viikolla**.
+## Very
+- **hyvin, tosi** (spoken), **liian** too: **liian iso**.
+## Two adjectives
+- both agree: **vanhassa punaisessa talossa**.
+@tables
+T Same ending twice
+One | Several | in
+iso talo | isot talot | isossa talossa
+pieni kylä | pienet kylät | pienessä kylässä
+punainen auto | punaiset autot | punaisessa autossa
+@examples
+iso talo = a big house
+isossa talossa = in the big house
+pieni kissa = a small cat
+pienet kissat = the small cats
+punainen auto = a red car
+Talo on vanha. = The house is old.
+kaunis päivä = a beautiful day
+hyvä ystävä = a good friend
+uudet kengät = the new shoes
+Kahvi on liian kuumaa. = The coffee is too hot.
+viime viikolla = last week
+vanhassa punaisessa talossa = in the old red house
+@transform
+> One, several, in
+pieni talo = a small house
+pienet talot = the small houses
+pienessä talossa = in the small house
+> After "is"
+uusi auto = a new car
+Auto on uusi. = The car is new.
+@dialogue
+A: Millainen talo se on? = What's the house like?
+B: Vanha ja punainen. = Old and red.
+A: Onko se iso? = Is it big?
+B: Ei, mutta isossa puutarhassa on iso koira! = No, but in the big garden there's a big dog!
+@mistakes
+iso talossa | isossa talossa | Both get the ending.
+punainen autot | punaiset autot | Agreement.
+viimessä viikolla | viime viikolla | **viime** never changes.
+@exercises
+F iso___ talossa | ssa | Like the noun.
+F pien___ kissat | et | Several.
+F punai___ autossa | sessa | Stem **punaise-**.
+F ___ viikolla (last) | viime | No ending.
+M "in the small village": | pieni kylässä / pienessä kylässä | 2 | Both.
+M "too hot": | liian kuumaa / hyvin kuumaa | 1 | **liian**.
+T a good friend | hyvä ystävä | Basic form.
+T The car is red. | Auto on punainen. | After "is".
+B talossa / on / pöytä / pienessä / vanha | Pienessä talossa on vanha pöytä. | "There's an old table in the small house."
+@summary
+- Adjective = noun in case and number.
+- Stems: **pieni, piene-; punainen, punaise-**.
+- **viime, ensi, joka** never change.
+
+LESSON 12 | Numbers and Ordinals | Cardinals, ordinals, prices, dates, time and initial partitive after numbers.
+@intro
+**Yksi, kaksi, kolme …** and a first look at a special ending: after two or more, the noun stays singular.
+@rules
+## 0–10
+- **nolla, yksi, kaksi, kolme, neljä, viisi, kuusi, seitsemän, kahdeksan, yhdeksän, kymmenen**.
+## 11–19: -toista
+- **yksitoista, kaksitoista …**: "one of the second ten".
+## Tens
+- **kaksikymmentä, kolmekymmentä; sata, tuhat**. 25: **kaksikymmentäviisi**.
+D slots kaksi:two | kymmentä:tens | viisi:five
+## After 2 and up: partitive singular
+- **kaksi taloa, viisi kissaa, kolme euroa**.
+## Which one?
+- **ensimmäinen, toinen, kolmas, neljäs, viides, kuudes, seitsemäs, kahdeksas, yhdeksäs, kymmenes**.
+## Time
+- **Paljonko kello on? Kello on kolme.** 3:30 **puoli neljä** (looks ahead), **vartin yli kolme**, **varttia vaille neljä**.
+## Date
+- **viides toukokuuta** the fifth of May. Days: **maanantai, tiistai, keskiviikko, torstai, perjantai, lauantai, sunnuntai**.
+@tables
+T The clock
+Time | Finnish
+3:00 | kello kolme
+3:15 | vartin yli kolme
+3:30 | puoli neljä
+3:45 | varttia vaille neljä
+@examples
+kaksi taloa = two houses
+viisi kissaa = five cats
+kaksikymmentäviisi = twenty-five
+Paljonko tämä maksaa? = How much is this?
+Se maksaa kolme euroa. = It costs three euros.
+Kello on kolme. = It's three o'clock.
+Kello on puoli neljä. = It's half past three.
+ensimmäinen päivä = the first day
+Tänään on maanantai. = Today is Monday.
+Paljonko kello on? = What time is it?
+Minulla on kolme lasta. = I have three children.
+viides toukokuuta = the fifth of May
+@transform
+> One, two
+yksi talo = one house
+kaksi taloa = two houses
+> The clock looks ahead
+Kello on kolme. = It's three.
+Kello on puoli neljä. = It's half past three.
+@dialogue
+A: Paljonko kahvi maksaa? = How much is a coffee?
+B: Kolme euroa. = Three euros.
+A: Ja kaksi kahvia? = And two coffees?
+B: Kuusi euroa. Matematiikka on ilmaista! = Six euros. The maths is free!
+@mistakes
+kaksi talot | kaksi taloa | Singular + ending.
+puoli kolme for 3:30 | puoli neljä | Half of the fourth hour.
+kaksikymmentä ja viisi | kaksikymmentäviisi | One word.
+@exercises
+F kaksi talo___ | a | After a number.
+F viisi kissa___ | a | After a number.
+F Kello on puoli ___. (3:30) | neljä | Looks ahead.
+F yksi___ (eleven) | toista | "Of the second".
+M "the third": | kolme / kolmas | 2 | Which one?
+M "three euros": | kolme eurot / kolme euroa | 2 | Partitive.
+T It costs five euros. | Se maksaa viisi euroa. | Partitive.
+T Review: The cats are asleep. | Kissat nukkuvat. | **-t**, plural verb.
+T Review: in the big house | isossa talossa | Both.
+B puoli / nyt / kello / kahdeksan / on | Kello on nyt puoli kahdeksan. | "It's half past seven now."
+@summary
+- **kaksikymmentäviisi** in one word; teens **-toista**.
+- After 2+: singular + **-a / -ä**.
+- **puoli neljä**: half past three.
+- Part 1: harmony, length, **-t**, agreement, **olla**.

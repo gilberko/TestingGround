@@ -1,0 +1,816 @@
+PART 6 | Conditionals, Wishes and Advanced Speech | Upper intermediate
+
+LESSON 68 | Real Conditions | Jekk + appropriate finite verb, possible consequences, future and commands.
+@intro
+If it rains, we stay in: **jekk** plus the plain present.
+@rules
+## Pattern
+D slots Jekk:if | tagħmel ix-xita:it rains | noqogħdu d-dar:we stay at home
+- Result: present, **se**, or an order.
+## Not
+- **Jekk ma tiġix, immur waħdi.**
+## Past in the if-part
+- **Jekk għidtlu, tajjeb.** If you've told him, good.
+## Unless, provided, otherwise
+- **sakemm ma** unless, **basta** provided, **inkella** otherwise.
+## If you like
+- **jekk trid**; and **jekk jogħġbok** is literally "if it pleases you".
+## Even if
+- **anke jekk**.
+@tables
+T Real conditions
+If | Then
+Jekk ikolli ħin, | niġi.
+Jekk ma tiġix, | immur waħdi.
+Jekk tarah, | għidlu!
+@examples
+Jekk tagħmel ix-xita, noqgħod id-dar. = If it rains, I'll stay at home.
+Jekk trid, ngħinek. = If you like, I'll help you.
+Jekk ma tiġix, immur waħdi. = If you don't come, I'll go alone.
+Jekk tara lil Pawlu, għidlu! = If you see Pawlu, tell him!
+Ejja jekk tista'! = Come if you can!
+Għaġġel, inkella naslu tard! = Hurry up, otherwise we'll be late!
+Jekk ikolli ħin, inċempillek. = If I have time, I'll ring you.
+X'nagħmlu jekk ma jiġix? = What do we do if he doesn't come?
+Jekk int għajjien, mur orqod! = If you're tired, go to sleep!
+Niġi basta tħallas int! = I'll come provided you pay!
+Anke jekk tagħmel ix-xita, se mmur. = Even if it rains, I'm going.
+Jekk nixrob il-kafè, ma norqodx. = If I drink coffee, I don't sleep.
+@transform
+> Two sentences, one
+Forsi tagħmel ix-xita. Noqgħod id-dar. = Maybe it'll rain. I'll stay at home.
+Jekk tagħmel ix-xita, noqgħod id-dar. = If it rains, I'll stay at home.
+> Yes, no
+Jekk tiġi, insajjar. = If you come, I'll cook.
+Jekk ma tiġix, ma nsajjarx. = If you don't come, I won't cook.
+@dialogue
+A: Jekk għada jkun sabiħ, immorru l-baħar. = If it's nice tomorrow, we'll go to the sea.
+B: U jekk tagħmel ix-xita? = And if it rains?
+A: F'Malta? F'Awwissu? = In Malta? In August?
+B: Jekk, għidt! = If, I said!
+@mistakes
+Meta tagħmel ix-xita for "if" | Jekk tagħmel ix-xita | **meta**: when.
+Kieku tiġi, insajjar. for a real plan | Jekk tiġi, insajjar. | Real.
+Jekk mhux tiġi | Jekk ma tiġix | Verb: **ma … x**.
+@exercises
+F ___ trid, ngħinek. | Jekk | If.
+F Jekk ma tiġi___, immur waħdi. | x | Not.
+F Għaġġel, ___ naslu tard! | inkella | Otherwise.
+F Jekk ___ ħin, inċempillek. (I have) | ikolli | Future.
+M "provided you pay": | basta tħallas / inkella tħallas | 1 | The other: otherwise.
+M "If you see Pawlu, tell him!": | Kieku tara lil Pawlu, għidlu! / Jekk tara lil Pawlu, għidlu! | 2 | It may well happen.
+T If you're tired, go home! (to a man) | Jekk int għajjien, mur id-dar! | Order.
+T If it rains, I won't come. | Jekk tagħmel ix-xita, ma niġix. | Plain.
+B għada / jekk / ħin / inċempillek / ikolli | Jekk ikolli ħin, inċempillek għada. | "If I have time, I'll ring you tomorrow."
+@summary
+- **jekk** + present, order or **se**.
+- **inkella** otherwise, **basta** provided, **sakemm ma** unless.
+
+LESSON 69 | Hypothetical Conditions | Kieku with past forms, kont + imperfect and conditional results; contrast jekk and kieku.
+@intro
+If I had, I would: **kieku** opens the dream world, **kont** builds the "would".
+@rules
+## Pattern
+D slots Kieku kelli l-ħin,:if I had the time | kont narah:I would see him
+- if-part: past form: **kelli, kont, kien**. Result: **kont** + present.
+## If I were
+- **Kieku kont għani, kont nixtri dar.**
+## With an ordinary verb
+- **Kieku naf, ngħidlek.** or **Kieku kont naf, kont ngħidlek.** If I knew, I'd tell you.
+## If I were you
+- **Kieku kont minflokok, kont nistenna.**
+## jekk or kieku?
+- **jekk**: it may happen. **kieku**: it isn't so.
+## Not
+- **ma kontx: Kieku kont minflokok, ma kontx nixtriha.**
+## As if
+- **bħallikieku**: **Jitkellem bħallikieku jaf kollox.**
+@tables
+T Real and imagined
+Real | Imagined
+Jekk ikolli ħin, narah. | Kieku kelli ħin, kont narah.
+Jekk nista', niġi. | Kieku stajt, kont niġi.
+Jekk ikun hawn, nitkellmu. | Kieku kien hawn, konna nitkellmu.
+@examples
+Kieku kelli l-ħin, kont narah. = If I had time, I would see him.
+Kieku kont għani, kont nivvjaġġa. = If I were rich, I'd travel.
+Kieku kont naf, kont ngħidlek. = If I knew, I'd tell you.
+Kieku kont minflokok, kont nistenna. = If I were you, I'd wait.
+X'kont tagħmel kieku rbaħt? = What would you do if you won?
+Kieku kien hawn, kont inkellmu. = If he were here, I'd speak to him.
+Kieku stajt, kont niġi. = If I could, I'd come.
+Jitkellem bħallikieku jaf kollox. = He talks as if he knew everything.
+Kieku kelli karozza, konna mmorru. = If I had a car, we'd go.
+Kieku kont minflokok, ma kontx nixtriha. = If I were you, I wouldn't buy it.
+Kont niġi, imma ma nistax. = I would come, but I can't.
+Kieku kont għasfur, kont intir. = If I were a bird, I'd fly.
+@transform
+> Fact, dream
+M'għandix ħin. = I have no time.
+Kieku kelli l-ħin, kont narah. = If I had time, I would see him.
+> Real, imagined
+Jekk nista', niġi. = If I can, I'll come.
+Kieku stajt, kont niġi. = If I could, I'd come.
+@dialogue
+A: X'kont tagħmel kieku kellek miljun? = What would you do if you had a million?
+B: Kont nixtri gżira. = I'd buy an island.
+A: Diġà tgħix fuq gżira! = You already live on an island!
+B: Mela kont norqod! = Then I'd sleep!
+@mistakes
+Jekk kelli ħin, kont narah. for a dream | Kieku kelli ħin, kont narah. | **kieku**.
+Kieku għandi ħin | Kieku kelli ħin | Past form.
+kont rajtu for "I'd see him" | kont narah | **kont** + present.
+@exercises
+F ___ kelli l-ħin, kont narah. | Kieku | Dream.
+F Kieku ___ għani, kont nixtri dar. (I were) | kont | Past form.
+F Kieku kelli l-ħin, ___ narah. (I would) | kont | Would.
+F Kieku ___ karozza (I had) | kelli | Past form.
+F Kieku kont minflok___, kont nistenna. (you) | ok | In your place.
+M It may well happen: | kieku / jekk | 2 | Real.
+M "I would come": | kont niġi / kont ġejt | 1 | + present.
+T If I were rich, I'd buy a house. (male speaker) | Kieku kont għani, kont nixtri dar. | **kieku**.
+T If I could, I'd help you. | Kieku stajt, kont ngħinek. | **stajt**.
+B Għawdex / karozza / kelli / kont / immur / kieku | Kieku kelli karozza, kont immur Għawdex. | "If I had a car, I'd go to Gozo."
+@summary
+- **Kieku** + past form, **kont** + present.
+- **minflokok** in your place; **bħallikieku** as if.
+
+LESSON 70 | Unreal Past and Regret | Kieku and earlier past constructions, temporal context and unfulfilled past wishes.
+@intro
+If I had known, I would have come. Good news: the same forms; time words tell you it's too late.
+@rules
+## The same shape
+D slots Kieku kont naf,:if I had known | kont niġi:I'd have come
+- "now" or "then" comes from context: **ilbieraħ, dak in-nhar**.
+## Clearer: past in the if-part
+- **Kieku għidtli, kont ngħinek.** If you had told me, I'd have helped you. **Kieku ġejt ilbieraħ, kont tarah.**
+## Not
+- **Kieku ma mortx, ma kontx narah.** If I hadn't gone, I wouldn't have seen him.
+## Regret
+- **Kemm nixtieq li mort!** How I wish I'd gone! **Messni mort.** I should have gone: **messni, messek, messu, messha** + past.
+## li kieku
+- a fuller "if": same meaning.
+@tables
+T Three levels
+Level | Example
+real | Jekk tgħidli, ngħinek.
+imagined | Kieku tgħidli, kont ngħinek.
+too late | Kieku għidtli, kont ngħinek.
+@examples
+Kieku kont naf, kont niġi. = If I had known, I would have come.
+Kieku għidtli, kont ngħinek. = If you had told me, I'd have helped you.
+Kieku ma mortx, ma kontx narah. = If I hadn't gone, I wouldn't have seen him.
+Messni mort. = I should have gone.
+Messek għidtli! = You should have told me!
+Kieku ġejt ilbieraħ, kont tiltaqa' magħha. = If you'd come yesterday, you'd have met her.
+Kemm nixtieq li mort! = How I wish I had gone!
+Kieku ma kinitx ix-xita, konna noħorġu. = If it hadn't been for the rain, we'd have gone out.
+Kieku tlaqna kmieni, konna naslu. = If we'd left early, we'd have got there.
+Ma messnix kiltha. = I shouldn't have eaten it.
+Kieku studjajt, kont tkun taf. = If you'd studied, you'd know.
+Kieku kelli l-flus, kont nixtriha. = If I'd had the money, I'd have bought it.
+@transform
+> What happened, what didn't
+Ma kontx naf, u ma ġejtx. = I didn't know, and I didn't come.
+Kieku kont naf, kont niġi. = If I had known, I would have come.
+> Did, should have
+Ma mortx. = I didn't go.
+Messni mort. = I should have gone.
+@dialogue
+A: Messek ċempiltli! = You should have rung me!
+B: Kieku kelli n-numru, kont inċempillek. = If I'd had the number, I'd have rung you.
+A: Tajthulek! = I gave it to you!
+B: Messni ktibtu! = I should have written it down!
+@mistakes
+Jekk kont naf, kont niġi. | Kieku kont naf, kont niġi. | **kieku**.
+Messni mmur ilbieraħ. | Messni mort ilbieraħ. | Past.
+Għandi mort. | Messni mort. | Should have.
+@exercises
+F Kieku ___ naf, kont niġi. | kont | Had known.
+F Mess___ mort. (I) | ni | Should have.
+F Mess___ għidtli! (you) | ek | Should have.
+F Kieku ma ___, ma kontx narah. (I hadn't gone) | mortx | Past form.
+M "If you had told me": | Kieku għidtli / Jekk tgħidli | 1 | Too late.
+M "I shouldn't have eaten": | ma kontx niekol / ma messnix kilt | 2 | **mess-**.
+T You should have come. (one person) | Messek ġejt. | **messek** + past.
+T If I had known, I'd have helped you. | Kieku kont naf, kont ngħinek. | Same forms.
+B kmieni / konna / naslu / kieku / fil-ħin / tlaqna | Kieku tlaqna kmieni, konna naslu fil-ħin. | "If we'd left early, we'd have arrived on time."
+@summary
+- Same **kieku … kont**; past in the if-part makes it clear.
+- **messni** + past: I should have.
+
+LESSON 71 | Wishes and Hopes | Nixtieq, nittama, jalla, kieku and polite requests.
+@intro
+Hopes, wishes, congratulations: **nittama, nixtieq, jalla!**
+@rules
+## Hope
+- **Nittama li tiġi.** I hope you come.
+## May it be!
+D slots Jalla:may it be, I hope | tiġi:you come
+- **Jalla ma tagħmilx ix-xita!** From Arabic, but everyday Maltese for all.
+## Would like
+- **Nixtieq immur.** I'd like to go; another person: **Nixtieq li tiġi / Nixtieqek tiġi.**
+## Not so: past form
+- **Kemm nixtieq li kelli ħin!** I wish I had time! **Kieku kelli ħin!**
+## Pity
+- **Ħasra! Ħasra li ma tistax tiġi.**
+## Good wishes
+- **Awguri! Prosit!** well done, **Il-Milied it-Tajjeb!, L-ikla t-tajba!** Enjoy your meal!, **Il-vjaġġ it-tajjeb!, Saħħa!** Cheers!, goodbye.
+@tables
+T Possible or not
+Kind | Maltese | English
+possible | Nittama li jiġi. | I hope he comes.
+not now | Kemm nixtieq li kien hawn! | I wish he were here!
+too late | Kemm nixtieq li ġie! | I wish he had come!
+@examples
+Nittama li int tajjeb. = I hope you're well. (to a man)
+Jalla tiġi! = I hope you'll come!
+Nixtieq immur Għawdex. = I'd like to go to Gozo.
+Nixtieq li tgħinni. = I'd like you to help me.
+Kemm nixtieq li kelli ħin! = I wish I had time!
+Ħasra li ma tistax tiġi. = Pity you can't come.
+Prosit! = Well done!
+Awguri! = Best wishes!
+L-ikla t-tajba! = Enjoy your meal!
+Il-vjaġġ it-tajjeb! = Have a good trip!
+Il-Milied it-Tajjeb! = Merry Christmas!
+Jalla ma tagħmilx ix-xita! = I hope it doesn't rain!
+@transform
+> Fact, wish
+M'għandix karozza. = I don't have a car.
+Kemm nixtieq li kelli karozza! = I wish I had a car!
+> I want to, I want you to
+Nixtieq niġi. = I'd like to come.
+Nixtieq li tiġi. = I'd like you to come.
+@dialogue
+A: Jalla nirbaħ il-lotterija! = I hope I win the lottery!
+B: Xtrajt biljett? = Did you buy a ticket?
+A: Le. = No.
+B: Mela jalla ssib wieħed! = Then I hope you find one!
+@mistakes
+Kemm nixtieq li għandi ħin! | Kemm nixtieq li kelli ħin! | Past form.
+Nixtieq tiġi. in careful style | Nixtieq li tiġi. | + **li**.
+Milied tajjeb as the set wish | Il-Milied it-Tajjeb! | Article twice.
+@exercises
+F ___ li tiġi. (I hope) | Nittama | Possible.
+F ___ tiġi! (may it be) | Jalla | Wish.
+F ___ li ma tistax tiġi. (pity) | Ħasra | Regret.
+F Kemm nixtieq li ___ ħin! (I had) | kelli | Past form.
+F L-ikla ___-tajba! | t | Article twice.
+M To somebody who passed an exam: | Prosit! / Ħasra! | 1 | The other: pity.
+M "I'd like you to help me": | Nixtieq ngħinni. / Nixtieq li tgħinni. | 2 | You.
+T I hope he comes. | Nittama li jiġi. | Or **Jalla jiġi**.
+T I'd like to go home. | Nixtieq immur id-dar. | I, I.
+B id-dar / li / nittama / tasal / kmieni | Nittama li tasal id-dar kmieni. | "I hope you get home early."
+@summary
+- **Nittama li, Jalla** + present; **Kemm nixtieq li** + past form.
+- **Ħasra! Prosit! Awguri! L-ikla t-tajba!**
+
+LESSON 72 | Probability and Inference | Forsi, jista’ jkun, żgur, aktarx and different certainty levels.
+@intro
+Maybe, probably, surely: how sure are you?
+@rules
+## The ladder
+D slots forsi:maybe | jista' jkun:it may be | x'aktarx:probably | żgur:certainly
+## Forms
+- **Forsi jiġi. Jista' jkun li jiġi. X'aktarx (li) jiġi. Żgur li jiġi.**
+## Must be
+- **Bilfors marid.** He must be ill. **Ikun marid** also "he's probably ill".
+## Seems
+- **jidher li** it seems that, **qisu** he looks like, **jidhirli li** it seems to me.
+## Supposed to
+- **suppost**: **Suppost ġie fis-sitta.** He was supposed to come at six.
+## Not sure
+- **M'iniex ċert** (woman **ċerta**). **Ma naħsibx.** I don't think so.
+@tables
+T How sure?
+Sure | Maltese | English
+50 | Forsi hu d-dar. | Maybe he's at home.
+80 | X'aktarx hu d-dar. | He's probably at home.
+95 | Bilfors hu d-dar. | He must be at home.
+100 | Żgur li hu d-dar. | He's certainly at home.
+@examples
+Forsi tagħmel ix-xita. = Maybe it'll rain.
+X'aktarx jiġi tard. = He'll probably come late.
+Jista' jkun li għandek raġun. = You may be right.
+Bilfors għajjien. = He must be tired.
+Żgur li tiġi. = She'll certainly come.
+Jidher li l-ħanut magħluq. = It seems the shop is closed.
+Jidhirli li hu Taljan. = I think he's Italian.
+Suppost ġie fis-sitta. = He was supposed to come at six.
+M'iniex ċert. = I'm not sure. (male speaker)
+Ma naħsibx. = I don't think so.
+Qisek għajjiena. = You look tired. (to a woman)
+Forsi iva, forsi le. = Maybe yes, maybe no.
+@transform
+> Certain, less certain
+Pawlu hawn. = Pawlu is here.
+X'aktarx Pawlu hawn. = Pawlu is probably here.
+Forsi Pawlu hawn. = Maybe Pawlu is here.
+> Is, must be
+Hu marid. = He's ill.
+Bilfors marid. = He must be ill.
+@dialogue
+A: Fejn hu Pawlu? = Where's Pawlu?
+B: Forsi x-xogħol. = Maybe at work.
+A: Illum il-Ħadd! = It's Sunday today!
+B: Mela bilfors fuq il-bajja! = Then he must be on the beach!
+@mistakes
+Forsi li jiġi | Forsi jiġi | No **li**.
+Żgur jiġi. in careful style | Żgur li jiġi. | + **li**.
+Ma naħseb. | Ma naħsibx. | **ma … x**.
+@exercises
+F ___ tagħmel ix-xita. (maybe) | Forsi | Perhaps.
+F ___ għajjien. (he must be) | Bilfors | Inference.
+F Jista' ___ li għandek raġun. | jkun | May be.
+F Żgur ___ tiġi. | li | Certainly.
+F ___ ġie fis-sitta. (supposed) | Suppost | Plan.
+M "probably": | x'aktarx / forsi | 1 | The other: maybe.
+M "I don't think so": | Mhux naħseb. / Ma naħsibx. | 2 | Verb.
+T Maybe she's ill. | Forsi hi marida. | **forsi**.
+T It seems that he's at home. | Jidher li hu d-dar. | **jidher li**.
+B ix-xita / x'aktarx / tagħmel / għada | X'aktarx għada tagħmel ix-xita. | "It'll probably rain tomorrow."
+@summary
+- **forsi, jista' jkun li, x'aktarx, bilfors, żgur li**.
+- **jidher li, jidhirli, suppost, m'iniex ċert**.
+
+LESSON 73 | Reported Speech and Embedded Questions | Qal li, staqsa jekk, question words and contextual tense.
+@intro
+He told me that, she asked me whether: the tense stays as it was spoken.
+@rules
+## Statement
+D slots Qalli:he told me | li:that | hu marid:he's ill
+- "I'm ill" yesterday: **Qalli li hu marid** or **kien marid**. Both fine.
+## Yes-no: jekk
+- **Staqsieni jekk niġix.** He asked me whether I was coming. The verb often takes a light **-x** here; it isn't "not".
+## Question word
+- **Ma nafx fejn joqgħod.** normal order.
+## Orders: biex
+- **Qalli biex nistenna.** He told me to wait.
+## Verbs
+- **qal, staqsa, wieġeb** answered, **wiegħed** promised, **ħaseb, sema'**: **Smajt li żżewġet.** I heard she got married.
+## They say
+- **Jgħidu li …**
+@tables
+T Direct and reported
+Direct | Reported
+"Jien marid." | Qalli li hu marid.
+"Tiġi?" | Staqsieni jekk niġix.
+"Fejn toqgħod?" | Staqsieni fejn noqgħod.
+"Stenna!" | Qalli biex nistenna.
+@examples
+Pawlu qalli li hu marid. = Pawlu told me that he's ill.
+Marija qaltli li mhix ġejja. = Marija told me she isn't coming.
+Staqsieni fejn noqgħod. = He asked me where I live.
+Ma nafx x'ġara. = I don't know what happened.
+Staqsejtha jekk trid kafè. = I asked her if she wanted coffee.
+Qalli biex nistenna. = He told me to wait.
+Taf x'ħin hu? = Do you know what time it is?
+Jgħidu li Malta sabiħa. = They say Malta is beautiful.
+Smajt li xtrajt dar. = I heard you've bought a house.
+Tista' tgħidli kemm jiswa? = Can you tell me how much it costs?
+Wegħedni li jċempilli. = He promised to ring me.
+Ma nafx jekk hux id-dar. = I don't know whether he's at home.
+@transform
+> Question into clause
+Fejn joqgħod? = Where does he live?
+Ma nafx fejn joqgħod. = I don't know where he lives.
+> Order, reported
+"Stenna!" = "Wait!"
+Qalli biex nistenna. = He told me to wait.
+@dialogue
+A: X'qallek it-tabib? = What did the doctor tell you?
+B: Qalli biex nistrieħ. = He told me to rest.
+A: U x'għidtlu? = And what did you say to him?
+B: Li ili nistrieħ għaxar snin! = That I've been resting for ten years!
+@mistakes
+Qalli hu marid. | Qalli li hu marid. | **li**.
+Staqsieni li niġi for "whether" | Staqsieni jekk niġix | **jekk**.
+Qalli li nistenna. for an order | Qalli biex nistenna. | **biex**.
+@exercises
+F Qalli ___ hu marid. | li | That.
+F Staqsieni ___ noqgħod. (where) | fejn | Place.
+F Qalli ___ nistenna. | biex | Order.
+F Ma nafx ___ hux id-dar. | jekk | Whether.
+F Marija qalt___ li mhix ġejja. (me) | li | To me.
+M "She told me": | qalli / qaltli | 2 | The other: he.
+M "They say that": | jgħidu li / jgħidu jekk | 1 | Statement.
+T I don't know what he wants. | Ma nafx x'irid. | **x'**.
+T He told me to come. | Qalli biex niġi. | **biex**.
+B fejn / hi / taf / l-karozza / tiegħi | Taf fejn hi l-karozza tiegħi? | "Do you know where my car is?"
+@summary
+- **qalli li, staqsieni jekk, ma nafx fejn, qalli biex**.
+- Order normal, tense relaxed.
+
+LESSON 74 | Participles and Verbal Nouns | Common active/passive adjectives, verbal nouns, progressives and derived forms.
+@intro
+Asleep, open, broken, swimming: verbs wearing the clothes of adjectives and nouns.
+@rules
+## Doing it now: active
+D slots rieqed:asleep, man | rieqda:woman | reqdin:several
+- **ġej** coming, **sejjer** going, **ħiereġ** going out, **liebes** wearing, **nieżel** going down. They replace **qed** with movement: **Ġej!** I'm coming!
+## Done: mi- / ma- … u
+- **miktub, miftuħ, magħluq, miksur, misruq**; doubled verbs **im-**: **imsajjar** cooked, **imkisser**. Agree: **miktuba, miktubin**.
+## On the menu
+- **mixwi** grilled, **moqli** fried, **mgħolli** boiled.
+## Loans
+- **-at, -ut**: **ipparkjat** parked.
+## The act: verbal noun
+- **għawm** swimming, **qari** reading, **kitba** writing, **tisjir** cooking, **mixi** walking: with article: **Inħobb l-għawm.**
+@tables
+T Verb, state, act
+Verb | State | Act
+kiteb | miktub | kitba
+raqad | rieqed | raqda
+sajjar | imsajjar | tisjir
+mexa | miexi | mixi
+@examples
+It-tarbija rieqda. = The baby is asleep.
+Ġej! = I'm coming! (male speaker)
+Fejn sejra? = Where are you going? (to a woman)
+Il-bieb miftuħ. = The door is open.
+ittra miktuba bl-idejn = a handwritten letter
+ħut mixwi = grilled fish
+patata moqlija = chips
+It-tieqa miksura. = The window is broken.
+Inħobb l-għawm. = I like swimming.
+Il-qari jgħallmek. = Reading teaches you.
+Marija liebsa l-aħmar. = Marija is wearing red.
+Il-mixi tajjeb għas-saħħa. = Walking is good for your health.
+@transform
+> Action, state
+Pawlu għalaq il-bieb. = Pawlu closed the door.
+Il-bieb magħluq. = The door is closed.
+> Verb, noun
+Ngħum. = I swim.
+Inħobb l-għawm. = I like swimming.
+@dialogue
+A: X'għandkom frisk? = What have you got that's fresh?
+B: Ħut mixwi jew moqli. = Fish, grilled or fried.
+A: Mixwi, jekk jogħġbok. = Grilled, please.
+B: Il-kok rieqed. Trid tistenna! = The cook's asleep. You'll have to wait!
+@mistakes
+Qed ġej. | Ġej. | No **qed**.
+It-tieqa miksur. | It-tieqa miksura. | Feminine.
+Inħobb ngħum l-għawm | Inħobb l-għawm | Verb or noun.
+@exercises
+F It-tarbija rieqd___. | a | Feminine.
+F Il-bieb mift___ħ. | u | Done.
+F It-tieqa miksur___. | a | Feminine.
+F Ħut mixw___ (grilled) | i | Menu.
+F Inħobb l-___. (swimming) | għawm | Act.
+M A woman says "I'm coming!": | Ġejja! / Ġej! | 1 | Agrees.
+M "The children are asleep": | It-tfal rieqed. / It-tfal reqdin. | 2 | Several.
+T The shop is closed. | Il-ħanut magħluq. | State.
+T I like reading. | Inħobb il-qari. | Or **inħobb naqra**.
+B ħamra / liebsa / libsa / marija / twila | Marija liebsa libsa twila ħamra. | "Marija is wearing a long red dress."
+@summary
+- **rieqed, ġej, sejjer, liebes**: doing. **miktub, miftuħ, imsajjar, mixwi**: done.
+- **għawm, qari, kitba, tisjir**: the act.
+
+LESSON 75 | Passive Constructions | Lexical derived passives and ġie + past participle where natural; alternative generic subjects, result-state comparisons.
+@intro
+Three ways to a passive: **inkiteb**, **ġie miktub**, and simply "they".
+@rules
+## 1. In the verb
+- **Il-ktieb inkiteb fl-1950.** (lesson 66)
+## 2. ġie + done
+D slots Il-ktieb:the book | ġie:came, was | ppubblikat:published
+- **ġie, ġiet, ġew**; present **jiġi**, future **se jiġi**. Usual with loans and in news.
+## By: minn
+- **Ġie arrestat mill-pulizija.**
+## 3. They
+- **Arrestawh.** They arrested him. The everyday way.
+## Was done or is done?
+- **Il-bieb ingħalaq** event; **Il-bieb magħluq** state; **Il-bieb kien magħluq** it was closed.
+## Agreement
+- **Il-laqgħa ġiet ikkanċellata. Il-kotba ġew ippubblikati.**
+@tables
+T Event and state
+Maltese | English
+Il-bieb ingħalaq. | The door closed.
+Il-bieb ġie magħluq mill-għalliem. | The door was closed by the teacher.
+Il-bieb magħluq. | The door is closed.
+Għalqu l-bieb. | They closed the door.
+@examples
+Il-ktieb ġie ppubblikat f'Malta. = The book was published in Malta.
+Il-laqgħa ġiet ikkanċellata. = The meeting was cancelled.
+Ġie arrestat mill-pulizija. = He was arrested by the police.
+Arrestawh. = They arrested him.
+Il-knisja nbniet fl-1700. = The church was built in 1700.
+Il-bieb kien magħluq. = The door was closed.
+Ir-riżultati se jiġu ppubblikati għada. = The results will be published tomorrow.
+Il-kotba ġew mibjugħa kollha. = The books were all sold.
+Qaluli li int marid. = I was told that you're ill. (to a man)
+Stednuni għat-tieġ. = I've been invited to the wedding.
+Hawn jitkellmu bil-Malti. = Maltese is spoken here.
+Id-dar mibnija tajjeb. = The house is well built.
+@transform
+> Active, passive, they
+Il-pulizija arrestat lill-ħalliel. = The police arrested the thief.
+Il-ħalliel ġie arrestat. = The thief was arrested.
+Arrestaw lill-ħalliel. = They arrested the thief.
+> Event, state
+Il-ħanut ingħalaq. = The shop closed.
+Il-ħanut magħluq. = The shop is closed.
+@dialogue
+A: Il-laqgħa ġiet ikkanċellata! = The meeting's been cancelled!
+B: Minn min? = By whom?
+A: Mid-direttur. = By the director.
+B: Prosit! = Well done!
+@mistakes
+Il-laqgħa ġie kkanċellat. | Il-laqgħa ġiet ikkanċellata. | Feminine.
+Ġie arrestat bil-pulizija. | Ġie arrestat mill-pulizija. | By: **minn**.
+Il-ktieb kien ippubblikat fl-1950 for the event | Il-ktieb ġie ppubblikat fl-1950 | **ġie**.
+@exercises
+F Il-ktieb ___ ppubblikat. (was) | ġie | Masculine.
+F Il-laqgħa ___ ikkanċellata. (was) | ġiet | Feminine.
+F Ġie arrestat ___-pulizija. | mill | By the.
+F Arrestaw___. (him) | h | They.
+M State: | Il-bieb ingħalaq. / Il-bieb magħluq. | 2 | The other: event.
+M The everyday way to say "He was arrested": | Arrestawh. / Hu kien jarresta. | 1 | They.
+T The meeting was cancelled. | Il-laqgħa ġiet ikkanċellata. | Feminine.
+T Maltese is spoken here. | Hawn jitkellmu bil-Malti. | They.
+B is-sena / ppubblikat / ġie / il-ktieb / l-oħra | Il-ktieb ġie ppubblikat is-sena l-oħra. | "The book was published last year."
+@summary
+- **inkiteb; ġie / ġiet / ġew** + done; "they".
+- By: **minn**. State: **magħluq, miftuħ**.
+
+LESSON 76 | Impersonal and Everyday Predicates | Għandi bżonn, jogħġobni, jidhirli, jaqbel, hemm bżonn and experiencer pronouns.
+@intro
+"It pleases me, it seems to me, there's need": everyday sentences where "I" is hidden at the end.
+@rules
+## I like it: jogħġobni
+D slots Jogħġob-:pleases | -ni:me | il-ktieb:the book
+- agrees with the thing: **Jogħġobni l-ktieb. Togħġobni d-dar. Jogħġbuni l-kotba.** Past **għoġobni**.
+## need
+- **Għandi bżonn karozza. Hemm bżonn li tiġi.** It's necessary that you come.
+## think, seem
+- **Jidhirli li …** It seems to me.
+## matter, interest
+- **Ma jimpurtax.** It doesn't matter. **Jinteressani l-Malti.**
+## pay off
+- **Jaqbillek tistenna.** You'd better wait.
+## manage
+- **Irnexxieli.** I managed.
+## hurt, lack
+- **Tuġagħni rasi. Jonqosni l-ħin.**
+@tables
+T Hidden "I"
+Maltese | Literally | English
+Jogħġobni. | it pleases me | I like it.
+Jidhirli. | it appears to me | I think.
+Irnexxieli. | it succeeded to me | I managed.
+Tuġagħni idi. | hurts me my hand | My hand hurts.
+@examples
+Jogħġobni dan il-ktieb. = I like this book.
+Togħġbok il-belt? = Do you like the city?
+Il-film għoġobni. = I liked the film.
+Għandi bżonn l-għajnuna. = I need help.
+Hemm bżonn li nitilqu. = We need to leave.
+Jidhirli li se tagħmel ix-xita. = I think it's going to rain.
+Ma jimpurtax! = It doesn't matter!
+Jinteressani l-Malti. = I'm interested in Maltese.
+Jaqbillek tistenna. = You'd better wait.
+Irnexxieli nsibha! = I managed to find it!
+Tuġagħni rasi. = My head hurts.
+Jiddispjaċini. = I'm sorry.
+@transform
+> Masculine, feminine, several
+Jogħġobni l-ktieb. = I like the book.
+Togħġobni l-karozza. = I like the car.
+Jogħġbuni l-kotba. = I like the books.
+> Need, no need
+Għandi bżonn il-karozza. = I need the car.
+M'għandix bżonn il-karozza. = I don't need the car.
+@dialogue
+A: Jogħġbok il-kappell? = Do you like the hat?
+B: Jidhirli li kbir. = I think it's big.
+A: Ma jimpurtax. = It doesn't matter.
+B: Għalik le. Jien ma nara xejn warajh! = Not to you. I can't see a thing behind it!
+@mistakes
+Jien nogħġob il-ktieb. | Jogħġobni l-ktieb. | It pleases me.
+Jogħġobni d-dar. | Togħġobni d-dar. | Feminine.
+Jien bżonn karozza. | Għandi bżonn karozza. | "I have need".
+@exercises
+F Jogħġob___ l-ktieb. (me) | ni | Me.
+F ___ogħġobni d-dar. | T | Feminine.
+F Għandi ___ l-għajnuna. | bżonn | Need.
+F Jidhir___ li hu marid. (me) | li | To me.
+F Ma jimpurta___! | x | Not.
+M "I liked the film": | Il-film għoġobni. / Jien għoġobt il-film. | 1 | It pleased me.
+M "I managed": | irnexxejt / irnexxieli | 2 | To me.
+T I need a car. | Għandi bżonn karozza. | "I have need".
+T It doesn't matter. | Ma jimpurtax. | **-x**.
+B li / togħġbok / jidhirli / din / il-belt / ħafna | Jidhirli li togħġbok ħafna din il-belt. | "I think you like this city very much."
+@summary
+- **jogħġobni, togħġobni, jogħġbuni; jidhirli; irnexxieli; tuġagħni**.
+- **għandi bżonn, hemm bżonn li; ma jimpurtax**.
+
+LESSON 77 | Word Formation, Borrowings and Diminutives | Semitic forms, Romance suffixes, loanwords, productive derivations and plural variation.
+@intro
+Two workshops build Maltese words: the Semitic one inside the word, the Italian one at its end.
+@rules
+## Inside
+- person: **kittieb** writer, **bennej** builder, **sajjied** fisherman. Quality: **kobor** size, **ħlewwa** sweetness. Abstract **-ija**: **tfulija** childhood, **ħbiberija** friendship, **sbuħija** beauty.
+## At the end
+D slots ġurnal:newspaper | -ist:person | ġurnalist:journalist
+- **-ist, -ista; -ment; -zzjoni; -tà**: **mument, informazzjoni, libertà, università**.
+## From a place: -i, -ija
+- **Malti, Maltija; Għawdxi, Għawdxija; Taljan, Taljana**.
+## Small
+- rare: **ktejjeb** booklet, **tfajla** girl. Else **żgħir**.
+## Plurals of loans
+- Italian way **-i**: **karozzi**; rebuilt: **forn, fran** oven; **-ijiet**: **films / filmijiet**.
+## Three layers
+- **qalb** Semitic, **karozza** Italian, **kompjuter** English: all Maltese.
+@tables
+T Semitic, Romance, English
+Semitic | Romance | English
+dar house | skola school | kompjuter
+baħar sea | karozza car | friġġ fridge
+ħobż bread | ġurnal newspaper | bejbi
+@examples
+kittieb = writer
+sajjied = fisherman
+ħbiberija = friendship
+tfulija = childhood
+ġurnalist = journalist
+informazzjoni = information
+Għawdxi = Gozitan (man)
+Għawdxija = Gozitan (woman)
+ktejjeb = booklet
+libertà = freedom
+Is-sajjied jaqbad il-ħut. = The fisherman catches fish.
+Il-kompjuter tiegħi qadim. = My computer is old.
+@transform
+> Word, person
+ġurnal = newspaper
+ġurnalist = journalist
+> Word, quality
+ħabib = friend
+ħbiberija = friendship
+@dialogue
+A: "Karozza" kelma Maltija? = Is "karozza" a Maltese word?
+B: Iva, mit-Taljan. = Yes, from Italian.
+A: U "friġġ"? = And "friġġ"?
+B: Mill-Ingliż. Imma l-ikel ġo fih Malti! = From English. But the food in it is Maltese!
+@mistakes
+"Loans aren't real Maltese" | they are | Three layers.
+Maltija for a man | Malti | **-ija** is for a woman.
+ġurnalistija for a job name | ġurnalist | **-ist**.
+@exercises
+F ġurnal___ (journalist) | ist | Person.
+F ħbiber___ (friendship) | ija | Abstract.
+F Għawdx___ (man) | i | Place.
+F Malti___ (woman) | ja | Feminine.
+F kitt___b (writer) | ie | Pattern.
+M "childhood": | tfulija / tfajla | 1 | The other: a girl.
+M **sajjied** is: | a fish / a fisherman | 2 | Person pattern.
+T freedom | libertà | Accent.
+T friendship | ħbiberija | **-ija**.
+B ktieb / ġdid / il-kittieb / kiteb / Għawdxi | Il-kittieb Għawdxi kiteb ktieb ġdid. | "The Gozitan writer has written a new book."
+@summary
+- Inside: **kittieb, sajjied**; **-ija** abstract. End: **-ist, -ment, -zzjoni, -tà**.
+- **Malti, Maltija; Għawdxi, Għawdxija**. Loans are Maltese.
+
+LESSON 78 | Spoken Maltese and Register | Code-switching, common contractions, colloquial variants, and standard Maltese usage without assuming that English loans are errors.
+@intro
+On the street you'll hear Maltese and English in one breath, plus **mela, insomma, uwejja**.
+@rules
+## Little words
+D slots mela:so, of course | insomma:anyway | uwejja:come on, please | ta:you know
+- **eħe** yeah, **orrajt** all right, **iġifieri** I mean, that is; **ħi** mate.
+## Short forms
+- **sa** or **se** will; **dal-ktieb** this book; **x'int tagħmel?** what are you up to? = **x'qed tagħmel?**
+## Mixing
+- **Se nagħmel il-booking online.** Normal in talk; in writing prefer Maltese words where they exist: **ibbukkja**.
+## Dialects
+- Villages and Gozo have their own vowels, and some pronounce **q** as k or g. Not wrong; standard is for writing and strangers.
+## Register
+- letter: **Għażiż Sinjur** Dear Sir, **Tislijiet** Regards.
+## Bilingual
+- Everybody speaks English, too: ask people to go on in Maltese: **Kompli bil-Malti!**
+@tables
+T Street and letter
+Street | Careful | English
+Eħe. | Iva. | Yes.
+Orrajt. | Tajjeb. | All right.
+Uwejja! | Jekk jogħġbok! | Come on!
+dal-ktieb | dan il-ktieb | this book
+@examples
+Mela, mmorru? = So, shall we go?
+Uwejja, għinni! = Come on, help me!
+Insomma, spiċċajna. = Anyway, we're done.
+Eħe, naf. = Yeah, I know. (informal)
+Orrajt, narak għada. = All right, see you tomorrow. (informal)
+Tajjeb, ta! = It's good, you know!
+Kompli bil-Malti, jekk jogħġbok! = Go on in Maltese, please!
+Iġifieri mhux ġej? = So you mean you're not coming? (to a man)
+Dal-ktieb tajjeb. = This book is good.
+Għażiż Sinjur Borg = Dear Mr Borg
+X'ġara? = What happened?
+Kif inhi l-ħajja? = How's life?
+@transform
+> Street, careful
+Eħe, orrajt. = Yeah, all right. (informal)
+Iva, tajjeb. = Yes, fine.
+> Fast, full
+dal-ktieb = this book
+dan il-ktieb = this book
+@dialogue
+A: Mela, kif inhi? = So, how's it going?
+B: Insomma. U int? = So-so. And you?
+A: Orrajt. Immorru nixorbu xi ħaġa? = All right. Shall we go and have a drink?
+B: Mela! = Of course!
+@mistakes
+Eħe in a letter | Iva | Informal.
+"English words are mistakes" | normal in speech | Mind the register.
+Ħi! to your boss | Sinjur | Only friends.
+@exercises
+F ___, mmorru? (so) | Mela | Little word.
+F ___, għinni! (come on) | Uwejja | Asking warmly.
+F ___-ktieb tajjeb. (this, fast) | Dal | Short form.
+F Għażiż ___ Borg (Mr) | Sinjur | Letter.
+M In a letter: | Eħe / Iva | 2 | Careful.
+M **Insomma** means: | anyway, so-so / never | 1 | Little word.
+T What happened? | X'ġara? | **x'**.
+T So, shall we go? | Mela, mmorru? | **mela**.
+B fil-Belt / insomma / narak / għada | Insomma, narak għada fil-Belt. | "Anyway, see you tomorrow in Valletta."
+@summary
+- **mela, insomma, uwejja, eħe, orrajt, ta, iġifieri**.
+- Mixing is normal in speech; write standard Maltese.
+
+LESSON 79 | Putting Everything Together | Dialogues and narratives combining roots, tense, articles, negation, pronoun suffixes and conditions.
+@intro
+Roots, articles, sandwiches with **ma … x**, chains of endings: put it all together.
+@rules
+## Check list
+- 1. **ix-xemx, fid-dar**. 2. **id-dar il-kbira**. 3. **nikteb, ktibt**. 4. **għandi, kelli, ikolli**. 5. **irrid immur**. 6. **ma nafx, mhux**. 7. **lil Pawlu**. 8. **narah, nagħtihulu**. 9. **li … miegħu**. 10. **kieku … kont**.
+## A word grows
+D slots tajt-:I gave | -hu-:it | -lu-:to him | -x:not
+- **ma tajthulux** I didn't give it to him.
+## Next
+- Radio, songs, the village **festa**, a coffee in Valletta, and ask people: **Kompli bil-Malti!**
+@tables
+T One idea, many forms
+Form | Maltese
+present | narah
+not | ma narahx
+past | rajtu
+used to | kont narah
+future | se narah
+won't | mhux se narah
+would | kont narah
+order | Arah!
+@examples
+Kieku kont naf li ġej int, kont insajjar. = If I had known you were coming, I'd have cooked.
+Ir-raġel li jgħix ħdejna huwa n-nannu tiegħi. = The man who lives next to us is my grandfather.
+Meta wasalna d-dar, kienu diġà telqu. = When we got home, they had already left.
+Għadni ma tajthulux. = I haven't given it to him yet.
+Marija qaltli li m'għandhiex ħin. = Marija told me she has no time.
+Għandi bżonn nixtri żarbun ġdid. = I need to buy new shoes.
+Id-dar il-qadima nbiegħet għax ħadd ma ried jgħix fiha. = The old house was sold because nobody wanted to live in it.
+Minkejja x-xita, morna nimxu. = In spite of the rain we went for a walk.
+Tista' ssellifni l-mowbajl tiegħek? = Can you lend me your mobile?
+Dil-belt togħġobni iktar minn Londra. = I like this city more than London.
+Ħasra li ma stajtx tiġi. = Pity you couldn't come.
+Imma int diġà titkellem bil-Malti! = But you already speak Maltese!
+@transform
+> The whole journey
+Nara lit-tifel. = I see the boy.
+Narah. = I see him.
+Nagħtih il-ktieb. = I give him the book.
+Nagħtihulu. = I give it to him.
+Rajtu. = I saw him.
+Se narah. = I will see him.
+Kieku kelli l-ħin, kont narah. = If I had time, I would see him.
+> A word grows
+tajt = I gave
+tajthulu = I gave it to him
+ma tajthulux = I didn't give it to him
+@dialogue
+A: Bonġu! Smajt li mort tgħix Għawdex. = Good morning! I heard you've moved to Gozo.
+B: Iva, f'dar żgħira ħdejn il-baħar. Ejja żurna! = Yes, to a small house near the sea. Come and visit us!
+A: Kieku kelli l-ħin, kont niġi għada. = If I had time, I'd come tomorrow.
+B: Ejja s-Sibt! Insajjar il-fenek. = Come on Saturday! I'll cook rabbit.
+A: Mela! Inġib l-inbid. = Of course! I'll bring the wine.
+@mistakes
+Nara t-tifel. for a known person | Nara lit-tifel. | **lit-**.
+Jekk kelli ħin, kont niġi. | Kieku kelli ħin, kont niġi. | Dream.
+Irrid mur. | Irrid immur. | I, I.
+@exercises
+F Ir-raġel ___ jgħix hawn tabib. | li | Who.
+F Id-dar ___-qadima nbiegħet. | il | Article twice.
+F Kieku ___ l-ħin, kont naqra. (I had) | kelli | Past form.
+F Ma tajthulu___. | x | Last.
+F Dil-belt ___ogħġobni. | t | Feminine.
+M Which is right? | Nibża' mill-kelb. / Nibża' tal-kelb. | 1 | From.
+M "I want to buy it" (il-karozza): | Irrid nixtrih. / Irrid nixtriha. | 2 | Feminine.
+T I haven't seen her yet. | Għadni ma rajthiex. | **għadni ma**.
+T If I were you, I'd stay at home. (one person) | Kieku kont minflokok, kont noqgħod id-dar. | **kieku**.
+B f'din / tliet / il-belt / snin / ili / ngħix | Ili tliet snin ngħix f'din il-belt. | "I've been living in this city for three years."
+R Noqgħod f'raħal żgħir ħdejn il-baħar. Filgħodu nixrob kafè u naqra l-gazzetta. Jekk tiġi żżurni, immorru ngħumu flimkien. | I live in a small village near the sea. In the morning I drink coffee and read the paper. If you come and visit me, we'll go swimming together. | Everything together. Prosit!
+@summary
+- Roots and patterns, article, **ma … x**, endings, **kieku**: the heart of Maltese.
+- Now go and talk. **Awguri u saħħa!** Good luck and goodbye!

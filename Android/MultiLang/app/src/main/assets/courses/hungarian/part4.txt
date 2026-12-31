@@ -1,0 +1,1117 @@
+PART 4 | Postpositions, Pronouns and Word Order | Upper intermediate
+
+LESSON 47 | Postpositions | Alatt, fölött/felett, előtt, mögött, mellett, között, miatt, nélkül, után and noun ordering.
+@intro
+Under the table: "the table under". These words follow the noun, and the noun stays bare.
+@rules
+## Noun + word
+D slots az asztal:the table | alatt:under
+- **fölött / felett** above, **előtt** in front of, before, **mögött** behind, **mellett** beside, **között** between, **körül** around.
+## Not about place
+- **miatt** because of, **nélkül** without, **után** after, **helyett** instead of, **szerint** according to, **ellen** against, **felé** towards.
+## No ending on the noun
+- **a ház előtt, étkezés után**.
+## Some want an ending
+- **-n + túl** beyond, **-n + át / keresztül** through, **-val + együtt** together with, **-val + szemben** opposite: **a templommal szemben**.
+## This, that
+- double: **ez alatt az asztal alatt**.
+@tables
+T After the noun
+Word | English | Example
+alatt | under | az ágy alatt
+mellett | beside | a ház mellett
+után | after | ebéd után
+nélkül | without | cukor nélkül
+miatt | because of | az eső miatt
+@examples
+A macska az asztal alatt van. = The cat is under the table.
+A ház előtt várlak. = I'll wait for you in front of the house.
+Ebéd után alszom. = I sleep after lunch.
+Kávé cukor nélkül. = Coffee without sugar.
+A posta a bank mellett van. = The post office is beside the bank.
+Az eső miatt otthon maradtunk. = Because of the rain we stayed at home.
+Két ház között van egy kert. = There's a garden between two houses.
+Anna szerint ez jó. = According to Anna this is good.
+Az autó a ház mögött áll. = The car is behind the house.
+A templommal szemben lakom. = I live opposite the church.
+Tea helyett kávét kérek. = I'd like coffee instead of tea.
+A hídon túl van egy park. = There's a park beyond the bridge.
+@transform
+> Before, after
+ebéd előtt = before lunch
+ebéd után = after lunch
+> With, without
+tejjel = with milk
+tej nélkül = without milk
+@dialogue
+A: Hol van a cipőm? = Where are my shoes?
+B: Az ágy alatt. = Under the bed.
+A: És a másik? = And the other one?
+B: A kutya alatt! = Under the dog!
+@mistakes
+alatt az asztal | az asztal alatt | After.
+az asztalon alatt | az asztal alatt | Bare noun.
+nélkül cukor | cukor nélkül | After.
+@exercises
+F az asztal ___ (under) | alatt | After.
+F ebéd ___ (after) | után | Time.
+F cukor ___ (without) | nélkül | Without.
+F a ház ___ (in front of) | előtt | Place.
+F a bank ___ (beside) | mellett | Place.
+M "because of the rain": | az eső miatt / miatt az eső | 1 | After.
+M "opposite the church": | a templom szemben / a templommal szemben | 2 | Needs **-val**.
+T behind the house | a ház mögött | After.
+T according to Péter | Péter szerint | After.
+B ágy / alatt / alszik / macska / mindig / az / a | A macska mindig az ágy alatt alszik. | "The cat always sleeps under the bed."
+@summary
+- Bare noun + **alatt, fölött, előtt, mögött, mellett, között**.
+- **után, miatt, nélkül, helyett, szerint**.
+- **-val szemben, -n át**.
+
+LESSON 48 | Directional Postposition Sets | Alá/alól/alatt, elé/elől/előtt, mögé/mögül/mögött; location, origin and destination.
+@intro
+Under, to under, from under: three forms again. **alatt, alá, alól.**
+@rules
+## The pattern
+D slots alatt:where | alá:where to | alól:from where
+- **előtt, elé, elől; mögött, mögé, mögül; mellett, mellé, mellől; között, közé, közül; fölött, fölé, fölül**.
+## With movement
+- **Az asztal alá teszem.** I put it under the table. **Az ágy alól jön ki.** It comes out from under the bed.
+## közül: out of a group
+- **a könyvek közül egy** one of the books.
+## Prefix or postposition
+- **kijön a ház mögül**.
+## felé, felől
+- **a város felé** towards the town, **a város felől** from its direction.
+@tables
+T Three forms
+Where | Where to | From where
+alatt | alá | alól
+előtt | elé | elől
+mögött | mögé | mögül
+mellett | mellé | mellől
+között | közé | közül
+@examples
+A macska az ágy alatt van. = The cat is under the bed.
+A macska az ágy alá bújik. = The cat creeps under the bed.
+A macska kijön az ágy alól. = The cat comes out from under the bed.
+Ülj Anna mellé! = Sit down beside Anna!
+Anna mellett ülök. = I'm sitting beside Anna.
+A ház elé teszem a biciklit. = I'm putting the bike in front of the house.
+A fa mögül figyel. = He's watching from behind the tree.
+Egyikük a szék mögé bújt. = One of them hid behind the chair.
+A könyvek közül kettőt vettem meg. = I bought two of the books.
+A Duna felé megyünk. = We're going towards the Danube.
+Tedd a két szék közé! = Put it between the two chairs!
+A kocsi mögé álltam. = I went and stood behind the car.
+@transform
+> Three questions
+A cipő az ágy alatt van. = The shoes are under the bed.
+Az ágy alá teszem a cipőt. = I put the shoes under the bed.
+Kiveszem a cipőt az ágy alól. = I take the shoes from under the bed.
+> Beside
+Péter mellett = beside Péter (where)
+Péter mellé = beside Péter (where to)
+@dialogue
+A: Hova tetted a kulcsot? = Where did you put the key?
+B: A lábtörlő alá. = Under the doormat.
+A: Ott nincs. = It isn't there.
+B: Persze. Kivettem alóla! = Of course not. I took it from under there!
+@mistakes
+Az asztal alatt teszem. | Az asztal alá teszem. | Where to.
+Ülj Anna mellett! for "go and sit" | Ülj Anna mellé! | Where to.
+az ágy alattól | az ágy alól | One word.
+@exercises
+F Az ágy ___ teszem. (to under) | alá | Where to.
+F Kijön az ágy ___. (from under) | alól | From.
+F Ülj Anna ___! (to beside) | mellé | Where to.
+F Anna ___ ülök. (beside) | mellett | Where.
+F A könyvek ___ kettő (out of) | közül | Group.
+M "to behind the house": | a ház mögé / a ház mögött | 1 | Movement.
+M "between two chairs" (is): | két szék közé / két szék között | 2 | Where.
+T I put it under the table. | Az asztal alá teszem. | **alá**.
+T towards the town | a város felé | **felé**.
+B az / a / jön / asztal / alól / ki / macska | A macska az asztal alól jön ki. | "The cat comes out from under the table."
+@summary
+- **alatt, alá, alól; mögött, mögé, mögül; mellett, mellé, mellől; között, közé, közül**.
+- **közül**: out of a group.
+
+LESSON 49 | Personal Forms of Case Suffixes | Bennem, belőlem, hozzám, nálam, tőlem, velem, nekem and their conjugated person forms.
+@intro
+In me, to me, from me, with me: the case ending itself puts on "my, your, his".
+@rules
+## The ending becomes the stem
+D slots vel-:with | -em:me | velem:with me
+- **-m, -d, – , -nk, -tok/-tek, -uk/-ük**, as in "my, your".
+## The sets
+- in **bennem, benned, benne**; into **belém, beléd, belé/bele**; out of **belőlem, belőled, belőle**.
+- on **rajtam, rajtad, rajta**; onto **rám, rád, rá**; off, about **rólam, rólad, róla**.
+- at **nálam, nálad, nála**; to **hozzám, hozzád, hozzá**; from **tőlem, tőled, tőle**.
+- with **velem**; to **nekem**; for **értem**.
+## Stressed: én- in front
+- **énnekem, énvelem**.
+## Polite
+- **Önnel, Önnek, Öntől**.
+@tables
+T me, you, him or her, us, them
+Meaning | me | you | him, her
+in | bennem | benned | benne
+about | rólam | rólad | róla
+at | nálam | nálad | nála
+to | hozzám | hozzád | hozzá
+from | tőlem | tőled | tőle
+with | velem | veled | vele
+@examples
+Gyere velem! = Come with me!
+Beszéltünk rólad. = We talked about you.
+Nálam van a kulcs. = I've got the key on me.
+Holnap hozzád jövök. = I'm coming to your place tomorrow.
+Ezt tőled kaptam. = I got this from you.
+Bízom benned. = I trust you.
+Nézz rám! = Look at me!
+Mit gondolsz róla? = What do you think of him?
+Nálunk hideg van. = It's cold at our place.
+Mi lett belőle? = What became of him?
+Várok rád. = I'm waiting for you.
+Szükségem van rá. = I need it.
+@transform
+> Noun, person
+Péterrel megyek. = I'm going with Péter.
+Vele megyek. = I'm going with him.
+> At, to, from
+Nálad vagyok. = I'm at your place.
+Hozzád megyek. = I'm going to your place.
+Tőled jövök. = I'm coming from your place.
+@dialogue
+A: Kinél van a pénzem? = Who's got my money?
+B: Nálam. = I have.
+A: És mikor adod vissza? = And when are you giving it back?
+B: Bízz bennem! = Trust me!
+@mistakes
+velem én | velem | "Me" is inside.
+nálom | nálam | Fixed form.
+Beszélek te-ről. | Beszélek rólad. | Personal form.
+@exercises
+F Gyere vel___! (me) | em | Me.
+F Beszéltünk ról___. (you) | ad | You.
+F ___ van a kulcs. (at me) | Nálam | On me.
+F Bízom benn___. (you) | ed | You.
+F Várok r___. (you) | ád | Onto you.
+M "to our place": | hozzánk / nálunk | 1 | Where to.
+M "from him": | vele / tőle | 2 | The other: with him.
+T I'm going with them. | Velük megyek. | **velük**.
+T Look at me! (friend) | Nézz rám! | Onto me.
+B sokat / tegnap / rólad / beszéltünk / Annával | Tegnap sokat beszéltünk rólad Annával. | "Anna and I talked about you a lot yesterday."
+@summary
+- **bennem, rajtam, rám, rólam, nálam, hozzám, tőlem, velem, nekem, értem**.
+- Endings like "my, your, his".
+
+LESSON 50 | Personal Forms of Postpositions | Mellettem, utánad, előttünk, miattuk; contrast ordinary noun phrases.
+@intro
+Beside me, after you, in front of us: **mellettem, utánad, előttünk**.
+@rules
+## Same endings
+D slots mellett:beside | -em:me | mellettem:beside me
+- **mellettem, melletted, mellette, mellettünk, mellettetek, mellettük**.
+## All of them
+- **alattam, fölöttem, előttem, mögöttem, utánam, miattam, nélkülem, helyettem, szerintem, körülöttem**.
+## Movement
+- **mellém, elém, mögém, mellőlem; közénk, közülünk**.
+## in my opinion
+- **szerintem, szerinted, szerinte**: very common.
+## Noun: bare
+- **Péter mellett**, but **mellette**.
+## With szemben, együtt
+- **velem szemben, veletek együtt**.
+@tables
+T With persons
+Word | me | you | him, her
+mellett | mellettem | melletted | mellette
+után | utánam | utánad | utána
+nélkül | nélkülem | nélküled | nélküle
+miatt | miattam | miattad | miatta
+szerint | szerintem | szerinted | szerinte
+@examples
+Ülj mellém! = Sit down beside me!
+Anna mellettem ül. = Anna is sitting beside me.
+Utánad! = After you!
+Nélküled nem megyek. = I'm not going without you.
+Szerintem jó ötlet. = I think it's a good idea.
+Szerinted? = What do you think?
+Miattam késtünk el. = We were late because of me.
+Ki áll előtted? = Who's standing in front of you?
+Van valaki mögöttünk. = There's somebody behind us.
+Helyetted dolgozom. = I'm working in your place.
+Velem szemben ült. = He was sitting opposite me.
+Egyikünk sem tudta. = None of us knew.
+@transform
+> Noun, person
+Péter mögött = behind Péter
+mögötte = behind him
+> Where, where to
+Mellettem ül. = She's sitting beside me.
+Mellém ül. = She's sitting down beside me.
+@dialogue
+A: Szerinted szép ez a kalap? = Do you think this hat is nice?
+B: Szerintem nagy. = I think it's big.
+A: Nagyon? = Very?
+B: Nem látlak alatta! = I can't see you under it!
+@mistakes
+mellett én | mellettem | Ending.
+nélkül te | nélküled | Ending.
+szerint nekem | szerintem | One word.
+@exercises
+F Anna mellett___ ül. (me) | em | Me.
+F Nélkül___ nem megyek. (you) | ed | You.
+F ___ jó ötlet. (I think) | Szerintem | Opinion.
+F Után___! (you) | ad | You.
+F Ülj mell___! (to beside me) | ém | Where to.
+M "because of us": | miattunk / miatt mi | 1 | Ending.
+M "behind him": | mögé ő / mögötte | 2 | Where.
+T What do you think? (friend, one word) | Szerinted? | Opinion.
+T I'm not going without him. | Nélküle nem megyek. | **nélküle**.
+B szerintem / jön / nélküled / nem / el | Szerintem nem jön el nélküled. | "I don't think she'll come without you."
+@summary
+- Postposition + **-em, -ed, -e, -ünk, -etek, -ük** (or back forms).
+- **szerintem**: I think. **utánad**: after you.
+
+LESSON 51 | Time Expressions | Órakor, hétfőn, nyáron, óta, múlva, alatt and meddig; durations and start points.
+@intro
+At five, on Monday, in May, for two days, two days ago: Hungarian time in one place.
+@rules
+## Points
+- hour **-kor**: **ötkor**; day **-n**: **hétfőn**; month **-ban**: **májusban**; season **-n / -val**: **nyáron, télen, tavasszal, ősszel**; year **-ban**: **2020-ban**; week, month: **ezen a héten, múlt hónapban, jövő héten**.
+## How long?
+D slots Két napig:for two days | maradok:I stay
+- **-ig** finished stretch; or bare: **Egy órát vártam.** Within, while: **alatt**: **Egy óra alatt megcsinálom.**
+## For, planned
+- **-ra**: **Két hétre megyek.**
+## Since
+- **óta**: **Hétfő óta beteg.** or **két napja** for two days now: present tense!
+## Ago, in
+- **két napja / két nappal ezelőtt**; **két nap múlva** in two days.
+## From … to
+- **-tól -ig**.
+## Before, after
+- **ebéd előtt, két nap után**.
+@tables
+T Which one?
+Meaning | Form | Example
+at | -kor | hatkor
+on | -n | kedden
+in (month) | -ban | júniusban
+for (over) | -ig | két napig
+since | óta | tegnap óta
+in (from now) | múlva | egy óra múlva
+@examples
+Hatkor találkozunk. = We're meeting at six.
+Kedden dolgozom. = I work on Tuesday.
+Májusban születtem. = I was born in May.
+Két napig maradok. = I'm staying for two days.
+Egy óra múlva jövök. = I'm coming in an hour.
+Hétfő óta beteg vagyok. = I've been ill since Monday.
+Két évvel ezelőtt költöztünk ide. = We moved here two years ago.
+Tavasszal szép itt. = It's beautiful here in spring.
+Egy óra alatt megírtam. = I wrote it within an hour.
+Jövő héten találkozunk. = We'll meet next week.
+Kilenctől ötig dolgozom. = I work from nine to five.
+Meddig maradsz? = How long are you staying?
+@transform
+> In, ago
+két nap múlva = in two days
+két nappal ezelőtt = two days ago
+> For and since
+Két napig beteg voltam. = I was ill for two days.
+Két napja beteg vagyok. = I've been ill for two days.
+@dialogue
+A: Mióta vársz? = How long have you been waiting?
+B: Egy órája. = For an hour.
+A: Öt perc múlva kész vagyok. = I'll be ready in five minutes.
+B: Ezt mondtad egy órával ezelőtt is! = That's what you said an hour ago, too!
+@mistakes
+Hétfőkor | hétfőn | Day: **-n**.
+két nap után for "in two days" | két nap múlva | From now.
+Hétfő óta beteg voltam. for "still am" | Hétfő óta beteg vagyok. | Present.
+@exercises
+F Hat___ találkozunk. | kor | Hour.
+F Kedd___ dolgozom. | en | Day.
+F Május___ születtem. | ban | Month.
+F Egy óra ___ jövök. (from now) | múlva | In.
+F Hétfő ___ beteg vagyok. | óta | Since.
+M "for two days" (I stayed): | két napig / két napban | 1 | Stretch.
+M "in spring": | tavaszon / tavasszal | 2 | Special.
+T I work from nine to five. | Kilenctől ötig dolgozom. | **-tól -ig**.
+T next week | jövő héten | **-n**.
+B évvel / költöztünk / két / Budapestre / ezelőtt | Két évvel ezelőtt költöztünk Budapestre. | "We moved to Budapest two years ago."
+@summary
+- **-kor, -n, -ban**; **nyáron, tavasszal**.
+- **-ig** for, **óta** since, **múlva** in, **ezelőtt** ago, **alatt** within.
+
+LESSON 52 | Verb–Case Combinations | Vár valakit/valamire, gondol valamire, fél valamitől, beszél valamiről and fixed government.
+@intro
+Wait for = "wait onto". Afraid of = "afraid from". Each verb keeps its own ending.
+@rules
+## Onto: -ra / -re
+D slots Várok:I wait | a buszra:onto the bus
+- **vár** (also **-t**: **Várom a buszt**), **gondol** think of, **emlékszik** remember, **vigyáz** look after, **szüksége van** need, **kíváncsi** curious about.
+## -ról / -ről
+- **beszél, mesél, álmodik** dream, **tud** know about, **lemond** give up.
+## From: -tól / -től
+- **fél, kér, kap, függ** depend on.
+## In: -ban / -ben
+- **bízik** trust, **hisz** believe, **részt vesz** take part.
+## With: -val / -vel
+- **találkozik** meet, **beszél** talk to, **foglalkozik** deal with, **egyetért** agree.
+## To: -hoz; -nak
+- **ért** know about, **hozzászokik** get used to: **-hoz**; **örül** be glad: **-nak**.
+@tables
+T Verb and ending
+Verb | Ending | Example
+vár | -ra | várok rád
+fél | -tól | félek tőle
+bízik | -ban | bízom benned
+találkozik | -val | találkozom vele
+örül | -nak | örülök neki
+@examples
+Várok a buszra. = I'm waiting for the bus.
+Félek a pókoktól. = I'm afraid of spiders.
+Miről beszéltek? = What are you talking about?
+Rád gondolok. = I'm thinking of you.
+Találkoztam Péterrel. = I met Péter.
+Örülök neki. = I'm glad about it.
+Emlékszel rám? = Do you remember me?
+Bízom Annában. = I trust Anna.
+Vigyázz magadra! = Take care of yourself!
+Segítségre van szükségem. = I need help.
+Mivel foglalkozol? = What do you do for a living?
+Ez az időjárástól függ. = It depends on the weather.
+@transform
+> One "you", four endings
+Várok rád. = I'm waiting for you.
+Félek tőled. = I'm afraid of you.
+Bízom benned. = I trust you.
+Találkozom veled. = I'm meeting you.
+> Question, answer
+Kire vársz? = Who are you waiting for?
+Annára várok. = I'm waiting for Anna.
+@dialogue
+A: Mire gondolsz? = What are you thinking of?
+B: Rád. = You.
+A: Igazán? = Really?
+B: Igen. Arra, hogy mikor adod vissza a pénzt! = Yes. About when you'll give back the money!
+@mistakes
+Félek a pókok. | Félek a pókoktól. | From.
+Találkoztam Pétert. | Találkoztam Péterrel. | With.
+Gondolok téged. | Rád gondolok. | Onto.
+@exercises
+F Várok a busz___. | ra | Onto.
+F Félek a pókok___. | tól | From.
+F Találkoztam Péter___. | rel | With.
+F Bízom Anná___. | ban | In.
+F Örülök ___. (it) | neki | To it.
+M "Do you remember me?": | Emlékszel rám? / Emlékszel engem? | 1 | Onto.
+M "It depends on the weather": | Az időjárásra függ. / Az időjárástól függ. | 2 | From.
+T I'm thinking of you. (friend) | Rád gondolok. | Onto you.
+T I need help. | Segítségre van szükségem. | **-re**.
+B tegnap / városban / a / a / találkoztam / barátommal | Tegnap a barátommal találkoztam a városban. | "I met my friend in town yesterday."
+@summary
+- **-ra**: vár, gondol, emlékszik. **-ról**: beszél. **-tól**: fél, függ. **-ban**: bízik. **-val**: találkozik. **-nak**: örül.
+
+LESSON 53 | Direct Object Pronouns | Engem, téged, őt, minket, titeket, őket; subject/object and conjugation.
+@intro
+Me, you, him, us: **engem, téged, őt, minket**. And which set of verb endings goes with each.
+@rules
+## Forms
+- **engem, téged, őt, minket / bennünket, titeket / benneteket, őket**; polite **Önt, Önöket**.
+D slots Látom:I see, set two | őt:him or her
+## Which set?
+- **őt, őket, Önt**: set two: **Látom őt.** **engem, téged, minket, titeket**: set one: **Lát engem.** I + you: **-lak / -lek**.
+## Often left out
+- **Látom.** I see him, her, it. **Szeret.** He loves me, you (by context).
+## For things
+- **azt, azokat**, or nothing: **Megvettem.** I bought it.
+## Order
+- After a neutral verb: **Péter ismer engem.** Spotlight before: **Engem ismer!** It's me he knows.
+@tables
+T Object persons
+Person | Object | He sees …
+én | engem | lát engem
+te | téged | lát téged
+ő | őt | látja őt
+mi | minket | lát minket
+ti | titeket | lát titeket
+ők | őket | látja őket
+@examples
+Látom őt. = I see him.
+Szeretsz engem? = Do you love me?
+Péter ismer minket. = Péter knows us.
+Nem ismerem őket. = I don't know them.
+Szeretlek téged. = I love you.
+Hallasz engem? = Can you hear me?
+Megvettem. = I bought it.
+Anna meghívott titeket. = Anna has invited you. (several)
+Várjuk Önt. = We're expecting you. (polite)
+Senki sem ért engem. = Nobody understands me.
+Kit szeretsz? Őt. = Who do you love? Him.
+Nem látom őt sehol. = I don't see her anywhere.
+@transform
+> Noun, pronoun
+Látom a fiút. = I see the boy.
+Látom őt. = I see him.
+> Two sets
+Péter lát engem. = Péter sees me.
+Péter látja őt. = Péter sees her.
+@dialogue
+A: Ismersz engem? = Do you know me?
+B: Nem ismerem Önt. = I don't know you.
+A: Én vagyok az új szomszéd! = I'm the new neighbour!
+B: Ja, Önt nem ismerem, de hallom! = Ah, I don't know you, but I hear you!
+@mistakes
+Látok őt. | Látom őt. | Set two.
+Péter látja engem. | Péter lát engem. | Set one.
+Látom te. | Látlak. | I + you.
+@exercises
+F Látom ___. (him) | őt | Set two.
+F Szeretsz ___? (me) | engem | Set one.
+F Nem ismer___ őket. (I) | em | Set two.
+F Péter ismer ___. (us) | minket | Set one.
+F Szeret___. (I, you) | lek | One word.
+M "Péter sees her": | Péter lát őt. / Péter látja őt. | 2 | Set two.
+M "He invited me": | Meghívott engem. / Meghívta engem. | 1 | Set one.
+T I don't know him. | Nem ismerem őt. | Or without **őt**.
+T Can you hear me? (friend) | Hallasz engem? | Set one.
+B minket / a / szülinapjára / anna / meghívott | Anna meghívott minket a szülinapjára. | "Anna has invited us to her birthday."
+@summary
+- **engem, téged, őt, minket, titeket, őket, Önt**.
+- Set two only with **őt, őket, Önt**.
+- "It" is usually silent.
+
+LESSON 54 | Indirect Object Pronouns | Nekem, neked, neki, nekünk, nektek, nekik and other case-based complements.
+@intro
+To me, to you: **nekem, neked**. Two people, one thing: who gets what?
+@rules
+## Forms
+- **nekem, neked, neki, nekünk, nektek, nekik, Önnek, Önöknek**.
+D slots Adok:I give | neki:to her | egy könyvet:a book
+## The verb looks at the thing, not at the person
+- **Adok neki egy könyvet. Odaadom neki a könyvet.**
+## odaad
+- hand over, for a known thing: **Odaadom neki a könyvet.**
+## Doubled
+- **Annának adom oda.** The noun alone is enough; no extra "neki".
+## Other endings the same way
+- **Beszélek vele. Kérek tőle pénzt. Írok róla.**
+## Verbs
+- **ad, mond, mutat, küld, ír, vesz, segít, hisz** believe, **köszön, válaszol**.
+@tables
+T a thing, the thing
+Object | Sentence
+a book | Adok neki egy könyvet.
+the book | Odaadom neki a könyvet.
+the book, order | Add oda neki a könyvet!
+no book | Nem adok neki könyvet.
+@examples
+Odaadom neki a könyvet. = I give him the book.
+Adok neki egy könyvet. = I'm giving her a book.
+Mondok neked valamit. = I'll tell you something.
+Megmutatom nektek a házat. = I'll show you the house. (several)
+Küldj nekem egy képet! = Send me a picture!
+Nem hiszek neki. = I don't believe him.
+Anna írt nekünk. = Anna wrote to us.
+Veszek nekik ajándékot. = I'm buying them presents.
+Segítek Önnek. = I'll help you. (polite)
+Válaszolj neki! = Answer her!
+Tanítok nekik magyart. = I teach them Hungarian.
+Tőle kaptam ezt. = I got this from him.
+@transform
+> Noun, person
+Odaadom a fiúnak a könyvet. = I give the boy the book.
+Odaadom neki a könyvet. = I give him the book.
+> To, from
+Adok neki pénzt. = I'm giving him money.
+Kérek tőle pénzt. = I'm asking him for money.
+@dialogue
+A: Mit adsz neki a szülinapjára? = What are you giving her for her birthday?
+B: Adok neki egy könyvet. = I'm giving her a book.
+A: Mi a címe? = What's it called?
+B: „Hogyan legyünk pontosak?” = "How to be on time".
+@mistakes
+Adom neki egy könyvet. | Adok neki egy könyvet. | A: set one.
+Adok őt egy könyvet. | Adok neki egy könyvet. | To her.
+Odaadok neki a könyvet. | Odaadom neki a könyvet. | The: set two.
+@exercises
+F Adok ___ egy könyvet. (her) | neki | To her.
+F Odaad___ neki a könyvet. | om | The.
+F Küldj ___ egy képet! (me) | nekem | To me.
+F Nem hiszek ___. (you, friend) | neked | Believe: to.
+F Anna írt ___. (us) | nekünk | To us.
+M "I'll show you the house": | Megmutatom neked a házat. / Megmutatok neked a házat. | 1 | The.
+M "I'm asking him for money": | Kérek neki pénzt. / Kérek tőle pénzt. | 2 | From.
+T I'm buying them a book. | Veszek nekik egy könyvet. | Set one.
+T Tell me something! (friend) | Mondj nekem valamit! | Set one.
+B a / megmutatom / nektek / várost / holnap | Holnap megmutatom nektek a várost. | "I'll show you the town tomorrow."
+@summary
+- **nekem, neked, neki, nekünk, nektek, nekik**.
+- Set one or two by the thing: **egy / a**.
+- From: **tőle**; about: **róla**.
+
+LESSON 55 | Replacing Repeated Objects | Odaadom a fiúnak a könyvet → odaadom neki; definite conjugation lets understood objects be omitted.
+@intro
+I give it to him: **Odaadom neki.** Where's "it"? Inside **-om**.
+@rules
+## Step by step
+D slots Odaad-:hand over | -om:I, it | neki:to him
+- **Odaadom a fiúnak a könyvet. Odaadom neki a könyvet. Odaadom neki.**
+## Set two = known object
+- so "it, them" need no word: **Megvettem. Láttad? Nem értem.**
+## Stressed: azt
+- **Azt adom oda.** That's what I'm giving.
+## Not
+- **Nem adom oda neki.** Order: **Add oda neki! Ne add oda neki!**
+## Past, future
+- **Odaadtam neki. Oda fogom adni neki.**
+## Answers
+- **Odaadtad neki? Oda.** Yes.
+## a, some: egyet, valamennyit
+- **Van alma? Kérek egyet.** I'd like one.
+@tables
+T I give it to him
+Kind | Hungarian
+now | Odaadom neki.
+not | Nem adom oda neki.
+past | Odaadtam neki.
+future | Oda fogom adni neki.
+order | Add oda neki!
+don't | Ne add oda neki!
+@examples
+Odaadom neki. = I give it to him.
+Odaadtam neki. = I gave it to him.
+Nem adom oda neki. = I'm not giving it to him.
+Add oda neki! = Give it to him!
+Megmutatod nekem? = Will you show it to me?
+Elküldtem nekik. = I sent it to them.
+Ne mondd el neki! = Don't tell him!
+Visszaadom neked holnap. = I'll give it back to you tomorrow.
+Elmondtad Annának? = Have you told Anna?
+Kérek egyet. = I'd like one.
+Tőle kaptam. = I got it from him.
+Megvettem neked. = I bought it for you.
+@transform
+> The whole journey
+Odaadom a fiúnak a könyvet. = I give the boy the book.
+Odaadom neki a könyvet. = I give him the book.
+Odaadom neki. = I give it to him.
+Odaadtam neki. = I gave it to him.
+> Do, don't
+Add oda neki! = Give it to him!
+Ne add oda neki! = Don't give it to him!
+@dialogue
+A: Odaadtad neki a kulcsot? = Did you give him the key?
+B: Oda. = Yes.
+A: És visszaadta? = And did he give it back?
+B: Vissza. A lakás nélkül! = Yes. Without the flat!
+@mistakes
+Odaadok neki. for "I give it" | Odaadom neki. | "It": set two.
+Nem odaadom neki. | Nem adom oda neki. | Prefix behind.
+Odaadom ez neki. | Odaadom neki. | No word for "it".
+@exercises
+F Odaad___ neki. (I, it) | om | It.
+F Nem adom ___ neki. | oda | Behind.
+F Odaad___ neki. (I gave it) | tam | Past.
+F ___ oda neki! (give it) | Add | Order.
+F Megmutat___ nekem? (you, it) | od | It.
+M "I sent it to them": | Elküldtem nekik. / Elküldtem őket. | 1 | To them.
+M "Don't tell him!": | Nem mondd el neki! / Ne mondd el neki! | 2 | **ne**.
+T I'll give it back to you. (friend) | Visszaadom neked. | It inside.
+T Give it to me! (friend) | Add ide nekem! | Or just **Add ide!**
+B a / tegnap / odaadtam / könyvet / neki / este | Tegnap este odaadtam neki a könyvet. | "I gave him the book last night."
+@summary
+- **Odaadom neki**: "it" lives in the ending.
+- **Nem adom oda; Add oda! Ne add oda!**
+- One of several: **egyet**.
+
+LESSON 56 | Reflexive Pronouns and Verbs | Magam, magad, magát and case forms; lexical middle/reflexive verbs such as mosakodik.
+@intro
+Myself: **magam**. And many verbs with "self" inside: **mosakodik, öltözik**.
+@rules
+## Forms
+D slots maga-:self | -m:my | magam:myself
+- **magam, magad, maga, magunk, magatok, maguk**.
+## As object
+- **magam(at), magad(at), magát, magunkat**: with set two: **Látom magam a tükörben. Jól érzem magam.** I feel well.
+## Cases
+- **magamnak, magammal, magamról, magadra**.
+## Verbs with self inside
+- **mosakodik** wash, **öltözik** get dressed, **fésülködik** comb one's hair, **borotválkozik** shave; **készül** get ready.
+## Without help, alone
+- **magam csináltam** I did it myself; **egyedül** alone.
+## Polite "you" maga
+- the same word: **Maga hol lakik?**
+@tables
+T Self
+Person | Self | Object
+én | magam | magam(at)
+te | magad | magad(at)
+ő | maga | magát
+mi | magunk | magunkat
+ők | maguk | magukat
+@examples
+Jól érzem magam. = I feel well.
+Hogy érzed magad? = How are you feeling?
+Látom magam a tükörben. = I see myself in the mirror.
+Vigyázz magadra! = Take care of yourself!
+Magam csináltam. = I made it myself.
+Minden reggel mosakodom. = I wash every morning.
+Gyorsan felöltözöm. = I'm getting dressed quickly.
+Magában beszél. = He's talking to himself.
+Vettem magamnak egy kabátot. = I bought myself a coat.
+Jól éreztük magunkat. = We had a good time.
+Egyedül lakom. = I live alone.
+Apa borotválkozik. = Dad is shaving.
+@transform
+> Somebody else, oneself
+Megmosom a gyereket. = I'm washing the child.
+Mosakodom. = I'm washing.
+> For him, for myself
+Veszek neki egy könyvet. = I'm buying him a book.
+Veszek magamnak egy könyvet. = I'm buying myself a book.
+@dialogue
+A: Hogy érzed magad? = How are you feeling?
+B: Rosszul. Magamban beszélek. = Bad. I'm talking to myself.
+A: Az nem baj. = That's not a problem.
+B: De nem figyelek magamra! = But I'm not listening to myself!
+@mistakes
+Jól érzek. | Jól érzem magam. | Needs "self".
+Mosom. for "I'm washing" | Mosakodom. | Self inside.
+Vettem nekem egy kabátot. | Vettem magamnak egy kabátot. | For myself.
+@exercises
+F Jól érzem ___. | magam | Myself.
+F Vigyázz magad___! | ra | Onto.
+F Hogy érzed ___? | magad | Yourself.
+F Vettem magam___ egy kabátot. | nak | For.
+F Mosakod___. (I) | om | **-ik** verb.
+M "We had a good time": | Jól éreztünk. / Jól éreztük magunkat. | 2 | Ourselves.
+M "I live alone": | Egyedül lakom. / Magam lakom magát. | 1 | **egyedül**.
+T I made it myself. | Magam csináltam. | **magam**.
+T How are you feeling? (friend) | Hogy érzed magad? | Set two.
+B magunkat / nagyon / éreztük / jól / tegnap | Tegnap nagyon jól éreztük magunkat. | "We had a very good time yesterday."
+@summary
+- **magam, magad, maga, magunk, magatok, maguk** + case; set two.
+- **Jól érzem magam.** **mosakodik, öltözik**: self inside.
+
+LESSON 57 | Reciprocal Pronouns | Egymás, egymást, egymásnak and genitive-like constructions.
+@intro
+Each other is one word that never changes person: **egymás**.
+@rules
+## Form
+- the same for we, you, they; takes any ending: **egymást, egymásnak, egymással, egymásról, egymás mellett**.
+D slots Szeretik:they love | egymást:each other
+## Object: set two
+- **Ismerjük egymást.** We know each other.
+## Of each other
+- **egymás könyvei** each other's books.
+## Verbs with "each other" inside
+- **találkozunk** we meet, **veszekednek** they quarrel, **beszélgetünk** we chat, **megcsókolják egymást**; often **-kozik / -kedik**.
+## self or each other
+- **magukat** themselves, **egymást** each other.
+@tables
+T egymás in all places
+Form | English
+egymást | each other (object)
+egymásnak | to each other
+egymással | with each other
+egymásra | at each other
+egymás mellett | beside each other
+@examples
+Szeretik egymást. = They love each other.
+Ismeritek egymást? = Do you know each other?
+Segítünk egymásnak. = We help each other.
+Nem beszélnek egymással. = They aren't speaking to each other.
+Egymás mellett ülünk. = We're sitting next to each other.
+Egymásra néztek. = They looked at each other.
+Holnap találkozunk. = We'll meet tomorrow.
+A gyerekek veszekednek. = The children are quarrelling.
+Gyakran írunk egymásnak. = We often write to each other.
+Bízunk egymásban. = We trust each other.
+Egymás nélkül nem mennek sehova. = They go nowhere without each other.
+Sokat tanulunk egymástól. = We learn a lot from each other.
+@transform
+> One way, both ways
+Péter szereti Annát. = Péter loves Anna.
+Péter és Anna szeretik egymást. = Péter and Anna love each other.
+> Self, each other
+Látják magukat. = They see themselves.
+Látják egymást. = They see each other.
+@dialogue
+A: Mióta ismeritek egymást? = How long have you known each other?
+B: Húsz éve. = For twenty years.
+A: És szeretitek egymást? = And do you love each other?
+B: Csak a szünetekben! = Only in the breaks!
+@mistakes
+Szeretnek egymást. | Szeretik egymást. | Set two.
+Segítünk egymást. | Segítünk egymásnak. | Help: to.
+egymásunkat | egymást | Never changes person.
+@exercises
+F Szeretik egymás___. | t | Object.
+F Segítünk egymás___. | nak | To.
+F Nem beszélnek egymás___. | sal | With: copy.
+F Ismeri___ egymást? (you all) | tek | Set two.
+M "We trust each other": | Bízunk egymásban. / Bízunk egymást. | 1 | In.
+M "They love each other": | Szeretik magukat. / Szeretik egymást. | 2 | The other: themselves.
+T We're sitting next to each other. | Egymás mellett ülünk. | **mellett**.
+T We'll meet tomorrow. | Holnap találkozunk. | Each other inside.
+B Anna / péter / írnak / és / gyakran / egymásnak | Péter és Anna gyakran írnak egymásnak. | "Péter and Anna often write to each other."
+@summary
+- **egymás** + any ending, all persons; object with set two.
+- **találkozik, beszélget, veszekedik**: inside the verb.
+
+LESSON 58 | Topic and Focus | Neutral order, preverbal contrastive focus, information structure and examples.
+@intro
+What we talk about goes first. What's new or contrasted goes right before the verb. That is Hungarian word order.
+@rules
+## The map
+D slots Péter:topic | tegnap:background | ANNÁVAL:spotlight | találkozott:verb
+- **Péter tegnap Annával találkozott.** It was Anna that Péter met yesterday.
+## No spotlight
+- prefix glued: **Péter tegnap megnézte a filmet.**
+## With spotlight
+- prefix goes behind: **Péter TEGNAP nézte meg a filmet.** It was yesterday that he saw it.
+## Always in the spotlight
+- question words, **csak** only, **nem X, hanem Y**, answers.
+## Before, not in the spotlight
+- **mindenki, minden, is, mindig**: prefix stays glued: **Mindenki megnézte.**
+## English says it with "it was … that"
+@tables
+T One event, four lights
+Sentence | Answer to
+Péter megvette az autót. | What happened?
+PÉTER vette meg az autót. | Who bought it?
+Péter AZ AUTÓT vette meg. | What did he buy?
+Péter TEGNAP vette meg az autót. | When?
+@examples
+Péter megvette az autót. = Péter bought the car.
+Péter vette meg az autót. = It was Péter who bought the car.
+Tegnap vettem meg. = It was yesterday that I bought it.
+Csak Anna jött el. = Only Anna came.
+Nem kávét, hanem teát kérek. = I'd like tea, not coffee.
+Mindenki eljött. = Everybody came.
+Ki nyitotta ki az ablakot? = Who opened the window?
+Én nyitottam ki. = I did. (it was me)
+A könyvet Péter olvasta el. = As for the book, it was Péter who read it.
+Budapesten születtem. = I was born in Budapest.
+Hol születtél? = Where were you born?
+Anna is megnézte a filmet. = Anna saw the film, too.
+@transform
+> Neutral, spotlight
+Anna megírta a levelet. = Anna wrote the letter.
+Anna írta meg a levelet. = It was Anna who wrote the letter.
+> Everybody, only
+Mindenki megette a levest. = Everybody ate up the soup.
+Csak Péter ette meg a levest. = Only Péter ate up the soup.
+@dialogue
+A: Ki ette meg a tortát? = Who ate the cake?
+B: Nem én ettem meg! = It wasn't me who ate it!
+A: Akkor ki? = Then who?
+B: Csak a felét ettem meg! = I only ate half of it!
+@mistakes
+Ki megette a tortát? | Ki ette meg a tortát? | After **ki**: behind.
+Csak Anna eljött. | Csak Anna jött el. | **csak**: spotlight.
+Mindenki jött el. as neutral | Mindenki eljött. | No spotlight.
+@exercises
+F Ki ette ___ a tortát? | meg | Behind.
+F Csak Anna jött ___. | el | Behind.
+F Mindenki ___jött. | el | Glued.
+F Nem kávét, ___ teát kérek. | hanem | But.
+M "It was Péter who bought the car": | Péter megvette az autót. / Péter vette meg az autót. | 2 | Spotlight.
+M Answer to **Mikor vetted meg?**: | Tegnap vettem meg. / Tegnap megvettem. | 1 | Spotlight.
+T Only Péter came. | Csak Péter jött el. | **el** behind.
+T I was born in Budapest. | Budapesten születtem. | Place in the spotlight.
+B meg / vacsorát / a / főzte / tegnap / Anna | Tegnap Anna főzte meg a vacsorát. | "It was Anna who cooked dinner yesterday."
+@summary
+- Topic first, spotlight right before the verb.
+- Spotlight, **ki, csak, nem**: prefix behind. **mindenki, is**: glued.
+
+LESSON 59 | Prefix Placement | Prefix before verb in neutral statements, split after verb with certain focus, negation, questions and commands; infinitive combinations.
+@intro
+Where is the prefix? One lesson, all the places.
+@rules
+## Glued in front
+- neutral: **Megnézem a filmet.** After **is, mindig, mindenki, majd, már**: **Már megnéztem.**
+## Behind
+D slots Nem:not | nézem:I watch | meg:prefix
+- after **nem, ne**, question words, spotlight, **csak**; in orders: **Nézd meg!**
+## With a helper: split round it
+- **Meg akarom nézni. Meg tudom csinálni. Meg fogom venni. Meg kell csinálni.**
+## Helper + not, question, spotlight: glued to -ni
+- **Nem akarom megnézni. Mikor akarod megnézni?**
+## Helpers that don't split
+- **szeretek, utálok, elkezdek**: **Szeretek kirándulni.** (**szeretne** does: **Meg szeretném nézni** or **Szeretném megnézni**.)
+## Between
+- **is** can slip in: **Meg is néztem!** And I did see it!
+@tables
+T All places
+Kind | Sentence
+neutral | Megveszem.
+not | Nem veszem meg.
+question | Mikor veszed meg?
+order | Vedd meg!
+helper | Meg akarom venni.
+helper, not | Nem akarom megvenni.
+@examples
+Megveszem a jegyet. = I'm buying the ticket.
+Nem veszem meg a jegyet. = I'm not buying the ticket.
+Hol vetted meg a jegyet? = Where did you buy the ticket?
+Vedd meg a jegyet! = Buy the ticket!
+Meg akarom venni a jegyet. = I want to buy the ticket.
+Nem akarom megvenni. = I don't want to buy it.
+Meg kell csinálni. = It has to be done.
+Fel tudsz hívni? = Can you ring me?
+Mikor tudsz felhívni? = When can you ring me?
+Már elment. = She's already left.
+Ki akarok menni. = I want to go out.
+Meg is csináltam! = And I did do it!
+@transform
+> Yes, no, order
+Kinyitom az ablakot. = I'm opening the window.
+Nem nyitom ki az ablakot. = I'm not opening the window.
+Nyisd ki az ablakot! = Open the window!
+> Helper, helper + not
+El tudok jönni. = I can come.
+Nem tudok eljönni. = I can't come.
+@dialogue
+A: Be tudod fejezni ma? = Can you finish it today?
+B: Nem tudom befejezni. = I can't finish it.
+A: Mikor fejezed be? = When will you finish it?
+B: Mikor kezdjem el? = When should I start it?
+@mistakes
+Nem megveszem. | Nem veszem meg. | Behind.
+Akarom megvenni. as neutral | Meg akarom venni. | Split.
+Nem meg akarom venni. | Nem akarom megvenni. | Glued to **-ni**.
+@exercises
+F Nem veszem ___. | meg | Behind.
+F ___ akarom venni. | Meg | Split.
+F Nem akarom ___venni. | meg | Glued.
+F Mikor hívsz ___? (up) | fel | Behind.
+F Nyisd ___ az ablakot! | ki | Order.
+M "I can't come": | Nem tudok eljönni. / Nem el tudok jönni. | 1 | Glued.
+M "I want to go out": | Akarok ki menni. / Ki akarok menni. | 2 | Split.
+T I'm not buying the ticket. | Nem veszem meg a jegyet. | Behind.
+T I want to buy it. | Meg akarom venni. | Split.
+B holnap / a / filmet / meg / nézni / akarom | Holnap meg akarom nézni a filmet. | "I want to see the film tomorrow."
+@summary
+- Neutral: glued. **nem, ki, csak**, order: behind.
+- Helper: **Meg akarom venni**; with "not": **Nem akarom megvenni**.
+
+LESSON 60 | Coordinating Conjunctions | És, vagy, de, hanem, ezért, tehát, viszont and contrast.
+@intro
+And, or, but, so: Hungarian has four words for "but".
+@rules
+## and
+- **és, s** (short); **meg** (spoken), **is … is** both: **Anna is, Péter is**.
+## or
+- **vagy; vagy … vagy** either … or.
+## but
+D slots Nem kávét,:not coffee | hanem:but | teát:tea
+- **de** plain; **hanem** after "not", correcting; **viszont** on the other hand; **pedig** and, whereas: **Én dolgozom, te pedig alszol.**
+## so
+- **ezért, így, úgyhogy** that's why, so; **tehát** therefore.
+## neither
+- **sem … sem**: **Sem kávét, sem teát nem kérek.**
+## not only
+- **nemcsak … hanem … is**.
+## Comma
+- before **de, hanem, ezért, mert, hogy**; not before a simple **és** joining words.
+@tables
+T Pairs
+Hungarian | English
+is … is | both … and
+vagy … vagy | either … or
+sem … sem | neither … nor
+nemcsak … hanem … is | not only … but also
+@examples
+Kávé vagy tea? = Coffee or tea?
+Fáradt vagyok, de boldog. = I'm tired but happy.
+Nem tanár, hanem orvos. = He's not a teacher but a doctor.
+Esik, ezért itthon maradok. = It's raining, so I'm staying at home.
+Én főzök, te pedig mosogatsz. = I cook and you wash up.
+Anna is, Péter is eljött. = Both Anna and Péter came.
+Sem kávét, sem teát nem kérek. = I want neither coffee nor tea.
+Drága, viszont jó. = It's expensive; on the other hand, it's good.
+Vagy ma, vagy holnap jövök. = I'm coming either today or tomorrow.
+Nemcsak szép, hanem okos is. = She's not only beautiful but also clever.
+Gondolkodom, tehát vagyok. = I think, therefore I am.
+Hideg van, úgyhogy vegyél kabátot! = It's cold, so put on a coat!
+@transform
+> de, hanem
+Nem szép, de olcsó. = It isn't beautiful, but it's cheap.
+Nem piros, hanem kék. = It isn't red but blue.
+> because, so
+Itthon maradok, mert esik. = I'm staying at home because it's raining.
+Esik, ezért itthon maradok. = It's raining, so I'm staying at home.
+@dialogue
+A: Kávét vagy teát kérsz? = Would you like coffee or tea?
+B: Sem kávét, sem teát. = Neither coffee nor tea.
+A: Hanem? = But?
+B: Süteményt! = Cake!
+@mistakes
+Nem tanár, de orvos. for a correction | Nem tanár, hanem orvos. | **hanem**.
+Kávét sem teát kérek. | Sem kávét, sem teát nem kérek. | Double + **nem**.
+és te alszol for contrast | te pedig alszol | **pedig** after the first word.
+@exercises
+F Kávé ___ tea? | vagy | Or.
+F Nem tanár, ___ orvos. | hanem | Correction.
+F Esik, ___ itthon maradok. | ezért | So.
+F Én főzök, te ___ mosogatsz. | pedig | Whereas.
+F ___ kávét, sem teát nem kérek. | Sem | Neither.
+M "tired but happy": | fáradt, de boldog / fáradt, hanem boldog | 1 | Plain "but".
+M "both Anna and Péter": | Anna sem, Péter sem / Anna is, Péter is | 2 | The other: neither.
+T It isn't red but blue. | Nem piros, hanem kék. | **hanem**.
+T It's expensive but good. | Drága, de jó. | **de**.
+B hanem / magyarul / is / beszél / nemcsak / angolul | Nemcsak magyarul, hanem angolul is beszél. | "She speaks not only Hungarian but English, too."
+@summary
+- **és, vagy, de; hanem** correcting; **pedig, viszont**.
+- **ezért, tehát** so. **is … is, sem … sem, vagy … vagy**.
+
+LESSON 61 | Subordinating Conjunctions | Hogy, mert, amikor, amíg, miután, mielőtt, bár, ha and clause order.
+@intro
+That, because, when, while, before, after, although, if.
+@rules
+## hogy: never left out
+D slots Tudom,:I know | hogy:that | itt vagy:you're here
+- Main verb usually in set two: **Tudom, látom, azt hiszem, hogy …**
+## Time
+- **amikor** when, **amíg** while, **miután** after, **mielőtt** before, **mióta** since, **amint** as soon as, **mire** by the time. until: **amíg nem / amíg … nem**: **Várj, amíg vissza nem jövök!** Wait until I'm back!
+## Reason, contrast
+- **mert, mivel** as; **bár, noha** although; **pedig** though.
+## if
+- **ha**.
+## so that
+- **hogy** + order form (lesson 70).
+## Order
+- free, same rules. Always a comma.
+## Pointing words
+- **azért …, mert; akkor …, amikor; azt …, hogy**: optional but typical.
+@tables
+T Link words
+Hungarian | English
+hogy | that
+mert | because
+amikor | when
+mielőtt | before
+miután | after
+bár | although
+ha | if
+@examples
+Tudom, hogy itt vagy. = I know that you're here.
+Azt hiszem, hogy beteg. = I think she's ill.
+Amikor hazajöttem, aludtál. = When I came home, you were asleep.
+Itthon maradok, mert beteg vagyok. = I'm staying at home because I'm ill.
+Mielőtt elmész, hívj fel! = Before you leave, ring me!
+Miután ettünk, sétáltunk. = After we'd eaten, we went for a walk.
+Bár esett, elmentünk. = Although it was raining, we went.
+Amíg főzök, te olvashatsz. = While I'm cooking, you can read.
+Várj, amíg vissza nem jövök! = Wait until I come back!
+Ha van időd, gyere el! = If you have time, come!
+Azért tanulok magyarul, mert szeretem a nyelvet. = I'm learning Hungarian because I like the language.
+Amint megjön, szólok. = I'll tell you as soon as he arrives.
+@transform
+> Two sentences, one
+Beteg vagyok. Itthon maradok. = I'm ill. I'm staying at home.
+Itthon maradok, mert beteg vagyok. = I'm staying at home because I'm ill.
+> Before, after
+Mielőtt eszünk, kezet mosunk. = Before we eat, we wash our hands.
+Miután ettünk, mosogatunk. = After eating, we wash up.
+@dialogue
+A: Miért nem jöttél? = Why didn't you come?
+B: Azért, mert esett. = Because it was raining.
+A: Bár esett, mindenki eljött! = Although it was raining, everybody came!
+B: Mert nem tudták, hogy én nem jövök! = Because they didn't know I wasn't coming!
+@mistakes
+Tudom itt vagy. | Tudom, hogy itt vagy. | **hogy** stays.
+Mikor hazajöttem in careful style | Amikor hazajöttem | Link: **amikor**.
+Várj, amíg visszajövök! | Várj, amíg vissza nem jövök! | Until: **nem**.
+@exercises
+F Tudom, ___ itt vagy. | hogy | That.
+F Itthon maradok, ___ beteg vagyok. | mert | Reason.
+F ___ hazajöttem, aludtál. | Amikor | When.
+F ___ elmész, hívj fel! | Mielőtt | Before.
+F ___ esett, elmentünk. | Bár | Although.
+M "as soon as he arrives": | amint megjön / amíg megjön | 1 | The other: while.
+M "I think she's ill": | Hiszem beteg. / Azt hiszem, hogy beteg. | 2 | **azt … hogy**.
+T I know that he's at home. | Tudom, hogy otthon van. | **hogy**.
+T If you have time, ring me! (friend) | Ha van időd, hívj fel! | Order.
+B holnap / esni / hogy / hiszem / fog / azt | Azt hiszem, hogy holnap esni fog. | "I think it's going to rain tomorrow."
+@summary
+- **hogy, mert, amikor, amíg, mielőtt, miután, bár, ha**.
+- Comma always; pointing words **azt, azért, akkor**.
+
+LESSON 62 | Relative Clauses | Aki, ami, amely and case forms; antecedent/correlative constructions.
+@intro
+Who, which: **aki, ami, amely**. They take endings and often have a partner in the main clause. Review of Part 4 inside.
+@rules
+## Which one?
+D slots a lány,:the girl | aki:who | itt lakik:lives here
+- **aki** people, **amely** things named by a noun, **ami** after **az, valami, minden** and whole ideas; in speech **ami** for all things. Several: **akik, amelyek, amik**.
+## Endings
+- **akit, akinek, akivel, akiről; amelyet, amelyben, amelyre; amit, amiről**.
+## Whose
+- **akinek a**: **a fiú, akinek a kutyája elveszett**.
+## Place, time
+- **ahol** where, **ahova, ahonnan, amikor**.
+## Partner
+- **Az, aki …** the one who; **azt a könyvet, amelyet …**; **olyan …, amilyen**.
+## Never left out, always a comma
+@tables
+T Forms
+Job | people | things
+subject | aki | amely / ami
+object | akit | amelyet / amit
+to | akinek | aminek
+with | akivel | amivel
+about | akiről | amiről
+@examples
+A lány, aki itt lakik, orvos. = The girl who lives here is a doctor.
+A könyv, amelyet olvasok, érdekes. = The book I'm reading is interesting.
+Az a férfi, akivel beszéltél, a főnököm. = The man you talked to is my boss.
+A ház, ahol lakom, régi. = The house where I live is old.
+Azt eszem, amit akarok. = I eat what I want.
+A fiú, akit szeretek, Pécsen él. = The boy I love lives in Pécs.
+Minden, amit mondasz, igaz. = Everything you say is true.
+Aki korán kel, aranyat lel. = The early bird catches the worm.
+A film, amelyről beszéltünk, ma megy. = The film we talked about is on today.
+A nő, akinek a kutyája ugat, a szomszédom. = The woman whose dog is barking is my neighbour.
+Van valaki, aki beszél angolul? = Is there anybody who speaks English?
+Azok, akik itt dolgoznak, kedvesek. = Those who work here are kind.
+@transform
+> Two sentences, one
+Van egy barátom. Pécsen lakik. = I have a friend. He lives in Pécs.
+Van egy barátom, aki Pécsen lakik. = I have a friend who lives in Pécs.
+> Review: prefix places
+Megnézem a filmet. = I'm going to see the film.
+Nem nézem meg a filmet. = I'm not going to see the film.
+@dialogue
+A: Ki az a nő, aki ott áll? = Who's that woman standing there?
+B: Az, akinek piros kabátja van? = The one with the red coat?
+A: Igen. = Yes.
+B: Az a tanárom. Bújjunk el! = That's my teacher. Let's hide!
+@mistakes
+a könyv olvasok | a könyv, amelyet olvasok | Never left out.
+a lány, ami itt lakik | a lány, aki itt lakik | People: **aki**.
+Minden, amely | Minden, ami | After **minden**: **ami**.
+@exercises
+F A lány, ___ itt lakik | aki | Person.
+F A fiú, aki___ szeretek | t | Object.
+F A ház, ___ lakom | ahol | Place.
+F Azt eszem, ___ akarok. | amit | What.
+F A férfi, aki___ beszéltél | vel | With.
+M "the book I'm reading": | a könyv, akit olvasok / a könyv, amelyet olvasok | 2 | Thing.
+M Review, "I trust you": | Bízom benned. / Bízom neked. | 1 | In.
+M Review, "I give it to him": | Odaadok neki. / Odaadom neki. | 2 | It.
+T Review: I'm not going without you. (friend) | Nélküled nem megyek. | **nélküled**.
+T Review: The cat is under the table. | A macska az asztal alatt van. | After the noun.
+T I have a friend who speaks Hungarian. | Van egy barátom, aki beszél magyarul. | **aki**.
+B lakunk / a / régi / ház / ahol / az | Az a ház, ahol lakunk, régi. | "The house where we live is old."
+@summary
+- **aki** people, **amely / ami** things, **ahol** place + endings.
+- Partner words **az, azt, minden**.
+- Part 4: postpositions with persons, set endings of verbs, spotlight and prefix.

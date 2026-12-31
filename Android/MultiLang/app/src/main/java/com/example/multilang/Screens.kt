@@ -172,23 +172,8 @@ fun LoadingScreen(title: String, onBack: () -> Unit) {
     }
 }
 
-@Composable
-fun NotAvailableScreen(language: Language, onBack: () -> Unit) {
-    AppScaffold(language.displayName, onBack) { innerPadding ->
-        Box(Modifier.fillMaxSize().padding(innerPadding), contentAlignment = Alignment.Center) {
-            Text("Not Available Yet", style = MaterialTheme.typography.headlineSmall)
-        }
-    }
-}
-
 @Preview(showBackground = true)
 @Composable
 private fun HomeScreenPreview() {
     MultiLangTheme { HomeScreen(onLanguageClick = {}) }
-}
-
-@Preview(showBackground = true)
-@Composable
-private fun NotAvailableScreenPreview() {
-    MultiLangTheme { NotAvailableScreen(language = Language.YIDDISH, onBack = {}) }
 }

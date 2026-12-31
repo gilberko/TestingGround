@@ -1,0 +1,762 @@
+PART 3 | Past, Future and Commands | Intermediate
+
+LESSON 35 | Past/Perfect – Regular Suffix Forms | Personal suffixes, gender/number, completed past actions and stem changes.
+@intro
+I did, she did, they did: the past puts the person at the end.
+@rules
+## Endings
+D slots ktib-:wrote | -t:I | ktibt:I wrote
+- I **-t**, you **-t**, he nothing, she **-et**, we **-na**, you all **-tu**, they **-u**.
+## The stem moves
+- **kiteb** he, **kitbet** she, **kitbu** they; but **ktibt, ktibna, ktibtu**.
+## Common ones
+- **ħadem: ħdimt, ħadmet, ħadmu; raqad: rqadt, raqdet; fehem: fhimt, fehmet; ħareġ: ħriġt, ħarġet; daħal: dħalt, daħlet; fetaħ: ftaħt, fetħet**.
+## I and you look the same
+- context, or **jien, int**.
+## Verbs with -a, and loans
+- **qara: qrajt, qara, qrat, qrajna, qrajtu, qraw**; **studja: studjajt, studjat, studjaw**.
+## Meaning
+- finished: did, have done.
+@tables
+T Past
+Person | write | work | read
+jien | ktibt | ħdimt | qrajt
+int | ktibt | ħdimt | qrajt
+hu | kiteb | ħadem | qara
+hi | kitbet | ħadmet | qrat
+aħna | ktibna | ħdimna | qrajna
+intom | ktibtu | ħdimtu | qrajtu
+huma | kitbu | ħadmu | qraw
+@examples
+Ktibt ittra. = I wrote a letter.
+Marija kitbet lil ommha. = Marija wrote to her mother.
+Ilbieraħ ħdimna ħafna. = We worked a lot yesterday.
+Rqadt tajjeb? = Did you sleep well?
+It-tfal qraw il-ktieb. = The children read the book.
+Pawlu ħareġ. = Pawlu has gone out.
+Ma fhimtx. = I didn't understand.
+Min fetaħ il-bieb? = Who opened the door?
+Dħalna ġewwa. = We went inside.
+Marija studjat ħafna. = Marija studied a lot.
+Ħarġu kmieni. = They went out early.
+Għalaqt it-tieqa. = I closed the window.
+@transform
+> Now, then
+Naħdem il-Belt. = I work in Valletta.
+Ħdimt il-Belt. = I worked in Valletta.
+> He, she, they
+Raqad. = He slept.
+Raqdet. = She slept.
+Raqdu. = They slept.
+@dialogue
+A: Rqadt tajjeb? = Did you sleep well?
+B: Le. Il-kelb nebaħ il-lejl kollu. = No. The dog barked all night.
+A: Liema kelb? = Which dog?
+B: Il-kelb tiegħek! = Your dog!
+@mistakes
+Marija kiteb. | Marija kitbet. | She: **-et**.
+Jien kitebt. | Jien ktibt. | Stem moves.
+nktibt | ktibt | No beginning in the past.
+@exercises
+F Ktib___ ittra. (I) | t | I.
+F Marija kitb___. | et | She.
+F Ħdim___ ħafna. (we) | na | We.
+F It-tfal qra___ il-ktieb. | w | They.
+F Pawlu ___. (went out) | ħareġ | He: no ending.
+M "She slept": | raqdet / rqadt | 1 | The other: I slept.
+M "They worked": | ħdimtu / ħadmu | 2 | **-u**.
+T I didn't understand. | Ma fhimtx. | **ma … x**.
+T Who opened the door? | Min fetaħ il-bieb? | He.
+B lil / ktibna / ittra / Marija / ilbieraħ | Ilbieraħ ktibna ittra lil Marija. | "Yesterday we wrote a letter to Marija."
+@summary
+- **-t, -t, –, -et, -na, -tu, -u**.
+- **ktibt** but **kitbet, kitbu**; **qrajt, qara, qrat**.
+
+LESSON 36 | Past/Perfect – Irregular Verbs | Rajt, mort, ġejt, għidt, tajt, kilt, xorobt and common conjugation patterns.
+@intro
+Saw, went, came, said, gave, ate, drank: short words, big mileage.
+@rules
+## see, go, come
+- **rajt, ra, rat, rajna, raw; mort, mar, marret, morna, marru; ġejt, ġie, ġiet, ġejna, ġew**.
+## say: two roots
+D slots għidt:I said | qal:he said | qalet:she said
+- **għidna** we, **qalu** they.
+## give, take
+- **tajt, ta, tat, tajna, taw; ħadt, ħa, ħadet, ħadna, ħadu**.
+## eat, drink
+- **kilt, kiel, kielet, kilna, kielu; xrobt, xorob, xorbot, xrobna, xorbu**.
+## do, want
+- **għamilt, għamel, għamlet, għamilna, għamlu; ridt, ried, riedet, ridna, riedu**.
+## can, know
+- **stajt** I could, **seta'** he could; knew: **kont naf**.
+@tables
+T Irregular past
+Verb | I | he | she
+see | rajt | ra | rat
+go | mort | mar | marret
+come | ġejt | ġie | ġiet
+say | għidt | qal | qalet
+give | tajt | ta | tat
+eat | kilt | kiel | kielet
+@examples
+Rajt film tajjeb. = I saw a good film.
+Fejn mort? = Where did you go?
+Marija ġiet tard. = Marija came late.
+X'għidt? = What did you say?
+Pawlu qal le. = Pawlu said no.
+Kilna l-ħut. = We ate fish.
+Xorbu l-inbid. = They drank the wine.
+X'għamilt ilbieraħ? = What did you do yesterday?
+Ħadt il-karozza. = I took the car.
+Ma stajtx norqod. = I couldn't sleep.
+It-tfal marru l-iskola. = The children went to school.
+Marija tat il-ktieb lil Pawlu. = Marija gave Pawlu the book.
+@transform
+> Now, then
+Immur il-Belt. = I go to Valletta.
+Mort il-Belt. = I went to Valletta.
+> I, he, she
+Għidt iva. = I said yes.
+Qal iva. = He said yes.
+Qalet iva. = She said yes.
+@dialogue
+A: X'kilt? = What did you eat?
+B: Kilt pastizz. = I ate a pastizz.
+A: Wieħed? = One?
+B: Wieħed kull siegħa! = One every hour!
+@mistakes
+Jien qalt. | Jien għidt. | Two roots.
+Marija mar. | Marija marret. | She.
+Jien kielt | Jien kilt | Short.
+@exercises
+F ___ film tajjeb. (I saw) | Rajt | **ra**.
+F Fejn ___? (did you go) | mort | **mar**.
+F Marija ___ tard. (came) | ġiet | She.
+F Pawlu ___ le. (said) | qal | He.
+F X'___ ilbieraħ? (did you do) | għamilt | You.
+M "I said": | għidt / qalt | 1 | Two roots.
+M "They went": | morna / marru | 2 | The other: we.
+T What did you eat? (one person) | X'kilt? | **kiel**.
+T I couldn't come. | Ma stajtx niġi. | **stajt**.
+B morna / għaddiet / il-ġimgħa / Għawdex / li | Il-ġimgħa li għaddiet morna Għawdex. | "Last week we went to Gozo."
+@summary
+- **rajt, mort, ġejt, għidt, tajt, ħadt, kilt, xrobt, għamilt, ridt, stajt**.
+- say: **għidt**, but **qal, qalet, qalu**.
+
+LESSON 37 | Past To Be – Kien | Kont, kont, kien, kienet, konna, kontu, kienu; state, description and past possession patterns.
+@intro
+**Kien** again, in full: I was, there was, I had.
+@rules
+## Was
+- **kont, kont, kien, kienet, konna, kontu, kienu**.
+## Not
+- **ma kontx, ma kienx, ma kinitx, ma konniex, ma kontux, ma kinux**.
+## There was
+- **kien hemm; ma kienx hemm**.
+## Had: its own set
+D slots kell-:had | -i:me | kelli:I had
+- **kelli, kellek, kellu, kellha, kellna, kellkom, kellhom**; not **ma kellix, ma kellux**.
+## Had to
+- **kelli mmur** I had to go.
+## Age, thirst
+- **Kelli għaxar snin. Kelli l-għatx.**
+@tables
+T Was and had
+Person | was | had
+jien | kont | kelli
+int | kont | kellek
+hu | kien | kellu
+hi | kienet | kellha
+aħna | konna | kellna
+huma | kienu | kellhom
+@examples
+Kont marid. = I was ill. (male speaker)
+Marija kienet ferħana. = Marija was happy.
+Ma kontx id-dar. = I wasn't at home.
+Kien hemm ħafna nies. = There were a lot of people.
+Kelli karozza ħamra. = I had a red car.
+Ma kellix ħin. = I had no time.
+Pawlu kellu ħames snin. = Pawlu was five.
+Kelli mmur l-isptar. = I had to go to hospital.
+Kienu ħbieb. = They were friends.
+Id-dar kellha ġnien. = The house had a garden.
+Fejn kienu t-tfal? = Where were the children?
+Ma konniex waħidna. = We weren't alone.
+@transform
+> Have, had
+Għandi ħin. = I have time.
+Kelli ħin. = I had time.
+> Is, was
+Hemm problema. = There's a problem.
+Kien hemm problema. = There was a problem.
+@dialogue
+A: Meta kont żgħir, kellek kelb? = When you were small, did you have a dog?
+B: Le, kelli fekruna. = No, I had a tortoise.
+A: U fejn hi? = And where is it?
+B: Għadha ġejja! = It's still on its way!
+@mistakes
+Kont għandi karozza. | Kelli karozza. | Own past.
+Ma kienetx | Ma kinitx | Vowel changes.
+Kien ħafna nies. for "there were" | Kien hemm ħafna nies. | **hemm**.
+@exercises
+F ___ marid. (I was) | Kont | I.
+F Marija ___ ferħana. | kienet | She.
+F Kell___ ħin. (I had) | i | Me.
+F Ma kelli___ ħin. | x | Not.
+F Pawlu kell___ ħames snin. | u | Him.
+M "There were a lot of people": | Kienu ħafna nies hemm. / Kien hemm ħafna nies. | 2 | **kien hemm**.
+M "I had to go": | Kelli mmur. / Kont għandi mort. | 1 | **kelli** + present.
+T We were tired. | Konna għajjenin. | Several.
+T I had no money. | Ma kellix flus. | **ma kellix**.
+B kelb / meta / kont / żgħir / kelli | Meta kont żgħir kelli kelb. | "When I was small I had a dog."
+@summary
+- **kont, kien, kienet …; ma kontx, ma kienx**.
+- **kelli** had, had to; **kien hemm** there was.
+
+LESSON 38 | Past Habit and Background | Kien + imperfect, customary time phrases and ongoing background versus completed events.
+@intro
+I used to swim: **kont ngħum**. "Was" plus the present.
+@rules
+## Form
+D slots Kont:I was | ngħum:I swim | kuljum:every day
+- both verbs show the person: **kien jgħum, kienet tgħum, konna ngħumu, kienu jgħumu**.
+## When?
+- habit: **Kont niekol ħafna laħam.** background: **Kien iħobb il-baħar.** He loved the sea.
+## State verbs
+- knew, wanted, thought, lived: **Kont naf. Kienet trid. Konna ngħixu hemm.**
+## Event: plain past
+- **Ilbieraħ għomt.** Yesterday I swam.
+## Not
+- **Ma kontx naf.**
+## Time words
+- **kuljum, dejjem, dari / qabel** in the past, **meta kont żgħir**.
+@tables
+T Once and always
+Once | Always
+mort | kont immur
+kiel | kien jiekol
+ġew | kienu jiġu
+xrobna | konna nixorbu
+@examples
+Kont ngħum kuljum. = I used to swim every day.
+Kien jaħdem il-Belt. = He used to work in Valletta.
+Konna ngħixu f'Għawdex. = We used to live in Gozo.
+In-nanna kienet issajjar tajjeb. = Grandma used to cook well.
+Ma kontx naf. = I didn't know.
+Qabel kont inpejjep. = I used to smoke.
+Kont noqgħod hawn. = I used to live here.
+Kienu jilagħbu fit-triq. = They used to play in the street.
+Meta kont żgħir, kont nibża'. = When I was small, I used to be scared.
+Kont naħseb li int Taljan. = I thought you were Italian.
+Dejjem kienet tidħak. = She was always laughing.
+Kien irid jixtri dar. = He wanted to buy a house.
+@transform
+> Once, always
+Ilbieraħ mort il-baħar. = Yesterday I went to the sea.
+Kont immur il-baħar kuljum. = I used to go to the sea every day.
+> Know, knew
+Naf. = I know.
+Kont naf. = I knew.
+@dialogue
+A: Fejn kont tgħix qabel? = Where did you live before?
+B: Kont ngħix Londra. = I used to live in London.
+A: U għaliex ġejt Malta? = And why did you come to Malta?
+B: Kont nixtieq nara x-xemx! = I wanted to see the sun!
+@mistakes
+Kont immur ilbieraħ. for one time | Mort ilbieraħ. | Once: plain past.
+Kont mort kuljum. | Kont immur kuljum. | "Was" + present.
+Jaf for "he knew" | Kien jaf | State.
+@exercises
+F ___ ngħum kuljum. (I) | Kont | Habit.
+F Kien ___ il-Belt. (he works) | jaħdem | Present form.
+F Ma kontx ___. (I know) | naf | State.
+F ___ ngħixu f'Għawdex. (we) | Konna | We.
+M "Yesterday I went": | Ilbieraħ mort. / Ilbieraħ kont immur. | 1 | Once.
+M "She used to cook": | Kienet sajret. / Kienet issajjar. | 2 | Present form.
+T I used to smoke. | Kont inpejjep. | Or with **qabel**.
+T We knew. | Konna nafu. | State.
+B żgħir / kont / barra / kont / meta / nilgħab | Meta kont żgħir kont nilgħab barra. | "When I was small I used to play outside."
+@summary
+- **kont** + present: used to, background, states.
+- Once: plain past. **kont naf** I knew.
+
+LESSON 39 | Past Continuous | Kien + qed/qiegħed plus imperfect where natural; compare ongoing and completed past.
+@intro
+I was eating when you rang: **Kont qed niekol meta ċempilt.**
+@rules
+## Form
+D slots Kont:I was | qed:just then | niekol:I eat
+- also **kien qiegħed jorqod, kienet qiegħda taqra**.
+## With an event
+- event in the plain past, joined by **meta**: **Kont qed norqod meta ċempilt.**
+## Two things at once
+- **Waqt li kont qed insajjar, hu kien qed jistudja.**
+## Habit or moment?
+- **Kont niekol hemm** I used to eat there; **Kont qed niekol** I was just eating.
+## Not
+- **Ma kontx qed norqod.**
+## Weather
+- **Kienet nieżla x-xita.** It was raining.
+@tables
+T Three pasts
+Maltese | English
+kilt | I ate
+kont niekol | I used to eat
+kont qed niekol | I was eating
+@examples
+Kont qed niekol. = I was eating.
+Kont qed norqod meta ċempilt. = I was sleeping when you rang.
+X'kont qed tagħmel? = What were you doing?
+Marija kienet qiegħda taqra. = Marija was reading.
+Ma kontx qed nisma'. = I wasn't listening.
+It-tfal kienu qed jilagħbu. = The children were playing.
+Kienet nieżla x-xita. = It was raining.
+Waqt li kont qed insajjar, daħal Pawlu. = While I was cooking, Pawlu came in.
+Konna qed nitkellmu dwarek. = We were talking about you.
+Fejn kont sejjer? = Where were you going? (to a man)
+Kien qed jistenna l-karozza tal-linja. = He was waiting for the bus.
+Rajtek meta kont qed tixtri l-ħobż. = I saw you when you were buying bread.
+@transform
+> Now, then
+Qed naqra. = I'm reading.
+Kont qed naqra. = I was reading.
+> Event, background
+Pawlu daħal. = Pawlu came in.
+Meta daħal Pawlu, kont qed niekol. = When Pawlu came in, I was eating.
+@dialogue
+A: Ċempiltlek u ma rrispondejtx! = I rang you and you didn't answer!
+B: Kont qed norqod. = I was sleeping.
+A: Fil-ħamsa ta' filgħaxija? = At five in the evening?
+B: Kont qed nipprattika! = I was practising!
+@mistakes
+Kont niekol meta ċempilt. for that moment | Kont qed niekol meta ċempilt. | Moment: **qed**.
+Kont qed kilt. | Kont qed niekol. | Present form.
+Qed kont niekol. | Kont qed niekol. | Order.
+@exercises
+F Kont ___ niekol. | qed | Moment.
+F ___ qed jorqod. (he was) | Kien | He.
+F Kont qed ___ meta ċempilt. (sleep) | norqod | I.
+F Ma kont___ qed nisma'. | x | Not.
+M "What were you doing?": | X'kont qed tagħmel? / X'għamilt kont? | 1 | **kont qed**.
+M "I used to eat there": | Kont qed niekol hemm. / Kont niekol hemm. | 2 | Habit.
+T We were eating. | Konna qed nieklu. | We.
+T She was reading. (**qed**) | Kienet qed taqra. | She.
+B meta / qed / daħal / naqra / kont / Pawlu | Kont qed naqra meta daħal Pawlu. | "I was reading when Pawlu came in."
+@summary
+- **kont qed** + present: in the middle of.
+- Event: plain past with **meta**.
+
+LESSON 40 | Earlier Past and Completion | Kien + perfect where appropriate, diġà, qabel and contextual temporal relationships; no forced English perfect equivalence.
+@intro
+I had eaten: **kont kilt**. Often the plain past with "already" will do.
+@rules
+## Form
+D slots kont:I was | kilt:I ate | diġà:already
+- **kien mar, kienet marret, konna spiċċajna**.
+## Often enough: past + word
+- **Diġà kilt.** I've already eaten. **Qabel mort, kilt.**
+## Have you ever?
+- **Qatt mort Għawdex?** Have you ever been to Gozo? **Qatt ma mort.** Never.
+## Just now
+- **Għadni kif kilt.** I've just eaten.
+## For two years: ili
+- **Ili sentejn hawn.** I've been here for two years. **ili, ilek, ilu, ilha, ilna, ilkom, ilhom** + present: **Ili naħdem hawn sena.**
+## Ago
+- **sentejn ilu** two years ago.
+## Not yet
+- **Kont għadni ma kiltx.** I hadn't eaten yet.
+@tables
+T Before and since
+Maltese | English
+Diġà spiċċajt. | I've already finished.
+Kont spiċċajt. | I had finished.
+Għadni kif spiċċajt. | I've just finished.
+Ili naħdem sena. | I've been working for a year.
+@examples
+Kont diġà kilt. = I had already eaten.
+Meta wasalna, kienu telqu. = When we arrived, they had left.
+Qatt mort Għawdex? = Have you ever been to Gozo?
+Qatt ma rajt is-silġ. = I've never seen snow.
+Għadni kif wasalt. = I've just arrived.
+Ili sentejn Malta. = I've been in Malta for two years.
+Ilna nafu lil xulxin għaxar snin. = We've known each other for ten years.
+Mort hemm sena ilu. = I went there a year ago.
+Qabel tlaqt, għalaqt it-tieqa. = Before I left, I closed the window.
+Kemm ilek titgħallem il-Malti? = How long have you been learning Maltese?
+Kienet nesiet iċ-ċavetta. = She had forgotten the key.
+Il-film kien diġà beda. = The film had already begun.
+@transform
+> Did, had done
+Telqu. = They left.
+Kienu telqu. = They had left.
+> For, ago
+Ili hawn sena. = I've been here for a year.
+Ġejt hawn sena ilu. = I came here a year ago.
+@dialogue
+A: Ilek tistenna? = Have you been waiting long?
+B: Ili siegħa! = For an hour!
+A: Skużi, għadni kif qomt. = Sorry, I've just got up.
+B: U jien kważi rqadt! = And I almost fell asleep!
+@mistakes
+Għandi kilt. | Kilt. | No "have" here.
+Għext hawn sentejn. for "still live" | Ili ngħix hawn sentejn. | **ili** + present.
+qabel sentejn for "two years ago" | sentejn ilu | **ilu** behind.
+@exercises
+F Kont ___ kilt. (already) | diġà | Had.
+F Il___ sentejn Malta. (I) | i | Me.
+F sena ___ (ago) | ilu | Behind.
+F ___ mort Għawdex? (ever) | Qatt | Ever.
+F Għadni ___ wasalt. (just) | kif | Just.
+M "I've been working here for a year": | Ili naħdem hawn sena. / Ħdimt hawn sena ilu. | 1 | Still going on.
+M "They had left": | Kienu jitilqu. / Kienu telqu. | 2 | Past + past.
+T I've never seen the film. | Qatt ma rajt il-film. | No **-x**.
+T I've just eaten. | Għadni kif kilt. | **għadni kif**.
+B wasalna / kien / l-film / beda / diġà / meta | Meta wasalna l-film kien diġà beda. | "When we arrived the film had already begun."
+@summary
+- **kont kilt** I had eaten; often just past + **diġà**.
+- **ili** + present: for (still). **ilu**: ago. **għadni kif**: just.
+
+LESSON 41 | Future Plans and Predictions | Se/ser + imperfect, intention with be going/planning equivalents and time context.
+@intro
+Will, going to: one small word, **se**, before the present.
+@rules
+## Form
+D slots Se:will | nara:I see | film:a film
+- **se** or **ser**; also **sejjer, sejra, sejrin** (full, agrees). The person is in the verb.
+## Often nothing
+- **Għada mmur il-Belt.** Tomorrow I'm going.
+## I will see him
+- **Se narah.**
+## be, have
+- **se nkun; se jkolli** I'll have; **se jkun hemm** there'll be.
+## Intention
+- **bi ħsiebni** I intend: **Bi ħsiebni nixtri dar.** **nippjana li**.
+## Prediction
+- **Se tagħmel ix-xita.** It's going to rain.
+## About to
+- **waslu biex** they're about to.
+@tables
+T Today, tomorrow
+Now | Will
+niekol | se niekol
+immur | se mmur
+hu għajjien | se jkun għajjien
+għandi | se jkolli
+@examples
+Se narah. = I will see him.
+Se mmur il-baħar. = I'm going to go to the sea.
+X'se tagħmel għada? = What are you going to do tomorrow?
+Marija se tiġi. = Marija will come.
+Se tagħmel ix-xita. = It's going to rain.
+Se nkun hemm fis-sitta. = I'll be there at six.
+Se jkolli tarbija. = I'm going to have a baby.
+Se jkun hemm ħafna nies. = There'll be a lot of people.
+Bi ħsiebni nixtri karozza. = I'm planning to buy a car.
+Għada mmorru Għawdex. = We're going to Gozo tomorrow.
+Meta se tasal? = When will you arrive?
+Is-sena d-dieħla se nitgħallem il-Malti. = Next year I'm going to learn Maltese.
+@transform
+> Now, will
+Nara l-baħar. = I see the sea.
+Se nara l-baħar. = I'll see the sea.
+> See him, will see him
+Narah. = I see him.
+Se narah. = I will see him.
+@dialogue
+A: X'se tagħmel fil-weekend? = What are you doing at the weekend?
+B: Se norqod. = I'm going to sleep.
+A: U l-Ħadd? = And on Sunday?
+B: Se nqum. Forsi! = I'm going to get up. Maybe!
+@mistakes
+Se mort. | Se mmur. | + present.
+Se jien niekol. | Se niekol. | **se** next to the verb.
+Se għandi | Se jkolli | Own future.
+@exercises
+F ___ narah. (will) | Se | Future.
+F Marija se ___. (come) | tiġi | She.
+F Se ___ hemm fis-sitta. (I be) | nkun | Be.
+F X'se ___ għada? (you do) | tagħmel | You.
+F Bi ħsieb___ nixtri dar. (I) | ni | Me.
+M "It's going to rain": | Se għamlet ix-xita. / Se tagħmel ix-xita. | 2 | Present form.
+M "I'll have time": | Se jkolli l-ħin. / Se għandi l-ħin. | 1 | **ikolli**.
+T I'm going to eat. | Se niekol. | **se**.
+T When are you going to come? (one person) | Meta se tiġi? | You.
+B se / l-baħar / kollha / mmorru / għada | Għada se mmorru l-baħar kollha. | "Tomorrow we're all going to the sea."
+@summary
+- **se / ser** + present. With a time word also without.
+- **se nkun, se jkolli, se jkun hemm**. **bi ħsiebni** I intend.
+
+LESSON 42 | Future Negation and Modals | M’iniex se, ma nistax, mhux se in relevant contexts, and expressions of certainty/possibility.
+@intro
+I won't, I can't, I may, I must: the other side of the future.
+@rules
+## Won't: mhux se
+D slots Mhux:not | se:will | niġi:I come
+- with person: **m'iniex se, mhuwiex se, mhix se**. All fine: **M'iniex se niġi.**
+## won't be, won't have
+- **mhux se nkun; mhux se jkolli ħin**.
+## Can't, won't be able
+- **ma nistax; mhux se nkun nista'**.
+## Refusal, never
+- **Qatt mhu se nibgħatha.** I'll never send it. **Ma rridx.**
+## Maybe, certainly
+- **forsi, jista' jkun li, żgur, bilfors** surely, by necessity.
+## Must (surely)
+- **Bilfors għajjien.** He must be tired.
+@tables
+T Yes and no
+Yes | No
+Se niġi. | Mhux se niġi.
+Se nkun hemm. | Mhux se nkun hemm.
+Nista' niġi. | Ma nistax niġi.
+Se jkolli ħin. | Mhux se jkolli ħin.
+@examples
+Mhux se niġi. = I'm not going to come.
+M'iniex se nixtriha. = I'm not going to buy it.
+Mhux se tagħmel ix-xita. = It isn't going to rain.
+Ma nistax niġi għada. = I can't come tomorrow.
+Mhux se jkolli ħin. = I won't have time.
+Forsi niġi. = Maybe I'll come.
+Żgur li tiġi. = She's sure to come.
+Mhux se nkun nista' ngħinek. = I won't be able to help you.
+Marija mhix se tistenna. = Marija won't wait.
+Jista' jkun li jkun magħluq. = It may be closed.
+Mhux se ninsa. = I won't forget.
+Bilfors marid. = He must be ill.
+@transform
+> Will, won't
+Se nixtri d-dar. = I'm going to buy the house.
+Mhux se nixtri d-dar. = I'm not going to buy the house.
+> Can, can't
+Nista' ngħinek. = I can help you.
+Ma nistax ngħinek. = I can't help you.
+@dialogue
+A: Se tiġi għada? = Are you coming tomorrow?
+B: Mhux se nkun nista'. = I won't be able to.
+A: Għaliex? = Why?
+B: Se nkun qed nistrieħ minn illum! = I'll be recovering from today!
+@mistakes
+Ma se niġix. | Mhux se niġi. | **mhux se**.
+Mhux se niġix. | Mhux se niġi. | No **-x**.
+Se ma nistax. | Mhux se nkun nista'. | Order.
+@exercises
+F ___ se niġi. (not) | Mhux | Won't.
+F M'ini___ se nixtriha. | ex | Me.
+F ___ niġi. (maybe) | Forsi | Perhaps.
+F Ma nista___ niġi. | x | Can't.
+F ___ marid. (he must be) | Bilfors | Surely.
+M "It isn't going to rain": | Mhux se tagħmel ix-xita. / Ma se tagħmilx ix-xita. | 1 | **mhux se**.
+M "I won't be able to": | mhux se nista'x / mhux se nkun nista' | 2 | Be + can.
+T I won't forget. | Mhux se ninsa. | **ninsa**.
+T Maybe she'll come. | Forsi tiġi. | **forsi**.
+B ħafna / mhux / ħin / jkolli / se / għada | Għada mhux se jkolli ħafna ħin. | "Tomorrow I won't have much time."
+@summary
+- **mhux se** + present, no **-x**. **ma nistax** can't.
+- **forsi, jista' jkun, żgur, bilfors**.
+
+LESSON 43 | Imperative – Affirmative | Second-person singular/plural patterns, weak verbs and common commands such as ejja, mur, agħmel.
+@intro
+Come, go, eat, look! Commands: the "you" form without **t-**.
+@rules
+## One person, several
+D slots tikteb:you write | ikteb!:write!
+- **ikteb, iktbu; aqra, aqraw; ixrob, ixorbu; iftaħ, iftħu; agħlaq, agħlqu**.
+## Short ones
+- **mur, morru** go; **ejja, ejjew** come; **kul, kulu** eat; **ħu, ħudu** take; **għid, għidu** say; **agħmel, agħmlu** do; **agħti** give; **ara, araw** look; **isma', isimgħu** listen; **oqgħod, oqogħdu** stay; **stenna, stennew** wait; **kun, kunu** be.
+## To me, for me
+- **għidli, agħtini, għinni** help me, **iktibli**.
+## Let's
+- **ejja** + we: **Ejja mmorru!**
+## Quick chain
+- **Mur ħu kafè!** Go and get a coffee!
+@tables
+T Commands
+One | Several | English
+ikteb! | iktbu! | write!
+mur! | morru! | go!
+kul! | kulu! | eat!
+ejja! | ejjew! | come!
+stenna! | stennew! | wait!
+@examples
+Ejja hawn! = Come here!
+Mur id-dar! = Go home!
+Kul! = Eat!
+Iftaħ il-bieb! = Open the door!
+Isma'! = Listen!
+Stenna ftit! = Wait a moment!
+Għinni! = Help me!
+Ejja mmorru! = Let's go!
+Agħtini l-melħ! = Give me the salt!
+Oqgħod bilqiegħda! = Sit down!
+Aqraw it-test! = Read the text! (several)
+Għidli l-verità! = Tell me the truth!
+@transform
+> You do, do!
+Tiftaħ it-tieqa. = You open the window.
+Iftaħ it-tieqa! = Open the window!
+> One, several
+Mur! = Go!
+Morru! = Go! (several)
+@dialogue
+A: Ejja, kul! = Come on, eat!
+B: Grazzi, xbajt. = Thanks, I'm full.
+A: Kul ftit ieħor! = Eat a little more!
+B: Nanna, din il-ħames platt! = Grandma, this is the fifth plate!
+@mistakes
+Tmur! as an order | Mur! | No **t-**.
+Iġi hawn! | Ejja hawn! | Irregular.
+Ejja mur for "let's go" | Ejja mmorru | We.
+@exercises
+F ___ hawn! (come) | Ejja | Irregular.
+F ___ id-dar! (go) | Mur | Short.
+F ___ il-bieb! (open) | Iftaħ | No **t-**.
+F Għin___! (me) | ni | Me.
+F Ejja mmorr___! | u | We.
+M To several: | Kul! / Kulu! | 2 | **-u**.
+M "Wait!": | Stenna! / Tistenna! | 1 | No **t-**.
+T Give me the book! (one person) | Agħtini l-ktieb! | **-ni**.
+T Listen! (one person) | Isma'! | Apostrophe.
+B jekk / it-tieqa / jogħġbok / iftaħ | Iftaħ it-tieqa, jekk jogħġbok! | "Open the window, please!"
+@summary
+- "You" form without **t-**; several **-u**.
+- **mur, ejja, kul, ħu, għid, ara**; **Ejja mmorru!**
+
+LESSON 44 | Negative Commands | Tgħidx, tagħmilx and forms with ma where appropriate, avoid oversimplified conjugation rules.
+@intro
+Don't! Keep the **t-** and add **-x**: **Tiktibx!**
+@rules
+## Form
+D slots t-:you | imur:go | -x:not | tmurx!:don't go!
+- several **-ux**: **tmorrux, tiktbux**.
+## Usually without ma
+- **Tgħidx!** Don't say! With **ma** it's rather a statement: **Ma tgħidx** you don't say.
+## Vowels move
+- **tagħmel: tagħmilx; tinsa: tinsiex; tibża': tibżax; tiekol: tikolx**.
+## Common
+- **Tibżax!** Don't be afraid! **Tinkwetax!** Don't worry! **Tinsiex!** Don't forget!
+## Signs
+- **Tipparkjax hawn.** also: **Hu pprojbit …**
+## With an object
+- **Tagħmlux!** Don't do it!
+@tables
+T Do, don't
+Do | Don't
+Mur! | Tmurx!
+Agħmel! | Tagħmilx!
+Kul! | Tikolx!
+Morru! | Tmorrux!
+@examples
+Tmurx! = Don't go!
+Tibżax! = Don't be afraid!
+Tinsiex iċ-ċavetta! = Don't forget the key!
+Tinkwetax! = Don't worry!
+Tagħmilx hekk! = Don't do that!
+Tibkix! = Don't cry!
+Tiftaħx it-tieqa! = Don't open the window!
+Tmorrux il-baħar! = Don't go to the sea! (several)
+Tgħid xejn! = Don't say anything!
+Tipparkjax hawn! = Don't park here!
+Tixrobx dak l-ilma! = Don't drink that water!
+Tkellimnix hekk! = Don't talk to me like that!
+@transform
+> Do, don't
+Iftaħ il-bieb! = Open the door!
+Tiftaħx il-bieb! = Don't open the door!
+> One, several
+Tibkix! = Don't cry!
+Tibkux! = Don't cry! (several)
+@dialogue
+A: Tinsiex il-ħalib! = Don't forget the milk!
+B: Ma ninsiex! = I won't!
+A: U x'insejt? = And what did you forget?
+B: Insejt il-ħanut fejn hu! = I forgot where the shop is!
+@mistakes
+Murx! | Tmurx! | Keep **t-**.
+Tagħmelx! | Tagħmilx! | **e** to **i**.
+Mhux tmur! | Tmurx! | **-x**.
+@exercises
+F Tmur___! | x | Don't.
+F Tibża___! | x | Don't.
+F Tagħm___lx hekk! | i | Vowel.
+F Tmorru___! (several) | x | **-ux**.
+F Tinsi___ iċ-ċavetta! | ex | Don't.
+M "Don't cry!": | Tibkix! / Ibkix! | 1 | **t-**.
+M "Don't do that!": | Agħmilx hekk! / Tagħmilx hekk! | 2 | **t-**.
+T Don't worry! (one person) | Tinkwetax! | **-x**.
+T Don't open the window! (one person) | Tiftaħx it-tieqa! | **-x**.
+B tinsiex / u / il-ħalib / l-ħobż | Tinsiex il-ħalib u l-ħobż! | "Don't forget the milk and the bread!"
+@summary
+- **t-** … **-x**, several **-ux**, usually no **ma**.
+- **Tibżax! Tinkwetax! Tinsiex! Tgħid xejn!**
+
+LESSON 45 | Requests, Offers and Suggestions | Jekk jogħġbok, tista’, nistgħu, ejja, ħa and ħalli; politeness and natural responses.
+@intro
+Could you, shall we, let me: and a review of Part 3.
+@rules
+## Could you …?
+D slots Tista':can you | tgħinni:you help me | jekk jogħġbok:please
+- **Tista' tgħidli fejn …?**
+## I'd like
+- **Nixtieq kafè. Ikolli kafè, jekk jogħġbok.** (at the bar)
+## Shall we? Let's
+- **Nistgħu mmorru? Ejja nieklu! Immorru?**
+## Let me
+- **Ħa nara!** Let me see! **Ħallini naħseb!** Let me think!
+## Offer
+- **Trid xi ħaġa? Nista' ngħinek?**
+## Answers
+- **Iva, b'pjaċir! Mela! Le, grazzi. Jiddispjaċini.**
+## To several
+- **jekk jogħġobkom**.
+@tables
+T Softer and softer
+Maltese | English
+Għinni! | Help me!
+Għinni, jekk jogħġbok! | Help me, please!
+Tista' tgħinni? | Can you help me?
+Tkun tista' tgħinni? | Would you be able to help me?
+@examples
+Tista' tgħinni, jekk jogħġbok? = Can you help me, please?
+Nixtieq kafè. = I'd like a coffee.
+Il-kont, jekk jogħġbok. = The bill, please.
+Tista' titkellem bil-mod? = Can you speak slowly?
+Ejja nieklu flimkien! = Let's eat together!
+Ħa nara! = Let me see!
+Nista' ngħinek? = Can I help you?
+Iva, b'pjaċir! = Yes, with pleasure!
+Trid tiġi magħna? = Would you like to come with us?
+Tista' tgħidli fejn hu l-ajruport? = Can you tell me where the airport is?
+Ħallini naħseb. = Let me think.
+Le, grazzi. = No, thank you.
+@transform
+> Order, request
+Agħlaq il-bieb! = Close the door!
+Tista' tagħlaq il-bieb? = Can you close the door?
+> Review: now, then, will
+Nara l-baħar. = I see the sea.
+Rajt il-baħar. = I saw the sea.
+Se nara l-baħar. = I'll see the sea.
+@dialogue
+A: Bonġu! X'tixtieq? = Good morning! What would you like?
+B: Nixtieq kafè u pastizz. = I'd like a coffee and a pastizz.
+A: Tal-ħaxix? = With vegetables?
+B: Tar-rikotta. U tnejn! = With ricotta. And two!
+@mistakes
+Irrid kafè! to a waiter | Nixtieq kafè. | Softer.
+Tista' għinni? | Tista' tgħinni? | You, you.
+Ħa tara for "let me see" | Ħa nara | I.
+@exercises
+F ___ tgħinni? (can you) | Tista' | Request.
+F ___ kafè. (I'd like) | Nixtieq | Soft.
+F ___ nara! (let me) | Ħa | Let me.
+F Il-kont, jekk ___. | jogħġbok | Please.
+M Review, "I used to swim": | Kont ngħum. / Kont għomt. | 1 | + present.
+M Review, "I won't come": | Ma se niġix. / Mhux se niġi. | 2 | **mhux se**.
+M Review, "Don't go!": | Tmurx! / Murx! | 1 | **t-**.
+T Let's go! | Ejja mmorru! | We.
+T Review: I had no time. | Ma kellix ħin. | **kelli**.
+T Review: Marija went to school. | Marija marret l-iskola. | She.
+B tista' / tgħidli / hu / l-bar / fejn | Tista' tgħidli fejn hu l-bar? | "Can you tell me where the bar is?"
+@summary
+- **Tista' …? Nixtieq … Ejja … Ħa nara. Ħallini …**
+- Part 3: **ktibt, kont, kont qed, se, mhux se, tmurx**.

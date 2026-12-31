@@ -1,0 +1,924 @@
+PART 1 | Alphabet, Pronunciation and Fundamentals | Beginner
+
+LESSON 1 | Hungarian Alphabet and Spelling | Latin alphabet, acute accents, double acute ő/ű and single multiletter letters cs, dz, dzs, gy, ly, ny, sz, ty, zs.
+@intro
+Hungarian looks long, but it is read as it is written. Learn the letters once and you can read everything aloud.
+@rules
+## Accents
+- **á é í ó ú** and **ő ű**: the accent means a long vowel, never stress.
+## Dots and double accents
+- **ö ü** short, **ő ű** the same sounds, long.
+## One sound, several letters
+D slots cs:ch | sz:s | zs:s in pleasure | gy:d + y | ny:n + y | ty:t + y | ly:y
+- **dz, dzs** are rare: **dzsungel** jungle. In a dictionary **cs** comes after **c**, as a letter of its own.
+## The surprise
+- **s** alone is English **sh**: **só** sho. **sz** is English **s**: **szó**.
+## Others
+- **c** ts, **j** y, **r** rolled, **h** always heard.
+@tables
+T Letters to watch
+Letter | Sound | Example
+s | sh | só (salt)
+sz | s | szó (word)
+c | ts | cica (kitty)
+cs | ch | csak (only)
+gy | d + y | magyar (Hungarian)
+zs | s in pleasure | zseb (pocket)
+@examples
+só = salt
+szó = word
+magyar = Hungarian
+cica = kitty
+csak = only
+zseb = pocket
+nyelv = language
+tyúk = hen
+lyuk = hole
+jó = good
+bőr = skin, leather
+dzsungel = jungle
+@transform
+> One letter, another word
+só = salt
+szó = word
+> Short and long
+bor = wine
+bőr = skin, leather
+@dialogue
+A: Hogy írod? = How do you spell it?
+B: Gy, u, l, a. Gyula. = Gy, u, l, a. Gyula.
+A: Négy betű? = Four letters?
+B: Igen, a gy egy betű! = Yes, gy is one letter!
+@mistakes
+só read as "so" | sho | **s** is sh.
+szó read as "sho" | so | **sz** is s.
+magyar read as "mag-yar" | mod-yor | **gy** is one sound.
+@exercises
+F ___ó (salt) | s | sh.
+F ma___ar (Hungarian) | gy | One sound.
+F ___ak (only) | cs | ch.
+M **sz** sounds like English: | s / sh | 1 | **s** alone is sh.
+M **c** sounds like: | k / ts | 2 | **cica**.
+T word | szó | With **sz**.
+T good | jó | **j** is y.
+B gy / a / egy / igen / betű | Igen, a gy egy betű. | "Yes, gy is one letter."
+@summary
+- **s** sh, **sz** s, **cs** ch, **zs** as in pleasure, **c** ts.
+- **gy, ny, ty** soft; **ly** and **j** y.
+- Accents make vowels long.
+
+LESSON 2 | Vowels and Length | Short/long contrasts, a/á, e/é, front/back and rounded vowel sounds.
+@intro
+Fourteen vowels in seven pairs. Length changes the word, so give the long ones their time.
+@rules
+## Just longer
+- **i í, o ó, u ú, ö ő, ü ű**: same sound, twice as long.
+## Longer and different
+- **a** is short and dark, like British "hot"; **á** is long and open, like "father" (but brighter).
+- **e** is open, like "bed"; **é** is long, near "say" without the y.
+D slots a:hot | á:father | e:bed | é:say
+## Lips forward
+- **ö ő** as in German schön; **ü ű** as in French tu.
+## Never swallowed
+- Every vowel stays clear, also at the end: **alma** apple.
+@tables
+T Pairs
+Short | Long
+bor wine | bór boron
+kor age | kór illness
+örül is glad | őrül goes mad
+kerek round | kerék wheel
+@examples
+alma = apple
+ház = house
+kerek = round
+kerék = wheel
+kor = age
+kór = illness
+öt = five
+ül = sits
+fű = grass
+víz = water
+út = road
+kér = asks for
+@transform
+> Length changes the word
+kor = age
+kór = illness
+> Length and sound
+kerek = round
+kerék = wheel
+@dialogue
+A: Örülök! = I'm glad!
+B: Őrülök? = I'm going mad?
+A: Nem! Örülök! = No! I'm glad!
+B: Én is örülök. = I'm glad too.
+@mistakes
+Stressing the accented vowel | long, not stressed | Stress is on the first syllable.
+ház with a short a | ház, long | **á** is long.
+alma with a weak last a | both clear | No swallowing.
+@exercises
+F h___z (house) | á | Long.
+F v___z (water) | í | Long.
+F ___t (five) | ö | Short.
+M "wheel" is: | kerék / kerek | 1 | The other: round.
+M **a** sounds like the vowel in: | hot / father | 1 | Short and dark.
+T apple | alma | Two clear vowels.
+T road | út | Long.
+B is / örülök / nagyon / én | Én is nagyon örülök. | "I'm very glad too."
+@summary
+- Accent = long. **a / á** and **e / é** also change sound.
+- **ö ő, ü ű**: lips forward.
+- Every vowel is clear.
+
+LESSON 3 | Consonants and Digraphs | S versus sz, cs, zs, gy, ty, ny, j/ly; double letters, digraph length and sound assimilation.
+@intro
+Consonants can be long too, and neighbours change each other a little.
+@rules
+## s and sz again
+- **s** sh, **sz** s, **zs** voiced sh, **z** z.
+## Soft ones
+- **gy** as in "during" (British), **ty** as in "tune", **ny** as in "canyon".
+## j and ly
+- both y: **jó, lyuk, hely** place. Only the spelling differs.
+## Double is long
+D slots megy:goes, short | meggy:sour cherry, long
+- Long **sz** is written **ssz**, long **gy** is **ggy**, long **ny** is **nny**: **asszony** woman, **könnyű** easy.
+## Neighbours
+- Voiced before voiced, voiceless before voiceless: **népdal** folk song: nébdal; **zsebkendő**: zsepkendő.
+- **t + j** and **d + j** melt: **tudja** knows it: tuggya; **látja** sees it: láttya.
+@tables
+T Short and long
+Short | Long
+megy goes | meggy sour cherry
+hal fish | hall hears
+kas basket | kassza cash desk
+ara bride | arra that way
+@examples
+hely = place
+megy = goes
+meggy = sour cherry
+hal = fish
+hall = hears
+asszony = woman
+könnyű = easy, light
+anya = mother
+tyúk = hen
+népdal = folk song
+tudja = he knows it
+kutya = dog
+@transform
+> Short and long
+hal = fish
+hall = hears
+> Written and spoken
+látja = he sees it
+tudja = he knows it
+@dialogue
+A: Mit kérsz? = What would you like?
+B: Meggyet. = Sour cherries.
+A: Megyek! = I'm going!
+B: Nem! Meggyet! = No! Sour cherries!
+@mistakes
+hely with an l sound | y at the end | **ly** is y.
+hall like hal | long l | Another word.
+aszszony | asszony | Long **sz** is **ssz**.
+@exercises
+F he___ (place) | ly | y sound.
+F ku___a (dog) | ty | Soft.
+F a___ony (woman) | ssz | Long.
+M "sour cherry": | meggy / megy | 1 | Long.
+M **tudja** is said: | tuggya / tud-ja | 1 | **d + j** melt.
+T fish | hal | Short.
+T mother | anya | **ny**.
+B nagyon / jó / kutya / a | A kutya nagyon jó. | "The dog is very good."
+@summary
+- **ly** and **j** are both y.
+- Double = long: **hal / hall**; **ssz, ggy, nny**.
+- **t, d + j** melt; voiced and voiceless neighbours agree.
+
+LESSON 4 | Vowel Harmony | Front/back and rounded front vowel suffix variants; neutral vowels, irregular stems and exceptions.
+@intro
+The heart of Hungarian endings: a dark word takes a dark ending, a bright word a bright one.
+@rules
+## Two teams
+D slots a á o ó u ú:back, dark | e é i í ö ő ü ű:front, bright
+- **házban** in the house, **kertben** in the garden.
+## Two shapes
+- **-ban / -ben, -nak / -nek, -val / -vel**.
+## Three shapes
+- Rounded front words (**ö ő ü ű** in the last syllable) may want their own: **-hoz / -hez / -höz**: **házhoz, kerthez, tükörhöz**.
+## Mixed words
+- With **e, é, i, í** and a back vowel: usually back: **papír: papírban**. Compounds: the last part decides: **Budapest: Budapesten**.
+## Exceptions
+- Some words with only **i, í** or **é** take back endings: **híd: hídon** on the bridge, **cél: célom**.
+@tables
+T Harmony
+Word | in | to
+ház | házban | házhoz
+kert | kertben | kerthez
+tükör | tükörben | tükörhöz
+papír | papírban | papírhoz
+@examples
+házban = in a house
+kertben = in a garden
+a városban = in the town
+az étteremben = in the restaurant
+a házhoz = to the house
+a kerthez = to the garden
+a tükörhöz = to the mirror
+papírban = in paper
+Budapesten = in Budapest
+a hídon = on the bridge
+könyvben = in a book
+autóval = by car
+@transform
+> The same ending, two shapes
+ház, házban = house, in a house
+kert, kertben = garden, in a garden
+> Three shapes
+a házhoz = to the house
+a kerthez = to the garden
+a tükörhöz = to the mirror
+@dialogue
+A: Hol van a cica? = Where's the kitty?
+B: A házban. = In the house.
+A: És a kutya? = And the dog?
+B: A kertben. Szerencsére! = In the garden. Luckily!
+@mistakes
+kertban | kertben | Bright word.
+házben | házban | Dark word.
+hídön | hídon | Exception: back.
+@exercises
+F ház___ (in) | ban | Dark.
+F kert___ (in) | ben | Bright.
+F tükör___ (to) | höz | Rounded.
+F papír___ (in) | ban | Mixed: back.
+M "in a book": | könyvben / könyvban | 1 | Front.
+M "on the bridge": | a híden / a hídon | 2 | Exception.
+T in the garden | a kertben | **-ben**.
+T in the town | a városban | **-ban**.
+B a / a / kertben / kutya / van | A kutya a kertben van. | "The dog is in the garden."
+@summary
+- Back **a o u**, front **e i ö ü**.
+- Endings in pairs or threes: **-ban / -ben, -hoz / -hez / -höz**.
+- Mixed: mostly back. **híd, cél**: back.
+
+LESSON 5 | Stress and Connected Speech | First-syllable word stress, length, voicing, assimilation and reading practice.
+@intro
+Stress is the easiest rule in Hungarian: always the first syllable. Always.
+@rules
+## First syllable
+D slots Bu:strong | da:light | pest:light
+- Also in long words and foreign names: **étterem, telefon, egyetem**.
+## Length stays
+- A long vowel later in the word is long but not stressed: **kávé, tanár**.
+## In the sentence
+- Little words lean on the next: **a ház, nem tudom**. The most important word, just before the verb, is strongest.
+## Melody
+- Statements fall. Yes-no questions rise and then fall on the last syllable but one: **Magyar vagy?**
+## Joined-up speech
+- **egy kicsit** a little: ety-kicsit; **mit csinálsz**: mitcsinász, everyday.
+@tables
+T First syllable
+Word | English
+**ká**vé | coffee
+**te**lefon | telephone
+**e**gyetem | university
+**kö**szönöm | thank you
+@examples
+Budapest = Budapest
+kávé = coffee
+telefon = telephone
+egyetem = university
+tanár = teacher
+étterem = restaurant
+Nem tudom. = I don't know.
+Magyar vagy? = Are you Hungarian?
+Magyar vagyok. = I'm Hungarian.
+egy kicsit = a little
+Magyarország = Hungary
+köszönöm = thank you
+@transform
+> Statement, question
+Itt van. = He's here.
+Itt van? = Is he here?
+> Long word, same place
+tanár = teacher
+tanárnő = woman teacher
+@dialogue
+A: Beszélsz magyarul? = Do you speak Hungarian?
+B: Egy kicsit. = A little.
+A: Nagyon jó! = Very good!
+B: Csak ezt tudom! = That's all I know!
+@mistakes
+kávé with stress on é | **ká**vé | First syllable.
+Budapest with stress on pest | **Bu**dapest | First syllable.
+Raising the very last syllable of a question | up, then down | Melody.
+@exercises
+F Bu___pest | da | Second, light.
+F Nem ___. (I know) | tudom | "I don't know."
+F egy ___ (a little) | kicsit | Amount.
+M In **telefon** the stress is on: | fon / te | 2 | First.
+M In **kávé** the **é** is: | stressed / long | 2 | Stress is on **ká**.
+T thank you | köszönöm | Polite.
+T teacher | tanár | Stress on **ta**.
+B egy / kicsit / magyarul / beszélek | Egy kicsit beszélek magyarul. | "I speak a little Hungarian."
+@summary
+- Stress: first syllable, always.
+- Long vowels stay long without stress.
+- Yes-no questions rise, then fall.
+
+LESSON 6 | Greetings and Introductions | Szia, jó napot, köszönöm, apologies, te versus Ön/Maga and polite register.
+@intro
+Hello, thanks, sorry, and the question every visitor meets: **te** or **Ön**?
+@rules
+## Among friends
+- **Szia!** hello and bye (one person), **Sziasztok!** (several). **Helló!**
+## Polite
+- **Jó reggelt!** morning, **Jó napot!** day, **Jó estét!** evening; goodbye **Viszontlátásra!**, everyday **Viszlát!**
+D slots Jó:good | nap-:day | -ot:object | kívánok:I wish
+## Thanks, sorry
+- **Köszönöm. Szívesen.** You're welcome. **Bocsánat. Elnézést.** Excuse me.
+## You
+- **te** friends, family, children. **Ön** polite, takes the "he" form: **Hogy van?** **Maga** also polite, but can sound cold or old.
+## Name
+- **Kovács Anna vagyok.** Family name first!
+@tables
+T Friendly and polite
+Friendly | Polite | English
+Szia! | Jó napot! | Hello!
+Hogy vagy? | Hogy van? | How are you?
+Hogy hívnak? | Hogy hívják? | What's your name?
+Szia! | Viszontlátásra! | Goodbye!
+@examples
+Jó reggelt! = Good morning!
+Jó napot kívánok! = Good day!
+Szia! = Hi! Bye!
+Sziasztok! = Hi, everybody!
+Köszönöm szépen! = Thank you very much!
+Szívesen. = You're welcome.
+Bocsánat! = Sorry!
+Hogy vagy? = How are you?
+Jól vagyok, köszönöm. = I'm fine, thank you.
+Hogy hívnak? = What's your name?
+Annának hívnak. = My name is Anna.
+Viszontlátásra! = Goodbye!
+@transform
+> Friendly, polite
+Hogy vagy? = How are you?
+Hogy van? = How are you? (polite)
+> One, several
+Szia! = Hi!
+Sziasztok! = Hi, everybody!
+@dialogue
+A: Jó napot kívánok! Kovács vagyok. = Good day! I'm Kovács.
+B: Jó napot! Szabó Péter. Örvendek. = Good day! Péter Szabó. Pleased to meet you.
+A: Tegeződjünk! Anna vagyok. = Let's say te! I'm Anna.
+B: Szia, Anna! = Hi, Anna!
+@mistakes
+Jó napot, Anna! to a friend | Szia, Anna! | Friendly.
+Hogy vagy? to an old stranger | Hogy van? | Polite.
+Anna Kovács as the Hungarian order | Kovács Anna | Family name first.
+@exercises
+F Jó reggel___! | t | Object of "I wish".
+F ___ szépen! (thanks) | Köszönöm | Thanks.
+F Hogy ___? (are you, friend) | vagy | **te**.
+F Annának ___. (I'm called) | hívnak | Name.
+M To two friends: | Szia! / Sziasztok! | 2 | Several.
+M To a doctor: | Hogy van? / Hogy vagy? | 1 | Polite.
+T Good evening! | Jó estét! | With **-t**.
+T Sorry! | Bocsánat! | Or **Elnézést**.
+B vagyok / szépen / jól / köszönöm | Jól vagyok, köszönöm szépen. | "I'm fine, thank you very much."
+@summary
+- **Szia, Sziasztok**; **Jó napot kívánok, Viszontlátásra**.
+- **te** friendly, **Ön** polite with the "he" form.
+- Family name first.
+
+LESSON 7 | Basic Sentence Structure | Topic and focus, neutral verb and object order, omitted subject and simple statements.
+@intro
+Word order is free, but not careless: what matters most stands right before the verb.
+@rules
+## Neutral
+D slots Anna:who | kávét:coffee | iszik:drinks
+- A plain object without article goes before the verb: **Kávét iszik.** She's having coffee.
+- With "the", usually after: **Anna issza a kávét.**
+## Spotlight: just before the verb
+- **ANNA iszik kávét.** It's Anna who is having coffee.
+## I, you are left out
+- **Kávét iszom.** The ending says "I".
+## Topic first
+- What we are talking about goes first: **A kávét Anna issza.**
+## No "it is" and no "do"
+- **Anna tanár. Hideg van.** It's cold.
+@tables
+T One sentence, three lights
+Sentence | Light on
+Anna kávét iszik. | neutral
+Anna iszik kávét. | Anna
+Anna issza a kávét. | the coffee we know
+@examples
+Anna kávét iszik. = Anna is drinking coffee.
+Kávét iszom. = I'm drinking coffee.
+Péter tanár. = Péter is a teacher.
+Hideg van. = It's cold.
+Magyarul tanulok. = I'm learning Hungarian.
+Anna Budapesten lakik. = Anna lives in Budapest.
+A gyerek játszik. = The child is playing.
+Újságot olvasok. = I'm reading a newspaper.
+Esik az eső. = It's raining.
+Itt vagyok. = I'm here.
+Péter otthon van. = Péter is at home.
+Szeretem a kávét. = I like coffee.
+@transform
+> Neutral and spotlight
+Anna Budapesten lakik. = Anna lives in Budapest.
+Anna lakik Budapesten. = It's Anna who lives in Budapest.
+> With and without "I"
+Én kávét iszom. = As for me, I'm having coffee.
+Kávét iszom. = I'm having coffee.
+@dialogue
+A: Mit csinálsz? = What are you doing?
+B: Újságot olvasok. = I'm reading a newspaper.
+A: És Péter? = And Péter?
+B: Péter alszik. Az újság alatt! = Péter's asleep. Under the newspaper!
+@mistakes
+Én iszom én kávét. | Kávét iszom. | The ending is enough.
+Iszom kávét. as a neutral start | Kávét iszom. | Plain object before the verb.
+Péter van tanár. | Péter tanár. | No "is" here.
+@exercises
+F Anna ___ iszik. (coffee) | kávét | Before the verb.
+F Péter ___. (teacher) | tanár | No "is".
+F Hideg ___. (it is) | van | Weather.
+M "I'm learning Hungarian" (neutral): | Magyarul tanulok. / Tanulok én magyarul. | 1 | Before the verb.
+M The spotlight falls on the word: | just before the verb / after the verb | 1 | Focus.
+T I'm here. | Itt vagyok. | Place first.
+T I'm drinking coffee. | Kávét iszom. | No "I".
+B iszik / kertben / anna / kávét / a | Anna a kertben kávét iszik. | "Anna is drinking coffee in the garden."
+@summary
+- Important word right before the verb.
+- Plain object before, "the" object usually after.
+- Leave out "I, you"; no "is" in **Péter tanár**.
+
+LESSON 8 | Subject Pronouns | Én, te, ő, mi, ti, ők; no masculine/feminine distinction, formal third-person address.
+@intro
+**Ő** is he and she. There is no gender in Hungarian, not even here.
+@rules
+## The set
+D slots én:I | te:you | ő:he or she | mi:we | ti:you all | ők:they
+## Mostly silent
+- **Tanulok.** I'm studying. Say **én** for contrast: **Én tanulok, te alszol.**
+## He or she
+- **Ő orvos.** He or she is a doctor. For things: **ez, az**, or nothing.
+## Polite
+- **Ön, Önök** take the forms of **ő, ők**: **Ön tanár?**
+## Too, not
+- **én is** me too; **én sem** me neither.
+@tables
+T Pronouns
+One | Several
+én I | mi we
+te you | ti you all
+ő he, she | ők they
+Ön you, polite | Önök you, polite, several
+@examples
+Én Anna vagyok. = I'm Anna.
+Te ki vagy? = Who are you?
+Ő orvos. = She's a doctor.
+Mi itt lakunk. = We live here.
+Ti magyarok vagytok? = Are you Hungarian? (several)
+Ők a szomszédok. = They're the neighbours.
+Ön tanár? = Are you a teacher? (polite)
+Én is tanulok. = I'm studying too.
+Én tanulok, te alszol. = I'm studying, you're sleeping.
+Én sem tudom. = I don't know either.
+Ő az! = That's him! That's her!
+Önök hol laknak? = Where do you live? (polite, several)
+@transform
+> Silent and strong
+Budapesten lakom. = I live in Budapest.
+Én Budapesten lakom, ő Bécsben. = I live in Budapest, he lives in Vienna.
+> Friendly, polite
+Te tanár vagy? = Are you a teacher?
+Ön tanár? = Are you a teacher? (polite)
+@dialogue
+A: Ki az? = Who's that?
+B: Ő a főnök. = That's the boss.
+A: Férfi vagy nő? = A man or a woman?
+B: A magyar nyelv nem mondja meg! = The Hungarian language doesn't say!
+@mistakes
+Ő for a book | az, ez | **ő** is for people.
+Ön vagy tanár? | Ön tanár? | "He" form.
+Én én Anna vagyok. | Anna vagyok. | Once, or not at all.
+@exercises
+F ___ orvos. (she) | Ő | He or she.
+F ___ itt lakunk. | Mi | We.
+F Én ___ tanulok. (too) | is | After the word.
+F ___ a szomszédok. (they) | Ők | Several.
+M Polite "you" (one person): | Ti / Ön | 2 | With the "he" form.
+M "Me neither" uses: | sem / is | 1 | **is**: too.
+T Who are you? (friend) | Te ki vagy? | Or **Ki vagy?**
+T We live here. | Itt lakunk. | Or with **mi**.
+B pedig / én / alszol / tanulok / te | Én tanulok, te pedig alszol. | "I'm studying and you're sleeping."
+@summary
+- **én, te, ő, mi, ti, ők; Ön, Önök**.
+- **ő**: he and she. No gender.
+- Usually left out; **is** too, **sem** neither.
+
+LESSON 9 | To Be – Lenni | Vagyok, vagy, van, vagyunk, vagytok, vannak; third-person present omission in nominal/adjectival predicates versus existence and location.
+@intro
+To be, with a trick: in "he is a teacher" the word "is" vanishes. In "he is here" it stays.
+@rules
+## Forms
+D slots vagyok:I am | vagy:you are | van:is | vagyunk:we are | vagytok:you all are | vannak:are
+## Who or what, how: no van, vannak
+- **Péter tanár. A ház nagy. Ők diákok.**
+- But with I, you, we: **Diák vagyok. Fáradt vagy.**
+## Where, when, there is: van stays
+- **Péter itt van. Van kávé.** There's coffee. **Jól van.** He's fine.
+## Not
+- **nem vagyok**; **Péter nem tanár.** But: **nincs** isn't here, there isn't: **Péter nincs itt. Nincs kávé.** Several: **nincsenek**.
+@tables
+T With and without "is"
+Kind | Yes | No
+what | Péter tanár. | Péter nem tanár.
+how | A ház nagy. | A ház nem nagy.
+where | Péter itt van. | Péter nincs itt.
+there is | Van kávé. | Nincs kávé.
+@examples
+Diák vagyok. = I am a student.
+Péter tanár. = Péter is a teacher.
+A ház nagy. = The house is big.
+Fáradt vagy? = Are you tired?
+Itt vagyunk. = We're here.
+Hol van Anna? = Where's Anna?
+Anna otthon van. = Anna is at home.
+Van kávé? = Is there any coffee?
+Nincs kávé. = There's no coffee.
+Nem vagyok orvos. = I'm not a doctor.
+A gyerekek a kertben vannak. = The children are in the garden.
+Péter nincs itt. = Péter isn't here.
+@transform
+> What, where
+Péter orvos. = Péter is a doctor.
+Péter itt van. = Péter is here.
+> Yes, no
+Van tej. = There's milk.
+Nincs tej. = There's no milk.
+@dialogue
+A: Van kávé? = Is there any coffee?
+B: Nincs. = No.
+A: Van tea? = Is there any tea?
+B: Nincs. De van víz! = No. But there's water!
+@mistakes
+Péter van tanár. | Péter tanár. | What: no **van**.
+Péter itt. | Péter itt van. | Where: **van**.
+Nem van kávé. | Nincs kávé. | **nincs**.
+@exercises
+F Diák ___. (I am) | vagyok | I.
+F Anna otthon ___. (is) | van | Where.
+F ___ kávé. (there's no) | Nincs | Not there.
+F Hol ___ a gyerekek? (are) | vannak | Several.
+M "The house is big": | A ház nagy. / A ház van nagy. | 1 | How: no **van**.
+M "Péter isn't a doctor": | Péter nincs orvos. / Péter nem orvos. | 2 | What: **nem**.
+T Péter isn't here. | Péter nincs itt. | Where.
+T I'm not tired. | Nem vagyok fáradt. | **nem**.
+B ma / otthon / gyerekek / vannak / a | A gyerekek ma otthon vannak. | "The children are at home today."
+@summary
+- **vagyok, vagy, van, vagyunk, vagytok, vannak**.
+- What, how: no **van**. Where, there is: **van**.
+- **nem** or **nincs, nincsenek**.
+
+LESSON 10 | Nouns and Gender | No grammatical gender; noun stems, articles, and suffixing rather than noun gender agreement.
+@intro
+No gender, no der-die-das. A noun just collects endings, like beads on a string.
+@rules
+## No gender
+- **a férfi** the man, **a nő** the woman, **a ház** the house: one "the".
+- For a woman's job, **-nő** may be added: **tanárnő**.
+## Beads
+D slots ház:house | -a-:his | -i-:several | -m:my | -ban:in
+- one house: **ház**; my houses: **házaim**; in my houses: **házaimban**.
+## The order is fixed
+- noun, whose, how many, then case.
+## The adjective gets nothing
+- **nagy ház, nagy házban**.
+@tables
+T A word grows
+Form | English
+ház | house
+házak | houses
+házam | my house
+házamban | in my house
+házaimban | in my houses
+@examples
+a férfi = the man
+a nő = the woman
+a gyerek = the child
+ház = house
+házak = houses
+házban = in a house
+a házam = my house
+a házamban = in my house
+nagy ház = a big house
+nagy házban = in a big house
+tanárnő = woman teacher
+asztal és szék = a table and a chair
+@transform
+> Bead by bead
+ház = house
+házam = my house
+házamban = in my house
+> The adjective stands still
+új autó = a new car
+új autóban = in a new car
+@dialogue
+A: Mi ez a hosszú szó? = What's this long word?
+B: Házaimban. = Házaimban.
+A: És mit jelent? = And what does it mean?
+B: „A házaimban.” Csak egy házam van! = "In my houses." I've only got one!
+@mistakes
+házbanom | házamban | Whose first, then case.
+nagyban ház | nagy házban | Adjective without ending.
+Asking for the gender | there is none | One "the".
+@exercises
+F ház___ (houses) | ak | Several.
+F házam___ (in my house) | ban | Case last.
+F nagy ház___ (in a big house) | ban | Only on the noun.
+M "in my house": | házamban / házbanam | 1 | Whose, then case.
+M "the woman": | a nő / az nő | 1 | Before a consonant **a**.
+T the man | a férfi | No gender.
+T a big house | nagy ház | Or **egy nagy ház**.
+B van / házban / gyerek / a / a | A gyerek a házban van. | "The child is in the house."
+@summary
+- No gender.
+- Noun + whose + several + case.
+- The adjective stays bare.
+
+LESSON 11 | Singular and Plural | Plural -k, linking vowels and exceptions; singular after numerals and quantifiers.
+@intro
+Several: **-k**. But after a number, one is enough: **két ház**.
+@rules
+## After a vowel
+- **-k**: **autó: autók**. Final **a, e** get long: **alma: almák, kefe: kefék**.
+## After a consonant: a link
+D slots asztal:table | -o-:link | -k:several | asztalok:tables
+- back **-ok** (some **-ak**: **házak, tollak**), front **-ek**: **székek**, rounded **-ök**: **gyümölcsök**.
+## Shorter stems
+- **madár: madarak, kéz: kezek; étterem: éttermek, bokor: bokrok; ló: lovak**.
+## Numbers, many
+- singular! **három ház, sok ember, néhány alma**.
+## Predicate
+- **A házak nagyok.** The houses are big.
+@tables
+T Several
+One | Several | English
+autó | autók | cars
+alma | almák | apples
+asztal | asztalok | tables
+ház | házak | houses
+szék | székek | chairs
+gyümölcs | gyümölcsök | fruits
+@examples
+autók = cars
+almák = apples
+asztalok = tables
+házak = houses
+székek = chairs
+gyümölcsök = fruits
+madarak = birds
+három ház = three houses
+sok ember = many people
+A házak nagyok. = The houses are big.
+A gyerekek játszanak. = The children are playing.
+néhány könyv = a few books
+@transform
+> One, several
+A könyv érdekes. = The book is interesting.
+A könyvek érdekesek. = The books are interesting.
+> Several, with a number
+könyvek = books
+öt könyv = five books
+@dialogue
+A: Hány gyereked van? = How many children have you got?
+B: Három gyerekem van. = I've got three children.
+A: És macskák? = And cats?
+B: Két macska. És kétszáz egér! = Two cats. And two hundred mice!
+@mistakes
+három házak | három ház | Number + singular.
+almak | almák | **a** gets long.
+A házak nagy. | A házak nagyok. | Predicate shows several.
+@exercises
+F autó___ (cars) | k | After a vowel.
+F alm___k (apples) | á | Long.
+F szék___ (chairs) | ek | Front.
+F három ___ (houses) | ház | Singular.
+M "many people": | sok emberek / sok ember | 2 | Singular.
+M "The houses are big": | A házak nagyok. / A házak nagy. | 1 | Predicate.
+T five books | öt könyv | Singular.
+T the children | a gyerekek | **-ek**.
+B játszanak / a / a / kertben / gyerekek | A gyerekek a kertben játszanak. | "The children are playing in the garden."
+@summary
+- **-k** with a link: **-ok, -ak, -ek, -ök**; **alma: almák**.
+- Numbers and **sok**: singular.
+- **A házak nagyok.**
+
+LESSON 12 | Definite and Indefinite Articles | A/az, egy and zero article; specificity and verb-conjugation connection.
+@intro
+The, a, and nothing at all. Hungarian uses "the" more than English and "a" less.
+@rules
+## the
+- **a** before a consonant, **az** before a vowel: **a ház, az alma**. Never changes.
+## a
+- **egy**, also "one": **egy ház**.
+## Nothing
+D slots Kávét:coffee, no article | iszom:I drink
+- jobs: **Tanár vagyok.** general objects: **Újságot olvasok.**
+## "The" in general statements
+- **Szeretem a kávét.** I like coffee. **A kutya hűséges.** Dogs are faithful.
+## With "my" and "this"
+- **a könyvem** my book, **ez a könyv** this book.
+## Why it matters
+- "the" picks another verb form: **látok egy házat, látom a házat** (lesson 18).
+@tables
+T Three choices
+bare | a | the
+kávét iszom | egy kávét iszom | iszom a kávét
+I drink coffee | I drink a coffee | I drink the coffee
+@examples
+a ház = the house
+az alma = the apple
+az autó = the car
+egy ház = a house
+Tanár vagyok. = I'm a teacher.
+Szeretem a kávét. = I like coffee.
+Kávét iszom. = I'm drinking coffee.
+Ez a könyv jó. = This book is good.
+Itt van a könyvem. = Here's my book.
+Van egy kutyám. = I have a dog.
+A gyerekek szeretik a csokit. = Children like chocolate.
+Az idő szép. = The weather is lovely.
+@transform
+> a, the
+egy alma = an apple
+az alma = the apple
+> New, known
+Van itt egy étterem. = There's a restaurant here.
+Az étterem jó. = The restaurant is good.
+@dialogue
+A: Szereted a kávét? = Do you like coffee?
+B: Igen, de most teát iszom. = Yes, but now I'm having tea.
+A: Az a kávém! = That's my coffee!
+B: Ez tea volt? = Was this tea?
+@mistakes
+a alma | az alma | Before a vowel.
+Egy tanár vagyok. | Tanár vagyok. | Job.
+Szeretem kávét. | Szeretem a kávét. | General: "the".
+@exercises
+F ___ alma (the) | az | Vowel.
+F ___ ház (the) | a | Consonant.
+F Szeretem ___ kávét. | a | General.
+F Van ___ kutyám. (a) | egy | One.
+M "I'm a doctor": | Orvos vagyok. / Az orvos vagyok. | 1 | Bare.
+M "this book": | ez könyv / ez a könyv | 2 | With "the".
+T the car | az autó | Vowel.
+T a house | egy ház | **egy**.
+B van / étterem / jó / egy / itt | Van itt egy jó étterem. | "There's a good restaurant here."
+@summary
+- **a / az** the, **egy** a.
+- Jobs and general objects: bare. Likes: **a**.
+- **ez a könyv, a könyvem**.
+
+LESSON 13 | Adjectives | Attributive adjectives usually uninflected, predicative plural and degree; demonstrative agreement exceptions.
+@intro
+Before the noun the adjective is frozen. After it, it wakes up and shows "several".
+@rules
+## Before
+D slots nagy:big, frozen | házak:houses
+- **nagy ház, nagy házak, nagy házban**.
+## After, as predicate
+- **A ház nagy. A házak nagyok.** Endings **-ok, -ak, -ek, -ök**: **szépek, pirosak, újak**.
+## very, too
+- **nagyon** very, **túl** too, **elég** quite.
+## This, that agree
+- **ez a ház, ezek a házak, ebben a házban** (the exception).
+## No noun: it takes everything
+- **A pirosat kérem.** I'd like the red one.
+@tables
+T Frozen and awake
+Before | After
+új autó | Az autó új.
+új autók | Az autók újak.
+szép képek | A képek szépek.
+@examples
+nagy ház = a big house
+nagy házak = big houses
+A házak nagyok. = The houses are big.
+piros autó = a red car
+Az autók pirosak. = The cars are red.
+Nagyon szép! = Very beautiful!
+Ez túl drága. = This is too expensive.
+A gyerekek fáradtak. = The children are tired.
+A pirosat kérem. = I'd like the red one.
+egy fiatal nő = a young woman
+hideg víz = cold water
+A leves meleg. = The soup is warm.
+@transform
+> Before, after
+szép virágok = beautiful flowers
+A virágok szépek. = The flowers are beautiful.
+> One, several
+A szoba kicsi. = The room is small.
+A szobák kicsik. = The rooms are small.
+@dialogue
+A: Melyiket kéri? = Which one would you like?
+B: A kék nagyon szép. = The blue one is very nice.
+A: És a piros? = And the red one?
+B: A piros olcsó. A pirosat kérem! = The red one is cheap. I'll take the red one!
+@mistakes
+nagyok házak | nagy házak | Frozen before.
+A házak nagy. | A házak nagyok. | Awake after.
+nagyon drága for "too expensive" | túl drága | **nagyon**: very.
+@exercises
+F ___ házak (big) | nagy | Frozen before the noun.
+F A házak nagy___. | ok | Awake.
+F ___ szép! (very) | Nagyon | Degree.
+F A piros___ kérem. | at | Object.
+M "The cars are red": | Az autók pirosak. / Az autók piros. | 1 | Several.
+M "too expensive": | nagyon drága / túl drága | 2 | Too.
+T a red car | piros autó | Or with **egy**.
+T The children are tired. | A gyerekek fáradtak. | **-ak**.
+B a / virágok / a / szépek / kertben | A virágok a kertben szépek. | "The flowers in the garden are beautiful."
+@summary
+- Before the noun: no ending. After: **-ok, -ak, -ek, -ök**.
+- **nagyon** very, **túl** too.
+- Without a noun it takes all endings: **a pirosat**.
+
+LESSON 14 | Numbers and Ordinals | Cardinals, ordinal -dik forms, dates, prices, times and number-word differences.
+@intro
+Numbers, prices, dates (year first!) and a clock that already looks at the next hour. Then a look back.
+@rules
+## 1 to 10
+- **egy, kettő, három, négy, öt, hat, hét, nyolc, kilenc, tíz**. Before a noun **két**: **két kávé**.
+## Bigger
+D slots húsz:twenty | huszon-:twenty and | huszonöt:25
+- **tizenegy** 11, **huszonegy** 21, **harminc, negyven, ötven, hatvan, hetven, nyolcvan, kilencven, száz, ezer**.
+## Order: -dik
+- **első, második, harmadik, negyedik, ötödik**.
+## Date
+- year, month, day: **2026. május 5.** (ötödike); on the 5th: **ötödikén**.
+## Clock
+- **három óra** 3:00, **fél négy** 3:30 (half of the fourth), **negyed négy** 3:15, **háromnegyed négy** 3:45.
+## Money
+- **Mennyibe kerül? Ezer forint.**
+@tables
+T The clock
+Time | Hungarian | Idea
+3:00 | három óra | three hours
+3:15 | negyed négy | a quarter of four
+3:30 | fél négy | half of four
+3:45 | háromnegyed négy | three quarters of four
+@examples
+két kávé = two coffees
+Hány óra van? = What time is it?
+Három óra van. = It's three o'clock.
+fél négy = half past three
+negyed négy = a quarter past three
+Mennyibe kerül? = How much does it cost?
+Ezer forint. = A thousand forints.
+az első nap = the first day
+a második emelet = the second floor
+Húszéves vagyok. = I'm twenty years old.
+huszonöt = twenty-five
+május ötödikén = on the fifth of May
+@transform
+> Number, order
+három = three
+harmadik = third
+> Review: with and without van
+Diák vagyok. = I am a student.
+Péter diák. = Péter is a student.
+@dialogue
+A: Fél négykor találkozunk? = Shall we meet at half past three?
+B: Négy óra harminckor? = At four thirty?
+A: Nem! Fél négykor! = No! At half past three!
+B: Akkor most kell indulnom! = Then I have to leave now!
+@mistakes
+fél négy read as 4:30 | 3:30 | Half of the fourth hour.
+kettő kávé | két kávé | Before a noun.
+harom házak | három ház | Accent and singular.
+@exercises
+F ___ kávé (two) | két | Before a noun.
+F ___ óra van? (how many) | Hány | Time.
+F harma___ (third) | dik | Order.
+F Mennyibe ___? (costs) | kerül | Price.
+M **fél öt** is: | 5:30 / 4:30 | 2 | Half of the fifth.
+M Review, "The house is big": | A ház nagy. / A ház nagy van. | 1 | No **van**.
+M Review, "in the garden": | a kertban / a kertben | 2 | Front.
+T three houses | három ház | Singular.
+T Review: There's no coffee. | Nincs kávé. | **nincs**.
+B óra / vonat / indul / a / három / harminckor | Három óra harminckor indul a vonat. | "The train leaves at three thirty."
+@summary
+- **egy, kettő (két), három …; huszonöt; első, második**.
+- **fél négy** 3:30, **negyed négy** 3:15.
+- Part 1: harmony, bare predicate, singular after numbers, first-syllable stress.

@@ -1,0 +1,760 @@
+PART 4 | Prepositions and Connecting Ideas | Intermediate
+
+LESSON 46 | Basic Prepositions | Fi/f’, bi/b’, minn, ma’, għal, lil, fuq, taħt, quddiem, wara and meanings.
+@intro
+In, with, from, to: short words, and the shortest lose their vowel.
+@rules
+## The main ones
+- **fi** in, **bi** with (a thing), by, **ma'** with (a person), **minn** from, **għal** for, **lil** to (a person), **ta'** of.
+## f', b'
+D slots f':in | Malta:Malta
+- before a single consonant + vowel or a vowel: **f'dar, b'ħafna, b'idejja**; before two consonants the full form: **fi triq, bi sħab**.
+## bi and ma'
+- **bis-sikkina** with a knife; **ma' Pawlu** with Pawlu; **bil-karozza** by car.
+## Place
+- **fuq** on, **taħt** under, **quddiem** in front of, **wara** behind, after, **ħdejn** near, **bejn** between, **ġo** inside, **madwar** around.
+## Others
+- **mingħajr** without, **dwar** about, **kontra** against, **bħal** like, **bla** without.
+@tables
+T Little words
+Maltese | English | Example
+f' / fi | in | f'Malta
+b' / bi | with, by | b'idejja
+ma' | with (person) | ma' Marija
+minn | from | minn Londra
+għal | for | għal Pawlu
+@examples
+Noqgħod f'Malta. = I live in Malta.
+Ġej minn Londra. = I come from London. (male speaker)
+Niġi ma' Pawlu. = I'm coming with Pawlu.
+Dan għal ommi. = This is for my mother.
+Niekol b'idejja. = I eat with my hands.
+Il-ktieb fuq is-siġġu. = The book is on the chair.
+Kafè mingħajr zokkor. = Coffee without sugar.
+Il-qattus taħt il-mejda. = The cat is under the table.
+Naħdem fi skola. = I work in a school.
+quddiem il-knisja = in front of the church
+wara l-ikel = after the meal
+Nitkellmu dwar ix-xogħol. = We're talking about work.
+@transform
+> Person, thing
+ma' Marija = with Marija
+b'sikkina = with a knife
+> With, without
+bil-ħalib = with milk
+mingħajr ħalib = without milk
+@dialogue
+A: Fejn il-qattus? = Where's the cat?
+B: Fuq il-karozza. = On the car.
+A: U l-kelb? = And the dog?
+B: Taħt il-karozza. Il-qattus rebaħ! = Under the car. The cat won!
+@mistakes
+b'Pawlu for "together with" | ma' Pawlu | Person.
+fi Malta | f'Malta | Short.
+f'skola | fi skola | Two consonants.
+@exercises
+F Noqgħod ___Malta. | f' | In.
+F Niġi ___ Pawlu. (with) | ma' | Person.
+F Ġej ___ Londra. (from) | minn | From.
+F Kafè ___ zokkor. (without) | mingħajr | Without.
+F Dan ___ ommi. (for) | għal | For.
+M "with a knife": | ma' sikkina / b'sikkina | 2 | Tool.
+M "after the meal": | wara l-ikel / fuq l-ikel | 1 | **wara**.
+T I live in Gozo. | Noqgħod f'Għawdex. | **f'**.
+T The book is under the chair. | Il-ktieb taħt is-siġġu. | **taħt**.
+B naħdem / skola / fi / żgħira / f'Għawdex | Naħdem fi skola żgħira f'Għawdex. | "I work in a small school in Gozo."
+@summary
+- **fi/f', bi/b', ma', minn, għal, lil, ta'**.
+- People **ma'**, things **bi**. **fuq, taħt, quddiem, wara, ħdejn**.
+
+LESSON 47 | Prepositions with Definite Articles | Fil-, bil-, mill-, mal-, għall-, lill- and assimilated forms in spelling and pronunciation.
+@intro
+In + the becomes one word: **fil-**. And the l still copies: **fix-xemx**.
+@rules
+## Together
+D slots fi:in | il-baħar:the sea | fil-baħar:in the sea
+- **bil-, mill-, mal-, għall-, lill-, tal-, sal-** until, **bħall-** like.
+## Copying
+- **fid-dar, fit-triq, bis-sikkina, mix-xogħol, mat-tifel, għat-tfal, lir-raġel, tas-sena**.
+## Before a vowel
+- **fl-iskola, bl-ajruplan, mill-iskola, mal-omm, tal-iskola**.
+## No joining
+- **fuq il-, taħt il-, ħdejn il-, quddiem il-, wara l-, bejn il-**.
+## By vehicle
+- **bil-karozza, bil-vapur, bl-ajruplan**; on foot **bil-mixi**.
+@tables
+T Preposition + the
+Word | plain | copies | vowel
+fi | fil-baħar | fix-xemx | fl-iskola
+bi | bil-karozza | bit-tren | bl-ajruplan
+minn | mill-Belt | mid-dar | mill-iskola
+ma' | mal-ħabib | mat-tifel | mal-omm
+għal | għall-kelb | għat-tfal | għall-iskola
+@examples
+fil-ġnien = in the garden
+fid-dar = in the house
+fix-xemx = in the sun
+Niġi bil-karozza. = I'm coming by car.
+Mort bl-ajruplan. = I went by plane.
+Ġej mix-xogħol. = I'm coming from work. (male speaker)
+Dan għat-tfal. = This is for the children.
+Nitkellem mat-tifel. = I'm talking to the boy.
+fl-iskola = at school
+id-dar tas-sinjura = the lady's house
+sat-tlieta = until three
+minn Malta sal-Italja = from Malta to Italy
+@transform
+> A, the
+f'dar = in a house
+fid-dar = in the house
+> Apart, together
+minn skola = from a school
+mill-iskola = from the school
+@dialogue
+A: Kif ġejt? = How did you come?
+B: Bil-karozza tal-linja. = By bus.
+A: U mill-pjazza sa hawn? = And from the square to here?
+B: Bil-mixi. Fix-xemx! = On foot. In the sun!
+@mistakes
+fi il-baħar | fil-baħar | One word.
+fil-dar | fid-dar | Copies.
+bil-ajruplan | bl-ajruplan | Vowel.
+@exercises
+F fi___-baħar | l | In the.
+F fi___-dar | d | Copies.
+F f___-iskola | l | Vowel.
+F mi___-xogħol (from) | x | Copies.
+F għa___-tfal (for) | t | Copies.
+M "in the sun": | fix-xemx / fil-xemx | 1 | Copies.
+M "from the airport": | minn il-ajruport / mill-ajruport | 2 | **mill-**.
+T by car | bil-karozza | **bi + il-**.
+T until three | sat-tlieta | **sa + il-**.
+B ix-xogħol / bil-karozza / immur / tal-linja | Immur ix-xogħol bil-karozza tal-linja. | "I go to work by bus."
+@summary
+- **fil-, bil-, mill-, mal-, għall-, lill-, tal-, sal-**, copying: **fid-, fix-, mit-**; vowel **fl-, bl-**.
+- **fuq, taħt, ħdejn** stay apart.
+
+LESSON 48 | Prepositions with Suffix Pronouns | Miegħi, miegħek, miegħu, fija, fuqi, minni, għalija, lili and common irregular stems.
+@intro
+With me, from you, for her: the little words take endings too.
+@rules
+## with
+D slots miegħ-:with | -i:me | miegħi:with me
+- **miegħi, miegħek, miegħu, magħha, magħna, magħkom, magħhom**.
+## in, by
+- **fija, fik, fih, fiha, fina, fikom, fihom; bija, bik, bih …**
+## from, for
+- **minni, minnek, minnu, minnha; għalija, għalik, għalih, għaliha, għalina**.
+## to
+- **lili, lilek, lilu, lilha, lilna, lilkom, lilhom**.
+## on, under, before, behind, near
+- **fuqi, fuqek; taħti; quddiemi; warajja, warajk, warajh; ħdejja, ħdejk, ħdejh; bejnietna** between us.
+## fih: there's in it
+- **Fih ħafna zokkor.** It has a lot of sugar in it.
+@tables
+T With persons
+Person | with | from | for
+me | miegħi | minni | għalija
+you | miegħek | minnek | għalik
+him | miegħu | minnu | għalih
+her | magħha | minnha | għaliha
+them | magħhom | minnhom | għalihom
+@examples
+Ejja miegħi! = Come with me!
+Dan għalik. = This is for you.
+Rċevejt ittra mingħandu. = I received a letter from him.
+Pawlu warajja. = Pawlu is behind me.
+Oqgħod ħdejja! = Sit near me!
+Kellimt lilha. = I spoke to her.
+Nafda fik. = I trust you.
+Ikbar minnek. = Older than you.
+Il-kelb ġej magħna. = The dog is coming with us.
+Fih ħafna zokkor. = It has a lot of sugar in it.
+Bejnietna, ma nafx. = Between ourselves, I don't know.
+Mingħajrek ma mmurx. = Without you I'm not going.
+@transform
+> Name, person
+ma' Pawlu = with Pawlu
+miegħu = with him
+> With her, with them
+magħha = with her
+magħhom = with them
+@dialogue
+A: Tiġi miegħi? = Are you coming with me?
+B: Fejn? = Where?
+A: Għand it-tabib. = To the doctor's.
+B: Mur int. Jien miegħek b'qalbi! = You go. I'm with you in my heart!
+@mistakes
+ma' jien | miegħi | Ending.
+miegħha | magħha | Stem changes.
+għal int | għalik | Ending.
+@exercises
+F Ejja miegħ___! (me) | i | Me.
+F Dan għal___. (you) | ik | You.
+F Nafda f___. (you) | ik | In you.
+F Il-kelb ġej ___. (with us) | magħna | Us.
+F Pawlu waraj___. (me) | ja | Behind me.
+M "with her": | miegħu / magħha | 2 | The other: with him.
+M "from me": | minni / minn jien | 1 | Ending.
+T This is for me. | Dan għalija. | **għalija**.
+T I'm coming with you. (one person) | Niġi miegħek. | **miegħek**.
+B huwa / dan / sabiħ / għalik / il-ktieb | Dan il-ktieb sabiħ huwa għalik. | "This beautiful book is for you."
+@summary
+- **miegħi, miegħek, miegħu, magħha, magħna, magħhom; fija, minni, għalija, lili**.
+- **fuqi, warajja, ħdejja, quddiemi**.
+
+LESSON 49 | Location and Direction | Hawn, hemm, fi, lejn, minn, sa, ħdejn and spatial vocabulary; origin and destination.
+@intro
+Where, where to, where from: often Maltese needs no word at all: **immur id-dar**.
+@rules
+## In
+- **fi** for countries, buildings, inside: **f'Malta, fil-ġnien**. For well-known places often nothing: **Noqgħod Tas-Sliema. Qiegħed id-dar.**
+## To: often nothing
+D slots Immur:I go | il-Belt:Valletta
+- **Immur l-iskola, id-dar, Londra.** To a person: **għand**: **Immur għand it-tabib.**
+## Towards, as far as
+- **lejn** towards, **sa** as far as.
+## From
+- **minn**; from somebody **mingħand**.
+## Near, far
+- **ħdejn, viċin, 'il bogħod minn**.
+## Directions
+- **fuq il-lemin** on the right, **fuq ix-xellug** on the left, **dritt** straight on; **dur** turn!, **aqsam** cross!
+@tables
+T A person, a place
+Kind | in, at | to | from
+place | fil-Belt | il-Belt | mill-Belt
+person | għand ommi | għand ommi | mingħand ommi
+@examples
+Immur il-Belt. = I'm going to Valletta.
+Ġej mill-Belt. = I'm coming from Valletta. (male speaker)
+Jien għand ommi. = I'm at my mother's.
+Dur fuq il-lemin! = Turn right!
+Mur dritt! = Go straight on!
+Il-bank fuq ix-xellug. = The bank is on the left.
+Imxi sal-pjazza! = Walk as far as the square!
+Il-bajja 'l bogħod minn hawn? = Is the beach far from here?
+Imorru lejn il-baħar. = They're going towards the sea.
+Id-dar tiegħi viċin il-knisja. = My house is near the church.
+Xtrajtha mingħand Pawlu. = I bought it from Pawlu.
+Aqsam it-triq! = Cross the street!
+@transform
+> To, at, from
+Immur għand Marija. = I'm going to Marija's.
+Qiegħed għand Marija. = I'm at Marija's. (male speaker)
+Ġej mingħand Marija. = I'm coming from Marija's. (male speaker)
+> Right, left
+fuq il-lemin = on the right
+fuq ix-xellug = on the left
+@dialogue
+A: Skużi, fejn hu l-mużew? = Excuse me, where's the museum?
+B: Mur dritt u dur fuq il-lemin. = Go straight on and turn right.
+A: 'Il bogħod? = Far?
+B: Le, ħames minuti. Bix-xemx, għaxra! = No, five minutes. In the sun, ten!
+@mistakes
+Immur fil-Belt. for "to Valletta" | Immur il-Belt. | Often no word.
+Immur it-tabib. | Immur għand it-tabib. | Person.
+minn Pawlu for "from his place, hand" | mingħand Pawlu | Person.
+@exercises
+F Immur ___ it-tabib. | għand | Person.
+F Ġej ___-Belt. (from the) | mill | From.
+F Dur fuq il-___! (right) | lemin | Side.
+F fuq ix-___ (left) | xellug | Side.
+F Mur ___! (straight) | dritt | Direction.
+M "I'm going to school": | Immur l-iskola. / Immur lil iskola. | 1 | No word.
+M "from my mother": | għand ommi / mingħand ommi | 2 | From a person.
+T I'm going home. | Immur id-dar. | No word.
+T The bank is on the right. | Il-bank fuq il-lemin. | **fuq**.
+B u / dritt / mur / dur / sal-pjazza | Mur dritt sal-pjazza u dur. | "Go straight on to the square and turn."
+@summary
+- To: often no word; person **għand**; from **minn, mingħand**.
+- **lemin, xellug, dritt; ħdejn, 'il bogħod**.
+
+LESSON 50 | Time and Duration | Qabel, wara, minn, sa, matul, għal and dates/duration.
+@intro
+On Monday, in May, at six, for two weeks: time with few words.
+@rules
+## Points
+- hour **fis-sitta**; day **nhar ta' Tnejn** or **it-Tnejn**; month **f'Mejju**; season **fis-sajf, fix-xitwa**; year **fl-2020**; date **fil-5 ta' Mejju**.
+## Parts
+- **filgħodu, waranofsinhar, filgħaxija, billejl**.
+## Before, after
+- **qabel is-sitta, wara l-ikel**. With a verb: **qabel ma mmur, wara li kilt**.
+## How long?
+D slots Għal:for | ġimagħtejn:two weeks
+- or nothing: **Stennejt siegħa.** **matul** during; **sa** until: **sal-Ħadd**; **mit-Tnejn sal-Ġimgħa**; since **minn ilbieraħ, ilu**.
+## Next, last
+- **il-ġimgħa d-dieħla; il-ġimgħa li għaddiet**; in an hour **fi żmien siegħa**.
+@tables
+T Days
+Maltese | English
+it-Tnejn | Monday
+it-Tlieta | Tuesday
+l-Erbgħa | Wednesday
+il-Ħamis | Thursday
+il-Ġimgħa | Friday
+is-Sibt | Saturday
+il-Ħadd | Sunday
+@examples
+Niltaqgħu fis-sitta. = We're meeting at six.
+It-Tnejn naħdem. = I work on Monday.
+Twelidt f'Mejju. = I was born in May.
+Fis-sajf immorru l-baħar. = In summer we go to the sea.
+Qabel ma mmur, niekol. = Before I go, I eat.
+Wara li kilna, ħriġna. = After we'd eaten, we went out.
+Se noqgħod hawn għal ġimagħtejn. = I'm going to stay here for two weeks.
+Stennejt siegħa. = I waited for an hour.
+Il-ħanut jiftaħ mit-tmienja sas-sitta. = The shop is open from eight to six.
+Is-sena d-dieħla nixtri dar. = Next year I'll buy a house.
+Il-ġimgħa li għaddiet kont marid. = Last week I was ill. (male speaker)
+Kull nhar ta' Ħadd immorru għand in-nanna. = Every Sunday we go to Grandma's.
+@transform
+> Before, after
+qabel l-ikel = before the meal
+wara l-ikel = after the meal
+> Noun, verb
+wara x-xogħol = after work
+wara li naħdem = after I work
+@dialogue
+A: Meta niltaqgħu? = When shall we meet?
+B: Fis-sebgħa. = At seven.
+A: Ta' filgħodu? = In the morning?
+B: Le! Dak il-ħin norqod! = No! At that time I sleep!
+@mistakes
+fuq it-Tnejn | it-Tnejn | No "on".
+qabel mmur | qabel ma mmur | + **ma**.
+wara kilt | wara li kilt | + **li**.
+@exercises
+F ___-sitta (at) | Fis | Hour.
+F ___Mejju (in) | f' | Month.
+F qabel ___ mmur | ma | With a verb.
+F wara ___ kilt | li | With a verb.
+F mit-Tnejn ___-Ġimgħa (until) | sal | Until.
+M "next week": | il-ġimgħa li għaddiet / il-ġimgħa d-dieħla | 2 | The other: last.
+M "in summer": | fis-sajf / fuq is-sajf | 1 | **fi**.
+T We're meeting on Monday. | Niltaqgħu t-Tnejn. | Or **nhar ta' Tnejn**.
+T after the meal | wara l-ikel | Noun.
+B u / filgħodu / nofs / nqum / fis-sitta / kull | Kull filgħodu nqum fis-sitta u nofs. | "Every morning I get up at half past six."
+@summary
+- **fis-sitta, it-Tnejn, f'Mejju, fis-sajf**.
+- **qabel ma, wara li** + verb; **għal, sa, minn**; **d-dieħla, li għaddiet**.
+
+LESSON 51 | Verb–Preposition Combinations | Jistenna, jitkellem dwar/ma’, jaħseb fuq, jinteressa ruħu fi, jiddependi minn; teach lexical patterns with examples.
+@intro
+Talk about, think of, depend on: verbs choose their little word.
+@rules
+## No word where English has one
+- **stenna** wait for: **Nistenna l-karozza tal-linja.** **fittex** look for, **sema'** listen to, **ħares** needs **lejn**.
+## With ma'
+- **tkellem ma'** speak to, **iltaqa' ma'** meet, **qabel ma'** agree with.
+## About: fuq, dwar
+D slots Naħseb:I think | fuqek:about you
+- **aħseb fuq / dwar, tkellem fuq / dwar**.
+## fi
+- **emmen fi** believe in, **jinteressa ruħu fi** be interested in, **afda fi** trust.
+## minn
+- **beża' minn** be afraid of, **ddependa minn / fuq** depend on, **xeba' minn** have had enough of.
+## lejn, għal
+- **ħares lejn** look at; **staqsa għal** ask for.
+@tables
+T Verb and word
+Verb | Word | Example
+tkellem | ma' | Nitkellem miegħek.
+ħaseb | fuq | Naħseb fuqek.
+emmen | fi | Nemmen fik.
+beża' | minn | Nibża' mill-klieb.
+ħares | lejn | Ħares lejja!
+@examples
+Nistenna l-karozza tal-linja. = I'm waiting for the bus.
+Nitkellem ma' Pawlu. = I'm talking to Pawlu.
+Qed naħseb fuqek. = I'm thinking of you.
+Nibża' mill-klieb. = I'm afraid of dogs.
+Ħares lejja! = Look at me!
+Nemmen fik. = I believe in you.
+Iltqajt ma' Marija. = I met Marija.
+Jiddependi mit-temp. = It depends on the weather.
+Qed infittex iċ-ċavetta. = I'm looking for the key.
+Naqbel miegħek. = I agree with you.
+Fuqhiex qed titkellmu? = What are you talking about?
+Xbajt mix-xogħol. = I've had enough of work.
+@transform
+> One "you", three words
+Naqbel miegħek. = I agree with you.
+Naħseb fuqek. = I think of you.
+Nibża' minnek. = I'm afraid of you.
+> Noun, person
+Ħares lejn Marija! = Look at Marija!
+Ħares lejha! = Look at her!
+@dialogue
+A: Fuqhiex qed taħseb? = What are you thinking about?
+B: Fuqek. = You.
+A: Verament? = Really?
+B: Iva. Meta se tħallasni! = Yes. When you're going to pay me!
+@mistakes
+Nistenna għall-karozza | Nistenna l-karozza | No word.
+Nibża' tal-klieb | Nibża' mill-klieb | From.
+Iltqajt Marija. | Iltqajt ma' Marija. | With.
+@exercises
+F Nitkellem ___ Pawlu. (with) | ma' | Person.
+F Naħseb fuq___. (you) | ek | About you.
+F Nibża' mi___-klieb. | ll | From the.
+F Ħares ___ Marija! | lejn | At.
+F Nemmen f___. (you) | ik | In you.
+M "I'm looking for the key": | Infittex iċ-ċavetta. / Infittex għaċ-ċavetta. | 1 | No word.
+M "I agree with you": | Naqbel fuqek. / Naqbel miegħek. | 2 | **ma'**.
+T I'm waiting for Marija. | Nistenna lil Marija. | Person: **lil**.
+T I met Pawlu. | Iltqajt ma' Pawlu. | **ma'**.
+B tiegħi / ilbieraħ / ma' / iltqajt / ħabiba | Ilbieraħ iltqajt ma' ħabiba tiegħi. | "Yesterday I met a friend of mine."
+@summary
+- No word: **stenna, fittex**. **ma'**: tkellem, iltaqa', qabel. **fuq**: ħaseb. **fi**: emmen. **minn**: beża'. **lejn**: ħares.
+
+LESSON 52 | Coordinating Conjunctions | U, jew, imma, iżda, mela and contrast.
+@intro
+And, or, but, so then: and **mela**, the word that means everything.
+@rules
+## and
+- **u**; also in **siegħa u nofs**. both … and: **kemm … kif ukoll**.
+## or
+- **jew**; in questions also **jew**: **Kafè jew te?** either … or **jew … jew**.
+## but
+D slots Għalja:expensive | imma:but | sabiħa:beautiful
+- **imma, iżda** (more formal), **però** (spoken). After "not": **mhux … imma / iżda**.
+## so
+- **mela** so, then, of course; **allura** then, so; **għalhekk** that's why.
+## neither
+- **la … u lanqas** neither … nor: **La kafè u lanqas te.**
+## not only
+- **mhux biss … imma wkoll**.
+@tables
+T Joining words
+Maltese | English
+u | and
+jew | or
+imma | but
+mela | so, then
+la … u lanqas | neither … nor
+@examples
+Kafè jew te? = Coffee or tea?
+Pawlu u Marija ħbieb. = Pawlu and Marija are friends.
+Id-dar żgħira imma sabiħa. = The house is small but beautiful.
+Mhux aħmar imma ikħal. = Not red but blue.
+Mela mmorru! = So let's go!
+Ma rrid la kafè u lanqas te. = I want neither coffee nor tea.
+Kemm Pawlu kif ukoll Marija ġew. = Both Pawlu and Marija came.
+Ix-xita nieżla, għalhekk noqgħod id-dar. = It's raining, so I'm staying at home.
+Jew illum jew għada. = Either today or tomorrow.
+Mhux biss sabiħa imma wkoll intelliġenti. = Not only beautiful but also clever.
+Mela! = Of course!
+Hu jsajjar u jien naħsel il-platti. = He cooks and I wash the dishes.
+@transform
+> And, but
+Ir-ristorant żgħir u tajjeb. = The restaurant is small and good.
+Ir-ristorant żgħir imma tajjeb. = The restaurant is small but good.
+> Or, neither
+Kafè jew te. = Coffee or tea.
+La kafè u lanqas te. = Neither coffee nor tea.
+@dialogue
+A: Trid kafè jew te? = Do you want coffee or tea?
+B: La kafè u lanqas te. = Neither coffee nor tea.
+A: Mela x'trid? = So what do you want?
+B: Kinnie! = A Kinnie!
+@mistakes
+Kafè u te? for a choice | Kafè jew te? | Or.
+Mhux aħmar u ikħal for "but blue" | Mhux aħmar imma ikħal | **imma**.
+La kafè jew te | La kafè u lanqas te | **u lanqas**.
+@exercises
+F Kafè ___ te? | jew | Or.
+F Żgħira ___ sabiħa. | imma | But.
+F La kafè u ___ te. | lanqas | Nor.
+F ___ mmorru! (so) | Mela | So.
+F Pawlu ___ Marija | u | And.
+M "that's why": | għalhekk / jew | 1 | Result.
+M "both … and": | la … u lanqas / kemm … kif ukoll | 2 | The other: neither.
+T Today or tomorrow? | Illum jew għada? | **jew**.
+T It's expensive but good. (masculine) | Għali imma tajjeb. | **imma**.
+B żgħir / l-ikel / tajjeb / imma / ir-ristorant | Ir-ristorant żgħir imma l-ikel tajjeb. | "The restaurant is small but the food is good."
+@summary
+- **u, jew, imma / iżda, mela, għalhekk**.
+- **la … u lanqas, kemm … kif ukoll, jew … jew**.
+
+LESSON 53 | Subordinating Conjunctions | Li, għax, meta, waqt li, jekk, minkejja li and time/causal function.
+@intro
+That, because, when, while, although: one tiny **li** does half the work.
+@rules
+## that: li
+D slots Naf:I know | li:that | int hawn:you're here
+- never "x'" here. Often kept even where English drops it.
+## because
+- **għax** (everyday), **minħabba li, billi** as.
+## when, while
+- **meta; waqt li / filwaqt li; malli** as soon as; **sakemm** until, as long as.
+## before, after
+- **qabel ma, wara li**.
+## if, although
+- **jekk; għalkemm / minkejja li** although.
+## whether
+- **jekk**: **Ma nafx jekk hux hawn.**
+## as if
+- **qisu, qisha**: **Qisu marid.** He looks as if he's ill.
+## Order
+- the same as always.
+@tables
+T Link words
+Maltese | English
+li | that
+għax | because
+meta | when
+waqt li | while
+minkejja li | although
+sakemm | until
+malli | as soon as
+@examples
+Naf li int hawn. = I know that you're here.
+Naħseb li hi marida. = I think that she's ill.
+Noqgħod id-dar għax jien marid. = I'm staying at home because I'm ill. (male speaker)
+Meta wasalt, kien rieqed. = When I arrived, he was asleep.
+Waqt li nsajjar, nisma' r-radju. = While I'm cooking, I listen to the radio.
+Minkejja li kien għajjien, ġie. = Although he was tired, he came.
+Stenna sakemm niġi! = Wait until I come!
+Malli nasal, inċempillek. = As soon as I arrive, I'll ring you.
+Qalli li mhux ġej. = He told me he isn't coming.
+Qabel ma torqod, agħlaq il-bieb! = Before you sleep, close the door!
+Qisu għajjien. = He seems tired.
+Ma mortx għax kont ix-xogħol. = I didn't go because I was at work.
+@transform
+> Two sentences, one
+Jien marid. Noqgħod id-dar. = I'm ill. I'm staying at home. (male speaker)
+Noqgħod id-dar għax jien marid. = I'm staying at home because I'm ill. (male speaker)
+> Statement, that-clause
+Pawlu tabib. = Pawlu is a doctor.
+Naf li Pawlu tabib. = I know that Pawlu is a doctor.
+@dialogue
+A: Għaliex ma ġejtx? = Why didn't you come?
+B: Għax kont għajjien. = Because I was tired.
+A: Minn xiex? = From what?
+B: Għax ħsibt li se niġi! = Because I thought I was going to come!
+@mistakes
+Naf x'int hawn. for "that" | Naf li int hawn. | **li**.
+Għaliex jien marid. as an answer | Għax jien marid. | Because.
+waqt nsajjar | waqt li nsajjar | + **li**.
+@exercises
+F Naf ___ int hawn. | li | That.
+F Noqgħod id-dar ___ jien marid. | għax | Because.
+F ___ wasalt, kien rieqed. | Meta | When.
+F Stenna ___ niġi! | sakemm | Until.
+F waqt ___ nsajjar | li | While.
+M "although": | malli / minkejja li | 2 | The other: as soon as.
+M "I think she's here": | Naħseb li hi hawn. / Naħseb x'hi hawn. | 1 | **li**.
+T I know that he's ill. | Naf li hu marid. | **li**.
+T When I was small, I lived in Gozo. (male speaker) | Meta kont żgħir, kont ngħix f'Għawdex. | Habit.
+B ix-xita / għada / se / li / tagħmel / naħseb | Naħseb li għada se tagħmel ix-xita. | "I think it's going to rain tomorrow."
+@summary
+- **li** that; **għax** because; **meta, waqt li, malli, sakemm, qabel ma, wara li, minkejja li**.
+
+LESSON 54 | Relative Clauses | Li, fejn, resumptive forms when natural and noun-relative structures.
+@intro
+The man who, the book that, the house where: again **li**, plus a small reminder at the end.
+@rules
+## li for who, which, that
+D slots il-mara:the woman | li:who | tgħix hawn:lives here
+- after "the" things: **li**.
+## Object
+- **il-ktieb li qrajt** the book I read; for people often with a reminder: **ir-raġel li rajtu**.
+## With a preposition: the reminder is needed
+- **il-mara li tkellimt magħha** the woman I spoke with "her". Or, careful: **il-mara ma' min tkellimt**.
+## Whose
+- **it-tifel li ommu tabiba** the boy whose mother is a doctor.
+## Where
+- **id-dar fejn noqgħod**.
+## After a bare noun
+- **li** often stays: **Għandi ħabib li jaf jgħum.**
+## What = that which
+- **dak li: Dak li għidt hu minnu.** **min** whoever.
+@tables
+T li and the reminder
+Job | Example | English
+subject | li tgħix hawn | who lives here
+object | li qrajt | that I read
+with | li tkellimt miegħu | I spoke with
+whose | li ommu tabiba | whose mother is a doctor
+where | fejn noqgħod | where I live
+@examples
+Il-mara li tgħix hawn tabiba. = The woman who lives here is a doctor.
+Il-ktieb li qrajt kien tajjeb. = The book I read was good.
+Id-dar fejn noqgħod qadima. = The house where I live is old.
+Ir-raġel li tkellimt miegħu Taljan. = The man I spoke to is Italian.
+Għandi ħabiba li titkellem bil-Malti. = I have a friend who speaks Maltese.
+Dak li għidt hu minnu. = What you said is true.
+It-tifel li ommu tabiba. = The boy whose mother is a doctor.
+Il-karozza li xtrajt ħamra. = The car I bought is red.
+Min irid jiġi, jista' jiġi. = Whoever wants to come can come.
+Il-ktieb li qed nitkellmu dwaru. = The book we're talking about.
+Hemm xi ħadd li jaf bl-Ingliż? = Is there anybody who knows English?
+It-tfal li qed jilagħbu tagħna. = The children who are playing are ours.
+@transform
+> Two sentences, one
+Għandi ħabib. Jgħix f'Għawdex. = I have a friend. He lives in Gozo.
+Għandi ħabib li jgħix f'Għawdex. = I have a friend who lives in Gozo.
+> The reminder
+Tkellimt magħha. = I spoke with her.
+il-mara li tkellimt magħha = the woman I spoke with
+@dialogue
+A: Min hi l-mara li qed tidħak? = Who's the woman who's laughing?
+B: Il-mara li għandha l-kappell? = The woman with the hat?
+A: Iva. = Yes.
+B: Dik it-tabiba li għandi mmur għandha! = That's the doctor I have to go to!
+@mistakes
+il-mara min tgħix hawn | il-mara li tgħix hawn | **li**.
+il-ktieb qrajt | il-ktieb li qrajt | Never left out.
+il-mara li tkellimt ma' | il-mara li tkellimt magħha | Reminder.
+@exercises
+F Il-mara ___ tgħix hawn | li | Who.
+F Id-dar ___ noqgħod | fejn | Where.
+F Ir-raġel li tkellimt miegħ___ | u | Reminder: him.
+F ___ li għidt hu minnu. | Dak | That which.
+F It-tifel li omm___ tabiba | u | His.
+M "the book I read": | il-ktieb qrajt / il-ktieb li qrajt | 2 | **li** stays.
+M "the woman I spoke with": | il-mara li tkellimt magħha / il-mara li tkellimt ma' | 1 | Reminder.
+T the man who lives here | ir-raġel li jgħix hawn | **li**.
+T The car I bought is new. | Il-karozza li xtrajt ġdida. | Feminine.
+B noqgħod / id-dar / qadima / hija / fejn | Id-dar fejn noqgħod hija qadima. | "The house where I live is old."
+@summary
+- **li** for who, which, that, never left out.
+- With prepositions and "whose": a reminder ending. **fejn** where, **dak li** what.
+
+LESSON 55 | Purpose and Result | Biex, ħalli, għalhekk, għax and distinction between purpose and cause.
+@intro
+In order to, so that, that's why: goal and result.
+@rules
+## Goal: biex + present
+D slots Mort:I went | biex:in order to | nixtri:I buy
+- also "so that", another person: **Għidtlu biex jiġi.** I told him to come.
+## ħalli
+- so that, everyday: **Ejja ħalli nieklu!**
+## Not
+- **biex ma**: **Agħlaq biex ma jidħolx il-kelb!**
+## Result
+- **għalhekk** that's why, **hekk li** so that (result), **tant … li** so … that: **Kont tant għajjien li rqadt.**
+## Cause
+- **għax, minħabba** because of + noun: **minħabba x-xita**.
+## Purpose or cause?
+- **biex** looks forward, **għax** looks back.
+@tables
+T Forward and back
+Maltese | English
+Mort biex nixtri l-ħobż. | I went to buy bread.
+Mort għax ma kellix ħobż. | I went because I had no bread.
+Ma kellix ħobż, għalhekk mort. | I had no bread, so I went.
+@examples
+Mort il-Belt biex nixtri l-ktieb. = I went to Valletta to buy the book.
+Qed nistudja biex nitgħallem. = I'm studying in order to learn.
+Għidtlu biex jiġi. = I told him to come.
+Ejja ħalli nieklu! = Come so that we can eat!
+Agħlaq il-bieb biex ma jidħolx il-kelb! = Close the door so the dog doesn't come in!
+Kont tant għajjien li rqadt. = I was so tired that I fell asleep.
+Minħabba x-xita bqajna d-dar. = Because of the rain we stayed at home.
+Kelli l-ġuħ, għalhekk kilt. = I was hungry, so I ate.
+Ġejt biex ngħinek. = I've come to help you.
+Tkellem bil-mod biex nifhem! = Speak slowly so that I understand!
+Kellimtha biex tiġi. = I spoke to her so that she'd come.
+X'għamilt biex sirt għani? = What did you do to get rich?
+@transform
+> Cause, goal
+Nistudja għax irrid nitgħallem. = I study because I want to learn.
+Nistudja biex nitgħallem. = I study in order to learn.
+> Goal, no
+biex jidħol = so that he comes in
+biex ma jidħolx = so that he doesn't come in
+@dialogue
+A: Għaliex titgħallem il-Malti? = Why are you learning Maltese?
+B: Biex nitkellem man-nanna ta' Pawlu. = To talk to Pawlu's grandma.
+A: U fuqhiex titkellmu? = And what do you talk about?
+B: Fuq Pawlu! = About Pawlu!
+@mistakes
+Mort nixtri biex il-ħobż | Mort biex nixtri l-ħobż | **biex** + verb.
+biex mort | biex immur | + present.
+għax nixtri for a goal | biex nixtri | Goal.
+@exercises
+F Mort ___ nixtri l-ħobż. | biex | Goal.
+F biex ma jidħol___ il-kelb | x | Not.
+F ___ x-xita bqajna d-dar. (because of) | Minħabba | Noun.
+F Kont tant għajjien ___ rqadt. | li | So … that.
+F Kelli l-ġuħ, ___ kilt. (so) | għalhekk | Result.
+M "I've come to help you": | Ġejt biex ngħinek. / Ġejt għax ngħinek. | 1 | Goal.
+M "because of the rain": | għax ix-xita / minħabba x-xita | 2 | + noun.
+T I went to Gozo to swim. | Mort Għawdex biex ngħum. | Goal.
+T I'm studying to learn Maltese. | Qed nistudja biex nitgħallem il-Malti. | **biex**.
+B ngħidlek / biex / inċempillek / qed / grazzi | Qed inċempillek biex ngħidlek grazzi. | "I'm ringing you to say thank you."
+@summary
+- Goal **biex, ħalli** + present; not **biex ma … x**.
+- Result **għalhekk, tant … li**. Cause **għax, minħabba**.
+
+LESSON 56 | Word Changes and Linking | Elision with f’, b’, ta’, ma’, l-, article assimilation and spelling of attached suffixes.
+@intro
+Apostrophes, hyphens, missing vowels: how words hold hands. And a review of Part 4.
+@rules
+## Apostrophe: something is missing
+- **f'Malta, b'idejja, x'inhu, m'għandix, t'Anna**; at the end instead of **għ**: **ta', ma', sema'**; at the start **'il bogħod**.
+## Hyphen: the article
+D slots fi:in | ix-:the | xemx:sun | fix-xemx:in the sun
+## A vowel meets a vowel
+- the helping **i** goes: **jien inħobb**, but **ma nħobbx; Pawlu jħobb; se mmur; u l-kelb**.
+## Final għ comes back before an ending
+- **sema'** he heard, **semagħha** he heard her; **ma', magħha; ta', tagħha**.
+## ie becomes i
+- when the stress moves on: **bieb, bibien; niekol, ma nikolx; ktieb, kitbu**.
+## Capital
+- **il-Malti, l-Erbgħa, il-Belt**: article small.
+@tables
+T Small changes
+Apart | Together
+fi + il-ġnien | fil-ġnien
+ma + għandi + x | m'għandix
+xi + inhu | x'inhu
+ta' + ha | tagħha
+se + immur | se mmur
+@examples
+X'inhu? = What is it?
+M'għandix flus. = I have no money.
+Jien inħobb il-baħar. = I love the sea.
+Pawlu jħobb il-baħar. = Pawlu loves the sea.
+Se mmur għada. = I'm going tomorrow.
+Marija u l-kelb = Marija and the dog
+Semagħha tkanta. = He heard her singing.
+Ma nikolx laħam. = I don't eat meat.
+B'xejn! = For free!
+Fl-aħħar! = At last!
+Int u oħtok = you and your sister
+X'għandek? = What's the matter?
+@transform
+> Sentence start, after a vowel
+Il-kelb jorqod. = The dog is asleep.
+Hawn hu l-kelb. = Here's the dog.
+> Review: with, with her
+ma' Marija = with Marija
+magħha = with her
+@dialogue
+A: X'hemm fil-borża? = What's in the bag?
+B: Xejn. = Nothing.
+A: Mela għaliex qed tiċċaqlaq? = Then why is it moving?
+B: Il-qattus dejjem ikun f'kullimkien! = The cat is always everywhere!
+@mistakes
+Pawlu iħobb | Pawlu jħobb | After a vowel.
+ta'ha | tagħha | **għ** comes back.
+xinhu | x'inhu | Apostrophe.
+@exercises
+F X___inhu? | ' | Missing letter.
+F M___għandix flus. | ' | Missing letter.
+F Se ___mur. | m | No helping **i**.
+F fi___-xemx | x | Copies.
+M Review, "with a friend": | ma' ħabib / b'ħabib | 1 | Person.
+M Review, "before I go": | qabel mmur / qabel ma mmur | 2 | **ma**.
+M Review, "I'm waiting for the bus": | Nistenna l-karozza tal-linja. / Nistenna għall-karozza tal-linja. | 1 | No word.
+T Review: Come with me! (one person) | Ejja miegħi! | **miegħi**.
+T Review: the house where I live | id-dar fejn noqgħod | **fejn**.
+T I don't eat meat. | Ma nikolx laħam. | **ie** to **i**.
+B jħobb / pawlu / il-baħar / u / x-xemx | Pawlu jħobb il-baħar u x-xemx. | "Pawlu loves the sea and the sun."
+@summary
+- Apostrophe for something lost; hyphen for the article.
+- **ta', tagħha; ma', magħha**. Helping **i** goes after a vowel.
+- Part 4: **fil-, miegħi, għand, li, biex**.

@@ -1,0 +1,897 @@
+PART 3 | Time, Aspect, Commands and Everyday Grammar | Intermediate
+
+LESSON 33 | Past Tense – Imperfekti | Past -i- and stem changes, person endings, irregulars and negation.
+@intro
+The past tense is one letter: **-i-** between stem and person.
+@rules
+## Form
+D slots puhu-:speak | -i-:past | -n:I | puhuin:I spoke
+- He, she: no stretching: **puhui**.
+## What happens to the vowel
+- **o, u, ö, y** stay: **sanoin**. **e, i, ä** drop: **tulin, opin, pidin**. **a** drops, or becomes **o** in short words with **a** first: **odotin, annoin, maksoin**.
+## Long vowels
+- **saan: sain; juon: join, syön: söin, vien: vein** (the pair turns round).
+## Type 4: -si-
+- **haluan: halusin; tapaan: tapasin**. Also **tiesin** knew, **löysin** found.
+## olla
+- **olin, olit, oli, olimme, olitte, olivat**.
+## Not: en + -nut
+- **en puhunut, en tullut, en halunnut; emme puhuneet** (several).
+@tables
+T Past
+Person | puhua | tulla | haluta
+minä | puhuin | tulin | halusin
+hän | puhui | tuli | halusi
+me | puhuimme | tulimme | halusimme
+en | puhunut | tullut | halunnut
+emme | puhuneet | tulleet | halunneet
+@examples
+Puhuin hänelle eilen. = I spoke to her yesterday.
+Hän tuli myöhään. = He came late.
+Asuimme Turussa. = We lived in Turku.
+Olin väsynyt. = I was tired.
+Söimme kalaa. = We ate fish.
+Annoin kirjan Ainolle. = I gave the book to Aino.
+En nukkunut hyvin. = I didn't sleep well.
+Mitä teit eilen? = What did you do yesterday?
+Halusin auttaa. = I wanted to help.
+Löysin avaimet. = I found the keys.
+He eivät tulleet. = They didn't come.
+Join kaksi kuppia kahvia. = I drank two cups of coffee.
+@transform
+> Now and then
+Asun Helsingissä. = I live in Helsinki.
+Asuin Helsingissä. = I lived in Helsinki.
+> Yes, no, question
+Nukuit hyvin. = You slept well.
+Et nukkunut hyvin. = You didn't sleep well.
+Nukuitko hyvin? = Did you sleep well?
+@dialogue
+A: Mitä teit viikonloppuna? = What did you do at the weekend?
+B: En mitään. = Nothing.
+A: Etkö käynyt missään? = Didn't you go anywhere?
+B: Kävin jääkaapilla. Kymmenen kertaa! = I went to the fridge. Ten times!
+@mistakes
+En puhuin. | En puhunut. | After "not": **-nut**.
+Minä syöin. | Minä söin. | The pair changes.
+Minä haluin. | Minä halusin. | Type 4: **-si-**.
+@exercises
+F Puhu___n hänelle eilen. | i | Past.
+F En nukku___ hyvin. | nut | Not + past.
+F Halu___n auttaa. | si | Type 4.
+F Hän ___ myöhään. (came) | tuli | **tulla**.
+F ___ väsynyt. (I was) | Olin | **olla**.
+M "I gave": | annoin / annain | 1 | **a** becomes **o**.
+M "They didn't come": | He eivät tullut. / He eivät tulleet. | 2 | Several: **-eet**.
+T We ate bread. | Söimme leipää. | **syödä**.
+T I found the keys. | Löysin avaimet. | **löytää**.
+B kalaa / söimme / perunoita / eilen / ja | Eilen söimme kalaa ja perunoita. | "Yesterday we ate fish and potatoes."
+@summary
+- **-i-**: **puhuin, tulin, annoin, söin, halusin**.
+- He: **puhui, tuli**. Not: **en puhunut, emme puhuneet**.
+
+LESSON 34 | Perfect – Perfekti | Olla + active past participle, present relevance and experience.
+@intro
+I have spoken: **olen puhunut**. "To be" as the helper, for every verb.
+@rules
+## Form
+D slots olen:I am | puhunut:having spoken
+- **olen, olet, on** + **-nut / -nyt**; **olemme, olette, ovat** + **-neet**.
+## The participle
+- Type 1: **puhunut, nukkunut** (strong). 2: **syönyt, juonut**. 3: **tullut, mennyt, opiskellut, noussut**. 4: **halunnut, tavannut**. **tehnyt, nähnyt, ollut**.
+## Not
+- **en ole puhunut**.
+## Use
+- experience: **Oletko käynyt Suomessa?** result now: **Olen kadottanut avaimen.** still going on: **Olen asunut täällä kaksi vuotta.** I've lived here for two years.
+## Never, already, yet
+- **en ole koskaan, olen jo, en ole vielä**.
+@tables
+T Perfect
+Person | Yes | No
+minä | olen tullut | en ole tullut
+sinä | olet tullut | et ole tullut
+hän | on tullut | ei ole tullut
+me | olemme tulleet | emme ole tulleet
+he | ovat tulleet | eivät ole tulleet
+@examples
+Olen syönyt. = I've eaten.
+Oletko käynyt Suomessa? = Have you been to Finland?
+En ole koskaan nähnyt poroa. = I've never seen a reindeer.
+Hän on jo lähtenyt. = She's already left.
+Olemme asuneet täällä kaksi vuotta. = We've lived here for two years.
+Olen kadottanut avaimen. = I've lost the key.
+Juna ei ole vielä tullut. = The train hasn't come yet.
+Mitä olet tehnyt? = What have you done?
+He ovat ostaneet talon. = They've bought a house.
+Oletko lukenut tämän kirjan? = Have you read this book?
+Olen ollut täällä ennenkin. = I've been here before, too.
+En ole tavannut häntä. = I haven't met him.
+@transform
+> Now, have done
+Luen kirjan. = I'll read the book.
+Olen lukenut kirjan. = I've read the book.
+> One, several
+Hän on tullut. = She's come.
+He ovat tulleet. = They've come.
+@dialogue
+A: Oletko koskaan syönyt mämmiä? = Have you ever eaten mämmi?
+B: Olen. Kerran. = Yes. Once.
+A: Ja? = And?
+B: En ole syönyt toista kertaa. = I haven't eaten it a second time.
+@mistakes
+Minulla on syönyt. | Olen syönyt. | Helper **olla**, not "have".
+He ovat tullut. | He ovat tulleet. | Several: **-neet**.
+En olen nähnyt. | En ole nähnyt. | Bare **ole**.
+@exercises
+F Olen syö___. | nyt | Front vowels.
+F He ovat tul___. | leet | Several.
+F En ___ nähnyt poroa. | ole | Bare form.
+F Hän on jo läh___. (left) | tenyt | **lähteä**.
+F ___ko käynyt Suomessa? (have you) | Olet | Question.
+M "We have eaten": | Olemme syöneet. / Olemme syönyt. | 1 | Several.
+M "yet" after "not" is: | jo / vielä | 2 | **jo**: already.
+T I have read the book. | Olen lukenut kirjan. | Total object.
+T She hasn't come yet. | Hän ei ole vielä tullut. | **vielä**.
+B koskaan / käynyt / Lapissa / oletko | Oletko koskaan käynyt Lapissa? | "Have you ever been to Lapland?"
+@summary
+- **olen** + **-nut / -nyt**, several **-neet**.
+- **en ole** + the same.
+- **jo, vielä, koskaan**.
+
+LESSON 35 | Past Perfect – Pluskvamperfekti | Past olla + participle; earlier past actions and negative forms.
+@intro
+I had eaten: just put **olla** in the past.
+@rules
+## Form
+D slots olin:I was | syönyt:having eaten
+- **olin, olit, oli** + **-nut**; **olimme, olitte, olivat** + **-neet**.
+## Not
+- **en ollut syönyt; emme olleet syöneet**.
+## When?
+- earlier than another past action: **Kun tulin, hän oli jo lähtenyt.**
+## Often in reports
+- **Hän sanoi, että oli ollut sairas.**
+## Order of events
+- In a simple story the plain past is enough: **Söin ja lähdin.**
+@tables
+T Four times
+Finnish | English
+syön | I eat
+söin | I ate
+olen syönyt | I have eaten
+olin syönyt | I had eaten
+@examples
+Kun tulin, hän oli jo lähtenyt. = When I came, she had already left.
+Olin unohtanut avaimen. = I had forgotten the key.
+Emme olleet syöneet. = We hadn't eaten.
+En ollut koskaan nähnyt merta. = I had never seen the sea.
+Juna oli mennyt. = The train had gone.
+He olivat asuneet Ruotsissa. = They had lived in Sweden.
+Hän sanoi, että oli ollut sairas. = He said that he had been ill.
+Olin juuri nukahtanut, kun puhelin soi. = I had just fallen asleep when the phone rang.
+Olitko lukenut kirjan? = Had you read the book?
+Oli satanut koko yön. = It had rained all night.
+Kaikki olivat jo nukkuneet. = Everybody had already slept.
+Hän ei ollut tiennyt siitä. = She hadn't known about it.
+@transform
+> Have, had
+Hän on lähtenyt. = She has left.
+Hän oli lähtenyt. = She had left.
+> Not
+Olin syönyt. = I had eaten.
+En ollut syönyt. = I hadn't eaten.
+@dialogue
+A: Miksi et avannut ovea? = Why didn't you open the door?
+B: Olin jo nukahtanut. = I'd already fallen asleep.
+A: Kello oli seitsemän! = It was seven o'clock!
+B: Olin herännyt neljältä. = I had woken up at four.
+@mistakes
+Olin syöneet. | Olin syönyt. | One person: **-nyt**.
+En olin syönyt. | En ollut syönyt. | "Not" + **ollut**.
+Kun tulin, hän on lähtenyt. | Kun tulin, hän oli lähtenyt. | Had.
+@exercises
+F ___ syönyt. (I had) | Olin | Past of **olla**.
+F En ___ syönyt. (had not) | ollut | After "not".
+F Juna ___ mennyt. (had) | oli | He, it.
+F Emme ___ syöneet. | olleet | Several.
+M "She had left": | Hän on lähtenyt. / Hän oli lähtenyt. | 2 | Earlier past.
+M "They had lived": | He olivat asuneet. / He oli asunut. | 1 | Several.
+T I had forgotten the key. | Olin unohtanut avaimen. | **unohtaa**.
+T When I came, he had already eaten. | Kun tulin, hän oli jo syönyt. | **jo**.
+B kotiin / jo / hän / oli / lähtenyt | Hän oli jo lähtenyt kotiin. | "She had already left for home."
+@summary
+- **olin** + **-nut**, **olimme** + **-neet**.
+- Not: **en ollut** + **-nut**.
+- For what came before another past event.
+
+LESSON 36 | Past vs Perfect | Imperfekti versus perfekti, time framing and context; avoid English one-to-one assumptions.
+@intro
+**Kävin** or **olen käynyt**? Close to English, with a few surprises.
+@rules
+## Finished time: past
+- **eilen, viime vuonna, vuonna 2010**: **Kävin Lapissa viime vuonna.**
+## No time, result or experience: perfect
+- **Olen käynyt Lapissa.**
+D slots Olen:I have | käynyt:been | Lapissa:in Lapland
+## Still going on: perfect
+- **Olen asunut täällä vuodesta 2010.** (also present: **Asun täällä jo kolmatta vuotta.**)
+## Surprise: seen from the result
+- Finnish uses the perfect for facts about the past you infer: **Täällä on satanut.** It has rained here (the ground is wet). And for dead authors: **Kirjan on kirjoittanut Aleksis Kivi.**
+## In stories
+- the past.
+@tables
+T Which one?
+Time | Past | Perfect
+eilen | Söin kalaa. | –
+jo | – | Olen jo syönyt.
+viime viikolla | Tapasin hänet. | –
+koskaan | – | En ole koskaan tavannut häntä.
+@examples
+Kävin Lapissa viime vuonna. = I went to Lapland last year.
+Olen käynyt Lapissa. = I've been to Lapland.
+Söin aamulla puuroa. = I ate porridge in the morning.
+Olen jo syönyt. = I've already eaten.
+Täällä on satanut. = It has rained here.
+Milloin tulit? = When did you come?
+Oletko nähnyt tämän elokuvan? = Have you seen this film?
+Näin sen eilen. = I saw it yesterday.
+Kirjan on kirjoittanut Aleksis Kivi. = The book was written by Aleksis Kivi.
+Olen asunut täällä vuodesta 2010. = I've lived here since 2010.
+Asuin siellä vuoden. = I lived there for a year.
+Hän syntyi Turussa. = She was born in Turku.
+@transform
+> Experience, date
+Olen käynyt Virossa. = I've been to Estonia.
+Kävin Virossa kesällä. = I went to Estonia in the summer.
+> Not yet, not then
+En ole vielä syönyt. = I haven't eaten yet.
+En syönyt aamulla. = I didn't eat in the morning.
+@dialogue
+A: Oletko käynyt Pariisissa? = Have you been to Paris?
+B: Olen. Kävin siellä keväällä. = Yes. I went there in spring.
+A: Mitä näit? = What did you see?
+B: Hotellin. Olin sairas! = The hotel. I was ill!
+@mistakes
+Olen käynyt Lapissa viime vuonna. | Kävin Lapissa viime vuonna. | Finished time.
+En ole syönyt eilen. | En syönyt eilen. | Finished time.
+Asuin täällä vuodesta 2010. | Olen asunut täällä vuodesta 2010. | Still going on.
+@exercises
+F Eilen ___ kalaa. (I ate) | söin | Finished time.
+F Olen jo ___. (eaten) | syönyt | Result.
+F ___ Lapissa viime vuonna. (I went) | Kävin | Finished time.
+F Olen ___ täällä vuodesta 2010. (lived) | asunut | Still.
+M With **eilen** you use: | the perfect / the past | 2 | Finished time.
+M "Have you seen this film?": | Oletko nähnyt tämän elokuvan? / Näitkö ennen tätä elokuvan? | 1 | Experience.
+T When did you come? (one person) | Milloin tulit? | Past.
+T I've never been to Sweden. | En ole koskaan käynyt Ruotsissa. | Perfect.
+B kävin / kesänä / viime / Virossa | Kävin Virossa viime kesänä. | "I went to Estonia last summer."
+@summary
+- Named finished time: past. Experience, result, still going on: perfect.
+- Perfect also for traces: **Täällä on satanut.**
+
+LESSON 37 | Ongoing Actions | Simple present/past plus context; olla tekemässä and related action constructions.
+@intro
+Reading right now: usually just **luen**. For weight: **olen lukemassa**, I'm in the middle of reading.
+@rules
+## Present is enough
+- **Luen.** With **juuri nyt**.
+## In the act: olla + -massa
+D slots olen:I am | luke-:read | -massa:in the act of | lukemassa:reading
+- Stem of "they": **lukevat: lukemassa; syövät: syömässä**. Often: away doing something: **Hän on ostamassa ruokaa.** She's out buying food.
+## Partitive shows it too
+- **Luen kirjaa.** I'm reading a book (now).
+## Past
+- **Olin nukkumassa, kun soitit. Nukuin, kun soitit.**
+## Whole time
+- **koko ajan, koko päivän**.
+## About to
+- **olla -maisillaan**: **olin putoamaisillani** I nearly fell: bookish; everyday **melkein putosin**.
+@tables
+T Doing
+Plain | In the act | English
+syön | olen syömässä | I'm eating
+luen | olen lukemassa | I'm reading
+nukuin | olin nukkumassa | I was sleeping
+@examples
+Luen juuri nyt. = I'm reading right now.
+Olen syömässä. = I'm (in the middle of) eating.
+Hän on ostamassa ruokaa. = She's out buying food.
+Lapset ovat uimassa. = The children are (away) swimming.
+Mitä olet tekemässä? = What are you doing?
+Olin nukkumassa, kun soitit. = I was sleeping when you rang.
+Katsoimme elokuvaa. = We were watching a film.
+Sataa. = It's raining.
+Hän puhui koko ajan. = He was talking the whole time.
+Olen odottanut tunnin. = I've been waiting for an hour.
+Isä on kalastamassa. = Dad is out fishing.
+Melkein putosin! = I nearly fell!
+@transform
+> Plain and in the act
+Teen ruokaa. = I'm making food.
+Olen tekemässä ruokaa. = I'm in the middle of making food.
+> Now and then
+Olen syömässä. = I'm eating.
+Olin syömässä. = I was eating.
+@dialogue
+A: Missä isä on? = Where's Dad?
+B: Kalastamassa. = Fishing.
+A: Taas? = Again?
+B: Niin. Hän ei saa kalaa, hän saa rauhaa! = Yes. He doesn't catch fish, he gets some peace!
+@mistakes
+Olen lukea. | Olen lukemassa. | **-massa**.
+Olen syömmässä. | Olen syömässä. | One m.
+Using **-massa** for every "-ing" | Luen. | Present is normal.
+@exercises
+F Olen syö___. (eating) | mässä | Front.
+F Hän on osta___ ruokaa. | massa | Back.
+F Luen kirja___ juuri nyt. | a | Unfinished.
+F Olin ___massa, kun soitit. (sleep) | nukku | Strong stem.
+M "It's raining": | Sataa. / On satamassa. | 1 | Plain.
+M "The children are out swimming": | Lapset ovat uida. / Lapset ovat uimassa. | 2 | **-massa**.
+T What are you doing? (one person, **tekemässä**) | Mitä olet tekemässä? | **olla** + **-mässä**.
+T We were watching a film. | Katsoimme elokuvaa. | Partitive.
+B kun / olin / nukkumassa / soi / puhelin | Olin nukkumassa, kun puhelin soi. | "I was sleeping when the phone rang."
+@summary
+- Plain present or past; **juuri nyt**.
+- **olla** + **-massa / -mässä**: in the act, or away doing it.
+- Partitive object = going on.
+
+LESSON 38 | Future and Intentions | Present + future time, aikoa, olla tekemässä in appropriate contexts and no dedicated morphological future.
+@intro
+There is no future tense. **Tulen huomenna**: I'm coming, I'll come. Time words and the object do the work.
+@rules
+## Present + time
+- **Huomenna sataa.**
+## Total object = future
+D slots Luen:I'll read | kirjan:the whole book
+- **Luen kirjaa** now; **Luen kirjan** I'll read it.
+## Plans
+- **aikoa** intend: **Aion ostaa auton.** **meinata** (spoken). **olla tarkoitus**: **Tarkoitus on lähteä.**
+## Going to do
+- **Menen nukkumaan.** I'm going to bed (**-maan**, lesson 66).
+## tulla + -maan
+- certain prediction, bookish: **Se tulee olemaan vaikeaa.** Often criticised, still used. Better: **Siitä tulee vaikeaa.**
+## Promise
+- **Lupaan tulla.**
+@tables
+T Tomorrow
+Finnish | English
+Tulen huomenna. | I'll come tomorrow.
+Aion tulla. | I'm going to come. I intend to.
+Lupaan tulla. | I promise to come.
+Siitä tulee hyvä. | It'll be good.
+@examples
+Tulen huomenna. = I'll come tomorrow.
+Huomenna sataa. = It'll rain tomorrow.
+Aion opiskella suomea. = I'm going to study Finnish.
+Soitan sinulle illalla. = I'll ring you in the evening.
+Luen kirjan loppuun. = I'll read the book to the end.
+Mitä aiot tehdä? = What are you going to do?
+Menen nukkumaan. = I'm going to bed.
+Lähdemme ensi viikolla. = We're leaving next week.
+Siitä tulee hyvä. = It'll be good.
+Lupaan auttaa. = I promise to help.
+Ensi vuonna ostamme talon. = Next year we'll buy a house.
+En aio odottaa. = I'm not going to wait.
+@transform
+> Now and later
+Syön omenaa. = I'm eating an apple.
+Syön omenan. = I'll eat the apple.
+> Will and intend
+Ostan auton. = I'll buy a car.
+Aion ostaa auton. = I'm going to buy a car.
+@dialogue
+A: Mitä aiot tehdä lomalla? = What are you going to do on holiday?
+B: En mitään. = Nothing.
+A: Koko loman? = The whole holiday?
+B: Aloitan maanantaina ja lopetan perjantaina! = I'll start on Monday and finish on Friday!
+@mistakes
+Minä menen ostaa. | Aion ostaa. | "Going to" = intend.
+Looking for "will" | Tulen huomenna. | Present.
+Luen kirjaa loppuun. | Luen kirjan loppuun. | Finished: total.
+@exercises
+F Tule___ huomenna. (I) | n | Present.
+F ___ ostaa auton. (I intend) | Aion | **aikoa**.
+F Luen kirja___ loppuun. | n | Total.
+F Huomenna ___. (it'll rain) | sataa | Present.
+F En ___ odottaa. (intend) | aio | Bare form.
+M "I'm going to bed": | Menen nukkua. / Menen nukkumaan. | 2 | **-maan**.
+M "It'll be good": | Siitä tulee hyvä. / Se on hyvä tulla. | 1 | "Of it comes".
+T I'll ring you tomorrow. (one person) | Soitan sinulle huomenna. | Present.
+T What are you going to do? (one person) | Mitä aiot tehdä? | **aikoa**.
+B uuden / kesänä / auton / ensi / ostamme | Ensi kesänä ostamme uuden auton. | "Next summer we'll buy a new car."
+@summary
+- Present + **huomenna, ensi vuonna**.
+- Total object: will finish.
+- **aikoa** intend, **luvata** promise.
+
+LESSON 39 | Imperative – Affirmative | Second-person singular/plural, inclusive -kaamme/-käämme and common conversational alternatives.
+@intro
+Come! Eat! Let's go! Commands start from the bare "I" form.
+@rules
+## One person: I-form without -n
+D slots tulen:I come | tule!:come!
+- **syö! lue! anna! ota! nuku! ole!**
+## Several or polite: -kaa / -kää
+- **tulkaa! syökää! lukekaa! antakaa! olkaa! ottakaa!**
+## Let's
+- Everyday: passive form: **Mennään!** (**mennä: mennään; syödä: syödään**). Formal, in hymns: **menkäämme**.
+## Object: basic form
+- **Osta auto! Ota kirja!** Partitive as usual: **Juo maitoa!** Persons: **Auta minua! Vie minut kotiin!**
+## Softer
+- **Tulepa tänne! Ole kiltti ja auta.**
+## Let him
+- **Tulkoon!** (formal).
+@tables
+T Commands
+Verb | One | Several
+tulla | tule! | tulkaa!
+syödä | syö! | syökää!
+lukea | lue! | lukekaa!
+olla | ole! | olkaa!
+ottaa | ota! | ottakaa!
+@examples
+Tule tänne! = Come here!
+Syökää! = Eat! (several)
+Ota kahvia! = Have some coffee!
+Osta maito! = Buy the milk!
+Mennään! = Let's go!
+Syödään! = Let's eat!
+Odota hetki! = Wait a moment!
+Olkaa hyvä! = Here you are! (several or polite)
+Avaa ikkuna! = Open the window!
+Anna minulle avain! = Give me the key!
+Istukaa! = Sit down! (several)
+Auta minua! = Help me!
+@transform
+> I, command
+Luen kirjan. = I'll read the book.
+Lue kirja! = Read the book!
+> One, several, us
+Tule! = Come!
+Tulkaa! = Come! (several)
+Tullaan! = Let's come!
+@dialogue
+A: Istu ja syö! = Sit down and eat!
+B: Kiitos, olen jo syönyt. = Thanks, I've already eaten.
+A: Ota edes kahvia! = At least have some coffee!
+B: No, otetaan kahvia. = Well, let's have some coffee.
+@mistakes
+Osta auton! | Osta auto! | Basic form in commands.
+Tulekaa! | Tulkaa! | Type 3: no **-e-**.
+Menemme! for "let's go" | Mennään! | Passive form.
+@exercises
+F Tul___ tänne! (one person) | e | Bare form.
+F Tul___! (several) | kaa | **-kaa**.
+F Syö___! (several) | kää | Front.
+F Men___! (let's go) | nään | Passive form.
+F Osta mait___! (the milk) | o | Basic form.
+M "Read the book!": | Lue kirja! / Lue kirjan! | 1 | Command.
+M To a group: | Istu! / Istukaa! | 2 | Several.
+T Wait a moment! (one person) | Odota hetki! | **odottaa**.
+T Let's eat! | Syödään! | Passive form.
+B se / kirja / anna / minulle | Anna minulle se kirja! | "Give me that book!"
+@summary
+- One: **tule**; several: **tulkaa**; let's: **mennään**.
+- Total object in the basic form: **Osta auto!**
+
+LESSON 40 | Imperative – Negative | Älä, älkää, älkäämme and negative command forms.
+@intro
+Don't! **Älä!** A "no" verb for commands.
+@rules
+## One person
+D slots älä:don't | tule:come, bare form
+## Several or polite
+- **älkää** + **-ko / -kö**: **Älkää tulko! Älkää syökö!**
+## Let's not
+- Everyday: **Ei mennä!** Formal: **Älkäämme menkö!**
+## Object: partitive
+- **Älä osta autoa!**
+## Common
+- **Älä viitsi!** Come on, don't! **Älä huoli!** Don't worry! **Älä nyt!** Oh come on!
+## On signs
+- **Ei saa koskea.** Don't touch.
+@tables
+T Do and don't
+Do | Don't
+Tule! | Älä tule!
+Tulkaa! | Älkää tulko!
+Mennään! | Ei mennä!
+Osta auto! | Älä osta autoa!
+@examples
+Älä tule! = Don't come!
+Älä itke! = Don't cry!
+Älkää puhuko! = Don't talk! (several)
+Älä osta sitä! = Don't buy it!
+Älä unohda avainta! = Don't forget the key!
+Älkää juosko! = Don't run! (several)
+Älä ole vihainen! = Don't be angry!
+Ei mennä vielä! = Let's not go yet!
+Älä huoli! = Don't worry!
+Älä koske siihen! = Don't touch it!
+Älä soita minulle! = Don't ring me!
+Älä sano mitään! = Don't say anything!
+@transform
+> Do, don't
+Avaa ikkuna! = Open the window!
+Älä avaa ikkunaa! = Don't open the window!
+> One, several
+Älä syö! = Don't eat!
+Älkää syökö! = Don't eat! (several)
+@dialogue
+A: Älä syö sitä kakkua! = Don't eat that cake!
+B: Miksi? = Why?
+A: Se on koiran kakku. = It's the dog's cake.
+B: Älä viitsi! Se on hyvää! = Come on! It's good!
+@mistakes
+Et tule! | Älä tule! | Commands: **älä**.
+Älä osta auton! | Älä osta autoa! | Partitive.
+Älkää tulkaa! | Älkää tulko! | **-ko**.
+@exercises
+F ___ tule! (one person) | Älä | Don't.
+F ___ tulko! (several) | Älkää | Don't.
+F Älä osta auto___! | a | Partitive.
+F Älkää puhu___! | ko | **-ko**.
+F Ei men___ vielä! (let's not go) | nä | Passive without **-än**.
+M "Don't worry!": | Älä huoli! / Älä huolit! | 1 | Bare form.
+M "Don't eat!" (several): | Älkää syö! / Älkää syökö! | 2 | **-kö**.
+T Don't cry! (one person) | Älä itke! | Bare form.
+T Don't open the window! (one person) | Älä avaa ikkunaa! | Partitive.
+B unohda / kotiin / kirjaa / älä | Älä unohda kirjaa kotiin! | "Don't leave the book at home!"
+@summary
+- **älä** + bare form; **älkää** + **-ko / -kö**.
+- Object in the partitive.
+- **Ei mennä!** Let's not go.
+
+LESSON 41 | Permission and Obligation | Saa, ei saa, täytyy, pitää, on pakko, minun täytyy and different subject patterns.
+@intro
+May, mustn't, must, needn't: watch who takes the **-n**.
+@rules
+## May: saada, normal subject
+- **Saan mennä. Saako täällä uida?** mustn't: **ei saa**.
+## Must: "of me"
+D slots Minun:of me | täytyy:must | mennä:go
+- also **pitää, on pakko** (strong), **tarvitsee**: always "he" form.
+## Mustn't, needn't
+- **Sinun ei pidä …** you shouldn't; **Sinun ei tarvitse tulla.** You needn't come. **Et saa tulla.** You mustn't.
+## Ought to
+- **Minun pitäisi, minun täytyisi.** I should.
+## Object
+- basic form: **Minun täytyy ostaa auto.** Partitive after "not".
+## Past
+- **Minun täytyi / piti mennä.** I had to go.
+## In general
+- **Täytyy odottaa.** One has to wait.
+@tables
+T Must and may
+Finnish | English
+Saan mennä. | I may go.
+En saa mennä. | I mustn't go.
+Minun täytyy mennä. | I have to go.
+Minun ei tarvitse mennä. | I needn't go.
+Minun pitäisi mennä. | I ought to go.
+@examples
+Saanko avata ikkunan? = May I open the window?
+Täällä ei saa tupakoida. = You mustn't smoke here.
+Minun täytyy lähteä. = I have to leave.
+Sinun pitää syödä. = You have to eat.
+Ainon on pakko opiskella. = Aino really has to study.
+Sinun ei tarvitse odottaa. = You needn't wait.
+Minun pitäisi nukkua enemmän. = I should sleep more.
+Meidän piti odottaa. = We had to wait.
+Minun täytyy ostaa uusi puhelin. = I have to buy a new phone.
+Saako tästä ottaa kuvan? = May one take a photo here?
+Täytyy yrittää. = One has to try.
+Et saa kertoa kenellekään. = You mustn't tell anybody.
+@transform
+> May and must
+Saan lähteä. = I may leave.
+Minun täytyy lähteä. = I have to leave.
+> Needn't, mustn't
+Sinun ei tarvitse tulla. = You needn't come.
+Et saa tulla. = You mustn't come.
+@dialogue
+A: Saanko jäädä kotiin? = May I stay at home?
+B: Et. Sinun täytyy mennä kouluun. = No. You have to go to school.
+A: Miksi? = Why?
+B: Koska olet opettaja! = Because you're the teacher!
+@mistakes
+Minä täytyy mennä. | Minun täytyy mennä. | "Of me".
+Minun täytyn mennä. | Minun täytyy mennä. | Never changes.
+Minun täytyy ostaa auton. | Minun täytyy ostaa auto. | Basic form.
+@exercises
+F ___ täytyy lähteä. (I) | Minun | "Of me".
+F Täällä ei ___ tupakoida. | saa | Mustn't.
+F Sinun ei ___ odottaa. | tarvitse | Needn't.
+F Aino___ pitää opiskella. | n | "Of Aino".
+F Meidän ___ odottaa. (had to) | piti | Past.
+M "You mustn't come": | Sinun ei tarvitse tulla. / Et saa tulla. | 2 | Forbidden.
+M "I have to buy a phone": | Minun täytyy ostaa puhelin. / Minun täytyy ostaa puhelimen. | 1 | Basic form.
+T May I sit here? | Saanko istua tässä? | **saada**.
+T I should sleep more. | Minun pitäisi nukkua enemmän. | **pitäisi**.
+B minun / täytyy / uusi / pyörä / ostaa | Minun täytyy ostaa uusi pyörä. | "I have to buy a new bike."
+@summary
+- **saan / en saa**: may, mustn't.
+- **minun täytyy / pitää / on pakko**; needn't **ei tarvitse**.
+- Object in the basic form.
+
+LESSON 42 | Adverbs and Frequency | Aina, usein, joskus, nyt, jo, vielä, manner -sti and basic placement.
+@intro
+Slowly, always, already: make adverbs with **-sti** and put them after the verb.
+@rules
+## -sti
+D slots hitaa-:slow | -sti:-ly | hitaasti:slowly
+- **nopea: nopeasti, kaunis: kauniisti, selvä: selvästi**. Special: **hyvä: hyvin** well.
+## How often?
+- **aina, usein, joskus, harvoin** seldom, **ei koskaan; joka päivä**.
+## When?
+- **nyt, heti, pian, jo, vielä, sitten, tänään, eilen, huomenna**.
+## Degree
+- **hyvin, erittäin** very, **melko** fairly, **liian** too, **melkein** almost.
+## Where?
+- **täällä / tänne / täältä, siellä / sinne, ulkona / ulos**.
+## Place
+- usually after the verb: **Juon aina teetä.**
+@tables
+T jo and vielä
+Yes | No
+Hän on jo täällä. already | Hän ei ole vielä täällä. not yet
+Hän on vielä täällä. still | Hän ei ole enää täällä. no longer
+@examples
+Puhu hitaasti! = Speak slowly!
+Hän laulaa kauniisti. = She sings beautifully.
+Nukuin hyvin. = I slept well.
+Juon aina teetä. = I always drink tea.
+Käymme usein saunassa. = We often go to the sauna.
+Joskus menen kävellen. = Sometimes I go on foot.
+Hän ei ole vielä täällä. = He isn't here yet.
+En asu enää siellä. = I no longer live there.
+Tule heti! = Come at once!
+Se on erittäin kallista. = It's very expensive.
+Olen melkein valmis. = I'm almost ready.
+Mennään ulos! = Let's go out!
+@transform
+> Adjective, adverb
+nopea auto = a fast car
+Auto kulkee nopeasti. = The car goes fast.
+> Still, no longer
+Asun vielä Turussa. = I still live in Turku.
+En asu enää Turussa. = I no longer live in Turku.
+@dialogue
+A: Käytkö usein saunassa? = Do you often go to the sauna?
+B: Joka lauantai. = Every Saturday.
+A: Kesälläkin? = In summer too?
+B: Tietysti! Kesällä järvi on lämmin! = Of course! In summer the lake is warm!
+@mistakes
+Hän laulaa kaunis. | Hän laulaa kauniisti. | How? **-sti**.
+Nukuin hyvästi. | Nukuin hyvin. | Irregular; **hyvästi**: farewell.
+En asu vielä siellä. for "no longer" | En asu enää siellä. | **enää**.
+@exercises
+F Puhu hitaa___! | sti | How?
+F Nukuin ___. (well) | hyvin | Irregular.
+F Juon ___ teetä. (always) | aina | Frequency.
+F Hän ei ole ___ täällä. (yet) | vielä | Not yet.
+F En asu ___ siellä. (no longer) | enää | No longer.
+M "often": | harvoin / usein | 2 | The other: seldom.
+M "She sings beautifully": | Hän laulaa kauniisti. / Hän laulaa kaunista. | 1 | **-sti**.
+T Come at once! (one person) | Tule heti! | **heti**.
+T I always drink coffee. | Juon aina kahvia. | After the verb.
+B usein / käymme / talvella / saunassa | Käymme usein saunassa talvella. | "We often go to the sauna in winter."
+@summary
+- **-sti**; **hyvin** well.
+- **aina, usein, joskus, harvoin, ei koskaan**.
+- **jo / ei vielä; vielä / ei enää**.
+
+LESSON 43 | Possessives and Demonstratives | Tämä, tuo, se, nämä, nuo, ne and case forms; possessive structures.
+@intro
+This, that, and that one over there: **tämä, tuo, se**. With all the cases.
+@rules
+## Three distances
+- **tämä** this here, **tuo** that there (pointing), **se** that, the one we know. Several: **nämä, nuo, ne**.
+D slots tässä:in this | talossa:in the house
+## Cases of tämä
+- **tämän, tätä, tässä, tästä, tähän, tällä, tältä, tälle**.
+## tuo, se
+- **tuon, tuota, tuossa …; sen, sitä, siinä, siitä, siihen, sillä, siltä, sille**.
+## Several
+- **näissä taloissa, noissa, niissä; näitä, noita, niitä**.
+## here, there
+- **täällä, tuolla, siellä** (area); **tässä, tuossa, siinä** (exact spot).
+## Mine, yours
+- **Tämä on minun. Tuo on Ainon.**
+@tables
+T Cases
+Case | this | that | it, that
+of | tämän | tuon | sen
+some | tätä | tuota | sitä
+in | tässä | tuossa | siinä
+out of | tästä | tuosta | siitä
+into | tähän | tuohon | siihen
+@examples
+Tämä on minun autoni. = This is my car.
+Tuo talo on vanha. = That house is old.
+Se on hyvä idea. = That's a good idea.
+Nämä ovat minun avaimeni. = These are my keys.
+Asun tässä talossa. = I live in this house.
+Pidän tästä laulusta. = I like this song.
+En ymmärrä tätä sanaa. = I don't understand this word.
+Istu tähän! = Sit here!
+Mitä nuo ovat? = What are those?
+Ne ovat marjoja. = They're berries.
+Näissä taloissa ei asu ketään. = Nobody lives in these houses.
+Puhumme siitä huomenna. = We'll talk about it tomorrow.
+@transform
+> This in different cases
+Tämä kirja on hyvä. = This book is good.
+Pidän tästä kirjasta. = I like this book.
+En tunne tätä kirjaa. = I don't know this book.
+> One and several
+Tämä kissa on musta. = This cat is black.
+Nämä kissat ovat mustia. = These cats are black.
+@dialogue
+A: Mitä tuo on? = What's that?
+B: Mikä? = What?
+A: Tuo tuolla! = That one over there!
+B: Se on aurinko. En ihmettele, ettet tunne sitä! = It's the sun. No wonder you don't know it!
+@mistakes
+tämässä talossa | tässä talossa | Short stem **tä-**.
+Pidän tämästä. | Pidän tästä. | **tästä**.
+Tämät ovat | Nämä ovat | Several: **nämä**.
+@exercises
+F Asun tä___ talossa. | ssä | In.
+F Pidän tä___ laulusta. | stä | Like: out of.
+F En ymmärrä tä___ sanaa. | tä | "Not".
+F ___ ovat minun avaimeni. (these) | Nämä | Several.
+F Istu tä___! (here) | hän | Into.
+M "We'll talk about it": | Puhumme se. / Puhumme siitä. | 2 | About: **-sta**.
+M "over there": | tuolla / täällä | 1 | **täällä**: here.
+T This is my book. | Tämä on minun kirjani. | Or **kirjani**.
+T I like that. (known) | Pidän siitä. | **se: siitä**.
+B vanhassa / asumme / talossa / tässä / punaisessa | Asumme tässä vanhassa punaisessa talossa. | "We live in this old red house."
+@summary
+- **tämä, tuo, se; nämä, nuo, ne**.
+- Cases: **tässä, tuossa, siinä; tästä, siitä; tähän, siihen**.
+
+LESSON 44 | Comparisons and Superlatives | Comparative -mpi, superlative -in, stem changes and kuin/partitive comparison.
+@intro
+Bigger **isompi**, biggest **isoin**. And two ways to say "than".
+@rules
+## More: -mpi
+D slots iso-:big | -mpi:-er | isompi:bigger
+- short **-a, -ä** become **e**: **vanha: vanhempi, kylmä: kylmempi**. **kaunis: kauniimpi, uusi: uudempi**.
+## Stem: -mma- / -mpa-
+- **isommassa talossa, isompaa, isommat talot**.
+## Most: -in
+- **isoin, vanhin, kaunein, uusin**: stem **-imma-**: **isoimmassa**.
+## Irregular
+- **hyvä: parempi, paras. pitkä: pidempi, pisin. paljon: enemmän, eniten**.
+## Than
+- **kuin**: **isompi kuin sinä**. Or partitive in front: **sinua isompi**.
+## As … as
+- **yhtä iso kuin**.
+## Adverbs
+- **-mmin**: **nopeammin** faster, **paremmin** better, **-immin**: **nopeimmin**.
+@tables
+T Compare
+Basic | More | Most
+iso | isompi | isoin
+vanha | vanhempi | vanhin
+kaunis | kauniimpi | kaunein
+hyvä | parempi | paras
+pitkä | pidempi | pisin
+@examples
+Tämä talo on isompi. = This house is bigger.
+Olen vanhempi kuin sinä. = I'm older than you.
+Hän on minua nuorempi. = She's younger than me.
+Tämä on paras kahvi. = This is the best coffee.
+Helsinki on Suomen suurin kaupunki. = Helsinki is the biggest city in Finland.
+Tänään on kylmempi kuin eilen. = Today it's colder than yesterday.
+Puhu hitaammin! = Speak more slowly!
+Asumme isommassa talossa. = We live in a bigger house.
+Hän on yhtä pitkä kuin isä. = He's as tall as Dad.
+Haluan enemmän kahvia. = I want more coffee.
+Se on halvempaa. = It's cheaper.
+Kuka juoksee nopeimmin? = Who runs fastest?
+@transform
+> Two ways to say than
+Aino on vanhempi kuin Mikko. = Aino is older than Mikko.
+Aino on Mikkoa vanhempi. = Aino is older than Mikko.
+> One, two, three
+hyvä kirja = a good book
+parempi kirja = a better book
+paras kirja = the best book
+@dialogue
+A: Kumpi on parempi, kesä vai talvi? = Which is better, summer or winter?
+B: Kesä on lyhyempi. = Summer is shorter.
+A: Mutta lämpimämpi! = But warmer!
+B: Viime kesä oli lämmin. Se oli tiistai! = Last summer was warm. It was a Tuesday!
+@mistakes
+hyvempi | parempi | Irregular.
+enemmän iso | isompi | One word.
+isompi kun sinä in writing | isompi kuin sinä | **kuin**: than.
+@exercises
+F iso___ kuin (bigger) | mpi | More.
+F vanh___ kuin (older) | empi | **a** becomes **e**.
+F isompi ___ sinä | kuin | Than.
+F Hän on minu___ nuorempi. | a | Partitive.
+F ___ kahvi (the best) | paras | Irregular.
+M "as tall as Dad": | yhtä pitkä kuin isä / sama pitkä kun isä | 1 | **yhtä … kuin**.
+M "in a bigger house": | isompissa talossa / isommassa talossa | 2 | **-mma-**.
+T Today it's colder. | Tänään on kylmempi. | Or **kylmempää**.
+T Speak more slowly! (one person) | Puhu hitaammin! | **-mmin**.
+B isompi / Tanska / on / suomi / kuin | Suomi on isompi kuin Tanska. | "Finland is bigger than Denmark."
+@summary
+- **-mpi, -in**; **parempi, paras**.
+- Than: **kuin** or partitive before.
+- Adverbs: **-mmin, -immin**.
+
+LESSON 45 | Numbers and Quantities Across Cases | Number agreement, partitive singular after basic cardinals, inflected numeral phrases and measures.
+@intro
+**Kaksi kissaa, kahden kissan, kahdessa talossa**: when the whole number phrase takes a case. And a review of Part 3.
+@rules
+## Subject and object
+- 2+ and singular partitive: **Kolme lasta leikkii.** Verb in the singular!
+D slots kolme:three | lasta:child, partitive | leikkii:plays, singular
+## Other cases: both agree, singular
+- **kahdessa talossa, kolmen lapsen kanssa, viidelle ihmiselle**.
+## Stems
+- **yksi: yhde-, kaksi: kahde-, kolme: kolme-, neljä: neljä-, viisi: viide-, kuusi: kuude-, kymmenen: kymmene-**.
+## Measures
+- **kilo perunoita, litra maitoa, kuppi kahvia, pullo viiniä**: partitive.
+## Half, a pair
+- **puoli tuntia; puolitoista** one and a half; **pari päivää** a couple of days.
+## Both
+- **molemmat** (plural): **molemmat lapset**.
+@tables
+T Two in cases
+Case | Form
+subject | kaksi taloa
+of | kahden talon
+in | kahdessa talossa
+to | kahdelle ystävälle
+@examples
+Kolme lasta leikkii pihalla. = Three children are playing in the yard.
+Olen asunut kahdessa maassa. = I've lived in two countries.
+Pöytä kahdelle, kiitos. = A table for two, please.
+kolmen viikon loma = a three-week holiday
+kilo perunoita = a kilo of potatoes
+kuppi kahvia = a cup of coffee
+Odotin puoli tuntia. = I waited for half an hour.
+pari päivää sitten = a couple of days ago
+Viiden minuutin päästä! = In five minutes!
+Molemmat lapset nukkuvat. = Both children are asleep.
+Minulla on yksi sisko. = I have one sister.
+Ostin kaksi leipää. = I bought two loaves.
+@transform
+> Two houses in cases
+kaksi taloa = two houses
+kahdessa talossa = in two houses
+kahden talon välissä = between two houses
+> Review: whole, part
+Söin kakun. = I ate the cake.
+Söin kakkua. = I ate some cake.
+@dialogue
+A: Kuinka monta kuppia kahvia juot päivässä? = How many cups of coffee do you drink a day?
+B: Kaksi kuppia. = Two cups.
+A: Vain kaksi? = Only two?
+B: Kupit ovat litran kuppeja! = They're one-litre cups!
+@mistakes
+Kolme lasta leikkivät. in careful writing | Kolme lasta leikkii. | Singular verb.
+kaksi talossa | kahdessa talossa | Both agree.
+kilo perunat | kilo perunoita | Partitive.
+@exercises
+F Kolme las___ leikkii. | ta | Partitive.
+F kahde___ talossa | ssa | Both.
+F kuppi kahvi___ | a | Measure.
+F Pöytä kahde___, kiitos. | lle | For.
+M "in five minutes": | viiden minuutin päästä / viisi minuuttia päästä | 1 | "Of" form.
+M Review, "I hadn't eaten": | En olin syönyt. / En ollut syönyt. | 2 | **ollut**.
+M Review, "Don't buy a car!": | Älä osta autoa! / Älä osta auton! | 1 | Partitive.
+T a litre of milk | litra maitoa | Partitive.
+T Review: I have to go. | Minun täytyy mennä. | "Of me".
+T Review: She's older than me. | Hän on vanhempi kuin minä. | Or **minua vanhempi**.
+B pientä / pihalla / lasta / kolme / leikkii | Kolme pientä lasta leikkii pihalla. | "Three small children are playing in the yard."
+@summary
+- Subject, object: number + partitive singular + singular verb.
+- Other cases: both agree: **kahdessa talossa**.
+- Part 3: **-i-**, **olen + -nut**, commands, **minun täytyy**, **-mpi**.

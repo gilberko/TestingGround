@@ -1,0 +1,1101 @@
+PART 5 | Conditions, Wishes and Advanced Verb Structures | Upper intermediate
+
+LESSON 57 | Conditional Present | -isi- forms, stem changes, negation, polite requests and hypothetical would.
+@intro
+Would: one syllable, **-isi-**, between stem and person. Also the politest way to order a coffee.
+@rules
+## Form
+D slots puhu-:speak | -isi-:would | -n:I | puhuisin:I would speak
+- He: **puhuisi**. The stem is strong for all: **antaisin, nukkuisin**.
+## Vowels
+- **e, i** drop: **tulisin, oppisin**. Long ones shorten: **saisin, joisin, söisin, veisin**. Type 4: **haluaisin, tapaisin**. **olisin, tekisin, näkisin**.
+## Not
+- **en puhuisi, et tulisi, emme olisi**.
+## Polite
+- **Haluaisin kahvin. Voisitko auttaa? Saisinko laskun?** Could I have the bill?
+## I'd give it to him
+- **Antaisin sen hänelle.**
+@tables
+T Would
+Person | Yes | No
+minä | tulisin | en tulisi
+sinä | tulisit | et tulisi
+hän | tulisi | ei tulisi
+me | tulisimme | emme tulisi
+te | tulisitte | ette tulisi
+he | tulisivat | eivät tulisi
+@examples
+Antaisin sen hänelle. = I would give it to him.
+Haluaisin kahvin. = I'd like a coffee.
+Voisitko auttaa minua? = Could you help me?
+Saisinko laskun, kiitos? = Could I have the bill, please?
+Se olisi hauskaa. = That would be fun.
+En tekisi sitä. = I wouldn't do that.
+Mitä sinä tekisit? = What would you do?
+Asuisin mielelläni täällä. = I'd gladly live here.
+Hän ei koskaan sanoisi niin. = She would never say that.
+Tulisitteko meille kahville? = Would you come to our place for coffee? (several or polite)
+Minun pitäisi lähteä. = I should leave.
+Söisin mieluummin kalaa. = I'd rather eat fish.
+@transform
+> Give, would give
+Annan sen hänelle. = I give it to him.
+Antaisin sen hänelle. = I would give it to him.
+> Want, would like
+Haluan veden. = I want a water.
+Haluaisin veden. = I'd like a water.
+@dialogue
+A: Mitä saisi olla? = What would you like?
+B: Haluaisin kahvin ja pullan. = I'd like a coffee and a bun.
+A: Muuta? = Anything else?
+B: Haluaisin myös loman. = I'd also like a holiday.
+@mistakes
+Minä annaisin. | Minä antaisin. | Strong grade.
+En antaisin. | En antaisi. | After "not": bare.
+Minä tuleisin. | Minä tulisin. | **e** drops.
+@exercises
+F Halua___n kahvin. | isi | Would.
+F Anta___n sen hänelle. | isi | Would.
+F En teki___ sitä. | si | Bare.
+F Voisi___ko auttaa? (you) | t | You.
+F Se ___ hauskaa. (would be) | olisi | **olla**.
+M "I'd eat": | söisin / syöisin | 1 | The long vowel shortens.
+M "He would come": | hän tulisin / hän tulisi | 2 | No ending.
+T What would you do? (one person) | Mitä sinä tekisit? | **tehdä: teki-**.
+T Could you help me? (one person) | Voisitko auttaa minua? | Partitive.
+B haluaisin / kupin / kahvia / pullan / ja | Haluaisin kupin kahvia ja pullan. | "I'd like a cup of coffee and a bun."
+@summary
+- **-isi-**: **antaisin, tulisin, söisin, olisin**.
+- Not: **en antaisi**.
+- Polite: **Haluaisin …, Voisitko …?**
+
+LESSON 58 | Conditional Perfect | Olisin + past participle; unreal past and regret.
+@intro
+I would have come: **olisin tullut**.
+@rules
+## Form
+D slots olisin:I would have | tullut:come
+- **olisin, olisit, olisi** + **-nut**; **olisimme, olisitte, olisivat** + **-neet**.
+## Not
+- **en olisi tullut**.
+## Could have, should have
+- **Olisit voinut soittaa!** You could have rung! **Sinun olisi pitänyt soittaa.** You should have rung.
+## Regret
+- **Olisinpa tiennyt!** If only I'd known!
+## Shout after the fact
+- **Olisit sanonut!** You should have said!
+@tables
+T Would and would have
+Would | Would have
+antaisin | olisin antanut
+tulisi | olisi tullut
+en tekisi | en olisi tehnyt
+voisit | olisit voinut
+@examples
+Olisin tullut. = I would have come.
+Olisin auttanut sinua. = I would have helped you.
+En olisi sanonut sitä. = I wouldn't have said that.
+Mitä sinä olisit tehnyt? = What would you have done?
+Olisit voinut soittaa! = You could have rung!
+Sinun olisi pitänyt levätä. = You should have rested.
+Se olisi ollut hauskaa. = It would have been fun.
+Hän olisi ollut iloinen. = She would have been happy.
+Olisimme jääneet kotiin. = We would have stayed at home.
+Olisinpa tiennyt! = If only I had known!
+He eivät olisi tulleet. = They wouldn't have come.
+Olisin antanut sen hänelle. = I would have given it to him.
+@transform
+> Would, would have
+Auttaisin sinua. = I would help you.
+Olisin auttanut sinua. = I would have helped you.
+> Should, should have
+Sinun pitäisi soittaa. = You should ring.
+Sinun olisi pitänyt soittaa. = You should have rung.
+@dialogue
+A: Miksi et kertonut, että on syntymäpäiväsi? = Why didn't you say it's your birthday?
+B: Mitä olisit tehnyt? = What would you have done?
+A: Olisin leiponut kakun! = I would have baked a cake!
+B: Siksi en kertonut. = That's why I didn't say.
+@mistakes
+Olisin tulla. | Olisin tullut. | Participle.
+Sinä olisi pitänyt soittaa. | Sinun olisi pitänyt soittaa. | "Of you".
+En olisin tullut. | En olisi tullut. | Bare **olisi**.
+@exercises
+F Olisi___ tullut. (I) | n | I.
+F En ___ sanonut sitä. (would have) | olisi | Bare.
+F Mitä sinä olisit teh___? | nyt | Participle.
+F ___ olisi pitänyt soittaa. (you) | Sinun | "Of you".
+M "We would have stayed": | Olisimme jäänyt. / Olisimme jääneet. | 2 | Several.
+M "You could have rung!": | Olisit voinut soittaa! / Voisit soittanut! | 1 | **olisit voinut**.
+T It would have been fun. | Se olisi ollut hauskaa. | **ollut**.
+T I would have come. | Olisin tullut. | **-nut**.
+B sanonut / olisi / sitä / koskaan / en | En olisi koskaan sanonut sitä. | "I would never have said that."
+@summary
+- **olisin** + **-nut**, several **-neet**; not **en olisi**.
+- **olisit voinut** could have, **sinun olisi pitänyt** should have.
+
+LESSON 59 | Real Conditions | Jos + indicative and possible results.
+@intro
+If it rains, I'll stay at home: **jos** + ordinary present.
+@rules
+## Pattern
+D slots Jos sataa,:if it rains | jään:I'll stay | kotiin:at home
+- No special order, no "then" needed. **niin** may introduce the result: **Jos sataa, niin jään kotiin.**
+## Result first
+- **Jään kotiin, jos sataa.**
+## Not
+- **Jos et tule, lähden.** Also **ellei** = jos ei: **Ellet tule, lähden.**
+## Commands
+- **Jos näet Ainon, kerro terveisiä!**
+## In case, as long as, otherwise
+- **siltä varalta että; kunhan; muuten**.
+## Even if
+- **vaikka**.
+@tables
+T Real conditions
+Condition | Result
+Jos sataa, | jään kotiin.
+Jos haluat, | voimme mennä.
+Jos et tule, | syön yksin.
+@examples
+Jos sataa, jään kotiin. = If it rains, I'll stay at home.
+Jos haluat, voimme lähteä. = If you like, we can leave.
+Jos näet Ainon, kerro terveisiä! = If you see Aino, say hello!
+Tule, jos ehdit! = Come if you have time!
+Jos et syö, tulee nälkä. = If you don't eat, you'll get hungry.
+Ellei sada, menemme ulos. = Unless it rains, we'll go out.
+Pidä kiirettä, muuten myöhästymme! = Hurry up, otherwise we'll be late!
+Jos olet väsynyt, mene nukkumaan! = If you're tired, go to bed!
+Saat lainata sitä, kunhan olet varovainen. = You may borrow it as long as you're careful.
+Mitä teemme, jos hän ei tule? = What do we do if she doesn't come?
+Jos juon kahvia illalla, en nuku. = If I drink coffee in the evening, I don't sleep.
+Menen, vaikka sataisi. = I'll go even if it rains.
+@transform
+> Two sentences, one
+Ehkä sataa. Sitten jään kotiin. = Maybe it'll rain. Then I'll stay at home.
+Jos sataa, jään kotiin. = If it rains, I'll stay at home.
+> Yes and no
+Jos tulet, teen ruokaa. = If you come, I'll cook.
+Jos et tule, tilaan pizzan. = If you don't come, I'll order a pizza.
+@dialogue
+A: Jos huomenna on kaunis ilma, mennään rannalle. = If the weather's nice tomorrow, let's go to the beach.
+B: Ja jos sataa? = And if it rains?
+A: Mennään silti. Vesi on märkää joka tapauksessa! = Let's go anyway. The water's wet in any case!
+B: Otan sateenvarjon. = I'll take an umbrella.
+@mistakes
+Kun sataa, for "if" | Jos sataa, | **kun**: when.
+Jos ei tulet, | Jos et tule, | "Not" shows the person.
+Jos sataisi, jään kotiin. | Jos sataa, jään kotiin. | Real: present.
+@exercises
+F ___ sataa, jään kotiin. | Jos | If.
+F Jos ___ tule, lähden. (you don't) | et | You.
+F Pidä kiirettä, ___ myöhästymme! | muuten | Otherwise.
+F Tule, jos ehdi___! | t | You.
+M **ellei** is: | jos ei / että ei | 1 | Unless.
+M "If you like, we can leave": | Jos haluat, voimme lähteä. / Jos haluat, voimme lähdemme. | 1 | Infinitive.
+T If you're tired, go home! (one person) | Jos olet väsynyt, mene kotiin! | Command.
+T If she doesn't come, I'll eat alone. | Jos hän ei tule, syön yksin. | **yksin**.
+B terveisiä / jos / Ainon / kerro / hänelle / näet | Jos näet Ainon, kerro hänelle terveisiä! | "If you see Aino, say hello to her!"
+@summary
+- **jos** + present; normal order; comma.
+- **ellei** unless, **muuten** otherwise, **kunhan** as long as.
+
+LESSON 60 | Hypothetical and Unreal Conditions | Jos minulla olisi…, jos olisin… and conditional outcomes.
+@intro
+If I had time, I would: Finnish puts **-isi-** in both halves.
+@rules
+## Now or never: would + would
+D slots Jos minulla olisi aikaa,:if I had time | antaisin:I would give | sen hänelle:it to him
+- Note: **olisi**, not the past tense.
+## Too late: would have + would have
+- **Jos olisin tiennyt, olisin tullut.**
+## Mixed
+- **Jos olisin nukkunut, en olisi nyt väsynyt.**
+## If I were you
+- **Jos olisin sinä, odottaisin. Sinuna odottaisin.** (-na: "as you")
+## Without jos
+- **Olisinko rikas, …** rare; use **jos**.
+@tables
+T Three levels
+Level | Condition | Result
+real | Jos minulla on aikaa, | tulen.
+imagined | Jos minulla olisi aikaa, | tulisin.
+too late | Jos minulla olisi ollut aikaa, | olisin tullut.
+@examples
+Jos minulla olisi aikaa, antaisin sen hänelle. = If I had time, I would give it to him.
+Jos olisin rikas, matkustaisin. = If I were rich, I'd travel.
+Jos olisin sinä, odottaisin. = If I were you, I'd wait.
+Sinuna en ostaisi sitä. = If I were you, I wouldn't buy it.
+Mitä tekisit, jos voittaisit? = What would you do if you won?
+Jos tietäisin, kertoisin. = If I knew, I'd tell you.
+Jos olisin tiennyt, olisin tullut. = If I had known, I'd have come.
+Jos et olisi soittanut, olisin nukkunut. = If you hadn't rung, I'd have slept.
+Jos olisin nukkunut, en olisi nyt väsynyt. = If I had slept, I wouldn't be tired now.
+Jos asuisit täällä, tapaisimme usein. = If you lived here, we'd meet often.
+Jos ei sataisi, menisimme ulos. = If it weren't raining, we'd go out.
+Olisin ostanut sen, jos se olisi ollut halvempi. = I'd have bought it if it had been cheaper.
+@transform
+> Three levels
+Jos minulla on aikaa, tulen. = If I have time, I'll come.
+Jos minulla olisi aikaa, tulisin. = If I had time, I'd come.
+Jos minulla olisi ollut aikaa, olisin tullut. = If I had had time, I'd have come.
+> Fact and dream
+Minulla ei ole aikaa. = I have no time.
+Jos minulla olisi aikaa, antaisin sen hänelle. = If I had time, I would give it to him.
+@dialogue
+A: Mitä tekisit, jos olisit rikas? = What would you do if you were rich?
+B: Ostaisin saaren. = I'd buy an island.
+A: Ja mitä tekisit siellä? = And what would you do there?
+B: En mitään. Kaukana kaikista! = Nothing. Far from everybody!
+@mistakes
+Jos minulla oli aikaa, tulisin. | Jos minulla olisi aikaa, tulisin. | Would in both halves.
+Jos tiesin, kertoisin. | Jos tietäisin, kertoisin. | Not the past.
+Jos olisin tiennyt, tulisin eilen. | Jos olisin tiennyt, olisin tullut eilen. | Too late.
+@exercises
+F Jos minulla ___ aikaa, tulisin. (had) | olisi | Would-form.
+F Jos olisin rikas, matkusta___n. | isi | Would.
+F Jos olisin ___, olisin tullut. (known) | tiennyt | Participle.
+F Sinu___ odottaisin. | na | "As you".
+M "If I knew": | jos tietäisin / jos tiesin | 1 | **-isi-**.
+M "If it had been cheaper": | jos se olisi halvempi / jos se olisi ollut halvempi | 2 | Too late.
+T If I were you, I'd wait. (one person) | Jos olisin sinä, odottaisin. | Or **Sinuna odottaisin**.
+T If I had time, I'd read. | Jos minulla olisi aikaa, lukisin. | **lukea: lukisin**.
+B usein / lähellä / kävisin / jos / asuisit | Jos asuisit lähellä, kävisin usein. | "If you lived nearby, I'd visit often."
+@summary
+- Imagined: **-isi-** + **-isi-**. Too late: **olisi -nut** twice.
+- **sinuna**: if I were you.
+
+LESSON 61 | Wishes, Hopes and Regrets | Toivon että, haluaisin, kunpa, olisipa, voi kun and conditional expressions.
+@intro
+I hope, I wish, if only: **toivon, kunpa, olisipa**.
+@rules
+## Hope
+- **Toivon, että tulet.** possible. **Toivottavasti** hopefully.
+## Wish: would-form
+D slots Kunpa:if only | minulla olisi:I had | aikaa:time
+- **Olisipa kesä!** If only it were summer! **Voi kun tulisit!** Oh, if only you'd come!
+## Too late
+- **Kunpa olisin tiennyt!**
+## Would like
+- **Haluaisin …; Haluaisin, että tulisit.** I'd like you to come.
+## Regret
+- **Kadun sitä. Harmi, että … Valitettavasti** unfortunately.
+## Good wishes
+- **Onnea!** good luck, congratulations. **Hyvää matkaa! Hyvää syntymäpäivää! Pikaista paranemista!** Get well soon. **Hyvää viikonloppua!**
+@tables
+T Possible or not
+Kind | Finnish | English
+possible | Toivon, että hän tulee. | I hope she comes.
+not now | Kunpa hän tulisi! | If only she would come!
+too late | Kunpa hän olisi tullut! | If only she had come!
+@examples
+Toivon, että voit paremmin. = I hope you feel better.
+Toivottavasti ei sada. = Hopefully it won't rain.
+Kunpa minulla olisi aikaa! = If only I had time!
+Olisipa jo kesä! = If only it were summer already!
+Voi kun tulisit! = Oh, if only you'd come!
+Kunpa olisin tiennyt! = If only I had known!
+Haluaisin, että autat minua. = I'd like you to help me.
+Harmi, ettet voi tulla. = Pity you can't come.
+Kadun sitä. = I regret it.
+Hyvää syntymäpäivää! = Happy birthday!
+Onnea! = Congratulations! Good luck!
+Hyvää matkaa! = Have a good trip!
+@transform
+> Fact, wish
+Minulla ei ole autoa. = I don't have a car.
+Kunpa minulla olisi auto! = If only I had a car!
+> Hope, wish, too late
+Toivon, että hän tulee. = I hope he comes.
+Kunpa hän tulisi! = If only he would come!
+Kunpa hän olisi tullut! = If only he had come!
+@dialogue
+A: Olisipa kesä! = If only it were summer!
+B: On heinäkuu. = It's July.
+A: Olisipa lämmin! = If only it were warm!
+B: Muuta Espanjaan! = Move to Spain!
+@mistakes
+Kunpa minulla on aikaa! | Kunpa minulla olisi aikaa! | Wish: **-isi-**.
+Haluan sinua tulla. | Haluan, että tulet. | Clause.
+Hyvä matka! as a wish | Hyvää matkaa! | Partitive.
+@exercises
+F ___, että tulet. (I hope) | Toivon | Possible.
+F Kunpa minulla ___ aikaa! | olisi | Would-form.
+F Olisi___ kesä! | pa | Little ending.
+F Hyvää matka___! | a | Wish.
+F ___, ettet voi tulla. (pity) | Harmi | Regret.
+M "If only I had known!": | Kunpa olisin tiennyt! / Kunpa tiesin! | 1 | Too late.
+M "Hopefully": | valitettavasti / toivottavasti | 2 | The other: unfortunately.
+T I hope it doesn't rain. | Toivon, ettei sada. | Joined **ettei**.
+T Happy birthday! | Hyvää syntymäpäivää! | Partitive.
+B ettet / huomenna / tulla / voi / harmi | Harmi, ettet voi tulla huomenna. | "Pity you can't come tomorrow."
+@summary
+- **toivon, että** + normal; **kunpa, olisipa, voi kun** + **-isi-**.
+- Wishes in the partitive: **Hyvää matkaa!**
+- **Onnea! Harmi! Toivottavasti.**
+
+LESSON 62 | Potential Mood | Potential forms such as lienee for recognition in formal/literary usage; likely meaning.
+@intro
+"Is probably": a mood of its own, seen in news and books. Recognise it; say **varmaan** instead.
+@rules
+## Form: -ne-
+D slots tul-:come | -ne-:probably | -e:he | tullee:he'll probably come
+- **olla: lienee** (irregular): **Hän lienee kotona.** He's probably at home.
+- Others: **saanee** (gets), **voinee** (can), **tehnee** (does). **n** changes after l, r, s: **tullee, noussee**.
+## Not
+- **ei liene, ei tulle**.
+## Where?
+- newspapers, official texts: **Hinta noussee.** The price is likely to rise.
+## Every day
+- **varmaan, luultavasti, kai** (spoken), **ehkä** maybe, **taitaa** + infinitive: **Taitaa sataa.** It seems to be raining.
+## Question
+- **Lieneekö totta?** Could it be true?
+@tables
+T Written and spoken
+Written | Everyday | English
+Hän lienee sairas. | Hän on varmaan sairas. | He's probably ill.
+Hinta noussee. | Hinta varmaan nousee. | The price will probably rise.
+Tullee sade. | Taitaa tulla sade. | It'll probably rain.
+@examples
+Hän lienee kotona. = He is probably at home. (written)
+Hän on varmaan kotona. = He's probably at home.
+Hinta noussee. = The price is likely to rise. (written)
+Taitaa sataa. = It seems to be raining.
+Ehkä hän tulee. = Maybe she's coming.
+Se on luultavasti totta. = It's probably true.
+Lieneekö tämä totta? = Could this be true? (written)
+Sää lienee kylmä. = The weather is probably cold. (written)
+Hän taitaa nukkua. = I think he's asleep.
+Kai se on oikein. = I suppose it's right. (spoken)
+Asia ei liene helppo. = The matter is probably not easy. (written)
+Olet varmaan väsynyt. = You must be tired.
+@transform
+> Certain, probable
+Hän on sairas. = He's ill.
+Hän on varmaan sairas. = He's probably ill.
+Hän lienee sairas. = He's probably ill. (written)
+> taitaa
+Hän nukkuu. = He's asleep.
+Hän taitaa nukkua. = He seems to be asleep.
+@dialogue
+A: Missä Mikko on? = Where's Mikko?
+B: Taitaa olla saunassa. = I think he's in the sauna.
+A: Vieläkin? = Still?
+B: Hän meni sinne varmaan jo eilen! = He probably went in yesterday!
+@mistakes
+Hän lienee kotona. to a friend | Hän on varmaan kotona. | Written style.
+Hän taitaa nukkuu. | Hän taitaa nukkua. | Infinitive.
+lienee read as "was" | is probably | Present.
+@exercises
+F Hän ___ kotona. (probably is, written) | lienee | **olla**.
+F Hän on ___ sairas. (probably) | varmaan | Everyday.
+F Taitaa sata___. | a | Infinitive.
+F ___ hän tulee. (maybe) | Ehkä | Not sure.
+M **Hinta noussee** means: | The price rose. / The price will probably rise. | 2 | **-ne-**.
+M In conversation you say: | Hän on varmaan täällä. / Hän lienee täällä. | 1 | Everyday.
+T Maybe she's ill. | Ehkä hän on sairas. | **ehkä**.
+T He's probably at home. (everyday) | Hän on varmaan kotona. | **varmaan**.
+B kotona / vielä / taitaa / olla / hän | Hän taitaa olla vielä kotona. | "I think she's still at home."
+@summary
+- **-ne-**, **lienee**: probably, in written style.
+- Everyday: **varmaan, luultavasti, ehkä, taitaa** + infinitive.
+
+LESSON 63 | Passive/Impersonal Verb Forms | Present and past impersonal passive, negative forms, object case and absence of explicit agent in the standard construction.
+@intro
+Not quite a passive: **puhutaan** means "people speak". Somebody does it, we don't say who.
+@rules
+## Present: -taan / -tään
+D slots puhu-:speak | -taan:people do | puhutaan:is spoken
+- Type 1: **puhutaan, luetaan** (weak); **-a, -ä** become **e**: **antaa: annetaan**. Others: infinitive + **-an / -än**: **syödään, tullaan, mennään, halutaan**.
+## Past: -ttiin / -tiin
+- **puhuttiin, annettiin, syötiin, tultiin, mentiin, haluttiin**.
+## Not
+- **ei puhuta, ei syödä, ei mennä; ei puhuttu, ei syöty**.
+## Object: basic form
+- **Talo rakennetaan.** The house is being built. **Auto myytiin.** Persons: **Minut kutsuttiin.** I was invited. Partitive stays: **Autoa pestään.**
+## No "by"
+- Say who: active: **Aino kirjoitti kirjan.**
+## Spoken: we
+- **Me mennään.** We're going. **Mennään!** Let's go!
+@tables
+T People do
+Verb | Present | Past | Not
+puhua | puhutaan | puhuttiin | ei puhuta
+antaa | annetaan | annettiin | ei anneta
+syödä | syödään | syötiin | ei syödä
+tulla | tullaan | tultiin | ei tulla
+@examples
+Suomessa puhutaan suomea ja ruotsia. = Finnish and Swedish are spoken in Finland.
+Talo rakennetaan ensi vuonna. = The house will be built next year.
+Auto myytiin eilen. = The car was sold yesterday.
+Täällä ei tupakoida. = No smoking here.
+Minut kutsuttiin juhliin. = I was invited to a party.
+Jouluna syödään kinkkua. = At Christmas people eat ham.
+Mennään! = Let's go!
+Me mennään kotiin. = We're going home. (spoken)
+Miten tämä sanotaan suomeksi? = How do you say this in Finnish?
+Kirja julkaistiin viime vuonna. = The book was published last year.
+Ovi suljetaan kello kuusi. = The door is closed at six.
+Hänestä ei puhuttu. = He wasn't talked about.
+@transform
+> Somebody, people
+Aino leipoo leipää. = Aino is baking bread.
+Täällä leivotaan leipää. = Bread is baked here.
+> Now, then, not
+Talo myydään. = The house is being sold.
+Talo myytiin. = The house was sold.
+Taloa ei myyty. = The house wasn't sold.
+@dialogue
+A: Mitä täällä tehdään? = What do people do here?
+B: Täällä nukutaan. = People sleep here.
+A: Eikö täällä opiskella? = Don't people study here?
+B: Opiskellaan. Tämä on kirjasto! = They do. This is a library!
+@mistakes
+Talon rakennetaan. | Talo rakennetaan. | Basic form.
+Kirja kirjoitettiin Ainolta. | Aino kirjoitti kirjan. | No "by".
+antataan | annetaan | **a** becomes **e**, weak.
+@exercises
+F Suomessa puhu___ suomea. | taan | Present.
+F Talo ___ eilen. (was sold) | myytiin | Past.
+F Täällä ei puhu___ ruotsia. | ta | Not.
+F ___ kutsuttiin juhliin. (I) | Minut | Persons: **-t**.
+F Jouluna syö___ kinkkua. | dään | Type 2.
+M "The house is being built": | Talo rakennetaan. / Talon rakennetaan. | 1 | Basic form.
+M Spoken **me mennään** means: | let them go / we're going | 2 | We.
+T Finnish is spoken here. | Täällä puhutaan suomea. | Partitive.
+T How do you say this in Finnish? | Miten tämä sanotaan suomeksi? | **-ksi**.
+B kinkkua / syödään / ja / jouluna / juodaan / glögiä | Jouluna syödään kinkkua ja juodaan glögiä. | "At Christmas people eat ham and drink mulled wine."
+@summary
+- **-taan / -tään**, past **-ttiin / -tiin**, not **ei puhuta**.
+- Object in the basic form; no "by".
+- Spoken: **me mennään**.
+
+LESSON 64 | Perfect and Conditional Passive | On tehty, oli tehty, tehtäisiin, olisi tehty and practical contrasts.
+@intro
+Has been done, would be done: the "people" form in all other times.
+@rules
+## Participle: -ttu / -tty
+D slots on:is | tehty:done | on tehty:has been done
+- **puhuttu, annettu, syöty, tultu, myyty, rakennettu**.
+## Perfect, past perfect
+- **on tehty** has been done, **oli tehty** had been done. Not: **ei ole tehty**.
+## Would: -ttaisiin
+- **tehtäisiin** would be done, **olisi tehty** would have been done.
+## State
+- the same words: **Ovi on suljettu.** The door is closed / has been closed.
+## Object
+- basic form: **Talo on myyty.** The participle doesn't change.
+## Must have been
+- **Se on varmaan tehty Kiinassa.**
+@tables
+T The people form in all times
+Finnish | English
+tehdään | is done
+tehtiin | was done
+on tehty | has been done
+oli tehty | had been done
+tehtäisiin | would be done
+olisi tehty | would have been done
+@examples
+Työ on tehty. = The work has been done.
+Talo on myyty. = The house has been sold.
+Ovi on suljettu. = The door is closed.
+Tämä on tehty Suomessa. = This was made in Finland.
+Kirjettä ei ole avattu. = The letter hasn't been opened.
+Kaikki oli jo syöty. = Everything had already been eaten.
+Kuka tahansa kutsuttaisiin. = Anybody would be invited.
+Asia olisi unohdettu. = The matter would have been forgotten.
+Minulle on kerrottu siitä. = I've been told about it.
+Pyöräni on varastettu! = My bike has been stolen!
+Kahvi on juotu. = The coffee has been drunk.
+Mitä olisi tehtävä? = What should be done?
+@transform
+> Was, has been
+Talo myytiin eilen. = The house was sold yesterday.
+Talo on myyty. = The house has been sold.
+> Not
+Työ on tehty. = The work has been done.
+Työtä ei ole tehty. = The work hasn't been done.
+@dialogue
+A: Missä kakku on? = Where's the cake?
+B: Se on syöty. = It's been eaten.
+A: Kuka sen söi? = Who ate it?
+B: Suomessa sanotaan vain: se on syöty! = In Finland we just say: it's been eaten!
+@mistakes
+Työ on tehnyt. | Työ on tehty. | **-ty**: done; **-nyt**: has done.
+Talon on myyty. | Talo on myyty. | Basic form.
+Työ ei ole tehty. | Työtä ei ole tehty. | Partitive after "not".
+@exercises
+F Talo on myy___. | ty | Done.
+F Työ on teh___. | ty | Done.
+F Kaikki ___ jo syöty. (had) | oli | Past perfect.
+F Ovi on sulje___. | ttu | Closed.
+F Työtä ei ___ tehty. | ole | Not.
+M "The bike has been stolen": | Pyörä on varastanut. / Pyörä on varastettu. | 2 | **-ttu**.
+M **tehtäisiin** means: | would be done / was done | 1 | **-isi-** inside.
+T This was made in Finland. | Tämä on tehty Suomessa. | Perfect.
+T The letter hasn't been opened. | Kirjettä ei ole avattu. | Partitive.
+B jo / kahvi / on / juotu / kaikki | Kaikki kahvi on jo juotu. | "All the coffee has already been drunk."
+@summary
+- **on / oli / olisi** + **-ttu / -tty**; would: **tehtäisiin**.
+- **-nut**: has done; **-ttu**: has been done.
+- Object basic form, partitive after "not".
+
+LESSON 65 | Infinitives – Basic and Purpose Forms | First infinitive, -kseen purpose form for recognition and verb complements.
+@intro
+The dictionary form does a lot: want to, easy to, time to. Plus a bookish "in order to".
+@rules
+## After helpers
+- **haluan, voin, osaan, saan, aion, yritän, täytyy, taitaa** + **-a / -da / -ta**.
+## After adjectives, nouns
+- **On helppo oppia. On aika lähteä. Minulla on lupa mennä.**
+D slots On aika:it's time | lähteä:to leave
+## In order to: -kse- + my
+- **oppiakseni** in order for me to learn: written. Everyday: **että oppisin; jotta**.
+## I want YOU to
+- **Haluan, että tulet.**
+## Which verbs take another form?
+- **alkaa** begin + **-a** or **-maan**; **lopettaa** stop + **-minen**: **Lopetin tupakoimisen.** **pitää + -sta**: **Pidän uimisesta.** (lesson 67)
+## Object
+- after "it is …": basic form: **On helppo ostaa auto.**
+@tables
+T Everyday and written purpose
+Written | Everyday | English
+Luen oppiakseni. | Luen, jotta oppisin. | I read in order to learn.
+elääkseen | jotta eläisi | in order to live
+@examples
+Haluan oppia suomea. = I want to learn Finnish.
+On aika lähteä. = It's time to leave.
+Suomea on hauska puhua. = It's fun to speak Finnish.
+On vaikea ymmärtää. = It's hard to understand.
+Minulla ei ole aikaa odottaa. = I have no time to wait.
+Yritän muistaa. = I'm trying to remember.
+Luen oppiakseni. = I read in order to learn. (written)
+Haluan, että tulet. = I want you to come.
+Osaatko tanssia? = Can you dance?
+Alkoi sataa. = It started to rain.
+On parasta mennä kotiin. = It's best to go home.
+Saanko kysyä jotakin? = May I ask something?
+@transform
+> Verb, helper + verb
+Tanssin. = I'm dancing.
+Haluan tanssia. = I want to dance.
+> I want to, I want you to
+Haluan lähteä. = I want to leave.
+Haluan, että lähdet. = I want you to leave.
+@dialogue
+A: Miksi opiskelet suomea? = Why are you studying Finnish?
+B: Haluan puhua anoppini kanssa. = I want to talk to my mother-in-law.
+A: Onko suomea vaikea puhua? = Is it hard to speak Finnish?
+B: Ei. Anoppi on vaikea! = No. My mother-in-law is!
+@mistakes
+Haluan sinun tulla. in simple style | Haluan, että tulet. | Clause.
+On helppo ostaa auton. | On helppo ostaa auto. | Basic form.
+Haluan puhun. | Haluan puhua. | Infinitive.
+@exercises
+F Haluan oppi___ suomea. | a | Infinitive.
+F On aika lähte___. | ä | Infinitive.
+F Haluan, että tule___. | t | You.
+F Minulla ei ole aikaa odotta___. | a | Infinitive.
+M **oppiakseni** means: | without learning / in order to learn | 2 | Written.
+M "It started to rain": | Alkoi sataa. / Alkoi satavaa. | 1 | Infinitive.
+T It's hard to understand. | On vaikea ymmärtää. | No "it".
+T I want you to help. (one person) | Haluan, että autat. | Clause.
+B ei / minulla / odottaa / bussia / ole / aikaa | Minulla ei ole aikaa odottaa bussia. | "I have no time to wait for the bus."
+@summary
+- Infinitive after helpers, **on aika, on helppo**.
+- **-kseni**: in order to, written; everyday **jotta**.
+- **Haluan, että …**
+
+LESSON 66 | Third Infinitive and Movement | -massa/-masta/-maan, -malla, -matta and governed case, with olla/mennä/tulla.
+@intro
+Going to swim, coming from swimming, by swimming, without swimming: one stem, **-ma-**, and the cases of place.
+@rules
+## The set
+- **-massa** in the act; **-masta** from doing; **-maan** to do; **-malla** by doing; **-matta** without doing.
+D slots ui-:swim | -ma-:-ing | -an:into | uimaan:(go) to swim
+## Stem
+- of "they": **syövät: syömään, lukevat: lukemaan, nukkuvat: nukkumaan**.
+## With movement
+- **Menen uimaan. Tulen uimasta. Olen uimassa.**
+## Verbs + -maan
+- **oppia** learn to, **pystyä** be able, **pakottaa** force, **jäädä** stay to, **alkaa** begin, **pyytää** ask to: **Pyysin häntä tulemaan.**
+## Verbs + -masta
+- **lakata** cease, **estää** prevent, **kieltää** forbid: **Lakkasi satamasta.** It stopped raining.
+## -matta
+- **Hän lähti sanomatta mitään.** without saying anything.
+@tables
+T syödä in five shapes
+Form | English | Example
+syömässä | eating | Olen syömässä.
+syömästä | from eating | Tulen syömästä.
+syömään | to eat | Menen syömään.
+syömällä | by eating | syömällä terveellisesti
+syömättä | without eating | Lähdin syömättä.
+@examples
+Menen uimaan. = I'm going swimming.
+Tulen syömästä. = I've just been eating.
+Olemme syömässä. = We're eating.
+Mene nukkumaan! = Go to bed!
+Opin uimaan viisivuotiaana. = I learnt to swim at five.
+Oppii lukemalla. = One learns by reading.
+Hän lähti sanomatta mitään. = She left without saying anything.
+Pyysin häntä odottamaan. = I asked him to wait.
+Lakkasi satamasta. = It stopped raining.
+Tule katsomaan! = Come and look!
+Jäin odottamaan. = I stayed to wait.
+En pysty nukkumaan. = I can't sleep.
+@transform
+> To, in, from
+Menen kalastamaan. = I'm going fishing.
+Olen kalastamassa. = I'm out fishing.
+Tulen kalastamasta. = I'm coming from fishing.
+> With and without
+Lähdin syötyäni. = I left after eating. (written)
+Lähdin syömättä. = I left without eating.
+@dialogue
+A: Lähdetkö uimaan? = Are you coming for a swim?
+B: Tulen juuri uimasta. = I've just been swimming.
+A: Miksi olet kuiva? = Why are you dry?
+B: Vesi oli jäässä! = The water was frozen!
+@mistakes
+Menen uida. | Menen uimaan. | Movement: **-maan**.
+Pyysin hänen tulla. | Pyysin häntä tulemaan. | **pyytää** + partitive + **-maan**.
+ilman sanoa | sanomatta | **-matta**.
+@exercises
+F Menen ui___. | maan | To do.
+F Tulen syö___. | mästä | From doing.
+F Hän lähti sano___ mitään. | matta | Without.
+F Oppii luke___. | malla | By.
+F Tule katso___! | maan | To do.
+M "I asked him to wait": | Pyysin häntä odottamaan. / Pyysin hänet odottaa. | 1 | **-maan**.
+M "It stopped raining": | Lakkasi sataa. / Lakkasi satamasta. | 2 | **-masta**.
+T Go to bed! (one person) | Mene nukkumaan! | **-maan**.
+T I left without eating. | Lähdin syömättä. | **-mättä**.
+B opetti / uimaan / järvessä / minua / hän | Hän opetti minua uimaan järvessä. | "She taught me to swim in a lake."
+@summary
+- **-massa, -masta, -maan, -malla, -matta**.
+- **mennä, tulla, oppia, pyytää, alkaa** + **-maan**; **lakata** + **-masta**.
+
+LESSON 67 | Participles and Verbal Nouns | Present/past and passive participles, -minen nominalization, adjective agreement and advanced reading.
+@intro
+The sleeping child, the sold house, swimming is fun: verbs dressed as adjectives and nouns.
+@rules
+## Doing: -va / -vä
+D slots nukku-:sleep | -va:-ing | lapsi:child
+- **nukkuva lapsi** the sleeping child.
+## Having done: -nut
+- **kaatunut puu** a fallen tree; stem **-nee-**: **kaatuneen puun**.
+## Done: -ttu / -tty
+- **myyty talo** a sold house, **keitetty peruna** a boiled potato. To be done: **-ttava**: **luettava kirja** a book to read.
+## By somebody: -ma
+- **Ainon tekemä kakku** the cake made by Aino.
+## Agreement
+- like adjectives: **nukkuvalle lapselle, myydyssä talossa**.
+## The act: -minen
+- **uiminen** swimming, stem **-mise-**: **Pidän uimisesta. Tupakoiminen kielletty.**
+## In books
+- they replace "who" clauses: **kadulla kävelevä mies** the man walking in the street.
+@tables
+T Four participles
+Form | Example | English
+-va | laulava lintu | a singing bird
+-nut | kulunut vuosi | the past year
+-ttu | keitetty muna | a boiled egg
+-ma | äidin leipoma leipä | bread baked by Mum
+@examples
+nukkuva lapsi = the sleeping child
+kaatunut puu = a fallen tree
+keitetty peruna = a boiled potato
+Ainon tekemä kakku = the cake Aino made
+Uiminen on hauskaa. = Swimming is fun.
+Pidän lukemisesta. = I like reading.
+Tupakoiminen kielletty! = No smoking!
+Kadulla kävelevä mies on naapurini. = The man walking in the street is my neighbour.
+Asumme vuokratussa talossa. = We live in a rented house.
+puhuva papukaija = a talking parrot
+Lopetin juoksemisen. = I gave up running.
+ensi vuonna rakennettava silta = the bridge to be built next year
+@transform
+> Clause and participle
+lapsi, joka nukkuu = the child who is asleep
+nukkuva lapsi = the sleeping child
+> Verb and noun
+Uin. = I swim.
+Pidän uimisesta. = I like swimming.
+@dialogue
+A: Pidätkö hiihtämisestä? = Do you like skiing?
+B: Pidän hiihtämisen katsomisesta. = I like watching skiing.
+A: Televisiosta? = On television?
+B: Lämpimällä sohvalla! = On a warm sofa!
+@mistakes
+nukkuminen lapsi | nukkuva lapsi | Adjective: **-va**.
+Pidän uida. | Pidän uimisesta. | **-minen + -sta**.
+Aino tekemä kakku | Ainon tekemä kakku | "Of Aino".
+@exercises
+F nukku___ lapsi (sleeping) | va | Doing.
+F keite___ peruna (boiled) | tty | Done.
+F Ainon teke___ kakku | mä | Made by.
+F Pidän luke___. (reading) | misesta | **-minen** + **-sta**.
+F Uimi___ on hauskaa. | nen | The act.
+M "a fallen tree": | kaatuva puu / kaatunut puu | 2 | Already down.
+M "in a rented house": | vuokratussa talossa / vuokrattu talossa | 1 | Agreement.
+T a sold house | myyty talo | **-ty**.
+T I like swimming. | Pidän uimisesta. | Noun.
+B leipoma / äidin / parasta / leipä / on | Äidin leipoma leipä on parasta. | "The bread baked by Mum is the best."
+@summary
+- **-va** doing, **-nut** having done, **-ttu** done, **-ma** made by, **-minen** the act.
+- They take cases like adjectives and nouns.
+
+LESSON 68 | Reported Speech and Embedded Questions | Että, question particles and question words; context and no forced English backshift.
+@intro
+He says that, she asked whether, I don't know where. No change of order, little change of tense.
+@rules
+## Statement: että
+D slots Hän sanoi,:she said | että:that | on sairas:is ill
+- The tense may stay as it was spoken: **sanoi, että on sairas** or **oli sairas**. Both are fine.
+## Yes-no: verb + -ko
+- **Hän kysyi, tulenko.** She asked whether I was coming.
+## Question word
+- **En tiedä, missä hän asuu.**
+## Orders
+- **Hän käski minun odottaa / minua odottamaan. Hän sanoi, että odottaisin.**
+## Short written style
+- **Hän sanoi olevansa sairas.** He said he was ill: **-va- + -nsa**. For reading.
+## Somebody said
+- **kuulemma** apparently, I hear: **Hän on kuulemma sairas.**
+@tables
+T Direct and reported
+Direct | Reported
+"Olen väsynyt." | Hän sanoi, että on väsynyt.
+"Tuletko?" | Hän kysyi, tulenko.
+"Missä asut?" | Hän kysyi, missä asun.
+"Odota!" | Hän käski odottaa.
+@examples
+Hän sanoo, että on väsynyt. = She says she's tired.
+Hän sanoi, että oli väsynyt. = She said she was tired.
+Hän kysyi, tulenko mukaan. = He asked whether I was coming along.
+En tiedä, missä hän asuu. = I don't know where she lives.
+Tiedätkö, paljonko kello on? = Do you know what time it is?
+Lääkäri käski minun levätä. = The doctor told me to rest.
+Voitko kertoa, missä asema on? = Can you tell me where the station is?
+He kysyivät, miksi en tullut. = They asked why I didn't come.
+Ihmettelen, onko se totta. = I wonder whether it's true.
+Hän on kuulemma muuttanut. = I hear she's moved.
+Hän sanoi olevansa sairas. = He said he was ill. (written)
+Lupasin, että soitan. = I promised I would ring.
+@transform
+> Question into clause
+Missä hän asuu? = Where does she live?
+En tiedä, missä hän asuu. = I don't know where she lives.
+> Yes-no
+Onko hän kotona? = Is he at home?
+Hän kysyy, onko hän kotona. = She's asking whether he's at home.
+@dialogue
+A: Mitä lääkäri sanoi? = What did the doctor say?
+B: Hän kysyi, liikunko tarpeeksi. = She asked whether I exercise enough.
+A: Ja mitä sanoit? = And what did you say?
+B: Että kävelin sinne. Hissiin asti! = That I walked there. As far as the lift!
+@mistakes
+Hän kysyi, että tulenko. in careful style | Hän kysyi, tulenko. | No **että**.
+Hän kysyi, jos tulen. | Hän kysyi, tulenko. | Whether: **-ko**.
+En tiedä, missä asuu hän. | En tiedä, missä hän asuu. | Normal order.
+@exercises
+F Hän sanoo, ___ on väsynyt. | että | That.
+F Hän kysyi, tulen___. | ko | Whether.
+F En tiedä, ___ hän asuu. (where) | missä | Place.
+F Hän on ___ muuttanut. (I hear) | kuulemma | Hearsay.
+M "I wonder whether it's true": | Ihmettelen, onko se totta. / Ihmettelen, että se on totta. | 1 | **-ko**.
+M **Hän sanoi olevansa sairas** is: | spoken / written style | 2 | For reading.
+T He says he isn't coming. | Hän sanoo, ettei tule. | **ettei**.
+T Do you know where the key is? (one person) | Tiedätkö, missä avain on? | Normal order.
+B en / tiedä / juna / milloin / lähtee | En tiedä, milloin juna lähtee. | "I don't know when the train leaves."
+@summary
+- **että**; verb + **-ko**; question word; normal order.
+- Tense is relaxed.
+- **kuulemma**: I hear.
+
+LESSON 69 | Possession, Necessity and Impersonal Predicates | Minun on tehtävä, minua väsyttää, on kylmä, kannattaa and subject/case patterns.
+@intro
+Many Finnish sentences have no "I": it tires me, of me it's to be done, it's worth going.
+@rules
+## Must be done: on + -ttava
+D slots Minun:of me | on tehtävä:must do | työ:the work
+- **Minun on lähdettävä.** I must leave: a little formal.
+## Feelings: partitive person
+- **Minua väsyttää** I'm tired, **naurattaa** I feel like laughing, **pelottaa** I'm scared, **harmittaa** I'm annoyed. **Minua kiinnostaa historia.** History interests me.
+## On me: cold, hungry
+- **Minulla on kylmä, kuuma, nälkä, jano, kiire** in a hurry, **ikävä** miss: **Minulla on ikävä sinua.**
+## Worth, enough, succeed
+- **Kannattaa odottaa.** It's worth waiting. **Minun kannattaa … Riittää!** Enough! **Onnistuuko?** Will it work?
+## Weather
+- **On kylmä. Sataa. Tuulee.**
+## I happen to like
+- **Minusta se on hyvä.** I think it's good: "out of me".
+@tables
+T Where is "I"?
+Form | Example | English
+minua | Minua väsyttää. | I'm tired.
+minulla | Minulla on kiire. | I'm in a hurry.
+minun | Minun on mentävä. | I must go.
+minusta | Minusta se on hyvä. | I think it's good.
+@examples
+Minun on lähdettävä. = I must leave.
+Minua väsyttää. = I'm tired. I feel sleepy.
+Minulla on kylmä. = I'm cold.
+Minulla on kiire. = I'm in a hurry.
+Kannattaa odottaa. = It's worth waiting.
+Minusta tämä on hyvä. = I think this is good.
+Minulla on ikävä sinua. = I miss you.
+Häntä pelottaa. = She's scared.
+Minua kiinnostaa musiikki. = Music interests me.
+Tuulee. = It's windy.
+Riittää jo! = That's enough!
+Sinun kannattaisi nukkua. = You'd better get some sleep.
+@transform
+> Two ways of being tired
+Olen väsynyt. = I'm tired.
+Minua väsyttää. = I feel sleepy.
+> Two ways of must
+Minun täytyy mennä. = I have to go.
+Minun on mentävä. = I must go. (more formal)
+@dialogue
+A: Minulla on kylmä. = I'm cold.
+B: Laita villasukat jalkaan! = Put on your woollen socks!
+A: Minua naurattaa. = I feel like laughing.
+B: Miksi? = Why?
+A: Ne ovat sinun jalassasi! = You're wearing them!
+@mistakes
+Olen kylmä. | Minulla on kylmä. | "On me".
+Minä väsyttää. | Minua väsyttää. | Partitive.
+Minä kannattaa odottaa. | Minun kannattaa odottaa. | "Of me".
+@exercises
+F Minu___ väsyttää. | a | Partitive.
+F Minu___ on kiire. | lla | "On me".
+F Minu___ on lähdettävä. | n | "Of me".
+F Minu___ se on hyvä. (I think) | sta | "Out of me".
+F ___ odottaa. (it's worth) | Kannattaa | No subject.
+M "I miss you": | Minulla on ikävä sinua. / Olen ikävä sinut. | 1 | "On me".
+M "She's scared": | Hän pelottaa. / Häntä pelottaa. | 2 | The other: she is scary.
+T I'm cold. | Minulla on kylmä. | "On me".
+T I think it's expensive. (**minusta**) | Minusta se on kallista. | Or **kallis**.
+B kova / on / minulla / töihin / kiire | Minulla on kova kiire töihin. | "I'm in a great hurry to get to work."
+@summary
+- **minua** väsyttää, **minulla** on kiire, **minun** on mentävä, **minusta** se on hyvä.
+- **kannattaa, riittää, onnistuu**; **Sataa. Tuulee.**
+
+LESSON 70 | Word Formation and Compounds | Compound nouns, suffixes, derived verbs, vowel harmony and spelling.
+@intro
+**Lentokenttäbussi**: airport bus. Long words are just short ones holding hands.
+@rules
+## Compounds
+D slots lento:flight | kenttä:field | bussi:bus | lentokenttäbussi:airport bus
+- First part in the basic form or **-n**: **käsilaukku** handbag, **auringonlasku** sunset. Only the last part takes cases: **lentokentällä**.
+## Hyphen
+- when the same vowel meets: **linja-auto** bus.
+## People and places
+- **-ja / -jä** doer: **laulaja**; **-la / -lä** place: **kahvila** café, **ravintola** restaurant; **-sto** collection: **kirjasto** library.
+## Abstract
+- **-us, -uus / -yys**: **vapaus** freedom, **ystävyys** friendship; **-minen**.
+## Adjectives
+- **-inen**: **aurinkoinen** sunny; **-ton / -tön** without: **työtön** unemployed; **-llinen**: **onnellinen** happy.
+## Verbs from verbs
+- **-ttaa** make: **nauraa, naurattaa**; **-ella, -skella** a bit, repeatedly: **lukea, lueskella**.
+## Opposite
+- **epä-**: **epäselvä** unclear.
+@tables
+T Family of kirja
+Word | English
+kirja | book
+kirjain | letter (a, b, c)
+kirje | letter (post)
+kirjasto | library
+kirjoittaa | to write
+kirjailija | author
+@examples
+lentokenttä = airport
+jääkaappi = fridge
+kirjasto = library
+kahvila = café
+auringonlasku = sunset
+laulaja = singer
+vapaus = freedom
+aurinkoinen päivä = a sunny day
+työtön = unemployed
+onnellinen = happy
+linja-auto = bus
+Tapaamme kirjastossa. = We're meeting at the library.
+@transform
+> Holding hands
+jää = ice
+kaappi = cupboard
+jääkaappi = fridge
+> With and without
+työ = work
+työtön = unemployed
+@dialogue
+A: Mikä on suomen pisin sana? = What's the longest word in Finnish?
+B: En tiedä. Lentokonesuihkuturbiini … = I don't know. Aeroplane jet turbine …
+A: Eikö ole lyhyempää? = Isn't there a shorter one?
+B: On: yö! = Yes: night!
+@mistakes
+lento kenttä | lentokenttä | One word.
+lentokentässä bussissa | lentokenttäbussissa | Only the last part changes.
+työton | työtön | Vowel harmony.
+@exercises
+F jää___ (fridge) | kaappi | Cupboard.
+F laula___ (singer) | ja | Doer.
+F kirja___ (library) | sto | Collection.
+F työ___ (unemployed) | tön | Without.
+F ___selvä (unclear) | epä | Opposite.
+M **kahvila** is: | a coffee drinker / a café | 2 | **-la**: place.
+M "at the airport": | lentokentällä / lennollakenttä | 1 | Last part only.
+T a sunny day | aurinkoinen päivä | **-inen**.
+T We're meeting at the café. | Tapaamme kahvilassa. | **-ssa**.
+B tapaamme / kahvilassa / kirjaston / huomenna | Tapaamme huomenna kirjaston kahvilassa. | "We're meeting tomorrow in the library café."
+@summary
+- One word, last part takes the case.
+- **-ja, -la, -sto, -us, -inen, -ton, -ttaa, epä-**.
+
+LESSON 71 | Spoken Finnish | Mä/sä, mun/sun, me mennään, se/ne for people, everyday reductions and regional variation.
+@intro
+On the street nobody says **minä olen**. They say **mä oon**. Here's the key.
+@rules
+## I, you
+- **mä, sä; mun, sun; mulla, sulla; mut, sut; mua, sua; mulle, sulle**.
+D slots minä olen:written | mä oon:spoken
+## to be
+- **mä oon, sä oot, se on, me ollaan, te ootte, ne on**.
+## We = people form
+- **me mennään, me ei mennä, me ollaan**.
+## Persons are "it"
+- **se tulee** he's coming, **ne tulee** they're coming: singular verb. Not rude.
+## Endings wear off
+- **uusi: uus, kaksi: kaks, yksi: yks, kolme: kolme; punainen: punanen; tuletko sinä: tuut sä?**
+## Verbs
+- **mä meen, tuun, haluun, tiiän / tiedän, tarviin**.
+## Possession
+- **mun kirja**, without ending.
+## Region
+- Helsinki **mä**, east and north **mie**, Turku has its own melody. When? speech, chat; not in applications.
+@tables
+T Written and spoken
+Written | Spoken | English
+minä olen | mä oon | I am
+me menemme | me mennään | we go
+he tulevat | ne tulee | they come
+minun kirjani | mun kirja | my book
+Oletko sinä? | Ootko sä? | Are you?
+@examples
+Mä oon kotona. = I'm at home. (spoken)
+Mitä sä teet? = What are you doing? (spoken)
+Me mennään saunaan. = We're going to the sauna. (spoken)
+Se tulee kohta. = He'll be here soon. (spoken)
+Mulla on nälkä. = I'm hungry. (spoken)
+Ootko sä valmis? = Are you ready? (spoken)
+Mä en tiiä. = I don't know. (spoken)
+Mun auto on rikki. = My car is broken. (spoken)
+Yks kahvi, kiitos! = One coffee, please! (spoken)
+Tuutko mukaan? = Are you coming along? (spoken)
+Ne asuu Turussa. = They live in Turku. (spoken)
+Mie tulen idästä. = I come from the east. (eastern)
+@transform
+> Written, spoken
+Minä en tiedä. = I don't know.
+Mä en tiiä. = I don't know. (spoken)
+> We
+Me olemme kotona. = We're at home.
+Me ollaan kotona. = We're at home. (spoken)
+@dialogue
+A: Moi! Mitä sä teet? = Hi! What are you doing? (spoken)
+B: En mitään. Mä oon kotona. = Nothing. I'm at home. (spoken)
+A: Mennäänkö kahville? = Shall we go for a coffee?
+B: Joo, mä tuun! = Yeah, I'm coming! (spoken)
+@mistakes
+Mä oon in a job application | Olen | Speech only.
+Me mennä kotiin. | Me mennään kotiin. | People form.
+Using **se** for people in an essay | hän | In writing **hän**.
+@exercises
+F Written for **mä oon**: minä ___ | olen | I am.
+F Spoken "we go": me men___ | nään | People form.
+F Spoken "my book": ___ kirja | mun | No ending.
+F Spoken "I have": mu___ on | lla | **minulla**.
+M **Ne tulee** means: | They're coming. / It comes. | 1 | Singular verb.
+M In a letter to an office you write: | Mä haluun / Haluaisin | 2 | Written style.
+T Are you ready? (one person, spoken) | Ootko sä valmis? | **oletko sinä**.
+T We are at home. (written) | Olemme kotona. | **-mme**.
+B huomenna / saunaan / me / mennään | Me mennään huomenna saunaan. | "We're going to the sauna tomorrow." (spoken)
+@summary
+- **mä, sä, mun, sun, mulla; oon, oot, ollaan**.
+- **me mennään, ne tulee, se** for people.
+- Speak it, understand it, but write standard Finnish.
+
+LESSON 72 | Putting Everything Together | Dialogues and narratives combining cases, object marking, tense, conditions and spoken variants.
+@intro
+Fifteen cases, one friendly language. Everything together, in writing and in speech.
+@rules
+## Check list
+- 1. Harmony: **-ssa / -ssä**. 2. **kk: k, t: d**. 3. **en puhu**. 4. Whole **kirjan**, part **kirjaa**. 5. **-ssa -sta -Vn; -lla -lta -lle**. 6. **minulla on; minun täytyy**. 7. **pitää + -sta, luottaa** + into. 8. **-i-, olen + -nut, -isi-**. 9. **joka, jonka, jossa**. 10. **mä oon**.
+## A sentence grows
+D slots Jos minulla olisi aikaa,:condition | antaisin:verb | sen:thing | hänelle:person
+## Next
+- Radio news in easy Finnish, Finnish songs, signs, and a sauna full of people who, for once, talk.
+@tables
+T One idea, many forms
+Form | Finnish
+present | Annan sen hänelle.
+negative | En anna sitä hänelle.
+past | Annoin sen hänelle.
+perfect | Olen antanut sen hänelle.
+would | Antaisin sen hänelle.
+would have | Olisin antanut sen hänelle.
+command | Anna se hänelle!
+@examples
+Jos olisin tiennyt, että tulet, olisin leiponut kakun. = If I had known you were coming, I'd have baked a cake.
+Vanha mies, joka asuu naapurissa, on isoisäni. = The old man who lives next door is my grandfather.
+Kun tulimme kotiin, he olivat jo lähteneet. = When we got home, they had already left.
+En ole vielä antanut sitä hänelle. = I haven't given it to him yet.
+Hän sanoi, ettei hänellä ole aikaa. = She said she had no time.
+Minun täytyy ostaa uudet kengät. = I have to buy new shoes.
+Talo myytiin, koska kukaan ei halunnut asua siinä. = The house was sold because nobody wanted to live in it.
+Vaikka satoi, menimme uimaan. = Although it was raining, we went swimming.
+Voisitko lainata minulle puhelintasi? = Could you lend me your phone?
+Pidän tästä kaupungista enemmän kuin Helsingistä. = I like this town more than Helsinki.
+Harmi, ettet voinut tulla. = Pity you couldn't come.
+Sinähän puhut jo suomea! = Why, you already speak Finnish!
+@transform
+> The whole journey
+Näen pojan. = I see the boy.
+Annan hänelle kirjan. = I give him a book.
+Annan sen hänelle. = I give it to him.
+Annoin sen hänelle. = I gave it to him.
+Antaisin sen hänelle. = I would give it to him.
+Jos minulla olisi aikaa, antaisin sen hänelle. = If I had time, I would give it to him.
+> Written, spoken
+Olen kotona, mutta minulla on kiire. = I'm at home, but I'm in a hurry.
+Mä oon kotona, mut mulla on kiire. = I'm at home, but I'm in a hurry. (spoken)
+@dialogue
+A: Hei! Kuulin, että olette muuttaneet. = Hi! I heard you've moved.
+B: Niin, pieneen taloon järven rannalle. Tulkaa käymään! = Yes, to a little house by a lake. Come and visit!
+A: Jos minulla olisi aikaa, tulisin huomenna. = If I had time, I'd come tomorrow.
+B: Tule lauantaina! Lämmitämme saunan. = Come on Saturday! We'll heat the sauna.
+A: Tulen mielelläni! = I'd love to!
+@mistakes
+En anna sen hänelle. | En anna sitä hänelle. | Partitive after "not".
+Jos minulla oli aikaa, tulisin. | Jos minulla olisi aikaa, tulisin. | **-isi-** twice.
+Minä täytyy mennä. | Minun täytyy mennä. | "Of me".
+@exercises
+F Mies, ___ asuu täällä, on lääkäri. | joka | Who.
+F Pidän tä___ kaupungista. | stä | **-sta** twice.
+F En ole anta___ sitä hänelle. | nut | Perfect.
+F Jos minulla ___ aikaa, lukisin. | olisi | Would-form.
+F Menemme ui___. | maan | To do.
+M Which is right? | Luotan sinua. / Luotan sinuun. | 2 | Into.
+M "Buy the shoes!": | Osta kengät! / Osta kenkien! | 1 | Whole, several.
+T I haven't seen her yet. | En ole vielä nähnyt häntä. | Partitive.
+T If I were you, I'd stay at home. (one person) | Jos olisin sinä, jäisin kotiin. | **jäädä** + into.
+B asunut / Suomessa / vuotta / hän / on / kolme | Hän on asunut Suomessa kolme vuotta. | "She has lived in Finland for three years."
+R Asun pienessä kaupungissa meren rannalla. Aamulla juon kahvia ja luen lehteä. Jos tulet käymään, menemme yhdessä saunaan. | I live in a small town by the sea. In the morning I drink coffee and read the paper. If you come and visit, we'll go to the sauna together. | Everything together. Onnea!
+@summary
+- Stems, six cases of place, whole and part, **en / ei**, **-isi-**: the heart of Finnish.
+- Now go and talk. **Onnea matkaan!** Good luck on your way!

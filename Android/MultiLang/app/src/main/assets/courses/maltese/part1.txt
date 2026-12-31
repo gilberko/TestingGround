@@ -1,0 +1,1078 @@
+PART 1 | Alphabet, Pronunciation and Fundamentals | Beginner
+
+LESSON 1 | The Maltese Alphabet | Latin letters including ċ, ġ, għ, ħ, ie, ż and ordinary spellings; upper/lowercase and alphabetic order.
+@intro
+Maltese is a Semitic language in Latin letters, with a big Italian and English wardrobe. Start with the letters: 30 of them, six you may not know.
+@rules
+## The special ones
+D slots ċ:ch in church | ġ:j in jam | ħ:strong h | għ:mostly silent | ie:long ee | ż:z in zoo
+## Old friends with new sounds
+- **x** sh, **j** y, **q** a tiny stop in the throat, **z** ts, **h** mostly silent.
+## Two letters that count as one
+- **għ** and **ie**. In the dictionary **ġ** comes before **g**, **ħ** after **h**, **ż** before **z**.
+## Capitals
+- **Ċ, Ġ, Ħ, Ż, Għ**. Languages and nationalities have capitals: **Malti**.
+## No c, no y
+- **ċ** only; **y** isn't used.
+@tables
+T Letters and words
+Letter | Sound | Example
+ċ | ch | ċavetta (key)
+ġ | j in jam | ġnien (garden)
+ħ | strong h | ħobż (bread)
+x | sh | xemx (sun)
+ż | z | żejt (oil)
+z | ts | zokk (tree trunk)
+@examples
+ċavetta = key
+ġnien = garden
+ħobż = bread
+xemx = sun
+żejt = oil
+Malta = Malta
+Malti = Maltese
+ktieb = book
+jum = day
+qattus = cat
+għajn = eye, spring
+gazzetta = newspaper
+@transform
+> A dot changes the sound
+ġobon = cheese
+gost = pleasure
+> With and without the bar
+ħobż = bread
+hena = happiness
+@dialogue
+A: Kif tiktibha? = How do you write it?
+B: X, e, m, x: xemx. = X, e, m, x: xemx.
+A: U kif taqraha? = And how do you read it?
+B: Shemsh! Bħax-xemx ta' Malta: sabiħa! = Shemsh! Like the Maltese sun: beautiful!
+@mistakes
+xemx read as "zemks" | shemsh | **x** is sh.
+hobz | ħobż | Bar and dot count.
+jum read with an English j | yoom | **j** is y.
+@exercises
+F ___obż (bread) | ħ | Strong h.
+F ___emx (sun) | x | sh.
+F ___avetta (key) | ċ | ch.
+M **j** sounds like: | y in yes / j in jam | 1 | The other: **ġ**.
+M **ż** sounds like: | z in zoo / ts | 1 | The other: **z**.
+T book | ktieb | With **ie**.
+T garden | ġnien | Dot on **ġ**.
+B tajjeb / Malta / il-ħobż / ta' | Il-ħobż ta' Malta tajjeb. | "Maltese bread is good."
+@summary
+- **ċ** ch, **ġ** j in jam, **ħ** strong h, **ż** z, **x** sh, **j** y, **z** ts, **q** a stop.
+- **għ** and **ie** are single letters.
+
+LESSON 2 | Vowels and Diphthongs | A, e, i, o, u, ie, vowel length, word stress, diphthongs and common patterns.
+@intro
+Five clear vowels plus one special: **ie**. And a stress you can mostly guess.
+@rules
+## Clear and pure
+- **a e i o u** as in Italian; short or long, but length isn't marked.
+## ie
+D slots b:b | ie:long ee | b:p | bieb:door
+- a long, open "ee": **bieb** beeb.
+## Diphthongs
+- **aw** ow, **ew** e + oo, **aj** eye, **ej** ay, **iw, oj**: **dawl** light, **xejn** nothing, **lejl** night, **sew** right.
+## Stress
+- Usually the last syllable but one: **ka-ROZ-za, TI-fel**.
+- On the last if it is long or ends in two consonants: **qat-TUS** has a long u; **ġur-NAL** too. An accent marks some loans: **università, kafè**.
+## Long before one consonant
+- **dar** house: daar; **raġel** man: raa-jel.
+@tables
+T Diphthongs
+Written | Sounds like | Example
+aj | eye | tajjeb (good)
+ej | ay | lejl (night)
+aw | ow | dawl (light)
+ew | e + oo | sew (right, well)
+@examples
+bieb = door
+ktieb = book
+dar = house
+raġel = man
+lejl = night
+dawl = light
+xejn = nothing
+karozza = car
+kafè = coffee
+università = university
+tajjeb = good
+mara = woman
+@transform
+> Short and long
+bidu = beginning
+bieb = door
+> One, several
+karozza = car
+karozzi = cars
+@dialogue
+A: Trid kafè? = Do you want coffee?
+B: Iva, grazzi. = Yes, thank you.
+A: Biz-zokkor? = With sugar?
+B: Le, bil-ħalib! = No, with milk!
+@mistakes
+bieb read as "bye-eb" | beeb | **ie** is one long vowel.
+kafe without accent | kafè | Stressed end.
+raġel with a short a | raa-jel | Long.
+@exercises
+F kt___b (book) | ie | One letter.
+F l___l (night) | ej | ay.
+F kaf___ (coffee) | è | Accent.
+M **aj** sounds like: | eye / ay | 1 | The other: **ej**.
+M In **karozza** the stress is on: | ka / roz | 2 | Last but one.
+T door | bieb | **ie**.
+T light | dawl | **aw**.
+B bil-ħalib / irrid / kafè / iva | Iva, irrid kafè bil-ħalib. | "Yes, I want coffee with milk."
+@summary
+- Pure vowels; **ie** a long ee.
+- **aj** eye, **ej** ay, **aw** ow.
+- Stress: last but one, or a long or accented last.
+
+LESSON 3 | Consonant Sounds | Ċ, ġ, ħ, q as commonly glottal stop, x, ż, z, j; distinguish hard g from ġ and explain h.
+@intro
+The sounds in detail, including one made in the throat with no air at all: **q**.
+@rules
+## q: the stop
+- as in "uh-oh" or a Londoner's "bo'le": **qalb** heart, **triq** street.
+## ħ
+- a strong, breathy h from the throat: **ħabib** friend.
+## h
+- usually silent: **hu** he: oo; but at the end of a word like **ħ**: **narah** I see him.
+## x, ċ, ġ, g
+D slots x:sh | ċ:ch | ġ:j in jam | g:g in go
+## z, ż
+- **z** ts: **grazzi**; **ż** z: **żgħir** small.
+## At the end, voice goes off
+- **kelb** kelp, **ħobż** hobs, **bieb** beep.
+## r, w
+- **r** tapped; **w** as in English.
+@tables
+T Pairs
+Letters | Example | Example
+g and ġ | gżira (island) | ġurnal (newspaper)
+z and ż | zija (aunt) | żunżana (wasp)
+k and q | kelb (dog) | qalb (heart)
+h and ħ | hu (he) | ħu (take!)
+@examples
+qalb = heart
+kelb = dog
+triq = street
+ħabib = friend
+gżira = island
+ġurnal = newspaper
+grazzi = thank you
+żgħir = small
+baħar = sea
+ċikkulata = chocolate
+iswed = black
+qamar = moon
+@transform
+> q and k
+qalb = heart
+kelb = dog
+> h and ħ
+hu = he
+ħu = take!
+@dialogue
+A: X'inhu dan? = What's this?
+B: Kelb. = A dog.
+A: Qalb? = A heart?
+B: Le! Kelb! B'qalb kbira! = No! A dog! With a big heart!
+@mistakes
+qalb read as "kalb" | a stop, then alb | **q** isn't k.
+hu said like "hoo" | oo | **h** silent.
+grazzi with English z | gratsi | **z** is ts.
+@exercises
+F ___alb (heart) | q | The stop.
+F tri___ (street) | q | The stop.
+F ba___ar (sea) | ħ | Strong h.
+F gra___i (thank you) | zz | ts.
+M **hu** sounds like: | oo / hoo | 1 | **h** silent.
+M **g** in **gżira** is: | g in go / j in jam | 1 | The other: **ġ**.
+T dog | kelb | Ends in a p sound.
+T small | żgħir | **ż** + **għ**.
+B il-baħar / ħafna / ta' / Malta / sabiħ | Il-baħar ta' Malta sabiħ ħafna. | "Malta's sea is very beautiful."
+@summary
+- **q** stop, **ħ** strong, **h** silent (at the end ħ).
+- **g** go, **ġ** jam; **z** ts, **ż** z.
+- Final consonants lose their voice.
+
+LESSON 4 | Għ, H and Connected Speech | Historical consonants, effects on surrounding vowels, length/quality and phonetic variation; avoid assuming Arabic pronunciations.
+@intro
+**Għ** is a memory of an old throat sound. Today it mostly makes its vowel longer.
+@rules
+## Silent, but the vowel grows
+D slots għ:silent | a:long a | għada:aada, tomorrow
+- **għandi** aandi I have; **jagħmel** yaamel does.
+## With i and u: a new sound
+- **għi** often near "ey": **għid** say; **għu** near "ow": **għuda** piece of wood. It varies by speaker and region.
+## At the end
+- after a vowel written as an apostrophe: **sema'** he heard, **ta'** of. Where **għ** itself ends a word, it sounds like ħ: **żebagħ** he painted.
+## għ + h
+- together a long ħ: **tagħha** taħħa hers, **magħhom** maħħom with them.
+## h inside
+- silent too, but lengthens: **deher** appeared.
+## Joined-up speech
+- Neighbouring words flow together: **x'għandek?** shaandek.
+@tables
+T Written and spoken
+Written | Sounds like | English
+għada | aada | tomorrow
+għandi | aandi | I have
+tagħha | taħħa | hers
+jagħmel | yaamel | he does
+żgħir | zey-r | small
+@examples
+għada = tomorrow
+għandi = I have
+għajjien = tired
+jagħmel = he does
+tagħha = hers
+magħhom = with them
+sema' = he heard
+ta' = of
+xogħol = work
+tiegħi = mine
+għaxra = ten
+għalliem = teacher
+@transform
+> His, hers
+tiegħu = his
+tagħha = hers
+> With him, with them
+miegħu = with him
+magħhom = with them
+@dialogue
+A: X'għandek? = What's wrong?
+B: Għajjien. = I'm tired.
+A: Għaliex? = Why?
+B: Għax għandi ħafna xogħol! = Because I have a lot of work!
+@mistakes
+għ said like a g | silent, long vowel | No g sound.
+tagħha as "taga" | taħħa | **għ + h** makes ħħ.
+Leaving għ out in writing | għada | It is always written.
+@exercises
+F ___andi (I have) | għ | Silent.
+F ta___a (hers) | għh | ħħ.
+F xo___ol (work) | għ | Silent.
+F sema___ (he heard) | ' | Apostrophe.
+M **għada** sounds like: | gada / aada | 2 | Long a.
+M **magħhom** sounds like: | magom / maħħom | 2 | Long ħ.
+T tomorrow | għada | Silent **għ**.
+T ten | għaxra | Aashra.
+B xogħol / għada / għandi / ħafna | Għada għandi ħafna xogħol. | "Tomorrow I have a lot of work."
+@summary
+- **għ**: silent, long vowel; **għi, għu** change colour.
+- **għh**: long ħ. End: apostrophe.
+- Always write it.
+
+LESSON 5 | Consonant Doubling and Article Assimilation | Gemination, clusters, joining of the definite article and reading short words.
+@intro
+Double consonants are really held. And the little word "the" melts into what follows.
+@rules
+## Hold it
+D slots qata':he cut | qatta':he cut to pieces
+- a double letter is long: **omm** mother, **ħobb, tajjeb**.
+## The article: il-
+- **il-ktieb** the book. Before a vowel or **għ**: **l-**: **l-omm, l-għalliem**.
+## It copies nine letters
+- **ċ, d, n, r, s, t, x, ż, z**: **iċ-ċavetta, id-dar, in-nar, ir-raġel, is-sema, it-tifel, ix-xemx, iż-żejt, iz-zija**.
+- Not **ġ**: **il-ġnien**.
+## After a vowel
+- the **i** drops: **hu l-għalliem; nara l-baħar**.
+## Clusters
+- Words may start with two or three consonants: **ktieb, tfal, sptar**. With **s** or **x** + consonant the article slips in an **i**: **l-iskola, l-isptar**.
+@tables
+T The article
+Kind | Example | English
+plain | il-baħar | the sea
+copies | ix-xemx | the sun
+vowel | l-ilma | the water
+cluster | l-iskola | the school
+@examples
+il-ktieb = the book
+ix-xemx = the sun
+ir-raġel = the man
+id-dar = the house
+it-tifel = the boy
+in-nar = the fire
+l-omm = the mother
+l-iskola = the school
+l-għalliem = the teacher
+il-ġnien = the garden
+is-sema = the sky
+iċ-ċavetta = the key
+@transform
+> A, the
+xemx = a sun
+ix-xemx = the sun
+> After a vowel
+il-baħar = the sea
+Nara l-baħar. = I see the sea.
+@dialogue
+A: Fejn hi ċ-ċavetta? = Where's the key?
+B: Fuq il-mejda. = On the table.
+A: U l-mejda? = And the table?
+B: Fil-ġnien. Bix-xemx! = In the garden. In the sun!
+@mistakes
+il-xemx | ix-xemx | Copies.
+iġ-ġnien | il-ġnien | **ġ** doesn't copy.
+il-iskola | l-iskola | Before a vowel **l-**.
+@exercises
+F i___-xemx | x | Copies.
+F i___-raġel | r | Copies.
+F i___-baħar | l | Plain.
+F ___-omm (the) | l | Before a vowel.
+M "the garden": | il-ġnien / iġ-ġnien | 1 | No copy.
+M "the house": | il-dar / id-dar | 2 | Copies **d**.
+T the boy | it-tifel | Copies **t**.
+T the school | l-iskola | **l-**.
+B ir-raġel / fil-ġnien / u / t-tifel | Ir-raġel u t-tifel fil-ġnien. | "The man and the boy are in the garden."
+@summary
+- Double = long.
+- **il-**, copying before **ċ d n r s t x ż z**; **l-** before vowels and **għ**.
+- After a vowel no **i**.
+
+LESSON 6 | Reading and Writing Practice | Common words, notices, names, typing special letters and the distinction between spelling and sound.
+@intro
+Signs, names, and typing: read Malta's streets and write a first message.
+@rules
+## Signs
+- **Miftuħ** open, **Magħluq** closed, **Dħul** entrance, **Ħruġ** exit, **Perikolu** danger, **Tpejjipx** no smoking.
+## Names
+- places: **il-Belt Valletta, Ħaż-Żebbuġ, Marsaxlokk, Għawdex** Gozo. **ħal** means village.
+## Spelling is not sound
+D slots Marsaxlokk:written | marsa-shlokk:spoken
+- **Għawdex** ow-desh; **Mdina** im-deena.
+## Typing
+- Choose the Maltese keyboard: **ċ ġ ħ ż** have their own keys. In quick messages people leave the dots out: **grazzi hafna**. Don't in a letter.
+## Punctuation
+- The hyphen joins the article: **il-ktieb**; the apostrophe replaces a lost letter: **x'inhu, f'Malta, ta'**.
+@tables
+T Signs
+Sign | English
+Miftuħ | Open
+Magħluq | Closed
+Dħul | Entrance
+Ħruġ | Exit
+Irġiel | Men
+Nisa | Women
+@examples
+Miftuħ = Open
+Magħluq = Closed
+Dħul = Entrance
+Ħruġ = Exit
+Perikolu! = Danger!
+Tpejjipx = No smoking
+il-Belt Valletta = the city of Valletta
+Għawdex = Gozo
+spiżerija = pharmacy
+sptar = hospital
+xatt = seafront, shore
+raħal = village
+@transform
+> Open, closed
+Il-ħanut miftuħ. = The shop is open.
+Il-ħanut magħluq. = The shop is closed.
+> Quick message, careful spelling
+grazzi hafna = thanks a lot (no bar, in a chat)
+grazzi ħafna = thanks a lot
+@dialogue
+A: Il-ħanut miftuħ? = Is the shop open?
+B: Le, magħluq. = No, closed.
+A: U l-bar? = And the bar?
+B: Il-bar dejjem miftuħ! = The bar is always open!
+@mistakes
+Għawdex read as "Gawdex" | ow-desh | **għ** silent, **x** sh.
+ilktieb | il-ktieb | Hyphen.
+f Malta | f'Malta | Apostrophe.
+@exercises
+F Mift___ (open) | uħ | Sign.
+F Ma___luq (closed) | għ | Silent.
+F Ħr___ (exit) | uġ | Sign.
+F il___ktieb | - | Hyphen.
+M **Dħul** means: | exit / entrance | 2 | The other: **Ħruġ**.
+M **Għawdex** is: | Gozo / Malta's capital | 1 | The second island.
+T The shop is closed. | Il-ħanut magħluq. | No "is".
+T hospital | sptar | Three consonants.
+B magħluq / Ħadd / nhar / ta' / il-ħanut | Il-ħanut magħluq nhar ta' Ħadd. | "The shop is closed on Sunday."
+@summary
+- **Miftuħ, Magħluq, Dħul, Ħruġ**.
+- Hyphen after the article, apostrophe for a lost letter.
+- Write dots and bars.
+
+LESSON 7 | Greetings and Introductions | Bonġu, bonswa, il-lejl it-tajjeb, merħba, ċaw, grazzi, jekk jogħġbok, apologies and names.
+@intro
+Good morning, thank you, please, and the friendly little word **mela**.
+@rules
+## Hello, bye
+- **Bonġu!** morning, **Bonswa!** evening, **Il-lejl it-tajjeb!** good night, **Merħba!** welcome, **Ċaw!** bye, **Saħħa!** bye, literally "health".
+## Please, thanks
+- **jekk jogħġbok** please, **grazzi ħafna**, answer **Ta' xejn**.
+## Sorry
+- **Skużi! Jiddispjaċini.**
+## How are you?
+D slots Kif:how | int?:you
+- man **Tajjeb**, woman **Tajba**. **Mhux ħażin** not bad.
+## Name
+- **X'jismek? Jisimni Marija.** or **Jien Marija.**
+## Polite
+- No special word for "you"; **int** for all; to several **intom**. **Sinjur, Sinjura** help.
+@tables
+T He says, she says
+Man | Woman | English
+Tajjeb, grazzi. | Tajba, grazzi. | Fine, thanks.
+Għajjien. | Għajjiena. | Tired.
+Ferħan. | Ferħana. | Happy.
+@examples
+Bonġu! = Good morning!
+Bonswa! = Good evening!
+Il-lejl it-tajjeb! = Good night!
+Grazzi ħafna! = Thank you very much!
+jekk jogħġbok = please
+Skużi! = Excuse me!
+Jiddispjaċini. = I'm sorry.
+Kif int? = How are you?
+Tajjeb, grazzi. U int? = Fine, thanks. And you? (male speaker)
+X'jismek? = What's your name?
+Jisimni Marija. = My name is Marija.
+Saħħa! = Bye!
+@transform
+> One, several
+Kif int? = How are you?
+Kif intom? = How are you? (several)
+> Man, woman
+Jien tajjeb. = I'm fine. (male speaker)
+Jien tajba. = I'm fine. (female speaker)
+@dialogue
+A: Bonġu! Jien Pawlu. = Good morning! I'm Pawlu.
+B: Bonġu! Jisimni Marija. Kif int? = Good morning! My name is Marija. How are you?
+A: Tajjeb, grazzi. Trid pastizz? = Fine, thanks. Would you like a pastizz?
+B: Mela! = Of course!
+@mistakes
+Tajjeb said by a woman | Tajba | Feminine.
+Bonġu at night | Bonswa | Evening.
+X'inhu jismek? | X'jismek? | Short.
+@exercises
+F Bon___! (morning) | ġu | Hello.
+F Grazzi ___! (very much) | ħafna | Much.
+F X'jism___? | ek | Your.
+F jekk ___ (please) | jogħġbok | Please.
+M A woman says: | Tajjeb. / Tajba. | 2 | **-a**.
+M To several people: | Kif int? / Kif intom? | 2 | **intom**.
+T How are you? (one person) | Kif int? | No "are".
+T Good evening! | Bonswa! | From French, long ago.
+B tajba / grazzi / int / u / ħafna | Tajba ħafna, grazzi, u int? | "Very well, thank you, and you?" (woman)
+@summary
+- **Bonġu, Bonswa, Saħħa, Grazzi, Jekk jogħġbok, Skużi**.
+- **Kif int? Tajjeb / Tajba.** **X'jismek? Jisimni …**
+
+LESSON 8 | Basic Sentence Structure | Subject–verb–object, pronoun omission, nominal sentences and flexible order.
+@intro
+Who does what, in that order. And no word for "is" when you say what something is.
+@rules
+## Order
+D slots Marija:who | tixtri:buys | il-ħobż:what
+## No I, you, he needed
+- **Nixtri l-ħobż.** I buy the bread: **n-** says "I".
+## No "is"
+- **Pawlu għalliem.** Pawlu is a teacher. **Il-baħar sabiħ.**
+## Adjective after noun
+- **ktieb tajjeb** a good book.
+## Move for weight
+- **Il-ħobż, jixtrih Pawlu.** The bread, Pawlu buys it: the known thing goes first and leaves an ending behind.
+- **Ġie Pawlu.** Pawlu has come: news with verb first.
+## Questions
+- same order, rising voice: **Pawlu għalliem?**
+@tables
+T Without "is"
+Maltese | English
+Pawlu għalliem. | Pawlu is a teacher.
+Id-dar kbira. | The house is big.
+Marija hawn. | Marija is here.
+Jien Malti. | I'm Maltese. (man)
+@examples
+Marija tixtri l-ħobż. = Marija buys the bread.
+Nixtri l-ħalib. = I buy the milk.
+Pawlu għalliem. = Pawlu is a teacher.
+Il-baħar sabiħ. = The sea is beautiful.
+Marija hawn. = Marija is here.
+It-tifel jaqra ktieb. = The boy is reading a book.
+Nitkellem bil-Malti. = I speak Maltese.
+Ix-xemx sħuna. = The sun is hot.
+Pawlu jħobb il-kafè. = Pawlu likes coffee.
+Id-dar kbira. = The house is big.
+Pawlu għalliem? = Is Pawlu a teacher?
+Ġie Pawlu. = Pawlu has come.
+@transform
+> Statement, question
+Marija hawn. = Marija is here.
+Marija hawn? = Is Marija here?
+> With and without the person
+Jien nixtri l-ħobż. = I'm the one who buys the bread.
+Nixtri l-ħobż. = I buy the bread.
+@dialogue
+A: Pawlu hawn? = Is Pawlu here?
+B: Le, Pawlu fil-ġnien. = No, Pawlu is in the garden.
+A: X'jagħmel? = What's he doing?
+B: Jorqod! = Sleeping!
+@mistakes
+Pawlu hu jkun għalliem. | Pawlu għalliem. | No "is".
+tajjeb ktieb | ktieb tajjeb | Adjective after.
+Jien jixtri. | Jien nixtri. | I: **n-**.
+@exercises
+F Marija ___ il-ħobż? (buys) | tixtri | She: **t-**.
+F Pawlu ___. (teacher) | għalliem | No "is".
+F ktieb ___ (good) | tajjeb | After.
+M "The house is big": | Id-dar kbira. / Id-dar hija tkun kbira. | 1 | No "is".
+M "Is Marija here?": | Hawn hi tkun Marija? / Marija hawn? | 2 | Voice only.
+T The sea is beautiful. | Il-baħar sabiħ. | No "is".
+T I speak Maltese. | Nitkellem bil-Malti. | "With" Maltese.
+B tajjeb / jaqra / it-tifel / ktieb | It-tifel jaqra ktieb tajjeb. | "The boy is reading a good book."
+@summary
+- Who, verb, what. Person inside the verb.
+- No "is". Adjective after the noun.
+- Question: voice.
+
+LESSON 9 | Subject Pronouns | Jien/jiena, int/inti, hu/huwa, hi/hija, aħna, intom, huma and spoken variants.
+@intro
+**Jien, int, hu, hi**: they are for stress and for sentences without a verb.
+@rules
+## The set
+D slots jien:I | int:you | hu:he | hi:she | aħna:we | intom:you all | huma:they
+## Long and short
+- **jien / jiena, int / inti, hu / huwa, hi / hija**: same meaning, the long ones a little stronger or more formal.
+## When?
+- no verb: **Jien Marija.** contrast: **Jien naħdem, int torqod.**
+## Things
+- also **hu, hi**: **Il-ktieb? Hu fuq il-mejda.**
+## me too
+- **jien ukoll; lanqas jien** neither.
+## and I
+- **jien u int** you and I.
+@tables
+T Pronouns
+One | Several
+jien I | aħna we
+int you | intom you all
+hu he, hi she | huma they
+@examples
+Jien Marija. = I'm Marija.
+Int min int? = Who are you?
+Hu tabib. = He's a doctor.
+Hi tabiba. = She's a doctor.
+Aħna Maltin. = We're Maltese.
+Intom studenti? = Are you students?
+Huma ħbieb. = They're friends.
+Jien ukoll. = Me too.
+Lanqas jien. = Me neither.
+Jien naħdem, int torqod. = I work, you sleep.
+Il-ktieb? Hu hawn. = The book? It's here.
+Hija oħti. = She's my sister.
+@transform
+> He and she
+Hu Malti. = He's Maltese.
+Hi Maltija. = She's Maltese.
+> One, several
+Jien student. = I am a student (male speaker).
+Aħna studenti. = We're students.
+@dialogue
+A: Min hi? = Who's she?
+B: Hi l-għalliema. = She's the teacher.
+A: U hu? = And he?
+B: Hu l-kelb tagħha! = He's her dog!
+@mistakes
+Hu tabiba for a woman | Hi tabiba | She.
+Jien jien nixtri. | Nixtri. | Often not needed.
+Aħna Malti. | Aħna Maltin. | Several.
+@exercises
+F ___ Marija. (I) | Jien | Or **jiena**.
+F ___ tabib. (he) | Hu | He.
+F ___ ħbieb. (they) | Huma | They.
+F Jien ___. (too) | ukoll | Too.
+M "you" for several: | int / intom | 2 | Several.
+M "Me neither": | Lanqas jien. / Jien ukoll. | 1 | The other: me too.
+T We're Maltese. | Aħna Maltin. | Several.
+T Who's he? | Min hu? | **min**.
+B jien / naħdem / u / torqod / int | Jien naħdem u int torqod. | "I work and you sleep."
+@summary
+- **jien, int, hu, hi, aħna, intom, huma**.
+- For stress, contrast, and "is" sentences.
+- **ukoll** too, **lanqas** neither.
+
+LESSON 10 | To Be – Present and Past Introduction | Nominal present predicates, hu/hi and pronoun/linking patterns, kien/kienet for past and tkun for dependent/future contexts.
+@intro
+"Is" is silent now, but "was" has a word: **kien**. And "will be, be": **ikun**.
+@rules
+## Now: nothing, or hu / hi
+- **Pawlu tabib.** When both sides are "the": **Pawlu hu t-tabib.** Pawlu is THE doctor: **hu, hi, huma** link.
+## In a place: qiegħed
+- **Pawlu qiegħed id-dar.** (woman **qiegħda**, several **qegħdin**) or just **Pawlu d-dar**.
+## Was
+D slots kont:I was | kont:you were | kien:he was | kienet:she was
+- **konna** we, **kontu** you all, **kienu** they.
+## Be, will be
+- **nkun, tkun, ikun, nkunu, tkunu, ikunu**: **Se nkun hemm.** habit: **Dejjem ikun tard.** He's always late.
+## Not
+- **mhux**: **Pawlu mhux tabib.** past **ma kienx**.
+@tables
+T Now, then
+Now | Then
+Jien għajjien. | Kont għajjien.
+Hu marid. | Kien marid.
+Hi hawn. | Kienet hawn.
+Huma d-dar. | Kienu d-dar.
+@examples
+Jien student. = I am a student (male speaker).
+Jien studenta. = I am a student (female speaker).
+Pawlu hu t-tabib. = Pawlu is the doctor.
+Marija qiegħda d-dar. = Marija is at home.
+Ilbieraħ kont marid. = I was ill yesterday. (male speaker)
+Marija kienet hawn. = Marija was here.
+Fejn kontu? = Where were you? (several)
+Il-film kien tajjeb. = The film was good.
+Għada nkun id-dar. = I'll be at home tomorrow.
+Pawlu mhux tabib. = Pawlu isn't a doctor.
+Konna għajjenin. = We were tired.
+Dejjem ikun tard. = He's always late.
+@transform
+> Now, then
+Il-kafè tajjeb. = The coffee is good.
+Il-kafè kien tajjeb. = The coffee was good.
+> A, the
+Marija għalliema. = Marija is a teacher.
+Marija hi l-għalliema. = Marija is the teacher.
+@dialogue
+A: Fejn kont ilbieraħ? = Where were you yesterday?
+B: Kont marid. = I was ill.
+A: Fuq il-bajja? = On the beach?
+B: Le! Dik kienet oħti! = No! That was my sister!
+@mistakes
+Marija kien hawn. | Marija kienet hawn. | She.
+Pawlu hu tabib. for "a doctor" in plain style | Pawlu tabib. | No link needed.
+Jien kien marid. | Jien kont marid. | I: **kont**.
+@exercises
+F Marija ___ hawn. (was) | kienet | She.
+F Il-film ___ tajjeb. (was) | kien | It, masculine.
+F Pawlu ___ tabib. (isn't) | mhux | Not.
+F Pawlu ___ t-tabib. (is the) | hu | Link.
+F ___ għajjenin. (we were) | Konna | We.
+M "I'll be at home tomorrow": | Għada kont id-dar. / Għada nkun id-dar. | 2 | **nkun**.
+M A woman says: | Jien studenta. / Jien student. | 1 | **-a**.
+T Where were you? (one person) | Fejn kont? | **kont**.
+T The house was big. | Id-dar kienet kbira. | **dar** is feminine.
+B ħafna / kien / ilbieraħ / il-baħar / sabiħ | Ilbieraħ il-baħar kien sabiħ ħafna. | "Yesterday the sea was very beautiful."
+@summary
+- Now: no word, or **hu / hi** before "the".
+- **kont, kien, kienet, konna, kontu, kienu**; **nkun, ikun**.
+- Not: **mhux, ma kienx**.
+
+LESSON 11 | Nouns and Gender | Masculine and feminine; common endings, exceptions and grammatical agreement.
+@intro
+Masculine or feminine? Listen to the end: **-a** is mostly feminine.
+@rules
+## Feminine
+D slots tifl-:child | -a:girl | tifla:girl
+- in **-a**: **karozza, mara, skola**; many in **-t**: **oħt** sister, **belt** city.
+- without a sign: **xemx** sun, **dar** house, **triq** street, **id** hand, **għajn** eye, **art** land, **omm** mother.
+## Masculine
+- in a consonant: **ktieb, kelb**; also **-u** from Italian: **siġġu** chair; a few in **-a**: **sema** sky, **ilma** water, **papa**.
+## People
+- **student / studenta, tabib / tabiba, għalliem / għalliema**.
+## What agrees?
+- adjective, verb, this: **dar kbira, din id-dar, id-dar kienet**.
+@tables
+T He, she
+Man | Woman | English
+tifel | tifla | boy, girl
+ħabib | ħabiba | friend
+Malti | Maltija | Maltese
+tabib | tabiba | doctor
+qattus | qattusa | cat
+@examples
+tifel = boy
+tifla = girl
+ktieb tajjeb = a good book
+karozza tajba = a good car
+dar kbira = a big house
+ix-xemx sħuna = the hot sun
+l-ilma kiesaħ = the cold water
+belt sabiħa = a beautiful city
+ħabib tajjeb = a good friend (man)
+ħabiba tajba = a good friend (woman)
+triq twila = a long street
+siġġu ġdid = a new chair
+@transform
+> Masculine, feminine
+qattus iswed = a black cat (male)
+qattusa sewda = a black cat (female)
+> Man, woman
+Hu għalliem tajjeb. = He's a good teacher.
+Hi għalliema tajba. = She's a good teacher.
+@dialogue
+A: Għandek tifel jew tifla? = Have you got a boy or a girl?
+B: Tifla. = A girl.
+A: Kemm hi sabiħa! = How beautiful she is!
+B: Dik il-qattusa. It-tifla hemm! = That's the cat. The girl's over there!
+@mistakes
+dar kbir | dar kbira | **dar** is feminine.
+ilma kiesħa | ilma kiesaħ | **ilma** is masculine.
+Hi għalliem. | Hi għalliema. | Woman: **-a**.
+@exercises
+F tifl___ (girl) | a | Feminine.
+F dar kbir___ | a | Feminine.
+F karozza ___ (good) | tajba | Feminine.
+F ktieb ___ (good) | tajjeb | Masculine.
+M **xemx** is: | masculine / feminine | 2 | No sign; learn it.
+M "cold water": | ilma kiesħa / ilma kiesaħ | 2 | Masculine in **-a**.
+T a beautiful city | belt sabiħa | **-t**: feminine.
+T a new chair | siġġu ġdid | Masculine.
+B sewda / qattusa / għandha / it-tifla | It-tifla għandha qattusa sewda. | "The girl has a black cat."
+@summary
+- **-a**, often **-t**: feminine; also **dar, xemx, triq, id, art**.
+- Consonant, **-u**: masculine; also **ilma, sema**.
+- Adjective and verb agree.
+
+LESSON 12 | Singular, Plural and Dual | Sound plurals, broken plurals, Romance loan plurals and residual/lexical dual forms.
+@intro
+Several: sometimes an ending, sometimes the word is rebuilt inside. **Ktieb, kotba.**
+@rules
+## Endings
+- **-i**: **karozza, karozzi; student, studenti**. **-iet**: **siegħa, sigħat; ikla, ikliet**. **-in**: **Malti, Maltin**. **-ijiet**: **siġġu, siġġijiet**. English **-s**: **kompjuters**.
+## Rebuilt inside
+D slots tifel:child | tfal:children
+- **ktieb: kotba; raġel: rġiel; dar: djar; kelb: klieb; bieb: bibien; triq: toroq; ħabib: ħbieb; tabib: tobba**.
+## Other words
+- **mara: nisa** women.
+## Two: -ejn
+- time and pairs only: **sentejn** two years, **xahrejn** two months, **darbtejn** twice, **idejn** hands, **għajnejn** eyes. Otherwise **żewġ**: **żewġ kotba**.
+## Learn both forms together
+@tables
+T One, several
+One | Several | English
+ktieb | kotba | books
+tifel | tfal | children
+karozza | karozzi | cars
+raġel | rġiel | men
+mara | nisa | women
+siegħa | sigħat | hours
+@examples
+kotba = books
+tfal = children
+karozzi = cars
+rġiel u nisa = men and women
+djar = houses
+ħbieb = friends
+klieb = dogs
+siġġijiet = chairs
+sentejn = two years
+idejn = hands
+żewġ kotba = two books
+It-tfal fil-ġnien. = The children are in the garden.
+@transform
+> One, several
+Il-ktieb hawn. = The book is here.
+Il-kotba hawn. = The books are here.
+> One, two, three
+sena = a year
+sentejn = two years
+tliet snin = three years
+@dialogue
+A: Kemm għandek tfal? = How many children have you got?
+B: Għandi żewġt itfal. = I've got two children.
+A: U klieb? = And dogs?
+B: Ħamsa. It-tfal riduhom! = Five. The children wanted them!
+@mistakes
+ktiebijiet | kotba | Rebuilt.
+żewġ sena | sentejn | Time: two in one word.
+kotbejn | żewġ kotba | Not for books.
+@exercises
+F kotb___ (books) | a | Rebuilt.
+F karozz___ (cars) | i | Ending.
+F sent___ (two years) | ejn | Two.
+F ___ kotba (two) | żewġ | Two things.
+M "women": | maras / nisa | 2 | Another word.
+M "children": | tfal / tifelin | 1 | Rebuilt.
+T friends | ħbieb | **ħabib**.
+T two months | xahrejn | One word.
+B u / l-klieb / fil-ġnien / it-tfal | It-tfal u l-klieb fil-ġnien. | "The children and the dogs are in the garden."
+@summary
+- Endings **-i, -iet, -in, -ijiet**; or rebuilt: **kotba, tfal, djar**.
+- Two: **sentejn, idejn**; else **żewġ**.
+
+LESSON 13 | Indefiniteness | Bare nouns, wieħed/waħda in appropriate contexts; no obligatory indefinite article matching English a/an.
+@intro
+No word for "a". A bare noun is enough.
+@rules
+## Bare
+D slots Għandi:I have | karozza:a car
+- **Nixtri ktieb.** I'm buying a book. **Marija tabiba.**
+## One: wieħed, waħda
+- counting, or "one of them": **kafè wieħed, tifla waħda** (after the noun). **Wieħed minnhom.**
+## A certain
+- **wieħed raġel** some man (spoken storytelling).
+## some
+- **xi**: **xi kotba** some books, **xi ħadd** somebody, **xi ħaġa** something. **ftit**: a little.
+## Bare vs the
+- **Irrid ktieb. Irrid il-ktieb.**
+## Likes: the
+- **Inħobb il-kafè.** I like coffee.
+@tables
+T Bare, one, the
+Maltese | English
+ktieb | a book
+ktieb wieħed | one book
+il-ktieb | the book
+xi kotba | some books
+@examples
+Għandi karozza. = I have a car.
+Nixtri ktieb. = I'm buying a book.
+Marija tabiba. = Marija is a doctor.
+kafè wieħed = one coffee
+tifla waħda = one girl
+xi kotba = some books
+Hemm raġel barra. = There's a man outside.
+Irrid il-ktieb. = I want the book.
+Inħobb il-kafè. = I like coffee.
+Wieħed minnhom Malti. = One of them is Maltese.
+ftit ħalib = a little milk
+Xi ħadd barra. = There's somebody outside.
+@transform
+> A, one, the
+karozza = a car
+karozza waħda = one car
+il-karozza = the car
+> I want
+Irrid kafè. = I want a coffee.
+Irrid il-kafè. = I want the coffee.
+@dialogue
+A: X'trid? = What do you want?
+B: Pastizz. = A pastizz.
+A: Wieħed? = One?
+B: Le, tnejn. Wieħed għalik! = No, two. One for you!
+@mistakes
+wieħed ktieb for "a book" | ktieb | Bare.
+Inħobb kafè. | Inħobb il-kafè. | Likes: "the".
+tifla wieħed | tifla waħda | Feminine.
+@exercises
+F Għandi ___. (a car) | karozza | Bare.
+F kafè ___ (one) | wieħed | Masculine.
+F tifla ___ (one) | waħda | Feminine.
+F ___ kotba (some) | xi | Some.
+M "I'm buying a book": | Nixtri ktieb. / Nixtri l-ktieb. | 1 | Bare.
+M "I like the sea, bread …" needs: | the article / no article | 1 | **Inħobb il-baħar**.
+T There's a man outside. | Hemm raġel barra. | Bare.
+T I like coffee. | Inħobb il-kafè. | "The".
+B ħabib / wieħed / għandi / fil-Belt | Għandi ħabib wieħed fil-Belt. | "I have one friend in Valletta."
+@summary
+- "A": nothing. One: **wieħed, waħda** after the noun.
+- **xi** some. Likes: **il-**.
+
+LESSON 14 | Definite Article | Il-/l- and assimilation to sun-like consonants, e.g., ix-xemx and ir-raġel; spelling and pronunciation.
+@intro
+**Il-** in full: when it copies, when it shrinks, and where English has no "the".
+@rules
+## The nine copying letters
+- **ċ d n r s t x ż z**: think of the tip of the tongue: **ix-xemx, ir-raġel, it-tifla**.
+## l-
+D slots l-:the | iskola:school
+- before vowels, **għ, h**: **l-ajruport, l-għarus** the groom; before **s, x** + consonant with a helping **i**: **l-istudent, l-ixkaffa** shelf.
+## After a vowel
+- lose the **i**: **hi t-tabiba; tara x-xemx**.
+## the, where English has none
+- in general: **Il-ħajja sabiħa.** Life is beautiful. Languages: **il-Malti**. Days: **it-Tnejn**. Places: **il-Belt, l-Italja, l-Ingilterra**; but **Malta, Għawdex** bare.
+## Family: no article
+- **ommi** my mother, **missieri**.
+@tables
+T Four shapes
+Shape | When | Example
+il- | plain | il-baħar
+ix-, ir- | copies | ix-xemx, ir-raġel
+l- | vowel, għ, h | l-ajruport
+l-i | s, x + consonant | l-istudent
+@examples
+ix-xemx = the sun
+ir-raġel = the man
+l-ajruport = the airport
+l-istudent = the student
+Il-ħajja sabiħa. = Life is beautiful.
+Nitgħallem il-Malti. = I'm learning Maltese.
+It-Tnejn naħdem. = On Monday I work.
+L-Italja sabiħa. = Italy is beautiful.
+Malta żgħira. = Malta is small.
+Hi t-tabiba. = She's the doctor.
+iż-żmien = the time
+l-għarusa = the bride
+@transform
+> Sentence start, after a vowel
+Ix-xemx sħuna. = The sun is hot.
+Nara x-xemx. = I see the sun.
+> Without, with
+triq = a street
+it-triq = the street
+@dialogue
+A: Titgħallem il-Malti? = Are you learning Maltese?
+B: Iva! Il-Malti sabiħ. = Yes! Maltese is beautiful.
+A: U l-għ? = And the għ?
+B: Dik ma nismagħhiex! = That one I can't hear!
+@mistakes
+il-raġel | ir-raġel | Copies.
+il-ajruport | l-ajruport | Vowel.
+il-Malta | Malta | No article.
+@exercises
+F i___-tifla | t | Copies.
+F ___-ajruport | l | Vowel.
+F i___-żmien | ż | Copies.
+F Nara ___-xemx. | x | After a vowel.
+F i___-Malti | l | Plain.
+M "Life is beautiful": | Il-ħajja sabiħa. / Ħajja sabiħa. | 1 | General: article.
+M "the student": | l-istudent / is-student | 1 | Helping **i**.
+T She's the teacher. | Hi l-għalliema. | After a vowel.
+T the airport | l-ajruport | **l-**.
+B sħuna / Malta / ta' / ix-xemx / ħafna | Ix-xemx ta' Malta sħuna ħafna. | "The Maltese sun is very hot."
+@summary
+- **il-**; copies **ċ d n r s t x ż z**; **l-** before vowels, **għ, h**.
+- General things, languages, days: article. **Malta**: none.
+
+LESSON 15 | Adjectives | Gender and number agreement, usual noun–adjective order, attributive definiteness, irregular patterns.
+@intro
+The adjective comes after, agrees, and copies the article: **id-dar il-kbira**.
+@rules
+## Three forms
+D slots kbir:masculine | kbira:feminine | kbar:several
+- **tajjeb, tajba, tajbin; sabiħ, sabiħa, sbieħ; ġdid, ġdida, ġodda; żgħir, żgħira, żgħar**.
+## Colours
+- **abjad, bajda, bojod** white; **iswed, sewda, suwed** black; **aħmar, ħamra, ħomor** red; **ikħal, kaħla, koħol** blue.
+## With "the": twice
+- **id-dar il-kbira** the big house. Without second article it's a sentence: **Id-dar kbira.** The house is big.
+## Loans
+- often one form for both: **interessanti**.
+## very, too
+- after: **sabiħ ħafna** very beautiful, **għali wisq** too expensive.
+@tables
+T Three forms
+Masculine | Feminine | Several | English
+kbir | kbira | kbar | big
+żgħir | żgħira | żgħar | small
+sabiħ | sabiħa | sbieħ | beautiful
+ġdid | ġdida | ġodda | new
+aħmar | ħamra | ħomor | red
+@examples
+ktieb ġdid = a new book
+karozza ġdida = a new car
+kotba ġodda = new books
+id-dar il-kbira = the big house
+Id-dar kbira. = The house is big.
+karozza ħamra = a red car
+qattus iswed = a black cat
+sabiħ ħafna = very beautiful
+Għali wisq! = Too expensive!
+tfal żgħar = small children
+il-baħar l-ikħal = the blue sea
+film interessanti = an interesting film
+@transform
+> A sentence, a phrase
+Il-ktieb ġdid. = The book is new.
+il-ktieb il-ġdid = the new book
+> Masculine, feminine, several
+tifel sabiħ = a handsome boy
+tifla sabiħa = a beautiful girl
+tfal sbieħ = beautiful children
+@dialogue
+A: Liema trid? = Which one do you want?
+B: Il-karozza l-ħamra. = The red car.
+A: Għalja ħafna! = Very expensive!
+B: U r-rota l-ħamra? = And the red bike?
+@mistakes
+il-kbira dar | id-dar il-kbira | After, article twice.
+karozza aħmar | karozza ħamra | Feminine.
+ħafna sabiħ | sabiħ ħafna | **ħafna** after.
+@exercises
+F karozza ġdid___ | a | Feminine.
+F kotba ___ (new) | ġodda | Several.
+F id-dar ___-kbira (the big house) | il | Twice.
+F karozza ___ (red) | ħamra | Feminine.
+F sabiħ ___ (very) | ħafna | After.
+M "The house is big.": | Id-dar il-kbira. / Id-dar kbira. | 2 | One article: a sentence.
+M "small children": | tfal żgħar / tfal żgħir | 1 | Several.
+T the new book | il-ktieb il-ġdid | Article twice.
+T a black cat (male) | qattus iswed | Colour after.
+B il-karozza / ħafna / l-ġdida / għalja | Il-karozza l-ġdida għalja ħafna. | "The new car is very expensive."
+@summary
+- After the noun, three forms.
+- **id-dar il-kbira** phrase; **id-dar kbira** sentence.
+- **ħafna** very, **wisq** too, both after.
+
+LESSON 16 | Numbers and Ordinals | Cardinals, ordinals, common gender/count patterns, prices, dates and telling time.
+@intro
+Numbers have two shapes: alone, and before a noun. **Tlieta**, but **tliet kotba**. Then a look back.
+@rules
+## Alone, 1 to 10
+- **wieħed, tnejn, tlieta, erbgħa, ħamsa, sitta, sebgħa, tmienja, disgħa, għaxra**.
+## Before a noun: shorter, noun in the plural
+D slots tliet:three | kotba:books
+- **żewġ, tliet, erba', ħames, sitt, seba', tmien, disa', għaxar**.
+## 11 to 19: -il + one
+- **ħdax-il tifel, tnax-il ktieb**. **ħdax, tnax, tlettax, erbatax, ħmistax, sittax, sbatax, tmintax, dsatax**.
+## 20 and up: + singular
+- **għoxrin ktieb; wieħed u għoxrin** 21. **tletin, erbgħin, ħamsin, sittin, sebgħin, tmenin, disgħin, mija, elf**.
+## Order
+- **l-ewwel, it-tieni, it-tielet, ir-raba', il-ħames**.
+## Clock, price
+- **X'ħin hu? It-tlieta u nofs** 3:30, **u kwart, nieqes kwart**. **Kemm jiswa? Ħames ewro.**
+@tables
+T Two shapes
+Alone | Before a noun
+tnejn | żewġ kotba
+tlieta | tliet kotba
+erbgħa | erba' kotba
+ħamsa | ħames kotba
+għaxra | għaxar kotba
+@examples
+tliet kotba = three books
+żewġ kafejiet = two coffees
+ħdax-il ktieb = eleven books
+għoxrin ktieb = twenty books
+wieħed u għoxrin = twenty-one
+X'ħin hu? = What time is it?
+It-tlieta u nofs. = It's half past three.
+Kemm jiswa? = How much is it?
+Ħames ewro. = Five euros.
+l-ewwel darba = the first time
+Għandi tletin sena. = I'm thirty years old.
+il-ħamsa ta' Mejju = the fifth of May
+@transform
+> Few, many
+ħames kotba = five books
+ħamsin ktieb = fifty books
+> Review: be, was
+Jien għajjien. = I'm tired. (male speaker)
+Kont għajjien. = I was tired. (male speaker)
+@dialogue
+A: Kemm jiswa pastizz? = How much is a pastizz?
+B: Ħamsin ċenteżmu. = Fifty cents.
+A: Irrid għaxra! = I want ten!
+B: Għal kemm-il persuna? = For how many people?
+A: Għalija! = For me!
+@mistakes
+tlieta kotba | tliet kotba | Before a noun.
+għoxrin kotba | għoxrin ktieb | 20 and up: singular.
+Jien tletin sena. | Għandi tletin sena. | "I have".
+@exercises
+F ___ kotba (three) | tliet | Before a noun.
+F ħdax-___ ktieb | il | 11 to 19.
+F għoxrin ___ (books) | ktieb | Singular.
+F It-tlieta u ___. (3:30) | nofs | Half.
+F Kemm ___? (is it) | jiswa | Price.
+M Review, "the big house": | id-dar kbira / id-dar il-kbira | 2 | Article twice.
+M Review, "the sun": | ix-xemx / il-xemx | 1 | Copies.
+T I'm twenty years old. | Għandi għoxrin sena. | "I have".
+T Review: Marija was here. | Marija kienet hawn. | She.
+B żewġ / irrid / jogħġbok / jekk / kafejiet | Irrid żewġ kafejiet, jekk jogħġbok. | "I'd like two coffees, please."
+@summary
+- **tlieta** alone, **tliet kotba** 2 to 10 plural, **ħdax-il** and 20+ singular.
+- **l-ewwel, it-tieni; u nofs, u kwart**.
+- Part 1: no "is", article copies, adjective after.

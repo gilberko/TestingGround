@@ -1,0 +1,1032 @@
+PART 5 | Conditionals, Wishes and Advanced Structures | Upper intermediate
+
+LESSON 63 | Present Conditional – Indefinite | -na/-ne/-ná/-né with person endings, conjugation and common irregulars.
+@intro
+Would: **-na / -ne**, with the endings you know.
+@rules
+## Set one
+D slots vár-:wait | -na-:would | -k:I | várnék:I would wait
+- **várnék, várnál, várna, várnánk, várnátok, várnának**; front **kérnék, kérnél, kérne, kérnénk, kérnétek, kérnének**.
+- "I" is always **-nék**: **várnék**, although dark!
+## Two consonants, -ít
+- link: **mondanék, tanítanék**.
+## Irregular
+- **lennék** (or **volnék**), **mennék, jönnék, ennék, innék, tennék, vennék, vinnék, hinnék; aludnék**.
+## Use
+- polite **Szeretnék …**; dream **Aludnék egyet.** advice **Én mennék.**
+@tables
+T Would, set one
+Person | vár | kér | lenni
+én | várnék | kérnék | lennék
+te | várnál | kérnél | lennél
+ő | várna | kérne | lenne
+mi | várnánk | kérnénk | lennénk
+ti | várnátok | kérnétek | lennétek
+ők | várnának | kérnének | lennének
+@examples
+Szeretnék fizetni. = I'd like to pay.
+Mit csinálnál? = What would you do?
+Ennék valamit. = I'd like to eat something.
+Jó lenne! = That would be good!
+Én várnék. = I'd wait.
+Itt laknék szívesen. = I'd gladly live here.
+Nem mennék oda. = I wouldn't go there.
+Kérnél egy kávét? = Would you like a coffee?
+Tudnál segíteni? = Could you help?
+Aludnék még egy órát. = I'd like to sleep another hour.
+Ki lenne az? = Who might that be?
+Vennénk egy házat. = We'd buy a house.
+@transform
+> Want, would like
+Kérek egy sört. = I'd like a beer.
+Kérnék egy sört. = I'd like a beer, please. (softer)
+> Is, would be
+Ez jó. = This is good.
+Ez jó lenne. = This would be good.
+@dialogue
+A: Mit csinálnál egymillió forinttal? = What would you do with a million forints?
+B: Utaznék. = I'd travel.
+A: És hova mennél? = And where would you go?
+B: A bankba. Még egymillióért! = To the bank. For another million!
+@mistakes
+én várnák | én várnék | I: always **-nék**.
+Szeretnem fizetni. | Szeretnék fizetni. | Set one.
+Van jó. for "would be good" | Jó lenne. | **lenne**.
+@exercises
+F Vár___. (I would) | nék | Always **-nék**.
+F Mit csinál___? (you would) | nál | Back.
+F Jó ___! (would be) | lenne | **lenni**.
+F Kér___ egy kávét? (you would) | nél | Front.
+F Nem men___ oda. (I would) | nék | Irregular **menn-**.
+M "He would wait": | várna / várnék | 1 | He.
+M "We'd buy a house": | Veszünk egy házat lenne. / Vennénk egy házat. | 2 | **venni**.
+T What would you do? (friend) | Mit csinálnál? | Set one.
+T I'd like to eat something. | Ennék valamit. | **enni: ennék**.
+B kis / egy / faluban / laknék / szívesen | Szívesen laknék egy kis faluban. | "I'd gladly live in a small village."
+@summary
+- **-nék, -nál/-nél, -na/-ne, -nánk/-nénk, -nátok/-nétek, -nának/-nének**.
+- **lennék, mennék, ennék, innék, vennék**.
+
+LESSON 64 | Present Conditional – Definite | Definite conditional endings, polite requests, and -lak/-lek pattern.
+@intro
+I'd buy the house: "would" with a known object.
+@rules
+## Set two
+D slots vár-:wait for | -ná-:would | -m:I, it | várnám:I'd wait for it
+- **várnám, várnád, várná, várnánk, várnátok, várnák**; front **kérném, kérnéd, kérné, kérnénk, kérnétek, kérnék**.
+## I … you
+- **várnálak, szeretnélek**.
+## Watch the pairs
+- **várna** he'd wait, **várná** he'd wait for it. **kérnék**: I'd ask, or they'd ask for it!
+## Polite
+- **Kinyitná az ablakot? Megmondaná …? Kérném a számlát.**
+## I'd give it to him
+- **Odaadnám neki.**
+@tables
+T Two sets
+Person | a, nothing | the, it
+én | vennék | venném
+te | vennél | vennéd
+ő | venne | venné
+mi | vennénk | vennénk
+ők | vennének | vennék
+@examples
+Odaadnám neki. = I would give it to him.
+Megvenném a házat. = I'd buy the house.
+Kinyitnád az ablakot? = Would you open the window?
+Megmondaná, hány óra van? = Could you tell me what time it is? (polite)
+Szeretném látni a filmet. = I'd like to see the film.
+Kérném a számlát. = Could I have the bill, please?
+Nem csinálnám meg. = I wouldn't do it.
+Péter megenné az egészet. = Péter would eat it all.
+Szeretnélek látni. = I'd like to see you.
+Ők is megvennék. = They'd buy it, too.
+Ideadnád a sót? = Would you pass me the salt?
+Ezt nem mondanám. = I wouldn't say that.
+@transform
+> Give, would give
+Odaadom neki. = I give it to him.
+Odaadnám neki. = I would give it to him.
+> a, the
+Vennék egy autót. = I'd buy a car.
+Megvenném az autót. = I'd buy the car.
+@dialogue
+A: Ideadnád a sót? = Would you pass me the salt?
+B: Persze. = Of course.
+A: És a borsot? = And the pepper?
+B: Idehoznám az egész konyhát, ha akarod! = I'd bring you the whole kitchen, if you like!
+@mistakes
+Megvennék a házat. for "I" | Megvenném a házat. | The: set two.
+Péter megenne az egészet. | Péter megenné az egészet. | The.
+Kinyitna az ablakot? | Kinyitná az ablakot? | The: long **á**.
+@exercises
+F Odaad___ neki. (I would, it) | nám | Set two.
+F Kinyit___ az ablakot? (you, friend) | nád | Set two.
+F Kér___ a számlát. (I) | ném | Front.
+F Szeretné___ látni. (I, you) | lek | I + you.
+F Péter megen___ az egészet. | né | He, it.
+M "I'd buy the car": | Megvennék az autót. / Megvenném az autót. | 2 | The.
+M "He'd wait" (no object): | várna / várná | 1 | Short **a**.
+T I wouldn't do it. | Nem csinálnám meg. | Prefix behind.
+T I'd like to see the film. | Szeretném látni a filmet. | Set two.
+B a / hol / posta / megmondaná / van / kérem | Megmondaná, kérem, hol van a posta? | "Could you please tell me where the post office is?"
+@summary
+- **-nám/-ném, -nád/-néd, -ná/-né, -nánk, -nátok, -nák/-nék**; I + you **-nálak / -nélek**.
+- Polite: **Kinyitná? Megmondaná?**
+
+LESSON 65 | Past Conditional | Past tense + volna, unfulfilled prior conditions and reported possibilities.
+@intro
+I would have waited: the past plus one small word that never changes: **volna**.
+@rules
+## Form
+D slots vártam:I waited | volna:would have
+- **vártam volna, vártál volna, várt volna …**; set two **megvettem volna, megvetted volna, megvette volna**.
+## to be
+- **lettem volna, lettél volna, lett volna**.
+## Not, prefix
+- **Nem mentem volna el.**
+## Could have, should have
+- **Eljöhettél volna!** You could have come! **El kellett volna jönnöd.** You should have come.
+## Almost
+- **majdnem** + plain past: **Majdnem elestem.** I nearly fell.
+## volna alone
+- also "would be": **Jó volna** = jó lenne.
+@tables
+T Would, would have
+Would | Would have
+várnék | vártam volna
+megvenném | megvettem volna
+lennék | lettem volna
+nem mennék | nem mentem volna
+@examples
+Vártam volna. = I would have waited.
+Megvettem volna. = I would have bought it.
+Jó lett volna! = It would have been good!
+Nem mondtam volna. = I wouldn't have said it.
+Mit csináltál volna? = What would you have done?
+Eljöhettél volna! = You could have come!
+Szóltam volna neked. = I would have told you.
+El kellett volna mennem. = I should have gone.
+Segítettünk volna. = We would have helped.
+Odaadtam volna neki. = I would have given it to him.
+Majdnem elestem. = I nearly fell.
+Anna örült volna. = Anna would have been glad.
+@transform
+> Would, would have
+Segítenék. = I'd help.
+Segítettem volna. = I'd have helped.
+> Yes, no
+Elmentem volna. = I would have gone.
+Nem mentem volna el. = I wouldn't have gone.
+@dialogue
+A: Miért nem szóltál? = Why didn't you tell me?
+B: Mit csináltál volna? = What would you have done?
+A: Segítettem volna! = I would have helped!
+B: Még van mosogatnivaló! = There's still washing-up to do!
+@mistakes
+Vártam volnám. | Vártam volna. | Never changes.
+Voltam volna jó. | Jó lettem volna. | **lett**.
+Nem elmentem volna. | Nem mentem volna el. | Prefix behind.
+@exercises
+F Vártam ___. | volna | Would have.
+F Jó ___ volna! (it would have been) | lett | **lett**.
+F Megve___ volna. (I, it) | ttem | Past.
+F Nem mentem volna ___. | el | Behind.
+F Mit csinál___ volna? (you) | tál | Past.
+M "I would have given it to him": | Odaadtam volna neki. / Odaadnám volna neki. | 1 | Past + **volna**.
+M "You could have come!": | Eljöttél volna tudsz! / Eljöhettél volna! | 2 | **-het-**.
+T It would have been good. | Jó lett volna. | **lett volna**.
+T I would have helped. | Segítettem volna. | Past + **volna**.
+B mondtam / ezt / volna / nem / én / soha | Ezt én soha nem mondtam volna. | "I would never have said that."
+@summary
+- Past + **volna** (never changes). Be: **lett volna**.
+- **Eljöhettél volna** could have; **el kellett volna** should have.
+
+LESSON 66 | Real Conditions | Ha with indicative and possible results.
+@intro
+If it rains, I'll stay in: **ha** + present or future.
+@rules
+## Pattern
+D slots Ha esik,:if it rains | itthon maradok:I'll stay at home
+- Result may start with **akkor**: **Ha esik, akkor itthon maradok.**
+## Future feel
+- **Ha lesz időm, eljövök.** If I have time (then), I'll come: **lesz** is normal here.
+## Not
+- **Ha nem jössz, elmegyek. Hacsak nem** unless.
+## Orders
+- **Ha látod Annát, add át neki!**
+## Otherwise, in case, as long as
+- **különben, hátha** in the hope that, **feltéve, hogy**.
+## Whenever
+- **Ha fáradt vagyok, alszom.**
+@tables
+T Real conditions
+Condition | Result
+Ha esik, | itthon maradok.
+Ha lesz időm, | felhívlak.
+Ha nem jössz, | egyedül megyek.
+@examples
+Ha esik, itthon maradok. = If it rains, I'll stay at home.
+Ha lesz időm, felhívlak. = If I have time, I'll ring you.
+Ha akarod, segítek. = If you like, I'll help.
+Ha nem jössz, egyedül megyek. = If you don't come, I'll go alone.
+Ha látod Pétert, mondd meg neki! = If you see Péter, tell him!
+Siess, különben elkésünk! = Hurry up, otherwise we'll be late!
+Gyere el, ha ráérsz! = Come if you have time!
+Ha kávét iszom este, nem alszom. = If I drink coffee in the evening, I don't sleep.
+Mit csinálunk, ha nem jön? = What do we do if he doesn't come?
+Hacsak nem esik, kimegyünk. = Unless it rains, we'll go out.
+Viszek esernyőt, hátha esni fog. = I'll take an umbrella in case it rains.
+Ha kész vagy, indulhatunk. = If you're ready, we can go.
+@transform
+> Two sentences, one
+Talán esik. Akkor itthon maradok. = Maybe it'll rain. Then I'll stay at home.
+Ha esik, itthon maradok. = If it rains, I'll stay at home.
+> Yes, no
+Ha eljössz, főzök. = If you come, I'll cook.
+Ha nem jössz el, nem főzök. = If you don't come, I won't cook.
+@dialogue
+A: Ha megtanulsz magyarul, elviszlek Budapestre. = If you learn Hungarian, I'll take you to Budapest.
+B: És ha nem? = And if I don't?
+A: Akkor is elviszlek. De te rendelsz! = I'll take you anyway. But you're ordering!
+B: Akkor tanulok! = Then I'll study!
+@mistakes
+Amikor esik, itthon maradok. for "if" | Ha esik, itthon maradok. | If: **ha**.
+Ha esne, itthon maradok. | Ha esik, itthon maradok. | Real: present.
+Ha nem eljössz | Ha nem jössz el | Prefix behind.
+@exercises
+F ___ esik, itthon maradok. | Ha | If.
+F Ha ___ időm, felhívlak. (will be) | lesz | Future.
+F Siess, ___ elkésünk! | különben | Otherwise.
+F Ha nem jössz ___, nem főzök. | el | Behind.
+M "If you like, I'll help": | Ha akarod, segítek. / Hogy akarod, segítek. | 1 | **ha**.
+M "Unless it rains": | Hátha esik / Hacsak nem esik | 2 | The other: in case.
+T If you're tired, go home! (friend) | Ha fáradt vagy, menj haza! | Order.
+T If he doesn't come, I'll go alone. | Ha nem jön, egyedül megyek. | **egyedül**.
+B Annához / elmegyek / holnap / időm / ha / lesz | Ha holnap lesz időm, elmegyek Annához. | "If I have time tomorrow, I'll go to Anna's."
+@summary
+- **ha** + present or **lesz**; **akkor** optional.
+- **különben** otherwise, **hacsak nem** unless, **hátha** in case.
+
+LESSON 67 | Hypothetical Conditions | Ha lenne, ha volna, conditional result, word order and prefix behavior.
+@intro
+If I had time, I would give it to him: "would" in both halves.
+@rules
+## Now or never
+D slots Ha lenne időm,:if I had time | odaadnám:I'd give it | neki:to him
+- **lenne** or **volna**: the same: **Ha volna időm**.
+## Set one or two as usual
+- **Ha tudnám, megmondanám.** If I knew (it), I'd tell you.
+## If I were you
+- **Ha én lennék a helyedben, várnék. A helyedben várnék.**
+## Without ha
+- **Lenne csak időm!** wish.
+## Prefix
+- neutral glued: **megmondanám**; "not": **nem mondanám meg**.
+## As if
+- **mintha**: **Úgy beszél, mintha mindent tudna.** He talks as if he knew everything.
+@tables
+T Real and imagined
+Real | Imagined
+Ha van időm, jövök. | Ha lenne időm, jönnék.
+Ha tudom, megmondom. | Ha tudnám, megmondanám.
+Ha esik, maradok. | Ha esne, maradnék.
+@examples
+Ha lenne időm, odaadnám neki. = If I had time, I would give it to him.
+Ha gazdag lennék, utaznék. = If I were rich, I'd travel.
+Ha tudnám, megmondanám. = If I knew, I'd tell you.
+A helyedben várnék. = If I were you, I'd wait.
+Mit csinálnál, ha nyernél? = What would you do if you won?
+Ha itt laknál, gyakran találkoznánk. = If you lived here, we'd meet often.
+Ha nem esne, kimennénk. = If it weren't raining, we'd go out.
+Úgy beszél, mintha mindent tudna. = He talks as if he knew everything.
+Ha volna pénzem, megvenném. = If I had money, I'd buy it.
+Eljönnél, ha meghívnálak? = Would you come if I invited you?
+Örülnék, ha segítenél. = I'd be glad if you helped.
+Ha madár lennék, repülnék. = If I were a bird, I'd fly.
+@transform
+> Fact, dream
+Nincs időm. = I have no time.
+Ha lenne időm, odaadnám neki. = If I had time, I would give it to him.
+> Real, imagined
+Ha tudom, megmondom. = If I know, I'll tell you.
+Ha tudnám, megmondanám. = If I knew, I'd tell you.
+@dialogue
+A: Mit csinálnál, ha láthatatlan lennél? = What would you do if you were invisible?
+B: Bemennék a moziba jegy nélkül. = I'd go into the cinema without a ticket.
+A: És aztán? = And then?
+B: Valaki rám ülne! = Somebody would sit on me!
+@mistakes
+Ha volt időm, odaadnám. | Ha lenne időm, odaadnám. | Would in both halves.
+Ha tudtam, megmondanám. | Ha tudnám, megmondanám. | Not the past.
+Ha én vagyok te | A helyedben | "In your place".
+@exercises
+F Ha ___ időm, odaadnám. (had) | lenne | Or **volna**.
+F Ha gazdag lennék, utaz___. | nék | Would.
+F Ha tud___, megmondanám. (I, it) | nám | Set two.
+F A helyed___ várnék. | ben | In your place.
+F Úgy beszél, ___ mindent tudna. | mintha | As if.
+M "If you lived here": | ha itt laksz lenne / ha itt laknál | 2 | You: **-nál**.
+M "If it weren't raining": | ha nem esne / ha nem esett | 1 | Would.
+T If I were rich, I'd buy it. | Ha gazdag lennék, megvenném. | Set two.
+T If I were you, I'd go. (friend) | A helyedben mennék. | Or **elmennék**.
+B gyakran / laknál / itt / találkoznánk / ha | Ha itt laknál, gyakran találkoznánk. | "If you lived here, we'd meet often."
+@summary
+- **Ha** + would, would.
+- **lenne** = **volna**. **a helyedben**: if I were you. **mintha**: as if.
+
+LESSON 68 | Unreal Past Conditions | Ha + past conditional, past conditional outcome and mixed contexts.
+@intro
+If I had known, I would have come: **volna** twice.
+@rules
+## Too late
+D slots Ha tudtam volna,:if I had known | eljöttem volna:I'd have come
+## to be
+- **Ha ott lettem volna …** If I'd been there. **Ha lett volna időm …** If I'd had time.
+## Mixed
+- then, now: **Ha tanultam volna, most tudnám.** If I had studied, I'd know it now.
+## Prefix
+- **Ha nem hívtál volna fel, …**
+## Regret, reproach
+- **Ha szóltál volna! Szólhattál volna!**
+## Three levels
+- **Ha van időm, jövök. Ha lenne időm, jönnék. Ha lett volna időm, jöttem volna.**
+@tables
+T Three levels
+Level | Condition | Result
+real | Ha van időm, | eljövök.
+imagined | Ha lenne időm, | eljönnék.
+too late | Ha lett volna időm, | eljöttem volna.
+@examples
+Ha tudtam volna, eljöttem volna. = If I had known, I would have come.
+Ha lett volna időm, segítettem volna. = If I'd had time, I'd have helped.
+Ha ott lettem volna, láttam volna. = If I'd been there, I'd have seen it.
+Ha nem hívtál volna fel, elaludtam volna. = If you hadn't rung, I'd have fallen asleep.
+Ha tanultam volna, most tudnám. = If I had studied, I'd know it now.
+Megvettem volna, ha olcsóbb lett volna. = I'd have bought it if it had been cheaper.
+Ha szóltál volna, vártam volna. = If you'd told me, I'd have waited.
+Mit csináltál volna a helyemben? = What would you have done in my place?
+Ha nem esett volna, kimentünk volna. = If it hadn't rained, we'd have gone out.
+Ha korábban indultunk volna, elértük volna a vonatot. = If we'd left earlier, we'd have caught the train.
+Ha nem ettél volna annyit, nem fájna a hasad. = If you hadn't eaten so much, your stomach wouldn't hurt.
+Eljöttél volna, ha meghívlak? = Would you have come if I'd invited you?
+@transform
+> Three levels
+Ha van pénzem, megveszem. = If I have the money, I'll buy it.
+Ha lenne pénzem, megvenném. = If I had the money, I'd buy it.
+Ha lett volna pénzem, megvettem volna. = If I'd had the money, I'd have bought it.
+> What happened, what didn't
+Nem tudtam, ezért nem jöttem el. = I didn't know, so I didn't come.
+Ha tudtam volna, eljöttem volna. = If I had known, I would have come.
+@dialogue
+A: Ha szóltál volna, hoztam volna bort. = If you'd told me, I'd have brought wine.
+B: Szóltam. = I did tell you.
+A: Mikor? = When?
+B: Tegnap. Ha figyeltél volna, tudnád! = Yesterday. If you'd listened, you'd know!
+@mistakes
+Ha tudnám, eljöttem volna tegnap. for "had known" | Ha tudtam volna, eljöttem volna tegnap. | Too late: **volna** twice.
+Ha voltam volna ott | Ha ott lettem volna | **lett**.
+Ha tudtam volnám | Ha tudtam volna | Never changes.
+@exercises
+F Ha tudtam ___, eljöttem volna. | volna | Had known.
+F Ha ___ volna időm (there had been) | lett | **lett volna**.
+F Ha ott let___ volna (I) | tem | I.
+F Ha tanultam volna, most tud___. (I, it) | nám | Now: would.
+M "If you'd told me": | ha szóltál volna / ha szólnál volna | 1 | Past + **volna**.
+M "I'd have bought it": | megvenném volna / megvettem volna | 2 | Past + **volna**.
+T If I had known, I would have waited. | Ha tudtam volna, vártam volna. | Twice.
+T If I'd had time, I'd have come. | Ha lett volna időm, eljöttem volna. | **lett volna**.
+B volna / esett / kimentünk / nem / ha / volna | Ha nem esett volna, kimentünk volna. | "If it hadn't rained, we'd have gone out."
+@summary
+- **Ha** + past + **volna**, past + **volna**.
+- Mixed: **…, most tudnám**.
+- Be, have: **lett volna**.
+
+LESSON 69 | Wishes and Regrets | Bárcsak, szeretnék, remélem, kár hogy and subjunctive/conditional choices.
+@intro
+If only! I hope! What a pity! **Bárcsak, remélem, kár.**
+@rules
+## Hope: plain
+- **Remélem, eljössz.** I hope you'll come.
+## Wish: would
+D slots Bárcsak:if only | lenne:there were | időm:my time
+- too late: **Bárcsak tudtam volna!** Shorter: **Bár lenne …! Csak jönne már!**
+## Would like
+- **Szeretnék elutazni.** I'd like somebody else to: **Szeretném, ha eljönnél.** or **…, hogy gyere el**.
+## Regret
+- **Kár, hogy nem jössz. Sajnálom. Sajnos** unfortunately.
+## Good wishes
+- **Boldog születésnapot! Jó utat! Jó étvágyat! Jobbulást!** Get well! **Gratulálok! Egészségedre!** Cheers! (object form: "I wish")
+@tables
+T Possible or not
+Kind | Hungarian | English
+possible | Remélem, eljön. | I hope he comes.
+not now | Bárcsak eljönne! | If only he would come!
+too late | Bárcsak eljött volna! | If only he had come!
+@examples
+Remélem, jól vagy. = I hope you're well.
+Bárcsak lenne időm! = If only I had time!
+Bárcsak tudtam volna! = If only I had known!
+Kár, hogy nem jössz. = Pity you're not coming.
+Szeretném, ha eljönnél. = I'd like you to come.
+Sajnálom. = I'm sorry.
+Sajnos nem tudok menni. = Unfortunately I can't go.
+Boldog születésnapot! = Happy birthday!
+Jó utat! = Have a good trip!
+Jó étvágyat! = Enjoy your meal!
+Gratulálok! = Congratulations!
+Bárcsak nyár lenne! = If only it were summer!
+@transform
+> Fact, wish
+Nincs autóm. = I don't have a car.
+Bárcsak lenne autóm! = If only I had a car!
+> Hope, wish, too late
+Remélem, eljön. = I hope she comes.
+Bárcsak eljönne! = If only she would come!
+Bárcsak eljött volna! = If only she had come!
+@dialogue
+A: Bárcsak gazdag lennék! = If only I were rich!
+B: Mit csinálnál? = What would you do?
+A: Semmit. Egész nap. = Nothing. All day long.
+B: Azt most is csinálod! = You're doing that now!
+@mistakes
+Bárcsak van időm! | Bárcsak lenne időm! | Wish: would.
+Szeretnék te eljössz. | Szeretném, ha eljönnél. | **ha** + would.
+Jó út! as a wish | Jó utat! | Object form.
+@exercises
+F Bárcsak ___ időm! | lenne | Would.
+F ___, jól vagy. (I hope) | Remélem | Possible.
+F ___, hogy nem jössz. (pity) | Kár | Regret.
+F Bárcsak tudtam ___! | volna | Too late.
+F Jó uta___! | t | Object form.
+M "I'd like you to come": | Szeretném, ha eljönnél. / Szeretnék eljössz. | 1 | **ha** + would.
+M "Unfortunately": | remélem / sajnos | 2 | The other: I hope.
+T Happy birthday! | Boldog születésnapot! | Object form.
+T If only it were summer! | Bárcsak nyár lenne! | **lenne**.
+B hogy / nem / tudtál / eljönni / kár | Kár, hogy nem tudtál eljönni. | "Pity you couldn't come."
+@summary
+- **Remélem** + plain; **Bárcsak** + would / **volna**.
+- **Szeretném, ha …** I'd like you to.
+- Wishes in the object form: **Jó utat!**
+
+LESSON 70 | Subjunctive and Purpose Clauses | Hogy + imperative/subjunctive forms for desire, necessity and purpose; comparison with infinitive.
+@intro
+I want you to come: **Azt akarom, hogy gyere.** After "want, ask, must", the clause uses the order form.
+@rules
+## hogy + order form
+D slots Azt akarom,:I want | hogy:that | eljöjj:you come
+- **akar, kér, mond** (tell to), **javasol** suggest, **fontos** important, **kell, szeretne**.
+- **Kérte, hogy várjak.** She asked me to wait.
+## Purpose
+- **Azért jöttem, hogy segítsek.** I've come to help.
+## Same person: -ni often possible
+- **Segíteni jöttem. Akarok menni.** Different person: clause.
+## Order in the clause
+- neutral here: prefix glued or behind: **hogy eljöjjön / hogy jöjjön el**.
+## Not: ne
+- **Azt akarom, hogy ne menj el. …, nehogy** so that not: **Siess, nehogy elkéss!**
+## Statement or wish?
+- **Mondta, hogy jön.** He said he's coming. **Mondta, hogy jöjjek.** He told me to come.
+@tables
+T Statement and wish
+Statement | Wish
+Mondta, hogy vársz. | Mondta, hogy várj.
+said you're waiting | told you to wait
+Tudom, hogy jön. | Akarom, hogy jöjjön.
+I know he's coming | I want him to come
+@examples
+Azt akarom, hogy maradj. = I want you to stay.
+Kérte, hogy várjak. = She asked me to wait.
+Azért jöttem, hogy segítsek. = I've come to help.
+Az orvos azt mondta, hogy pihenjek. = The doctor told me to rest.
+Fontos, hogy itt legyél. = It's important that you're here.
+Siess, nehogy elkéss! = Hurry up so that you're not late!
+Azt akarom, hogy ne menj el. = I want you not to leave.
+Javaslom, hogy induljunk. = I suggest we leave.
+Mondd meg neki, hogy hívjon fel! = Tell him to ring me!
+Azért tanulok, hogy jobban értsem. = I study in order to understand it better.
+Nem akarom, hogy lássa. = I don't want her to see it.
+Segíteni jöttem. = I've come to help.
+@transform
+> I want to, I want you to
+Maradni akarok. = I want to stay.
+Azt akarom, hogy maradj. = I want you to stay.
+> Statement, order
+Azt mondta, hogy vár. = He said he's waiting.
+Azt mondta, hogy várjak. = He told me to wait.
+@dialogue
+A: Mit mondott az orvos? = What did the doctor say?
+B: Azt, hogy ne dolgozzak. = Not to work.
+A: Meddig? = For how long?
+B: Ezt elfelejtettem megkérdezni! = I forgot to ask that!
+@mistakes
+Akarom, hogy jössz. | Azt akarom, hogy gyere. | Order form.
+Akarlak jönni. | Azt akarom, hogy gyere. | Clause.
+hogy nem menj el | hogy ne menj el | Wish: **ne**.
+@exercises
+F Azt akarom, hogy marad___. (you) | j | Order form.
+F Kérte, hogy vár___. (I) | jak | Order form.
+F Azt akarom, hogy ___ menj el. | ne | Wish.
+F Azért jöttem, hogy segít___. (I) | sek | **-ít**: **ts**.
+F Siess, ___ elkéss! | nehogy | So that not.
+M "She told me to wait": | Azt mondta, hogy várok. / Azt mondta, hogy várjak. | 2 | Order form.
+M "I know he's coming": | Tudom, hogy jön. / Tudom, hogy jöjjön. | 1 | Statement.
+T I want you to stay. (friend) | Azt akarom, hogy maradj. | Order form.
+T It's important that you're here. (friend) | Fontos, hogy itt legyél. | **legyél**.
+B holnap / kérte / hogy / fel / hívjam | Kérte, hogy holnap hívjam fel. | "She asked me to ring her tomorrow."
+@summary
+- **akar, kér, mond, fontos** + **hogy** + order form.
+- Purpose: **azért …, hogy**. Not: **ne, nehogy**.
+
+LESSON 71 | Inflected Infinitives | Mennem kell, látnod kell, neki is kell and personal suffixes.
+@intro
+I have to go: "my going is needed". **Mennem kell.** The infinitive takes "my, your, his".
+@rules
+## Form
+D slots men-:go | -n-:to | -em:my | mennem:for me to go
+- **mennem, menned, mennie, mennünk, mennetek, menniük**; back **várnom, várnod, várnia, várnunk, várnotok, várniuk**; rounded **ülnöm, ülnöd, ülnie**.
+## Verbs without a person
+- **kell** must, **kellene / kéne** should, **szabad** may, **lehet**, **érdemes** worth, **nehéz, könnyű, sikerül** manage, **illik** be proper.
+## Who? -nak / -nek
+- **Péternek mennie kell. Nekem is mennem kell.**
+## Prefix
+- **El kell mennem. Meg kell csinálnom. Nem kell elmennem.** I needn't.
+## mustn't
+- **Nem szabad elmenned.**
+## Past, future
+- **mennem kellett, mennem kell majd**.
+@tables
+T I have to
+Person | menni | várni
+nekem | mennem kell | várnom kell
+neked | menned kell | várnod kell
+neki | mennie kell | várnia kell
+nekünk | mennünk kell | várnunk kell
+nekik | menniük kell | várniuk kell
+@examples
+Mennem kell. = I have to go.
+Dolgoznod kell. = You have to work.
+Péternek várnia kell. = Péter has to wait.
+El kell mennem. = I have to leave.
+Nem kell eljönnöd. = You needn't come.
+Nem szabad elfelejtened! = You mustn't forget it!
+Sokat kellett várnunk. = We had to wait a long time.
+Többet kellene aludnom. = I should sleep more.
+Sikerült megtalálnom. = I managed to find it.
+Annának is tanulnia kell. = Anna has to study, too.
+Nehéz megértenem. = It's hard for me to understand it.
+Mit kell csinálnom? = What do I have to do?
+@transform
+> One, I, Péter
+Menni kell. = One has to go.
+Mennem kell. = I have to go.
+Péternek mennie kell. = Péter has to go.
+> Must, needn't, mustn't
+El kell menned. = You have to leave.
+Nem kell elmenned. = You needn't leave.
+Nem szabad elmenned. = You mustn't leave.
+@dialogue
+A: Haza kell mennem. = I have to go home.
+B: Már? = Already?
+A: Meg kell etetnem a macskát. = I have to feed the cat.
+B: Nincs is macskád! = You haven't even got a cat!
+@mistakes
+Én kell menni. | Mennem kell. | "My going".
+Péter kell menni. | Péternek mennie kell. | **-nek** + "his".
+Kell elmennem. as neutral | El kell mennem. | Split.
+@exercises
+F Menn___ kell. (I) | em | My.
+F Vár___ kell. (you) | nod | Your.
+F Péter___ mennie kell. | nek | Owner.
+F ___ kell mennem. (away) | El | Split.
+F Többet ___ aludnom. (should) | kellene | Or **kéne**.
+M "You needn't come": | Nem szabad eljönnöd. / Nem kell eljönnöd. | 2 | The other: mustn't.
+M "Anna has to study": | Annának tanulnia kell. / Anna tanulni kell. | 1 | **-nak** + **-nia**.
+T I have to work. | Dolgoznom kell. | **-nom**.
+T We had to wait. | Várnunk kellett. | Past **kellett**.
+B felkelnem / kell / holnap / korán | Holnap korán kell felkelnem. | "I have to get up early tomorrow."
+@summary
+- **-nom/-nem/-nöm, -nod, -nia/-nie, -nunk, -notok, -niuk** + **kell, szabad, sikerül**.
+- Who: **-nak / -nek**. Prefix: **El kell mennem**.
+
+LESSON 72 | Passive-like and Impersonal Structures | No ordinary productive English-style passive conjugation; generic third-person plural, reflexive/middle -ódik/-ődik, and -va/-ve + van result constructions.
+@intro
+"The house is being built": Hungarian has no ordinary passive. "They build the house" does the job.
+@rules
+## They: no subject
+D slots Építik:they build | a házat:the house
+- **Magyarországon magyarul beszélnek. Azt mondják, hogy …** They say. **Ellopták az autómat.** My car has been stolen.
+## It happens by itself: -ódik / -ődik
+- **Kinyílik az ajtó. Bezáródik. Elkezdődik a film.** The film begins. **megoldódik** gets solved, **íródik**.
+## State, result: -va / -ve + van
+- **Az ajtó nyitva van. A bolt zárva van. Az asztal meg van terítve.** The table is laid.
+## One, in general
+- **az ember** one: **Az ember sosem tudja.** or **-ható / -hető**: **látható** can be seen.
+## Fixed only
+- **születik** be born; old **-atik / -etik**: **adatik**: recognise.
+@tables
+T English passive, Hungarian way
+English | Hungarian
+The house was sold. | Eladták a házat.
+The door is closed. | Az ajtó zárva van.
+The film begins. | Elkezdődik a film.
+It is said that … | Azt mondják, hogy …
+@examples
+Eladták a házat. = The house has been sold.
+Itt magyarul beszélnek. = Hungarian is spoken here.
+Az ajtó nyitva van. = The door is open.
+A bolt zárva van. = The shop is closed.
+Ellopták a biciklimet! = My bike has been stolen!
+Elkezdődött a film. = The film has begun.
+Azt mondják, hogy szép város. = They say it's a beautiful town.
+Meghívtak egy buliba. = I was invited to a party.
+Ezt hogy mondják magyarul? = How do you say this in Hungarian?
+A hiba magától megoldódott. = The problem solved itself.
+Innen látható a Duna. = The Danube can be seen from here.
+Meg van írva a levél. = The letter is written.
+@transform
+> Somebody, "they"
+Péter eladta a házat. = Péter sold the house.
+Eladták a házat. = The house was sold.
+> Action, state
+Bezárják a boltot. = The shop is being closed.
+A bolt zárva van. = The shop is closed.
+@dialogue
+A: Zárva van a bolt? = Is the shop closed?
+B: Azt írják, nyitva van. = It says it's open.
+A: De az ajtó zárva van! = But the door is closed!
+B: Az az ajtó csak rajzolva van! = That door is only drawn!
+@mistakes
+A ház van eladta Péter által. | Péter eladta a házat. | No passive.
+Az ajtó nyitott van. | Az ajtó nyitva van. | State: **-va**.
+Ellopták a biciklim. | Ellopták a biciklimet. | Object stays an object.
+@exercises
+F Elad___ a házat. (they) | ták | They.
+F A bolt zár___ van. | va | State.
+F Itt magyarul beszél___. | nek | They.
+F Elkezd___ a film. | ődik | By itself.
+F Azt mond___, hogy szép. | ják | They say.
+M "My car has been stolen": | Ellopták az autómat. / Az autóm van lop. | 1 | They.
+M "The door is open": | Az ajtó nyit. / Az ajtó nyitva van. | 2 | State.
+T The shop is closed. | A bolt zárva van. | **zárva**.
+T How do you say this in Hungarian? | Ezt hogy mondják magyarul? | They.
+B hogy / azt / esni / mondják / fog / holnap | Azt mondják, hogy holnap esni fog. | "They say it's going to rain tomorrow."
+@summary
+- "They" form instead of the passive: **Eladták a házat.**
+- **-ódik / -ődik** by itself; **-va / -ve van** state.
+
+LESSON 73 | Participles | Attributive -ó/-ő, past -t/-tt, future/task -andó/-endő and adverbial -va/-ve.
+@intro
+A singing bird, a boiled egg, a letter to write, smiling she came: four verb forms that act like adjectives.
+@rules
+## Doing: -ó / -ő
+D slots alv-:sleep | -ó:-ing | alvó:sleeping
+- **alvó gyerek, futó kutya**. Also people: **író** writer, **eladó** seller, for sale.
+## Done: -t / -tt
+- **főtt tojás** boiled egg, **írott szöveg** written text, **eltört pohár** a broken glass.
+## By somebody
+- **Anna által írt levél, az Anna írta levél** (bookish).
+## To be done: -andó / -endő
+- **a megírandó levél** the letter to be written; **teendő** a thing to do, **jövendő** future.
+## How: -va / -ve
+- **Mosolyogva jött.** She came smiling. **Sietve** hurriedly. **állva** standing.
+## No agreement before a noun
+- **alvó gyerekeknek**.
+## Instead of a clause
+- **a tegnap vett könyv** the book bought yesterday.
+@tables
+T Four forms
+Form | Example | English
+-ó / -ő | síró baba | a crying baby
+-t / -tt | sült csirke | roast chicken
+-andó | fizetendő összeg | amount to be paid
+-va / -ve | nevetve | laughing
+@examples
+az alvó gyerek = the sleeping child
+főtt tojás = a boiled egg
+sült krumpli = chips
+Mosolyogva jött be. = She came in smiling.
+az éneklő madarak = the singing birds
+eladó ház = a house for sale
+a tegnap vett könyv = the book bought yesterday
+Állva eszünk. = We eat standing up.
+a fizetendő összeg = the amount to be paid
+a Budapestre induló vonat = the train leaving for Budapest
+Sok teendőm van. = I have a lot to do.
+a törött szék = the broken chair
+@transform
+> Clause, one word
+a gyerek, aki alszik = the child who is asleep
+az alvó gyerek = the sleeping child
+> Two sentences, one
+Nevetett. Bejött. = She laughed. She came in.
+Nevetve jött be. = She came in laughing.
+@dialogue
+A: Mit kér reggelire? = What would you like for breakfast?
+B: Főtt tojást. = A boiled egg.
+A: Sült szalonnával? = With fried bacon?
+B: Igen. És állva eszem, sietek! = Yes. And I'll eat standing up, I'm in a hurry!
+@mistakes
+alvás gyerek | alvó gyerek | Doing: **-ó**.
+Mosolygó jött be. for "came in smiling" | Mosolyogva jött be. | How: **-va**.
+alvók gyerekek | alvó gyerekek | No ending before a noun.
+@exercises
+F alv___ gyerek (sleeping) | ó | Doing.
+F fő___ tojás (boiled) | tt | Done.
+F Mosolyog___ jött be. | va | How.
+F énekl___ madár (singing) | ő | Front.
+F fizet___ összeg (to be paid) | endő | To be done.
+M "the broken chair": | a törő szék / a törött szék | 2 | Done.
+M "a house for sale": | eladó ház / eladva ház | 1 | **-ó**.
+T the sleeping children | az alvó gyerekek | No ending.
+T a boiled egg | főtt tojás | **főtt**.
+B vonat / induló / Pécsre / késik / a | A Pécsre induló vonat késik. | "The train leaving for Pécs is late."
+@summary
+- **-ó/-ő** doing, **-t/-tt** done, **-andó/-endő** to be done, **-va/-ve** how.
+- Frozen before a noun.
+
+LESSON 74 | Reported Speech and Embedded Questions | Azt mondta, hogy, embedded question words, -e and referential shifts.
+@intro
+He said that, she asked whether: Hungarian keeps the tense that was spoken.
+@rules
+## Statement
+D slots Azt mondta,:she said | hogy:that | fáradt:is tired
+- **„Fáradt vagyok.” Azt mondta, hogy fáradt.** She said she WAS tired: present in Hungarian!
+## Persons move
+- **„Várlak.” Azt mondta, hogy vár engem.**
+## Yes-no: -e on the verb
+- **Azt kérdezte, hogy jövök-e.** **ha** is wrong here. **vajon** I wonder: **Vajon hol van?**
+## Question word
+- **Nem tudom, hol lakik.**
+## Order: order form
+- **Azt mondta, hogy várjak.**
+## Where does -e go?
+- on the verb, or on **nem / nincs** when they stand for it: **Nem tudom, otthon van-e.**
+@tables
+T Direct and reported
+Direct | Reported
+„Beteg vagyok.” | Azt mondta, hogy beteg.
+„Jössz?” | Azt kérdezte, jövök-e.
+„Hol laksz?” | Azt kérdezte, hol lakom.
+„Várj!” | Azt mondta, hogy várjak.
+@examples
+Azt mondja, hogy fáradt. = She says she's tired.
+Azt mondta, hogy fáradt. = She said she was tired.
+Azt kérdezte, jövök-e. = He asked whether I was coming.
+Nem tudom, hol lakik. = I don't know where she lives.
+Tudod, hány óra van? = Do you know what time it is?
+Azt mondta, hogy holnap jön. = He said he'd come tomorrow.
+Meg tudná mondani, hol van a metró? = Could you tell me where the underground is? (polite)
+Azt mondták, várjunk. = They told us to wait.
+Vajon hol lehet? = I wonder where he can be.
+Megkérdeztem, mennyibe kerül. = I asked how much it cost.
+Nem tudom, otthon van-e. = I don't know whether she's at home.
+Azt ígérte, hogy felhív. = He promised to ring me.
+@transform
+> Question into clause
+Hol lakik Anna? = Where does Anna live?
+Nem tudom, hol lakik Anna. = I don't know where Anna lives.
+> Yes-no
+Jön Péter? = Is Péter coming?
+Azt kérdezi, jön-e Péter. = She's asking whether Péter is coming.
+@dialogue
+A: Mit mondott a főnök? = What did the boss say?
+B: Azt kérdezte, szeretek-e itt dolgozni. = He asked whether I like working here.
+A: És mit mondtál? = And what did you say?
+B: Azt, hogy szerettem! = That I used to!
+@mistakes
+Azt mondta, hogy fáradt volt. for "I am tired" | Azt mondta, hogy fáradt. | Tense as spoken.
+Nem tudom, ha jön. | Nem tudom, jön-e. | Whether: **-e**.
+Mondta van beteg. | Azt mondta, hogy beteg. | **hogy**, no **van**.
+@exercises
+F Azt mondta, ___ fáradt. | hogy | That.
+F Nem tudom, jön-___. | e | Whether.
+F Nem tudom, ___ lakik. (where) | hol | Place.
+F ___ hol lehet? (I wonder) | Vajon | Wonder.
+F Azt mondták, vár___. (we should) | junk | Order form.
+M "She said she was ill": | Azt mondta, hogy beteg. / Azt mondta, hogy beteg volt lenne. | 1 | Tense as spoken.
+M "I don't know whether he's at home": | Nem tudom, ha otthon van. / Nem tudom, otthon van-e. | 2 | **-e**.
+T I don't know where he is. | Nem tudom, hol van. | Question word.
+T He says he isn't coming. | Azt mondja, hogy nem jön. | **hogy**.
+B hogy / holnap / jön-e / tudom / nem | Nem tudom, hogy holnap jön-e. | "I don't know whether she's coming tomorrow."
+@summary
+- **Azt mondta, hogy** + tense as spoken.
+- **-e**: whether. **vajon**: I wonder.
+- Orders: order form.
+
+LESSON 75 | Word Formation and Compounds | Productive suffixes, nominalization, prefix semantics and compound spelling.
+@intro
+Endings build families: **ír, író, írás, íróasztal, leír, irodalom**. Break the word, find the root.
+@rules
+## Verb to noun
+- the act **-ás / -és**: **írás, evés, tanulás**; the doer **-ó / -ő**: **író, tanuló**.
+## Adjective to noun
+- **-ság / -ség**: **szabadság** freedom, holiday, **barátság, szépség**.
+## Noun to adjective
+- **-i**: from: **budapesti, magyarországi**; **-s**: with: **sós, felhős**; **-ú / -ű**: **kék szemű** blue-eyed; **-tlan / -tlen, -talan / -telen**: without: **sótlan, hibátlan**.
+## Compounds
+D slots író:writer | asztal:table | íróasztal:desk
+- one word, stress first: **pályaudvar** station, **repülőtér** airport, **zöldség**.
+## Verbs
+- **-gat / -get** a little, again and again: **beszélget** chat; **-hat / -het** may; **-tat / -tet** make: **etet** feed, **nevettet** make laugh.
+## Small, dear
+- **-ka / -ke, -cska, -i**: **házikó, Zsuzsi, kutyuska**.
+@tables
+T Family of tanul
+Word | English
+tanul | study
+tanuló | pupil
+tanulás | studying
+tanulság | lesson, moral
+tanít | teach
+tanár | teacher
+@examples
+írás = writing
+szabadság = freedom, holiday
+barátság = friendship
+budapesti = from Budapest
+felhős = cloudy
+íróasztal = desk
+repülőtér = airport
+Beszélgetünk. = We're having a chat.
+sótlan leves = soup without salt
+Megetetem a kutyát. = I'm feeding the dog.
+A tanulás fontos. = Studying is important.
+kék szemű lány = a blue-eyed girl
+@transform
+> Verb, noun
+Úszom. = I'm swimming.
+Szeretem az úszást. = I like swimming.
+> With, without
+sós = salty
+sótlan = without salt
+@dialogue
+A: Mit jelent az, hogy íróasztal? = What does íróasztal mean?
+B: Író és asztal. = Writer and table.
+A: Csak írók használják? = Do only writers use it?
+B: Én alszom rajta! = I sleep on it!
+@mistakes
+író asztal | íróasztal | One word.
+Budapesti with a capital for "from Budapest" | budapesti | Small letter.
+barátség | barátság | **-ság / -ség**.
+@exercises
+F ír___ (writing) | ás | Act.
+F barát___ (friendship) | ság | Quality.
+F budapest___ (from) | i | From.
+F só___ (without salt) | tlan | Without.
+F Beszél___ünk. (chat) | get | A little.
+M "airport": | repülőtér / repülés tere | 1 | One word.
+M "a pupil": | tanulás / tanuló | 2 | Doer.
+T I like swimming. | Szeretem az úszást. | **-ás**.
+T cloudy | felhős | **-s**.
+B a / budapesti / szeretem / kávéházakat | Szeretem a budapesti kávéházakat. | "I like the Budapest coffee houses."
+@summary
+- **-ás/-és** act, **-ó/-ő** doer, **-ság/-ség**, **-i** from, **-s** with, **-tlan/-tlen** without.
+- Compounds: one word.
+
+LESSON 76 | Connected Speech and Conversational Particles | Is, csak, már, még, ugye, hát, vajon and placement, contraction and colloquial variants.
+@intro
+Too, only, still, isn't it, well then: tiny words that make you sound at home.
+@rules
+## is, csak
+- **is** after its word: **én is**. **csak** before it: **csak én**.
+## már, még
+D slots Már:already | itt van:he's here
+- **már nem** no longer, **még nem** not yet, **még** still, more: **Még egy kávét!**
+## ugye, hát, na
+- **ugye** isn't it: **Szép, ugye?** **hát** well; **na** well, come on: **Na, menjünk!**
+## vajon, talán, biztos
+- I wonder, maybe, surely.
+## azért, akkor, pedig, hiszen
+- colour: **hiszen** after all.
+## Spoken shortenings
+- **asszem** = azt hiszem; **mer** = mert; **miér** = miért; **nem t'om** = nem tudom; **kéne** = kellene; **házba** for "in" too. For the ear; don't write them.
+## Friendly bye
+- **Szia, puszi! Na, szia!**
+@tables
+T Small words
+Word | English | Example
+is | too | te is
+csak | only | csak te
+még | still, more | még itt van
+már | already | már itt van
+ugye | right? | Jössz, ugye?
+@examples
+Én is kérek. = I'd like some, too.
+Csak nézek. = I'm just looking.
+Még egy sört kérek! = Another beer, please!
+Már elment. = She's already left.
+Szép idő van, ugye? = Lovely weather, isn't it?
+Hát, nem tudom. = Well, I don't know.
+Na, menjünk! = Come on, let's go!
+Még mindig itt vagy? = Are you still here?
+Asszem, igen. = I think so. (spoken)
+Vajon jön-e? = I wonder whether he's coming.
+Mennem kéne. = I ought to go.
+Hiszen tudod! = But you know that!
+@transform
+> Already, not yet, still, no longer
+Már itt van. = He's already here.
+Még nincs itt. = He isn't here yet.
+Még itt van. = He's still here.
+Már nincs itt. = He's no longer here.
+> Careful, spoken
+Azt hiszem, igen. = I think so.
+Asszem, igen. = I think so. (spoken)
+@dialogue
+A: Na, kész vagy már? = Well, are you ready now?
+B: Még nem. Még öt perc! = Not yet. Five more minutes!
+A: Már fél órája azt mondod! = You've been saying that for half an hour!
+B: Hát akkor még csak öt perc! = Well then, just five more minutes!
+@mistakes
+is én | én is | After its word.
+Már nem jött for "hasn't come yet" | Még nem jött | **még nem**.
+asszem in a letter | azt hiszem | Speech only.
+@exercises
+F Én ___ kérek. (too) | is | After.
+F ___ nézek. (just) | Csak | Before.
+F ___ egy sört kérek! (another) | Még | More.
+F Szép, ___? (isn't it) | ugye | Tag.
+F ___ elment. (already) | Már | Already.
+M "He's no longer here": | Még nincs itt. / Már nincs itt. | 2 | The other: not yet.
+M **asszem** is short for: | azt hiszem / azt mondom | 1 | Spoken.
+T I'm just looking. | Csak nézek. | In a shop.
+T Not yet. | Még nem. | **még**.
+B egy / még / kérek / kávét / szépen | Még egy kávét kérek szépen. | "Another coffee, please."
+@summary
+- **én is, csak én; már, még; ugye, hát, na, vajon**.
+- Spoken **asszem, kéne**.
+
+LESSON 77 | Putting Everything Together | Combine suffixes, definite conjugation, focus, prefixes, conditionals and practical dialogues.
+@intro
+Endings, two sets, spotlight, prefixes: you have it all. One last journey.
+@rules
+## Check list
+- 1. Harmony: **-ban / -ben**. 2. **Péter tanár**, but **Péter itt van**. 3. **Látok egy, látom a**. 4. **Szeretlek.** 5. Nine places: **-ban, -ba, -ból; -n, -ra, -ról; -nál, -hoz, -tól**. 6. **Van időm.** 7. **Nem veszem meg. Meg akarom venni.** 8. **Mennem kell.** 9. **Ha lenne, odaadnám.** 10. Number + singular.
+## A word grows
+D slots barát:friend | -a-:my link | -i-:several | -m:my | -mal:with
+- **barátaimmal** with my friends.
+## Next
+- Radio, songs, folk tales, a café in Budapest; and say **Egészségedre!** once a day.
+@tables
+T One idea, many forms
+Form | Hungarian
+present | Odaadom neki.
+not | Nem adom oda neki.
+past | Odaadtam neki.
+future | Oda fogom adni neki.
+would | Odaadnám neki.
+would have | Odaadtam volna neki.
+order | Add oda neki!
+@examples
+Ha tudtam volna, hogy jössz, sütöttem volna egy tortát. = If I had known you were coming, I'd have baked a cake.
+Az öreg férfi, aki mellettünk lakik, a nagyapám. = The old man who lives next to us is my grandfather.
+Mire hazaértünk, már elmentek. = By the time we got home, they had left.
+Még nem adtam oda neki. = I haven't given it to him yet.
+Azt mondta, hogy nincs ideje. = She said she had no time.
+Új cipőt kell vennem. = I have to buy new shoes.
+A barátaimmal a Balatonra utazunk. = I'm going to Lake Balaton with my friends.
+Bár esett, elmentünk sétálni. = Although it was raining, we went for a walk.
+Meg tudnád mutatni, hol van? = Could you show me where it is?
+Ezt a várost jobban szeretem, mint Londont. = I like this town better than London.
+Kár, hogy nem tudtál eljönni. = Pity you couldn't come.
+Hiszen te már beszélsz magyarul! = But you already speak Hungarian!
+@transform
+> The whole journey
+Látom a fiút. = I see the boy.
+Látom őt. = I see him.
+Odaadom neki a könyvet. = I give him the book.
+Odaadom neki. = I give it to him.
+Odaadtam neki. = I gave it to him.
+Odaadnám neki. = I would give it to him.
+Ha lenne időm, odaadnám neki. = If I had time, I would give it to him.
+> A word grows
+barát = friend
+barátom = my friend
+barátaim = my friends
+barátaimmal = with my friends
+@dialogue
+A: Szia! Hallom, hogy elköltöztetek. = Hi! I hear you've moved.
+B: Igen, egy kis házba a Duna mellé. Gyertek el! = Yes, to a little house by the Danube. Come and visit!
+A: Ha lenne időm, holnap elmennék. = If I had time, I'd come tomorrow.
+B: Gyere szombaton! Főzök gulyást. = Come on Saturday! I'll cook goulash.
+A: Szívesen! Hozok bort. = Gladly! I'll bring wine.
+@mistakes
+Látok a házat. | Látom a házat. | The: set two.
+Ha volt időm, odaadnám. | Ha lenne időm, odaadnám. | Would twice.
+Én kell menni. | Mennem kell. | "My going".
+@exercises
+F A férfi, ___ itt lakik, orvos. | aki | Who.
+F Ezt a város___ jobban szeretem. | t | Both agree.
+F Ha ___ időm, olvasnék. | lenne | Would.
+F Nem veszem ___. | meg | Behind.
+F A barátaim___ utazom. | mal | With: copy.
+M Which is right? | Félek a kutyát. / Félek a kutyától. | 2 | From.
+M "I want to buy it": | Meg akarom venni. / Megakarok venni. | 1 | Split, set two.
+T I haven't seen her yet. | Még nem láttam őt. | **még nem**.
+T If I were you, I'd stay at home. (friend) | A helyedben otthon maradnék. | Would.
+B ebben / éve / három / a / lakom / városban | Három éve lakom ebben a városban. | "I've lived in this town for three years."
+R Egy kis városban lakom a Duna mellett. Reggel kávét iszom és újságot olvasok. Ha eljössz hozzám, megmutatom neked a várost. | I live in a small town by the Danube. In the morning I drink coffee and read the paper. If you come to my place, I'll show you the town. | Everything together. Gratulálok!
+@summary
+- Harmony, two sets, spotlight, prefix, **kell** + "my": the heart of Hungarian.
+- Now go and talk. **Sok sikert!** Good luck!

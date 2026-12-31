@@ -1,0 +1,1235 @@
+PART 2 | Present Tense and Everyday Grammar | Lower intermediate
+
+LESSON 17 | Roots and Verb Patterns | Semitic root-and-pattern morphology, frequent triliteral roots and dictionary entries; also loan-verb stems.
+@intro
+The secret of Maltese: three consonants carry the idea, the vowels do the grammar.
+@rules
+## Root
+D slots K:k | T:t | B:b | kiteb:he wrote
+- **kiteb** he wrote, **ktieb** book, **kittieb** writer, **miktub** written, **kitba** writing.
+## Patterns
+- place, thing: **ħadem** worked, **ħaddiem** worker, **ħidma** work. **daħal** entered, **dħul** entrance. **ħareġ** went out, **ħruġ** exit.
+## The dictionary form is "he did"
+- **kiteb** means "to write"; there's no "to" form.
+## Weak roots
+- one consonant is **w, j** or **għ** and may hide: **mar** went, **ra** saw, **sema'** heard.
+## Loan verbs have no root
+- **ipparkja** park, **studja** study: a stem with endings.
+@tables
+T Families
+Verb | Person | Thing
+kiteb wrote | kittieb writer | ktieb book
+ħadem worked | ħaddiem worker | ħidma work
+għallem taught | għalliem teacher | tagħlim teaching
+bena built | bennej builder | bini building
+@examples
+kiteb = he wrote
+ktieb = book
+kittieb = writer
+miktub = written
+ħadem = he worked
+ħaddiem = worker
+għallem = he taught
+għalliem = teacher
+daħal = he went in
+dħul = entrance
+ħareġ = he went out
+ħruġ = exit
+@transform
+> One root
+kiteb = he wrote
+miktub = written
+kittieb = writer
+> Another root
+fetaħ = he opened
+miftuħ = open
+@dialogue
+A: X'inhu l-għerq ta' "ktieb"? = What's the root of "ktieb"?
+B: K, t, b. = K, t, b.
+A: U ta' "kompjuter"? = And of "kompjuter"?
+B: Londra! = London!
+@mistakes
+Looking for "to write" | kiteb | "He wrote" is the entry.
+Every noun has a root | not loans | **karozza** hasn't.
+ktieb and kittieb mixed up | book, writer | The pattern decides.
+@exercises
+F k___eb (he wrote) | it | Vowels.
+F mikt___b (written) | u | Pattern.
+F ħadd___m (worker) | ie | Pattern.
+M The dictionary form means: | to write / he wrote | 2 | "He did".
+M **miftuħ** belongs with: | fetaħ / ħadem | 1 | Root f, t, ħ.
+T teacher (man) | għalliem | **għallem**.
+T exit | ħruġ | **ħareġ**.
+B ktieb / il-kittieb / ġdid / kiteb | Il-kittieb kiteb ktieb ġdid. | "The writer wrote a new book."
+@summary
+- Three consonants carry the meaning, vowels the form.
+- Dictionary: "he did". Loans: no root.
+
+LESSON 18 | Perfect and Imperfect Stems | Suffix-conjugated perfect base versus prefix-conjugated imperfect base; explain early using frequent pairs.
+@intro
+Two bases for each verb: endings for the past, beginnings for the present.
+@rules
+## Past: what comes behind
+D slots ktib-:wrote | -t:I | ktibt:I wrote
+## Present: what comes in front
+D slots n-:I | ikteb:write | nikteb:I write
+## Learn verbs in pairs: he did, he does
+- **kiteb, jikteb; ħadem, jaħdem; qara, jaqra** read; **fetaħ, jiftaħ; raqad, jorqod** sleep; **fehem, jifhem** understand; **xorob, jixrob** drink; **ħareġ, joħroġ** go out.
+## The vowel in front changes
+- **i, a, o, e**: learn it with the pair.
+## Which time?
+- "Past" means finished; "present" covers now, habits and, after small words, the future.
+@tables
+T Pairs
+He did | He does | English
+kiteb | jikteb | write
+ħadem | jaħdem | work
+qara | jaqra | read
+fehem | jifhem | understand
+xorob | jixrob | drink
+raqad | jorqod | sleep
+@examples
+kiteb, jikteb = he wrote, he writes
+Ktibt ittra. = I wrote a letter.
+Nikteb ittra. = I'm writing a letter.
+Pawlu ħadem. = Pawlu worked.
+Pawlu jaħdem. = Pawlu works.
+Fhimt. = I understood.
+Nifhem. = I understand.
+It-tifel raqad. = The boy slept.
+It-tifel jorqod. = The boy sleeps.
+Xrobt il-kafè. = I drank the coffee.
+Nixrob il-kafè. = I drink the coffee.
+Marija taqra. = Marija reads.
+@transform
+> Yesterday, today
+Ilbieraħ qrajt. = Yesterday I read.
+Illum naqra. = Today I'm reading.
+> He did, he does
+fetaħ il-bieb = he opened the door
+jiftaħ il-bieb = he opens the door
+@dialogue
+A: Fhimt? = Did you understand?
+B: Iva, fhimt. = Yes, I understood.
+A: U issa tifhem? = And do you understand now?
+B: Issa le! = Not now!
+@mistakes
+nktibt | ktibt | Past: only an ending.
+ikteb jien | nikteb | Present: **n-**.
+Learning one form only | kiteb, jikteb | Always the pair.
+@exercises
+F Ktib___ ittra. (I wrote) | t | Ending.
+F ___ikteb ittra. (I write) | N | Beginning.
+F kiteb, ___ikteb (he writes) | j | He.
+F Fhim___. (I understood) | t | Past.
+M "He works": | jaħdem / ħadem | 1 | Beginning **j-**.
+M "I drank": | xrobt / nixrob | 1 | Ending **-t**.
+T I understand. | Nifhem. | **n-**.
+T He opened the door. | Fetaħ il-bieb. | "He did" form.
+B twila / ittra / ilbieraħ / kiteb / Pawlu | Ilbieraħ Pawlu kiteb ittra twila. | "Yesterday Pawlu wrote a long letter."
+@summary
+- Past: ending (**ktibt**). Present: beginning (**nikteb**).
+- Learn pairs: **kiteb, jikteb**.
+
+LESSON 19 | Present/Imperfect – Regular Verbs | N-, t-, j- forms and plural endings, subject person/gender/number, habitual and current actions.
+@intro
+I **n-**, you **t-**, he **j-**, she **t-**; several: add **-u**.
+@rules
+## The pattern
+D slots n-:I | ikteb:write | nikteb:I write
+- **nikteb, tikteb, jikteb, tikteb; niktbu, tiktbu, jiktbu**.
+## we = I + -u
+- **nikteb** I, **niktbu** we. (The vowel before the last consonant often drops.)
+## Before two consonants, or a doubled start
+- a helping **i**: **inħobb, tħobb, iħobb; inħobbu**. After a vowel the **i** goes, and **iħobb** becomes **jħobb**: **Pawlu jħobb**.
+## Verbs in -a
+- **naqra, taqra, jaqra; naqraw, taqraw, jaqraw**.
+## Meaning
+- habit, facts, and often now: **Naħdem il-Belt.**
+@tables
+T Three verbs
+Person | write | work | read
+jien | nikteb | naħdem | naqra
+int | tikteb | taħdem | taqra
+hu | jikteb | jaħdem | jaqra
+hi | tikteb | taħdem | taqra
+aħna | niktbu | naħdmu | naqraw
+intom | tiktbu | taħdmu | taqraw
+huma | jiktbu | jaħdmu | jaqraw
+@examples
+Nikteb ittra. = I'm writing a letter.
+Fejn taħdem? = Where do you work?
+Pawlu jaqra l-gazzetta. = Pawlu reads the newspaper.
+Marija taħdem il-Belt. = Marija works in Valletta.
+Nitkellmu bil-Malti. = We speak Maltese.
+It-tfal jilagħbu barra. = The children play outside.
+Inħobb il-baħar. = I love the sea.
+Pawlu jħobb il-mużika. = Pawlu loves music.
+Tifhem? = Do you understand?
+Jaħdmu ħafna. = They work a lot.
+Fejn toqogħdu? = Where do you live? (several)
+Kull filgħodu nixrob kafè. = I drink coffee every morning.
+@transform
+> I, we
+Naħdem ħafna. = I work a lot.
+Naħdmu ħafna. = We work a lot.
+> He, she, they
+Jaqra. = He reads.
+Taqra. = She reads.
+Jaqraw. = They read.
+@dialogue
+A: Fejn taħdem? = Where do you work?
+B: Naħdem fi skola. = I work in a school.
+A: Int għalliem? = Are you a teacher?
+B: Le. Inħobb norqod! = No. I like sleeping!
+@mistakes
+Aħna nikteb. | Aħna niktbu. | We: **-u**.
+Marija jaħdem. | Marija taħdem. | She: **t-**.
+Pawlu iħobb | Pawlu jħobb | After a vowel.
+@exercises
+F ___aħdem ħafna. (I) | N | I.
+F Marija ___aħdem. | t | She.
+F Pawlu ___aqra. | j | He.
+F It-tfal jilagħb___. | u | They.
+F Naqr___. (we) | aw | Verbs in **-a**.
+M "We speak": | nitkellem / nitkellmu | 2 | **-u**.
+M "Where do you work?" (one): | Fejn taħdem? / Fejn jaħdem? | 1 | You: **t-**.
+T They work a lot. | Jaħdmu ħafna. | **j- … -u**.
+T I love the sea. | Inħobb il-baħar. | Helping **i**.
+B ktieb / kull / taqra / marija / filgħaxija | Marija taqra ktieb kull filgħaxija. | "Marija reads a book every evening."
+@summary
+- **n-, t-, j-, t-**; several **n- -u, t- -u, j- -u**.
+- **-a** verbs: **-aw**. Helping **i**: **inħobb**.
+
+LESSON 20 | Frequent Weak and Irregular Verbs | Ra/jara, mar/imur, ġie/jiġi, qal/jgħid, ta/jagħti, kiel/jiekol and other useful pairs.
+@intro
+See, go, come, say, give, eat: the busiest verbs are the odd ones.
+@rules
+## go, come
+- **immur, tmur, imur, tmur, immorru, tmorru, imorru**; **niġi, tiġi, jiġi, niġu, tiġu, jiġu**.
+## see, say
+- **nara, tara, jara, naraw; ngħid, tgħid, jgħid, ngħidu**.
+## give, take
+- **nagħti, tagħti, jagħti, nagħtu; nieħu, tieħu, jieħu, nieħdu**.
+## eat, do
+D slots n-:I | iekol:eat | niekol:I eat
+- **niekol, tiekol, jiekol, nieklu; nagħmel, tagħmel, jagħmel, nagħmlu**.
+## know, live
+- **naf, taf, jaf, nafu; noqgħod, toqgħod, joqgħod, noqogħdu**.
+## Spelling
+- after a vowel **immur** becomes **mmur**, **imur** **jmur**: **Pawlu jmur**.
+## Past "he": mar, ġie, ra, qal, ta, ħa, kiel, għamel
+@tables
+T He did, I do, we do
+He did | I | We | English
+mar | immur | immorru | go
+ġie | niġi | niġu | come
+ra | nara | naraw | see
+qal | ngħid | ngħidu | say
+ta | nagħti | nagħtu | give
+kiel | niekol | nieklu | eat
+@examples
+Immur ix-xogħol. = I go to work.
+Fejn tmur? = Where are you going?
+Pawlu jiġi għada. = Pawlu is coming tomorrow.
+Nara l-baħar. = I see the sea.
+X'tgħid? = What do you say?
+Nieklu fis-sebgħa. = We eat at seven.
+X'tagħmel? = What do you do?
+Ma nafx. = I don't know.
+Noqgħod Tas-Sliema. = I live in Sliema.
+It-tfal jieklu l-pastizzi. = The children eat the pastizzi.
+Nieħu l-karozza tal-linja. = I take the bus.
+Marija tagħti l-ktieb lil Pawlu. = Marija gives Pawlu the book.
+@transform
+> Go, come
+Immur id-dar. = I'm going home.
+Niġi d-dar. = I'm coming home.
+> I, he
+Naf. = I know.
+Jaf. = He knows.
+@dialogue
+A: Fejn tmur? = Where are you going?
+B: Immur niekol. = I'm going to eat.
+A: Tiġi miegħi? = Are you coming with me?
+B: Int tħallas? Niġi! = Are you paying? I'm coming!
+@mistakes
+Immur fix-xogħol. for "to work" | Immur ix-xogħol. | "To": often no word.
+Jien ngħidu | Jien ngħid | **-u** is "we".
+Jien jaf | Jien naf | **n-**.
+@exercises
+F ___ ix-xogħol. (I go) | Immur | **mar**.
+F Fejn ___? (are you going) | tmur | You.
+F Pawlu ___ għada. (comes) | jiġi | He.
+F X'___? (do you do) | tagħmel | You.
+F ___ fis-sebgħa. (we eat) | Nieklu | We.
+M "I know": | naf / jaf | 1 | **n-**.
+M "She sees": | jara / tara | 2 | She: **t-**.
+T I see the sea. | Nara l-baħar. | **nara**.
+T Where do you live? (one person) | Fejn toqgħod? | **t-**.
+B l-baħar / ta' / Ħadd / kull / immorru / nhar | Kull nhar ta' Ħadd immorru l-baħar. | "Every Sunday we go to the sea."
+@summary
+- **immur, niġi, nara, ngħid, nagħti, nieħu, niekol, nagħmel, naf, noqgħod**.
+- Learn "he did" too: **mar, ġie, ra, qal, ta, ħa, kiel**.
+
+LESSON 21 | Loan Verbs and Adaptation | Verbs of Romance/English origin, conjugation integration and lexical pattern differences.
+@intro
+**Nipparkja, nibbukkja, niċċekkja**: Maltese happily adopts verbs and gives them its own beginnings.
+@rules
+## From Italian
+- **kanta, ikanta** sing; **studja, jistudja** study; **spiċċa, jispiċċa** finish; **iddeċieda, jiddeċiedi** decide.
+## From English: -ja, doubled start
+D slots n-:I | ipparkja:park | nipparkja:I park
+- **ipparkja, ibbukkja** book, **iċċekkja** check, **iddawnlowdja** download.
+## Endings
+- like **qara**: **nipparkja, tipparkja, jipparkja, nipparkjaw**; past **ipparkjajt** I parked, **ipparkja** he, **ipparkjat** she, **ipparkjaw** they.
+## A few in -i
+- **jiddeċiedi, niddeċiedu**; **jiddeskrivi**.
+## Is it good Maltese?
+- Yes. Some have an older partner: **isib** find, **jirriserva** beside **jibbukkja**.
+@tables
+T A loan verb
+Person | Present | Past
+jien | nipparkja | ipparkjajt
+int | tipparkja | ipparkjajt
+hu | jipparkja | ipparkja
+hi | tipparkja | ipparkjat
+aħna | nipparkjaw | ipparkjajna
+huma | jipparkjaw | ipparkjaw
+@examples
+Fejn nipparkja? = Where do I park?
+Nistudja l-Malti. = I'm studying Maltese.
+Marija tkanta tajjeb. = Marija sings well.
+Ipparkjajt hawn. = I parked here.
+Il-film jispiċċa fl-għaxra. = The film finishes at ten.
+Nibbukkja mejda. = I'm booking a table.
+Iċċekkjajt? = Did you check?
+It-tfal jistudjaw. = The children are studying.
+Spiċċajt! = I've finished!
+Pawlu studja l-Ġermaniż. = Pawlu studied German.
+Min jiddeċiedi? = Who decides?
+Inkantaw flimkien. = We sing together.
+@transform
+> Now, then
+Nistudja. = I study.
+Studjajt. = I studied.
+> He, they
+Jipparkja. = He parks.
+Jipparkjaw. = They park.
+@dialogue
+A: Ipparkjajt? = Have you parked?
+B: Iva, wara siegħa. = Yes, after an hour.
+A: Fejn? = Where?
+B: Quddiem id-dar tiegħi! = In front of my house!
+@mistakes
+Nipark | Nipparkja | **-ja**.
+Huma jipparkja. | Huma jipparkjaw. | Several: **-aw**.
+Jien ipparkja. | Jien ipparkjajt. | I: **-jt**.
+@exercises
+F ___istudja l-Malti. (I) | N | I.
+F Ipparkja___ hawn. (I parked) | jt | Past.
+F It-tfal jistudja___. | w | Several.
+F Il-film ___ fl-għaxra. (finishes) | jispiċċa | He, it.
+M "I'm booking a table": | Nibbukkja mejda. / Nibbuk mejda. | 1 | **-ja**.
+M "I've finished": | Spiċċa. / Spiċċajt. | 2 | I.
+T Where do I park? | Fejn nipparkja? | **n-**.
+T We study. | Nistudjaw. | **-aw**.
+B tkanta / ħafna / tajjeb / marija | Marija tkanta tajjeb ħafna. | "Marija sings very well."
+@summary
+- Loans take **n-, t-, j-**, several **-w**; past **-jt, –, -t, -jna, -w**.
+- English loans: doubled start + **-ja**.
+
+LESSON 22 | To Have – Għand- and Possession | Għandi, għandek, għandu, għandha, għandna, għandkom, għandhom; negative m’għandix and possession.
+@intro
+There is no verb "have". You say "at me is": **għandi**.
+@rules
+## The set
+D slots għand-:at | -i:me | għandi:I have
+- **għandi, għandek, għandu, għandha, għandna, għandkom, għandhom**.
+## Not: m' … x
+- **m'għandix, m'għandekx, m'għandux, m'għandhiex, m'għandniex, m'għandkomx, m'għandhomx**.
+## Also
+- age: **Għandi għoxrin sena.** hunger: **għandi l-ġuħ, l-għatx**; headache: **għandi uġigħ ta' ras**; **għandi raġun** I'm right.
+## With a name
+- **Pawlu għandu karozza.** Pawlu, at him a car.
+## At somebody's
+- **għand Marija** at Marija's; **għand it-tabib** at the doctor's.
+## had, will have
+- **kelli** (lesson 37), **ikolli**.
+@tables
+T I have
+Yes | No | English
+għandi | m'għandix | I
+għandek | m'għandekx | you
+għandu | m'għandux | he
+għandha | m'għandhiex | she
+għandna | m'għandniex | we
+għandhom | m'għandhomx | they
+@examples
+Għandi karozza. = I have a car.
+M'għandix ħin. = I have no time.
+Għandek flus? = Have you got money?
+Pawlu għandu żewġ karozzi. = Pawlu has two cars.
+Marija għandha qattus. = Marija has a cat.
+Għandna l-ġuħ. = We're hungry.
+Għandi l-għatx. = I'm thirsty.
+Kemm għandek żmien? = How old are you?
+M'għandniex ħobż. = We have no bread.
+Għandhom dar sabiħa. = They have a beautiful house.
+Għandek raġun. = You're right.
+Jien għand it-tabib. = I'm at the doctor's.
+@transform
+> Yes, no
+Għandi ħin. = I have time.
+M'għandix ħin. = I have no time.
+> I, Pawlu
+Għandi kelb. = I have a dog.
+Pawlu għandu kelb. = Pawlu has a dog.
+@dialogue
+A: Għandek ħin? = Have you got time?
+B: M'għandix. = No.
+A: Għandi l-pastizzi. = I've got pastizzi.
+B: Issa għandi! = Now I have!
+@mistakes
+Pawlu għandi karozza. | Pawlu għandu karozza. | "At him".
+Mhux għandi ħin. | M'għandix ħin. | **m' … x**.
+Jien għoxrin sena. | Għandi għoxrin sena. | Age.
+@exercises
+F Għand___ karozza. (I) | i | Me.
+F Marija għand___ qattus. | ha | Her.
+F M'għandi___ ħin. | x | Not.
+F Għand___ l-ġuħ. (we) | na | Us.
+F Pawlu għand___ kelb. | u | Him.
+M "They have no money": | M'għandhomx flus. / Mhux huma flus. | 1 | **m' … x**.
+M "at the doctor's": | għand it-tabib / fit-tabib | 1 | At somebody's.
+T I'm thirsty. | Għandi l-għatx. | "I have thirst".
+T Have you got a car? (one person) | Għandek karozza? | Voice.
+B għandu / pawlu / il-baħar / ħdejn / dar | Pawlu għandu dar ħdejn il-baħar. | "Pawlu has a house near the sea."
+@summary
+- **għandi, -ek, -u, -ha, -na, -kom, -hom**; **m'għandix**.
+- Age, hunger, thirst. **għand**: at somebody's.
+
+LESSON 23 | Modal Verbs and Dependent Forms | Irrid, nista’, għandi bżonn, irrid immur, jista’ jagħmel, jeħtieġ and finite complements.
+@intro
+I want to go: "I want I go". Both verbs take the person: **irrid immur**.
+@rules
+## Two verbs, one person
+D slots Irrid:I want | immur:I go
+- **Trid tmur. Irid imur. Irridu mmorru.** There's no "to" form.
+## want
+- **irrid, trid, irid, trid, irridu, tridu, iridu**. Politer: **nixtieq** I'd like.
+## can
+- **nista', tista', jista', tista', nistgħu, tistgħu, jistgħu**; know how: **naf**: **Naf ngħum.** I can swim.
+## must, need
+- **għandi mmur** I should go; **irrid immur** also "I must"; **ikolli mmur** I have to; **għandi bżonn** I need.
+- **jeħtieġ li** it's necessary that (formal).
+## You to do something
+- **Irrid li tiġi / Irridek tiġi.** I want you to come.
+@tables
+T Pairs of verbs
+Person | want to go | can go
+jien | irrid immur | nista' mmur
+int | trid tmur | tista' tmur
+hu | irid imur | jista' jmur
+aħna | irridu mmorru | nistgħu mmorru
+@examples
+Irrid immur id-dar. = I want to go home.
+Tista' tgħinni? = Can you help me?
+Ma nistax niġi. = I can't come.
+Trid tiekol? = Do you want to eat?
+Pawlu jrid jorqod. = Pawlu wants to sleep.
+Naf ngħum. = I can swim.
+Għandi bżonn nistrieħ. = I need to rest.
+Nixtieq nixtri dan. = I'd like to buy this.
+Irrid li tiġi. = I want you to come.
+Nistgħu nidħlu? = Can we come in?
+Għandek tistudja. = You should study.
+Marija tista' tagħmel kollox. = Marija can do everything.
+@transform
+> One verb, two verbs
+Niekol. = I eat.
+Irrid niekol. = I want to eat.
+> I, he
+Nista' niġi. = I can come.
+Jista' jiġi. = He can come.
+@dialogue
+A: Trid tiġi l-baħar? = Do you want to come to the sea?
+B: Ma nistax. Irrid nistudja. = I can't. I have to study.
+A: Tista' tistudja hemm. = You can study there.
+B: Għandek raġun. L-ilma jgħallem! = You're right. Water teaches!
+@mistakes
+Irrid mar. | Irrid immur. | "I go".
+Irrid tmur for "I want to go" | Irrid immur. | Same person.
+Jista' nmur | Jista' jmur | He, he.
+@exercises
+F Irrid ___ id-dar. (I go) | immur | Same person.
+F ___ tgħinni? (can you) | Tista' | You.
+F Pawlu jrid ___orqod. | j | He.
+F Ma nista___ niġi. | x | Not.
+F Għandi ___ nistrieħ. (need) | bżonn | Need.
+M "We want to eat": | Irridu nieklu. / Irridu jiekol. | 1 | We, we.
+M "I can swim" (I know how): | Naf ngħum. / Nista' mmur ngħum. | 1 | Skill.
+T Can I come in? | Nista' nidħol? | I, I.
+T I want you to come. (one person) | Irrid li tiġi. | You.
+B tajjeb / bil-Malti / nitkellem / nixtieq | Nixtieq nitkellem tajjeb bil-Malti. | "I'd like to speak Maltese well."
+@summary
+- Both verbs show the person: **irrid immur, trid tmur**.
+- **nista'** can, **naf** know how, **għandi bżonn** need, **nixtieq** would like.
+
+LESSON 24 | Negating Verbs | Ma/m’ + verb + -x, negative forms with suffix pronouns, spelling and special cases.
+@intro
+Not is a sandwich: **ma** in front, **-x** behind. **Ma nafx.**
+@rules
+## Form
+D slots ma:not | nikteb:I write | -x:not
+- **Ma niktibx.** The stress moves to the last syllable, and **e** often becomes **i**: **nikteb, ma niktibx; naħdem, ma naħdimx**.
+## Before a vowel or għ, h: m'
+- **m'għandix, m'hemmx**.
+## Past
+- **ma ktibtx, ma rajtx, ma mortx**.
+## Verbs in a vowel
+- **naqra: ma naqrax; jaqraw: ma jaqrawx; nista': ma nistax**.
+## No -x with these
+- **xejn** nothing, **ħadd** nobody, **qatt** never: **Ma nara xejn. Ħadd ma ġie. Qatt ma niekol laħam.**
+## Object endings
+- **-x** last of all: **ma narahx** I don't see him.
+@tables
+T Yes and no
+Yes | No | English
+naf | ma nafx | I know
+nikteb | ma niktibx | I write
+nifhem | ma nifhimx | I understand
+irrid | ma rridx | I want
+rajt | ma rajtx | I saw
+@examples
+Ma nafx. = I don't know.
+Ma nifhimx. = I don't understand.
+Ma rridx kafè. = I don't want coffee.
+Pawlu ma jaħdimx illum. = Pawlu isn't working today.
+Ma nistax norqod. = I can't sleep.
+Ma rajtx il-film. = I didn't see the film.
+Ma nara xejn. = I see nothing.
+Ħadd ma ġie. = Nobody came.
+Qatt ma nixrob birra. = I never drink beer.
+Ma mortx l-iskola. = I didn't go to school.
+Ma nħobbx il-ħut. = I don't like fish.
+Marija ma tpejjipx. = Marija doesn't smoke.
+@transform
+> Yes, no
+Nitkellem bil-Malti. = I speak Maltese.
+Ma nitkellimx bil-Malti. = I don't speak Maltese.
+> Something, nothing
+Nara xi ħaġa. = I see something.
+Ma nara xejn. = I see nothing.
+@dialogue
+A: Tifhem? = Do you understand?
+B: Ma nifhimx. = I don't understand.
+A: X'ma tifhimx? = What don't you understand?
+B: Xejn! = Anything!
+@mistakes
+Ma naf. | Ma nafx. | **-x**.
+Ma narax xejn. | Ma nara xejn. | No **-x** with **xejn**.
+Mhux nifhem. | Ma nifhimx. | Verb: **ma … x**.
+@exercises
+F Ma naf___. | x | Sandwich.
+F ___ nifhimx. | Ma | In front.
+F Ma nifh___mx. | i | Vowel changes.
+F Ma nara ___. (nothing) | xejn | No **-x**.
+F ___ ma ġie. (nobody) | Ħadd | No **-x**.
+M "I never drink beer": | Qatt ma nixrob birra. / Qatt ma nixrobx birra. | 1 | No **-x** with **qatt**.
+M "I didn't see": | mhux rajt / ma rajtx | 2 | Past too.
+T I don't want coffee. | Ma rridx kafè. | **irrid**.
+T I can't come. | Ma nistax niġi. | **nista'**.
+B ta' / jaħdimx / nhar / Ħadd / ma / pawlu | Pawlu ma jaħdimx nhar ta' Ħadd. | "Pawlu doesn't work on Sundays."
+@summary
+- **ma … -x**; **m'** before għ, h, vowel.
+- **e** often turns to **i**.
+- No **-x** with **xejn, ħadd, qatt**.
+
+LESSON 25 | Negating Nonverbal Sentences | Mhux/mhix/mhumiex and person forms, m’hemmx, absence and negative descriptions.
+@intro
+Without a verb, "not" is **mhux**: I'm not tired, it's not here.
+@rules
+## mhux for everybody
+D slots Jien:I | mhux:not | għajjien:tired
+## With persons (stronger, careful)
+- **m'iniex** I'm not, **m'intix** you, **mhuwiex / mhux** he, **mhijiex / mhix** she, **m'aħniex** we, **m'intomx** you all, **mhumiex** they.
+## There isn't
+- **m'hemmx** there isn't, **m'hawnx** there isn't here.
+## Not this but that
+- **mhux kafè, imma te**.
+## Not good
+- **mhux tajjeb, mhux ħażin** not bad.
+## Isn't it?
+- **…, hux?** (from **mhux**): **Sabiħa, hux?**
+@tables
+T Not, by person
+Person | Not | Example
+jien | m'iniex, mhux | M'iniex marid.
+hu | mhux | Mhux hawn.
+hi | mhix, mhux | Mhix għalja.
+huma | mhumiex | Mhumiex Maltin.
+@examples
+Mhux għajjien. = He's not tired.
+Jien mhux tabib. = I'm not a doctor. (male speaker)
+M'iniex marida. = I'm not ill. (female speaker)
+Marija mhix hawn. = Marija isn't here.
+Mhumiex Maltin. = They aren't Maltese.
+M'hemmx ħalib. = There's no milk.
+Il-ħanut mhux miftuħ. = The shop isn't open.
+Mhux ħażin! = Not bad!
+Mhux kafè, imma te. = Not coffee but tea.
+M'aħniex lesti. = We aren't ready.
+Sabiħa, hux? = Beautiful, isn't she?
+Din mhix id-dar tiegħi. = This isn't my house.
+@transform
+> Yes, no
+Il-kafè sħun. = The coffee is hot.
+Il-kafè mhux sħun. = The coffee isn't hot.
+> There is, there isn't
+Hemm ħobż. = There's bread.
+M'hemmx ħobż. = There's no bread.
+@dialogue
+A: Int Taljan? = Are you Italian?
+B: Le, mhux Taljan. Malti. = No, not Italian. Maltese.
+A: U l-pizza? = And the pizza?
+B: Il-pizza Taljana. Il-ġuħ Malti! = The pizza is Italian. The hunger is Maltese!
+@mistakes
+Ma għajjienx. | Mhux għajjien. | No verb: **mhux**.
+Mhux nifhem. | Ma nifhimx. | Verb: **ma … x**.
+Mhux hemm ħalib. | M'hemmx ħalib. | There isn't.
+@exercises
+F Jien ___ tabib. (not) | mhux | No verb.
+F M'hemm___ ħalib. | x | There isn't.
+F Marija ___ hawn. (isn't) | mhix | Or **mhux**.
+F Sabiħa, ___? (isn't she) | hux | Tag.
+M "They aren't Maltese": | Ma Maltinx. / Mhumiex Maltin. | 2 | **mhumiex**.
+M "not bad": | mhux ħażin / ma ħażinx | 1 | **mhux**.
+T The shop isn't open. | Il-ħanut mhux miftuħ. | **mhux**.
+T There's no bread. | M'hemmx ħobż. | **m'hemmx**.
+B hija / tiegħi / mhix / Pawlu / ta' / il-karozza | Il-karozza mhix tiegħi, hija ta' Pawlu. | "The car isn't mine, it's Pawlu's."
+@summary
+- No verb: **mhux**, or **m'iniex, mhix, mhumiex**.
+- **m'hemmx** there isn't. **hux?** isn't it?
+
+LESSON 26 | Questions and Answers | Min, xiex/x’, fejn, meta, għaliex, kif, kemm, liema and yes/no intonation.
+@intro
+Who, what, where, when, why, how: the question word goes first.
+@rules
+## Words
+- **min** who, **xiex / x'** what, **fejn** where, **meta** when, **għaliex / għala** why, **kif** how, **kemm** how much, many, **liema** which, **minn fejn** where from.
+## x' leans on the next word
+D slots X':what | tagħmel?:you do
+- **X'inhu dan?** What's this? alone or after a preposition: **B'xiex?** With what? **Fuqhiex?** On, about what?
+## With whom
+- **ma' min, lil min, ta' min** whose.
+## how many
+- **Kemm għandek tfal?** the noun can come later. **kemm-il + one**: **Kemm-il darba?**
+## Yes-no
+- voice only: **Tiġi?** **Iva. Le.**
+@tables
+T Question words
+Maltese | English
+min | who
+x', xiex | what
+fejn | where
+meta | when
+għaliex | why
+kif | how
+kemm | how much
+@examples
+Min int? = Who are you?
+X'inhu dan? = What's this?
+Fejn toqgħod? = Where do you live?
+Meta tiġi? = When are you coming?
+Għaliex tibki? = Why are you crying?
+Kif tmur ix-xogħol? = How do you get to work?
+Kemm jiswa dan? = How much is this?
+Minn fejn int? = Where are you from?
+Liema ktieb trid? = Which book do you want?
+Ma' min tgħix? = Who do you live with?
+Ta' min hu dan? = Whose is this?
+Tiġi għada? = Are you coming tomorrow?
+@transform
+> Statement, question
+Marija tgħix f'Għawdex. = Marija lives in Gozo.
+Fejn tgħix Marija? = Where does Marija live?
+> Yes-no
+Tifhem. = You understand.
+Tifhem? = Do you understand?
+@dialogue
+A: Minn fejn int? = Where are you from?
+B: Minn Għawdex. = From Gozo.
+A: U kif ġejt? = And how did you come?
+B: Bil-vapur. Ma nafx ngħum daqshekk! = By ferry. I can't swim that far!
+@mistakes
+Xiex tagħmel? | X'tagħmel? | Before a verb **x'**.
+Fejn int minn? | Minn fejn int? | Preposition in front.
+Kemm-il tfal | Kemm-il tifel | **kemm-il** + one.
+@exercises
+F ___ toqgħod? (where) | Fejn | Where.
+F ___ tiġi? (when) | Meta | When.
+F ___'inhu dan? | X | What.
+F ___ jiswa dan? (how much) | Kemm | Price.
+F ___ fejn int? (from) | Minn | From.
+M "Who do you live with?": | Min tgħix ma'? / Ma' min tgħix? | 2 | Preposition first.
+M "Why?": | Għaliex? / Meta? | 1 | The other: when.
+T What do you want? (one person) | X'trid? | **x'**.
+T Where are you from? (one person) | Minn fejn int? | No "are".
+B trid / għaliex / titgħallem / il-Malti | Għaliex trid titgħallem il-Malti? | "Why do you want to learn Maltese?"
+@summary
+- **min, x', fejn, meta, għaliex, kif, kemm, liema** first.
+- **ma' min, minn fejn, ta' min**.
+- Yes-no: voice.
+
+LESSON 27 | Adverbs and Frequency | Illum, għada, issa, dejjem, kultant, ħafna, ftit, diġà, placing time/manner.
+@intro
+Today, always, quickly, a lot: the words round the verb.
+@rules
+## When
+- **illum** today, **ilbieraħ** yesterday, **għada** tomorrow, **issa** now, **filgħodu** in the morning, **filgħaxija** in the evening, **kmieni** early, **tard** late.
+## How often
+- **dejjem** always, **spiss** often, **kultant** sometimes, **qatt** never (**ma**, no **-x**).
+## How
+- **malajr** quickly, **bil-mod** slowly, **tajjeb / sew** well.
+## How much
+- **ħafna** a lot, **ftit** a little, **wisq** too much, **biżżejjed** enough.
+## Still, not yet, no longer: with persons
+D slots Għad-:still | -ni:I | naħdem:work
+- **Għadni naħdem. Għadni ma kiltx.** I haven't eaten yet. **M'għadnix naħdem hemm.** no longer.
+## already
+- **diġà / ġa**.
+@tables
+T Still
+Person | Still | No longer
+jien | għadni | m'għadnix
+int | għadek | m'għadekx
+hu | għadu | m'għadux
+hi | għadha | m'għadhiex
+huma | għadhom | m'għadhomx
+@examples
+Illum ma naħdimx. = I'm not working today.
+Dejjem tiġi tard. = You always come late.
+Kultant immorru l-baħar. = Sometimes we go to the sea.
+Tkellem bil-mod! = Speak slowly!
+Titkellem tajjeb bil-Malti. = You speak Maltese well.
+Naħdem ħafna. = I work a lot.
+Għada nqum kmieni. = Tomorrow I'll get up early.
+Għadni hawn. = I'm still here.
+Għadni ma kiltx. = I haven't eaten yet.
+M'għadux jaħdem hawn. = He no longer works here.
+Diġà spiċċajt. = I've already finished.
+Qatt ma niekol laħam. = I never eat meat.
+@transform
+> Still, no longer
+Għadni ngħix hemm. = I still live there.
+M'għadnix ngħix hemm. = I no longer live there.
+> Already, not yet
+Diġà kilt. = I've already eaten.
+Għadni ma kiltx. = I haven't eaten yet.
+@dialogue
+A: Għadek torqod? = Are you still sleeping?
+B: Issa nqum. = I'm getting up now.
+A: Dejjem tgħid hekk! = You always say that!
+B: U dejjem inqum. Tard! = And I always do get up. Late!
+@mistakes
+Qatt ma nieklux | Qatt ma niekol | No **-x**.
+Titkellem tajba. for "well" | Titkellem tajjeb. | Adverb: one form.
+Għadu naħdem | Għadni naħdem | I.
+@exercises
+F ___ ma naħdimx. (today) | Illum | Time.
+F Tkellem bil-___! (slowly) | mod | How.
+F Għad___ hawn. (I'm still) | ni | Me.
+F ___ tiġi tard. (always) | Dejjem | Often.
+F M'għadu___ jaħdem. | x | No longer.
+M "I haven't eaten yet": | Għadni ma kiltx. / Diġà ma kiltx. | 1 | **għadni ma**.
+M "sometimes": | qatt / kultant | 2 | The other: never.
+T I work a lot. | Naħdem ħafna. | After the verb.
+T Tomorrow I'm coming early. | Għada niġi kmieni. | Time words.
+B ħdimt / rqadt / ilbieraħ / ħafna / ftit / u | Ilbieraħ ħdimt ħafna u rqadt ftit. | "Yesterday I worked a lot and slept a little."
+@summary
+- **illum, għada, issa, dejjem, kultant, spiss, qatt**; **malajr, bil-mod, sew**.
+- **għadni** still, **għadni ma** not yet, **m'għadnix** no longer.
+
+LESSON 28 | Present Continuous Meanings | Qiegħed/qiegħda/qegħdin + imperfect forms and variants using qed; contrast habitual imperfect.
+@intro
+Right now: put **qed** before the present. **Qed niekol.** I'm eating.
+@rules
+## qed + present
+D slots Qed:just now | niekol:I eat
+- the same for all persons.
+## qiegħed, qiegħda, qegħdin
+- the full form agrees: **Pawlu qiegħed jorqod, Marija qiegħda torqod, it-tfal qegħdin jorqdu**.
+## Being somewhere
+- also place: **Qiegħed id-dar.** I'm at home.
+## Without qed: habit
+- **Naħdem f'bank. Illum qed naħdem mid-dar.**
+## No qed with
+- know, want, like, understand, have: **Naf. Irrid.**
+## Not
+- **Mhux qed niekol.** (or **M'iniex niekol.**)
+## State
+- **liebes** wearing, **bilqiegħda** sitting, **rieqed** asleep: adjectives, no **qed**.
+@tables
+T Now and usually
+Usually | Now
+niekol | qed niekol
+jaħdem | qed jaħdem
+nistudjaw | qed nistudjaw
+ma naħdimx | mhux qed naħdem
+@examples
+Qed niekol. = I'm eating.
+X'qed tagħmel? = What are you doing?
+Pawlu qiegħed jorqod. = Pawlu is sleeping.
+Marija qiegħda taqra. = Marija is reading.
+It-tfal qegħdin jilagħbu. = The children are playing.
+Mhux qed naħdem illum. = I'm not working today.
+Qed nitgħallem il-Malti. = I'm learning Maltese.
+Qiegħda d-dar. = I'm at home. (female speaker)
+Ix-xita nieżla. = It's raining.
+Naf x'qed tgħid. = I know what you're saying.
+Min qed iċempel? = Who's ringing?
+Qed tisma'? = Are you listening?
+@transform
+> Usually, now
+Nixrob it-te. = I drink tea.
+Qed nixrob it-te. = I'm drinking tea.
+> Yes, no
+Qed taħdem. = She's working.
+Mhux qed taħdem. = She isn't working.
+@dialogue
+A: X'qed tagħmel? = What are you doing?
+B: Qed nistudja. = I'm studying.
+A: B'għajnejk magħluqin? = With your eyes closed?
+B: Qed naħseb fil-fond! = I'm thinking deeply!
+@mistakes
+Qed naf. | Naf. | Know: no **qed**.
+Ma qed nieklx. | Mhux qed niekol. | **mhux**.
+Marija qiegħed taqra. | Marija qiegħda taqra. | She.
+@exercises
+F ___ niekol. | Qed | Now.
+F Marija qiegħd___ taqra. | a | She.
+F It-tfal qegħd___ jilagħbu. | in | They.
+F ___ qed naħdem. (not) | Mhux | Not.
+M "I know": | Naf. / Qed naf. | 1 | State.
+M "I work in a bank" (always): | Qed naħdem f'bank. / Naħdem f'bank. | 2 | Habit.
+T What are you doing? (one person) | X'qed tagħmel? | Now.
+T Pawlu is sleeping. (**qed**) | Pawlu qed jorqod. | He.
+B jilagħbu / fil-ġnien / qed / it-tfal | It-tfal qed jilagħbu fil-ġnien. | "The children are playing in the garden."
+@summary
+- **qed** + present: now. Full: **qiegħed, qiegħda, qegħdin**.
+- Not: **mhux qed**. State verbs: no **qed**.
+
+LESSON 29 | Possessive Suffixes | Idiomatic suffix attachment to common nouns, family/body vocabulary and consonant/vowel changes.
+@intro
+My mother is one word: **ommi**. A small ending, for family and body above all.
+@rules
+## Endings
+D slots omm:mother | -i:my | ommi:my mother
+- **-i, -ek / -ok, -u, -ha, -na, -kom, -hom**.
+## Family
+- **ommi, ommok, ommu, ommha; missieri, missierek, missieru; oħti** my sister; **ħija** my brother, **ħuk, ħuh, ħuha**; **ibni** my son, **binti** my daughter, **marti** my wife, **żewġi** my husband.
+## Body
+- **rasi** my head, **idi, idek; wiċċi** my face; two: **għajnejja** my eyes, **idejja, idejk, idejh**.
+## No article!
+- **ommi**, not "l-ommi".
+## Other things
+- **il-ktieb tiegħi** (next lesson). Also **isem: ismi, ismek**; **ħajti** my life.
+@tables
+T My, your
+Owner | mother | brother | head
+my | ommi | ħija | rasi
+your | ommok | ħuk | rasek
+his | ommu | ħuh | rasu
+her | ommha | ħuha | rasha
+our | ommna | ħuna | rasna
+their | ommhom | ħuhom | rashom
+@examples
+ommi = my mother
+missierek = your father
+Oħti tabiba. = My sister is a doctor.
+Ħija jaħdem il-Belt. = My brother works in Valletta.
+Ommha Għawdxija. = Her mother is from Gozo.
+Rasi qed tuġagħni. = My head hurts.
+Binti għandha ħames snin. = My daughter is five.
+Żewġha Taljan. = Her husband is Italian.
+Naħsel idejja. = I'm washing my hands.
+X'jisimha ommok? = What's your mother's name?
+Marti għalliema. = My wife is a teacher.
+għajnejk = your eyes
+@transform
+> My, your, his
+missieri = my father
+missierek = your father
+missieru = his father
+> Brother and sister
+Ħija twil. = My brother is tall.
+Oħti twila. = My sister is tall.
+@dialogue
+A: Din ommok? = Is this your mother?
+B: Le, din oħti! = No, this is my sister!
+A: Skużi! U dak missierek? = Sorry! And is that your father?
+B: Dak żewġi! = That's my husband!
+@mistakes
+l-ommi | ommi | No article.
+l-omm tiegħi in normal speech | ommi | Family: ending.
+ħiji | ħija | My brother.
+@exercises
+F omm___ (my) | i | My.
+F missier___ (your) | ek | Your.
+F omm___ (her) | ha | Her.
+F ___ tabiba. (my sister) | Oħti | Sister.
+F Naħsel idej___. | ja | My two hands.
+M "my brother": | ħuti / ħija | 2 | Irregular.
+M "his head": | rasu / rasha | 1 | The other: hers.
+T my father | missieri | No article.
+T Her mother is a doctor. | Ommha tabiba. | **-ha**.
+B oħti / ħija / u / joqogħdu / flimkien | Oħti u ħija joqogħdu flimkien. | "My sister and my brother live together."
+@summary
+- **-i, -ek/-ok, -u, -ha, -na, -kom, -hom** on family, body, **isem**.
+- No article. **ħija, ħuk, ħuh; għajnejja, idejja**.
+
+LESSON 30 | Possession with Ta’ | Il-ktieb ta’ Pawlu, tiegħi, tiegħek, tiegħu, tagħha, tagħna, tagħkom, tagħhom; noun/adjective placement.
+@intro
+Everything else you own with **ta'**, "of": the book of me, **il-ktieb tiegħi**.
+@rules
+## of: ta'
+D slots il-ktieb:the book | ta':of | Pawlu:Pawlu
+- with "the": **tal-, tat-, tar-**: **il-karozza tat-tabib**. Before a vowel **t'**: **t'Anna** or **ta' Anna**.
+## Mine, yours
+- **tiegħi, tiegħek, tiegħu, tagħha, tagħna, tagħkom, tagħhom**: thing with article, owner behind.
+## With an adjective
+- **il-karozza l-ġdida tiegħi**.
+## Alone
+- **Dan tiegħi.** This is mine.
+## Without ta': old and close
+- **bieb id-dar** the door of the house, **omm Pawlu** Pawlu's mother: first noun without article.
+## Material, place
+- **ta' Malta, siġġu tal-injam** wooden chair.
+@tables
+T Mine
+Owner | Form
+my | tiegħi
+your | tiegħek
+his | tiegħu
+her | tagħha
+our | tagħna
+your, several | tagħkom
+their | tagħhom
+@examples
+il-ktieb ta' Pawlu = Pawlu's book
+il-ktieb tiegħi = my book
+id-dar tagħna = our house
+il-karozza tat-tabib = the doctor's car
+Dan tiegħi. = This is mine.
+Fejn hi l-karozza tiegħek? = Where's your car?
+il-ħabiba tagħha = her friend
+il-karozza l-ġdida tiegħi = my new car
+omm Pawlu = Pawlu's mother
+siġġu tal-injam = a wooden chair
+It-tfal tagħhom kbar. = Their children are big.
+Ta' min hi din il-borża? = Whose bag is this?
+@transform
+> His, hers
+id-dar tiegħu = his house
+id-dar tagħha = her house
+> Noun, pronoun
+il-ktieb ta' Marija = Marija's book
+il-ktieb tagħha = her book
+@dialogue
+A: Dan il-pastizz tiegħek? = Is this pastizz yours?
+B: Le, ta' Pawlu. = No, Pawlu's.
+A: U fejn hu Pawlu? = And where's Pawlu?
+B: Fil-Belt. Mela issa tiegħi! = In Valletta. So now it's mine!
+@mistakes
+ktieb tiegħi for "my book" | il-ktieb tiegħi | With article.
+tiegħi ktieb | il-ktieb tiegħi | Owner behind.
+il-omm ta' Pawlu | omm Pawlu | Family: close form.
+@exercises
+F il-ktieb ___ Pawlu | ta' | Of.
+F il-ktieb ___ (my) | tiegħi | Mine.
+F id-dar ___ (our) | tagħna | Ours.
+F il-karozza ta___-tabib | t | Copies.
+F il-ħabiba ___ (her) | tagħha | Hers.
+M "my book": | il-ktieb tiegħi / tiegħi l-ktieb | 1 | Behind.
+M "Pawlu's mother": | l-omm Pawlu / omm Pawlu | 2 | No article.
+T This is mine. | Dan tiegħi. | No "is".
+T Where's your car? (one person) | Fejn hi l-karozza tiegħek? | Article.
+B ta' / il-karozza / Marija / ħamra / hija | Il-karozza ta' Marija hija ħamra. | "Marija's car is red."
+@summary
+- **il-ktieb ta' Pawlu, il-ktieb tiegħi**: article + owner behind.
+- **tiegħi, tiegħek, tiegħu, tagħha, tagħna, tagħkom, tagħhom**.
+- Close pairs without **ta'**: **omm Pawlu**.
+
+LESSON 31 | Demonstratives | Dan, din, dawn, dak, dik, dawk, with definite noun phrases and near/far distinction.
+@intro
+This, that, these, those: always with "the" behind.
+@rules
+## Near and far
+D slots dan:this, masculine | din:this, feminine | dawn:these
+D slots dak:that, masculine | dik:that, feminine | dawk:those
+## + the
+- **dan il-ktieb, din id-dar, dawn it-tfal, dak ir-raġel**.
+## Fast speech
+- **dal-ktieb, did-dar, dat-tifel**; also written.
+## Alone
+- **Dan x'inhu? Din oħti.** This is my sister.
+## With an adjective
+- **din id-dar il-kbira**.
+## Pointing harder
+- **dan hawn, dak hemm**.
+## Like this
+- **hekk** so; **bħal dan** like this.
+@tables
+T Pointing
+Kind | near | far
+masculine | dan | dak
+feminine | din | dik
+several | dawn | dawk
+@examples
+dan il-ktieb = this book
+din id-dar = this house
+dawn it-tfal = these children
+dak ir-raġel = that man
+dik il-mara = that woman
+dawk il-kotba = those books
+Din oħti. = This is my sister.
+Irrid dan. = I want this one.
+X'inhi dik? = What's that?
+Dan il-kafè kiesaħ. = This coffee is cold.
+din il-karozza l-ħamra = this red car
+Agħmel hekk! = Do it like this!
+@transform
+> Near, far
+dan it-tifel = this boy
+dak it-tifel = that boy
+> One, several
+din il-karozza = this car
+dawn il-karozzi = these cars
+@dialogue
+A: Min hu dak ir-raġel? = Who's that man?
+B: Liema? = Which one?
+A: Dak bil-kappell. = The one with the hat.
+B: Dak mhux raġel. Dik siġra! = That isn't a man. That's a tree!
+@mistakes
+dan ktieb | dan il-ktieb | With article.
+dan id-dar | din id-dar | **dar** is feminine.
+dan it-tfal | dawn it-tfal | Several.
+@exercises
+F ___ il-ktieb (this) | dan | Masculine.
+F ___ id-dar (this) | din | Feminine.
+F ___ it-tfal (these) | dawn | Several.
+F ___ ir-raġel (that) | dak | Far.
+F ___ il-mara (that) | dik | Far.
+M "this car": | dan il-karozza / din il-karozza | 2 | Feminine.
+M "This is my mother": | Din ommi. / Din l-ommi. | 1 | No article.
+T I want this book. | Irrid dan il-ktieb. | Article.
+T those children | dawk it-tfal | Far, several.
+B ħafna / tajjeb / dan / il-kafè | Dan il-kafè tajjeb ħafna. | "This coffee is very good."
+@summary
+- **dan, din, dawn; dak, dik, dawk** + **il-**.
+- Fast: **dal-ktieb, did-dar**.
+
+LESSON 32 | Existence and Location | Hemm, hawn, hemmhekk, m’hemmx and positional/locative expressions.
+@intro
+There is: **hemm**. Here is: **hawn**. And where exactly?
+@rules
+## hemm, hawn
+D slots Hemm:there is | kelb:a dog | barra:outside
+- **Hawn ħafna nies.** There are a lot of people here. Not: **m'hemmx, m'hawnx**. Was: **kien hemm**.
+## Places
+- **hawn** here, **hemm** there, **hemmhekk** over there, **hawnhekk** right here; **ġewwa** inside, **barra** outside, **fuq** up, **isfel** down, **qrib** near, **'il bogħod** far.
+## The thing we know
+- no **hemm**: **Il-kelb barra. Il-ktieb fuq il-mejda** or **qiegħed fuq il-mejda**.
+## Where?
+- **fuq il-mejda, taħt is-sodda, ħdejn il-bieb, wara l-knisja, quddiem l-iskola, bejn**.
+@tables
+T A thing, the thing
+Unknown | Known
+Hemm kelb barra. | Il-kelb barra.
+There's a dog outside. | The dog is outside.
+M'hemmx ħalib. | Il-ħalib mhux hawn.
+There's no milk. | The milk isn't here.
+@examples
+Hemm kelb barra. = There's a dog outside.
+Hawn ħafna nies. = There are a lot of people here.
+M'hemmx ħobż. = There's no bread.
+Il-ktieb fuq il-mejda. = The book is on the table.
+Il-qattus taħt is-sodda. = The cat is under the bed.
+Hemm bar hawn viċin? = Is there a bar near here?
+Kien hemm ħafna traffiku. = There was a lot of traffic.
+Il-knisja ħdejn il-pjazza. = The church is near the square.
+Ejja ġewwa! = Come inside!
+Il-bajja mhux 'il bogħod. = The beach isn't far.
+Fejn hemm spiżerija? = Where's there a pharmacy?
+Hemmhekk! = Over there!
+@transform
+> There is, there was
+Hemm problema. = There's a problem.
+Kien hemm problema. = There was a problem.
+> Yes, no
+Hemm post. = There's room.
+M'hemmx post. = There's no room.
+@dialogue
+A: Hemm ħalib? = Is there any milk?
+B: M'hemmx. = No.
+A: Kien hemm ilbieraħ! = There was yesterday!
+B: Ilbieraħ kien hemm il-qattus ukoll! = Yesterday the cat was there, too!
+@mistakes
+Hemm il-kelb barra. for "the dog is outside" | Il-kelb barra. | Known thing.
+Mhux hemm ħobż. | M'hemmx ħobż. | **m'hemmx**.
+Hija problema. for "there is" | Hemm problema. | **hemm**.
+@exercises
+F ___ kelb barra. (there is) | Hemm | There is.
+F M'hemm___ ħobż. | x | Not.
+F Il-ktieb ___ il-mejda. (on) | fuq | Place.
+F Il-qattus ___ is-sodda. (under) | taħt | Place.
+F ___ hemm ħafna nies. (was) | Kien | Past.
+M "The dog is outside": | Il-kelb barra. / Hemm il-kelb hu barra. | 1 | Known.
+M "outside": | ġewwa / barra | 2 | The other: inside.
+T There's no milk. | M'hemmx ħalib. | **m'hemmx**.
+T The key is on the table. | Iċ-ċavetta fuq il-mejda. | Known.
+B ħanut / hemm / żgħir / ħdejn / il-knisja | Hemm ħanut żgħir ħdejn il-knisja. | "There's a small shop near the church."
+@summary
+- **hemm, hawn** there is; **m'hemmx**; **kien hemm**.
+- Known things: no **hemm**.
+- **fuq, taħt, ħdejn, wara, quddiem; ġewwa, barra**.
+
+LESSON 33 | Comparatives and Superlatives | Iktar/aktar, inqas, minn, l-aktar, aħjar/agħar and Semitic comparative patterns.
+@intro
+Bigger: the word is rebuilt: **kbir, ikbar**. Loans use **iktar**.
+@rules
+## One form for all
+D slots kbir:big | ikbar:bigger | l-ikbar:the biggest
+- **żgħir: iżgħar, sabiħ: isbaħ, twil: itwal, qasir: iqsar, qadim: eqdem, irħis: irħas, għoli: ogħla, ħelu: oħla**. No feminine, no plural.
+## Irregular
+- **tajjeb: aħjar, ħażin: agħar, ħafna: iktar / aktar, ftit: inqas**.
+## Loans, long words
+- **iktar interessanti, inqas diffiċli**.
+## than
+- **minn**: **ikbar minni** bigger than me, **ikbar minn Pawlu**.
+## the most
+- **l-** in front, often before the noun: **l-isbaħ belt, l-aħjar ristorant** or after: **il-belt l-isbaħ**.
+## as … as
+- **daqs**: size **kbir daqsi**; **bħal** like.
+@tables
+T Compare
+Basic | More | English
+kbir | ikbar | bigger
+żgħir | iżgħar | smaller
+sabiħ | isbaħ | more beautiful
+tajjeb | aħjar | better
+ħażin | agħar | worse
+@examples
+Pawlu ikbar minni. = Pawlu is older than me.
+Id-dar tiegħek isbaħ. = Your house is more beautiful.
+Dan aħjar. = This is better.
+l-aħjar ristorant f'Malta = the best restaurant in Malta
+Malta ikbar minn Għawdex. = Malta is bigger than Gozo.
+Dan il-ktieb iktar interessanti. = This book is more interesting.
+Hawn irħas. = It's cheaper here.
+Irrid iktar ħobż. = I want more bread.
+Int twil daqs ħija. = You're as tall as my brother.
+It-temp illum agħar. = The weather is worse today.
+l-isbaħ bajja = the most beautiful beach
+Inħobb it-te iktar mill-kafè. = I like tea more than coffee.
+@transform
+> One, two, three
+belt sabiħa = a beautiful city
+belt isbaħ = a more beautiful city
+l-isbaħ belt = the most beautiful city
+> More, less
+iktar għali = more expensive
+inqas għali = less expensive
+@dialogue
+A: X'inhu l-aħjar ikel f'Malta? = What's the best food in Malta?
+B: Il-pastizzi! = Pastizzi!
+A: Aħjar mill-fenek? = Better than rabbit?
+B: Il-fenek l-aħjar tan-nanna! = The best rabbit is Grandma's!
+@mistakes
+iktar tajjeb | aħjar | Irregular.
+ikbara | ikbar | One form.
+ikbar li jien | ikbar minni | **minn**.
+@exercises
+F Pawlu ___ minni. (bigger) | ikbar | Rebuilt.
+F Dan ___. (better) | aħjar | Irregular.
+F ikbar ___ Għawdex (than) | minn | Than.
+F ___ interessanti (more) | iktar | Loan.
+F l-___ belt (most beautiful) | isbaħ | Most.
+M "worse": | iktar ħażin wisq / agħar | 2 | Irregular.
+M "older than me": | ikbar minni / ikbar minn jien | 1 | **minni**.
+T This is cheaper. | Dan irħas. | **irħis**.
+T the best coffee | l-aħjar kafè | In front.
+B isbaħ / il-baħar / ta' / hawn / minn / Għawdex | Il-baħar ta' Għawdex isbaħ minn hawn. | "Gozo's sea is more beautiful than here."
+@summary
+- **ikbar, iżgħar, isbaħ, aħjar, agħar**; loans **iktar**.
+- **minn** than; **l-** most; **daqs** as … as.
+
+LESSON 34 | Indefinite Expressions and Quantities | Xi, kull, ħadd, xejn, kollox, xi ħaġa, ħafna, ftit and negation.
+@intro
+Some, every, nobody, nothing, everything: and a review of Part 2.
+@rules
+## some, any
+- **xi ħadd** somebody, **xi ħaġa** something, **xi mkien** somewhere, **xi drabi** sometimes.
+## every, all
+D slots kull:every | jum:day, singular
+- **kulħadd** everybody, **kollox** everything, **kull ħaġa**; whole, all: **kollu, kollha**: **id-dar kollha, it-tfal kollha**.
+## no, none
+- **ħadd** nobody, **xejn** nothing, **imkien** nowhere, **l-ebda** no, not one: with **ma**, no **-x**: **Ma naf xejn.**
+## Amount
+- **ħafna nies, ftit nies, biżżejjed, wisq, diversi**.
+## other
+- **ieħor, oħra, oħrajn**: **ktieb ieħor**.
+@tables
+T Some, every, no
+Kind | person | thing | place
+some | xi ħadd | xi ħaġa | xi mkien
+every | kulħadd | kollox | kullimkien
+no | ħadd | xejn | imkien
+@examples
+Xi ħadd ċempel. = Somebody rang.
+Trid xi ħaġa? = Do you want anything?
+Ma rrid xejn. = I don't want anything.
+Kulħadd jaf. = Everybody knows.
+Kollox sew! = Everything's fine!
+Kull jum naħdem. = I work every day.
+Ma rajt lil ħadd. = I saw nobody.
+it-tfal kollha = all the children
+ħafna nies = a lot of people
+Kafè ieħor, jekk jogħġbok. = Another coffee, please.
+Ftit nies jafu dan. = Few people know this.
+Ma naf lil ħadd hawn. = I know nobody here.
+@transform
+> Something, nothing, everything
+Naf xi ħaġa. = I know something.
+Ma naf xejn. = I know nothing.
+Naf kollox. = I know everything.
+> Review: usually, now
+Naħdem. = I work.
+Qed naħdem. = I'm working.
+@dialogue
+A: Hemm xi ħadd? = Is anybody there?
+B: Ħadd! = Nobody!
+A: U min qed jitkellem? = And who's speaking?
+B: Xi ħadd ieħor! = Somebody else!
+@mistakes
+Ma rridx xejn. | Ma rrid xejn. | No **-x**.
+kull jiem | kull jum | Singular.
+karozza ieħor | karozza oħra | Feminine.
+@exercises
+F Xi ___ ċempel. (body) | ħadd | Person.
+F Ma rrid ___. (anything) | xejn | Nothing.
+F ___ jaf. (everybody) | Kulħadd | Everybody.
+F Kafè ___ (another) | ieħor | Masculine.
+F it-tfal ___ (all) | kollha | All.
+M Review, "I don't understand": | Mhux nifhem. / Ma nifhimx. | 2 | Verb.
+M Review, "Marija has a car": | Marija għandha karozza. / Marija għandu karozza. | 1 | **-ha**.
+M Review, "I want to go": | Irrid mar. / Irrid immur. | 2 | I, I.
+T Review: my mother | ommi | No article.
+T Review: this house | din id-dar | Feminine.
+T I see nothing. | Ma nara xejn. | No **-x**.
+B filgħodu / nixrob / wieħed / kafè / kull | Kull filgħodu nixrob kafè wieħed. | "Every morning I drink one coffee."
+@summary
+- **xi ħadd, xi ħaġa; kulħadd, kollox; ħadd, xejn**.
+- **kull** + singular; **kollha** all; **ieħor, oħra** other.
+- Part 2: **n-, t-, j-**, **ma … x, mhux**, **għandi, tiegħi, qed**.

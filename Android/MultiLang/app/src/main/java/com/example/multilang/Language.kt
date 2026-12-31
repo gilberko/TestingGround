@@ -6,15 +6,14 @@ import java.util.Locale
 /**
  * The languages on the main screen, in display order (alphabetical).
  *
- * [courseFolder] is the folder under assets/courses with the language's minicourse, or null while
- * there is none; such a language opens the "Not Available Yet" screen.
+ * [courseFolder] is the folder under assets/courses with the language's minicourse.
  * With a [script], lessons add a romanization.
  * [voice] is the voice for the Listen buttons, or null where a phone voice would teach the wrong sounds.
  */
 enum class Language(
     val displayName: String,
     voiceTag: String?,
-    val courseFolder: String? = null,
+    val courseFolder: String,
     val script: Script? = null,
 ) {
     BULGARIAN("Bulgarian", "bg-BG", courseFolder = "bulgarian", script = Script.BULGARIAN),
@@ -22,15 +21,15 @@ enum class Language(
     CZECH("Czech", "cs-CZ", courseFolder = "czech"),
     DANISH("Danish", "da-DK", courseFolder = "danish"),
     EUROPEAN_PORTUGUESE("European Portuguese", "pt-PT", courseFolder = "european_portuguese"),
-    FINNISH("Finnish", "fi-FI"),
+    FINNISH("Finnish", "fi-FI", courseFolder = "finnish"),
     FRENCH("French", "fr-FR", courseFolder = "french"),
     GERMAN("German", "de-DE", courseFolder = "german"),
     GREEK("Greek", "el-GR", courseFolder = "greek", script = Script.GREEK),
-    HUNGARIAN("Hungarian", "hu-HU"),
+    HUNGARIAN("Hungarian", "hu-HU", courseFolder = "hungarian"),
     ITALIAN("Italian", "it-IT", courseFolder = "italian"),
     JAPANESE("Japanese", "ja-JP", courseFolder = "japanese", script = Script.JAPANESE),
     KOREAN("Korean", "ko-KR", courseFolder = "korean", script = Script.KOREAN),
-    MALTESE("Maltese", "mt-MT"),
+    MALTESE("Maltese", "mt-MT", courseFolder = "maltese"),
     // Phone voices read Standard Arabic, not the Palestinian dialect.
     PALESTINIAN_ARABIC("Palestinian Arabic", null, courseFolder = "palestinian_arabic", script = Script.ARABIC),
     POLISH("Polish", "pl-PL", courseFolder = "polish"),

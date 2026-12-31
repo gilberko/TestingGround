@@ -1,0 +1,752 @@
+PART 5 | Objects, Reflexives and Verb Derivation | Upper intermediate
+
+LESSON 57 | Direct Object Suffixes | Hu jarani (he sees me), narak (I see you), narah (I see him) and -ni/-k/-h or relevant variants, feminine and plural forms; noun replacement and stem changes.
+@intro
+I see him is one word: **narah**. The object hangs on the end of the verb.
+@rules
+## Endings
+D slots nara-:I see | -h:him | narah:I see him
+- **-ni** me, **-k / -ek / -ok** you, **-h / -u** him, **-ha** her, **-na** us, **-kom** you all, **-hom** them.
+## After a vowel -h, after a consonant -u
+- **narah**, but **rajtu** I saw him, **nafu** I know him.
+## See: he sees me
+- **jarani, jarak, jarah, jaraha, jarana, jarakom, jarahom**.
+## Past
+- **rajtu, rajtha, rajtek, rajtkom, rajthom**.
+## Things too
+- masculine **-h / -u**, feminine **-ha**: **Il-karozza? Xtrajtha.**
+## Stem moves
+- **nifhem: nifhmu, nifhimha, nifhmek; nħobb: nħobbu, nħobbha, nħobbok**.
+@tables
+T See and saw
+Object | I see | I saw | I love
+him | narah | rajtu | inħobbu
+her | naraha | rajtha | inħobbha
+you | narak | rajtek | inħobbok
+them | narahom | rajthom | inħobbhom
+@examples
+Narah. = I see him.
+Rajtu. = I saw him.
+Inħobbok. = I love you.
+Jarani. = He sees me.
+Il-karozza? Xtrajtha. = The car? I bought it.
+Nafha tajjeb. = I know her well.
+Tifhimni? = Do you understand me?
+Rajthom ilbieraħ. = I saw them yesterday.
+Il-ktieb? Qrajtu. = The book? I've read it.
+Ommi tħobbna. = My mother loves us.
+Sibtha! = I found it! (a feminine thing)
+Għinni! = Help me!
+@transform
+> Noun, ending
+Nara lit-tifel. = I see the boy.
+Narah. = I see him.
+> Him, her, them
+Nafu. = I know him.
+Nafha. = I know her.
+Nafhom. = I know them.
+@dialogue
+A: Tħobbni? = Do you love me?
+B: Inħobbok. = I love you.
+A: U l-pastizz? = And the pastizz?
+B: Dak kiltu! = I ate that!
+@mistakes
+Nara hu. | Narah. | Ending.
+Rajth. | Rajtu. | After a consonant **-u**.
+Il-karozza? Xtrajtu. | Il-karozza? Xtrajtha. | Feminine.
+@exercises
+F Nara___. (him) | h | After a vowel.
+F Rajt___. (him) | u | After a consonant.
+F Inħobb___. (you) | ok | You.
+F Jara___. (me) | ni | Me.
+F Il-karozza? Xtrajt___. | ha | Feminine.
+M "I know them": | Nafhom. / Nafkom. | 1 | The other: you all.
+M "I saw you": | Rajtu. / Rajtek. | 2 | **-ek**.
+T I see her. | Naraha. | **-ha**.
+T I've read it. (il-ktieb) | Qrajtu. | Masculine.
+B lbieraħ / l-iskola / quddiem / rajtha | Rajtha lbieraħ quddiem l-iskola. | "I saw her yesterday in front of the school."
+@summary
+- **-ni, -k/-ek/-ok, -h/-u, -ha, -na, -kom, -hom**.
+- **narah, rajtu; naraha, rajtha; inħobbok**.
+
+LESSON 58 | Definite Human Object Marker | Lil plus relevant noun/pronoun, fused lil-/lit-/lir- forms; context and lexical/definiteness constraints.
+@intro
+People need a little flag when they are the object: **lil**. **Nara lil Pawlu.**
+@rules
+## Name, person: lil
+D slots Nara:I see | lil:flag | Pawlu:Pawlu
+- with "the": **lill-, lit-, lir-, lis-**: **Nara lit-tifel. Naf lir-raġel.**
+## Things: no flag
+- **Nara d-dar. Nara l-baħar.**
+## Unknown person: no flag
+- **Nara tifel.** I see a boy. **Irrid tabib.**
+## Animals
+- pets often with **lil**: **Inħobb lill-kelb tiegħi**.
+## Also "to"
+- **Għidt lil Marija.** I told Marija.
+## Whom? nobody
+- **Lil min rajt? Ma rajt lil ħadd.**
+## Known person first: flag and ending
+- **Lil Pawlu rajtu lbieraħ.**
+@tables
+T With or without
+Object | Example
+name | Nara lil Marija.
+known person | Nara lill-għalliem.
+unknown person | Nara għalliem.
+thing | Nara l-iskola.
+@examples
+Nara lit-tifel. = I see the boy.
+Naf lil Pawlu. = I know Pawlu.
+Nara d-dar. = I see the house.
+Lil min rajt? = Who did you see?
+Ma rajt lil ħadd. = I saw nobody.
+Għen lir-raġel! = Help the man!
+Inħobb lil ommi. = I love my mother.
+Nistenna lit-tabib. = I'm waiting for the doctor.
+Rajt mara fit-triq. = I saw a woman in the street.
+Għidt lil Marija. = I told Marija.
+Lil Pawlu rajtu lbieraħ. = Pawlu, I saw yesterday.
+It-tifla tħobb lill-qattus. = The girl loves the cat.
+@transform
+> A boy, the boy
+Nara tifel. = I see a boy.
+Nara lit-tifel. = I see the boy.
+> Thing, person
+Nistenna l-karozza tal-linja. = I'm waiting for the bus.
+Nistenna lil Marija. = I'm waiting for Marija.
+@dialogue
+A: Lil min qed tistenna? = Who are you waiting for?
+B: Lil Marija. = Marija.
+A: Jien Marija! = I'm Marija!
+B: Skużi, qed nistenna lil Marija oħra! = Sorry, I'm waiting for another Marija!
+@mistakes
+Nara Pawlu. | Nara lil Pawlu. | Person: **lil**.
+Nara lid-dar. | Nara d-dar. | Thing: no flag.
+Min rajt? for "whom" | Lil min rajt? | Whom.
+@exercises
+F Nara ___ Pawlu. | lil | Name.
+F Nara li___-tifel. | t | Copies.
+F Nara ___-baħar. | l | Thing: only the article.
+F ___ min rajt? | Lil | Whom.
+F Ma rajt lil ___. (nobody) | ħadd | Person.
+M "I love my mother": | Inħobb ommi. / Inħobb lil ommi. | 2 | Person.
+M "I see a man": | Nara raġel. / Nara lil raġel. | 1 | Unknown.
+T I know the teacher. (man) | Naf lill-għalliem. | **lill-**.
+T I'm waiting for Pawlu. | Nistenna lil Pawlu. | **lil**.
+B ilbieraħ / Marija / fil-Belt / lil / rajt | Ilbieraħ rajt lil Marija fil-Belt. | "Yesterday I saw Marija in Valletta."
+@summary
+- Known people as object: **lil, lill-, lit-**. Things and unknown people: nothing.
+- **Lil min? Lil ħadd.**
+
+LESSON 59 | Indirect Object Suffixes | Recipient suffixes including -li, -lek, -lu, -lha and plural variants; verbs with special recipient patterns.
+@intro
+He told me, she wrote to him: another set of endings with **-l-**.
+@rules
+## To me, to you
+D slots għid:say | -li:to me | għidli!:tell me!
+- **-li** me, **-lek** you, **-lu** him, **-lha** her, **-lna** us, **-lkom** you all, **-lhom** them.
+## say
+- **qalli** he told me, **qallek, qallu, qalilha, qalilna, qalilhom**; **għidtlu** I told him, **għidtilha** her; **ngħidlek** I tell you.
+## write, buy, ring
+- **ktibtlu, xtrajtlek, inċempillu**.
+## give, show: the "him, me" endings
+- **ta**, **wera** take the first set: **Nagħtih il-ktieb.** I give him the book. **Agħtini! Urini!** Show me!
+## For whom
+- **Iftaħli l-bieb!** Open the door for me!
+## Name + ending
+- **Għidt lil Pawlu / Lil Pawlu għidtlu.**
+@tables
+T say: to whom?
+To | he told | I tell
+me | qalli | –
+you | qallek | ngħidlek
+him | qallu | ngħidlu
+her | qalilha | ngħidilha
+them | qalilhom | ngħidilhom
+@examples
+Nagħtih il-ktieb. = I give him the book.
+Għidli! = Tell me!
+Pawlu qalli. = Pawlu told me.
+Għidtlu l-verità. = I told him the truth.
+Ktibtilha ittra. = I wrote her a letter.
+Se nċempillek għada. = I'll ring you tomorrow.
+Xtrajtlek rigal. = I've bought you a present.
+Agħtini l-ilma! = Give me the water!
+Iftaħli l-bieb! = Open the door for me!
+Urini r-ritratt! = Show me the photo!
+Ngħidlek xi ħaġa. = I'll tell you something.
+Ommi sajritli. = My mother cooked for me.
+@transform
+> Noun, ending
+Nagħti l-ktieb lil Pawlu. = I give Pawlu the book.
+Nagħtih il-ktieb. = I give him the book.
+> Him, her
+Għidtlu. = I told him.
+Għidtilha. = I told her.
+@dialogue
+A: Pawlu qallek? = Did Pawlu tell you?
+B: X'qalli? = Tell me what?
+A: Ma nistax ngħidlek. Sigriet! = I can't tell you. It's a secret!
+B: Issa għidli! = Now tell me!
+@mistakes
+Għidtu. for "I told him" | Għidtlu. | **-lu**.
+Nagħtilu l-ktieb | Nagħtih il-ktieb | Give: first set.
+Qal lili. as the normal form | Qalli. | One word.
+@exercises
+F Għid___! (me) | li | To me.
+F Għidt___ l-verità. (him) | lu | To him.
+F Se nċempil___ għada. (you) | lek | To you.
+F Nagħti___ il-ktieb. (him) | h | Give: first set.
+F Agħti___ l-ilma! (me) | ni | First set.
+M "He told her": | qallu / qalilha | 2 | Helping **i**.
+M "Show me!": | Urini! / Urili! | 1 | Like "give".
+T I'll tell you. (one person) | Ngħidlek. | **-lek**.
+T I bought him a book. | Xtrajtlu ktieb. | **-lu**.
+B ommi / karozza / xtratli / ħamra / ġdida | Ommi xtratli karozza ġdida ħamra. | "My mother bought me a new red car."
+@summary
+- **-li, -lek, -lu, -lha, -lna, -lkom, -lhom**: say, write, buy, ring, for somebody.
+- **ta, wera**: **-ni, -k, -h, -ha**: **nagħtih**.
+
+LESSON 60 | Stressed Object and Recipient Pronouns | Lili, lilek, lilu, lilha, lilna, lilkom, lilhom; distinction from short forms and comparison of emphasis.
+@intro
+**Narah** or **nara lilu**? The long form points a finger: HIM.
+@rules
+## Long forms
+D slots lil-:flag | -u:him | lilu:him, to him
+- **lili, lilek, lilu, lilha, lilna, lilkom, lilhom**.
+## When?
+- contrast: **Lili jħobb, mhux lilek.** alone in an answer: **Lil min? Lilu.** with "and": **lili u lilek**. after "only": **lilek biss**.
+## With "give"
+- **Nagħtih lilu.** I give it to HIM. The person already sits in **-h**, and **lilu** underlines him.
+## Doubled
+- **Lilek narak.** You, I do see: ending and long form together.
+## No other verb form changes
+## Things don't take lil
+- **dan, dik**: **Irrid dan.**
+@tables
+T Short and long
+Short | Long | English
+jarani | jara lili | he sees me
+narak | nara lilek | I see you
+narah | nara lilu | I see him
+naraha | nara lilha | I see her
+narahom | nara lilhom | I see them
+@examples
+Nagħtih lilu. = I give it to him (with emphasis on him).
+Lili jħobb, mhux lilek. = It's me he loves, not you.
+Lil min rajt? Lilha. = Who did you see? Her.
+Inħobb lilek biss. = I love only you.
+Stiednu lili u lil Pawlu. = They invited me and Pawlu.
+Lilna ma qalilna xejn. = To us he said nothing.
+Rajt lilhom, mhux lilkom. = I saw them, not you.
+Qed titkellem miegħi? Iva, miegħek. = Are you talking to me? Yes, to you.
+Lilek narak. = You I do see.
+Lili tani l-ktieb. = To me he gave the book.
+Għid lilu, mhux lili! = Tell him, not me!
+Lilha nafha. = Her I know.
+@transform
+> Plain, pointed
+Narah. = I see him.
+Nara lilu, mhux lilek. = I see him, not you.
+> Plain, pointed
+Għidli! = Tell me!
+Għid lili! = Tell me, not anybody else!
+@dialogue
+A: Lil min tħobb l-iktar? = Who do you love most?
+B: Lilek! = You!
+A: U lili biss? = And only me?
+B: Lilek u lill-qattus! = You and the cat!
+@mistakes
+Nara lili for "he sees me" | Jara lili | The verb shows who sees.
+Lil min? Hu. | Lil min? Lilu. | Object.
+Inħobb lil int. | Inħobb lilek. | One word.
+@exercises
+F Inħobb ___ biss. (you) | lilek | Pointed.
+F Lil min? ___. (her) | Lilha | Alone.
+F Stiednu ___ u lil Pawlu. (me) | lili | With "and".
+F ___ jħobb, mhux lilek. (me) | Lili | Contrast.
+M Plain "I see them": | Narahom. / Nara huma. | 1 | Short.
+M "They invited you and me": | Stiednuk u jien. / Stiednu lilek u lili. | 2 | Long with "and".
+T Who did you see? Him. (one person) | Lil min rajt? Lilu. | Long form.
+T I love only her. | Inħobb lilha biss. | **biss** behind.
+B pawlu / mhux / lili / lilek / jħobb | Pawlu jħobb lilek, mhux lili. | "It's you Pawlu loves, not me."
+@summary
+- **lili, lilek, lilu, lilha, lilna, lilkom, lilhom**: contrast, answers, with "and", with **biss**.
+- Otherwise the short ending.
+
+LESSON 61 | Combined Object Suffixes | Verb + direct and indirect pronoun combinations, stem changes and natural ordering; compare explicit noun phrases.
+@intro
+I give it to him in one breath: **nagħtihulu**. Thing first, person second.
+@rules
+## Order
+D slots nagħti-:I give | -hu-:it | -lu:to him | nagħtihulu:I give it to him
+- it masculine **-hu-**, feminine **-hie-**, them **-hom-**; then **-li, -lek, -lu, -lha, -lna, -lkom, -lhom**.
+## Examples
+- **nagħtihulu, nagħtihielu, nagħtihomlu**; to me **tagħtihuli, tagħtihieli**.
+## Past
+- **tajthulu, tajthielu, tajthomlu**. **Qalhuli.** He told it to me. **Xtrajthulek.** I bought it for you.
+## Only things for the first ending
+- it, them: never "me" or "you" there.
+## A longer way
+- **Nagħtih lilu. Nagħti l-ktieb lilu.** Use it if the chain gets too long.
+## With a noun one ending is enough
+- **Nagħtih il-ktieb.**
+@tables
+T I give it, I gave it
+Thing | I give … to him | I gave … to him
+il-ktieb | nagħtihulu | tajthulu
+il-karozza | nagħtihielu | tajthielu
+il-kotba | nagħtihomlu | tajthomlu
+@examples
+Nagħtihulu. = I give it to him.
+Tajthulu. = I gave it to him.
+Il-ktieb? Tajthulha. = The book? I gave it to her.
+Iċ-ċavetta? Nagħtihielek. = The key? I'll give it to you.
+Il-kotba? Tajthomlu. = The books? I gave them to him.
+Qalhuli Pawlu. = Pawlu told me it.
+Xtrajthulek. = I bought it for you.
+Agħtihuli! = Give it to me!
+Bgħatthielu. = I sent it to him. (a feminine thing)
+Se nagħtihulek għada. = I'll give it to you tomorrow.
+Ktibthulu. = I wrote it to him.
+Għidhuli! = Tell it to me!
+@transform
+> The whole journey
+Nagħti l-ktieb lil Pawlu. = I give Pawlu the book.
+Nagħtih il-ktieb. = I give him the book.
+Nagħtihulu. = I give it to him.
+Tajthulu. = I gave it to him.
+> One ending, two endings
+Agħtini l-ktieb! = Give me the book!
+Agħtihuli! = Give it to me!
+@dialogue
+A: Fejn hu l-ktieb tiegħi? = Where's my book?
+B: Tajthulek! = I gave it to you!
+A: Meta? = When?
+B: Ilbieraħ. U int tajthulu lil Pawlu! = Yesterday. And you gave it to Pawlu!
+@mistakes
+Nagħtiluh. | Nagħtihulu. | Thing first.
+Iċ-ċavetta? Tajthulu. | Iċ-ċavetta? Tajthielu. | Feminine **-hie-**.
+Il-kotba? Tajthulu. | Il-kotba? Tajthomlu. | Several.
+@exercises
+F Nagħti___lu. (it, il-ktieb) | hu | Masculine.
+F Nagħti___lu. (it, il-karozza) | hie | Feminine.
+F Tajthu___. (to her) | lha | Person last.
+F Agħtihu___! (to me) | li | Person last.
+F Tajt___lu. (them) | hom | Several.
+M "I bought it for you" (il-ktieb): | xtrajtlekhu / xtrajthulek | 2 | Thing first.
+M "He told it to me": | qalhuli / qallihu | 1 | Person last.
+T I gave it to him. (il-ktieb) | Tajthulu. | **-hu-lu**.
+T Give it to me! (il-ktieb, one person) | Agħtihuli! | **-hu-li**.
+B tajthulu / lbieraħ / il-ktieb / filgħaxija | Il-ktieb tajthulu lbieraħ filgħaxija. | "The book, I gave it to him last night."
+@summary
+- Verb + **-hu-, -hie-, -hom-** + **-li, -lek, -lu, -lha …**
+- **nagħtihulu, tajthielu, agħtihuli**. With a noun: **nagħtih il-ktieb**.
+
+LESSON 62 | Object Placement in Negatives and Commands | Attached suffixes, final negative -x, short commands and long/stressed forms.
+@intro
+Where does "not" go when there's already an ending? At the very end.
+@rules
+## Verb + ending + x
+D slots ma:not | nara-:I see | -h-:him | -x:not
+- **ma narahx, ma rajtux, ma nafhomx, ma nħobbokx**. After **-ha** and **-na**: **ma narahiex, ma rajthiex, ma jaraniex** he doesn't see us: the vowel becomes **-ie-**.
+## With -l-
+- **ma qallix** he didn't tell me, **ma għidtlux, ma għidtilhiex**.
+## Two endings
+- **ma nagħtihulux, ma tajthulux**.
+## Orders
+- **Kellmu! Tkellmux!** **Ixtrih! Tixtrihx! Agħtihuli! Tagħtihulux!**
+## With helper verbs
+- the ending stays on its own verb: **Irrid narah. Ma rridx narah.**
+## Long form
+- **Ma rajtx lilu.** It wasn't him I saw.
+@tables
+T Yes and no
+Yes | No | English
+narah | ma narahx | him
+naraha | ma narahiex | her
+rajtu | ma rajtux | him
+qalli | ma qallix | me
+nagħtihulu | ma nagħtihulux | it to him
+@examples
+Ma narahx. = I don't see him.
+Ma rajtux. = I didn't see him.
+Ma nafhiex. = I don't know her.
+Ma nifhmekx. = I don't understand you.
+Ma qallix. = He didn't tell me.
+Ma nagħtihulux. = I'm not giving it to him.
+Tgħidlux! = Don't tell him!
+Tinsinix! = Don't forget me!
+Tixtrihx! = Don't buy it!
+Ma nistax narah. = I can't see him.
+Ma nħobbhomx. = I don't like them.
+Ma tajthulux. = I didn't give it to him.
+@transform
+> Yes, no
+Rajthom. = I saw them.
+Ma rajthomx. = I didn't see them.
+> Do, don't
+Għidlu! = Tell him!
+Tgħidlux! = Don't tell him!
+@dialogue
+A: Rajtu lil Pawlu? = Did you see Pawlu?
+B: Ma rajtux. = I didn't see him.
+A: Ċempillu! = Ring him!
+B: Ma nistax. Ma nafx in-numru tiegħu! = I can't. I don't know his number!
+@mistakes
+Ma narax lilu. as the plain form | Ma narahx. | **-x** last.
+Ma rajthax. | Ma rajthiex. | **-ha** to **-hie-**.
+Tgħidxlu! | Tgħidlux! | **-x** last.
+@exercises
+F Ma narah___. | x | Last.
+F Ma rajt___x. (him) | u | Him.
+F Ma nafh___x. (her) | ie | Vowel changes.
+F Ma qalli___. | x | Last.
+F Tgħid___x! (him) | lu | To him.
+M "I don't know them": | ma nafhomx / ma nafxhom | 1 | **-x** last.
+M "I'm not giving it to him": | ma nagħtixhulu / ma nagħtihulux | 2 | **-x** last.
+T I didn't see her. | Ma rajthiex. | **-hiex**.
+T I don't want to see him. | Ma rridx narah. | **-x** on the helper.
+B sibtux / imma / ċempiltlu / ilbieraħ / ma | Ilbieraħ ċempiltlu imma ma sibtux. | "Yesterday I rang him but didn't find him."
+@summary
+- **ma** + verb + endings + **-x**.
+- **-ha, -na** become **-hie-, -nie-** before **-x**.
+- Orders: **Tgħidlux! Tixtrihx!**
+
+LESSON 63 | Reflexive Expressions | Lili nnifsi, lilek innifsek, ruħi and lexical reflexive/middle patterns; no Romance-style reflexive conjugation.
+@intro
+Myself: **lili nnifsi**. But washing, dressing, getting bored: the verb does it alone.
+@rules
+## Strong "self"
+D slots lili:me | nnifsi:my self
+- **innifsi, innifsek, innifsu, innifisha, innifisna, infuskom, infushom**: **Naf lili nnifsi.** I know myself.
+## ruħi
+- **ruħi, ruħek, ruħu, ruħha**: literally "my soul", in set phrases: **jgħolli ruħu; jinteressa ruħu**.
+## Mostly: no self
+- **ninħasel** I wash, **nilbes** I get dressed, **inqum** get up, **nistrieħ** rest, **niddejjaq** get bored, **ninkwieta** worry.
+## Body
+- **Naħsel wiċċi, naħsel idejja.** I wash my face, my hands.
+## alone
+- **waħdi, waħdek, waħdu, waħidha, waħidna**.
+## In person
+- **jien stess** I myself.
+@tables
+T Self, alone
+Person | self | alone
+jien | innifsi | waħdi
+int | innifsek | waħdek
+hu | innifsu | waħdu
+hi | innifisha | waħidha
+aħna | innifisna | waħidna
+@examples
+Naf lili nnifsi. = I know myself.
+Ninħasel u nilbes. = I wash and get dressed.
+Qed nitkellem miegħi nnifsi. = I'm talking to myself.
+Naħsel wiċċi. = I wash my face.
+Għamiltu waħdi. = I did it on my own.
+Pawlu jgħix waħdu. = Pawlu lives alone.
+Qed niddejjaq. = I'm bored.
+Tinkwetax! = Don't worry!
+Il-qattus ra lilu nnifsu fil-mera. = The cat saw itself in the mirror.
+Jien stess rajtu. = I saw him myself.
+Ħadna gost! = We enjoyed ourselves!
+Marija taħseb fiha nnifisha biss. = Marija thinks only of herself.
+@transform
+> Somebody else, oneself
+Naħsel lit-tifel. = I'm washing the boy.
+Ninħasel. = I'm washing.
+> With others, alone
+Immorru flimkien. = We're going together.
+Immur waħdi. = I'm going alone.
+@dialogue
+A: Ma' min qed titkellem? = Who are you talking to?
+B: Miegħi nnifsi. = To myself.
+A: Għaliex? = Why?
+B: Għax ħadd ma jisma' daqsi! = Because nobody listens like me!
+@mistakes
+Naħsel lili. for "I'm washing" | Ninħasel. | The verb alone.
+Jien waħdu. | Jien waħdi. | Me.
+Naħsel il-wiċċ tiegħi. | Naħsel wiċċi. | Body: ending.
+@exercises
+F Naf lili nnifs___. | i | Me.
+F Pawlu jgħix waħd___. | u | Him.
+F Għamiltu ___. (on my own) | waħdi | Me.
+F Naħsel wiċċ___. (my) | i | Body.
+F ___ u nilbes. (I wash) | Ninħasel | Verb alone.
+M "I'm bored": | Qed niddejjaq. / Qed iddejjaq lili nnifsi. | 1 | Verb alone.
+M "She lives alone": | Tgħix waħdu. / Tgħix waħidha. | 2 | Her.
+T I'm talking to myself. | Qed nitkellem miegħi nnifsi. | **miegħi**.
+T I live alone. | Ngħix waħdi. | **waħdi**.
+B malajr / kull / filgħodu / nilbes / u / ninħasel | Kull filgħodu ninħasel u nilbes malajr. | "Every morning I wash and get dressed quickly."
+@summary
+- **lili nnifsi, lilek innifsek**: strong self.
+- **ninħasel, nilbes, niddejjaq**: verb alone. **waħdi** alone.
+
+LESSON 64 | Reciprocal Expressions | Lil xulxin, ma’ xulxin and verbs formed with reciprocal patterns.
+@intro
+Each other is **xulxin**, with whatever little word the verb needs.
+@rules
+## Form
+D slots Inħobbu:we love | lil xulxin:each other
+- **lil xulxin** object, to; **ma' xulxin** with, **minn xulxin** from, **ħdejn xulxin** beside, **fuq xulxin**, **ta' xulxin**.
+## Never changes
+- the same for we, you, they.
+## Inside the verb
+- **iltaqgħu** they met, **jitkellmu** they talk, **jiġġieldu** they fight, **jinħabbu** they love each other, **jitbewsu** they kiss.
+## Together
+- **flimkien**.
+## self or each other
+- **jaraw lilhom infushom** themselves; **jaraw lil xulxin** each other.
+@tables
+T xulxin
+Form | Example | English
+lil xulxin | Nafu lil xulxin. | We know each other.
+ma' xulxin | Jitkellmu ma' xulxin. | They talk to each other.
+minn xulxin | Nitgħallmu minn xulxin. | We learn from each other.
+@examples
+Inħobbu lil xulxin. = We love each other.
+Nafu lil xulxin. = We know each other.
+Ma jitkellmux ma' xulxin. = They don't speak to each other.
+Ngħinu lil xulxin. = We help each other.
+Iltqajna fil-pjazza. = We met in the square.
+It-tfal qed jiġġieldu. = The children are fighting.
+Joqogħdu ħdejn xulxin. = They live next to each other.
+Niktbu lil xulxin. = We write to each other.
+Nitgħallmu minn xulxin. = We learn from each other.
+Niltaqgħu għada! = We'll meet tomorrow!
+Immorru flimkien. = We're going together.
+Ħarsu lejn xulxin. = They looked at each other.
+@transform
+> One way, both ways
+Pawlu jħobb lil Marija. = Pawlu loves Marija.
+Pawlu u Marija jħobbu lil xulxin. = Pawlu and Marija love each other.
+> With somebody, with each other
+Nitkellem ma' Pawlu. = I talk to Pawlu.
+Nitkellmu ma' xulxin. = We talk to each other.
+@dialogue
+A: Tafu lil xulxin? = Do you know each other?
+B: Iva, ilna għoxrin sena. = Yes, for twenty years.
+A: U dejjem tiġġieldu? = And do you always fight?
+B: Le, il-Ħadd nistrieħu! = No, on Sundays we rest!
+@mistakes
+Inħobbu xulxin. | Inħobbu lil xulxin. | **lil**.
+Jitkellmu lil xulxin. for "with" | Jitkellmu ma' xulxin. | **ma'**.
+Inħobbu lilna. for "each other" | Inħobbu lil xulxin. | Both ways.
+@exercises
+F Inħobbu lil ___. | xulxin | Each other.
+F Jitkellmu ___ xulxin. | ma' | With.
+F Ngħinu ___ xulxin. | lil | Object.
+F Joqogħdu ___ xulxin. (next to) | ħdejn | Place.
+M "We learn from each other": | Nitgħallmu minn xulxin. / Nitgħallmu lil xulxin. | 1 | From.
+M "They're fighting": | Qed jiġġieled. / Qed jiġġieldu. | 2 | Several.
+T They know each other. | Jafu lil xulxin. | **lil**.
+T We'll meet tomorrow. | Niltaqgħu għada. | Inside the verb.
+B u / Marija / jiktbu / pawlu / lil / xulxin | Pawlu u Marija jiktbu lil xulxin. | "Pawlu and Marija write to each other."
+@summary
+- **lil, ma', minn, ħdejn xulxin**.
+- **iltaqa', iġġieled, tkellem**: inside the verb.
+
+LESSON 65 | Derived Semitic Verb Forms | Selected frequent patterns with t-/n-, gemination, causatives and lexical meanings; teach through actual verb families.
+@intro
+Double a letter, add a **t-** or **n-**, and a new verb is born from the old root.
+@rules
+## Double middle: do it hard, or make it happen
+D slots kiser:he broke | kisser:he smashed
+- **daħal** went in, **daħħal** put in; **niżel** went down, **niżżel** took down; **wasal** arrived, **wassal** took (somebody) there.
+## t-: it happens, with others
+- **kisser: tkisser** got smashed; **għallem** taught, **tgħallem** learnt; **kellem** spoke to, **tkellem** spoke.
+## n-: it gets done
+- **kiser: nkiser** broke; **fetaħ: nfetaħ** opened (lesson 66).
+## -t- inside
+- **ltaqa'** met, **ftakar** remembered, **xtara** bought.
+## st-
+- **staqsa** asked, **stenna** waited.
+## Colours, qualities
+- **ħmar** turned red, **kiber** grew.
+## Learn them as words
+- the pattern helps you guess, not decide.
+@tables
+T One root, new verbs
+Plain | Doubled | With t-
+kiser broke | kisser smashed | tkisser got smashed
+– | għallem taught | tgħallem learnt
+– | kellem spoke to | tkellem spoke
+daħal entered | daħħal put in | –
+@examples
+Kisirt it-tazza. = I broke the glass.
+Kissru kollox. = They smashed everything.
+It-tazza nkisret. = The glass broke.
+Daħħal il-karozza! = Bring the car in!
+Għallimni! = Teach me!
+Tgħallimt il-Malti. = I learnt Maltese.
+Pawlu wassalni d-dar. = Pawlu took me home.
+Kellimt lit-tabib. = I spoke to the doctor.
+Niżżel il-borża! = Take the bag down!
+Niftakar kollox. = I remember everything.
+Staqsieni xi ħaġa. = He asked me something.
+Ħmart. = I blushed.
+@transform
+> Go in, put in
+Dħalt. = I went in.
+Daħħalt il-borża. = I brought the bag in.
+> Teach, learn
+Ngħallem il-Malti. = I teach Maltese.
+Nitgħallem il-Malti. = I learn Maltese.
+@dialogue
+A: X'ġara? = What happened?
+B: It-tazza nkisret. = The glass broke.
+A: Waħidha? = By itself?
+B: Le, il-qattus għenha! = No, the cat helped it!
+@mistakes
+Ngħallem for "I learn" | Nitgħallem | **t-**.
+Dħalt il-borża | Daħħalt il-borża | Put in: doubled.
+Nkellem ma' Pawlu | Nitkellem ma' Pawlu | **tkellem ma'**.
+@exercises
+F Ni___għallem il-Malti. (learn) | t | **t-**.
+F It-tazza ___kisret. (broke) | n | By itself.
+F Da___al il-karozza! (bring in) | ħħ | Doubled.
+F Pawlu wa___alni d-dar. (took) | ss | Doubled.
+M "He smashed": | kiser / kisser | 2 | Doubled.
+M "I spoke to the doctor": | Kellimt lit-tabib. / Tkellimt lit-tabib. | 1 | **kellem lil**.
+T I'm learning Maltese. | Qed nitgħallem il-Malti. | **t-**.
+T I remember. | Niftakar. | **ftakar**.
+B pawlu / wassalni / bil-karozza / d-dar | Pawlu wassalni d-dar bil-karozza. | "Pawlu took me home by car."
+@summary
+- Doubled: harder, or make happen. **t-**: gets done, does for oneself. **n-**: by itself.
+- **kiser, kisser, tkisser, nkiser**.
+
+LESSON 66 | Passive-like and Middle Verbs | Derived stems such as nkiteb and related examples, result/state forms and agent avoidance.
+@intro
+The door opened. The car was sold. Who did it? The verb with **n-** or **t-** doesn't say.
+@rules
+## n-, with a helping i
+D slots n-:gets | fetaħ:opened | infetaħ:was opened
+- **inkiteb** was written, **ingħalaq** closed, **inkiser** broke, **insteraq** was stolen, **instab** was found, **inbiegħ** was sold, **inbena** was built.
+## Present
+- **jinfetaħ, jinkiteb, jinbiegħ**: also "can be": **Jinstema' kollox.** Everything can be heard.
+## t-
+- **ittiekel** was eaten, **tkisser, tħassar** went off, was cancelled.
+## Feminine, several
+- **inkitbet, inkitbu; insterqet**.
+## They instead
+- **Bnew id-dar.** They built the house.
+## State: adjective
+- **Il-bieb miftuħ.** (lesson 74)
+@tables
+T Do and be done
+Somebody did | It was done | English
+kiteb | inkiteb | write
+fetaħ | infetaħ | open
+seraq | insteraq | steal
+sab | instab | find
+biegħ | inbiegħ | sell
+@examples
+Il-bieb infetaħ. = The door opened.
+Il-ktieb inkiteb f'Malta. = The book was written in Malta.
+Il-karozza nbiegħet. = The car was sold.
+Ir-rota nsterqet! = The bike was stolen!
+Iċ-ċavetta nstabet. = The key was found.
+Il-ħanut jingħalaq fis-sebgħa. = The shop closes at seven.
+Il-knisja nbniet fl-1700. = The church was built in 1700.
+Il-pastizzi ttieklu kollha. = The pastizzi were all eaten.
+Jinstema' kollox. = Everything can be heard.
+Dan ma jittikilx. = This can't be eaten.
+Il-ħalib tħassar. = The milk has gone off.
+Serquli l-karozza. = They stole my car.
+@transform
+> Somebody, nobody named
+Pawlu fetaħ il-bieb. = Pawlu opened the door.
+Il-bieb infetaħ. = The door opened.
+> Was, is, can be
+inkiteb = was written
+jinkiteb = is written, can be written
+@dialogue
+A: X'ġara mill-pastizzi? = What happened to the pastizzi?
+B: Ittieklu. = They were eaten.
+A: Minn min? = By whom?
+B: Ma nafx. Kienu tajbin! = I don't know. They were good!
+@mistakes
+Il-bieb fetaħ. for "opened" | Il-bieb infetaħ. | **n-**.
+Il-karozza nbiegħ. | Il-karozza nbiegħet. | Feminine.
+Il-pastizzi ttiekel. | Il-pastizzi ttieklu. | Several.
+@exercises
+F Il-bieb ___fetaħ. | in | By itself.
+F Il-karozza nbiegħ___. | et | Feminine.
+F Il-pastizzi ttiekl___. | u | Several.
+F Il-ktieb ___kiteb f'Malta. | in | Was written.
+M "The key was found": | Iċ-ċavetta sabet. / Iċ-ċavetta nstabet. | 2 | **instab**.
+M **Jinstema'** means: | it can be heard / he hears | 1 | **n-** + present.
+T The bike was stolen. | Ir-rota nsterqet. | Feminine.
+T The door closed. | Il-bieb ingħalaq. | **n-**.
+B id-dar / is-sena / l-oħra / il-qadima / nbiegħet | Id-dar il-qadima nbiegħet is-sena l-oħra. | "The old house was sold last year."
+@summary
+- **in-** (or **t-**): was done, happens, can be done.
+- Agrees: **-et, -u**. Or "they": **serquli**.
+
+LESSON 67 | Causatives | Root-pattern causatives and expressions with ġiegħel/ħalla; person/object and dependent imperfect clauses.
+@intro
+Make somebody do it, let somebody do it: **ġiegħel** and **ħalla**, or a doubled verb. And a review of Part 5.
+@rules
+## In one verb: doubled
+- **bekka** made cry, **daħħak** made laugh, **raqqad** put to sleep, **libbes** dressed, **fakkar** reminded, **waqqaf** stopped.
+## make: ġiegħel + person + present
+D slots Ġegħelni:he made me | nistenna:I wait
+- **iġegħelni** he makes me, **ġegħluni** they made me. The second verb shows the person who does it.
+## let: ħalla
+- **Ħallini norqod!** Let me sleep! **Ma jħallinix.** He won't let me.
+## ask, tell to: + biex
+- **Għidtlu biex jiġi.**
+## have it done
+- repair: **Il-mekkanik sewwieli l-karozza.** I had the car repaired: say plainly who did it.
+@tables
+T Make and let
+Maltese | English
+Ġegħelni niekol. | He made me eat.
+Ħallieni niekol. | He let me eat.
+Għinni niekol! | Help me eat!
+Rajtu jiekol. | I saw him eating.
+@examples
+Ġegħelni nistenna. = He made me wait.
+Ħallini norqod! = Let me sleep!
+Daħħaktni! = You made me laugh!
+Ommi ġġegħelni nistudja. = My mother makes me study.
+Ma jħallinix immur. = He won't let me go.
+Raqqadt it-tarbija. = I put the baby to sleep.
+Fakkarni għada! = Remind me tomorrow!
+Il-film bekkieni. = The film made me cry.
+Ħallih jidħol! = Let him in!
+Waqqaf il-karozza! = Stop the car!
+Rajtha titlaq. = I saw her leave.
+Għinni nsib iċ-ċavetta! = Help me find the key!
+@transform
+> Do, make do
+Bkejt. = I cried.
+Il-film bekkieni. = The film made me cry.
+> Review: him, it to him
+Nagħtih il-ktieb. = I give him the book.
+Nagħtihulu. = I give it to him.
+@dialogue
+A: Ommok tħallik toħroġ? = Does your mother let you go out?
+B: Iva, imma ġġegħelni niekol qabel. = Yes, but she makes me eat first.
+A: U wara? = And afterwards?
+B: Wara ma nistax nimxi! = Afterwards I can't walk!
+@mistakes
+Ġegħelni jistenna. | Ġegħelni nistenna. | I wait.
+Ħalli jien norqod! | Ħallini norqod! | Ending.
+Ħallini torqod! | Ħallini norqod! | I sleep.
+@exercises
+F Ħalli___ norqod! (me) | ni | Me.
+F Ġegħelni ___istenna. (I) | n | I do it.
+F Da___aktni! (made me laugh) | ħħ | Doubled.
+F Ħalli___ jidħol! (him) | h | Him.
+M Review, "I love you": | Inħobbok. / Inħobb int. | 1 | Ending.
+M Review, "I didn't see him": | Ma rajtxu. / Ma rajtux. | 2 | **-x** last.
+M Review, "I see Pawlu": | Nara lil Pawlu. / Nara Pawlu. | 1 | Person.
+T Review: We help each other. | Ngħinu lil xulxin. | **lil xulxin**.
+T Review: Tell me! (one person) | Għidli! | **-li**.
+T Let me see! (**ħalla**) | Ħallini nara! | I see.
+B ommi / dejjem / iġġegħelni / ħafna / niekol | Ommi dejjem iġġegħelni niekol ħafna. | "My mother always makes me eat a lot."
+@summary
+- Doubled verb; **ġiegħel** make, **ħalla** let + present of the doer.
+- Part 5: **narah, lil, -li, lilu, nagħtihulu, ma … x, xulxin**.

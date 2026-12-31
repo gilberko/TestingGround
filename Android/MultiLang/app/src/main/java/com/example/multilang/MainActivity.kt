@@ -74,17 +74,15 @@ fun MultiLangApp() {
         screenStates.SaveableStateProvider(route.toString()) {
             val here = route
             val language = here.language
-            val folder = language?.courseFolder
             when {
                 language == null -> HomeScreen(onLanguageClick = { route = Route(it) })
-                folder == null -> NotAvailableScreen(language, onBack = goBack)
                 !here.inCourse -> LanguageScreen(
                     language = language,
                     onMiniCourseClick = { route = here.copy(inCourse = true) },
                     onBack = goBack,
                 )
                 else -> {
-                    val course = rememberCourse(folder)
+                    val course = rememberCourse(language.courseFolder)
                     val part = here.part?.let { course?.part(it) }
                     val lesson = part?.lessons?.find { it.number == here.lesson }
                     when {

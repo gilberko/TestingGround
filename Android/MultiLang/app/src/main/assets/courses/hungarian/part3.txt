@@ -1,0 +1,744 @@
+PART 3 | Past, Future and Commands | Intermediate
+
+LESSON 36 | Simple Past – Indefinite | Past -t/-tt, linking vowel and personal endings; completed and ongoing context.
+@intro
+One past tense does the work of "went, was going, have gone". Its sign is **-t** or **-tt**.
+@rules
+## Form, set one
+D slots tanul-:study | -t-:past | -am:I | tanultam:I studied
+- back **-am, -ál, –, -unk, -atok, -ak**; front **-em, -él, –, -ünk, -etek, -ek**.
+## -t or -ott / -ett / -ött?
+- after **l, r, n, ny, j**: **-t**: **tanult, kért**. After two consonants or **-ít**: everywhere **-ott, -ett**: **mondott, tanított, értett**. Most others: only for "he": **olvasott**, but **olvastam**; **nézett, néztem**.
+## to be
+- **voltam, voltál, volt, voltunk, voltatok, voltak**.
+## Irregular
+- **megy: mentem, ment; jön: jöttem, jött; eszik: ettem, evett; iszik: ittam, ivott; lesz: lett**.
+## Is, was
+- Now "was" is never left out: **Péter tanár volt.**
+@tables
+T Past, set one
+Person | tanul | olvas | van
+én | tanultam | olvastam | voltam
+te | tanultál | olvastál | voltál
+ő | tanult | olvasott | volt
+mi | tanultunk | olvastunk | voltunk
+ti | tanultatok | olvastatok | voltatok
+ők | tanultak | olvastak | voltak
+@examples
+Tegnap otthon voltam. = I was at home yesterday.
+Sokat dolgoztunk. = We worked a lot.
+Péter könyvet olvasott. = Péter was reading a book.
+Hol voltál? = Where were you?
+Moziba mentem. = I went to the cinema.
+Anna későn jött. = Anna came late.
+Mit ettél? = What did you eat?
+Sokat ittak. = They drank a lot.
+Nem aludtam jól. = I didn't sleep well.
+Pécsen laktunk. = We lived in Pécs.
+Nem volt időm. = I had no time.
+Láttam egy jó filmet. = I saw a good film.
+@transform
+> Now and then
+Budapesten lakom. = I live in Budapest.
+Budapesten laktam. = I lived in Budapest.
+> The "is" comes back
+Péter tanár. = Péter is a teacher.
+Péter tanár volt. = Péter was a teacher.
+@dialogue
+A: Hol voltál tegnap? = Where were you yesterday?
+B: Otthon. Tanultam. = At home. I was studying.
+A: Hívtalak! = I rang you!
+B: Aludtam. Tanulás közben! = I was asleep. While studying!
+@mistakes
+Én volt otthon. | Otthon voltam. | Ending for I.
+Péter olvast. | Péter olvasott. | He: **-ott**.
+Tegnap moziba megyek. | Tegnap moziba mentem. | Yesterday: past.
+@exercises
+F Tegnap otthon vol___. (I) | tam | I.
+F Péter könyvet olvas___. | ott | He.
+F Moziba men___. (I) | tem | Front.
+F Hol vol___? (you) | tál | You.
+F Anna későn ___. (came) | jött | Irregular.
+M "He ate": | evett / esztett | 1 | Irregular.
+M "I had no time": | Nincs volt időm. / Nem volt időm. | 2 | **nem volt**.
+T We lived in Budapest. | Budapesten laktunk. | **-unk**.
+T I saw a film. | Láttam egy filmet. | Set one.
+B este / mentünk / moziba / Annával / tegnap | Tegnap este moziba mentünk Annával. | "Last night we went to the cinema with Anna."
+@summary
+- **-t / -tt** + **-am/-em, -ál/-él, –, -unk/-ünk, -atok/-etek, -ak/-ek**.
+- He often **-ott/-ett/-ött**.
+- **voltam, mentem, jöttem, ettem, ittam**.
+
+LESSON 37 | Simple Past – Definite | Past definite conjugation and special third-person objects; frequent irregular stems.
+@intro
+I saw the film, he read the book: set two in the past.
+@rules
+## Endings
+D slots lát-:see | -t-:past | -am:I, it | láttam:I saw it
+- back **-am, -ad, -a, -uk, -átok, -ák**; front **-em, -ed, -e, -ük, -étek, -ék**.
+## "I" is the same in both sets
+- **Láttam egy filmet. Láttam a filmet.**
+## He
+- **látta, kérte, olvasta, nézte**: the only place where **-ott** goes: **olvasott / olvasta**.
+## I … you
+- **láttalak, szerettelek, vártalak**.
+## Irregular
+- **tette, vette, vitte, hitte; ette, itta**.
+@tables
+T Two sets in the past
+Person | a film | the film
+én | láttam | láttam
+te | láttál | láttad
+ő | látott | látta
+mi | láttunk | láttuk
+ők | láttak | látták
+@examples
+Láttam a filmet. = I saw the film.
+Péter olvasta a könyvet. = Péter has read the book.
+Láttad Annát? = Did you see Anna?
+Megkérdeztük a tanárt. = We asked the teacher.
+Nem tudtam. = I didn't know.
+Elvitték a kocsit. = They took the car away.
+Ki vette ezt? = Who bought this?
+Tegnap láttalak. = I saw you yesterday.
+Anna itta meg a kávét. = It was Anna who drank the coffee.
+Nem hitte el. = He didn't believe it.
+Szerettem azt a házat. = I loved that house.
+Hol vetted ezt a kabátot? = Where did you buy this coat?
+@transform
+> a, the
+Péter olvasott egy könyvet. = Péter read a book.
+Péter olvasta a könyvet. = Péter read the book.
+> Now and then
+Látom a házat. = I see the house.
+Láttam a házat. = I saw the house.
+@dialogue
+A: Láttad a szemüvegemet? = Have you seen my glasses?
+B: Igen, láttam. = Yes, I have.
+A: Hol? = Where?
+B: Az orrodon. = On your nose.
+@mistakes
+Péter olvasott a könyvet. | Péter olvasta a könyvet. | The.
+Láttál Annát? | Láttad Annát? | A name: set two.
+Láttam téged. as the normal form | Láttalak. | I + you.
+@exercises
+F Péter olvas___ a könyvet. | ta | He, the.
+F Lát___ Annát? (you) | tad | You, name.
+F Ki ve___ ezt? | tte | This.
+F Tegnap lát___. (I, you) | talak | **-lak**.
+F Nem tud___. (I didn't know) | tam | I.
+M "We saw the film": | Láttunk a filmet. / Láttuk a filmet. | 2 | The.
+M "They saw a film": | Láttak egy filmet. / Látták egy filmet. | 1 | A.
+T I saw the house. | Láttam a házat. | The.
+T Where did you buy this? (friend) | Hol vetted ezt? | **vesz: vetted**.
+B új / tegnap / láttuk / az / filmet | Tegnap láttuk az új filmet. | "We saw the new film yesterday."
+@summary
+- **-am/-em, -ad/-ed, -a/-e, -uk/-ük, -átok/-étek, -ák/-ék**.
+- "I" the same in both. He: **látott egy, látta a**.
+- I + you: **láttalak**.
+
+LESSON 38 | Time and Aspect | No mandatory present perfect/imperfect opposition; time adverbs, verbal prefixes, context and completion.
+@intro
+Have read, was reading, read: one past tense. Prefixes and time words draw the picture.
+@rules
+## No perfect tense
+- **Láttad már?** Have you seen it yet? **Láttad tegnap?** Did you see it yesterday?
+## Going on or done?
+D slots Olvastam:I was reading | a könyvet:the book
+D slots Elolvastam:I read to the end | a könyvet:the book
+- The prefix finishes the job.
+## Still going on: present
+- **Két éve itt lakom.** I've lived here for two years.
+## Words that help
+- **már** already, **még nem** not yet, **éppen** just now, **sokáig** for a long time, **végül** in the end.
+## Order
+- **miután** after, **mielőtt** before, **már** for "had": **Mire jöttem, már elment.**
+@tables
+T Going on and done
+Going on | Done
+olvasta was reading it | elolvasta read it through
+írta was writing it | megírta finished writing it
+ette was eating it | megette ate it up
+tanulta was learning it | megtanulta learnt it
+@examples
+Láttad már ezt a filmet? = Have you seen this film yet?
+Még nem láttam. = I haven't seen it yet.
+Elolvastam a könyvet. = I've read the book (to the end).
+Egész nap olvastam. = I was reading all day.
+Két éve itt lakom. = I've lived here for two years.
+Megettem az almát. = I ate up the apple.
+Amikor hívtál, aludtam. = When you rang, I was sleeping.
+Mire jöttem, már elment. = By the time I came, she had left.
+Már ettem. = I've already eaten.
+Voltál már Magyarországon? = Have you ever been to Hungary?
+Végül megtaláltam. = In the end I found it.
+Régóta várok. = I've been waiting for a long time.
+@transform
+> Going on, done
+Írtam a levelet. = I was writing the letter.
+Megírtam a levelet. = I wrote the letter (it's finished).
+> Still going on, over
+Két éve itt lakom. = I've lived here for two years.
+Két évig itt laktam. = I lived here for two years.
+@dialogue
+A: Elolvastad a könyvet? = Have you read the book?
+B: Olvastam. = I was reading it.
+A: De elolvastad? = But did you finish it?
+B: Elaludtam rajta! = I fell asleep on it!
+@mistakes
+Két éve itt laktam. for "still living here" | Két éve itt lakom. | Present.
+Looking for "have" | Láttam már. | Past + **már**.
+Megolvastam a könyvet. | Elolvastam a könyvet. | Each verb has its prefix.
+@exercises
+F ___olvastam a könyvet. (to the end) | El | Prefix.
+F Láttad ___ ezt a filmet? (yet) | már | Question.
+F Két ___ itt lakom. (for years) | éve | Still going on.
+F ___ettem az almát. (up) | Meg | Prefix.
+M "I was reading all day": | Egész nap olvastam. / Egész nap elolvastam. | 1 | Going on.
+M "I haven't eaten yet": | Már nem ettem. / Még nem ettem. | 2 | **még nem**.
+T I've already seen it. | Már láttam. | Set two.
+T When you rang, I was sleeping. (friend) | Amikor hívtál, aludtam. | **amikor**.
+B elaludt / Anna / hazaértem / már / mire | Mire hazaértem, Anna már elaludt. | "By the time I got home, Anna had already fallen asleep."
+@summary
+- One past. **már, még nem, éppen** add detail.
+- Prefix = done: **elolvasta, megette**.
+- Still going on: present + **éve, óta**.
+
+LESSON 39 | Verbal Prefixes – Be, Ki, Fel, Le | Direction, telicity and meaning shifts; prefix before verb in neutral statements.
+@intro
+In, out, up, down: little words glued to the front of a verb. **Bemegy, kimegy.**
+@rules
+## Direction
+D slots be:in | megy:goes | bemegy:goes in
+- **be-** in, **ki-** out, **fel-** up (also **föl-**), **le-** down.
+## New meanings
+- **bekapcsol** switch on, **kikapcsol** off; **felkel** get up, **lefekszik** go to bed; **kinyit** open, **becsuk** close; **felhív** ring; **leír** write down; **kifizet** pay.
+## Where does it stand?
+- Neutral: glued in front: **Bemegyek a házba.**
+- "Not", question word, spotlight: behind: **Nem megyek be. Mikor mész be?**
+## Prefix + ending say it together
+- **bemegy a házba, kijön a házból, felmegy a hegyre, lejön a hegyről**.
+@tables
+T Four directions
+Prefix | go | English
+be- | bemegy | go in
+ki- | kimegy | go out
+fel- | felmegy | go up
+le- | lemegy | go down
+@examples
+Bemegyek a házba. = I'm going into the house.
+Kimegyünk a kertbe. = We're going out into the garden.
+Hétkor felkelek. = I get up at seven.
+Kinyitom az ablakot. = I'm opening the window.
+Becsukod az ajtót? = Will you close the door?
+Este felhívlak. = I'll ring you in the evening.
+Nem megyek be. = I'm not going in.
+Mikor kelsz fel? = When do you get up?
+Leírom a címet. = I'll write down the address.
+Kikapcsoltam a tévét. = I switched off the TV.
+Lefekszem. = I'm going to bed.
+Ki fizeti ki a számlát? = Who's paying the bill?
+@transform
+> Yes and no
+Bekapcsolom a rádiót. = I'm switching on the radio.
+Nem kapcsolom be a rádiót. = I'm not switching on the radio.
+> Up, down
+Felmegyek a hegyre. = I'm going up the hill.
+Lejövök a hegyről. = I'm coming down the hill.
+@dialogue
+A: Mikor kelsz fel? = When do you get up?
+B: Hatkor felkelek. = I get up at six.
+A: És utána? = And then?
+B: Kikapcsolom az órát és lefekszem! = I switch off the alarm and go to bed!
+@mistakes
+Nem bemegyek. | Nem megyek be. | After "not": behind.
+Mikor felkelsz? | Mikor kelsz fel? | After a question word.
+Megyek be a házba. as neutral | Bemegyek a házba. | Glued.
+@exercises
+F ___megyek a házba. (in) | Be | Prefix.
+F Hétkor ___kelek. (up) | fel | Get up.
+F Nem megyek ___. (in) | be | Behind.
+F ___nyitom az ablakot. (open) | Ki | Open.
+F Mikor kelsz ___? | fel | Behind.
+M "I'm not switching on the TV": | Nem kapcsolom be a tévét. / Nem bekapcsolom a tévét. | 1 | Behind.
+M "close the door": | kinyitja az ajtót / becsukja az ajtót | 2 | The other: open.
+T I'll ring you in the evening. (friend) | Este felhívlak. | **-lak**.
+T We're going out. | Kimegyünk. | **ki-**.
+B reggel / fel / minden / kelek / hétkor | Minden reggel hétkor kelek fel. | "I get up at seven every morning."
+@summary
+- **be, ki, fel, le** + verb: direction or new meaning.
+- Neutral: in front. **nem**, question, spotlight: behind.
+
+LESSON 40 | Verbal Prefixes – Meg, El, Át, Vissza | Completion, movement and lexical meanings; not mechanical aspect pairs.
+@intro
+**Meg-** finishes, **el-** leaves, **át-** crosses, **vissza-** returns. More or less.
+@rules
+## meg-: done, arrived at a result
+D slots meg:done | csinál:make | megcsinál:get done
+- **megeszik** eat up, **megvesz** buy, **megért** understand, **megnéz** have a look, **megmond** tell, **megtalál** find.
+## el-: away, finished
+- **elmegy** go away, **elad** sell, **elfelejt** forget, **elolvas** read through, **eltörik** break.
+## át-, vissza-, haza-, össze-, oda-, ide-
+- **átmegy** cross, **visszajön** come back, **hazamegy** go home, **összead** add up, **odaad** hand over, **idejön** come here.
+## Not mechanical
+- With or without may be another verb: **ad** give, **elad** sell, **megad** repay, provide, **felad** post, give up.
+## Answer with the prefix alone
+- **Megcsináltad? Meg.** Did you do it? Yes!
+@tables
+T One verb, many prefixes
+Verb | English
+ad | give
+elad | sell
+odaad | hand over
+felad | post, give up
+visszaad | give back
+@examples
+Megcsináltam! = I've done it!
+Megveszem a kabátot. = I'm buying the coat.
+Elmegyek. = I'm leaving.
+Elfelejtettem. = I forgot.
+Holnap visszajövök. = I'll come back tomorrow.
+Átmegyünk az utcán. = We're crossing the street.
+Megtaláltad a kulcsot? = Did you find the key?
+Meg. = Yes, I did.
+Hazamegyünk. = We're going home.
+Eladtuk a házat. = We've sold the house.
+Visszaadom a könyvet. = I'll give the book back.
+Eltört a pohár. = The glass broke.
+@transform
+> With and without
+Csinálom. = I'm doing it.
+Megcsinálom. = I'll get it done.
+> There and back
+Odamegyek. = I'm going there.
+Visszajövök. = I'm coming back.
+@dialogue
+A: Megvetted a kenyeret? = Did you buy the bread?
+B: Meg. = Yes.
+A: És a tejet? = And the milk?
+B: Elfelejtettem. Megyek vissza! = I forgot. I'm going back!
+@mistakes
+Nem megértem. | Nem értem. | "Not": plain verb.
+Adtam a házat. for "sold" | Eladtam a házat. | **elad**.
+Nem megvettem. | Nem vettem meg. | Behind.
+@exercises
+F ___felejtettem. (I forgot) | El | Fixed.
+F Holnap ___jövök. (back) | vissza | Return.
+F ___csináltam! (done) | Meg | Result.
+F Nem vettem ___. | meg | Behind.
+F ___megyünk az utcán. (across) | Át | Cross.
+M Short "yes" to **Megvetted?**: | Meg. / Vettem van. | 1 | Prefix alone.
+M "He sold the car": | Odaadta az autót. / Eladta az autót. | 2 | The other: handed over.
+T We're going home. | Hazamegyünk. | **haza-**.
+T I've found the key. | Megtaláltam a kulcsot. | **meg-**.
+B visszaadom / könyvet / neked / a / holnap | Holnap visszaadom neked a könyvet. | "I'll give you back the book tomorrow."
+@summary
+- **meg-** result, **el-** away, done, **át-** across, **vissza-** back, **haza-** home, **oda-, ide-**.
+- Learn verb and prefix together.
+- Answer: **Meg.**
+
+LESSON 41 | Past Habits and Ongoing Actions | Szokott/szoktam, éppen, imperfective meaning using context or ongoing constructions.
+@intro
+Usually: **szoktam**. Right now: **éppen**. One looks like the past but means the present!
+@rules
+## Usually: past of szokik + -ni
+D slots Reggel:in the morning | kávét:coffee | szoktam inni:I usually drink
+- Set one, set two by the object: **Szoktam olvasni. El szoktam olvasni az újságot.**
+## Used to
+- add a time: **Régen sokat szoktunk kirándulni**, or just past + **régen, gyerekkoromban**.
+## In the middle of
+- **éppen**: **Éppen eszem.** Past: **Éppen ettem, amikor hívtál.**
+## Prefix behind = in progress
+- **Mentem be, amikor …** I was just going in when.
+## The whole time
+- **egész nap, folyton**.
+@tables
+T Habit and moment
+Hungarian | English
+Teát iszom. | I'm having tea.
+Teát szoktam inni. | I usually have tea.
+Éppen teát iszom. | I'm just having tea.
+Régen teát ittam. | I used to drink tea.
+@examples
+Reggel kávét szoktam inni. = I usually drink coffee in the morning.
+Mit szoktál csinálni este? = What do you usually do in the evening?
+Éppen eszem. = I'm just eating.
+Régen Pécsen laktunk. = We used to live in Pécs.
+Nem szoktam dohányozni. = I don't smoke.
+Éppen aludtam, amikor hívtál. = I was just sleeping when you rang.
+Mentem haza, amikor találkoztunk. = I was on my way home when we met.
+Hétvégén kirándulni szoktunk. = At weekends we usually go hiking.
+Gyerekkoromban sokat olvastam. = As a child I read a lot.
+Péter folyton beszél. = Péter talks all the time.
+Itt szoktam vásárolni. = I usually shop here.
+Mit csinálsz éppen? = What are you doing right now?
+@transform
+> Now, usually
+Busszal megyek. = I'm going by bus.
+Busszal szoktam menni. = I usually go by bus.
+> Usually, used to
+Kávét szoktam inni. = I usually drink coffee.
+Régen kávét ittam. = I used to drink coffee.
+@dialogue
+A: Szoktál sportolni? = Do you usually do any sport?
+B: Régen sokat fociztam. = I used to play football a lot.
+A: És most? = And now?
+B: Most nézni szoktam! = Now I usually watch it!
+@mistakes
+Szoktam ittam kávét. | Kávét szoktam inni. | **-ni**.
+szoktam read as "I used to" | I usually do | Present meaning.
+Vagyok evés. | Éppen eszem. | Just the present.
+@exercises
+F Reggel kávét ___ inni. (I usually) | szoktam | Habit.
+F Mit szoktál csinál___? | ni | Infinitive.
+F ___ eszem. (just now) | Éppen | Moment.
+F ___ Pécsen laktunk. (in the past) | Régen | Used to.
+M "I usually go by bus": | Busszal szoktam menni. / Busszal szoktam megyek. | 1 | **-ni**.
+M "I don't smoke" (habit): | Éppen nem dohányzom. / Nem szoktam dohányozni. | 2 | Habit.
+T I usually shop here. | Itt szoktam vásárolni. | **szoktam**.
+T I'm just eating. | Éppen eszem. | **éppen**.
+B szoktunk / hétvégén / sokat / aludni | Hétvégén sokat szoktunk aludni. | "At weekends we usually sleep a lot."
+@summary
+- **szoktam** + **-ni**: I usually.
+- **éppen**: right now. **régen** + past: used to.
+
+LESSON 42 | Future Plans | Fog + infinitive, present + future time, majd and no obligatory future tense in all future contexts.
+@intro
+Tomorrow I'm coming: the present is enough. **Fogok jönni** when you want a real "will".
+@rules
+## Present + time word
+- **Holnap jövök.** With a prefix the present is often future anyway: **Megcsinálom.** I'll do it.
+## fog + -ni
+D slots fogok:I will | tanulni:study
+- set one **fogok, fogsz, fog, fogunk, fogtok, fognak**; set two **fogom, fogod, fogja, fogjuk, fogjátok, fogják**.
+- **Holnap tanulni fogok. Meg fogom csinálni.**
+## to be: own future
+- **leszek, leszel, lesz, leszünk, lesztek, lesznek**: **Holnap otthon leszek.**
+## majd
+- "then, some time": **Majd felhívlak.** promises, puts off.
+## Prefix
+- splits off: **meg fogom enni**.
+@tables
+T will be, will
+Person | be | fog
+én | leszek | fogok
+te | leszel | fogsz
+ő | lesz | fog
+mi | leszünk | fogunk
+ők | lesznek | fognak
+@examples
+Holnap jövök. = I'm coming tomorrow.
+Holnap otthon leszek. = I'll be at home tomorrow.
+Magyarul fogok tanulni. = I'm going to learn Hungarian.
+Meg fogom csinálni. = I will do it.
+Majd felhívlak. = I'll ring you (some time).
+Jövőre Budapestre költözünk. = Next year we're moving to Budapest.
+Jó lesz! = It'll be good!
+Esni fog. = It's going to rain.
+Mikor leszel kész? = When will you be ready?
+Segíteni fogok neked. = I'll help you.
+Lesz időd holnap? = Will you have time tomorrow?
+Majd meglátjuk. = We'll see.
+@transform
+> Is, will be
+Ma itt vagyok. = I'm here today.
+Holnap itt leszek. = I'll be here tomorrow.
+> Present, fog
+Megveszem. = I'll buy it.
+Meg fogom venni. = I'm going to buy it.
+@dialogue
+A: Mikor csinálod meg? = When are you going to do it?
+B: Majd. = Later.
+A: Mikor lesz az a majd? = When will that "later" be?
+B: Majd megmondom! = I'll tell you later!
+@mistakes
+Holnap otthon vagyok fogok. | Holnap otthon leszek. | **lesz**.
+Fogok megyek. | Menni fogok. | **-ni**.
+Fogok megcsinálni. | Meg fogom csinálni. | Prefix first, set two.
+@exercises
+F Holnap otthon ___. (I'll be) | leszek | Own future.
+F Magyarul ___ tanulni. (I will) | fogok | Set one.
+F Meg ___ csinálni. (I will, it) | fogom | Set two.
+F ___ felhívlak. (some time) | Majd | Promise.
+F Jó ___! (it will be) | lesz | He, it.
+M "It's going to rain": | Esni fog. / Esik fog. | 1 | **-ni**.
+M "I will eat it up": | Megfogom enni. / Meg fogom enni. | 2 | Written apart; **megfog**: catch.
+T We'll be here. | Itt leszünk. | **leszünk**.
+T I'm coming tomorrow. | Holnap jövök. | Present.
+B tanulni / magyarul / fogok / jövőre | Jövőre magyarul fogok tanulni. | "Next year I'm going to learn Hungarian."
+@summary
+- Present + **holnap**; **leszek** will be; **fogok / fogom** + **-ni**.
+- **Meg fogom csinálni**: prefix in front.
+- **majd**: later.
+
+LESSON 43 | Future Negation and Intentions | Nem fog, akar, készül, majd and prefix placement.
+@intro
+I won't, I don't want to, I'm planning to: how "not" moves the prefix.
+@rules
+## Not + fog
+D slots Nem:not | fogom:I will | megcsinálni:do it
+- **nem fog** goes in front, the prefix stays glued to the infinitive: **Nem fogom megcsinálni.** Yes: **Meg fogom csinálni.**
+## will not be
+- **nem leszek; nem lesz időm**.
+## Intentions
+- **akarok** want, **szeretnék** would like, **tervezem, hogy**, **készülök** get ready, plan to: **Budapestre készülök.** **szándékozom** (formal).
+## Just about to
+- **éppen indulni akartam** I was just about to leave.
+## No longer
+- **többet nem** no more.
+@tables
+T Prefix on the move
+Yes | No
+Megcsinálom. | Nem csinálom meg.
+Meg fogom csinálni. | Nem fogom megcsinálni.
+El akarok menni. | Nem akarok elmenni.
+@examples
+Nem fogom elfelejteni. = I won't forget it.
+Nem leszek otthon. = I won't be at home.
+Nem lesz időm. = I won't have time.
+El akarok menni. = I want to go away.
+Nem akarok elmenni. = I don't want to go away.
+Mit fogsz csinálni? = What are you going to do?
+Nyáron Olaszországba készülünk. = We're planning to go to Italy in summer.
+Éppen indulni akartam. = I was just about to leave.
+Azt tervezem, hogy házat veszek. = I'm planning to buy a house.
+Nem fog esni. = It won't rain.
+Többet nem csinálom. = I won't do it any more.
+Meg akarom venni. = I want to buy it.
+@transform
+> Yes, no
+Meg fogom venni. = I'm going to buy it.
+Nem fogom megvenni. = I'm not going to buy it.
+> Will be, won't be
+Holnap itt leszek. = I'll be here tomorrow.
+Holnap nem leszek itt. = I won't be here tomorrow.
+@dialogue
+A: Meg fogod enni a süteményt? = Are you going to eat the cake?
+B: Nem fogom megenni. Diétázom. = I'm not going to eat it. I'm on a diet.
+A: Biztos? = Sure?
+B: Holnaptól! Meg akarom kóstolni! = From tomorrow! I want to taste it!
+@mistakes
+Nem meg fogom csinálni. | Nem fogom megcsinálni. | Glued to **-ni**.
+Nem leszem otthon. | Nem leszek otthon. | **leszek**.
+Megakarom venni. | Meg akarom venni. | Three words.
+@exercises
+F Nem ___ elfelejteni. (I will, it) | fogom | Set two.
+F Nem ___ otthon. (I'll be) | leszek | Be.
+F ___ akarok menni. (away) | El | Prefix in front.
+F Nem akarok ___menni. (away) | el | Glued.
+M "I'm not going to buy it": | Nem fogom megvenni. / Meg nem fogom venni. | 1 | Glued.
+M "I want to buy it": | Megakarom venni. / Meg akarom venni. | 2 | Apart.
+T I won't have time. | Nem lesz időm. | **lesz** + my.
+T What are you going to do? (friend) | Mit fogsz csinálni? | Set one.
+B felkelni / fogok / nem / holnap / korán | Holnap nem fogok korán felkelni. | "I'm not going to get up early tomorrow."
+@summary
+- Yes: **Meg fogom csinálni**. No: **Nem fogom megcsinálni**.
+- The same with **akar, tud, szeretne**.
+- **készül**: plan to.
+
+LESSON 44 | Imperative/Subjunctive Forms | J-marker and assimilation, person forms, definite/indefinite patterns and irregulars.
+@intro
+One set of forms gives orders, makes suggestions and follows "I want that". Its sign: **-j-**.
+@rules
+## Form
+D slots vár-:wait | -j-:order | -unk:we | várjunk:let's wait
+- set one **várjak, várj(ál), várjon, várjunk, várjatok, várjanak**; set two **várjam, vár(ja)d, várja, várjuk, várjátok, várják**.
+## j melts
+- **s: olvass!; sz: ússz!; z: nézz!**; short vowel + **t**: **ss**: **fut: fuss!, szeret: szeress!**; **-ít**, consonant + **t**: **ts**: **taníts!, tarts!**
+## Irregular
+- **menj, gyere** (jön; formal **jöjjön**), **egyél, igyál, legyél, tegyél, vegyél, vigyél, higgy**.
+## Short and long
+- **várj** or **várjál**: same.
+## With object: short
+- **Nézd! Add ide! Hozd!**
+@tables
+T Orders to a friend
+Verb | a, nothing | the
+vár | várj! | várd!
+olvas | olvass! | olvasd!
+néz | nézz! | nézd!
+ad | adj! | add!
+vesz | vegyél! | vedd!
+@examples
+Várj! = Wait!
+Nézd! = Look (at it)!
+Olvass többet! = Read more!
+Gyere ide! = Come here!
+Menj haza! = Go home!
+Egyél! = Eat!
+Igyál vizet! = Drink some water!
+Legyél jó! = Be good!
+Várjunk! = Let's wait!
+Vedd meg! = Buy it!
+Add ide a kulcsot! = Give me the key!
+Tanuljatok! = Study! (several)
+@transform
+> You do, do!
+Vársz. = You're waiting.
+Várj! = Wait!
+> a, the
+Hozz egy széket! = Bring a chair!
+Hozd a széket! = Bring the chair!
+@dialogue
+A: Nézd, milyen szép kabát! = Look, what a lovely coat!
+B: Vedd meg! = Buy it!
+A: Nincs pénzem. = I have no money.
+B: Akkor csak nézd! = Then just look at it!
+@mistakes
+Nézj! | Nézz! | **z** swallows **j**.
+Futj! | Fuss! | **t** becomes **ss**.
+Jönj ide! | Gyere ide! | Irregular.
+@exercises
+F Vár___! (wait) | j | Order.
+F Néz___! (look at it) | d | The.
+F ___ ide! (come) | Gyere | Irregular.
+F Vár___! (let's wait) | junk | We.
+F Olvas___ többet! | s | Swallows **j**.
+M "Eat!": | Egyél! / Eszj! | 1 | Irregular.
+M "Buy it!": | Vegyél meg! / Vedd meg! | 2 | It: set two.
+T Go home! (friend) | Menj haza! | **megy: menj**.
+T Give me the key! (**ide**) | Add ide a kulcsot! | Set two.
+B kérlek / pohár / vizet / hozz / egy | Hozz egy pohár vizet, kérlek! | "Bring a glass of water, please!"
+@summary
+- **-j-**, melting into **s, sz, z**, **t** becomes **ss** or **ts**.
+- With "the": **nézd, add, vedd**.
+- **menj, gyere, egyél, igyál, legyél**.
+
+LESSON 45 | Commands and Negative Commands | Menj, menjünk, menjetek, ne menj, formal third-person commands and meg/oda placement.
+@intro
+Go! Don't go! Let's go! Please go! Order puts the prefix behind; "don't" is **ne**.
+@rules
+## Who?
+D slots menj:friend | menjen:polite | menjünk:let's | menjetek:several
+- several polite: **menjenek**.
+## Prefix behind
+- **Menj be! Csukd be az ajtót! Ülj le!**
+## Don't: ne
+- **Ne menj! Ne menj el! Ne csináld!** (**nem** is for statements.)
+## Polite
+- **Üljön le, kérem! Jöjjön be! Tessék leülni!**
+## me, to me
+- **Várj meg! Mondd meg nekem!**
+## Signs
+- **Tilos! Dohányozni tilos!**
+@tables
+T Do and don't
+Do | Don't
+Menj el! | Ne menj el!
+Csináld meg! | Ne csináld meg!
+Üljön le! | Ne üljön le!
+Menjünk! | Ne menjünk!
+@examples
+Ülj le! = Sit down!
+Üljön le, kérem! = Sit down, please! (polite)
+Ne menj el! = Don't go away!
+Ne félj! = Don't be afraid!
+Menjünk! = Let's go!
+Jöjjön be! = Come in! (polite)
+Csukd be az ajtót! = Close the door!
+Ne csináld! = Don't do it!
+Mondd meg nekem! = Tell me!
+Ne beszéljetek! = Don't talk! (several)
+Tilos a dohányzás! = No smoking!
+Várj meg! = Wait for me!
+@transform
+> Yes, no
+Nyisd ki az ablakot! = Open the window!
+Ne nyisd ki az ablakot! = Don't open the window!
+> Friend, polite
+Gyere be! = Come in!
+Jöjjön be! = Come in! (polite)
+@dialogue
+A: Ne ülj oda! = Don't sit there!
+B: Miért ne? = Why not?
+A: Az a kutya széke. = That's the dog's chair.
+B: Akkor hova üljek? = Then where should I sit?
+@mistakes
+Nem menj! | Ne menj! | Orders: **ne**.
+Leülj! as a plain order | Ülj le! | Prefix behind.
+Becsukd az ajtót! | Csukd be az ajtót! | Behind.
+@exercises
+F Ülj ___! (down) | le | Behind.
+F ___ menj el! | Ne | Don't.
+F Csuk___ be az ajtót! | d | The.
+F Men___! (let's go) | jünk | We.
+F Üljön le, ___! (please) | kérem | Polite.
+M To a stranger: | Gyere be! / Jöjjön be! | 2 | Polite.
+M "Don't do it!": | Ne csináld! / Nem csináld! | 1 | **ne**.
+T Don't be afraid! (friend) | Ne félj! | **fél**.
+T Open the window! (friend) | Nyisd ki az ablakot! | **nyit: nyisd**.
+B le / mellém / kérem / üljön / ide | Kérem, üljön le ide mellém! | "Please sit down here beside me!"
+@summary
+- **menj, menjen, menjünk, menjetek, menjenek**.
+- Prefix behind. Don't: **ne**.
+- Polite: **Üljön le! Jöjjön be!**
+
+LESSON 46 | Requests and Suggestions | Kérem, legyen szíves, tudna, szeretnék, menjünk and polite conditional choices.
+@intro
+Soft requests: I'd like, could you, shall we. And a review of Part 3.
+@rules
+## In the shop
+D slots Szeretnék:I'd like | egy kávét:a coffee
+- **Kérek egy kávét.** **Kérem a számlát.** **Legyen szíves …!** Would you be so kind.
+## Could you?
+- **Tudna segíteni?** polite, **Tudnál segíteni?** friend. **Megmondaná, …?**
+## May I?
+- **Leülhetek? Szabad?**
+## Shall we?
+- order form with a question mark: **Menjünk? Igyunk egy kávét?** **Mit szólnál egy kávéhoz?** How about a coffee?
+## Please
+- **kérem** polite, **kérlek** friend, **légy szíves** friend.
+## Answers
+- **Persze! Szívesen. Sajnos nem.** **Tessék!** Here you are; pardon?
+@tables
+T Softer and softer
+Hungarian | English
+Segíts! | Help!
+Segíts, kérlek! | Help, please!
+Tudnál segíteni? | Could you help?
+Legyen szíves segíteni! | Would you be so kind as to help? (polite)
+@examples
+Szeretnék egy kávét. = I'd like a coffee.
+Kérem a számlát! = The bill, please!
+Tudna segíteni? = Could you help? (polite)
+Leülhetek? = May I sit down?
+Igyunk egy kávét! = Let's have a coffee!
+Legyen szíves, beszéljen lassabban! = Would you speak more slowly, please? (polite)
+Mit szólnál egy sörhöz? = How about a beer?
+Megmondaná, hol van a posta? = Could you tell me where the post office is? (polite)
+Add ide, légy szíves! = Pass it to me, please!
+Persze, szívesen! = Of course, gladly!
+Sajnos nem érek rá. = Unfortunately I don't have time.
+Tessék! = Here you are!
+@transform
+> Order, request
+Nyisd ki az ablakot! = Open the window!
+Kinyitnád az ablakot? = Would you open the window?
+> Review: now and then
+Látom a házat. = I see the house.
+Láttam a házat. = I saw the house.
+@dialogue
+A: Jó napot! Mit parancsol? = Good day! What would you like?
+B: Szeretnék egy asztalt két főre. = I'd like a table for two.
+A: Sajnos minden asztal foglalt. = Unfortunately all the tables are taken.
+B: Leülhetünk az Ön helyére? = May we sit in your place?
+@mistakes
+Akarok egy kávét! to the waiter | Szeretnék egy kávét. | Softer.
+kérlek to a stranger | kérem | Polite.
+Nem menjünk el! | Ne menjünk el! | Don't: **ne**.
+@exercises
+F Szeretné___ egy kávét. | k | I'd like.
+F ___ a számlát! (please, I ask) | Kérem | Set two.
+F ___ segíteni? (could you, polite) | Tudna | Polite.
+F Leül___? (may I) | hetek | **-het-**.
+M Review, "I will do it": | Megcsinálom fogok. / Meg fogom csinálni. | 2 | Prefix first.
+M Review, "Don't go in!": | Ne menj be! / Nem menj be! | 1 | **ne**.
+M Review, "Péter read the book": | Péter olvasott a könyvet. / Péter olvasta a könyvet. | 2 | The.
+T Let's have a coffee! | Igyunk egy kávét! | **iszik: igyunk**.
+T Review: I've already eaten. | Már ettem. | **már**.
+T Review: I usually drink tea. | Teát szoktam inni. | **szoktam**.
+B főre / asztalt / szeretnék / egy / két | Szeretnék egy asztalt két főre. | "I'd like a table for two."
+@summary
+- **Szeretnék, Kérek, Tudna, Leülhetek?**
+- **Igyunk egy kávét!** Let's.
+- Part 3: past in two sets, prefixes, **fog, lesz**, **-j-, ne**.

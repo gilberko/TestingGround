@@ -1,0 +1,1388 @@
+PART 2 | Noun Cases and Present Tense | Lower intermediate
+
+LESSON 13 | Suffixes and Stems | Agglutinative formation, inflectional order, vowel/consonant stems and dictionary lookup.
+@intro
+Finnish doesn't put little words before the noun. It hangs them on the end, one after another, like carriages on a train.
+@rules
+## The train
+D slots talo:house | -i-:several | -ssa:in | -ni:my | -kin:too | taloissanikin:in my houses, too
+- Order: stem, plural, case, "my", little extras.
+## Two stems
+- Vowel stem: **ihmise-** in most forms. Consonant stem: **ihmis-** in a few: **ihmistä**.
+## Looking up a word
+- **huoneessa**: take off **-ssa**: **huonee-**, dictionary **huone**. **kadulla**: **kadu-**, dictionary **katu** (lesson 14).
+## Types to know
+- **-nen: -se-** (**nainen, naise-**); **-e: -ee-** (**huone, huonee-**); **-i: -i-** or **-e-** (**pankki, pankki-; ovi, ove-**); **-us: -ukse-** or **-ude-** (**vastaus, vastaukse-**).
+## Verbs too
+- **puhu-n** I speak, **puhu-i-n** I spoke, **puhu-isi-n** I would speak.
+@tables
+T Take the word apart
+Word | Parts | English
+taloissa | talo-i-ssa | in houses
+talossani | talo-ssa-ni | in my house
+talossakin | talo-ssa-kin | in the house, too
+puhuisin | puhu-isi-n | I would speak
+@examples
+talossa = in the house
+taloissa = in houses
+talossani = in my house
+talossakin = in the house, too
+naisen = of the woman
+huoneessa = in the room
+ovella = at the door
+pankissa = in the bank
+vastaukset = the answers
+ihmistä = person (after "no" or a number)
+Puhun suomea. = I speak Finnish.
+Asun pienessä huoneessa. = I live in a small room.
+@transform
+> Add a carriage each time
+talo = house
+talossa = in the house
+talossani = in my house
+talossanikin = in my house, too
+> Verb
+puhun = I speak
+puhuin = I spoke
+@dialogue
+A: Mitä "autossanikin" tarkoittaa? = What does "autossanikin" mean?
+B: "Myös minun autossani." = "In my car, too."
+A: Yksi sana? = One word?
+B: Yksi sana! = One word!
+@mistakes
+ssa talo | talossa | Endings at the end.
+talonissa | talossani | Case first, then "my".
+huonessa | huoneessa | Stem **huonee-**.
+@exercises
+F talo___ (in the house) | ssa | Case.
+F talossa___ (my) | ni | After the case.
+F huone___ssa (in the room) | e | Stem **huonee-**.
+F nai___n (of the woman) | se | **-nen: -se-**.
+M The dictionary form of **ovella** is: | ove / ovi | 2 | **-i** becomes **-e-**.
+M Which order is right? | case, then "my" / "my", then case | 1 | **talo-ssa-ni**.
+T in my car | autossani | **-ssa-ni**.
+T in the car, too | autossakin | **-kin** last.
+B asun / talossa / kylässä / pienessä | Asun pienessä talossa kylässä. | "I live in a small house in the village."
+@summary
+- stem + plural + case + "my" + extras.
+- Learn the stem: **nainen, naise-; huone, huonee-; ovi, ove-**.
+- To look up a word, take the train apart from the end.
+
+LESSON 14 | Consonant Gradation | K/p/t alternations in nouns and verbs, strong/weak grades, reverse patterns and exceptions.
+@intro
+**Kukka, kukan; katu, kadun**: k, p and t get weaker when the syllable closes. This is the famous consonant gradation.
+@rules
+## Strong and weak
+- Open syllable (ends in a vowel): strong: **ka-tu**. Closed by **-n, -t, -ssa …**: weak: **ka-dun**.
+D slots katu:street, strong | kadun:of the street, weak
+## Double to single
+- **kk: k** (**kukka, kukan**); **pp: p** (**kauppa, kaupan**); **tt: t** (**matto, maton**).
+## Single changes
+- **t: d** (**katu, kadun**); **p: v** (**leipä, leivän**); **k: –** (**joki, joen**).
+## After another consonant
+- **nk: ng** (**kaupunki, kaupungin**); **nt: nn** (**ranta, rannan**); **mp: mm** (**kampa, kamman**); **lt: ll, rt: rr** (**ilta, illan; parta, parran**).
+## The other way round
+- Words in **-e** and some verbs: weak first: **huone** has none, but **sade, sateen** rain; **tavata, tapaan** to meet, I meet.
+## No change
+- **sk, st, tk**: **koski, kosken; matka, matkan**. New names: **auto, auton**.
+@tables
+T Strong and weak
+Change | Word | of … | English
+kk: k | kukka | kukan | flower
+pp: p | kauppa | kaupan | shop
+t: d | katu | kadun | street
+p: v | leipä | leivän | bread
+nk: ng | kaupunki | kaupungin | town
+nt: nn | ranta | rannan | beach
+@examples
+kukka, kukat = flower, flowers
+kauppa, kaupassa = shop, in the shop
+katu, kadulla = street, on the street
+leipä, leivän = bread, of the bread
+kaupunki, kaupungissa = town, in the town
+ranta, rannalla = beach, on the beach
+ilta, illalla = evening, in the evening
+kenkä, kengät = shoe, shoes
+Nukun. = I'm sleeping. (nukkua)
+Tapaan ystävän. = I'm meeting a friend. (tavata)
+Luen kirjaa. = I'm reading a book. (lukea)
+matka, matkalla = trip, on the trip
+@transform
+> Strong and weak
+Tämä on kauppa. = This is a shop.
+Olen kaupassa. = I'm in the shop.
+> Verb
+Hän nukkuu. = She's asleep.
+Minä nukun. = I'm asleep.
+@dialogue
+A: Missä olet? = Where are you?
+B: Kaupassa. = In the shop.
+A: Mikä kauppa? = Which shop?
+B: Kenkäkauppa. Kengät ovat halpoja! = The shoe shop. The shoes are cheap!
+@mistakes
+kauppassa | kaupassa | Closed syllable: weak.
+katun | kadun | **t: d**.
+kaupunkissa | kaupungissa | **nk: ng**.
+@exercises
+F kukka: ku___an (of the flower) | k | **kk: k**.
+F katu: ka___ulla (on the street) | d | **t: d**.
+F leipä: lei___än (of the bread) | v | **p: v**.
+F ranta: ra___alla (on the beach) | nn | **nt: nn**.
+M "in the town": | kaupunkissa / kaupungissa | 2 | **nk: ng**.
+M **matka** in "of the trip": | matkan / madkan | 1 | **tk** never changes.
+T in the shop | kaupassa | **pp: p**.
+T The shoes are new. | Kengät ovat uudet. | **nk: ng**.
+B tapaan / kaupassa / ystävän | Tapaan ystävän kaupassa. | "I'm meeting a friend in the shop."
+@summary
+- Closed syllable: weak grade.
+- **kk: k, pp: p, tt: t, t: d, p: v, k: –, nk: ng, nt: nn, mp: mm**.
+- Words in **-e** go the other way: **sade, sateen**.
+
+LESSON 15 | Present Tense – Verb Type 1 | Infinitive, stem, endings, minä–he conjugations and vowel length.
+@intro
+Verb type 1 is the largest: **puhua, asua, lukea**. Drop the last **-a**, add the person.
+@rules
+## Recognise it
+- two vowels at the end: **puhua, sanoa, antaa, syntyä**.
+## Endings
+D slots puhu-:speak | -n:I | puhun:I speak
+- **-n, -t, long vowel, -mme, -tte, -vat / -vät**.
+## He, she: stretch the vowel
+- **puhuu, sanoo, lukee**. Already long: nothing: **antaa**.
+## Gradation
+- I, you, we, you all: weak; he, they: strong: **nukun, nukkuu; luen, lukee; annan, antaa**.
+## Tense
+- "I speak, I'm speaking, I'll speak".
+@tables
+T Type 1
+Person | puhua speak | nukkua sleep | antaa give
+minä | puhun | nukun | annan
+sinä | puhut | nukut | annat
+hän | puhuu | nukkuu | antaa
+me | puhumme | nukumme | annamme
+te | puhutte | nukutte | annatte
+he | puhuvat | nukkuvat | antavat
+@examples
+Puhun suomea. = I speak Finnish.
+Asun Helsingissä. = I live in Helsinki.
+Hän lukee kirjaa. = She's reading a book.
+Luen lehteä. = I'm reading the paper.
+Lapsi nukkuu. = The child is asleep.
+Nukun hyvin. = I sleep well.
+Mitä sanot? = What do you say?
+Istumme pihalla. = We're sitting in the yard.
+He puhuvat ruotsia. = They speak Swedish.
+Annan kirjan. = I give the book.
+Ostatko maitoa? = Are you buying milk?
+Odotan bussia. = I'm waiting for the bus.
+@transform
+> I and she
+Asun täällä. = I live here.
+Hän asuu täällä. = She lives here.
+> Weak and strong
+Luen. = I'm reading.
+Hän lukee. = He's reading.
+@dialogue
+A: Missä sinä asut? = Where do you live?
+B: Asun Tampereella. Entä sinä? = I live in Tampere. And you?
+A: Minä asun Turussa. = I live in Turku.
+B: Puhutko ruotsia? = Do you speak Swedish?
+@mistakes
+Hän puhu. | Hän puhuu. | Stretch the vowel.
+Minä nukkun. | Minä nukun. | Weak grade.
+Minä lukeen. | Minä luen. | **k** drops.
+@exercises
+F Puhu___ suomea. (I) | n | I.
+F Hän asu___ täällä. | u | Long vowel.
+F He puhu___ ruotsia. | vat | They.
+F Lapsi nu___uu. (sleeps) | kk | Strong.
+F Lu___n kirjaa. (I read) | e | **k** gone.
+M "I give": | annan / antan | 1 | **nt: nn**.
+M "We live": | asutte / asumme | 2 | **-mme**.
+T I'm waiting for the bus. | Odotan bussia. | **odottaa: odotan**.
+T She sleeps well. | Hän nukkuu hyvin. | Strong, long.
+B kylässä / asumme / pienessä | Asumme pienessä kylässä. | "We live in a small village."
+@summary
+- **-n, -t, (long), -mme, -tte, -vat**.
+- **hän, he**: strong; the others weak.
+- One present for "I do, I'm doing, I'll do".
+
+LESSON 16 | Present Tense – Verb Types 2 and 3 | Da/dä, la/lä/na/nä/ra/rä/sta/stä patterns and stem formation.
+@intro
+**Syödä, juoda** and **tulla, mennä, opiskella**: two easy types without gradation worries.
+@rules
+## Type 2: -da / -dä
+- Drop **-da**: **syödä: syön, juoda: juon, saada: saan, voida: voin**. He: no extra vowel: **hän syö, juo, saa, voi**.
+## Type 3: -la, -na, -ra, -sta
+- Drop the last two letters, add **-e-**: **tulla: tule-n, mennä: mene-n, purra: pure-n, nousta: nouse-n**.
+D slots tul-:come | -e-:link | -n:I | tulen:I come
+- He: **tulee, menee, nousee**.
+## Gradation in type 3
+- the other way: weak in the dictionary, strong in all persons: **ajatella: ajattelen** think.
+## Long ones
+- **opiskella: opiskelen** study; **työskennellä: työskentelen** work.
+@tables
+T Types 2 and 3
+Person | syödä eat | tulla come | opiskella study
+minä | syön | tulen | opiskelen
+sinä | syöt | tulet | opiskelet
+hän | syö | tulee | opiskelee
+me | syömme | tulemme | opiskelemme
+te | syötte | tulette | opiskelette
+he | syövät | tulevat | opiskelevat
+@examples
+Syön leipää. = I'm eating bread.
+Hän juo teetä. = She's drinking tea.
+Tulen huomenna. = I'm coming tomorrow.
+Mihin menet? = Where are you going?
+Opiskelemme suomea. = We're studying Finnish.
+Voinko auttaa? = Can I help?
+He syövät kalaa. = They're eating fish.
+Nousen kello seitsemän. = I get up at seven.
+Juotko kahvia? = Do you drink coffee?
+Hän menee kotiin. = He's going home.
+Mitä ajattelet? = What are you thinking?
+Saan paljon postia. = I get a lot of mail.
+@transform
+> Infinitive and I
+Haluan juoda. = I want to drink.
+Juon vettä. = I'm drinking water.
+> I and he
+Menen kotiin. = I'm going home.
+Hän menee kotiin. = He's going home.
+@dialogue
+A: Tuletko kahville? = Are you coming for coffee?
+B: En voi, opiskelen. = I can't, I'm studying.
+A: Mitä opiskelet? = What are you studying?
+B: Suomen kieltä. No, yksi kahvi! = Finnish. Well, one coffee!
+@mistakes
+Hän syöö. | Hän syö. | Type 2: no extra vowel.
+Minä tullan. | Minä tulen. | **tul-e-n**.
+Minä ajatelen. | Minä ajattelen. | Strong in the persons.
+@exercises
+F Syö___ leipää. (I) | n | Type 2.
+F Hän ___ teetä. (drinks) | juo | No ending.
+F Tul___ huomenna. (I) | en | Link **-e-**.
+F Hän men___ kotiin. | ee | Long **e**.
+F Opiskel___ suomea. (we) | emme | **-e-mme**.
+M "What are you thinking?": | Mitä ajatelet? / Mitä ajattelet? | 2 | Strong.
+M "They eat": | syövät / syöt | 1 | **-vät**.
+T I'm going home. | Menen kotiin. | **mennä**.
+T Do you drink coffee? (one person) | Juotko kahvia? | **-t-ko**.
+B Helsingissä / opiskelemme / suomea | Opiskelemme suomea Helsingissä. | "We're studying Finnish in Helsinki."
+@summary
+- Type 2: **syön, syöt, syö**.
+- Type 3: **tulen, tulet, tulee**, link **-e-**.
+- **ajatella, ajattelen**: strong in the persons.
+
+LESSON 17 | Present Tense – Verb Types 4–6 | Ta/tä, -ita/-itä, -eta/-etä patterns, common verbs and stem/gradation changes.
+@intro
+**Haluta** want, **tarvita** need, **vanheta** grow old. Three types with a **t** that disappears.
+@rules
+## Type 4: vowel + ta
+- Drop **-ta**, add **-a-**: **haluta: halua-n; tavata: tapaa-n; herätä: herää-n**. He: **haluaa, tapaa**.
+D slots halu-:want | -a-:link | -n:I | haluan:I want
+## Type 5: -ita
+- Drop **-ta**, add **-tse-**: **tarvita: tarvitse-n; häiritä: häiritse-n** disturb; **valita: valitse-n** choose.
+## Type 6: -eta
+- add **-ne-**: **vanheta: vanhene-n; lämmetä: lämpene-n**. Rare: getting older, warmer.
+## Gradation
+- Type 4 and 6: strong in all persons: **tavata: tapaan, pelätä: pelkään** fear.
+## Careful
+- **odottaa** ends in **-ttaa**: type 1!
+@tables
+T Types 4, 5, 6
+Person | haluta want | tavata meet | tarvita need
+minä | haluan | tapaan | tarvitsen
+sinä | haluat | tapaat | tarvitset
+hän | haluaa | tapaa | tarvitsee
+me | haluamme | tapaamme | tarvitsemme
+he | haluavat | tapaavat | tarvitsevat
+@examples
+Haluan kahvia. = I want some coffee.
+Tarvitsen apua. = I need help.
+Tapaamme huomenna. = We're meeting tomorrow.
+Herään kello kuusi. = I wake up at six.
+Hän pelkää koiria. = She's afraid of dogs.
+Mitä haluat? = What do you want?
+Vastaan pian. = I'll answer soon.
+Pelaamme jalkapalloa. = We're playing football.
+Häiritsenkö sinua? = Am I disturbing you?
+Ihmiset vanhenevat. = People grow old.
+Siivoan huoneen. = I'll clean the room.
+Haluan nukkua. = I want to sleep.
+@transform
+> Infinitive and I
+Haluatko tavata? = Do you want to meet?
+Tapaan ystävän. = I'm meeting a friend.
+> Want, need
+Haluan auton. = I want a car.
+Tarvitsen auton. = I need a car.
+@dialogue
+A: Mitä haluat syödä? = What do you want to eat?
+B: En tiedä. Haluan jäätelöä. = I don't know. I want ice cream.
+A: Tarvitset ruokaa! = You need food!
+B: Jäätelö on ruokaa! = Ice cream is food!
+@mistakes
+Minä halutan. | Minä haluan. | **t** drops.
+Minä tarvitan. | Minä tarvitsen. | **-tse-**.
+Minä tavaan. | Minä tapaan. | Strong.
+@exercises
+F Halua___ kahvia. (I) | n | Type 4.
+F Tarvi___n apua. | tse | Type 5.
+F Hän halua___ kahvia. | a | Long vowel.
+F Ta___aan ystävän. (I meet) | p | Strong.
+M "I wake up": | herään / herätän | 1 | Second one: I wake somebody.
+M **odottaa** is: | type 4 / type 1 | 2 | Two vowels at the end.
+T I need help. | Tarvitsen apua. | **-tse-**.
+T What do you want? (one person) | Mitä haluat? | Type 4.
+B kello / viisi / ystävän / tapaamme | Tapaamme ystävän kello viisi. | "We're meeting a friend at five."
+@summary
+- 4: **haluta, haluan**. 5: **tarvita, tarvitsen**. 6: **vanheta, vanhenen**.
+- **tavata, tapaan**: strong in the persons.
+
+LESSON 18 | Common Irregular and Modal Verbs | Olla, tehdä, nähdä, voida, saada, osata, pitää and täytyä; infinitive complements.
+@intro
+Do, see, can, may, know how, must: the verbs you need every hour.
+@rules
+## tehdä, nähdä
+- **teen, teet, tekee, teemme, teette, tekevät; näen, näet, näkee, näemme, näette, näkevät**.
+## Three kinds of "can"
+- **osata**: know how: **Osaan uida.** **voida**: be able: **Voin tulla.** **saada**: be allowed: **Saan mennä.**
+D slots Osaan:I know how | uida:to swim
+## Must
+- **minun täytyy, minun pitää** + infinitive: "of me it must": **Minun täytyy mennä.** The verb never changes.
+## tietää, tuntea
+- **tietää** know a fact; **tuntea** a person: **Tunnen hänet.**
+## Other verbs + infinitive
+- **haluta, aikoa, yrittää** try: **Yritän nukkua.**
+@tables
+T Do and see
+Person | tehdä | nähdä | olla
+minä | teen | näen | olen
+sinä | teet | näet | olet
+hän | tekee | näkee | on
+me | teemme | näemme | olemme
+he | tekevät | näkevät | ovat
+@examples
+Näen pojan. = I see the boy.
+Mitä teet? = What are you doing?
+Hän tekee ruokaa. = He's making food.
+Osaan uida. = I can swim.
+Voin tulla huomenna. = I can come tomorrow.
+Saanko istua tässä? = May I sit here?
+Minun täytyy mennä. = I have to go.
+Sinun pitää levätä. = You have to rest.
+Tiedän sen. = I know that.
+Tunnetko Mikon? = Do you know Mikko?
+Osaatko puhua suomea? = Can you speak Finnish?
+Yritän nukkua. = I'm trying to sleep.
+@transform
+> I, I have to
+Menen kotiin. = I'm going home.
+Minun täytyy mennä kotiin. = I have to go home.
+> Three cans
+Osaan ajaa. = I know how to drive.
+Voin ajaa. = I can drive. (I'm able to now)
+Saan ajaa. = I'm allowed to drive.
+@dialogue
+A: Osaatko uida? = Can you swim?
+B: Osaan, mutta en voi. = Yes, but I can't right now.
+A: Miksi? = Why?
+B: Vesi on viisi astetta! = The water is five degrees!
+@mistakes
+Minä täydyn mennä. | Minun täytyy mennä. | "Of me", fixed verb.
+Voin uida. for the skill | Osaan uida. | Know how.
+Minä tekeen. | Minä teen. | **k** drops.
+@exercises
+F ___ täytyy mennä. (I) | Minun | "Of me".
+F Hän te___ee ruokaa. | k | Strong.
+F ___ko istua tässä? (may I) | Saan | Permission.
+F Mitä te___? (you do) | et | **teet**.
+F Nä___n pojan. (I see) | e | **k** gone.
+M "I can swim" (skill): | Osaan uida. / Saan uida. | 1 | Know how.
+M "Do you know Mikko?": | Tiedätkö Mikon? / Tunnetko Mikon? | 2 | A person.
+T I see the boy. | Näen pojan. | **nähdä**.
+T You have to rest. (one person, **pitää**) | Sinun pitää levätä. | "Of you".
+B kotiin / minun / mennä / täytyy / nyt | Minun täytyy mennä nyt kotiin. | "I have to go home now."
+@summary
+- **teen, tekee; näen, näkee**.
+- **osata** skill, **voida** ability, **saada** permission.
+- **minun täytyy / pitää** + infinitive.
+
+LESSON 19 | Negation | Negative verb en, et, ei, emme, ette, eivät + connegative; basic don't/can't structures.
+@intro
+"Not" is a verb in Finnish: **en, et, ei …** The main verb stays bare.
+@rules
+## The no-verb
+- **en, et, ei, emme, ette, eivät**.
+D slots en:I don't | puhu:speak, bare stem
+## The main verb
+- the "I" form without **-n**: **puhun: en puhu; nukun: en nuku; luen: en lue; tulen: en tule; haluan: en halua; tarvitsen: en tarvitse; teen: en tee**. Same for all persons: **hän ei nuku**.
+## to be
+- **en ole, ei ole**.
+## Object
+- partitive after "not": **En näe poikaa.** (lesson 22)
+## No!
+- **En. / Ei.** agrees: Do you drink? **En.**
+## not … either, never, nobody
+- **ei … koskaan** never, **ei kukaan** nobody, **ei mitään** nothing.
+@tables
+T Not
+Person | nukkua | tulla | olla
+minä | en nuku | en tule | en ole
+sinä | et nuku | et tule | et ole
+hän | ei nuku | ei tule | ei ole
+me | emme nuku | emme tule | emme ole
+te | ette nuku | ette tule | ette ole
+he | eivät nuku | eivät tule | eivät ole
+@examples
+En puhu ruotsia. = I don't speak Swedish.
+Hän ei nuku. = She isn't asleep.
+Emme asu täällä. = We don't live here.
+En ymmärrä. = I don't understand.
+En tiedä. = I don't know.
+Etkö tule? = Aren't you coming?
+He eivät syö lihaa. = They don't eat meat.
+En voi tulla. = I can't come.
+En näe poikaa. = I don't see the boy.
+Hän ei koskaan soita. = He never rings.
+Täällä ei ole ketään. = There's nobody here.
+En halua mitään. = I don't want anything.
+@transform
+> Yes and no
+Nukun. = I'm asleep.
+En nuku. = I'm not asleep.
+> He: strong and bare
+Hän lukee. = He's reading.
+Hän ei lue. = He isn't reading.
+@dialogue
+A: Etkö ymmärrä? = Don't you understand?
+B: En. = No.
+A: Ymmärrätkö nyt? = Do you understand now?
+B: En vieläkään! = Still not!
+@mistakes
+Minä ei puhu. | En puhu. | "Not" shows the person.
+Hän ei nukkuu. | Hän ei nuku. | Bare form.
+En puhun. | En puhu. | No **-n**.
+@exercises
+F ___ puhu ruotsia. (I don't) | En | I.
+F Hän ___ nuku. | ei | He, she.
+F He ___ syö lihaa. | eivät | They.
+F Hän ei ___. (read) | lue | Weak, bare.
+F ___ asu täällä. (we don't) | Emme | We.
+M "I don't want": | En halua. / En haluan. | 1 | No **-n**.
+M "He never rings": | Hän koskaan soittaa. / Hän ei koskaan soita. | 2 | With **ei**.
+T I don't understand. | En ymmärrä. | Fixed friend.
+T They aren't coming. | He eivät tule. | **eivät**.
+B lihaa / syö / kotona / emme | Emme syö lihaa kotona. | "We don't eat meat at home."
+@summary
+- **en, et, ei, emme, ette, eivät** + bare form.
+- Bare form = "I" form without **-n**.
+- **ei koskaan, ei kukaan, ei mitään**.
+
+LESSON 20 | Questions and Answers | -ko/-kö, kuka, mikä, mitä, missä, mihin, mistä, milloin, miksi and kuinka; short replies.
+@intro
+Ask with **-ko / -kö** on the first word, or with **k-** and **m-** words.
+@rules
+## Yes or no
+D slots Puhut:you speak | -ko:? | suomea:Finnish
+- **Tuletko? Onko hän kotona? Etkö tule?** The word with **-ko** is what you ask about: **Suomeako puhut?**
+## Question words
+- **kuka** who, **mikä** what (which), **mitä** what (object), **missä** where, **mihin / minne** where to, **mistä** where from, **milloin / koska** when, **miksi** why, **miten / kuinka** how, **paljonko** how much, **millainen** what kind of.
+## Normal order after them
+- **Missä sinä asut?** No turning around.
+## Answers
+- Repeat the verb: **Tuletko? Tulen. / En tule.** Also **joo, kyllä; en, ei**.
+## Voice
+- goes down, not up.
+@tables
+T Question words
+Finnish | English
+kuka | who
+mikä, mitä | what
+missä | where
+mihin | where to
+mistä | where from
+milloin | when
+miksi | why
+miten, kuinka | how
+@examples
+Puhutko englantia? = Do you speak English?
+Kuka hän on? = Who is he?
+Mikä tämä on? = What's this?
+Mitä teet? = What are you doing?
+Missä asut? = Where do you live?
+Mihin menet? = Where are you going?
+Mistä tulet? = Where do you come from?
+Milloin juna tulee? = When does the train come?
+Miksi itket? = Why are you crying?
+Miten menee? = How's it going?
+Paljonko tämä maksaa? = How much is this?
+Kuinka vanha olet? = How old are you?
+@transform
+> Statement, question
+Hän on kotona. = He's at home.
+Onko hän kotona? = Is he at home?
+> Answer with the verb
+Tuletko? = Are you coming?
+Tulen. = Yes.
+En tule. = No.
+@dialogue
+A: Mistä sinä tulet? = Where do you come from?
+B: Kanadasta. = From Canada.
+A: Puhutko ranskaa? = Do you speak French?
+B: Puhun. Puhutko sinä? = Yes. Do you?
+A: En. Miksi kysyn? = No. Why am I asking?
+@mistakes
+Sinä puhut suomea? in careful speech | Puhutko suomea? | With **-ko**.
+Missä asut sinä? | Missä sinä asut? | Normal order.
+Tuletkö? | Tuletko? | Back vowels: **-ko**.
+@exercises
+F Puhut___ englantia? | ko | Question.
+F Syöt___ lihaa? | kö | Front vowels.
+F ___ asut? (where) | Missä | Place.
+F ___ menet? (where to) | Mihin | Or **Minne**.
+F ___ itket? (why) | Miksi | Reason.
+M "Yes" to **Tuletko?**: | Tulen. / Tuletko. | 1 | Repeat the verb.
+M "Where do you come from?": | Missä tulet? / Mistä tulet? | 2 | From: **-stä**.
+T Is she at home? | Onko hän kotona? | **-ko**.
+T How much is this? | Paljonko tämä maksaa? | **maksaa**.
+B seuraava / tulee / milloin / juna | Milloin seuraava juna tulee? | "When does the next train come?"
+@summary
+- **-ko / -kö** on the first word.
+- **kuka, mikä, mitä, missä, mihin, mistä, milloin, miksi, miten**.
+- Answer with the verb: **Tulen. En tule.**
+
+LESSON 21 | Nominative and Genitive | Subject forms, genitive -n, possession and postposition complements.
+@intro
+The basic form and the **-n** form: **Aino, Ainon auto**. Whose? Of what?
+@rules
+## Genitive: -n
+D slots Aino:Aino | -n:'s | auto:car
+- on the weak stem: **poika: pojan, katu: kadun, ihminen: ihmisen**.
+## Before the owner's thing
+- **Mikon talo, Suomen kieli** the language of Finland.
+## my, your
+- **minun, sinun, hänen, meidän, teidän, heidän**: **minun autoni** (**minun auto** in speech).
+## Whose?
+- **Kenen tämä on? Se on Ainon.**
+## Before postpositions
+- **pöydän alla** under the table (lesson 46).
+## With must
+- **Ainon täytyy mennä.**
+## Several
+- **-en, -ien, -jen**: **lasten, talojen** (lesson 30).
+@tables
+T Basic form and -n
+Word | -n | English
+talo | talon | house
+poika | pojan | boy
+nainen | naisen | woman
+huone | huoneen | room
+kaupunki | kaupungin | town
+Mikko | Mikon | Mikko
+@examples
+Ainon auto = Aino's car
+Mikon talo = Mikko's house
+pojan nimi = the boy's name
+Suomen kieli = the Finnish language
+kaupungin nimi = the name of the town
+Kenen kirja tämä on? = Whose book is this?
+Se on minun. = It's mine.
+hänen ystävänsä = her friend, his friend
+meidän talomme = our house
+talon katto = the roof of the house
+Isän auto on punainen. = Dad's car is red.
+Helsingin keskusta = the centre of Helsinki
+@transform
+> Owner first
+Aino on ystävä. = Aino is a friend.
+Ainon ystävä = Aino's friend
+> A chain
+poika = the boy
+pojan koira = the boy's dog
+pojan koiran nimi = the name of the boy's dog
+@dialogue
+A: Kenen koira tuo on? = Whose dog is that?
+B: Se on Mikon koira. = It's Mikko's dog.
+A: Ja kenen sohva tuo on? = And whose sofa is that?
+B: Nyt se on koiran sohva. = Now it's the dog's sofa.
+@mistakes
+auto Ainon | Ainon auto | Owner first.
+Mikkon talo | Mikon talo | **kk: k**.
+Suomi kieli | Suomen kieli | **-n** form.
+@exercises
+F Aino___ auto | n | Whose.
+F Mi___on talo | k | Weak.
+F poja___ nimi | n | Boy's.
+F ___ kirja tämä on? (whose) | Kenen | Question.
+F ihmi___n nimi | se | Stem **ihmise-**.
+M "the name of the town": | kaupungin nimi / nimi kaupunki | 1 | Owner first.
+M "her friend": | hän ystävä / hänen ystävänsä | 2 | **-n** form.
+T Dad's car | isän auto | **-n**.
+T It's mine. | Se on minun. | **minun**.
+B Musti / nimi / on / koiran / pojan | Pojan koiran nimi on Musti. | "The name of the boy's dog is Musti."
+@summary
+- **-n** on the weak stem = 's, of.
+- Owner first: **Ainon auto**.
+- **minun, sinun, hänen, meidän, teidän, heidän; kenen**.
+
+LESSON 22 | Partitive Case | Incomplete quantity/action, negative objects, numerals and partitive endings.
+@intro
+Some water, no milk, reading a book, three cats: one case for "not the whole thing": the partitive.
+@rules
+## Endings
+- **-a / -ä** after one vowel: **taloa, maitoa, kahvia**. **-ta / -tä** after a long vowel or consonant stem: **maata, teetä, vettä, ihmistä, lasta**. **-tta / -ttä** after **-e** words: **huonetta**.
+D slots kahvi:coffee | -a:some | kahvia:some coffee
+## When?
+- 1. After numbers: **kolme kissaa**. 2. Some, uncountable: **Juon maitoa.** 3. After "not": **En näe autoa.** 4. Unfinished action: **Luen kirjaa.** I'm reading a book. 5. Feelings: **Rakastan sinua.** 6. After **paljon, vähän**: **paljon rahaa**.
+## Strong grade
+- **katua, leipää, kauppaa**.
+## Fixed wishes
+- **Hyvää huomenta!**
+@tables
+T Forms
+Word | Partitive | English
+talo | taloa | house
+kahvi | kahvia | coffee
+leipä | leipää | bread
+tee | teetä | tea
+vesi | vettä | water
+ihminen | ihmistä | person
+huone | huonetta | room
+@examples
+Juon kahvia. = I'm drinking coffee.
+Onko teillä maitoa? = Do you have any milk?
+Lapsi juo vettä. = The child is drinking water.
+Luen kirjaa. = I'm reading a book.
+En näe autoa. = I don't see a car.
+Rakastan sinua. = I love you.
+kolme kissaa = three cats
+paljon rahaa = a lot of money
+Odotan bussia. = I'm waiting for the bus.
+Syömme leipää ja juustoa. = We're eating bread and cheese.
+Opiskelen suomea. = I'm studying Finnish.
+Kahvi on kuumaa. = The coffee is hot.
+@transform
+> Yes and no
+Näen auton. = I see the car.
+En näe autoa. = I don't see the car.
+> One and three
+yksi lapsi = one child
+kolme lasta = three children
+@dialogue
+A: Haluatko kahvia vai teetä? = Would you like coffee or tea?
+B: Kahvia, kiitos. = Coffee, please.
+A: Maitoa? = Milk?
+B: Vähän maitoa ja paljon sokeria! = A little milk and lots of sugar!
+@mistakes
+Juon kahvi. | Juon kahvia. | Some.
+En näe auton. | En näe autoa. | After "not".
+Rakastan sinut. | Rakastan sinua. | Feelings.
+@exercises
+F Juon kahvi___. | a | Some.
+F Juon tee___. | tä | After a long vowel.
+F En näe auto___. | a | "Not".
+F kolme ihmis___ | tä | Consonant stem.
+F paljon raha___ | a | After **paljon**.
+M "I'm drinking water": | Juon veden. / Juon vettä. | 2 | Some.
+M "two rooms": | kaksi huonetta / kaksi huonea | 1 | **-e** words: **-tta**.
+T I love you. | Rakastan sinua. | Feelings.
+T I'm waiting for the train. | Odotan junaa. | **odottaa** + partitive.
+B maitoa / haluan / ja / leipää / vähän | Haluan vähän maitoa ja leipää. | "I want a little milk and bread."
+@summary
+- **-a / -ä, -ta / -tä, -tta / -ttä**.
+- Some, numbers, "not", unfinished, feelings, **paljon / vähän**.
+- Strong grade: **leipää**.
+
+LESSON 23 | Object Marking – Total vs Partitive | Distinguish quantity/aspect and syntactic conditions; total object genitive/nominative or special pronoun accusative, not a universal -n rule.
+@intro
+**Luin kirjan** I read the book (all of it), **luin kirjaa** I was reading a book. The object tells whether it's finished.
+@rules
+## Whole and finished: total object
+D slots Syön:I'll eat | omenan:the apple, all of it
+D slots Syön:I'm eating | omenaa:an apple, some or not finished
+## The total object has several shapes
+- One thing: **-n**: **Ostan auton.** Several: **-t**: **Ostan kengät.** With commands and **täytyy**: basic form: **Osta auto! Minun täytyy ostaa auto.** Personal pronouns: **-t**: **minut, sinut, hänet**.
+## Always partitive
+- after "not": **En osta autoa.** Unfinished: **Rakennan taloa.** Feelings, helping, waiting: **autan sinua**.
+## Total + present = future
+- **Luen kirjan.** I'll read the book (to the end).
+@tables
+T Total or partitive
+Total | Partitive
+Luin kirjan. I read the book. | Luin kirjaa. I was reading a book.
+Näin elokuvan. I saw the film. | Katsoin elokuvaa. I was watching a film.
+Ostin leivän. I bought a loaf. | Ostin leipää. I bought some bread.
+Osta auto! Buy a car! | Älä osta autoa! Don't buy a car!
+@examples
+Näen pojan. = I see the boy.
+Näen hänet. = I see her. I see him.
+Ostan auton. = I'm buying a car.
+En osta autoa. = I'm not buying a car.
+Luen kirjan tänään. = I'll read the whole book today.
+Luen kirjaa. = I'm reading a book.
+Syön omenan. = I'll eat an apple.
+Ostin kengät. = I bought the shoes.
+Osta maito! = Buy the milk!
+Minun täytyy ostaa auto. = I have to buy a car.
+Rakennamme taloa. = We're building a house.
+Autan sinua. = I'm helping you.
+@transform
+> Whole and part
+Syön kakun. = I'll eat the cake. (all of it)
+Syön kakkua. = I'm eating some cake.
+> Four shapes of a whole object
+Ostan auton. = I'll buy a car.
+Osta auto! = Buy a car!
+Ostan kengät. = I'll buy the shoes.
+Näen hänet. = I see him.
+@dialogue
+A: Syötkö kakkua? = Are you having some cake?
+B: Syön kakun. = I'll eat the cake.
+A: Koko kakun? = The whole cake?
+B: "Kakun" tarkoittaa koko kakkua! = "Kakun" means the whole cake!
+@mistakes
+En osta auton. | En osta autoa. | After "not".
+Osta auton! | Osta auto! | Command: basic form.
+Rakastan hänet. | Rakastan häntä. | Feelings: partitive.
+@exercises
+F Näen poja___. | n | Whole.
+F En näe poika___. | a | "Not".
+F Näen hän___. | et | Pronoun.
+F Luen kirja___ juuri nyt. (unfinished) | a | Going on.
+F Osta___ kengät. (I'll buy) | n | The verb: I.
+M "Buy a car!": | Osta auto! / Osta auton! | 1 | No **-n** in commands.
+M "I'll eat the whole cake": | Syön kakkua. / Syön kakun. | 2 | Total.
+T I see the boy. | Näen pojan. | Total.
+T I'm helping you. (one person) | Autan sinua. | Always partitive.
+B ostaa / auto / uusi / täytyy / minun | Minun täytyy ostaa uusi auto. | "I have to buy a new car."
+@summary
+- Total: **-n**, several **-t**, commands and must: basic form, persons **-t**.
+- Partitive: "not", unfinished, some, feelings.
+- **Luen kirjan**: I'll finish it.
+
+LESSON 24 | Inessive and Elative | Missä? -ssa/-ssä, mistä? -sta/-stä, inside and out of.
+@intro
+Finnish has six cases for place, in two groups of three. First group: inside. **-ssa** in, **-sta** out of.
+@rules
+## Where? In
+D slots talo:house | -ssa:in | talossa:in the house
+## Where from? Out of
+D slots talo:house | -sta:out of | talosta:out of the house
+- On the weak stem: **kaupassa, kaupasta; kadussa, kadusta**.
+## Countries, most towns
+- **Suomessa, Ruotsissa, Helsingissä; Suomesta**.
+## -sta also: about, of
+- **Puhumme sinusta.** We're talking about you. **yksi meistä** one of us. **puusta** of wood.
+## Like: pitää + -sta
+- **Pidän kahvista.** I like coffee.
+## Time
+- **maaliskuussa** in March; **maanantaista** from Monday.
+@tables
+T Inside
+Word | in | out of
+talo | talossa | talosta
+metsä | metsässä | metsästä
+huone | huoneessa | huoneesta
+kauppa | kaupassa | kaupasta
+Suomi | Suomessa | Suomesta
+@examples
+Asun Suomessa. = I live in Finland.
+Tulen kaupasta. = I'm coming from the shop.
+Lapset ovat metsässä. = The children are in the forest.
+Avain on taskussa. = The key is in my pocket.
+Hän on kotoisin Ruotsista. = She's from Sweden.
+Pidän kahvista. = I like coffee.
+Mistä puhutte? = What are you talking about?
+Puhumme sinusta. = We're talking about you.
+Pöytä on puusta. = The table is made of wood.
+Hän syntyi maaliskuussa. = He was born in March.
+yksi meistä = one of us
+Kissa on laatikossa. = The cat is in the box.
+@transform
+> In, out of
+Olen kaupassa. = I'm in the shop.
+Tulen kaupasta. = I'm coming from the shop.
+> Like
+Tämä on hyvä kahvi. = This is good coffee.
+Pidän tästä kahvista. = I like this coffee.
+@dialogue
+A: Mistä sinä tulet? = Where are you from?
+B: Turusta. Entä sinä? = From Turku. And you?
+A: Lapista. = From Lapland.
+B: Pidätkö lumesta? = Do you like snow?
+A: Täytyy pitää! = I have to!
+@mistakes
+kauppasta | kaupasta | Weak grade.
+Pidän kahvia. | Pidän kahvista. | **pitää** + **-sta**.
+Puhumme sinua. | Puhumme sinusta. | About: **-sta**.
+@exercises
+F Asun Suome___. | ssa | In.
+F Tulen kaupa___. | sta | From.
+F Pidän kahvi___. | sta | Like.
+F Lapset ovat metsä___. | ssä | Front.
+F Puhumme sinu___. (about) | sta | About.
+M "in the town": | kaupungissa / kaupungista | 1 | Where.
+M "The table is made of wood": | Pöytä on puussa. / Pöytä on puusta. | 2 | Material.
+T I come from Sweden. | Tulen Ruotsista. | **-sta**.
+T I like you. (one person) | Pidän sinusta. | **-sta**.
+B pidän / tästä / talosta / pienestä | Pidän tästä pienestä talosta. | "I like this small house."
+@summary
+- **-ssa / -ssä** in; **-sta / -stä** out of, about, made of.
+- **pitää + -sta**: like.
+- Weak stem: **kaupassa**.
+
+LESSON 25 | Illative | Mihin? -Vn, -hVn, -seen forms, movement into and stem changes.
+@intro
+Into: the trickiest of the six. Stretch the last vowel and add **-n**: **taloon, kauppaan**.
+@rules
+## 1. One vowel: stretch + n
+D slots talo:house | -on:into | taloon:into the house
+- **kauppaan, Helsinkiin, kylään, kouluun**.
+## 2. Long vowel or diphthong, short word: -h + vowel + n
+- **maa: maahan, työ: työhön, tie: tiehen, puu: puuhun**.
+## 3. Long vowel, longer word: -seen
+- **huone: huoneeseen, Lontoo: Lontooseen, vapaa: vapaaseen**.
+## Strong grade
+- **kauppaan** (but **kaupassa**), **kaupunkiin**.
+## Verbs with "into"
+- **mennä, tulla, lähteä** leave for; also **jäädä** stay: **Jään kotiin.** **rakastua** fall in love: **Rakastuin sinuun.**
+## home
+- **kotiin** to home, **kotona** at home, **kotoa** from home.
+@tables
+T In, out of, into
+in | out of | into
+talossa | talosta | taloon
+kaupassa | kaupasta | kauppaan
+Helsingissä | Helsingistä | Helsinkiin
+työssä | työstä | työhön
+huoneessa | huoneesta | huoneeseen
+@examples
+Menen kauppaan. = I'm going to the shop.
+Lähdemme Helsinkiin. = We're leaving for Helsinki.
+Hän menee kouluun. = She goes to school.
+Tule taloon! = Come into the house!
+Laita maito jääkaappiin! = Put the milk in the fridge!
+Menen huoneeseen. = I'm going into the room.
+Matkustamme Lontooseen. = We're travelling to London.
+Mihin menet? = Where are you going?
+Menen kotiin. = I'm going home.
+Jään tänne. = I'll stay here.
+Rakastuin sinuun. = I fell in love with you.
+Lintu lentää puuhun. = The bird is flying to the tree.
+@transform
+> Three questions
+Olen Suomessa. = I'm in Finland.
+Tulen Suomesta. = I come from Finland.
+Menen Suomeen. = I'm going to Finland.
+> Weak and strong
+kaupassa = in the shop
+kauppaan = into the shop
+@dialogue
+A: Mihin menet? = Where are you going?
+B: Kauppaan. = To the shop.
+A: Olit juuri kaupassa! = You were just in the shop!
+B: Unohdin maidon kauppaan! = I left the milk in the shop!
+@mistakes
+Menen kaupassa. | Menen kauppaan. | Where to?
+kaupaan | kauppaan | Strong grade.
+huoneen for "into the room" | huoneeseen | **-seen**.
+@exercises
+F Menen talo___. | on | Stretch + n.
+F Menen kaup___aan. | p | Strong.
+F Menen työ___. | hön | Short word.
+F Menen huonee___. | seen | Longer word.
+F Lähdemme Helsinki___. | in | Stretch + n.
+M "I'm staying at home": | Jään kotona. / Jään kotiin. | 2 | **jäädä** + into.
+M "to London": | Lontooseen / Lontoohon | 1 | **-seen**.
+T I'm going to Finland. | Menen Suomeen. | Stem **Suome-**.
+T She goes to school. | Hän menee kouluun. | **-uun**.
+B huomenna / lähdemme / Helsinkiin | Lähdemme huomenna Helsinkiin. | "We're leaving for Helsinki tomorrow."
+@summary
+- **-Vn** (**taloon**), **-hVn** (**työhön**), **-seen** (**huoneeseen**).
+- Strong grade.
+- Also with **jäädä, unohtaa, rakastua**.
+
+LESSON 26 | Adessive and Ablative | Where/on -lla/-llä, from -lta/-ltä; location, possession and source.
+@intro
+Second group: on, at, near the surface. **-lla** on, at; **-lta** from off.
+@rules
+## On, at
+D slots pöydä-:table | -llä:on | pöydällä:on the table
+- **kadulla** in the street, **asemalla** at the station, **torilla** at the market.
+## From
+- **pöydältä** off the table, **asemalta** from the station; from a person: **Sain sen Ainolta.**
+## Some towns
+- **Tampereella, Rovaniemellä, Vantaalla**.
+## Have
+- **Minulla on auto.** "On me is a car" (lesson 31).
+## By, with
+- **bussilla** by bus, **kynällä** with a pen.
+## Time
+- **aamulla, päivällä, illalla, yöllä; kesällä, talvella; viikolla**.
+@tables
+T Surface and surroundings
+Word | on, at | from
+pöytä | pöydällä | pöydältä
+katu | kadulla | kadulta
+asema | asemalla | asemalta
+Tampere | Tampereella | Tampereelta
+@examples
+Kirja on pöydällä. = The book is on the table.
+Olen asemalla. = I'm at the station.
+Lapset leikkivät pihalla. = The children are playing in the yard.
+Ota kirja pöydältä! = Take the book from the table!
+Asumme Tampereella. = We live in Tampere.
+Menen bussilla. = I go by bus.
+Tulen illalla. = I'm coming in the evening.
+Kesällä on lämmin. = In summer it's warm.
+Sain kirjeen Ainolta. = I got a letter from Aino.
+Kirjoita kynällä! = Write with a pen!
+Minulla on koira. = I have a dog.
+Tapaamme torilla. = We're meeting at the market.
+@transform
+> On, off
+Kissa on pöydällä. = The cat is on the table.
+Kissa hyppää pöydältä. = The cat jumps off the table.
+> In and on
+autossa = in the car
+autolla = by car
+@dialogue
+A: Millä menet töihin? = How do you go to work?
+B: Kesällä pyörällä. = In summer by bike.
+A: Ja talvella? = And in winter?
+B: Talvella suksilla! = In winter on skis!
+@mistakes
+Olen asemassa. | Olen asemalla. | Fixed: **-lla**.
+pöytällä | pöydällä | Weak grade.
+Menen bussissa for "by bus" | Menen bussilla. | Means: **-lla**.
+@exercises
+F Kirja on pöydä___. | llä | On.
+F Tulen asema___. | lta | From.
+F Menen bussi___. | lla | By.
+F Kesä___ on lämmin. | llä | In summer.
+F Sain sen Aino___. | lta | From a person.
+M "in the evening": | illassa / illalla | 2 | Time of day.
+M "We live in Tampere": | Asumme Tampereella. / Asumme Tampereessa. | 1 | This town: **-lla**.
+T I'm at the station. | Olen asemalla. | **-lla**.
+T by car | autolla | Means.
+B illalla / leikkivät / pihalla / lapset | Lapset leikkivät pihalla illalla. | "The children play in the yard in the evening."
+@summary
+- **-lla / -llä** on, at, by, in the evening; **-lta / -ltä** from.
+- **minulla on** I have.
+- **Tampereella, asemalla, torilla**.
+
+LESSON 27 | Allative | To/onto -lle, recipients and direction.
+@intro
+Onto, to, for somebody: **-lle**. The last of the six local cases, and the whole picture.
+@rules
+## Onto, to
+D slots pöydä-:table | -lle:onto | pöydälle:onto the table
+- **asemalle** to the station, **torille** to the market.
+## To, for a person
+- **Annan kirjan Ainolle. Soitan äidille.** I'm ringing Mum. **sinulle** for you, to you.
+## Weak grade, no other traps
+- **kadulle, illalle**.
+## The six
+- inside: **-ssa, -sta, -Vn**; surface: **-lla, -lta, -lle**.
+## Feels, looks, tastes
+- **Se maistuu hyvältä.** It tastes good (**-lta**); **näyttää hyvältä** looks good.
+## For a purpose
+- **lähteä kävelylle** go for a walk, **lounaalle** to lunch, **kahville**.
+@tables
+T Six cases of place
+Question | Inside | Surface
+Where? | talossa | pöydällä
+Where from? | talosta | pöydältä
+Where to? | taloon | pöydälle
+@examples
+Annan kirjan Ainolle. = I give the book to Aino.
+Laita kirja pöydälle! = Put the book on the table!
+Menen asemalle. = I'm going to the station.
+Soitan sinulle huomenna. = I'll ring you tomorrow.
+Tämä on sinulle. = This is for you.
+Kirjoitan äidille. = I'm writing to Mum.
+Lähdetkö kahville? = Are you coming for a coffee?
+Kissa hyppää sohvalle. = The cat jumps onto the sofa.
+Kerro minulle! = Tell me!
+Se maistuu hyvältä. = It tastes good.
+Matkustamme Tampereelle. = We're travelling to Tampere.
+Lounas on kahdelle. = The lunch is for two.
+@transform
+> Three questions
+Kissa on sohvalla. = The cat is on the sofa.
+Kissa hyppää sohvalta. = The cat jumps off the sofa.
+Kissa hyppää sohvalle. = The cat jumps onto the sofa.
+> To a person
+Annan kirjan. = I give the book.
+Annan kirjan hänelle. = I give the book to her.
+@dialogue
+A: Kenelle tämä kakku on? = Who's this cake for?
+B: Se on sinulle. = It's for you.
+A: Minulle? Miksi? = For me? Why?
+B: Koska avaimesi ovat meressä. = Because your keys are in the sea.
+@mistakes
+Annan kirjan Ainolla. | Annan kirjan Ainolle. | To: **-lle**.
+Soitan sinua. for "ring you" | Soitan sinulle. | **soittaa** + **-lle**.
+Laita se pöydällä! | Laita se pöydälle! | Onto.
+@exercises
+F Annan kirjan Aino___. | lle | To.
+F Laita se pöydä___! | lle | Onto.
+F Soitan sinu___. | lle | Ring.
+F Se maistuu hyvä___. | ltä | Taste.
+F Kissa on sohva___. (on) | lla | Where.
+M "I'm going to the station": | Menen asemalle. / Menen asemaan. | 1 | Surface group.
+M "from the table": | pöydälle / pöydältä | 2 | Where from.
+T This is for you. (one person) | Tämä on sinulle. | **-lle**.
+T Tell me! (one person) | Kerro minulle! | **-lle**.
+B huomenna / äidille / kirjeen / kirjoitan | Kirjoitan huomenna äidille kirjeen. | "I'll write Mum a letter tomorrow."
+@summary
+- **-lle**: onto, to, for.
+- **-ssa -sta -Vn / -lla -lta -lle**.
+- **soittaa, kertoa, antaa** + **-lle**.
+
+LESSON 28 | Essive and Translative | -na/-nä and -ksi, roles, states and changes.
+@intro
+As a child, as a teacher, turning into: being and becoming.
+@rules
+## Being: -na / -nä
+D slots lapse-:child | -na:as | lapsena:as a child
+- **Työskentelen opettajana.** I work as a teacher. **sairaana** ill.
+## Time with -na
+- days, dates: **maanantaina** on Monday, **jouluna** at Christmas, **ensi vuonna** next year.
+## Becoming: -ksi
+D slots opettaja-:teacher | -ksi:into | opettajaksi:(become) a teacher
+- **Hän tuli lääkäriksi. Maalaan talon punaiseksi.** I'm painting the house red.
+## -ksi: in a language, for a time
+- **suomeksi** in Finnish; **viikoksi** for a week. **Miksi?** what for: why.
+## Finish by
+- **perjantaiksi** by Friday, for Friday.
+@tables
+T Being and becoming
+Being | Becoming
+opettajana (as a teacher) | opettajaksi (become one)
+sairaana (while ill) | sairaaksi (fall ill)
+punaisena (being red) | punaiseksi (turn red)
+@examples
+Lapsena asuin Lapissa. = As a child I lived in Lapland.
+Työskentelen opettajana. = I work as a teacher.
+Tulen maanantaina. = I'm coming on Monday.
+Jouluna syömme kinkkua. = At Christmas we eat ham.
+Hän tulee sairaaksi. = She's falling ill.
+Haluan lääkäriksi. = I want to become a doctor.
+Miten se on suomeksi? = What is it in Finnish?
+Maalaan oven punaiseksi. = I'm painting the door red.
+Menen Lappiin viikoksi. = I'm going to Lapland for a week.
+Teen sen perjantaiksi. = I'll do it by Friday.
+Sää muuttui kylmäksi. = The weather turned cold.
+Hän on sairaana kotona. = He's at home ill.
+@transform
+> Being and becoming
+Olen opettajana koulussa. = I work as a teacher at a school.
+Haluan opettajaksi. = I want to become a teacher.
+> On and by
+perjantaina = on Friday
+perjantaiksi = by Friday
+@dialogue
+A: Mitä haluat isona? = What do you want to be when you're big?
+B: Haluan lääkäriksi. = I want to be a doctor.
+A: Sinä pelkäät verta! = You're afraid of blood!
+B: Siis hammaslääkäriksi. = A dentist, then.
+@mistakes
+maanantaissa | maanantaina | On a day: **-na**.
+suomessa for "in Finnish" | suomeksi | Language: **-ksi**.
+Hän tuli lääkäri. | Hän tuli lääkäriksi. | Become: **-ksi**.
+@exercises
+F Lapse___ asuin Lapissa. | na | As.
+F Tulen maanantai___. | na | On.
+F Miten se on suome___? | ksi | Language.
+F Maalaan oven punaise___. | ksi | Turn into.
+F Menen Lappiin viiko___. | ksi | For a time.
+M "I work as a teacher": | Työskentelen opettajana. / Työskentelen opettajaksi. | 1 | Being.
+M "by Friday": | perjantaina / perjantaiksi | 2 | Deadline.
+T on Sunday | sunnuntaina | **-na**.
+T What is it in Finnish? | Miten se on suomeksi? | **-ksi**.
+B viikoksi / Lappiin / perjantaina / menen | Menen perjantaina Lappiin viikoksi. | "On Friday I'm going to Lapland for a week."
+@summary
+- **-na / -nä**: as, being; on Monday.
+- **-ksi**: into, becoming; in Finnish; for a week; by Friday.
+
+LESSON 29 | Abessive, Comitative and Instructive | -tta/-ttä, -ine-, -in and fixed/limited usages, traditional case system overview.
+@intro
+Three rare cases, for recognising. Then you know all fifteen.
+@rules
+## Without: -tta / -ttä
+- **rahatta** without money, **syyttä** without reason. Everyday: **ilman rahaa**.
+D slots ilman:without | rahaa:money, partitive
+## Together with: -ine- + my
+- **perheineen** with his family: formal. Everyday: **perheen kanssa**.
+## By means of: -in
+- only in fixed words: **jalan** on foot, **käsin** by hand, **omin silmin** with one's own eyes, **näin** like this.
+## The list of fifteen
+- nominative **talo**, genitive **talon**, accusative **hänet**, partitive **taloa**; **talossa, talosta, taloon; -lla, -lta, -lle; talona, taloksi; talotta, taloineen, taloin**.
+## In real life
+- About ten of them do nearly all the work.
+@tables
+T Everyday and formal
+Formal, fixed | Everyday | English
+rahatta | ilman rahaa | without money
+perheineen | perheen kanssa | with the family
+jalan | jalan, kävellen | on foot
+@examples
+Hän tuli ilman takkia. = She came without a coat.
+Menen jalan. = I'm going on foot.
+Tein sen käsin. = I made it by hand.
+Näin sen omin silmin. = I saw it with my own eyes.
+Hän tuli perheineen. = He came with his family. (formal)
+Tulen perheen kanssa. = I'm coming with the family.
+syyttä = without reason
+kahvia ilman maitoa = coffee without milk
+Tee se näin! = Do it like this!
+poikkeuksetta = without exception (formal)
+Hän puhuu hiljaisin äänin. = He speaks in a low voice. (written)
+Pärjään ilman apua. = I manage without help.
+@transform
+> Formal and everyday
+rahatta = without money (formal)
+ilman rahaa = without money
+> With
+Hän tuli lapsineen. = She came with her children. (formal)
+Hän tuli lasten kanssa. = She came with the children.
+@dialogue
+A: Tuletko bussilla? = Are you coming by bus?
+B: En, tulen jalan. = No, I'm coming on foot.
+A: Ilman takkia? = Without a coat?
+B: Suomalainen ei tarvitse takkia! = A Finn doesn't need a coat!
+@mistakes
+ilman rahan | ilman rahaa | **ilman** + partitive.
+rahatta in every sentence | ilman rahaa | Everyday style.
+jalassa for "on foot" | jalan | Fixed word.
+@exercises
+F ilman raha___ | a | Partitive.
+F Menen ja___. (on foot) | lan | Fixed.
+F Tein sen käs___. (by hand) | in | Fixed.
+F Tulen perheen ___. (with) | kanssa | Everyday.
+M **rahatta** means: | with money / without money | 2 | **-tta**.
+M How many cases are in the traditional list? | fifteen / six | 1 | Six are for place.
+T coffee without milk | kahvia ilman maitoa | Partitive twice.
+T I'm coming with the family. (everyday) | Tulen perheen kanssa. | **-n kanssa**.
+B ilman / töihin / jalan / takkia / menen | Menen töihin jalan ilman takkia. | "I go to work on foot without a coat."
+@summary
+- **-tta** without, **-ineen** with, **-in** by: mostly formal or fixed.
+- Everyday: **ilman** + partitive, **-n kanssa**.
+- Fifteen cases, about ten in daily use.
+
+LESSON 30 | Case Agreement and Plural Forms | Adjectives with nouns, plural -i- before suffixes, partitive plural and common alternating stems.
+@intro
+In houses, from friends, many cats: the plural before endings is **-i-**.
+@rules
+## -i- between stem and case
+D slots talo-:house | -i-:several | -ssa:in | taloissa:in houses
+## What happens to the vowel
+- **o, u, ö, y** stay: **taloissa**. **e** drops: **ihmisissä**. **ä** drops: **metsissä**. **a** drops or becomes **o**: **koirissa, kissoissa**. **i** becomes **e**: **pankeissa**.
+## Partitive plural: some, many
+- **taloja, kissoja, koiria, ihmisiä, lapsia, huoneita, kukkia**.
+## When?
+- after **paljon** and for "some": **Ostan kukkia.** I'm buying flowers. **paljon ihmisiä**. After "is": **Kissat ovat mustia.**
+## Of
+- **talojen, kissojen, ihmisten, lasten, huoneiden**.
+## Agreement
+- **isoissa taloissa, vanhoja kirjoja**.
+@tables
+T Several
+Word | the … | some, many | in
+talo | talot | taloja | taloissa
+kissa | kissat | kissoja | kissoissa
+koira | koirat | koiria | koirissa
+ihminen | ihmiset | ihmisiä | ihmisissä
+huone | huoneet | huoneita | huoneissa
+@examples
+Ostan kukkia. = I'm buying flowers.
+Kadulla on paljon ihmisiä. = There are a lot of people in the street.
+Minulla ei ole lapsia. = I don't have any children.
+Kissat ovat mustia. = The cats are black.
+Asumme vanhoissa taloissa. = We live in old houses.
+Pidän koirista. = I like dogs.
+Luen vanhoja kirjoja. = I read old books.
+lasten huone = the children's room
+ystävien kanssa = with friends
+Syön perunoita. = I'm eating potatoes.
+Suomessa on paljon järviä. = There are many lakes in Finland.
+Annan kukat ystäville. = I'm giving the flowers to friends.
+@transform
+> The and some
+Kukat ovat pöydällä. = The flowers are on the table.
+Pöydällä on kukkia. = There are flowers on the table.
+> One and several
+isossa talossa = in a big house
+isoissa taloissa = in big houses
+@dialogue
+A: Pidätkö kissoista? = Do you like cats?
+B: Pidän koirista. = I like dogs.
+A: Minulla on viisi kissaa. = I have five cats.
+B: Siis paljon kissoja! = A lot of cats, then!
+@mistakes
+paljon ihmiset | paljon ihmisiä | Partitive plural.
+talotssa | taloissa | **-i-**, not **-t-**.
+Ostan kukat. for "some flowers" | Ostan kukkia. | Some.
+@exercises
+F talo___ssa (in houses) | i | Several.
+F paljon ihmis___ | iä | Partitive plural.
+F Ostan kukk___. (some) | ia | Partitive plural.
+F Pidän koir___. | ista | **-i-sta**.
+F las___ huone (the children's) | ten | "Of" form.
+M "I have no children": | Minulla ei ole lapsia. / Minulla ei ole lapset. | 1 | After "not".
+M "The flowers are here": | Kukkia ovat täällä. / Kukat ovat täällä. | 2 | Known: **-t**.
+T There are many lakes in Finland. | Suomessa on paljon järviä. | Partitive plural.
+T I like cats. | Pidän kissoista. | **a** becomes **o**.
+B punaisissa / taloissa / vanhoissa / asumme | Asumme vanhoissa punaisissa taloissa. | "We live in old red houses."
+@summary
+- **-i-** before endings: **taloissa, kissoista**.
+- "Some, many": **-ja, -ia, -ita**.
+- "The": **-t**.
+
+LESSON 31 | Possession and Existence | Minulla on, minulla ei ole, on/ei ole; existential sentence order and partitive choices.
+@intro
+No verb "have": **Minulla on auto**, on me is a car. And "there is" works the same way.
+@rules
+## I have
+D slots Minulla:on me | on:is | auto:a car
+- **minulla, sinulla, hänellä, meillä, teillä, heillä; Ainolla**. Always **on**.
+## What I have
+- countable: basic form: **auto**. Several known: **-t**. Some: partitive: **Minulla on rahaa, kysymyksiä**.
+## I don't have
+- **Minulla ei ole autoa.** Partitive!
+## Question
+- **Onko sinulla aikaa?**
+## I have him
+- pronouns: **Minulla on sinut.**
+## There is
+- Place + **on** + new thing: **Pihalla on koira. Pihalla on koiria. Pihalla ei ole koiraa.** Verb always singular.
+## Pain, flu
+- **Minulla on nuha.** I have a cold.
+@tables
+T Have
+Yes | No
+Minulla on auto. | Minulla ei ole autoa.
+Hänellä on rahaa. | Hänellä ei ole rahaa.
+Meillä on lapsia. | Meillä ei ole lapsia.
+Pihalla on kissa. | Pihalla ei ole kissaa.
+@examples
+Minulla on koira. = I have a dog.
+Minulla ei ole autoa. = I don't have a car.
+Onko sinulla aikaa? = Do you have time?
+Hänellä on kaksi lasta. = She has two children.
+Meillä on iso talo. = We have a big house.
+Ainolla on uusi puhelin. = Aino has a new phone.
+Jääkaapissa on maitoa. = There's milk in the fridge.
+Jääkaapissa ei ole maitoa. = There's no milk in the fridge.
+Kadulla on ihmisiä. = There are people in the street.
+Minulla on nälkä. = I'm hungry.
+Minulla on nuha. = I have a cold.
+Onko täällä hissiä? = Is there a lift here?
+@transform
+> Yes, no, question
+Sinulla on aikaa. = You have time.
+Sinulla ei ole aikaa. = You don't have time.
+Onko sinulla aikaa? = Do you have time?
+> There is, the
+Pihalla on auto. = There's a car in the yard.
+Auto on pihalla. = The car is in the yard.
+@dialogue
+A: Onko sinulla rahaa? = Do you have any money?
+B: Ei ole. Onko sinulla? = No. Do you?
+A: Minulla on kaksi euroa. = I have two euros.
+B: Sitten meillä on kaksi euroa! = Then we have two euros!
+@mistakes
+Minä on auto. | Minulla on auto. | "On me".
+Minulla ei ole auto. | Minulla ei ole autoa. | Partitive after "not".
+Pihalla ovat koiria. | Pihalla on koiria. | Always **on**.
+@exercises
+F Minu___ on koira. | lla | "On me".
+F Minulla ei ole auto___. | a | After "not".
+F ___ sinulla aikaa? | Onko | Question.
+F Hänellä ___ kaksi lasta. | on | Always singular.
+F Meillä ei ___ maitoa. | ole | Not have.
+M "There are people in the street": | Kadulla on ihmisiä. / Kadulla ovat ihmiset. | 1 | New, some.
+M "I'm hungry": | Olen nälkä. / Minulla on nälkä. | 2 | "Hunger is on me."
+T Aino has a dog. | Ainolla on koira. | **-lla on**.
+T I don't have any money. | Minulla ei ole rahaa. | Partitive.
+B maitoa / ei / ole / yhtään / jääkaapissa | Jääkaapissa ei ole yhtään maitoa. | "There's no milk at all in the fridge."
+@summary
+- **minulla on** + thing; no: **ei ole** + partitive.
+- There is: place + **on** + thing.
+- **on** never changes.
+
+LESSON 32 | Possessive Suffixes | Kirjani, kirjasi, kirjansa, kirjamme, kirjanne; standard written usage vs colloquial alternatives.
+@intro
+**kirjani** my book, **kirjasi** your book: possession as an ending. In speech people often skip it. Then a review of Part 2.
+@rules
+## Endings
+- **-ni, -si, -nsa / -nsä, -mme, -nne, -nsa / -nsä**.
+D slots kirja:book | -ni:my | kirjani:my book
+## With the "of" word
+- **(minun) kirjani, (sinun) kirjasi**; **hänen kirjansa** keeps **hänen**.
+## The ending swallows -n and -t
+- **kirjani** = my book, of my book, my books: context tells.
+## After the case
+- **talossani** in my house, **autollani** by my car. After **-ssa, -lla …** "his" can be **-an / -än**: **talossaan**.
+## His own
+- **Hän ottaa kirjansa.** his own. **Hän ottaa hänen kirjansa.** somebody else's.
+## Spoken
+- **mun kirja, sun kirja** without ending. Not with names: **Ainon kirja**: never an ending.
+@tables
+T My, your, his
+Written | Spoken | English
+(minun) kirjani | mun kirja | my book
+(sinun) kirjasi | sun kirja | your book
+hänen kirjansa | sen kirja | his, her book
+(meidän) kirjamme | meidän kirja | our book
+(teidän) kirjanne | teidän kirja | your book
+@examples
+Kirjani on pöydällä. = My book is on the table.
+Missä avaimesi ovat? = Where are your keys?
+Hänen nimensä on Aino. = Her name is Aino.
+Talomme on pieni. = Our house is small.
+Asun vanhempieni luona. = I live with my parents.
+Laukussani on puhelin. = There's a phone in my bag.
+Hän rakastaa vaimoaan. = He loves his wife.
+ystäväni = my friend, my friends
+Mun auto on rikki. = My car is broken. (spoken)
+Ainon auto on uusi. = Aino's car is new.
+Mikä on osoitteenne? = What's your address? (polite)
+Äitini on lääkäri. = My mother is a doctor.
+@transform
+> Written and spoken
+Minun autoni on uusi. = My car is new.
+Mun auto on uus. = My car is new. (spoken)
+> Into the train
+talo = house
+taloni = my house
+talossani = in my house
+@dialogue
+A: Onko tämä sinun puhelimesi? = Is this your phone?
+B: Ei, minun puhelimeni on taskussani. = No, my phone is in my pocket.
+A: Kenen se sitten on? = Whose is it then?
+B: Vastaa siihen! = Answer it!
+@mistakes
+Ainon autonsa | Ainon auto | No ending after a name.
+hänen kirja in writing | hänen kirjansa | With the ending.
+talonissa | talossani | Case first.
+@exercises
+F kirja___ (my) | ni | My.
+F Missä avaime___ ovat? (your, one person) | si | Your.
+F Hänen nime___ on Aino. | nsä | Her.
+F Talo___ on pieni. (our) | mme | Our.
+M "Aino's car": | Ainon auto / Ainon autonsa | 1 | Names: no ending.
+M Review, "I don't see the boy": | En näe pojan. / En näe poikaa. | 2 | Partitive.
+M Review, "in houses": | talotssa / taloissa | 2 | **-i-**.
+T my friend | ystäväni | **minun** is optional.
+T Review: I'm going to the shop. | Menen kauppaan. | Into, strong.
+T Review: I don't have a car. | Minulla ei ole autoa. | Partitive.
+B kaksi / on / kirjaa / uutta / laukussani | Laukussani on kaksi uutta kirjaa. | "There are two new books in my bag."
+@summary
+- **-ni, -si, -nsa, -mme, -nne**; after the case.
+- Spoken: **mun auto**.
+- Part 2: gradation, verb types, **en / ei**, partitive, six cases of place, **minulla on**.
